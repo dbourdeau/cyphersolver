@@ -1,0 +1,8 @@
+letter	S	E	N	words	strict	percent	read_bar_95	line_65	units_listed	arithmetic
+synthA	2	1	2	5	2/5	40.00%	not met	below	13	strict = S/(S+E+N) = 2/(2+1+2) = 2/5 = 0.4000
+synthB	19	1	0	20	19/20	95.00%	met	at or above	39	strict = S/(S+E+N) = 19/(19+1+0) = 19/20 = 0.9500
+expected: synthA 2/5 = 40.00% (S2 E1 N2), synthB 19/20 = 95.00% (bar met exactly)
+-- bad verdict must stop:
+letter	S	E	N	words	strict	percent	read_bar_95	line_65	units_listed	arithmetic
+STOP: /home/claude/nearmiss_5Dec/_scorer_count/tests/JUDGE_synthBad.tsv line 2 verdict 'X' is not S/E/N
+exit 1

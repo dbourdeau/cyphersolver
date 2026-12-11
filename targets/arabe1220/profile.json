@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "target": "arabe1220",
+ "title": "Talisman booklet with underlined lines of letter and numeral signs (BnF Arabe 1220, ff. 1-73; lead from the 4 Dec 2026 BnF Arabe sweep)",
+ "documents": [
+  {
+   "id": "arabe1220-strings",
+   "read": "not read",
+   "shelfmark": "Paris, BnF, Département des Manuscrits, Arabe 1220 (old Anc. fonds 339?; Gallica btv1b11001492c, 82 views), ff. 1-73 = views 7-78",
+   "date": "unknown (Maghrebi hand, probably 18th-19th c.; not assessed)",
+   "year": "unknown",
+   "country": "unknown",
+   "route": "unknown",
+   "language": "unknown",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None identified. Short grey glosses between some lines on ff. 1-2 (views 7) look like Quranic opening letters (taha, ha mim ayn sin qaf?) but are not read or verified."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false,
+    "file": "none"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF IIIF views at 1,500 px (the scan limit), crops enlarged 2-3 times",
+    "image_quality": "good",
+    "notes": "Not transcribed yet. Estimated 2-5 underlined lines a page on about 50 pages, 15-30 signs a line."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Underlined lines of Arabic letters (alif, lam, ayn, ta, ha, mim, kaf, dal, ra, sin, ba) mixed with the digits 1, 2, 3, 6 and 9, between prayers; possibly abjad numbers or a letter code. Not identified.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "sibling_key": "none",
+  "notes": "Seven sections headed al-haykal al-awwal to al-haykal al-sabi (ff. 56-63), closed by \"tammat al-hayakil\" (f. 64); each has a Quranic verse, then five lines. ff. 1-55 have more lines of the same kind."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "De Slane no. 1220 only says \"mots et passages écrits en chiffres\"; no study found (not searched beyond the catalogue).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Project-level: the user asked for this target by shelfmark after the sweep named it; no target-specific intervention.",
+  "tools": [
+   "BnF IIIF images",
+   "Python/PIL contact sheets"
+  ],
+  "models": [
+   "claude-fable-5-2"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Enumerated BnF arks (btv1b11000000-5250), found Arabe 1220 = btv1b11001492c, fetched all 82 views.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Looked at views 7, 62, 63, 65-66, 69, 77-78 enlarged; established layout (underlined lines, 7 haykal sections, glosses under some lines). No transcription made.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "statistics",
+   "what": "Compared the string blocks of all seven hayakil sections (ff. 57-63 plus the block before the first): each has exactly five underlined lines (35 lines), whatever the verse above it (Mulk, Ayat al-Kursi, divine names, closing invocations); same few tokens (alif/1, ta/9, ayn, lam, 1 6) recur at line starts and ends; no word division; no line repeats another.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Strings read as ciphertext of the verse above them: a message would change length with the verse; a constant five lines per section does not fit. Strings as abjad numbers or spelled letter names not tested (no transcription).",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "method": "not applicable",
+  "method_basis": "Closed on structure, not on a decoding attempt: a fixed five lines per hayakil regardless of the verse, a tiny recurring token set and a magic-manual setting point to talismanic letter-and-numeral notation, not an enciphered message. Not transcribed, not tested as abjad numbers; a published key (al-Buni-type) would reopen it.",
+  "contribution": [
+   "none"
+  ],
+  "class": "not read",
+  "key": "none",
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "gaps": [],
+  "notes": "Closed 4 Dec 2026 as probably not a cipher. Reopen if a key for hayakil letter-number strings turns up.",
+  "credits": []
+ }
+}

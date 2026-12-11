@@ -130,6 +130,24 @@
    "kind": "reading",
    "what": "Scope decision after the claims review: this record and the page cover the four-line note on f. 103v only. Catalogue 3897 is kept and narrowed to the cipher groups of the separate Latin recipe on f. 105r, which read only in fragments (outcome 'attempted, open'), instead of being removed. Open items of this record stay the four signs J, j, F and E (too short).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Contributor transcription (Brice Dudout, with an AI agent) of the cipher annotations on images 00060, 00116, 00159, 00161, 00164, 00203, 00205 and most of 00155, blind to 00219/00220 and to this record's notes, from this record's sign labels: 81 groups, 323 signs, one pass (dudout/transcription/AVEUGLE-A.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "One pre-registered, RFC 3161 time-stamped holdout test of key.tsv (KD) and of the f. 104r alphabet (KA) on 59 reserved groups (267 signs, under the 300 floor): KD 0.539 against best of 200 permuted keys 0.330, KA 0.019. KD fails the criterion (0.85 and +0.30), so it is not validated by that protocol; transcription confusions (6/B, K/E/4) and signs outside the label guide are the stated likely causes.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "Post hoc, not blind: the contributor read the new annotations with key.tsv. 00155 gives a German recipe for whitening a reddened groschen; other words: vitriol, oleum vitrioli, antimonium, minii ana, lapis philosophorum. About 45 % of the new cipher words (sure and probable together, 35 of about 75) give sense; the 95 % rule is not met and nothing is claimed as read. Not counted in outcome.fraction_read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -194,6 +212,22 @@
     "item": "the last two signs of wec?? (F and E, read g and k)",
     "blocker": "too-short",
     "detail": "their values rest on one coin name on image 00155 (pfenni?c?), where they stand on either side of c, while the 1432 spelling weckg has the opposite order; no other occurrence fixes them"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher annotations not in the record (images 00060, 00116, 00159, 00161, 00164, 00203, 00205 and most of 00155): 81 groups, 323 signs, blind, one pass, with the target's sign labels (dudout/transcription/AVEUGLE-A.tsv)",
+    "date": "2026-12-02",
+    "source": "targets/wolfenbuettel80/dudout/README.md"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "one pre-registered, time-stamped holdout test of key.tsv on the new annotations (59 groups, 267 signs): 0.539 against 200 permuted keys max 0.330, not validated by that protocol; the f. 104r alphabet scores 0.019 (not the key). Post hoc reading with key.tsv in dudout/FICHE-LECTURE.md",
+    "date": "2026-12-02",
+    "source": "targets/wolfenbuettel80/dudout/RESULTAT-MESURE.md"
    }
   ]
  }

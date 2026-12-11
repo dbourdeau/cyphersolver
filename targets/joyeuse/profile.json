@@ -120,7 +120,10 @@
   },
   {
    "date": "2026-09-16",
-   "kind": "solver", "technique": ["simulated annealing"],
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
    "what": "Letter-layer anneal on the target, six seeds: unrelated fragments, no agreement.",
    "result": "failed"
   },
@@ -129,12 +132,26 @@
    "kind": "literature search",
    "what": "Sibling letters ff. 535-553 and DECODE R2279-R2281 checked; no key.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Maintainer review (round 32): issue #1650 by Jason Alan Merchant proposes five corrections to ct_f539.txt from a second reading of the Gallica image (L2, L4, L5, L6, L7); only L4 '3015' -> '30 Lr' is in the issue text. Recorded in NOTES, not checked against the image and not applied.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Issue #1650 by jasonm-ai (Jason Alan Merchant): five corrections to ct_f539.txt, checked on the full-size Gallica view 544 and applied. L2 Ez#pi -> pi, L5 al# -> al and L6 final Ez dropped (descenders from the line above); L4 3015 -> 30 Lr; L7 3: -> 3#. The token count is unchanged (358). The solver was not re-run, because the changes touch one number (a wildcard) and four marks.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "method": "not solved",
   "method_basis": "Glyph-level transcription (358 tokens) and a homophonic annealer on the letter layer failed against matched controls; no key or sibling in the same cipher found.",
-  "contribution": ["transcription"],
+  "contribution": [
+   "transcription"
+  ],
   "class": "not read",
   "fraction_read": 0,
   "verification": [

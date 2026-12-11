@@ -1,0 +1,43 @@
+# Target cipher runs, BnF Clairambault 460 pp. 136-140 (dispatch of 20 Sep 1650), version 1 (frozen).
+# Settled from pass 1 (work/pass1_target.txt), pass 2 (work/pass2_target.txt) and the isolated-sign sheets
+# (work/atlas.py). One row per manuscript line that carries cipher.
+# Columns: run id <TAB> page <TAB> manuscript line <TAB> cipher (signs separated by spaces, written word gaps by " / ").
+# "{..}" stands for clear text between two cipher words of the same line (the clear words are in
+# work/target_clear.txt). "~" at the end of a row: the cipher runs on into the next line without clear text between.
+# Digits: the scribe writes syllable codes as two-digit numbers; they are given as numbers (72). A hook written
+# above a low number is given as ^ after it (5^, 10^, 11^, 12^). A lone 8 is a sign of its own.
+# The small circle "o" and the zero are the same shape: after 5 or 1 it is read as zero (50, 10^), elsewhere as "o".
+# "?" before a token: reading doubtful (see TRANSCRIPTION_DOUBTS.md). "[..]" : sign hidden in the gutter.
+p136_l09	136	9	e 8 ob 11^ e 72 ob d al / vz / 11^ 96 / d o m 92 / vz / df ob A 5^ g x / vz / ?c y h o df ~
+p136_l10	136	10	df A ob mz o
+p136_l13	136	13	82 / o h d x / tt h o 10^
+p136_l20	136	20	72 / tt ob vz g mz / 76 d m x ob [..]
+p136_l21	136	21	vz / ebar
+p136_l22	136	22	df ob A g mz ob A / xc h ob mz A vz o 8b / {..} / x ob h d m ~
+p136_l23	136	23	7b h d m / vz o x vz g x / 47 / x ob h o df A m
+p136_l24	136	24	oo o vz x ob al / f d e / Zz h f f al m / 47 ~
+p136_l25	136	25	df d al mz / {..} / 83 / df h o mz ob A m / 83 / df e h f xc / 83 / tt ob A 81 / 47 m ~
+p136_l26	136	26	83 / xc h o 72 m
+p137_l13	137	13	72 / tt ob vz g mz ~
+p137_l14	137	14	76 d m x 96
+p137_l17	137	17	f h obq / {..} / 72 / tt L 8 ph Z ~
+p137_l18	137	18	76 d sx x L al
+p137_l22	137	22	d tt ph h ob vz g 42
+p137_l23	137	23	71 / y Zz 8 ob tt A / 47 / tt L vz ph Z / f 8 d m x ob al ~
+p137_l24	137	24	47 / 71 ob x 11 e 72 98 al / {..} / tt A 82 ob vz e / Z vz ob 77 al
+p138_l03	138	3	hbar
+p138_l07	138	7	71 / 47 ob 83 A ?9 [..] ~
+p138_l08	138	8	ob 8 tt al
+p138_l10	138	10	ebar
+p138_l11	138	11	ob vz tt al
+p138_l16	138	16	47 / 71 / o al g tt al g 42
+p138_l18	138	18	sx al o e / tt A 82 ob vz e
+p138_l20	138	20	47 y Zz vz tt ob d g
+p139_l10	139	10	ebar
+p139_l14	139	14	72 m / df ob d x / 93 ~
+p139_l15	139	15	ob A tt 82 / {..} / tt A ?g al ob vz e
+p139_l16	139	16	79 d g mz ob al / tt h o d vz x
+p139_l19	139	19	83 / 44 ?g 84 d x / 86 m / tt ob vz g Z al / y Zz h m al / 89 o ob / 82 / df 8 m ~
+p139_l20	139	20	48 97 / ob d al g / 50 / 12^ o x
+p140_l02	140	2	31
+p140_l03	140	3	71 / df h df o 71 42 / 47 / xc h ob Z al vz o 8b

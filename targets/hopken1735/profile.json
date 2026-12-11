@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "hopken1735",
+ "title": "Höpken and Carlson (Constantinople) to the King, 1735-1737: a shuffled four-digit code with interlinear plaintext (Riksarkivet R0003581, volume I/9/20)",
+ "documents": [
+  {
+   "id": "R0003581_images_28-112L",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/20 (Brev till Kungl. Maj:t, 1734-1738; image series R0003581), images 00028, 00029, 00046, 00047, 00060, 00073, 00110, 00111, 00112L",
+   "date": "1735-1737 (volume 1734-1738; the pages worked are dated by the contributor to Nov 1735)",
+   "year": 1735,
+   "country": "Ottoman Empire",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> the King and the chancery, Stockholm",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The chancery's interlinear gloss (underlined, between the cipher lines) on the cipher passages of the glossed pages; the bare lines of 00110-00112L (131 of 602 tokens) have none",
+    "partial": true
+   },
+   "length": {
+    "tokens": 2174,
+    "distinct": 235,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two AI readers on nine images (2,193 tokens, 98.99% raw agreement, adjudicated to a gold corpus D) by the contributor; not compared with the images by a person; images not in the repository. Our figures for 00110-00112L are counted from his files."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Four-digit groups 1000-2999, about 2.3 letters a group on average, standing for single letters (with homophones), syllables and whole diplomatic words (1111 och, 1831 porten, 2280 turkarne, 2819 ryssland); key order shuffled (monotonicity about 50%).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 235,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The chancery's interlinear gloss on the cipher passages of the glossed pages of this volume",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_bare.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) set the task, a locked plan and held-out pages and filed the result with a Zenodo deposit; AI agents transcribed, built the key and ran the tests. The maintainer review (round 13) re-counted the line types and compared the key with hopken1739.",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 13"
+  ],
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-05"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Nine images (00028, 00029, 00046, 00047, 00060, 00073, 00110, 00111, 00112L) read by two AI readers, 2,193 tokens, 98.99% raw agreement, adjudicated (contributor's record, Zenodo 10.5281/zenodo.24869542).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Key rebuilt from the interlinear gloss: training pages 00028, 00029, 00046, 00047, 00060 (191 codes), then all gloss-carrying passages (234 codes), by tight-window LLR, banded DP and coordinate ascent; held out 00073 (349 tokens): SM 0.7506, sv17 3.92 bits against about 4.8-5.1 for 20 nulls (contributor's figures, not re-run).",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding",
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Maintainer replay: of the 602 cipher tokens on 00110-00112L, 471 lie under the volume's interlinear gloss and 131 are bare; the training key values 120 of the 131 bare tokens, the full key 130. His key compared with hopken1739/key.tsv (R0003582): 122 shared groups, 58 with the same value.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "what": "The issue names catalogue 2245 (volume I/9/24, R0003590) with shelfmark I/8; the volume worked is I/9/20 (R0003581), leads id 1770. No decipherment of the volume found in the repository; the volume's interlinear gloss is the prior reading.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Held-out test on image 00170 (3 March 1736, no gloss), sent on issue #1312 with Zenodo v2 10.5281/zenodo.25002877: two blind readers, 258 groups, 252 agree; the key filed here on 5 Dec 2026 (commit 3b364f57a5e, unchanged in v2) values 248 of 258 (96.1%). Maintainer replay (replay/replay_00170.py): beats 1,000 of 1,000 value shuffles with the sv-modern model, z = +4.75 (contributor's sv17 figure +10.75, not re-run). His count of 00170: 93 sure of 101 cipher words (92.1%), 6 probable, 2 holes. Not run through tools/holdout; the order rests on the key's commit date.",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Recount of the contributor's word division of the 131 bare tokens of 00110-00112L (hopken_1735_00110_00112L_bare131.tsv) against its frozen_raw_decode column: 57 words by whitespace (8 ends of words begun in clear); in 9 of 22 spans the reading drops or changes letters the frozen 5 Dec key gives (kiörde from 1616 rtkiörde dropped three times, klago/giö read kla/go, swen, sadeurs, ändska and sadeuh dropped, 1093 nsimam probable, 1732 not in the key read ry). His 47 of 48 sure not adopted; the key's long values need splitting.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Paged the 398 images of R0003581 at thumbnail size and listed glossed cipher pages and bare number pages (NOTES round 37); transcribed image 00171 left page (15 lines) before decoding, r37_2026-12-10/transcription_00171.tsv; group 1481 doubtful.",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Held-out decode of 00171L once with the 5 Dec key unchanged (decode_00171.py): 157 of 160 groups valued, Swedish model z = +4.08, beats 1,000 of 1,000 shuffles. Strict word count (marked_00171L.txt): 44 read of 61 cipher words, 12 probable needing long fitted values (1615 ssadeurs as ssa, 1559 as a null), 5 unread.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Four-digit table rebuilt from the chancery's interlinear plain text on the glossed passages of the same pages; the 131 bare tokens of 00110-00112L decode with it to Swedish phrases, but they were not cut into words or counted, so nothing is claimed as read.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "nine images transcribed, a 234-code table from the interlinear gloss, held-out tests and a decode of the bare spans of 00110-00112L, with AI agents",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1312"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the 131 bare tokens of 00110-00112L and the bare spans of the other six images: not cut into words, not counted by the 19 Nov rule",
+    "blocker": "no-key-material",
+    "detail": "needs a reader's word division and a sure/probable/hole count"
+   },
+   {
+    "item": "The 5 Dec key's long fitted values (1616 rtkiörde, 1249 klago, 1015 ftor ...) need splitting and the bare spans replaying",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "rare codes shown in brackets in the contributor's decode",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "the other cipher passages of volume I/9/20 (images 43, 152, 165, 193, 234, 302, 315, 370, 383)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003581_images_28-112L",
+    "label": "00110-00112L: gloss-carrying and bare cipher lines decoded with the 234-code key",
+    "transcription": [
+     "contributor_kvant/D/00110.tsv",
+     "contributor_kvant/D/00111.tsv",
+     "contributor_kvant/D/00112L.tsv"
+    ],
+    "decryption": "contributor_kvant/avkodning_1735_nov17.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "summary": "Swedish despatch of Nov 1735 from Constantinople: the English ambassador recalled, complaints of the Imperial and Russian courts, the Swedish minister at the Porte told how his conduct was judged at the Court, in the clear, the gloss and bare cipher spans together.",
+    "note": "Mixed line types: 471 of 602 cipher tokens lie under the volume's own gloss, 131 are bare. Decode of the bare spans is the contributor's; no word counted."
+   }
+  ],
+  "key_file": "contributor_kvant/nyckel_full.tsv",
+  "notes": "Issue #1312. The issue's catalogue number and shelfmark are wrong (see NOTES). No key of this volume exists in the repository besides this table; hopken1739 is a different volume."
+ }
+}

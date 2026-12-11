@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feynman ciphers 2 and 3 (undated) &mdash; Read with known key</title>
-<meta name="description" content="Two of the ciphers attributed to Richard Feynman, a stanza of Housman and the opening of his own paper on liquid helium, solved by David Vierra in May 2023 as two substitution alphabets alternating&hellip;" data-full="Two of the ciphers attributed to Richard Feynman, a stanza of Housman and the opening of his own paper on liquid helium, solved by David Vierra in May 2023 as two substitution alphabets alternating word by word. Checked here by re-enciphering; nothing added to the solution.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
+<meta name="description" content="David Vierra solved the Housman and liquid-helium ciphers in May 2023. His alternating word alphabets reproduce 259 of 261 letters in no. 2 and 230 of 231 in no. 3 against Chris Cole&rsquo;s 1987&hellip;" data-full="David Vierra solved the Housman and liquid-helium ciphers in May 2023. His alternating word alphabets reproduce 259 of 261 letters in no. 2 and 230 of 231 in no. 3 against Chris Cole&rsquo;s 1987 ciphertexts. Cole&rsquo;s 1988 printing confirms the disputed characters. The 1953 date belongs to the helium paper.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-10-31">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-06">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -18,9 +18,11 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/feynman.html">
 <meta property="og:title" content="Feynman ciphers 2 and 3 (undated) &mdash; Read with known key">
-<meta property="og:description" content="Two of the ciphers attributed to Richard Feynman, a stanza of Housman and the opening of his own paper on liquid helium, solved by David Vierra in May 2023 as two substitution alphabets alternating&hellip;">
+<meta property="og:description" content="David Vierra solved the Housman and liquid-helium ciphers in May 2023. His alternating word alphabets reproduce 259 of 261 letters in no. 2 and 230 of 231 in no. 3 against Chris Cole&rsquo;s 1987&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Feynman ciphers nos. 2 and 3, undated","description":"David Vierra solved the Housman and liquid-helium ciphers in May 2023. His alternating word alphabets reproduce 259 of 261 letters in no. 2 and 230 of 231 in no. 3 against Chris Cole’s 1987…","url":"https://cyphersolver.com/feynman.html","mainEntityOfPage":"https://cyphersolver.com/feynman.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Organization","name":"Daniel Bourdeau"},{"@type":"Person","name":"Andrew Beling"}],"datePublished":"2026-10-31T19:39:16Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Feynman ciphers 2 and 3","item":"https://cyphersolver.com/feynman.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top">
@@ -31,12 +33,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -54,13 +57,13 @@
 </div>
 <section class="hero">
   <div class="cipherstrip" translate="no">WURVFXGJYTHEIZXSQXOBGSVRUDOOJXATBKTARVIXPYTMYABMVUFXP&hellip;<br>The behavior of liquid helium, especially below the lambda transition, is very curious.</div>
-  <p class="kicker">Feynman ciphers nos. 2 and 3 &middot; two alternating substitution alphabets &middot; 1953 &middot; known key applied</p>
-  <h1>Feynman ciphers 2 and 3, 1953</h1>
+  <p class="kicker">Feynman ciphers nos. 2 and 3 &middot; two alternating substitution alphabets &middot; undated &middot; known key applied</p>
+  <h1>Feynman ciphers 2 and 3, undated</h1>
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">Two English ciphers attributed to Feynman, one a stanza of Housman and one the opening of his helium paper, solved by David Vierra in 2023; we re-enciphered both readings and they match, apart from a few slips by the encipherer (no. 3: 228 of 231 letters; no. 2: 208 of 261).</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-31">31 October 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
+  <p class="sub">David Vierra solved both ciphers in May 2023. His two alphabets reproduce 259 of 261 letters of the Housman passage and 230 of 231 letters of the helium passage against the ciphertexts Chris Cole published in 1987.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-31">31 October 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: complete</p><!-- /outcome -->
-<p class="credits">Credits &middot; <a href="contributors.html#vierra">David Vierra</a> (key or decipherment used)</p><!-- /credits -->
+<p class="credits">Credits &middot; <a href="contributors.html#vierra">David Vierra</a> (key or decipherment used) &middot; <a href="contributors.html#ajbeling">Andrew Beling</a> (transcription)</p><!-- /credits -->
 <div class="seal solved" aria-hidden="true"><span>known key</span></div>
 </section>
 
@@ -69,13 +72,13 @@
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; complete</span></p>
 <dl>
-  <dt>The ciphers</dt><dd>Two short English ciphertexts of unrecorded date (the plaintext of no. 3 is from a 1953 paper), 261 letters (no. 2) and 231 letters (no. 3), with no word boundaries.</dd>
-  <dt>Where</dt><dd>The ciphertexts are the strings copied into <code translate="no">verify.py</code> in the repository folder; no image of the originals was used and their source is not recorded there.</dd>
+  <dt>The ciphers</dt><dd>Two short English ciphertexts, undated (the plaintext of no. 3 is from a 1953 paper), 261 letters (no. 2) and 231 letters (no. 3), with no word boundaries.</dd>
+  <dt>Where</dt><dd>The ciphertexts are the strings Chris Cole posted to sci.crypt on 20 December 1987 and printed in <em>Noesis</em> 22 (January 1988), p.&nbsp;12; they agree in full with Vierra&rsquo;s transcriptions. No image of an original manuscript was used.</dd>
   <dt>The cipher</dt><dd>Two monoalphabetic substitution alphabets, used alternately word by word. Words of even length are written backwards after substitution, and the word boundaries are dropped.</dd>
-  <dt>How it was read</dt><dd>David Vierra published the solution in May 2023. Here the two alphabets were applied to re-encipher his plaintexts and compared with the ciphertexts, and a word-segmenting search over the same rules recovered both texts from the ciphertexts alone.</dd>
-  <dt>What it says</dt><dd>No. 2 is lines 19&ndash;32 of Housman&rsquo;s &ldquo;Terence, this is stupid stuff&rdquo;; no. 3 is the opening of Feynman&rsquo;s 1953 paper on the lambda transition in helium.</dd>
-  <dt>Still open</dt><dd>Nothing in the solution. The re-encipherment differs from the ciphertexts in three letters of no. 3 and in a stretch of no. 2 where the encipherer broke his own rule.</dd>
-  <dt>Credit</dt><dd>David Vierra found the system and both plaintexts (May 2023). This page records our check of it and adds nothing to the solution.</dd>
+  <dt>How it was deciphered</dt><dd>David Vierra published the solution in May 2023. Here the two alphabets were applied to re-encipher his plaintexts and compared with the ciphertexts, and a dictionary-based word-segmenting search over the same rules recovered most of both texts from the ciphertexts, missing ON TRENT and BREWS in no. 2 and INTERPRETATIONS in no. 3.</dd>
+  <dt>What it says</dt><dd>No. 2 is lines 15&ndash;24 of Housman&rsquo;s &ldquo;Terence, this is stupid stuff&rdquo;; no. 3 is the opening of Feynman&rsquo;s 1953 paper on the lambda transition in helium.</dd>
+  <dt>Still open</dt><dd>Nothing in the solution. The re-encipherment differs from Cole&rsquo;s ciphertexts at three positions: two letters of no. 2 (114, 120) and one of no. 3 (110). Who introduced them is not established.</dd>
+  <dt>Credit</dt><dd>David Vierra found the system and both plaintexts (May 2023). This page records our check of it and adds nothing to the solution. Andrew Beling, with AI agents, collated both ciphertexts with Cole&rsquo;s 1987 post and 1988 printing, corrected positions 201&ndash;202 of no. 3 to ZX and identified the Housman lines (pull request #1350).</dd>
 </dl>
 </div>
 
@@ -87,19 +90,19 @@
 <p>Vierra&rsquo;s two alphabets, written as the cipher letter for plaintext A, B, C&hellip; in order (a full stop stands for a letter not fixed by the published solution):</p>
 <pre translate="no">A1 = MANYREQUS.HVBCID.OLWGZX.K.
 A2 = JHAZTENYXMLOCUFBQVKPSGW.D.</pre>
-<p>The first word of each line or sentence uses A1, the next A2, and so on. A word of even length is reversed after substitution. Word boundaries are then removed. A search that segments the ciphertext into words under those rules recovers both texts without the plaintext supplied.</p>
+<p>The first word of each line or sentence uses A1, the next A2, and so on. A word of even length is reversed after substitution. Word boundaries are then removed. A dictionary search that segments the ciphertext into words under those rules recovers most of both texts without the plaintext supplied; it misses ON TRENT and BREWS in no. 2 and INTERPRETATIONS in no. 3, which direct re-encryption supports.</p>
 
 <h2 id="the-reading"><span class="num">03</span> What the check found</h2>
 <figure class="creveal" data-src="reveal/feynman.json"></figure>
-<p><strong>No. 3</strong> re-enciphers to the ciphertext at 228 of 231 positions. The three mismatches are one letter in &ldquo;phenomenological&rdquo; and a transposed pair in &ldquo;principles&rdquo;, slips in the encipherment or in the copy we hold.</p>
+<p><strong>No. 3</strong> re-enciphers at 230 of 231 positions. At position 110 the published ciphertext has N where INTERPRETATIONS requires M. The pair ZX in Cole&rsquo;s post and printing gives STUDIED. The former DB transcription had SZ. PHENOMENOLOGICAL and PRINCIPLES match throughout.</p>
 <blockquote><p>The behavior of liquid helium, especially below the lambda transition, is very curious. The most successful theoretical interpretations so far have been largely phenomenological. In this paper and one or two to follow, the problem will be studied entirely from first principles.</p></blockquote>
-<p><strong>No. 2</strong> matches exactly for the first 118 characters and at 208 of 261 overall. The mismatching stretches decode to &ldquo;England brews&rdquo; (both words under A2, the documented exception) and to a line 27 whose wording differs a little from Housman&rsquo;s printed text, &ldquo;ale is&rdquo; for &ldquo;ale&rsquo;s&rdquo;.</p>
-<blockquote><p>Why, if &rsquo;tis dancing you would be, there&rsquo;s brisker pipes than poetry. Say, for what were hop-yards meant, or why was Burton built on Trent? Oh many a peer of England brews livelier liquor than the Muse, and malt does more than Milton can to justify God&rsquo;s ways to man. Ale, man, ale is the stuff to drink for fellows whom it hurts to think.</p></blockquote>
+<p><strong>No. 2</strong> matches at 259 of 261 positions using THERE IS, HOP YARDS and ALE IS, with BREWS under the same alphabet as ENGLAND as Vierra described. At position 114 the intended word A requires M, while Cole has N. At 120 the final letter of enciphered OF requires I, while Cole has R.</p>
+<blockquote><p>Why, if &rsquo;tis dancing you would be, there is brisker pipes than poetry. Say, for what were hop-yards meant, or why was Burton built on Trent? Oh many a peer of England brews livelier liquor than the Muse, and malt does more than Milton can to justify God&rsquo;s ways to man. Ale, man, ale is the stuff to drink for fellows whom it hurts to think.</p></blockquote>
 
 <h2 id="uncertain"><span class="num">04</span> What remains uncertain</h2>
 <ul>
-  <li>The origin of the two ciphertext strings, and therefore any transcription error in them, is not recorded in the project.</li>
-  <li>Three letters of no. 3 and the stretches of no. 2 named above do not re-encipher exactly; they are the encipherer&rsquo;s or the copyist&rsquo;s slips, not gaps in the key.</li>
+  <li>Chris Cole posted the two strings on 20 December 1987 and printed them in January 1988. The dates of composition and the original manuscripts remain unknown.</li>
+  <li>The 1987 post and 1988 printing agree at the three positions above. Their agreement leaves open who introduced the discrepancies.</li>
   <li>Letters the solution does not need (the full stops in A1 and A2) are not fixed by these texts.</li>
 </ul>
 
@@ -107,76 +110,66 @@ A2 = JHAZTENYXMLOCUFBQVKPSGW.D.</pre>
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
 <h3>Feynman cipher no. 2</h3>
-<p>Feynman cipher no. 2 is lines 19-32 of A. E. Housman&#x27;s &#x27;Terence, this is stupid stuff&#x27; (A Shropshire Lad LXII), enciphered with two monoalphabetic alphabets alternating word by word, even-length words written backwards and word boundaries dropped; solved by David Vierra in May 2023 and verified here.</p>
-<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_transcription.txt">no2_transcription.txt</a></p><pre translate="no"># Feynman cipher 2: ciphertext copied from the string C2 in verify.py (261 letters; its source is not recorded there)
+<p>Feynman cipher no. 2 is lines 15-24 of A. E. Housman&#x27;s &#x27;Terence, this is stupid stuff&#x27; (A Shropshire Lad LXII), enciphered with two monoalphabetic alphabets alternating word by word, even-length words written backwards and word boundaries dropped; solved by David Vierra in May 2023 and verified here.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_transcription.txt">no2_transcription.txt</a></p><pre translate="no"># Feynman cipher no. 2. Chris Cole, sci.crypt (20 December 1987) and Noesis 22 (January 1988), p. 12. 261 letters. See NOTES.md for links.
 XUKEXWSLZJUAXUNKIGWFSOZRAWURORKXAOSLHROBXBTKCMUWDVPTFBLMKEFVWMUXTVTWUIDDJVZKBRMCWOIWYDXMLUFPVSHAGSVWUFWORCWUIDUJCNVTTBERTUNOJUZHVTWKORSVRZSVVFSQXOCMUWPYTRLGBMCYPOJCLRIYTVFCCMUWUFPOXCNMCIWMSKPXEDLYIQKDJWIWCJUMVRCJUMVRKXWURKPSEEIWZVXULEIOETOOFWKBIUXPXUGOWLFPWUSCH</pre></details>
-<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_decryption.md">no2_decryption.md</a></p><pre translate="no"># Feynman cipher no. 2: decryption (copied from NOTES.md, &quot;Independent decryption&quot;)
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_decryption.md">no2_decryption.md</a></p><pre translate="no"># Feynman cipher no. 2 — dictionary decryption
 
-Copied verbatim from NOTES.md: the output of `decrypt.py` (two alternating alphabets, even-length words reversed,
-Viterbi word segmentation). Solution first published by David Vierra, May 2023. Bracketed words garble where the
-encoder broke his own alternation rule; note &quot;ale is&quot;, not Housman&#x27;s &quot;ale&#x27;s&quot;.
+Output of `decrypt.py` with the Beale Gutenberg dictionary and David Vierra’s published alphabets.
 
-WHY IF TIS DANCING YOU WOULD BE THERE IS BRISKER PIPES THAN POETRY SAY FOR WHAT WERE HOP YARDS MEANT OR WHY
-WAS BURTON BUILT [ON TRENT] OH MANY A PEER OF ENGLAND [BREWS] LIVELIER LIQUOR THAN THE MUSE AND MALT DOES MORE
-THAN MILTON CAN TO JUSTIFY GODS WAYS TO MAN ALE MAN ALE IS THE STUFF TO DRINK FOR FELLOWS WHOM IT HURTS TO THINK
+WHY IF TIS DANCING YOU WOULD BE THERE IS BRISKER PIPES THAN POETRY SAY FOR WHAT WERE HOP YARDS MEANT OR WHY WAS BURTON BUILT NOW ER WM OH MANY C PEER EF ENGLAND LK EWS LIVELIER LIQUOR THAN THE MUSE AND MALT DOES MORE THAN MILTON CAN TO JUSTIFY GODS WAYS TO MAN ALE MAN ALE IS THE STUFF TO DRINK FOR FELLOWS WHOM IT HURTS TO THINK
 
-Check (`verify.py`, re-encryption of the plaintext): first 118 characters exact; 208/261 overall. The mismatch
-regions decode directly to ENGLAND BREWS (both words under A2) and to &quot;…MAN ALE MAN ALE… THE STUFF … DRINK FOR
-FELLOWS WHOM IT HURTS TO THINK&quot; (the encoder&#x27;s wording of line 27 differs slightly from Housman&#x27;s printed text).</pre></details>
-<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_reading.md">no2_reading.md</a></p><pre translate="no">&lt;!-- Reading of Feynman cipher no. 2 written 23 Oct 2026 (Claude Opus 5.5, verification 5) from texts/no2_decryption.md (decrypt.py output, upper case, no punctuation): lower case, line breaks and punctuation as in Housman&#x27;s poem (A Shropshire Lad LXII), which the plaintext is; the encoder&#x27;s wording kept where it differs (&quot;ale is&quot;, &quot;Man ale, man ale&quot;). [?on] [?Trent]: the decode garbles there (the encoder broke his alternation rule); &quot;brews&quot; decodes directly in the mismatch region (NOTES.md). --&gt;
-
-# Feynman cipher no. 2
+The word segmentation misses ON TRENT and BREWS. Direct re-encryption supports both. The witness differs from the intended reading in A and OF (positions 114 and 120). See [verification and sources](../NOTES.md).</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no2_reading.md">no2_reading.md</a></p><pre translate="no"># Feynman cipher no. 2
 
 ## Reading
 
 Why, if &#x27;tis dancing you would be, there is brisker pipes than poetry. Say, for what were hop-yards meant, or why was
-Burton built [?on] [?Trent]? Oh many a peer of England brews livelier liquor than the Muse, and malt does more than
-Milton can to justify God&#x27;s ways to man. Ale, man, ale is the stuff to drink for fellows whom it hurts to think.</pre></details>
+Burton built on Trent? Oh many [?a] peer [?o]f England brews livelier liquor than the Muse, and malt does more than
+Milton can to justify God&#x27;s ways to man. Ale, man, ale is the stuff to drink for fellows whom it hurts to think.
+
+In the fifth line of the extract, the intended words *a* and *of* are supplied from Housman. One ciphertext character differs in each. The word divisions in *there is*, *hop yards* and *ale is* are supported by re-encryption. See [verification and sources](../NOTES.md).</pre></details>
 <h3>Feynman cipher no. 3</h3>
 <p>Feynman cipher no. 3 is the opening of Feynman&#x27;s paper &#x27;Atomic Theory of the lambda Transition in Helium&#x27; (Phys. Rev. 91, 1291, 1953), in the same two-alphabet system; solved by David Vierra in May 2023 and verified here.</p>
-<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_transcription.txt">no3_transcription.txt</a></p><pre translate="no"># Feynman cipher 3: ciphertext copied from the string C3 in verify.py (231 letters; its source is not recorded there)
-WURVFXGJYTHEIZXSQXOBGSVRUDOOJXATBKTARVIXPYTMYABMVUFXPXKUJVPLSDVTGNGOSIGLWURPKFCVGELLRNNGLPYTFVTPXAJOSCWRODORWNWSICLFKEMOTGJYCRRAOJVNTODVMNSQIVICRBICRUDCSKXYPDMDROJUZICRVFWXIFPXIVVIEPYTDOIAVRBOOXWRAKPSSZTZKVROSWCRCFVEESOLWKTOBXAUXVB</pre></details>
-<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_decryption.md">no3_decryption.md</a></p><pre translate="no"># Feynman cipher no. 3: decryption (copied from NOTES.md, &quot;Independent decryption&quot;)
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_transcription.txt">no3_transcription.txt</a></p><pre translate="no"># Feynman cipher no. 3. Chris Cole, sci.crypt (20 December 1987) and Noesis 22 (January 1988), p. 12. 231 letters. See NOTES.md for links.
+WURVFXGJYTHEIZXSQXOBGSVRUDOOJXATBKTARVIXPYTMYABMVUFXPXKUJVPLSDVTGNGOSIGLWURPKFCVGELLRNNGLPYTFVTPXAJOSCWRODORWNWSICLFKEMOTGJYCRRAOJVNTODVMNSQIVICRBICRUDCSKXYPDMDROJUZICRVFWXIFPXIVVIEPYTDOIAVRBOOXWRAKPSZXTZKVROSWCRCFVEESOLWKTOBXAUXVB</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_decryption.md">no3_decryption.md</a></p><pre translate="no"># Feynman cipher no. 3 — dictionary decryption
 
-Copied verbatim from NOTES.md: the output of `decrypt.py` (two alternating alphabets, even-length words reversed,
-Viterbi word segmentation). Solution first published by David Vierra, May 2023. Bracketed letters garble at the two
-ciphertext slips.
+Output of `decrypt.py` with the Beale Gutenberg dictionary and David Vierra’s published alphabets.
 
-THE BEHAVIOR OF LIQUID HELIUM ESPECIALLY BELOW THE LAMBDA TRANSITION IS VERY CURIOUS THE MOST SUCCESSFUL
-THEORETICAL INTERPRET[ATION]S SO FAR HAVE BEEN LARGELY PHENOMENOLOGICAL IN THIS PAPER AND ONE OR TWO TO FOLLOW THE
-PROBLEM WILL BE STU[DIED] ENTIRELY FROM FIRST PRINCIPLES
+THE BEHAVIOR OF LIQUID HELIUM ESPECIALLY BELOW THE LAMBDA TRANSITION IS VERY CURIOUS THE MOST SUCCESSFUL THEORETICAL INTERPRET GWU NO S SO FAR HAVE BEEN LARGELY PHENOMENOLOGICAL IN THIS PAPER AND ONE OR TWO TO FOLLOW THE PROBLEM WILL BE STUDIED ENTIRELY FROM FIRST PRINCIPLES
 
-Check (`verify.py`): 228/231 positions match; the 3 mismatches are one letter in &quot;phenomenological&quot; and a transposed
-pair in &quot;principles&quot; (encoder or transcription slips).</pre></details>
-<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_reading.md">no3_reading.md</a></p><pre translate="no">&lt;!-- Reading of Feynman cipher no. 3 written 23 Oct 2026 (Claude Opus 5.5, verification 5) from texts/no3_decryption.md (decrypt.py output, upper case, no punctuation): lower case and punctuation added. interpret[?ation]s and stu[?died]: the letters the decode marks as garbled at the ciphertext slips. --&gt;
-
-# Feynman cipher no. 3
+The word segmentation breaks up INTERPRETATIONS. The witness differs from re-encryption only at position 110 within that word. STUDIED and PRINCIPLES both match in full. See [verification and sources](../NOTES.md).</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/feynman/texts/no3_reading.md">no3_reading.md</a></p><pre translate="no"># Feynman cipher no. 3
 
 ## Reading
 
 The behavior of liquid helium, especially below the lambda transition, is very curious. The most successful
-theoretical interpret[?ation]s so far have been largely phenomenological. In this paper and one or two to follow, the
-problem will be stu[?died] entirely from first principles.</pre></details>
+theoretical interpret[?a]tions so far have been largely phenomenological. In this paper and one or two to follow, the
+problem will be studied entirely from first principles.
+
+In *interpretations*, the tenth letter of the word is supplied from Feynman’s published article. Its expected ciphertext M appears as N in the 1987 transmission. See [verification and sources](../NOTES.md).</pre></details>
 <!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/feynman.json"></figure>
 <!-- replay:end -->
 <h2 id="sources"><span class="num">05</span> Sources</h2>
 <ul>
+  <li>Chris Cole, <a href="https://groups.google.com/g/sci.crypt/c/u1O1W1mL7Fw">sci.crypt, 20 December 1987</a>, and <a href="https://megasociety.org/noesis/22_titan_and_mega.pdf#page=12"><em>Noesis</em> 22, January 1988, p. 12</a>.</li>
   <li>David Vierra, &ldquo;Feynman solved&rdquo;, 27 May 2023, <a href="https://codewarrior0.github.io/cipher-blog/2023/05/27/feynman-solved.html">codewarrior0.github.io/cipher-blog</a>.</li>
-  <li>A. E. Housman, <i>A Shropshire Lad</i>, LXII, ll. 19&ndash;32 (the plaintext of no. 2).</li>
+  <li>A. E. Housman, <i>A Shropshire Lad</i>, LXII, ll. 15&ndash;24 (the plaintext of no. 2).</li>
   <li>R. P. Feynman, &ldquo;Atomic Theory of the &lambda; Transition in Helium&rdquo;, <i>Physical Review</i> 91, 1291 (1953) (the plaintext of no. 3).</li>
 </ul>
 <p class="muted">Notes, scripts and profile: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/feynman"><code translate="no">targets/feynman/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Feynman ciphers nos. 2 and 3, undated”, Cyphersolver, posted 31 October 2026, updated 7 November 2026, repository commit 84978fc995, https://cyphersolver.com/feynman.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Feynman ciphers nos. 2 and 3, undated”, Cyphersolver, posted 31 October 2026, updated 7 November 2026, repository commit 84978fc995, https://cyphersolver.com/feynman.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-feynman,
-  author = {Daniel Bourdeau},
+<p class="citetext">Daniel Bourdeau and Andrew Beling, “Feynman ciphers nos. 2 and 3, undated”, Cyphersolver, posted 31 October 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/feynman.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau and Andrew Beling, “Feynman ciphers nos. 2 and 3, undated”, Cyphersolver, posted 31 October 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/feynman.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-feynman,
+  author = {Daniel Bourdeau and Andrew Beling},
   title = {Feynman ciphers nos. 2 and 3, undated},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 31 October 2026, updated 7 November 2026, repository commit 84978fc995},
+  note = {posted 31 October 2026, updated 6 December 2026, repository commit e9c4eb1cba},
   url = {https://cyphersolver.com/feynman.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -184,10 +177,10 @@ problem will be stu[?died] entirely from first principles.</pre></details>
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Solution: David Vierra, 2023; plaintexts: A. E. Housman and R. P. Feynman (Phys. Rev. 91, 1291)</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="goulart1946.html" rel="prev">&larr; Goulart to Ladislau Abreu 1946 1946</a><a href="copenhagen.html" rel="next">Copenhagen c.1950s &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+feynman&amp;page=https%3A%2F%2Fcyphersolver.com%2Ffeynman.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="tsas187240.html" rel="prev">&larr; Cambridge Geniza pen trial undated</a><a href="oslo365.html" rel="next">Michigan–Oslo papyrus 2nd century CE &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+feynman&amp;page=https%3A%2F%2Fcyphersolver.com%2Ffeynman.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=c498d39b" defer></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body>
 </html>

@@ -1,0 +1,105 @@
+# Coenraad van Beuningen to Johan de Witt, 2 December 1653 (Nationaal Archief 3.01.17, inv. 2011)
+
+Status: read in part (contributed by Chen-Yu Chu, issue #1206, recorded 5 Dec 2026; write-up page owed)
+
+Three lines of number cipher in a letter of Coenraad van Beuningen, Dutch envoy in Sweden, to Johan de Witt, Uppsala,
+2 December 1653, with two short comparison passages from letters of 18 October and 16 December 1653. The reading, the
+table and the transcription are the contributor's; the review rebuilt the decode from them (`decode.py`) and did not
+see an image.
+
+## The document
+
+- **Shelfmark.** Nationaal Archief (The Hague), Archief Johan de Witt, 3.01.17, inv. 2011. Main passage: digital image
+  0058 (2 Dec 1653, Uppsala). Comparison passages: image 0041 (18 Oct 1653, Stockholm) and image 0063 (16 Dec 1653,
+  Uppsala). The letters are printed in *Brieven geschreven ende gewisselt tusschen den heer Johan de Witt ... en de
+  gevolmaghtigden van den staedt der Vereenighde Nederlanden*, deel 5 (1725), pp. 277, 251 and 282 (archive.org
+  `brievengeschreve05witt`); the edition prints runs of dots where the manuscript is in cipher, so it carries no
+  plaintext of the cipher words.
+- **Images.** Not seen in the review: `nationaalarchief.nl` and `archive.org` refused the connection from the review
+  environment (HTTP 403 through the proxy). Everything below about the images is the contributor's statement.
+- **Language and subject.** Dutch; the letter discusses negotiations with Poland and the likely reaction in Sweden.
+
+## The system and the key
+
+Number groups for single letters (several homophones for the vowels and the common consonants), colons between
+enciphered words, and a few three-digit groups for whole words (113 Nederlandt, 127 Denemarcken, 134 Sweden, 144
+Polen, 157 Engeland, 170 Vranckrijck). `key.tsv` has 57 groups with their tier:
+
+- **earlier table**: values set from the interlinear readings of letters of 1653 in inv. 2010 (the contributor's
+  "earlier table", 19 of the 30 positions of the 2 Dec passage);
+- **other letters**: values taken from glosses in the 31 May 1653 postscript (144 = Polen, matched with p. 160 of the
+  edition; 49 = r from "contract"), the 4 Oct 1653 letter (Bibliotheecq, cabinet, onlustich, was) and an earlier letter
+  (36 = m from "commodi"): 7 of the 30 positions;
+- **proposed**: 4, 5, 20, 21, 32, 46, 55, 57, 58, proposed by the contributor in these passages; 4 of the 30 positions
+  of the 2 Dec passage (4, 55, 57, 58). Each is fixed by the word it stands in, so it cannot test the reading.
+
+The contributor also notes that 22 in "onlustich" aligns with c where the earlier table gives g, and that the u/v value
+of 57 is a normalization of a French loanword.
+
+## Reading
+
+`decode.py` rebuilds the three passages from `key.tsv` and `transcription.txt` (`decode_output.txt`):
+
+| Passage | Groups | Decode |
+|---|---|---|
+| 2 Dec, image 0058, line 1 | `4,34,33,27,7,37,11,29,15: 35,17,52: 144:` | alliancie met Polen |
+| 2 Dec, line 2 | `13,7,52: 48,63,11,31:` | dat Rijck |
+| 2 Dec, line 3 | `39,55,57,17,49,52,58,49,15: {soude by} 134:` | ouverture {soude by} Sweden |
+| 18 Oct, image 0041 | `37,27,15,52: 16,17,37: 9,17,46,55,6,18,36: {tot} 5,20,21,7,29,48,17,50` | niet een bequaem {tot} affaires |
+| 16 Dec, image 0063 (manuscript) | `144 ... 50,15,17,49: 46,59,7,34,63,11,32: 52,17: 22,7,17,38:` | Polen ... seer qwalijck te gaen |
+| 16 Dec (1725 edition) | same with 54 for 59 | Polen ... seer qvalijck te gaen |
+
+Contributor's reading (his spelling, lightly regularized): "De handelinge van eenige [alliancie met Polen] is seer
+bedenkelyck, sonderlinge in desen tydt. [Dat Rijck] is in quaedt postuur tegenwoordigh, ende de minste [?ouverture]
+soude by [Sweden] byster qualyck opgenomen werden"; in English, negotiating any alliance with Poland calls for great
+caution; that kingdom is in a poor position, and the slightest overture would be received very badly by Sweden. The
+18 Oct phrase is "no one fit for public business"; the 16 Dec phrase is "seer qualijck te gaen" (going very badly).
+The text around the cipher is the contributor's restoration from the edition; it was not checked here.
+
+**Counts.** The 2 Dec passage has 30 groups (checked by `decode.py`: 19 earlier table, 7 other letters, 4 proposed) and 7
+cipher words: *alliancie, met, Polen, dat, Rijck, ouverture, Sweden*. Under the 19 Nov rule five are sure (every value from
+a gloss or a word code); *alliancie* (4) and *ouverture* (55, 57, 58) contain proposed values and count as probable.
+5 of 7 = 71.4%, so the class is **read in part**, below the 95% bar. The comparison passages are not counted.
+
+**Spelling of qualijck.** The manuscript's second group is read 59 (w) and the edition prints 54 (v); with the table
+the two literal forms are *qw-* and *qv-*. The contributor takes both for *qu-* (55/58 = u); the last group is read 32
+in the manuscript with 82 possible. Not decided here.
+
+## Prior art
+
+None found by the contributor in this repository's ledger, leads or the public issues and PRs; other Van Beuningen
+material is `targets/beuningen1676` (1676, another key) and a 1657 letter to De Witt in another repository
+(NoAutopilot/cipher-lab PR 11), neither of which this key was taken from. DECODE, Cryptiana, Lasry and the edition were
+not searched in the review. The letter is in no catalogue entry or lead of this repository (searched by shelfmark and name on main of 5 Dec 2026).
+
+## Remaining gaps
+
+- alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
+- 16 Dec qualijck: 59 against 54 and the last group 32 or 82 - blocker: illegible; needs the manuscript image, which was not seen here
+- The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
+
+## Escalation
+
+- [x] siblings: the contributor built the key from the glossed letters of inv. 2010 and 2011 (31 May, 4 Oct 1653 and an earlier letter); 2 Dec has no gloss
+- [x] clear-pages: no clear copy of the cipher words; the 1725 edition prints dots at the cipher places
+- [x] known-keys: no published key of this series found by the contributor; `targets/beuningen1676` is another decade and was not applied
+- [x] print: the 1725 edition gives the clear text around the cipher (dots at the cipher places); one web search of 5 Dec 2026 (Van Beuningen, De Witt, 1653, decipherment, Tomokiyo) found nothing; DECODE, the Cryptiana pages and Lasry's list were not opened (blocked from the review environment)
+- [x] key-rebuild: the earlier table and the extensions are the contributor's rebuild from the interlinear readings
+- [n/a] retry: no group of the three passages is unread; a held-out test on a glossed 1653 passage not used for the table (frozen first, `tools/holdout`) has not been made, and the table was extended after the passages were read
+
+## Transcription doubts
+
+Source of the checks: the contributor only (issue #1206); no image was seen in the review.
+
+- 34 (2 Dec, line 1, second group) - read: 34 (l); checked: image (contributor, by the crop alone), decode; the first reading differed, the contributor settled it on the crop
+- 39 (2 Dec, line 3, first group) - read: 39 (o); checked: image (contributor), decode; settled on the crop alone
+- 59 or 54 (16 Dec, second word) - read: 59 in the manuscript, 54 in print; checked: image (contributor), decode; the two give qw- and qv-
+- 32 or 82 (16 Dec, last group of the second word) - read: 32; checked: image (contributor), decode; the handwritten shape may be 82, the print has 32
+- 57 (2 Dec, line 3) - read: v (u/v); checked: image (contributor), decode; the value is a normalization of ouverture and not a settled homophone
+
+## Files
+
+- `transcription.txt`: the cipher groups of the three passages, as given in the issue.
+- `key.tsv`: group, value, tier, basis.
+- `decode.py`, `decode_output.txt`: the mechanical decode and the tier counts.
+- `profile.json`: the fixed-field record.

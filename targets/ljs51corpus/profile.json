@@ -15,13 +15,14 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
+     "separate paragraph",
      "interlinear"
     ],
     "partial": true,
-    "source": "No written plaintext in the volume. A later reader's red letters stand over the signs: verse 1 was read from them and the sign shapes; over verse 2 too many are lost."
+    "source": "The compiler's plaintext after the cipher: no written copy; red letters over the signs on f. 1r l.2-7; certainty medium for verse 1 (not checked by an Arabist); verse 2 not read"
    },
    "length": {
-    "tokens": 79,
+    "tokens": 76,
     "unit": "symbols",
     "measured": false
    },
@@ -29,7 +30,7 @@
     "by": "llm from images",
     "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0006_0053.md",
     "image_quality": "poor",
-    "notes": "Corpus count 79 (earlier by-eye record keys_eye/1r.2.json). Recount on boxes reviewed sign by sign on the master, 1 Dec 2026: 76 signs (verse 1: 40, verse 2: 36); reading_1r.2.md."
+    "notes": "Count from by-eye record keys_eye/1r.2.json. rough eye estimate from zoomed crops of the six rows (pale ink, segmenter gives 7,9,8,6,14,9 = 53 and is not usable); per-line figures are +-3 and the total +-8; NOT a reliable count"
    }
   },
   {
@@ -150,9 +151,9 @@
    }
   },
   {
-   "id": "3v.12",
-   "read": "read in part",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 3v, f. 4r (OPenn image 0084_0011)",
+   "id": "3v.12+49r.1",
+   "read": "read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 3v, f. 49r (OPenn image 0084_0011)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
    "country": "Egypt or Syria (Mamluk sultanate)",
@@ -163,11 +164,11 @@
     "location": [
      "separate paragraph"
     ],
-    "partial": true,
-    "source": "The compiler's plaintext after the cipher: 4r l.4-7 (two lines of verse: bayt 1 = 'الشيخ ... الاوصاف' 48 letters, bayt 2 = 'يرى ... الالطاف' 44 letters; the line breaks fall inside the hemistichs); certainty medium"
+    "partial": false,
+    "source": "The compiler's plaintext after the cipher: as enciphered, from the by-eye key in keys_eye/3v.12+49r.1.json; written copy 49r l.6-7 (two verses). 3v l.12-13 enciphers the first 8 words, 49r l.1-4 the last 12"
    },
    "length": {
-    "tokens": 42,
+    "tokens": 70,
     "unit": "symbols",
     "measured": false
    },
@@ -175,7 +176,7 @@
     "by": "llm from images",
     "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0006_0053.md",
     "image_quality": "good",
-    "notes": "Count from by-eye record keys_eye/3v.12.json. by eye on the master (segmenter boxes only 11 and 10 signs on 3v l.12-13 and misses the lighter ones; overlay checked); +-4. 3v row 12 about 16, row 13 about 18, 4r row 1 = 12 (segmenter 14 incl. divi"
+    "notes": "Count from by-eye record keys_eye/3v.12+49r.1.json. by eye on the master at 2x (2 Dec 2026); the earlier count of 48 took in the 13 signs of 4r l.1-2, which end 30v.7"
    }
   },
   {
@@ -1514,23 +1515,23 @@
   },
   {
    "id": "30v.7",
-   "read": "not read",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 30v (OPenn image 0084_0065)",
+   "read": "read",
+   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 30v, f. 4r (OPenn image 0084_0065)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
    "country": "Egypt or Syria (Mamluk sultanate)",
    "language": "Arabic",
-   "pages": 1,
+   "pages": 2,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate paragraph"
     ],
-    "partial": true,
-    "source": "No plaintext in the volume."
+    "partial": false,
+    "source": "The compiler's plaintext after the cipher: as enciphered, from the by-eye key in keys_eye/30v.7.json; written copy 4r l.4-7 (the compiler's solution; f. 4 followed f. 30). Groups 1-7 are also the clear line of 30v l.5 without مولانا"
    },
    "length": {
-    "tokens": 81,
+    "tokens": 94,
     "unit": "symbols",
     "measured": false
    },
@@ -1538,7 +1539,7 @@
     "by": "llm from images",
     "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0054_0077.md",
     "image_quality": "good",
-    "notes": "Count from by-eye recount in recheck_unanswered.jsonl (the record total 95 was the segmenter count)."
+    "notes": "Count from by-eye record keys_eye/30v.7.json."
    }
   },
   {
@@ -5479,7 +5480,7 @@
   },
   {
    "id": "98v.10",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 98v, f. 99r (OPenn image 0084_0201)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
@@ -5997,35 +5998,6 @@
     "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0198_0217.md",
     "image_quality": "good",
     "notes": "Count from by-eye record keys_eye/106r.11.json. by eye on 1.5x half-line crops and 2.5x crops of the master; agrees with the segmenter line by line (the page pass's 21/21/23 counted the divider dots). The group واحتججت runs over l.11-12: its 6th si"
-   }
-  },
-  {
-   "id": "49r.1",
-   "read": "read",
-   "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 49r (OPenn image 0084_0102)",
-   "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
-   "year": 1350,
-   "country": "Egypt or Syria (Mamluk sultanate)",
-   "language": "Arabic",
-   "pages": 1,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "separate paragraph"
-    ],
-    "partial": false,
-    "source": "The compiler's plaintext after the cipher: as enciphered, from the by-eye key in keys_eye/49r.1.json; written copy 49r l.6-7 (two verses). The block enciphers only the last 12 words: شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع (master: شجٍ with tanwin, دمعِ with kasra - "
-   },
-   "length": {
-    "tokens": 42,
-    "unit": "symbols",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "OPenn master TIFF, 2339 x 2959 px; texts/cipher_0102_0125.md",
-    "image_quality": "good",
-    "notes": "Count from by-eye record keys_eye/49r.1.json. by eye on plain ~2x crops (output/ljs51/crops/wmiss/102_row*.png); every group is closed by a dotted-stem divider, including the last group of each row; the double triangle in row 1 counted as one sig"
    }
   }
  ],
@@ -7338,6 +7310,166 @@
    ],
    "what": "1r.2 search for another copy repeated (web searches for the wording of verse 1 and for the sender with the treatise): nothing. Gotha A 2758 is a different text. No second witness online.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "30v.7: tolerant isomorph search of the 81 signs (27 Nov transcription) over 31.9 million letters of Arabic verse and Mamluk prose (solve_30v/corpus_search.py), with the 46v.11+13r.1 cipher planted as control. Best position 50 violations, halves 17 and 18; control 12 against 46.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "30v.7: blind annealing of a one-letter-per-sign key under the ar-classical-poetry 5-gram model with the dividers as spaces (solve_30v/anneal.py, 12 restarts). No restart read; the better ones agreed on the signs for alif and lam, on لا, and on three rhyme words of the form الا--ا-.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "30v.7: beam search in which every group must be a word of the corpora (189,463 forms), a group skippable at a penalty (solve_30v/wordbeam.py). Best keys gave الاكناف, كامل الاوصاف, مفنن, وفي, الارداف with three groups that made no word.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "what": "30v.7: الاكناف is the last word of the cipherer's line in clear on the same page (30v l.5). That line without مولانا, الشيخ من وسط نجد لا من الاكناف, has the word lengths of groups 1-7 (5 2 3 3 2 2 7); on the 27 Nov sign labels it fits 22 of 24 letters, the two conflicts both on the sign S6.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "30v.7: the twelve ayn-like signs under the labels S6, S10, S15 re-read on the master at 2x as five shapes (solve_30v/chain_v2.py). A separate agent given only the twelve crops in shuffled order, with no reading, grouped them into the same classes. This re-read was made after the candidate text was known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "technique": [
+    "crib testing",
+    "manual reconstruction"
+   ],
+   "what": "30v.7: on the re-read the clear line takes groups 1-7 with no conflict and gives 15 signs, which fix 48 of the 57 signs of groups 8-20; the words fix six more (solve_30v/verify.py). Reading, 81 of 81 signs: الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها. The sentence breaks off at the foot of the page; ويدعي rests on two signs that occur once.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "30v.7: after the 81 signs of f. 30v were read, the end of the block and the compiler's own solution were found on f. 4r (l.1-2: 13 more signs, من جمله الالطاف; l.4-7: the solution). The chain record had them under 3v.12. The reading of the 94 signs equals the solution word for word (solve_30v/verify.py). F. 4 followed f. 30.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "3v.12: without 4r l.1-2 it is 28 signs in 8 groups on 3v l.12-13, in the alphabet of 49r.1. The first eight words of the verses on 49r l.6 (هتفن ضحى على بان بسلع سواجع كم سلين) have its group lengths and take its signs with the 49r.1 values. Read by eye on one crop; no key file and no second reader yet. F. 49 followed f. 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "beam/DP decoding"
+   ],
+   "what": "98v.10: transcription re-checked on the master (no change); search of 3,932 Arabic strings of the records for its repeat pattern (solve_30v/jinas_search.py); dictionary beam search (wordbeam.py, CHAIN=chain98). No text, no reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "3v.12+49r.1: joint key written (keys_eye/3v.12+49r.1.json): 70 signs = 70 letters, 20 groups = 20 words, one sign with two letters (S3: ba and ya). The 3v rows were matched after the eight words were known.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "3v.12+49r.1: a separate model session, shown the 3v and 49r rows as images with no letters and no text, matched the 3v signs to the 49r signs as the key does, and found no 49r counterpart for the same six shapes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Outside review of 12v.8, 12v.11 and 1r.2 (Brice Dudout, PR 1184) checked against the master images: 1r.2 5.2 moved to the ل sign and 5.4 to the ف sign, a missed divider added, the remark below the cipher re-read (لعدم المامه بالمترجم), 12v.11 translation corrected (ask Him, the Lord of). 1r.2 3.8 and 4.7 look like one sign with two letters: left open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Outside review of 30v.7 and 3v.12+49r.1 (Brice Dudout, PR 1184): neither reading broken; joint key rebuilt from their own transcription. Checked on the master images: 49r l.6 is برجع, not يرجع; S15 merged into S12; the catchword of 30v dropped as evidence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "98v.10: letter 5-gram search over the 51 signs (one letter per sign, one sign per letter) by a Claude session for the maintainer; best text لي فروه لم ارضها طولا جعلت عرضها عتيقه خبرتها فاعجب ورثت/وردت ارضها (-174.7). Control: 100 shuffles keeping groups 4, 7 and 12 (60 + 40 runs of 300 searches), none as good (best -178.5 and -178.7); a rival key -175.4, a variant search allowing shared letters put another text first (-176.4). Scores as reported; the scripts (solve_98v/) are not in the repository.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "98v.10: two blind model checks of the proposed text among unlabelled strings: six strings (this one 7 and 6 of 10, others 0-1), then 20 strings, the second designed after the reading was known (real verse 8-10, this reading 6, a rival key 3, best shuffles 1-3; it also found four lines of rajaz, a a b a). Both judges are models.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "98v.10: outside check of the proposed reading (Brice Dudout, PR 1184, with a separate Claude session that transcribed the four lines blind from the 2339 x 2959 px image): the same 51 signs and 12 groups; metre (rajaz) and rhyme hold; رثّت fails (rhyme vowel); S17 (ث or د) and S15 (خ, ص or س) unresolved; no outside copy known. Another model's review: no Arabist, no person has checked the Arabic. The reading is not adopted as the key; the last verb is recorded as unresolved.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "what": "98v.10: the proposal, its evidence and Dudout's check recorded in reading_98v.10.md and keys_eye/98v.10.json (proposed_reading), with the status proposed, not adopted. Class and method of the target unchanged (the read bar is not met: two unresolved shapes, five singletons, no written solution).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -7374,7 +7506,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826).",
+  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826). 30v.7 was read on 2 Dec 2026 from a line in clear on the same page, and the compiler's solution was then found on f. 4r.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -7383,8 +7515,8 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers answered in full (by the compiler, or for 12v.8/12v.11 by an external text) over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
-  "fraction_read": 0.9805,
+  "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers answered in full (by the compiler, or for 12v.8/12v.11 by an external text; 30v.7 by the key from its clear line and then the compiler) over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
+  "fraction_read": 0.9888,
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -7396,6 +7528,21 @@
     "role": "key or decipherment used",
     "note": "The compiler's own decipherments (and those of the patron and correspondents that he copies), written after each cipher in LJS 51, with red letters over the signs of some ciphers.",
     "published": false
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "covers": "12v.8, 12v.11, 1r.2, 30v.7 and 3v.12+49r.1",
+    "note": "Review in PR 1184, 2 Dec 2026, with a blind check of disputed sign shapes: corrections to 1r.2 and to the 12v.11 translation; partial independent support for 12v.11. Second comment: 30v.7 and 3v.12+49r.1 reviewed, the joint key rebuilt from their own transcription, 49r l.6 corrected to برجع."
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "covers": "98v.10 (proposed reading)",
+    "note": "Check of the proposed reading in PR 1184, 3 Dec 2026, with a separate Claude session that transcribed the four lines blind: signs, groups, metre and rhyme confirmed; رثّت rejected on the rhyme; S15 and S17 left open. Another model's review, no Arabist.",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1184",
+    "published": false
    }
   ],
   "gaps": [
@@ -7405,16 +7552,6 @@
     "detail": "Verse 1 is read. Verse 2 has no written plaintext, the red letters over about a quarter of its signs are gone or reduced to dots on the only online image, and nine of its signs are shapes verse 1 does not use. Catalogue 3938."
    },
    {
-    "item": "30v.7 (f. 30v l.7-13, 81 signs)",
-    "blocker": "too-short",
-    "detail": "Single-use alphabet, no plaintext anywhere in the book; a group-length search over all 1,034 passages found none. The 30r.4 key does not read it (nine shared shapes). Catalogue 3943."
-   },
-   {
-    "item": "3v.12 (ff. 3v-4r, 42 signs)",
-    "blocker": "no-key-material",
-    "detail": "The written plaintext (two verses, 92 letters) does not take the 42 signs as a simple substitution (best 25 of 42, chance level); single-use alphabet, no other material. Catalogue 3941."
-   },
-   {
     "item": "88v.10 (f. 88v, 44 signs)",
     "blocker": "illegible",
     "detail": "The by-eye key assigns 43 of 44 signs. At 88v l.12 position 9 a dotted cup occurs once, in ليلة الـ؟ـار. A hole at 89r l.2 removes its clear counterpart. Reading غ by analogy with the undotted cup for ع is conjectural."
@@ -7422,7 +7559,7 @@
    {
     "item": "98v.10 (f. 98v, 51 signs)",
     "blocker": "no-key-material",
-    "detail": "The verse is given in a full and a shortened form; the cipher fits neither by group lengths (perhaps a rearranged text); single-use alphabet. Catalogue 3942."
+    "detail": "No written solution: the verse is given in a full and a shortened form on f. 99r and the cipher fits neither. A model search proposed a text for all 51 signs (3 Dec 2026, reading_98v.10.md), checked as to signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ, ص or س) and S17 (ث or د) are unresolved, five shapes occur once, the Arabic has had no Arabist, and no outside copy is known. Catalogue 3942."
    }
   ],
   "texts": [
@@ -7433,7 +7570,7 @@
      "2r.4",
      "2v.3",
      "3r.7",
-     "3v.12",
+     "3v.12+49r.1",
      "4r.9",
      "4v.4",
      "4v.8",
@@ -7478,7 +7615,7 @@
     ],
     "language": "ar",
     "state": "read in part",
-    "read_share": 0.9689,
+    "read_share": 0.9806,
     "reading_review": {
      "grade": "B",
      "by": "Claude (model), translation pass over every chain",
@@ -7524,8 +7661,8 @@
      "translation_0054_0077.md"
     ],
     "language": "ar",
-    "state": "read in part",
-    "read_share": 0.9545,
+    "state": "read",
+    "read_share": 1.0,
     "reading_review": {
      "grade": "B",
      "by": "Claude (model), translation pass over every chain",
@@ -7534,7 +7671,7 @@
      "independent": false,
      "note": "Every plaintext was read as sentences and translated into English; readings are model readings checked on the master TIFFs; no human Arabist has checked them; doubtful words are marked [?]."
     },
-    "summary": "Ff. 25r-36r: verses, riddles and rhymed prose exchanged with the patron, including the red-glossed piece on f. 31r. The cipher on f. 30v (30v.7) is the only one in this range with no plaintext anywhere in the book."
+    "summary": "Ff. 25r-36r: verses, riddles and rhymed prose exchanged with the patron, including the red-glossed piece on f. 31r. The cipher on f. 30v (30v.7) was read from a line in clear on its page; its end and the answer are on f. 4r."
    },
    {
     "doc": [
@@ -7605,10 +7742,9 @@
      "59r.2",
      "59v.7",
      "60r.5",
-     "60v.2",
-     "49r.1"
+     "60v.2"
     ],
-    "label": "Images 0102-0125 (ff. 49v-49r), 24 ciphers",
+    "label": "Images 0102-0125 (ff. 49v-60v), 23 ciphers",
     "transcription": "texts/cipher_0102_0125.md",
     "decryption": "texts/arabic_0102_0125.md",
     "translation": [

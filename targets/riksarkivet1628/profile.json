@@ -208,6 +208,30 @@
       "kind": "verification",
       "what": "Integration check of PR #599: the read share recounted with the v10 rule, 777 words and 48 holes, 0.942, as stated (the in-word emendation hulff{+s}chickunge keeps its word). DECODE R4330 image 2 fetched from the public file address (no login) and three places looked at: the salutation reads wolgeneigtem; 'dan sich dahero' is as read; the gloss over the name number 19 has two words before 'trouppen', the second 'Colonien:' or 'Cölnisch:' (the transcription of September already had 'stark: ... Colonien: ... troppen' there, and 21 81 32 36 98 72 76 spell troupen by the key). 19 = Cologne is accepted from the gloss; the exact lettering stays open. The blind second reading is the contributor's record. R4331 was not looked at here.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "verification",
+      "what": "Take-further work by Brandon Murphy with an AI agent (PR #1336): the gap list of this target found stale since the split of 14 Oct 2026 and the five lines moved to their own folders; the R4284 key-test leaf read (a plain shift of 14 in a 24-letter alphabet, 16 letter pairs, every letter fits; an exercise, no crib). Shift recomputed in review on the four phrases: all four cipher lines reproduced.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "sibling key",
+      "what": "Escalation: the 1633 Salvius-Oxenstierna key (oxenstierna1633/key.tsv) compared with the Bremen band key on the 49 letter numbers both assign: 0 agree; it does not name 18 or 42, and gives only letters or null for 31, 82, 86. Not the Bremen key and no help for the open name numbers.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "literature search",
+      "what": "Print search for the two Bremen letters: Riksarkivet Oxenstierna edition page, dbnl Grotius correspondence hits, Bremen newspaper holdings; no printed text or decipherment of the letters found, nothing to test the key against.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "what": "Added Transcription doubts section to NOTES; retry marked n/a (key unchanged, open pieces limited by the photographs).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -289,6 +313,13 @@
         "role": "verification",
         "date": "2026-11-14",
         "note": "open words of the Bremen 1631 reading re-read twice on the DECODE photographs, the second time blind; seven words gained and the name number 19 read as Cologne from its gloss; read share 0.931 -> 0.942 (PR #599)"
+      },
+      {
+        "who": "murphy",
+        "role": "pointer",
+        "date": "2026-12-05",
+        "note": "found the Remaining gaps list stale after the split of 14 Oct 2026 and read the key-test leaf beside R4284 (a plain shift of 14, no crib); PR #1336",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1336"
       }
     ],
     "texts": [

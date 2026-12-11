@@ -129,7 +129,7 @@
   },
   {
    "id": "tj_17870928",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Library of Congress, Thomas Jefferson Papers ser. 1, mtj1 008_0161-0163 (PrC; RC at Massachusetts Historical Society)",
    "date": "postscript",
    "year": 1787,
@@ -145,17 +145,17 @@
     "partial": true
    },
    "length": {
-    "tokens": 5,
-    "distinct": 5,
+    "tokens": 33,
+    "distinct": 32,
     "unit": "code groups",
     "measured": true,
-    "file": "ct/tj_17870928.txt"
+    "file": "ct/tj_17870928_print.txt"
    },
    "transcription": {
-    "by": "llm from images",
-    "source": "Library of Congress, Thomas Jefferson Papers ser. 1, mtj1 008_0161-0163 (PrC; RC at Massachusetts Historical Society)",
-    "image_quality": "poor",
-    "notes": "30 groups counted in reading.tsv, 0 with a reading."
+    "by": "published",
+    "source": "Ford, The Writings of Thomas Jefferson, Federal Edition vol. V (1904) p. 352, seen on the page image (OLL PDF), 3 Dec 2026; Adams Papers Early Access (Founders Online, Adams 99-02-02-0221) and Ford 1894 vol. IV p. 457 as reported in issue #1144, not seen; the blotted LoC press copy (mtj1 008_0161-0163) read for 30 positions with ? (ct/tj_17870928.txt); RC at MHi not seen",
+    "image_quality": "good",
+    "notes": "33 groups in four runs (11, 4, 4, 14), transcription/tj_17870928_print.tsv. Variants (Ford 1904 seen / Adams EA reported): 13 501/581, 16 390/590, 24 1363/1565."
    }
   },
   {
@@ -745,6 +745,42 @@
    ],
    "what": "Contributor's report (issue #1144, Willy Nilsson with OpenAI Codex, 1 Dec 2026), not checked here: the 33 groups of the coded postscript of TJ to Adams, 28 Sep 1787, from the Adams Papers Early Access record and Ford (1894, 1904), with three variants (13: 581/501, 16: 590/390 unresolved, 24: 1565/1363). Checked against the repository only: read with key.tsv the Adams numbers follow the Jefferson Papers' English (very good ... that this court is ... ran(som) ... them ... their of(fi)cer(s) in the); 18 of 33 are keys in the table; the first digits seen on the blotted press copy agree; 773 = al (1791) fits re-c-al(l). Not checked: the printed numbers (Founders Online, archive.org not reached). Decision by Daniel Bourdeau, 2 Dec 2026: recorded as a contributor's report; not added as a transcription, no count or class change until the outside check.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Outside check of issue #1144 (Willy Nilsson, with OpenAI Codex). Ford 1904 (Federal Edition vol. V p. 352, OLL PDF page 372) read on the page image by one AI reader: 33 groups, 1547 1406 610 943 708 1111 173 1363 1411 1001 1246 | 1250 501 1418 1339 | 390 758 808 830 | 1064 520 1506 773 1363 1508 1268 1209 1017 1128 1196 70 519 1401, the same as the issue's Ford column at every position. Not reached: the Adams Papers Early Access record (Founders Online answered with an AWS WAF bot check), Ford 1894 (archive.org file hosts refused by the session's network), HathiTrust (Cloudflare check). Added as a print-sourced transcription (transcription/tj_17870928_print.tsv, ct/tj_17870928_print.txt), with the decryption by key.tsv unedited (texts/tj_17870928_print_decryption.txt) and a reading with the editors' words marked as holes; the press-copy reading kept. Counted in the strict count, marked as from print (decision by Daniel Bourdeau, 2-3 Dec 2026): 9 of 21 cipher words, read_share 0.429, state read in part (before: decoded, not read, 0.0). Target fraction_read about 0.96 -> about 0.95 (estimate). Class unchanged (read in part).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Recount after a second reader's review: the postscript reading (texts/tj_17870928_print_reading.txt) has 20 cipher words and 11 holes, not 21 and 12: 9 of 20, read_share 0.45 (0.50 with the Adams 1565 once seen). Target about 1,220 words, 56 holes, about 0.95 (unchanged). The group count 1,868 of 1,917 noted as including the 30 press-copy positions (grade M).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #1760 (Youngwoo Yoon, with OpenAI ChatGPT GPT-6): 25 Dec 1788 line 9 split 980.913.537.814.478 = Ke-nt-u-ck-ey and 887.1363 = what is, with 478 = ey from the first Humphreys of 11 Apr 1791 (163.1482.1307.478.1017; 1482 ph, 1307 r, 1017 s); line 5 846.1453.915 = re-cal-[led]; line 10 1266.904.1266.1017 = it-[mer]-it-s.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Checked against key.tsv and the transcriptions (1482 = ph in geographical, 1453 = cal in geographical and call, 846 = re, 1266 = it x13, 887 = what on the 1791 clear sheet) and on the LoC masters 014_0281 (the faint first digit of 478 has the clerk's 4 shape, as the contributor predicted) and 010_0630 (537. 814. 478. then a wider space before 887.1363). 814 = ck, 913 = nt, 915 = led and 904 = mer stay inferred, so holes. 25 Dec 1788 recounted by hand: 11 of 16 words, 0.688 (was 12 of 17, 0.706).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Contributor's report: the Adams Papers Early Access text of the 28 Sep 1787 P.S. (record 3752 of a GitHub snapshot of Founders Online text) matches the adams_ea column at all 33 positions (13 = 581, 16 = 590, 24 = 1565); not checked here (repository not attached to this session). Standalone 495 = ministry in Short to Jay 25 Oct 1789 (editorial column, three times) noted as a candidate for 4 Jul 1787 against Barclay's 495.1243 larger; reading unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -770,8 +806,8 @@
   "class": "read in part",
   "key": "partial",
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Cipher words only, hand count of the 17 reading files with words (16 Nov 2026): about 1,200 words (variant and syllable fragments joined), about 45 holes (doubtful ? marks, grade-I conjectures in brackets, the unread groups), so about 0.96 of the words of the readings. This is an estimate: fragments of words in the files make the word count approximate. The 1,868 of 1,917 counted groups (0.974) of reading.tsv are a count of groups, and the Adams postscript (about 30 groups, blotted) is outside both. Before: 0.974 (groups).",
-  "fraction_read": 0.96,
+  "fraction_read_source": "Cipher words only, hand count of the 18 reading files with words: about 1,220 words (variant and syllable fragments joined), about 56 holes, so about 0.95 of the words of the readings (3 Dec 2026: the 28 Sep 1787 postscript added from print, 20 cipher words, 11 holes; 16 Nov 2026 before it: about 1,200 words, about 45 holes, 0.96). This is an estimate: fragments of words in the files make the word count approximate. The 1,868 of 1,917 counted groups (0.974) of reading.tsv are a count of groups; they include the 30 positions counted on the blotted press copy of the postscript, read from the editors' text (graded M), not the 33 printed groups. Before 16 Nov: 0.974 (groups).",
+  "fraction_read": 0.95,
   "codes_open": {
    "open": "unknown",
    "total": "unknown",
@@ -803,17 +839,31 @@
    },
    {
     "who": "nilsson",
-    "role": "pointer",
-    "note": "issue #1144: the 33 printed numbers of the 28 Sep 1787 postscript (Adams Papers Early Access, Ford 1894 and 1904) with three variants (contributor's report, not checked here; not applied); \"OpenAI Codex (gpt-6.2-astra, Ultra) located and compared the two published numerical texts and checked the cross-letter evidence. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\"",
+    "role": "transcription",
+    "note": "issue #1144: the 33 printed numbers of the 28 Sep 1787 postscript (Adams Papers Early Access, Ford 1894 and 1904) with three variants; the 33 Ford 1904 figures checked on the page image here on 3 Dec 2026 and used as the transcription, from print (decision by Daniel Bourdeau, 3 Dec 2026); the Adams Early Access forms not yet seen here; \"OpenAI Codex (gpt-6.2-astra, Ultra) located and compared the two published numerical texts and checked the cross-letter evidence. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\"",
     "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1144"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "issue #1144: the 33 groups of the 28 Sep 1787 postscript checked against an independent partial key of about 90 values (Barclay 10 Apr 1786 and Carmichael 29 May 1788, from Jefferson's glosses): 11 sure and 1 probable alone, 14 with the transcriber's values; supports 1418 = gi and 1001 = i and the Adams form 1565 = their; one conflict (1209) left open. No claim on the reading",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1144#issuecomment-7357064610"
+   },
+   {
+    "who": "yoon",
+    "role": "verification",
+    "date": "2026-12-10",
+    "note": "issue #1760: Ke-nt-u-ck-ey across 814.478 (478 = ey from Hum-ph-r-ey-s, 11 Apr 1791, with the prediction that its faint first digit is a 4, confirmed on the image here), re-cal-[led] and it-[mer]-it-s in the 25 Dec 1788 letter; the Adams Early Access forms of the 28 Sep 1787 P.S. from a corpus snapshot (not checked here); 495 = ministry as a candidate; with OpenAI ChatGPT (GPT-6)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1760"
    }
   ],
   "gaps": [
    {
-    "item": "TJ to Adams 28 Sep 1787 coded P.S. (about 30 groups)",
-    "blocker": "illegible",
-    "detail": "LoC press copy blotted; RC at the Massachusetts Historical Society not seen"
+    "item": "TJ to Adams 28 Sep 1787 coded P.S.: 11 of 20 cipher words not given by key.tsv (channel, decided, arranging, two empires, see, recall, their, officers, Dutch service)",
+    "blocker": "no-key-material",
+    "detail": "groups 610, 943, 1411, 1246, 1250, 501/581, 390/590, 758, 808, 1064, 1506, 773, 1268, 70, 519, 1401 have no key.tsv value; transcription from print only (Ford 1904 seen; the Adams Early Access variants at 13, 16, 24 not seen, Founders Online bot check); the RC at the Massachusetts Historical Society not seen"
    },
    {
     "item": "Short to Jay 25 Oct 1789, group 1612 (Marquis, twice)",
@@ -928,14 +978,20 @@
    {
     "doc": "tj_17870928",
     "label": "Jefferson to Adams, Paris, 28 Sep 1787, postscript",
-    "transcription": "ct/tj_17870928.txt",
-    "decryption": "texts/tj_17870928_decryption.txt",
-    "reading": "texts/tj_17870928_reading.txt",
+    "transcription": "ct/tj_17870928_print.txt",
+    "decryption": "texts/tj_17870928_print_decryption.txt",
+    "reading": "texts/tj_17870928_print_reading.txt",
     "summary": "Jefferson's postscript to Adams that France is arranging with the two empires; written by mistake in the Barclay code, which Adams could not read.",
     "language": "en",
-    "read_share": 0.0,
-    "state": "decoded, not read",
-    "note": "The LoC press copy is blotted past reading; no group could be transcribed. The reading file is the editors' text from the RC at the Massachusetts Historical Society, not checked here."
+    "read_share": 0.45,
+    "state": "read in part",
+    "note": "3 Dec 2026: the transcription is FROM PRINT, Ford 1904 (Federal Edition vol. V p. 352), all 33 figures seen on the page image; the Adams Papers Early Access record (reported by Willy Nilsson, issue #1144, with variants at 13 581, 16 590, 24 1565) and Ford 1894 were not reached (bot check; network). Counted in the strict count by decision of Daniel Bourdeau (2 Dec 2026), marked as from print: cipher words only, sure words only, 9 of 20 words given by key.tsv, 11 holes (read_share 0.45); with the Adams form 1565 = their at 24, once seen, 10 of 20 (0.50). The press-copy reading (ct/tj_17870928.txt, 30 positions with ?) is kept beside it. Before: 0.0, decoded, not read (no transcription).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5",
+     "date": "2026-12-03",
+     "note": "The reading is the Jefferson Papers' English laid over the 33 groups printed by Ford 1904; key.tsv gives 9 of the 20 cipher words (very, good, that, this, court, is, them, in, the) and the sentence builds only with the editors' words. From print: no manuscript seen."
+    }
    },
    {
     "doc": "tj_17871215",
@@ -1053,15 +1109,15 @@
     "reading": "texts/tj_17881225_reading.txt",
     "summary": "Jefferson asks Carmichael what is being concerted between the Spanish court and the Kentucky settlers.",
     "language": "en",
-    "read_share": 0.706,
+    "read_share": 0.688,
     "state": "read in part",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
-     "date": "2026-10-27",
-     "note": "The coded question about the Spanish court and the Kentucky settlers reads; three groups after 'Eden will be' and 814 open."
+     "date": "2026-12-10",
+     "note": "The coded question about the Spanish court and the Kentucky settlers reads. Re-split 10 Dec 2026 (issue #1760): Eden will be re-cal-[led]; our Ke[nt]u[ck]ey; what is [?it]? It [mer]its your in[vestig]ation; holes [led], [nt]/[ck], [?it], [mer], [vestig]."
     },
-    "note": "16 Nov 2026, cipher words only, sure words only, counted by hand on the reading file (it holds the coded words alone; the clear text of the letter is not in it): 12 of 17 words read; Eden's three unread groups (counted as 1 word, an estimate), Kentuck[ians], the lone i?, mer[its] and in[vestig]ation are holes; ? after a word or alone is a doubtful or unread group. Before 0.875 (the figure recorded 24-27 Oct 2026). The tool v10_relabel.py does not read a bare ? as a hole and cannot be given a declaration for these files, so its figure differs."
+    "note": "16 Nov 2026, cipher words only, sure words only, counted by hand on the reading file (it holds the coded words alone; the clear text of the letter is not in it): 12 of 17 words read; Eden's three unread groups (counted as 1 word, an estimate), Kentuck[ians], the lone i?, mer[its] and in[vestig]ation are holes; ? after a word or alone is a doubtful or unread group. Before 0.875 (the figure recorded 24-27 Oct 2026). The tool v10_relabel.py does not read a bare ? as a hole and cannot be given a declaration for these files, so its figure differs. 10 Dec 2026 (issue #1760, Youngwoo Yoon): re-split as Eden re-cal-[led] ... our Ke[nt]u[ck]ey what is [?it]? It [mer]its your in[vestig]ation (478 = ey from Hum-ph-r-ey-s, 1791; its first digit checked on the image as a 4); recounted by hand: 11 of 16 words read, holes recalled, Kentuckey, it, merits, investigation (0.688)."
    },
    {
     "doc": "carmichael_17890126",

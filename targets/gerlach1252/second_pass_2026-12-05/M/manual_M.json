@@ -1,0 +1,28 @@
+{
+ "_about": "manual decisions on words_M.tsv (auto status by scripts/words_M.py), each with its reason. Keys page|line|word as in words_M.tsv. Made after the pass-2 decode and before the count freeze.",
+ "read_as": {
+  "120|06|geflo[?]enen⁵": ["geflosenen", "single-s: the # unit is the S3 shape on the image (s); the pass-2 decode gives 'geflosenen', the hand's single s for ss ('geflossenen', melted); this hand writes single s for ss in plain words the first-pass judge read as sense: 'giset' 120.02-03, 'laset' 121.08"],
+  "122|23|mu[?]et¹²": ["muset", "single-s: S3 on the image; pass-2 decode 'muset' (musset), single s as 'laset' 121.08"],
+  "123|07|la[?]et⁶": ["laset", "single-s: S3 on the image; pass-2 decode 'laset', the same form as the plain 'laset' at 121.08"],
+  "123|18|la[?]et¹²": ["laset", "single-s: S3 on the image; pass-2 decode 'laset', as 121.08"],
+  "123|21|gi[?]et¹⁴": ["giset", "single-s: S3 on the image; pass-2 decode 'giset', the same form as the plain 'giset' at 120.02-03"]
+ },
+ "force_hole": {},
+ "class": {
+  "120|11|allewge": ["strict", "a letter the hand left out: 'allewge' for 'allewege' (the hand writes 'allewege' at 120.09 and 120.22); signs not targets, decode unchanged"],
+  "121|05|uiol": ["strict", "a letter the hand left out: 'uiol' for 'uiola' (judge note: omitted letter); the line ends in a run-on mark and 121.06 starts 'setzet'"],
+  "122|03|albalde": ["strict", "a letter the hand left out: 'albalde' for 'alsbalde' (judge note)"],
+  "122|22|⟨od⟩¹¹": ["strict", "letters the hand left out: 'od' for 'oder' (the first pass printed the shortened form); the sign is DQ on the image (moderate), so the decode gives 'od'"],
+  "123|02|nich": ["strict", "a letter the hand left out: 'nich' for 'nicht' (judge note)"],
+  "120|08|⟨fleis⟩⁶": ["hand", "the first sign is PHI on the image (circle with a long stroke through it, u), not an f sign: 'uleis'"],
+  "120|17|⟨wollet⟩¹⁴": ["hand", "the third sign is a closed printed 4 (4U, u), not the open 4L: 'woulet' (moderate)"],
+  "120|19|⟨oder⟩¹⁶": ["hand", "the third sign is ARW (o, level bar, flat-topped hook; blotted, moderate): 'oger'"],
+  "121|18|⟨meret⟩¹³": ["hand", "the hand writes ST (e) where the line wants h or nothing: 'mereet'"],
+  "122|02|⟨oder⟩¹": ["hand", "the second sign is this hand's LEO (o): 'ooer'"],
+  "123|09|⟨wirt⟩⁷": ["hand", "SQ (upright square, a) and EUR (r) on the image: 'airr'"],
+  "123|13|⟨oder⟩⁹": ["hand", "the third sign is a 7 with a mid bar (SEVENX, p; or ZH): 'odpr' (moderate)"]
+ },
+ "blocker": {
+  "123|02|⟨heraus⟩²": "illegible at IIIF ceiling: the fourth sign (123 L02 t18) is SIG (d) or SIX (a), not settled on the full-size image; SIX would give 'heraus'"
+ }
+}

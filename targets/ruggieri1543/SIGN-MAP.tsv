@@ -1,0 +1,74 @@
+code	value	status	category	count	evidence
+F	ma	anchored	anchored_cv	8	CL02 fulmanrci, CL03 mancho, CL04 manchamo, CL05 mandate/information; holdout CL11 ma (also polyphonic mi in CL02 fulmanrci, CL08 camano)
+L	n	anchored	anchored_c	3	CL01 Non lasciamo, CL03 non sapemo (word-initial n)
+S_tk	mo	anchored	anchored_cv	10	CL01 lasciamo, CL03 sapemo/credemo/possemo, CL04 stemo/manchamo, CL07 scriuessimo
+S_x	me	anchored	anchored_cv	10	CL02 costume, CL03/05/06 come (x3), CL07 promesso
+a	b	anchored	compositional_base	1	Base `a` = b (train: ben x3, Bolognesi; holdout: CL10 sarebbe)
+a_gr	be	anchored	anchored_cv	5	CL01 ben, CL02 se ben, CL04 ben
+a_up	bo	anchored	anchored_cv	2	CL06 Bolognesi
+b	a	anchored	vowel	20	CL01 lasciamo/cosa/alcun, CL04 attenti/proposito, CL07 a Sua Santita
+c_ac	di	anchored	compositional_cv	1	Compositional `c`(d)+`_ac`(i) (holdout: CL12 giudi-)
+c_bar	da	anchored	anchored_cv	6	CL05 mandate, CL06 quelli da Cento, CL07 dare
+c_gr	de	anchored	anchored_cv	7	CL03 credemo, CL05 cose de quelle
+c_up	do	anchored	anchored_cv	5	CL07 parendo
+d	c	anchored	anchored_c	19	CL02-07 che (x9), CL03 credemo/mancho, CL04 manchamo, CL06 scriuessimo
+d_2up	co	anchored	anchored_cv	12	CL01 cosa, CL02 costume/incolparci, CL03/05/06 come, CL04 scotati, CL05 cose
+d_ac	ci	anchored	anchored_cv	4	CL01 lasciamo, CL02 incolparci/fulmanarci, CL05 ci hauesse
+d_arch	cu	anchored	anchored_cv	3	CL01 alcun, CL01 secundo
+d_bar	ca	anchored	anchored_cv	6	CL01 edificati, CL05 pallificate
+d_x	ce	anchored	anchored_cv	4	CL06 Cento, CL07 ce hanno promesso
+e_ac	di	anchored	anchored_cv	1	CL01 edificati
+e_up	do	anchored	anchored_cv	1	CL01 secundo
+f	e	anchored	vowel	20	CL01 entendere/edificati/el, CL03 esser, CL05 piene/et
+g	i	anchored	vowel	6	CL02 in, CL05 informati
+i	g	anchored	anchored_c	8	CL01 Signor, CL02 sogliono/peggio, CL06 Bolognesi/pigliasse, CL07 reggionre
+i_ac	gi	anchored	anchored_cv	5	CL02 peggio, CL07 reggionre
+i_gr	ge	anchored	compositional_cv	1	Compositional `i`(g)+`_gr`(e) (holdout: CL09 astrengere)
+i_up	go	anchored	compositional_cv	1	Compositional `i`(g)+`_up`(o) (holdout: CL08 negotio)
+j_up	ro	anchored	anchored_cv	5	CL02 loro, CL04 proposito, CL06 rotte, CL07 promesso
+l	n	anchored	anchored_c	44	CL01 non/entendere/ben/secundo, CL02 ben/in/sin, CL03-07 hanno/mancho/tante/attenti/Cento/parendo/Santita
+l_tk	no	anchored	anchored_cv	13	CL01 Signor, CL02 sogliono/possano, CL03 uanno, CL06/07 hanno
+m_bar	ha	anchored	anchored_cv	7	CL04 manchamo, CL05 hauesse, CL06/07 hanno
+m_gr	he	anchored	anchored_cv	13	CL02-07 d+m_gr = che (9/9 occurrences)
+m_up	ho	anchored	anchored_cv	2	CL03 perho, CL03 mancho
+n	l	anchored	anchored_c	14	CL01 alcun/el, CL02 fulmanarci/al, CL04 uolte, CL05/06 quelle/quelli/pallificate
+n_ac	li	anchored	anchored_cv	6	CL01 quali, CL02 sogliono, CL05 pallificate, CL06 quelli/pigliasse
+n_bar	la	anchored	anchored_cv	6	CL01 lasciamo
+n_dot	l	anchored	anchored_c	1	CL03 al mancho (dotted `n` = l)
+n_gr	le	anchored	anchored_cv	5	CL05/06 quelle (x3), et anche le
+n_up	lo	anchored	anchored_cv	3	CL02 loro, CL06 Bolognesi
+o	p	anchored	anchored_c	3	CL04 proposito, CL07 promesso, CL07 sopre
+o_ac	pi	anchored	anchored_cv	5	CL05 piene, CL06 pigliasse
+o_bar	pa	anchored	anchored_cv	7	CL02 incolparci, CL05 passo/pallificate, CL07 partiti/parendo
+o_gr	pe	anchored	anchored_cv	7	CL01 per, CL02 peggio, CL03 perho/sapemo/per
+o_up	po	anchored	anchored_cv	3	CL02 possano, CL03 possemo, CL04 proposito
+p	o	anchored	vowel	16	CL01 non, CL02 sogliono/peggio, CL03 non, CL04 non, CL05 information
+q	r	anchored	anchored_c	14	CL01 per, CL02 incolparci/fulmanarci, CL03 perho/per/esser, CL05 informati, CL07 partiti
+q_x	re	anchored	anchored_cv	27	CL01 entenere/Signore, CL03 retenuti/credemo, CL04 serea, CL06 recheste/screuessimo, CL07 dare/sopre/parendo
+r_ac	fi	anchored	anchored_cv	2	CL01 edificati, CL05 pallificate
+r_arch	fu	anchored	anchored_cv	1	CL02 fulmanarci
+r_bar	fa	anchored	anchored_cv	3	CL03 fan, CL06 hanno fatto
+r_up	fo	anchored	anchored_cv	3	CL05 informati
+t	n	anchored	anchored_c	5	CL01 alcun, CL03 fan, CL05 information
+t_arch	nu	anchored	anchored_cv	1	CL03 retenuti
+t_x	ne	anchored	anchored_cv	7	CL01 entenere, CL05 piene, CL06 Bolognesi
+v_ac	qui	anchored	anchored_cv	1	CL02 sin qui
+v_bar	qua	anchored	anchored_cv	2	CL01 e quali
+v_gr	que	anchored	anchored_cv	9	CL01/07 questi (x2), CL05/06 quelle (x3), CL06 quelli, CL07 questo
+x	s	anchored	anchored_c	36	CL01 lasciamo/questi, CL02 costume/possano, CL03 possemo/esser, CL04 scotati/stemo/stato, CL05 passo/hauesse, CL06 recheste/pigliasse/screuessimo, CL07 promesso/questi/questo
+x_ac	si	anchored	anchored_cv	7	CL01 Signore, CL02 sin qui, CL04 proposito, CL06 Bolognesi, CL07 screuessimo
+x_arch	su	anchored	anchored_cv	4	CL07 a Sua Santita
+x_bar	sa	anchored	anchored_cv	10	CL01 cosa, CL02 possano, CL03 sapemo, CL07 Santita
+x_gr	se	anchored	anchored_cv	15	CL01 secundo, CL02 se ben, CL03 possemo/esser, CL04 serea, CL05 hauesse/cose, CL06 se pigliasse
+x_up	so	anchored	anchored_cv	4	CL02 sogliono, CL05 passo, CL07 promesso/sopre
+y	t	anchored	anchored_c	9	CL04 attenti, CL05 et, CL06 fatto/rotte
+y_ac	ti	anchored	anchored_cv	17	CL01 edificati/questi, CL03 retenuti, CL04 scotati/attenti, CL05 informati, CL07 questi/partiti/Santita
+y_arch	tu	anchored	anchored_cv	2	CL02 costume
+y_bar	ta	anchored	anchored_cv	12	CL04 tante/scotati/stato, CL07 Santita
+y_gr	te	anchored	anchored_cv	12	CL01 entenere, CL03 retenuti, CL04 tante/uolte/stemo/attenti, CL05 mandate/pallificate, CL06 recheste/rotte
+y_up	to	anchored	anchored_cv	7	CL04 stato/proposito, CL06 fatto/Cento, CL07 questo
+z	u	anchored	compositional_base	4	Base `z` = u/v (train: uanno/uolte/hauesse/screuessimo; holdout: CL11 cauti, CL12 piu/giusta/giudi-)
+z_ac	ui	anchored	compositional_cv	2	Compositional `z`(u)+`_ac`(i) (holdout: CL09 uolerui, CL10 ui fosse)
+z_bar	ua	anchored	anchored_cv	3	CL03 uanno; with preceding g under single long overbar = {Vostra Eccellentia} twice (CL04 end, CL10 mid)
+z_gr	ue	anchored	anchored_cv	7	CL05 hauesse, CL07 screuessimo
+z_up	uo	anchored	anchored_cv	2	CL04 tante uolte

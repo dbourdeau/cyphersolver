@@ -1,0 +1,231 @@
+{
+ "schema_version": 1,
+ "target": "rakoczi1659",
+ "title": "George II Rákóczi to Charles X Gustav, camp before Sibiu, 30 December 1659 (catalogue 4023)",
+ "documents": [
+  {
+   "id": "f62",
+   "read": "read in part",
+   "shelfmark": "Riksarkivet SE/RA/2119/2119.5/4, item 36, R0003533 frames 61–62",
+   "year": 1659,
+   "date": "1659-12-30",
+   "country": "Principality of Transylvania",
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 418,
+    "distinct": 83,
+    "unit": "code groups",
+    "file": "contributor_vandergalien/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Szilágyi II, checked against frame 62. See the competing readings in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit homophones with three-digit groups for letter combinations and parties.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 83,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Sándor Szilágyi printed the groups as numbers in 1891, Erdély és az északkeleti háború, II, pp. 565–568 (confirmed by the contributor in issue #1465; the catalogue vetting's pp. 595–598 was wrong). Searches of the catalogue, Cryptiana and the digitized Okmánytár found no earlier reading. Izsépy (1992), Wibling’s full text and the Swedish and Transylvanian chancery registers remain unchecked.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work.",
+  "models": [
+   "Claude Fable 5.2 recovered the key and reading. Codex reviewed the Latin, collated the transcription and independently recovered a key. Claude orchestrated the work. Craig Vander Galien takes responsibility for the submission."
+  ]
+ },
+ "solution": [
+  {
+   "kind": "sibling key",
+   "what": "1644 clavis applied unchanged.",
+   "result": "failed"
+  },
+  {
+   "kind": "solver",
+   "what": "The 1644 clavis covered 332 of 418 groups and yielded no Latin. Simulated annealing on 299 training groups, scored against Latin five-grams, recovered the alphabet without a crib. An initial fit collapsed onto common letters. Adding a letter-frequency penalty produced readable Latin in one of 16 restarts. An internal held-out test applied the frozen training key to six stretches (119 groups, 114 scored letters). The score was −2.644 per letter. None of 1,999 draws in each of four controls reached it. This test had no entry in freeze registry #1023. Subsequent fitting on the whole paragraph, contextual edits and three changes to printed digits all postdate the test.",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "kind": "verification",
+   "what": "A separate Codex recovery used the transcription and a PROIEL Latin model, with the clear passages excluded from scoring. Fifteen of 256 restarts converged on the same best machine key. It agreed with the submitted key on 65 of 75 shared two-digit symbols and independently yielded Potocki’s army, negotiations, an envoy and Silesia. These comparisons leave the proposed names and code words open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 410 tokens, 75 types, la order 4: reading -2.086 per letter; random keys -4.948 (z 11.9); key annealed onto shuffled ciphertext best -2.748 (mean -2.798, z 17.8); annealer on the real text -2.722. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer replay: contributor_vandergalien/key_final.json applied to transcription.txt group by group (replay.py): 413 of 415 units exact, 2 marked emendations, 3 open codes, no unmarked difference; 66 of 70 valued words exact, 4 marked (concorde[s], iniv[e]rint, sublime[m], al[i]a). The 8 Dec recount of words.tsv gives 62 read, 11 holes of 73 (84.9%): counting the five clerk's slips as read under the one-digit rule would give 67 of 73 (91.8%), still under 95%. The held-out figure (-2.644 per letter, 6 stretches) was not registered before it was measured, so it rests on the contributor's record; the key was afterwards fitted to the whole paragraph, so nothing out of sample covers the final key. Szilagyi page numbers differ between the PR (II, pp. 565-568) and the catalogue vetting (pp. 595-598); not resolved here (the scan and the volume could not be fetched).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "From issue #1465 (Craig Vander Galien, 8 Dec 2026): Szilágyi II (1891), pp. 565–568, confirmed (not 595–598); all 418 groups collated against the print and frame 62, 415 agree, the print's 57, 87, 87 against the scan's 87, 81, 81 at L04, L24, L25. The 11 open words are 5 clerk's slips, 3 single-use code words and 3 single-use letter codes: the print cannot close them. Lead for a second text in the cipher: Izsépy 1992 no. 64 (Mednyánszky to Rákóczi, 6 Nov 1659), not online. Recorded in the maintainer review; the volume was not re-checked here.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-07",
+   "model": "la",
+   "file": "validation.tsv",
+   "tokens": 410,
+   "types": 75,
+   "tokens_per_type": 5.47,
+   "score": -2.086,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.948,
+     "sd": 0.241,
+     "max": -4.361,
+     "z": 11.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.798,
+     "sd": 0.04,
+     "max": -2.748,
+     "z": 17.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.722,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.086; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.722"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The 1644 clavis covered 332 of 418 groups and yielded no Latin. Simulated annealing on 299 training groups, scored against Latin five-grams, recovered the alphabet without a crib. An initial fit collapsed onto common letters. Adding a letter-frequency penalty produced readable Latin in one of 16 restarts. An internal held-out test applied the frozen training key to six stretches (119 groups, 114 scored letters). The score was −2.644 per letter. None of 1,999 draws in each of four controls reached it. This test had no entry in freeze registry #1023. Subsequent fitting on the whole paragraph, contextual edits and three changes to printed digits all postdate the test. Integration review of 8 Dec 2026: the key was fitted to the whole paragraph it reads, so the held-out figure (unregistered, the contributor's own record) is the only out-of-sample number and the page says so; the catalogue vetting had found that the Commons codebook facsimile (p. 14 alphabet, p. 11 alphabet) does not produce plaintext here, and the 1644 homophone table differs from this key's, so no existing key was matched.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "Claude Fable 5.2 recovered the key and reading. Codex reviewed the Latin, collated the transcription and independently recovered a key. Claude orchestrated the work. Craig Vander Galien takes responsibility for the submission."
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "date": "2026-12-08",
+    "note": "Issue #1465: Szilágyi page numbers confirmed (II, pp. 565–568) and the full print-versus-scan collation (415 of 418 agree); Izsépy 1992 no. 64 as the lead for a second text",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1465"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "106, 109 and 111",
+    "blocker": "no-key-material",
+    "detail": "Three code words, each used once, naming parties; the Poles, Muscovites and Cossacks respectively fit the context. The print agrees with the scan; only a second text in the cipher could close them."
+   },
+   {
+    "item": "92/20/50, 526 and 49",
+    "blocker": "too-short",
+    "detail": "Three letter codes, each used once, supplying the beginning of Vyhovsky, the beginning of Khmelnytsky and the ending of dictam. Not a print problem."
+   },
+   {
+    "item": "concordei, iniurint, iteer, sublimen and ala",
+    "blocker": "no-key-material",
+    "detail": "Five clerk's slips, plain on the scan and printed the same by Szilágyi. Every corrected word counts as a hole under a reconstructed key."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f62",
+    "language": "la",
+    "state": "read in part",
+    "summary": "Rákóczi reports a change of Cossack leadership and a defeat of Potocki’s Polish army. He has chosen an envoy, whose departure the unsafe road has delayed. Besieging his rival at Sibiu, he asks Charles Gustav for assistance by the previously discussed route or through Silesia. The reported defeat has no secure identification.",
+    "read_share": 0.8493150684931506,
+    "cipher_words": 73,
+    "holes": 11,
+    "clear_markup": "{}",
+    "transcription": "contributor_vandergalien/transcription.txt",
+    "decryption": "contributor_vandergalien/decryption.txt",
+    "reading": "contributor_vandergalien/reading_la.md",
+    "translation": "contributor_vandergalien/translation_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Codex, contributor-side textual review",
+     "date": "2026-12-07",
+     "reader_kind": "model",
+     "note": "Compared the literal output, segmented Latin and translation. The change of leader, negotiations, intended dispatch and request for help construe across the switches to clear Latin. The party names are conjectural. The tally adopts the final collation at the two disputed 81/87 groups. No independent image check in this textual review."
+    }
+   }
+  ],
+  "key_file": [
+   "contributor_vandergalien/key_final.json",
+   "contributor_vandergalien/key_table.tsv"
+  ],
+  "fraction_read": 0.8493150684931506,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "contributor_vandergalien/words.tsv",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "codes_open": {
+   "open": 3,
+   "total": 8,
+   "tokens_open": 3
+  }
+ }
+}

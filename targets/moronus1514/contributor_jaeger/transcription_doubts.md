@@ -1,0 +1,55 @@
+# Transcription doubts, fol. 452r
+
+- -o- (l. 3 pos 15) - read: o; checked: image, decode; o blotted within the stroke, looks like a struck-through 8; stroke and word (conditione) support -o-
+- zp° (l. 4 pos 19) - read: n; checked: image, decode; form clear, but attested only here and lost on the slip; n follows solely from the word nostre
+- ce (l. 5 pos 1) - read: l; checked: image, decode; second letter with a small tongue, hence ce instead of cc (run 1); attested only here, value l from the slip
+- x= (l. 6 pos 2) - read: a; checked: image, decode; only one distinct cross-stroke, two in l. 6 (apostolica), l. 10 and l. 12; same value a, treated as one sign
+- Antˢ (l. 6 pos 26) - read: per; checked: image, decode; paper edge after Ant, superscript s lost; value per from the slip
+- tus (l. 7 pos 1) - read: li; checked: image, decode; reading tus clear; whether a first part of the word stood at the lost end of l. 6 (like formo|sus l. 13/14) is open
+- ▽ (l. 7 pos 10) - read: a; checked: image, decode; head rounder here than in l. 8, 12 and 14, almost a q with a top stroke; value a in all four places
+- dp (l. 7 pos 29) - read: c; checked: image, decode; faded, p loop only partial; upstroke and foot match l. 5 and l. 14
+- zp (l. 8 pos 17) - read: e; checked: image, decode; attached to aur; long hairline to the left like zp° (l. 4), but without dot and without tall shaft, so neither zp° nor Lp; attested only here, value e from the slip
+- y= (l. 8 pos 26) - read: p; checked: image, decode; almost closed at the top and thus close to o= (l. 4, m); the bowl remains open, word sapendo requires p
+- to (l. 8 pos 29) - read: d; checked: image, decode; faded, head of the t and top stroke of the o run together; co would be conceivable, sapendo requires d
+- niger (l. 8 pos 31) - read: che; checked: image, decode; only nig before the paper edge; word known from l. 7 and l. 11
+- pp_ (l. 9 pos 4) - read: i; checked: image, decode; attested only here; form clear, value i from the slip
+- r° (l. 9 pos 21) - read: p; checked: image, decode; superscript sign open on the right like c, closed o in l. 7 and l. 14; value p in all three places, treated as one sign
+- II (l. 9 pos 24) - read: s; checked: image, decode; attested only here, in the water stain, but form clear; value s from the slip
+- oo (l. 9 pos 26) - read: r; checked: image, decode; second o preserved only as top stroke with remnant of the curve; saremo requires r
+- par (l. 9 pos 27) - read: e; checked: image, decode; heavily faded and attested only here; letters p a r recognisable, value e from the slip
+- 4o (l. 9 pos 28) - read: m; checked: image, decode; only the 4 with cross-stroke preserved, 4- (i) graphically possible; saremo requires m
+- ó (l. 10 pos 21) - read: a; checked: image, decode; faded, o with upstroke recognisable; word pare from the slip
+- oo (l. 10 pos 22) - read: r; checked: image, decode; faded, both o's and top stroke recognisable; word pare from the slip
+- L4 (l. 10 pos 23) - read: e; checked: image, decode; faded, shaft interrupted; word pare from the slip
+- bistan (l. 10 pos 24) - read: gli; checked: image, decode; heavily faded, abbreviation stroke above a visible; word as in l. 4 and l. 13
+- L° (l. 10 pos 25) - read: o; checked: image, decode; faded, L and superscript sign recognisable; slip offeriati
+- b (l. 10 pos 26) - read: f; checked: image, decode; at the tear and attested only here; no cross-stroke as in ƀ recognisable, value f only from the slip
+- cb (l. 11 pos 7) - read: u; checked: image, decode; bowl blotted, middle shaft as in l. 3 and l. 5; qualche requires u
+- ll- (l. 11 pos 13) - read: u; checked: image, decode; attested only here, distinguished from ll' (s) by the cross-stroke to the right; value u from the slip
+- Cesar (l. 11 pos 17) - read: ?; checked: image, decode; reading Cesar clear; value open, see klartext.md (e)
+- prin (l. 11 pos 19) - read: in; checked: image, decode; reading prin clear; attested only here, in is the only slip word before termini
+- mag (l. 11 pos 20) - read: ?; checked: image, decode; under a heavy stroke, letters mag probable; the slip has no further word here
+- § (l. 11 pos 21) - read: t; checked: image, decode; faded, left lead-in stroke heavier than in l. 14; termini requires t
+- p- (l. 11 pos 22) - read: e; checked: image, decode; faded, p and cross-stroke recognisable; termini requires e
+- Bᶜ (l. 11 pos 23) - read: r; checked: image, decode; faded and attested only here; superscript sign open like c, not o (run 1: B°); value r from the slip
+- 4o (l. 11 pos 24) - read: m; checked: image, decode; 4 and remnant of an o at the edge; termini requires m
+- ó (l. 12 pos 10) - read: a; checked: image, decode; at the paper tear, o and upstroke preserved separately; dare from the slip
+- x= (l. 12 pos 13) - read: a; checked: image, decode; cut through by the tear, upper and lower parts displaced; ala from the slip
+- bor (l. 12 pos 14) - read: l; checked: image, decode; cut through by the tear, b o r recognisable; same sign clear in l. 13
+- tt (l. 12 pos 21) - read: c; checked: image, decode; faded, two shafts and bar clear; loco requires c
+- qo (l. 12 pos 22) - read: o; checked: image, decode; at the foot of the shaft a stroke runs to the upper right, which simple q (l. 1, l. 8) does not have; loop otherwise lost; slip loco
+- Gayfas (l. 13 pos 12) - read: per; checked: image, decode; initial letter closed at the bottom like G or 6, unlike the open C in Cesar (l. 11); Caiphas probably meant
+- ó (l. 13 pos 14) - read: a; checked: image, decode; o open on the right, almost c with upstroke; hauere requires a
+- L4 (l. 13 pos 16) - read: e; checked: image, decode; in the stain, shaft and cross-stroke recognisable; hauere requires e
+- silua (l. 13 pos 19) - read: Modena; checked: image, decode; faded, final a only partial; word as in l. 2, slip Modena
+- formosus (l. 14 pos 1) - read: Regio; checked: image, decode; only sus at the beginning of the line; restored after l. 2 and after Modena [et Regio] da S. M.ta
+- dp (l. 14 pos 16) - read: c; checked: image, decode; loop faded, looks like df; praticha requires c
+- q_ (l. 14 pos 17) - read: h; checked: image, decode; faded, understroke from the left clear as in l. 12; h not supported by the slip
+- 3 (l. 14 pos 18) - read: a; checked: image, decode; in the stain and attested only here; value a from pratica
+- p- (l. 14 pos 25) - read: e; checked: image, decode; only p before the edge, cross-stroke lost; stringetela requires e
+- tur (l. 15 pos 21) - read: s; checked: image, decode; faded, tur recognisable; slip subito
+- po (l. 15 pos 22) - read: u; checked: image, decode; faded, po recognisable; slip subito
+- π+ (l. 15 pos 23) - read: b; checked: image, decode; π and + stand apart; because sf (i) follows, both together stand for b; whether one sign or b plus null is open
+- sf (l. 15 pos 24) - read: i; checked: image, decode; in the stain; tall curve, cross-stroke and long foot to the left like sf in l. 3, 5, 7, 11, 13; subito requires i
+- [?] (l. 15 pos 25) - read: ?; checked: image; only shaft remnants in the dark stain; t would be expected according to subito
+- [?] (l. 15 pos 26) - read: ?; checked: image; only a stroke at the tear, possibly part of the preceding sign; o would be expected according to subito

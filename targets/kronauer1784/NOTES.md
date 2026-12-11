@@ -1,5 +1,7 @@
 # kronauer1784 — Kronauer's Masonic album, OeNB Cod. Ser. n. 4832
 
+Status: in progress (status line added 9 Dec 2026). fol. 28r: key recovered from the ciphertext; 72 of 85 words secure (0.847), 11 probable and 2 unresolved, so under the read bar. The other cipher entries of the album are not read (fol. 31r; fol. 24r read in part in the sibling `kronauer1784b`; fol. 37r, 51r, 78v not yet located).
+
 Lead: catalogue 2836 (Daniel Bourdeau, OeNB deep sweep). Album ('Stammbuch für einen Freimaurer', Johann Georg Kronauer), Vienna 1783-91, II+82+1 leaves, 110 x 166 mm; contributors include Mozart (fol. 41r), Gemmingen, Born, Alxinger, Blumauer, Ratschky (Nettl 1957).
 
 ## Images
@@ -48,5 +50,23 @@ The coverage count in reading_f28r.md is 72/85 secure, 11 probable and 2 unresol
 
 ## Other cipher entries in the album (not read)
 - fol. 31r (25 Sep 1784): 'Hier liegt der Hund begraben … Seinem Freund und B.: gewidmet von' + a name of 5 + 7 square signs (pigpen family with inner strokes, not the dotted standard pigpen) + 'L.: M.: der ☐ …, K.K. Börse u. Wechsel Censal'.
-- fol. 24r: three short vertical lines of angle, triangle, circle-dot, cross and division signs, beside a drawing of an obelisk.
+- fol. 24r: three short vertical lines of angle, triangle, circle-dot, cross and division signs, beside a drawing of an obelisk. Read in part by Youngwoo Yoon (issue #1738, 10 Dec 2026), a different key: filed as the sibling `kronauer1784b`.
 - fol. 37r, 51r (Epstein von Ankersberg's signature), 78v: not yet located among the canvases.
+
+## Remaining gaps
+
+- fol. 28r, the signer's surname ('Paul M…ll…ieur', 9 signs) - blocker: open-codes; eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified (no search of the album's member register, canvases 160-169, is recorded)
+- fol. 28r, the year 178? - blocker: illegible; digits disguised (7 turned, 8 plain); first and last signs alike
+- fol. 28r, the fifth sign of weni?e - blocker: illegible; the reading proposes wenige; the sign, a flourished 8 between t and g, remains open in the raw decryption
+- fol. 28r, the probable words not listed above (the page has 11 probable and 2 unresolved words in all) - blocker: not-attempted; a sign check of those places against the image has not been done after the arbitration of the two passes
+- fol. 31r (square-sign name of 5 + 7 signs) - blocker: not-attempted; a separate entry in the album, not worked (fol. 24r is filed as the sibling `kronauer1784b`, issue #1738)
+- fol. 37r, 51r, 78v - blocker: not-attempted; not yet located among the canvases
+
+## Escalation
+
+- [ ] siblings: the other cipher entries of the album (fol. 31r, 37r, 51r, 78v) are not worked; fol. 24r is read in part in the sibling `kronauer1784b` (another key)
+- [n/a] clear-pages: no clear copy of the fol. 28r text is known in the album
+- [n/a] known-keys: an invented alphabet of Georgian-looking letters; no key sheet is known
+- [x] print: catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl, Mozart documents) and this repository: no reading
+- [x] key-rebuild: key built by word patterns, then confirmed by a blind second pass reaching the same key and text
+- [ ] retry: the probable and unresolved words not yet retried against the image

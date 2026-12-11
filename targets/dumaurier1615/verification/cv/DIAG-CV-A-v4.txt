@@ -1,0 +1,20 @@
+# CV v4 (09/12/2026, soir, Opus) — alignement MOT PAR MOT + dictionnaire des nombres à part (tools/align_v4.py), gloses Fable 0912 sans la ligne
+# doublée v411 D-2L1 (cle/v4/glose/, 6 mots ôtés : artefact de fusion de tuiles), chiffre = cle/v2/chiffre inchangé (recompté à l'image : 0 signe omis,
+# cle/v4/RECOMPTE-IMAGE-0912.tsv). Seuils de clé retenus par balayage CV : signes ≥ 3 attestations et part ≥ 0,6 ; nombres ≥ 2 et part ≥ 0,5.
+# Scores (tools/cv_v4.py) : FIXE = tools/mesure_v2.py tel quel (règle protocolaire) ; LIGNE = même LCS/décodé, glose remise en ordre de lecture
+# (indicatif) ; LOCAL = LCS rangée par rangée (indicatif). 200 témoins (permutations, graine 1615).
+v4 L1: car_dec=411 car_glose=927 | FIXE S=0.779 tém.max=0.595 marge=+0.184 | LIGNE S=0.888 tém.max=0.599 marge=+0.289 | LOCAL 0.859 | clé=54
+v4 L2: car_dec=701 car_glose=1470 | FIXE S=0.765 tém.max=0.547 marge=+0.217 | LIGNE S=0.852 tém.max=0.552 marge=+0.299 | LOCAL 0.816 | clé=51
+v4 L3: car_dec=113 car_glose=260 | FIXE S=0.681 tém.max=0.606 marge=+0.076 | LIGNE S=0.814 tém.max=0.606 marge=+0.208 | LOCAL 0.779 | clé=59
+v4 L5: car_dec=835 car_glose=1955 | FIXE S=0.763 tém.max=0.601 marge=+0.162 | LIGNE S=0.849 tém.max=0.602 marge=+0.247 | LOCAL 0.792 | clé=54
+v4 L6: car_dec=144 car_glose=314 | FIXE S=0.722 tém.max=0.592 marge=+0.131 | LIGNE S=0.743 tém.max=0.595 marge=+0.148 | LOCAL 0.715 | clé=58
+v4 poolée : FIXE 0.760 · LIGNE 0.848
+# LOCAL avec 200 témoins : L1 0,859 (tém. max 0,508, marge 0,35) · L2 0,816 (0,459 ; 0,36) · L3 0,779 (0,549 ; 0,23) · L5 0,792 (0,466 ; 0,33) · L6 0,715 (0,472 ; 0,24).
+# Avant (v3, même tableau) : FIXE poolée 0,726 (marges 0,06-0,18) · LIGNE 0,818 (marges 0,12-0,25).
+# Clé « tout décoder » (part ≥ 0,34) : FIXE 0,699, LIGNE 0,800 mais témoins plus bas (0,52-0,55). Clé très sélective (part ≥ 0,8, ≥ 4 att.) : FIXE 0,882
+# mais 19-25 labels, témoins 0,78-0,89, marge ≤ 0,08 : avec LCS/décodé contre une glose deux fois plus longue, S et marge s'échangent.
+#
+# BUG de la règle 6 (mesure_v2) : la glose est triée par le y BRUT de chaque mot ; les mots d'une même ligne (y qui dérive de 2-10 px) sont permutés
+# (ex. v409 « prudents conseils du mareschal de lesdiguieres » → ordre inverse). Coût ≈ 0,09-0,14 sur S et sur la marge (FIXE vs LIGNE).
+# Sans effet sur la mesure B déjà faite (recalcul post hoc : 0,626 → 0,625 ; verdict inchangé).
+# Verdict : FIXE 0,760 (marges 0,08-0,22) ; même LIGNE 0,848 (marges 0,15-0,30) : critère (≈ 0,85 ET marge ≥ 0,30) NON atteint. Pas de gel, pas de PREREG-A3, pas de mesure.

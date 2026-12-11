@@ -1,6 +1,6 @@
 # The Hereditary Prince's cipher letters to Wilhelmina, Berlin 1795-97 (KHA A32-630)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Koninklijk Huisarchief, The Hague, A32 Wilhelmina van Pruisen, inv. A32-630, "Anciens déchiffrements sur les
 premières années de notre séjour en Angleterre", 1795-1797, 1 pak, 387 scans on the Koninklijke Verzamelingen site

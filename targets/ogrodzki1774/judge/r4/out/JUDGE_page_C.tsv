@@ -1,0 +1,606 @@
+index	line	value	verdict	note
+1	L01	ę	NOT	[ę] ę: no reading
+2	L01	y	SENSE	[y] y = i
+3	L01	sposób	SENSE	[sposób no s c] sposobność (sposób codeword)
+4	L01	no	SENSE	[sposób no s c] sposobność (sposób codeword)
+5	L01	s	SENSE	[sposób no s c] sposobność (sposób codeword)
+6	L01	c	SENSE	[sposób no s c] sposobność (sposób codeword)
+7	L01	do	SENSE	[do Minist ra] do Ministra
+8	L01	Minist	SENSE	[do Minist ra] do Ministra
+9	L01	ra	SENSE	[do Minist ra] do Ministra
+10	L01	s	SENSE	[s p ra w] spraw
+11	L01	p	SENSE	[s p ra w] spraw
+12	L01	ra	SENSE	[s p ra w] spraw
+13	L01	w	SENSE	[s p ra w] spraw
+14	L01	Cudzoziem	NOT	[Cudzoziem ki cz] Cudzoziemkicz: needs s/h
+15	L01	ki	NOT	[Cudzoziem ki cz] Cudzoziemkicz: needs s/h
+16	L01	cz	NOT	[Cudzoziem ki cz] Cudzoziemkicz: needs s/h
+17	L01	który	SENSE	[który gdy by chciał] który gdyby chciał
+18	L01	gdy	SENSE	[który gdy by chciał] który gdyby chciał
+19	L01	by	SENSE	[który gdy by chciał] który gdyby chciał
+20	L01	chciał	SENSE	[który gdy by chciał] który gdyby chciał
+21	L01	miesi	NOT	[miesi c] miesic: no word
+22	L01	c	NOT	[miesi c] miesic: no word
+23	L02	∅	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+24	L02	ia	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+25	L02	da	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+26	L02	mo	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+27	L02	s	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+28	L02	c	NOT	[∅ ia da mo s c] ∅ iadamosc: wiadomość needs w
+29	L02	r	SENSE	[r ze czy na s zy c h] rzeczy naszych
+30	L02	ze	SENSE	[r ze czy na s zy c h] rzeczy naszych
+31	L02	czy	SENSE	[r ze czy na s zy c h] rzeczy naszych
+32	L02	na	SENSE	[r ze czy na s zy c h] rzeczy naszych
+33	L02	s	SENSE	[r ze czy na s zy c h] rzeczy naszych
+34	L02	zy	SENSE	[r ze czy na s zy c h] rzeczy naszych
+35	L02	c	SENSE	[r ze czy na s zy c h] rzeczy naszych
+36	L02	h	SENSE	[r ze czy na s zy c h] rzeczy naszych
+37	L02	Jak	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+38	L02	by	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+39	L02	l	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+40	L02	ciekaw	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+41	L02	y	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+42	L02	m	SENSE	[Jak by l ciekaw y m] jak był ciekawym
+43	L02	za	SENSE	[za ra z] zaraz
+44	L02	ra	SENSE	[za ra z] zaraz
+45	L02	z	SENSE	[za ra z] zaraz
+46	L02	ob	NOT	[ob] ob+ąwszy: objąwszy needs j
+47	L03	ą	NOT	[ą w s zy] obąwszy: needs j
+48	L03	w	NOT	[ą w s zy] obąwszy: needs j
+49	L03	s	NOT	[ą w s zy] obąwszy: needs j
+50	L03	zy	NOT	[ą w s zy] obąwszy: needs j
+51	L03	u	SENSE	[u r zą d y] urządy (one doubtful vowel)
+52	L03	r	SENSE	[u r zą d y] urządy (one doubtful vowel)
+53	L03	zą	SENSE	[u r zą d y] urządy (one doubtful vowel)
+54	L03	d	SENSE	[u r zą d y] urządy (one doubtful vowel)
+55	L03	y	SENSE	[u r zą d y] urządy (one doubtful vowel)
+56	L03	za	SENSE	[za się ga l] zasięgał
+57	L03	się	SENSE	[za się ga l] zasięgał
+58	L03	ga	SENSE	[za się ga l] zasięgał
+59	L03	l	SENSE	[za się ga l] zasięgał
+60	L03	ie	SENSE	[ie y] ie y
+61	L03	y	SENSE	[ie y] ie y
+62	L03	od	SENSE	[od JmPan a] od JmPana
+63	L03	JmPan	SENSE	[od JmPan a] od JmPana
+64	L03	a	SENSE	[od JmPan a] od JmPana
+65	L03	wi	SENSE	[wi e l ho r s] Wielhors(kiego)
+66	L03	e	SENSE	[wi e l ho r s] Wielhors(kiego)
+67	L03	l	SENSE	[wi e l ho r s] Wielhors(kiego)
+68	L03	ho	SENSE	[wi e l ho r s] Wielhors(kiego)
+69	L03	r	SENSE	[wi e l ho r s] Wielhors(kiego)
+70	L03	s	SENSE	[wi e l ho r s] Wielhors(kiego)
+71	L04	i	SENSE	[i e go] (Wielhors)kiego
+72	L04	e	SENSE	[i e go] (Wielhors)kiego
+73	L04	go	SENSE	[i e go] (Wielhors)kiego
+74	L04	Tak	SENSE	[Tak] tak
+75	L04	za	SENSE	[za s] zaś
+76	L04	s	SENSE	[za s] zaś
+77	L04	mu	SENSE	[mu s ia la] musiała
+78	L04	s	SENSE	[mu s ia la] musiała
+79	L04	ia	SENSE	[mu s ia la] musiała
+80	L04	la	SENSE	[mu s ia la] musiała
+81	L04	by	SENSE	[by c] być
+82	L04	c	SENSE	[by c] być
+83	L04	duch	SENSE	[duch e m] duchem
+84	L04	e	SENSE	[duch e m] duchem
+85	L04	m	SENSE	[duch e m] duchem
+86	L04	bar	SENSE	[bar s ki m] barskim
+87	L04	s	SENSE	[bar s ki m] barskim
+88	L04	ki	SENSE	[bar s ki m] barskim
+89	L04	m	SENSE	[bar s ki m] barskim
+90	L04	t	SENSE	[t c h ną ca] tchnąca
+91	L04	c	SENSE	[t c h ną ca] tchnąca
+92	L04	h	SENSE	[t c h ną ca] tchnąca
+93	L04	ną	SENSE	[t c h ną ca] tchnąca
+94	L04	ca	SENSE	[t c h ną ca] tchnąca
+95	L04	będzie	SENSE	[będzie] będzie
+96	L05	∅	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+97	L05	z	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+98	L05	WPan	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+99	L05	u	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+100	L05	miał	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+101	L05	o	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+102	L05	rą	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+103	L05	w	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+104	L05	ie	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+105	L05	ci	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+106	L05	c	NOT	[∅ z WPan u miał o rą w ie ci c] ∅ z WPanu miało rąwiecic: no reading
+107	L05	w	SENSE	[w czy m by] w czym by
+108	L05	czy	SENSE	[w czy m by] w czym by
+109	L05	m	SENSE	[w czy m by] w czym by
+110	L05	by	SENSE	[w czy m by] w czym by
+111	L05	∅	NOT	[∅ g] ∅ g: no reading
+112	L05	g	NOT	[∅ g] ∅ g: no reading
+113	L05	miał	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+114	L05	czy	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+115	L05	s	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+116	L05	te	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+117	L05	y	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+118	L05	ia	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+119	L05	s	SENSE	[miał czy s te y ia s] miał czystey ias(ność)
+120	L06	no	SENSE	[no s c] (ias)nośc
+121	L06	s	SENSE	[no s c] (ias)nośc
+122	L06	c	SENSE	[no s c] (ias)nośc
+123	L06	a	SENSE	[a przy ty m] a przy tym
+124	L06	przy	SENSE	[a przy ty m] a przy tym
+125	L06	ty	SENSE	[a przy ty m] a przy tym
+126	L06	m	SENSE	[a przy ty m] a przy tym
+127	L06	po	NOT	[po ro pą] po ro pą: no reading
+128	L06	ro	NOT	[po ro pą] po ro pą: no reading
+129	L06	pą	NOT	[po ro pą] po ro pą: no reading
+130	L06	miesi	NOT	[miesi c] miesic: no word
+131	L06	c	NOT	[miesi c] miesic: no word
+132	L06	mo	SENSE	[mo ze s z] możesz
+133	L06	ze	SENSE	[mo ze s z] możesz
+134	L06	s	SENSE	[mo ze s z] możesz
+135	L06	z	SENSE	[mo ze s z] możesz
+136	L06	Jaki	SENSE	[Jaki e s ą] jakie są
+137	L06	e	SENSE	[Jaki e s ą] jakie są
+138	L06	s	SENSE	[Jaki e s ą] jakie są
+139	L06	ą	SENSE	[Jaki e s ą] jakie są
+140	L06	Dwór	SENSE	[Dwór u] Dworu
+141	L06	u	SENSE	[Dwór u] Dworu
+142	L06	Francuski	NOT	[Francuski e] Francuskie: Francuskiego needs go
+143	L06	e	NOT	[Francuski e] Francuskie: Francuskiego needs go
+144	L07	od	NOT	[od] od: no reading
+145	L07	w	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+146	L07	te	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+147	L07	ra	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+148	L07	z	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+149	L07	nie	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+150	L07	y	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+151	L07	s	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+152	L07	zy	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+153	L07	m	SENSE	[w te ra z nie y s zy m] w teraźnieyszym
+154	L07	r	SENSE	[r zą d z ie] rządzie
+155	L07	zą	SENSE	[r zą d z ie] rządzie
+156	L07	d	SENSE	[r zą d z ie] rządzie
+157	L07	z	SENSE	[r zą d z ie] rządzie
+158	L07	ie	SENSE	[r zą d z ie] rządzie
+159	L07	względem	SENSE	[względem za granic z ny c h] względem zagranicznych
+160	L07	za	SENSE	[względem za granic z ny c h] względem zagranicznych
+161	L07	granic	SENSE	[względem za granic z ny c h] względem zagranicznych
+162	L07	z	SENSE	[względem za granic z ny c h] względem zagranicznych
+163	L07	ny	SENSE	[względem za granic z ny c h] względem zagranicznych
+164	L07	c	SENSE	[względem za granic z ny c h] względem zagranicznych
+165	L07	h	SENSE	[względem za granic z ny c h] względem zagranicznych
+166	L08	nteress	NOT	[nteress] nteress: needs i
+167	L08	ze	NOT	[ze] ze: no reading
+168	L08	y	SENSE	[y względem na s] i względem nas
+169	L08	względem	SENSE	[y względem na s] i względem nas
+170	L08	na	SENSE	[y względem na s] i względem nas
+171	L08	s	SENSE	[y względem na s] i względem nas
+172	L08	mia	SENSE	[mia no wi ci e] mianowicie
+173	L08	no	SENSE	[mia no wi ci e] mianowicie
+174	L08	wi	SENSE	[mia no wi ci e] mianowicie
+175	L08	ci	SENSE	[mia no wi ci e] mianowicie
+176	L08	e	SENSE	[mia no wi ci e] mianowicie
+177	L08	stwo	NOT	[stwo] stwo: no reading
+178	L08	y	SENSE	[y do] i do
+179	L08	do	SENSE	[y do] i do
+180	L08	Jaki	NOT	[Jaki e oc] Jakieoc: not jakiego
+181	L08	e	NOT	[Jaki e oc] Jakieoc: not jakiego
+182	L08	oc	NOT	[Jaki e oc] Jakieoc: not jakiego
+183	L08	dą	SENSE	[dą zy c] dążyć
+184	L08	zy	SENSE	[dą zy c] dążyć
+185	L08	c	SENSE	[dą zy c] dążyć
+186	L08	mo	NOT	[mo ny] mony: not mogą
+187	L08	ny	NOT	[mo ny] mony: not mogą
+188	L08	ce	SENSE	[ce lu] celu
+189	L08	lu	SENSE	[ce lu] celu
+190	L09	∅	NOT	[∅ za wszys e] ∅ za wszyse: no word
+191	L09	za	NOT	[∅ za wszys e] ∅ za wszyse: no word
+192	L09	wszys	NOT	[∅ za wszys e] ∅ za wszyse: no word
+193	L09	e	NOT	[∅ za wszys e] ∅ za wszyse: no word
+194	L09	Je	SENSE	[Je d na k] jednak
+195	L09	d	SENSE	[Je d na k] jednak
+196	L09	na	SENSE	[Je d na k] jednak
+197	L09	k	SENSE	[Je d na k] jednak
+198	L09	mów	SENSE	[mów] mów
+199	L09	to	NOT	[to l ko] tolko: tylko needs y
+200	L09	l	NOT	[to l ko] tolko: tylko needs y
+201	L09	ko	NOT	[to l ko] tolko: tylko needs y
+202	L09	od	SENSE	[od s ie b ie] od siebie
+203	L09	s	SENSE	[od s ie b ie] od siebie
+204	L09	ie	SENSE	[od s ie b ie] od siebie
+205	L09	b	SENSE	[od s ie b ie] od siebie
+206	L09	ie	SENSE	[od s ie b ie] od siebie
+207	L09	sa	NOT	[sa me oc Jaki] same oc Jaki: does not read
+208	L09	me	NOT	[sa me oc Jaki] same oc Jaki: does not read
+209	L09	oc	NOT	[sa me oc Jaki] same oc Jaki: does not read
+210	L09	Jaki	NOT	[sa me oc Jaki] same oc Jaki: does not read
+211	L09	pa	SENSE	[pa] pa(rtykularna)
+212	L10	r	SENSE	[r ty ku la r na] (pa)rtykularna
+213	L10	ty	SENSE	[r ty ku la r na] (pa)rtykularna
+214	L10	ku	SENSE	[r ty ku la r na] (pa)rtykularna
+215	L10	la	SENSE	[r ty ku la r na] (pa)rtykularna
+216	L10	r	SENSE	[r ty ku la r na] (pa)rtykularna
+217	L10	na	SENSE	[r ty ku la r na] (pa)rtykularna
+218	L10	osobli	NOT	[osobli a] osoblia: osobliwa needs w
+219	L10	a	NOT	[osobli a] osoblia: osobliwa needs w
+220	L10	y	SENSE	[y u ni ka y] y unikay
+221	L10	u	SENSE	[y u ni ka y] y unikay
+222	L10	ni	SENSE	[y u ni ka y] y unikay
+223	L10	ka	SENSE	[y u ni ka y] y unikay
+224	L10	y	SENSE	[y u ni ka y] y unikay
+225	L10	wszys	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+226	L10	e	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+227	L10	l	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+228	L10	ki	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+229	L10	e	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+230	L10	go	NOT	[wszys e l ki e go] wszyselkiego: wszelkiego has extra ys
+231	L10	podobno	NOT	[podobno ey y r ze] podobno ey y rze: does not read
+232	L10	ey	NOT	[podobno ey y r ze] podobno ey y rze: does not read
+233	L10	y	NOT	[podobno ey y r ze] podobno ey y rze: does not read
+234	L10	r	NOT	[podobno ey y r ze] podobno ey y rze: does not read
+235	L10	ze	NOT	[podobno ey y r ze] podobno ey y rze: does not read
+236	L11	i	NOT	[i a u] i a u: no reading
+237	L11	a	NOT	[i a u] i a u: no reading
+238	L11	u	NOT	[i a u] i a u: no reading
+239	L11	Minist	SENSE	[Minist r ze] Ministrze
+240	L11	r	SENSE	[Minist r ze] Ministrze
+241	L11	ze	SENSE	[Minist r ze] Ministrze
+242	L11	na	SENSE	[na s zy c h] naszych
+243	L11	s	SENSE	[na s zy c h] naszych
+244	L11	zy	SENSE	[na s zy c h] naszych
+245	L11	c	SENSE	[na s zy c h] naszych
+246	L11	h	SENSE	[na s zy c h] naszych
+247	L11	są	NOT	[są s ia d ze] sąsiadze: doubtful form
+248	L11	s	NOT	[są s ia d ze] sąsiadze: doubtful form
+249	L11	ia	NOT	[są s ia d ze] sąsiadze: doubtful form
+250	L11	d	NOT	[są s ia d ze] sąsiadze: doubtful form
+251	L11	ze	NOT	[są s ia d ze] sąsiadze: doubtful form
+252	L11	co	SENSE	[co na m k ra y] co nam kray
+253	L11	na	SENSE	[co na m k ra y] co nam kray
+254	L11	m	SENSE	[co na m k ra y] co nam kray
+255	L11	k	SENSE	[co na m k ra y] co nam kray
+256	L11	ra	SENSE	[co na m k ra y] co nam kray
+257	L11	y	SENSE	[co na m k ra y] co nam kray
+258	L12	o	NOT	[o ze zu wa li] ozezuwali: no word
+259	L12	ze	NOT	[o ze zu wa li] ozezuwali: no word
+260	L12	zu	NOT	[o ze zu wa li] ozezuwali: no word
+261	L12	wa	NOT	[o ze zu wa li] ozezuwali: no word
+262	L12	li	NOT	[o ze zu wa li] ozezuwali: no word
+263	L12	.	SENSE	[.] . at sentence end
+264	L12	[a capite]	SENSE	[[a capite]] [a capite] at paragraph start
+265	L12	t	SENSE	[t re s c] treść
+266	L12	re	SENSE	[t re s c] treść
+267	L12	s	SENSE	[t re s c] treść
+268	L12	c	SENSE	[t re s c] treść
+269	L12	od	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+270	L12	po	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+271	L12	w	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+272	L12	ie	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+273	L12	d	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+274	L12	p	NOT	[od po w ie d p] odpowiedp: odpowiedzi needs letters
+275	L12	któr	SENSE	[któr ą tu] którą tu
+276	L12	ą	SENSE	[któr ą tu] którą tu
+277	L12	tu	SENSE	[któr ą tu] którą tu
+278	L12	November	NOT	[November da] November da: does not read
+279	L12	da	NOT	[November da] November da: does not read
+280	L13	i	NOT	[i] i: no reading
+281	L13	re	SENSE	[re wi c ki] Rewicki (name)
+282	L13	wi	SENSE	[re wi c ki] Rewicki (name)
+283	L13	c	SENSE	[re wi c ki] Rewicki (name)
+284	L13	ki	SENSE	[re wi c ki] Rewicki (name)
+285	L13	y	SENSE	[y] y = i
+286	L13	be	SENSE	[be no it] Benoit (name)
+287	L13	no	SENSE	[be no it] Benoit (name)
+288	L13	it	SENSE	[be no it] Benoit (name)
+289	L13	na	SENSE	[na u wa gi] na uwagi
+290	L13	u	SENSE	[na u wa gi] na uwagi
+291	L13	wa	SENSE	[na u wa gi] na uwagi
+292	L13	gi	SENSE	[na u wa gi] na uwagi
+293	L13	z	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+294	L13	ną	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+295	L13	s	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+296	L13	ze	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+297	L13	y	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+298	L13	s	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+299	L13	t	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+300	L13	ro	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+301	L13	gą	NOT	[z ną s ze y s t ro gą] znąszey strogą: no reading
+302	L14	a	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+303	L14	d	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+304	L14	ma	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+305	L14	p	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+306	L14	pa	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+307	L14	mi	NOT	[a d ma p pa mi] a d ma p pa mi: no reading
+308	L14	a	SENSE	[a u s t ry a c ką] austryacką
+309	L14	u	SENSE	[a u s t ry a c ką] austryacką
+310	L14	s	SENSE	[a u s t ry a c ką] austryacką
+311	L14	t	SENSE	[a u s t ry a c ką] austryacką
+312	L14	ry	SENSE	[a u s t ry a c ką] austryacką
+313	L14	a	SENSE	[a u s t ry a c ką] austryacką
+314	L14	c	SENSE	[a u s t ry a c ką] austryacką
+315	L14	ką	SENSE	[a u s t ry a c ką] austryacką
+316	L14	y	SENSE	[y] y = i
+317	L14	Król Prusk	SENSE	[Król Prusk ą] Królpruską
+318	L14	ą	SENSE	[Król Prusk ą] Królpruską
+319	L14	granic	SENSE	[granic e] granice (e for ę)
+320	L14	e	SENSE	[granic e] granice (e for ę)
+321	L14	swoy	SENSE	[swoy e] swoye
+322	L14	e	SENSE	[swoy e] swoye
+323	L14	o	NOT	[o z na] oznazaiącemi: needs c
+324	L14	z	NOT	[o z na] oznazaiącemi: needs c
+325	L14	na	NOT	[o z na] oznazaiącemi: needs c
+326	L15	za	NOT	[za ią ce mi] (oz)nazaiącemi: needs c
+327	L15	ią	NOT	[za ią ce mi] (oz)nazaiącemi: needs c
+328	L15	ce	NOT	[za ią ce mi] (oz)nazaiącemi: needs c
+329	L15	mi	NOT	[za ią ce mi] (oz)nazaiącemi: needs c
+330	L15	jest	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+331	L15	:	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+332	L15	u	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+333	L15	t	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+334	L15	r	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+335	L15	zy	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+336	L15	my	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+337	L15	wa	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+338	L15	nie	SENSE	[jest : u t r zy my wa nie] jest: utrzymywanie
+339	L15	b	NOT	[b c he mi] b c he mi: no reading
+340	L15	c	NOT	[b c he mi] b c he mi: no reading
+341	L15	he	NOT	[b c he mi] b c he mi: no reading
+342	L15	mi	NOT	[b c he mi] b c he mi: no reading
+343	L15	y	SENSE	[y] y = i
+344	L15	so	NOT	[so fi s ty] sofistyznemi: sofistycznemi needs c
+345	L15	fi	NOT	[so fi s ty] sofistyznemi: sofistycznemi needs c
+346	L15	s	NOT	[so fi s ty] sofistyznemi: sofistycznemi needs c
+347	L15	ty	NOT	[so fi s ty] sofistyznemi: sofistycznemi needs c
+348	L16	z	NOT	[z ne mi] (sofisty)znemi: needs c
+349	L16	ne	NOT	[z ne mi] (sofisty)znemi: needs c
+350	L16	mi	NOT	[z ne mi] (sofisty)znemi: needs c
+351	L16	ar	SENSE	[ar gu me n ta mi] argumentami
+352	L16	gu	SENSE	[ar gu me n ta mi] argumentami
+353	L16	me	SENSE	[ar gu me n ta mi] argumentami
+354	L16	n	SENSE	[ar gu me n ta mi] argumentami
+355	L16	ta	SENSE	[ar gu me n ta mi] argumentami
+356	L16	mi	SENSE	[ar gu me n ta mi] argumentami
+357	L16	ze	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+358	L16	ni	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+359	L16	c	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+360	L16	nie	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+361	L16	w	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+362	L16	z	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+363	L16	ię	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+364	L16	li	SENSE	[ze ni c nie w z ię li] że nic nie wzięli
+365	L16	na	SENSE	[na d o pi s] nad opis
+366	L16	d	SENSE	[na d o pi s] nad opis
+367	L16	o	SENSE	[na d o pi s] nad opis
+368	L16	pi	SENSE	[na d o pi s] nad opis
+369	L16	s	SENSE	[na d o pi s] nad opis
+370	L16	t	NOT	[t] t+aktat: traktat needs r
+371	L17	a	NOT	[a k ta t] taktat: needs r
+372	L17	k	NOT	[a k ta t] taktat: needs r
+373	L17	ta	NOT	[a k ta t] taktat: needs r
+374	L17	t	NOT	[a k ta t] taktat: needs r
+375	L17	ze	NOT	[ze a na Berlin ze] że a na Berlin że: does not read
+376	L17	a	NOT	[ze a na Berlin ze] że a na Berlin że: does not read
+377	L17	na	NOT	[ze a na Berlin ze] że a na Berlin że: does not read
+378	L17	Berlin	NOT	[ze a na Berlin ze] że a na Berlin że: does not read
+379	L17	ze	NOT	[ze a na Berlin ze] że a na Berlin że: does not read
+380	L17	s	NOT	[s] s: stray
+381	L17	t	SENSE	[t lu ma cze nie] tłumaczenie
+382	L17	lu	SENSE	[t lu ma cze nie] tłumaczenie
+383	L17	ma	SENSE	[t lu ma cze nie] tłumaczenie
+384	L17	cze	SENSE	[t lu ma cze nie] tłumaczenie
+385	L17	nie	SENSE	[t lu ma cze nie] tłumaczenie
+386	L17	ty	SENSE	[ty c h] tych
+387	L17	c	SENSE	[ty c h] tych
+388	L17	h	SENSE	[ty c h] tych
+389	L17	ze	NOT	[ze od po t] że od pot∅ncyi: potencyi needs e
+390	L17	od	NOT	[ze od po t] że od pot∅ncyi: potencyi needs e
+391	L17	po	NOT	[ze od po t] że od pot∅ncyi: potencyi needs e
+392	L17	t	NOT	[ze od po t] że od pot∅ncyi: potencyi needs e
+393	L18	∅	NOT	[∅ n cy i] ∅ ncyi: needs e
+394	L18	n	NOT	[∅ n cy i] ∅ ncyi: needs e
+395	L18	cy	NOT	[∅ n cy i] ∅ ncyi: needs e
+396	L18	i	NOT	[∅ n cy i] ∅ ncyi: needs e
+397	L18	Kommissya Woysko	NOT	[Kommissya Woysko lą cy c h] Kommissya Woysko lących: no reading
+398	L18	lą	NOT	[Kommissya Woysko lą cy c h] Kommissya Woysko lących: no reading
+399	L18	cy	NOT	[Kommissya Woysko lą cy c h] Kommissya Woysko lących: no reading
+400	L18	c	NOT	[Kommissya Woysko lą cy c h] Kommissya Woysko lących: no reading
+401	L18	h	NOT	[Kommissya Woysko lą cy c h] Kommissya Woysko lących: no reading
+402	L18	się	NOT	[się] się: phrase broken
+403	L18	k	SENSE	[k ra ie m] kraiem
+404	L18	ra	SENSE	[k ra ie m] kraiem
+405	L18	ie	SENSE	[k ra ie m] kraiem
+406	L18	m	SENSE	[k ra ie m] kraiem
+407	L18	za	SENSE	[za wi s lo] zawisło
+408	L18	wi	SENSE	[za wi s lo] zawisło
+409	L18	s	SENSE	[za wi s lo] zawisło
+410	L18	lo	SENSE	[za wi s lo] zawisło
+411	L18	y	SENSE	[y do ni c h] i do nich
+412	L18	do	SENSE	[y do ni c h] i do nich
+413	L18	ni	SENSE	[y do ni c h] i do nich
+414	L18	c	SENSE	[y do ni c h] i do nich
+415	L18	h	SENSE	[y do ni c h] i do nich
+416	L19	a	NOT	[a le zy] ależy: należy needs n
+417	L19	le	NOT	[a le zy] ależy: należy needs n
+418	L19	zy	NOT	[a le zy] ależy: należy needs n
+419	L19	.	SENSE	[.] . at sentence end
+420	L19	Król Pruski	SENSE	[Król Pruski powiedzi a l] Król Pruski powiedział
+421	L19	powiedzi	SENSE	[Król Pruski powiedzi a l] Król Pruski powiedział
+422	L19	a	SENSE	[Król Pruski powiedzi a l] Król Pruski powiedział
+423	L19	l	SENSE	[Król Pruski powiedzi a l] Król Pruski powiedział
+424	L19	staros	SENSE	[staros c ie] staroście
+425	L19	c	SENSE	[staros c ie] staroście
+426	L19	ie	SENSE	[staros c ie] staroście
+427	L19	w	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+428	L19	s	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+429	L19	c	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+430	L19	h	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+431	L19	zą	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+432	L19	s	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+433	L19	k	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+434	L19	ie	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+435	L19	mu	NOT	[w s c h zą s k ie mu] wschząskiemu: wschowskiemu needs o for zą
+436	L19	na	NOT	[na] na udyency: audyencyi needs a
+437	L20	udyency	NOT	[udyency i] udyencyi: needs a
+438	L20	i	NOT	[udyency i] udyencyi: needs a
+439	L20	po	NOT	[po ze nie na ni a] pozenienania: no word
+440	L20	ze	NOT	[po ze nie na ni a] pozenienania: no word
+441	L20	nie	NOT	[po ze nie na ni a] pozenienania: no word
+442	L20	na	NOT	[po ze nie na ni a] pozenienania: no word
+443	L20	ni	NOT	[po ze nie na ni a] pozenienania: no word
+444	L20	a	NOT	[po ze nie na ni a] pozenienania: no word
+445	L20	:	SENSE	[:] : before że-clause
+446	L20	ze	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+447	L20	Cesarz	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+448	L20	za	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+449	L20	b	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+450	L20	ra	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+451	L20	l	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+452	L20	więcey	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+453	L20	ni	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+454	L20	z	SENSE	[ze Cesarz za b ra l więcey ni z] że Cesarz zabrał więcey niż
+455	L20	powiedzi	NOT	[powiedzi nie n] powiedzi nie n: no reading
+456	L20	nie	NOT	[powiedzi nie n] powiedzi nie n: no reading
+457	L20	n	NOT	[powiedzi nie n] powiedzi nie n: no reading
+458	L21	rze	NOT	[rze to] rze to: no reading
+459	L21	to	NOT	[rze to] rze to: no reading
+460	L21	y	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+461	L21	on	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+462	L21	mu	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+463	L21	s	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+464	L21	ia	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+465	L21	l	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+466	L21	w	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+467	L21	z	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+468	L21	ią	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+469	L21	s	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+470	L21	c	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+471	L21	dla	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+472	L21	s	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+473	L21	ie	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+474	L21	b	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+475	L21	ie	SENSE	[y on mu s ia l w z ią s c dla s ie b ie] i on musiał wziąść dla siebie
+476	L21	e	NOT	[e q u] equ+∅+uiualens: extra u
+477	L21	q	NOT	[e q u] equ+∅+uiualens: extra u
+478	L21	u	NOT	[e q u] equ+∅+uiualens: extra u
+479	L22	∅	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+480	L22	u	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+481	L22	i	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+482	L22	u	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+483	L22	a	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+484	L22	le	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+485	L22	n	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+486	L22	s	NOT	[∅ u i u a le n s] ∅ uiualens: extra u
+487	L22	;	SENSE	[;] ; at clause end
+488	L22	ale	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+489	L22	y	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+490	L22	to	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+491	L22	nie	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+492	L22	jest	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+493	L22	wielk	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+494	L22	a	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+495	L22	r	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+496	L22	ze	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+497	L22	cz	SENSE	[ale y to nie jest wielk a r ze cz] ale i to nie jest wielka rzecz
+498	L22	;	SENSE	[;] ; at clause end
+499	L22	ma	SENSE	[ma] ma
+500	L23	eszcze	NOT	[eszcze] eszcze: jeszcze needs j
+501	L23	RPlita	SENSE	[RPlita dosyć] RPlita dosyć
+502	L23	dosyć	SENSE	[RPlita dosyć] RPlita dosyć
+503	L23	k	SENSE	[k ra i u] kraiu
+504	L23	ra	SENSE	[k ra i u] kraiu
+505	L23	i	SENSE	[k ra i u] kraiu
+506	L23	u	SENSE	[k ra i u] kraiu
+507	L23	;	SENSE	[;] ; at clause end
+508	L23	przy	SENSE	[przy da l na oś ta te k] przydał na ostatek
+509	L23	da	SENSE	[przy da l na oś ta te k] przydał na ostatek
+510	L23	l	SENSE	[przy da l na oś ta te k] przydał na ostatek
+511	L23	na	SENSE	[przy da l na oś ta te k] przydał na ostatek
+512	L23	oś	SENSE	[przy da l na oś ta te k] przydał na ostatek
+513	L23	ta	SENSE	[przy da l na oś ta te k] przydał na ostatek
+514	L23	te	SENSE	[przy da l na oś ta te k] przydał na ostatek
+515	L23	k	SENSE	[przy da l na oś ta te k] przydał na ostatek
+516	L23	ze	SENSE	[ze wszystko jest] że wszystko jest
+517	L23	wszystko	SENSE	[ze wszystko jest] że wszystko jest
+518	L23	jest	SENSE	[ze wszystko jest] że wszystko jest
+519	L24	∅	NOT	[∅] ∅: text is not perfect without it (umówione)
+520	L24	mówi	SENSE	[mówi o ne] mówione
+521	L24	o	SENSE	[mówi o ne] mówione
+522	L24	ne	SENSE	[mówi o ne] mówione
+523	L24	z	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+524	L24	Dwór	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+525	L24	e	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+526	L24	m	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+527	L24	Petersbur	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+528	L24	s	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+529	L24	ki	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+530	L24	m	SENSE	[z Dwór e m Petersbur s ki m] z Dworem Petersburskim
+531	L24	[a capite]	SENSE	[[a capite]] [a capite] at paragraph start
+532	L24	re	SENSE	[re zo lu cy a któr ą] rezolucya którą
+533	L24	zo	SENSE	[re zo lu cy a któr ą] rezolucya którą
+534	L24	lu	SENSE	[re zo lu cy a któr ą] rezolucya którą
+535	L24	cy	SENSE	[re zo lu cy a któr ą] rezolucya którą
+536	L24	a	SENSE	[re zo lu cy a któr ą] rezolucya którą
+537	L24	któr	SENSE	[re zo lu cy a któr ą] rezolucya którą
+538	L24	ą	SENSE	[re zo lu cy a któr ą] rezolucya którą
+539	L24	przy	NOT	[przy w] przywozl: przywiózł needs i
+540	L24	w	NOT	[przy w] przywozl: przywiózł needs i
+541	L25	o	NOT	[o z l] przywozl: needs i
+542	L25	z	NOT	[o z l] przywozl: needs i
+543	L25	l	NOT	[o z l] przywozl: needs i
+544	L25	h	SENSE	[h e t ma n] hetman
+545	L25	e	SENSE	[h e t ma n] hetman
+546	L25	t	SENSE	[h e t ma n] hetman
+547	L25	ma	SENSE	[h e t ma n] hetman
+548	L25	n	SENSE	[h e t ma n] hetman
+549	L25	jeste	NOT	[jeste] jeste: not a word
+550	L25	z	SENSE	[z] z
+551	L25	wielki	SENSE	[wielki e mi] wielkiemi
+552	L25	e	SENSE	[wielki e mi] wielkiemi
+553	L25	mi	SENSE	[wielki e mi] wielkiemi
+554	L25	o	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+555	L25	s	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+556	L25	t	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+557	L25	ro	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+558	L25	z	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+559	L25	no	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+560	L25	y	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+561	L25	c	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+562	L25	ia	NOT	[o s t ro z no y c ia] ostroznoycia: no word
+563	L26	i	NOT	[i] i: no reading
+564	L26	y	SENSE	[y o c h ro nie] i ochronie
+565	L26	o	SENSE	[y o c h ro nie] i ochronie
+566	L26	c	SENSE	[y o c h ro nie] i ochronie
+567	L26	h	SENSE	[y o c h ro nie] i ochronie
+568	L26	ro	SENSE	[y o c h ro nie] i ochronie
+569	L26	nie	SENSE	[y o c h ro nie] i ochronie
+570	L26	g	NOT	[g m] g m: no reading
+571	L26	m	NOT	[g m] g m: no reading
+572	L26	d	SENSE	[d ru gi c h] drugich
+573	L26	ru	SENSE	[d ru gi c h] drugich
+574	L26	gi	SENSE	[d ru gi c h] drugich
+575	L26	c	SENSE	[d ru gi c h] drugich
+576	L26	h	SENSE	[d ru gi c h] drugich
+577	L26	s	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+578	L26	przy	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+579	L26	mi	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+580	L26	e	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+581	L26	r	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+582	L26	ze	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+583	L26	n	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+584	L26	c	NOT	[s przy mi e r ze n c] sprzymierzenc: needs ó
+585	L27	w	NOT	[w] (sprzymierzenc)w: needs ó
+586	L27	dobra	SENSE	[dobra] dobra
+587	L27	na	SENSE	[na y m nie y s zy m] naymnieyszym
+588	L27	y	SENSE	[na y m nie y s zy m] naymnieyszym
+589	L27	m	SENSE	[na y m nie y s zy m] naymnieyszym
+590	L27	nie	SENSE	[na y m nie y s zy m] naymnieyszym
+591	L27	y	SENSE	[na y m nie y s zy m] naymnieyszym
+592	L27	s	SENSE	[na y m nie y s zy m] naymnieyszym
+593	L27	zy	SENSE	[na y m nie y s zy m] naymnieyszym
+594	L27	m	SENSE	[na y m nie y s zy m] naymnieyszym
+595	L27	s	SENSE	[s lo we m] słowem
+596	L27	lo	SENSE	[s lo we m] słowem
+597	L27	we	SENSE	[s lo we m] słowem
+598	L27	m	SENSE	[s lo we m] słowem
+599	L27	nie	SENSE	[nie na ra zi c ic h] nie narazić ich
+600	L27	na	SENSE	[nie na ra zi c ic h] nie narazić ich
+601	L27	ra	SENSE	[nie na ra zi c ic h] nie narazić ich
+602	L27	zi	SENSE	[nie na ra zi c ic h] nie narazić ich
+603	L27	c	SENSE	[nie na ra zi c ic h] nie narazić ich
+604	L27	ic	SENSE	[nie na ra zi c ic h] nie narazić ich
+605	L27	h	SENSE	[nie na ra zi c ic h] nie narazić ich

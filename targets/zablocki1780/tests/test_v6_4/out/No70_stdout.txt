@@ -1,0 +1,14 @@
+controls for No70: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No70   (key <workdir>/zablocki1780/key/key_v6_4.tsv; cipher in/cipher_No70.txt; clear in/clear_No70.txt)
+groups: 1105 scored, 67 stops/marks counted only {'3371': 4, '3377': 14, '3378': 35, '3381': 12, '3374': 1, '3375': 1}; unsure 39; wavy 0; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 874 / 1105 = 79.1%   65% line: MET
+R with glimpsed lines removed (A12): 854 / 1076 = 79.4%   65% line: MET
+K (A7): S+P precision, short values out = 0.8841; A7 shuffle max = 0.0999 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov

@@ -15,6 +15,8 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
+    'Sanaa': [15.369, 44.191],  # hpbk1896: Yildiz Palace telegrams to the Yemen vilayet (seat at Sanaa)
     'Carillon': [43.842, -73.388],  # montcalm1758c: Montcalm at the camp of Fort Carillon (Ticonderoga), 1 Sep 1758
     'Eagle Pass': [28.709, -100.499],  # eaglepass1917: Mexican embassy, Washington, to the consul at Eagle Pass, Texas, 1917
     'Bombay': [18.975, 72.826], 'Calcutta': [22.573, 88.364],  # morier1808: Jones at Bombay to Minto, Governor General at Calcutta, 1808
@@ -37,6 +39,7 @@ NEW_PLACES = {
     'Monte Estoril': [38.705, -9.397], 'Oran': [35.697, -0.633], 'Bussaco': [40.3775, -8.3692], 'Sintra': [38.7876, -9.3906],  # Portuguese royal telegrams 1903-10
     'Martinique': [14.602, -61.071],  # Fort-Royal (Fort-de-France), seat of the governor and intendant of the Windward Islands
     'Mexico City': [19.433, -99.133],  # US legation, Ellis 1836-39
+    'Monterrey': [25.671, -100.309],  # Madero family, 1910 (madero1910)
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],
@@ -50,6 +53,7 @@ NEW_PLACES = {
     'Saint-Aignan': [47.269, 1.376], 'Châlons': [48.957, 4.363], 'Brouage': [45.862, -1.069], 'Randan': [46.017, 3.355],
     'Hof': [50.313, 11.912], 'Monaco': [43.733, 7.417], 'Basle': [47.559, 7.588], 'Bolton Castle': [54.322, -1.954],
     'Greenwich': [51.477, 0.0], 'Nonsuch': [51.35, -0.235], 'Dorking': [51.232, -0.331], 'Jargeau': [47.863, 2.128],
+    'Béziers': [43.344, 3.216],
     'Saumur': [47.26, -0.077], 'Angers': [47.473, -0.554], 'Strasbourg': [48.573, 7.752], 'Noirmoutier': [47.0, -2.25],
     'Sondrio': [46.17, 9.872], 'Compiègne': [49.418, 2.826], 'Agen': [44.203, 0.616], 'Landriano': [45.311, 9.26], 'Locate': [45.351, 9.226],
     'Jackson, Mississippi': [32.299, -90.185], 'Richmond, Virginia': [37.541, -77.436], 'Manassas': [38.751, -77.475],
@@ -134,6 +138,7 @@ def sync(pages=None):
     drawn = {l['slug'] for l in hand}; gen = []; used = set()
     for f, p in profiles():
         slug = f.parent.name
+        if slug not in pages: slug = slug.replace('_', '-')   # page slugs use '-' where folders use '_' (paets1673_feb)
         if slug not in pages or slug in drawn: continue
         for d in p.get('documents') or []:
             a, b = ends_of(d, names); y = year_of(d)

@@ -69,12 +69,25 @@ That check has since been made (next section).
   according to Tomokiyo; not opened.
 - Estudios Románicos 34 (2025), Luo (2021), CODOIN: not searched this session.
 
+## Figueroa to Alba, Genoa, 20 August 1548 (AGS Estado 1380, ff. 7-8): moved to `targets/eraso1552/` (8 Dec 2026, round 26)
+
+Craig Vander Galien's edition of this one item of entry 744 (issue #1386; files first filed here as `cvg_1548/` on 7 Dec 2026)
+is in the Imperial cipher of 1544-1554 with the same frozen key as his edition of the Eraso memorandum (entry 840). Under one key,
+one entry, the letter, its files (now `targets/eraso1552/figueroa1548/`), its replays (`targets/eraso1552/replay/replay_1548.py`,
+`replay_counts_1548.py`), its profile document and steps, and the two sections that stood here are in `targets/eraso1552/`. There
+its word count was replayed from his word list (822 of 852 words sure, 96.48%) and the letter is written up. It stays an item of
+catalogue entry 744; the other 19 records are untouched. The other Imperial-cipher items of this folder (1379-1383) share the key
+family too; whether they should join that folder when read is left open (this folder's K4.tsv uses a different sign-label vocabulary).
+
 ## Remaining gaps
 
 - **All 20 letters: no image, no transcription.** Blocker: access. PARES refused this session's machine on
   11 Nov 2026 (connection reset on `catalogo/description/<id>` and `catalogo/show/<id>`, HTTP 429 on the home page;
   four requests in all, then stopped). Earlier sessions reached PARES only through a Spanish exit
   (`research/vetting_2026-10/BRIEF.md`). Claude in Chrome was not available in this session.
+- **PARES reachable again (8 Dec 2026, round 26):** with the contributor's recipe (open `catalogo/show/<id>` first, then
+  `ViewImage.do` in the same cookie session, over IPv4) the images of 3563861 and 3567239 downloaded; the access blocker above may
+  be lifted for the other records, not tried for them.
 - **Tomokiyo's five key images not transcribed.** No blocker since 11 Nov 2026 (they download with a browser user
   agent and referer, see the integration check); not done because no ciphertext is in hand to test them on.
 - **1386,1 and 1386,92 (1557): cipher not identified.** Candidates named above, untested.

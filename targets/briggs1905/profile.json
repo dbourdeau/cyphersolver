@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "briggs1905",
+ "title": "Cipher postcard to Samuel J. Briggs, Great Barrington to Canaan, 12 August 1905 (catalogue 5317, HCPortal 1092): digits for nine letters",
+ "documents": [
+  {
+   "id": "5317",
+   "read": "read",
+   "shelfmark": "Private collection (Tobias Schrödel), published on HCPortal as cryptogram 1092, cpc_1905-08-12_USA_Great-Barrington_USA_Canaan,-Conneticut_",
+   "date": "12 August 1905",
+   "year": 1905,
+   "country": "United States",
+   "route": "Great Barrington, Massachusetts -> Canaan, Connecticut",
+   "places": {
+    "from": "Great Barrington, Massachusetts",
+    "to": "Canaan, Connecticut"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the card; HCPortal marks the record Not solved."
+   },
+   "length": {
+    "tokens": 34,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the HCPortal picture and address scans (issue #1737); a second AI reading compared by the contributor; not checked against the scan here (api.hcportal.eu refused by this session's network proxy)",
+    "image_quality": "unknown",
+    "notes": "Ten lines, eight right of the photograph and two below; spacing, capitals and punctuation normalised by the contributor. The 6 of 6h292 (line 8) is faint under the watermark; a closing flourish is not transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Partial monoalphabetic substitution: the digits 1-9 stand for a e i o u t n s r; every other letter is written in clear; word division and punctuation kept.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Nine cipher digits mixed with clear letters (83 digits, 48 clear letters in the contributor's transcription)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "HCPortal record 1092 marked Not solved; catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's check of the HCPortal AI register found no reading",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Youngwoo Yoon chose catalogue 5317, directed ChatGPT on the scans and posted transcription, key, reading and a Python check (issue #1737). The review here replayed the key on his transcription; it could not open the scans.",
+  "tools": [
+   "word-pattern solve (contributor)",
+   "Python pattern check against Norvig count_1w.txt (contributor)",
+   "replay.py (review)"
+  ],
+  "models": [
+   "OpenAI ChatGPT (GPT-6) (contributor)",
+   "claude-opus-5-5 (review)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Contributor (issue #1737): ten lines of mixed digits and letters transcribed from the HCPortal picture scan with ChatGPT; a second AI reading compared; two doubts left (the faint 6 on line 8, the closing flourish).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Contributor: 1ll = all, 1ll w2ll = all well, 1f6297447 = afternoon, then showers, right, found fix the nine digits (a e i o u t n s r).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Contributor: the four patterns, clear letters held fixed, give one joint key at each of four sizes of Norvig's count_1w.txt (10,000 to 333,333 words); the other 30 tokens are in the first 10,000. Patterns chosen after reading, so a consistency check, not a blind test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Review (round 34): replay.py applies key.json to the transcription; output equals the contributor's line by line; 34 words, 83 digits, 48 clear letters. The scans could not be opened (api.hcportal.eu refused by this session's network proxy).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Read as English: Pearl and the writer arrived, showers all afternoon, hope the rain spared the hay, see you Monday. 33 of 34 cipher words read; 'there' (line 8) a hole.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.971,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 34 cipher words in the contributor's transcription, 33 read with nothing supplied, 1 hole ('there', line 8, on a faint 6); the closing flourish not counted.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "notes": "Status in progress: the transcription is the contributor's AI-assisted one and was not compared with the scan here (host refused by this session's network proxy, not an outside blocker). The key was fitted to the card it reads; it replays exactly.",
+  "gaps": [
+   {
+    "item": "the transcription against the scan (HCPortal media 3336 and 3337)",
+    "blocker": "workable",
+    "detail": "api.hcportal.eu is refused by this session's network proxy"
+   },
+   {
+    "item": "the 6 of 6h292, line 8 ('there' or 'here')",
+    "blocker": "illegible",
+    "detail": "a faint stroke under the watermark; counted as a hole"
+   },
+   {
+    "item": "the flourish after 'With love'",
+    "blocker": "illegible",
+    "detail": "perhaps a signature; extent unknown; not counted"
+   }
+  ],
+  "credits": [
+   {
+    "who": "yoon",
+    "role": "solution",
+    "date": "2026-12-10",
+    "note": "issue #1737: transcription, key and reading, with OpenAI ChatGPT (GPT-6)"
+   }
+  ],
+  "key_file": "key.json",
+  "texts": [
+   {
+    "doc": "5317",
+    "label": "Postcard, Great Barrington to Canaan, 12 August 1905",
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "summary": "The writer and Pearl arrived safely and found all well; showers all afternoon; the writer hopes the rain spared the recipient's hay and hopes to see him Monday.",
+    "language": "en",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (round-34 maintainers' review agent)",
+     "date": "2026-12-10",
+     "note": "Read decryption.txt (replay of key.json on the contributor's transcription) as sentences: plain, coherent English throughout; one word ('there') rests on a faint digit. The reading was checked against the filed transcription only, not against the scan."
+    },
+    "read_share": 0.971,
+    "cipher_words": 34,
+    "holes": 1,
+    "state": "read"
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "moronus1514",
+ "title": "Milanese instruction in cipher on Modena and Reggio, 22 March [1514?], with its clear-text slip (HHStA RK Maximiliana 42-1-9-3, catalogue 496)",
+ "documents": [
+  {
+   "id": "fol452r",
+   "read": "read in part",
+   "shelfmark": "HHStA Wien, Reichskanzlei, Maximiliana 42-1-9-3, fol. 452r (AIS ID 4697527); clear-text slip 42-1-9-2, fol. 451 (AIS ID 4697526)",
+   "year": 1514,
+   "date": "22 March, year not written; 1514 by the contributor's argument, 1513 possible",
+   "route": "unknown -> Rome (Milan -> Rome by the contributor's inference)",
+   "country": "Duchy of Milan",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Fol. 451 (42-1-9-2), a slip of 12 lines in Italian in the same hand as the cipher's cover words (per McBratney's and the contributor's reading of the AIS images), right edge torn; filed and photographed with the cipher. Its spelling differs from the cipher's in four places (Francarse/franchirse, epse/esse, pratica/praticha, e/et), so it is more likely the draft that was enciphered than a decipherment made from the cipher; either way no key of the time survives.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 398,
+    "distinct": 114,
+    "unit": "mixed",
+    "file": "contributor_jaeger/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude Opus 5.5 for Andreas Jäger, from the AIS images (fol. 452r at 1938 x 2870 px), 7-8 Dec 2026; 53 doubtful signs listed and decided in contributor_jaeger/transcription_doubts.md",
+    "image_quality": "fair",
+    "notes": "Water stain and torn right edge. Not compared with the images by the project: the AIS image server was refused by the review session's network on 8 Dec 2026. Length counts letter signs, group signs, Latin cover words and nulls; the 9 marks for lost signs are included."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic letter cipher in invented signs (73 signs for 19 letters, up to 7 for e), 6 group signs (ss, con, in, ad, si twice), 27 Latin cover words standing for names, titles and particles (silua = Modena, Iubeo = N. S., aget = Ces. M.ta, hier = et ...) and 5 Latin nulls.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 113,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "where": "The clear-text slip fol. 451 lies with the cipher in the same file. Malcolm McBratney identified it as the clear text of fol. 452 in PR #1178 (2 Dec 2026, integrated 3 Dec 2026) with five cover-word values and a transcription of the slip; his key from lines 1-11 did not read lines 12-15 at his bar and he claimed no reading. No edition of the text found in the Morone volumes of Miscellanea di storia italiana II-III (contributor's search).",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andreas Jäger directed the work and takes responsibility for the claims (issue #1497).",
+  "models": [
+   "Claude Opus 5.5 (claude-opus-5-5, Claude Code, 7-8 Dec 2026) made the sign transcription, the alignment with the slip, the key, the doubt list and the mi/ni decision, for the contributor; Python scripts checked the token files."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "crib",
+   "what": "McBratney (PR #1178): fol. 451 aligned with fol. 452 lines 1-11; cover words silua, formosus, fallax, juxta, aget; key from lines 1-11 applied to lines 12-15 scored 58.6% strict by a separate judge, under his 65% line; no reading claimed.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Contributor's model transcribed fol. 452r sign by sign from the AIS image (398 tokens on 15 lines, 9 marks for lost signs) and listed 53 doubtful signs with decisions (image, decode).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Every cipher token aligned with the slip; key read off the alignment: 73 letter signs for 19 letters, 6 group signs, 27 cover words, 5 nulls; Cesar and the struck-through mag unvalued. No sign carries two letter values; 67 of 68 words spelled wholly in letter signs decrypt exactly to the reading.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "what": "Two blind runs of the same model got the cipher image and slip lines 1-6 only and decrypted the rest; scored against slip lines 7-12 (50 words): 27 exact in each run. Run 2 worked on hashed copies in an empty folder (manifest 7 Dec 2026 21:52 UTC, not posted publicly); run 1 has no isolation record. Of the 23 misses in run 2, 9 are cover words absent from lines 1-6 and 6 are lost at the edge or in the stain. Not a registered held-out test.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "Reading in Italian and English translation: the cipher follows the slip word for word where both survive; it restores ten words or word ends lost at the slip's torn edge, and the slip restores seven words lost in the cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review (issue #1497 filed as targets/moronus1514): key replay of contributor_jaeger/key.tsv on contributor_jaeger/transcription.txt against reading_it.md (replay.py): 386 of 387 valued signs exact, 7 words marked as supplied from the slip, 0 unmarked differences. Read share recounted from reading_it.md: 127 cipher words, 4 holes ([n]ostre, whose n sign occurs once and is valued from sense; [?denari]; [?quel]li; [?Regio], of which only -sus survives), 123 read (96.9%); counting the 7 slip-supplied words as holes too, 116 (91.3%). Images not compared (AIS refused by the review network). Statistical validation not run (it-cinquecento corpus not cached, archive.org refused).",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Recount on the coordinator's decision: words the slip supplies where the cipher is lost count as holes. 116 of 127 cipher words (91.3%), class read in part. Every gap is physical loss (tear or stain on cipher and slip) or a single-use cover word or sign with the slip lost at the same place; an image check (not reachable from the review network) could confirm the extent of the tears but not restore lost signs.",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "verdict": "not applicable",
+   "notes": "The key was read off the alignment with the clear-text slip fol. 451, not fitted by a solver, so the overfitting test does not apply; and the it-cinquecento corpus could not be fetched (archive.org refused by the review network, 8 Dec 2026). The key replay (replay.py) reproduces 386 of 387 valued signs."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was read off the alignment of the cipher with the clear-text slip fol. 451 filed and photographed with it (the slip identified by McBratney, PR #1178); no key of the time exists. The slip is more likely the draft that was enciphered than a decipherment of the time (it spells four words differently from the cipher), but in either case it is plaintext beside the ciphertext, not a key, so the outcome is neither read with a known key nor ciphertext-only. The recovered key restores the ten words or word ends the slip lost at its torn edge.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "independent clear copy",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "jaeger",
+    "role": "solution",
+    "note": "transcription, full key, reading, translation and blind runs (Claude Opus 5.5)",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1497"
+   },
+   {
+    "who": "mcbratney",
+    "role": "identification",
+    "note": "identified the slip fol. 451 as the clear text of fol. 452, with five cover-word values (PR #1178)",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1178"
+   },
+   {
+    "who": "brackx",
+    "role": "pointer",
+    "note": "described the items of 42-1-9 and noted item 3 as a different system (issue #175)",
+    "date": "2026-10-28",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/175"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Seven words or word ends lost in the cipher at the torn edge or in the water stain and given by the clear-text slip: Ci<tta>, sarem<o>, of<fe>riati, term<ini>, <de>, <et>, subi<to>",
+    "blocker": "illegible",
+    "detail": "The cipher signs are physically lost (tear, stain); the slip supplies the words, which the project's rule counts as holes, not read (coordinator's decision, 8 Dec 2026)."
+   },
+   {
+    "item": "Cesar (l. 11), read as [?denari]",
+    "blocker": "no-key-material",
+    "detail": "Legible cover word that occurs once; the slip is torn away at the same place (d[..]), so no plaintext or second occurrence gives its value."
+   },
+   {
+    "item": "[?quel]li (ll. 12-13)",
+    "blocker": "illegible",
+    "detail": "Lost at the torn edge of both the cipher and the slip."
+   },
+   {
+    "item": "[?Regio] (l. 14)",
+    "blocker": "illegible",
+    "detail": "Only -sus of the cover word survives at the line start and the slip is lost there; formosus = Regio fits."
+   },
+   {
+    "item": "[n]ostre (l. 4)",
+    "blocker": "too-short",
+    "detail": "The n sign zp° occurs once and the slip is lost there; valued from the word."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "fol452r",
+    "language": "it",
+    "state": "read in part",
+    "summary": "An instruction in the voice of a ruler who speaks of 'noi et il stato' to an envoy who can speak to the Pope: the Pope is said to be negotiating to take Modena and Reggio and leave Parma and Piacenza to the Emperor; the envoy is to ask that the writer be recommended, argue that these cities are better in his hands, and offer help, apparently money, that the Pope could give the Emperor instead of what the Duke of Ferrara would pay. The contributor places it in Massimiliano Sforza's Milanese chancery, with Girolamo Morone in Rome as recipient, in March 1514 (1513 possible); that is his inference.",
+    "read_share": 0.9134,
+    "cipher_words": 127,
+    "holes": 11,
+    "transcription": "contributor_jaeger/transcription.txt",
+    "decryption": "contributor_jaeger/decryption.txt",
+    "reading": "reading_it.md",
+    "translation": "contributor_jaeger/translation-en.txt",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5, maintainer review",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "Read the decryption against the reading and the slip transcription in research/vetting_2026-12-02_mcbratney_loose_ends/: the sentences construe throughout; the four holes are scattered and two of them sit where the slip is lost too. The translation follows the reading."
+    }
+   }
+  ],
+  "key_file": [
+   "contributor_jaeger/key.tsv"
+  ],
+  "fraction_read": 0.9134,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_it.md",
+  "first_break": true,
+  "codes_open": {
+   "open": 2,
+   "total": 27,
+   "tokens_open": 2
+  }
+ }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "year": 1920,
+    "date": "13 July 1920",
+    "title": "8DA to OVU, first part of radiogram 485",
+    "correspondents": "8DA → OVU (radio calls)",
+    "place": "Soviet field radio network, exact stations unidentified",
+    "language": "Probably Russian",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.667, part 2, 8DA to OVU, first part of radiogram 485",
+    "source": "Polish Military Historical Bureau, Central Military Archive",
+    "folio_note": "PDF pp. 131–133, original leaves 269–271 and ink foliation 968–970. Polish registry L.dz. 2565. Sending header no. 485, 1307 1600, first part, with a 344-group total and 105 groups on this reception. Receipt marked 13 July at 19:00.",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
+    "why": "The original handwritten intercept preserves the first part of the numerical dispatch to OVU. Cipher groups start `91660 86826 66177 42011 51645`. The listening operator notes possible atmospheric interference. The final leaf repeats no. 485 in clear radio procedure and closes the witness.",
+    "verify": "Search contemporaneous translation files and surviving cipher tables by route, date, group count and ciphertext anchor.",
+    "links": [
+      {
+        "label": "WBH original scan, part 2 PDF p. 131",
+        "href": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=131"
+      },
+      {
+        "label": "WBH original scan, part 2 PDF p. 132",
+        "href": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=132"
+      },
+      {
+        "label": "WBH original scan, part 2 PDF p. 133",
+        "href": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=133"
+      },
+      {
+        "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §§4.36 and 5",
+        "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=6"
+      },
+      {
+        "label": "Red Army front command directives, selected July 1920 documents",
+        "href": "https://docs.historyrussia.org/ru/nodes/245627-dokumenty?page=3"
+      }
+    ],
+    "score_note": "The contiguous cipher text, scan sequence and heading distinguish the message from nearby originals.",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=131",
+        "extent": "PDF pp. 131–133, original leaves 269–271 and ink foliation 968–970. Polish registry L.dz. 2565. Sending header no. 485, 1307 1600, first part, with a 344-group total and 105 groups on this reception. Receipt marked 13 July at 19:00.",
+        "cipher": "The original handwritten intercept preserves the first part of the numerical dispatch to OVU. Cipher groups start `91660 86826 66177 42011 51645`. The listening operator notes possible atmospheric interference. The final leaf repeats no. 485 in clear radio procedure and closes the witness."
+      },
+      "prior_art": {
+        "edition": "Checked the dated Soviet military directive index and Polish/Russian public indexes for the sender, serial and date. None gave a matching plaintext.",
+        "literature": "Grajek §4.36 describes this file. Exact identifier and cipher-group searches in Polish and Russian did not retrieve a prior reading.",
+        "decode": "No matching item found in public indexed DECODE searches by archive reference and group anchor.",
+        "tomokiyo": "No matching item found in targeted searches of Cryptiana.",
+        "lasry": "No matching reading surfaced in searches of public George Lasry material by archive and group anchor."
+      },
+      "key_check": "Neither alignment of the digit-pair mapping recovered from .667/1 pp. 129–134 yielded a reading. No matching key or reading was found for this first-part body.",
+      "duplicates": "Checked exact groups and no. 485 against the current catalogue, the neighboring .667/2 witnesses and earlier parts. The other preserved 8DA→OVU message on pp. 86–87 has no. 465 and is distinct. Only the first surviving part is claimed.",
+      "searches": [
+        {
+          "query": "8DA OVU 485 13 July 1920 91660 86826 66177 42011 51645",
+          "result": "No exact published plaintext or catalogue match located."
+        }
+      ]
+    }
+  }
+]

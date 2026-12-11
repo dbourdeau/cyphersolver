@@ -68,19 +68,36 @@ ravage the Lüneburg country and asks that the Stift be included in the accord i
   records fetched. The band-grid idea from Bremen was not tested on them.
 
 ## Remaining gaps
-- R4282 (Latin letter cipher, ~1,000 letters) - blocker: not-attempted; blind substitution/homophonic annealing failed; the clear-word cribs and the R4284 key-test leaf were not used, and 68 of the 70 fetched key records were not tried
-- R4284 (Latin, 108 number values) - blocker: not-attempted; homophonic Latin anneal gave nonsense; only keys R4310 and R4296 tried; key-test leaf unused
-- R4306 (1632, to Amsterdam, numbers 5-203) - blocker: not-attempted; anneal in 11 languages failed; digit-variant question open; only 2 keys tried
-- R4333-R4337 (Rusdorff to Oxenstierna, 1628) - blocker: not-attempted; surveyed only
-- R4338-R4341 (E 708, June 1633) - blocker: not-attempted; surveyed only; interlinear decipherments of the time unused; Tungel 1633 key not identified among the 70 fetched
+- R4330 one cipher word after "westpfelische" (23 34 81 22 73 80 21) and the clear words of the same sentence - blocker: illegible; phone photographs, digits and hand not resolvable
+- Name numbers 18, 31, 82, 86 (and 42 in R4330) - blocker: no-key-material; no gloss of the time names them, or the gloss is too faint to agree on; no nomenclator sheet
+- About 25 clear words marked `[?word]` - blocker: illegible; resolution of the DECODE phone photographs
+
+(Round 17, 5 Dec 2026: the five lines that stood here since 21 Sept 2026, R4282, R4284, R4306, the Rusdorff letters and
+E 708, were not gaps of the Bremen letters and were stale since the split of 14 Oct 2026. Each record has its own folder
+and gap list; they are listed under "Moved to their own folders" below, and the gaps above are those of the Bremen
+letters, from `profile.json`.)
+
+## Moved to their own folders (5 Dec 2026)
+- R4282 (Latin letter cipher, about 1,000 letters): deciphered by George Lasry on 14 Oct 2026, [`../decode4282/`](../decode4282/NOTES.md); checked independently on 5 Dec 2026 (`r4282_verification/`). Was: blind substitution/homophonic annealing failed here; the clear-word cribs and the R4284 key-test leaf were not used, and 68 of the 70 fetched key records were not tried.
+- R4284 (Latin, 108 number values): [`../riksarkivet4284/`](../riksarkivet4284/NOTES.md), key matched there to R4325; work from that folder's gap list. The key-test leaf is read and is no crib: `keytest_leaf.md`.
+- R4306 (1632, to Amsterdam, numbers 5-203): [`../sweden4306/`](../sweden4306/NOTES.md), read in part there.
+- R4333-R4337 (Rusdorff to Oxenstierna): [`../rusdorff1628/`](../rusdorff1628/NOTES.md).
+- R4338-R4341 (E 708, June 1633): [`../oxenstierna1633/`](../oxenstierna1633/NOTES.md), a partial key recovered there from the glosses.
 
 ## Escalation
 - [x] siblings: all 14 records opened and sorted into four groups; 70 Chifferklaver key records R4259-R4329 fetched
-- [ ] clear-pages: not done — use the E 708 interlinear decipherments and the R4284 key-test leaf as cribs
-- [ ] known-keys: not done — only R4310 and R4296 tested; try the other 68 key records against R4282, R4284, R4306 and the Rusdorff letters
-- [ ] print: not done — search Rikskanslern Axel Oxenstiernas skrifter och brefvexling (series II) for the Rusdorff and 1633 letters, and Camerarius editions for R4284
+- [x] clear-pages: the R4284 key-test leaf read on 5 Dec 2026 (a plain shift of 14, no crib, `keytest_leaf.md`); the E 708 interlinear glosses are used in `../oxenstierna1633/`; the Bremen glosses are the key source here
+- [x] known-keys: 6 Dec 2026 the 1633 Salvius-Oxenstierna key (`../oxenstierna1633/key.tsv`, the nearest Swedish key of the same correspondent, 1633) compared with the Bremen band key: 0 of 49 shared letter numbers agree (e.g. 12 g/z, 24 b/e, 45 i/d), so it is not the Bremen key; it does not name 18 or 42, gives 31 = r, 82 = t, 86 = null, all letters, so it gives no name for the open numbers. The KHA A23-311 keys were ruled out on 25 Oct 2026 (below). The Chifferklaver key records R4259-R4329 are DECODE images (git-ignored, not in this checkout; 17 key-box records need an account with image privileges), so they were not re-run
+- [x] print: 6 Dec 2026 searched for the Bremen letters and Salvius: Riksarkivet's Oxenstierna edition page (https://sok.riksarkivet.se/en/Oxenstierna) lists a Salvius text edition (Westphalia period) but no Bremen or Johann Friedrich letters; web searches on archbishop Johann Friedrich, Salvius, Hamburg 1631, Gronsfeld and Bonninghausen found only Grotius correspondence (dbnl.org) and Bremen newspaper holdings (https://brema.suub.uni-bremen.de/zeitungen17/1417662), no printed text of the two letters and no decipherment. The Rusdorff, R4284 and 1633 records are in their own folders and searched there. Nothing printed to test the key against
 - [x] key-rebuild: Bremen band key rebuilt from glosses (6-column grid); blind anneals run on R4282/R4284/R4306 without result
-- [ ] retry: not done — no extended key yet to rerun the open records with
+- [n/a] retry: the Bremen key is unchanged and already applied to every group; the open pieces (name numbers 18, 31, 82, 86, 42 and about 25 clear words) are limited by the phone photographs, not by the key
+
+## Transcription doubts
+
+- name numbers 18, 31, 82, 86 and 42 (R4330) - read: unnamed (Hameln, Creutz and Ungemach for 31, 82, 86 were one reading only and not adopted); checked: image (Brice Dudout's crops, PR #599), decode; no second agreeing reading.
+- 19 - read: Cologne; checked: image (gloss Colonien: or Colnisch:, 6 Dec check of image 2 of R4330), decode (the figures after it spell troupen); lettering of the first gloss word (Stark: or Chur:) stays open.
+- cipher word after westpfelische (23 34 81 22 73 80 21) - read: not read; checked: image, decode; phone photograph does not resolve it.
+- about 25 clear words marked `[?word]` - read: as marked in `bremen1631_reading.md`; checked: image (the eight DECODE photographs), decode where the cipher spells them; unresolved at this resolution.
 
 ## Keys from KHA A23-311 tested (25 Oct 2026)
 
@@ -115,3 +132,51 @@ the value is accepted, the lettering stays open. R4331 and the other gains were 
 
 Open after this: the name numbers 18, 31, 82, 86 (and 42 in R4330), `[...]` after *westpfelische*, and about 25 clear
 words marked `[?word]`; the phone photographs are the limit (blocker: illegible / no-key-material, as in the profile).
+
+## 5 Dec 2026: the gap list above is out of date; R4282 checked independently; the key-test leaf read
+
+Work done from the take-further page of this target by an AI agent (Claude Code), contributed by Brandon Murphy (PR #1336); log in `WORKLOG.md`.
+
+**The gap list.** The five lines under "Remaining gaps" were written on 21 Sept 2026 and were not changed when the
+group was split into one folder per cipher on 14 Oct 2026. Each of those records now has its own folder, its own
+state and its own gap list: R4282 [`../decode4282/`](../decode4282/NOTES.md) (deciphered by George Lasry),
+R4284 [`../riksarkivet4284/`](../riksarkivet4284/NOTES.md), R4306 [`../sweden4306/`](../sweden4306/NOTES.md),
+Rusdorff [`../rusdorff1628/`](../rusdorff1628/NOTES.md), E 708 [`../oxenstierna1633/`](../oxenstierna1633/NOTES.md).
+The take-further page still offered all five as "not yet tried", and R4282 was broken a second time from it before
+the earlier solution was seen. On 5 Dec the R4282 line was marked closed and a pointer was added to the other four;
+their blocker words were left as they were, for the maintainers to settle (the pieces belong to the other folders
+now). Nothing was done on R4284, R4306, the Rusdorff letters or E 708.
+
+**R4282, independent verification** (`r4282_verification/README.md`). The cipher was broken from the images alone
+with a new transcription and a new solver (homophonic annealing with nulls on the `la` model; control on a known
+Latin text recovered), before `decode4282` was opened. Result:
+
+- The key agrees with Lasry's in every letter value, and the reading agrees with his.
+- Two places where the page has more than his transcription: line 18 ends with a group of four signs he does not
+  have, *se* (*omnes pre se contemnit*); and in line 12 the sign he classes as a null is a mu, so *Anglo* is written
+  out. Both seen on enlarged crops. Proposed for `decode4282`; its files were not touched. Its floor would go from
+  773/805 to 780/808 non-null signs (96.02% to 96.53%).
+- Two readings made here were wrong and are withdrawn: the three box signs are not one sign (page 2 has the
+  diagonal the other way: his 37 and 39 are right), and the sign after *pr* in *prsrsus* and *prsmitat* is a figure 5,
+  not the round s that stands for o (tile test in the log). Those two words stay restorations.
+- How the key is built: nulls are the plain letters a b c d e f g h i o u; the vowels are the other Latin letters in
+  pairs (a = k l, e = m n, i = p q, o = r s, u = t x); the consonants are Greek letters and the figures 4 5 7 8.
+- From the contents the text belongs to England between 17 Nov 1558 and 15 Jan 1559 (Spaniards leaving, a
+  coronation ahead, the old religion still in force, a suit "for himself or for Ferdinand's son"): on that reading
+  sign 38 is the Queen and 37 Philip of Spain. Inference only; no key gives it; the sender is not established.
+
+**The key-test leaf** (`keytest_leaf.md`). The four phrases with cipher under them are a plain shift of 14 places in
+a 24-letter alphabet, sixteen letter pairs, every letter fitting. It is an exercise, not a key to R4282 or R4284,
+and the "not used" notes on it here and in `../riksarkivet4284/NOTES.md` can be closed.
+
+Doubtful signs met in this work (all in R4282; the list for that letter belongs in `../decode4282/`):
+
+- box sign, line 30 - read: a different sign from the box of lines 1 and 4 (diagonal falling, not rising);
+  checked: image (4x crops of all three), transcription (`decode4282` has 37 and 39); first merged here, corrected.
+- third sign of *prsrsus* (line 13) and of *prsmitat* (line 16) - read: figure 5; checked: image (shuffled tiles
+  of all 54 signs of the two classes), decode (o is wanted), transcription (`decode4282` has S); the decode is
+  against the ink, the ink stands.
+- second sign of *Anglo* (line 12) - read: mu = n; checked: image (4x), decode; `decode4282` has a null here.
+- last group of line 18 - read: `fu5m` = *se*; checked: image (3x), decode; absent from `decode4282`.
+- mark over the alpha of *milibus* (line 6) - not read; checked: image (4x); `decode4282` has an extra null in the
+  word, not found here.

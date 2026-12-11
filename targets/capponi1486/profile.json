@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "target": "capponi1486",
+ "title": "Piero Capponi to Lorenzo de' Medici, League camp, 22 June 1486 (ASF MAP XLIII doc. 8)",
+ "documents": [
+  {
+   "id": "pos_031",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, image position 31, lines 1-8 (of about 32)",
+   "date": "22 June 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "Piero Capponi (League camp near Rome) -> Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 544,
+    "distinct": 31,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
+    "image_quality": "fair",
+    "notes": "Viktor Kvant (PR #1715): sign codes transcribed by eye on enlarged crops of the ASF IIIF images; two blind readers agree 87.9% by sign on pos 31 lines 1-6 and 85.8% on pos 30 (relabel_checks.md). Length measured in review by counting the sign codes of these lines in transcription.txt."
+   }
+  },
+  {
+   "id": "pos_030",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIII, doc. 8, image position 30, lines 4-8 (of about 32)",
+   "date": "22 June 1486",
+   "year": 1486,
+   "country": "Italy",
+   "route": "Piero Capponi (League camp near Rome) -> Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 348,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images, 1272 px (public, not reproduced here)",
+    "image_quality": "fair",
+    "notes": "Viktor Kvant (PR #1715): sign codes transcribed by eye on enlarged crops of the ASF IIIF images; two blind readers agree 87.9% by sign on pos 31 lines 1-6 and 85.8% on pos 30 (relabel_checks.md). Length measured in review by counting the sign codes of these lines in transcription.txt."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Sign substitution with two signs for several letters (a, e, i, o, u, s, g), a twin-stroke sign for ll and a few nomenclator signs (pace, papa, Virginio), no word division; the key of the glossed sister letters docs 6 and 13.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "unread_groups": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "notes": "Sign q is r in the glosses and stands for n in non/ognuno; three signs of doc. 8 are unglossed. Malcolm McBratney matched the key to Gabbrielli key 21 (1486)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No edition prints doc. 8 (catalogue vetting 13 Nov 2026). Malcolm McBratney's unfiled decode of 14 Nov 2026 scored 54.3% strict; Gabbrielli key 21 is a period key for this correspondence.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant directed the work (PR #1715) with blind transcription by separate readers; the maintainer review re-ran the replay and the held-out check and recounted the words.",
+  "first_date": "2026-11-11",
+  "last_date": "2026-12-10",
+  "models": [
+   "unknown (PR #1715 names no AI model)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-11-11",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Project (trackB wave37): 22 signs rebuilt from the glosses of doc. 13; control on doc. 6, 511 of 561 letters match its gloss.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Malcolm McBratney: key rebuilt from the glosses of docs 3 and 6, doc. 8 decoded; 54.3% strict (591 of 1,088) by a separate judge, under his 65% line; not filed. Later matched to Gabbrielli key 21.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Viktor Kvant: 30-entry key (32 after the test) from the glosses of docs 6 and 13, each entry cited to its gloss occurrences (gloss_evidence.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out H1 on pos 31 lines 1-6 (411 signs, blind transcription frozen with RFC 3161): 0.6505 vs best control 0.2720, margin 0.3785, 0/200 controls, validated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Viktor Kvant: pos 31 lines 1-8 and pos 30 lines 4-8 decoded, word-divided and translated: 179 words, 141 as decoded, 13 emended, 25 unread.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Maintainer review (round 33): replay 0 mismatches, holdout check valid; strict recount 141 of 179 (78.8%); 13 of about 110 lines transcribed: in progress.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 34 (PR #1733, Viktor Kvant): Gabbrielli key 21 compared with the 32 gloss signs, no contradiction; S_TRI = e and q_n = n added from key 21; five q of 'non' relabelled q_n (their count 148 of 179). Review count 143 of 179 (79.9%): the two 'et' count, the five relabelled 'non' stay holes until a second reader; frame 58-25 not opened (proxy).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Every key entry is taken from the contemporary interlinear glosses of the sister letters docs 6 and 13 in the same filza; held-out H1 on doc. 8 validated.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "key_evidence": "Key taken from the glosses of docs 6 and 13, not fitted to doc. 8; held-out H1 (pos 31 lines 1-6) validated, 0.651 vs 0.272, 0/200.",
+  "provenance": "contributed",
+  "fraction_read": 0.799,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_words.tsv, words of the 13 transcribed lines: 143 decoded as written of 179 (round 34: the two 'et' valued from Gabbrielli key 21 count; the five 'non' relabelled q_n, 6 other emended and 23 unread counted as holes). The untranscribed lines (about 97 of 110) are not in the count.",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "gloss key from docs 6 and 13, held-out H1, transcription and reading of 13 lines (PR #1715, issue #1716)",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1715",
+    "published": false
+   },
+   {
+    "who": "mcbratney",
+    "role": "prior solution",
+    "note": "gloss key from docs 3 and 6, doc. 8 decode at 54.3% strict (not filed), identification of Gabbrielli key 21",
+    "date": "2026-11-25",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1178",
+    "published": false
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "interlinear glosses of MAP XLIII docs 6 and 13"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pos_030",
+    "label": "Image position 30, lines 4-8",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_pos_030.txt",
+    "reading": "reading_pos_030.txt",
+    "translation": "translation_pos_030_en.txt",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 60,
+    "holes": 14,
+    "read_share": 0.767,
+    "summary": "Capponi warns that the peace may fail, complains that no money is sent, that wine is short and there is a great dearth of bread, mentions the Pope, and begs Lorenzo, if he loves the enterprise, to provide money.",
+    "reading_review": {
+     "grade": "B",
+     "by": "maintainer review (Claude)",
+     "date": "2026-12-10",
+     "note": "Sentences form in most of the passage but with unread clusters in most lines and several emended or doubtful forms; a coherent outline, not a finished text."
+    }
+   },
+   {
+    "doc": "pos_031",
+    "label": "Image position 31, lines 1-8",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_pos_031.txt",
+    "reading": "reading_pos_031.txt",
+    "translation": "translation_pos_031_en.txt",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 119,
+    "holes": 22,
+    "read_share": 0.815,
+    "summary": "On the order of battle: Virginio Orsini with fifteen squadrons, five hundred paid infantry from Milan, Pitigliano, forty men-at-arms of Piombino and the Marcianeschi, the men of Faenza, the squadrons of Annibale [Bentivoglio] and Giovanfrancesco della Mirandola; unless they make themselves strong they will not get out of this expense and danger.",
+    "reading_review": {
+     "grade": "B",
+     "by": "maintainer review (Claude)",
+     "date": "2026-12-10",
+     "note": "Sentences form in most of the passage but with unread clusters in most lines and several emended or doubtful forms; a coherent outline, not a finished text."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Catalogue 2554. In progress: about 97 of 110 lines untranscribed.",
+  "gaps": [
+   {
+    "item": "pos 30 lines 1-3 and 9 on, pos 31 lines 9 on, pos 32-33",
+    "blocker": "workable",
+    "detail": "Not transcribed; key in hand."
+   },
+   {
+    "item": "25 unread and 13 emended words of the 13 lines",
+    "blocker": "workable",
+    "detail": "Recheck at the IIIF images; compare with Gabbrielli key 21."
+   },
+   {
+    "item": "Three unglossed signs",
+    "blocker": "workable",
+    "detail": "Gabbrielli key 21 may value them."
+   }
+  ]
+ }
+}

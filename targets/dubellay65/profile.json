@@ -87,10 +87,36 @@
       "what": "Spot-check against the Gallica image (https://gallica.bnf.fr/ark:/12148/btv1b9060320r/f68.item): f65r: mixed clear/cipher, clear names \"monsr le connestable\", \"pape Julio\"; cipher sign set (#, /, ψ, ∞-like, ≡) matches his 43-sign table; f66r excerpt lines not decoded at this resolution Verdict: partly confirmed.",
       "result": "partial"
     },
-    {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
-    {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-    {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3142 — Du Bellay, ff65–66): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.909 (whole), 0.835 (deciphered passages); state read in part.", "result": "partial"}
+    {
+      "date": "2026-10-22",
+      "kind": "verification",
+      "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "verification",
+      "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "literature search",
+      "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3142 — Du Bellay, ff65–66): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "reading",
+      "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.909 (whole), 0.835 (deciphered passages); state read in part.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "verification",
+      "what": "Brice Dudout's blind shape plate 153 (issue #1122, 30 Nov 2026; plate and hashes not in the repository, not checked here): f. 65r 'a moy' plain c is a separate shape from the stroked c; the double cross in 'de France [?]' is a sign of its own (3 times); both signs of '[?] des medecins' are the small x, absent from the table. Recorded in NOTES as questions for George Lasry; nothing changes. Recorded by Claude (AI agent) for Daniel Bourdeau, maintainer review (round 12).",
+      "result": "partial"
+    }
   ],
   "outcome": {
     "class": "read in part",
@@ -122,6 +148,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "blind shape check, plate dubellay65-3011 (issue #1122): three doubtful signs of f. 65r put as questions for George Lasry",
+        "date": "2026-11-30",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1122"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Only 64.3% identified, 1/4 pages fully deciphered. Clear text names Pope Julius (III), so the \"undated\" letter is 1550-55, consistent with slug 1555.",

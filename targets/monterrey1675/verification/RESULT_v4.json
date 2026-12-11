@@ -1,0 +1,63 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v4.json",
+ "name": "monterrey1675 M4: key v3 (24 Apr + 25 Sep + 20 Nov 1675) on the marginal clear of 8 May 1675 (Mss/2408 f. 139v)",
+ "measured_at": "2026-12-06T02:49:38Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "bc58d202fd29a8de699cb09ccdbf2c10ba9c882d3e4777217717eb6602a9b081",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "6baf9c4407fe88251cc231bc0f83939ffb85c1bc6dfd123af36fe786fcb1f71c",
+  "PROTOCOL_v4.json": "1910f91ff6f405da9c85f3c3dfdd8d394a42585b644c0ddbec8aa38ff4431918",
+  "PROTOCOL_v3.md": "217e49b18a9990ef939d23a0a06fa29c0af04399e3e780b10fd9f41731315504",
+  "key_v2.tsv": "ade3b7286cffba72188e7de676f2ffe2cd52002e371ba0cd989a3796b7b651f8",
+  "key_v3.tsv": "6b712115fc6dc1894699a7e6895f4ada2c938f6f900a0aeb429564cdc9260934",
+  "holdout_v3.txt": "55f07b1ba1e02c29bd56a2437515d843caf2b847ada9196abe683e19d45794c3",
+  "reference_v3.txt": "02e3a7b39965523ed57d8265263037306b047c2d0a1301132da840a07c226d95",
+  "reference_source_v3.txt": "c8633a47733366cdd02dd8e4a9719fa17549e723c28cb53e0140d2f384c310ee",
+  "heldout_settled_v3.tsv": "19d446d9c928673fad1331c69528bc7fd769310492406f2b9b752c9cea905e8f",
+  "heldout_decisions_v3.tsv": "216b135242a0991a89f73fac69c3ca0ce1693f4d88d7c50005aae8bdfb785f3b",
+  "heldout_disputes_v3.tsv": "a7fb5a521f96bde53c31be3e288e9223798259032307db5ff795bb5e3194d2ca",
+  "heldout3_readings/reader_C_139v_cipher.tsv": "31594b5b52a63b680d2c35846426cca093c00d8dd5ebebd6be662b167a21fbcf",
+  "heldout3_readings/reader_D_139v_cipher.tsv": "7c28aefe3bdc7bc2f0a5ee8b192e16c7505ead5b913b4336547570972d6b7f94",
+  "heldout3_readings/reader_C_139v_margin.tsv": "e933526d2298f68afd25338776f93da7f3b2f04b41b565eddeae7ad1444be379",
+  "heldout3_readings/reader_D_139v_margin.tsv": "d29637c58850565947207c91b8bfb39d6b5e805728f0a864da5bc280e632a533"
+ },
+ "git": {
+  "manifest_commit": "6528719531fe3daa14ca43924390d305275febcf",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-06T02:49:35Z"
+  },
+  "head_at_measure": "6528719531fe3daa14ca43924390d305275febcf"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 234,
+ "coverage": 0.9316,
+ "score": 0.8445,
+ "controls": {
+  "n": 200,
+  "seed": 16750509,
+  "best": 0.2984,
+  "p95": 0.256,
+  "mean": 0.1821,
+  "sd": 0.0471,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 14.05,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

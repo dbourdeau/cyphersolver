@@ -1,0 +1,47 @@
+# Corrections to H1 found AFTER the tests of 9 Dec 2026 (tests_2026-12-09/), by re-aligning 7150 one for one with its print where the round-2 alignment had slipped by one group. Not tested: no corrected key has been scored on any held-out text. The cold check of 10 Dec 2026 (an AI agent, Claude Opus 5.5, that built none of this folder) found four more slipped stretches (04/46 r10; 05/2 r3, r5-r6, r7-r8) and the doubtful 決 group: rows marked "cold check", also not tested.
+# Each row: the 7150 place (vol. 7 part, page, row, column as in data/settled_7150.tsv), the codes of the stretch as read by readers B and D (and the blind helper of 9 Dec 2026, tests_2026-12-09/helper/), the print, and the order check (Unihan radical.residual strokes, the neighbours in H1 or the upstream C values).
+code	H1	proposed	place_7150	basis
+0144	遽	允	04/46 r8 c5; 05/2 r2 c2	Print 德法亦允行 and 雖未必遽允然: after re-alignment 0144 stands on 允 at both places. Order: 儿.2 before 先 0148 (儿.4) and 充 0150 (儿.4). Upstream (C) has 允.
+0676	法	亦	04/46 r8 c4	Stretch 0441 0676 0144 5511 0419 2774 6726 8091 = 德(or 法) 亦 允 行 但 欲 邀 齊; print 德法亦允行但欲邀齊 has one character more (法 or 德 not coded). Order: 亠.4 beside 京 0678 (亠.6, upstream) and 交 0674.
+0419	—	但	04/46 r8 c7	Same stretch. Order: 人.5 beside 何 0421 (人.5).
+2774	但	欲	04/46 r8 c8	Same stretch. Order: 欠.7 after 次 2772 (欠.2).
+6726	欲	邀	04/46 r9 c1	Same stretch. Order: 辵.13 beside 還 6729 (辵.13).
+8091	邀	齊	04/46 r9 c2	Same stretch. Order: 齊 (radical 210) near the end of the book.
+0441	德	open	04/46 r8 c3	Written 0441 (closed 4s; readers B, D, helper agree). It is 德 or 法 by the print; upstream has 德 = 1441 (C, 布倫德), which a one-part code cannot repeat; 法 (水) does not fit the 人 block around 0441. Left open.
+2974	雖	未	05/2 r1 c3	Stretch 7051/7054 2974 3502 6728 0144 3861 6757 1672 0674 = 雖 未 必 遽 允 然 辦 外 交, one for one with the print; the round-2 alignment skipped the unsettled first group. Order: 木.1 beside 本 2972 (木.1).
+6728	—	遽	05/2 r2 c1	Same stretch. Order: 辵.13 beside 還 6729.
+3861	—	然	05/2 r2 c3	Same stretch. Also 然 at 05/2 r4 c5 (丁家立以為然愚昧, read 3661/3861). Order: 火.8 before 煙 3883 (火.9).
+6757	然	open	05/2 r2 c4	Same stretch: the print has 辦 here, but 辦 is 6756 at three other places in 7150 and a one-part code gives it one code. The group (read 6757 by readers B and D, 6727 or 6737 by both blind helpers) is a misreading or the clerk's slip for 6756. H1's 然 is withdrawn; 6757 has no value.
+1672	—	外	05/2 r2 c5	Same stretch.
+0674	外	交	05/2 r2 c6	Same stretch. Order: 亠.4 beside 亦 0676 and 京 0678.
+3906	—	熱	04/46 r11 c7	Print 係各國熱心優厚於我中國; cipher 0469 0751 1709 3906 3501 0589 [0240 or 0440] 2942: one for one. The round-2 alignment skipped 3906. Order: 火.11 after 煙 3883 (火.9).
+3501	熱	心	04/46 r11 c8	Same stretch. Order: the radical character 心 before 必 3502 (心.1). Also fits the doubtful 3?51 at 之心 (04/44 r8 c3).
+0589	心	優	04/46 r12 c1	Same stretch. Order: 人.15 beside 儘 0590 (人.14).
+0240	優	withdrawn	04/46 r12 c2	Same stretch: this group is 厚. Reader B read 0240, reader D and the blind helper 0440 (the writer's open 4), the cold check's helper 0140 or 0240. If 0240, 厚 = 0240 and telegram 331 reads 以答厚意; if 0440, 0240 stays unknown here and upstream 其 (P) is untouched. Open on this image.
+3654	—	愚	05/2 r4 c6	Print 丁家立以為然愚昧之見; cipher 0002 1347 4271 0392 2965 3?61 3654 3402 0044 6611: one for one (3?61, read 3661 by reader B and 3861 by reader D and the cold check's helper, is 然, as 3861 is at 05/2 r2 c3). Order: 心.9 beside 意 3649 (心.9, upstream).
+3402	愚	昧	05/2 r4 c7	Same stretch. Order: 日.5 beside 是 3419 (日.5) and 明 3397 (日.4, upstream).
+1730	—	地	04/46 r12 c8	Print 為地球上絕大名譽 (8 characters); cipher 2965 1730 3149 0005 2872 5180 1211 0752 6935 (9 groups): 2872, 收 at two other places in 7150, has no counterpart in the print (a word the telegram has and the print lacks); the rest is one for one. The round-2 alignment skipped 1730. Order: 土.3 before 均 1734 (土.4, upstream).
+3149	地	球	04/46 r13 c1	Same stretch. 球 (玉.7) does not fit the 木 block around 3149: left as the print gives it, flagged.
+0005	球	上	04/46 r13 c2; 04/44 r5 c6	上 at both places (上海; 地球上), as the cold check of 9 Dec 2026 found. Order: 一.2 among 一 0001, 丁 0002, 七 0003, 三 0004.
+2324	決	open	04/45 r7 c2	The one 決 group of 7150 is hard to read: reader B 2324, reader D 2824, the two blind helpers 28?4 and 2324 (2328 is only an alternative). Its second figure is 3 or 8, its last 4 or 8. Whether 決 is 2324 or 2328 is open here; it does not decide 2228 against 2328 in telegram 331 (cold check, 10 Dec 2026).
+2328	—	open	04/45 r7 c2	Same group: H1r took 2328 from the readers' alternatives. Open (cold check).
+0153	—	免	04/46 r10 c1	Cold check (10 Dec 2026), after the tests. Print 實行免釐辦法此次開會; cipher 1376 5511 0153 0231 6756 2379 2933 2772 7086 3493: one for one; the round-2 alignment skipped 0153. Order: 儿.5 after 先 0148 and 充 0150 (儿.4).
+0231	免	釐	04/46 r10 c2	Same stretch (cold check). 釐 (里 166) does not fit the code order here (between 共 0215 and 0240/0440); left as the print gives it, flagged.
+2379	—	法	04/46 r10 c4	Same stretch (cold check). Order: 水.5 before 洋 2397 (水.6) in the 水 block.
+6841	—	說	05/2 r3 c2	Cold check. Print 於理可說者總宜提議丁; cipher 2942 4154 0738 6841 4814 [3589 or 5089] 1358 2121 6931 0002: one for one; the round-2 alignment skipped 6841. Order: 言.7 before 議 6931 (言.13).
+4814	說	者	05/2 r3 c3	Same stretch (cold check).
+3589	者	open	05/2 r3 c4	Same stretch (cold check): this group is 總, but it is unsettled (reader B 3589, reader D 5089) and neither reading fits the 糸 block near 紙 5147. Open.
+1358	總	宜	05/2 r3 c5	Same stretch (cold check). Order: 宀.5 beside 宗 1353 (宀.5) and before 實 1376 (宀.11).
+0347	—	即	05/2 r5 c4	Cold check. Print 可否即請電飭南洋大臣及所派各員; cipher 0738 0765 0347 6853 6981 7620 0701 2397 1211 5331 0183 1907 2420 0757 0812: one for one; the round-2 alignment skipped 0347 and 0183.
+6981	—	電	05/2 r5 c6	Same stretch (cold check). Read 6981 by readers B and D (the last figure could be 4). Telegram 331 has 6981 (upstream open) in 稟承堂憲[…]示, which would read 稟承堂憲電示. Order: 雨 (173) among 7051 雖 (隹 172), 7071 非 (175) and 7086 開 (門 169), a stretch not in Kangxi order: no check.
+7620	電	飭	05/2 r5 c7	Same stretch (cold check). Order: 食.4 before 餘 7636 (食.7) and 館 7644 (食.8, upstream).
+0701	飭	南	05/2 r5 c8	Same stretch (cold check).
+0183	—	及	05/2 r6 c4	Same stretch (cold check). Upstream has 及 = 0183 (C).
+1907	及	所	05/2 r6 c5	Same stretch (cold check).
+2420	所	派	05/2 r6 c6	Same stretch (cold check). Order: 水.6 between 派 2410 (H1, 04/44 r8 c4) and 海 2447; a one-part code gives 派 one code, so 2410 or 2420 is a misreading. Open which.
+0401	—	伏	05/2 r7 c5	Cold check. Print 相機辦理伏候聖裁請代奏, then the signature 宣懷 (1343 3744, as in 宣懷答以 at 04/45 r5); cipher 4030 3259 6756 4154 0401 0508 5490 4875 6853 0388 1227 1343 3744: one for one; the round-2 alignment skipped 0401. Order: 人.4 between 他 0385 (人.3) and 但 0419 (人.5).
+0508	伏	候	05/2 r7 c6	Same stretch (cold check). Order: 人.8 beside 倫 0517 (人.8, upstream).
+5490	候	聖	05/2 r7 c7	Same stretch (cold check).
+4875	聖	裁	05/2 r7 c8	Same stretch (cold check).
+0388	—	代	05/2 r8 c2	Same stretch (cold check). Read 0388 by reader B, 0384 by reader D. Upstream has 代 = 0388 (P). Order: 人.3 beside 他 0385 (人.3).
+1227	代	奏	05/2 r8 c3	Same stretch (cold check). Order: 大.6 after 大 1211.

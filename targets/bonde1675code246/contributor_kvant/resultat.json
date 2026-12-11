@@ -1,0 +1,42 @@
+{
+  "seed": 20261205,
+  "n_nulls": 20,
+  "train_tokens": 1529,
+  "em_vs_struct_freq5": [
+    88,
+    98
+  ],
+  "held_out_112R": {
+    "n_chars": 57,
+    "sm_em": 1.0,
+    "sm_struct": 1.0,
+    "null_max": 0.2281,
+    "null_mean": 0.1921
+  },
+  "held_out_267L": {
+    "n_ch_19_170": 393,
+    "raw_cursive_gloss_sm": 0.4208,
+    "sv17_bpt_struct": 4.6734,
+    "sv17_bpt_em": 5.0835,
+    "null_bpt_mean": 7.1544,
+    "null_bpt_std": 0.1315,
+    "z_score": 18.86
+  },
+  "open_bare_c_327_330": {
+    "n_ch_19_170": 1464,
+    "sv17_bpt_struct": 4.1132,
+    "sv17_bpt_em": 4.6695,
+    "null_bpt_mean": 7.1497,
+    "null_bpt_std": 0.0898,
+    "z_score_struct": 33.82,
+    "z_score_em": 27.62
+  },
+  "system2_114L": {
+    "l25_l32_gloss_sm": 0.9252,
+    "l01_l24_bare_n": 439,
+    "sv17_bpt": 4.5686,
+    "null_bpt_mean": 6.7892,
+    "null_bpt_std": 0.1151,
+    "z_score": 19.29
+  }
+}

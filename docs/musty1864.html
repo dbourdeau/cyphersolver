@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musty's diary (1864) — ciphertext-only break</title><!-- title: Musty's diary (1864) #bf5588 -->
+<meta name="description" content="Peter H. Musty's diary of 25 June - 16 September 1864 (William L. Clements Library, M-4646.1): 21 entries in which the figures 1-9 stand for nine letters." data-full="Peter H. Musty's diary of 25 June - 16 September 1864 (William L. Clements Library, M-4646.1): 21 entries in which the figures 1-9 stand for nine letters. The key was recovered from the ciphertext alone and the entries read as English; a prior partial key from his letters was published in 2018.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
+<meta name="date" content="2026-12-03">
+<meta name="last-modified" content="2026-12-06">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/musty1864.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/musty1864.html">
+<meta property="og:title" content="Musty's diary (1864) — ciphertext-only break">
+<meta property="og:description" content="Peter H. Musty's diary of 25 June - 16 September 1864 (William L. Clements Library, M-4646.1): 21 entries in which the figures 1-9 stand for nine letters.">
+<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Peter H. Musty’s diary, summer 1864","description":"Peter H. Musty's diary of 25 June - 16 September 1864 (William L. Clements Library, M-4646.1): 21 entries in which the figures 1-9 stand for nine letters.","url":"https://cyphersolver.com/musty1864.html","mainEntityOfPage":"https://cyphersolver.com/musty1864.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Andrew Beling"}],"datePublished":"2026-12-03T15:41:17Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Musty diary 1864","item":"https://cyphersolver.com/musty1864.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+  <div class="cipherstrip" translate="no">G918d f3 sh38g 2xc59s348 &rarr; Grand fi shing [fishing] excursion &middot; 1 a &middot; 2 e &middot; 3 i &middot; 4 o &middot; 5 u &middot; 6 l &middot; 7 m &middot; 8 n &middot; 9 r</div>
+  <p class="kicker">Greensburg, Ohio &middot; private diary &middot; figure code, English &middot; 25 June &ndash; 16 September 1864 &middot; key recovered from the ciphertext, 819 of 828 coded words read</p>
+  <h1>Peter H. Musty&rsquo;s diary, summer 1864</h1>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">A young Ohioan wrote his evenings with Hattie in a code of nine figures standing for nine letters; the key was recovered from the diary&rsquo;s own words and the 21 coded entries read as English.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-03">3 December 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#ajbeling">Andrew Beling</a> (solution, transcription) &middot; Also credited &middot; <a href="contributors.html#dopp">Jakob Dopp</a> (earlier solution) &middot; <a href="contributors.html#bourdeau">Daniel Bourdeau</a> (new cipher)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span class="long">ciphertext-only</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#diary">The diary</a><a href="#key">The code and its key</a><a href="#reading">The reading</a><a href="#transcription">The transcription</a><a href="#tests">How the key was tested</a><a href="#prior">Earlier work, and what it did to this result</a><a href="#open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; complete</span></p>
+<dl>
+<dt>The diary</dt><dd>Peter Henry &ldquo;Hank&rdquo; Musty of Greensburg, Stark County, Ohio, kept 21 coded entries between &ldquo;Sat. June 25th 1864&rdquo; and &ldquo;Sat. Sept. 16 1864&rdquo;. They are English, written in a private diary.</dd>
+<dt>Where</dt><dd>William L. Clements Library, University of Michigan, Peter H. Musty papers, 1859&ndash;1865 (M-4646.1), the second diary. Not online; the library supplied scans of 13 PDF pages. Catalogue 765.</dd>
+<dt>The cipher</dt><dd>The figures 1&ndash;9 stand for a e i o u l m n r. Every other letter is written as itself and word division is kept.</dd>
+<dt>How the key was found</dt><dd>Two AI readers transcribed the pages blind. The key was hill-climbed from the words both gave alike, against an English word list, and a key recovered from the June&ndash;July entries alone read those of August&ndash;September (held-out test, passed).</dd>
+<dt>What it says</dt><dd>A summer of rides, meetings and evenings spent courting Hattie: the Fourth of July at Massillon, an album given on her birthday, &ldquo;National Guards return from the war&rdquo;.</dd>
+<dt>Still open</dt><dd>Nine doubtful coded words, each a name, a single word or an hour. No person has checked the transcription, the key, the reading or the counts.</dd>
+<dt>Credit</dt><dd>Andrew Beling, with AI agents (Claude): scans ordered, transcription, key and reading (pull request #1200). The Clements Library blog of 2018 (Jakob Dopp) had published the system and seven values from two words of a letter of 1863; catalogue 765 (Daniel Bourdeau) listed the diary.</dd>
+</dl>
+</div>
+
+<h2 id="diary"><span class="num">01</span> The diary</h2>
+<p>The Clements Library holds the papers of Peter H. Musty (1859&ndash;1865). The finding aid says he wrote personal names and the daily entries of 2 July &ndash; 16 September 1864 in a numerical substitution code, and no decipherment is noted there. The scans the library supplied show 21 dated entries on eleven pages (PDF pages 2&ndash;12), and the first of them is a week earlier than the finding aid says: &ldquo;Sat. June 25th 1864&rdquo;, with the month clear on the image and the weekday right for that date. One more page, of 17&ndash;18 September, is plain; its figures are dates and times.</p>
+<p>The finding aid and the catalogue call him a musician of the 61st Ohio Infantry; that comes from them and was not checked here. The scans are not online and no image is kept in the repository, so the page shows the cipher as transcribed.</p>
+
+<h2 id="key"><span class="num">02</span> The code and its key</h2>
+<table>
+<tr><th>figure</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+<tr><th>letter</th><td>a</td><td>e</td><td>i</td><td>o</td><td>u</td><td>l</td><td>m</td><td>n</td><td>r</td></tr>
+</table>
+<p>The five vowels in order, then l m n r. A word such as <i>Frank</i> is F918k, and <i>Hattie</i> is H1tt32. Capitals are written as letters. The writer has three forms of s: plain, a 2-like form and an s with a tick above and a dot below, and none of them is a figure. Figures that are really numbers inside a coded entry are not marked: Hattie&rsquo;s age is written <i>an</i>, the code letters for 18, and clock times are kept as figures.</p>
+<p>The key was found with <code translate="no">scripts/solve.py</code>. It takes the 591 words that hold a figure and to which both blind readers gave the same first choice, and hill-climbs a letter for each figure 1&ndash;9 so as to maximise the number of decoded words found in an English word list (Webster&rsquo;s Second). All 40 random starts reach the same key, with 527 of the 591 words in the list. Giving any one figure its best other letter costs 22 to 149 words. The hill-climb was given no values.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<figure class="creveal" data-src="reveal/musty1864.json"></figure>
+<p>The reading follows the diary line by line and keeps the writer&rsquo;s spellings, with the intended word in square brackets (<i>hame</i> [home], <i>croweded</i> [crowded]). The entry for 4 July:</p>
+<blockquote><p>Up at an early hour little boys celebrating ike Francis &amp; i go to massillon Find the streets croweded [crowded] with boys firing cannons pistols&amp;c We find a number of old soldiers. there we have a good time with them Buy an album with itention [intention] of presenting it to Hattie return home at 0 [?] o&rsquo;clock.</p></blockquote>
+<p>Through the summer he rides and walks to Uniontown, Greentown, East Liberty, Manchester and Massillon; gives Hattie the album on her birthday (&ldquo;age an [18] years&rdquo;); goes to singing school, grove and woods meetings and a Sunday school celebration; notes &ldquo;Curly arrive from camp Chace [Chase]&rdquo;; on 28 August &ldquo;National Guards return from the war&rdquo;; on 3 September that Hattie is &ldquo;confined to the bed with fever&rdquo;; and a war meeting at Hunsberger&rsquo;s school house. Most entries end with the hour he got home. The identifications of East Liberty, Camp Chase and the &ldquo;Albrights&rdquo; were not checked.</p>
+<p>The full reading, the transcription and the decryption are in the Full texts below. An AI reviewer (Claude, for the project&rsquo;s review round of 3 December 2026) read the reading as English sentences and graded it A: coherent throughout, with the writer&rsquo;s spellings glossed.</p>
+
+<h2 id="transcription"><span class="num">04</span> The transcription</h2>
+<p>Two AI readers transcribed pages 2&ndash;12 blind: without the key and without each other&rsquo;s files. Aligned word by word, they give 913 tokens: 828 coded words, 56 plain words, 23 clock times and 6 number figures. Of the 828 coded words, 718 have the same first choice from both, 32 are compatible through a bracketed alternative, 71 differ and 7 were transcribed by one reader only (a word split).</p>
+<p>An orchestrating agent made a first settlement of the differences; a settling AI agent then looked at every doubtful word on enlarged crops of the scans, with the key in view, and corrected it. The settled form of each coded word rests on: the same first choice unchanged (657), a reader&rsquo;s alternative (58), the image (75), or context (38). 43 words with the same first choice from both readers were changed on the image. 21 of them are <i>Hattie</i>: the readers wrote H1lt32, but the writer&rsquo;s two stems are straight and unlooped, his t, and his l is looped. The others come mostly from his 2-like s read as the figure 2, his g and q read as 9, his capitals E, L and N read as 3, f and 3, and his unlooped t read as l.</p>
+
+<h2 id="tests"><span class="num">05</span> How the key was tested</h2>
+<p><b>Held-out test H1.</b> The same hill-climb was run on the entries of 25 June &ndash; 31 July only (pages 2&ndash;6, 271 agreed words); all 40 starts gave the same nine letters. The key and the test files were frozen, and the SHA-256 of their manifest was stamped by FreeTSA (RFC 3161) at 03:05:21 UTC on 3 December 2026, before the one measurement. On the entries of 6 August &ndash; 16 September (pages 7&ndash;12, 320 agreed words) 290 decode to a word in the list (0.906). The null is every other assignment of the nine frozen letters to the nine figures, 362,879 in all, scored exactly: the best of them reads 253 (0.791), the median 61 (0.191), and none reaches the key&rsquo;s score. The pass mark, fixed first, was at least 0.75 with no other assignment as high. Verdict: validated.</p>
+<p>Two limits are stated in the notes. The order of the protocol and the training run rests on the building agent&rsquo;s account only; the freeze before the measurement is what the timestamp shows. And the answer was already known, from the whole diary and in part from the blog, so the test shows that the same mechanical search on part of the diary gives a key that reads the rest; it is not a blind solution. The standard test script does not fit this cipher, because most letters are plain and only nine figures are substituted, so the null permutes the nine figure values alone.</p>
+<p><b>Statistical validation.</b> Over 3,447 signs against a modern English letter model (order 4), the reading scores &minus;2.184 per letter; random keys score &minus;7.210 on average (z 7.5), and keys annealed onto shuffled text at best &minus;4.251. Verdict: pass. Those random keys permute the plain letters as well, so this test is weaker evidence for the nine figure values than the held-out test.</p>
+
+<h2 id="prior"><span class="num">06</span> Earlier work, and what it did to this result</h2>
+<p>In 2018 Jakob Dopp wrote on the Clements Library blog about a Valentine&rsquo;s Day print in the Musty papers. The post says Musty used &ldquo;a simple substitution code in which numbers 1 through 9 corresponded to letters of the alphabet&rdquo; in his letters, and decodes two words of a letter of 1863, <i>719y 298sb59829</i> as Mary Ernsburger and <i>74th29</i> as mother. Those words fix 1 a, 2 e, 4 o, 5 u, 7 m, 8 n and 9 r; the key found here has the same seven values. The post does not show 3 or 6 and does not discuss the diary.</p>
+<p>Whether a reading existed before the attempt: the system, and seven of the nine values from letters, were published before; no decipherment of the diary was found. The profile records this as found <b>before the attempt</b> and <b>not used</b>. Catalogue 765 had already quoted the system and five values (1 = a, 2 = e, 4 = o, 7 = m, 9 = r), and the project&rsquo;s collision check read that catalogue row before the solve, so the system was not unknown beforehand. The hill-climb was given no values, and the blog post itself was first opened, in the Internet Archive copy, only after the key was found. The notes do not record whether the agent that ran the solve saw the five values in the catalogue row.</p>
+
+<h2 id="open"><span class="num">07</span> What remains open</h2>
+<ul>
+<li><b>Nine doubtful coded words</b>, each a name, a single word or an hour: <i>le19st</i> (Learst?), <i>t59d52&scedil;</i> (Purdue&rsquo;s?), <i>8y</i> (my, in lighter ink), <i>B26t3&scedil;</i> (Beltis?), <i>f928ch</i> (french, after &ldquo;Curly arrive from camp Chace on a&rdquo;), <i>1t</i> (at, or all), <i>S22p</i> (Seep, perhaps Sleep), <i>G19718&scedil;</i> (Garmans, first letter G or F) and <i>C162st</i> (Calest, perhaps Celeste). A wavy squiggle on page 12 (&ldquo;find. her in [&hellip;]&rdquo;) is unread, and two bold 0s, an <i>a</i> and an <i>al</i> before &ldquo;o&rsquo;clock&rdquo; are doubtful hours; these are not coded words and are not counted. A person reading the scans could settle each of them.</li>
+<li><b>Nothing here has been checked by a person.</b> 113 coded words rest on one AI agent&rsquo;s settlement with the key in view, and seven on one blind reader. Three heading dates do not match their weekday (21 Aug, 28 Aug and 16 Sept), and the page 10 heading, read &ldquo;13d&rdquo; by both blind readers, is taken as &ldquo;3d&rdquo; because the ordinal, the weekday and the next entry agree.</li>
+<li><b>Untried:</b> the first diary, in which the finding aid says personal names are coded, and Musty&rsquo;s letters. Neither was scanned for this work.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Musty&#x27;s diary, 25 June - 16 Sept 1864: the 21 coded entries</h3>
+<p>A young man at home in Stark County, Ohio, in the summer of 1864 records his courtship of Hattie: rides to Uniontown, East Liberty and Massillon, the Fourth of July at Massillon, an album given on her eighteenth birthday, singing school and woods meetings, Curly&#x27;s return from Camp Chase, the National Guards&#x27; return from the war (late August), Hattie&#x27;s fever and a war meeting (early September), and the hour he got home most nights.</p>
+<p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/musty1864/transcription_musty1864.tsv">transcription_musty1864.tsv</a></p>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/musty1864/decryption_musty1864.txt">decryption_musty1864.txt</a></p><pre translate="no">p2 l1: Grand fi shing excursion.
+p2 l2: Frank give me his horse
+p2 l3: and buggy. Take miss.
+p2 l4: learst &amp; miss. Hunsberger
+p2 l5: out and back from the
+p2 l6: la.ke. Take Hattie to
+p2 l7: her house, and then to
+p2 l8: town stoping at mr.
+p2 l9: turdues. Take engage-
+p2 l10: ments far some future
+p2 l11: eVening. She accept.
+p2 l12: The opp osite page shows
+p2 l13: of our next meeting.
+
+p3 l1: evening Bill Frank &amp; i
+p3 l2: take a walk north a
+p3 l3: short distance i give
+p3 l4: Hattie a call Have
+p3 l5: a pleasant time reach
+p3 l6: hame at 4 o^c lock in
+p3 l7: the morning This ny
+p3 l8: first night out since
+p3 l9: home
+p3 l10: Up at an early hour
+p3 l11: little boys celebrating
+p3 l12: ike Francis &amp; i go to
+p3 l13: massillon Find the streets
+p3 l14: croweded with boys
+p3 l15: firing cannons pistols&amp;c
+p3 l16: We find a number of
+p3 l17: old soldiers. there we
+p3 l18: have a good time with
+p3 l19: them Buy an album with itention
+p3 l20: of presenting it to Hattie return
+p3 l21: home at 0 o^clock.
+
+p4 l1: ike &amp; i take a ride to
+p4 l2: uniontown and return home
+p4 l3: via Greentown reach home
+p4 l4: at a o^c lock evening ike
+p4 l5: &amp; i take a walk northward
+p4 l6: i give Hattie a call get
+p4 l7: home at 0 o^clock on sunday
+p4 l8: morning
+p4 l9: Evening ike Frank &amp; i
+p4 l10: take a ride to East Liberty
+p4 l11: go to singing Return home
+p4 l12: at sundown I then go to
+p4 l13: Hattie Present her the
+p4 l14: album this being her
+p4 l15: birthday age an years
+p4 l16: Return home at al O^c
+p4 l17: Clint &amp; i go to Manchester.
+p4 l18: Clinton &amp; Fulton return
+p4 l19: home by way of Bachtels
+p4 l20: Home at sundown.
+
+p5 l1: Dull &amp; lonely in town
+p5 l2: today Evening Shutt &amp;
+p5 l3: i go to Grabils have a
+p5 l4: chat with the girls
+p5 l5: till dusk We then make
+p5 l6: our way further north
+p5 l7: ike meet Cetta on her
+p5 l8: way to meeting ike go
+p5 l9: back with her and i
+p5 l10: call at Hattie&#x27;s house
+p5 l11: Spend the evening very
+p5 l12: pleasant return home on
+p5 l13: sunday morning at 4,O&#x27;ck.
+p5 l14: at 4,O^c in afternoon
+p5 l15: ike &amp; i go to Hattie&#x27;s
+p5 l16: house to spend the evening
+p5 l17: He call on Cetta at dark
+p5 l18: i remain with Hattie till
+p5 l19: 3O^c in morning meet ike
+p5 l20: at the crossroad reach
+p5 l21: home at 4O^c
+
+p6 l1: very dull &amp; lonely in
+p6 l2: town today Afternoon
+p6 l3: Cetta &amp; Hattie meet me
+p6 l4: at 5O^c We go to mr Harters
+p6 l5: Evening go to meeting
+p6 l6: in manchester return to
+p6 l7: Harter&#x27;s at 10O^c
+p6 l8: Hatt &amp; i on portico till
+p6 l9: 12O^c re tire
+p6 l10: Not well today
+p6 l11: all gone to church but
+p6 l12: myself Try to play on
+p6 l13: melodeon Cetta &amp; Hatt
+p6 l14: return at noon
+p6 l15: at 5O^c in afternoon we
+p6 l16: return to Greensburgh
+p6 l17: Evening ike &amp; i make
+p6 l18: our usual trip north
+p6 l19: He meet me at Hattie&#x27;s
+p6 l20: house on sunday morn.
+p6 l21: at 3O^c then we return
+p6 l22: home.
+
+p7 l1: Day. very. warm. Showers
+p7 l2: in afternoon. Evening, Billy
+p7 l3: ike &amp; i take our usual
+p7 l4: walk northward. i go to
+p7 l5: see Hattie, find the girls
+p7 l6: all well. remain with
+p7 l7: Hatt till 2O^c &amp; return
+p7 l8: home in the morning.
+p7 l9: Grove meeting. in Mr.
+p7 l10: Beltis woods. ike &amp; i
+p7 l11: go down in forenoon &amp;
+p7 l12: in afternoon. and evening-
+p7 l13: Preaching over 9½O^c
+p7 l14: Boys see the girls home.
+p7 l15: i go home with Hattie.
+p7 l16: Have a good time on the
+p7 l17: road. i get home at
+p7 l18: about 1O^c in the
+p7 l19: morning.
+
+p8 l1: Go to uniontown in fore-
+p8 l2: noon. afternoon remain in town.
+p8 l3: Fall term of school come-
+p8 l4: nces. evening Mr. Shoe-
+p8 l5: maker &amp; i go down to the
+p8 l6: woods meeting. Have a
+p8 l7: lively time. Go home
+p8 l8: with Hattie and remain
+p8 l9: with her till, 1.O^c in
+p8 l10: morning. Almost fall
+p8 l11: asleep with my head
+p8 l12: resting on my pillow.
+p8 l13: Dull and lonely today.
+p8 l14: Curly arrive from camp
+p8 l15: Chace on a french.
+p8 l16: Eve. go to nee Hattie and
+p8 l17: have a very good time.
+p8 l18: return home via of
+p8 l19: the road at 3½OC
+p8 l20: on sunday morning.
+
+p9 l1: rainy day. ike &amp; i take
+p9 l2: a morning ride as far
+p9 l3: as Isaac Franks.
+p9 l4: Do nothing at day. Ev.
+p9 l5: Clint &amp; ike go to akron
+p9 l6: and i go with them
+p9 l7: as far as the crossroads
+p9 l8: then go to se Hattie.
+p9 l9: The night very rainy
+p9 l10: but I escape from
+p9 l11: geting wet. Did not have
+p9 l12: as good a time as i had
+p9 l13: expected. return home
+p9 l14: at 4O^c monday morning.
+p9 l15: Evening go to see Hattie. eat melon which
+p9 l16: was. presented to us by mrs. Jno Chisnell.
+p9 l17: National Guards return from the war.
+p9 l18: Hatt &amp; i have a good time. Have a
+p9 l19: fair understanding of things in
+p9 l20: general. Return home at 4O^c
+p9 l21: on sunday morning. Seep.
+
+p10 l1: albrights have woods
+p10 l2: meeting in. mr. Garmans woods.
+p10 l3: in the evening meeting in
+p10 l4: the church. ike &amp; i go up
+p10 l5: see Hattie home after
+p10 l6: church. remain with her
+p10 l7: about an hour. return home
+p10 l8: with letter.
+p10 l9: Sunday school cellebra-
+p10 l10: tion. rain nearly all day.
+p10 l11: Evening take aride up
+p10 l12: north with a. Weaver.
+p10 l13: Go to see Hattie. Ge caught-
+p10 l14: in the rain on the way.
+p10 l15: Find Hattie confined
+p10 l16: to the bed with fever.
+p10 l17: remain a few hours, with
+p10 l18: her. return home at.
+p10 l19: 9O^c. War meeting at
+p10 l20: Hunsbergers school
+p10 l21: house. rain. nearly
+p10 l22: all night.
+
+p11 l1: Evening go to see Hattie.
+p11 l2: Find her much reCovered.
+p11 l3: remain with her till
+p11 l4: 10.O^c after which i take
+p11 l5: my departure, with the
+p11 l6: pramiseto call again
+p11 l7: on saturday evening
+p11 l8: next.
+p11 l9: Evening ike and i take
+p11 l10: a walk northward. He
+p11 l11: return. I go to Hattie&#x27;s
+p11 l12: house. Find her quite
+p11 l13: well. Maggie &amp; Calest
+p11 l14: retire early. i remain
+p11 l15: with Hattie till 3O^c
+p11 l16: sunday marning. Have
+p11 l17: a very good time with
+p11 l18: her. Depart at 3O^c
+p11 l19: find it very dark
+p11 l20: traveling through
+p11 l21: the woods.
+
+p12 l1: Evening, go to see Hattie
+p12 l2: and find. her in mmm:
+p12 l3: Have a very good time.
+p12 l4: with her. Remain.
+p12 l5: with her till 3O^c
+p12 l6: in morning. Return
+p12 l7: home at 4O^c.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/musty1864/reading_musty1864.txt">reading_musty1864.txt</a></p><pre translate="no">Peter H. Musty, diary, coded entries 25 June - 16 Sept 1864 (William L. Clements Library, University of Michigan, Peter H. Musty papers, M-4646.1).
+Key: figures 1-9 = a e i o u l m n r; all other letters plain; s also written in a 2-like form and as &quot;ş&quot;. The writer&#x27;s spellings are kept, with the intended word in [ ]; [?] = doubtful; [...] = unread.
+Clock times as written (o&#x27;c = o&#x27;clock). Line by line as in the diary; headings expanded. Token by token: transcription_musty1864.tsv. Read by AI agents; no person has checked it.
+
+[Sat. June 25th 1864, p2]
+Grand fi shing [fishing] excursion.
+Frank give me his horse
+and buggy. Take miss.
+Learst [?] &amp; miss. Hunsberger
+out and back from the
+la.ke. Take Hattie to
+her house, and then to
+town stoping [stopping] at Mr.
+turdues [Purdue&#x27;s?] Take engage-
+ments far [for] some future
+eVening. She accept.
+The opp osite [opposite] page shows
+of our next meeting.
+
+[Sat. July 2d 1864, p3]
+evening Bill Frank &amp; i
+take a walk north a
+short distance i give
+Hattie a call Have
+a pleasant time reach
+hame [home] at 4 o&#x27;clock in
+the morning This my [?]
+first night out since
+home
+
+[Mon. July 4th 1864, p3]
+Up at an early hour
+little boys celebrating
+ike Francis &amp; i go to
+massillon Find the streets
+croweded [crowded] with boys
+firing cannons pistols&amp;c
+We find a number of
+old soldiers. there we
+have a good time with
+them Buy an album with itention [intention]
+of presenting it to Hattie return
+home at 0 [?] o&#x27;clock.
+
+[Sat. July 9th 1864, p4]
+ike &amp; i take a ride to
+uniontown and return home
+via Greentown reach home
+at a [1?] o&#x27;clock evening ike
+&amp; i take a walk northward
+i give Hattie a call get
+home at 0 [?] o&#x27;clock on sunday
+morning
+
+[Sunday July 10th 1864, p4]
+Evening ike Frank &amp; i
+take a ride to East Liberty
+go to singing Return home
+at sundown I then go to
+Hattie Present her the
+album this being her
+birthday age an [18] years
+Return home at al [?] o&#x27;c
+
+[Friday July 15 1864, p4]
+Clint &amp; i go to Manchester.
+Clinton &amp; Fulton return
+home by way of Bachtels
+Home at sundown.
+
+[Sat. July 16th 1864, p5]
+Dull &amp; lonely in town
+today Evening Shutt &amp;
+i go to Grabils have a
+chat with the girls
+till dusk We then make
+our way further north
+ike meet Cetta on her
+way to meeting ike go
+back with her and i
+call at Hattie&#x27;s house
+Spend the evening very
+pleasant return home on
+sunday morning at 4 o&#x27;ck.
+
+[Sat. July 23d 1864, p5]
+at 4 o&#x27;c in afternoon
+ike &amp; i go to Hattie&#x27;s
+house to spend the evening
+He call on Cetta at dark
+i remain with Hattie till
+3 o&#x27;c in morning meet ike
+at the crossroad reach
+home at 4 o&#x27;c
+
+[Sat. July 30 1864, p6]
+very dull &amp; lonely in
+town today Afternoon
+Cetta &amp; Hattie meet me
+at 5 o&#x27;c We go to mr Harters
+Evening go to meeting
+in manchester return to
+Harter&#x27;s at 10 o&#x27;c
+Hatt [Hattie] &amp; i on portico till
+12 o&#x27;c re tire [retire]
+
+[Sund. July 31st 1864, p6]
+Not well today
+all gone to church but
+myself Try to play on
+melodeon Cetta &amp; Hatt [Hattie]
+return at noon
+at 5 o&#x27;c in afternoon we
+return to Greensburgh
+Evening ike &amp; i make
+our usual trip north
+He meet me at Hattie&#x27;s
+house on sunday morn.
+at 3 o&#x27;c then we return
+home.
+
+[Sat. Aug. 6th 1864, p7]
+Day. very. warm. Showers
+in afternoon. Evening, Billy
+ike &amp; i take our usual
+walk northward. i go to
+see Hattie, find the girls
+all well. remain with
+Hatt [Hattie] till 2 o&#x27;c &amp; return
+home in the morning.
+
+[Sund. Aug. 7th 1864, p7]
+Grove meeting. in Mr.
+Beltis [?] woods. ike &amp; i
+go down in forenoon &amp;
+in afternoon. and evening-
+Preaching over 9½ o&#x27;c
+Boys see the girls home.
+i go home with Hattie.
+Have a good time on the
+road. i get home at
+about 1 o&#x27;c in the
+morning.
+
+[Tuesday Aug. 9th 1864, p8]
+Go to uniontown in fore-
+noon. afternoon remain in town.
+Fall term of school come-
+nces. [commences] evening Mr. Shoe-
+maker &amp; i go down to the
+woods meeting. Have a
+lively time. Go home
+with Hattie and remain
+with her till, 1. o&#x27;c in
+morning. Almost fall
+asleep with my head
+resting on my pillow.
+
+[Sat. Aug. 13 1864, p8]
+Dull and lonely today.
+Curly arrive from camp
+Chace [Chase] on a french [?]
+Eve. go to nee [see] Hattie and
+have a very good time.
+return home via of
+the road at 3½ o&#x27;c
+on sunday morning.
+
+[&quot;Satd.&quot; Aug. 21st 1864, p9; 21 Aug 1864 was a Sunday and the entry ends &quot;monday morning&quot;]
+rainy day. ike &amp; i take
+a morning ride as far
+as Isaac Franks.
+Do nothing at [all?] day. Ev.
+Clint &amp; ike go to akron
+and i go with them
+as far as the crossroads
+then go to se [see] Hattie.
+The night very rainy
+but I escape from
+geting [getting] wet. Did not have
+as good a time as i had
+expected. return home
+at 4 o&#x27;c monday morning.
+
+[Sat. Aug. 28 1864, p9; 28 Aug 1864 was a Sunday, so probably Sat. 27 Aug]
+Evening go to see Hattie. eat melon which
+was. presented to us by mrs. Jno [John] Chisnell.
+National Guards return from the war.
+Hatt [Hattie] &amp; i have a good time. Have a
+fair understanding of things in
+general. Return home at 4 o&#x27;c
+on sunday morning. Seep [?]
+
+[Sund. Aug. 28th 1864, p10]
+albrights have woods
+meeting in. Mr. Garmans [?] woods.
+in the evening meeting in
+the church. ike &amp; i go up
+see Hattie home after
+church. remain with her
+about an hour. return home
+with letter.
+
+[Sat. Sep. 3d 1864, p10; read &quot;13d&quot; by the readers]
+Sunday school cellebra-
+tion. [celebration] rain nearly all day.
+Evening take aride [a ride] up
+north with a. Weaver.
+Go to see Hattie. Ge [Get] caught-
+in the rain on the way.
+Find Hattie confined
+to the bed with fever.
+remain a few hours, with
+her. return home at.
+9 o&#x27;c. War meeting at
+Hunsbergers school
+house. rain. nearly
+all night.
+
+[Wedne[sday] Sept. 7 1864, p11]
+Evening go to see Hattie.
+Find her much reCovered.
+remain with her till
+10. o&#x27;c after which i take
+my departure, with the
+pramiseto [promise to] call again
+on saturday evening
+next.
+
+[Sat. Sept. 10 1864, p11]
+Evening ike and i take
+a walk northward. He
+return. I go to Hattie&#x27;s
+house. Find her quite
+well. Maggie &amp; Calest [?]
+retire early. i remain
+with Hattie till 3 o&#x27;c
+sunday marning. [morning] Have
+a very good time with
+her. Depart at 3 o&#x27;c
+find it very dark
+traveling through
+the woods.
+
+[Sat. Sept. 16 1864, p12; 16 Sept 1864 was a Friday]
+Evening, go to see Hattie
+and find. her in [...]
+Have a very good time.
+with her. Remain.
+with her till 3 o&#x27;c
+in morning. Return
+home at 4 o&#x27;c.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/musty1864/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/musty1864.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">08</span> Sources</h2>
+<ul>
+<li>William L. Clements Library, University of Michigan, Peter H. Musty papers, 1859&ndash;1865 (M-4646.1); <a href="https://findingaids.lib.umich.edu/catalog/umich-wcl-M-4646.1mus">finding aid</a>. The scans of the second diary were supplied by the library and are not reproduced.</li>
+<li>Jakob Dopp, &ldquo;Civil War-Era Valentine&rsquo;s Day Print in the Peter H. Musty Papers&rdquo;, Clements Library blog, 14 February 2018 (<a href="https://clements.umich.edu/civil-war-era-valentines-day-print-in-the-peter-h-musty-papers/">clements.umich.edu</a>), read in the Internet Archive copy of 16 September 2024.</li>
+<li>Contributor&rsquo;s pull request <a href="https://github.com/dbourdeau/cyphersolver/pull/1200">#1200</a> (Andrew Beling, with AI agents).</li>
+</ul>
+<p class="muted">Transcription, key, reading, scripts and the held-out test: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/musty1864">targets/musty1864/</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Andrew Beling, “Peter H. Musty’s diary, summer 1864”, Cyphersolver, posted 3 December 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/musty1864.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Peter H. Musty’s diary, summer 1864”, Cyphersolver, posted 3 December 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/musty1864.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-musty1864,
+  author = {Andrew Beling},
+  title = {Peter H. Musty’s diary, summer 1864},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 3 December 2026, updated 6 December 2026, repository commit e9c4eb1cba},
+  url = {https://cyphersolver.com/musty1864.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Scans supplied by the William L. Clements Library, University of Michigan (not reproduced)</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="johnston1863.html" rel="prev">&larr; Johnston to Seddon 1863 1863</a><a href="maury1864.html" rel="next">Maury to Beauregard 1864 1864 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+musty1864&amp;page=https%3A%2F%2Fcyphersolver.com%2Fmusty1864.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
+</body>
+</html>

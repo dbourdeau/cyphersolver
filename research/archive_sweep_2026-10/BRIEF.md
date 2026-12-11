@@ -51,7 +51,7 @@ In your folder `research/<your_folder>/`:
   "place": "place of writing or \"unknown\"",
   "language": "plaintext language or \"unknown\"",
   "region": "one of: England, France, Italy, Spain, Portugal, Low Countries, Central Europe, Germany, Scandinavia, Poland-Lithuania, Papacy, Americas, Other",
-  "period": "one of: 15th century, 1497-1559, 1560-1589, 1589-1598, 1598-1610, 1611-1650, 1651-1700, 1701-1800, 1801-1900, 1901-1950, unknown",
+  "period": "one of: 15th century, 1497-1559, 1560-1589, 1589-1598, 1598-1610, 1611-1650, 1651-1700, 1701-1800, 1801-1900, 1901-1950, 1951-2000, unknown",
   "shelfmark": "archive, fonds, item (as the archive cites it)",
   "folio_note": "folios / scan numbers / how much cipher, if known",
   "cls": "A | B | C",                // A siblings with decipherment in same volume; B partial key or known family in print; C no key, no sibling

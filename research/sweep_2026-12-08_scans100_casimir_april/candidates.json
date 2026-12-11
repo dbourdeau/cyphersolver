@@ -1,0 +1,74 @@
+[
+  {
+    "year": 1632,
+    "correspondents": "Johan Casimir, Count Palatine of Pfalz-Zweibrücken → Gustav II Adolf of Sweden",
+    "place": "Stockholm",
+    "language": "French",
+    "region": "Scandinavia",
+    "period": "1611-1650",
+    "shelfmark": "Swedish National Archives, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/~/27, R0002222, fol. 176r, frames 178 right–179 left",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "source": "Swedish National Archives, Skrivelser till Gustav II Adolf, volume 27",
+    "date": "18 April 1632",
+    "title": "Johan Casimir to Gustav II Adolf, cipher passage in the Stockholm dispatch of 18 April 1632",
+    "folio_note": "Right of frame 178 (folio 176r) is headed Doublet and carries the cipher. The letter ends with date and signature on frame 179 left. Frame 178 left closes a separate French letter of 14 April. The slip on 179 right, separately dated 18 April, is a clear postscript about men awaiting transport at Gothenburg.",
+    "status": "Approximately eight lines of dotted number groups in a French fair copy with no interlinear decipherment. The two plain words pour in a single cipher line are part of the writing. No exact reading or clear counterpart was located.",
+    "why": "The Count Palatine reports receiving the king’s letter dated 7 March at Aschaffenburg before inserting a lengthy cipher paragraph. He resumes in French to discuss remitting funds.",
+    "score_note": "Legible cipher passage with French context on both ends. Nearby 5 March witnesses might furnish a related key, if they use the same system.",
+    "verify": "Transcribe frame 178 right and compare the dot-separated values with other Casimir–Gustav II Adolf dispatches. Search for the original dispatch corresponding to this copy.",
+    "links": [
+      {
+        "label": "Swedish National Archives viewer, folio 176r",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0002222_00178"
+      },
+      {
+        "label": "Cipher passage on right",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00178/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Signed and dated closing on left",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00179/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Related 5 March letter in a bare cipher",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00163/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Published 1629 Casimir–Camerarius cipher for comparison",
+        "href": "https://cyphersolver.com/casimir1629.html"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0002222_00178/full/1800,/0/default.jpg",
+        "extent": "Cipher and signed closing visually verified at 1500 px. Adjacent frames 175–182 checked to distinguish the 14 and 18 April letters and the clear 18 April postscript.",
+        "cipher": "The cipher follows Cependant and opens 985·50·42·22·30·73·69·61·36·90·50. About eight long lines intersperse two- to four-digit dotted groups with a couple of plain words. French resumes immediately below."
+      },
+      "prior_art": {
+        "decode": "No exact match in the indexed DECODE or Casimir searches by date, sender and archive identifier.",
+        "tomokiyo": "Exact-date searches including the Bourdeau index and Cryptiana yielded no located reading. The 1629 Casimir–Camerarius target is distinct.",
+        "lasry": "No Lasry or HistoCrypt reading identified for this dated item.",
+        "edition": "Exact date queries in English, Swedish and French yielded no matching text. The same-volume slip dated 18 April is a short, distinct postscript.",
+        "literature": "Archive manuscript gives date, signature and heading Doublet. A clear counterpart was not located."
+      },
+      "key_check": "The known 1629 Casimir–Camerarius cipher is a letter substitution with no table entries for distinctive high groups 985 and 1209. Its assignments for the opening produce dinhyrx(u/v)d, whether or not group 90 is treated as null. Other same-volume letters supply potential material for reconstructing a 1632 key.",
+      "duplicates": "Separate from the plain 14 April letter on frame 178 left and the brief 18 April postscript on 179 right. No exact entry surfaced in the current worktree. The original corresponding to the manuscript heading Doublet was not located and would count together with this copy.",
+      "searches": [
+        {
+          "query": "18 April or avril 1632 + Johan Kasimir or Jean Casimir + Gustav or Gustave Adolf + chiffre or chiffer and R0002222_00178",
+          "result": "No matching reading or duplicate. Archive folios supply exact date and cipher evidence."
+        }
+      ]
+    }
+  }
+]

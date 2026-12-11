@@ -25,8 +25,8 @@
       },
       "length": {
         "tokens": 181,
-        "distinct": "unknown",
-        "unit": "letters",
+        "distinct": 109,
+        "unit": "code groups",
         "measured": true,
         "file": "karakhan_ct.txt"
       },
@@ -34,7 +34,7 @@
         "by": "llm from images",
         "source": "NARA M316 frame, RG 64 digital copy",
         "image_quality": "good",
-        "notes": "Start lost to interference per the typist."
+        "notes": "Start lost to interference per the typist ('Few groups missing owing to interference'). Two groups have one unread digit (58?9, 6?75); 7548 has an overstruck second digit; a stray 'B' between two pairs of groups is not transcribed (NOTES, Transcription doubts)."
       }
     }
   ],
@@ -44,7 +44,7 @@
     ],
     "summary": "A 4-figure table: first pair nearly always a digit 4-7 and an odd digit, second pair two adjacent digits; phrases repeat, so no additive. Values unknown.",
     "symbol_kind": "digits",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 109,
     "diacritics": {
       "used": false
     },
@@ -82,9 +82,9 @@
     "models": [
       "claude-opus-5-5"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-11-02",
-    "last_date": "2026-11-02"
+    "last_date": "2026-12-07"
   },
   "solution": [
     {
@@ -102,11 +102,35 @@
         "simulated annealing",
         "language-model scoring"
       ]
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "statistics",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Mutual information between neighbouring pairs against shuffles (kopp1921/mi.py): strong inside a group, none from one group's second pair to the next group's first pair (z 0.0).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "statistics",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Searched the OCR of M316 rolls 40-48 for other messages of the same shape (kopp1921/family.py).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "transcription",
+      "what": "Re-checked the frame for the write-up: 181 groups confirmed against the image; doubtful signs listed in NOTES.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "method": "not solved",
-    "method_basis": "No group value recovered.",
+    "method_basis": "No group value recovered: two-table anneals against Russian scored like shuffled controls, and no other message of the same table was found.",
     "contribution": [
       "transcription"
     ],
@@ -114,6 +138,18 @@
     "fraction_read": 0,
     "key": "none",
     "verification": [],
-    "notes": "No other message in the OCR scan has this shape."
+    "notes": "No other message in the OCR scan has this shape.",
+    "gaps": [
+      {
+        "item": "All 181 groups: no group value known",
+        "blocker": "no-key-material",
+        "detail": "no code book, crib, decipherment or second message in the same table found"
+      },
+      {
+        "item": "HW 12 (GC&CS decrypts, 1921) and RG 457 6707N (War Department copies)",
+        "blocker": "needs-physical-access",
+        "detail": "not online; whether this message was read in 1921 is unchecked"
+      }
+    ]
   }
 }

@@ -1,0 +1,64 @@
+# Key A (Du Maurier -> Puysieulx / the King, 23-29 Sept 1615), v5 transcription, trained on the glossed training pages (views 409-425).
+# NOT FROZEN, NOT VALIDATED as a whole (cross-validation 0.845 corrected, threshold 0.88 not met; see NOTES.md).
+# Columns: label, value (letters or syllable/word), status, attestations (value count / all aligned occurrences), top readings seen in the alignment
+# status: sure = >=10 attestations and >=0.70 share; probable = weaker. "~x" = x with a mark above (bar); "~NN" = number with a bar. Labels = signs/ALPHABET-V5.md
+2bar	p	probable	6/6	p:6
+T	n	probable	9/14	n:9 r:2 s:2 m:1
+bbar	t	sure	96/129	t:96 c:5 e:5 l:5 d:4
+ct	l	probable	44/66	l:44 t:11 e:4 o:1 q:1
+delta	e	probable	52/79	e:52 x:6 t:6 i:4 l:3
+eightslash	u	sure	91/125	u:91 i:8 n:6 m:5 a:3
+f	e	sure	144/173	e:144 i:12 o:6 s:4 z:2
+g	e	probable	28/44	e:28 l:9 o:3 c:2 d:2
+h	i	probable	12/20	i:12 n:3 e:2 z:1 u:1
+inf	s	sure	24/30	s:24 i:2 t:2 c:1 p:1
+n	n	probable	8/13	n:8 h:2 t:1 s:1 r:1
+odot	s	sure	117/133	s:117 l:4 e:3 m:2 t:1
+pi	u	sure	24/27	u:24 o:2 m:1
+qbar	o	sure	20/25	o:20 q:2 s:1 c:1 f:1
+rho	n	probable	82/130	n:82 a:18 i:9 m:7 b:5
+sigma	o	sure	82/93	o:82 e:3 l:2 d:2 s:2
+tau	i	sure	94/129	i:94 e:9 u:6 d:5 m:4
+x	a	sure	38/50	a:38 t:4 r:2 b:2 p:2
+y	a	sure	77/91	a:77 r:4 h:4 i:3 l:2
+~a	r	sure	59/69	r:59 i:5 a:2 e:2 s:1
+~q	s	probable	10/16	s:10 t:3 u:1 e:1 r:1
+1	f	probable	3/4	f:3 ce:1
+100	se	sure	21/30	se:21 s:4 de:2 per:1 x:1
+16	la	sure	38/43	la:38 a:1 ta:1 uan:1 que:1
+17	le	sure	48/61	le:48 la:6 e:3 fr:1 rouu:1
+19	eur	probable	7/10	eur:7 ce:1 di:1 ni:1
+26	marquis	probable	3/3	marquis:3
+27	ce	sure	24/26	ce:24 ca:1 com:1
+28	cel	probable	3/4	cel:3 msterd:1
+3	a	probable	6/7	a:6 cel:1
+32	mais	probable	4/4	mais:4
+33	con	probable	5/7	con:5 mo:1 oi:1
+34	ent	probable	6/9	ent:6 s:2 re:1
+37	mbassa	probable	2/2	mbassa:2
+4	p	sure	25/31	p:25 os:1 bi:1 uti:1 ict:1
+42	da	probable	2/2	da:2
+44	de	sure	26/37	de:26 du:3 e:2 co:2 en:1
+51	tion	probable	4/6	tion:4 son:1 ui:1
+62	ces	probable	2/3	ces:2 seur:1
+68	plu	probable	2/4	plu:2 pl:2
+70	our	probable	4/8	our:4 po:1 e:1 pou:1 de:1
+72	par	sure	16/18	par:16 dans:1 zela:1
+73	pro	probable	5/10	pro:5 an:1 par:1 pte:1 que:1
+75	que	probable	10/17	que:10 qui:3 eur:2 in:1 de:1
+77	anglo	probable	3/3	anglo:3
+79	qui	sure	11/13	qui:11 e:1 aduer:1
+81	ra	sure	20/25	ra:20 fam:2 bea:1 in:1 le:1
+82	re	sure	61/73	re:61 ra:2 en:1 ec:1 ag:1
+88	aue	probable	3/6	aue:3 tre:1 mme:1 ans:1
+95	san	probable	3/3	san:3
+99	si	sure	16/17	si:16 so:1
+~27	ce	sure	19/24	ce:19 l:2 de:1 bel:1 emb:1
+~39	on	probable	2/2	on:2
+~42	da	probable	3/3	da:3
+~44	de	sure	60/63	de:60 bo:1 po:1 se:1
+~45	du	probable	9/9	du:9
+~53	est	probable	5/5	est:5
+~54	en	probable	12/22	en:12 si:2 pe:1 des:1 ont:1
+~8	ien	probable	2/3	ien:2 ui:1
+~96	eur	probable	2/2	eur:2

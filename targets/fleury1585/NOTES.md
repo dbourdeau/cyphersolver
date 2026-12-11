@@ -1,6 +1,6 @@
 # Henri Clausse de Fleury, French ambassador to the Swiss, 1584-85: the undeciphered ciphers of BnF fr. 16026 and the deciphered sibling Colbert 427 f. 325
 
-Status: in progress (key rebuild from the f. 325 sibling; fr. 16026 not digitised).
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (key rebuild from the f. 325 sibling; fr. 16026 not digitised).
 
 Catalogue no. 364. Reported by Michael Brackx (@brackxm, issue #82, 22 Oct 2026), with Claude Code (Claude Opus 5.5).
 Nothing here is read yet.

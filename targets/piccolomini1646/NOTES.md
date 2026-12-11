@@ -1,13 +1,18 @@
 # Catalogue 2358: two Italian cipher letters to Ottavio Piccolomini, c. 1646 (SOA Zámrsk, RA Piccolomini, inv. 24874, 24876)
 
+A [second reading from the photographs](second-reading/README.md) gives new sign copies and a historical identification. The counts below refer to the November edition.
+
 WAINUT, 6 Nov 2026. Work done with AI language-model agents viewing the photographs; checked by script as described
 below. No human palaeographer has checked the text. An independent AI language-model agent checked the work
 (`VERIFY.md`); the fixes made after that check are listed in "Changes after the independent check". A later reading
 review lowered both letters to "decoded, not read" (see "Reading review").
 
-Status: not read; both letters decoded, not read (6 Nov 2026 reading review). **24874 and 24876 decode with Vlnas's
-key, but most of their sentences have holes**, so neither counts as read or read in part. The photographs are too
-coarse for a full sign copy. 24873 (with 24873_1, 24873_2) is the key source and a control, not claimed.
+Status: read in part (maintainer review of PR #1698, 10 Dec 2026). minimumnz's second reading (OpenAI Codex, December 2026;
+`second-reading/`) gives a new sign copy of both letters and readings that build sentences: 24874 92 of 111 words sure,
+24876 38 of 48 (0.818 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
+are blocked by the resolution of the only images (Vlnas's photographs of a microfilm screen). The November edition below,
+with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
+the key source and a control, not claimed.
 
 ## Result in one paragraph
 
@@ -20,7 +25,8 @@ translation. **24874: 76 of 116 words (65.5%) decoded verbatim from the signs. 2
 word counts of the decode, not a read share: the words do not yet build sentences (24874: 2 of 6 cipher sentences
 read; 24876: 1 of 3), so both letters are decoded, not read. Counted strictly, with no s/i or g/q/u/v class choice
 (see System), 33 of 116 (28.4%) and 14 of 50 (28.0%). Marked repairs are counted apart (6 and 4 words). The writer
-is not identified.
+is not identified. (Superseded by the second reading of Dec 2026: see the Status line and "Second reading"; the writer is
+probably Camillo Boccamaggiore.)
 
 ## Documents and images
 
@@ -141,6 +147,8 @@ in late 1646 (Ulm, March 1647); again this is context, not a statement of the le
 
 ## Writer
 
+Superseded by the second reading (NOTES 'Second reading', Dec 2026): probably Camillo Boccamaggiore, from the signatures of 24873_2 and 24880. The November text follows.
+
 Not identified. 24874 and 24876 are in different hands (24876 upright, with plain vowel letters as nulls), using the
 same key. 24873_1 (same hand and cipher style as 24874) also mentions Don Michele di Salamanca, so 24873 and 24874 are
 likely one writer; 24873_2 ends with a flourished subscription that is not legible on this photograph. Nothing in the
@@ -204,24 +212,53 @@ grade is recorded, since a "decoded, not read" entry needs none.
 - Open: 24874 L01-L03 and L14-L20, 24876 block A, ideally from a clean scan; that may raise either letter to "read in
   part".
 
+## Second reading (minimumnz, December 2026; maintainer review 10 Dec 2026)
+
+From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-reading/README.md`, `24874.md`, `24876.md`
+(Italian, English, open readings), `frame-24874.tsv` and `passages.tsv` (sign copies with marked repairs), `lettura-*.txt`
+(continuous Italian), `check.py` and `check_frame.py` (replay with `key_frozen.tsv`).
+
+- 24874 (20 cipher lines): the writer expects Piccolomini to have received *la mia delli tredeci*; the archduke took comfort
+  from Piccolomini's offer to report on the Low Countries (*Paesi Bassi*), their military and civil government, and wants a
+  full report. The clear ending announces Don Michele di Salamanca. 94 of 110 cipher words follow the new copy under the key's
+  ordinary homograph choices, 16 need a marked repair.
+- 24876 (two blocks): only orders to fight come from Bavaria, with letters of complaint; the reply follows need and duty;
+  people say the duke of Bavaria wants peace by every means. 37 of 47 words follow the copy, 10 need a repair.
+- Writer: the signature on 24873_2 and on 24880_2 (catalogued) reads Camillo Boccamaggiore. Toegel et al., *Der Kampf um den
+  besten Frieden* (1981), no. 920 (Lamerdingen, 13 Nov 1646) and no. 923 (Schrobenhausen, 25 Nov 1646) summarise in German
+  the neighbouring letter and the contents of 24876; the contributor states that both subjects were recovered from the
+  photograph before the summaries were consulted. These summaries are prior evidence of the substance (contamination
+  question); no earlier Italian text of 24874 or 24876 was found.
+- Review: `check.py` (15 spans) and `check_frame.py` (633 signs, 110 words, 16 repairs; output identical to
+  `decryption-24874.txt`) replayed. Four repaired words of 24876 (*tuttavia*, *in*, *particolare*, *il*) had no bracket in
+  `lettura-24876.txt`; marked. Both readings read as Italian sentences against the translations (an AI agent for the
+  maintainers, not a person): coherent, holes scattered, grade B. The photographs were not seen in review (theses.cz is
+  refused by this session's proxy); the reading reviews in the profile are by the contributor's model readers.
+- The homograph choices (s/5, g/q/9) are counted as sure, as in the November edition; counted strictly, 46 of 110 words of
+  24874 carry neither a repair nor a class sign.
+
 ## Remaining gaps
 
-- 27 + 12 holes, mostly in 24874 L01-L03 and in words where several signs are doubtful at this resolution. A clean
-  scan (SOA Zámrsk) would likely raise both letters much further. (illegible on the photographs)
-- About 15 of 357 compared signs are unresolved at this resolution (VERIFY.md section 2), among them 24874 L08
-  `61St4G...`, L19 `Snc7n??S1r1`, 24876 L04 `Sl?S72G3`; all in holes. (illegible on the photographs)
-- The s/5 and g/q/9 homographs: most read words depend on a class choice by sense. (property of the system)
-- The clear passages are given as draft readings only. (not attempted in full)
-- The writer and the date of each letter. (not attempted beyond the context above)
-- The two letters may later be split into separate target folders (different hands).
+- 24874: 19 bracketed words (16 marked repairs, io/so on L13, la on L07) - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
+- 24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi) - blocker: illegible; same photographs; V. E. is a conjectural clear abbreviation outside the count
+- s/5 and g/q/9 homographs decided by sense - blocker: illegible; the two forms are not separable at this resolution
+- clear passages around the cipher, given as draft readings (outside the count) - blocker: illegible; same photographs
 
 ## Escalation
 
-- [x] siblings: Vlnas's key for 24873 (same microfilm run, same system) applied to both letters
-- [x] print: Vlnas 2017 read for the key and for what it prints; web search for an edition
-- [ ] clear-pages: the clear passages are read only in draft
-- [ ] retry: a clean scan from SOA Zámrsk (not ordered) for the holes, the unresolved signs and the signature of
-  24873_2
+- [x] siblings: Vlnas's key for 24873 applied; 24873_2 and 24880_2 signatures compared (Boccamaggiore)
+- [x] clear-pages: the clear passages of both letters read in draft (second-reading/24874.md, 24876.md); none is a decipherment
+- [x] known-keys: Vlnas 2017, ch. 4.2, table 3, unchanged
+- [x] print: Vlnas 2017; Toegel et al. 1981, nos. 920 and 923 (German summaries); Lefèvre 1934 on Salamanca; no Italian edition
+- [n/a] key-rebuild: the key is printed by Vlnas and fits; no cell was changed
+- [x] retry: second reading of every line from the photographs by separate model readers (minimumnz, Dec 2026), repairs marked
+
+## Transcription doubts
+
+- titulature and blotted letters, 24874 L03-L06 - read: [Alteza?] [Serenissima?], [la?], [che?], [essibisce?]; checked: image, decode, transcription (two separate model copies); the photograph does not settle them, kept as holes
+- t/6 and f/p look-alikes, 24874 L08-L11 - read: [militia?], [politico?], [perfeta?]; checked: image, decode; kept as holes
+- io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
+- 24876 repairs, L01-L08 - read: the ten bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
 
 ## Files
 

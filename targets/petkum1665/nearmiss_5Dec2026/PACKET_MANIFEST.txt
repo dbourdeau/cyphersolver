@@ -1,0 +1,31 @@
+PACKET MANIFEST: paulmyer_bare (built 5 Dec 2026 UTC)
+Item: Jean de Paulmyer (Paris) to Hannibal Sehested, 1664-65: the seven bare (unglossed) cipher passages listed in upstream
+targets/petkum1665 NOTES "Remaining gaps" (18 Apr, 23 May, 26 Jun 1664, leaf 150 right, three of 1665).
+Archive: Rigsarkivet Copenhagen, TKUA Frankrig, Gesandtskabsrelationer: Hannibal Sehested og Jean de Paulmyer 1662-65, unit 261294
+(epid 19852643); image id = 48879349 + image number; https://api.rigsarkivet.dk/ao/v1/images/<id>.
+
+Images 01-07 and 09-11 are hardlinks of the full-resolution crops made on 16 Nov 2026 for the earlier blind16 pass
+(/home/claude/siblings/petkum1665/<letter>/blind_packet/; fetch and crop log in each FETCH_LOG.txt): L/R = left/right 53% of the
+4531 x 3436 film frame, F = whole frame, JPEG q92, no scaling. Image 08 is new: one plain GET of image 191 on 5 Dec 2026 (HTTP 200,
+md5 d84f16fb25a3bc8111cc9b1d0fbfec8e, identical to the 16 Nov fetch), given whole because the 16 Nov right-half crop cut off the
+left part of the letter page (10 tokens were missing from the 14 Apr 1665 transcription; upstream review, PR body "Corrections after review").
+
+packet file      sha256                                                            covers
+01_144R.jpg  a6ba1b0d83377a4689554e7774c225fc3231339c6dee14e7da401933b424cb11  image 144 right page (id 48879493): letter of 18 Apr 1664
+02_150R.jpg  e5d2e25190d691de134adfa2c11f035b0202b8fb465c46dc9f703c6df86bc56c  image 150 right page (id 48879499): leaf 150 right (1664)
+03_154L.jpg  4d26e2231555f56908f15223d462db681f367f1a1932aa575d8bbeaf489b6ba8  image 154 left page (id 48879503): letter of 23 May 1664
+04_162L.jpg  d94acc85620a50647998ccf72e7c790644e7a710a56e2be7284f7e0643e970e2  image 162 left page (id 48879511): letter of 26 Jun 1664, p.1
+05_162R.jpg  cf97aa79535700574199ecc60db303c09da40325b3fdbf485fa134dd1ad35887  image 162 right page: letter of 26 Jun 1664, p.2
+06_189R.jpg  4be68fd31d4775eba7892233210743c5612c282fb46d0bb480e83426de8217d4  image 189 right page (id 48879538): letter of 31 Mar 1665, p.1
+07_190L.jpg  a0892e1f5a8e2ed901655998b694aeac83d97aab502ecc24b69b7d9d05101d98  image 190 left page (id 48879539): letter of 31 Mar 1665, p.2
+08_191.jpg   5213f171b902002a4c32c1b627e13639494689af453d1aa126d92bcbccc09a77  image 191 whole frame (id 48879540): letter of 14 Apr 1665, p.1
+09_192L.jpg  38957f4da741581c27155313855263afb9e8f33a7fc64eda02345c636beb216d  image 192 left page (id 48879541): letter of 14 Apr 1665, p.2
+10_192R.jpg  30afc9618f01c5bfcdd3272064d37ab8de8fc2eac3b01de0faca82121750cd34  image 192 right page: letter of 14 Apr 1665, p.3
+11_195.jpg   2433cda7a758e108e98fb4a60dc7105ca44f34493cbc1fe4e0d53c636586f257  image 195 whole frame (id 48879544): letter of 15 Sep 1665
+README.txt      a5ecd33a6983ab366bc9eed75c8551d42982ded3c26dc635c7c9c1fabc5026df  blind reader card, verbatim
+SIGN_CHART.txt  424c582437e279210b3575d71d30a3e518fa0671209055cd76e936a91fbabe26  22 drawn-sign labels S01-S22, form descriptions only (no values); needed by card rule 1
+TEMPLATE.txt    966cf6007d7d24a53ecf127dffc601b4cd76df8797990c60d84b103d0e11c0b2  page markers, line rule (clear-only lines may be "[clear line]")
+
+Glosses: these are the bare passages; no interlinear or marginal decipherment was seen on any of the 11 images (checked by eye on a
+contact sheet). Nothing cropped out for gloss. The clear French around the cipher runs is the letter's own text, not a decipherment.
+Note: L/R crops are 53% of the frame, so each shows a strip of the facing page at the cut edge; TEMPLATE tells readers to ignore it.

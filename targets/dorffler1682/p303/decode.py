@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Deterministic decoder for Simon Dörffler's 6 December 1682 despatch (R0003594_00303, right-hand page).
+
+Uses key.tsv (transcribed from Riksarkivet Chifferklaver vol. 3, III:20 by Mike German,
+Steps Ventures, CC BY 4.0). Nulls: 1-13, 155, >=349.
+"""
+import pathlib
+import re
+
+HERE = pathlib.Path(__file__).resolve().parent
+
+
+def load_key(path: pathlib.Path) -> dict[str, str]:
+    key: dict[str, str] = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#") or line.startswith("code\t"):
+            continue
+        parts = line.split("\t")
+        key[parts[0].strip()] = parts[1].strip()
+    return key
+
+
+def decode_token(tok: str, key: dict[str, str]) -> str:
+    if tok in key:
+        return key[tok]
+    n = int(tok)
+    if 1 <= n <= 13 or n == 155 or n >= 349:
+        return ""
+    return f"[?{tok}]"
+
+
+def decode_line(body: str, key: dict[str, str]) -> str:
+    out: list[str] = []
+    for part in re.split(r"(\{[^}]+\})", body):
+        if not part.strip():
+            continue
+        if part.startswith("{") and part.endswith("}"):
+            out.append(f" {part} ")
+        else:
+            toks = [t for t in re.split(r"[.\s]+", part.strip()) if t]
+            out.append("".join(decode_token(t, key) for t in toks))
+    return "".join(out).strip()
+
+
+def main() -> None:
+    key = load_key(HERE / "key.tsv")
+    out_lines = [
+        "# Raw mechanical decryption of transcription_1682-12-06.txt via key.tsv",
+        "# Clear-German/Latin bridges appear in {braces}.",
+        "",
+    ]
+    for raw in (HERE / "transcription_1682-12-06.txt").read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        lid, body = [x.strip() for x in raw.split("|", 1)]
+        dec = decode_line(body, key)
+        out_lines.append(f"{lid:4s} | {dec}")
+    (HERE / "decryption_1682-12-06.txt").write_text("\n".join(out_lines) + "\n", encoding="utf-8")
+    print("\n".join(out_lines))
+
+
+if __name__ == "__main__":
+    main()

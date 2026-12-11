@@ -231,6 +231,50 @@
     "key-structure hypothesis"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "sibling key",
+   "what": "Contributor's System 2 table (issue #1311, Zenodo 10.5281/zenodo.24869545, 103 values, claimed as the main Bonde grid shifted by +10 for 9-28 and +9 for 29-159) applied by our own code to his transcription of 114L (603 numbers) and to this folder's pass-3 transcription: the two transcriptions agree on 587 of 604 numbers (0.972); the stream reads as Swedish sentences from `är tillsagt thetta hafve iag väll bort ej öfverlöpa` to the signature and `novembris`, with holes in L01-L07. Same table on 113R L01-L18 (pass 4): reads `hercantzli.. dethafveratt`, `på thet flitvänligaste`, `i stockholm`, `affection`, `subs idier`, `tusen`.",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "what": "114L stream cut into 128 words by an AI agent: 70 sure (54.7%), 41 probable, 17 holes; sure words only count toward read, so 114L is read in part (under 95%). Contributor's own held-out tests (his figures, not re-run): 112R pencil gloss 54 of 54 letters, gloss tail L25-L32 SM 0.925, bare L01-L24 sv17 4.569 bpc against 6.79 for 20 nulls (z +19.3).",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Cross-check of the draft key (key/key.tsv, from the period gloss) against the contributor's System 2 table, number by number, by Brice Dudout (issue #1311, 7 Dec 2026): 101 shared numbers, 83 same letter (w=v, a/o vowels folded); differences are doubled consonants 216/224/246 (System 2 better), the special vowels 161-169, and 30, 36, 54, 56, 104, 105, 212, 220. Recomputed here from the two files: 84 of 101 under our folding (168 o vs a-umlaut is the one cell that moves). A fit between two keys built from overlapping material, some independent support for the +10/+9 structure; no new reading, no change of class. His 113R L19-L33 transcription (301 groups, held out, never decoded) was offered, not received.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 31: measured against the read bar from the filed readings: 113R G01-G20 145 of 161 words (0.90); 114L System 2 decode 70 sure of 128 words (0.547); 113R G21-G33 and L19-L33 (301 numbers, not transcribed) not counted. No document at 0.95; open items workable. No escalation step closed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Held-out test of the contributor's System 2 table on 113R L19-L33, recorded from open PR #1432 (Brice Dudout, opened 7 Dec 2026, not merged) and the maintainer's replay comment on it (7 Dec 2026); nothing from the PR is in this folder. His transcription of 113R L19-L33 (301 numbers, two blind passes and an arbiter, frozen 14 Nov 2026, SHA-256 published in protocol/PREREG-CODE246-ADDENDUM-1.md) decoded once with System 2 unchanged against the clear of those lines in the period gloss (G10 word 4 to G19 word 3, 71 words, 318 letters, bounds fixed 27 Nov from the training alignments): char score 0.748; best of 200 shuffled controls 0.289 (mean 0.156, z 12.19, none at or above). Not validated at the preregistered 0.85 bar; a clear signal over the controls (prognosis before the run 0.55-0.80). The maintainer's replay reproduced the figure and the freeze order; the PR is held because a rebase merge would rewrite the freeze commit (tools/holdout/check.py needs a second proof of order). His word reading of these lines (71 words: 32 sure, 32 probable, 2 restored, 5 unresolved; 0.451) and his proposed gloss corrections in G16-G18 are reported in the PR only and not adopted here. No change of class or read share.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -252,13 +296,21 @@
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
     "basis": "draft key of 120 values rebuilt from the interlinear gloss; 0.66 character agreement on its own training text after pass 4 (a Fable 5.2 proposal: 0.654), not validated on held-out lines"
+   },
+   {
+    "label": "114 left, the end of the letter",
+    "records": "114L G01-G32",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "contributor's System 2 table (103 values), from the glossed tail L25-L32 and a sibling grid; replayed here on two transcriptions (0.972 number agreement); 70 of 128 words sure"
    }
   ],
   "first_break": false,
   "contribution": [
    "transcription",
    "key recovered",
-   "catalogue correction"
+   "catalogue correction",
+   "key extended or corrected"
   ],
   "verification": [
    "contemporary decipherment"
@@ -305,6 +357,20 @@
     "role": "transcription",
     "note": "three passes of the 1,279 numbers of 113R-114L (second blind, third with arbitration), with Claude agents",
     "date": "2026-11-14"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "System 2 table (103 values) and a decipherment of 114L, with AI agents; key derived from the glossed tail L25-L32 and the sibling grid of the main Bonde code; keys, transcription and solver on Zenodo",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1311"
+   },
+   {
+    "who": "kvant",
+    "role": "transcription",
+    "note": "independent transcription of 114L (603 numbers), agreeing with the pass-3 transcription here on 0.972 of the numbers",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1311"
    }
   ],
   "gaps": [
@@ -322,6 +388,11 @@
     "item": "113R L19-L33 (301 numbers)",
     "blocker": "not-attempted",
     "detail": "kept aside as a held-out test for the draft key, never decoded"
+   },
+   {
+    "item": "114L L01-L07 and the unsure letters of the System 2 table (161-169 vowel block, doubled-letter codes 212-246)",
+    "blocker": "no-key-material",
+    "detail": "17 holes in the 128-word reading; 113R L19-L33 still not transcribed or decoded, so the table has no held-out test of our own"
    }
   ],
   "texts": [
@@ -345,7 +416,12 @@
     "state": "read in part",
     "read_share": 0.901,
     "summary": "Carl Bonde, Swedish envoy in Paris, asks a Chancery Councillor in Stockholm, who had shown him affection there, to put to Charles XI his request to take the 4,000 riksdaler granted for his maintenance in Paris from the subsidies due in January; the sum does not cover his costs, but he will spare nothing in the King's service, provided he is not shut out of the royal grace the other ministers enjoy. A letter in a separate code, deciphered at the time between the lines.",
-    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The filed period gloss and English translation support the request for four thousand riksdaler from the January subsidies and the concern about being excluded from royal favour. The final clause breaks off, and the doubtful place in the request remains marked. The gloss supplies the reading. The draft-key decryption is a comparison, with the later cipher lines held out. Reviewed filed texts without inspecting the archive image."},
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (AI text review)",
+     "date": "2026-11-29",
+     "note": "The filed period gloss and English translation support the request for four thousand riksdaler from the January subsidies and the concern about being excluded from royal favour. The final clause breaks off, and the doubtful place in the request remains marked. The gloss supplies the reading. The draft-key decryption is a comparison, with the later cipher lines held out. Reviewed filed texts without inspecting the archive image."
+    },
     "note": "The cipher of 113R L19-L33, whose clear lies in G10-G18, is kept aside (held-out, never decoded), so the transcription here covers L01-L18. The decryption file is the mechanical decode with the draft key, given for comparison; the reading is the period gloss."
    },
    {
@@ -360,11 +436,24 @@
      "gloss/113R_G19-G33_subagents.tsv",
      "gloss/114L_lines1-5_gloss.tsv"
     ],
-    "decryption": "decryptions/114L_G01-G32_draftkey.txt",
+    "decryption": [
+     "decryptions/114L_G01-G32_draftkey.txt",
+     "contributor_kvant/replay/replay_sys2.out"
+    ],
     "language": "sv",
-    "state": "decoded, not read",
-    "summary": "The end of the letter: Bonde's confidence in being helped, the King, serving with zeal and affection, seeking an occasion to show it, signed Carolus Bonde, Paris, 18 (Old Style) Nov 1675.",
-    "note": "The gloss of these lines was read by Opus sub-agents with many holes, and the draft-key decode is a resubstitution (0.599 on these lines): words show through but no sentences are claimed."
+    "state": "read in part",
+    "summary": "The end of the letter, read from the contributor's System 2 key: Bonde had hesitated to trouble the Chancellor, knows how highly he speaks for his friends and asks him freely; if he could find an occasion to show his gratitude the Chancellor would find no one more his servant; signed Carolus Bonde, Paris, 18/28 Novembris 1675.",
+    "note": "Read in part from the contributor's key (issue #1311) applied to his transcription of 114L: 128 words, 70 sure (0.547), 41 probable, 17 holes, an AI agent's segmentation (grade B, not checked by a person). Holes cluster in L01-L07; the last four lines are also the period gloss. The earlier draft-key decode (resubstitution 0.599) is kept for comparison.",
+    "read_share": 0.547,
+    "reading": "contributor_kvant/replay/114L_sys2_words.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 13)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Words cut from the stream decoded with the contributor's table; sure only where the decoded string already is the word, every normalised spelling counted probable. Coherent sense from L08 to the signature; L01-L07 largely holes. The recipient (Chancellor De la Gardie per the contributor, 'Herr Cantzlirådet' per the gloss) is not settled."
+    },
+    "translation": "translations/114L_G01-G32_en.md"
    }
   ],
   "key_file": "key/key.tsv",

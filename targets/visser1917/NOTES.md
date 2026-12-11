@@ -1,9 +1,9 @@
 # Kolbeck and Olga de Visser's symbol message for San Antonio, seized at Laredo, February 1917 (BI case OG 2889)
 
-Status: in progress. Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
 Remaining gaps and Escalation. The ciphertext and a key strip survive as
-photostats in the Bureau of Investigation file. No transcription and no decryption were made. The site page and the
-ledger rows are left to the maintainer.
+photostats in the Bureau of Investigation file. Jacob Houtrouw made blind transcriptions and sealed solver runs in November 2026 (houtrouw2026/); no decryption was
+obtained. Written up 7 Dec 2026.
 
 Catalogue 698. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 The frames were downloaded twice, the second time independently, and the message and key strip were looked at on the
@@ -150,8 +150,10 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - The left half of the key strip - blocker: needs-physical-access. Too faint on the film; the photostats in RG 65 or
   a new scan would settle it.
 - The 1917 Bureau reading in MID 9140-103 / 4131-44 - blocker: needs-physical-access (RG 165, not digitised).
-- The 1917 Bureau reading on badly OCR'd pages of OG 2889 / OG 3410 - not attempted yet. No outside blocker: the
-  frames around 39-61 of roll 302 can be looked through page by page (see retry below).
+- The 1917 Bureau reading on badly OCR'd pages of OG 2889 / OG 3410 - not attempted yet beyond frames 30 to 70 of
+  roll 302, which Jacob Houtrouw read by eye on 18 Nov 2026 with no typed plaintext found
+  (`houtrouw2026/notes/NOTE_roll302_typed_text_search_v1M_2026-11-18_0121Z.md`). No outside blocker: the rest of the
+  case (roll 302 to about frame 250, the end of roll 301) and OG 3410 (roll 308) can be looked through page by page.
 - Authenticity - open. Kolbeck's confession says he wrote it himself; the agent in charge still thought it genuine.
 
 ## Escalation
@@ -163,7 +165,8 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - [ ] print: one web search only; Tuchman and Boghardt (2012, German agents on the Mexican border) not yet checked
 - [ ] key-rebuild: with about 200 signs and simple substitution likely, a transcription plus the legible key pairs
   and the crib "avasteceran" could break it; first a better image or a careful double transcription is needed
-- [ ] retry: look through the OG 2889 frames around 39-61 page by page for a typed plaintext the OCR missed
+- [ ] retry: look through the rest of OG 2889 and OG 3410 page by page for a typed plaintext the OCR missed (frames
+  30-70 of roll 302 read by Houtrouw, 18 Nov 2026: none)
 
 ## Files
 

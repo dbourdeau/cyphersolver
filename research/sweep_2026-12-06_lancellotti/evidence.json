@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-12-06",
+  "repository": "Archivio Apostolico Vaticano",
+  "shelfmark": "Segreteria di Stato, Nunziatura di Polonia 40, ff. 5r–48v",
+  "sender": "Giovanni Battista Lancellotti",
+  "recipient": "Secretariat of State, Cardinal Francesco Barberini",
+  "archive_range": ["1626-01-20", "1627-03-17"],
+  "sources": {
+    "cipher_list": "https://repozytorium.amu.edu.pl/server/api/core/bitstreams/71a9d347-6d09-420f-b9c3-310345fd7637/content#page=20",
+    "acta_inventory": "https://pau.krakow.pl/ANP/ANP_I_1990_s191-340.pdf#page=60",
+    "historical_inventory": "https://sbc.org.pl/Content/151319/iii5022_04-0000-00-0001.pdf#page=80",
+    "readings_and_parallels": "https://www.academia.edu/50052262/Krzy%C5%BC_i_karabela_Polityka_zagraniczna_Rzeczypospolitej_Obojga_Narod%C3%B3w_w_ocenie_dyplomacji_papieskiej_w_latach_1623_1635",
+    "published_edition": "https://pau.krakow.pl/index.php/en/wydawnictwo/publikacje-on-line/acta-nuntiaturae-polonae/dostepne-on-line/947-xxii-1-2001",
+    "published_catalogue": "https://pau.krakow.pl/index.php/pl/wydawnictwo/spis-publikacji/wszystkie-publikacje"
+  },
+  "dispatches": [
+    {"fitych_id": 573, "date": "1626-01-20", "status": "hold", "comparison": "Same-date text cited from Nunz. Pol. 39, ff. 4r–5v, Krzyż i karabela pp. 87 and 118. Exact cipher pairing unverified."},
+    {"fitych_id": 594, "date": "1626-03-02", "status": "hold", "comparison": "Same-date text cited from Nunz. Pol. 39, ff. 38r–39v, Krzyż i karabela pp. 44 and 111. Exact cipher pairing unverified."},
+    {"fitych_id": 607, "date": "1626-03-17", "status": "hold", "comparison": "Exact folio and contemporary counterpart unverified."},
+    {"fitych_id": 678, "date": "1626-07-04", "status": "published_content", "folio_in_40": "17r", "comparison": "Krzyż i karabela p. 119 n. 271 uses the exact date and manuscript volume to discuss the proposed exchange of aid between Spain and Poland; p. 120 nn. 273–274 continues the account. Same-date report also cited from vol. 39, f. 102r–v. Extent of preserved decipherment unverified."},
+    {"fitych_id": 688, "date": "1626-07-19", "status": "hold", "comparison": "Same-date text cited from Nunz. Pol. 39, ff. 110r–111r, Krzyż i karabela pp. 90 and 92. Exact cipher pairing unverified."},
+    {"fitych_id": 696, "date": "1626-08-02", "status": "hold", "comparison": "Same-date text cited from Nunz. Pol. 39, ff. 116r–117v, Krzyż i karabela pp. 90, 92, and 113. Exact cipher pairing unverified."},
+    {"fitych_id": 732, "date": "1626-10-15", "status": "hold", "comparison": "Same-date text cited from Nunz. Pol. 39, f. 147r–v, Krzyż i karabela pp. 94–95. Exact cipher pairing unverified."},
+    {"fitych_id": 768, "date": "1626-12-31", "status": "hold", "comparison": "Fitych's footnote prints 1616, but the body places the dispatch in 1626. Krzyż i karabela p. 95 n. 82 cites a same-date report in Nunz. Pol. 39, f. 191v. Exact cipher pairing unverified."},
+    {"fitych_id": 786, "date": "1627-02-06", "status": "published_content", "folio_in_40": "40r", "comparison": "Krzyż i karabela p. 96 n. 90 uses the exact date and manuscript volume for the report on war preparations, alongside a same-date report in vol. 41, f. 7r. Extent of preserved decipherment unverified."}
+  ],
+  "related": [
+    {"shelfmark": "BAV, Barb.lat. 6583, ff. 225r–226v", "date": "1625-03-09", "fitych_id": 409, "status": "historically_deciphered", "detail": "Cipher original on f. 226r–v and decipherment on f. 225r–v; both reproduced by Fitych.", "source": "https://repozytorium.amu.edu.pl/server/api/core/bitstreams/71a9d347-6d09-420f-b9c3-310345fd7637/content#page=71"},
+    {"shelfmark": null, "date": "1625-04-01", "fitych_id": 425, "status": "hold", "detail": "Cipher use documented by Fitych p. 272 n. 117. Exact shelf location and decipherment status unverified. Barb.lat. 6583 covers this date but was unavailable in DigiVatLib.", "source": "https://repozytorium.amu.edu.pl/server/api/core/bitstreams/71a9d347-6d09-420f-b9c3-310345fd7637/content#page=20"},
+    {"shelfmark": "AAV, Nunziatura di Polonia 40, ff. 49r–527r", "status": "mixed_cipher_and_decipherment", "detail": "Antonio Santa Croce to the Secretariat of State, 1627–30. The Acta inventory records ciphers and decipherments, and the critical editions include plaintext.", "source": "https://pau.krakow.pl/ANP/ANP_I_1990_s191-340.pdf#page=62"},
+    {"shelfmark": "AAV, Nunziatura di Polonia 44–46, 48–50", "status": "decipherment_present", "detail": "For Visconti, vol. 44 lists copies and decipherments, vols. 45–46 list original ciphers with plaintext, and vol. 48 lists decipherments. For Filonardi, vol. 49 lists ciphers with plaintext; vol. 50 lists decipherments and letters from Rome.", "source": "https://sbc.org.pl/Content/151319/iii5022_04-0000-00-0001.pdf#page=81"},
+    {"shelfmark": "AAV, Nunziatura di Polonia 51", "status": "decipherment_present", "detail": "Dembiński calls these Filonardi's ciphers, but the Acta distinguishes the register of Filonardi to Rome decipherments (14 September 1641–6 June 1643) from the register of ciphers sent to him (13 July 1641–1 July 1643). Separate the directions before checking any exact item.", "source": "https://pau.krakow.pl/ANP/ANP_I_1990_s191-340.pdf#page=68"}
+  ],
+  "promotable": []
+}

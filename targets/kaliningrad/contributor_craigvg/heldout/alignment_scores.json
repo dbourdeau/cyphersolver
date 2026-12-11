@@ -1,0 +1,587 @@
+{
+  "frozen_sha256": "c15955852f909ac2a00ade88b0069a475e7590d1cfa78c222a17f8079a396886",
+  "settings": {
+    "diagnostic_unknown_rule": "retain ? at each pre-fixed missing position; 0 for diagonal with ?, never a match; all affine gap costs unchanged",
+    "gap_extend": -1,
+    "gap_open": -5,
+    "match": 2,
+    "mismatch": -2,
+    "normalization": "heldout.published and cipher_letters; omit absent grid cells, no imputation",
+    "random_trials_per_family": 10000,
+    "reference_length": 1208,
+    "reference_sha256_normalized": "915168ad9b9a4f7f1cf812642c2cbf72d100e3314c230c7f75a1e88bcd62c1cd",
+    "seeds": [
+      1402,
+      1403
+    ],
+    "wrong_full_length": 1625,
+    "wrong_normalized_sha256": "2f28e9f60743ccb115f55df5aaf779832c30037ce1a73da3ea3ef7887268086a",
+    "wrong_source": "https://de.wikisource.org/wiki/Zwei_K%C3%B6nigskinder_%28Erk%2C_Variante_1%29",
+    "wrong_window_count": 1625,
+    "wrong_window_length": 1208
+  },
+  "squares": {
+    "S4": {
+      "absent_plain_positions_1based": [],
+      "aligned_columns": 169,
+      "cigar": "2=1X11=1X44=7I20=1X56=1X12=1X12=",
+      "deleted_letters": 0,
+      "gaps": [
+        {
+          "length": 7,
+          "query_before": 59,
+          "reference_before": 566,
+          "type": "I"
+        }
+      ],
+      "identity_including_gaps": 0.9289940828402367,
+      "inserted_letters": 7,
+      "matches": 157,
+      "observed_query_coverage": 1.0,
+      "query_coverage": 1.0,
+      "query_length": 169,
+      "query_span_1based_inclusive": [
+        1,
+        169
+      ],
+      "reference_end_location": [
+        2,
+        11,
+        39
+      ],
+      "reference_span_1based_inclusive": [
+        508,
+        669
+      ],
+      "reference_start_location": [
+        2,
+        4,
+        10
+      ],
+      "row_column": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.3342,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "e7c86be181cf9584f8c11d6f0d5b7fc2026fd15130bb86af63f02cc3474e9e07",
+        "trials": 10000
+      },
+      "score": 293,
+      "substitutions": 5,
+      "uniform": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.3612,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "c77f1c536d6af982de73c0f888c82ba7e9d7726e0afa2546c82fb9385cfdcb1f",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 0,
+      "wrong_full_score": 12,
+      "wrong_window_zero_score": 12,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 12,
+        "mean": 11.769846153846153,
+        "p": 0.0,
+        "scores_sha256": "4c12d7df4e76f95f8ca502ff0fd25ebda247c798ce2161cb6a0008f5aff6a97f",
+        "trials": 1625
+      }
+    },
+    "S5": {
+      "absent_plain_positions_1based": [],
+      "aligned_columns": 169,
+      "cigar": "6=1I15=1X31=1X45=1X18=1X40=1X8=",
+      "deleted_letters": 0,
+      "gaps": [
+        {
+          "length": 1,
+          "query_before": 6,
+          "reference_before": 675,
+          "type": "I"
+        }
+      ],
+      "identity_including_gaps": 0.9644970414201184,
+      "inserted_letters": 1,
+      "matches": 163,
+      "observed_query_coverage": 1.0,
+      "query_coverage": 1.0,
+      "query_length": 169,
+      "query_span_1based_inclusive": [
+        1,
+        169
+      ],
+      "reference_end_location": [
+        3,
+        1,
+        1
+      ],
+      "reference_span_1based_inclusive": [
+        670,
+        837
+      ],
+      "reference_start_location": [
+        2,
+        11,
+        39
+      ],
+      "row_column": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.5033,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "1e6ee1a4d013aef128c819b7d328054fb6a07acd2067abb3e591cc50f21dc45c",
+        "trials": 10000
+      },
+      "score": 311,
+      "substitutions": 5,
+      "uniform": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.4644,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "e93fcf9aec31e7b8427ca990c90351e66db7dd852981df883b9cc48fba77fa75",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 0,
+      "wrong_full_score": 14,
+      "wrong_window_zero_score": 14,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 14,
+        "mean": 14.0,
+        "p": 0.0,
+        "scores_sha256": "444bd402f31dbe8235341f420ade81d8c72b2021f7cceeb40c8485995bcb086c",
+        "trials": 1625
+      }
+    },
+    "S6": {
+      "absent_plain_positions_1based": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        49,
+        50,
+        69,
+        70,
+        85,
+        86,
+        87,
+        88,
+        100,
+        101,
+        102,
+        113,
+        123,
+        132,
+        140,
+        147,
+        153,
+        158,
+        162,
+        169
+      ],
+      "aligned_columns": 6,
+      "cigar": "6=",
+      "deleted_letters": 0,
+      "gaps": [],
+      "identity_including_gaps": 1.0,
+      "inserted_letters": 0,
+      "matches": 6,
+      "observed_query_coverage": 0.04195804195804196,
+      "query_coverage": 0.04195804195804196,
+      "query_length": 143,
+      "query_span_1based_inclusive": [
+        1,
+        6
+      ],
+      "reference_end_location": [
+        1,
+        2,
+        3
+      ],
+      "reference_span_1based_inclusive": [
+        25,
+        30
+      ],
+      "reference_start_location": [
+        1,
+        2,
+        2
+      ],
+      "row_column": {
+        "at_least_observed": 388,
+        "maximum": 18,
+        "mean": 8.5533,
+        "p": 0.038896110388961104,
+        "scores_sha256": "0d651527067603484b5eac3bbbc43340b6633c45f3936cf06091ee1066a35b83",
+        "trials": 10000
+      },
+      "score": 12,
+      "substitutions": 0,
+      "uniform": {
+        "at_least_observed": 357,
+        "maximum": 16,
+        "mean": 8.5058,
+        "p": 0.0357964203579642,
+        "scores_sha256": "9557dc9a0f961ca7d4f0f360fb290de591bd5ba2771ab9c54a64f425affc3cee",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 0,
+      "wrong_full_score": 8,
+      "wrong_window_zero_score": 8,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 8,
+        "mean": 8.0,
+        "p": 0.0,
+        "scores_sha256": "0ef4aa63dc13a909cd9d02ca3aa8e0bff0c6cc021a3a77b8607b054c57a0f5a7",
+        "trials": 1625
+      }
+    },
+    "S6_historical": {
+      "absent_plain_positions_1based": [
+        7,
+        8,
+        9,
+        34,
+        35,
+        36,
+        56,
+        57,
+        75,
+        76,
+        77,
+        92,
+        93,
+        94,
+        105,
+        106,
+        107,
+        115,
+        116,
+        117,
+        124,
+        125,
+        126,
+        133,
+        134,
+        141
+      ],
+      "aligned_columns": 164,
+      "cigar": "6=3D1X7=1X13=1X2=2D1X3=1D1X13=6D3=1X3=1X3=2X4=3D14=3D5=2X3=1I2X1=2X5=1X1=2D6=2D6=1D14=1X3=1X2=1X4=",
+      "deleted_letters": 23,
+      "gaps": [
+        {
+          "length": 3,
+          "query_before": 6,
+          "reference_before": 843,
+          "type": "D"
+        },
+        {
+          "length": 2,
+          "query_before": 31,
+          "reference_before": 871,
+          "type": "D"
+        },
+        {
+          "length": 1,
+          "query_before": 35,
+          "reference_before": 877,
+          "type": "D"
+        },
+        {
+          "length": 6,
+          "query_before": 49,
+          "reference_before": 892,
+          "type": "D"
+        },
+        {
+          "length": 3,
+          "query_before": 66,
+          "reference_before": 915,
+          "type": "D"
+        },
+        {
+          "length": 3,
+          "query_before": 80,
+          "reference_before": 932,
+          "type": "D"
+        },
+        {
+          "length": 1,
+          "query_before": 90,
+          "reference_before": 945,
+          "type": "I"
+        },
+        {
+          "length": 2,
+          "query_before": 103,
+          "reference_before": 957,
+          "type": "D"
+        },
+        {
+          "length": 2,
+          "query_before": 109,
+          "reference_before": 965,
+          "type": "D"
+        },
+        {
+          "length": 1,
+          "query_before": 115,
+          "reference_before": 973,
+          "type": "D"
+        }
+      ],
+      "identity_including_gaps": 0.7378048780487805,
+      "inserted_letters": 1,
+      "matches": 121,
+      "observed_query_coverage": 0.986013986013986,
+      "query_coverage": 0.986013986013986,
+      "query_length": 143,
+      "query_span_1based_inclusive": [
+        1,
+        141
+      ],
+      "reference_end_location": [
+        3,
+        8,
+        32
+      ],
+      "reference_span_1based_inclusive": [
+        838,
+        1000
+      ],
+      "reference_start_location": [
+        3,
+        2,
+        2
+      ],
+      "row_column": {
+        "at_least_observed": 0,
+        "maximum": 18,
+        "mean": 8.5433,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "d0fc122d78819f8762f3dad2330d6b0f58c1e206b9bb93a5ed9ce2e86db05c35",
+        "trials": 10000
+      },
+      "score": 140,
+      "substitutions": 19,
+      "uniform": {
+        "at_least_observed": 0,
+        "maximum": 18,
+        "mean": 8.5157,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "d0f386ce346a2c2df5481502804c140d75398c029a25a0671831f25d96ad465d",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 0,
+      "wrong_full_score": 12,
+      "wrong_window_zero_score": 12,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 12,
+        "mean": 12.0,
+        "p": 0.0,
+        "scores_sha256": "98ed7820a08e2409971396a69465e40a6630332c3931f541e70c68f0f7212dc9",
+        "trials": 1625
+      }
+    },
+    "S6_historical_mask_aware": {
+      "absent_plain_positions_1based": [
+        7,
+        8,
+        9,
+        34,
+        35,
+        36,
+        56,
+        57,
+        75,
+        76,
+        77,
+        92,
+        93,
+        94,
+        105,
+        106,
+        107,
+        115,
+        116,
+        117,
+        124,
+        125,
+        126,
+        133,
+        134,
+        141
+      ],
+      "aligned_columns": 171,
+      "cigar": "6=3U1X7=1X13=1X1=3U1=1X1=3X13=4D2U3=1X3=1X3=2X4=3U14=3U5=7I1U4=1X2=3U4=1X1=1I2U6=2U6=1U14=1X3=1X2=1X4=",
+      "deleted_letters": 4,
+      "gaps": [
+        {
+          "length": 4,
+          "query_before": 55,
+          "reference_before": 892,
+          "type": "D"
+        },
+        {
+          "length": 7,
+          "query_before": 99,
+          "reference_before": 940,
+          "type": "I"
+        },
+        {
+          "length": 1,
+          "query_before": 123,
+          "reference_before": 957,
+          "type": "I"
+        }
+      ],
+      "identity_including_gaps": 0.7017543859649122,
+      "inserted_letters": 8,
+      "matches": 120,
+      "observed_query_coverage": 0.986013986013986,
+      "query_coverage": 0.9881656804733728,
+      "query_length": 169,
+      "query_span_1based_inclusive": [
+        1,
+        167
+      ],
+      "reference_end_location": [
+        3,
+        8,
+        32
+      ],
+      "reference_span_1based_inclusive": [
+        838,
+        1000
+      ],
+      "reference_start_location": [
+        3,
+        2,
+        2
+      ],
+      "row_column": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.6403,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "73c8820c219b97cb3b5216533828f621d8c57a65fe35fb5a9b37b05053e791de",
+        "trials": 10000
+      },
+      "score": 184,
+      "substitutions": 16,
+      "uniform": {
+        "at_least_observed": 0,
+        "maximum": 16,
+        "mean": 8.6183,
+        "p": 9.999000099990002e-05,
+        "scores_sha256": "f5f437726d3a36f4a0d859833d9d4bcd322cc10d526e9784b2cee6f21e69ef27",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 23,
+      "wrong_full_score": 12,
+      "wrong_window_zero_score": 12,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 12,
+        "mean": 12.0,
+        "p": 0.0,
+        "scores_sha256": "98ed7820a08e2409971396a69465e40a6630332c3931f541e70c68f0f7212dc9",
+        "trials": 1625
+      }
+    },
+    "S6_mask_aware": {
+      "absent_plain_positions_1based": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        49,
+        50,
+        69,
+        70,
+        85,
+        86,
+        87,
+        88,
+        100,
+        101,
+        102,
+        113,
+        123,
+        132,
+        140,
+        147,
+        153,
+        158,
+        162,
+        169
+      ],
+      "aligned_columns": 6,
+      "cigar": "6=",
+      "deleted_letters": 0,
+      "gaps": [],
+      "identity_including_gaps": 1.0,
+      "inserted_letters": 0,
+      "matches": 6,
+      "observed_query_coverage": 0.04195804195804196,
+      "query_coverage": 0.03550295857988166,
+      "query_length": 169,
+      "query_span_1based_inclusive": [
+        1,
+        6
+      ],
+      "reference_end_location": [
+        1,
+        2,
+        3
+      ],
+      "reference_span_1based_inclusive": [
+        25,
+        30
+      ],
+      "reference_start_location": [
+        1,
+        2,
+        2
+      ],
+      "row_column": {
+        "at_least_observed": 431,
+        "maximum": 16,
+        "mean": 8.6489,
+        "p": 0.043195680431956804,
+        "scores_sha256": "c59d0aee68ddb9a02cd397b4eec0f2e84ba8918b7e0a0919f6d744df7ce372df",
+        "trials": 10000
+      },
+      "score": 12,
+      "substitutions": 0,
+      "uniform": {
+        "at_least_observed": 410,
+        "maximum": 18,
+        "mean": 8.6234,
+        "p": 0.0410958904109589,
+        "scores_sha256": "ca186e10a18b3366200dc8eaa01899a210ae6ab8529e9b481b079e6dd793a672",
+        "trials": 10000
+      },
+      "unknown_diagonal_columns": 0,
+      "wrong_full_score": 8,
+      "wrong_window_zero_score": 8,
+      "wrong_windows": {
+        "at_least_observed": 0,
+        "maximum": 8,
+        "mean": 8.0,
+        "p": 0.0,
+        "scores_sha256": "0ef4aa63dc13a909cd9d02ca3aa8e0bff0c6cc021a3a77b8607b054c57a0f5a7",
+        "trials": 1625
+      }
+    }
+  }
+}

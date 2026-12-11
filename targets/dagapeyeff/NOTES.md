@@ -1,5 +1,7 @@
 # D'Agapeyeff cipher (1939) — the ciphertext is not enciphered English
 
+Status: attempted, open (closed from the evidence; status line added 9 Dec 2026). Not deciphered: the Polybius structure is confirmed, but the 196 cells do not behave like enciphered English against a control from the same book; the economical conclusion is a botched encipherment with no recoverable plaintext.
+
 Challenge cipher from the first edition of Alexander D'Agapeyeff's *Codes and Ciphers* (OUP, 1939, p.158),
 dropped from later editions; the author is said to have admitted he had forgotten how he enciphered it.
 

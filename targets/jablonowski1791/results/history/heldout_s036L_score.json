@@ -1,0 +1,50 @@
+{
+ "key": "key/key_B_v1.tsv",
+ "tx": "heldout/s036L.txt",
+ "clear_letters": 213,
+ "groups_all": 75,
+ "groups_scored": 69,
+ "SP_min1": {
+  "hits": 39,
+  "scored": 69,
+  "R": 0.5652,
+  "matched_letters": 82
+ },
+ "SP_min3": {
+  "hits": 11,
+  "scored": 41,
+  "R": 0.2683,
+  "matched_letters": 36
+ },
+ "SPT_min1": {
+  "hits": 47,
+  "scored": 69,
+  "R": 0.6812,
+  "matched_letters": 113
+ },
+ "SPT_min3": {
+  "hits": 16,
+  "scored": 37,
+  "R": 0.4324,
+  "matched_letters": 62
+ },
+ "valued_SP": 39,
+ "controls_seed20261112": {
+  "real_hits": 39,
+  "key_shuffle_max": 20,
+  "key_shuffle_mean": 12.45,
+  "key_rank": 1,
+  "cipher_shuffle_max": 24,
+  "cipher_shuffle_mean": 19.04,
+  "cipher_rank": 1
+ },
+ "controls_seed7": {
+  "real_hits": 39,
+  "key_shuffle_max": 20,
+  "key_shuffle_mean": 12.48,
+  "key_rank": 1,
+  "cipher_shuffle_max": 24,
+  "cipher_shuffle_mean": 19.05,
+  "cipher_rank": 1
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "cipher_groups": 2790,
+ "cipher_words": 847,
+ "read": 823,
+ "holes": 24,
+ "read_share": 0.9717,
+ "read_by_key_exactly": 619,
+ "read_from_copy_where_key_differs": 204,
+ "cipher_only_words": 109,
+ "cipher_only_read_by_key": 85,
+ "copy_words_without_groups": [
+  "etc",
+  "de",
+  "hos"
+ ],
+ "groups_between_words": 84,
+ "groups_between_words_by_code": {
+  "172": 31,
+  "747": 14,
+  "449": 5,
+  "110": 4,
+  "745": 3,
+  "775": 3,
+  "168": 3,
+  "309": 2,
+  "713": 2,
+  "797": 2,
+  "303": 2,
+  "257": 1,
+  "674": 1,
+  "793": 1,
+  "435": 1,
+  "384": 1,
+  "128": 1,
+  "325": 1,
+  "367": 1,
+  "489": 1,
+  "290": 1,
+  "641": 1,
+  "116": 1,
+  "502": 1
+ },
+ "key_values": {
+  "corrected from clear copy": 43,
+  "filled from clear copy": 34,
+  "Kvant": 273,
+  "unvalued": 53
+ },
+ "counts": {
+  "copy/no groups": 3,
+  "copy/read (copy)": 204,
+  "copy/read (key)": 528,
+  "hole/hole": 8,
+  "ins/hole": 16,
+  "ins/read (key)": 85,
+  "num/read (key)": 6
+ }
+}

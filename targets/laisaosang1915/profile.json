@@ -273,6 +273,24 @@
    ],
    "what": "00304 sheet 1 decoded with the table unchanged, phase 0 after the clear words; 40 code windows: 25 sure, 6 probable (女 之 妹 of the opening, 願, 救, 秘), 9 unread (one window not two syllables, two rare codes with no sense, six windows of line 6 where an 11-letter word breaks the alignment). 25/40 = 0.625 sure: read in part. The text asks the relay to have his daughter carry 'the telegram below' (送下電) to the Soong house: sheets 2 and 3 of the same form, in the English Rosamonde cipher (targets/rosamonde1915).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "00304 sheet 1 after the plates of 30 Nov - 1 Dec 2026 read by Brice Dudout (files in targets/rosamonde1915/dudout/00304/plates-3011-0112/, rules hashed before the pages): 150a (blind, letter by letter) made 女 (fragile u), 願 and 救 sure; a free reading of line 6 (mots-0112) found 10 signs, not 11, in G14, so the alignment holds to the end; l6-0112 (blind, controls 3/3) made 兄 同 來 宋 迫 sure. 設 stays probable (one letter read e gives 計), 法 is supplied from the sense (u read three times gives 洱), 下 and 電 stay probable. Table unchanged. 33 sure / 6 probable / 1 supplied / 0 unread of 40 (was 25 / 6 / 0 / 9). Mentions: 150a 'contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)'; mots-0112 'lecture du relecteur (transcription libre)'; elim-0112 'page non aveugle, attendu affiché ; pièges 3/3 rejetés'; l6-0112 'planche aveugle, contrôles 3/3 (C02 hésitant a/o)'.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -304,6 +322,13 @@
     "role": "solution",
     "note": "telegram 00304, sheet 1 (1 Jan 1915, Tokyo → 'Chu', Shanghai) read with the table unchanged, out-of-sample test preregistered; lecture lettre par lettre, Brice Dudout, planches 145/145b (rosamonde-f1)",
     "date": "2026-11-29"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "telegram 00304, sheet 1: line 6 read to the end and 33 of 40 codes sure after the plates of 30 Nov - 1 Dec 2026 (150a 11/12 with the threshold lowered after the answers, l6-0112 3/3); table unchanged; the reader is the contributor",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1258"
    }
   ],
   "gaps": [
@@ -313,9 +338,9 @@
     "detail": "copying and transmission errors on the Japanese copies"
    },
    {
-    "item": "00304 sheet 1 (1 Jan 1915): 15 holes of 40 codes - the window jnga (r4 n, not two syllables), the two rare codes 儷 觱, the six windows of line 6 after nabelenkaku (11 letters), the opening 女 之 妹 (之 妹 only if 'sc' of dobiscapoli is a cursive x), 願 (r/v), 救 (a/o), 秘 (rare code)",
+    "item": "00304 sheet 1 (1 Jan 1915), after the plates of 1 Dec 2026: 7 holes of 40 codes - 之 妹 of the opening (x read freely, r on plate 150a), 秘 (rare code), 設 (contradicted: one letter read e gives 計), 法 (supplied from the sense; u read three times gives 洱), 下 and 電 (probable)",
     "blocker": "illegible",
-    "detail": "copying and transmission errors on the Japanese copy: an 11-letter word and non-syllable windows break the four-letter alignment on line 6; a and o are not told apart in this copyist's hand (two plates failed a control on a/o)"
+    "detail": "copying and transmission confusions on the Japanese copy; u/n/w and a/o are not reliably told apart in this hand (女 and 迫 are sure but fragile)"
    }
   ],
   "texts": [
@@ -409,7 +434,7 @@
     "language": "zh",
     "state": "read in part",
     "summary": "Sheet 1 of telegram 00304 of 1 January 1915 (Tokyo, in Tōyama Mitsuru's name, → 'Chu', 70 Broadway East, Shanghai), with 'miss rosamonde soong' in clear: her mother and elder sister are forcing her to marry a man she does not wish to; she asks for rescue; the relay's daughter is to carry 'the telegram below' secretly to the Soong house. Sheets 2 and 3, in the English Rosamonde cipher, are in targets/rosamonde1915.",
-    "read_share": 0.625,
+    "read_share": 0.825,
     "reading_review": {
      "grade": "B",
      "by": "Brice Dudout",
@@ -418,7 +443,7 @@
      "date": "2026-11-29",
      "note": "Blind letter-by-letter shape plates 145 and 145b (rosamonde-f1): seven doubtful letters, one framed per question, options letter forms of the same hand with no value shown; rules hashed before the vignettes; 145 failed a control (a/o) and counts for nothing, 145b passed 3/3. The reading builds sentences: 爲母姊[?]嫁非所{願}，求我{救}。今請兄令女子{秘}送下電到宋家，約他見; the opening 宋{女}士{之}{妹} and line 6 are open. Grade B: raw syllable stream, punctuated and cut in the reading. The plates were built and scored by Claude Opus 5.5 agents; the reader is the contributor, so not independent of the work. lecture lettre par lettre, Brice Dudout, planches 145/145b (rosamonde-f1)."
     },
-    "note": "30 Nov 2026, sure codes only: 25 of 40 code windows 'ok' in decryption.txt (62.5%); douteux ({x} in reading.md), illisible and sans sens are holes; the six windows of line 6 are counted from the transcription where the alignment is broken (estimate). The table was not changed. 士 (G1 r9) was chosen k on plate 145 and p on 145b: by 145b's rule it counts, but the letter is unstable."
+    "note": "30 Nov 2026, sure codes only: 25 of 40 code windows 'ok' in decryption.txt (62.5%); douteux ({x} in reading.md), illisible and sans sens are holes; the six windows of line 6 are counted from the transcription where the alignment is broken (estimate). The table was not changed. 士 (G1 r9) was chosen k on plate 145 and p on 145b: by 145b's rule it counts, but the letter is unstable. Updated 4 Dec 2026 after the plates of 30 Nov - 1 Dec 2026 (targets/rosamonde1915/dudout/00304/plates-3011-0112/): 33 of 40 sure (0.825); line 6 read to the end (10 signs in G14, not 11); 150a counted with its threshold lowered after the answers (11/12), see NOTES."
    }
   ],
   "key_file": "key.tsv"

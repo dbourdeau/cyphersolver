@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "target": "onate1648",
+ "title": "Count of Oñate to Cardinal Gil de Albornoz, Naples, 29 August 1648 (catalogue 4136): no relief for Orbetello until the fleet comes",
+ "documents": [
+  {
+   "id": "osuna-ct8-d5-item44",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1-91), old item 44 (PARES 3939460), docket frame 151, letter frames 152-153",
+   "date": "29 August 1648",
+   "year": 1648,
+   "country": "Spain",
+   "route": "Naples -> Rome",
+   "places": {
+    "from": "Naples",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or with the letter. The key comes from the contemporary marginal decipherments of other dispatches in the same archival unit (frames 10, 33, 45, 68, 76, 83, 84, 101, 102, 108 and others)."
+   },
+   "length": {
+    "tokens": 140,
+    "distinct": 71,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Craig Vander Galien's edition (issue #1477): transcribed from the PARES images and compared with an independent Gemini transcription; checked line by line against frame 152 (979 x 1337 px) in the integration review of 8 Dec 2026.",
+    "image_quality": "good",
+    "notes": "Nine cipher lines: seven on frame 152, two on frame 153. Mixed numbers 4-204, two-letter groups (ed, ox, ip, et ...), single letters and drawn signs (joined rings, crossed and tailed forms)."
+   }
+  },
+  {
+   "id": "osuna-ct8-d5-item64",
+   "read": "read",
+   "shelfmark": "AHNOB, OSUNA,CT.8,D.5(1-91), old item 64 (PARES 3939460), cover frame 213, cipher frames 218-219 and 222, clear folio numbered 4 on frames 220-221",
+   "date": "29 September 1648",
+   "year": 1648,
+   "country": "Spain",
+   "route": "Naples -> Madrid (copy for Cardinal Albornoz, Rome)",
+   "places": {
+    "from": "Naples",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear folio numbered 4 (frames 220-221) is the plaintext of the cipher on frames 218-219 and 222, sentence for sentence (identified by Charles Bartenbach V (GitHub: @cmerchant98), issue #1504; checked on the PARES images 8-8 Dec 2026). Frame 218 is headed 'Copia' with the cue word 'Haviendo', the first word of the folio."
+   },
+   "length": {
+    "tokens": 797,
+    "distinct": 147,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext_4137.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Charles Bartenbach V (GitHub: @cmerchant98) with Claude (PR #1535): two blind readings of the PARES images (reader M's kept; 94-98% token agreement with reader N); frame 218 compared with the PARES download image (1075 x 1365 px) in the review of 8 Dec 2026, no disagreement seen; frames 219 and 222 looked over, not compared group by group.",
+    "image_quality": "good",
+    "notes": "Frames 218 (19 lines), 219 (20 lines), 222 (5 lines); the same mixed system as item 44. The measured length (797 symbols) differs from the contributor's 790 by the treatment of drawn signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Syllabic cipher with a small nomenclator: two-letter groups for syllables written in series (ab ta, eb te, ib ti, ob to: consonant changed, vowel kept), numbers for letters, syllables and words (11 n, 65 que, 111 forma, 122 inconveniente, 153 orden), single letters, and drawn signs for words (joined rings armada, underlined H Vuestra Eminencia, crossed m y). An opening mark and a closing dash frame the passage. A different key from Brice Dudout's K2 of the Albornoz embassy (targets/albornoz1648). Tails, wedges and crosses change a sign's value (182 and tailed 182, dul and dul with wedge); the opening mark C+ and the closing o-dash are nulls.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Catalogue 4136 (vetted 6 Dec 2026: DECODE, Cryptiana, Lasry, literature: no decipherment); the contributor searched the catalogue, issues and pull requests on 7-8 Dec 2026 and found none; an unindexed clear copy or printed text is not excluded. For 4137 the decipherment of the time is the clear folio on frames 220-221 of the same unit (catalogue 4137 described it as a separate paragraph).",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-09",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for it; no person checked each word. For 4137 and the 4135 files, Charles Bartenbach V directed the work and checked the doubtful 4135 signs on the images; no person checked the 4137 reading word by word.",
+  "models": [
+   "Google Gemini (transcription, key extension from the marginal glosses), OpenAI Codex (audit of key and word count, clear-prose collation, check of the new witnesses on full-size images), Anthropic Claude (coordination, identification of two witnesses); integration review by Claude Opus 5.5. Catalogue 4137 and the held-out test: Anthropic Claude (Opus 5.5; Fable for the frames 41-42 transcription passes), Charles Bartenbach V's toolkit; review of 8 Dec 2026 by Claude Opus 5.5."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "what": "Brice Dudout's K1, K2 and K2b keys for the Albornoz correspondence (targets/albornoz1648) compared with the letter: it uses another key (contributor's statement in issue #1477).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "Key rebuilt from the contemporary marginal decipherments of the July-August 1648 dispatches in the same Osuna unit, including the glossed Coloma copy: frame 68 'a Orbitelo no veo forma de podersele embiar' gives 13, 1, 111 and the Orbetello spelling; frame 76 gives tailed 182 + crossed r 'socorrer'; frame 108 gives 72~ 11 ot 'avisando' and 55 hoc 'al Principe'; frame 84 gives dul~ 'muchas'; frame 101 gives rol 'hazer' and 95 H_ 'como V.Em.a'. 47 assignments, each with its witness in KEY_EVIDENCE.tsv.",
+   "result": "worked",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "First reading left two words open; frame 83 (122 18 beside the marginal 'inconv.tes') and frames 68 and 45 (the looped sign ril in 'tenerle hecho una', 'hechos estos') supplied 'inconvenientes' and 'hecho'. The crossed m on frame 153, first taken as a null, was corrected to 'y' from frame 10 (Don Juan y sin, Don Juan y ser). 68 of 68 cipher words read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Masked comparison with frame 77 made afterwards; the contributor states the unmasked thumbnail had been seen earlier, so it is not a blind held-out test and no accuracy is claimed. Values 61 and 184 were added after that comparison.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Integration review (issue #1477): key.json applied mechanically to the nine cipher lines reproduces decryption.txt exactly (140 tokens, no unassigned sign); docs/_replay.py: 138 of 138 units and 70 of 70 reading words exact (V.Em.a expanded), no unmarked difference; the transcription compared line by line with PARES frame 152 at the published resolution, no disagreement seen; the 68 cipher words of the reading recounted, none marked. The witnesses on the other frames (68, 76, 83, 84, 101, 108 ...) were not re-opened in the review.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 140 tokens, 71 types, es-golden-age order 4: reading -1.972 per letter; random keys -2.979 (z 9.3); key annealed onto shuffled ciphertext best -1.971 (mean -2.036, z 1.5); annealer on the real text -1.985. Verdict: weak.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Claims review follow-up: values checked against their basis in key.json. Word signs and doubtful letters are tied to the 47-row witness table; the syllable series rest on the glossed examples cited in key.json. Four values used have no glossed example: 47 = pi (marked extrapolated; capitan), ux = nu (nuestra), up = vu and op = vo (vuelvo); the other extrapolated numbers (32, 33, 36, 37, 39, 44) are not used. By the 19 Nov 2026 rule these three words are holes: 65 of 68 cipher words (95.6%); class stays read."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Issues #1504 and #1506 (cmerchant98): catalogue 4137 and 4135 claimed as the same cipher. Checked on PARES frames 36, 218 and 220 (public viewer): the 4136 key read by hand on the first two cipher lines of frame 218 gives 'oydo algo de que con orden de [?]s del señor don Juan solicitavan des...', matching the opening of the clear folio on frame 220 ('Haviendo oydo algo de que con orden de ministros del S.r Don Juan solicitavan desatenciones'); frame 218 is headed 'Copia' with the cue word 'Haviendo'; frame 36 (4135) has 'señor don Juan que ... con' in the same groups. One key: 4135 and 4137 belong in this folder. The contributor's attachments answered 403 and were not filed; counts and outcome unchanged (4136 only).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "other"
+   ],
+   "what": "PR #1535 (Charles Bartenbach V, cmerchant98): held-out test of key v7 on the glossed letter of 10 July 1648 (frames 41-42). The manifest and the twelve files it names were checked byte for byte (SHA-256 e13d9224... and every file hash match); the freeze comment on issue #1023 (created 21:20:54 UTC, never edited) carries the manifest hash and predates the stated run (21:21:17 UTC), the commits and the pull request (21:48:53 UTC); key v7's sources name frames 43-45, 55-60, 67-70, 74-77, 83-88 and CraigVG's witness frames, not 40-42. Result as reported: 0.666 and 0.667 letter accuracy against the margin, best of 1,000 shuffled keys 0.300 and 0.292, bar 0.634 and control + 0.30: pass. The decoder (cipherlab) is only partly included, so the run was not repeated here. The test is of the key, not of any reading."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "reading",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Catalogue 4137: the clear folio (frames 220-221) collated on the PARES download images and corrected in seven places (en el qual, desta voz, aunque naciesen, he lo desestimado, y le dixo, segura noticia, avia dado, todos esos); it runs from 'Haviendo oydo' to 'real serv.o de V.Mg.d', the full extent of the cipher, which ends 'real seruicio de [V.Mg.d]'. Frame 218 compared with the transcription: no disagreement. The key's output (contributor's key v5, built before the folio was compared, but four of its values, 190 = señor, 17 = i, 15 = u, iz = li, came from the context of 4135 and 4137, as the contributor disclosed on #1504 on 9 Dec 2026) follows the folio sentence for sentence; 162 gives digo where the folio has pues, one of the values the contributor has since corrected. 369 words, 3 with letters lost at the edge: 366 of 369 (99.2%)."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Catalogue 4135 (PR #1535 files from issue #1506): transcription, key, decryption and reading filed in contributor_bartenbach/; the contributor's count is 545 of 595 words (91.6%). Not counted here: the contributor reported on 8 Dec 2026 (PR #1535) that five values of that key are contradicted by margins of the unit (lun, 162, 166, mal, F/f) and asked that the reading not be filed as it stands; a corrected key (v8) and reading are to follow. The earlier held-out test of #1506 (frames 67-70) has no public proof and is replaced by the frames 41-42 test."
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "other"
+   ],
+   "what": "Claims review of the page: frame 220 re-checked where the cipher (frame 219 l. 5, y es c ri ui d) and the collation (y esto servid) disagreed: the folio reads y escrevid a v.ro tio, so the collation and translation were corrected (eighth correction). The count becomes 368 words, 3 with letters lost at the edge: 365 of 368 (99.2%). Key v7's sources restated in full (glossed margins, syllable grid, Craig Vander Galien's key, 4137 clear-folio values, context)."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issue #1551 (Charles Bartenbach V, cmerchant98): key v8 for catalogue 4135 and a fuller reading (contributor_bartenbach/4135_v8/, two commits pushed to the closed PR #1535 branch, cherry-picked with -x). Five values of #1506 corrected from glossed places in other letters of the unit (lun junta, 162 pues, 166 quando, mal España, long crossed f S. A.) and about twenty new values with glossed witnesses (154 para que, 198 también, 165 quanto, 193 secretario, la^4 rara ...); 26 doubtful signs checked on the images by the contributor. Contributor's count: 537 of 573 words (93.7%), read in part. The regent [?Caca]cho identified by the contributor as Giovan Camillo Cacace (not checked here)."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "Review of the 4135 v8 files: the 1,262 transcription tokens equal the decode's token lines, and every printed piece is the key_v8.json value of its token except 17 li printed ri (no key entry; looped-l row, supported by the 4137 folio). Thirteen signs used in 4135 rest only on 4135's own context or a series place (E_ S. M., fel merced, rd hacer, nil gente, H m, AS d, uu s, HS null, Lle pri, 5 n, ux nu, 36 ye): the 39 words they make are holes. Values from the 4137 clear folio (73, 151, 164, 192, ut, li, the S. A. signs, the caret aunque) are counted as witnessed, each sign standing in the 4137 cipher where the folio has the word. Recount: 588 cipher words (contributor 573), 75 holes, 513 of 588 = 87.2% (498 of 573 = 86.9% on the contributor's base). Read in part, and not a stopping point: most holes can be closed from glosses in the unit or image rechecks. 4135 stays in progress, outside this folder's outcome; catalogue entry kept. The glossed frames cited for the corrections were not re-opened here."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "PR #1555 and issue #1551 comment (Charles Bartenbach V, cmerchant98): the two blind readings (cipher and margin, Claude Opus 5.5 / Fable) of each of the 37 glossed frames behind key v8 filed in contributor_bartenbach/glossed_transcriptions/ (tree hash ed3975e2 as stated). Witnesses checked by decoding each cipher line holding the sign with key_v8.json beside the margin: E_ = S. M. (f057, f058 A,B; f076 K,L), nil = gente (f010, f011 Q,R; f076 K), 5 = n (f010 Q,R; f074-077 K), ux = nu (f011, f057, f044, f101, f087), HS = qui sign (null after 66: f059, f070; ui after 65: f056, f070, f060), fel = merced (f033 S,T, 'vol fel em' = hazer mrdes), H = nasal (f010-011, R H? / Q h?, accepted with a doubt). 36 glossed both ye (f085 I,J) and ze (f076 K,L): creyese stays a hole. rd one reader only; AS, uu, Lle not glossed. The context-only signs are twelve, not thirteen as first written. Recount: 29 of the 39 context-only words now witnessed; 46 holes, 542 of 588 words = 92.2% (527 of 573 on the contributor's base). Read in part; rd, AS, uu, Lle still searchable, so 4135 stays in progress, outside the folder's outcome."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1504 comment of 9 Dec 2026 (Charles Bartenbach V, cmerchant98): key v5 behind the 82.1% letter measure on the 4137 clear folio held 4 values inferred from the context of the 4135 and 4137 cipher (190 = señor, 17 = i, 15 = u, iz = li), entered in the same commit as the folio transcription, so not shown to predate the comparison (they are listed in 4135_NOTES.txt). Contributor's rerun, same script and seed, 300 shuffled-key controls: 82.1% (best control 22.3%) as used, 78.6% (22.9%) without the four, 67.4% (16.1%) from margin values only; all rows use the ten-pair homophone map of this hand, now filed as 4135_v8/scribe_map.json. Not repeated here. The 4137 reading rests on the folio, not on the key, so its count and outcome are unchanged; the claim 'built without the folio' is corrected in NOTES, profile and page."
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "result": "partial",
+   "technique": [
+    "other"
+   ],
+   "what": "PR #1630 and issue #1551 comment of 9 Dec 2026 (Charles Bartenbach V, cmerchant98): key_v8.json gains the li entry (li = zi = RI through the hand's homophone map, scribe_map.json) and the HS entry is restated as a qui sign; count_reading.py filed (537 of 573; 552 of 588 with S. M. and S. A. as two words; 36 marked holes either way), ERRATA.md and corrected READMEs of the glossed transcriptions (frames 46, 71, 78 carry no cipher: 34 glossed cipher frames plus the held-out 41-42; CraigVG's KEY_EVIDENCE.tsv cites frames 10, 11, 33, 101, 102, 108, 112, 113, 139). Checked here: every one of the 1,262 tokens now has a key entry except 17 signs printed as marked holes. Recount under the hole rules: [?quisiese] p3 l4 (65 HS = qui, glossed f056, f060, f070) read; 19 further words resting on signs the transcription marks '?' (don, mente, a, fueron, dije, los, ruido, concluir, querer x2, mandando, escrito, Respondíle, cumpliría, tenido, S. M., porque, noticia, muchas; sus and menester were already holes) are holes, each '?' sign located in decryption_lines_v8.txt; the two H words (comformado, comformaua) are holes while H = m is unchecked on the images; the underlined crossed f (S. A., p3 l4) is a hole, as no sign of that form is identified in the 4137 cipher, while the flat-footed caret (aunque) stands at both places of the 4137 cipher where the folio has aunque (l5, l19; transcribed l). 67 holes: 521 of 588 words = 88.6% (506 of 573 = 88.3% on the contributor's base). Read in part, not a stopping point (image checks of the 22 doubtful signs, H, AS still open): 4135 stays in progress, outside the folder's outcome."
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 140,
+   "types": 71,
+   "tokens_per_type": 1.97,
+   "score": -1.972,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -2.979,
+     "sd": 0.108,
+     "max": -2.721,
+     "z": 9.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.036,
+     "sd": 0.043,
+     "max": -1.971,
+     "z": 1.5,
+     "p": 0.2857
+    }
+   },
+   "power": -1.985,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -1.972; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -1.985"
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt from the contemporary marginal decipherments of other July-August 1648 dispatches in the same archival unit (OSUNA,CT.8,D.5): the word signs and doubtful letters are tied to glossed occurrences in a 47-row witness table (KEY_EVIDENCE.tsv), the syllable series to the glossed examples cited in key.json; 47 = pi is extrapolated from the number blocks and ux, up, op follow their series without a cited example. The target letter itself has no gloss and no clear copy, and Dudout's K2 of the Albornoz embassy does not fit it.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.956,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "contributor_vandergalien/words.tsv and the bold cipher passage of reading_es.md: 68 cipher words (V.Em.a counted as one word each time); recounted 8 Dec 2026 by the 19 Nov 2026 rule (a value inferred only from its series place is a hole): capitan (47 = pi, marked EXTRAPOLATED in key.json), nuestra (ux = nu) and vuelvo (up = vu, op = vo), whose series values have no glossed example in key.json, are holes: 65 of 68 = 0.956.",
+  "first_break": true,
+  "verification": [
+   "historical consistency",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "key rebuilt from the marginal decipherments of the Osuna unit, transcription, reading and English translation (issue #1477; edition github.com/CraigVG/onate-1648-4136-cipher, Zenodo 10.5281/zenodo.24965253)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1477",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the marginal decipherments of the 1648 Oñate dispatches in AHNOB OSUNA,CT.8,D.5, from which every key value was taken",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "bartenbach",
+    "role": "solution",
+    "covers": "the 29 Sept 1648 letter (catalogue 4137)",
+    "note": "Charles Bartenbach V (GitHub: @cmerchant98): identified the clear folio of frames 220-221 as the plaintext of the cipher, transcribed the cipher (two blind readings) and decoded it with a key built from the glosses of the unit (issue #1504, PR #1535)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1535",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "bartenbach",
+    "role": "verification",
+    "note": "Charles Bartenbach V (GitHub: @cmerchant98): a key for the system (key v7, from the margins of glossed letters of the unit, the syllable grid, Craig Vander Galien's key, values from the 4137 clear folio and context) tested on the glossed letter of 10 July 1648 (frames 40-42; tested on 41-42) under a freeze posted on issue #1023: 0.666 and 0.667 letter accuracy against best controls 0.300 and 0.292 (PR #1535)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7531625032",
+    "date": "2026-12-08"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "capitan (4136.7): 47 = pi",
+    "blocker": "no-key-material",
+    "detail": "extrapolated from the blocks of five in the number syllabary (key.json: 'EXTRAPOLATED from the block pattern, not seen in the gloss'); a glossed 47 elsewhere in the file would settle it"
+   },
+   {
+    "item": "nuestra (4136.1): ux = nu",
+    "blocker": "no-key-material",
+    "detail": "series x -> n, cited examples ax, ex, ix, ox only; frame 69 glosses 'nuestra armada' but the sign used there is not recorded"
+   },
+   {
+    "item": "vuelvo (4136.8): up = vu, op = vo",
+    "blocker": "no-key-material",
+    "detail": "series p -> v, cited examples ap, ep, ip only; op is also faint on the image (contributor's doubts)"
+   },
+   {
+    "item": "4137: mostra[do], oblig.[on], encomen[do]",
+    "blocker": "illegible",
+    "detail": "letters lost at the right edge of the clear folio (frame 220), supplied from the cipher; the words themselves are certain"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "osuna-ct8-d5-item44",
+    "label": "Count of Oñate to Cardinal Albornoz, Naples, 29 August 1648 (AHNOB OSUNA,CT.8,D.5, item 44)",
+    "transcription": "contributor_vandergalien/transcription.txt",
+    "decryption": "contributor_vandergalien/decryption.txt",
+    "reading": "contributor_vandergalien/reading_es.md",
+    "translation": "contributor_vandergalien/translation_en.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The viceroy of Naples answers Albornoz, the Spanish ambassador in Rome: he sees no way to relieve Orbetello until the fleet comes, approves Albornoz's warning to Pedro de la Puente about dealings with a captain he hopes has been arrested, and repeats the order. The clear continuation offers to raze Pontecorvo, which he calls land of the King usurped by the Church.",
+    "read_share": 0.956,
+    "cipher_words": 68,
+    "holes": 3,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "The bold cipher passage of reading_es.md read against decryption.txt and translation_en.md: two continuous sentences of chancery Spanish (no relief for Orbetello before the fleet comes; forestall the difficulties, as Albornoz did in warning Pedro de la Puente of the dealings with a captain, whom the viceroy orders arrested again). No hole; the reading only joins the key's syllables into words."
+    }
+   },
+   {
+    "doc": "osuna-ct8-d5-item64",
+    "label": "Count of Oñate to Philip IV, Naples, 29 September 1648 (AHNOB OSUNA,CT.8,D.5, item 64)",
+    "transcription": "contributor_bartenbach/4137_cipher_transcription.txt",
+    "decryption": "contributor_bartenbach/4137_decryption_lines.txt",
+    "reading": "clear_4137_f220-221.txt",
+    "translation": "translation_4137_en.txt",
+    "language": "es",
+    "state": "read",
+    "summary": "Oñate tells the King that Don Juan's people worked to slight the viceroy's authority: Cardinal Filomarino showed him a plenipotentiary power from Don Juan and an order to share nothing with Don Melchor de Borja, and the cardinal's nephew, Don Cesare Galluccio, was told to tell Oñate nothing; when he objected that Oñate was viceroy, Don Juan answered 'mine is the higher tribunal'. Oñate asks the King to decide what orders to give Don Juan.",
+    "read_share": 0.992,
+    "cipher_words": 368,
+    "holes": 3,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (maintainer review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "The reading is the clear folio of the time, collated on the PARES image and corrected in eight places against the contributor's provisional collation (listed in the file; the eighth, y escrevid for y esto servid, found in the claims review); the key's output on the cipher (4137_decryption_lines.txt) follows it sentence for sentence. Three words have letters lost at the edge (mostra[do], oblig.[on], encomen[do]), counted as holes: 365 of 368."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "contributor_vandergalien/key.json"
+  ],
+  "parts": [
+   {
+    "label": "Oñate to Albornoz, 29 Aug 1648 (catalogue 4136)",
+    "records": "item 44",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "key rebuilt from the contemporary glosses of other letters in the unit (Craig Vander Galien, issue #1477); 65 of 68 cipher words"
+   },
+   {
+    "label": "Oñate to Philip IV, 29 Sept 1648 (catalogue 4137)",
+    "records": "item 64",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "the clear folio numbered 4 (frames 220-221) is the plaintext of the cipher (Charles Bartenbach V (GitHub: @cmerchant98), issue #1504); the key reproduces 82.1% of its letters by the contributor's measure (78.6% without the four values of key v5 taken from the context of 4135 and 4137, 67.4% from margin values only; best of 300 shuffled keys 22.3%, 22.9% and 16.1%; contributor's disclosure on #1504, 9 Dec 2026, not repeated here); 365 of 368 words, three with letters lost at the edge supplied from the cipher"
+   }
+  ]
+ }
+}

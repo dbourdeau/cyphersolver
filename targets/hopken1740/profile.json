@@ -243,6 +243,39 @@
     "image_quality": "good",
     "notes": "Two passes by one agent (bands at 0.72-0.8x, half-width crops at 1.4-1.5x), digits only; the gloss was in view but read separately, after the digits. A third pass after the first decryption re-read 23 groups on images 227 and 229 as 8 (this hand's looped 8 looks like a 2); the key-blind file is kept. 14 cipher words contain a doubtful digit. 614 groups (161 distinct, strokes and ? marks set aside) in 60 rows; the clear date 1742 is not counted."
    }
+  },
+  {
+   "id": "dispatch_sep1741",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/27 (image series R0003636), images 90L-95L",
+   "date": "1/12 Sept 1741",
+   "year": 1741,
+   "country": "Sweden",
+   "route": "Höpken and Carlson (Constantinople) -> the chancery president (Stockholm)",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 10,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages (bare). Read with key_1741.tsv (this folder) and the contributor's table from the glossed leaves 8 and 134-136 of the same volume."
+   },
+   "length": {
+    "tokens": 1825,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images (lbiiif.riksarkivet.se), R0003636 images 90-95",
+    "image_quality": "good",
+    "notes": "Contributed by Viktor Kvant (Precatio), with AI agents (issue #1589, PR #1636): transcription D of the ten pages, 1,825 groups (count from count_r31.py's replay). Here lines 1-2 of 90L were compared with the image (round 32); nothing else."
+   }
   }
  ],
  "system": {
@@ -646,6 +679,43 @@
    "kind": "verification",
    "what": "Decrypt audit, marking round: reading_khan1742.md marked at 28 places in 23 words (21 changed values in 16 words as {x/y}, 7 values of groups not in key_1742.tsv as [?y]), each checked against the transcription, key_1742.tsv and marked_khan1742.txt; no letter changed. Conventions stated in the headers of the five readings of 1741-1742 (word codes rendered in French or Latin, editorial accents, 28 respelt words named and left unmarked). reading_sv.txt header now says it is the contemporary decipherment, not the key output (decryption.txt). v2_score hole rate of reading_khan1742.md 0.003 before, 0.029 after. Page: two sentences on marked repairs now name the marked files.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Issue #1589 (Viktor Kvant, Zenodo 10.5281/zenodo.25009416): his 280-group table, rebuilt from the glossed leaves 8 and 134-136 of I/9/27 without this folder, and his transcription of the bare dispatches of 1/12 Sep 1741 (images 93L-95L, 597 groups). Round 29: key_1741.tsv applied unedited to his transcription gives a value to 579 of 597 groups and the same Swedish text; his table agrees with key_1741 on 159 of 238 shared groups, most of the rest v/w, å/a or EM boundaries. Recount by the read bar, context-only values as holes: 87 of 98 words (94R-95L) and 140 of 148 (93L-93R), 227 of 246 (0.923). Not yet in the texts or the headline (the dispatch continues on 90L-92R, files not in hand).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 32 (PR #1636): the contributor's transcription of all ten bare pages of the 1/12 Sept 1741 dispatch (90L-95L, 1,825 groups), his glossed leaves 8 and 134-136, a key with provenance and a marked reading (754 words) filed. Lines 1-2 of 90L agree with the image. Counted with context-only values read only where key_1741.tsv confirms them: 655 read of 754 cipher words (0.869), under the bar. The six new pages are not yet in the texts or on the page.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Round 37 (N7): the 33 context-only values of the 1741 dispatch (1075 re among them) and the two groups with no value (1473, 1303) tested against every gloss in the folder (his transcription of glossed leaves 8 and 134-136, key_1741.tsv, key_1742.tsv, Lit. A pairings and its glossed continuation; kvant_1741sep/r37_2026-12-10/test_context_values.py): 18 confirmed (4 with a different cut, 1903 Persien = French gloss Perse, 1055 gua = 'guarantie', 1083 fle), 2 refuted against single-witness key values (1398, 1496), 13 unseen, and 1473 and 1303 unseen too (none of the 15 on his glossed lines). His glossed transcription spot-checked on 8L L01-L02 and 135L L01-L02 at 1,100 px: agrees except 135L L01 g10 (1318 or 1013, not settled at that size). Recount: 658 read of 754 words (0.873).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Round 37 (N8): running text of 90L-92R with the clear words in place (make_running_90L-92R.py, 507 words, 439 read) and an English translation made here; the dispatch added to the profile texts and to the page; headline share of the bare documents recounted with it: 1,750 of 2,014 words (0.869).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -832,6 +902,13 @@
     "note": "continuation of the reply read in part with key_1741.tsv unchanged (1,894 of 1,961 groups in the key); gloss support for 1605 = ou and 1083 = fle from R0003635 image 149 right",
     "date": "2026-11-16",
     "source": "email from Tommy Marshment-Howell, hopken1740_reply_continuation.zip"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "bare dispatches of 1/12 Sep 1741 (I/9/27 images 93L-95L): transcription, a table rebuilt from the glossed leaves 8 and 134-136 of the same volume, reading and translation, with AI agents (filed in kvant_1741sep/, not yet in the headline)",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1589"
    }
   ],
   "key_file": [
@@ -950,6 +1027,16 @@
    {
     "item": "Reply continuation: the human check covers eight rows of 157 and is self-reported; no second reader of the rest",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Bare dispatch of 1/12 Sep 1741 (I/9/27 images 90L-95L, issue #1589): 13 context-only values unseen in any gloss here (1539, 1772, 1280, 1773, 1136, 1075 and the others in kvant_1741sep/r37_2026-12-10/test_context_values.tsv), 2 refuted against single-witness key values (1398 sam / yr, 1496 gon / ha); 1886 1384 1415 and 1496 1282 1809 give no word; 1473 and 1303 without value",
+    "blocker": "open-codes",
+    "detail": "96 holes in 754 words (658 read, round 37); the glossed leaves 8 and 134-136 hold none of the unseen groups in the contributor's transcription; other glossed runs of I/9/25-27 (images 54, 100, 240, 286, 329) not opened"
+   },
+   {
+    "item": "1741 dispatch: his digits compared with the images only on 90L L01-L02, his glossed transcription on 8L and 135L L01-L02 (135L L01 g10 1318 or 1013 not settled)",
+    "blocker": "needs-physical-access",
+    "detail": "a second reader of the digits; every reader so far is an AI agent"
    }
   ],
   "texts": [
@@ -1074,6 +1161,24 @@
      "by": "independent AI language-model agent (blind review)",
      "date": "2026-11-12",
      "note": "Read as French sentences against the translation: the whole extract reads, with no holes; 205 of 256 cipher words come verbatim from the frozen hopken1740 key, 23 with marked repairs and 28 from the contemporary gloss over groups the key lacks. 96 groups in 8 rows on all three images were spot-checked on the scans with no disagreement beyond the documented 8/2 shape."
+    }
+   },
+   {
+    "doc": "dispatch_sep1741",
+    "label": "Höpken and Carlson, dispatch of 1/12 Sept 1741, I/9/27 images 90L-95L (one dispatch 90L-93R, then 94R-95L)",
+    "transcription": "kvant_1741sep/r31_2026-12-09/bare_10pages_D.tsv",
+    "decryption": "kvant_1741sep/decryption_key_1741.txt",
+    "reading": "kvant_1741sep/r37_2026-12-10/reading_00090L-00092R.txt",
+    "translation": "kvant_1741sep/r37_2026-12-10/translation_00090L-00092R.txt",
+    "language": "sv",
+    "state": "read in part",
+    "summary": "The Reis Effendi and the Grand Vizier agree to see the envoys; the French ambassador presses the Porte on Sweden's armaments and France's guarantee; the Russian ambassador, with new orders, has a convention signed (restitution of slaves left to the two courts, Azov demolished at once, the imperial title granted), dines with the Grand Vizier and receives a sable fur and a horse; the Reis Effendi and the dragoman assure the Swedes that the convention does not bind the Porte or touch the defensive treaty; the envoys judge that each side means to deceive the other (93L-93R); the Grand Vizier's answer on a Swedish minister to Persia (94R-95L).",
+    "note": "754 cipher words in the contributor's marked reading; 658 of 754 give sense from gloss-confirmed values (0.873): 655 by the round 32 rule (count_r31.py) and three more after the round 37 gloss test (Persien, 1903 = Perse in the Khan's gloss; guarantie, 1055 = gua in key_1741; flere, 1083 = fle in the glossed continuation of Lit. A). Readings: 90L-92R reading_00090L-00092R.txt (round 37), 93L-93R and 94R-95L in kvant_1741sep/ (round 29). Contributed by Viktor Kvant (Precatio).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (Anthropic), maintainer read, round 37",
+     "date": "2026-12-10",
+     "note": "The Swedish running text of 90L-92R (reading_00090L-00092R.txt) read as sentences from the opening to the break at the foot of 92R, and translated; it runs on into 93L-93R and the 94R-95L text read in round 29. The bracketed words are the contributor's context and probable readings; the sentences hold around them. Not an independent reader of the images."
     }
    }
   ],

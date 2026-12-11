@@ -1,0 +1,21 @@
+"""Letter part of the period table HStA Dresden 10026 Loc. 00675/10, file 0080 (film label 0081): 'Chiffre banal pour
+M. Le Coq' (title as given by Brice Dudout in DB issue #357; the title line was not read here). Read by the lead agent on
+zoom kz_a/kz_b, 5 Dec 2026, AFTER the 0187 test. Letters with three consecutive numbers from A = 20; small groups below.
+The 'et' line lies on a damaged fold: '2' and '2000' partly legible, '1' inferred from the pattern. 'de 3.4 3000' read on
+zoom kz_s (the 3 has the flat top of the 3 in 3000)."""
+LET = 'abcdefghiklmnopqrstuvwxyz'
+TABLE = {n: c for i, c in enumerate(LET) for n in range(20 + 3 * i, 23 + 3 * i)}
+SMALL = {1: 'et', 2: 'et', 2000: 'et', 3: 'de', 4: 'de', 5: 'est', 6: 'est', 7: 'la', 8: 'la', 9: 'le', 10: 'le', 11: 'ch', 12: 'ch', 13: 'ss', 14: 'ss',
+         15: 'st', 16: 'st', 17: 'tt', 18: 'tt', 19: 'que', 99: 'que', 3000: 'de', 4000: 'est', 5000: 'la', 6000: 'le'}
+CODES = {100: 'la Cour de Pologne', 101: 'la Cour de Pologne', 102: 'le Roy [de Pologne]', 103: 'le Roy [de Pologne]',
+         108: 'le Feltmarechal', 109: 'le Feltmarechal', 112: 'Manteuffel', 113: 'Wackerbarth', 140: 'le C. de Flodroff',
+         162: 'le Czaar', 189: 'le Roy [d Angleterre]', 217: 'la Cour de Prusse', 218: 'le Roy [de Prusse]', 221: 'Ilgen',
+         230: 'Kunheim', 260: 'le Roy [de Suede]', 271: 'Görtz', 279: 'Poniatowski', 281: 'Strahlenheim a Deux ponts'}
+if __name__ == '__main__':
+    import sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../key1718v2'))
+    from key_1718v2 import KEY
+    norm = lambda c: {'v': 'u', 'j': 'i', 'w': 'u'}.get(c, c)
+    agree = [n for n in KEY if norm(TABLE.get(n, '')) == KEY[n]]
+    dis = {n: (KEY[n], TABLE.get(n)) for n in KEY if n not in agree}
+    print('key_1718v2 numbers', len(KEY), 'agree with table 0080', len(agree), 'disagree', dis)

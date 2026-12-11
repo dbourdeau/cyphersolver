@@ -1,0 +1,6 @@
+MANIFEST.sha256 sha256 68716a311fb7bf7bf26a6c791178156cf5e361196d7c400862f0d30496101e8b
+RFC 3161 query manifest.tsq (sha256 of MANIFEST.sha256 only) sent to http://timestamp.digicert.com (DigiCert public TSA)
+Reply manifest.digicert.tsr: Status Granted; Time stamp: Dec  9 09:52:26 2026 GMT; Policy OID 2.16.840.1.114412.7.1;
+Serial 0x66DEE7141650A68AFB1B6FCF85031A5E; message imprint matches the manifest hash.
+(https on port 443 timed out at 09:52:23 GMT; the TSA's http endpoint answered. FreeTSA not tried: failing today.)
+Check: openssl ts -reply -in manifest.digicert.tsr -text

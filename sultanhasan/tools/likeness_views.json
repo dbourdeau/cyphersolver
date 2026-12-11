@@ -1,0 +1,172 @@
+{
+ "note": "BENCHMARK part 3: model cameras matched by eye to each reference (model coordinates; fov in degrees, vertical). ref files live in sultanhasan/reference/ (git-ignored: viewed for comparison, not redistributed). crop = [x0, y0, x1, y1] in the reference image.",
+ "views": [
+  {
+   "id": "courtyard_XXV",
+   "ref": "reference/XXV_courtyard_colour_s.jpg",
+   "crop": [
+    245,
+    95,
+    1275,
+    945
+   ],
+   "src": "Coste pl. XXV, courtyard view (MIT Dome 65850)",
+   "pos": [
+    -14.5,
+    4.0,
+    -12.5
+   ],
+   "target": [
+    14,
+    14,
+    13
+   ],
+   "fov": 78
+  },
+  {
+   "id": "exterior_XXVI",
+   "ref": "reference/XXVI_exterior_colour_s.jpg",
+   "crop": [
+    180,
+    95,
+    1350,
+    945
+   ],
+   "src": "Coste pl. XXVI, exterior from the Rumayla square",
+   "pos": [
+    200,
+    8,
+    6
+   ],
+   "target": [
+    57,
+    30,
+    0.4
+   ],
+   "fov": 36
+  },
+  {
+   "id": "qibla_iwan_1999",
+   "ref": "reference/photo_qibla_iwan_1999_s.jpg",
+   "crop": [
+    0,
+    0,
+    1500,
+    1004
+   ],
+   "src": "photograph of the qibla wall, 1999 (MIT Dome 43362)",
+   "pos": [
+    24,
+    3.6,
+    -2.5
+   ],
+   "target": [
+    42.6,
+    9.5,
+    1.5
+   ],
+   "fov": 62
+  },
+  {
+   "id": "main_iwan_2008",
+   "ref": "reference/photo_main_iwan_2008_s.jpg",
+   "crop": [
+    0,
+    0,
+    1500,
+    1000
+   ],
+   "src": "photograph into the qibla iwan from the sahn, 2008 (MIT Dome 53800)",
+   "pos": [
+    12,
+    3.4,
+    9.5
+   ],
+   "target": [
+    42,
+    12,
+    -6
+   ],
+   "fov": 62
+  },
+  {
+   "id": "from_citadel_2008",
+   "ref": "reference/overall_from_citadel_2008_small.jpg",
+   "crop": [
+    0,
+    0,
+    1000,
+    667
+   ],
+   "src": "photograph from the Citadel, 2008",
+   "pos": [
+    330,
+    60,
+    170
+   ],
+   "target": [
+    40,
+    30,
+    -5
+   ],
+   "fov": 17
+  },
+  {
+   "id": "exterior_2008",
+   "ref": "reference/exterior_2008_small.jpg",
+   "crop": [
+    0,
+    0,
+    667,
+    1000
+   ],
+   "src": "photograph of the qibla front, 2008",
+   "pos": [
+    200,
+    2,
+    8
+   ],
+   "target": [
+    57,
+    33,
+    0.4
+   ],
+   "fov": 38
+  },
+  {
+   "id": "street_1992",
+   "ref": "reference/street_view_1992_small.jpg",
+   "crop": [
+    0,
+    0,
+    682,
+    1000
+   ],
+   "src": "photograph along the street to the portal, 1992",
+   "pos": [
+    -164.7,
+    3.0,
+    -164.4
+   ],
+   "target": [
+    -14.1,
+    30.0,
+    -29.9
+   ],
+   "fov": 24
+  },
+  {
+   "id": "portal_XXIV",
+   "ref": "source/coste_XXIV_portal_elevation_62642.jpg",
+   "crop": [
+    262,
+    340,
+    1808,
+    2540
+   ],
+   "src": "Coste pl. XXIV, portal elevation",
+   "portal": true,
+   "fov": 30
+  }
+ ]
+}

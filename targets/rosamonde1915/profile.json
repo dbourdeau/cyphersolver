@@ -59,7 +59,7 @@
         "by": "mixed",
         "source": "Brice Dudout's edition (bdudout.github.io/wenmi/en/rosamonde.html): forms transcribed from the JACAR scans by Claude and, blind, by Brice Dudout (89% of letters identical in the initial sample).",
         "image_quality": "fair",
-        "notes": "Eleven telegrams (17, 20, 21, 23, 25, 26 Feb; 3, 6, 7, 9, 11 Mar 1915). The project transcribed two of them (20 and 26 Feb, images 45 and 52) from the scans in the contributor's repository: 15 ten-letter words, measured in ciphertext_checked.txt together with 7 July. The contributor's full transcription is not in his public repository, so the set's length is not measured here."
+        "notes": "Eleven telegrams (17, 20, 21, 23, 25, 26 Feb; 3, 6, 7, 9, 11 Mar 1915). The project transcribed two of them (20 and 26 Feb, images 45 and 52) from the scans in the contributor's repository: 15 ten-letter words, measured in ciphertext_checked.txt together with 7 July. The contributor's full transcription is not in his public repository, so the set's length is not measured here. 3 Dec 2026: the 6, 7 and 9 Mar forms are in B03050087700 (frames 0222 and 0225), not here; the 9 Mar telegram (24 groups) is transcribed in ciphertext_9mar1915.txt (Willy Nilsson, issue #1145, checked on the image). Per-file counts not recounted."
       }
     },
     {
@@ -343,6 +343,51 @@
       "kind": "access",
       "what": "Issue #1145 (Willy Nilsson with OpenAI Codex, 1 Dec 2026) recorded as a contributor's report, not checked here (decision by Daniel Bourdeau, 2 Dec 2026; Claude, AI agent, for Daniel Bourdeau): the 9 Mar 1915 form reported in B03050087700 image 5 (frame 0225), 24 ten-letter groups ('30' a header figure), with a proposed partial reading of groups 7-14 (47 of 80 positions agree by the issue's table; group 8 open; groups 12 and 14 rest on the delivery forms 0226-0227 and the plain reply on 0224). From the issue text alone, the key of decipher.py applied to the 24-group transcription reproduces the issue's literal output and Dudout's words for groups 1-6 and 15-24. JACAR not reachable from this session; no value applied; the page reading waits for Brice Dudout.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "9 Mar 1915, groups 7-14: Brice Dudout's comment on issue #1145 (Willy Nilsson, @WillyNilsson, with OpenAI Codex). The form's location in B03050087700 image 5 (frame 0225), the plain reply of 10 Mar on frame 0224 and the 3.38 pm delivery form on frame 0226 confirmed on a working copy of the JACAR PDF (no image committed). With the key unchanged, the letters each proposed group needs were compared with the consensus transcription and Brice Dudout's two re-readings: group 9 sure; groups 10, 11, 14 and 12 ('Iwas, one for', better than the earlier 'I was [h]ome for'; consensus 4th letter corrected e -> c) probable; groups 7 and 13 supplied; group 8 unread. 9 Mar: 34 sure / 4 probable / 8 supplied / 1 unread of 47 (was 33 / 0 / 6 / 8). Files in dudout/1915-1145/.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Issue #1145 checked on the image by one AI reader (Claude, AI agent, for Daniel Bourdeau): JACAR B03050087700 PDF fetched (55 images); image 5 (frame 0225) is the 9 Mar 1915 form, 6.20 pm, Tokio -> Laisaosang Shanghai, No. 1030, 'Words 30/26', six lines of three groups plus a continuation form ('2') of two lines: 24 groups, as reported; '30' is a header figure, not the body length. Image 2 (frame 0222) holds the 6 and 7 Mar forms. Willy Nilsson's transcription fits the image (no letter contradicted; his '?' positions indistinct here too; group 13 letter 4 looks like e, as his proposal needs); added as ciphertext_9mar1915.txt, decoded unchanged to texts/check_9mar1915.txt. Partial reading of groups 7-14 recorded in NOTES, graded probable / open / conjectural; no sure word; page reading (Dudout's) unchanged pending his comment.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1180 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): Brice Dudout's commit copied, both solution steps kept, his NOTES section trimmed of the location bullet and the points main had already done. The key of decipher.py applied to every column of dudout/1915-1145/groups-9mar-g7-g14.tsv: each cipher_required decodes to the proposal. His new 9 Mar row applied with his grades (group 9 sure; 10, 11, 12 'Iwas, one for' and 14 probable; 7 and 13 supplied; 8 unread). 9 Mar by the read bar: 34 of 47 sure (72.3%); his read-as-sense figure 46/47 (97.9%) given beside it, labelled. Gap entry and fraction_read_source reworded. Class unchanged (read in part).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Telegram 00304, sheets 2 and 3, after the plates of 30 Nov - 1 Dec 2026 read by Brice Dudout (dudout/00304/plates-3011-0112/, rules hashed before the pages; key of decipher.py unchanged): 150a made bearer, cable, marry (fragile u/n/w), mother, one, take and see (11-sign reserve) sure and read 'Chu' in G3; free readings (mots-0112) give {go with the} for G1 and you [o]ver to for G18; elim-0112 sent like and result down to supplied (j and l read). Sheet 2: 8 sure / 4 probable / 5 supplied / 1 unread of 18 cipher words (was 3/9/4/2); sheet 3: 2/2/2/0 of 6 (was 2/3/1/0); sheets 2-3: 10/24 sure. Mentions: 150a 'contrôles 11/12 ; seuil abaissé après coup par le relecteur (Brice Dudout)'; mots-0112 'lecture du relecteur (transcription libre)'; elim-0112 'page non aveugle, attendu affiché ; pièges 3/3 rejetés'; l6-0112 'planche aveugle, contrôles 3/3 (C02 hésitant a/o)'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -385,7 +430,7 @@
     ],
     "fraction_read": "unknown",
     "fraction_read_method": "estimated",
-    "fraction_read_source": "No per-letter reading file in the contributor's public repository. Unread: eight words of 9 Mar 1915, one word of 25 Feb 1915, one group of 7 Jul 1915; the 9 Mar telegram has 30 words.",
+    "fraction_read_source": "No per-letter reading file in the contributor's public repository. Unread: one group (group 8) of 9 Mar 1915, whose middle (groups 7-14) is graded by Brice Dudout (PR #1180: 34 of 47 sure, 72.3%; 46/47 read as sense, his count), one word of 25 Feb 1915, one group of 7 Jul 1915; the 9 Mar telegram has 24 cipher groups (header \"Words 30/26\"; checked on the image 3 Dec 2026).",
     "codes_open": {
       "open": 0,
       "total": 0,
@@ -399,9 +444,9 @@
     ],
     "gaps": [
       {
-        "item": "9 Mar 1915, eight cipher words in the middle of the 30-word telegram",
+        "item": "9 Mar 1915, group 8 of the 24-group telegram, and the letters supplied or probable in groups 7 and 10-14",
         "blocker": "illegible",
-        "detail": "Transmission garble on the copy: the contributor checked the form on the scan (15 Oct 2026) and its letters do not decipher under the complete key. Not located here: B03050087600 as downloaded holds frames 0163-0220 and the 9 Mar form was not among those inspected (20 Oct 2026). A contributor reports the form in B03050087700, image 5 (frame 0225), 24 groups, and proposes a partial reading of groups 7-14 (issue #1145, 1 Dec 2026; contributor's report, not checked here: NOTES)."
+        "detail": "The form is JACAR B03050087700 image 5 (frame 0225), seen here 3 Dec 2026, as issue #1145 reported; ciphertext in ciphertext_9mar1915.txt. By Brice Dudout's grading (PR #1180, applied 3 Dec 2026): group 9 sure, groups 10, 11, 12 and 14 probable, groups 7 and 13 supplied, group 8 unread; 9 Mar is 34 of 47 sure (72.3%), 46/47 (97.9%) read as sense by his count. The cursive copy does not settle the indistinct letters."
       },
       {
         "item": "25 Feb 1915, one word after 'throw of[f]', and the end of 'de[vou]t'",
@@ -419,9 +464,9 @@
         "detail": "transmission and copying confusions on the Japanese copies (n/v, i/r, y/h, g/p ...), as on the 1915 forms checked here; the copies carry no translation, so no outside text can confirm the emended letters"
       },
       {
-        "item": "1 Jan 1915 (00304, sheets 2-3): the end of the 2nd word and the whole 3rd word of sheet 2, the middle of its last word; 12 probable words (bearer, cable, that, mother, marry, one, like, asked, ask, take; want, cable, result on sheet 3)",
+        "item": "1 Jan 1915 (00304, sheets 2-3), after the plates of 1 Dec 2026: the rest of G3 after 'Chu'; probable: go with the, that your, you asked me, I ask him to (sheet 2), for I want, you to cable (sheet 3); supplied: like, hel[p], consul[t] [t]o, [p]lan, [o]ver, Ja[p]an, result",
         "blocker": "illegible",
-        "detail": "copying and transmission confusions on the Japanese copy; plates 146, 146b and 146c each failed one control (a/o, u/w), so these letters are not decidable on vignettes in this hand; dudout/00304/emendations.tsv lists each departure from the key"
+        "detail": "copying and transmission confusions on the Japanese copy; u/n/w and a/o are not reliably told apart in this hand (bearer, cable, marry are sure but fragile); dudout/00304/emendations.tsv lists each departure from the key"
       }
     ],
     "notes": "The reading, transcription and key are Brice Dudout's, made with Claude (Opus 5.5). The identification of sender and recipient rests on cross-checks; no form names them. 'Laisaosang' and Yung's Chinese name are unidentified; 'Chang Ki' (Zhang Ji?) and 'Tai' (Dai Jitao?) are probable.",
@@ -450,9 +495,16 @@
       {
         "who": "nilsson",
         "role": "pointer",
-        "note": "the 9 March 1915 form located in JACAR B03050087700 image 5 (frame 0225) and a partial reading of its middle groups proposed, with OpenAI Codex; contributor's report, not checked here (issue #1145)",
+        "note": "the 9 March 1915 form located in JACAR B03050087700 image 5 (frame 0225), its 24 groups transcribed and a partial reading of the middle groups proposed, with OpenAI Codex; location and transcription confirmed on the image 3 Dec 2026, reading recorded as probable / conjectural (issue #1145)",
         "date": "2026-12-01",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1145"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "telegram 00304 (1 Jan 1915), sheet 1 and sheets 2-3: five blind or free pages of 30 Nov - 1 Dec 2026 (150a 11/12, l6-0112 3/3, mots-0112 and elim-0112 not blind), rules hashed before the pages; the key and the reader are unchanged, the reader is the contributor, with a threshold lowered after the answers on 150a",
+        "date": "2026-12-01",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1258"
       }
     ],
     "texts": [
@@ -480,9 +532,10 @@
         "transcription": "ciphertext_checked.txt",
         "decryption": [
           "texts/readings_dudout.md",
-          "texts/check_decryption.txt"
+          "texts/check_decryption.txt",
+          "texts/check_9mar1915.txt"
         ],
-        "summary": "Sun to Ching-ling about her return by the steamer Korea (12 and 15 Mar), 'Are you forgot me?' (10 Jun), and Ching-ling's 'Lovesick ... in torture. Be merciful. Come or free me forever' (7 Jul). Brice Dudout's readings; only the 7 Jul form was transcribed and re-deciphered here.",
+        "summary": "Sun to Ching-ling about her return by the steamer Korea (12 and 15 Mar), 'Are you forgot me?' (10 Jun), and Ching-ling's 'Lovesick ... in torture. Be merciful. Come or free me forever' (7 Jul). Brice Dudout's readings; only the 7 Jul form was transcribed and re-deciphered here. The 9 Mar 1915 form (frame 0225) is also in this file: ciphertext_9mar1915.txt (Willy Nilsson's transcription, issue #1145, checked on the image 3 Dec 2026), decoded unchanged in texts/check_9mar1915.txt.",
         "language": "en",
         "read_share": 1.0,
         "reading_review": {
@@ -515,7 +568,7 @@
         "language": "en",
         "state": "read in part",
         "summary": "The oldest telegram in this key found so far (1 Jan 1915, Tokyo, in Tōyama's name, via 'Chu'): her mother and sister are forcing her to marry one whom she does not like; she asked for help, so the sender asks 'him' to plan with her to take her to Japan; 'See him now, for I want you to cable me result of the meeting.' Sheet 1, in Chinese, is in targets/laisaosang1915.",
-        "read_share": 0.208,
+        "read_share": 0.417,
         "reading_review": {
           "grade": "B",
           "by": "Brice Dudout",
@@ -524,7 +577,7 @@
           "date": "2026-11-29",
           "note": "Sheet 2 checked on blind plate 139 (6 letters, one framed per question, same-hand options with no value shown, rule hashed before the vignettes, 3/3 hidden controls); sheet 3 letters re-read on the image (15 Oct 2026) with the variants shown without the sense; plates 146, 146b, 146c (2/3 each) not integrated. Coherent English sentences, raw (unspaced ten-letter groups) and divided in the reading; 12 probable words and 3 unread passages: grade B. Plates built and scored by Claude Opus 5.5 agents; the reader is the contributor, not independent. lecture lettre par lettre, Brice Dudout, planche 139 (rosamonde-f2)."
         },
-        "note": "30 Nov 2026, sure cipher words only: 5 of 24 (0.208); probable words, supplied letters (including the q these forms write for p) and unread passages are holes. 16 of 220 letters differ from the key output, 8 of them look-alikes (3.6%, just over the 3% limit); sheet 1, in another system, confirms the sense. Read in part proposed; see NOTES.md."
+        "note": "30 Nov 2026, sure cipher words only: 5 of 24 (0.208); probable words, supplied letters (including the q these forms write for p) and unread passages are holes. 16 of 220 letters differ from the key output, 8 of them look-alikes (3.6%, just over the 3% limit); sheet 1, in another system, confirms the sense. Read in part proposed; see NOTES.md. Updated 4 Dec 2026 after the plates of 30 Nov - 1 Dec 2026 (dudout/00304/plates-3011-0112/): 10 of 24 sure (0.417); 150a counted with its threshold lowered after the answers (11/12), see NOTES."
       }
     ]
   }

@@ -1,0 +1,37 @@
+# Values of key A that the EM alignment of K6A learnt but key_K6A.tsv does not hold (key_K6A.tsv keeps one value per token, the commonest,
+# and drops codes aligned fewer than twice). Source: the contributor's EM table for K6A (em_tab_K6A.json, 14 contemporary cipher/decipherment
+# pairs + D.163, D.175 and the Infanta's D.31/D.32; frozen with K6A on 28 Oct 2026, SHA-256 f2836cd5...). posterior_share = share of that value
+# among the token's aligned values in the EM table; it is not a count. key_K6A.tsv is frozen and unchanged. Added 18 Nov 2026.
+# Columns: token, value (as used in reading.md), value as aligned by EM, posterior_share, words of reading.md that use it.
+# token	value	em_value	posterior_share	used_in
+104	despacho	despaco	0.276	despacho ×4
+104	desp-	desp	0.224	despedir (inside "[mira a despedir]", still marked)
+Jil	aviso	auiso	0.133	aviso
+Xir	nbi/nvi	nbi	0.250	enviado, envía
+P	casa	casa	0.200	Casal ×7
+q	b	b	0.160	b: obligaron, obliga, quebrado, cobrar, habrá
+q	d	d	0.122	d: advirtiéndoles, advirtiendo, advertido
+xon	vuestro	uuestro	0.286	vuestro
+tan	nar	nar	1.000	ganar ×2
+fru	diligencia	diligenci	1.000	diligencia ×2
+165	forme	forme	0.500	conforme
+C	comu	comu	0.040	comunicando, comunicaréis
+138	ella	ella	0.250	ella ×3
+pen	pe (cep)	cep	0.075	dispensación
+gli	buena	buenare	1.000	buenas
+plo	cuidado	cuidado	1.000	cuidado ×2
+R	camine	camine	0.143	encaminen
+yul	conformidad	onformidad	0.382	conformidad
+cri	otro	otroinc	0.250	otro
+QX	n	n	0.065	invierno, pronta
+72	ra	ra	0.044	Para
+dil	quanta	nquanta	0.100	cuánta
+205	importancia	importanci	0.726	importancia
+xol	fo	fo	1.000	fortificación, fortificar, fortificaciones
+dol	qual	qual	1.000	cual ×2
+122	dinero nec- (EM only)	dineronec	1.000	none: "esto" in reading.md stays marked; listed because the EM table holds it
+# Four further values that reading.md uses unmarked; the decrypt audit (PR #710, key_K6A_additions.tsv) proposes the same values:
+X	t	t	0.123	treguas, trabó, entregar, destreza and others (16 words with fer = do); D.167 line 4 "neutral"
+fer	do	do	0.311	senador and others; D.167 line 11 "procurando"
+155	franceses	frances	1.000	francés / franceses ×8 (the Infanta's pair D.31/D.32)
+hon	Piamonte	-	-	Piamonte (pair D.193/D.194: "el príncipe de Piamonte"; the EM table misaligns it)

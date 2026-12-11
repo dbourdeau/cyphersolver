@@ -10,15 +10,17 @@ name: Rebuild site
 on:
   push:
     branches: [main]
-  pull_request_target:          # base-branch context: PR code is never checked out or run here
-    types: [opened, reopened, closed]
+  # pull_request_target (opened/reopened/closed) was removed on 4 Dec 2026: every run of it ended in startup_failure
+  # (no jobs, no log) since 3 Dec 15:32 while push, schedule and dispatch runs of the same file worked. The open-PR card
+  # and the rest now refresh on push to main and on the schedule below.
   schedule:
-    - cron: '17 5 * * *'        # daily backstop (PR edits, anything missed)
+    - cron: '17 */6 * * *'      # every six hours: PR openings and closings, edits, anything missed
   workflow_dispatch:
 
 permissions:
   contents: read                # the push goes through the deploy key, not GITHUB_TOKEN
   pull-requests: read
+  issues: read                  # open "Working on it" claims (docs/_claims.py), shown on the cipher pages
 
 concurrency:
   group: rebuild-site

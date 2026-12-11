@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "paets1675_feb",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 12 February 1675: complete unglossed numeric cipher despatch on scans 0152R-0153R (Nationaal Archief 3.01.18 inv. 385, catalogue 4339)",
+  "documents": [
+    {
+      "id": "1675-02-12",
+      "read": "read",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0152-0153 (complete letter on 0152R, 0153L, 0153R; 0152L docket); catalogue 4339",
+      "date": "1675-02-12",
+      "year": 1675,
+      "country": "Netherlands",
+      "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+      "places": {
+        "from": "Madrid",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Scans 0152R, 0153L, and 0153R carry no contemporary decipherment.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 741,
+        "distinct": 37,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1675-02-12.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0152 and 0153 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
+        "image_quality": "good",
+        "notes": "34 numeric runs (741 tokens, 37 distinct) covering 100% of all three pages of the letter; checked by a second AI transcription pass on 5 fresh crops (VERIFY.md). No human has checked the scans."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Monoalphabetic numeric substitution switched by section via 1-digit indicators (8/6 -> Alphabet A 10-32; 3 -> Alphabet B 32,10-31) plus 3-digit nomenclator codes. No homophones within a section.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "commas"
+    },
+    "distinct_symbols": 37,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 11,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ],
+      "unread_groups": 3
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (catalogue 4332), targets/paets1673_mar/ (catalogue 4333), and targets/paets1675_jun/ (catalogue 4341)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on scans 0152R-0153R; no printed edition found. Eight 3-digit codes (137, 194, 209, 255, 292, 366, 396, 401) are attested by contemporary glosses on sibling 1673-1675 Paets letters in inv. 385.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "minimumnz (contributor) directed the AI sessions that applied Alphabets A and B and 6 sibling-glossed codes, transcribed all three pages (0152R-0153R), ran the second transcription pass, and produced the Dutch reading and English translation.",
+    "tools": [
+      "decode.py (stateful deterministic key application)",
+      "Nationaal Archief IIIF crops"
+    ],
+    "models": [
+      "LLM vision and cryptanalysis sessions"
+    ],
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Downloaded Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0152 and 0153 at 2000 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Applied Paets's Alphabet A (10=a..32=z, indicators 8/6) and Alphabet B (32=a, 10=b..31=z, indicator 3) plus 6 contemporarily glossed 1673 codes (137, 194, 209, 255, 396, 401) to all 34 runs across scans 0152R-0153R.",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Second transcription pass by a separate AI session on 5 fresh crops (VERIFY.md): reproduced all 34 runs (741 tokens) with substantive agreement.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "sibling key",
+      "what": "Completed visual sweep of all remaining scans (0061-0176) of NL-HaNA 3.01.18 inv. 385, inspecting every glossed 1673-1675 Paets letter (0064-0065, 0071, 0094-0095, 0158-0167, 0172R). Recovered contemporary glosses for 292 = den Coninck van Denemarcken (0165L, 0166R) and 366 = Messina (0158R, 0160R, 0162L, 0164L, 0166L); confirmed 150, 301, and 392 do not appear glossed anywhere in inv. 385. Re-ran decode.py and raised read share from 129/137 (0.9416) to 131/137 (0.9562).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review, round 23: 137 cipher words, 6 holes (4 code occurrences, 2 slips), 131 sure, 0.9562, recounted from the reading; the reading-audit counter gives 147 words read and 6 holes (147 of 153), 0.961. decode.py reproduces the decryption (34 runs, 741 groups); the file carries one appended count line the decoder does not write. The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key. The hold of round 22 is lifted; the values 292 and 366 are recorded as the contributor's glosses, not checked on the images (a doubt carried to the page).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Paets's Alphabets A and B (switched by 8/6 and 3) plus 8 contemporarily glossed sibling codes from inv. 385 (137, 194, 209, 255, 292, 366, 396, 401) decode 131 of 137 cipher words across all three pages (0.9562); 3 unglossed 3-digit codes (4 occurrences) and 2 single-letter encipherer slips remain holes. All 176 scans of inv. 385 have been checked.",
+    "contribution": [
+      "key extended or corrected",
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "complete 3-page transcription of scans 0152R-0153R (741 tokens), application of Alphabets A/B and 6 sibling-glossed codes, Dutch reading with italic cipher markup, English translation, and second transcription pass",
+        "date": "2026-12-08",
+        "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear glosses on sibling 1673-1675 Paets letters in inv. 385 attesting codes 137, 194, 209, 255, 292 (0165L/0166R), 366 (0158R-0166L), 396, and 401",
+        "date": "1673",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1675-02-12",
+        "label": "12 February 1675, complete letter on scans 0152R-0153R (34 cipher runs)",
+        "transcription": "transcription_1675-02-12.txt",
+        "decryption": "decryption_1675-02-12.txt",
+        "reading": "reading_1675-02-12.md",
+        "translation": "translation_1675-02-12.md",
+        "language": "nl",
+        "state": "read",
+        "cipher_markup": "*",
+        "summary": "Paets reports Dutch threats of war over Bremen (12,000 men ready) and Madrid's readiness to assist Brandenburg and pay the King of Denmark, the fading of Arlington and Ossory's mission, Spanish silver remittances (680,000 pieces of eight) threatened by the Messina crisis, Madrid's fury over the French relief of Messina and court nepotism, Vaudemont refusing the Golden Fleece, and English privateer complaints.",
+        "read_share": 0.9562,
+        "cipher_words": 137,
+        "holes": 6,
+        "note": "Counted strictly over *italicized* cipher words in reading_1675-02-12.md (each *{code}* counts as 1 cipher word): 131 sure cipher words of 137 (0.9562). Six holes: 4 occurrences of 3 unglossed 3-digit codes ([301] x2, [392], [150]) + 2 encipherer slips (requi[s]itie, ongelegenthey[t]). Zero untranscribed pages.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model). The whole letter reads as continuous Dutch diplomatic prose; the only breaks are the six code holes and the two slips, which stay unread."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 4339 (NL-HaNA 3.01.18 inv. 385, scans 0152-0153). All three letter pages (0152R, 0153L, 0153R) are transcribed in full.",
+    "fraction_read": 0.9562,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1675-02-12.md: 131 sure *italicized* cipher words of 137 (6 holes: 4 unglossed 3-digit occurrences + 2 encipherer slips)",
+    "codes_open": {
+      "open": 3,
+      "total": 11,
+      "tokens_open": 4
+    },
+    "gaps": [
+      {
+        "item": "3 unglossed 3-digit nomenclator codes, 4 occurrences (301 x2, 392, 150)",
+        "blocker": "open-codes",
+        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; none of these three codes appears glossed anywhere in the inventory; probable values stay holes"
+      }
+    ]
+  }
+}

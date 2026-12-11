@@ -306,6 +306,39 @@
     "image_quality": "good",
     "notes": "Two passes (second by a blind sub-agent); 23 differences, 17 substantive, settled on 2x zooms (transcr/disagreements_aug.txt). Clear 116-117 transcribed twice."
    }
+  },
+  {
+   "id": "K259-chiffer1-87-89",
+   "read": "not read",
+   "shelfmark": "Riksarkivet, Kungliga arkiv, Drottning Lovisa Ulrika, Utgångna skrivelser, SE/RA/710003/02/008/b/K 259, images A0073297_00087 to _00089 (witness: the Swedish fair copy 'Nyheter från Finland' on 85-86)",
+   "date": "early January 1765 (the contributor's dating from the content; dateline 'Aborfors[?] den [?5] januarii' read by him)",
+   "year": 1765,
+   "country": "Finland",
+   "route": "unknown (author and addressee not identified) -> unknown; filed under the folder heading Düben to Gyldenstolpe and Lovisa Ulrika",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The Swedish fair copy 'Nyheter från Finland' on images 85-86, headed 'Chiffer n:o 1' at the foot of 85, runs in parallel with 87L01-88R12 and breaks off mid-sentence; the cipher continues on 88R12-89R05 with no clear witness (the contributor's pairing, replayed here).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1204,
+    "distinct": "unknown",
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Second-pass collation of 76 lines at full resolution by AI readers directed by the contributor (Craig Vander Galien, issue #1389): 1,204 base groups with ring and diaeresis marks over numerals, 362 slash word separators; not compared with the images here."
+   }
   }
  ],
  "system": {
@@ -373,7 +406,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-26",
-  "last_date": "2026-11-26"
+  "last_date": "2026-12-08"
  },
  "solution": [
   {
@@ -911,7 +944,7 @@
    "technique": [
     "other"
    ],
-   "what": "Blind digit-form check by Brice Dudout (sheet of 17 Nov, 23 questions, 4 controls, all 4 controls right; answers and SHA-256 in sysA_1616/blind_digit_sheet_1711/) applied to the readings: 90R-93L 654 sure + 80 probable of about 858 (sure 0.762); 104R-105L 235 sure + 41 probable of about 291 (sure 0.808, sure + probable 0.948); 9 of 19 target forms in 90R-93L went against the sense and those words stay probable. The answer-key and page hashes were first written on 26 Nov and the files are not committed, so the order of sheet and answers rests on the contributor's statement; no class depends on it.",
+   "what": "Blind digit-form check by Brice Dudout (sheet of 17 Nov, 23 questions, 4 controls, all 4 controls right; answers and SHA-256 in sysA_1616/blind_digit_sheet_1711/) applied to the readings: 90R-93L 654 sure + 80 probable of about 858 (sure 0.762); 104R-105L 235 sure + 41 probable of about 291 (sure 0.808, sure + probable 0.948); 9 of the 19 target forms went against the sense, 4 of the 9 such targets lying in 90R-93L, and those words stay probable (wording corrected 3 Dec 2026 on Brice Dudout's note in issue #1160; 0.762 is the figure of 18 Nov, and the later recount step gives 641 of 858 = 0.747). The answer-key and page hashes were first written on 26 Nov and the files are not committed, so the order of sheet and answers rests on the contributor's statement; no class depends on it.",
    "result": "partial"
   },
   {
@@ -959,6 +992,84 @@
    ],
    "what": "Willy Nilsson (issue #1160) identified 104R-105L as the cipher of the 6 Mar 1764 clear 103L.08-103R.13 (it was recorded as a second letter of 15 May 1764 with no clear). Confirmed from this folder: the key_c02 reading of 104R-105L runs word for word with tx/p1764-03-06.txt from 103L.08; strict count with the strict_align.py functions unchanged (maint_2026-12-02/): 304 words, all given by key or clear, key_c02 alone 232 sure (0.763). Image check of 104R/105R (AI agent): the 'ce 15 de May 1764' heading on 104R is the 105R heading showing through. 'Not in this volume' gap closed; catalogue 1616 narrowed to 90R-93L and 87-89. Recorded by Claude (AI agent) for Daniel Bourdeau (decision by Daniel Bourdeau, 2 Dec 2026).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Issue #1160, Brice Dudout's notes of 2 Dec 2026 (decision by Daniel Bourdeau, 3 Dec 2026: we make his two wording fixes): the NOTES credit line now says the clear tx/p1764-03-06.txt has been in the target since its first commit (26 Oct 2026) and its count and translation are arya's (#641), not from #437; the 18 Nov step now says 9 of the 19 target forms went against the sense, 4 of the 9 targets in 90R-93L. His comparison of his earlier 104R-105L reading with the clear (220 of 249 sure and 38 of 47 probable words exact; his five 27 Nov values confirmed) recorded as his report. No reading, count or class change.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "sibling key",
+   "what": "Issue #1389: Dudout's System A key (key_c02, the repository's own, same SHA-256) applied unchanged to images 87-89 reads Swedish, not French: a ring over an a-group is å, a diaeresis ä or ö. Paired with the Swedish fair copy on 85-86 through 88R12 slot 11 (det mindre); contributor's figures: 974 of 1,150 non-null groups mapped, 168 of 456 six-letter windows on 88-89 against a shuffle maximum of 11 (his figures).",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay (cvg_87-89/replay/replay_c02.py, own code): key_c02 on his transcription maps 972 of 1,150 groups of 101 and above (his 974); 6-letter windows on 88-89 that occur in the clear of 85-86: 168 of 456 (his figure exactly; row-shuffle maximum 8 over 1,999 own draws, none reaches the observed), canvas 87 alone 159 of 311. This replaces the earlier statement here that 87-89 is not System A (a test on three lines of 87L with French expected).",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Contributor's recounts for Riksarkivet K 259 images 87-89 (issue #1389, 7 Dec 2026): first 327 of 411 cipher words sure (79.56%); after a second pass over every hole 392 of 411 (95.38%; witnessed part 313/320, continuation 79/91); 389 of 411 (94.65%) if the earlier spellings giora, giorde, ej are kept. Gain from code values attested in other System A letters of the binder and the clear on images 85-86, plus seven ink re-reads. Recorded as his figures; not recomputed here, images not reachable.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1389): the contributor's K 259 87-89 word list (counts/ at commit b5d5deb) filed and replayed with our own code (cvg_87-89/replay/replay_counts.py): 327/411 first count, 392/411 (95.38%) with the contemporary clear's spellings, 389/411 (94.65%) with the earlier ones; 398 of 409 rows match the second-pass transcription over their spans, the 11 others are the announced ink re-reads, an insertion offset and a notation difference. The fair copy (image 86, full size) reads göra (86L.04), gorde (86L.07) and ei (86R.09), as the cipher spells them, so the 95.38% count is adopted; his filed 85-86-swedish_v2.txt has these lines wrong. Values from the System A French letters of the binder accepted as values of the same key.",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Issue #1594 (Viktor Kvant): a reading of 90R-93L, 737 of 774 words sure by his count, dated 28 March 1765 from the 708-733 number series; his files (gist) not reachable. Round 29: his 5 Dec key (Zenodo 10.5281/zenodo.24869522, c1_nyckel_full.tsv) on this folder's transcription gives values to 1,508 of 1,664 groups and agrees with key_c02 at 1,275 of 1,455 shared places (same system A); the date reading agrees with the month and numeral series of this folder's clears (710 mars, 727 huit; 732 not attested). Count not changed; files asked for.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 32 (PR #1636): the contributor's transcription D, 490+30 key with provenance, unedited decryption and marked reading of 90R-93L filed. The reading replays D exactly; by the read bar 621 read of 742 cipher words (83.7%), under the bar. D and this folder's merged transcription differ at 186 places (207 groups); on the image 90R01 g8 is 583 (merged), not 587 (D); 90R01 g3 (170/171/173) and 90R02 g22 (709/703) not settled by the shape. A third reading of the differing places is needed.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Round 37 (N28): Viktor Kvant's 5 Dec 2026 keys (Zenodo 24869522, SHA256SUMS checked) compared value by value with Dudout's (kvant_90R-93L/keycompare_2026-12-10/): Chiffre n:o 2 against key_systemB_c04, 176 codes in both, 98 same, 46 nested, 19 different (0.883 agree or nest where both have a value); n:o 1 against key_c02, 304 in both, 195 same, 67 nested, 21 different (0.926); control (n:o 2 against key_c02): 0 same of 74. Independent reconstructions agree on most values; Dudout's keys unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round 37 (N6, part): third reading of the 37 differing places of 90R between D and the merged transcription on IIIF crops of A0073297_00090 (kvant_90R-93L/third_reading_2026-12-10.tsv): 10 merged, 8 lean merged, 4 lean D, 1 split, 14 undecidable from the scan (open 3 / 0, 5 / 3, 8 / 9). The 149 places of 91L-93L not read; the count not re-run.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1046,6 +1157,14 @@
     "date": "2026-12-02",
     "source": "issue #1160",
     "covers": "104R-105L"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "showed that 87-89 is System A used for Swedish (diacritics written over the numbers), paired it with the fair copy 'Nyheter från Finland' on 85-86 and transcribed 87-89 at full resolution; Swedish reading and English translation of the continuation, with AI tools",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1389",
+    "covers": "87-89"
    }
   ],
   "method_basis": "Main target remains unsolved; separately, an existing archival key219 was applied to the printed1771 fragments, yielding a literal decode with uncertain expansions.",
@@ -1253,6 +1372,28 @@
      "by": "integration review of PR #1022 (AI agent, for the maintainers); not a person",
      "date": "2026-11-27",
      "note": "Read from the files only, no image check: the clear 116-117 as transcribed (aug1764_clear_116-117.txt, two passes) reads as French sentences throughout, and an English translation was made from it at this review (translation_116-117_en.md). Grade B, not A: no strict word count has been made, the cipher was not decoded again, and the link between cipher and clear rests on a key_c02 test that failed its pre-registered bar (0.831 at 0.85) and passed only in the page order fixed after the result (0.938)."
+    }
+   },
+   {
+    "doc": "K259-chiffer1-87-89",
+    "label": "Chiffer n:o 1, 87-89: Swedish report from Finland, early January 1765 (cvg_87-89)",
+    "transcription": "cvg_87-89/documents/87-89_v2.txt",
+    "decryption": "cvg_87-89/documents/alignment.tsv",
+    "reading": "cvg_87-89/documents/swedish.md",
+    "state": "read",
+    "language": "sv",
+    "summary": "Political discontent in Finland (Ehrensvärd, Rappe, Boije), Ehrensvärd's journey to Stockholm and talk of a change of government, Hats and Caps; the unwitnessed continuation on 88R12-89R05 on the Order of the Sword and Colonel Sinclair's credit (the contributor's reading).",
+    "note": "Word count replayed 8 Dec 2026 from the contributor's word list (cvg_87-89/counts/k259.tsv; replay cvg_87-89/replay/replay_counts.py): 392 of 411 sure (95.38%), the three spellings göra, gorde, ei checked on image 86; witnessed part 313/320, continuation 79/91. Transcription spot-checked on images 86-87, not collated.",
+    "read_share": 0.954,
+    "cipher_words": 411,
+    "holes": 19,
+    "translation": "cvg_87-89/documents/english.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (integration review)",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "swedish.md read against the alignment and english.md: the witnessed stretch runs with the fair copy on 85-86 word for word; the continuation forms sentences (Biörnberg's oath over the ribbon, Stackelberg's cross, Colonel Sinclair's credit, the dateline) with the marked doubts listed in NOTES."
     }
    }
   ],

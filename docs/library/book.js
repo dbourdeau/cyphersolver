@@ -246,6 +246,7 @@ if (MOGILA) {
 // the panels step back while the reader is still; leaving goes down into the dark.
 const stage = (!EMBED || MOGILA) && !DESK ? await import('./stage.js') : null;
 const introPlan = stage?.planIntro({ room: SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya' });
+let introPending = !!introPlan;   // the flight in is still to come or under way
 if (stage) { stage.quietUI(); stage.fadeLinks(); }
 // the room's sound (sound.js): its air, what comes in from outside, footsteps, pages; the Sound button and N
 const soundMod = stage ? await import('./sound.js') : null;
@@ -1092,15 +1093,13 @@ function turn(L, to) {
   const duration = L.board ? 1150 : 950;
   L.anim = { from: L.t, to, start: performance.now(), dur: duration * Math.max(0.25, Math.abs(to - L.t)) };
   refreshPending = true;
-  // the first time the book is opened at the table, the reader leans in a little
-  if (!openedOnce && !wide && !referenceView && to > L.anim.from && wasClosed && !fly?.active) {
+  // the first time the book is opened from the room, the reader comes to the table and looks down on the open spread
+  if (!openedOnce && to > L.anim.from && wasClosed) {
     openedOnce = true;
-    const d = camera.position.clone().sub(controls.target);
-    if (d.length() > 2 * S) camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
-      p1: controls.target.clone().add(d.multiplyScalar(.86)), q1: controls.target.clone() };
+    if (wide && !referenceView) { if (introPending) readAfterIntro = true; else glideToReading(); }
   }
 }
-let openedOnce = false;
+let openedOnce = false, readAfterIntro = false;
 function turnAdjacent(to) {
   if (drag) return;
   const L = to === 1 ? leaves.find(L => goal(L) === 0) : leaves.findLast(L => goal(L) === 1);
@@ -1388,6 +1387,23 @@ function fitEnglishSpread() {
   controls.maxDistance = Math.max(controls.maxDistance, distance);
   camera.position.set(0, Math.cos(tilt) * distance, Math.sin(tilt) * distance).add(controls.target);
 }
+// Reading: almost straight down on the open spread, close enough that it nearly fills the picture.
+function readingPosition() {
+  const halfFov = Math.tan(32 * Math.PI / 360);
+  const distance = Math.max(WB * 1.10 / (halfFov * camera.aspect), H * 1.26 / (2 * halfFov)) * S;
+  const tilt = 9 * Math.PI / 180;
+  controls.maxDistance = Math.max(controls.maxDistance, distance * 1.6);
+  return new THREE.Vector3(0, Math.cos(tilt) * distance, Math.sin(tilt) * distance).add(HOME_TARGET);
+}
+// From anywhere in the room to the reading view, in one move.
+function glideToReading() {
+  const p0 = camera.position.clone(), f0 = camera.fov, ahead = camera.getWorldDirection(new THREE.Vector3());
+  wide = false; referenceView = null; resetView();
+  const p1 = camera.position.clone(), q1 = controls.target.clone(), f1 = camera.fov;
+  const q0 = p0.clone().addScaledVector(ahead, p0.distanceTo(q1));   // start looking where the reader was looking
+  camera.position.copy(p0); controls.target.copy(q0); camera.fov = f0; camera.updateProjectionMatrix(); camera.lookAt(q0);
+  camGlide = { t0: performance.now(), p0, q0, p1, q1, f0, f1 };
+}
 function resetView() {
   fly?.stop();
   const reference=wide && referenceView;
@@ -1420,14 +1436,16 @@ function resetView() {
     camera.position.set(1.3,2.8,6.9);
     controls.target.set(0,.85,0);
   } else {
-    camera.position.copy(HOME.pos).multiplyScalar(S);
     controls.target.copy(HOME_TARGET);
+    if (letter) camera.position.copy(HOME.pos).multiplyScalar(S);   // a letter is unfolded on the table: the wider view
+    else camera.position.copy(readingPosition());
     if (translationEnabled) fitEnglishSpread();
   }
   controls.update();
   if(wide && !reference && !MOGILA && DESKTOP)fly?.start();   // a touch screen has no keys to fly with
   $('setting').hidden=!wide;
-  label('libraryView', wide ? (letter ? 'Read letter' : 'Read book') : DESK ? 'Table view' : 'Library view');
+  label('libraryView', wide && EMBED ? (letter ? 'Read letter' : 'Read book') : DESK && !wide ? 'Table view' : 'Library view');
+  label('focusBook', letter ? 'Focus on letter' : 'Focus on book');
   $('libraryView').setAttribute('aria-pressed', String(!!wide && !DESK));
 }
 for(const button of document.querySelectorAll('[data-angle]')){
@@ -1436,13 +1454,15 @@ for(const button of document.querySelectorAll('[data-angle]')){
     resetView();
   };
 }
-$('libraryView').onclick = () => { wide = !wide; referenceView=false; resetView(); };
+$('libraryView').onclick = () => { if (wide && !referenceView) glideToReading(); else { wide = !wide; referenceView=false; resetView(); } };
+// Focus on the book: from anywhere, glide down to the close view from above.
+if ($('focusBook')) $('focusBook').onclick = () => { fly?.stop(); glideToReading(); };
 if((!EMBED || MOGILA) && $('fly')){
   fly=createFlyControls({camera,element:el,controls,button:$('fly'),hints:$('flyHints'),
     onEnter:()=>{
       if(!wide){wide=true;referenceView=false;resetView();}
       referenceView=false;camera.clearViewOffset();camera.fov=63;camera.updateProjectionMatrix();
-      label('libraryView', letter ? 'Read letter' : 'Read book');
+      if (EMBED) label('libraryView', letter ? 'Read letter' : 'Read book');
     }});
 }
 if ($('reset')) $('reset').onclick = resetView;
@@ -1501,7 +1521,7 @@ translationToggle.onclick = () => {
     wide = false;
     referenceView = null;
     resetView();
-  } else if (camera.position.distanceToSquared(HOME.pos) < 1e-6 * S) {
+  } else if (camera.position.distanceToSquared(letter ? HOME.pos.clone().multiplyScalar(S) : readingPosition()) < 1e-6 * S) {
     fitEnglishSpread();
   }
   if (!translationPromise) {
@@ -1750,6 +1770,16 @@ function pageAt(hit) {
 
 // ---- the shelf of books beside the table (the full library view only) ------------------------------
 let shelf = null, camGlide = null;
+// A book opened by its address (the front door, the catalogue, a link) is first seen from the room, and the reader
+// comes down to it once the table is ready.
+if (!wide && !EMBED && !letter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const from = MOGILA ? { p: [2.6, 5.6, 16.5], q: [0, 4.6, -1.8], fov: 67 } : { p: [1.3, 2.8, 6.9], q: [0, .85, 0], fov: 63 };
+  const glide = camGlide = { t0: Infinity, p0: new THREE.Vector3().fromArray(from.p), q0: new THREE.Vector3().fromArray(from.q),
+    p1: camera.position.clone(), q1: controls.target.clone(), f0: from.fov, f1: camera.fov };
+  const go = () => { if (camGlide === glide && glide.t0 === Infinity) glide.t0 = performance.now() + 350; };
+  if (window.__libraryTableReady) go(); else document.addEventListener('library-table-ready', go, { once: true });
+  setTimeout(go, 6000);
+}
 // The site's name board, only in the Mogiła library: the Ẓāhirīya and the Sultan Hasan iwan are places of burial
 // and prayer, and carry no sign of ours.
 if (MOGILA && !SULTANHASAN && !DESK) Promise.resolve(roomReady).then(() => Promise.all([import('./wordmark-sign.js'), import('./mogila/scene.js')]))
@@ -1812,7 +1842,7 @@ if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import(
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
   active: () => wide && !referenceView,
   onTake: id => { const u = new URL(bookURL(id)); u.searchParams.set('view', 'book'); goBook(u.href); },
-  onReadCurrent: () => { wide = false; referenceView = null; resetView(); },
+  onReadCurrent: () => glideToReading(),
   onStart: () => {   // follow the book from the shelf to the table
     fly?.stop();
     camGlide = { t0: performance.now(), p0: camera.position.clone(), q0: controls.target.clone(),
@@ -1913,7 +1943,7 @@ for (const [btn, box] of [['infoBtn', document.querySelector('header')], ['moreB
 // Keys for the room (the book tools in tools.js have their own: R, O, /, G, C, L, F, B, ?, T, S, D, M)
 addEventListener('keydown', e => {
   if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
-  if (fly?.active) return;
+  if (fly?.active && e.key.toLowerCase() !== 'v') return;   // V still sits the reader down at the book
   const press = id => { const b = $(id); if (b && !b.hidden && b.offsetParent !== null || b && !b.hidden && b.closest('#dockMore')) { b.click(); e.preventDefault(); } };
   const k = e.key.toLowerCase();
   if (k === 'h') press('shelfView');
@@ -1921,7 +1951,7 @@ addEventListener('keydown', e => {
   else if (k === 'x') press('readingBtn');
   else if (k === 'j') press('toursBtn');
   else if (k === 'u') press('unfold');
-  else if (k === 'v') press('libraryView');
+  else if (k === 'v') press(wide && !EMBED ? 'focusBook' : 'libraryView');
   else if (k === 'e' && !EXT) press('translation-toggle');
   else if (k === '0') press('reset');
   else if (e.key === 'Escape' && !$('helpSheet')?.hidden) $('helpBtn').click();
@@ -2008,8 +2038,9 @@ function frame(now) {
   }
   for (const tick of tickers) if (tick(now)) redraw = true;   // the name board's decipherment
   if (camGlide) {
-    const k = Math.min(1, (now - camGlide.t0) / 1700), e = ease(k);
+    const k = Math.max(0, Math.min(1, (now - camGlide.t0) / 1700)), e = ease(k);
     camera.position.lerpVectors(camGlide.p0, camGlide.p1, e);
+    if (camGlide.f1) { camera.fov = camGlide.f0 + (camGlide.f1 - camGlide.f0) * e; camera.updateProjectionMatrix(); }
     controls.target.lerpVectors(camGlide.q0, camGlide.q1, e);
     camera.lookAt(controls.target);
     redraw = true;
@@ -2072,5 +2103,6 @@ if (introPlan) (async () => {
   const ray = new THREE.Raycaster();
   const raycast = (o, d) => { ray.set(o, d); ray.far = 60; const hit = ray.intersectObjects(scene.children.filter(c => c !== root && !c.isLight), true).find(h => h.object.visible && !h.object.isPoints);
     return hit ? hit.distance : 60; };
-  stage.playIntro(introPlan, { THREE, camera, controls, raycast, tickers, redraw: () => { redraw = true; } });
+  stage.playIntro(introPlan, { THREE, camera, controls, raycast, tickers, redraw: () => { redraw = true; },
+    onEnd: () => { introPending = false; if (readAfterIntro && wide && !referenceView) glideToReading(); } });
 })();

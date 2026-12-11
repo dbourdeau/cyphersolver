@@ -84,9 +84,11 @@ working data and should stay out of git (about 140 MB of `hits/` is not needed a
   "Service à chiffre", Hebern/Typex/Bombe objects and photographs (NMAH), Cryptogramma ferns, Cyphers surnames (Oklahoma, Kansas),
   Massachusetts building codes, arithmetic "cipher books" (Calisphere, DigitalNC), Pierpont telegrams (clear text).
 - Smithsonian: nothing usable. NMAH holds the Hebern papers (objects, drawings, patents) and cipher machines; ACAH holds
-  Friedman-related finding aids and telegraph code books of firms; AAA holds only the Jim Sanborn "Kryptos" commission files; SIA has an
+  Friedman-related finding aids and telegraph code books of firms; the October search found Jim Sanborn commission files at AAA; SIA has an
   OSS-era "secret writing on glass" folder. None is a ciphertext in the sense of the brief.
 - Famous: Kryptos (Sanborn papers, AAA).
+
+A later check identified worksheets and Quentin Vuillemard’s 2022 report for Sanborn’s 1991 Cyrillic fragments. [Archival sources and worksheet check](sanborn_cyrillic.md)
 
 ## Blockers and not reached
 

@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "albornoz1646",
+ "title": "Cardinal Gil de Albornoz in the royal cipher K1 (series shifted): Rome, early 1646, to Castel-Rodrigo (AHN ESTADO,1153, image 075), and Rome, 9 March 1648, to the Count of Oñate (catalogue 4183)",
+ "documents": [
+  {
+   "id": "estado1153-v075",
+   "read": "read in part",
+   "shelfmark": "AHN, ESTADO,1153 (PARES 2210540), image 075",
+   "date": "January-February 1646",
+   "year": 1646,
+   "country": "Spain",
+   "route": "Cardinal Gil de Albornoz (Rome) -> Marquis of Castel-Rodrigo (Madrid)",
+   "places": {
+    "from": "Rome",
+    "to": "Madrid"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss and no plain copy for this block. The two other cipher blocks of the bundle (images 125, 133-134) have marginal decipherments of the time; this one has none."
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 44,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES image 075",
+    "image_quality": "poor",
+    "notes": "One pass, Claude Opus, 3 Dec 2026; ink of the verso shows through; not blind (glosses of images 125 and 133-134 seen); no second pass. Maintainer review 9 Dec 2026: line 3 ae corrected to ac and 43? confirmed as 43 on the PARES image."
+   }
+  },
+  {
+   "id": "osuna-ct8-d2",
+   "read": "read in part",
+   "shelfmark": "AHNOB, OSUNA,CT.8,D.2, f. 1r (PARES 3939457, image 6270586; docket image 6270585); catalogue 4183",
+   "date": "9 March 1648",
+   "year": 1648,
+   "country": "Italy",
+   "route": "Cardinal Gil de Albornoz (Rome) -> Count of Oñate (Naples)",
+   "places": {
+    "from": "Rome",
+    "to": "Naples"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the page or in the unit; the clear text before and after the six cipher lines gives the context only."
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 46,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ciphertext_4183.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES image 6270586",
+    "image_quality": "good",
+    "notes": "Viktor Kvant: a blind first pass (SHA-256 recorded) and an adjudicated transcription; compared sign by sign with the PARES image by the maintainer review, 9 Dec 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Royal cipher of Philip IV, K1 family, in the variant with the number series shifted by one rank (as in OSUNA,CT.2,D.20, 1645): syllables in series of five (35 = ta, 55 = ra), single letters with homophones, marked signs (29÷, 25+, 14 with a raised x = ll), two-letter syllables (ep = se, hi = bi) and nomenclator numbers (88 Cardenal, 264 Su Santidad, 280 Señor)",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": true,
+   "note": "a stroke-and-dot mark (÷) or a cross (+) after a number picks another value in the same series"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "titles",
+    "syllables"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": true,
+   "count": 1
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "K1 (albornoz1648/key_K1.tsv, rebuilt from OSUNA,CT.2,D.16) and K3 (identification/key_K3.tsv), extended by Viktor Kvant from cipher+clear dispatches of 1644-45 (contributor_kvant_4183/witness_table_osuna_ct2.tsv); K2 of 1648-49 tested and rejected (0.208).",
+  "notes": "The cross at the start of the block is a null. Number series shifted compared with 1644, as in OSUNA,CT.2,D.20 of 1645."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in the catalogue, research/leads.json, the targets, DECODE or Cryptiana (checked by the project, 9 Dec 2026). The identifiers appear only as raw sweep hits in research/sweep_2026-11_pares_fulltext_centuries/hits.jsonl and research/sweep_2026-11_spain_nobility_aca/hits.jsonl. Catalogue 4183 (the 1648 letter): vetting of 6 Dec 2026 found no reading in DECODE, Cryptiana, Lasry, an edition or the literature, and no decipherment on the page.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the target from the TAMIS sweep, set the rules (pre-registered identification test timestamped before any computation, no claim beyond the data) and asked for the partial reading to be filed. AI agents transcribed, measured and wrote it. No human palaeographer has checked the transcription or the reading. Viktor Kvant chose catalogue 4183 and submitted its transcription, key extension and reading (PR #1651). The maintainer review (Claude, for Daniel Bourdeau) merged the two into one folder, checked both transcriptions against the PARES images and recounted.",
+  "tools": [
+   "scripts/mesure_identification.py (LCS against 200 permuted-value control keys)",
+   "scripts/decrypt.py"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout",
+   "Claude Sonnet 5.5 (Anthropic), packaging",
+   "Viktor Kvant's tools for 4183 (models not named in the PR)"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "what": "Inventory of the 150 images of AHN ESTADO,1153 (PARES 2210540): three cipher blocks of Albornoz, images 125 and 133-134 glossed, image 075 not.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Prior work: catalogue, leads, targets, sweep outputs of this repository (raw hits only); DECODE and Cryptiana rechecked 9 Dec 2026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "Image 075 transcribed in one pass (not blind, verso ink showing through); glossed blocks transcribed in the same session.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered identification of the key family on the glossed blocks (RFC 3161 timestamp before the computation): K1 0.640 against a best control of 0.536 (identified by the fixed criterion, margin +0.104); K3 0.644 (margin +0.080, not identified); K2 0.208 (rejected). House validation bar (0.85, +0.30) not reached and not the object of the test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "key from source",
+   "what": "29 values read off the marginal decipherments of images 125 and 133-134 after the test, for the shifted series; 7 of them are used on image 075. No glossed portion left to test them on.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Reading of image 075: 22 words, 14 sure (63.6%), 1 probable, 1 restored, 6 unresolved; under 300 characters.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Decryption regenerated from key.tsv and ciphertext.txt (scripts/decrypt.py) and the identification test rerun (scripts/mesure_identification.py): same figures.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Catalogue 4183 (Viktor Kvant, PR #1651): blind first-pass transcription of the six cipher lines of OSUNA,CT.8,D.2 f. 1r with no values given, then an adjudicated transcription after the key was applied (six places changed).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "what": "Viktor Kvant extended K1 (shifted series) from cipher+clear pairs of OSUNA,CT.2,D.13, D.15, D.18, D.23 and AGS EST,LEG,3600 184 and 202 (ff = a, p+ = b, 14 = l, 16 = r, 2 marked = dos, raised x = ll, tif = asi, 250 x R = Reyes); five further values inferred from context or alphabetical place (240 quien, 280 Señor, ser Conde, 9- x, h e).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Viktor Kvant: lexicon share and 5-gram score of the decode against 200 shuffled keys; blind pass with archive-only K1 3.81 bits per letter against a best control of 4.00; adjudicated 0.703 lexicon share (length 4) against 0.585. Not pre-registered; computed on the text the inferred values come from.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Catalogue 4183 read by Viktor Kvant (33 of 33 words); recounted by the maintainer review under the 19 Nov 2026 rule: 28 of 33 sure (84.8%), holes quien, Cardenales, Condestable, Excelencia, el (values inferred).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review: PARES images 6270586 (4183), 35020469 (075) and 35020527 (image 133) fetched. 4183 transcription agrees with the image at 1075 px; 075 line 3 ae corrected to ac and 43 confirmed; 280 = Señor found glossed on image 133 (del S. Almirante), with 16 = r and u = m. Replay of Kvant's word table: 82 tokens, 0 mismatches.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "075 recounted: 11 of 22 sure (50.0%); mala and no now sure, quiera, rebuelbe and ambos holes (25+, hu, ho filled in from their series, no witness).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 33: contributor's comment on issue #1652: the four unwitnessed signs of 4183 (h, 240, ser, 9-) occur in none of OSUNA,CT.2 D.13, D.15, D.18, D.20, D.23 or AGS EST,LEG,3600 184, 202 (his re-check). Count unchanged: 4183 28 of 33, image 075 11 of 22, 39 of 55.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "K1, the royal cipher rebuilt from other documents (OSUNA,CT.2,D.16 with its plain copy, by Brice Dudout; K3 from D.15), was matched to the glossed 1646 blocks of the same bundle by a pre-registered test and applied, with values from those glosses, to image 075; Viktor Kvant applied it to the 1648 letter and extended it from cipher+clear dispatches of 1644-45 that are not these letters.",
+  "key_evidence": "Pre-registered identification on the glossed 1646 blocks (images 125 and 133-134): K1 0.640 against controls with median 0.408, p99 0.516, max 0.536 (weak). Cipher+clear pairs of the time for most values used in 4183 (OSUNA,CT.2,D.13, D.15, D.16, D.18, D.20, D.23, AGS EST,LEG,3600; Kvant's witness table), and the 1646 glosses for 280 Señor, 16 r, u m, ff a. Not validated on held-out text.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key.tsv",
+  "first_break": true,
+  "provenance": "project",
+  "fraction_read": 0.709,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Cipher words only, sure words only (19 Nov 2026 rule; values inferred from context or from their series are holes). 9 March 1648 letter (reading_4183.md): 28 of 33 (holes quien, Cardenales, Condestable, Excelencia, el). Image 075 (reading.md): 11 of 22 (holes mu{cho}, m, quiera, [Dios], rebuelbe, the run 14 ta ℓ ϖ ro, 99, ambos, ∇ s ϰ, n 167, 569+ and # w). Both: 39 of 55 = 0.709. Maintainer review, 9 Dec 2026; the contributors counted 14 of 22 and 33 of 33.",
+  "verification": [
+   "none"
+  ],
+  "texts": [
+   {
+    "doc": "estado1153-v075",
+    "label": "Albornoz, Rome, Jan-Feb 1646 (image 075)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, in the margin of the Barberini affair: the Pope has felt it greatly and the writer hopes it will not turn out badly; the rest is broken by unread groups.",
+    "read_share": 0.5,
+    "cipher_words": 22,
+    "holes": 11,
+    "reading_review": {
+     "grade": "B",
+     "by": "maintainer review (Claude, for Daniel Bourdeau)",
+     "date": "2026-12-09",
+     "note": "Two short clauses read as Spanish (Su Santidad lo ha sentido mucho ... no se rebuelbe ... de mala manera, biendo ... ambos); the rest is broken by unvalued signs. Coherent where read, but raw."
+    }
+   },
+   {
+    "doc": "osuna-ct8-d2",
+    "label": "Albornoz to the Count of Oñate, Rome, 9 March 1648 (catalogue 4183)",
+    "transcription": "ciphertext_4183.txt",
+    "decryption": "decryption_4183.txt",
+    "reading": "reading_4183.md",
+    "translation": "translation_4183.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.848,
+    "cipher_words": 33,
+    "holes": 5,
+    "summary": "Albornoz ends a letter to the viceroy of Naples with carnival news from Rome: the rebel Papone is lodged in the Ambassador's house, and two cardinals assure him that the Constable sent to ask to visit Papone, styled 'His Excellency' by the servant, who declined the visit.",
+    "reading_review": {
+     "grade": "A",
+     "by": "maintainer review (Claude, for Daniel Bourdeau)",
+     "date": "2026-12-09",
+     "note": "One sentence, coherent and continuous with the clear text before it; five words rest on inferred values (marked) and the sense holds around them."
+    }
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "unglossed passage found by the TAMIS sweep (lead A2, PR #1657); absent from the catalogue, leads.json, DECODE and Cryptiana on 9 Dec 2026; due under the rule of issue #969 when the target is written, which this pull request does; maintainer review 9 Dec 2026: recorded; the target is filed but not yet written up (in progress), so the credit shows when the page is made. The two raw sweep hits are not leads and do not displace it",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1657"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "K1 (albornoz1648/key_K1.tsv) and K3 (from OSUNA,CT.2,D.15 and D.16), rebuilt and frozen in October 2026; applied here",
+    "date": "2026-10-28"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the marginal decipherments of the time on AHN ESTADO,1153 images 125 and 133-134, which gave the identification target and seven added values",
+    "date": "1646"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "catalogue 4183: transcription (blind pass and adjudication), K1 extended from cipher+clear dispatches of OSUNA,CT.2 and AGS EST,LEG,3600, reading and translation (PR #1651, issue #1652); read in part",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1651"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4183: 240 quien, h e (Cardenales, el), ser Conde (Condestable), 9- x (Excelencia)",
+    "blocker": "workable",
+    "detail": "inferred from context or alphabetical place, no witness; other digitised K1 cipher+clear dispatches (OSUNA,CT.2; AHN ESTADO,1153) not yet searched for these signs"
+   },
+   {
+    "item": "075: codes 121, 167, 569+, 99 and signs ∇ ϰ ϖ ℓ m # w",
+    "blocker": "workable",
+    "detail": "no value in K1/K3 or in the glosses of images 125 and 133-134; 121 = [Dios] is only a restoration; further glossed letters of Albornoz of 1645-46 could give values"
+   },
+   {
+    "item": "075: 25+ qui, hu bu, ho bo (quiera, rebuelbe, ambos)",
+    "blocker": "workable",
+    "detail": "filled in from their series, no observed occurrence; one glossed occurrence of each would settle them"
+   },
+   {
+    "item": "075: doubtful signs ʟo? and ϖ?, and an independent transcription",
+    "blocker": "workable",
+    "detail": "the PARES image is online; a second transcription would settle them (not a physical-access blocker)"
+   },
+   {
+    "item": "validation of the shifted series on held-out text",
+    "blocker": "workable",
+    "detail": "every glossed portion of ESTADO,1153 was used to draw values; a glossed K1 dispatch not used for any value would serve"
+   }
+  ],
+  "notes": "Identification of the family is weak (margin +0.104 for K1, K3 below the criterion); no human check."
+ }
+}

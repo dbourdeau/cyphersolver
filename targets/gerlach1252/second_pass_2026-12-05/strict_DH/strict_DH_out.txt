@@ -1,0 +1,28 @@
+## Batch D
+frozen: words 110 + 101 + 93 + 105 + 100 + 96 + 77 + 105 + 101 + 105 = 993; read 109 + 100 + 91 + 104 + 97 + 91 + 76 + 102 + 98 + 103 = 971; 971/993 = 97.78%; need ceil(0.95 x 993) = ceil(943.35) = 944; pass (+27)
+narrow set (the cross-batch audit's letter-left-out cases only): 1 word(s): 22.16 'nich'
+  971 - 1 = 970/993 = 97.68%; need 944; pass (+26)
+  p.22: 91 - 1 = 90/93 = 96.8%; need ceil(0.95 x 93) = ceil(88.35) = 89; frozen pass (+2) -> pass (+1)
+  pages passing: 9/10 (frozen 9/10)
+strict set (every read word lacking a letter, this pass): 2 word(s): 22.16 'nich', 21.11 'abgezogne'
+  971 - 2 = 969/993 = 97.58%; need 944; pass (+25)
+  p.21: 100 - 1 = 99/101 = 98.0%; need ceil(0.95 x 101) = ceil(95.95) = 96; frozen pass (+4) -> pass (+3)
+  p.22: 91 - 1 = 90/93 = 96.8%; need ceil(0.95 x 93) = ceil(88.35) = 89; frozen pass (+2) -> pass (+1)
+  pages passing: 9/10 (frozen 9/10)
+
+## Batch H
+frozen: words 93 + 22 + 94 + 75 + 79 + 115 + 101 + 121 + 129 + 99 = 928; read 90 + 20 + 94 + 74 + 77 + 112 + 96 + 118 + 124 + 93 = 898; 898/928 = 96.77%; need ceil(0.95 x 928) = ceil(881.60) = 882; pass (+16)
+narrow set (the cross-batch audit's letter-left-out cases only): 3 word(s): 76.05 'putrfactionem', 78.15 'ggen', 78.06 'feuchtigeit'
+  898 - 3 = 895/928 = 96.44%; need 882; pass (+13)
+  p.76: 96 - 1 = 95/101 = 94.1%; need ceil(0.95 x 101) = ceil(95.95) = 96; frozen pass (+0) -> fail (-1)
+  p.78: 124 - 2 = 122/129 = 94.6%; need ceil(0.95 x 129) = ceil(122.55) = 123; frozen pass (+1) -> fail (-1)
+  pages passing: 6/10 (frozen 8/10)
+strict set (every read word lacking a letter, this pass): 7 word(s): 76.05 'putrfactionem', 78.15 'ggen', 78.06 'feuchtigeit', 70.09 'uorgblich', 72.01 'gburlich', 75.01 'algmachsam', 78.02 'gschicht'
+  898 - 7 = 891/928 = 96.01%; need 882; pass (+9)
+  p.70: 90 - 1 = 89/93 = 95.7%; need ceil(0.95 x 93) = ceil(88.35) = 89; frozen pass (+1) -> pass (+0)
+  p.72: 94 - 1 = 93/94 = 98.9%; need ceil(0.95 x 94) = ceil(89.30) = 90; frozen pass (+4) -> pass (+3)
+  p.75: 112 - 1 = 111/115 = 96.5%; need ceil(0.95 x 115) = ceil(109.25) = 110; frozen pass (+2) -> pass (+1)
+  p.76: 96 - 1 = 95/101 = 94.1%; need ceil(0.95 x 101) = ceil(95.95) = 96; frozen pass (+0) -> fail (-1)
+  p.78: 124 - 3 = 121/129 = 93.8%; need ceil(0.95 x 129) = ceil(122.55) = 123; frozen pass (+1) -> fail (-2)
+  pages passing: 6/10 (frozen 8/10)
+

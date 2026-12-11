@@ -1,0 +1,76 @@
+[
+ {
+  "year": 1480,
+  "date": "Late 15th century, provisional",
+  "title": "Two unresolved cipher strings in the Urbino cipher-table manuscript",
+  "correspondents": "Unidentified hand, cipher manuals associated with Federico da Montefeltro",
+  "place": "Urbino",
+  "language": "Undetermined",
+  "region": "Italy",
+  "period": "15th century",
+  "repository": "bav",
+  "shelfmark": "BAV, Urb. lat. 948, f. 101v, lines 1–2",
+  "folio_note": "Two short groups as transcribed by Parisi and Ambrogi. Surrounding cipher-table corrections are excluded.",
+  "cls": "B",
+  "status": "Parisi and Ambrogi isolated two residual strings on the leaf and report that reversing the documented process gave no coherent reading. Their date for the hand is approximate.",
+  "why": "The two strings are a possible surviving worked example accompanying two Renaissance books of cipher tables.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Published characters and original digital codex are available. The sample is too short for a strongly constrained reading without matching table evidence.",
+  "verify": "Confirm the first two lines against the manuscript, especially each u and v, and test the surviving tables against the two overlapping strings. Check whether the apparent overlap can be explained by the neighbouring corrections.",
+  "access": "online",
+  "seen": "transcription",
+  "source": "Ivan Parisi and Vincenzo Ambrogi, «Note intorno a un cartiglio cifrato nello studiolo di Gubbio», in Federico da Montefeltro nel terzo millennio (Urbino University Press, 2024), pp. 295–296, reprinting the two short strings from f. 101v.",
+  "links": [
+   {
+    "label": "University of Urbino Press chapter, pp. 295–296",
+    "href": "https://press.uniurb.it/index.php/incontriepercorsi/catalog/download/16/202/598?inline=1#page=33"
+   },
+   {
+    "label": "Urb. lat. 948 digitized manuscript",
+    "href": "https://digi.vatlib.it/view/MSS_Urb.lat.948"
+   },
+   {
+    "label": "Urb. lat. 949 parallel copy of cipher tables",
+    "href": "https://digi.vatlib.it/view/MSS_Urb.lat.949"
+   }
+  ],
+  "known": "The authors transcribe the two groups as onsuedeebil and uedeebile. They identify separate cipher-table corrections for the table at f. 59r, which account for much of the rest of the leaf.",
+  "open": "Read the two residual strings, identify which table was used if possible, and establish whether these are an example or part of another correction.",
+  "vetting": {
+   "date": "2026-12-06",
+   "by": "dbourdeau, Codex archival research",
+   "verdict": "open",
+   "seen": {
+    "kind": "transcription",
+    "where": "Parisi and Ambrogi, printed p. 296, lines quoting f. 101v. BAV supplies the manuscript viewer.",
+    "extent": "Two alphabetic strings on the first two lines of f. 101v.",
+    "cipher": "The nearby sequences from f. 59r are explained as table corrections. The two isolated groups remain without a published plaintext and the authors’ attempt to reverse the table method did not yield a coherent result."
+   },
+   "prior_art": {
+    "decode": "The exact codex, folio and two strings did not identify a DECODE record in the checked indexes.",
+    "tomokiyo": "Cryptiana and Satoru.net searches for the two strings and the exact manuscript surfaced no matching reading.",
+    "lasry": "Searches of published papal cipher work and for the exact witness surfaced no modern cryptanalytic reading beyond the attempted reversal reported by Parisi and Ambrogi.",
+    "edition": "Parisi and Ambrogi print the ciphertext itself on p. 296. They report no coherent reading for either string.",
+    "literature": "Parisi and Ambrogi hypothesize a didactic example using one of the manuscript’s other tables. The identification of the applicable table remains unconfirmed."
+   },
+   "key_check": "The two manuscript volumes contain duplicate sets of 200 cipher tables. The authors explain nearby material using the table at f. 59r and report an unsuccessful attempt to read the residual strings. A different table is possible.",
+   "duplicates": "Searched local catalogue and leads for Urb. lat. 948, the exact folio, and both strings. The separately discussed Gubbio inlaid cartouche is a different artifact.",
+   "searches": [
+    {
+     "query": "\"onsuedeebil\" \"uedeebile\" Parisi Ambrogi",
+     "result": "The authors’ original chapter reports that no coherent reading was found."
+    },
+    {
+     "query": "\"Urb. lat. 948\" \"101v\" cipher Urbino decrypted Parisi DECODE",
+     "result": "The corresponding article surfaced without a decipherment or linked DECODE record."
+    },
+    {
+     "query": "\"Urb. lat. 948\" \"Urb. lat. 949\" encryption \"onsuedeebil\" solved 2025 2026",
+     "result": "No later identified reading appeared."
+    }
+   ]
+  }
+ }
+]

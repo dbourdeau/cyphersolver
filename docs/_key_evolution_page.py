@@ -1,4 +1,4 @@
-"""Build docs/key-evolution.html: how the cipher keys in the targets change from 1400 to 1950.
+"""Build docs/key-evolution.html: how the cipher keys in the targets change, from the Arabic casebook of c. 1330–61 to 1950.
 
 Called from _build_site.py before the pages are processed (like archives.html), so it gets the nav and footer; or
   python docs/_key_evolution_page.py           writes the page (and pg-key-evolution.css)
@@ -6,10 +6,15 @@ Called from _build_site.py before the pages are processed (like archives.html), 
 
 Every number on the page is counted here from targets/*/profile.json (the `system` block and the documents' years and
 countries) and docs/keys.json (the key web: targets that share one key are counted as one cipher system). Nothing is
-typed in. A field that is "unknown" in a profile is left out of that measure, and each measure shows how many systems
+typed in. The Arabic alphabets come from _key_evolution_arabic.py (Penn LJS 51's reviewed sign list); they are drawn on the
+first chart and counted apart, because 206 alphabets from one book are not comparable with one key per target. A field that is "unknown" in a profile is left out of that measure, and each measure shows how many systems
 it rests on. The page's rules are STYLE below, written to pg-key-evolution.css.
 """
-import collections, html, json, pathlib, re, statistics, sys
+import collections, html, json, math, pathlib, re, statistics, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import _key_evolution_arabic as KA
+import _key_evolution_style as KS
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
 # --root DIR counts from another checkout (a worktree at origin/main), so a stale working tree does not date the numbers
@@ -19,17 +24,20 @@ CSS = HERE / 'docs' / 'pg-key-evolution.css'
 C = collections.Counter
 E = html.escape
 START, END, STEP = 1400, 1950, 50
+WIDE0 = 1300         # the first chart and the size chart start here; the half-century shares start at START
+BOOK = {'ljs51', 'ljs51corpus', 'ljs51f48r', 'qaysarani1350'}      # targets inside Penn LJS 51: drawn cipher by cipher instead
+UNDATED = {'arabe1966'}     # its year is the manuscript's; the line itself is undated and may not be a text (its NOTES)
 BINS = list(range(START, END, STEP))
 MIN_N = 5            # a share resting on fewer known systems is drawn hollow and greyed in the table
 
-FAMILIES = [('mono', 'Simple substitution', 'one sign for each letter'),
-            ('homo', 'Homophonic alphabet', 'several signs for a letter, or signs for syllables, and no word list'),
-            ('nomen', 'Nomenclator', 'an alphabet together with a list of signs for names and words'),
-            ('code', 'Code', 'a list of groups for words and phrases; typed as a code in the profile and not as a nomenclator'),
-            ('poly', 'Polyalphabetic, transposition, polygraphic', 'the letters are shifted by a changing key, reordered, or taken in groups')]
+FAMILIES = [('mono', 'Simple alphabet', 'one sign for each letter'),
+            ('homo', 'Alphabet with spare signs', 'several signs for a letter, or signs for syllables; no word list (homophonic)'),
+            ('nomen', 'Alphabet plus word list', 'an alphabet, and extra signs for names and common words (a nomenclator)'),
+            ('code', 'Code', 'a number or group for each word or phrase'),
+            ('poly', 'Shifting or shuffling', 'the key changes as you write, or the letters are reordered or taken in groups')]
 SIGNS = [('symbols', 'Invented signs', 'symbols, alone or with letters'),
-         ('mixed', 'Digits with letters or signs', 'figures mixed with letters or symbols'),
-         ('digits', 'Digits only', 'figures only'),
+         ('mixed', 'Numbers mixed with signs', 'numbers mixed with letters or symbols'),
+         ('digits', 'Numbers only', 'numbers only'),
          ('letters', 'Letters', 'letters only')]
 POWERS = [('France', ('France',)), ('Spain', ('Spain',)), ('England and Britain', ('England', 'Great Britain', 'United Kingdom')),
           ('Italian states', ('Italy', 'Milan', 'Florence', 'Siena', 'Mantua', 'Ferrara', 'Naples', 'Venice', 'Savoy', 'Genoa',
@@ -72,6 +80,20 @@ def flag(v):
     return v if isinstance(v, bool) else None
 
 
+OUT_FAM = [('o-key', 'Key worked out', 'rebuilt by the solver, from the cipher alone or from matching plain text'),
+           ('o-ext', 'Key or answer already existed', 'a surviving key, or an old decipherment'),
+           ('o-no', 'Not solved', 'no key and no reading')]
+
+
+def how(m):
+    if m.startswith('key recovered'):
+        return 'o-key'
+    if m.startswith('read '):
+        return 'o-ext'
+    return 'o-no' if m == 'not solved' else None
+
+
+PAGE_FILES = {f.name for f in (ROOT / 'docs').glob('*.html')}     # exact case: Pages is case-sensitive, Windows is not
 SKIPPED = []          # profiles typed "not a cipher": not counted
 
 
@@ -86,7 +108,7 @@ def load():
             x = parent[x]
         return x
     for l in web['links']:
-        if l['how'] in ('read unchanged', 'rebuilt from', 'partial'):
+        if l.get('how') in ('read unchanged', 'rebuilt from', 'partial'):
             parent[find('t:' + l['target'])] = find(l['key'])
     del SKIPPED[:]
     groups, n_targets = collections.defaultdict(list), 0
@@ -117,7 +139,8 @@ def load():
             marks=flag(d(s.get('diacritics')).get('used')), syllables=syl,
             disordered={'random': True, 'alphabetical': False, 'partly alphabetical': False}.get(order),
             wordbreaks={'kept': True, 'partial': True, 'none': False, 'separator symbol': False}.get(wd),
-            method=d(p.get('outcome')).get('method', ''), page=(ROOT / 'docs' / (p['target'] + '.html')).exists()))
+            wordend={'kept': True, 'partial': True, 'separator symbol': True, 'none': False}.get(wd),
+            method=d(p.get('outcome')).get('method', ''), page=p['target'] + '.html' in PAGE_FILES))
     rows = []
     for g in groups.values():
         g.sort(key=lambda r: (r['year'] is None, r['year'] or 0, r['target']))
@@ -125,12 +148,12 @@ def load():
     return rows, n_targets
 
 
-FEATURES = [('homophones', 'Homophones', 'more than one sign for a letter'),
-            ('nulls', 'Nulls', 'signs that mean nothing'),
-            ('syllables', 'Syllable signs', 'signs for syllables, in the alphabet or the list; a lower bound'),
-            ('marks', 'Marks on the signs', 'dots, strokes or bars that change a sign’s value'),
-            ('disordered', 'Disordered key', 'values in no alphabetical order; a partly alphabetical key counts as ordered'),
-            ('wordbreaks', 'Word breaks kept', 'the gaps between words survive, wholly or in part; a separator sign does not count')]
+FEATURES = [('homophones', 'Spare signs', 'more than one sign for a letter (homophones)'),
+            ('nulls', 'Dummy signs', 'signs that mean nothing (nulls)'),
+            ('syllables', 'Syllable signs', 'one sign for a syllable such as “ba”; at least this many'),
+            ('marks', 'Dots and strokes', 'small marks that change what a sign means'),
+            ('disordered', 'Scrambled key', 'the numbers do not run in alphabetical order'),
+            ('wordbreaks', 'Word gaps left in', 'you can still see where words end')]
 
 
 def tabulate(rows):
@@ -140,9 +163,13 @@ def tabulate(rows):
         det = [r for r in rs if r['fam'] != 'undet']
         row = dict(n=len(rs), det=len(det), fam=C(r['fam'] for r in det), signs=C(r['signs'] for r in rs if r['signs']))
         row['signs_n'] = sum(row['signs'].values())
+        row['how'] = C(how(r['method']) for r in rs if how(r['method']))
+        row['how_n'] = sum(row['how'].values())
         for k, _, _ in FEATURES:
             known = [r[k] for r in rs if r[k] is not None]
             row[k] = (sum(known), len(known))
+        known = [r['wordend'] for r in rs if r['wordend'] is not None]
+        row['wordend'] = (sum(known), len(known))
         for k in ('size', 'entries'):
             v = sorted(r[k] for r in rs if r[k])
             row[k] = (v[len(v) // 4], statistics.median(v), v[min(len(v) - 1, (3 * len(v)) // 4)], len(v)) if v else None
@@ -201,8 +228,8 @@ def short(r, n=64):
 
 
 def num(v):
-    """A median: whole when it is whole, one decimal when it falls between two values."""
-    return f'{v:,.0f}' if float(v).is_integer() else f'{v:,.1f}'
+    """A median, rounded the same way in the text, the charts and the table."""
+    return f'{v:,.0f}'
 
 
 def columns(rs):
@@ -229,35 +256,85 @@ def tile(r, x, y):
             f'{tip(unit_tip(r))}/>')
 
 
-def hero_strip(dated):
-    cols = columns(dated)
-    tall = max(len(c) for c in cols.values())
-    top, base = 8, 8 + tall * USTEP
-    ranges = []
-    for j, (k, nm, _) in enumerate(SIGNS):
+def hero_strip(dated, A):
+    """Every system one square (a link to its page when it has one), and the Arabic book's ciphers as one block at 1330-61."""
+    X0, X1, VW = 10, 1230, 1240
+    n_col = (END - WIDE0) // UNIT
+    st = (X1 - X0) / n_col
+    tl = st - 1.4
+    cols = collections.defaultdict(list)
+    for r in dated:
+        cols[(r['year'] - WIDE0) // UNIT].append(r)
+    bc0, bc1 = (Y0A - WIDE0) // UNIT, (Y1A - WIDE0) // UNIT
+    nb = bc1 - bc0
+    tall_b = -(-len(A.ciphers) // nb)
+    tall = max([len(c) for c in cols.values()] + [tall_b])
+    top, base = 40, 40 + tall * st
+    out = [f'<svg class="vchart kunits khero-svg" viewBox="0 0 {VW} {base + 30:.0f}" role="img" aria-label="Every cipher system counted, one square each, placed at its year and coloured by what its ciphertext is written in. A block at 1330 to 1361 holds the {len(A.ciphers)} ciphers of one Arabic book.">']
+    for c in range(WIDE0, END + 1, 100):
+        x = X0 + (c - WIDE0) / UNIT * st
+        out.append(f'<line class="grid" x1="{x:.1f}" x2="{x:.1f}" y1="18" y2="{base:.1f}"/><text x="{x + 5:.1f}" y="{base + 20:.1f}">{c}</text>')
+    out.append(f'<line class="axis" x1="{X0}" x2="{X1}" y1="{base + 1:.1f}" y2="{base + 1:.1f}"/>')
+
+    def sq(col, j, cls, attrs):
+        return (f'<rect class="u {cls}" data-c="{col}" data-j="{j}" x="{X0 + col * st + .7:.1f}" y="{base - (j + 1) * st + .7:.1f}" width="{tl:.1f}" height="{tl:.1f}" rx="1.6"{attrs}/>')
+    out.append('<g class="book">')
+    for i, c in enumerate(A.ciphers):
+        kind = 'k-sym'
+        href = f' data-href="{c["page"]}"' if c['exists'] else ''
+        tx = 'the tree script' if c['id'] == '63v.trees' else f'{c["size"]} different signs, {c["n"]} in all'
+        tx = f'c. 1330\u201361 \u00b7 Arabic casebook, cipher {c["id"]}\n' + tx
+        out.append(sq(bc0 + i % nb, i // nb, f'{kind} f-arab o-arab', f' data-p="book"{href}{tip(tx)}'))
+    out.append('</g>')
+    bx0, bx1, by = X0 + bc0 * st, X0 + bc1 * st, base - tall_b * st
+    out.append(f'<path class="bkt" d="M{bx0:.1f} {by - 5:.1f}V{by - 11:.1f}H{bx1:.1f}V{by - 5:.1f}"/>'
+               f'<text class="bkt-t" x="{bx1 + 9:.1f}" y="{by + 4:.1f}">One Arabic book</text>'
+               f'<text class="bkt-s" x="{bx1 + 9:.1f}" y="{by + 20:.1f}">{len(A.ciphers)} ciphers, c. {Y0A}\u2013{Y1A % 100}</text>')
+    for i, c in sorted(cols.items()):
+        c.sort(key=lambda r: (SIGN_ORDER.index(r['signs']), r['year'], r['target']))
+        for j, r in enumerate(c):
+            href = f' data-href="{E(r["target"])}.html"' if r['page'] else ''
+            pw = next((str(k) for k, (nm, _) in enumerate(POWERS) if nm == r['power']), 'x')
+            out.append(sq(i, j, f'{SIGN_CLASS[r["signs"]]} f-{r["fam"]} {how(r["method"]) or "o-unk"}', f' data-p="{pw}"{href}{tip(unit_tip(r))}'))
+    out.append('</svg>')
+    return ''.join(out)
+
+
+def ranges(dated):
+    """Where the middle half of each kind of sign falls: one bar per kind."""
+    out, VW, X = [], 1240, lambda y: 10 + (y - WIDE0) / (END - WIDE0) * 1220
+    H = 0
+    for k, nm, _ in SIGNS:
         ys = sorted(r['year'] for r in dated if r['signs'] == k)
         if len(ys) < 8:
             continue
         q1, md, q3 = ys[len(ys) // 4], ys[len(ys) // 2], ys[(3 * len(ys)) // 4]
-        X = lambda y: UX0 + (y - START) / UNIT * USTEP
-        y = base + 52 + len(ranges) * 17
-        right = X(q3) < W * .62
-        ranges.append(f'<g{tip(f"{nm}\nhalf of these systems fall between {q1} and {q3}; median {md}; {len(ys)} systems")}>'
-                      f'<rect class="hit" x="{UX0}" y="{y - 8}" width="{UX1 - UX0}" height="16"/>'
-                      f'<rect class="kq {SIGN_CLASS[k]}" x="{X(q1):.1f}" y="{y - 1.75}" width="{max(X(q3) - X(q1), 4):.1f}" height="3.5" rx="1.75"/>'
-                      f'<circle class="kq {SIGN_CLASS[k]}" cx="{X(md):.1f}" cy="{y}" r="4.2"/>'
-                      f'<text class="kqt" x="{(X(q3) + 9) if right else (X(q1) - 9):.1f}" y="{y + 3.5}" text-anchor="{"start" if right else "end"}">'
-                      f'{E(nm)} <tspan class="kqy">{q1}–{q3}</tspan></text></g>')
-    H = base + 22 + (34 + len(ranges) * 17 if ranges else 0)
-    out = [f'<svg class="vchart kunits" viewBox="0 0 {W} {H:.0f}" role="img" aria-label="Every cipher system counted, one square each, placed at its year and coloured by what its ciphertext is written in">',
-           century_axis(top, base, f'{base + 16:.0f}'), f'<line class="axis" x1="{UX0}" x2="{UX1}" y1="{base + 1:.1f}" y2="{base + 1:.1f}"/>']
-    for i, c in sorted(cols.items()):
-        for j, r in enumerate(c):
-            out.append(tile(r, UX0 + i * USTEP + (USTEP - TILE) / 2, base - (j + 1) * USTEP + (USTEP - TILE) / 2))
-    if ranges:
-        out.append(f'<text class="kqh" x="{UX0}" y="{base + 36:.0f}">WHERE THE MIDDLE HALF OF EACH FALLS</text>' + ''.join(ranges))
-    out.append('</svg>')
-    return ''.join(out)
+        y = 14 + H * 24
+        right = X(q3) < VW * .7
+        out.append(f'<g{tip(f"{nm}: half of these {len(ys)} systems fall between {q1} and {q3}, with the midpoint at {md}")}><rect class="hit" x="10" y="{y - 11}" width="1220" height="22"/>'
+                   f'<rect class="kq {SIGN_CLASS[k]}" x="{X(q1):.1f}" y="{y - 2}" width="{max(X(q3) - X(q1), 4):.1f}" height="4" rx="2"/><circle class="kq {SIGN_CLASS[k]}" cx="{X(md):.1f}" cy="{y}" r="5"/>'
+                   f'<text class="kqt" x="{X(q3) + 12 if right else X(q1) - 12:.1f}" y="{y + 4}" text-anchor="{"start" if right else "end"}">{E(nm)} <tspan class="kqy">{q1}\u2013{q3}</tspan></text></g>')
+        H += 1
+    return f'<svg class="vchart kunits kranges" viewBox="0 0 {VW} {H * 24 + 6}" role="img" aria-label="The years between which half of each kind of sign falls">{"".join(out)}</svg>'
+
+
+def legends():
+    """Three legends, one shown at a time by the Colour by buttons."""
+    li = lambda cls, nm: f'<li class="kf" data-k="{cls}" role="button" tabindex="0" aria-pressed="false"><i class="sw {cls}"></i><b>{E(nm)}</b></li>'
+    L = {'k': [(SIGN_CLASS[k], nm) for k, nm, _ in SIGNS] + [('k-unk', 'Not recorded')],
+         'f': [('f-' + k, nm) for k, nm, _ in FAMILIES] + [('f-undet', 'Kind not known'), ('f-arab', 'The Arabic book')],
+         'o': [(k, nm) for k, nm, _ in OUT_FAM] + [('o-unk', 'Does not apply'), ('o-arab', 'The Arabic book')]}
+    return ''.join(f'<ul class="klegend" data-leg="{m}"{"" if m == "k" else " hidden"}>' + ''.join(li(*x) for x in v) + '</ul>' for m, v in L.items())
+
+
+def controls():
+    b = lambda m, nm, on: f'<button type="button" data-mode="{m}" aria-pressed="{"true" if on else "false"}">{nm}</button>'
+    opts = ''.join(f'<option value="{i}">{E(nm)}</option>' for i, (nm, _) in enumerate(POWERS))
+    return (f'<div class="kctl"><div class="kseg" role="group" aria-label="Colour the squares by"><span>Colour by</span>{b("k", "What it is written in", 1)}{b("f", "Kind of key", 0)}{b("o", "How it was solved", 0)}</div>'
+            f'<label>Show <select><option value="">everyone</option><option value="book">the Arabic book</option>{opts}<option value="x">elsewhere</option></select></label></div>')
+
+
+Y0A, Y1A = KA.Y0, KA.Y1
 
 
 def sign_legend(extra='', unknown=True):
@@ -315,15 +392,14 @@ def stacked(T, cats, field, nfield, name, classes=None):
             h = (base - top) * v / n
             cls = classes[k] if classes else f's{j + 1}'
             col.append(f'<rect class="seg {cls}" x="{x:.1f}" y="{y - h + 1:.1f}" width="{w:.1f}" height="{max(h - 2, 1.5):.1f}" rx="3"'
-                       f'{tip(f"{label(b)} · {nm}\n{v} of {n} systems ({pct(v, n)}%)")}/>')
+                       f'{tip(f"{label(b)} · {nm}\n{v} of {n} systems ({pct(v, n)}%)")}/>'
+                       + (f'<text class="segv" x="{xmid(i):.1f}" y="{y - h / 2 + 4:.1f}" text-anchor="middle">{pct(v, n)}%</text>' if v / n >= .14 else ''))
             y -= h
         out.append(f'<g class="col{" thin" if n < 25 else ""}">{"".join(col)}</g>')
     out.append('</svg>')
-    legend = ''.join(f'<li class="kf" data-k="{classes[k] if classes else f"s{j + 1}"}" role="button" tabindex="0"><i class="sw {classes[k] if classes else f"s{j + 1}"}"></i><b>{E(nm)}</b> <span>{E(gloss)}</span></li>'
+    legend = ''.join(f'<li class="kf" data-k="{classes[k] if classes else f"s{j + 1}"}" role="button" tabindex="0"><i class="sw {classes[k] if classes else f"s{j + 1}"}"></i><b>{E(nm)}</b>{"" if classes is SIGN_CLASS else f" <span>{E(gloss)}</span>"}</li>'
                      for j, (k, nm, gloss) in enumerate(cats))
-    if classes:
-        return sign_legend(unknown=False) + f'<div class="vfig">{"".join(out)}</div>'
-    return f'<ul class="klegend wide">{legend}</ul><div class="vfig">{"".join(out)}</div>'
+    return f'<ul class="klegend{"" if classes is SIGN_CLASS else " wide"}">{legend}</ul><div class="vfig">{"".join(out)}</div>'
 
 
 def rows_chart(T, cats, field, nfield, unit):
@@ -394,37 +470,57 @@ def multiples(T):
     return '<div class="kgrid">' + ''.join(panels) + '</div>'
 
 
-def sizes(T):
-    import math
-    H, top, base = 290, 14, 246
-    lo, hi = math.log10(10), math.log10(2000)
-
-    def Y(v):
-        return base - (base - top) * (math.log10(min(max(v, 10), 2000)) - lo) / (hi - lo)
-    cut = PL + BW * BINS.index(1850)
-    out = [f'<svg class="vchart ksize" viewBox="0 0 {W} {H}" role="img" aria-label="Distinct signs or groups per cipher system, median and middle half, by half-century">',
-           f'<rect class="dim" x="{cut:.1f}" y="{top}" width="{W - PR - cut:.1f}" height="{base - top}" rx="6"/>',
-           f'<text class="dimlab" x="{cut + 10:.1f}" y="{top + 18}">from 1850 the count is often</text><text class="dimlab" x="{cut + 10:.1f}" y="{top + 32}">the alphabet, not the code</text>']
-    for g in (10, 30, 100, 300, 1000):
-        out.append(f'<line class="{"axis" if g == 10 else "grid"}" x1="{PL}" x2="{W - PR}" y1="{Y(g):.1f}" y2="{Y(g):.1f}"/>'
-                   f'<text x="{PL - 8}" y="{Y(g) + 4:.1f}" text-anchor="end">{g:,}</text>')
-    path = []
-    for i, b in enumerate(BINS):
-        out.append(f'<text x="{xmid(i):.1f}" y="{base + 18}" text-anchor="middle" class="lab">{label(b)}</text>')
-        if not T[b]['size']:
-            continue
-        q1, med, q3, n = T[b]['size']
-        late = b >= 1850
-        if not late:
-            path.append(f'{xmid(i):.1f} {Y(med):.1f}')
-        out.append(f'<text x="{xmid(i):.1f}" y="{base + 33}" text-anchor="middle" class="nn">{n} systems</text>'
-                   f'<g class="pt"><rect class="iqr" x="{xmid(i) - 11:.1f}" y="{Y(q3):.1f}" width="22" height="{max(Y(q1) - Y(q3), 3):.1f}" rx="5"'
-                   f'{tip(f"{label(b)}\nmedian {num(med)} signs or groups\nmiddle half {q1:,} to {q3:,} · {n} systems")}/>'
-                   f'<circle class="s1{" hollow" if late or n < MIN_N else ""}" cx="{xmid(i):.1f}" cy="{Y(med):.1f}" r="5.5" pointer-events="none"/>'
-                   f'<text class="medv" x="{xmid(i):.1f}" y="{Y(q3) - 8:.1f}" text-anchor="middle">{num(med)}</text></g>')
-    out.insert(3, f'<path class="line s1 trend" d="M{" L".join(path)}"/>')
-    out.append('</svg>')
+def sizes(T, dated, A):
+    """Every system whose size is known: one dot, with the median of each half-century; the Arabic ciphers at 1330-61."""
+    VW, H, l, top, base = 1240, 430, 52, 16, 384
+    lo, hi = math.log10(5), math.log10(5000)
+    Y = lambda v: base - (base - top) * (math.log10(min(max(v, 5), 5000)) - lo) / (hi - lo)
+    X = lambda y: l + (VW - l - 14) * (y - WIDE0) / (END - WIDE0)
+    out = [f'<svg class="vchart ksize" viewBox="0 0 {VW} {H}" role="img" aria-label="Different signs or groups in each key, one dot per system, with the middle value of each half-century">',
+           f'<rect class="dim" x="{X(1850):.1f}" y="{top}" width="{X(END) - X(1850):.1f}" height="{base - top}" rx="6"/>']
+    for g in (10, 30, 100, 300, 1000, 3000):
+        out.append(f'<line class="grid" x1="{l}" x2="{VW - 14}" y1="{Y(g):.1f}" y2="{Y(g):.1f}"/><text x="{l - 10}" y="{Y(g) + 4:.1f}" text-anchor="end">{g:,}</text>')
+    out.append(f'<line class="axis" x1="{l}" x2="{VW - 14}" y1="{base}" y2="{base}"/>')
+    for c in range(WIDE0, END + 1, 100):
+        out.append(f'<text x="{X(c):.1f}" y="{base + 20}" text-anchor="{"middle"}">{c}</text>')
+    n = len(A.ciphers)
+    for i, c in enumerate(A.ciphers):
+        href = f' data-href="{c["page"]}"' if c['exists'] else ''
+        if c['id'] != '63v.trees':
+            out.append(f'<circle class="d ar" cx="{X(Y0A + (Y1A - Y0A) * i / n):.1f}" cy="{Y(c["size"]):.1f}" r="3.2"{href}{tip(f"Arabic casebook, cipher {c["id"]}\n{c["size"]} different signs used")}/>')
+    for r in dated:
+        if r['size']:
+            href = f' data-href="{E(r["target"])}.html"' if r['page'] else ''
+            out.append(f'<circle class="d" cx="{X(r["year"] + .5):.1f}" cy="{Y(r["size"]):.1f}" r="3.2"{href}{tip(f"{r["year"]} \u00b7 {short(r)}\n{r["size"]:,} different signs or groups")}/>')
+    q1, med, q3, mn, mx = A.size
+    meds = [((Y0A, Y1A), q1, med, q3, n, True)]
+    for b in BINS:
+        if T[b]['size']:
+            a, m, z, k = T[b]['size']
+            meds.append(((b, b + STEP), a, m, z, k, b < 1850))
+    for (a, z), lo_, m, hi_, k, solid in meds:
+        out.append(f'<g class="pt"><line class="medl{"" if solid else " faint"}" x1="{X(a) + 3:.1f}" x2="{X(z) - 3:.1f}" y1="{Y(m):.1f}" y2="{Y(m):.1f}"{tip(f"{a}\u2013{z - 1 if z % 50 == 0 else z}: middle key has {m:,.0f} signs\nhalf of the {k} keys have {lo_:,} to {hi_:,}")}/>'
+                   f'<text class="medv" x="{(X(a) + X(z)) / 2:.1f}" y="{Y(m) - 8:.1f}" text-anchor="middle">{m:,.0f}</text></g>')
+    out.append(f'<text class="dimlab" x="{X(1850) + 10:.1f}" y="{top + 18}">after 1850 we often</text><text class="dimlab" x="{X(1850) + 10:.1f}" y="{top + 34}">count letters, not codes</text>'
+               f'<text class="dimlab" x="{X(Y1A) + 8:.1f}" y="{Y(med) + 34:.1f}">the Arabic book</text></svg>')
     return f'<div class="vfig">{"".join(out)}</div>'
+
+
+def versus(T, A):
+    """The Arabic book beside the European systems of 1400-49: paired bars, each measure on its own scale."""
+    e = T[1400]
+    sys_n = len(A.typ)
+    rows = [('Different signs', 'in the middle key', A.size[1], e['size'][1], 'n', f'{len(A.ciphers)} ciphers', f'{e["size"][3]} keys'),
+            ('Word list', 'extra signs for names and words', 0, pct(e['fam']['nomen'], e['det']), '%', 'none in our readings', f'{e["fam"]["nomen"]} of {e["det"]}'),
+            ('Spare signs', 'some letters have two or more signs', pct(A.spare, A.keyed), pct(*e['homophones']), '%', f'{A.spare} of {A.keyed}', f'{e["homophones"][0]} of {e["homophones"][1]}'),
+            ('Word ends shown', 'by a gap or a dividing sign', pct(A.dividers, sys_n), pct(*e['wordend']), '%', f'at least {A.dividers} of {sys_n}; not noted for {sys_n - A.dividers}', f'{e["wordend"][0]} of {e["wordend"][1]}')]
+    out = []
+    for nm, gl, a, b, u, sa, sb in rows:
+        hi = 100 if u == '%' else max(a, b)
+        bar = lambda v, cls, sub: f'<div class="vb {cls}"><i style="--w:{100 * v / hi:.1f}%"></i><em>{num(v)}{"%" if u == "%" else ""}</em><small>{sub}</small></div>'
+        out.append(f'<div class="vrow"><div class="vl"><b>{nm}</b><span>{gl}</span></div><div>{bar(a, "va", sa)}{bar(b, "ve", sb)}</div></div>')
+    return ('<ul class="klegend"><li><i class="sw va"></i><b>Arabic book, c. 1330–61</b></li><li><i class="sw ve"></i><b>European systems, 1400–49</b></li></ul>'
+            f'<div class="kversus">{"".join(out)}</div>')
 
 
 def cell(a, n):
@@ -435,13 +531,13 @@ def cell(a, n):
 
 
 def data_table(T):
-    head = ('<tr><th>Period</th><th>Systems</th>' + ''.join(f'<th>{E(nm)}</th>' for _, nm, _ in FAMILIES) + '<th>Digits only</th>'
-            + ''.join(f'<th>{E(nm)}</th>' for _, nm, _ in FEATURES) + '<th>Median size</th><th>Median list</th></tr>')
+    head = ('<tr><th>Period</th><th>Systems</th>' + ''.join(f'<th>{E(nm)}</th>' for _, nm, _ in FAMILIES) + '<th>Numbers only</th>'
+            + ''.join(f'<th>{E(nm)}</th>' for _, nm, _ in FEATURES) + '<th>Key worked out</th><th>Already existed</th><th>Not solved</th><th>Middle size</th><th>Middle word list</th></tr>')
     body = []
     for b in BINS:
         r = T[b]
         body.append(f'<tr><th>{label(b)}</th><td>{r["n"]}</td>' + ''.join(cell(r['fam'][k], r['det']) for k, _, _ in FAMILIES)
-                    + cell(r['signs']['digits'], r['signs_n']) + ''.join(cell(*r[k]) for k, _, _ in FEATURES)
+                    + cell(r['signs']['digits'], r['signs_n']) + ''.join(cell(*r[k]) for k, _, _ in FEATURES) + ''.join(cell(r['how'][k], r['how_n']) for k, _, _ in OUT_FAM)
                     + (f'<td>{num(r["size"][1])}<small> /{r["size"][3]}</small></td>' if r['size'] else '<td class="na">–</td>')
                     + (f'<td>{num(r["entries"][1])}<small> /{r["entries"][3]}</small></td>' if r['entries'] else '<td class="na">–</td>') + '</tr>')
     return f'<div class="vfig"><table class="ktable heat"><thead>{head}</thead><tbody>{"".join(body)}</tbody></table></div>'
@@ -455,15 +551,15 @@ def powers_table(dated):
             continue
         ys = sorted(r['year'] for r in rs)
         dig = sorted((r['year'], r['target']) for r in rs if r['signs'] == 'digits')
-        last_sym = sorted((r['year'], r['target']) for r in rs if r['signs'] == 'symbols')
+        last_sym = sorted((r['year'], r['target']) for r in rs if r['signs'] == 'symbols' and r['fam'] != 'undet')
         code = sorted((r['year'], r['target']) for r in rs if r['fam'] == 'code')
         big = max((r for r in rs if r['size']), key=lambda r: r['size'], default=None)
         f = lambda v: f'{v[0]} <small>{E(v[1])}</small>' if v else '–'
         out.append(f'<tr><th>{E(name)}</th><td>{len(rs)}</td><td>{ys[0]}–{ys[-1]}</td><td>{f(dig[0] if dig else None)}</td>'
                    f'<td>{f(last_sym[-1] if last_sym else None)}</td><td>{f(code[0] if code else None)}</td>'
                    f'<td>{f"{big["size"]:,} <small>{E(big["target"])}, {big["year"]}</small>" if big else "–"}</td></tr>')
-    return ('<div class="vfig"><table class="ktable left"><thead><tr><th>Power</th><th>Systems</th><th>Years</th><th>First digits-only cipher</th>'
-            '<th>Last cipher in invented signs</th><th>First code</th><th>Largest key</th></tr></thead><tbody>' + ''.join(out) + '</tbody></table></div>')
+    return ('<div class="vfig"><table class="ktable left"><thead><tr><th>Country</th><th>Systems</th><th>Years</th><th>First in numbers only</th>'
+            '<th>Last in invented signs</th><th>First code</th><th>Largest key</th></tr></thead><tbody>' + ''.join(out) + '</tbody></table></div>')
 
 
 def credit_of(r):
@@ -520,9 +616,6 @@ STYLE = '''
 .khero figure{margin:0;text-align:left}
 .kunits .u{stroke:none;transition:opacity .15s}
 .kunits .u:hover{stroke:var(--head);stroke-width:1.4}
-.k-sym{fill:var(--gold);background:var(--gold)}.k-mix{fill:var(--green);background:var(--green)}
-.k-dig{fill:var(--ink);background:var(--ink)}.k-let{fill:var(--violet);background:var(--violet)}
-.k-unk{fill:var(--muted);background:var(--muted);opacity:.38}
 .vchart rect.seg.k-sym,.vchart rect.seg.k-mix,.vchart rect.seg.k-dig,.vchart rect.seg.k-let{stroke:none}
 .klanes .lane{fill:var(--panel)}
 .klanes .lname{fill:var(--head);font-size:12.5px;font-weight:600}.klanes .lmeta{fill:var(--muted);font-size:10.5px}
@@ -605,9 +698,6 @@ STYLE = '''
 .klegend.wide .kf{border-radius:10px;padding-left:1.6rem}
 .kfig[data-only] .klegend .kf{opacity:.45}
 .kfig[data-only] .klegend .kf.on{opacity:1;border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:var(--panel)}
-.kfig[data-only] .kunits .u,.kfig[data-only] .kstack .seg{opacity:.1}
-.kfig[data-only="k-sym"] .k-sym,.kfig[data-only="k-mix"] .k-mix,.kfig[data-only="k-dig"] .k-dig,.kfig[data-only="k-let"] .k-let{opacity:1 !important}
-.kfig[data-only="k-unk"] .k-unk{opacity:.75 !important}
 .kfig[data-only] .kstack:hover .col{opacity:1}
 .krows{margin:1rem 0 0}
 .krow{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:0 1.4rem;align-items:end;padding:.55rem 0 0}
@@ -639,10 +729,6 @@ function show(e){var el=e.target.closest&&e.target.closest('[data-tip]');if(!el)
  if(x+w>innerWidth-8)x=e.clientX-w-12;if(y+h>innerHeight-8)y=e.clientY-h-12;tip.style.left=Math.max(6,x)+'px';tip.style.top=Math.max(6,y)+'px'}
 document.addEventListener('mousemove',show);document.addEventListener('click',show);
 document.addEventListener('scroll',function(){tip.classList.remove('on')},{passive:true})})();
-(function(){function pick(li){var fig=li.closest('.kfig');if(!fig)return;var k=li.dataset.k,off=fig.dataset.only===k;
- fig.querySelectorAll('.kf').forEach(function(x){x.classList.toggle('on',!off&&x===li)});if(off)delete fig.dataset.only;else fig.dataset.only=k}
-document.addEventListener('click',function(e){var li=e.target.closest&&e.target.closest('.kf');if(li)pick(li)});
-document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('kf')){e.preventDefault();pick(e.target)}})})();
 </script>'''
 
 
@@ -659,13 +745,8 @@ def build():
     undated = sum(1 for r in rows if r['year'] is None)
     undet = sum(1 for r in dated if r['fam'] == 'undet')
     web = json.loads((ROOT / 'docs' / 'keys.json').read_text(encoding='utf-8'))
-    kinds = C(k['kind'] for k in web['keys'])
-    n_powers = len({r['country'] for r in dated if isinstance(r['country'], str) and r['country'] != 'unknown'})
-    und = C(r['method'] for r in dated if r['fam'] == 'undet')
     lean = [n for n, _ in C(r['power'] for r in dated if r['power'] != 'Elsewhere').most_common(3)]
     lean = [n if n.startswith(('France', 'Spain', 'England')) else 'the ' + n for n in lean]
-    late_letters = C(r['fam'] for r in dated if r['year'] >= 1850 and r['signs'] == 'letters')
-    mono_zero = [label(b) for b in BINS if T[b]['det'] and not T[b]['fam']['mono']]
 
     def share(b0, b1, field, key, nfield):        # pooled share over the bins b0..b1 (inclusive starts)
         bs = [b for b in BINS if b0 <= b <= b1]
@@ -682,98 +763,190 @@ def build():
     nom_min = min(pct(T[b]['fam']['nomen'], T[b]['det']) for b in BINS if b < 1800)
     sym15, sym18 = share(1400, 1450, 'signs', 'symbols', 'signs_n'), share(1700, 1750, 'signs', 'symbols', 'signs_n')
     dig = [share(c, c + 50, 'signs', 'digits', 'signs_n') for c in (1400, 1500, 1600, 1700)]
-    code_early, code_1750, code_1800 = share(1400, 1700, 'fam', 'code', 'det'), pct(T[1750]['fam']['code'], T[1750]['det']), pct(T[1800]['fam']['code'], T[1800]['det'])
+    code_early, code_1800 = share(1400, 1700, 'fam', 'code', 'det'), pct(T[1800]['fam']['code'], T[1800]['det'])
+    key_no = [share(a, z, 'how', 'o-no', 'how_n') for a, z in ((1400, 1650), (1700, 1900))]
+    key_yes = [share(a, z, 'how', 'o-key', 'how_n') for a, z in ((1400, 1650), (1700, 1900))]
+    A = KA.Arabic(ROOT / 'docs', ROOT)
+    early = [r for r in rows if r['year'] is not None and WIDE0 <= r['year'] < START and r['target'] not in BOOK | UNDATED]
+    strip = early + dated
+    heat, heat_top = A.heat()
+    scat, scat_out = A.scatter()
+    n_top = sum(A.top.values())
+    alif = A.top['ا']
+    g1 = A.shapes[0]
+    g1_l = sum(1 for l, _ in g1['letters'] if l in KA.NAMES)
+    n_big3 = sum(1 for g in A.shapes if g['ciphers'] >= 3)
+    left_out = f' {scat_out} longer ciphers are left out.' if scat_out > 1 else ' One longer cipher is left out.' if scat_out else ''
     arrow = '<i>&rarr;</i>'
+    penn = 'University of Pennsylvania, Kislak Center, LJS 51, via OPenn'
 
-    page = f'''<!DOCTYPE html>
+    page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How cipher keys changed, 1400 to 1949</title>
-<meta name="description" content="A count across {len(dated)} cipher systems worked on in this project: which kinds of key the project's systems show in each half-century from 1400 to 1949, what they are written in, how large they are, and which devices come and go.">
+<title>How cipher keys changed, 1330 to 1949</title>
+<meta name="description" content="Six centuries of secret keys in charts: {len(A.ciphers)} ciphers from one Arabic book of about 1330 to 1361, and {len(dated)} cipher systems from {START} to {END - 1}. What they were written in, how big they grew, and how they were solved.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="top" class="pg-key-evolution">
 <!-- site:nav -->
 <section class="hero">
-  <p class="kicker">Five and a half centuries of keys</p>
+  <p class="kicker">Six centuries of keys</p>
   <h1>How cipher keys changed</h1>
-  <p class="sub">{len(dated)} cipher systems from {START} to {END - 1}, counted from the project's own records: what kind of key each one was, what it was written in, how large it grew, and which devices came and went.</p>
+  <p class="sub">A key is the list that says what each secret sign means. Here are {len(dated):,} cipher systems from {START} to {END - 1}, plus {len(A.ciphers)} ciphers from one Arabic book that is older than all of them.</p>
 </section>
 <div class="khero">
-<figure class="kfig">
-<h4>Every system counted, one square each, at the year of its earliest document</h4>
-{sign_legend()}
-<div class="vfig">{hero_strip(dated)}</div>
-<p class="cap">The colour is what the ciphertext is written in. Hover a square for the cipher; click a colour in the legend to pick it out. The bars under the axis mark the years between which half of each kind's systems fall, with the median as a dot. The height of a column is how many systems the project holds for those five years, which follows what is digitised and what was chosen, not how much was enciphered.</p>
+<figure class="kfig kmain" data-mode="k">
+<div class="khead"><h4>Every square is one cipher system</h4>{controls()}</div>
+{legends()}
+<div class="vfig">{hero_strip(strip, A)}</div>
+<div class="vfig krwrap"><p class="kqh">When each was most common: the bar covers the middle half of the squares</p>{ranges(dated)}</div>
+<p class="cap">Click a square to open its write-up. Click a colour to pick it out. A tall column means we worked on many ciphers from those years, not that more were written. The Arabic block covers the years the book is dated to; its ciphers have no dates of their own.</p>
 </figure>
 </div>
 <main>
 <div class="kfinds">
-<div class="kfind"><span class="n">Kind</span><b>{nom_all}%</b><p>of the systems from 1400 to 1799 whose kind is determined are nomenclators: an alphabet with a list of names and words.</p></div>
-<div class="kfind"><span class="n">Signs</span><b>{sym15}%{arrow}{sym18}%</b><p>in invented signs, fifteenth century against eighteenth, of the systems whose signs are recorded.</p></div>
-<div class="kfind"><span class="n">Size</span><b>{med(1400)}{arrow}{med(1750)}</b><p>distinct signs in the median key, 1400&ndash;49 ({T[1400]['size'][3]} systems) against 1750&ndash;99 ({T[1750]['size'][3]}).</p></div>
-<div class="kfind"><span class="n">Codes</span><b>{code_early}%{arrow}{code_1800}%</b><p>codes that are not nomenclators, before 1750 against 1800&ndash;49, of the systems whose kind is determined.</p></div>
+<a class="kfind" href="#arabic"><span class="n">A new alphabet for most ciphers</span><b>{A.n_signs:,}</b><p>signs in the alphabets of one Arabic book. Most ciphers have an alphabet of their own.</p></a>
+<a class="kfind" href="#families"><span class="n">Word lists rule</span><b>{nom_all}%</b><p>of systems from 1400 to 1799 add a list of names and words to an alphabet.</p></a>
+<a class="kfind" href="#signs"><span class="n">Signs become numbers</span><b>{sym15}%{arrow}{sym18}%</b><p>written in invented signs, the 1400s against the 1700s.</p></a>
+<a class="kfind" href="#size"><span class="n">Keys grow until 1800</span><b>{med(1400)}{arrow}{med(1750)}</b><p>signs in a middle-sized key, 1400&ndash;49 ({T[1400]['size'][3]} keys) against 1750&ndash;99 ({T[1750]['size'][3]}).</p></a>
 </div>
-<nav class="toc"><span>On this page</span><a href="#families">Kinds</a><a href="#signs">Signs</a><a href="#powers">Powers</a><a href="#devices">Devices</a><a href="#size">Size</a><a href="#periods">Examples</a><a href="#method">What is counted</a></nav>
+<nav class="toc"><span>On this page</span><a href="#arabic">The Arabic book</a><a href="#versus">Arabic and European</a><a href="#families">Kinds</a><a href="#signs">Signs</a><a href="#powers">Countries</a><a href="#devices">Tricks</a><a href="#size">Size</a><a href="#solved">How solved</a><a href="#periods">Examples</a><a href="#method">Method</a></nav>
+
+<section class="ksec" id="arabic">
+<h2><span class="num">01</span>One Arabic book, about two hundred alphabets</h2>
+<p class="lede">Penn LJS 51 is a casebook of ciphers that scholars in Egypt and Syria sent each other, about {Y0A}&ndash;{Y1A}; the copy we have is probably from the 1400s. Its author is very probably the cipher expert Ibn al-Durayhim. We rebuilt the alphabets, mostly by lining up each cipher with the answer he copied beside it.</p>
+<div class="stats">
+<div class="stat"><b>{len(A.ciphers)}</b><span>ciphers in the sign list</span></div>
+<div class="stat"><b>{A.n_signs:,}</b><span>signs in their alphabets</span></div>
+<div class="stat"><b>{A.n_occ:,}</b><span>times a sign is written</span></div>
+<div class="stat"><b>{num(A.size[1])}</b><span>signs in a typical alphabet (smallest {A.size[3]}, largest {A.size[4]})</span></div>
+</div>
+<figure class="kfig" data-credit="{penn}.">
+<h4>One whole alphabet: the cipher on leaf 4r</h4>
+{A.alphabet()}
+<p class="cap">Each sign stands for the Arabic letter under it. The most used come first. <a href="ljs51-cipher-4r-9.html">See this cipher</a>. Image: {penn}.</p>
+</figure>
+
+<h3>The same drawing can mean almost any letter</h3>
+<p>The writers drew from a stock of simple shapes: rings, hooks, zigzags, numerals. But they usually gave them new meanings. The ring is drawn in {g1['ciphers']} ciphers and stands for {g1_l} different letters.</p>
+<figure class="kfig" data-credit="{penn}.">
+<h4>Six shapes, and some of the letters they stand for</h4>
+{A.same_shape()}
+<p class="cap">Six of the 13 most common shapes, chosen because they are easy to see. Click one to see every place it is written, or <a href="ljs51-signs/shapes.html">browse all the shapes</a>. Image: {penn}.</p>
+</figure>
+<figure class="kfig">
+<h4>Which letter does each shape stand for? The 24 most common shapes</h4>
+{heat}
+<p class="cap">One row per shape, one column per Arabic letter. Brighter gold means more ciphers use the shape for that letter (the most is {heat_top}). If a shape kept its letter, its row would have one bright square. Instead the gold is spread out, and the last column counts the letters. A computer grouped the shapes and people checked them by eye, so a few signs may be in the wrong row.</p>
+</figure>
+
+<h3>Were the letters handed out at random? Almost</h3>
+<p>Take two ciphers that use the same shape. They give it the same letter {100 * A.same:.1f}% of the time. Pure luck would give {100 * A.rand[1]:.1f}%. So there is a small habit, but knowing one alphabet usually helps little with the next. Some signs copy the plain letter they stand for, which may explain the habit. We have not tested that.</p>
+<figure class="kfig">
+<h4>Same shape, same letter: how often?</h4>
+{A.chance_chart()}
+<p class="cap">The grey band is luck: we shuffled the letters inside every cipher {A.rand[3]} times and counted again. The count uses the {n_big3} shapes found in three or more ciphers. It depends on how the shapes were grouped, which is not perfect: in a check, 65 of 117 pairs known to match were put together. A few alphabets are also used again, such as 100r.8, 100v.6 and 101r.2, which pushes the number up.</p>
+</figure>
+
+<h3>The weak spot: you can still count letters</h3>
+<p>A new alphabet hides which letter is which. It does not hide how often each one appears. Alif is the most common letter in Arabic, and in {alif} of {n_top} ciphers ({pct(alif, n_top)}%) the most used sign is alif. That gives a solver a way in.</p>
+<div class="kduo">
+<figure class="kfig"><h4>What the most used sign stands for</h4>{A.top_letters()}<p class="cap">Number of ciphers. If signs tie, the one written first counts.</p></figure>
+<figure class="kfig"><h4>Longer messages use more of the alphabet</h4>{scat}<p class="cap">One dot per cipher; up the side is how many different signs it uses. Alphabets look small mainly because a short verse does not need every letter.{left_out}</p></figure>
+</div>
+
+<h3>Most are simple; a few are very strange</h3>
+<figure class="kfig">
+<h4>How the {len(A.typ)} ciphers work</h4>
+{A.systems()}
+<p class="cap">Sorted by <a href="contributors.html">Brice Dudout</a>, 30 November 2026. Four of the {A.by_system['NO_KEY']} without a key were read in the next few days: <a href="ljs51-cipher-3v-12-49r-1.html">3v.12</a>, <a href="ljs51-cipher-12v-8.html">12v.8</a>, <a href="ljs51-cipher-12v-11.html">12v.11</a> and <a href="ljs51-cipher-30v-7.html">30v.7</a>. Half of a fifth, <a href="ljs51-cipher-1r-2.html">1r.2</a>, was read too. This list and the sign list were made separately and do not hold quite the same ciphers.</p>
+</figure>
+<figure class="kfig">
+<h4>The tree script: count the branches</h4>
+<p class="ktxt">Arabic letters have an old fixed order, learned as eight made-up words. <b class="kright">Right branches</b> tell you which word. <b class="kleft">Left branches</b> tell you which letter of that word. So alif, the first letter of the first word, has one branch on each side.</p>
+{A.trees()}
+<p class="cap">Drawn by us from the rule. The numbers are left | right branches. This is the usual order of the letters. On leaf 63v, 76 of the 79 trees match it, by the count on <a href="ljs51-tree-script.html">the tree-script page</a>. The others are the two trees for ṣād, which have one left branch instead of four, and a torn one. Ibn al-Durayhim explains the rule in his <i>Miftāḥ al-kunūz</i>. Lisa Fagin Davis first linked this page to an older book that shows the tree alphabet, the <i>Shawq al-mustahām</i>. <a href="ljs51-tree-script.html">Read the full story of the tree script</a>.</p>
+</figure>
+<p><a href="ljs51corpus.html">Read about the whole book</a>, or <a href="ljs51-signs/index.html">see every sign</a>.</p>
+</section>
+
+<section class="ksec" id="versus">
+<h2><span class="num">02</span>Arabic and European: two ways to make a key</h2>
+<p class="lede">The Arabic ciphers change the alphabet from message to message. The early European systems make one key richer, with spare signs for a letter and a word list.</p>
+<figure class="kfig">
+<h4>The Arabic book beside the European systems of 1400&ndash;49</h4>
+{versus(T, A)}
+<p class="cap">This is not a fair race. The Arabic ciphers are short texts swapped between experts, partly as a game. The European ones are working letters and key sheets, and there are few of them. Arabic sizes count the signs a message uses; European sizes count the whole key where it survives, and otherwise only the signs seen, so the true sizes are often larger. &ldquo;Spare signs&rdquo; in the Arabic book follows Brice Dudout&rsquo;s sorting, and some may be slips.</p>
+</figure>
+</section>
 
 <section class="ksec" id="families">
-<h2><span class="num">01</span>The nomenclator holds for four centuries</h2>
-<p class="lede">From the first half-century counted to the end of the eighteenth, the nomenclator is never under {nom_min}% of the systems whose kind is determined. Systems typed as codes and not as nomenclators are {code_early}% before 1750, {code_1750}% in 1750&ndash;99 and {code_1800}% in 1800&ndash;49.</p>
+<h2><span class="num">03</span>Alphabet plus word list: the winner for four centuries</h2>
+<p class="lede">From 1400 to 1799, at least {nom_min}% of the systems in every half-century add a word list to an alphabet. This is called a nomenclator. Codes are {code_early}% before 1750 and {code_1800}% in 1800&ndash;49.</p>
 <figure class="kfig">
-<h4>Kinds of system: share of each half-century's systems</h4>
+<h4>Kinds of key: share of each half-century</h4>
 {rows_chart(T, FAMILIES, 'fam', 'det', 'systems')}
-<p class="cap">Every row is on the same scale, so a bar twice as tall is twice the share. The gold bar is the kind's peak. A system that combines kinds is counted once, under the first it matches in this order: polyalphabetic, transposition or polygraphic; nomenclator; code; homophonic; simple. A system with a word list beside its alphabet is a nomenclator even when the profile also calls it a code. Paler bars rest on fewer than 25 systems.</p>
+<p class="cap">Every row uses the same scale. Gold marks the highest bar in each row. Paler bars rest on fewer than 25 systems. A system that mixes kinds counts once.</p>
 </figure>
-<p>Polyalphabetic, transposition and polygraphic systems are {share(1400, 1700, 'fam', 'poly', 'det')}% before 1750 and {share(1850, 1900, 'fam', 'poly', 'det')}% from 1850 on. Simple substitution is {share(1400, 1750, 'fam', 'mono', 'det')}% of the systems before 1800 and {share(1800, 1900, 'fam', 'mono', 'det')}% after{(", with none in " + " or ".join(mono_zero)) if mono_zero else ""}.</p>
+<p>Systems that shift or shuffle letters are {share(1400, 1700, 'fam', 'poly', 'det')}% before 1750 and {share(1850, 1900, 'fam', 'poly', 'det')}% from 1850 on. Simple alphabets are {share(1400, 1750, 'fam', 'mono', 'det')}% before 1800 and {share(1800, 1900, 'fam', 'mono', 'det')}% after.</p>
 </section>
 
 <section class="ksec" id="signs">
-<h2><span class="num">02</span>Invented signs give way to figures</h2>
-<p class="lede">Ciphers written in figures alone are {dig[0]}% of the fifteenth-century systems, {dig[1]}% of the sixteenth, {dig[2]}% of the seventeenth and {dig[3]}% of the eighteenth. From 1850 letters are {share(1850, 1900, 'signs', 'letters', 'signs_n')}% of the systems; of those {sum(late_letters.values())} systems, {late_letters['poly']} are polyalphabetic, transposition or polygraphic and {late_letters['code']} are codes.</p>
+<h2><span class="num">04</span>Invented signs give way to numbers</h2>
+<p class="lede">Ciphers written only in numbers are {dig[0]}% of systems in the 1400s, {dig[1]}% in the 1500s, {dig[2]}% in the 1600s and {dig[3]}% in the 1700s. From 1850, {share(1850, 1900, 'signs', 'letters', 'signs_n')}% are in letters.</p>
 <figure class="kfig">
-<h4>What the ciphertext is written in, share by half-century</h4>
-{stacked(T, SIGNS, 'signs', 'signs_n', 'What the ciphertext is written in, by half-century', {k: SIGN_CLASS[k] for k in SIGN_CLASS if k})}
-<p class="cap">Share of the systems whose sign inventory is recorded.</p>
+<h4>What the cipher is written in: share of each half-century</h4>
+{stacked(T, SIGNS, 'signs', 'signs_n', 'What the cipher is written in, by half-century', SIGN_CLASS)}
+<p class="cap">Only systems where this is recorded.</p>
 </figure>
 </section>
 
 <section class="ksec" id="powers">
-<h2><span class="num">03</span>The change falls in different decades for each power</h2>
-<p class="lede">The same squares, one lane per power. The move from invented signs to figures is not one date: read along a lane to see when the gold ends for that power in what the project holds.</p>
+<h2><span class="num">05</span>Each country changed at its own time</h2>
+<p class="lede">Read along a row and watch for where the gold runs out.</p>
 <figure class="kfig">
-<h4>The systems of each power, by year</h4>
+<h4>The systems of each country, by year</h4>
 {sign_legend()}
 <div class="vfig">{lanes(dated)}</div>
-<p class="cap">The power is the country the profile gives for most of a target's documents. It is usually the owner of the cipher, but not always: an envoy's letters can be filed under the court he wrote from, and a few lanes hold private manuscripts. The dates are those of the systems counted here, not of first or last use anywhere.</p>
+<p class="cap">The country is the one recorded for most of a target&rsquo;s documents. It is usually the owner of the cipher, but not always. The dates are for the systems we hold, not for first or last use anywhere.</p>
 </figure>
-<details class="fold"><summary>First and last cases by power</summary>
+<details class="fold"><summary>First and last cases by country</summary>
 {powers_table(dated)}
-<p class="cap">Read these as pointers into the collection, with the same caution about the country label: several of the cases named are filed under a country that did not own the cipher, and some are unread or of undetermined kind.</p>
+<p class="cap">Use these as starting points. Some cases are filed under a country that did not own the cipher, and some are unread.</p>
 </details>
 </section>
 
 <section class="ksec" id="devices">
-<h2><span class="num">04</span>Devices that come and go</h2>
-<p class="lede">Of the systems where the profile says either way, {feat(1400, 1600, 'homophones')}% have homophones from 1400 to 1649 and {feat(1800, 1900, 'homophones')}% from 1800 on. Nulls go the same way ({feat(1400, 1600, 'nulls')}% and {feat(1800, 1900, 'nulls')}%).</p>
+<h2><span class="num">06</span>Tricks that come and go</h2>
+<p class="lede">From 1400 to 1649, {feat(1400, 1600, 'homophones')}% of systems have spare signs for a letter. From 1800 it is {feat(1800, 1900, 'homophones')}%. Dummy signs that mean nothing fall from {feat(1400, 1600, 'nulls')}% to {feat(1800, 1900, 'nulls')}%.</p>
 {multiples(T)}
-<p class="cap">Each panel is the share of systems that have the device, among those where the profile records it either way; the figure at the right is the latest half-century with at least {MIN_N} such systems. A hollow point rests on fewer than {MIN_N}. Syllable signs are the exception: a system counts as without them whenever its kind is determined and the profile lists none, so that share is a lower bound. For the disordered key, keyword-derived keys and systems with no sign table are left out.</p>
-<p>Marks that change a sign's value are {feat(1500, 1650, 'marks')}% of the systems from 1500 to 1699 against {feat(1700, 1900, 'marks')}% after. The disordered key is {feat(1400, 1650, 'disordered')}% before 1700 and {feat(1700, 1900, 'disordered')}% from 1700; it is recorded for fewer systems than the other devices.</p>
+<p class="cap">Each panel is the share of systems that use the trick, out of those where we know either way. A hollow point rests on fewer than {MIN_N} systems. Syllable signs count as absent when nobody noted them, so the real share may be higher. A key partly in alphabetical order does not count as scrambled.</p>
 </section>
 
 <section class="ksec" id="size">
-<h2><span class="num">05</span>Keys grow with the eighteenth century</h2>
-<p class="lede">The median key has {med(1400)} distinct signs in 1400&ndash;49 and {med(1650)} in 1650&ndash;99. It reaches {med(1700)} in 1700&ndash;49 and {med(1750)} in 1750&ndash;99, with the nomenclators in figures.</p>
+<h2><span class="num">07</span>Keys grow in the 1700s</h2>
+<p class="lede">A middle-sized key has {med(1400)} different signs in 1400&ndash;49 and {med(1650)} in 1650&ndash;99. Then it jumps to {med(1700)}, and to {med(1750)} in 1750&ndash;99. After that it falls, partly because of how later codes are counted.</p>
 <figure class="kfig">
-<h4>Distinct signs or groups per system: median, and the middle half</h4>
-{sizes(T)}
-<p class="cap">Counted in the key where it survives, otherwise from the ciphertext, where it is a lower bound: a short letter uses a small part of a large key. Logarithmic scale. From 1850 the profile often records the alphabet a code is spelled in (26 letters), not its number of groups, so the low medians there are not a return to small keys.</p>
+<h4>How many different signs each key has</h4>
+{sizes(T, strip, A)}
+<p class="cap">One dot per system. The gold line and number mark the middle value. Each grid line is about three times the one below. When only a short letter survives, the count is a minimum, because the letter uses a small part of the key. Arabic dots are spread in page order across the book&rsquo;s years.</p>
+</figure>
+</section>
+
+<section class="ksec" id="solved">
+<h2><span class="num">08</span>How they were solved</h2>
+<p class="lede">For systems from before 1700, {key_yes[0]}% had their key worked out and {key_no[0]}% are still not solved. From 1700 on, it is {key_yes[1]}% worked out and {key_no[1]}% not solved.</p>
+<figure class="kfig">
+<h4>How each system was solved: share of each half-century</h4>
+{stacked(T, OUT_FAM, 'how', 'how_n', 'How each system was solved, by half-century', dict((k, k) for k, _, _ in OUT_FAM))}
+<p class="cap">This follows what we chose to work on, so it does not show how hard each century&rsquo;s ciphers were. Some &ldquo;worked out&rdquo; keys were found by other scholars. <a href="glossary.html">What the outcomes mean</a>.</p>
 </figure>
 </section>
 
 <section class="ksec" id="periods">
-<h2><span class="num">06</span>Examples by period</h2>
+<h2><span class="num">09</span>Examples by period</h2>
 {era(dated, 1400, 1500)}
 {era(dated, 1500, 1650)}
 {era(dated, 1650, 1800)}
@@ -781,32 +954,34 @@ def build():
 </section>
 
 <section class="ksec" id="method">
-<h2><span class="num">07</span>What is counted</h2>
+<h2><span class="num">10</span>What is counted</h2>
+<div class="callout amber"><p><b>This is what we worked on, not a fair sample of history.</b> It leans towards {lean[0]}, {lean[1]} and {lean[2]}, towards 1500 to 1650, and towards archives that are online.</p></div>
 <div class="stats">
 <div class="stat"><b>{len(dated)}</b><span>systems, {START}&ndash;{END - 1}</span></div>
-<div class="stat"><b>{n_targets}</b><span>target profiles counted</span></div>
+<div class="stat"><b>{n_targets}</b><span>project records counted</span></div>
 <div class="stat"><b>{len(web["keys"])}</b><span>keys in the key web</span></div>
-<div class="stat"><b>{n_powers}</b><span>country labels in the profiles</span></div>
+<div class="stat"><b>{len(A.ciphers)}</b><span>ciphers in the Arabic book, counted apart</span></div>
 </div>
-<p>The unit is a cipher system: one key, or one code, as recorded in a target's <code>profile.json</code>. Targets that the <a href="keys.html">key web</a> joins to the same key count once, at the earliest dated document. That gives {len(rows)} systems from {n_targets} targets ({len(SKIPPED)} more profiles are not ciphers and are left out); {len(dated)} are dated between {START} and {END - 1} ({out_of_range} fall outside those years and {undated} have no year). For {undet} of the {len(dated)} the kind of system is not determined ({und['not solved']} of them not solved); they are left out of the first chart and stay in the others where the field in question is known.</p>
-<div class="callout amber"><p>This is a count of what the project has worked on, not a sample of what chanceries produced. It leans towards {lean[0]}, {lean[1]} and {lean[2]}, towards 1500 to 1650, and towards collections that are digitised. A key that survives without a letter, and a letter nobody has photographed, are both missing.</p></div>
-<p>The key web holds {kinds["rebuilt here"]} keys rebuilt here, {kinds["scholar's key"]} recovered by other scholars, {kinds["DECODE key record"]} DECODE key records, {kinds["contemporary key"]} contemporary keys and {kinds["archive key"]} archive keys. Its entries carry a year and a description in prose, not the fixed fields used above, so this page counts from the profiles; keys in the web that no target uses yet are not counted.</p>
-<details class="fold"><summary>The numbers behind every chart</summary>
+<p><b>One key counts once.</b> Letters that share a key in the <a href="keys.html">key web</a> count as one system, at the earliest date. That gives {len(rows)} systems from {n_targets} records. Of these, {len(dated)} are dated {START}&ndash;{END - 1}, {undated} have no year, and {out_of_range} fall outside those years. Another {len(SKIPPED)} records turned out not to be ciphers.</p>
+<p><b>Unknowns are left out.</b> For {undet} of the {len(dated)} systems we do not know the kind of key. They are missing from that chart but stay in the others.</p>
+<p><b>The Arabic book is counted apart.</b> Its {len(A.ciphers)} ciphers are on the first chart, in the size chart and in sections 01 and 02, and in no other number. Otherwise one book would outweigh a whole century. {len(early)} other systems from {WIDE0}&ndash;{START - 1} are on the first chart, and on the size chart where their size is known. No Arabic specialist has reviewed our readings of the book as a whole.</p>
+<details class="fold"><summary>The numbers behind the charts</summary>
 {data_table(T)}
-<p class="cap">Shares are of the systems where the field is recorded; hover a cell for the count. Shares on fewer than {MIN_N} systems are greyed. Median size is in distinct signs or groups and median list is the number of nomenclator or code entries, each with the number of systems that record it. The commentary on this page states what the counts show and is not set against the literature on the nomenclator and the code.</p>
+<p class="cap">Shares are of the systems where the field is recorded; hover a cell for the count. Shares on fewer than {MIN_N} systems are greyed. The small number is how many systems the middle value rests on.</p>
 </details>
 </section>
 </main>
 {SCRIPT}
+{KS.SCRIPT}
 </body>
 </html>
-'''
+"""
     return page, T, rows
 
 
 def build_html():
     page, T, rows = build()
-    css = STYLE.strip() + '\n'
+    css = STYLE.strip() + '\n' + KS.STYLE.strip() + '\n'
     if not CSS.exists() or CSS.read_text(encoding='utf-8') != css:
         CSS.write_text(css, encoding='utf-8', newline='\n')
     OUT.write_text(page, encoding='utf-8', newline='\n')

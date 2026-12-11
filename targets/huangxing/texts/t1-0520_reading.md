@@ -7,6 +7,11 @@ garbled in transmission and are filled from that print; they are carried by the 
 cipher's wording is kept where it differs from the print (慮 for 憂, 提挈公 for 教言, 查 for 察; no 我). 删 = the 15th,
 哿 = the 20th.
 
+Marked 8 Dec 2026 (maintainer, owner's decision on the read bar): `[x]` is a hole, a character the key does not
+give for the kana as written. In this telegram: the five print-filled groups (48-50, 52, 58) and the 18 groups that
+read only after a spelling emendation that the image of both copies does not support (NOTES, "Owner's decision, 8 Dec
+2026"). 85 of 108 characters are read from the cipher as written (0.787).
+
 ## Reading
 
-黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉起討賊，正慮綆短，適逢公歸。願承不遺，俯賜提挈。公首倡共和，富有方略，各國情勢，考查復殷，將來內政外交，諸賴指導。大局所繫，惟公圖之。唐繼堯、岑春煊、梁啓超、劉顯世、陸榮廷、龍濟光、呂公望、蔡鍔、李烈鈞、陳炳焜。哿
+黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉[起]討賊，正慮綆短，適[逢]公[歸]。[願]承[不]遺，俯賜提挈。公首[倡]共和，[富][有][方][略]，[各][國]情勢，考查[復][殷]，將來內政[外]交，諸賴指導。[大]局所繫，惟公圖之。唐繼堯、[岑]春[煊]、梁啓超、劉[顯][世]、陸榮廷、龍濟光、呂公望、蔡鍔、[李][烈]鈞、[陳]炳焜。哿

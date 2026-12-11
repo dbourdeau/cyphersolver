@@ -1,6 +1,6 @@
 # Cocquet → Mangot, Rome, 13? November 1616 (BnF Clairambault 369, ff. 316-317)
 
-Status: in progress — closed at the length gate on 16 Sept 2026; a labelled transcription (14 Nov 2026) reopens it as a lead; not read, no write-up page.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) — closed at the length gate on 16 Sept 2026; a labelled transcription (14 Nov 2026) reopens it as a lead; not read, no write-up page.
 
 Session 2026-09-16. Gate check only: fetched, measured, not attacked.
 

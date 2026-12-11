@@ -1,6 +1,7 @@
 # Lead AI agent's word-by-word reading of the decode (second reader's transcription, key_v1_H2names.json), 28 Nov 2026.
 # Recounted by a cold-check AI agent (Claude Opus 5.5), 28 Nov 2026, after the test: spellings lle and llo as the key gives them, a third [papa] (A2.10) added, and words resting on a sign the readers disagree on marked probable (#1021 rule). A 62/83, B 70/81.
 # status: R read (every letter decoded, word makes sense), P probable, H hole. One model reader; no person has checked.
+# Further reading, 2 Dec 2026 (AI agent, Claude Opus 5.5; one more blind reader of the glosses and of the hole lines): lo timore, dare, se pagheno li, che e, lle; see NOTES.md, "Further reading, 2 Dec 2026".
 # letter	lines	word	status	note
 A	A1.01	et	R	
 A	A1.01	fici	R	gloss fici
@@ -11,8 +12,8 @@ A	A1.01-02	gagliarde	R	gloss gagliarde
 A	A1.02	per	R	
 A	A1.02	levare	R	gloss levara[se]
 A	A1.02	li	R	
-A	A1.02	[lotimo]	H	decodes lotimo; gloss doubtful
-A	A1.02	e	P	cold check 28 Nov: the sign before it is disputed (first reader h, second hbar; the cold-check helper saw the first reader's h), so whether e is a word of its own rests on a model ruling
+A	A1.02	lo	R	2 Dec 2026: p q = l o, read alike by both readers; per levare li lo timore (to take the fear from them)
+A	A1.02	timore	P	2 Dec 2026: dsd n xbar qbar h rc = timore with h = r; the first reader, the 28 Nov check helper and a third blind reader (2 Dec) see plain h at A1.02 #26, the second reader a barred h; a disputed sign settled by models: probable. The 28 Nov split (lotimo + e) followed the barred h
 A	A1.02	dubitando	H	decodes ducitando: sign o gives c in the key, b wanted (gloss dubitando)
 A	A1.02-03	che	R	
 A	A1.03	no	R	
@@ -40,9 +41,8 @@ A	A2.02-03	questo	R	gloss chesto
 A	A2.04	hagio	R	gloss hagio
 A	A2.04	confortato	H	sign fbar (r) not in the key; decodes confo_tata
 A	A2.04	la	R	
-A	A2.04	[S.]	H	two signs dd: gloss la S.
-A	A2.04-05	ad	H	decodes 'dda re' for 'ad dare'
-A	A2.05	dare	H	see ad
+A	A2.04	[d]	H	2 Dec 2026: one sign g (d) between la and dare; the gloss reads la S. de Venetia ad dare, so the cipher has no S. here; the d may be the d of ad
+A	A2.04-05	dare	R	2 Dec 2026: g c | h rc = d a r e, read alike by both readers; dare animo (to give heart); gloss dare
 A	A2.05	animo	R	
 A	A2.05	a	R	
 A	A2.05	[papa]	H	sign Nplus, a code for (lo) papa by the glosses (A2.05, A2.06); not in the key
@@ -68,8 +68,9 @@ A	A2.08	soplendo	R	gloss soplendo
 A	A2.08	de	R	
 A	A2.08	fanti	R	
 A	A2.08-09	italiani	R	gloss italiani
-A	A2.09	le	H	decodes _e
-A	A2.09	spagnoli	H	decodes paghfnoli
+A	A2.09	se	P	2 Dec 2026: hxA rc: hxA is a looped form of hx (s), seen once; the readers differ on it (first reader bx A); gloss se
+A	A2.09	pagheno	H	2 Dec 2026: decodes paghfno: sign 3 is f everywhere else (fece, fanti, fara), so one letter is wrong (a slip or a misread sign); gloss pag.eno; the readers differ on the g sign
+A	A2.09	li	R	2 Dec 2026: pbar n = l i: the end of the 28 Nov word spagnoli; li quaranta milia ducati; read alike by both readers
 A	A2.09	quaranta	R	
 A	A2.09	milia	R	
 A	A2.09-10	ducati	R	
@@ -101,8 +102,8 @@ B	B1.03	tornare	R
 B	B1.03	in	R	
 B	B1.04	campo	R	gloss campo
 B	B1.04	per	R	
-B	B1.04	che	H	decodes c
-B	B1.04	le	H	decodes fe
+B	B1.04	che	P	2 Dec 2026: o + 3 or eps + rc: the second reader reads 3 (f), a third blind reader eps (h), the first reader r3 c; with eps the key gives che; disputed, probable
+B	B1.04	e	P	2 Dec 2026: sign a (e), read alike by all three readers, but the readers differ on the signs before it (with the first reader's signs it ends a word); per che e soperiore (because it is superior); the 28 Nov "le" took the gloss word; probable
 B	B1.04	soperiore	R	
 B	B1.04	et	R	
 B	B1.04	tanto	R	gloss tanto
@@ -155,7 +156,7 @@ B	B3.03	de	R
 B	B3.03	milano	R	
 B	B3.03	per	R	
 B	B3.03	non	R	
-B	B3.03-04	la	H	decodes lle
+B	B3.03-04	lle	R	2 Dec 2026: 5slash rc = ll e, read alike by both readers; per non lle restituire (le, them), the writer doubles l as in lle, llo and alle elsewhere; the gloss has la
 B	B3.04	restituire	H	decodes rest?ittui_e
 B	B3.04	alla	R	
 B	B3.04	maesta	R	

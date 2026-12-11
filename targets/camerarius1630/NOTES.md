@@ -1,6 +1,6 @@
 # camerarius1630 — Ludwig Camerarius's letters from The Hague, 1630 (catalogue 2313)
 
-Status: in progress. Not written up: read in part with workable gaps (the glossed originals of the bare letters 432, 460 and the postscript on 454 are still to be looked for in the volume, whose images are online). Integration check of 14 Nov 2026 below: image 442 is read through its glossed original (read from existing decipherment), strict 402/420 = 95.7%.
+Status: in progress. Not written up: read in part with workable gaps. The bare letters 432 and 460 have glossed originals (431R; 457R-458) and the body of 454 is glossed on 455R-456L (PR #1769, checked on the images 10 Dec 2026), so their content exists; the one text with no decipherment of the time, the postscript on 454, is decoded 4 of 7 cipher words sure. Still workable: readings of 438R and 444R, the glosses of 425R, the postscript of 431R, print (Schubert 1955). Integration check of 14 Nov 2026 below: image 442 is read through its glossed original (read from existing decipherment), strict 402/420 = 95.7%.
 
 Riksarkivet, Diplomatica Hollandica, SE/RA/2109/I/5/7 (series R0003234, 535 images; Public Domain Mark 1.0 in the
 IIIF manifest). Letters of Ludwig Camerarius, Swedish resident at The Hague, to Gustav II Adolf and to a
@@ -51,10 +51,13 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
 422/423); the unglossed copies are not new texts.
 
 ## Open
-- 426 and 441-443 have glossed originals (425R; 438-440). Bare letters still without a known original: 432 (Duplicata
-  13/23 Sept), 460 (19/29 Oct) and the postscript on 454; their originals may also be in the volume (not checked).
-- 425R glosses not transcribed yet (they would add the groups of 426).
-- A contemporary key is probably at Riksarkivet: Chifferklaver I:19 A ("L. Camerario 1 bok") and I:22, not digitised.
+- 426, 432, 441-443 and 460 all have glossed originals (425R; 431R; 438-440; 457R-458), and the body of 454 has its glossed
+  duplicate 455R-456L: every bare letter of Sept-Oct 1630 known here is existing content. The postscript on 454 has no copy
+  (update of 10 Dec 2026 below).
+- 425R glosses not transcribed yet (they would add the groups of 426); 431R has a partly glossed postscript ("Inter alias 1949 ...")
+  not in the duplicate 432, not transcribed.
+- A contemporary key at Riksarkivet, Chifferklaver I:19 A ("L. Camerario 1 bok") and I:22: reported by Brice Dudout (10 Dec 2026)
+  not to hold this system; not checked here.
 - One AI reader; no human palaeographic check.
 
 ## Integration check (14 Nov 2026, PR #549)
@@ -90,24 +93,87 @@ of the time. Several letters exist in two copies (402/404, 405/407, 409/411, 410
   3143 Werbung / Sueciam). Separate entries; same writer.
 - `_check_reading.py`: decryption_442_v2.txt 25/48 sentences clean (0.521, names and period forms outside the word list).
 
+## R0003234 images 60-111 (1626-27): Brice Dudout's report of 2 Dec 2026 [contributor's report, not checked here]
+
+Brice Dudout, in https://github.com/dbourdeau/cyphersolver/pull/549#issuecomment-7358264169 (2 Dec 2026, 20:45 UTC), on
+earlier leaves of this volume (series R0003234):
+
+1. **Letter of 6/16 Jan 1627, images 60-64 (bare copy) and 66-70 (glossed original).** He decoded the bare duplicate with the
+   casimir1629 `key.tsv` frozen as published and scored it against the original's glosses: 0.900 of 271 gloss letters, against
+   0.380 for the best of 200 shuffled keys; pass. Declared limits: images 60, 66 and 78 were seen at 1,400 px before the
+   pre-registration; one transcription pass. The content is the period gloss (existing); what is new is that Camerarius used the
+   table of casimir1629 (Johann Casimir's two-digit letter cipher, BSB Clm 10382) in his Swedish correspondence too.
+2. **May-August 1627, a second system (images 99, 103, 106-107, 109-111):** a two-digit letter table and a nomenclator of 3-4
+   digit groups. A list of 47 codes built from the ink glosses of 106-107 was tested once on the pencil glosses of 109-111:
+   0.353 against 0.118; fail.
+
+Not checked here: the Riksarkivet images of these leaves; his frozen files are not in the repository, so the order of events
+rests on his statement. Where this lives (decision by Daniel Bourdeau, 3 Dec 2026): the 1627 letter is a note in this target,
+since it is in catalogue 2313's volume and its content is the period gloss; no new target. casimir1629's NOTES carries a
+cross-reference. His third item, BSB Clm 10420 (Rusdorf's letters to Camerarius, 1625-26), went in as lead 3980 through
+`research/issue_leads_2026-12-03/candidates.json` and `merge.py`.
+
+## Update 10 Dec 2026 (PR #1769, Brice Dudout with Claude): originals of 432 and 460; the postscript on 454
+
+- **Originals found.** 432 (Duplicata 13/23 Sept 1630, to Lars Grubbe) = glossed original 431R ("Complures subinde ad te fasciculos
+  misi ... 2209" glossed Legato Gallico). 460 (19/29 Oct 1630) = glossed original 457R-458 (same groups, e.g.
+  1922.17.62.70.61.26.79.51.74.80.81.99). The body of 454 (13/23 Oct) is glossed on its duplicate 455R-456L. Existing decipherments,
+  not claimed.
+- **Postscript on 454** (left page, lines 23-32, to Lars Grubbe): not on the duplicate; no other copy seen in images 445-470 (survey at
+  1000 px). Two blind transcription passes (`transcription_454ps.txt`), decoded with `key.tsv` and the code list
+  (`decryption_454ps.txt`, `reading_454ps.md`, `translation_454ps.txt`): "In certain matters I await His Royal Majesty's orders,
+  above all about the alliance (1370^re) with (aa) the States General (1572), about their subsidy (spelled), and lastly about the
+  troops (3412.79) of Count (1659) Wilhelm (spelled, the same string glossed on 439R)." Hostile second reading by a fresh agent: grade B.
+- **Riksarkivet keys** (contributor's report, not checked here): Chifferklaver I:22 is a modern copy of a 1625 Camerarius ->
+  Oxenstierna cipher and fails the held-out tests; I:19 A holds no table of this 1630 system. Neither is used.
+
+### Review (10 Dec 2026)
+- **Images.** R0003234 images 431, 432, 454, 456, 457, 458 and 460 opened (Riksarkivet IIIF, 1600 px; the postscript of 454 also as a
+  full-resolution crop). 432 and 431R carry the same text and groups (De 2209 ... 2106½ ... 2110.1420 ...), 431R glossed; 460 and
+  457R-458 the same (3412 vero 1659.10.59.51 ... with glosses "copiae Comitis Wilhelmi"); 456 glosses the cipher of the body of 454
+  and ends at "Raptim ... Octob. 1630" with no postscript. All 25 cipher elements of the postscript agree with the transcription; the
+  superscript after 1370 looks like a single r (an ending, as read).
+- **Decode reproduced.** 17 s, 62 u, 71 b, 15 s, 52 i, 47 d, 53 i, 64 o (10, 88 nulls) = subsidio; 51 i, 28 l, 26 e, 27 l, 18 m,
+  53 i = -ilelmi, with 57 (W) and 67 (h) not in `key.tsv` but fixed by the gloss "Comitis Wilhelmi" on 439R over
+  1659.57.51.28.67.24.29.18.53.88 (442 line 6). 1370 foedus, 1572 Ordinibus Gen. / Statibus Generalibus, 1659 Comitis, 3412
+  copias, aa cum are all in the code lists.
+- **Count.** The README counts cipher words: **4 read of 7 total cipher words (0.571)**, the 3 probable words (foedere, subsidio,
+  copiis) are holes. The contributor's 60/63 counts the clear words, which are not cipher. Too short for the read bar on its own;
+  recorded as one text read in part. The clear words instar, fuerint and reddita are marked uncertain in the decryption (image: "recte
+  [fu]int" is cramped).
+- **Prior art.** No decipherment of the time (no gloss, no copy); the key and code list were learned from glosses of other letters in
+  the same volume before this text was looked at, so nothing was fitted to it. The method for this piece is key recovered based on
+  adjacent plaintext; the target's class stays read in part, method read from existing decipherment (most text read is the period gloss).
+- `NOTES-addendum-1012.md` merged here; profile: `img454ps` set to read in part (read_share 0.571), plaintext location none, four
+  solution steps and three gaps added.
+
 ## Remaining gaps
 
-- Bare letters 432 (Duplicata 13/23 Sept 1630), 460 (19/29 Oct 1630) and the postscript on 454: not read - blocker: not attempted. Their
-  glossed originals may be in the volume (426 has one on 425R, 441-443 on 438-440); the 535 images are online.
-- Glosses of 425R (original of 426) not transcribed - blocker: not attempted.
+- Postscript on 454: 3 of 7 cipher words probable - blocker: open-codes; foedere (1370 with a superscript ending), subsidio (71 = b attested only in the held-out letter, first digit not clean), copiis (role of 79 after 3412); no glossed copy exists.
+- First part of the letter on 438R and letter 444R: decoded with the glosses, no reading or translation - blocker: workable.
+- Postscript of 431R ("Inter alias 1949 ...", partly glossed) not transcribed - blocker: not-attempted.
+- Chifferklaver I:22 and I:19 A: the contributor's finding is not documented in the repository (how they were seen, the test) - blocker: workable.
+- Glosses of 425R (original of 426) not transcribed - blocker: not-attempted.
 - 442: 5 unresolved units (uu before 1914, 3206, 2472, 2917, 3821; not glossed on the original either) and 12 probable - blocker: open-codes.
 - uu has no fixed value (glossed ab, a se, est) - blocker: open-codes.
-- The tests' files (hashes, decoys, judge answers) are not in the repository - order of events by the contributor's record.
-- One AI reader, no human palaeographic check; 3/7, 0/9, 5/8 easy to confuse.
+- The tests' files (hashes, decoys, judge answers) are not in the repository - blocker: workable; order of events by the contributor's record.
+- One AI reader, no human palaeographic check; 3/7, 0/9, 5/8 easy to confuse - blocker: workable.
+- R0003234 images 99-111 (May-Aug 1627), the second system (two-digit letter table and 3-4 digit nomenclator) - blocker: no-key-material; the two-digit table is not keyed, and the 47-code list from the ink glosses of 106-107 failed on 109-111 (0.353, Brice Dudout's report of 2 Dec 2026)
 
 ## Escalation
 
-- [ ] siblings: look for the glossed originals of 432, 460 and 454 among the images of the volume (as 425R for 426 and 438-440 for 441-443).
+- [x] siblings: glossed originals found for 426 (425R), 441-443 (438-440), 432 (431R), 460 (457R-458) and the body of 454 (455R-456L); the postscript on 454 has none (images 445-470 surveyed, PR #1769).
 - [x] clear-pages: the glosses of 109, 402-427, 438-440, 444, 498 used (codes.tsv, codes_438-444.tsv).
-- [ ] known keys: Riksarkivet Chifferklaver I:19 A ("L. Camerario 1 bok") and I:22, not digitised; camerarius1621 checked (a different code).
+- [x] known-keys: camerarius1621 checked (a different code); Riksarkivet Chifferklaver I:19 A and I:22 reported by Brice Dudout (PR #1769) not to hold this system (not checked here).
 - [ ] print: F. H. Schubert, *Ludwig Camerarius* (1955), and Stålhane 1934 not opened.
-- [x] key rebuild: letter table and code list rebuilt from the glosses and tested (contributor's record).
-- [ ] retry: once originals are found, read 432, 460, 454; a bare letter with no original is the ciphertext-only test of the list.
+- [x] key-rebuild: letter table and code list rebuilt from the glosses and tested (contributor's record).
+- [x] retry: 432 and 460 are existing (originals found); the postscript on 454, the one bare text with no original, decoded 4 of 7 cipher words sure (PR #1769).
+
+## Transcription doubts
+
+- Postscript on 454: the superscript after 1370 (r or re); the first digit of 71 in the subsidio string (7, 9 or 4 by the contributor;
+  7 at review); the clear words instar, fuerint, reddita.
+- 442 and the glossed letters: 3/7, 1/7, 0/9 and 5/8 easy to confuse (see the integration check).
 
 ## 14 Nov 2026: full-texts pass, the glossed letters listed
 

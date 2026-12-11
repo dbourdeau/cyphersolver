@@ -1,0 +1,6 @@
+Task for the judge (strict, blind):
+Four files (page_A ... page_D), each a decoded cipher letter in Polish (with some French) of the 1770s. Each group is one decoded unit; groups are separated by " | ".
+For every group decide: SENSE (the group is part of a word or phrase that reads as Polish or French in its context) or NOT (it does not fit any reading).
+∅ groups and [number] groups count as NOT unless the surrounding text reads perfectly without them (state how you treated them).
+Report per page: number of groups, number SENSE, share. List the lines and groups you marked NOT.
+Do not emend; do not look up anything about the source.

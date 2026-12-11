@@ -6,7 +6,8 @@ import sys, re
 SIGN = {'n':'a','Z':'(a|s|c)','b':'b','z':'c','4':'e','y':'e','3':'(d|e)','oo':'d','P':'(f|s)','L':'g','X':'h','x':'h',
         'mo':'h','ai':'i','9':'l','B':'(m|r)','&':'n','t4':'n','#':'o','ao':'p','tt':'(p|n)','g':'(r|y)','Q':'s','q':'(s|t)',
         'Yo':'(s|t)','Lo':'t','m':'v','o':'x','xo':'s','A':'z',
-        'OO':'g','U':'(u|v)','⊥':'r','3f':'a'}
+        'OO':'g','U':'(u|v)','⊥':'r','3f':'a',
+        'gp':'y'}   # gp: small g-like sign = y, split from g by the sign plate sanchez1522-2511 (25 Nov 2026)
 NULLS = {'ll','#t','#o'}
 def load_key(p):
     K = {}

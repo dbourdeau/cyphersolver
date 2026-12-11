@@ -782,21 +782,27 @@
   {
    "date": "2026-11-14",
    "kind": "transcription",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "Audit sections I and J. f.5, f.6 recto and f.101 transcribed again from the LASA max jpg at 2x-3x (R5: one AI reader, not blind: key, earlier transcriptions and the Nr. 529 draft pairs known; letters not settled on the image keep the earlier reader's form and are marked ?). Decoded with the frame-168 table: transcriptions/*_R5.txt, decryptions/*_R5.txt. On f.6 the letter R1 wrote y in udydf is a double i (herren).",
    "result": "partial"
   },
   {
    "date": "2026-11-14",
    "kind": "access",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "Nr. 529 frame 532 right (fol. 484r, 'ad Diarium No. 54') fetched from the LASA viewer and the clear draft of f.101 transcribed (in readings/f101_R5.md): it gives the whole passage and names the three signs (Schweden, H. Salvius, die Cathol.); the cipher has 'vernomen' where the draft has 'nachricht erlanget'.",
    "result": "worked"
   },
   {
    "date": "2026-11-14",
    "kind": "reading",
-   "technique": ["plaintext matching"],
+   "technique": [
+    "plaintext matching"
+   ],
    "what": "Readings with English built for the four slips that have a clear draft in Nr. 529, each word either standing as decoded, or a repair confirmed by the draft (printed plain), or marked [?word], or left as decoded: f.101 read (33 of 34 words; read_share with signs 36/37); f.5 read in part (46/54 words); f.7 = f.6 verso read in part from the R3 transcription (70/82 words); f.6 recto 81/100 words but kept decoded, not read (reading body 0.46 clean sentences, 19 unvalued name signs). f.102, f.104, f.204 and the eight Beling annexes not touched: they stay decoded, not read. outcome.texts now lists f5 and f6; key_file listed; fraction_read re-measured as words of documents that read / all = 170/3,935.",
    "result": "partial"
   },
@@ -890,7 +896,37 @@
    ],
    "what": "Blind sign-shape sheet E on No. 29, view 244 (dudout/no29_fr244_sign_check/, PR #988), the last g/q places: Brice Dudout reader, sheet built and scored by an AI agent (Claude); rule and amendment hashed before the answers; controls 3/3. 4 targets, under the schema minimum of 8 for outcome.sign_check, so recorded here and in NOTES only: L40 'ghx' q, both failing letters of L7 'ggflizglrb' q, L22 'ggfliz' g as transcribed. 2 words read sure (cum, contractis). Counts of view 244 before -> after: sure 216 -> 218 of 432 (50.5%); with probable 257 -> 259 (60.0%); S letters 2035 -> 2038 of 2438. The three controls are places the same reader re-read on sheet D ('bqfedif' L25, 'ghrhrb' L38, 'ozifrbqf' L29): they show he sees the same sign the same way twice, not a reading of a sign whose form was never in doubt. The README gives no original hash of the redacted sheet E key. Not a figure of record; class unchanged; no image (LASA licence).",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second pass (SP2) on f.5 and f.6v ('f.7') by an AI agent (Claude) for Malcolm McBratney. (1) Name signs valued from the envoys' Catalogus booklet, Nr. 530 frames 3-6 (frame 3: Frankreich, Schweden, Imperator, legatus; frame 4: Oxenstierna, Salvius; frame 5: Conte d'Avaux, Secretarius, Cammer-Secretarius; frame 6: Servien, Longueville) and the Nr. 529 drafts; frame 278 looked at, not used; Nr. 543 and the other unsearched volumes not opened. (2) Blind second transcription R6 of frame 11, frozen and stamped before R1/R2/R3 were opened; no blind reader was possible for frame 8. (3) Nr. 529 frames 875 and 882 read again: margin insertions and gutter words the 13 Nov pair files did not use give 7 words on f.5 and 8 on f.6v. Counts: f.5 46 -> 53/54 = 0.9815; f.6v 70 -> 78/82 = 0.9512 (one gain probable on each). Not the figures of record unless accepted. Files: readings/f5_SP2.md, readings/f7_SP2.md, units/*_ledger_SP2.tsv, gloss/name_signs_SP2.tsv, counts_SP2.txt, timestamps/SP2_4Dec2026/.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Maintainer review (round 5) of the SP2 pass (PR #1223): count_SP2.py reproduces counts_SP2.txt. Accepted the draft-given words, the Catalogus name-sign values and the f.5 sign count of 4 ({|:} is a clear bracket). The insertion-mark reading of a leading glyph is graded probable at both places (gleich on f.6v as the PR has it, and undt on f.5 for consistency), so both are holes; lieffe stays probable. Figures of record: f.5 55/58 = 0.9483 (51/54 on cipher words), f.6v 87/92 = 0.9457 (77/82); both one unit under the bar, read in part. A person's look at the two insertion-mark glyphs would bring both to read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Person's check of the two insertion-mark calls the maintainer review of 3 Dec 2026 (round 5) graded probable: f.5 frame 8 `fhnel` (first glyph the insertion mark, hnel = undt with n for f) and f.6v frame 11 left `fotdrqu` (first glyph the insertion mark, otdrqu = gleich). Malcolm McBratney (project owner, contributor of record of PR #1223; not independent, not blind), in chat on 4 Dec 2026 at 13:45-13:47 Brisbane time (03:45-03:47 UTC), after looking at the two glyphs on frames 8 and 11: \"I've read it and they are fine proceed on that basis\". Recorded for the maintainer to re-grade; no class, state or read_share changed here. If both calls are accepted as sure: f.5 51/54 -> 52/54 = 0.9630 (bar ceil(51.3) = 52) and 55/58 -> 56/58 = 0.9655 with name signs (bar 56); f.6v 77/82 -> 78/82 = 0.9512 (bar ceil(77.9) = 78) and 87/92 -> 88/92 = 0.9565 (bar 88); each meets the bar with no unit to spare. lieffe (f.5, draft word) is not covered and stays probable. See NOTES, Person's check (4 Dec 2026).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Maintainer review (round 7), PR #1240, by Claude (AI agent) for Daniel Bourdeau: the person's check is recorded as filed and not used to re-grade. It is the contributor's own statement (Malcolm McBratney, who ran the second pass and had the two calls in front of him), not blind, a single sentence of chat with no description of the glyphs and no crop or image evidence, and nothing says he reads seventeenth-century German script. The two insertion-mark calls (f.5 frame 8, f.6v frame 11) therefore stay probable and holes; class, states and read shares are unchanged. If the maintainers accept the check, the figures in the PR table follow (f.5 52/54, f.6v 78/82, each at the bar with no unit to spare).",
+   "result": "partial"
+  },
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1339 (round 17): verify.py of nr529/no33_1645, nr540/no36_1645 and nr540/no37_1645 run and pass against the unchanged key; the three clear-copy pairings and readings are the contributor's, from the Landesarchiv images, not re-read here; no figure of record moves; read in part.", "result": "partial"},
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1344 (round 17): verify.py of nr540/no34_1645 and nr540/no35_1645 run and pass against the unchanged key; the clear-copy pairings and readings are the contributor's from the Landesarchiv images, not re-read here; no sign value or figure of record changes; read in part.", "result": "partial"},
+  {"date": "2026-12-05", "kind": "verification", "what": "Maintainer review of PR #1351 (round 17): verify.py of nr529/no40_1645 and nr540/no22_1646 run and pass against the unchanged key; the manuscript pairings and name readings are the contributor's from the Landesarchiv images, not re-read here; f.204 and f.104 now have clear counterparts (gaps updated); no figure of record or state moves; read in part.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -917,10 +953,97 @@
    "notes": "Contributor's own shuffled-key control (not docs/_validate.py, which was not run): 5,000 shuffled keys at seeds 20261112 and 7, German 4-gram model: 0 of 5,000 reach the true score in all 18 runs (9 transcriptions x 2 seeds); outputs in controls/shuffle/."
   },
   "sign_check": [
-   {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 12, "controls": 2, "controls_passed": 2, "as_transcribed": 2, "corrected": 10, "unresolved": 0, "not_counted": 0, "rule": "dudout/no29_fr244_sign_check/sheet-A-rule.md (24 Nov 2026, before the thumbnails)", "rule_hash": "a3df1adbcb053ca76756ef692aad1bd2683ebede5fda39e02184a806857b0023", "sheet_faults": "control C2 boxed on the p of 'pgil', not the g (answer 'other form, P' right for the boxed sign): counted as defective, not as a control; no valid control on the g form", "note": "No. 29, view 244, g/q: 7 g->q and 3 q->g re-entered with the frozen key, 10 words read (188 -> 198 of 432); new pass, not a figure of record. No image (LASA licence)."},
-   {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 11, "controls": 2, "controls_passed": 2, "as_transcribed": 1, "corrected": 10, "unresolved": 0, "not_counted": 2, "rule": "dudout/no29_fr244_sign_check/sheet-B-rule.md (24 Nov 2026, before the thumbnails)", "rule_hash": "d40494978ee6984c63eeac9df7e195e7cf6799a86d534bcddf3c068d77840cdb", "sheet_faults": "control q of 'zhqu' answered right but badly boxed (counted as defective); targets L18 xgguld 3rd and L26 urdsdhyif 7th badly boxed, not counted", "note": "No. 29, view 244, g/q and g/y: 10 words read (198 -> 208 of 432), two {probable}: cuius (a distinct capital form, G-maj, value c by sense only) and erclaret (period spelling). No image (LASA licence)."},
-   {"date": "2026-11-24", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 9, "controls": 3, "controls_passed": 3, "as_transcribed": 8, "corrected": 0, "unresolved": 1, "not_counted": 0, "rule": "dudout/no29_fr244_sign_check/sheet-C-rule.md and sheet-C-rule-amendment.md (24 Nov 2026, before the answers)", "rule_hash": "84b3140bb36a87c7e8bdb0a8a130e031a26a409c4c02c116b2af4abd54431f2c", "sheet_faults": "example thumbnail of the d of 'edf' (L22) badly boxed", "note": "No. 29, view 244, t/l, d/e/c, final f/n: all 8 decided targets confirm the transcription (letters left in clear by the scribe); L2 'ci' c or e undecided. 9 words read as letters left in clear, all {probable} (208 -> 217 of 432); the same rule applied mechanically to view 244, not checked by eye, reads 29 more {probable} (246 of 432; 206 without any {probable}). No image (LASA licence)."},
-   {"date": "2026-11-25", "checker": "Brice Dudout", "checker_kind": "project", "model_roles": ["rule", "thumbnails", "sheet", "scoring", "remarks"], "signs_checked": 12, "controls": 3, "controls_passed": 3, "as_transcribed": 1, "corrected": 11, "unresolved": 0, "not_counted": 0, "rule": "dudout/no29_fr244_sign_check/sheet-D-rule.md and sheet-D-rule-amendment.md (25 Nov 2026, boxes, before the answers)", "rule_hash": "04430d9283ba875cf08a6acc349f28564288b87558026a504983ccc4da3e4d1a", "note": "No. 29, view 244, g/q/y (PR #988): 9 g->q (one of them y->q) and 2 q->g re-entered with the frozen key; L26 'urdsdhyif' y as transcribed. 10 words read sure, 'comen' (judge 'komen') {probable}: 206 -> 216 sure, 246 -> 257 with probable, of 432. Key redacted before publication (_note removed); original SHA-256 of the sheet D key e04a76c49362b4cb523c367e86aee6d0f0438904830d42cf1aef1268cfc08ce2, by the contributor's statement. Rule, key and answers in one commit. No image (LASA licence)."}
+   {
+    "date": "2026-11-24",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 12,
+    "controls": 2,
+    "controls_passed": 2,
+    "as_transcribed": 2,
+    "corrected": 10,
+    "unresolved": 0,
+    "not_counted": 0,
+    "rule": "dudout/no29_fr244_sign_check/sheet-A-rule.md (24 Nov 2026, before the thumbnails)",
+    "rule_hash": "a3df1adbcb053ca76756ef692aad1bd2683ebede5fda39e02184a806857b0023",
+    "sheet_faults": "control C2 boxed on the p of 'pgil', not the g (answer 'other form, P' right for the boxed sign): counted as defective, not as a control; no valid control on the g form",
+    "note": "No. 29, view 244, g/q: 7 g->q and 3 q->g re-entered with the frozen key, 10 words read (188 -> 198 of 432); new pass, not a figure of record. No image (LASA licence)."
+   },
+   {
+    "date": "2026-11-24",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 11,
+    "controls": 2,
+    "controls_passed": 2,
+    "as_transcribed": 1,
+    "corrected": 10,
+    "unresolved": 0,
+    "not_counted": 2,
+    "rule": "dudout/no29_fr244_sign_check/sheet-B-rule.md (24 Nov 2026, before the thumbnails)",
+    "rule_hash": "d40494978ee6984c63eeac9df7e195e7cf6799a86d534bcddf3c068d77840cdb",
+    "sheet_faults": "control q of 'zhqu' answered right but badly boxed (counted as defective); targets L18 xgguld 3rd and L26 urdsdhyif 7th badly boxed, not counted",
+    "note": "No. 29, view 244, g/q and g/y: 10 words read (198 -> 208 of 432), two {probable}: cuius (a distinct capital form, G-maj, value c by sense only) and erclaret (period spelling). No image (LASA licence)."
+   },
+   {
+    "date": "2026-11-24",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 9,
+    "controls": 3,
+    "controls_passed": 3,
+    "as_transcribed": 8,
+    "corrected": 0,
+    "unresolved": 1,
+    "not_counted": 0,
+    "rule": "dudout/no29_fr244_sign_check/sheet-C-rule.md and sheet-C-rule-amendment.md (24 Nov 2026, before the answers)",
+    "rule_hash": "84b3140bb36a87c7e8bdb0a8a130e031a26a409c4c02c116b2af4abd54431f2c",
+    "sheet_faults": "example thumbnail of the d of 'edf' (L22) badly boxed",
+    "note": "No. 29, view 244, t/l, d/e/c, final f/n: all 8 decided targets confirm the transcription (letters left in clear by the scribe); L2 'ci' c or e undecided. 9 words read as letters left in clear, all {probable} (208 -> 217 of 432); the same rule applied mechanically to view 244, not checked by eye, reads 29 more {probable} (246 of 432; 206 without any {probable}). No image (LASA licence)."
+   },
+   {
+    "date": "2026-11-25",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 12,
+    "controls": 3,
+    "controls_passed": 3,
+    "as_transcribed": 1,
+    "corrected": 11,
+    "unresolved": 0,
+    "not_counted": 0,
+    "rule": "dudout/no29_fr244_sign_check/sheet-D-rule.md and sheet-D-rule-amendment.md (25 Nov 2026, boxes, before the answers)",
+    "rule_hash": "04430d9283ba875cf08a6acc349f28564288b87558026a504983ccc4da3e4d1a",
+    "note": "No. 29, view 244, g/q/y (PR #988): 9 g->q (one of them y->q) and 2 q->g re-entered with the frozen key; L26 'urdsdhyif' y as transcribed. 10 words read sure, 'comen' (judge 'komen') {probable}: 206 -> 216 sure, 246 -> 257 with probable, of 432. Key redacted before publication (_note removed); original SHA-256 of the sheet D key e04a76c49362b4cb523c367e86aee6d0f0438904830d42cf1aef1268cfc08ce2, by the contributor's statement. Rule, key and answers in one commit. No image (LASA licence)."
+   }
   ],
   "provenance": "contributed",
   "credits": [
@@ -978,13 +1101,16 @@
     "role": "verification",
     "note": "three blind sign-shape sheets on No. 29, view 244 (g/q, g/y, t/l, d/e/c, final f/n; Brice Dudout reader, sheets built and scored by AI agents), dudout/no29_fr244_sign_check/: a new pass, 188 -> 246 of 432 words on view 244 (206 without {probable}); figure of record unchanged",
     "date": "2026-11-24"
-   }
+   },
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear texts of the 1645 Nos. 33 (Nr. 529 working diary), 36 and 37 (Nr. 540 Bd. 1) matched to their cipher annexes (nr529/no33_1645, nr540/no36_1645, nr540/no37_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1339"},
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear copies of the 1645 Nos. 34 and 35 in Nr. 540 Bd. 1 matched to their cipher annexes (nr540/no34_1645, nr540/no35_1645), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1344"},
+   {"who": "ajbeling", "role": "identification", "note": "contemporary clear counterparts of f.204 (No. 40, Nr. 529 f. 128v) and f.104 (No. 22 of 1646, Nr. 540 Bd. 4 f. 148r) matched to their cipher slips (nr529/no40_1645, nr540/no22_1646), with AI agents", "date": "2026-12-05", "source": "https://github.com/dbourdeau/cyphersolver/pull/1351"}
   ],
   "gaps": [
    {
     "item": "Prior art of f.204 (Annotata ad Num. 40, frame 233)",
     "blocker": "not-attempted",
-    "detail": "Nr. 529 diary No. 40 was outside the ranges searched; Nr. 529 No. 40, the Nr. 545 fair copy and Nr. 546 to check (contributor's correction of 14 Nov 2026)"
+    "detail": "the draft was found on 5 Dec 2026 (PR #1351): Nr. 529 f. 128v, frame 0140; the Nr. 545 fair copy, Nr. 546 and print still to check"
    },
    {
     "item": "Every bare slip below 65% (strict 26.19%-45.71% first pass, figures of record)",
@@ -992,7 +1118,7 @@
     "detail": "the hand: g/q, c/e, t/l and final f/n confusions; reader agreement 162/312; the key is complete (frame 168), so a careful re-transcription against the images is workable (integration check 13 Nov 2026: was marked illegible); the blind fourth reader b198 (13 Nov 2026) puts its own shortfall on c/e and g/q in its transcription, not on the key"
    },
    {
-    "item": "f.102, f.104, f.204: Nr. 529 searched only in part; Nr. 543 (Krull's draft reports) not checked",
+    "item": "f.102 (no clear draft found); f.104 and f.204 have clear counterparts (Nr. 540 Bd. 4 f. 148r; Nr. 529 f. 128v, PR #1351) not yet read against the slips; Nr. 543 (Krull's draft reports) not checked",
     "blocker": "not-attempted",
     "detail": "frames listed in nr529/README.md"
    },
@@ -1034,26 +1160,35 @@
     "transcription": [
      "transcriptions/f7_frame11_R1.txt",
      "transcriptions/f7_frame11_R2.txt",
-     "transcriptions/f7_frame11_R3.txt"
+     "transcriptions/f7_frame11_R3.txt",
+     "transcriptions/f7_frame11_R6_blind.txt"
     ],
     "decryption": [
      "decryptions/f7_R1.txt",
      "decryptions/f7_R2.txt",
      "decryptions/f7_R3.txt"
     ],
-    "reading": ["readings/f7_R3_reading.md", "readings/f7.md"],
-    "translation": ["translations/f7_R3_en.md", "translations/f7.md"],
+    "reading": [
+     "readings/f7_R3_reading.md",
+     "readings/f7.md",
+     "readings/f7_SP2.md"
+    ],
+    "translation": [
+     "translations/f7_R3_en.md",
+     "translations/f7.md"
+    ],
     "language": "de",
     "state": "read in part",
-    "read_share": 0.7692,
+    "read_share": 0.9457,
     "summary": "Second page of annex No. 32 (Aug 1647): the fault was not his; by the Portuguese example and his own it is not always good when two envoys of equal authority serve together, and he wishes one alone, or a third to temper the contrary humours; in private talk he praised the understanding and moderation of the man said to be replaced, and thought he would suit. The persons are name signs, not valued.",
     "reading_review": {
-     "grade": "A",
-     "by": "Claude (session of 14 Nov 2026)",
-     "date": "2026-11-14",
-     "note": "Read as sentences in readings/f7_R3_reading.md against decryptions/f7_R3.txt and the draft pairs: one connected passage, holes scattered (aiau, longe uilte, hon, the name signs); it rests on the R3 transcription and on the contemporary clear draft for 20 repaired words."
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read readings/f7_SP2.md as German: the envoy could never get there through obstinacy; by the example of the French and Portuguese embassies two envoys of equal authority do not agree, so one or a third should be there to temper humours, as Longueville between d'Avaux and Servien; Oxenstierna going to Sweden and Salvius's private praise of his successor. Coherent. Holes: zweene, dritte, cönen, the name after Gustaf, and gleich (insertion-mark reading, probable). Repairs rest on the Nr. 529 draft as read by one AI reader."
     },
-    "note": "Reading of 14 Nov 2026 from the third transcription R3 (b195, frozen before its decode and before the draft was opened) and the envoys' clear draft Nr. 529 frame 882 left as read in nr529/f7_R3_vs_frame882_pairs.tsv; no image opened for it. 82 cipher words: 50 stand as decoded, 20 repairs confirmed by the draft, 8 one-letter repairs the draft does not carry ([?word]), 4 not read. read_share = (50 + 20) / (82 words + 9 unvalued name signs) = 70/91; on cipher words alone 70/82 = 0.854. _check_reading clean share of the reading body 0.625. Content not first (in clear in Nr. 529). The R1 figure of record 36/83 (strict, first pass) is unchanged; readings/f7.md is that first-pass list."
+    "note": "Reading of 14 Nov 2026 from the third transcription R3 (b195, frozen before its decode and before the draft was opened) and the envoys' clear draft Nr. 529 frame 882 left as read in nr529/f7_R3_vs_frame882_pairs.tsv; no image opened for it. 82 cipher words: 50 stand as decoded, 20 repairs confirmed by the draft, 8 one-letter repairs the draft does not carry ([?word]), 4 not read. read_share = (50 + 20) / (82 words + 9 unvalued name signs) = 70/91; on cipher words alone 70/82 = 0.854. _check_reading clean share of the reading body 0.625. Content not first (in clear in Nr. 529). The R1 figure of record 36/83 (strict, first pass) is unchanged; readings/f7.md is that first-pass list. Second pass of 4 Dec 2026 (SP2, not the figure of record unless the maintainer accepts it): blind second transcription R6 (frozen and RFC 3161 stamped before any earlier f.7 file was opened; knew the key), aligned with R3 (agreement_R6_R3.txt: 43 of 80 R6 words identical); the Nr. 529 frame 882 draft read again up to the gutter and with its margin note; 8 more words given by the draft (dazu, können, exemplo, Portugiesischen, gehen, Longue-, -ville, gleich (probable)): 70 + 8 = 78/82 = 0.9512 (bar ceil(77.9) = 78; 77/82 = 0.9390 without the probable one); the 10 name signs valued (Frankreich, legati x2, Longueville, Conte d'Avaux, Servien, Oxenstierna, Schweden, Salvius x2): 88/92 = 0.9565. Open: apdefl [?zweene], cerltd [?dritte] (draft numeral 3), second qgfdn [?cönen] (draft könte), ugf (a name after Gustaf, cut at the gutter). Maintainer review of 3 Dec 2026 (round 5): SP2's draft-given words accepted except gleich (insertion-mark reading, probable): sure 70 + 7 = 77/82 = 0.9390 on cipher words; with the 10 valued name signs as units 87/92 = 0.9457, one unit under the bar (88). Figure of record from 3 Dec 2026: 87/92."
    },
    {
     "doc": "f101",
@@ -1066,8 +1201,14 @@
      "decryptions/f101_R2.txt",
      "decryptions/f101_R5.txt"
     ],
-    "reading": ["readings/f101_R5.md", "readings/f101.md"],
-    "translation": ["translations/f101_R5.md", "translations/f101.md"],
+    "reading": [
+     "readings/f101_R5.md",
+     "readings/f101.md"
+    ],
+    "translation": [
+     "translations/f101_R5.md",
+     "translations/f101.md"
+    ],
     "language": "de",
     "state": "read",
     "read_share": 0.973,
@@ -1256,27 +1397,46 @@
    {
     "doc": "f5",
     "label": "f.5, frame 8, 1647 ad Diarium No. 31 (key training text; content NOT FIRST, in clear in Nr. 529 frame 875)",
-    "transcription": ["transcriptions/f5_frame8_R1_v2_training.txt", "transcriptions/f5_frame8_R1_v1_training.txt", "transcriptions/f5_frame8_R5.txt"],
-    "decryption": ["decryptions/f5_R1_v2tx_KEY_v2_training.txt", "decryptions/f5_R1_v2tx_KEY_v1_training.txt", "decryptions/f5_R5.txt"],
-    "reading": "readings/f5_R5.md",
+    "transcription": [
+     "transcriptions/f5_frame8_R1_v2_training.txt",
+     "transcriptions/f5_frame8_R1_v1_training.txt",
+     "transcriptions/f5_frame8_R5.txt"
+    ],
+    "decryption": [
+     "decryptions/f5_R1_v2tx_KEY_v2_training.txt",
+     "decryptions/f5_R1_v2tx_KEY_v1_training.txt",
+     "decryptions/f5_R5.txt"
+    ],
+    "reading": [
+     "readings/f5_R5.md",
+     "readings/f5_SP2.md"
+    ],
     "translation": "translations/f5_R5.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.7797,
+    "read_share": 0.9483,
     "summary": "Annex to diary No. 31 (Aug 1647): the two letters lately sent over, and Father Mulman's to his confessor, were communicated in the original and said to have been intercepted near Eger; there was something against the preliminaries in them; other private letters too, one from Schröder almost worse. The persons are name signs, not valued.",
-    "note": "The key was annealed on this slip (KEY_v1, KEY_v2), so it is no test of the key. Reading of 14 Nov 2026: a new transcription R5 from the LASA image (one AI reader, not blind, not checked by a person; letters it could not settle keep R1's form and are marked) and the clear draft Nr. 529 frame 875 as read in nr529/f5_vs_frame875_pairs.tsv. 54 cipher words: 29 stand as decoded, 17 repairs confirmed by the draft, 6 repairs the draft does not carry ([?word]), 2 not read. read_share = 46 / (54 words + 5 unvalued name signs) = 46/59; on cipher words alone 46/54 = 0.852. _check_reading clean share of the reading body 0.714. The clear German of the slip between the cipher runs is only partly transcribed.",
+    "note": "The key was annealed on this slip (KEY_v1, KEY_v2), so it is no test of the key. Reading of 14 Nov 2026: a new transcription R5 from the LASA image (one AI reader, not blind, not checked by a person; letters it could not settle keep R1's form and are marked) and the clear draft Nr. 529 frame 875 as read in nr529/f5_vs_frame875_pairs.tsv. 54 cipher words: 29 stand as decoded, 17 repairs confirmed by the draft, 6 repairs the draft does not carry ([?word]), 2 not read. read_share = 46 / (54 words + 5 unvalued name signs) = 46/59; on cipher words alone 46/54 = 0.852. _check_reading clean share of the reading body 0.714. The clear German of the slip between the cipher runs is only partly transcribed. Second pass of 4 Dec 2026 (SP2, readings/f5_SP2.md, units/f5_ledger_SP2.tsv; not the figure of record unless the maintainer accepts it): the Nr. 529 frame 875 draft read again including its margin insertion; 7 more words given by the draft (undt, dieses, originali, communiciret, lieffe (probable), erkennen, privat): 46 + 7 = 53/54 = 0.9815 on cipher words (bar ceil(51.3) = 52); 52/54 = 0.9630 without the probable one; the 4 name signs valued from the Catalogus (Nr. 530 frames 3-6) and the draft (gloss/name_signs_SP2.tsv): 57/58 = 0.9828. Open: bre ([?sie]). Maintainer review of 3 Dec 2026 (round 5): SP2's draft-given words accepted except the insertion-mark word undt (fhnel), graded probable like gleich on f.6v, and lieffe (probable): sure 46 + 5 = 51/54 = 0.9444 on cipher words; with the 4 valued name signs as units 55/58 = 0.9483, one unit under the bar (56). Figure of record from 3 Dec 2026: 55/58.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (session of 14 Nov 2026)",
-     "date": "2026-11-14",
-     "note": "Read as sentences in readings/f5_R5.md against decryptions/f5_R5.txt and the draft pairs: the cipher runs build sentences with the slip's clear text, but two clear stretches are not transcribed ({...}) and two cipher words are unread (nufdt, diefne); normalised in the reading."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read readings/f5_SP2.md as German: the two letters lately sent (Trautmansdorff to the Emperor, Father Mulman's to his confessor) communicated in the original, said to be intercepted near Eger; something in them against the preliminaries; other private letters, one from Secretary Schröder worse still. Coherent with the slip's clear text, which is partly untranscribed. Holes: sie (bre), undt (insertion-mark reading, probable), lieffe (probable). Repairs rest on the Nr. 529 draft as read by one AI reader."
     }
    },
    {
     "doc": "f6",
     "label": "f.6 recto, frame 10 right, 1647 ad Diarium No. 32 (key training text for KEY_v2; content NOT FIRST, in clear in Nr. 529 frames 881-882)",
-    "transcription": ["transcriptions/f6_frame10_R1_training.txt", "transcriptions/f6_frame10_R5.txt"],
-    "decryption": ["decryptions/f6_R1_KEY_v2_training.txt", "decryptions/f6_KEY_v1_R1.txt", "decryptions/f6_R5.txt"],
+    "transcription": [
+     "transcriptions/f6_frame10_R1_training.txt",
+     "transcriptions/f6_frame10_R5.txt"
+    ],
+    "decryption": [
+     "decryptions/f6_R1_KEY_v2_training.txt",
+     "decryptions/f6_KEY_v1_R1.txt",
+     "decryptions/f6_R5.txt"
+    ],
     "reading": "readings/f6_R5.md",
     "translation": "translations/f6_R5.md",
     "language": "de",
@@ -1354,6 +1514,10 @@
     "note": "read_share = strict one-pass judge, letter units S/(S+E+N) = 41/62 (blind16/letter_fr186/judge.tsv; missing letters not penalised, [S] and blots N). Unit = cipher letter, not cipher word, so not comparable with fraction_read. State set by docs/_check_reading.py (not 'readable'). Shuffled keys: 0 of 5,000 at seeds 20261112 and 7 (blind16/shuffle_out.txt). Blind to other readings, not to the fact that the key exists; the reader never saw it."
    }
   ],
-  "key_file": ["key.tsv", "gloss/KEY_lasa_v2.txt", "gloss/worksheet_frame168.txt"]
+  "key_file": [
+   "key.tsv",
+   "gloss/KEY_lasa_v2.txt",
+   "gloss/worksheet_frame168.txt"
+  ]
  }
 }

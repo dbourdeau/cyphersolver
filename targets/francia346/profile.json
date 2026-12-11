@@ -784,6 +784,43 @@
    ],
    "what": "A second pass graded each ledger value of a three-digit code against these letters: 14 certain, 7 probable and 25 conjecture (6 adopted values that the letters put in doubt, and 19 values that the ledger read off decipherments of 1632 but did not adopt); 129 stays open. Each ledger value was hidden in turn: aligned decipherments of the time gave none, a word-level score found 0 of 21, two readers found 5 and 1 of 21; so no new value. The pages show 515 three-digit tokens with a value and 639 open; 10,245 of 10,919 code tokens (93.8%) show a value (README.md).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Maintainer review (round 32): issue #1650 by Jason Alan Merchant proposed values for open R5640 nomenclator codes (99 nel, 494 quando, 457 haver, 718 lettera, 898 lettere, 448 esser, 330 Sig.r, 130 Pinerolo; weaker 458 havendo, 480 onde, 878 heretici, 943 ministri) and an alphabetical order within prefix 4. Recorded in NOTES as a lead, not adopted: no contemporary decipherment confirms them, his attachments could not be fetched, and 458 havendo / 457 haver runs against the order.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "beam/DP decoding",
+    "contextual inference"
+   ],
+   "what": "Brice Dudout (issue #1650 comment, round 33): forced the issue #1650 values into his own frozen transcription of R5640 with Lasry's key; 99 nel, 494 quando, 898 lettere, 130 Pinerolo, 330 Sig.r, 458 havendo, 480 onde fit every viable place; 457 haver, 718 lettera, 878 heretici, 943 ministri doubtful; 448 esser not testable. His R5640 share 86.3% -> about 90.3% with them as probable. Recorded in NOTES, not adopted (no contemporary decipherment; his transcription not in the repository).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #1650, round 34: Jason Alan Merchant's gist (jasonm-ai/6c93e75, rev 6d2b7c6) was read. He reports the 1633 clerk decipherments (R5626 f. 155r, R5646 f. 269r, R5655 f. 324r, through DECODE; not seen here). Confirmed values: 130 Pinerolo, 445 così (not tanto), 898 lettere, 330 Sig.r, 943 ministri, 444 come, 440 ancorché, 489 qualche, 450 far, 347 Spagna, 348 Spagnoli, 403 Venetia, 404 Veneti, 749 Commissarij, 901 Legatione, 951 Madrid, 101 officij, 710 confini. New: 484 poiché; 719 Nuntio, 933 S.M.tà (strong); 113 perciò, 475 massime (likely). Not supported: 844 Gostavo, 931 Mons.r. Checked here: in this folder's transcription the codes stand at the places of his quoted clerk words (R5646 C10, C19; R5655 C12-C21), and Dudout's R5626 L02 has 451, 719, 933, 484 in the clerk's order. Recorded as probable leads; key.tsv and the counts are unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #1650, round 35: Jason Alan Merchant's gist (jasonm-ai/6c93e75, rev c365c8e), files 6 and 7. He reports the clerk's decipherments of R5629 f. 173r, R5633 ff. 189r-v and R5637 f. 212v (DECODE, not seen here): 931 Mons.r Bichi (x4), 718 cifra not lettera (x2), confirmed 457 haver, 448 esser, 494 quando, 577 Cardinale, 580 Card. Antonio, 998 nella, 445 cosi; likely 581 Card. Richelieu, 109 Pontificato, 879 Imperatore. Checked here: in prabal-rje's decodes of these records (branicki-1757 francia-346-full, commit b647718) each code stands at the place of the quoted clerk word. His final R5640 edition (on Dudout's digits; L19 last digit 0 not 6 by his image check, not seen here): 212 read of 235 words (90.2%) on his own marks, 76% without the values he tags as confirmed. Recorded as probable leads; key.tsv and counts unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -870,7 +907,10 @@
    {
     "doc": "R5636",
     "label": "R5636, Rome, 2 April 1633",
-    "transcription": ["transcription/R5636_f211r_digits.txt", "transcription/R5636_f211v_digits.txt"],
+    "transcription": [
+     "transcription/R5636_f211r_digits.txt",
+     "transcription/R5636_f211v_digits.txt"
+    ],
     "decryption": "r5636.md",
     "state": "decoded, not read",
     "language": "it",
@@ -880,7 +920,10 @@
    {
     "doc": "R5637",
     "label": "R5637, Rome, [April] 1633",
-    "transcription": ["transcription/R5637_f213r_digits.txt", "transcription/R5637_f213v_digits.txt"],
+    "transcription": [
+     "transcription/R5637_f213r_digits.txt",
+     "transcription/R5637_f213v_digits.txt"
+    ],
     "decryption": "r5637.md",
     "state": "decoded, not read",
     "language": "it",
@@ -900,7 +943,10 @@
    {
     "doc": "R5642",
     "label": "R5642, Rome, 21 May 1633",
-    "transcription": ["transcription/R5642_f246r_digits.txt", "transcription/R5642_f246v_digits.txt"],
+    "transcription": [
+     "transcription/R5642_f246r_digits.txt",
+     "transcription/R5642_f246v_digits.txt"
+    ],
     "decryption": "r5642.md",
     "state": "decoded, not read",
     "language": "it",
@@ -910,7 +956,10 @@
    {
     "doc": "R5643",
     "label": "R5643, Rome, 28 May 1633",
-    "transcription": ["transcription/R5643_f249r_digits.txt", "transcription/R5643_f249v_digits.txt"],
+    "transcription": [
+     "transcription/R5643_f249r_digits.txt",
+     "transcription/R5643_f249v_digits.txt"
+    ],
     "decryption": "r5643.md",
     "state": "decoded, not read",
     "language": "it",
@@ -930,7 +979,10 @@
    {
     "doc": "R5646",
     "label": "R5646, Rome, 9 July 1633",
-    "transcription": ["transcription/R5646_f268r_digits.txt", "transcription/R5646_f268v_digits.txt"],
+    "transcription": [
+     "transcription/R5646_f268r_digits.txt",
+     "transcription/R5646_f268v_digits.txt"
+    ],
     "decryption": "r5646.md",
     "state": "decoded, not read",
     "language": "it",
@@ -950,7 +1002,10 @@
    {
     "doc": "R5648",
     "label": "R5648, Rome, 30 July 1633",
-    "transcription": ["transcription/R5648_f279r_digits.txt", "transcription/R5648_f279v_digits.txt"],
+    "transcription": [
+     "transcription/R5648_f279r_digits.txt",
+     "transcription/R5648_f279v_digits.txt"
+    ],
     "decryption": "r5648.md",
     "state": "decoded, not read",
     "language": "it",
@@ -970,7 +1025,10 @@
    {
     "doc": "R5650",
     "label": "R5650, Rome, 20 August 1633",
-    "transcription": ["transcription/R5650_f288r_digits.txt", "transcription/R5650_f288v_digits.txt"],
+    "transcription": [
+     "transcription/R5650_f288r_digits.txt",
+     "transcription/R5650_f288v_digits.txt"
+    ],
     "decryption": "r5650.md",
     "state": "decoded, not read",
     "language": "it",
@@ -980,7 +1038,10 @@
    {
     "doc": "R5651",
     "label": "R5651, Rome, 31 August 1633",
-    "transcription": ["transcription/R5651_f297r_digits.txt", "transcription/R5651_f297v_digits.txt"],
+    "transcription": [
+     "transcription/R5651_f297r_digits.txt",
+     "transcription/R5651_f297v_digits.txt"
+    ],
     "decryption": "r5651.md",
     "state": "decoded, not read",
     "language": "it",
@@ -990,7 +1051,10 @@
    {
     "doc": "R5652",
     "label": "R5652, Rome, [September 1633?]",
-    "transcription": ["transcription/R5652_f303r_digits.txt", "transcription/R5652_f303v_digits.txt"],
+    "transcription": [
+     "transcription/R5652_f303r_digits.txt",
+     "transcription/R5652_f303v_digits.txt"
+    ],
     "decryption": "r5652.md",
     "state": "decoded, not read",
     "language": "it",
@@ -1020,7 +1084,10 @@
    {
     "doc": "R5655",
     "label": "R5655, Rome, [12 November 1633?]",
-    "transcription": ["transcription/R5655_f323r_digits.txt", "transcription/R5655_f323v_digits.txt"],
+    "transcription": [
+     "transcription/R5655_f323r_digits.txt",
+     "transcription/R5655_f323v_digits.txt"
+    ],
     "decryption": "r5655.md",
     "state": "decoded, not read",
     "language": "it",
@@ -1040,7 +1107,10 @@
    {
     "doc": "R5657",
     "label": "R5657, Rome, [date not known]",
-    "transcription": ["transcription/R5657_f342r_digits.txt", "transcription/R5657_f342v_digits.txt"],
+    "transcription": [
+     "transcription/R5657_f342r_digits.txt",
+     "transcription/R5657_f342v_digits.txt"
+    ],
     "decryption": "r5657.md",
     "state": "decoded, not read",
     "language": "it",
@@ -1050,7 +1120,11 @@
    {
     "doc": "R5658",
     "label": "R5658, Rome, [date not known]",
-    "transcription": ["transcription/R5658_f344r_digits.txt", "transcription/R5658_f344v_digits.txt", "transcription/R5658_f345r_digits.txt"],
+    "transcription": [
+     "transcription/R5658_f344r_digits.txt",
+     "transcription/R5658_f344v_digits.txt",
+     "transcription/R5658_f345r_digits.txt"
+    ],
     "decryption": "r5658.md",
     "state": "decoded, not read",
     "language": "it",

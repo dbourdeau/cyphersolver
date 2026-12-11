@@ -1,85 +1,113 @@
 {
  "schema_version": 1,
  "target": "dedem1799",
- "title": "Van Dedem (Constantinople) to the Burger Agent M. van der Goes, No. XVIII, 26 Aug 1799 (DECODE R1895)",
+ "title": "Van Dedem (Constantinople) to the Burger Agent M. van der Goes, No. XVIII Duplicaat, 10 July 1799 / Exh. 26 Aug 1799 (DECODE R1895)",
  "documents": [
   {
    "id": "DECODE R1895",
-   "shelfmark": "NA The Hague, 2.01.08 (Van der Goes), inv. 346",
-   "date": "26 Aug 1799",
+   "shelfmark": "NA The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken, 1796-1810), inv. 346, scans 0651 (right), 0652 (left), 0650 (right) & 0651 (left) [No. XVIII Duplicaat, Exh. 26 Aug 1799]; Prima exemplar on scans 0642 (right), 0643 (left) & 0645 (right) [Exh. 17 Aug 1799]; contemporary decipherment on scans 0644 (right) & 0645 (left); DECODE R1895",
+   "date": "10 Jul 1799",
    "year": 1799,
    "country": "Batavian Republic",
    "route": "Constantinople -> The Hague",
-   "language": "unknown",
+   "places": {
+    "from": "Constantinople",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
    "pages": 4,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
+    "source": "Complete contemporary Foreign Ministry decipherment of No. XVIII (Pera van Constant: 10 Julij 1799, N\u00b0 4 Secr Exh 17 Aug 1799) filed with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left); six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory (scans 0508-0510, 0656 & 0658, 0670-0671, 0684-0688, 0078-0079, 0083-0084).",
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
-    "distinct": "unknown",
+    "tokens": 385,
+    "distinct": 281,
     "unit": "code groups",
-    "measured": false
+    "measured": true,
+    "file": "R1895_transcription.txt"
    },
    "transcription": {
-    "by": "unknown",
-    "source": "DECODE images R1895 P2-P4",
+    "by": "llm from images",
+    "source": "Nationaal Archief downloadable IIIF scans NL-HaNA_2.01.08_346_0651 (right), _0652 (left), _0650 (right) [= DECODE R1895 P2-P4], collated against Prima scans _0642 (right), _0643 (left), _0645 (right)",
     "image_quality": "good",
-    "notes": "Not transcribed. P1 is an unrelated clear page signed Schimmelpenninck; P2 and P4 hold the code, P3 is in clear."
+    "notes": "385 intended numeric code groups across 34 manuscript cipher lines on the Duplicaat (page totals 166 + 190 + 29; 281 distinct marked types; 2 inline pause dashes after groups 195 and 344 recorded in R1895_alignment.tsv; 2 struck-through scribal false starts on P2 L2 and P2 L11 annotated in R1895_transcription.txt). P1 on DECODE is an unrelated clear French leaf signed Schimmelpenninck. Collated against the 33-line Prima exemplar (385 groups, 282 distinct types): 100% normalized series-mark agreement across all 385 groups and 4 scribal digit differences (group 61: Dup 337\" vs Pri 537\"; group 246: Dup 605x vs Pri 608x; group 269: Dup 401x vs Pri 40x; group 309: Dup 44\" vs Pri 14\")."
    },
-   "read": "not read"
+   "read": "read"
   }
  ],
  "system": {
   "types": [
+   "nomenclator",
    "code"
   ],
-  "summary": "Two- and three-digit code groups with superscript marks (x, double stroke, bar, tilde), Croiset-style; not the 1788-93 Dedem code.",
+  "summary": "Five-series Croiset-style Dutch/French numerical nomenclator and syllabary for the Batavian Legation at Constantinople (1798-1800): 1-3 digit figures in alphabetical columns across four superscript series marks (= for A-E plus 14=, ~ for C/D-N, x for L-Z and vowels, \" for S-Z and diplomatic titles) plus unmarked entity and occasional syllable codes, framed by homophonic <begin>/<end> control groups and 4-8 leading/trailing nulls.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": "unknown",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 281,
   "diacritics": {
-   "used": true
+   "used": true,
+   "note": "Four superscript series marks: = (double horizontal overbar, 14= and 401=..999= A-E), ~ (wave/tilde, C/D-N), x (cross/saltire, including rotated + allographs, L-Z + vowel cells 604x=e, 608x=u), and \" (double acute, S-Z + diplomatic titles), plus unmarked political/geographic entity and occasional syllable numbers. Apparent crossed-\" forms on 44\" are scribal self-corrections confirmed as 44\" on the sister copy."
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "entries": 629,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "names",
+    "places",
+    "titles",
+    "phrases"
+   ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true,
+   "count": 13
   },
-  "key_order": "unknown",
-  "word_division": "unknown",
-  "doubled_letters": "unknown",
-  "sibling_key": "none",
-  "notes": "Observed on the images, 21 Sept 2026; the marks' function is not established. Split from dedem1788 on 14 Oct 2026."
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "both",
+  "sibling_key": "Shared across seven Dutch cipher dispatches (1,260 code groups, 3 Dec 1798 - 20 Aug 1800) and French dispatches (e.g. No. 24 of 25 Jan 1799) of F. G. van Dedem van de Gelder from Constantinople and Bucharest in NL-HaNA 2.01.08 inv. 346; distinct from his 1788-93 Kroll codebook (NA 1.02.20 inv. 785) and from the six-series 1801-03 St Petersburg Croiset codebook (NA 2.21.045 inv. 34313).",
+  "notes": "key_constantinople_1799.tsv records 636 rows: 629 lexical/syllabic entries (584 HIGH + 45 PROB) plus 7 framing control codes (<begin>: 432=, 578~, 900~, 410x; <end>: 257x, 734=, 996x). In R1895, 7 leading nulls (groups 1-7) precede 432= (<begin>, group 8) and 6 trailing nulls (groups 380-385) follow 257x (<end>, group 379). Twelve homophone pairs across ~, x, and \" share exact +75/+76/+150 numeric strides."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment on the record; DECODE lists it as non-decrypted.",
-   "found": "unknown",
-   "used": false
+   "exists": "in archive",
+   "where": "Complete contemporary Foreign Ministry decipherment of No. XVIII bound with the Prima exemplar in NL-HaNA 2.01.08 inv. 346, scans 0644 (right) and 0645 (left) (N\u00b0 4 Secr Exh 17 Aug 1799), alongside six sibling Dutch cipher/decipherment pairs of 1798-1800 in the same inventory.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
-   "images"
+   "images",
+   "known plaintext"
   ],
-  "attack": "none",
-  "human_role": "The human supplied the target and the DECODE cookie.",
+  "attack": "archive decipherment",
+  "human_role": "Project session (21 Sept 2026) fetched the DECODE images and identified the Croiset-style marked code, splitting it from dedem1788 on 14 Oct 2026. On 1 Dec 2026 (PR #1252, dudout/), Brice Dudout transcribed R1895 and built partial French/Dutch tables from NA 2.01.08 inv. 204A scan 0240, letter No. 24 (25 Jan 1799, French), and the 3 Dec 1798 Dutch letter (leaving R1895 unread at ~27%). On 29 Nov & 4 Dec 2026, @tttzqw sponsored Gemini 4 Carbon workflows (audited by OpenAI Codex) that surveyed NL-HaNA 2.01.08 inv. 346, located the complete contemporary decipherment of No. XVIII (scans 0644-0645) and six sibling 1798-1800 Dutch cipher/decipherment dispatches, independently transcribed and collated both Prima and Duplicaat copies of R1895 (385 groups), reconstructed 629 lexical/syllabic + 7 control entries of the Dutch codebook, and evaluated cross-dispatch transfer of the 6-sibling table onto R1895.",
   "tools": [
-   "none"
+   "Nationaal Archief IIIF viewer and scan sweep (NL-HaNA 2.01.08 inv. 346)",
+   "dual-exemplar Prima/Duplicaat collation",
+   "verify_dedem1799.py (mechanical decode check, stride check, and 1,000-shuffle permutation test)"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "Gemini 4 Carbon (Google DeepMind; compute and PR via @tttzqw)",
+   "OpenAI Codex (gpt-6.2-astra, adversarial audit)"
   ],
-  "sessions": 1,
+  "sessions": 3,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-04"
  },
  "solution": [
   {
@@ -102,30 +130,197 @@
    "kind": "verification",
    "what": "Split under the one-key rule (George Lasry, 14 Oct 2026): R1895 (1799) is in a marked system of 2-3-digit groups with superscript marks, not the 1788-93 homophonic word code of R2120/R2122/R2131, so it is its own entry (dedem1799); the 1788-93 letters stay in dedem1788.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Contributor (Brice Dudout, with an AI agent): the three DECODE pages of R1895 transcribed blind (v1, 385 groups with their marks), then v2 checked against the Nationaal Archief scans of the duplicate and the original in inv. 346 (differences in dudout/R1895/R1895-v2-ECARTS.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "A period decipherment worksheet (NA 2.01.08 inv. 204A, scan 0240) belongs to letter no. 24 (Pera, 25 Jan 1799, French), whose cipher and signed clear are in inv. 346. Blind transcription and pre-registration frozen before comparison: 17 of the 20 worksheet pairs fall in order (threshold 12). French table of 353 entries (103 sure, 135 probable).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The Dutch clear next to the cipher of 3 Dec 1798 (inv. 346, scans 0508-0510) tested as that cipher's plain text with pre-registered criteria, read after freezing: confirmed; 16 of 17 sure French groups fall on the same syllable in Dutch (alignment partly circular, declared). Dutch table v1 then v2 (27 changes, each needing two independent contexts); structure found: each mark covers a slice of the alphabet, values rise in cycles of 30-80 (50 of 58 neighbouring pairs rising).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Blind control of Dutch table v2 on letter no. 32 (judgements hashed before the key): 5 coherent of 5 for the true table against 3 of 5 for a permuted one, but fewer than the 8 non-neutral occurrences required, so the pre-declared verdict is mitigated: a good sign, a sample too small to validate.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R1895 v2 with the merged table (one pre-registered pass; its shifted-control measure was judged uninformative by its author) and with Dutch table v2: verdict only a hint, 1 clear Dutch run ('belangen van de Bataafsche Republiek'), 2 possible. 102 of 377 text groups (27.1 %) have a sure or probable Dutch value, about 18 % of the characters, mostly function syllables; not read, nothing claimed. Next: a second Dutch plain text (Van Dedem's drafts, NA 1.02.20).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Located the full uncropped sheets of DECODE R1895 (No. XVIII Duplicaat, written 10 July 1799, Exh. 26 Aug 1799) in NL-HaNA 2.01.08 inv. 346 on scans 0651 (right), 0652 (left), 0650 (right) & 0651 (left), together with the Prima exemplar (scans 0642 right, 0643 left, 0645 right, Exh. 17 Aug 1799), its complete contemporary Foreign Ministry decipherment (scans 0644 right & 0645 left), and six sibling Dutch cipher/decipherment dispatches of 1798-1800 in inv. 346.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Transcribed and collated all 385 marked code groups (+ 2 inline pause dashes and 2 annotated Duplicaat cancellations) across Duplicaat (R1895_transcription.txt) and Prima (R1895_prima_transcription.txt), establishing 100% normalized series-mark agreement across five series (unmarked, =, ~, x, \") and four scribal digit differences (2 favoring Prima, 2 favoring Duplicaat), and transcribed the contemporary decipherment (R1895_contemporary.txt), clear continuation (R1895_clear_continuation.txt), and six sibling Dutch cipher/decipherment pairs (875 additional code groups).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Compiled a 492-entry 6-sibling table from D1 and D3-D7 (key_siblings_6_only.tsv) and aligned all 7 Dutch dispatches (1,260 code groups, inv346_dutch_alignments.tsv) to build the 636-row Constantinople Croiset-style table (key_constantinople_1799.tsv: 584 HIGH, 45 PROB, 7 CTRL = 629 lexical/syllabic + 7 controls; 0 HIGH conflicts), identifying 12 homophone pairs at +75/+76/+150 strides and <begin>/<end> framing controls; generated the unedited 34-line mechanical decode (R1895_decryption.md) and marked every witness substitution, PROB syllable, and clerk supplement in R1895_reading.md and R1895_translation.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "verify_dedem1799.py: verified 34/34 literal decryption lines, 385/385 alignment identity, and all 636/636 master-key entries against the corpus; applied key_siblings_6_only.tsv (D1, D3-D7) to raw R1895_transcription.txt after automatic framing via 432=..257x (370 body groups), matching 182/202 covered Duplicaat labels directly (90.1%; coverage 202/370 = 54.6%) and aligning 541/608 covered len>=2 letters (89.0%; 39.5% of 1,368 plaintext letters) monotonically to R1895_contemporary.txt vs. 1,000 shuffled keys (mean 122.39, SD 11.85, max 163; z = +35.32, empirical p = 0.000999); checked 7-dispatch annotation consistency across 681 multi-dispatch occurrences (183 HIGH codes at 100.0% + 2 PROB codes 705=, 950~; 444 single-dispatch codes untested across dispatches).",
+   "result": "worked"
+  },
+  {
+   "kind": "sibling key",
+   "date": "2026-12-09",
+   "what": "Brice Dudout (PR #1575, lead 7051): the 1799 table applied to the 1803 dispatches of NA 2.01.08 inv. 347. Unchanged it failed a pre-registered test on No. 30 (S 0.696, bar 0.85); extended from Nos. 30 and 26 with their Ministry decipherments (table v2, 754 codes) it passed a pre-registered blind test on No. 29 (S 0.886, 35 runs, shuffled max 0.318), order shown by RFC 3161 stamps (imprints and hashes checked, measurement reproduced at review). Every 1802-1803 dispatch in this code has its decipherment in the volume.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Identified as a different marked code from the 1788-93 Dedem code; not transcribed, and no key for it is on DECODE or known.",
+  "method": "read from existing decipherment",
+  "method_basis": "The complete contemporary Foreign Ministry decipherment of No. XVIII (Pera, 10 July 1799; Secr. Exh. 17 Aug 1799) stands with the Prima exemplar in NL-HaNA 2.01.08 inv. 346 on scans 0644 (right) and 0645 (left); all 385 marked code groups of DECODE R1895 (the Duplicaat, Exh. 26 Aug 1799) and 875 code groups from six sibling 1798-1800 Dutch dispatches in inv. 346 were transcribed, collated, and aligned to reconstruct 629 lexical/syllabic entries + 7 framing controls of Van Dedem's Constantinople Croiset-style codebook.",
   "contribution": [
-   "catalogue correction"
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction",
+   "key extended or corrected"
   ],
-  "class": "not read",
-  "key": "none",
-  "fraction_read": 0,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "Nothing transcribed or decoded.",
+  "class": "already solved",
+  "key": "partial",
+  "fraction_read": 0.951,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "R1895_reading.md scored with research/reading_audit/v2_score.py nl against the literal Duplicaat decode R1895_decryption.md: 251/264 = 0.951 sure cipher words (hole_rate 0.049, 13 marked words covering Prima witness restorations [worden] & ter[?u]g, PROB values instan[?tie]s, resi[?dentie]plaats & [?besparen], clerk's zero-group [te voldoen], supplied [het], and morphological completions grot[e], hebb[en], depens[es], aggre[atie], zak[en]; explicit holes sentence score 21/23 = 0.913). At token level, the 370 raw Duplicaat body groups comprise 361 HIGH + 7 PROB + 2 unkeyed slips (canonical with Prima's two variants: 362 HIGH + 8 PROB = 370/370), alongside the complete 1799 decipherment in R1895_contemporary.txt.",
   "verification": [
-   "none"
+   "contemporary decipherment",
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "pass",
+   "file": "validation_dedem1799.txt",
+   "notes": "Cross-dispatch table-transfer and consistency check (verify_dedem1799.py; all 7 inv. 346 cipher/decipherment pairs were surveyed beforehand, so this is not a blind pre-registered prediction): 6-sibling table (key_siblings_6_only.tsv, 485 lexical/syllabic + 7 controls from D1, D3-D7) covers 202/370 raw Duplicaat body groups (54.6%), matches 182/202 final R1895 labels directly (90.1%), and aligns 541/608 covered len>=2 letters monotonically to R1895_contemporary.txt vs. 1,000 shuffled keys (mean 122.39, SD 11.85, max 163; z = +35.32, p = 0.000999, enforced by executable assertions)."
+  },
+  "provenance": "mixed",
+  "key_file": [
+   "key_constantinople_1799.tsv",
+   "key_siblings_6_only.tsv",
+   "dudout/cle-constantinople-1799-partielle.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "DECODE R1895",
+    "label": "DECODE R1895, F. G. van Dedem van de Gelder to Maarten van der Goes, Pera of Constantinople, 10 July 1799 (No. XVIII Duplicaat, Exh. 26 Aug 1799)",
+    "transcription": [
+     "R1895_transcription.txt",
+     "R1895_prima_transcription.txt"
+    ],
+    "contemporary": "R1895_contemporary.txt",
+    "decryption": "R1895_decryption.md",
+    "reading": "R1895_reading.md",
+    "translation": "R1895_translation.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.951,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 9)",
+     "date": "2026-12-04",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read R1895_reading.md against the literal decode (R1895_decryption.md) and the contemporary Foreign Ministry decipherment (R1895_contemporary.txt, as transcribed by the contributor; the scans 0644-0645 were not re-inspected): coherent Dutch throughout (the Porte presses for van Dedem's removal, he resolves to wait in Bucharest, to stay at Constantinople until the dog days). The sense rests on the 1799 decipherment of the same letter: about 45 % of the body groups have no value from the six sibling dispatches alone (202 of 370 covered), so the key is partial and the reading is read from existing decipherment, not a ciphertext-only result. Doubtful and marked in the text: instan[?tie]s, resi[?dentie]plaats, ter[?u]g, [?besparen], the Duplicaat slips restored from Prima, and the clerk's zero-group (te voldoen)."
+    },
+    "summary": "Writing in strict secrecy from Pera on 10 July 1799, Batavian Ambassador F. G. van Dedem van de Gelder reports that daily representations alleging harm to Coalition interests have compelled the Ottoman Porte to press for his departure, but\u2014assured indirectly of the Porte's goodwill and acting with the approval of a sympathetic member of the Ottoman Ministry\u2014he resolves not yet to leave the Ottoman Empire altogether, relocating provisionally to Bucharest in Wallachia to stay within reach for intelligence while trying to remain at Constantinople until the end of the Dog Days (before crossing the Black Sea to Varna aboard a 120-man Russian transport offered by the Russian envoy because the overland roads toward Adrianople are unsafe).",
+    "note": "DECODE's date 1799-08-26 is the Hague exhibition docket on the Duplicaat; the dispatch itself is dated 10 July 1799 on both Prima and Duplicaat and on the contemporary decipherment. The cleartext continuation on scans 0650 (right) and 0651 (left) is transcribed separately in R1895_clear_continuation.txt. Pre-submission audit note by OpenAI Codex (gpt-6.2-astra, 2026-12-04): 'I read the Dutch against the literal Duplicaat decode and the contemporary decipherment, and checked it against the English translation. Both convey Van Dedem's argument coherently through the scattered restorations and merit Grade A for readability.'"
+   }
   ],
   "gaps": [
    {
-    "item": "R1895 code groups (P2, P4)",
-    "blocker": "no-key-material",
-    "detail": "a different marked code; no key on DECODE; not transcribed"
+    "item": "Original physical Constantinople codebook booklet (to recover cells unattested across inv. 346 and resolve the 45 PROB syllable/word splits)",
+    "blocker": "needs-physical-access",
+    "detail": "No digitized copy of the Constantinople codebook is known; locating a surviving physical booklet requires on-site archival consultation in The Hague (NA 2.21.045 or NA 1.02.20)"
    }
   ],
-  "notes": "Status: in progress in NOTES.md (not transcribed).",
-  "credits": []
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Foreign Ministry decipherment of No. XVIII bound with the Prima exemplar (NL-HaNA 2.01.08 inv. 346, scans 0644-0645, Secr. Exh. 17 Aug 1799), French worksheet NA 2.01.08 inv. 204A scan 0240, and six sibling Dutch cipher/decipherment pairs in inv. 346 (3 Dec 1798 - 20 Aug 1800)",
+    "date": "1799-08-17"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "the code groups of R1895 (3 pages, 385 groups with their marks), blind from the DECODE images, then checked against the NA scans of the duplicate and the original (inv. 346); dudout/R1895/",
+    "date": "2026-12-01",
+    "source": "targets/dedem1799/dudout/README.md"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "the code identified as one marked three-digit code with French and Dutch parts, from a period decipherment worksheet (NA 2.01.08 inv. 204A scan 0240) and two cipher/clear pairs in inv. 346 (letter no. 24 of 25 Jan 1799, French; letter of 3 Dec 1798, Dutch); partial tables (French 353 entries, Dutch v2); R1895 not read",
+    "date": "2026-12-01",
+    "source": "targets/dedem1799/dudout/README.md"
+   },
+   {
+    "who": "gemini4carbon",
+    "role": "transcription",
+    "note": "located and transcribed the contemporary decipherment of No. XVIII (scans 0644-0645), collated all 385 marked code groups across Duplicaat (DECODE R1895) and Prima, transcribed six sibling 1798-1800 Dutch cipher/decipherment dispatches in NL-HaNA 2.01.08 inv. 346 (1,260 groups total), and rebuilt 629 lexical/syllabic + 7 control entries of the 5-series Dutch Constantinople codebook",
+    "date": "2026-12-04",
+    "source": "PR #1265"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "date": "2026-12-09",
+    "note": "Brice Dudout, with AI agents: the code identified in the 1803 dispatches of inv. 347 (lead 7051), table extended to 754 codes and tested blind on No. 29 (PR #1575)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1575"
+   }
+  ],
+  "notes": "Resolved from the contemporary Foreign Ministry decipherment on NL-HaNA 2.01.08 inv. 346 scans 0644-0645 (Exh. 17 Aug 1799), correcting DECODE's dispatch date from 26 Aug 1799 (the Duplicaat reception docket) to 10 July 1799 and reconstructing 629 lexical/syllabic + 7 control entries of Van Dedem's 1798-1800 Dutch Constantinople Croiset-style codebook across seven Dutch dispatches in inv. 346 (building on Brice Dudout's 1 Dec 2026 transcription and French/Dutch identification in PR #1252, dudout/)."
  }
 }

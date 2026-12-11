@@ -4,7 +4,7 @@ English, so no translation. Revised 31 Oct 2026 by Andrew Beling's contribution 
 
 The page is a numerical copy of two things. L1-8 end Morris's cover letter of 4 January 1814 (dateline on frame 0038; in clear on M37 roll 2 frames 395-396). L9-26 begin the proposal it enclosed (in clear on M31 roll 14 frames 59-60). This reading uses the historical key (`beling/key/`) with the block reversal, and rereads of digits on the frame. **The clear texts were in view during those rereads, so this is not a blind reading.** Every reread is listed in `beling/frame39/frame0039_rereads.md`. `morris1813_transcription.txt` is the 27 Oct file and is not changed; `morris1813_decryption.txt` was regenerated on 1 Dec 2026 from the updated digits (`beling/frame39/frame0039_transcription_updated_2026-11-01.txt`) with the JQA table corrected at 251 = son and 257 = speci.
 
-Marks: `"..."` written in clear in the original; `[?word]` taken from the clear text, with groups that don't give it; `[370]` the unread group; `simil[ar]` letters supplied. Punctuation is supplied except where 361 and 364 stand.
+Marks: `"..."` written in clear in the original; `[?word]` taken from the clear text, with groups that don't give it; `[370]` the punctuation sign 370, not counted as a word; `simil[ar]` letters supplied. Punctuation is supplied except where 361 and 364 stand.
 
 ## Reading
 
@@ -15,11 +15,11 @@ Marks: `"..."` written in clear in the original; `[?word]` taken from the clear 
 ## Notes on the reading
 
 - **L8, signature.** 973.1491.953.1450(c).136 is "Anthony Morris", the same groups that close the 11 April 1814 and 27 January 1815 letters. Morris signed the coded cover here, then began the proposal on the next line. The first reading had this as an unread run.
-- **L22-23, a gap in the copy.** The clear text on frames 59-60 has "by the Congress authority to annex to the States the entire province of both Floridas". Frame 0039 goes straight from "by the" to "entire provinces", so the sentence doesn't parse as coded. It looks like an omission in copying.
+- **L22–23, a gap in this copy.** Two other coded copies have thirteen more groups from “Congress” through the article before “entire provinces” (*in-tir-e pro-vin-ces* in the code). The clear copy has “Congress authority to annex to the U States the intire province of both Floridas”. See the [three coded copies and plain manuscript](beling/frame39/copies_0039.md).
 - **L13 and L21.** The clear text has 1810 and "August 1813", and August 1813 is at odds with the 1810 stated earlier. L13's last figure is hard to read here (651 fits 0); frame 54 has 651.
-- **L20.** The third figure of the year can't be told on this frame (655 or 658). Frame 55 left has 652.658.657.654, which is 1763, matching the clear text, and 768 (August) for the next group.
+- **L20.** The clear copy on 0059 gives 1763 and August 1813. Frame 0050 supports 768 (August) for the month. On 0055 left the terminal digit instead resembles 5 (765, *ature*), and the second group of the earlier year is ambiguous between 655 and 658. [Witness readings](beling/frame39/copies_0039.md).
 - **L5.** "doubt": 899 is dou, and the next group, cut at the edge with a mark, is read as completing it.
-- **[370].** Follows a full stop at L12, L21 and L24. Its value is unknown; the key cell has a z-like sign with no value.
+- **[370].** Follows a full stop at L12, L21 and L24; the last punctuation mark of the code sheet (section 05).
 
 ## What the page says
 

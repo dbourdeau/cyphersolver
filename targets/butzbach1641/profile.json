@@ -33,6 +33,37 @@
     "image_quality": "fair",
     "notes": "Digitised microfilm (DDB / Archivportal-D IIIF, region crops at 3500 px). Blot and hole on lines 1, 7-8, 20, 24, 26-28. Pass differences: transcription/pass_differences.md."
    }
+  },
+  {
+   "id": "verso",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, D 4 Nr. 76/6 (Arcinsys he:v5549727), verso of the sheet of view 13; colour scan of 25 Nov 2026 (private study)",
+   "date": "24 December, no year (text); 1641 (file), 1633/34 suggested by Brice Dudout, not checked",
+   "year": 1641,
+   "country": "Holy Roman Empire",
+   "route": "unnamed writer -> unnamed addressee (Philippsburg: hold, relieve or give up)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the sheet; the key strip is on view 11 of the same file.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 497,
+    "unit": "symbols",
+    "measured": true,
+    "file": "verso/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.5) for Brice Dudout: first pass 25 Nov 2026 (lines 1-19), second pass 26 Nov 2026 (lines 1-21), same reader, not blind",
+    "image_quality": "good",
+    "notes": "Colour scan sent by HStA Darmstadt on 25 Nov 2026 for private study (received as a mirror image, read flipped); not public, not included. Pale lines below line 21 and the torn edge not transcribed."
+   }
   }
  ],
  "system": {
@@ -84,9 +115,9 @@
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
-  "sessions": 3,
+  "sessions": 4,
   "first_date": "2026-11-16",
-  "last_date": "2026-11-25"
+  "last_date": "2026-11-26"
  },
  "solution": [
   {
@@ -139,6 +170,27 @@
    "kind": "verification",
    "what": "Second blind shape check of 9 boxed numbers (6 targets, 3 hidden controls, 3 of 3 as expected), answered by Brice Dudout on a new colour scan sent by HStA Darmstadt for private study (not seen here). mittwoch made sure (98 sure, 15 probable or restored, 11 unresolved of 124). The answers support geschossen (l. 24) and the spelling Hagenaw on the new scan, as reported by Brice Dudout; not counted here, since neither word is in this folder's transcription. decembris written decemmris (stays probable); the sign after it unresolved, no year read. 6 target signs, under the outcome.sign_check minimum.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key check on the verso, pre-registered and hashed before decoding (verso/prereg_2026-11-25.md): 337 of 338 numbers below 40 in the key, 57 of 59 legible words German, above the thresholds set beforehand (one reader; a plausibility check).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "reading",
+   "what": "Verso, second pass on the private colour scan (verso/): 113 words on lines 1-21, 80 sure, 23 probable (before the blind check), 10 unresolved; dated 24 December, no year; 37 = i deduced; codes 85, 180, 53, 398 unresolved.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-26",
+   "kind": "verification",
+   "what": "Blind shape check on the verso (blind_check/*_2026-11-26.json): 8 boxed numbers, 5 targets and 3 hidden controls (3 of 3 as expected), answered by Brice Dudout on the private scan; selection rule hashed before the crops (2145703d...). decembris and den (l. 17) made sure (82 sure, 21 probable, 10 unresolved of 113); wochpn, ocer and bassant confirmed as the cipher's spellings, still probable. 5 target signs, under the outcome.sign_check minimum.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -162,13 +214,18 @@
     "item": "the number 398 and the group sammigerku... on slip S2",
     "blocker": "no-key-material",
     "detail": "legible; 398 is off the key (three digits, read the same in both passes) and the decode of sammigerku... gives no sense"
+   },
+   {
+    "item": "verso: the codes 85, 180, 53 and 398, and 6 groups in lines 4, 6, 10-11 and 21",
+    "blocker": "no-key-material",
+    "detail": "no nomenclator table found in the file for the codes (398 is also on the recto's slip S2); the groups lie in a fold, under a struck word or crowded on the private scan"
    }
   ],
   "verification": [
    "key confirms"
   ],
   "provenance": "contributed",
-  "notes": "Microfilm images (black and white) for the reading counted here. HStA Darmstadt sent a new colour scan of view 13 and its verso on 25 Nov 2026 for private study (not public, not included, not seen here); the re-reading on it, reported by Brice Dudout, comes in a separate pull request.",
+  "notes": "Microfilm images (black and white) for the reading counted here. HStA Darmstadt sent a new colour scan of view 13 and its verso on 25 Nov 2026 for private study (not public, not included, not seen here); the re-reading on it, reported by Brice Dudout, comes in a separate pull request. The verso, a second letter in the same cipher seen only on the private scan, is read in part (verso/reading.md: 82 of 113 words sure, 0.73); it is not counted in fraction_read, which is that of view 13.",
   "texts": [
    {
     "doc": "view13",
@@ -192,6 +249,29 @@
      "by": "integration review of PR #781 (AI agent, for the maintainers); not a person",
      "date": "2026-11-25",
      "note": "Known key from the same file; decryption reproduced from digits_arbitrated.txt (682 numbers, 667 in 11-34). Count recounted from reading.md: 124 words, 98 sure, 15 probable or restored, 11 unresolved (0.79). Blind shape checks answered by Brice Dudout (contributor): 18 Nov, 15 questions, 3 of 3 controls; 25 Nov on a private colour scan, 9 questions, 3 of 3 controls. Neither meets the outcome.sign_check minimum (no pre-hashed rule; 6 signs). Not a second reading against the image: the doubtful places on the public microfilm could not be settled by the reviewer, and the private scan was not seen."
+    }
+   },
+   {
+    "doc": "verso",
+    "label": "Letter of 24 December on holding or relieving Philippsburg (HStAD D 4 Nr. 76/6, verso of view 13)",
+    "transcription": [
+     "verso/transcription.txt"
+    ],
+    "decryption": [
+     "verso/decryption.txt"
+    ],
+    "language": "de",
+    "reading": "verso/reading.md",
+    "translation": "verso/reading.md",
+    "summary": "Citing a letter of 24 November, the writer asks whether Philippsburg can hold six weeks more, and if not how the troops and munitions may be saved and the rest destroyed; sending 1200 men and about 150 horses to drive off the enemy and provision the place is weighed. Dated the 24th of December, no year.",
+    "state": "read in part",
+    "read_share": 0.73,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7)",
+     "reader_kind": "model",
+     "date": "2026-12-04",
+     "note": "Read verso/reading.md and decryption.txt as German: lines 1-21 give coherent sense (Philippsburg holding six more weeks, saving troops and munitions, 10 or 1200 men and 150 horses, 24 December, request for a resolution). Recount from the marked text agrees with 82 sure of 113 within tokenising (about 83 / 115). Holes: four nomenclator codes, struck words, groups in l. 4, 6, 10-11, 21; probables are labelled and not counted. Contributor's own review kept in the contributor's note. Not checked against the image: the scan is private, so the reading rests on one reader (not blind) and the key check M1/M2 plus the blind shape check of 26 Nov (5 targets, below the sign_check minimum). Readings from a private-study scan await the maintainer's rule (open on #781)."
     }
    }
   ],

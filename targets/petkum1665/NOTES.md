@@ -1,6 +1,6 @@
 # Petkum 1665-66 and Paulmyer 1664: unglossed letters in the Danish chancery's French syllabary, read with a key rebuilt from the chancery's own glosses (catalogue 2530; issues #443, #444)
 
-Status: in progress (17 Nov 2026, PR #776: key v7 tested by Brice Dudout's side on fresh glossed leaves 505/501, 0.8808 against a best shuffled key of 0.3241, see the last section; 16 Nov 2026: key v7 = #646's key v6 + values read from Sehested's glosses on the rest of unit 261294, see Key v7; 14 Nov 2026, PR #622: Brice Dudout's independent key T2 verified and nine of its values taken into `key_v6.tsv`, see the last section; 13 Nov 2026, round 6: key v5 from Sehested's glosses and the twelve bare letters filed per letter, see `NOTES_addition_2026-11-13.md` and Integration check, round 6; 13 Nov 2026 session: key v4 added from four unused glossed leaves, see Key v4 below; integration check, 12 Nov 2026: every letter is read in part, none reaches 95%; not written up yet because the gaps below that are not-attempted can still be worked, see Integration check). Key rebuilt from the interlinear decipherments of sister leaves (no key sheet). Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic); issues #443 and #444 and the comments on them. Folder prepared 12 Nov 2026 in answer to the maintainer's note on both issues ("held, not rejected: the issue gives the results but not the files").
+Status: in progress (3 Dec 2026: Brice Dudout's report of 2-3 Dec on the 1664 pages 289-336 of unit 261267 and his key T3, which failed both its tests, recorded in the last section; his key T2 stays his validated key; 17 Nov 2026, PR #776: key v7 tested by Brice Dudout's side on fresh glossed leaves 505/501, 0.8808 against a best shuffled key of 0.3241, see the last section; 16 Nov 2026: key v7 = #646's key v6 + values read from Sehested's glosses on the rest of unit 261294, see Key v7; 14 Nov 2026, PR #622: Brice Dudout's independent key T2 verified and nine of its values taken into `key_v6.tsv`, see the last section; 13 Nov 2026, round 6: key v5 from Sehested's glosses and the twelve bare letters filed per letter, see `NOTES_addition_2026-11-13.md` and Integration check, round 6; 13 Nov 2026 session: key v4 added from four unused glossed leaves, see Key v4 below; integration check, 12 Nov 2026: every letter is read in part, none reaches 95%; not written up yet because the gaps below that are not-attempted can still be worked, see Integration check). Key rebuilt from the interlinear decipherments of sister leaves (no key sheet). Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic); issues #443 and #444 and the comments on them. Folder prepared 12 Nov 2026 in answer to the maintainer's note on both issues ("held, not rejected: the issue gives the results but not the files").
 
 ## What this folder is, and why one folder
 
@@ -122,6 +122,7 @@ Not filed before, computed here from the same files: the eleven letters filed as
 - 14 Apr 1665, image 191: our crop of 191 right left out the part of the letter page that lies left of it, so the frozen transcription lacks 10 tokens (Dan Bourdeau, review of PR #689; not re-checked here): LAM 299 355 TH 277 before 301 (line 1); 364 Y m 18 after ct QX (line 2); 157 after "qu'un". The 80 tokens and 58/80 of the table below cover only what was transcribed; the frozen BLIND, decode and judge files are not re-scored or edited - blocker: not-attempted (a declared second transcription of image 191 from the full image).
 - The three Paulmyer passages of 16 Nov 2026 are cipher runs only: the clear French around them was not transcribed, so they cannot read as sentences yet - blocker: not-attempted.
 - A contemporary decipherment of these very letters may exist unfilmed (the chancery read the code) - blocker: needs-physical-access.
+- The bare 1664 pages of unit 261267 (289L, 304R, 308R, 312R, 315L, 324L and lower 336L; Brice Dudout's report of 2 Dec 2026) - blocker: no-key-material; no validated key reaches them yet (T2 failed on the 1664 glosses at 0.748 and T3 failed both its held-out tests); his T4 is planned
 
 ## Escalation
 
@@ -131,6 +132,7 @@ Not filed before, computed here from the same files: the eleven letters filed as
 - [x] print: printed Petkum letters are of other dates (1654; June-July 1663; Paris Sept 1666 to Apr 1667); printed Paulmyer letters are of Sept-Nov 1666 only (below)
 - [x] key-rebuild: v1 to v3 from the glosses only, each frozen before the text it was tested on; v4 (Paulmyer glosses) tried and not adopted
 - [x] retry: every unit not read is in `units/` with its reason; values suggested by the readings listed in `holes.md`, not applied
+- [ ] key-rebuild (1664 pages): Brice Dudout's key T4 from the 1664 glosses, frozen and tested on fresh glossed leaves, then the bare 1664 pages (his plan, 3 Dec 2026)
 
 ## Prior art (checked 12 Nov 2026): priority not established
 
@@ -353,3 +355,39 @@ Files: `dudout_v7heldout/` (its `README.md` gives the order of events, the hashe
 - Recount of our reading of image 573 (`dudout_v7heldout/573_recount_v7.md`): six rank-only probables now stand under a gloss in v5 or v7 (151 three times, 163, 281, 310): 226 of 238 units sure = 94.96%, under 95%, so it stays read in part. By this folder's rule the six move N to E (S 173, E 49, N 16); no count of record changes. No frozen transcription was touched.
 - 18 Nov 2026, blind sign-form check on image 573 (Brice Dudout; 3 of 3 controls right): unit 114 ends in the sign HB of 574R (z in v7), so "persuadez" is sure; the middle sign of the catchword unit 238 looks like X (l), so "tous" stays probable (decoded "tols"). Our count: **227 of 238 units sure = 95.38%**, a unit figure. The class of the 30 Nov 1665 entry stays read in part (maintainer, 19 Nov 2026) until a recount by cipher words is at or above 95% and a reader other than the author has reviewed the reading; the counts of record are not changed.
 - Integration check of PR #776 (27 Nov 2026, AI agent for the maintainers; linear copy of Brice Dudout's two commits): the 13 hashes match, `build_final.py` regenerates FINAL.tsv and the two single-pass files, and `measure_v7.py` gives 0.8808 against a best control of 0.3241 (mean 0.2778, 0 of 200), 26 of 57 runs strict; pass A 0.8637, pass B 0.8719. `key/key_v7.tsv` is byte-identical to `key_v7.tsv`. A/B agreement recounted as 310 of 315 tokens (lines 8, 12, 21 twice and 25 of 505R); it does not touch the measure. Rests on Brice Dudout's record only: the order of the freeze (all files are in one commit, so the hashes show only that the committed files are the frozen ones), the isolation of the two blind readers, and that 437R and 481L were transcribed but not decoded. Not checked: the images of 505 and 501 (505R was checked in part on 18 Nov).
+
+## 2-3 Dec 2026: Brice Dudout's report on the 1664 pages, key T3 and a shape plate [contributor's report, not checked here]
+
+Brice Dudout, in two comments on the closed PR #776 (https://github.com/dbourdeau/cyphersolver/pull/776#issuecomment-7360237012,
+2 Dec 2026, 22:06 UTC; https://github.com/dbourdeau/cyphersolver/pull/776#issuecomment-7362932616, 3 Dec 2026, 00:13 UTC):
+
+- **The cipher starts in 1664.** In unit 261267 the code is used from image 289 left (a letter he dates 9 Sept 1664); images
+  289-336 hold 19 pages in the same system: glossed 299R-303L, 306R-307, 322R, 334R-336L; bare 289L, 304R, 308R, 312R, 315L,
+  324L and the lower part of 336L. Image 289 was looked at here (3 Dec 2026, api.rigsarkivet.dk, image id 48872836): its left
+  page has code groups inside the French text ("96 me dit ...", "a 142", "λ. 4. 356. 253. 32. m. 201. 119.", "avecq 187",
+  "de 96", "51") with nothing written over them; the date at its head was not re-read here. The other 18 pages were not looked
+  at. Catalogue 2530's folio note is corrected accordingly.
+- **Key T2 on the 1664 glosses:** 0.748 against 0.324 for shuffled keys; fails his bar of 0.85. New values from those glosses
+  make his key T3 (153 anglois, 388 voyage, 94 Duc d'York, 53 S.A.R., 82 l'Électeur, and 168, 285, 374, 350, 195, 164; 9 = p/b).
+- **The bare 1664 pages read once with T3:** 62 words, 48 sure / 7 / 3 / 4, 93.5% by sense, 77.4% strict. Indicative only:
+  T3 is not validated.
+- **T3 held-out test 1** (437R and 481L): 0.559 against 0.268; fail. **Test 2** (declared beforehand as the last; the metric
+  fixed to fully glossed runs, 386L-456L, only 104 gloss letters): 0.767 against 0.324; fail. So T3 is not validated, and T2
+  stays his validated key. The second test changed the metric after the first failure; he declared this before the run, and it
+  failed anyway.
+- **Blind shape plate** (3 Dec): answered by Brice on proposals by the model Fable (22 questions, 16 targets and 6 controls, the
+  rule stamped before the answers; 4 of 4 usable controls right; two faulty controls and all four gloss-letter targets set aside
+  by the rule). Taken, as transcription only: "9" is two signs (a g-loop and a q-stem; candidates g = p, q = b); "b" is merged
+  into "6"; the group on 561R is 348, so 348 = roy is a candidate and 248 = roy is dropped. Not taken: 300L stays 145; on 336L,
+  316 is read 318. His counts do not change (93.5% / 88.5% / 573: 227 of 238).
+
+His pre-registrations, timestamp files, transcriptions and scripts are local and not pushed, so the order of events and the
+figures rest on his statement. Recorded as his report (decision by Daniel Bourdeau, 3 Dec 2026); nothing in this folder's
+key v7, readings or counts changes.
+
+## 5 Dec 2026: near-miss pass on the seven bare Paulmyer passages (Malcolm McBratney, with Claude)
+
+Three blind readers (Fable; Gemini and GPT-6 Astra via Perplexity, web search off), 2-of-3 consensus, key v7 unchanged, a fresh
+judge, counted in words (issue #1023, plan and word rule declared before scoring). Five of the seven passages reach the 65% line
+at word level; none reaches the 95% read bar, so all stay "decoded, not read". Figures, arithmetic, method and caveats:
+`nearmiss_5Dec2026/RESULT_NEARMISS.md`. No class change is proposed; that is the maintainers' call.

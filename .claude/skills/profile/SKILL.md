@@ -28,7 +28,7 @@ reader could check against the folder. Rules:
    one). Documents that the project never had in hand do not get an entry.
 5. **Prior solution is the contamination field.** Record whether a reading existed anywhere before this project
    read it (archive decipherment, print, online), when it was found relative to the attempt, and whether the
-   reading used it. Check NOTES' prior-work section and the README row.
+   reading used it. Check NOTES' prior-work section and the `results.json` record.
 6. **Solution steps in order, failures included.** One step per distinct move: access, transcription,
    statistics, hypothesis, crib, solver, control, sibling key, key from source, prediction, reading,
    verification, literature search. Dates where the notes or git give them. Steps of kind solver, hypothesis
@@ -46,9 +46,10 @@ reader could check against the folder. Rules:
    Conventions. A text entry's `read_share` counts holes by words: `[...]` is one unread word, `[... n]` is n (the least number the decode shows where it is an estimate)
    (README Conventions, "Holes are counted by words", 14 Nov 2026). When a complete key over a noisy transcription gives values that do not read as sense, add
    `fraction_coherent` (share of text that reads) so `fraction_read` does not overstate the result. For `read in part`, `fraction_read` is required and `gaps` lists every unread piece with
-   its blocker (`no-key-material`, `too-short`, `illegible`, `needs-physical-access`, `open-codes`), copied from
+   its blocker (`no-key-material`, `too-short`, `illegible`, `needs-physical-access`, `open-codes`, `workable`), copied from
    the `## Remaining gaps` section of NOTES.md (writeup skill, section 0a). The write-up checker rejects a partial
-   outcome without them.
+   outcome without them. For the "read in part, open avenues" tier (`workable` gaps; README Conventions, 9 Dec 2026),
+   also give each counted `outcome.texts` entry `cipher_words` and `holes`, and add `outcome.key_evidence`.
 
 7a. **Full texts.** For "read" and "read in part", fill `outcome.texts` (per document: transcription file,
    decryption file, optional translation, a short `summary` of contents and context) and `outcome.key_file` when the

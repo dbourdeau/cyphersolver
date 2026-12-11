@@ -428,6 +428,7 @@ All WAINUT's work; details in `wainut/NOTES_ferrante1549.md`.
 | 8 Mar 1549, c. 12r | covered by the decipherment on c. 14r; the table was built on it | | `transcription_1549_c12r.txt`, `clear_1549_c14r.txt` |
 | 23 May 1547, cc. 9r-9v | covered by c. 11; table extended on it, lines 11-16 of 9v held out | | `transcription_1547_c09.txt`, `clear_1547_c11.txt` |
 | 25 Jun 1546, 14 Mar 1553, the letter catalogued 16 Jun 1563 | decoded from one rough blind pass, not read | | `decryption_philip_1546_1553_x_blind.txt` |
+| the letter catalogued 16 Jun 1563, cc. 24r-24v (dated 16 Jun 1553 by its ink date, per Youngwoo Yoon) | read in part by Youngwoo Yoon (issue #1752, 10 Dec 2026), 287 of 328 words, not checked on the images here | | `yoon_philip1553/` (not WAINUT's; see the section of 10 Dec 2026) |
 | cc. 15-17 (cipher and clear slip), cc. 32-34 (Monzón, 6 Oct 1552) | not transcribed in full (issue #615, Brice Dudout). For the October clear sheet and sampled signs see below. | | |
 
 WAINUT's catalogue corrections stand: marginal decipherments exist for c. 28r and c. 64v and for every passage of
@@ -503,20 +504,96 @@ change; the rest stay doubts. Applied by Claude (AI agent) for him:
   line 11: crossV-bar ze -> crossV-2dots zi, g-o ro -> g-1dot ra; line 23: x-stroke-o de -> X-o pro), each with a dated
   header note; `build_texts.py` rebuilt `14nov1549_decryption_signs.txt` and `validation.tsv` (counts.json unchanged).
 - **hallarse / hallarnos stays a doubt**: Beling's readers split there, so the two comparisons do not agree.
+  3 Dec 2026: Brice Dudout's second pass over the 23 places (issue #618, 2 Dec 2026, https://github.com/dbourdeau/cyphersolver/issues/618#issuecomment-7358011010; not blind, by his own account) agrees with the 22 settled; he describes the sign at 60v B22 (a hook into a loop, a fine stroke down to a dab at lower left, a small separate tick above, no crossing stroke as in the *de* at A11.21; compared with the *no* at A13.13, A14.6, A15.19) and still rates *hallarnos* probable. His blind shape check of 28 Nov was already weighed on 1 Dec, so the doubt stays until a blind comparison by a second reader agrees (decision by Daniel Bourdeau, 3 Dec 2026). His note on D11.22 (*segura*: the oval is the g's own head, the separate dot is the mark) agrees with the change already made on the dot (g-1dot ra).
 - `comparison_14nov1549.tsv`: 22 of the 23 verdicts now read "settled 1 Dec 2026" with the basis; hallarse stays open.
 - Counts: the six changed words were sure before and stay sure, so the project's count (837 of 1,007 tokens, 83%) and the
   class (read in part) do not change.
 - vela = Roma and the open code words are not part of this decision.
 
+## 25 Jun 1546 read in part: two independent readings (Brice Dudout with Claude, 3 Dec 2026)
+
+Status of this letter (`ph1546`): read in part, 156 of 185 words sure (84.3%), counted on sure words only. The author's
+count was 172 (93.0%) after Brice Dudout's blind plate of 3 Dec 2026 (169 before it); the maintainer's review of 4 Dec 2026
+moved 16 words to probable (see the last bullet). Folder
+`dudout_philip1546/` (README, reading, English translation, word table, sign corrections); no image is copied.
+
+- Key: WAINUT's `wainut/key.tsv`, the key confirmed on the held-out portion of 14 Mar 1553 (closed PR #1012). Shapes:
+  Brice Dudout's arbitrated transcription of 27 Nov 2026, corrected at the image where both readers saw it otherwise.
+- Reading A: Fable (Anthropic API, claude-fable-5-2), one request. Reading B: Claude Opus 5.5, written blind to A and
+  hashed before the comparison (SHA-256 `ec1eee2f4b99445c2f59c41ed860482121fd7e35ac6e21460b62517e3e621b44`).
+  Same word at 182 of 185 places. Sure = both agree and every sign has a key value, or a value confirmed in two contexts.
+- Reservation: B's reader had seen our notes summarising A's theme and eight of A's value corrections; B checked each in
+  its own contexts. Both readings start from the same shape transcription and key.
+- Sign values that differ from our crosswalk of PR #1012: seven-2dots = bi, ys-1dot = ua, barred o = ge (not ne),
+  crossed x with two dots = pri, 9 = u in this hand (q with a straight stem), E = ho, ex = he; the joined 6 is the u mark
+  (os = gu, ns = fu, Zj = ju).
+- Contents: the prince of Albret gathers artillery and munitions at Navarrens, which he has fortified, against Navarre, but
+  has no foreign troops known; two thousand foot raised for Lombardy wait at Tortosa for the galleys of the Prince (Doria)
+  and of Sicily.
+- Open: see the plate and review bullets below for the current count (156 sure after review round 9).
+- Plate (3 Dec 2026, evening): Brice Dudout answered a blind letter-by-letter plate on the doubtful signs (8 places, 4 hidden
+  controls, 4 of 4 right; rule, effects and option order hashed before the answers). manda (dotted L = ma), Ya and ya (one
+  isolated dot, not the cancel dots) become sure; infantes goes to unresolved (small dotted e = ha, against the sense); 7 (y),
+  g-o (hechos), the crossed double stem (sabe) and b̂ (havría) keep their class. Now 172 sure, 10 probable, 1 restored,
+  2 unresolved; four more sure words would pass 95%. No second plate on these places.
+- Review round 9 (4 Dec 2026): the maintainer's request of 3 Dec 2026 was to count as probable the words whose signs an AI
+  reader settled between look-alike shapes at the image (owner rule of #917). The plate did not cover them, so 16 words go
+  from sure to probable: principe x2 (x+: = pri), gente, estrangera, magestad, diligencia (barred o = ge), sin, usado,
+  haureys (q = u etc.), nauarrens, nauarra, lleuarlos x2 (ys-1dot = ua), las (l. 18), and entendido and deste (reader A
+  alone). Now 156 sure (84.3%), 26 probable, 1 restored, 2 unresolved: read in part, 20 words short of 95%. Reading B and
+  reader A's raw output, also asked for on 3 Dec, are not in the folder; the 182 of 185 agreement is unchecked.
+
+## The letter catalogued 16 Jun 1563 (cc. 24-25): Youngwoo Yoon's reading, dated 16 June 1553 (issue #1752, 10 Dec 2026)
+
+Filed by the maintainers from issue #1752 by yyw0220-rgb, who signs Youngwoo Yoon (with OpenAI ChatGPT, GPT-6), in
+`yoon_philip1553/` (README, transcription, key, decode.py, decryption, reading, translation). Document `ph15xx-c24`.
+
+- What it is: a fresh sign transcription of all 30 cipher lines (24r A-C, 24v D-G), decoded with an effective lookup of
+  101 labels: 88 have the same label and value in WAINUT's `wainut/key.tsv` or Brice Dudout's K4, none differs, and 13
+  are the contributor's own (marked y forms, joined fra/tra/hi, an s variant, and four contextual values: ceet = reino,
+  lim = principe, PLi = pli, NN = ñ). The key was built on other letters (WAINUT, from cc. 11 and 14r; K4 from the
+  Simancas and other tables), not on this one: it is not fitted to the text it reads, apart from the four contextual
+  labels, whose words count as holes. Method for this document: read with known key (the key of this correspondence).
+- Contents: the French and their dealings; Figueroa's bill of 50,000 escudos for the troops in Piedmont, accepted; a
+  bill of 150,000 payable in Genoa carried by don Antonio de Bivero, for lack of ready money in Spain; on Siena, letters
+  of 18(?) May say the assault on Montalcino had not yet been made, with the fear that the Turkish fleet might sail; the
+  loss of the viceroy of Naples and of the Marquis don Pero González; the asiento with Tomás Marín.
+- Date: the contributor reads the ink date as "del Pardo, a xvj de junio 1553"; the grey "1563(?)" is a separate note.
+  The heading El Príncipe and the addressee already excluded 1563 (WAINUT, above). The contents agree with 1553: the
+  siege of Montalcino and the Turkish fleet (the contributor cites Pessina, *Organizzazione militare*, p. 84). (That the
+  viceroy of Naples, Pedro de Toledo, died in February 1553 and that the siege of Montalcino ran from spring to June 1553
+  is background not from the sources and was not checked here.) Catalogue correction proposed: 16 Jun 1553, not 1563.
+- Review here, 10 Dec 2026: `decode.py` reproduces the issue's decoder lines at all 30 lines; the 88 shared labels agree
+  in value with WAINUT and K4; WAINUT's blind rough pass of the same letter (group C of
+  `wainut/decryption_philip_1546_1553_x_blind.txt`) already has "Embaxador figueroa" at C-03 and is otherwise unreadable,
+  so the reading is new. Not done: no sign was checked on the images and the ink date was not seen, because
+  edl-jarvis.cultura.gov.it was refused by this session's network (not an outside blocker).
+- Count (strict, cipher words; `yoon_philip1553/reading_es.md`): 328 words, 41 holes (38 words with a tentative
+  syllable, reinos, the unconnected haziendole of F01, and cambi{+o} in G03): **287 of 328, 87.5%**. The word total is an
+  estimate, since syllables run across spaces and line ends. Read in part.
+- Contributor's doubts: F01 *haziendole* connects to neither clause; G03 lacks the two signs for *mil* of B01 and C04;
+  the PLi group (cunplira, cunplimiento) needs its internal division checked; E02 may be xvij; NN is tentative.
+
+### Transcription doubts (this letter)
+
+- PLi (B03, C02) - read: pli (cunplira, cunplimiento); checked: decode; not checked on the image here; a long loop joined to another loop, then a pointed sign with two dots above (contributor)
+- xviij (E02) - read: xviij, perhaps xvij; checked: decode; not checked on the image here
+- NN (F01) - read: ñ (año); checked: decode; tentative (contributor)
+- haziendole (F01) - read: as decoded; checked: decode; connects to neither clause, kept as a hole
+- G03 canbi(o) - read: canbi, the o with cancellation dots; checked: decode; mil absent; not checked on the image here
+- the 37 proposed cancellations and 52 tentative tokens - read: as in `yoon_philip1553/transcription.txt`; checked: decode; not checked on the image here
+
 ## Remaining gaps
-- 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026); a third, blind comparison of the sign would settle it
+- 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
 - 14 Nov 1549, reading 1: 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others) - blocker: not-attempted; reading 2 gives words at most of them, not yet checked sign by sign against the sign files of reading 1
 - 14 Nov 1549, reading 2: 53 repairs, 38 proposals, 2 holes (A14 `lalgunte`, A16 `et ud y tu`); differences of WAINUT's blind pass on A08-D23 not all settled; A00-A07 one pass - blocker: not-attempted; reading 1 is sure at 25 of these places; a zoom reading of A00-D13
 - Hints from Brice Dudout (issue #618, 17 Nov 2026), from his study transcription of the Simancas sheet of 1866, **not checked** on the Estense images or on the sheet: `et` is listed among the nulls, beside the sheet's rule that signs with two dots below are nulls; `tu` = lea (doubtful, perhaps liga); `ud` is not on the sheet. Leads only. His own reading file differs from WAINUT's at three code places only (D08, D15, D17), all already carried in `14nov1549_reading_wainut_codes.md`.
 - Code words: vela/bela, et ud, tu, and the letters of nerp / nep - blocker: open-codes; not on the Simancas list of 1866 or not making sense with it
 - 20 Nov 1549, last two lines of c.64r; 30 Sep and 20 Nov not yet editions (reading 1 has the first of seven passages of 30 Sep; WAINUT's blind pass covers all, unrepaired) - blocker: not-attempted; the marginal decipherments give the text, a line-by-line sign pass is owed
 - Philip c. 10r, c. 26r, c. 28r: one primary pass each; the vicariate passage on c. 26r is unsafe - blocker: not-attempted
-- Philip 25 Jun 1546, 14 Mar 1553, the letter catalogued 16 Jun 1563: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
+- The letter catalogued 16 Jun 1563 (cc. 24-25, dated 16 Jun 1553): read in part by Youngwoo Yoon (287 of 328 words, issue #1752); 41 holes, and the transcription and the ink date not checked on the images by the maintainers - blocker: workable; the Estense host was refused by this review session's network on 10 Dec 2026; a session that can reach it checks the doubts listed in the section of 10 Dec 2026
+- Philip 14 Mar 1553: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
+- Philip 25 Jun 1546: read in part (156 of 185 words sure after the review of 4 Dec 2026; the author's count after the blind plate was 172, `dudout_philip1546/`); 29 words not sure - blocker: not-attempted for the 16 words moved to probable (a blind plate on their shapes), open-codes for the rest; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
 - Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcriptions open (issue #615) - blocker: not-attempted; the first is a third pair for the key or a second held-out test. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552
 - Bertomeu Masia 2009, Corpus documental de Carlos V vol. III, Druffel, the Simancas minutes (Estado 1196) - blocker: needs-physical-access; not online; whether the 14 Nov letter or its minute is printed is unknown
 - 15 Jul 1549 and 11 Aug 1542 numeric, 1 Jul 1552, cc. 131-132 - blocker: no-key-material; other ciphers, not part of this entry (`gonzaga1542`, `renard1549`)

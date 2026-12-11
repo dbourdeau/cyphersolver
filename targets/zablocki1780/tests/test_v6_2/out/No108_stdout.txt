@@ -1,0 +1,14 @@
+controls for No108: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No108   (key <workdir>/zablocki1780/key/key_v6_2.tsv; cipher in/cipher_No108.txt; clear in/clear_No108.txt)
+groups: 865 scored, 52 stops/marks counted only {'3378': 31, '3377': 11, '3381': 7, '3371': 3}; unsure 25; wavy 2; A11 cut leaves out 9 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 675 / 865 = 78.0%   65% line: MET
+R with glimpsed lines removed (A12): 650 / 836 = 77.8%   65% line: MET
+K (A7): S+P precision, short values out = 0.8995; A7 shuffle max = 0.1179 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov

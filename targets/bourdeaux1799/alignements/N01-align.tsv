@@ -1,0 +1,708 @@
+pos	page	ligne	code	valeur	confiance	note
+1	0055R	L01	821+	Ik	MED	premier groupe du corps
+2	0055R	L01	254~	ben	LOW	position estimée par alignement monotone (segment 1-9 non 1:1)
+3	0055R	L01	12~	?	LOW	partie probable de « ongemeen » (découpage inconnu)
+4	0055R	L01	973=	?	LOW	partie de « ongemeen » ; 973= = en/-en ailleurs (9×) → « ongeme-en » ?
+5	0055R	L01	191=	?	LOW	partie probable de « gevoelig » (découpage inconnu)
+6	0055R	L01	668=	?	LOW	partie probable de « gevoelig » (découpage inconnu)
+7	0055R	L01	556=	?	LOW	partie probable de « geweest » (découpage inconnu)
+8	0055R	L01	120=	?	LOW	partie probable de « geweest » (découpage inconnu)
+9	0055R	L01	771	aan	HIGH	771 = aan (4×)
+10	0055R	L01	73=	het	HIGH	73= = het (3×)
+11	0055R	L01	691v	vertrouwen	HIGH	691v = vertrouwen (2×)
+12	0055R	L02	6:	het	MED	1:1 entre ancres 11 et 15
+13	0055R	L02	715v	welk	MED	1:1 entre ancres 11 et 15
+14	0055R	L02	15:	gy	MED	1:1 entre ancres 11 et 15
+15	0055R	L02	19:	my	HIGH	19: = my (my, my-ne)
+16	0055R	L02	559v	in	HIGH	559v = in (mot et préfixe, 5×)
+17	0055R	L02	194:	U-	HIGH	194: = U (U, U-we)
+18	0055R	L02	74:	-we	MED	U-we
+19	0055R	L02	936+	Confiden-	HIGH	936+ 878 = Confidenteele (2×) ; coupure syllabique supposée
+20	0055R	L02	878	-teele	HIGH	936+ 878 = Confidenteele (2×) ; coupure syllabique supposée
+21	0055R	L02	807=	Missive	LOW	si 484 (pos 24) est nul : Missive van den 21-ste en 1:1
+22	0055R	L02	883+	van	LOW	idem
+23	0055R	L02	402	den	LOW	idem
+24	0055R	L03	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+25	0055R	L03	878v	21-	LOW	« 21ste » = 878v 211v ? (211v = -ste ailleurs)
+26	0055R	L03	211v	-ste	HIGH	211v = -ste (21-ste, groot-ste, vleiend-ste)
+27	0055R	L03	451	dezer	HIGH	451 = deze(r/n) (3×)
+28	0055R	L03	32=	?	LOW	3 groupes pour « gelieft » (seul mot entre dezer et te) : découpage inconnu ou texte du chiffre différent
+29	0055R	L03	635	?	LOW	3 groupes pour « gelieft » (seul mot entre dezer et te) : découpage inconnu ou texte du chiffre différent
+30	0055R	L03	149=	?	LOW	3 groupes pour « gelieft » (seul mot entre dezer et te) : découpage inconnu ou texte du chiffre différent
+31	0055R	L03	222=	te	HIGH	222= = te (4×)
+32	0055R	L03	397v	toon-	MED	397v = toon (toon-en, ge-toond) 2×
+33	0055R	L03	481v	-en	MED	481v = -en ? (toon-en, ramp-en ?)
+34	0055R	L04	347v?	Ik	MED	après toon-en ; NB bigramme 347v 936~ répété pos 657-658 (contexte « voorstelt ») : incohérent, à vérifier ; CONTRADICTION : 347v aussi = ten (pos 257, LOW), hier (pos 623, LOW)
+35	0055R	L04	936~	zal	MED	1:1 entre Ik (34) et zelve (37) ; bigramme 347v 936~ aussi pos 657-658
+36	0055R	L04	485=	het	MED	1:1 entre ancres 34 et 37
+37	0055R	L04	426:	zelve	HIGH	426: = zelve (het zelve, 2×)
+38	0055R	L04	685:	beantwoorden	LOW	zelve (37) … einde (42) : 4 groupes non nuls pour « beantwoorden en tot dat » si 484 est nul
+39	0055R	L04	479+	en	LOW	idem
+40	0055R	L04	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+41	0055R	L04	248v	?	LOW	« tot dat » (un seul groupe si 484 pos 40 est nul) ; sinon 484 = tot et 248v = dat
+42	0055R	L04	728	einde	HIGH	728 = einde (einde, be-einde-gen)
+43	0055R	L04	708v	den	HIGH	708v = den (3×)
+44	0055R	L04	301:	weg	LOW	position estimée par alignement monotone (segment 43-47 non 1:1) ; CONTRADICTION : 301: aussi = ik (pos 241, LOW)
+45	0055R	L05	91:	eener	LOW	position estimée par alignement monotone (segment 43-47 non 1:1)
+46	0055R	L05	564v	?	LOW	partie probable de « Confidenteele » (découpage inconnu)
+47	0055R	L05	936+	Confiden-	HIGH	936+ 878 = Confidenteele (2×) ; coupure syllabique supposée
+48	0055R	L05	878	-teele	HIGH	936+ 878 = Confidenteele (2×) ; coupure syllabique supposée
+49	0055R	L05	219=	<nul>	LOW	219= : 5 occurrences sans valeur cohérente ; nul probable
+50	0055R	L05	261	Correspondentie	LOW	après Confidenteele ; dépend de 219= (pos 49) nul ou syllabe
+51	0055R	L05	800+	in-	HIGH	800+ = in (in, in-slaan, in-vloed)
+52	0055R	L05	273v	-slaan	MED	in-slaan (800+ = in-)
+53	0055R	L05	954~	om	MED	1:1 entre -slaan et U
+54	0055R	L05	194:	U	HIGH	194: = U (U, U-we)
+55	0055R	L05	643v	van	MED	1:1 entre ancres 54 et 56 ; CONTRADICTION : 643v aussi = zyn (pos 235, LOW)
+56	0055R	L06	19:	my-	HIGH	19: = my (my, my-ne)
+57	0055R	L06	166:	-ne	MED	my-ne
+58	0055R	L06	656=	kant	HIGH	656= = kant (2×)
+59	0055R	L06	969=	met	HIGH	969= = met (2×)
+60	0055R	L06	295=	de	HIGH	295= = de (mot et finale -de)
+61	0055R	L06	981	groot-	MED	groot-ste (211v = -ste)
+62	0055R	L06	211v	-ste	HIGH	211v = -ste (21-ste, groot-ste, vleiend-ste)
+63	0055R	L06	587~	?	LOW	partie probable de « openhartigheid » (découpage inconnu)
+64	0055R	L06	60=	?	LOW	partie probable de « openhartigheid » (découpage inconnu)
+65	0055R	L06	631=	?	LOW	partie probable de « openhartigheid » (découpage inconnu)
+66	0055R	L06	604=	-heid	HIGH	604= = -heid (openhartig-heid, genegen-heid, inschiklyk-heid)
+67	0056L	L01	961~	te	LOW	position estimée par alignement monotone (segment 66-71 non 1:1)
+68	0056L	L01	135v	Spreeken	LOW	position estimée par alignement monotone (segment 66-71 non 1:1)
+69	0056L	L01	347v	?	LOW	partie probable de « Ik » (découpage inconnu)
+70	0056L	L01	13v	?	LOW	partie probable de « Ik » (découpage inconnu)
+71	0056L	L01	332=	heb	HIGH	332= = heb (3×)
+72	0056L	L01	696+	altoos	HIGH	696+ = altoos (3×)
+73	0056L	L01	891+	?	LOW	partie probable de « begrepen » (découpage inconnu)
+74	0056L	L01	46v	?	LOW	partie probable de « begrepen » (découpage inconnu)
+75	0056L	L01	608~	?	LOW	partie probable de « begrepen » (découpage inconnu)
+76	0056L	L01	732~	dat	HIGH	732~ = dat (4×)
+77	0056L	L01	50~	de	LOW	position estimée par alignement monotone (segment 76-82 non 1:1)
+78	0056L	L01	776~	van	LOW	position estimée par alignement monotone (segment 76-82 non 1:1)
+79	0056L	L02	130~	de	LOW	position estimée par alignement monotone (segment 76-82 non 1:1)
+80	0056L	L02	138v	Republiek	LOW	position estimée par alignement monotone (segment 76-82 non 1:1)
+81	0056L	L02	658:	zodaanig	LOW	position estimée par alignement monotone (segment 76-82 non 1:1)
+82	0056L	L02	217:	was	HIGH	217: 238: = was dat (2×)
+83	0056L	L02	238:?	dat	HIGH	238: = dat (3×)
+84	0056L	L02	527:	dezelve	MED	1:1 entre ancres 83 et 93
+85	0056L	L02	680	even	MED	1:1 entre ancres 83 et 93
+86	0056L	L02	251=	gelyke	MED	1:1 entre ancres 83 et 93
+87	0056L	L02	797=	menagementen	MED	1:1 entre ancres 83 et 93
+88	0056L	L02	600=	voor	MED	1:1 entre ancres 83 et 93
+89	0056L	L02	814:	Pruissen	MED	1:1 entre ancres 83 et 93
+90	0056L	L03	616+	als	MED	1:1 entre ancres 83 et 93
+91	0056L	L03	747:	Frankryk	MED	1:1 entre ancres 83 et 93
+92	0056L	L03	885=	moest	MED	1:1 entre ancres 83 et 93
+93	0056L	L03	137=	hebben	HIGH	137= = hebben (2×)
+94	0056L	L03	955	dienten	LOW	position estimée par alignement monotone (segment 93-98 non 1:1)
+95	0056L	L03	921	?	LOW	partie probable de « gevolge » (découpage inconnu)
+96	0056L	L03	417=	?	LOW	partie probable de « gevolge » (découpage inconnu)
+97	0056L	L03	597=	heb	LOW	position estimée par alignement monotone (segment 93-98 non 1:1)
+98	0056L	L03	968=	ik	HIGH	968= = ik (2×)
+99	0056L	L03	517=	<nul>	MED	517= : 5 occurrences sans valeur ; nul (rend 1:1 « getragt de vriendschap der » pos 99 et « gegeeven in » pos 562)
+100	0056L	L03	869v	getragt	MED	1:1 entre ancres 98 et 104
+101	0056L	L04	633v	de	MED	1:1 entre ancres 98 et 104
+102	0056L	L04	118:	vriendschap	MED	1:1 entre ancres 98 et 104
+103	0056L	L04	714v	der	MED	1:1 entre ancres 98 et 104
+104	0056L	L04	879=	Ministers	MED	
+105	0056L	L04	444=	van	HIGH	444= = van (3×)
+106	0056L	L04	893+	beide	MED	
+107	0056L	L04	647~	Mogentheden	HIGH	647~ = Mogentheden (2×)
+108	0056L	L04	736~	te	HIGH	736~ = te (3×)
+109	0056L	L04	402:	winnen	LOW	position estimée par alignement monotone (segment 108-118 non 1:1)
+110	0056L	L04	609~	?	LOW	partie probable de « overtuigd » (découpage inconnu)
+111	0056L	L04	446~	?	LOW	partie probable de « overtuigd » (découpage inconnu)
+112	0056L	L05	674:	zynde	LOW	position estimée par alignement monotone (segment 108-118 non 1:1)
+113	0056L	L05	973:	?	LOW	partie probable de « dat » (découpage inconnu)
+114	0056L	L05	611~	?	LOW	partie probable de « dat » (découpage inconnu)
+115	0056L	L05	429v	?	LOW	partie probable de « personeele » (découpage inconnu)
+116	0056L	L05	879	?	LOW	partie probable de « personeele » (découpage inconnu)
+117	0056L	L05	39=	?	LOW	partie probable de « genegenheid » (découpage inconnu)
+118	0056L	L05	604=	-heid	HIGH	604= = -heid (openhartig-heid, genegen-heid, inschiklyk-heid)
+119	0056L	L05	822=	een	HIGH	822= = een (4×)
+120	0056L	L05	725=	merke-	MED	merke-lyk-en (5~ = -lyk-, 973= = -en)
+121	0056L	L05	5~	-lyk-	HIGH	5~ = -lyk- (merke-lyk-en, inschik-lyk-heid, expresse-lyk, b-lyk-en, Gelukkig-lyk)
+122	0056L	L05	973=	-en	HIGH	973= = en (conjonction et finale -en)
+123	0056L	L05	291=	in-	HIGH	291= = in (in-vloed, in)
+124	0056L	L06	853v	-vloed	HIGH	853v = -vloed (in-vloed, 3×)
+125	0056L	L06	662~	op	LOW	1:1 entre ancres 124 et 131 (dépend d'un nul supposé)
+126	0056L	L06	562:	de	LOW	1:1 entre ancres 124 et 131 (dépend d'un nul supposé)
+127	0056L	L06	974:	<nul>	LOW	974: : 5 occurrences sans valeur cohérente ; nul probable
+128	0056L	L06	617:	zaaken	LOW	1:1 entre ancres 124 et 131 (dépend d'un nul supposé)
+129	0056L	L06	987:	heeft	LOW	1:1 entre ancres 124 et 131 (dépend d'un nul supposé)
+130	0056L	L06	749:	Ik	LOW	1:1 entre ancres 124 et 131 (dépend d'un nul supposé)
+131	0056L	L06	332=	heb	HIGH	332= = heb (3×)
+132	0056L	L06	567	dus	MED	
+133	0056L	L06	771	aan	HIGH	771 = aan (4×)
+134	0056L	L06	295=	de	HIGH	295= = de (mot et finale -de)
+135	0056L	L07	804=	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+136	0056L	L07	440=	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+137	0056L	L07	664=	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+138	0056L	L07	582:	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+139	0056L	L07	465:	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+140	0056L	L07	290"	?	LOW	6 groupes (pos 135-140) pour 10 mots « Ministers des Konings zo wel als aan den Burger Sieyes » : codes groupant plusieurs mots ?
+141	0056L	L07	815v	veel	HIGH	815v = veel (2×)
+142	0056L	L07	458+	agt-	MED	agt-ing
+143	0056L	L07	492=	-ing-	HIGH	492= 973= = -ing-en (agt-ing en, verzeker-ing-en, opoffer-ing-en)
+144	0056L	L07	973=	en	HIGH	973= = en (conjonction et finale -en)
+145	0056L	L07	357	?	LOW	partie de « deference » (découpage inconnu)
+146	0056L	L08	918	?	LOW	partie de « deference » (découpage inconnu)
+147	0056L	L08	668	?	LOW	partie de « deference » (découpage inconnu)
+148	0056L	L08	773	ge-	MED	773 = ge- ? (ge-toond ; aussi pos 329)
+149	0056L	L08	397v	-toond	MED	397v = toon (toon-en, ge-toond) 2×
+150	0056L	L08	887~	?	LOW	partie de « eviteerende » (découpage inconnu)
+151	0056L	L08	828	?	LOW	partie de « eviteerende » (découpage inconnu)
+152	0056L	L08	560	-de	HIGH	560 = de ; eviteeren-de
+153	0056L	L08	771	aan	HIGH	771 = aan (4×)
+154	0056L	L08	560	de	HIGH	560 = de (mot et finale -de)
+155	0056L	L08	864	eenen	LOW	position estimée par alignement monotone (segment 154-159 non 1:1)
+156	0056L	L08	709	?	LOW	partie probable de « onaangenaam » (découpage inconnu)
+157	0056L	L09	587+	?	LOW	partie probable de « onaangenaam » (découpage inconnu)
+158	0056L	L09	731+	te	LOW	position estimée par alignement monotone (segment 154-159 non 1:1)
+159	0056L	L09	631:	worden	HIGH	631: = worden (te worden, ge-worden)
+160	0056L	L09	243	door	HIGH	243 = door (2×)
+161	0056L	L09	400~	een	LOW	position estimée par alignement monotone (segment 160-180 non 1:1)
+162	0056L	L09	915:	?	LOW	partie probable de « onbezonnen » (découpage inconnu)
+163	0056L	L09	469:	?	LOW	partie probable de « onbezonnen » (découpage inconnu)
+164	0056L	L09	974:	<nul>	LOW	974: : 5 occurrences sans valeur cohérente ; nul probable
+165	0056L	L09	239:	<nul>	MED	239: : 4 occurrences sans valeur ; nul (rend 1:1 « vertrouwen te obtineeren » pos 182 et « te wenschen was » pos 497)
+166	0056L	L09	725v	en	LOW	position estimée par alignement monotone (segment 160-180 non 1:1)
+167	0056L	L09	14:	?	LOW	partie probable de « turbulent » (découpage inconnu)
+168	0056L	L10	103	?	LOW	partie probable de « turbulent » (découpage inconnu)
+169	0056L	L10	102	?	LOW	partie probable de « gedrag » (découpage inconnu)
+170	0056L	L10	916=	?	LOW	partie probable de « gedrag » (découpage inconnu)
+171	0056L	L10	293=	?	LOW	partie probable de « en » (découpage inconnu)
+172	0056L	L10	91=	?	LOW	partie probable de « en » (découpage inconnu)
+173	0056L	L10	996	?	LOW	partie probable de « zoekende » (découpage inconnu)
+174	0056L	L10	707	?	LOW	partie probable de « zoekende » (découpage inconnu)
+175	0056L	L10	219=	<nul>	LOW	219= : 5 occurrences sans valeur cohérente ; nul probable
+176	0056L	L10	512:	?	LOW	partie probable de « den » (découpage inconnu)
+177	0056L	L10	979:	?	LOW	partie probable de « den » (découpage inconnu)
+178	0056L	L10	385:	?	LOW	partie probable de « anderen » (découpage inconnu)
+179	0056L	L11	626+	?	LOW	partie probable de « anderen » (découpage inconnu)
+180	0056L	L11	673:	zyn	MED	673: = zyn/zyne (2×)
+181	0056L	L11	691v	vertrouwen	HIGH	691v = vertrouwen (2×)
+182	0056L	L11	239:	<nul>	MED	239: : 4 occurrences sans valeur ; nul (rend 1:1 « vertrouwen te obtineeren » pos 182 et « te wenschen was » pos 497)
+183	0056L	L11	567v	te	MED	1:1 entre ancres 181 et 186 ; CONTRADICTION : 567v aussi = myne (pos 298, LOW)
+184	0056L	L11	84~	obtineeren	MED	1:1 entre ancres 181 et 186
+185	0056L	L11	318	door	MED	1:1 entre ancres 181 et 186
+186	0056L	L11	815v	veel	HIGH	815v = veel (2×)
+187	0056L	L11	488v	in-	LOW	in-schik-lyk-heid (5~ = -lyk-, 604= = -heid)
+188	0056L	L11	167v	-schik-	LOW	idem
+189	0056L	L11	5~	-lyk-	HIGH	5~ = -lyk- (merke-lyk-en, inschik-lyk-heid, expresse-lyk, b-lyk-en, Gelukkig-lyk)
+190	0056L	L12	604=	-heid	HIGH	604= = -heid (openhartig-heid, genegen-heid, inschiklyk-heid)
+191	0056L	L12	814=	door	MED	CONTRADICTION : 814= aussi = Ik (pos 426, LOW), Tot (pos 622, LOW)
+192	0056L	L12	822=	een	HIGH	822= = een (4×)
+193	0056L	L12	432~	?	LOW	partie probable de « rondborstig » (découpage inconnu)
+194	0056L	L12	174~	?	LOW	partie probable de « rondborstig » (découpage inconnu)
+195	0056L	L12	904+	gedrag	LOW	position estimée par alignement monotone (segment 192-208 non 1:1)
+196	0056L	L12	101	en	LOW	position estimée par alignement monotone (segment 192-208 non 1:1)
+197	0056L	L12	209v	door	LOW	position estimée par alignement monotone (segment 192-208 non 1:1) ; CONTRADICTION : 209v aussi = zal (pos 435, LOW)
+198	0056L	L12	631=	eene	LOW	position estimée par alignement monotone (segment 192-208 non 1:1) ; CONTRADICTION : 631= aussi = daar (pos 652, LOW)
+199	0056L	L12	517=	<nul>	MED	517= : 5 occurrences sans valeur ; nul (rend 1:1 « getragt de vriendschap der » pos 99 et « gegeeven in » pos 562)
+200	0056L	L12	549	?	LOW	partie probable de « byzondere » (découpage inconnu)
+201	0056L	L13	25	?	LOW	partie probable de « byzondere » (découpage inconnu)
+202	0056L	L13	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+203	0056L	L13	243.?	?	LOW	partie probable de « attentie » (découpage inconnu)
+204	0056L	L13	839+	?	LOW	partie probable de « attentie » (découpage inconnu)
+205	0056L	L13	639+	van	LOW	position estimée par alignement monotone (segment 192-208 non 1:1)
+206	0056L	L13	808+	?	LOW	partie probable de « my » (découpage inconnu)
+207	0056L	L13	334	?	LOW	partie probable de « my » (découpage inconnu)
+208	0056L	L13	800+	in	HIGH	800+ = in (in, in-slaan, in-vloed)
+209	0056L	L13	147~	niets	HIGH	147~ = niets (2×)
+210	0056L	L13	736~	te	HIGH	736~ = te (3×)
+211	0056L	L13	18~	mengen	LOW	position estimée par alignement monotone (segment 210-215 non 1:1)
+212	0056L	L14	184=	zonder	LOW	position estimée par alignement monotone (segment 210-215 non 1:1) ; CONTRADICTION : 184= aussi = daar (pos 444, LOW)
+213	0056L	L14	513:	?	LOW	partie probable de « expresselyk » (découpage inconnu)
+214	0056L	L14	910	?	LOW	partie probable de « expresselyk » (découpage inconnu)
+215	0056L	L14	5~	-lyk-	HIGH	5~ = -lyk- (merke-lyk-en, inschik-lyk-heid, expresse-lyk, b-lyk-en, Gelukkig-lyk)
+216	0056L	L14	194	daarom	LOW	position estimée par alignement monotone (segment 215-222 non 1:1)
+217	0056L	L14	767:	?	LOW	partie probable de « verzogt » (découpage inconnu)
+218	0056L	L14	507:	?	LOW	partie probable de « verzogt » (découpage inconnu)
+219	0056L	L14	461:	?	LOW	partie probable de « te » (découpage inconnu)
+220	0056L	L14	395:	?	LOW	partie probable de « te » (découpage inconnu)
+221	0056L	L14	470:	?	LOW	partie probable de « te » (découpage inconnu)
+222	0056L	L14	631:	worden	MED	631: = worden ; mais pos 216-221 = 6 groupes pour « daarom verzogt te » (lâche)
+223	0058R	L01	215:	want	LOW	position estimée par alignement monotone (segment 222-231 non 1:1) ; CONTRADICTION : 215: aussi = hy (pos 359, LOW)
+224	0058R	L01	967+	?	LOW	partie probable de « behalven » (découpage inconnu)
+225	0058R	L01	583	?	LOW	partie probable de « behalven » (découpage inconnu)
+226	0058R	L01	846=	?	LOW	partie de « eigenliefde » (eigen-lief-de ?)
+227	0058R	L01	441=	?	LOW	partie de « eigenliefde » (eigen-lief-de ?)
+228	0058R	L01	295=	-de	MED	eigen-lief-de (295= = de / -de, 5×) ; « is » sans groupe propre ?
+229	0058R	L01	366=	mis-	LOW	mis-trouw-en (973= = -en) ; CONTRADICTION : 366= aussi = de (pos 663, LOW)
+230	0058R	L01	883=	-trouw-	LOW	idem
+231	0058R	L01	973=	-en	HIGH	973= = en (conjonction et finale -en)
+232	0058R	L01	822=	een	HIGH	822= = een (4×)
+233	0058R	L01	615=	hoofdtrek	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+234	0058R	L02	722v	van	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+235	0058R	L02	643v	zyn	LOW	position estimée par alignement monotone (segment 232-255 non 1:1) ; CONTRADICTION : 643v aussi = van (pos 55, MED)
+236	0058R	L02	237:	Caracter	LOW	position estimée par alignement monotone (segment 232-255 non 1:1) ; CONTRADICTION : 237: aussi = aan (pos 608, LOW)
+237	0058R	L02	842+	door	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+238	0058R	L02	551	dien	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+239	0058R	L02	996+	weg	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+240	0058R	L02	470	geloove	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+241	0058R	L02	301:	ik	LOW	position estimée par alignement monotone (segment 232-255 non 1:1) ; CONTRADICTION : 301: aussi = weg (pos 44, LOW)
+242	0058R	L02	254=	eenig	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+243	0058R	L02	556	?	LOW	partie probable de « vertrouwen » (découpage inconnu)
+244	0058R	L02	646	?	LOW	partie probable de « vertrouwen » (découpage inconnu)
+245	0058R	L03	767v	en	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+246	0058R	L03	239:	<nul>	MED	239: : 4 occurrences sans valeur ; nul (rend 1:1 « vertrouwen te obtineeren » pos 182 et « te wenschen was » pos 497)
+247	0058R	L03	974:	<nul>	LOW	974: : 5 occurrences sans valeur cohérente ; nul probable
+248	0058R	L03	118:	vriendschap	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+249	0058R	L03	939v	by	LOW	position estimée par alignement monotone (segment 232-255 non 1:1) ; CONTRADICTION : 939v aussi = te (pos 303, LOW)
+250	0058R	L03	230"	den	LOW	position estimée par alignement monotone (segment 232-255 non 1:1) ; CONTRADICTION : 230" aussi = Burger (pos 605, LOW)
+251	0058R	L03	894v	Burger	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+252	0058R	L03	938v?	Sieyes	LOW	position estimée par alignement monotone (segment 232-255 non 1:1)
+253	0058R	L03	591~	?	LOW	partie probable de « verworven » (découpage inconnu)
+254	0058R	L03	276~	?	LOW	partie probable de « verworven » (découpage inconnu)
+255	0058R	L03	736~	te	HIGH	736~ = te (3×)
+256	0058R	L04	63=	hebben	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+257	0058R	L04	347v	ten	LOW	position estimée par alignement monotone (segment 255-264 non 1:1) ; CONTRADICTION : 347v aussi = Ik (pos 34, MED), hier (pos 623, LOW)
+258	0058R	L04	238v	minsten	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+259	0058R	L04	103v	heb	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+260	0058R	L04	412v	ik	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+261	0058R	L04	804~	er	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+262	0058R	L04	486v?	de	LOW	position estimée par alignement monotone (segment 255-264 non 1:1)
+263	0058R	L04	628v	?	LOW	partie probable de « vleiendste » (découpage inconnu)
+264	0058R	L04	211v	-ste	HIGH	211v = -ste (21-ste, groot-ste, vleiend-ste)
+265	0058R	L04	264v	ver-	LOW	ver-zeker-ing-en (492= 973= = -ing-en)
+266	0058R	L04	645:	-zeker-	LOW	idem
+267	0058R	L05	492=	-ing-	HIGH	492= 973= = -ing-en (agt-ing en, verzeker-ing-en, opoffer-ing-en)
+268	0058R	L05	973=	-en	HIGH	973= = en (conjonction et finale -en)
+269	0058R	L05	444=	van	HIGH	444= = van (3×)
+270	0058R	L05	665=	be-	HIGH	665= = be- (be-komen, be-dekte)
+271	0058R	L05	661=	-komen	HIGH	661= = komen (be-komen, komen)
+272	0058R	L05	740=	by	MED	1:1 entre ancres 271 et 273
+273	0058R	L05	977=	zyn	HIGH	977= = zyn (3×)
+274	0058R	L05	841v	?	LOW	partie probable de « vertrek » (découpage inconnu)
+275	0058R	L05	907v	?	LOW	partie probable de « vertrek » (découpage inconnu)
+276	0058R	L05	681v	?	LOW	partie probable de « vertrek » (découpage inconnu)
+277	0058R	L06	70~	niet	HIGH	70~ = niet (4×)
+278	0058R	L06	730=	minder	MED	1:1 entre ancres 277 et 279
+279	0058R	L06	200=	gunstig	HIGH	200= = gunstig (2×)
+280	0058R	L06	556=	heeft	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+281	0058R	L06	667=	hy	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+282	0058R	L06	748=	zig	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+283	0058R	L06	656:	uitgedrukt	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+284	0058R	L06	862v	ten	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+285	0058R	L06	785v	aanzien	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+286	0058R	L06	400	van	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+287	0058R	L06	149=	de	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 149= aussi = aan (pos 603, MED)
+288	0058R	L07	312v	Bataafsche	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+289	0058R	L07	231"	Republiek	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+290	0058R	L07	33=	gelyk	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+291	0058R	L07	630	ik	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 630 aussi = die (pos 545, MED), in (pos 564, MED)
+292	0058R	L07	975=	de	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 975= aussi = my (pos 550, MED)
+293	0058R	L07	221=	Eer	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+294	0058R	L07	442	heb	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+295	0058R	L07	578:	gehad	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+296	0058R	L07	974:	<nul>	LOW	974: : 5 occurrences sans valeur cohérente ; nul probable
+297	0058R	L07	924v	in	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+298	0058R	L07	567v	myne	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 567v aussi = te (pos 183, MED), te (pos 408, LOW)
+299	0058R	L08	897+	depeche	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+300	0058R	L08	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+301	0058R	L08	67:	N	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+302	0058R	L08	941v	57	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 941v aussi = heb (pos 571, MED)
+303	0058R	L08	939v	te	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 939v aussi = by (pos 249, LOW)
+304	0058R	L08	12:	berigten	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+305	0058R	L08	956~	wanneer	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+306	0058R	L08	17v	hem	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+307	0058R	L08	295~	by	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+308	0058R	L08	30~	het	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+309	0058R	L08	819+	afscheid	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+310	0058R	L09	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+311	0058R	L09	521	neemen	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+312	0058R	L09	953+	de	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+313	0058R	L09	49	belangen	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+314	0058R	L09	29	derzelve	LOW	position estimée par alignement monotone (segment 279-320 non 1:1) ; CONTRADICTION : 29 aussi = alleen (pos 372, LOW)
+315	0058R	L09	245=	aanbeval	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+316	0058R	L09	845	En	LOW	position estimée par alignement monotone (segment 279-320 non 1:1)
+317	0058R	L09	219=	<nul>	LOW	219= : 5 occurrences sans valeur cohérente ; nul probable
+318	0058R	L09	538=	?	LOW	partie probable de « hieromtrent » (découpage inconnu)
+319	0058R	L09	186~	?	LOW	partie probable de « hieromtrent » (découpage inconnu)
+320	0058R	L09	961=	moet	HIGH	961= = moet (2×)
+321	0058R	L10	968=	ik	HIGH	968= = ik (2×)
+322	0058R	L10	498:	zeggen	MED	1:1 entre ancres 321 et 326
+323	0058R	L10	611:	heb	MED	1:1 entre ancres 321 et 326
+324	0058R	L10	912:	ik	MED	1:1 entre ancres 321 et 326
+325	0058R	L10	532=	hem	MED	1:1 entre ancres 321 et 326
+326	0058R	L10	696+	altoos	HIGH	696+ = altoos (3×)
+327	0058R	L10	527	in	LOW	position estimée par alignement monotone (segment 326-336 non 1:1)
+328	0058R	L10	267=	?	LOW	partie probable de « hetzelvde » (découpage inconnu)
+329	0058R	L10	773	?	LOW	partie probable de « hetzelvde » (découpage inconnu)
+330	0058R	L10	54~	?	LOW	partie probable de « gevoelen » (découpage inconnu)
+331	0058R	L10	174~	?	LOW	partie probable de « gevoelen » (découpage inconnu)
+332	0058R	L11	733~	?	LOW	partie probable de « gevonden » (découpage inconnu)
+333	0058R	L11	761~	?	LOW	partie probable de « gevonden » (découpage inconnu)
+334	0058R	L11	457~	?	LOW	partie probable de « Zyne » (découpage inconnu)
+335	0058R	L11	601:	?	LOW	partie probable de « Zyne » (découpage inconnu)
+336	0058R	L11	559v	in-	HIGH	559v = in (mot et préfixe, 5×)
+337	0058R	L11	571v	?	LOW	partie probable de « intrede » (découpage inconnu)
+338	0058R	L11	639v	?	LOW	partie probable de « intrede » (découpage inconnu)
+339	0058R	L11	559v	in	HIGH	559v = in (mot et préfixe, 5×)
+340	0058R	L11	12:	het	HIGH	12: = het (in het, 2×) ; 3e occurrence pos 304 non résolue
+341	0058R	L11	534	directoire	LOW	position estimée par alignement monotone (segment 340-347 non 1:1)
+342	0058R	L11	89~	zal	LOW	position estimée par alignement monotone (segment 340-347 non 1:1)
+343	0058R	L12	585~	waarschynlyk	LOW	position estimée par alignement monotone (segment 340-347 non 1:1)
+344	0058R	L12	212:	eene	LOW	position estimée par alignement monotone (segment 340-347 non 1:1)
+345	0058R	L12	91:	?	LOW	partie probable de « verandering » (découpage inconnu)
+346	0058R	L12	595v	?	LOW	partie probable de « verandering » (découpage inconnu)
+347	0058R	L12	559v	in	HIGH	559v = in (mot et préfixe, 5×)
+348	0058R	L12	12:	het	HIGH	12: = het (in het, 2×) ; 3e occurrence pos 304 non résolue
+349	0058R	L12	384v	tegenwoordig	HIGH	384v = tegenwoordig (2×)
+350	0058R	L12	499v	Systema	MED	1:1 entre ancres 349 et 352
+351	0058R	L12	112v	van	MED	1:1 entre ancres 349 et 352
+352	0058R	L12	73=	het	HIGH	73= = het (3×)
+353	0058R	L12	227=	Fransch	LOW	position estimée par alignement monotone (segment 352-363 non 1:1)
+354	0058R	L13	273=	?	LOW	partie probable de « Gouvernement » (découpage inconnu)
+355	0058R	L13	947=	?	LOW	partie probable de « Gouvernement » (découpage inconnu)
+356	0058R	L13	282~	?	LOW	partie probable de « veroorzaaken » (découpage inconnu)
+357	0058R	L13	270~	?	LOW	partie probable de « veroorzaaken » (découpage inconnu)
+358	0058R	L13	733~	want	LOW	position estimée par alignement monotone (segment 352-363 non 1:1)
+359	0058R	L13	215:	hy	LOW	position estimée par alignement monotone (segment 352-363 non 1:1) ; CONTRADICTION : 215: aussi = want (pos 223, LOW)
+360	0058R	L13	18:	?	LOW	partie probable de « verlangt » (découpage inconnu)
+361	0058R	L13	906v	?	LOW	partie probable de « verlangt » (découpage inconnu)
+362	0058R	L13	242:	?	LOW	partie probable de « verlangt » (découpage inconnu)
+363	0058R	L13	708v	den	HIGH	708v = den (3×)
+364	0058R	L13	262:	vreede	HIGH	708v 262: = den vreede / den Vrede (2×)
+365	0058R	L14	168~	om	LOW	position estimée par alignement monotone (segment 364-370 non 1:1)
+366	0058R	L14	652~	dat	LOW	position estimée par alignement monotone (segment 364-370 non 1:1) ; CONTRADICTION : 652~ aussi = tractaat (pos 457, LOW)
+367	0058R	L14	780v	hy	LOW	position estimée par alignement monotone (segment 364-370 non 1:1)
+368	0058R	L14	792v	?	LOW	partie probable de « voelt » (découpage inconnu)
+369	0058R	L14	242:	?	LOW	partie probable de « voelt » (découpage inconnu)
+370	0058R	L14	238:	dat	HIGH	238: = dat (3×)
+371	0058R	L14	451	deze	HIGH	451 = deze(r/n) (3×)
+372	0058R	L14	29	alleen	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om » ; CONTRADICTION : 29 aussi = derzelve (pos 314, LOW)
+373	0058R	L14	689=	de	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+374	0058R	L14	292=	?	LOW	partie probable de « Constitutie » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+375	0059L	L01	483	?	LOW	partie probable de « Constitutie » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+376	0059L	L01	166	kan	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+377	0059L	L01	392v	?	LOW	partie probable de « Consolideeren » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+378	0059L	L01	956+	?	LOW	partie probable de « Consolideeren » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+379	0059L	L01	158	?	LOW	partie probable de « Consolideeren » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+380	0059L	L01	501v	en	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+381	0059L	L01	668=	een	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+382	0059L	L01	817=	einde	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+383	0059L	L01	437	maaken	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+384	0059L	L01	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+385	0059L	L01	219=	<nul>	LOW	219= : 5 occurrences sans valeur cohérente ; nul probable
+386	0059L	L02	66=	aan	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+387	0059L	L02	728	zo	LOW	position estimée par alignement monotone (segment 371-406 non 1:1) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+388	0059L	L02	930=	?	LOW	partie probable de « meenige » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+389	0059L	L02	445=	?	LOW	partie probable de « meenige » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+390	0059L	L02	895=	?	LOW	partie probable de « vexatien » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+391	0059L	L02	12~	?	LOW	partie probable de « vexatien » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+392	0059L	L02	443=	?	LOW	partie probable de « vexatien » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+393	0059L	L02	517=	<nul>	MED	517= : 5 occurrences sans valeur ; nul (rend 1:1 « getragt de vriendschap der » pos 99 et « gegeeven in » pos 562)
+394	0059L	L02	188v	?	LOW	partie probable de « en » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+395	0059L	L02	944v	?	LOW	partie probable de « en » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+396	0059L	L02	638v	?	LOW	partie probable de « en » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+397	0059L	L02	467v	?	LOW	partie probable de « rampen » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+398	0059L	L03	481v	?	LOW	partie probable de « rampen » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+399	0059L	L03	818~	?	LOW	partie probable de « rampen » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+400	0059L	L03	180v	?	LOW	partie probable de « dan » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+401	0059L	L03	608~	?	LOW	partie probable de « dan » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+402	0059L	L03	609~	?	LOW	partie probable de « dan » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+403	0059L	L03	457~	?	LOW	partie probable de « om » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+404	0059L	L03	232:	?	LOW	partie probable de « om » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+405	0059L	L03	636v	?	LOW	partie probable de « om » (découpage inconnu) ; zone dense : 34 groupes (pos 372-405) pour 17 mots « alleen … dan om »
+406	0059L	L03	708v	den	HIGH	708v = den (3×)
+407	0059L	L03	262:	Vrede	HIGH	708v 262: = den vreede / den Vrede (2×)
+408	0059L	L04	567v	te	LOW	position estimée par alignement monotone (segment 407-414 non 1:1) ; CONTRADICTION : 567v aussi = myne (pos 298, LOW)
+409	0059L	L04	905v	?	LOW	partie probable de « verkrygen » (découpage inconnu)
+410	0059L	L04	117	?	LOW	partie probable de « verkrygen » (découpage inconnu)
+411	0059L	L04	484	<nul>	LOW	484 : 7 occurrences sans valeur cohérente ; nul probable
+412	0059L	L04	957+	behooren	LOW	position estimée par alignement monotone (segment 407-414 non 1:1)
+413	0059L	L04	389~	?	LOW	partie probable de « opofferingen » (découpage inconnu)
+414	0059L	L04	492=	-ing-	HIGH	492= 973= = -ing-en (agt-ing en, verzeker-ing-en, opoffer-ing-en)
+415	0059L	L04	973=	-en	HIGH	973= = en (conjonction et finale -en)
+416	0059L	L04	165=	gedaan	MED	1:1 entre ancres 415 et 417
+417	0059L	L04	222=	te	HIGH	222= = te (4×)
+418	0059L	L04	631:	worden	HIGH	631: = worden (te worden, ge-worden)
+419	0059L	L05	857=	maar	MED	1:1 entre ancres 418 et 422
+420	0059L	L05	620:	van	MED	1:1 entre ancres 418 et 422
+421	0059L	L05	153:	welken	MED	1:1 entre ancres 418 et 422
+422	0059L	L05	656=	kant	HIGH	656= = kant (2×)
+423	0059L	L05	737~	zullen	MED	1:1 entre ancres 422 et 425
+424	0059L	L05	971=	zy	MED	1:1 entre ancres 422 et 425
+425	0059L	L05	661=	komen	HIGH	661= = komen (be-komen, komen)
+426	0059L	L05	814=	Ik	LOW	position estimée par alignement monotone (segment 425-430 non 1:1) ; CONTRADICTION : 814= aussi = door (pos 191, MED), Tot (pos 622, LOW)
+427	0059L	L05	845	?	LOW	partie probable de « geloove » (découpage inconnu)
+428	0059L	L05	34=	?	LOW	partie probable de « geloove » (découpage inconnu)
+429	0059L	L05	343~	ook	LOW	position estimée par alignement monotone (segment 425-430 non 1:1)
+430	0059L	L06	70~	niet	HIGH	70~ = niet (4×)
+431	0059L	L06	732~	dat	HIGH	732~ = dat (4×)
+432	0059L	L06	888:	Pruissen	LOW	position estimée par alignement monotone (segment 431-439 non 1:1) ; CONTRADICTION : 888: aussi = is (pos 485, LOW)
+433	0059L	L06	851	voor	LOW	position estimée par alignement monotone (segment 431-439 non 1:1)
+434	0059L	L06	720	eerst	LOW	position estimée par alignement monotone (segment 431-439 non 1:1)
+435	0059L	L06	209v	zal	LOW	position estimée par alignement monotone (segment 431-439 non 1:1) ; CONTRADICTION : 209v aussi = door (pos 197, LOW)
+436	0059L	L06	76=	?	LOW	partie probable de « contribueeren » (découpage inconnu)
+437	0059L	L06	170	?	LOW	partie probable de « contribueeren » (découpage inconnu)
+438	0059L	L06	873+	den	LOW	position estimée par alignement monotone (segment 431-439 non 1:1)
+439	0059L	L06	194~	oorlog	HIGH	194~ = oorlog (3×)
+440	0059L	L06	411	te	HIGH	411 = te (te doen, te kennen) ; 3e occurrence pos 555 incohérente
+441	0059L	L06	465	doen	HIGH	465 = doen (2×)
+442	0059L	L07	173	?	LOW	partie probable de « beëindigen » (découpage inconnu)
+443	0059L	L07	728	-einde-	HIGH	728 = einde (einde, be-einde-gen)
+444	0059L	L07	184=	daar	LOW	position estimée par alignement monotone (segment 443-465 non 1:1) ; CONTRADICTION : 184= aussi = zonder (pos 212, LOW)
+445	0059L	L07	145=	de	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+446	0059L	L07	288"	Graaf	LOW	288" : ici « de Graaf van Haugwiz » ; à pos 549 le 1:1 donne Haugwiz → contradiction, valeur non sûre ; CONTRADICTION : 288" aussi = Haugwiz (pos 549, LOW)
+447	0059L	L07	946~	van	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+448	0059L	L07	185v	Haugwiz	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+449	0059L	L07	722~	zedert	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+450	0059L	L07	103	het	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+451	0059L	L07	32	publiceeren	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+452	0059L	L07	333	der	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+453	0059L	L08	249	geheime	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+454	0059L	L08	478	articulen	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+455	0059L	L08	879+	van	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+456	0059L	L08	273~	het	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+457	0059L	L08	652~	tractaat	LOW	position estimée par alignement monotone (segment 443-465 non 1:1) ; CONTRADICTION : 652~ aussi = dat (pos 366, LOW)
+458	0059L	L08	935=	van	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+459	0059L	L08	786+	Campo	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+460	0059L	L08	500+	Formio	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+461	0059L	L08	358"	van	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+462	0059L	L08	130~	?	LOW	partie probable de « opinie » (découpage inconnu)
+463	0059L	L09	437~	?	LOW	partie probable de « opinie » (découpage inconnu)
+464	0059L	L09	128~	is	LOW	position estimée par alignement monotone (segment 443-465 non 1:1)
+465	0059L	L09	732~	dat	HIGH	732~ = dat (4×)
+466	0059L	L09	582~	het	HIGH	582~ = het (2×)
+467	0059L	L09	254:	voortzetten	MED	1:1 entre ancres 466 et 469
+468	0059L	L09	784v	des	MED	1:1 entre ancres 466 et 469
+469	0059L	L09	194~	oorlog-	HIGH	194~ = oorlog ; oorlog-s (le -s n'a pas de groupe propre)
+470	0059L	L09	466:	die	MED	1:1 entre ancres 469 et 472
+471	0059L	L09	979:	de	MED	1:1 entre ancres 469 et 472
+472	0059L	L09	194~	oorlog	HIGH	194~ = oorlog (3×)
+473	0059L	L10	931v	?	LOW	partie probable de « voerende » (découpage inconnu)
+474	0059L	L10	639v	?	LOW	partie probable de « voerende » (découpage inconnu)
+475	0059L	L10	647~	Mogentheden	HIGH	647~ = Mogentheden (2×)
+476	0059L	L10	696+	altoos	HIGH	696+ = altoos (3×)
+477	0059L	L10	14~	meer	HIGH	14~ = meer (2×)
+478	0059L	L10	961=	moet	HIGH	961= = moet (2×)
+479	0059L	L10	967:	?	LOW	partie probable de « verzwakken » (découpage inconnu)
+480	0059L	L10	447:	?	LOW	partie probable de « verzwakken » (découpage inconnu)
+481	0059L	L10	659=	?	LOW	partie probable de « avantageus » (découpage inconnu)
+482	0059L	L10	491+	?	LOW	partie probable de « avantageus » (découpage inconnu)
+483	0059L	L11	201:	voor	LOW	position estimée par alignement monotone (segment 478-491 non 1:1)
+484	0059L	L11	788v	Pruissen	LOW	position estimée par alignement monotone (segment 478-491 non 1:1)
+485	0059L	L11	888:	is	LOW	position estimée par alignement monotone (segment 478-491 non 1:1) ; CONTRADICTION : 888: aussi = Pruissen (pos 432, LOW)
+486	0059L	L11	317:	?	LOW	partie probable de « Gemelde » (découpage inconnu)
+487	0059L	L11	918:	?	LOW	partie probable de « Gemelde » (découpage inconnu)
+488	0059L	L11	770:	Heer	LOW	position estimée par alignement monotone (segment 478-491 non 1:1)
+489	0059L	L11	303=	?	LOW	partie probable de « Geeft » (découpage inconnu)
+490	0059L	L11	167=	?	LOW	partie probable de « Geeft » (découpage inconnu)
+491	0059L	L11	222=	te	HIGH	222= = te (4×)
+492	0059L	L11	510=	kennen	HIGH	510= = kennen (te kennen, 2×)
+493	0059L	L11	218=	dat	MED	1:1 entre ancres 492 et 495
+494	0059L	L12	75=	het	MED	1:1 entre ancres 492 et 495
+495	0059L	L12	222=	te	HIGH	222= = te (4×)
+496	0059L	L12	7:	wenschen	MED	1:1 entre ancres 495 et 498
+497	0059L	L12	239:	<nul>	MED	239: : 4 occurrences sans valeur ; nul (rend 1:1 « vertrouwen te obtineeren » pos 182 et « te wenschen was » pos 497)
+498	0059L	L12	217:	was	HIGH	217: 238: = was dat (2×)
+499	0059L	L12	238:	dat	HIGH	238: = dat (3×)
+500	0059L	L12	820:	Frankryk	LOW	dat (498) Frankryk in zyne ; mais 820: = « een » en 1:1 à pos 639 → contradiction ; CONTRADICTION : 820: aussi = een (pos 639, LOW)
+501	0059L	L12	981:	in	MED	1:1 entre ancres 500 et 502
+502	0059L	L12	673:	zyne	MED	673: = zyn/zyne (2×)
+503	0059L	L12	670~	oude	LOW	position estimée par alignement monotone (segment 502-507 non 1:1)
+504	0059L	L12	44~	?	LOW	partie probable de « limites » (découpage inconnu)
+505	0059L	L13	773=	?	LOW	partie probable de « limites » (découpage inconnu)
+506	0059L	L13	365=	?	LOW	partie probable de « limites » (découpage inconnu)
+507	0059L	L13	70~	niet	HIGH	70~ = niet (4×)
+508	0059L	L13	446=	die	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+509	0059L	L13	450=	van	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+510	0059L	L13	116v	den	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+511	0059L	L13	255v	Rhyn	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+512	0059L	L13	338v	?	LOW	partie probable de « teruggedreven » (découpage inconnu)
+513	0059L	L13	156v	?	LOW	partie probable de « teruggedreven » (découpage inconnu)
+514	0059L	L13	958~	?	LOW	partie probable de « teruggedreven » (découpage inconnu)
+515	0059L	L14	550	werde	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+516	0059L	L14	958+	en	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+517	0059L	L14	630:	dat	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+518	0059L	L14	974:	<nul>	LOW	974: : 5 occurrences sans valeur cohérente ; nul probable
+519	0059L	L14	910:	het	LOW	position estimée par alignement monotone (segment 507-520 non 1:1)
+520	0059L	L14	426:	zelve	HIGH	426: = zelve (het zelve, 2×)
+521	0059L	L14	135v	?	LOW	partie probable de « renuncieere » (découpage inconnu)
+522	0059L	L14	792	?	LOW	partie probable de « renuncieere » (découpage inconnu)
+523	0059L	L14	771	aan	HIGH	771 = aan (4×)
+524	0059L	L14	447	deszelfs	MED	1:1 entre ancres 523 et 525
+525	0059R	L01	800+	in-	HIGH	800+ = in (in, in-slaan, in-vloed)
+526	0059R	L01	853v	-vloed	HIGH	853v = -vloed (in-vloed, 3×)
+527	0059R	L01	183v	by	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+528	0059R	L01	332~	ons	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+529	0059R	L01	586~	op	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+530	0059R	L01	634:	dat	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+531	0059R	L01	246:	wy	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+532	0059R	L01	713v	?	LOW	partie probable de « volkomen » (découpage inconnu)
+533	0059R	L01	332~	?	LOW	partie probable de « volkomen » (découpage inconnu)
+534	0059R	L01	575:	aan	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+535	0059R	L01	671~	ons	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+536	0059R	L02	985=	zelven	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+537	0059R	L02	595=	?	LOW	partie probable de « overgelaaten » (découpage inconnu)
+538	0059R	L02	770=	?	LOW	partie probable de « overgelaaten » (découpage inconnu)
+539	0059R	L02	498=	?	LOW	partie probable de « overgelaaten » (découpage inconnu)
+540	0059R	L02	346=	bleeven	LOW	position estimée par alignement monotone (segment 526-541 non 1:1)
+541	0059R	L02	516=	Dit	HIGH	516= = dit (2×)
+542	0059R	L02	977=	zyn	HIGH	977= = zyn (3×)
+543	0059R	L02	295=	de	HIGH	295= = de (mot et finale -de)
+544	0059R	L02	195=	gezinningen	MED	1:1 entre ancres 543 et 552
+545	0059R	L02	630	die	LOW	1:1 entre ancres 543 et 552 ; CONTRADICTION : 630 aussi = ik (pos 291, LOW), in (pos 564, MED)
+546	0059R	L03	557	de	MED	1:1 entre ancres 543 et 552
+547	0059R	L03	148=	Graaf	MED	1:1 entre ancres 543 et 552
+548	0059R	L03	706	van	MED	1:1 entre ancres 543 et 552 ; CONTRADICTION : 706 aussi = die (pos 667, LOW)
+549	0059R	L03	288"	Haugwiz	LOW	1:1 entre ancres 543 et 552 ; mais 288" = Graaf à pos 446 → contradiction ; CONTRADICTION : 288" aussi = Graaf (pos 446, LOW)
+550	0059R	L03	975=	my	MED	1:1 entre ancres 543 et 552 ; CONTRADICTION : 975= aussi = de (pos 292, LOW)
+551	0059R	L03	744=	op	MED	1:1 entre ancres 543 et 552
+552	0059R	L03	822=	een	HIGH	822= = een (4×)
+553	0059R	L03	665=	be-	HIGH	665= = be- (be-komen, be-dekte)
+554	0059R	L03	363	?	LOW	partie probable de « bedekte » (découpage inconnu)
+555	0059R	L03	411	?	LOW	partie probable de « bedekte » (découpage inconnu)
+556	0059R	L04	426+	aart	LOW	position estimée par alignement monotone (segment 553-560 non 1:1)
+557	0059R	L04	631+	?	LOW	partie probable de « heeft » (découpage inconnu)
+558	0059R	L04	725+	?	LOW	partie probable de « heeft » (découpage inconnu)
+559	0059R	L04	181	?	LOW	partie probable de « heeft » (découpage inconnu)
+560	0059R	L04	411	te	HIGH	411 = te (te doen, te kennen) ; 3e occurrence pos 555 incohérente
+561	0059R	L04	510=	kennen	HIGH	510= = kennen (te kennen, 2×)
+562	0059R	L04	517=	<nul>	MED	517= : 5 occurrences sans valeur ; nul (rend 1:1 « getragt de vriendschap der » pos 99 et « gegeeven in » pos 562)
+563	0059R	L04	99=	gegeeven	MED	1:1 entre ancres 561 et 565
+564	0059R	L04	630	in	LOW	1:1 entre ancres 561 et 565 ; CONTRADICTION : 630 aussi = ik (pos 291, LOW), die (pos 545, LOW)
+565	0059R	L04	73=	het	HIGH	73= = het (3×)
+566	0059R	L04	983=	laatste	HIGH	983= = laatste(n) (2×)
+567	0059R	L05	958~	Gesprek	MED	1:1 entre ancres 566 et 577 ; CONTRADICTION : 958~ aussi = geschreven (pos 625, LOW)
+568	0059R	L05	208v	zo	MED	1:1 entre ancres 566 et 577
+569	0059R	L05	162:	met	MED	1:1 entre ancres 566 et 577
+570	0059R	L05	13:	hem	MED	1:1 entre ancres 566 et 577
+571	0059R	L05	941v	heb	MED	1:1 entre ancres 566 et 577 ; CONTRADICTION : 941v aussi = 57 (pos 302, LOW)
+572	0059R	L05	865v	gehad	MED	1:1 entre ancres 566 et 577
+573	0059R	L05	100=	het	MED	1:1 entre ancres 566 et 577
+574	0059R	L05	459=	geen	MED	1:1 entre ancres 566 et 577
+575	0059R	L05	975	my	MED	1:1 entre ancres 566 et 577
+576	0059R	L05	62~	naderhand	MED	1:1 entre ancres 566 et 577
+577	0059R	L05	243	door	HIGH	243 = door (2×)
+578	0059R	L06	808+	een	LOW	position estimée par alignement monotone (segment 577-592 non 1:1)
+579	0059R	L06	488	van	LOW	position estimée par alignement monotone (segment 577-592 non 1:1)
+580	0059R	L06	31	zyne	LOW	position estimée par alignement monotone (segment 577-592 non 1:1)
+581	0059R	L06	327	?	LOW	partie probable de « geheime » (découpage inconnu)
+582	0059R	L06	12~	?	LOW	partie probable de « geheime » (découpage inconnu)
+583	0059R	L06	533+	?	LOW	partie probable de « agenten » (découpage inconnu)
+584	0059R	L06	813	?	LOW	partie probable de « agenten » (découpage inconnu)
+585	0059R	L06	219=	<nul>	LOW	219= : 5 occurrences sans valeur cohérente ; nul probable
+586	0059R	L06	636	is	LOW	position estimée par alignement monotone (segment 577-592 non 1:1)
+587	0059R	L06	773=?	?	LOW	partie probable de « gerepeteerd » (découpage inconnu)
+588	0059R	L06	3=	?	LOW	partie probable de « gerepeteerd » (découpage inconnu)
+589	0059R	L07	456~	?	LOW	partie probable de « gerepeteerd » (découpage inconnu)
+590	0059R	L07	730~	?	LOW	partie probable de « geworden » (découpage inconnu)
+591	0059R	L07	581~	?	LOW	partie probable de « geworden » (découpage inconnu)
+592	0059R	L07	631:	-worden	MED	ge-worden (631: = worden, 3×)
+593	0059R	L07	844:	?	LOW	partie probable de « Ik » (découpage inconnu)
+594	0059R	L07	699:	?	LOW	partie probable de « Ik » (découpage inconnu)
+595	0059R	L07	332=	heb	HIGH	332= = heb (3×)
+596	0059R	L07	612=	hier	MED	
+597	0059R	L07	444=	van	HIGH	444= = van (3×)
+598	0059R	L07	147~	niets	HIGH	147~ = niets (2×)
+599	0059R	L08	465	doen	HIGH	465 = doen (2×)
+600	0059R	L08	595=	b-	LOW	b-lyk-en (5~ = -lyk-, 973= = -en) ; 595= aussi pos 537 (bleeven/overgelaaten ?)
+601	0059R	L08	5~	-lyk-	HIGH	5~ = -lyk- (merke-lyk-en, inschik-lyk-heid, expresse-lyk, b-lyk-en, Gelukkig-lyk)
+602	0059R	L08	973=	-en	HIGH	973= = en (conjonction et finale -en)
+603	0059R	L08	149=	aan	MED	blyk-en aan ; 149= = aan ? (aussi pos 287 « aanzien » ?) ; CONTRADICTION : 149= aussi = de (pos 287, LOW)
+604	0059R	L08	271~	den	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée
+605	0059R	L08	230"?	Burger	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée ; CONTRADICTION : 230" aussi = den (pos 250, LOW)
+606	0059R	L08	375~	Sieyes	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée ; CONTRADICTION : 375~ aussi = nog (pos 631, LOW)
+607	0059R	L08	950~	noch	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée
+608	0059R	L08	237:	aan	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée ; CONTRADICTION : 237: aussi = Caracter (pos 236, LOW)
+609	0059R	L09	446v	zynen	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée
+610	0059R	L09	682	hoe	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée
+611	0059R	L09	613=	zeer	LOW	8 groupes (pos 604-611) pour 9 mots « den Burger Sieyes noch aan zynen Successeur hoe zeer » : une fusion, position estimée
+612	0059R	L09	969=	met	HIGH	969= = met (2×)
+613	0059R	L09	451	dezen	HIGH	451 = deze(r/n) (3×)
+614	0059R	L09	983=	laatsten	HIGH	983= = laatste(n) (2×)
+615	0059R	L09	291=	in	HIGH	291= = in (in-vloed, in)
+616	0059R	L09	560	de	HIGH	560 = de (mot et finale -de)
+617	0059R	L09	123	beste	LOW	position estimée par alignement monotone (segment 616-632 non 1:1)
+618	0059R	L10	497=	?	LOW	partie probable de « intelligentie » (découpage inconnu)
+619	0059R	L10	689=	?	LOW	partie probable de « intelligentie » (découpage inconnu)
+620	0059R	L10	520=	?	LOW	partie probable de « intelligentie » (découpage inconnu)
+621	0059R	L10	498=	leeve	LOW	position estimée par alignement monotone (segment 616-632 non 1:1)
+622	0059R	L10	814=	Tot	LOW	position estimée par alignement monotone (segment 616-632 non 1:1) ; CONTRADICTION : 814= aussi = door (pos 191, MED), Ik (pos 426, LOW)
+623	0059R	L10	347v	hier	LOW	position estimée par alignement monotone (segment 616-632 non 1:1) ; CONTRADICTION : 347v aussi = Ik (pos 34, MED), ten (pos 257, LOW)
+624	0059R	L10	475v	toe	LOW	position estimée par alignement monotone (segment 616-632 non 1:1)
+625	0059R	L10	958~	geschreven	LOW	position estimée par alignement monotone (segment 616-632 non 1:1) ; CONTRADICTION : 958~ aussi = Gesprek (pos 567, MED)
+626	0059R	L10	168v	?	LOW	partie probable de « hebbende » (découpage inconnu)
+627	0059R	L10	258v	?	LOW	partie probable de « hebbende » (découpage inconnu)
+628	0059R	L11	210=	?	LOW	partie probable de « verneeme » (découpage inconnu)
+629	0059R	L11	835v?	?	LOW	partie probable de « verneeme » (découpage inconnu)
+630	0059R	L11	234:	ik	LOW	position estimée par alignement monotone (segment 616-632 non 1:1)
+631	0059R	L11	375~	nog	LOW	position estimée par alignement monotone (segment 616-632 non 1:1) ; CONTRADICTION : 375~ aussi = Sieyes (pos 606, LOW)
+632	0059R	L11	732~	dat	HIGH	732~ = dat (4×)
+633	0059R	L11	107"	de	MED	1:1 entre ancres 632 et 645
+634	0059R	L11	191:	Heer	MED	1:1 entre ancres 632 et 645
+635	0059R	L11	436~	van	MED	1:1 entre ancres 632 et 645
+636	0059R	L11	575~	Schulemburg	MED	1:1 entre ancres 632 et 645
+637	0059R	L11	591v	vry	MED	1:1 entre ancres 632 et 645
+638	0059R	L12	457v	opentlyk	MED	1:1 entre ancres 632 et 645
+639	0059R	L12	820:	een	LOW	1:1 entre dat (632) et het (645) ; mais 820: = Frankryk à pos 500 → contradiction ; CONTRADICTION : 820: aussi = Frankryk (pos 500, LOW)
+640	0059R	L12	478~	veldtogt	MED	1:1 entre ancres 632 et 645
+641	0059R	L12	423~	tegen	MED	1:1 entre ancres 632 et 645
+642	0059R	L12	198~	Frankryk	MED	1:1 entre ancres 632 et 645
+643	0059R	L12	730~	predikt	MED	1:1 entre ancres 632 et 645
+644	0059R	L12	793~?	en	MED	1:1 entre ancres 632 et 645
+645	0059R	L12	582~	het	HIGH	582~ = het (2×)
+646	0059R	L12	384v	tegenwoordig	HIGH	384v = tegenwoordig (2×)
+647	0059R	L12	241v	?	LOW	partie probable de « tydstip » (découpage inconnu)
+648	0059R	L13	216v	?	LOW	partie probable de « tydstip » (découpage inconnu)
+649	0059R	L13	691+	als	HIGH	691+ = als (2×)
+650	0059R	L13	255~	ongemeen	MED	1:1 entre ancres 649 et 651
+651	0059R	L13	200=	gunstig	HIGH	200= = gunstig (2×)
+652	0059R	L13	631=	daar	LOW	position estimée par alignement monotone (segment 651-662 non 1:1) ; CONTRADICTION : 631= aussi = eene (pos 198, LOW)
+653	0059R	L13	192	toe	LOW	position estimée par alignement monotone (segment 651-662 non 1:1)
+654	0059R	L13	470v	?	LOW	partie probable de « voorstelt » (découpage inconnu)
+655	0059R	L13	949v	?	LOW	partie probable de « voorstelt » (découpage inconnu)
+656	0059R	L13	212v	?	LOW	partie probable de « voorstelt » (découpage inconnu)
+657	0059R	L13	347v	?	LOW	partie de « voorstelt » ? ; bigramme 347v 936~ = pos 34-35 (« Ik zal ») → incohérent
+658	0059R	L14	936~	?	LOW	idem
+659	0059R	L14	517=	<nul>	MED	517= : 5 occurrences sans valeur ; nul (rend 1:1 « getragt de vriendschap der » pos 99 et « gegeeven in » pos 562)
+660	0059R	L14	853=	?	LOW	partie de « Gelukkig- » (Gelukkig-lyk)
+661	0059R	L14	631=	?	LOW	partie de « Gelukkig- » (Gelukkig-lyk) ; 631= ailleurs sans valeur cohérente (nul ?)
+662	0059R	L14	5~	-lyk-	HIGH	5~ = -lyk- (merke-lyk-en, inschik-lyk-heid, expresse-lyk, b-lyk-en, Gelukkig-lyk)
+663	0059R	L14	366=	de	LOW	position estimée par alignement monotone (segment 662-665 non 1:1) ; CONTRADICTION : 366= aussi = mis- (pos 229, LOW)
+664	0059R	L14	848:	Koning	LOW	position estimée par alignement monotone (segment 662-665 non 1:1)
+665	0059R	L14	973=	en	MED	
+666	0059R	L14	953	geenen	LOW	position estimée par alignement monotone (segment 665-670 non 1:1)
+667	0059R	L14	706	die	LOW	position estimée par alignement monotone (segment 665-670 non 1:1) ; CONTRADICTION : 706 aussi = van (pos 548, MED)
+668	0060L	L01	775	op	LOW	position estimée par alignement monotone (segment 665-670 non 1:1) ; CONTRADICTION : 775 aussi = men (pos 683, LOW)
+669	0060L	L01	67=	hem	LOW	position estimée par alignement monotone (segment 665-670 non 1:1)
+670	0060L	L01	559v	in-	HIGH	559v = in (mot et préfixe, 5×)
+671	0060L	L01	853v	-vloed	HIGH	853v = -vloed (in-vloed, 3×)
+672	0060L	L01	137=	hebben	HIGH	137= = hebben (2×)
+673	0060L	L01	70~	niet	HIGH	70~ = niet (4×)
+674	0060L	L01	638	van	MED	1:1 entre ancres 673 et 675
+675	0060L	L01	516=	dit	HIGH	516= = dit (2×)
+676	0060L	L01	267=	?	LOW	partie probable de « gevoelen » (découpage inconnu)
+677	0060L	L01	171=	?	LOW	partie probable de « gevoelen » (découpage inconnu)
+678	0060L	L01	26=	?	LOW	partie probable de « gevoelen » (découpage inconnu)
+679	0060L	L02	876v	?	LOW	partie probable de « Intusschen » (découpage inconnu)
+680	0060L	L02	378	?	LOW	partie probable de « Intusschen » (découpage inconnu)
+681	0060L	L02	149=	?	LOW	partie probable de « Intusschen » (découpage inconnu)
+682	0060L	L02	68=	dient	LOW	position estimée par alignement monotone (segment 675-688 non 1:1)
+683	0060L	L02	775?	men	LOW	position estimée par alignement monotone (segment 675-688 non 1:1) ; CONTRADICTION : 775 aussi = op (pos 668, LOW)
+684	0060L	L02	217=	op	LOW	position estimée par alignement monotone (segment 675-688 non 1:1)
+685	0060L	L02	523=	zyne	LOW	position estimée par alignement monotone (segment 675-688 non 1:1)
+686	0060L	L02	593=	?	LOW	partie probable de « hoede » (découpage inconnu)
+687	0060L	L02	741=	?	LOW	partie probable de « hoede » (découpage inconnu)
+688	0060L	L02	295=	-de	HIGH	295= = de (mot et finale -de) ; hoe-de
+689	0060L	L03	368=	te	MED	368= = te (2×)
+690	0060L	L03	977=	zyn	HIGH	977= = zyn (3×)
+691	0060L	L03	973=	en	HIGH	973= = en (conjonction et finale -en)
+692	0060L	L03	14~	meer	HIGH	14~ = meer (2×)
+693	0060L	L03	691+	als	HIGH	691+ = als (2×)
+694	0060L	L03	268~	een	LOW	position estimée par alignement monotone (segment 693-699 non 1:1)
+695	0060L	L03	984v	waakend	LOW	position estimée par alignement monotone (segment 693-699 non 1:1)
+696	0060L	L03	711v	oog	LOW	position estimée par alignement monotone (segment 693-699 non 1:1)
+697	0060L	L03	789v	op	LOW	position estimée par alignement monotone (segment 693-699 non 1:1)
+698	0060L	L03	767=	alles	LOW	position estimée par alignement monotone (segment 693-699 non 1:1)
+699	0060L	L04	368=	te	MED	368= = te (pos 689 « hoede te zyn ») ; 2×
+700	0060L	L04	622=	houden	LOW	après te ; les 7 groupes suivants n'ont pas de correspondant
+701	0060L	L04	222	?	LOW	partie probable de « houden » (découpage inconnu)
+702	0060L	L04	347"	?	LOW	partie probable de « houden » (découpage inconnu)
+703	0060L	L04	91~	?	LOW	partie probable de « houden » (découpage inconnu)
+704	0060L	L04	254v?	?	LOW	partie probable de « houden » (découpage inconnu)
+705	0060L	L04	614	?	LOW	sans correspondant dans la copie en clair : 7 groupes après « te houden » (fin du chiffre, avant « Heil en respect » en clair) ; nuls de remplissage ou passage absent de la copie
+706	0060L	L04	322~	?	LOW	sans correspondant dans la copie en clair : 7 groupes après « te houden » (fin du chiffre, avant « Heil en respect » en clair) ; nuls de remplissage ou passage absent de la copie
+707	0060L	L04	9v	?	LOW	sans correspondant dans la copie en clair : 7 groupes après « te houden » (fin du chiffre, avant « Heil en respect » en clair) ; nuls de remplissage ou passage absent de la copie

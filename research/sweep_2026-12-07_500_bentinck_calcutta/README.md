@@ -1,0 +1,7 @@
+# Lord William Bentinck's Calcutta letter, 11 June 1829
+
+The finding aid for [Pw H 273/1-3](https://mss-cat.nottingham.ac.uk/calmview/Record.aspx?id=PwH%2F273&src=CalmView.Catalog) describes numerical code at the opening of this four-folio letter to the 4th Duke of Portland. The code's extent, characters and subject still need to be checked in the original.
+
+Both Philips volumes were searched in full OCR for the exact date, the distinctive phrase in the finding aid and references to Portland. In volume I the June 1829 sequence passes directly from the 10 June draft to Auber (no. 111) to the incoming letter of 15 June from Ellenborough (no. 112). The preface says this is a selection from the sender's papers. The 11 June letter did not surface in either volume. Both OCR texts were processed in memory. [Philips volume I](https://archive.org/details/dli.bengal.10689.1502) [Philips volume II](https://archive.org/details/dli.bengal.10689.1508)
+
+Other Nottingham results held for stronger evidence include an isolated value 619 in the 20 July 1697 Henry Guy letter, and a 1744 list mentioning papers taken from Colonel Cecil. The list separately mentions a cipher piece, a key and some deciphered words. It does not establish that the surviving inventory contains the cipher text or where to find the seized piece. [Pw A 516](https://mss-cat.nottingham.ac.uk/CalmView/Record.aspx?id=PwA%2F516&src=CalmView.Catalog) [Ne C 1777](https://mss-cat.nottingham.ac.uk/CALMVIEW/Record.aspx?id=NeC36-2225%2F1777&src=CalmView.Catalog)

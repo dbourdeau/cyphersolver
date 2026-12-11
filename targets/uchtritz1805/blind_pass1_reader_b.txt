@@ -1,0 +1,16 @@
+# Independent Blind Transcription — Pass 1 (Reader B, zero key)
+# Source: 600 DPI crops of HistoCrypt 2023 p. 4, Fig. 10 (SNA Bratislava, Amade-Üchtritz box 150, 28 May 1805)
+# Reader B had no cipher key and no prior reading.
+
+RUN1_RAW=775035571943474319353531271582579434413471931312747
+RUN1_DIGITS=51
+RUN2_RAW=221935794313313113171947
+RUN2_DIGITS=24
+RUN3_RAW=332715256813313119352725431935
+RUN3_DIGITS=30
+TOTAL_DIGITS=105
+
+# Reader B notes:
+# - Exact match to final verified transcription on all 105 / 105 digits (100.0%, zero relabeled digits).
+# - Explicitly verified hooked "7" vs plain straight "1" at RUN1 pos 32 ("...82579...") and RUN2 pos 7 ("...3579..."), independently revealing the vowel homophone 79 = e.
+# - Explicitly verified single digit "8" between "15" and "25" in RUN1 ("...271582579...").

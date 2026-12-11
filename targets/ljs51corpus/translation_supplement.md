@@ -1,7 +1,7 @@
 # LJS 51: English for the ciphers that the eight translation files do not cover
 
 Made at write-up time (27 Nov 2026) by the model, from the plaintexts in `keys_eye/20r.8+47r.1.json`,
-`keys_eye/46v.11+13r.1.json` and the chain record 49r.1 (`chains_all.json`). Not checked by a human Arabist.
+`keys_eye/46v.11+13r.1.json` and `keys_eye/3v.12+49r.1.json`. Not checked by a human Arabist.
 Translation confidence is given per verse. The eight `translation_*.md` files translate the written copies as the chain
 records gave them on 27 Nov; where a by-eye key shows that the cipher spells a word differently, the decryption files
 (`texts/arabic_*.md`) follow the cipher and the key files list the differences.
@@ -42,15 +42,16 @@ piety? Are you content that they should say, "This is the vizier of al-Sham"? (c
 The compiler's note on 13r l.8-9 defends تقنعي for تقنعيني (the dropped nun is allowed). The theme is the vizierate he
 was called to and refused (45v l.10-12; `identity_readings.md` section 6).
 
-## 49r.1 (cipher 49r l.1-4; the verses in clear 49r l.6-7)
+## 3v.12+49r.1 (cipher 3v l.12-13 and 49r l.1-4; the verses in clear 49r l.6-7)
 
-The block enciphers only the last twelve words of the two verses:
+One cipher on two leaves that are now far apart: 3v l.12-13 enciphers the first eight words of the two verses, and
+49r l.1-4 the last twelve (`keys_eye/3v.12+49r.1.json`, 2 Dec 2026).
 
-هتفن ضحى على بان بسلع سواجع كم سلين شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
+هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع
 
-At forenoon the cooing doves called on the ban-trees of Sal' - how often have they consoled a grieving man, who [then]
-returns [to grief]? / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
-(confidence medium; the enciphered part begins at شج يرجع)
+At forenoon the cooing doves called on the ban-trees of Sal' - how many a grieving man have they consoled with their
+answering call! / They shed my blood, and they know nothing of longing, nor do they ever know the flow of tears.
+(confidence medium; the part on 49r begins at شج برجع; برجع as Brice Dudout read it, 2 Dec 2026)
 
 The compiler says it "would not come apart except after much toil, because of its difficulty" (49r l.4-5).
 
@@ -75,4 +76,4 @@ of imitation.”
 
 At the gate of the Commander of the Faithful is a lion, / whose fury surpasses every roaring one. [A second verse follows; it is not deciphered.]
 
-(confidence: medium for verse 1; not checked by an Arabist.) Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).
+(confidence: medium for verse 1; not checked by an Arabist.) The word "fury" is in doubt: its first sign looks like the ز of زاير, which would give زوره, perhaps "a visit". Verse 1 only, read on 1 Dec 2026 from the red letters and the sign shapes (reading_1r.2.md); زائر is taken as "roaring", said of a lion (from زأر, to roar); its commoner sense, from زار, is "visitor", which would give "whose fury surpasses every visitor". For verse 2 a wording was proposed on 1 Dec 2026 from the same red letters after a decorrelation stretch of the image ([.]تي شريف [.]اد بالمطيه تلي ال[.]راري [.]ي[.] ابن ثاير, after 26 rounds of tested hypotheses on 2 Dec 2026); blind re-reads agreed on part of it only and no metre fits the line, and it is not translated here (reading_1r.2.md).

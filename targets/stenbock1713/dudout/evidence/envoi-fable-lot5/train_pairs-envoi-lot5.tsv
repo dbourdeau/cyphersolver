@@ -1,0 +1,113 @@
+# COPIE D'ENVOI lot 5 de cryptanalysis/c03/train_pairs.tsv : un renvoi à p. 705 effacé.
+# groupe	valeur	note	sources (pages autres que la page de réserve)	commentaire
+# A = ^ au-dessus d'un mot du clair, ou glose répétée ≥ 2× au même groupe ; B = glose unique, alignement net ;
+# C = alignement corrigé ou valeur tirée d'un mot décomposé. Seuls A+B entrent dans le test H1.
+# --- groupes >= 450 (mots) ---
+473	danske	A	698^,699.5,700^,701.8,704.18
+480	derav	A	703.10,703.11	« derav » dans les deux gloses
+493	dragit	B	706.13	« undan dragit » = 1019 493
+500	eders	C	706.3,706.10	sous « Eders » / « torde Eders » ; alignement flou
+504	eller	B	703.14
+531	fal	C	703.5,706.10	be|fal|ning = 100 531 282 (« befalling », « befalinger »)
+537	feldt	C	706.18	« i Feldtet »
+540	fiende	C	707.4	min|a fiende|r = 717 31 540 39
+547	folk	A	699.3,701.6,701.9
+550	för	A	698.6,702.14,704.6
+557	fruktan	B	700.3
+581	grund	B	702.4	« i grund »
+583	gud	A	700.13,702.1,707.3
+586	haft	B	703.15
+588	hand	A	701.5,704.6
+597	hertog	B	702.8	« til Her-togh » = 997 597
+608	hugnad	C	707.5	« få sin hugnad » = 910 608
+611	hunger	B	699.6
+613	hustru	C	699.12	« min huus… » ; cf. 707.5 « min … hustru »
+618	iag	A	699^,700.2,702.11,702.13,703.1,703.12,704.10,706.2,706.4,706.5,706.11
+621	ifrån	A	703.5,703.10
+630	in	A	701.8,702.3,704.12	« ingen », « Interesse », « interesse » : préfixe in-
+647	kast	C	706.16	« kastet »
+649	klag	B	707.3	« klagat »
+653	konung	A	702.5,703.17,704.7
+655	krig	C	698.1/698.2	Erlund écrit « krigsfiscal » en fin de 698.1 ; 655 87 = krig|s
+666	land	B	701.11
+685	lif	B	706.8	« min lyfs ända » = 717 685 …
+694	major	B	698.1
+699	march	B	701.7	« ut march » = 1024 699
+705	med	B	706.11
+710	mig	C	700.3
+712	mig	A	704.2,706.2,706.9
+714	mig	A	704.5,706.16,706.17
+717	min	A	699.12,700.5,702.2,706.6,706.8
+720	minister	B	704.3
+721	mit	B	704.1
+731	mun	B	703.13	« min Mund »
+741	nation	B	700.9
+757	nylig	B	700.12
+759	nögat	C	706.4	« i nögat » (= något)
+764	och	A	(nombreuses)
+769	om	A	700^,702.15,704.10
+800	particulier	B	704.10
+802	persohn	C	700.3	Erlund « ‹kr›ohn » ; lecture par le sens
+892	sätt	C	702.13,706.2	und|sätt|ia|s = 306 892 129 87
+900	senat	B	703.5
+907	sielf	B	702.1
+908	sig	B	703.3
+910	sin	A	701.2,707.5
+917	skam	C	700.11	skam|l|ö|sa = 917 45 30 168
+920	skrif	C	700.10	o|be|skrif|welig = 48 100 920 274
+995	tiga	B	704.11
+997	til	A	699^,699.4,702.8,703.9
+1008	tro	A	698.5,700.1
+1019	undan	A	706.3,706.13
+1024	ut	A	701.7,702.18
+1026	utinnan	B	704.6
+# --- codes en lettres répétées ---
+eee	Holstein	A	701.1,702.3,702.8,703.2
+AAA	Schleswig	B	702.10
+CCC	Stettin	A	703.3,703.16	
+ggg	Swerige	A	699^ (« Helsingborg »),701^,701.9,704.13
+nn	Finland	B	700.13
+ff	Frankrike	A	704.7,704.12
+# --- groupes < 450 (lettres / syllabes), tirés de mots décomposés (tous C sauf mention) ---
+29	ö	A	698.5,699.1,700.2,702.7	trolöshet, giöra, Tönningen
+30	ö	A	700.11,702.4,702.11,702.12	skamlösa, Tönningen, afgiörande
+32	ö	C	703.7	giöra = 121 32 163
+33	ä	C	700.6,706.5	fän|genskap = 40 33 81 …
+35	c	C	702.9	Friderichs
+38	de	C	702.9	Friderichs
+39	e	C	702.15,704.15	fästningens, Engelske
+40	f	C	700.1,699.6,702.9,702.15	gifwen, fängsel, Friderichs, fästningens, Silfwersparre
+44	h	C	702.9
+45	l	A	698.5,700.11,702.9	trolöshet, skamlösa, Carl
+47	n	A	702.4	Tönningen (var.)
+48	o	C	700.10	obeskrifwelig
+52	re	C	698.1	Silfwersparre
+53	s	A	698.5,702.15,700.9	trolöshet, fästningens, swenska
+57	st	C	702.15	fästningens
+59	t	A	702.4,702.7,702.12	Tönningen
+66	ä	C	702.15	fästningens
+80	r	C	702.9,702.11,702.15?	Carl, giörande
+81	n	A	702.7,702.12,702.15	Tönningen, fästningens
+87	s	C	702.13	undsättias
+93	i	C	700.13,706.5	i Finland, i fängenskap
+100	be	C	700.10,703.5,706.10	obeskrifwelig, befalning
+104	ca	C	702.9	Carl
+120	ge	C	704.15	Engelske
+121	gi	A	699.1,700.2,702.11,703.7	giöra, afgiörande
+129	ia	C	702.13,706.2	undsättia(s)
+153	par	C	698.1	Silfwersparre
+163	ra	A	700.2,703.7	giöra
+165	ri	C	702.9	Friderichs
+168	sa	C	700.11	skamlösa
+170	si	C	698.1	Silfwersparre
+179	we	C	700.1,700.9,698.1	gifwen, swenska, Silfwer
+201	het	C	698.5	trolöshet
+216	ande	C	702.11	afgiörande
+245	en	A	702.4,702.7,702.12	Tönningen
+274	welig	C	700.10	obeskrifwelig
+282	ning	A	702.4,702.7,702.12,702.15	Tönningen, fästningens
+292	ska	C	700.9	swenska
+294	ske	C	704.15	Engelske
+306	und	C	706.2	undsättia
+319	af	A	698.7,702.11,703.17,704.7
+366	at	A	703.6,704.7,704.13

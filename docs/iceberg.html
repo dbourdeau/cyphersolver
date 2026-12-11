@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The cipher iceberg — how deep historical cryptography goes</title>
 <meta name="description" content="An interactive iceberg of historical cryptography: from Caesar and Enigma at the tip, down through the black chambers and the nomenclators, to the letters and scripts that no one has read yet." data-full="An interactive iceberg of historical cryptography: from Caesar and Enigma at the tip, down through the black chambers and the nomenclators, to the letters and scripts that no one has read yet. Every entry with its sources.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
-<link rel="stylesheet" href="pg-iceberg.css?v=6825a7f8">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
+<link rel="stylesheet" href="pg-iceberg.css?v=d91bca89">
 <meta name="date" content="2026-11-27">
-<meta name="last-modified" content="2026-11-27">
+<meta name="last-modified" content="2026-12-03">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://cyphersolver.com/iceberg.html">
 <meta property="og:title" content="The cipher iceberg — how deep historical cryptography goes">
 <meta property="og:description" content="An interactive iceberg of historical cryptography: from Caesar and Enigma at the tip, down through the black chambers and the nomenclators, to the letters and scripts that no one has read yet.">
-<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
+<meta property="og:image" content="https://cyphersolver.com/iceberg_poster.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- social:end -->
 </head>
@@ -32,12 +32,13 @@
     <details class="menu"><summary>Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary class="active">Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html" aria-current="page"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html" aria-current="page"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -54,11 +55,12 @@
   </div>
 </div>
 
-<div class="ib-stage" id="ib-stage" aria-hidden="true">
+<div class="ib-stage" id="ib-stage" aria-hidden="true" data-corpus="iceberg-data.json?v=74315a93" data-snips="iceberg-snips.json?v=bc7bf064">
   <canvas id="ib-canvas"></canvas>
   <div class="ib-labels" id="ib-labels"></div>
   <svg class="ib-leads" id="ib-leads"></svg>
   <div class="ib-vignette"></div>
+  <div class="ib-tip" id="ib-tip" hidden></div>
 </div>
 
 <div class="ib-hud" id="ib-hud" hidden>
@@ -67,9 +69,16 @@
     <ol id="ib-gauge-list"></ol>
     <p class="ib-depth"><b id="ib-depth">0</b> m</p>
   </nav>
-  <button type="button" class="ib-btn ib-sound" id="ib-sound" aria-pressed="false" title="Sound is made live in the browser, nothing is downloaded">
-    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path class="ib-wave" d="M11 5.5c1 .8 1 4.2 0 5M12.8 3.8c2 1.8 2 6.6 0 8.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-    <span>Sound</span></button>
+  <div class="ib-bar">
+    <button type="button" class="ib-btn ib-sound" id="ib-sound" aria-pressed="false" title="Sound is made live in the browser, nothing is downloaded">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path class="ib-wave" d="M11 5.5c1 .8 1 4.2 0 5M12.8 3.8c2 1.8 2 6.6 0 8.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <span>Sound</span></button>
+    <button type="button" class="ib-btn" id="ib-logbtn" title="The entries you have opened. Kept in this browser only"><span>Dive log</span> <b id="ib-logn">0</b></button>
+    <div class="ib-modes" id="ib-modes" role="group" aria-label="What the depth of a point in the ice shows">
+      <span>Depth by</span><button type="button" data-mode="story" aria-pressed="true">Story</button><button type="button" data-mode="year" aria-pressed="false">Year</button><button type="button" data-mode="outcome" aria-pressed="false">Outcome</button><button type="button" data-mode="archive" aria-pressed="false">Archive</button>
+    </div>
+  </div>
+  <p class="ib-lens" id="ib-lens"><span class="ib-key"><i class="l"></i>deciphered <i class="p"></i>in part <i class="u"></i>unread</span><b id="ib-lens-t"></b></p>
   <p class="ib-slideno" aria-hidden="true"><span id="ib-slideno">1</span></p>
 </div>
 
@@ -88,15 +97,17 @@
   <div class="ib-say">
     <p class="ib-l ib-big">This is the tip.</p>
     <p class="ib-l">Caesar, Enigma, the Zodiac, the Voynich manuscript: the ciphers everyone has heard of are the part above water. About nine tenths of an iceberg is under it, because ice is about nine tenths as dense as sea water.</p>
-    <p class="ib-l">Under the tip are five centuries of diplomatic letters, black chambers that opened the post of whole capitals, and thousands of letters that have never been read. The deeper you go, the fewer people have been there. Click anything on the ice to read what is down there, with its sources.</p>
+    <p class="ib-l">Under the tip are five centuries of diplomatic letters, black chambers that opened the post of whole capitals, and thousands of letters that have never been read. The deeper you go, the fewer people have been there. Click anything on the ice to read what is down there, with its sources. The small lights in the ice are the letters themselves: one for every write-up and every open cipher on this site.</p>
   </div>
 </section>
 
+<!-- ib:tiers:start -->
 <section class="ib-ch ib-tier" id="tier-1" data-tier="1" data-name="Above the water" data-y0="9" data-y1="1">
   <div class="ib-say">
     <p class="ib-k">Tier 1 &middot; Above the water</p>
     <h2 id="everyone-has-heard-of-these" class="ib-h">Everyone has heard of these</h2>
     <p class="ib-l">Seven ciphers from films, true-crime documentaries and school projects. Each one has a second story under it.</p>
+    <details class="ib-try" data-try="caesar"><summary><span>Try it</span> shift a message the way Caesar did</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-caesar"><details><summary><b>The Caesar cipher</b> <span class="yr">1st century BC</span></summary><div class="ib-body">
@@ -111,10 +122,12 @@
       <p class="ib-src">FBI San Francisco statement, 11 December 2020; David Oranchak&rsquo;s announcement of the solution, December 2020.</p></div></details></li>
     <li id="ib-mary"><details><summary><b>Mary, Queen of Scots</b> <span class="yr">1586</span></summary><div class="ib-body">
       <p>Walsingham&rsquo;s decipherer Thomas Phelippes read the cipher letters smuggled to Mary in beer barrels, including her reply approving the Babington plot, and added a forged postscript asking for the names of the conspirators. Her cipher was a nomenclator: an alphabet with extra signs for common words and names. She was executed in February 1587.</p>
+      <figure class="ib-fig"><a href="hamilton1569.html"><img src="thumbs/hamilton1569_lead-480.webp" width="480" height="170" decoding="async" alt="BL Add MS 33531 f. 73r, Mary Queen of Scots to Archbishop Hamilton, 18 January 1569: the clear salutation and the first lines of cipher" loading="lazy" decoding="async"></a><figcaption>British Library, Add MS 33531 f. 73r, via DECODE R8347</figcaption></figure>
       <p class="ib-src">John Guy, <i>My Heart Is My Own</i> (2004); Kahn, <i>The Codebreakers</i>, ch. 4.</p>
       <p class="ib-site"><a href="hamilton1569.html">On this site: Mary&rsquo;s cipher letter to Archbishop Hamilton, 1569</a></p></div></details></li>
     <li id="ib-voynich"><details><summary><b>The Voynich manuscript</b> <span class="yr">c. 1404&ndash;1438</span></summary><div class="ib-body">
       <p>The vellum was radiocarbon-dated at the University of Arizona in 2009 to between 1404 and 1438, which, with a letter about the book from 1665 or 1666, makes it very unlikely that Voynich himself forged it in the 1910s. Its text behaves like a language in some tests and unlike any language in others. No proposed reading has been accepted.</p>
+      <figure class="ib-fig"><a href="voynich.html"><img src="thumbs/voynich_f34r-480.webp" width="480" height="624" decoding="async" alt="Voynich manuscript, folio 34r: a herbal page with four paragraphs of Voynichese" loading="lazy" decoding="async"></a><figcaption>Beinecke MS 408, public domain, via Wikimedia Commons</figcaption></figure>
       <p class="ib-src">Beinecke Library, Yale, MS 408; René Zandbergen, <i>voynich.nu</i>.</p>
       <p class="ib-site"><a href="voynich.html">On this site: statistical tests on the Voynich text</a></p></div></details></li>
     <li id="ib-codetalkers"><details><summary><b>The Navajo code talkers</b> <span class="yr">1942&ndash;1945</span></summary><div class="ib-body">
@@ -132,6 +145,7 @@
     <p class="ib-k">Tier 2 &middot; At the waterline</p>
     <h2 id="the-documentary-layer" class="ib-h">The documentary layer</h2>
     <p class="ib-l">A telegram that helped bring America into a war, a pamphlet about buried gold, a note to a young woman that nobody can read. Famous among people who watch history documentaries, and often told wrongly.</p>
+    <details class="ib-try" data-try="pigpen"><summary><span>Try it</span> write a word in pigpen</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-vigenere"><details><summary><b>&ldquo;The indecipherable cipher&rdquo;</b> <span class="yr">1553</span></summary><div class="ib-body">
@@ -139,6 +153,7 @@
       <p class="ib-src">Bellaso, <i>La cifra del Sig. Giovan Battista Bellaso</i> (1553); Vigenère, <i>Traicté des chiffres</i> (1586); Kahn, ch. 4 and 6.</p></div></details></li>
     <li id="ib-zimmermann"><details><summary><b>The Zimmermann telegram</b> <span class="yr">1917</span></summary><div class="ib-body">
       <p>Germany offered Mexico an alliance against the United States. In Room 40 of the British Admiralty, Nigel de Grey and William Montgomery read it. To hide that Britain was reading American cables, they obtained the copy re-sent in an older code from Washington to Mexico City and showed the Americans that one. The United States entered the war that April.</p>
+      <figure class="ib-fig"><a href="bernstorff1917.html"><img src="thumbs/bernstorff1917_lead-480.webp" width="480" height="96" decoding="async" alt="The opening rows of sheet 1: the head 958 677 728 229 0705, then 1166 0352 7031 (Memorandum Lansing überreicht)" loading="lazy" decoding="async"></a><figcaption>National Archives (NARA), RG 59 763.72111/4443, M367 roll 166 frame 0785, via catalog.archives.gov</figcaption></figure>
       <p class="ib-src">Thomas Boghardt, <i>The Zimmermann Telegram</i> (2012); Kahn, ch. 9.</p>
       <p class="ib-site"><a href="bernstorff1917.html">On this site: Bernstorff&rsquo;s telegram No. 205, 1917</a></p></div></details></li>
     <li id="ib-beale"><details><summary><b>The Beale papers</b> <span class="yr">1885</span></summary><div class="ib-body">
@@ -147,6 +162,7 @@
       <p class="ib-site"><a href="top25.html">On this site: the top 25 unsolved ciphers</a></p></div></details></li>
     <li id="ib-dorabella"><details><summary><b>The Dorabella cipher</b> <span class="yr">1897</span></summary><div class="ib-body">
       <p>Edward Elgar sent 87 little semicircles in three lines to Dora Penny, the &ldquo;Dorabella&rdquo; of his Enigma Variations, on 14 July 1897. She never read them, and nobody has since. Elgar was a keen amateur cryptographer, so it may well be a real cipher, perhaps with a private joke in it.</p>
+      <figure class="ib-fig"><a href="dorabella.html"><img src="thumbs/dorabella_lead-480.webp" width="480" height="132" decoding="async" alt="The three lines of the note as printed in 1937" loading="lazy" decoding="async"></a><figcaption>Dora M. Powell, Edward Elgar: Memories of a Variation (1937), p. 98, via the Internet Archive</figcaption></figure>
       <p class="ib-src">Mrs Richard Powell (Dora Penny), <i>Edward Elgar: Memories of a Variation</i> (1937).</p>
       <p class="ib-site"><a href="dorabella.html">On this site: the Dorabella cipher, attempted</a></p></div></details></li>
     <li id="ib-adfgvx"><details><summary><b>ADFGVX</b> <span class="yr">1918</span></summary><div class="ib-body">
@@ -161,6 +177,7 @@
       <p class="ib-src">Thomas Kelly, &ldquo;The Myth of the Skytale&rdquo;, <i>Cryptologia</i> 22 (1998).</p></div></details></li>
     <li id="ib-pigpen"><details><summary><b>Pigpen</b> <span class="yr">1587</span></summary><div class="ib-body">
       <p>The grid alphabet sold as the &ldquo;Freemasons&rsquo; cipher&rdquo; was in use long before eighteenth-century lodges took it up. In 1587 a servant of Walsingham wrote from the fleet sent to relieve Sluys in a three-grid pigpen.</p>
+      <figure class="ib-fig"><a href="needham1587.html"><img src="needham1587_lead.jpg" width="1100" height="131" decoding="async" alt="Harley MS 287 f. 39v: campe nor the towne glossed above its signs, and beneath the bare line whether there was any bridge or not" loading="lazy" decoding="async"></a><figcaption>British Library, Harley MS 287 f. 39v, via DECODE R8479</figcaption></figure>
       <p class="ib-src">British Library, Harley MS 287 ff. 39&ndash;40.</p>
       <p class="ib-site"><a href="needham1587.html">On this site: Francis Needham to Walsingham, 1587</a></p></div></details></li>
   </ul>
@@ -171,6 +188,7 @@
     <p class="ib-k">Tier 3 &middot; Shallow water</p>
     <h2 id="where-the-enthusiasts-swim" class="ib-h">Where the enthusiasts swim</h2>
     <p class="ib-l">The inventors, the first codebreaking manuals and the people who read other people&rsquo;s post. Popular books on cryptography usually get this far.</p>
+    <details class="ib-try" data-try="count"><summary><span>Try it</span> break a cipher by counting its letters</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-alkindi"><details><summary><b>Al-Kindi and frequency analysis</b> <span class="yr">9th century</span></summary><div class="ib-body">
@@ -196,6 +214,7 @@
       <p class="ib-src">Jason Fagone, <i>The Woman Who Smashed Codes</i> (2017).</p></div></details></li>
     <li id="ib-wheel"><details><summary><b>Jefferson&rsquo;s wheel cypher</b> <span class="yr">c. 1795</span></summary><div class="ib-body">
       <p>Thomas Jefferson described a stack of 36 wooden disks, each with a shuffled alphabet on its rim. The idea was forgotten, reinvented by Étienne Bazeries in 1891, and adopted by the U.S. Army as the M-94 in 1922, more than a century after Jefferson.</p>
+      <figure class="ib-fig"><a href="jefferson1787.html"><img src="thumbs/jefferson1787_lead-480.webp" width="480" height="104" decoding="async" alt="Jefferson to Barclay, 4 July 1787, lines 3–6: “M. 1420. 1336. 459. 1089.” (de Rayneval?), “M. 1420. 374. 1139. 1128.” (de Montmorin), “another quarter of the 495.”" loading="lazy" decoding="async"></a><figcaption>Library of Congress, Thomas Jefferson Papers, series 1, Jefferson to Thomas Barclay, 4 July 1787, press copy, image mtj1 007_0605</figcaption></figure>
       <p class="ib-src">Kahn, ch. 7; Library of Congress, Jefferson Papers.</p>
       <p class="ib-site"><a href="jefferson1787.html">On this site: Jefferson&rsquo;s Code No. 11, 1786&ndash;1791</a></p></div></details></li>
     <li id="ib-venona"><details><summary><b>Venona</b> <span class="yr">1943&ndash;1980</span></summary><div class="ib-body">
@@ -209,6 +228,7 @@
     <p class="ib-k">Tier 4 &middot; Deep water</p>
     <h2 id="the-cipher-that-ran-europe" class="ib-h">The cipher that ran Europe</h2>
     <p class="ib-l">For about four hundred years, kings, popes and ambassadors used one kind of cipher. Hardly anyone outside the field knows its name: the nomenclator.</p>
+    <details class="ib-try" data-try="nomenclator"><summary><span>Try it</span> encipher a line with a real key of 1565</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-nomenclator"><details><summary><b>The nomenclator</b> <span class="yr">c. 1400&ndash;1850</span></summary><div class="ib-body">
@@ -237,10 +257,12 @@
       <p class="ib-src">Kenneth Ellis, <i>The Post Office in the Eighteenth Century</i> (1958).</p></div></details></li>
     <li id="ib-argenti"><details><summary><b>The Argenti, papal cipher secretaries</b> <span class="yr">c. 1590&ndash;1605</span></summary><div class="ib-body">
       <p>Giovanni Battista Argenti and his nephew Matteo made the Pope&rsquo;s ciphers in the late sixteenth century. Matteo left a long manual describing papal practice: alphabets mixed by a key word, nulls, and code words for the names of popes and princes.</p>
+      <figure class="ib-fig"><a href="vatican.html"><img src="thumbs/vatican_meister176-480.webp" width="480" height="302" decoding="async" alt="Meister 1906, page 176: the Farnese chancery keys of 1539 to 1542, including the last cipher with Poggio" loading="lazy" decoding="async"></a><figcaption>Meister, Die Geheimschrift, 1906, via the Internet Archive</figcaption></figure>
       <p class="ib-src">Aloys Meister, <i>Die Geheimschrift im Dienste der päpstlichen Kurie</i> (1906); Kahn, ch. 3.</p>
       <p class="ib-site"><a href="vatican.html">On this site: Cardinal Farnese to the nuncio Poggio, 1542</a></p></div></details></li>
     <li id="ib-scovell"><details><summary><b>The Great Paris Cipher</b> <span class="yr">1811&ndash;1813</span></summary><div class="ib-body">
       <p>Napoleon&rsquo;s armies in Spain used a code of about 1,400 numbers. George Scovell, an officer on Wellington&rsquo;s staff, rebuilt it from captured letters, and by the end of 1812 Wellington could read the letters between King Joseph and his marshals.</p>
+      <figure class="ib-fig"><a href="napoleon.html"><img src="thumbs/napoleon_plate-480.webp" width="480" height="431" decoding="async" alt="Page 3 of the dispatch: the archivist’s notes, the salutation “Sire,” and the first lines of the cipher" loading="lazy" decoding="async"></a><figcaption>J. Vilcoq, Revue historique de l’Armée 1969 no. 4, plate after p. 24 (Archives nationales), via Persée</figcaption></figure>
       <p class="ib-src">Mark Urban, <i>The Man Who Broke Napoleon&rsquo;s Codes</i> (2001).</p>
       <p class="ib-site"><a href="napoleon.html">On this site: King Joseph to Napoleon, December 1812</a></p></div></details></li>
   </ul>
@@ -251,6 +273,7 @@
     <p class="ib-k">Tier 5 &middot; The abyss</p>
     <h2 id="where-the-archives-are" class="ib-h">Where the archives are</h2>
     <p class="ib-l">Letters sealed in the sixteenth century are still being read for the first time, some of them in this decade. The work is slow: find the letter, transcribe every sign, then rebuild a key that no one has seen for four hundred years.</p>
+    <details class="ib-try" data-try="climb"><summary><span>Try it</span> watch a search rebuild a lost key</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-unread"><details><summary><b>The unread letters</b> <span class="yr">today</span></summary><div class="ib-body">
@@ -265,6 +288,7 @@
       <p class="ib-src">Inria and CNRS press release, 23 November 2022.</p></div></details></li>
     <li id="ib-ljs51"><details><summary><b>A lost solution, found again</b> <span class="yr">c. 1330&ndash;1370 / 2026</span></summary><div class="ib-body">
       <p>Penn LJS 51 is a Mamluk secretary&rsquo;s own account of the cipher verses he traded with colleagues: a message in an alphabet made up for the occasion, then his solution. On the last page, Ibn al-Qabāqibī&rsquo;s seven lines of 22 signs stand without one, because the book breaks off. This site rebuilt the key from five red letters, a repeated word and the metre: two love verses, one damaged word unread.</p>
+      <figure class="ib-fig"><a href="qaysarani1350.html"><img src="thumbs/qaysarani1350_lead-480.webp" width="480" height="113" decoding="async" alt="F. 106v, the first two cipher lines, with red letters over the first five signs (at the right)" loading="lazy" decoding="async"></a><figcaption>University of Pennsylvania, Kislak Center, LJS 51, f. 106v, via OPenn (image 0084_0217)</figcaption></figure>
       <p class="ib-src">University of Pennsylvania, Kislak Center, LJS 51, f. 106v (OPenn); corrections by Alan Elbaum, 23 November 2026.</p>
       <p class="ib-site"><a href="qaysarani1350.html">On this site: Ibn al-Qabāqibī&rsquo;s cipher verses, the full write-up</a></p></div></details></li>
     <li id="ib-cryptiana"><details><summary><b>Cryptiana</b> <span class="yr">2000s&ndash;</span></summary><div class="ib-body">
@@ -279,10 +303,12 @@
       <p class="ib-src">Moshe Rubin, &ldquo;Chaocipher Revealed: The Algorithm&rdquo; (2010); John F. Byrne, <i>Silent Years</i> (1953).</p></div></details></li>
     <li id="ib-telegraph"><details><summary><b>Telegraph codebooks</b> <span class="yr">1870s&ndash;1930s</span></summary><div class="ib-body">
       <p>Telegrams were charged by the word, so merchants bought codebooks in which one word stood for a whole phrase. The wool dealer Frank Primrose sent his agent the code word BAY; it arrived as BUY, and the purchases that followed cost him a large sum. In <i>Primrose v. Western Union</i> (1894) the Supreme Court held the company was liable only for the cost of the telegram.</p>
+      <figure class="ib-fig"><a href="sunyatsen.html"><img src="sunyatsen_telegram.png" width="631" height="508" decoding="async" alt="The Swatow telegram to Sun Yat-sen, 3 April 1916" loading="lazy" decoding="async"></a><figcaption>Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR B03050738800 (crop by S. Tomokiyo)</figcaption></figure>
       <p class="ib-src"><i>Primrose v. Western Union Telegraph Co.</i>, 154 U.S. 1 (1894).</p>
       <p class="ib-site"><a href="sunyatsen.html">On this site: the Swatow telegram to Sun Yat-sen, 1916</a></p></div></details></li>
     <li id="ib-confederate"><details><summary><b>The Confederacy&rsquo;s Vigenère</b> <span class="yr">1861&ndash;1865</span></summary><div class="ib-body">
       <p>The South used the Vigenère cipher with a handful of key phrases, among them MANCHESTER BLUFF, COMPLETE VICTORY and COME RETRIBUTION, and often left the word breaks in. Union telegraphers read much of it.</p>
+      <figure class="ib-fig"><a href="johnston1863.html"><img src="thumbs/johnston1863_lead-480.webp" width="480" height="85" decoding="async" alt="The cipher lines of the telegram: UNIEK – CXNKVNED, JJTRRK, ISLX – KFYHJEER" loading="lazy" decoding="async"></a><figcaption>National Archives, RG 109, naId 3854726, image 1, via the National Archives Catalog</figcaption></figure>
       <p class="ib-src">Kahn, ch. 7.</p>
       <p class="ib-site"><a href="johnston1863.html">On this site: Johnston to Seddon during the siege of Vicksburg, 1863</a></p></div></details></li>
   </ul>
@@ -293,6 +319,7 @@
     <p class="ib-k">Tier 6 &middot; The trench</p>
     <h2 id="older-than-the-codebooks" class="ib-h">Older than the codebooks</h2>
     <p class="ib-l">Tombs, clay tablets, scripture, poems and swords. The first secret writing is older than the word &ldquo;cipher&rdquo;, and much of it was not hiding anything from enemies.</p>
+    <details class="ib-try" data-try="atbash"><summary><span>Try it</span> turn the alphabet round, as in Jeremiah</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-khnumhotep"><details><summary><b>The tomb of Khnumhotep II</b> <span class="yr">c. 1900 BC</span></summary><div class="ib-body">
@@ -309,10 +336,12 @@
       <p class="ib-src">Kahn, ch. 2.</p></div></details></li>
     <li id="ib-mamluk"><details><summary><b>Ciphers of the Mamluk chancery</b> <span class="yr">14th century</span></summary><div class="ib-body">
       <p>Ibn ad-Durayhim (1312&ndash;1361) wrote a treatise with tables of letter frequency and a worked example of breaking a cipher. It survives because al-Qalqashandi copied it into his chancery manual in 1412. Secretaries of the period also wrote love poems in cipher and set them to each other as puzzles, like the leaf of Penn LJS 51 drifting in the abyss.</p>
+      <figure class="ib-fig"><a href="qaysarani1350.html"><img src="thumbs/qaysarani1350_lead-480.webp" width="480" height="113" decoding="async" alt="F. 106v, the first two cipher lines, with red letters over the first five signs (at the right)" loading="lazy" decoding="async"></a><figcaption>University of Pennsylvania, Kislak Center, LJS 51, f. 106v, via OPenn (image 0084_0217)</figcaption></figure>
       <p class="ib-src">Mrayati, Meer Alam, at-Tayyan, <i>Arabic Origins of Cryptology</i>, vol. 2&ndash;3; al-Qalqashandi, <i>Ṣubḥ al-aʿshā</i>.</p>
       <p class="ib-site"><a href="qaysarani1350.html">On this site: Ibn al-Qabāqibī&rsquo;s cipher verses, about 1330&ndash;1370</a></p></div></details></li>
     <li id="ib-benedict"><details><summary><b>An antipope&rsquo;s cipher letters</b> <span class="yr">1399&ndash;1403</span></summary><div class="ib-body">
       <p>During the Great Schism, Benedict XIII, the Avignon pope, wrote to his confidant in Barcelona in cipher. Aloys Meister reported the letters in 1906 without a decipherment. A Barcelona canon, Puig y Puig, deciphered and printed them in 1920, and the book was then largely forgotten.</p>
+      <figure class="ib-fig"><a href="benedict1399.html"><img src="thumbs/benedict1399_lead-480.webp" width="480" height="99" decoding="async" alt="Benedict XIII to Climent, 22 June 1400, last page: clear Latin with runs of cipher signs; line 1 ends with the name sign for the King of Aragon and cum duce Burgundie in cipher" loading="lazy" decoding="async"></a><figcaption>S. Puig y Puig, Pedro de Luna (1920), p. 475, facsimile of Arxiu Capitular de Barcelona, Documentos inéditos del obispo Çapera no. 1068; via Google Books</figcaption></figure>
       <p class="ib-src">Sebastián Puig y Puig, <i>Pedro de Luna, último papa de Aviñón</i> (1920).</p>
       <p class="ib-site"><a href="benedict1399.html">On this site: Benedict XIII&rsquo;s cipher letters to Francesc Climent</a></p></div></details></li>
     <li id="ib-equatorie"><details><summary><b>Chaucer&rsquo;s cipher?</b> <span class="yr">1393</span></summary><div class="ib-body">
@@ -327,6 +356,7 @@
       <p class="ib-site"><a href="witham1250.html">On this site: the River Witham sword inscription, attempted</a></p></div></details></li>
     <li id="ib-rok"><details><summary><b>Cipher runes</b> <span class="yr">c. 800</span></summary><div class="ib-body">
       <p>The Rök runestone in Sweden carries the longest runic inscription known, and parts of it are in cipher runes: runes replaced by their position in the rune row, and passages written in an older alphabet.</p>
+      <figure class="ib-fig"><a href="rok800.html"><img src="thumbs/rok800_cipher-480.webp" width="480" height="225" decoding="async" alt="The Elder Futhark passage of the Rök stone with its reading" loading="lazy" decoding="async"></a><figcaption>Drawn here from the published Unicode transcription (Rundata Ög 136, via English Wikipedia, CC BY-SA 4.0)</figcaption></figure>
       <p class="ib-src">Rundata, Ög 136; Per Holmberg et al., &ldquo;The Rök Runestone and the End of the World&rdquo;, <i>Futhark</i> 9&ndash;10 (2020).</p>
       <p class="ib-site"><a href="rok800.html">On this site: the cipher runes of the Rök stone</a></p></div></details></li>
   </ul>
@@ -337,6 +367,7 @@
     <p class="ib-k">Tier 7 &middot; The bottom</p>
     <h2 id="what-nobody-has-read" class="ib-h">What nobody has read</h2>
     <p class="ib-l">Writing systems whose language is lost, books in unknown scripts, and the letters in archives that no one has read yet. Some may never be read. One of them was, in 2022.</p>
+    <details class="ib-try" data-try="draw"><summary><span>Try it</span> draw a letter nobody has read</summary><div class="ib-try-body"><p class="ib-try-wait">This part needs JavaScript.</p></div></details>
   </div>
   <ul class="ib-items">
     <li id="ib-lineara"><details><summary><b>Linear A</b> <span class="yr">c. 1800&ndash;1450 BC</span></summary><div class="ib-body">
@@ -358,16 +389,18 @@
       <p>For a century this script of ancient Iran was counted among the undeciphered. In 2022 François Desset and colleagues published a decipherment built on silver vessels with royal names. Not every detail is accepted, but it shows that &ldquo;undeciphered&rdquo; can end.</p>
       <p class="ib-src">Desset, Tabibzadeh, Kervran, Basello, Marchesi, &ldquo;The Decipherment of Linear Elamite Writing&rdquo;, <i>Zeitschrift für Assyriologie</i> 112 (2022).</p></div></details></li>
     <li id="ib-open"><details><summary><b>The letters no one has read yet</b> <span class="yr">now</span></summary><div class="ib-body">
-      <p>This site keeps a ledger of historical cipher letters and what became of them: <span data-ib="pages">924</span> write-ups so far, and <span data-ib="open">2,195</span> vetted ciphers in the catalogue still open. Each glowing point on the sea floor is one of them, waiting in an archive for a reader.</p>
+      <p>This site keeps a ledger of historical cipher letters and what became of them: <span data-ib="pages">1,048</span> write-ups so far, and <span data-ib="open">5,221</span> vetted ciphers in the catalogue still open. Each of them is a small light in the ice, warm where the text has been deciphered and cold where it has not, and the cold ones crowd down here. Click one to see what it is.</p>
+      <p>The lights on the sea floor are <span data-ib="leads">396</span> more: candidates that archive sweeps have turned up and nobody has checked yet.</p>
       <p class="ib-src">The catalogue on this site, built from DECODE, Cryptiana, archive catalogues and our own sweeps.</p>
       <p class="ib-site"><a href="catalogue.html">On this site: pick an open cipher from the catalogue</a></p></div></details></li>
   </ul>
 </section>
 
+<!-- ib:tiers:end -->
 <section class="ib-ch ib-end" id="questions" data-y="-128">
   <div class="ib-say">
     <p class="ib-l ib-big">Any questions?</p>
-    <p class="ib-l">Better: any keys? <b><span data-ib="open">2,195</span></b> ciphers in our catalogue are still open, and most of them have never been read by anyone since they were sealed.</p>
+    <p class="ib-l">Better: any keys? <b><span data-ib="open">5,221</span></b> ciphers in our catalogue are still open, and most of them have never been read by anyone since they were sealed.</p>
     <p class="ib-cta"><a class="ib-go" href="catalogue.html">Open the catalogue</a><a href="top25.html">Top 25 unsolved</a><a href="secret.html">Write a secret letter</a><a href="contribute.html">Contribute</a></p>
   </div>
 </section>
@@ -379,17 +412,21 @@
   <p class="ib-card-k" id="ib-card-k"></p>
   <h3 id="ib-card-t"></h3>
   <div id="ib-card-b"></div>
-  <p class="ib-card-nav"><button type="button" id="ib-prev">&larr; Shallower</button><button type="button" id="ib-next">Deeper &rarr;</button></p>
+  <p class="ib-card-nav"><button type="button" id="ib-prev">&larr; Shallower</button><button type="button" id="ib-share">Copy link</button><button type="button" id="ib-next">Deeper &rarr;</button></p>
 </aside>
 
 <main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#how-the-iceberg-was-drawn">How the iceberg was drawn</a><a href="#the-points-in-the-ice">The points in the ice</a><a href="#sources">Sources</a></nav>
 <section class="hero ib-after">
   <p class="kicker">About this page</p>
   <h2 id="how-the-iceberg-was-drawn">How the iceberg was drawn</h2>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-27">27 November 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-27">27 November 2026</time> &middot; updated <time datetime="2026-12-03">3 December 2026</time></p>
 </section>
-<p>An &ldquo;iceberg&rdquo; is an internet picture that ranks the parts of a subject by how far into it you have to go before you meet them. This one ranks fifty-nine stories of secret writing. The tier of each is a judgement, not a measurement. Roughly, the tip is what a general audience knows from film and television, the waterline is what history documentaries cover, shallow water is the ground of popular books such as Simon Singh&rsquo;s <i>The Code Book</i>, deep water is David Kahn&rsquo;s <i>The Codebreakers</i> and the specialist literature, and the abyss is current research in the archives. The trench and the bottom are ordered by age and by how little is known, not by obscurity alone.</p>
-<p>Every entry names its sources. Dates are those of the cipher or the event, not of its solution, except where both are given. The scene takes its shape from &ldquo;The Last Boring Slide&rdquo;, an interactive three.js talk built with Claude, in which a red line breaks out of a chart and runs through the world; here it runs down the ice. The leaf drifting in the abyss is f. 106v of Penn LJS 51, read on this site; its image is from the University of Pennsylvania, Kislak Center, via OPenn (public domain). It is drawn with <a href="https://threejs.org/" rel="noopener">three.js</a>, and the sound is made live in the browser with the Web Audio API. Without WebGL the page shows the same entries as a plain list.</p>
+<p>An &ldquo;iceberg&rdquo; is an internet picture that ranks the parts of a subject by how far into it you have to go before you meet them. This one ranks <span data-ib="entries">59</span> stories of secret writing. The tier of each is a judgement, not a measurement. Roughly, the tip is what a general audience knows from film and television, the waterline is what history documentaries cover, shallow water is the ground of popular books such as Simon Singh&rsquo;s <i>The Code Book</i>, deep water is David Kahn&rsquo;s <i>The Codebreakers</i> and the specialist literature, and the abyss is current research in the archives. The trench and the bottom are ordered by age and by how little is known, not by obscurity alone.</p>
+<p>Every entry names its sources. Dates are those of the cipher or the event, not of its solution, except where both are given. The scene takes its shape from &ldquo;The Last Boring Slide&rdquo;, an interactive three.js talk built with Claude, in which a red line breaks out of a chart and runs through the world; here it runs down the ice. The cipher snips set in the ice are the lead images of write-ups; each is credited in the card that opens from it and on its write-up. The leaf drifting in the abyss is f. 106v of Penn LJS 51, read on this site; its image is from the University of Pennsylvania, Kislak Center, via OPenn (public domain). It is drawn with <a href="https://threejs.org/" rel="noopener">three.js</a>, and the sound is made live in the browser with the Web Audio API. Without WebGL the page shows the same entries as a plain list.</p>
+<h2 id="the-points-in-the-ice">The points in the ice</h2>
+<p>Each small light is one record of this site: <span data-ib="pages">1,048</span> write-ups and <span data-ib="open">5,221</span> open ciphers of the catalogue. A warm light is a text that was deciphered, a dimmer one a text deciphered in part, a cold one a text nobody has read; the lights on the sea floor stand for <span data-ib="leads">396</span> leads that archive sweeps have found and that have not been vetted. In the story view a write-up sits in the tier of the entry that links to it, a write-up of a text older than 1400 in the trench, an unsolved one and every open cipher at the bottom, and the rest in the abyss. &ldquo;Depth by&rdquo; sorts the same lights by year, by outcome method or by archive; a band&rsquo;s share of the surface of the ice is its share of the records. The archive of a write-up is found from its shelfmark and can be missing. The data is rebuilt with the site.</p>
+<p>The entries are kept in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/docs/iceberg.json" rel="noopener">iceberg.json</a>, and the build refuses an entry without a source or with a dead link. The dive log is stored in your browser and sent nowhere. A flat version of the iceberg, <a href="iceberg_poster.png">the poster</a>, is the picture a shared link shows.</p>
 <h2 id="sources">Sources</h2>
 <ul class="ib-bib">
   <li>David Kahn, <i>The Codebreakers: The Story of Secret Writing</i> (1967; revised 1996). The backbone of tiers 2 to 4 and 6.</li>
@@ -405,9 +442,10 @@
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="iceberg.js?v=06d6b619" type="module"></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="iceberg-try.js?v=231e3c8c"></script>
+<script src="iceberg.js?v=faa59970" type="module"></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body>
 </html>

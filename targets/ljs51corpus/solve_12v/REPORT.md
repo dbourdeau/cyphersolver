@@ -12,7 +12,7 @@ sign for sign with the earlier inventory (`keys_eye/12v.*.json`, labels kept), w
 sign at the gutter end of l.12, a ring with a curl and a top stroke in greyer ink (the form of S1), which the earlier
 inventory left out; and S16 (a stem with one dot) confirmed as a letter, not a divider.
 
-- 12v.8: 41 signs, 17 sign classes, 9 groups of 6,5,4,5,4,5,2,4,6.
+- 12v.8: 41 signs, 17 sign classes (16 after the catalogue review merged S14 into S7), 9 groups of 6,5,4,5,4,5,2,4,6.
 - 12v.11: 34 signs, 17 sign classes, 9 groups of 4,2,7,4,3,4,4,4,2 (two groups run over a line end).
 
 ## What failed
@@ -38,7 +38,7 @@ and four Mamluk corpora.
 - 12v.8: no exact hit, but the corpus line before the 12v.11 verse is its first verse: تكلفني إذلال نفسي لعزها وهان
   عليها أن أهان لتكرما, word lengths 6,5,4,5,4,5,2,4,6, equal to the cipher's groups.
 
-The piece is a two-verse epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/853), on aldiwan.net
+The piece is a two-verse epigram (ṭawīl) attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/854–5), on aldiwan.net
 (the Ashaar dataset's source), whose record links the Abu Dhabi diwan site (https://poetry.dctabudhabi.ae/diwan/poem/53826;
 the site did not resolve on 1 Dec 2026). Death date: Arabic Wikipedia (c. 240/853). Not
 checked against a printed edition. Exactly two verses, as the compiler says (وهما بيتان).

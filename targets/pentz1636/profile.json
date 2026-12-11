@@ -566,6 +566,44 @@
    ],
    "what": "Malcolm McBratney (comment on the PR #522 thread, 13 Nov 2026, after the merge): a second reading of the Glückstadt letter, blind to the earlier transcription, frozen and stamped 13 Nov 2026 10:40 GMT, decoded with the tables unchanged: image 2 27/68 = 39.71%, the verso (image 3, held out) 19/51 = 37.25%; 0/5,000 shuffled keys at both seeds for each. Below the contributor's 65% line; not filed as readings. The same comment withdrew 28 = o (three figures are 18 with a hooked 1) and suggested a Feb 1644 date (Bricka & Fridericia V, letter 381), both unverified there. Files of the second reading not in the repository. Contributor's report, not checked here.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Malcolm McBratney with Claude (reader b193, one AI reader): Glückstadt recto (image 2) and verso (image 3, held out) transcribed from the archive images, blind to b157's transcription but not to the rough key shape (b157's log lines on the number range, table 1 and the line-1 decode had been seen; disclosed in LOG.md). Frozen and stamped 13 Nov 2026 10:40:26 UTC (stamp 20261113T104026Z_pentz_glueckstadt_fable_freeze) before any key file was opened. Files filed 3 Dec 2026: b193_glueckstadt_fable/tx/pentz_pz002_fable.txt, b193_glueckstadt_fable/tx/pentz_pz003_fable.txt. Contributor's report, not checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "verification",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "b193, after one decode of the recto and a comparison with b157 (b193_glueckstadt_fable/work/compare_b157.txt): the writer's 1 has a hooked form; the three recto 28s where o is wanted are 18 by form, so 28 = o is not forced. Key 'KEY_pentz_v3' (b193's own name: the 1636 tables 1 and 2 unchanged, not Brice Dudout's key v3) and a secondary verso transcription R2 (28s re-examined by that rule) frozen and stamped 10:46:45 UTC (20261113T104645Z_pentz_glueckstadt_fable_KEYv3), before any verso decode. Files: b193_glueckstadt_fable/key/KEY_pentz_v3.py, b193_glueckstadt_fable/tx/pentz_pz003_fable_R2.txt. Contributor's report, not checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "b193 decoded once with the tables unchanged; results stamped 10:52:00 UTC (20261113T105200Z_pentz_glueckstadt_fable_results). Recto (image 2): strict 27/68 = 39.71%. Verso (image 3, held out): strict 19/51 = 37.25% (R2, secondary: 20/51 = 39.22%); lines 14-17 not read. Controls: 0 of 5,000 shuffled keys reach the true German 4-gram score at seeds 20261112 and 7, for each text. Both below the contributor's 65% line; one AI reader, no person checked each figure; not filed as readings. Files: b193_glueckstadt_fable/READING.md, work/ (decodes, unit ledgers, tallies, shuffles). Contributor's report, not checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Files of the b193 second reading filed in b193_glueckstadt_fable/ (PR of 3 Dec 2026, answering the maintainer's request on #522 of 1 Dec 2026), recovered from the contributor's backup of 14 Nov 2026. SHA-256 of 21 files checked against the three stamp manifests of 13 Nov 2026: 20 match; LOG.md matches without its last line (10:52:06 UTC), which was written after the results stamp. work/KEY_pentz1636_T1T2.py is in no manifest; its md5 8306f733 matches LOG.md. No figure of record changes.",
+   "result": "worked"
   }
  ],
  "outcome": {

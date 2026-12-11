@@ -1320,6 +1320,45 @@
    "kind": "transcription",
    "what": "Image 573, blind sign-form check answered by Brice Dudout (17 Nov evening; 3 of 3 controls right): the last sign of unit 114 (R02-03) has the form HB of 574R (= z in v7), so persuadez is sure; the middle sign of the catchword unit 238 (R28) looks like X (= l), not LAM, so tous stays probable. Our image-573 count: 227/238 sure = 95.38%, a unit figure (dudout_v7heldout/573_recount_v7.md); the class stays read in part (maintainer, 19 Nov 2026) until a recount by cipher words is at or above 95% and a reader other than the author has reviewed it. The folder's counts of record are not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout's report (PR #776 comments, 2-3 Dec 2026), not checked here; his frozen files are not pushed. His key T2 scored on the chancery glosses of the 1664 pages of unit 261267 (images 289-336, where the cipher starts; image 289 left looked at here and shows code groups in the French text, unglossed): 0.748 against 0.324 for shuffled keys, below his bar of 0.85: fail. Catalogue 2530's folio note corrected to the cipher from image 289 (decision by Daniel Bourdeau, 3 Dec 2026).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout's report (PR #776 comments, 2-3 Dec 2026), not checked here; his frozen files are not pushed. Key T3 (T2 plus values from the 1664 glosses: 153 anglois, 388 voyage, 94 Duc d'York, 53 S.A.R., 82 l'Electeur and six more; 9 = p/b), held-out test 1 on 437R and 481L: 0.559 against 0.268: fail. The bare 1664 pages read once with T3 (62 words, 93.5% by sense, 77.4% strict) are indicative only.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout's report (PR #776 comments, 2-3 Dec 2026), not checked here; his frozen files are not pushed. Key T3 held-out test 2, declared beforehand as the last, metric changed to fully glossed runs (386L-456L, 104 gloss letters): 0.767 against 0.324: fail. T3 is not validated; T2 stays his validated key. Nothing in key v7 or the counts changes (decision by Daniel Bourdeau, 3 Dec 2026).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Brice Dudout's report (PR #776 comments, 2-3 Dec 2026), not checked here; his frozen files are not pushed. Blind shape plate answered by Brice on proposals by the model Fable (22 questions, 16 targets and 6 controls, rule stamped before the answers; 4 of 4 usable controls right). Taken as transcription only: '9' is two signs (g-loop, q-stem; candidates g = p, q = b); 'b' merged into '6'; the 561R group is 348 (348 = roy candidate, 248 = roy dropped). Not taken: 300L stays 145; 336L 316 read 318. His counts unchanged (573: 227 of 238).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Near-miss pass of 5 Dec 2026 on the seven bare Paulmyer passages, PR #1297 (McBratney, issue #1023): three blind readers (Fable; Gemini and GPT-6 Astra via Perplexity, web search off), 2-of-3 combine, key v7 unchanged, fresh judge, word-level strict count S/(S+E+N) per letter, plan and word rule declared before scoring. 18 Apr 1664 21/28 = 75.00%, 23 May 1664 5/6 = 83.33%, 26 Jun 1664 18/22 = 81.82%, 31 Mar 1665 2/7 = 28.57%, 14 Apr 1665 18/32 = 56.25%, 15 Sep 1665 6/8 = 75.00%, leaf 150R 4/5 = 80.00%. None reaches the 95% bar; the passages are short (five to eight words in four of them) and Gemini and Astra may not be independent. The class is unchanged. Word counts re-added from the committed judge tables and agree. Not an independent test of the key: the passages were decoded with it before.",
+   "result": "partial"
   }
  ],
  "outcome": {

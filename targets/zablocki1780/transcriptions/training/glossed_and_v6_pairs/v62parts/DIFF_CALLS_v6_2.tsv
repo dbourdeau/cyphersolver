@@ -1,0 +1,16 @@
+# Calls on the 11 blind-read differences (DIFFS2.tsv rows named by the main chat), made on 4x LANCZOS crops by the key-building AI reader (not blind: it knew both readings and the clear copy). 3 Dec 2026. Not checked by a person.
+# Rule of thumb used for 5 v 6 in this hand: 6 has a tall looped ascender (846, 1637, 2267); 5 is short with a flag or dot at the top right.
+scan	place	ours	blind	call	confidence	crop	effect_on_v6_2	note
+240	L24 pos 15	2764	2754	2754 (blind)	medium-high	view/v62/d240.jpg (3)	token becomes 2754=d'autant/T	third digit short with a flag, no ascender
+243	L11 pos 4	1550	1560	1550 (ours)	medium	view/v62/d243b.jpg (1)	none	2nd and 3rd digits have the same shape as the 5 of 1054 beside it; no looped ascender
+240	L19 pos 11	1264c?	1254c	1254c (blind)	high	view/v62/d240.jpg (2)	token becomes 1254c=sa-/T (prétend sa-voir, 1637 = voir); was X	c under the group clear. 1246c on 14 s252 L11 was re-viewed (view/v62/d252_L11.jpg): it does read 1246c, so 1246c and 1254c are two codes
+241	L22 pos 8	2835?	2855	2855 (blind)	medium	view/v62/d241_242_252.jpg (1)	token becomes 2855=donn-/P; was X	third digit has a tick at the top; the clear copy (donner) was known to me
+242	L19 pos 2	2853?	28?53	2853? (unsure, both)	low	view/v62/d241_242_252.jpg (2)	none: stays X	group written over in darker ink with a dot between 8 and 5; 853 = Prince and the clear copy has "au Prince", so a corrected group is possible
+243	R19 pos 9	1010sub3	1010	1010 with a small 3 beneath	high	view/v62/d243.jpg (6)	none: closing group, N	difference of notation only; written 1010 in the v6.2 file with the 3 noted
+252	L03 pos 1	2176?	2176	2176 (both)	high	view/v62/d241_242_252.jpg (3)	reading firm, value stays X	cipher reads 2176 (avoit elsewhere) where the clear copy has "appuyer": cipher/clear disagreement, not a reading doubt
+240	L12 pos 11	2405	246?5	2405 (ours)	medium	view/v62/d240.jpg (1)	none	third digit is small and round with no ascender
+243	L14 pos 9	2436	2435?	unsure 2435/2436	low	view/v62/d243.jpg (2)	token becomes 2436?=concili-/X (left out of the key)	last digit short with a rising stroke and dot: neither a clear 5 nor a looped 6
+243	L21 pos 4	2045	2048?	2045 (ours)	medium-high	view/v62/d243c.jpg	none	last digit open with a flag; the 8s beside it (2803, 1288) are closed figures
+243	L13 pos 6 and R14 pos 3	2751	2757?	2751 (ours)	medium	view/v62/d243.jpg (4, 5)	none	DIFFS2 gives no line, so both 2751 on the scan were viewed; last digit is a stroke with a small hook, the 7s of 1717 beside it have a long bar
+# Tally: blind 3 (2754, 1254c, 2855); ours 5 (1550, 2405, 2045, 2751, and 2176 where blind agreed with our doubted reading); notation only 1 (1010); unsure 2 (2853?, 2436?).
+# Follow-on value changes made with these calls (no reading changed): No 200 s240 L19 and No 201 s242 L18 "on prétend savoir que" = 587 846 1254c 1637: 1254c = sa- (was -d), 1637 = voir (was savoir), as v6.1 already found for 1637 on Nos 201 p2 and 207. All 9 token changes are in scripts/fix_v6_2.py -> transcription/align_v6_2_base.txt.

@@ -278,3 +278,16 @@ es −2.69 (rev −2.72) / −1.79..−2.20 / −2.91..−3.10. Dorabella sits s
 (the bigram structure noted in step 7), far below the controls.
 Transpositions (`transpose.py --injective`, 60 reorderings): best "lines-reversed-each" −2.769, identity −2.801,
 nulls −2.97..−3.25; with a space symbol best −3.49, nulls −3.91..−4.48. No readable output.
+
+## Contributed check: a run of seven opposite pairs at 53-66 (issue #1761, 10 Dec 2026)
+
+From issue #1761 by Youngwoo Yoon (yyw0220-rgb), with ChatGPT; exploratory, no reading claimed. Pairing the joined
+rows of `ct.txt` at stride two from position 1, positions 53-66 (F1 B1 | H1 D1 | D1 H1 | B3 F3 | B2 F3 | C2 G2 | F3 B2,
+across the break between rows 2 and 3) are seven consecutive pairs whose orientations differ by four (an opposite
+turn). **Checked here** (a short script on `ct.txt`): the 27 opposite turns split 17 on odd starts and 10 on even
+starts over 43 sites each; the longest run is 7, starting at 53 (even starts: 2); his tail for placing each set
+uniformly with no run of seven, 1 - A(43,17)A(43,10)/(C(43,17)C(43,10)) = 0.016417, reproduces. **Not checked:** his
+Euler-trail null (475/30,000 joined, 419/30,000 per row), the 1937-plate nearest-neighbour check (14 of 14), and the
+substitution runs with doubled-letter treatments. He notes that if every equal-arc mirror pair stood for a doubled
+letter with fixed standalone values, 39-42 and 55-58 would each force four identical letters; and that the run and
+statistic were chosen after inspection. Effect on the verdict: none; it sharpens where the step-7 pair habit sits.

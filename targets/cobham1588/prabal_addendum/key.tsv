@@ -1,0 +1,61 @@
+# Cobham 1588 (BL Harley MS 287, DECODE R8490, R8492, R8495, R8496) addendum key table.
+# Base alphabet and sign labels follow Brice Dudout (dudout/frozen/cle_R8489_f78r.tsv, cle_R8490_derivee.tsv,
+# cle_R8492_derivee.tsv, R8495_cle_derivee.tsv, R8496_cle_derivee.tsv), Daniel Bourdeau (signs.tsv), and targets/harley287/key.tsv.
+# Key points clarified after review on issue #921:
+#   1. Y (gamma) is KEPT as r,y (35/35 on f. 78r-v; also attested on f. 75r and f. 89r). It is NOT changed to m.
+#   2. M (propto / upright hooked-stem rho) is KEPT as m under its own label M (attested on f. 75r, f. 78r-v, f. 89r).
+#      In dudout/frozen/R849*_chiffre.tsv, the upright hooked-stem rho form of M was written under label Y (pending @bdudout confirmation).
+#   3. T (Gamma, right-angled hook) = e is directly attested 5 times on f. 89r (entend, proceed, Pretend, be, heer).
+#      Brice Dudout already had T/Gamma = e at grade B/C in R8492, R8495, R8496; R8490 C06/C07 (tretes, trete) is the new extension.
+#   4. L (crossed-circle phi) = l,p is attested on f. 89r (play, place, hoped, upon, proceed, Pretend, hope);
+#      L = p was already in dudout/frozen/cle_R8490_derivee.tsv (C), R8495_cle_derivee.tsv (A), and targets/harley287/key.tsv (long-stem phi = p).
+#   5. K (R8492) and code .V. (R8492 E11) stay open.
+# Grades: firm = directly attested in contemporary interlinear glosses (f. 75r, f. 78r-v, f. 89r);
+#         derived_A / derived_B / derived_C = derived from unglossed letters (strength A/B/C per Brice Dudout's files, not held-out measured);
+#         open = no supported value.
+sign	glyph	value	source	attestation	grade
+U	cup	a	glossed siblings R8488, R8489, R8493	at, hands, may, shal, that (f. 75r, f. 78r-v, f. 89r)	firm
+Q	reversed c	a	dudout cle_R8490_derivee + cle_R8492_derivee	Breda (R8490 C07), acont, haven, Italian, starving (R8492; promoted to A)	derived_A
+v	hooked cup	a	dudout cle_R8490_derivee + cle_R8492_derivee	forwarde (R8490 C09), France (R8492 E24)	derived_B
+c	small c	o,a	glossed siblings R8488, R8489, R8493 + cle_R8490_derivee	committed, over, ransome (f. 78r, o); harken (f. 75r, a), salfty (f. 89r, a), haven, action (R8490, A)	firm
++	cross	b	glossed siblings R8488, R8489, R8493	by, be, before, barney, but, best (f. 75r, f. 78r-v, f. 89r)	firm
+B	short horizontal bar	b	glossed sibling R8493 + cle_R8490_derivee	be (f. 89r l1), aboad (f. 89r l3); be, Breda, subiect, Bruges, brother (R8490, A)	firm
+8	figure 8	c	glossed siblings R8488, R8489, R8493	country, coming, censure, committed, proceed, place, can (f. 75r, f. 78r-v, f. 89r)	firm
+D	infinity loop	d	glossed siblings R8488, R8489, R8493	desir, made, hard, and, hoped, hands, aboad, intend, proceed (f. 75r, f. 78r-v, f. 89r)	firm
+O	small closed o	d	dudout cle_R8490_derivee + R8495_cle_derivee	forwarde, send, Breda (R8490, A); inprisoned, Bridgis (R8495)	derived_A
+7	numeral 7	e	glossed siblings R8488, R8489, R8493	passim (65x on f. 78r; passim on f. 75r and f. 89r)	firm
+E	L-shape	e	dudout cle_R8490_derivee + R8495_cle_derivee	hostages, kept, Bruges (R8490, A); inprisoned (R8495); letters (R8496)	derived_A
+T	Gamma (right-angled hook / barred t)	e	glossed sibling R8493; dudout R8492/R8495/R8496 derived keys	entend, proceed, Pretend, be, heer (5x on f. 89r); already B/C in dudout R8492/R8495/R8496; extended to R8490 C06/C07 (tretes, trete)	firm
+r	Gamma-like hook (R8496 notation)	e,a	glossed sibling R8493 (Gamma=e) + dudout R8496_cle_derivee (r=a)	R8496 C01 erlle, C06 for the, C08 treter (Gamma=e); C02 France (r=a, grade B in R8496_cle_derivee)	derived_B
+j	hooked e (R8490 C18)	e	dudout cle_R8490_derivee	restrain (R8490 C18, single occurrence)	derived_C
+F	barred H	f	glossed siblings R8488, R8489, R8493	of, from, for, faulte, forther, salfty, before (f. 75r, f. 78r-v, f. 89r)	firm
+G	barred X	g	glossed siblings R8488, R8489, R8493	great, legat, coming, granted, touching, go, through, against, big (f. 75r, f. 78r-v, f. 89r)	firm
+h	thorn (loop on crossed stem)	h	glossed siblings R8488, R8489, R8493	the, their, this, they, hard, him, hoped, hands, honor, hope, heer (f. 75r, f. 78r-v, f. 89r)	firm
+S	barred long s	h	dudout R8496_cle_derivee	Ihon (R8496 C04, grade C; unexplained in R8490 C01)	derived_C
+I	inverted T	i	glossed siblings R8488, R8489, R8493	infante, desir, arrival, it, him, in, this, litle, with, big, willowby (f. 75r, f. 78r-v, f. 89r)	firm
+w	omega	k	glossed siblings R8488, R8489, R8493	harken (f. 75r), taken, revoked (f. 78r), dukes, break, knowen (f. 89r)	firm
+L	phi (crossed circle)	l,p	glossed siblings R8488, R8489, R8493; harley287/key.tsv; cle_R8490/R8495_derivee	litle, only, salfty, yeald, lord, willowby, leave, shal (l); play, place, hoped, upon, proceed, Pretend, hope (p on f. 89r); L=p already in cle_R8490_derivee (C), R8495_cle_derivee (A), and harley287/key.tsv (long-stem phi = p)	firm
+P	vartheta (loop with sweeping tail)	p	glossed siblings R8488, R8489	upon, popes, performe, prelates, penitent, slip, places (f. 75r, f. 78r-v)	firm
+M	propto / upright hooked-stem rho	m	glossed siblings R8488, R8489, R8493; signs.tsv; harley287/key.tsv	from, made, meanes, performe, coming, men (f. 75r); committed, them, mercy, him (f. 78r-v, 24x); may, them, remove, from, my (f. 89r). Written as Y in dudout/frozen/R849*_chiffre.tsv (pending @bdudout confirmation)	firm
+N	double-barred cross	n	glossed siblings R8488, R8489, R8493	passim (30x on f. 78r; passim on f. 75r and f. 89r)	firm
+#	upright double cross	n	dudout R8490_chiffre + cle_R8490_derivee	variant of N in R8490 C02	derived_C
+R	tau (barred c)	o	dudout cle_R8490_derivee	to, action (R8490, A); acont, Antonio, of, soldiers, Roper, Ihon, so (R8492, R8495, R8496)	derived_A
+d	looped d	o	glossed sibling R8489 f. 78v + signs.tsv + cle_R8490_derivee	no (f. 78v H19); upon, action (signs.tsv); of, to, openning, brother (R8490, A)	firm
+Z	2-shape	o	glossed siblings R8488, R8489, R8493	of, to, our, for, hoped, towne, so, go, only, honor, lord (f. 75r, f. 78r-v, f. 89r)	firm
+V	V-shape	r	glossed siblings R8488, R8489, R8493	their, desir, arrival, were, retorne, forther, proceed, remove, lord, heer (f. 75r, f. 78r-v, f. 89r)	firm
+Y	gamma	r,y	glossed siblings R8488, R8489, R8493	35/35 r or y on R8489 f. 78r-v (barney, hard, for, they, mercy, many, their, authority, treaty); great, from, our, by, they (f. 75r); by, may, they, play, only, my (f. 89r). Kept as r,y, never m	firm
+A	caret (Lambda)	s,t	glossed siblings R8488, R8489, R8493	passim (54x on f. 78r; passim on f. 75r and f. 89r); narrow=s, wide=t in harley287/key.tsv	firm
+n	rounded caret (R8495 notation)	s,t	dudout R8495_cle_derivee	rounded variant of A (cap): at (R8495 R13), letters (R07), last (R08), to (R11), preist (R11), Stanleys (R06)	derived_A
+u	two dots or colon	u,v	glossed siblings R8488, R8489, R8493	discours, our, faulte, delivered, upon, remove, leave, towne (f. 75r, f. 78r-v, f. 89r)	firm
+W	dot and diagonal stroke	w	glossed siblings R8488, R8489, R8493	willing, warres, were, was, towne, what, with, way, we, willowby, knowen (f. 75r, f. 78r-v, f. 89r)	firm
+X	open cross	x,y	glossed siblings R8489, R8493	execu (f. 78r T22, x); exceptions (f. 89r l8, x); used for y in R8490 Yorike, R8495 Boyce, R8496 by, preyst (cursive merge with gamma)	firm
+K	K-shape (R8492)	open	not attested in any glossed sibling	R8492 E01, E09f only	open
+7_code	code 7	Queen Elizabeth I	glossed sibling R8489 f. 79 (Daniel Bourdeau signs.tsv)	her Maties (R8490 C05)	firm
+10_code	code 10	Lord Admiral	glossed sibling R8488 f. 75r (Daniel Bourdeau signs.tsv)	L. Ad (f. 75r)	firm
+15_code	code 15	Duke of Parma	glossed siblings R8488, R8489 (Daniel Bourdeau signs.tsv)	P. of Par (f. 75r, f. 78r; R8490 C14, R8492 E06/E14/E21)	firm
+16_code	code 16	King of Spain	glossed sibling R8488 f. 75r (Daniel Bourdeau signs.tsv)	K. Spa (f. 75r)	firm
+22_code	code 22	Sir James Croft	glossed sibling R8489 f. 78r (Brice Dudout PR #343)	Sr J: Croftes (f. 78r; R8490 C09, C17)	firm
+26_code	code 26	Dr John Rogers	glossed sibling R8489 f. 78r (Brice Dudout PR #343)	D: Dale and D: Rogers (f. 78r)	firm
+27_code	code 27	Dr Valentine Dale	glossed sibling R8489 f. 78r (Brice Dudout PR #343)	D: Dale and D: Rogers (f. 78r; R8490 C11)	firm
+square_code	code square	the States	glossed sibling R8489 f. 78r (Brice Dudout PR #343)	ye States (f. 78r; R8490 C02)	firm
+.V._code	code .V. (R8492 E11)	open	single occurrence on R8492 f. 88r l6	unmeasured single occurrence (Brice Dudout)	open

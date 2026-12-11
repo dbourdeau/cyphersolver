@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "target": "landsberg1677",
+ "title": "Dietrich von Landsberg (Arnsberg) to the Westphalian envoys at Vienna, January-March 1677 (lead 1696): short cipher passages in four letters and a postscript, read with the key kept in the same volume",
+ "documents": [
+  {
+   "id": "landsberg1677",
+   "read": "read",
+   "shelfmark": "Landesarchiv NRW Abt. Westfalen, W 004 (Msc. VI) Nr. 119, images 021-023, 027, 052-053, 111, 113, 125 (key: image 133)",
+   "date": "5 Jan - 5 Mar 1677",
+   "year": 1677,
+   "country": "Germany",
+   "route": "Dietrich von Landsberg, Arnsberg -> Johann Adolf von Fürstenberg and Johann Heinrich Schmidtman, Vienna",
+   "places": {
+    "from": "Arnsberg",
+    "to": "Vienna"
+   },
+   "language": "German",
+   "pages": 9,
+   "cleartext_in_document": "mostly clear",
+   "length": {
+    "tokens": 257,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription_landsberg1677.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Landesarchiv NRW online images MSC_VI_00119_NNN.jpg (2577 x 2063), fetched 2 Dec 2026",
+    "image_quality": "good",
+    "notes": "Two blind AI transcriptions of the figures (no key, not seeing each other); 24 of 28 runs and 40 of the 45 code numbers both read agree; the rest settled on the image by the lead agent. C01 read by one reader only. Length: 211 two-figure letter pairs (counted by scripts/decrypt.py; R20's nine figures counted as five) and 46 code numbers."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time in the volume apart from two later glosses on image 052 R (Käiser, renten), which agree with the key; no edition found."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "A letter-number alphabet (A 10 ... Z 56, one two-figure number per letter) with 101 numbered word codes (2-126, skipping the alphabet numbers), four word signs and six nulls, on one key sheet in the same volume (image 133). Runs of letter numbers and single code numbers are set inside clear German sentences.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 46,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 105,
+   "kinds": [
+    "common words",
+    "names",
+    "titles",
+    "places"
+   ],
+   "unread_groups": 1
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "entries = 101 numbered word codes and 4 word signs on the key. A second row of signs under ten alphabet letters is not explained (homophones or marks; never seen in the runs, though similar hatch marks are written under the two runs on image 022). unread_groups = code 115, whose key word is probable. Nulls are used on image 111. distinct_symbols = 24 distinct two-figure pairs in the even runs (23 alphabet numbers and 86) plus 22 distinct code numbers, counted from transcription_landsberg1677.tsv; R20 (odd run) and the null signs left out."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The key sheet in the same volume (image 133); two later glosses on image 052 R. No decipherment of the passages in the volume or in print found. Lead 1696's vetting of 16 Nov 2026 read one word (KEIN) with the key as a spot test.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, the key applied unchanged). AI agents transcribed the key and the figures, applied the key and read the passages. No person has checked any of it.",
+  "tools": [
+   "sips (crops)",
+   "Python (scripts/decrypt.py, scripts/count_words.py)"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "GPT-6"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-05"
+ },
+ "solution": [
+  {
+   "date": "2026-11-02",
+   "kind": "access",
+   "what": "Daniel Bourdeau's Archivportal-D sweep logs the volume as lead 1696 from the archive description ('Dechiffrierschlüssel').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "access",
+   "what": "Upstream vetting (vet_arch26.json): all 134 images viewed on contact sheets; key on image 133 found, no cipher seen.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "key from source",
+   "what": "Upstream wave-20 vetting: cipher found inline on images 022-023; the image-133 key gives KEIN for 45 19 13 36; lead closed as key_lookup, no decipherment made.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Key on image 133 transcribed twice by AI agents (one blind to every other file): all 24 alphabet numbers and all 101 word-code numbers agree; 21 code words marked as differing or doubtful in wording, 112 (Caplirs) and 115 (Düren, probable) settled on the image, 111 not settled.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Figures of every cipher passage transcribed by two AI helpers blind to the key and to each other; images 001-132 swept between them, no further cipher pages found; 4 runs and 1 code number settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "key from source",
+   "what": "Key applied unchanged (scripts/decrypt.py): 205 of 211 letter pairs in the alphabet, all 46 code numbers in the key. A key lookup, not a held-out test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "Clear sentences around the passages transcribed by a further helper; reading as sentences with translation: 80 of 85 cipher words read (0.941); holes R04, R20, NEUBOURQ and two uses of code 111.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Internet Archive metadata and two web searches for an edition of the Landsberg-Fürstenberg-Schmidtman letters of 1677: none found; Google Books full text over quota and HathiTrust full-text search refused scripted access, so not searched.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "verification",
+   "what": "Cold check by an independent AI reviewer of ours (Claude Opus 5.5, did none of the work): key alphabet and the code words used, 22 runs and 30 code numbers checked on the images, all matching; decrypt.py rerun identical; six faults in the files (agreement counts, the R11 mark, bracket use, a key flag, one translation clause) corrected.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1198 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent, no conflict. Our own decode of transcription_landsberg1677.tsv with key.tsv (their script not run) gives decryption_landsberg1677.txt at all 74 items (28 runs, 46 codes). Count 80/85 = 0.941 confirmed by hand (superseded the same day by the sure-words recount, next step: 79/85) (39 words in the runs, 46 codes; holes R04, R20, |NEUBOURQ|, 111 twice), class read in part. R20: one-figure insertions and deletions tried; the only all-alphabet result, WEGE (dropping the 5), does not fit the sentence. Fixups: outcome.key recovered -> partial (code 111 and the pair 86 have no value); the NEUBOURQ gap detail says writer's error, clear on the image (blocker kept as the nearest enum). Reading review B recorded. Written up as read in part, with the 1675 sibling volume under Escalation; lead 1696 given outcome and writeup fields.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Recount under the sure-words rule (decision by Daniel Bourdeau, 3 Dec 2026): code 115, read [?Düren] (a probable reading of the key sheet's wording), counts as a hole: 79 of 85 cipher words (0.929), was 80 (0.941). Class unchanged (read in part).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "Two new readings of key entry 111 on image 133 give Heister. The postscript from Vienna dated 3 November 1675 (W 004, Msc. VI Nr. 116, image 120 R) twice names General Heister and also names the Marquis de Grana. The corrected entry reads C36 in the letter of 23 February and C45 in the postscript of 5 March 1677.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "reading",
+   "what": "Class set to read (owner's ruling of 6 Dec 2026: a result above 95% is read, not read in part). 81 of 85 cipher words are read under the sure-words rule (0.953) once code 111 is Heister; the four holes (R04, R11, R20 and the probable 115) are scattered, none is untried, and three have an outside blocker (illegible). Same counts, same method (read with known key); only the class word changes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "The writer’s key sheet in the same volume (image 133) supplies the values. The 1675 correspondence confirms the surname Heister for 111. The reading of 115 remains probable.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/count_words.py counts 81 of 85 cipher words under Daniel Bourdeau’s sure-words rule: 36 of 39 words in the runs and 45 of 46 code occurrences. C36 and C45 both give Heister. The four holes are R04, R11, R20 and the probable 115 (C32). The 3 December review counted 79 of 85 before entry 111 was read.",
+  "fraction_read": 0.953,
+  "codes_open": {
+   "open": 1,
+   "total": 22,
+   "tokens_open": 1
+  },
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: the volume's own key applied to every cipher passage, read in part",
+    "date": "2026-12-02",
+    "source": "PR #1198 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: key and figures each transcribed twice, blind, settled on the images",
+    "date": "2026-12-02"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the key sheet bound in the volume (image 133), and the later glosses Käiser and renten on image 052",
+    "date": "1677"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "lead 1696 (Archivportal-D sweep, research/sweep_2026-11_archivportal_more/, 2 Nov 2026); the folder's documents are in that lead (issue #969)",
+    "date": "2026-11-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "lead 1696 vetting (wave 20): cipher found on images 022-023 and the image-133 key spot-tested (KEIN)",
+    "date": "2026-11-16"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "date": "2026-12-05",
+    "note": "Andrew Beling, with AI agents: code 111 on the key sheet read as Heister by two image readings (the second without the proposal), supported by the name in clear in the 3 Nov 1675 postscript (W 004 Msc. VI Nr. 116, image 120); fills C36 and C45 and moves the strict count from 79 to 81 of 85.",
+    "source": "PR #1335 (dbourdeau/cyphersolver)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "R04 (023 L 14-15), one word: 1822301386166010 64181936 gives RODI<86>CHAVREN",
+    "blocker": "illegible",
+    "detail": "the 8 is written over another figure and 86 is not in the key; a person reading the image could settle it"
+   },
+   {
+    "item": "R20 (111 R 17), one word: nine figures 461951719",
+    "blocker": "illegible",
+    "detail": "both readers have the same nine figures; an odd count cannot be divided"
+   },
+   {
+    "item": "R11 NEUBOURQ (053 L 3-4): 42 (Q) where G is wanted",
+    "blocker": "illegible",
+    "detail": "writer's error, clear on the image: the run ends 42 (Q), plainly written, where the sense wants G (17); not a one-figure slip, so it counts as a hole. 'illegible' is kept as the nearest outside blocker: the enum has no value for a writer's error"
+   },
+   {
+    "item": "code 115 (C32 on 111 R 16)",
+    "blocker": "open-codes",
+    "detail": "The two 2 December readers differed on the word beside 115. The image suggests Düren, still probable under the maintainer’s sure-words rule."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "landsberg1677",
+    "label": "Landsberg to the envoys at Vienna, 5 Jan - 5 Mar 1677: every sentence with cipher",
+    "transcription": "transcription_landsberg1677.tsv",
+    "decryption": "decryption_landsberg1677.txt",
+    "reading": "reading_landsberg1677.md",
+    "translation": "translation_landsberg1677.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.953,
+    "cipher_words": 85,
+    "holes": 4,
+    "summary": "Landsberg, Landdrost of the Duchy of Westphalia, writes to the estates' envoys at the imperial court. The cipher hides the names and the sensitive points: the Fürstenberg brothers (the Bishop of Strasbourg and Prince Wilhelm, the Emperor's prisoner) lose their revenues, put under arrest by the Emperor, and their Cologne and Hildesheim provostships may go to Neuburg; Nijmegen reports them left out of the treaties; the Cologne garrison has had no money for nine months; the Elector of Cologne and his neighbours are hostile to the estates; the Vienna ministers are to be kept as friends.",
+    "note": "read_share = scripts/count_words.py over cipher words only; clear numerals are written out in words in the reading.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading_landsberg1677.md as German sentences against translation_landsberg1677.md, after checking that an independent decode of transcription_landsberg1677.tsv with key.tsv gives decryption_landsberg1677.txt at every item: the cipher pieces sit inside coherent German and the translation matches (e.g. 053 L 4-8, whether Prince Guillaume von Fürstenberg 'nach LEBBET [oder] TODT sei'; 125 R 1-3, the ministers 'vor unsere freunde zu conserviren'); every hole is marked and the two one-figure slips are marked and listed. Coherent but raw: the clear German frame rests on one model reader, with many [?word] marks in the clear text."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Key lookup: the key in the same volume applied unchanged; not a held-out test. No person has checked the transcriptions or the reading."
+ }
+}

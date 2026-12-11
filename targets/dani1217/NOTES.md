@@ -1,6 +1,6 @@
 # Catalogue no. 2886: two cipher lines on the title page of ad-Dani's at-Taisir (Berlin, Ms. or. oct. 3629, 615 AH / July 1218)
 
-Status: in progress. Attempted 16 Nov 2026 from the printed plate; not solved. The manuscript leaf itself has not
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Attempted 16 Nov 2026 from the printed plate; not solved. The manuscript leaf itself has not
 been seen.
 
 Staatsbibliothek zu Berlin, Ms. or. oct. 3629, f. 1a, between the title and the author line: two lines of separate

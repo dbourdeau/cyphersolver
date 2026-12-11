@@ -256,50 +256,53 @@ null
 12,
 13
 ]
-},
-{
-"image": "0084_0012",
-"folio": "4r",
-"lines": [
-1,
-2
-],
-"note": "row 1 = 12 signs, then 2 signs at the right end of l.2 before the compiler's 'فاحضرها الشيخ شهاب الدين الي'"
-},
-{
-"image": "0084_0012",
-"folio": "4r",
-"lines": [
-4,
-7
-],
-"note": "plaintext only"
 }
 ],
 "signs_per_line": [
-16,
-18,
-12,
-2
+13,
+15
 ],
-"signs_total": 48,
-"dividers_total": 11,
-"count_method": "by eye on the master (segmenter boxes only 11 and 10 signs on 3v l.12-13 and misses the lighter ones; overlay checked); +-4. 3v row 12 about 16, row 13 about 18, 4r row 1 = 12 (segmenter 14 incl. dividers), 4r l.2 = 2",
-"style": "geometric simple signs: numeral-like (٢ ٣ ٦ ٨), triangles, U and M shapes, 'ΔΔ', bars, small circles; dotted-alif dividers; black ink, no red",
+"signs_total": 28,
+"dividers_total": 8,
+"count_method": "by eye on the master at 2x (2 Dec 2026); the earlier count of 48 took in the 13 signs of 4r l.1-2, which end 30v.7",
+"style": "cursive Arabic-letter-like signs (لے, ك, سے, صے, ط and ع shapes, the numerals ٨ ٤ 6, a double triangle); dotted-stem dividers; black ink, no red. The alphabet of 49r.1",
 "red_gloss": false,
 "gloss_letters": null,
-"technique_note": "4r l.2-3: 'فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي' (Shaykh Shihab al-Din brought it to me and I solved it quickly; it is [the following]). 3v l.9-11 (before the block): 'وتعجبت من سرعة حلهما ... وحذف الياء ثم كتب ايده الله في المعنى من نظمه السعيد' (then he, may God support him, wrote on the matter from his fortunate verse). 4r l.12-13 (after the next block): 'وعمل المعمى على صيغتين' (and he made the riddle in two forms/dyes?; word doubtful)",
+"technique_note": "3v l.9-11 (before the block): 'وتعجبت من سرعة حلهما ... وحذف الياء ثم كتب ايده الله في المعنى من نظمه السعيد' (then he, may God support him, wrote on the matter from his fortunate verse). The remark after the cipher is on 49r l.4-5 (see 49r.1)",
 "plaintext": {
+"text": "هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
+"folio_lines": "49r l.6-7 (two verses). 3v l.12-13 enciphers the first 8 words, 49r l.1-4 the last 12",
+"certainty": "high",
+"source": "master"
+},
+"plaintext_letters": 28,
+"plaintext_words": 8,
+"fit_check": "fits with 49r.1 as one cipher: 70 signs = 70 letters, 20 groups = 20 words (keys_eye/3v.12+49r.1.json); the 28 signs of 3v l.12-13 are هتفن ضحى على بان بسلع سواجع كم سلين",
+"answered": "yes",
+"notes": "Marginal gloss on 4r in a later hand (slanted, left margin): 'لقيس ابن ذريح مجنون بني عامر' not related to this verse's content. 2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
+"corrections": [
+{
+"note": "2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
+"source": "solve_30v/REPORT.md (2 Dec 2026)"
+}
+],
+"word_groups": 8,
+"group_lengths": [
+4,
+3,
+3,
+3,
+4,
+5,
+2,
+4
+],
+"plaintext_withdrawn": {
 "text": "الشيخ من وسط نجد لدن الاكناف وفي الفواحش مفنن كامل الاوصاف / يرى دخول جهنم انجى للارداف ويدعي انها من جملة الالطاف",
 "folio_lines": "4r l.4-7 (two lines of verse: bayt 1 = 'الشيخ ... الاوصاف' 48 letters, bayt 2 = 'يرى ... الالطاف' 44 letters; the line breaks fall inside the hemistichs)",
 "certainty": "medium",
 "source": "master"
-},
-"plaintext_letters": 92,
-"plaintext_words": 21,
-"fit_check": "signs < letters for the whole text: about 48 signs against 92 letters (ratio 0.52) and about 12 groups against 21 words. The 48 signs equal the 48 letters of the first bayt alone (fits), the second bayt (44 letters) would then need a different block; the compiler says the riddle was made 'on two forms', so the second bayt may be the block that follows on 4r l.9-13, but that block has only about 37 signs (not 44). Not forced.",
-"answered": "partial",
-"notes": "Marginal gloss on 4r in a later hand (slanted, left margin): 'لقيس ابن ذريح مجنون بني عامر' not related to this verse's content."
+}
 },
 {
 "chain_id": "4r.9",
@@ -332,7 +335,7 @@ null
 "signs_total": 37,
 "dividers_total": 9,
 "count_method": "by eye on the master (segmenter overlay: boxes on l.9 include the text 'بسط الله ظلاله'); a plain bar on row 2 counted as a sign, may be a divider; +-3",
-"style": "numeral-like (٦ ٨ ٢ ٣), triangles, U, M, '=' , small circles; dotted-alif dividers; same sign set as 3v.12; no red",
+"style": "numeral-like (٦ ٨ ٢ ٣), triangles, U, M, '=' , small circles; dotted-alif dividers; same sign set as 3v.12 in the record before 2 Dec 2026, not rechecked; no red",
 "red_gloss": false,
 "gloss_letters": null,
 "technique_note": "4r l.12-13 right after the block: 'وعمل المعمى على صيغتين فحلله سريعا وارسله فسبحان من اعطاه الذهن العظيم' (and he made the riddle in two forms; he solved it quickly and sent it; glory to Him who gave him the great mind)",
@@ -2754,6 +2757,15 @@ null
 7,
 13
 ]
+},
+{
+"image": 12,
+"folio": "4r",
+"lines": [
+1,
+2
+],
+"note": "the last 13 signs of the block (11 on l.1, 2 at the right end of l.2 with the closing divider); formerly recorded under 3v.12"
 }
 ],
 "signs_per_line": [
@@ -2765,25 +2777,31 @@ null
 12,
 10
 ],
-"signs_total": 95,
-"dividers_total": 24,
-"word_groups": 25,
+"signs_total": 94,
+"dividers_total": 23,
+"word_groups": 23,
 "signs_corrected_by_eye": 81,
 "dividers_corrected_by_eye": 20,
 "style": "small Arabic-letter-like curls: cup with a ball under it (very frequent), W/M zigzag, ayn, 3, ta, kaf/'<', d-hook, V-bar, sin stroke, a '//' double stroke used as a sign inside lines; dotted stem dividers",
 "red_gloss": false,
 "technique_note": "30v l.6: thumma kataba lahu ba'da dhalika = 'then he (the cipherer Shihab al-Din) wrote to him (al-Ala'i) after that'; nothing more is said about this block",
 "plaintext": {
-"text": "not found",
-"folio_lines": "none: 30v ends with the block (l.13) and a catchword; 31r l.1 starts a new item (واحضر لي هو وامين الدين هذا البيت قد ترجمه انسا[ن]), whose own cipher (31r l.2-5) and plaintext (31r l.7-8) follow",
-"certainty": "low",
+"text": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف",
+"folio_lines": "4r l.4-7 (the compiler's solution; f. 4 followed f. 30). Groups 1-7 are also the clear line of 30v l.5 without مولانا",
+"certainty": "high",
 "source": "master"
 },
-"plaintext_letters": 0,
-"plaintext_words": 0,
-"fit_check": "no plaintext to check. Counts: segmenter 95 signs / 24 dividers; by eye 81 signs, 20 dividers (the segmenter splits '//' signs and dotted dividers into two boxes on most lines and counts the dot boxes or strokes as signs). Expected text about 75-80 letters, about 20 words.",
-"answered": "no",
-"notes": "Looked on 30v, 31r and the margins of both: no formula (fa-halaltuhu) and no solution after this block. The small hook at the foot of 30v (lower left) is a catchword, probably for 31r (not a cipher continuation: 31r begins with Arabic). The block may be the second saj' piece announced on 30r l.1-3 (the one for al-Ala'i), left without its solution - not stated."
+"plaintext_letters": 94,
+"plaintext_words": 23,
+"fit_check": "fits: 94 signs = 94 letters, 23 groups = 23 words; one letter per sign (keys_eye/30v.7.json)",
+"answered": "yes",
+"notes": "Looked on 30v, 31r and the margins of both: no formula (fa-halaltuhu) and no solution after this block. The small hook at the foot of 30v (lower left) is a catchword, probably for 31r (not a cipher continuation: 31r begins with Arabic). The block may be the second saj' piece announced on 30r l.1-3 (the one for al-Ala'i), left without its solution - not stated. 2 Dec 2026: the 81 signs of f. 30v were read from the clear line of 30v l.5 (solve_30v/REPORT.md); the block then proved to run on at 4r l.1-2, with the compiler's solution on 4r l.4-7, equal to the reading.",
+"corrections": [
+{
+"note": "the block continues on 4r l.1-2 and is answered on 4r l.4-7 (f. 4 followed f. 30); those lines were recorded under 3v.12",
+"source": "solve_30v/REPORT.md (2 Dec 2026)"
+}
+]
 },
 {
 "chain_id": "31r.2",
@@ -13247,8 +13265,8 @@ null,
 "gloss_letters": null,
 "technique_note": "49r l.4-5 right after the block: فلم تنحل الا بعد تعب كثير / لصعوبتها وفيها شيخ[?] على تلك اللغز[?] ومما ('it would not come apart except after much toil because of its difficulty ...'), then the two verses l.6-7; l.8-13: فلما نظرت حالي معه في الحل مع ظني انني فيه بارع ولي تصانيف فيه وما احللت هذه الا بعد جهد وانه حل البيتين المتقدمين مع انهما اصعب من هذه سريعا ... كما فعله ابن دنينير في مصنفه وغيره ('I solved this only with effort, while he solved the two preceding verses, harder than this, quickly ...; Ibn Dunaynir recorded easier pairs of verses in his book').",
 "plaintext": {
-"text": "هتفن ضحى على بان بسلع سواجع كم سلين شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
-"folio_lines": "49r l.6-7 (two verses). The block enciphers only the last 12 words: شج يرجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع (master: شجٍ with tanwin, دمعِ with kasra - not شجو / دمعي as in earlier records)",
+"text": "هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
+"folio_lines": "49r l.6-7 (two verses). The block enciphers only the last 12 words: شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع (master: شجٍ with tanwin, دمعِ with kasra - not شجو / دمعي as in earlier records)",
 "certainty": "high",
 "source": "master"
 },
@@ -13277,8 +13295,14 @@ null,
 "F": "ق",
 "F2": "ل"
 },
-"fit_check": "fits exactly for the enciphered part: 42 signs = 42 letters and 12 groups = 12 words, group lengths 2,4,4,3,3,5,4,3,5,4,2,3 equal to the word lengths of شج يرجع سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع; no sign takes two letters (ر = W 4 times, ا = E 4 times, م = Z 3 times, ن = N8 3 times, و = L 3 times, ج = B6 twice, ع = A3 twice, ش = SH2 twice); ي has three signs (HM, C, SHy) and د three (Q, Q2, Hd) - homophones or variant forms. Rows 2 and 3 repeat (وما يدرين شوقا / ولا يدرين يوما). The first eight words of verse 1 (هتفن ضحى على بان بسلع سواجع كم سلين, 28 letters) have no cipher on 49r; the 70-letter, 20-word pair does not fit 42 signs. The earlier tie of these verses to 48r.8 is wrong (48r.8 is answered by 21r, see recheck file).",
+"fit_check": "fits exactly for the enciphered part: 42 signs = 42 letters and 12 groups = 12 words, group lengths 2,4,4,3,3,5,4,3,5,4,2,3 equal to the word lengths of شج برجع سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع; no sign takes two letters (ر = W 4 times, ا = E 4 times, م = Z 3 times, ن = N8 3 times, و = L 3 times, ج = B6 twice, ع = A3 twice, ش = SH2 twice); ي has three signs (HM, C, SHy) and د three (Q, Q2, Hd) - homophones or variant forms. Rows 2 and 3 repeat (وما يدرين شوقا / ولا يدرين يوما). The first eight words of verse 1 (هتفن ضحى على بان بسلع سواجع كم سلين, 28 letters) have no cipher on 49r; the 70-letter, 20-word pair does not fit 42 signs. The earlier tie of these verses to 48r.8 is wrong (48r.8 is answered by 21r, see recheck file).",
 "answered": "yes",
-"notes": "The block begins mid-verse at the top of the page, and 48r.8 on the facing 48v breaks off mid-text (at ربها جملته of the 20r.8 saj'): both point to a leaf lost (or displaced) between ff. 48 and 49, which would have held the rest of 48r.8, its solution remark, the introduction of this piece and the cipher of هتفن ... سلين. The sentence 'not solved except after much toil' (49r l.4-5) refers to this block. 49r l.5 word after وفيها read شيخ[?] (perhaps شبه)."
+"notes": "The block begins mid-verse at the top of the page, and 48r.8 on the facing 48v breaks off mid-text (at ربها جملته of the 20r.8 saj'): both point to a leaf lost (or displaced) between ff. 48 and 49, which would have held the rest of 48r.8, its solution remark, the introduction of this piece and the cipher of هتفن ... سلين. The sentence 'not solved except after much toil' (49r l.4-5) refers to this block. 49r l.5 word after وفيها read شيخ[?] (perhaps شبه). 2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
+"corrections": [
+{
+"note": "2 Dec 2026 (solve_30v/REPORT.md): 3v.12 is the cipher of 3v l.12-13 only, 28 signs in 8 groups, and is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين (49r l.6, the first eight words of the two verses) with the 49r.1 values (ن ٨, ج 6, ك double triangle, ع, ل ٤, س the ط shape). F. 49 followed f. 3. The signs of 4r l.1-2 and the text of 4r l.4-7 belong to 30v.7. A joint key file is still to be written.",
+"source": "solve_30v/REPORT.md (2 Dec 2026)"
+}
+]
 }
 ]

@@ -1,0 +1,7 @@
+# 16 February 1675 · fol. 55r–v
+
+To Herr Liliencron. Most noble and esteemed lord governor and envoy extraordinary,
+
+I have so little time that I cannot answer your report of 24 January/3 February as fully as I should. I must refer you to what the imperial courier will already have brought back and to what I have reported since in my last letter. In recent days the Swedish envoy extraordinary has delivered a draft of a complete treaty. He is now pressing for His Royal Majesty’s answer. Councillor Schröder has returned here. He holds out little hope that [104, possibly Duke Johann Friedrich] can at present be brought to adopt a different policy. We shall probably learn more for certain from His Highness’s court councillor Herr Block when he arrives. I remain [etc.].
+
+**Evidence for 104.** The preceding French letter to Lindenow ends on the same recto. It states in clear that Schröder had just returned from Hanover and that Duke Johann Friedrich had sent Block after him. The ciphered letter names the same two men, calls Block the incoming councillor of a princely highness, and places 104 in the clause about changing policy. This supports Johann Friedrich, duke at Hanover, as a contextual expansion. A different occurrence with a named principal could overturn it. [Adjacent French passage and heading](https://api.rigsarkivet.dk/ao/v1/images/48574010) · [Cipher passage and conclusion](https://api.rigsarkivet.dk/ao/v1/images/48574011)

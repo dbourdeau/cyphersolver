@@ -10,7 +10,10 @@
    "year": 1516,
    "country": "Belgium",
    "route": "Diego López de Ayala (Brussels) to Cardinal Cisneros",
-   "places": {"from": "Brussels", "to": "Madrid"},
+   "places": {
+    "from": "Brussels",
+    "to": "Madrid"
+   },
    "language": "Spanish",
    "pages": 8,
    "cleartext_in_document": "separate passages",
@@ -145,12 +148,27 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): the line-by-line working transcriptions (plain_*, third_*; sign strings given only for re-read lines, not a full sign transcription); reading.txt and the 1875 print (lit/printed_XLIX.txt, lit/printed_LIV.txt) as decryptions; KEY.md plus the key corrections copied verbatim from NOTES.md to texts/key_corrections.md.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Contributor's report (Brice Dudout, issue #1215, note 3; not checked here): R10024 is on PARES (AGS Estado LEG,12,233, description 13003786, 8 images, with the Simancas decipherment) and printed in Gayangos and de la Fuente 1875, Carta LIII pp. 229-232; he found Tomokiyo's table reads lines 1-10 of image 1 unchanged. Closes the 'still to check' line of 21 Sept; no change to the reading of R9954.",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Issue #1215 (Brice Dudout, 3 Dec 2026), recorded in NOTES: in R10024 m is the hooked sign and the crossed circle only the second r of rr, so 'Phi = m' may be a hooked sign or an r/m homophone; an open question, not applied, images not seen.",
+   "result": "partial",
+   "date": "2026-12-05"
   }
  ],
  "outcome": {
   "method": "read with known key",
   "method_basis": "Tomokiyo's cryptiana key, rebuilt from R10024 and stated by him to be the cipher of this letter, read R9954 unchanged; the 1875 print of the 1849 Simancas decipherment was found only after the reading.",
-  "contribution": ["transcription", "key extended or corrected"],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
   "class": "already solved",
   "fraction_read": 0.98,
   "verification": [
@@ -159,8 +177,19 @@
   ],
   "notes": "Read independently (about 98%) before finding the 1875 printed decipherment; the print confirms the reading and settles the last seven words.",
   "credits": [
-    {"who": "tomokiyo", "role": "key or decipherment used", "note": "key rebuilt from R10024 (cryptiana spanish2C), read the letter; corrected here", "source": "cryptiana spanish2C"},
-    {"who": "gayangos", "role": "prior solution", "note": "1875 print of the 1849 Simancas decipherment (cartas XLIX, LIV); found after the reading, settled seven words", "date": "1875", "source": "Gayangos & de la Fuente, Cartas de los secretarios del cardenal Cisneros (Madrid 1875), cartas XLIX, LIV"}
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "key rebuilt from R10024 (cryptiana spanish2C), read the letter; corrected here",
+    "source": "cryptiana spanish2C"
+   },
+   {
+    "who": "gayangos",
+    "role": "prior solution",
+    "note": "1875 print of the 1849 Simancas decipherment (cartas XLIX, LIV); found after the reading, settled seven words",
+    "date": "1875",
+    "source": "Gayangos & de la Fuente, Cartas de los secretarios del cardenal Cisneros (Madrid 1875), cartas XLIX, LIV"
+   }
   ],
   "texts": [
    {

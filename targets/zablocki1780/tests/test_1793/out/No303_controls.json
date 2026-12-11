@@ -1,0 +1,106 @@
+{
+ "metric_K": "S+P precision, short values left out, strict (A7)",
+ "metric_R": "S+P hit rate, strict, short values in (A5c)",
+ "real_K": 0.9304,
+ "real_R": 0.7927,
+ "A7_key_shuffle_seed20261203": {
+  "K": {
+   "n": 100,
+   "mean": 0.0981,
+   "max": 0.1375,
+   "p95": 0.1195,
+   "real": 0.9304,
+   "rank_of_real": 1,
+   "of": 101
+  },
+  "R": {
+   "n": 100,
+   "mean": 0.1317,
+   "max": 0.1811,
+   "p95": 0.1629,
+   "real": 0.7927,
+   "rank_of_real": 1,
+   "of": 101
+  }
+ },
+ "A14a_key_shuffle_seed20261112": {
+  "K": {
+   "n": 5000,
+   "mean": 0.0995,
+   "max": 0.1532,
+   "p95": 0.1215,
+   "real": 0.9304,
+   "rank_of_real": 1,
+   "of": 5001
+  },
+  "R": {
+   "n": 5000,
+   "mean": 0.1328,
+   "max": 0.2021,
+   "p95": 0.1627,
+   "real": 0.7927,
+   "rank_of_real": 1,
+   "of": 5001
+  }
+ },
+ "A14a_cipher_shuffle_seed20261112": {
+  "K": {
+   "n": 5000,
+   "mean": 0.2296,
+   "max": 0.2848,
+   "p95": 0.2532,
+   "real": 0.9304,
+   "rank_of_real": 1,
+   "of": 5001
+  },
+  "R": {
+   "n": 5000,
+   "mean": 0.2814,
+   "max": 0.3228,
+   "p95": 0.2992,
+   "real": 0.7927,
+   "rank_of_real": 1,
+   "of": 5001
+  }
+ },
+ "A14a_key_shuffle_seed7": {
+  "K": {
+   "n": 5000,
+   "mean": 0.0992,
+   "max": 0.1479,
+   "p95": 0.1211,
+   "real": 0.9304,
+   "rank_of_real": 1,
+   "of": 5001
+  },
+  "R": {
+   "n": 5000,
+   "mean": 0.1327,
+   "max": 0.1969,
+   "p95": 0.1601,
+   "real": 0.7927,
+   "rank_of_real": 1,
+   "of": 5001
+  }
+ },
+ "A14a_cipher_shuffle_seed7": {
+  "K": {
+   "n": 5000,
+   "mean": 0.2293,
+   "max": 0.2848,
+   "p95": 0.2532,
+   "real": 0.9304,
+   "rank_of_real": 1,
+   "of": 5001
+  },
+  "R": {
+   "n": 5000,
+   "mean": 0.2809,
+   "max": 0.3176,
+   "p95": 0.2992,
+   "real": 0.7927,
+   "rank_of_real": 1,
+   "of": 5001
+  }
+ }
+}

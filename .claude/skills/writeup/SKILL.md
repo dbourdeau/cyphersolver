@@ -12,7 +12,7 @@ checker. Work through the list, then run `python docs/_check_writeup.py <slug>` 
 
 Target: `$ARGUMENTS`. Read `targets/<folder>/NOTES.md` and the reading files first; the write-up is written from the notes,
 not from memory. The slug is the folder name unless a page already exists under another name (check
-`python docs/_check_writeup.py --audit` and the README row's link). Never invent a second page for the same target.
+`python docs/_check_writeup.py --audit` and the `results.json` record's link). Never invent a second page for the same target.
 
 ## 0. Before writing
 
@@ -37,7 +37,7 @@ not from memory. The slug is the folder name unless a page already exists under 
   `python docs/_classify_outcomes.py` proposes one from the profile's fields; decide from NOTES. The extent
   (complete / partial) comes from `outcome.class` and the read bar. The build derives the badge, colour, seal and the
   hero outcome line from the method, so the `st`/`stt` typed in PAGES only matter for pages without a profile.
-  The README row goes in the section of its method (`M.SECTION`); `--audit` section G checks it.
+  The `results.json` record goes in the section of its method (`python docs/_results.py --add <key>`); `--audit` section G checks it.
 - Credit everyone outside the project in `outcome.credits` (profile skill, step 9): whose key or decipherment was
   used, who pointed to a source, who solved it before, who sent a solution, correction or check. The build prints
   them on the page as the hero's credits line and adds them up on `contributors.html` and the front page's top
@@ -91,7 +91,7 @@ not from memory. The slug is the folder name unless a page already exists under 
 ## 0a. Before writing up "read in part": push for the full reading
 
 A partial outcome is a stopping point, not a default. It is allowed only when every unread piece is blocked by
-something outside the session. Before choosing `partial`/`read in part`, work through each escalation step, and
+something outside the session, or when the reading meets the "read in part, open avenues" tier (below). Before choosing `partial`/`read in part`, work through each escalation step, and
 go back to the reading whenever a step turns something up:
 
 - `siblings`: open the neighbouring and sibling DECODE records, and the leaves next to the cipher in the volume
@@ -141,10 +141,32 @@ page where it could change the class). On a target read with its surviving perio
 word counts as read only under the one-digit rule of README Conventions (slip seen on the image, whole word spelled).
 
 Blockers: `no-key-material`, `too-short`, `illegible`, `needs-physical-access` count as outside the session.
-`open-codes` is allowed but keeps the target on the audit's list of workable partials (section E), and
-`not-attempted` is refused. Mirror the list into `profile.json` `outcome.gaps` and set `outcome.fraction_read`.
+`open-codes` is allowed but keeps the target on the audit's list of workable partials (section E), `workable` is
+allowed only in the open-avenues tier below, and `not-attempted` is refused. Mirror the list into `profile.json` `outcome.gaps` and set `outcome.fraction_read`.
 `python docs/_check_writeup.py <slug>` fails a partial write-up until all of this is present. The Stop hook
 blocks once on any partial target the session worked on that is still unjustified or has open-codes gaps.
+
+**Read in part, open avenues (README Conventions, 9 Dec 2026).** A partial reading with gaps that are still workable
+may be written up, and is not owed in section E, when all of this holds (`open_avenues_ok()` in `_check_writeup.py`):
+
+- at least 80% of the cipher words read, measured with the read bar's strict count: each counted `outcome.texts`
+  entry (state read or read in part) carries `cipher_words` and `holes`, and `outcome.fraction_read_method` is
+  `measured`; token shares and line-count estimates do not qualify;
+- no counted entry under 60%: mark such a document `decoded, not read`; it leaves the count, and the rest must
+  still reach 80%;
+- `outcome.key_evidence`: evidence for the key from outside the text it reads (a held-out passage, a key table, a
+  parallel clear text, a reply or copy, a key from DECODE, print or a sibling);
+- the reading check passes (sentences, translation, `reading_review`) like any reading;
+- every open gap in `## Remaining gaps`; `blocker: workable` (could still be worked) is allowed only in this tier;
+  in `## Escalation`, siblings, clear-pages, known-keys and print are `[x]` or `[n/a]` with a reason, while
+  key-rebuild and retry may stay `[ ]`;
+- NOTES.md status `Status: read in part, open avenues` in the first forty lines (the target stays open).
+
+The page needs, besides everything in sections 1-4: the extent in words ("read in part · 412 of 480 words", the
+numbers from the counted texts; the checker looks for "412 of 480"), and an `<h2>Open avenues</h2>` section that lists
+each workable gap with its next step (the key rebuild to run, the sibling to transcribe ...). Audit section U lists
+these targets so they can be reopened; when a gap closes, update NOTES, profile and the page (section 4a). Under 80%
+with workable gaps, the target stays `Status: in progress` (or the document is `decoded, not read`).
 
 ## 1. The page: `docs/<slug>.html`
 
@@ -318,13 +340,18 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
 
 ## 3. The ledgers in the repository root
 
-- `README.md`: one row in the `## Results` table of the target's outcome method (`docs/_methods.py` SECTION: Key
+- `results.json` (the results ledger; the README `## Results` tables are written from it and are never edited by
+  hand): one record in the section of the target's outcome method (`docs/_methods.py` SECTION: Key
   recovered from ciphertext-only / ... based on plaintext from external sources / ... based on adjacent plaintext /
   Read after matching with key from external sources / Read with known key / Read from existing decipherment / Not
-  solved / Not applicable). Six columns: Target (name, place, dates, shelfmark, catalogue item and class), Date (of
-  the document), Landed (work date), Extent (complete / partial / &mdash;), Result (what was deciphered and what is
-  open), Where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://cyphersolver.com/<slug>.html) ``.
-  The Where link is what marks the row as written up; without it the row lists as "notes only".
+  solved / Not applicable; keys `ct extpt adjpt extkey known deciph notsolved na`, and `active` for In progress).
+  Six fields, each a Markdown table cell: target (name, place, dates, shelfmark, catalogue item and class), Date (of
+  the document), landed (work date), extent (complete / partial / &mdash;), result (what was deciphered and what is
+  open), where: `` [`targets/<folder>/`](targets/<folder>/) · [write-up](https://cyphersolver.com/<slug>.html) ``.
+  The where link is what marks the record as written up; without it the record lists as "notes only". Write the
+  record as one JSON object in a scratch file and run `python docs/_results.py --add <key> <file>`: it puts the
+  record at the head of its section, replaces an earlier record for the same page or folder (in whatever section
+  it was), and rewrites the README tables. `python docs/_results.py --check` must print `result: valid`.
 - `SOLVED_CATALOGUE.md` (solved and partly read only): next number, same columns as the rows above it.
 - `SOLVED_RANKING.md` (solved and partly read only): one row in the single `## Composite ranking` table, inserted
   at its score position and marked `†` (provisional) after the rank: the six axis scores, the score computed with the
@@ -336,7 +363,7 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   reused) and add its id to the list in `CATALOGUE.md` under "Read or resolved here, and removed". If the entry
   covers several items and only some were read, narrow it to the unread ones (title, date, shelfmark, status)
   and set `"outcome": "attempted, open"`; a target attempted and closed unread keeps its entry with the same
-  outcome. Before deleting, make sure the README row or `SOLVED_CATALOGUE.md` carries everything the entry's
+  outcome. Before deleting, make sure the `results.json` record or `SOLVED_CATALOGUE.md` carries everything the entry's
   status said. Also look for the target under another name: DECODE entries carry `decode_ids`, so match the
   record numbers (`R1234`) in the folder's NOTES against them. Dump with `indent=1, ensure_ascii=False` and a
   trailing newline.
@@ -353,6 +380,13 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   `python docs/_replay.py <folder>`. It applies the key to the transcription and lists in `replay.tsv` every word where the reading is not the key's output. The
   checker fails a folder that has a replay with unmarked differences: correct the key or the transcription, or mark the emendation in the reading with [ ].
   Give the page the replay's exact rate, not a rate measured another way.
+  Then the reading verdict: `python docs/_reading_verdict.py <folder>` (needs `targets/<folder>/validation.tsv`). It
+  puts the key files, the pairs file, the stored statistical test and the replay together into one verdict. A verdict
+  of "not established" because "the key file or the pairs file is out of date", or a "statistical test is stale", must
+  be fixed before the write-up is reported done: regenerate `validation.tsv` with the target's `mk_validation.py` (then
+  rerun `python docs/_validate.py <folder> --write`), or correct the key file. A "rejected" verdict is a finding to
+  settle in NOTES.md, not to write up as read. `python docs/_check_writeup.py --audit` lists these cases in section T,
+  and `--gate` fails CI on one that is not in `docs/_audit_baseline.json`.
 - `decode_updates/queue.json` (targets read from DECODE records): queue the DECODE edits so they can be sent once
   the account has write access. `python decode_updates/queue.py add <folder>` pre-fills the records from the
   profile and their current DECODE status; fill each TODO: `proposed` status (Decrypted only if the whole letter
@@ -409,7 +443,7 @@ no record yet (a page recorded earlier without one shows a warning on the per-pa
 unnoticed. CI runs `python docs/_check_writeup.py --gate` on every push and pull request: it fails on a head, link
 or markup violation that is not in `docs/_audit_baseline.json`.
 
-The builder prints `note: <slug>.html has no README row`, `note: README links <slug>.html, which is not in the
+The builder prints `note: <slug>.html has no results.json record`, `note: results.json links <slug>.html, which is not in the
 manifest` and `note: <slug>.html has no hero section` when the surfaces drift; fix and rebuild. The checker must
 end with `result: complete` (warn lines are allowed, MISS lines are not). Then check `git diff HEAD -- CATALOGUE.md`
 shows only the intended rows.

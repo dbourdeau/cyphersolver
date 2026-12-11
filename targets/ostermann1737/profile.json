@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "l21",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "GKUAO GAAO (State Archive of Astrakhan Oblast), f. 394, op. 1 dop., d. 11, l. 21; image from Wikimedia Commons, File:Шифрованное письмо вице-канцлера Остермана резиденту в Персии Калушкину, 1737.jpg",
    "date": "17 April 1737 (O.S.; 28 April N.S.), as given on the Commons file page",
    "year": 1737,
@@ -219,10 +219,39 @@
    "kind": "transcription",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), applied by Claude (AI agent) for him: of the six о-for-е places judged е by Brice Dudout's blind human shape check (28 Nov 2026), only the four the project's check had not contested are taken as transcription errors (S03 -> S04): случае l.6, имеешъ l.6 and l.13, персицкои l.7, in a correction layer transcription_corrections_2026-12-01.tsv over the frozen TRANSCRIPTION.tsv; подтворждаютца l.2 and порсицкимъ l.3 stay doubts (a clear three-minim sign seen there on the same image, check of PR #935). reading.md updated; recount with v10_relabel.measure_text 144/152 = 0.947 (was 140/152 = 0.921), under the 95% bar: class read in part unchanged. DECODE.txt and the judge not re-run.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Better image: the Astrakhan archive's own PNG of l. 21 (archive.astrobl.ru .../300-let/f-394-op-1-dop-d-11-l-21.png) fetched through its Wayback copy of 2 Aug 2021 in a Chrome tab (the sandbox's curl to both hosts was reset): 798 x 1200 px, lossless PNG, 1,360,238 bytes, sha256 ec57c80508574ed4b587489259e2e6cefc8ee22de5784896342e8ca928711eb2. About 1.12 x the width of the Commons thumbnail read in the first pass; not committed (hashed in the browser).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Declared second pass, not blind, by Claude Opus 5.5 on the archive PNG (second_pass_2026-12-04/): five sign changes in a layer over the frozen TRANSCRIPTION.tsv and the 1 Dec layer, frozen before the decode (FREEZE_SECONDPASS.txt, clock 2026-12-03T14:28:56Z; decode freeze 14:30:55Z; md5/sha256 lists, no external time-stamp token; the files name the pass 4 Dec 2026, discrepancy with the clock unresolved): l.5 S16 S16? -> one S16 (которыхъ); l.8 the mark above the line read as S17 = л (писал); l.15 S16 -> S18 (two legs, not three) and the mark above the line read as S08 = т (разведыват, ь unwritten after a raised letter); l.16 the blot read as a heavily inked S08 = т (происходитъ). Not changed: the о/е signs of l.2 and l.3 (not settled on this image), сосланось and констянтинополя (the clerk's н and я are clear on the page). Decoded with the frozen KEY.tsv (DECODE_secondpass.txt, 772 letter signs) and recounted with v10_relabel.measure_text: 148 of 152 words = 0.974 (second pass; the first pass of record stays 144/152 = 0.947 unless the maintainers accept this one).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Maintainer review (round 5) of the declared second pass (PR #1221): decode_secondpass.py re-run reproduces DECODE_secondpass.txt; freeze hashes match; v10_relabel on reading_secondpass.md gives 152 words, 4 doubtful, 0.974. The five changes are sign re-reads on a better image with shape evidence, no new key value and no supplied letter, frozen before the decode; two had support beforehand (PR #935 check, Prizmic's разведывать). Accepted as the figure of record: 148/152 = 0.974, class read in part -> read. Image not re-checked here (web.archive.org refused from the sandbox).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Write-up pass by Claude (AI agent): the four first-pass doubts the second pass did not re-examine (S06? l.4, S02? l.6, S04? l.14, S01? l.20) looked at on the Commons thumbnail enlarged x5, each read as the key has it (shape calls at 10 to 15 px, no person); replay.py written and run: the frozen key on the transcription with both layers reproduces reading_secondpass.md at 772 of 772 sign units; statistical validation recorded as not applicable (lang/ has no Russian model). No change to the reading, the key or the counts.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "validation": {
+   "date": "2026-12-03",
+   "verdict": "not applicable",
+   "notes": "lang/ has no Russian model, so the repository's statistical validation cannot run; the held-out test (lines 17-20, 147 of 148 letters) and the shuffle control (0 of 5,000) are in the solution steps; validation.tsv is ready for a run once a Russian model exists"
+  },
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The key was recovered from cipher lines 1-16 alone by annealing with a Russian 5-gram model (the same key in every seed), with one hand edit from two training contexts (S28 = 'от'), frozen, and then decoded the held-out lines 17-20 to Russian on the first pass (147 of 148 letters). No crib or outside plaintext was used.",
@@ -231,9 +260,9 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.974,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md, counted with research/reading_audit/v10_relabel.measure_text: 144 of 152 words read as sense since 1 Dec 2026 (four о-for-е slips corrected as transcription errors, transcription_corrections_2026-12-01.tsv, decision by Daniel Bourdeau on issue #1061), counting as holes the 5 remaining one-letter slip words (marked (?)) and the 3 words with a supplied letter; before: 140 of 152 (0.921). Strict judge by letters: 760/770 = 0.987 on the frozen decode (judge/judge.tsv), not re-run.",
+  "fraction_read_source": "second_pass_2026-12-04/reading_secondpass.md, counted with research/reading_audit/v10_relabel.measure_text: 148 of 152 words read as sense on the declared second pass of 4 Dec 2026 (PR #1221, archive PNG), accepted as the figure of record at the maintainer review of 3 Dec 2026; holes: 2 о/е signs not settled on the image (подтворждаютца, порсицкимъ) and 2 clerk's slips (сосланось, констянтинополя). Before: 144/152 (0.947) from 1 Dec 2026, 140/152 (0.921) before that. Strict judge by letters: 760/770 = 0.987 on the frozen first-pass decode (judge/judge.tsv), not re-run.",
   "verification": [
    "none"
   ],
@@ -258,33 +287,25 @@
     "note": "independent earlier solution: key and reading of all 144 cipher words of l. 21 from the public web image, AI-assisted (Claude); Zenodo working paper v1",
     "date": "2026-11-14",
     "source": "https://doi.org/10.5281/zenodo.24234135"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "declared second pass on the Astrakhan archive's PNG of l. 21 (five sign calls, not blind), with Claude (Anthropic); accepted as the figure of record at the 3 Dec 2026 review",
+    "date": "2026-12-03",
+    "source": "PR #1221"
    }
   ],
   "gaps": [
    {
-    "item": "Better image: only a 713x1020 re-encoded thumbnail was read; the Commons original (HTTP 429) and the archive's PNG (unreachable) were not obtained",
-    "blocker": "needs-physical-access",
-    "detail": "a full-resolution image from GAAO or the Commons original would settle the doubtful sign pairs (SIGNS.md) and the slips"
+    "item": "The о/е signs of подтворждаютца (l.2) and порсицкимъ (l.3)",
+    "blocker": "illegible",
+    "detail": "not settled on the archive's 798 x 1200 PNG (second pass, 4 Dec 2026); a full-resolution scan from GAAO would settle them; held as holes"
    },
    {
-    "item": "Six of the ten judged slips are о for е (подтворждаютца, порсицкимъ, случао, имоешъ twice, порсицкои)",
+    "item": "Clerk's slips сосланось (l.13, н for л) and констянтинополя (l.17, я for а)",
     "blocker": "illegible",
-    "detail": "possibly two minim signs confused at this resolution (S03 three minims = о, S04 two minims = е), in the transcription or in the clerk's hand; not emended; needs the signs re-read on a better image"
-   },
-   {
-    "item": "Other slips: которыхъъ (extra ъ), сосланось (н for л), констянтинополя (я for а), разведыъа (ъ for в)",
-    "blocker": "illegible",
-    "detail": "one letter each; not emended; a second reading of the signs on a better image is needed"
-   },
-   {
-    "item": "Marks above the line at the ends of lines 8 and 15 ({sup. flourish}, {sup. y}), and the flourish at the end of line 10",
-    "blocker": "illegible",
-    "detail": "transcribed as marks, not signs; the sense wants писа[л] and разведыва[ть]; the line 15 mark may be the sign S08 (т) written above the line; not decoded"
-   },
-   {
-    "item": "One illegible sign in line 16 (происходи[...]ъ, т by sense)",
-    "blocker": "illegible",
-    "detail": "a blot on the thumbnail"
+    "detail": "clear on the PNG, so the clerk's own slips; held as holes, nothing left to settle"
    },
    {
     "item": "The text continues after line 20 ('тебе всячески ...') on a leaf that was not imaged",
@@ -309,19 +330,21 @@
     "transcription": [
      "transcription_l21.txt",
      "TRANSCRIPTION.tsv",
-     "transcription_corrections_2026-12-01.tsv"
+     "transcription_corrections_2026-12-01.tsv",
+     "second_pass_2026-12-04/transcription_corrections_2026-12-04_secondpass.tsv"
     ],
-    "decryption": "DECODE.txt",
-    "reading": "reading.md",
+    "decryption": "second_pass_2026-12-04/DECODE_secondpass.txt",
+    "reading": "second_pass_2026-12-04/reading_secondpass.md",
     "translation": "translation.md",
     "language": "ru",
-    "state": "read in part",
-    "read_share": 0.947,
+    "state": "read",
+    "read_share": 0.974,
     "reading_review": {
      "grade": "B",
-     "by": "integration review of PR #935 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-24",
-     "note": "Read as sentences in reading.md: one continuous passage of chancery Russian (the conference protocols sent, the vice-chancellor's letter to the Shah to be forwarded, Kalushkin to watch the Shah and the Turks and Abdul Baki Khan's return from Constantinople), coherent from end to end, breaking off at line 20. 152 words, 140 sure (0.921): 9 one-letter slips and 3 supplied letters held as holes. Own decoder reproduces DECODE.txt on 20 of 20 lines; the reading spells the decode exactly. Four places (lines 1, 2, 3, 17) compared with the Commons thumbnail. Replaces the review signed by the contributor's own assembling session, which a reader who is not the author may not stand in for. Recount of 1 Dec 2026 after the decision on issue #1061 (four о-for-е slips read as е): 144 of 152 (0.947)."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); a separate session from the reader; PR #1221 integrated through PR #1225",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading_secondpass.md as sentences: one continuous passage of chancery Russian (former decrees stand; conference protocols sent; the vice-chancellor's letter to the Shah to be forwarded; Kalushkin to watch the Shah and the Turks and Abdul Baki Khan's return from Constantinople), coherent from end to end, breaking off at line 20 on the unimaged leaf. 152 words, 148 sure (0.974): the second pass gives писал (l.8) and разведыват (l.15), which the sense wants, and которыхъ and происходитъ. Doubtful: the four holes (подтворждаютца and порсицкимъ, о/е sign not settled; сосланось and констянтинополя, clerk's slips) and the five second-pass shape calls, not checked by a person. Grade B, not A: no period clear or decipherment to read against (one is reported in the file but not seen)."
     },
     "summary": "The rescript tells Kalushkin that nothing new is resolved and the former decrees stand; it sends the protocols of the conferences held with the Persian ambassador; since the ambassador asked the vice-chancellor to write to the Shah himself, the vice-chancellor has done so by the Empress's order, and Kalushkin is to forward that letter fittingly, and to watch what passes between the Shah and the Turks and how the Shah's ambassador Abdul Baki Khan has come back from Constantinople, a Turkish ambassador having gone to the Shah with him; the leaf breaks off on what he is to do about that Turkish ambassador."
    }

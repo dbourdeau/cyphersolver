@@ -22,6 +22,7 @@ def share(path):
     paras = [p for p in re.split(r'\n\s*\n', t) if p.strip() and not p.strip().startswith(SKIP)]
     b = ' '.join(paras)
     b = re.sub(r'\*[^*]*\*', ' ', b)                       # clear text
+    b = re.sub(r'\{\+([A-Za-z]+)\}', r'\1', b)             # an emended syllable belongs to its cipher word
     b = re.sub(r'\{[^}]*\}', ' ', b)                       # clear text, older notation
     b = re.sub(r'\((?:B:|plain text|Extract)[^)]*\)', ' ', b)   # editorial notes
     b = b.replace('[1407[555]^]', '[1407]')

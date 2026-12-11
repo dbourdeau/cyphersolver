@@ -1,8 +1,9 @@
 # Alfonso Cistarelli to the Este, 1520: Eger to Cardinal Ippolito, 25 July (catalogue 158, DECODE R1137), and Kraków to Duke Alfonso I, 14 Oct (catalogue 846, Vestigia V1908) — NOTES
 
-Key recovered in part from the ciphertext, text not read (26 Nov 2026): Chimdindu Denalex Orakwue's steps-of-five table (issue #843, PR #847) gives a value
-to 675 of 708 tokens; several lines still give no prose, and the only image does not settle the digits. Closed unread on 2 Oct 2026 before his key.
-Written up in docs/cistarelli1520.html.
+Key recovered in part from the ciphertext, R1137 P2 read in part (3 Dec 2026). Chimdindu Denalex Orakwue's steps-of-five table (issue #843, PR #847) gives a value
+to 675 of 708 tokens; the only image does not settle the digits. Closed unread on 2 Oct 2026 before his key.
+Written up in docs/cistarelli1520.html. 3 Dec 2026: R1137 P2 read in part on that table with Fable's values beyond it
+(Brice Dudout, `dudout/fable-0312/`, PR #1212): 86 of 162 cipher words sure (53.1 %); the page was updated the same day (round 5, DECODE queue entry R1137 with the reading).
 
 Split on 14 Oct 2026 from `caprile1519` under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. The old
 entry joined Cistarelli's letter with Giuliano Caprile's letters because they share an ASMo file (Ungheria b. 4) and the
@@ -77,6 +78,7 @@ The R1137 anneal key on line 7 gives "adlmodegmo?racentogseti?tipodtare". A join
 - R1137 Cistarelli, 584 two-digit groups - blocker: needs-physical-access; the only image (DECODE, whole spread at 3240 px, digits about 25 px, faded) does not settle the digit readings: a second reading of P2 L04-L07 disagrees with `r1137_transcription.txt` on 13 of 92 groups (14 %), and the single "0"/"5" groups may be halves of groups; no key exists anywhere (series, archive, correspondent, decade); ciphertext-only anneal and crib placement do not separate cribs from controls; my judgement, not proven, is that transcription noise is what stops the solve, so a better photograph from ASMo (b. 4/26 no. 3) is the next step
 
 - V1908 (14 Oct 1520), line 7 and about six cipher lines at the foot - blocker: needs-physical-access; the only online image is a photograph of an old photocopy and lines 28-34 are lost in its dark bands; Brice Dudout has asked ASMo for the original (28 Oct 2026); the R1137 anneal key gives fragments on the legible line
+- R1137 P2, 59 probable words resting on Fable's values beyond the spine (84 = e, isolated 5 = i, gl = p, 97 = s, 99 = z, n = d, m = c, c = u) and on nine digit emendations not checked on the image - blocker: needs-physical-access; the only unseen cipher in the system, V1908 lines 28-32, is too faded to test the values on (two blind passes on the ASMo photograph agree on 0.742 of groups), and the emendations need a better image of R1137 P2
 
 ## Escalation
 
@@ -91,3 +93,13 @@ The R1137 anneal key on line 7 gives "adlmodegmo?racentogseti?tipodtare". A join
 ## Contributed arithmetic key hypothesis
 
 Chimdindu Denalex Orakwue's [step-of-five key](orakwue-step5/README.md) and [literal output](orakwue-step5/literal.txt) reproduce 675 assigned positions out of 708 on the two stored transcriptions. Several lines remain unread.
+
+## Fuller reading on the step-of-five key (Brice Dudout, with Claude, 3 Dec 2026)
+
+[`dudout/fable-0312/`](dudout/fable-0312/README.md) builds on Orakwue's spine and an independent reading by Fable
+(Anthropic API, 11 Nov 2026, transcription only). R1137 P2: 86 of 162 cipher words sure (53.1 %, the README rule; 87 as contributed, circa moved to probable in
+maintainer review, 3 Dec 2026), 145 sure + probable (89.5 %), 2 restored, 15 unresolved; read in part. Agrees with Orakwue on y = n, x = m, h = r,
+u = l; reads 84 = e (Orakwue r) and the isolated 5 = i (spine a). Adds gl = p, 97 = s, 99 = z, n = d, m = c, c = u,
+nine digit emendations by Fable (probable, not checked on the image) and a proposed transcription of V1908 lines 7
+and 27 ("quello meglioramento che poti portare", "mando per"). Key not validated: V1908 lines 28-32 are too faded to
+transcribe. The 15 unresolved words need a better image of R1137 P2.

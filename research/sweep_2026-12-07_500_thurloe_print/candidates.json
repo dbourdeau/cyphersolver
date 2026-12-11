@@ -1,0 +1,60 @@
+[
+  {
+    "year": 1657,
+    "date": "20 February 1657 (New Style)",
+    "title": "Thomas Maynard to John Thurloe, Lisbon, 20 February 1657 (coded destination and intelligence agent)",
+    "correspondents": "Thomas Maynard, English consul in Lisbon, to John Thurloe",
+    "place": "Lisbon to London",
+    "language": "English",
+    "region": "Portugal",
+    "period": "1651-1700",
+    "shelfmark": "Bodleian Library, MS. Rawl. A. 47, p. 140 (Birch manuscript citation)",
+    "folio_note": "Birch volume VI, pp. 48–50, with the cipher on p. 49. Birch cites manuscript volume XLVII, p. 140. No claim is made about modern foliation.",
+    "cls": "C",
+    "status": "Birch prints an unglossed destination and a 14-group personal name, then repeats the final five groups. No exact reading or matching key was found.",
+    "why": "The concealed values identify the destination of a ship Maynard used to gather intelligence and the English merchant he enlisted privately.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "The printed groups and clear context are accessible. The short name and single place code make a key or another witness particularly valuable.",
+    "verify": "Collate the original manuscript and surviving contemporary merchant correspondence, and test any further Lisbon or independently aligned Maynard nomenclature.",
+    "source": "Thomas Birch, ed., A Collection of the State Papers of John Thurloe (1742), vol. VI, pp. 48–50, public print scan.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "The edition prints the cipher groups on p. 49. The original manuscript has not been collated.",
+    "repository": "bodleian",
+    "links": [
+      {"label": "Birch p. 48: item heading and manuscript citation", "href": "https://archive.org/download/collectionofstat06thur/page/n55/mode/1up"},
+      {"label": "Birch p. 49: ciphertext", "href": "https://archive.org/download/collectionofstat06thur/page/n56/mode/1up"},
+      {"label": "Birch p. 50: continuation and postscript", "href": "https://archive.org/download/collectionofstat06thur/page/n57/mode/1up"},
+      {"label": "Tomokiyo, reconstructed ciphers of Thurloe's agents", "href": "https://cryptiana.web.fc2.com/code/thurloe.htm"},
+      {"label": "Historical Association study of Maynard's consulship", "href": "https://www.bhsportugal.org/uploads/fotos_artigos/files/ConsulThomasMaynard1656-1689.pdf"}
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://archive.org/download/collectionofstat06thur/page/n56/mode/1up",
+        "extent": "Visually checked print pp. 48–50. Page 49 prints 20 group occurrences, 15 positions after removing the repeated surname, and 12 distinct numerical values.",
+        "cipher": "Ship's destination: 158. Merchant name: 96 20 66 31 20 96 39 30 2 22 50 21 30 75. Repeated surname: 22 50 21 30 75. No printed plaintext gloss accompanies those groups."
+      },
+      "prior_art": {
+        "decode": "The checked project inventories and local DECODE dumps have no match for Thomas Maynard, Tho. Maynard, Rawl. A. 47, or the opening groups 96 20 66 31 20 96.",
+        "tomokiyo": "The full Thurloe agent survey did not name Maynard. Tested all five relevant surviving table reconstructions as documented in the accompanying note.",
+        "lasry": "Exact correspondent, date and shelfmark queries returned no matching reading or published cryptanalytic treatment.",
+        "edition": "Birch pp. 48–50 print the exact numbers unglossed. The separate letter of the same date on p. 48 lacks the covert agent passage. No alternative edition giving the targeted values in plaintext was located.",
+        "literature": "The Historical Association study establishes the consul and his intelligence setting. Exact-date and agent-specific searches found no published identification of the cipher values. Other merchants named in the clear remain unverified hypotheses."
+      },
+      "key_check": "Direct lookups against Tomokiyo's published Meadowe, Jephson, Bampfield I, Bampfield II and Marshall alphabet reconstructions produced ?ec??, tuxnh, eofe?, a?cae and emegs respectively for the repeated surname, with ? an absent value in the public reconstruction. Full-name trials also fail to give a credible reading. The independent Marshall p. 374 same-key control gives 'goeth tomorrow'. No local value for 158 was established.",
+      "duplicates": "Birch prints a separate same-day dispatch cited as manuscript p. 139. It contains overlapping maritime reporting, but no covert agent passage or replacement of the two target values. The p. 140 dispatch refers separately to sending a duplicate of its previous dispatch from sixteen days earlier. No match was found in active leads, solved material or the indexed local DECODE corpus.",
+      "searches": [
+        {"query": "Thomas Maynard Thurloe 20 February 1657 English merchant cipher Rawlinson 47", "result": "No alternate reading identified. Birch's two adjacent dispatches were visually compared."},
+        {"query": "Thomas Maynard Tho. Maynard Rawl. A. 47 96 20 66 31 20 96 in known.py", "result": "No matches for these individually queried strings in the local known corpora."}
+      ],
+      "verdict": "open"
+    }
+  }
+]

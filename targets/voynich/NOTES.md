@@ -11,6 +11,67 @@ marked with an asterisk. Two independent baseline scripts (`baseline.py`, `basel
 the agents ran reproduce the a1/a2 headline numbers (h2 2.32 raw EVA without spaces, Zipf slope -1.04,
 adjacent repeats 0.81%).
 
+## 0--. 10 Dec 2026: label loci restored in the IVTFF parser (issue #1756, Youngwoo Yoon)
+
+Reported by Youngwoo Yoon (yyw0220-rgb) in issue #1756, with ChatGPT. `parse_ivtff.py` accepted only the locus
+position codes `@ + * =`; IVTFF 2.0.1 (Table 8) also uses `&`, `~` and `/` (an `&` separates two entries on one
+circular line), so those loci were dropped. Fixed (the class is now `[@+*=&~/]`; `!` is still skipped) with a unit test,
+`tests/test_parse_ivtff.py`, which fails on the old pattern. **Reported, not reproduced here** (voynich.nu and his
+copy of ZL3b-n.txt are refused by this review environment's network proxy): on ZL3b-n the fix adds 336 label loci
+(5,049 to 5,385 loci, 38,592 to 39,020 tokens; L 693 to 1,029; 270 of the 299 zodiac labels Lz), leaves the 4,130 P loci
+unchanged, and dropping the new IDs gives back the committed TSV byte for byte. **Effect here:** none on any figure.
+Every analysis in this folder reads locus P only, and the private parsers in `b1_segmentation.py`, `v_a2.py` and
+`v_a5.py` also keep P only. The committed `data/ZL3b-n.words.tsv` is left as it is (its hash is pinned by
+`contributor_jaeger_linebreak/`); a run of `parse_ivtff.py` on the raw file now includes the labels. His a/e split
+across the zodiac panels (more a from Pisces to Cancer, more e from Leo to Sagittarius) is recorded in the issue,
+not checked here, and chosen after inspection by his own account.
+
+## 0-. 8 Dec 2026: line-break control for the edge-glyph link (issue #1520, Andreas Jäger)
+
+Contributed by Andreas Jäger (JaegerAndi) in issue #1520 (8 Dec 2026), with Claude and GPT; his bridge files from
+the issue's first comment are in `contributor_jaeger_linebreak/` (README, `cyphersolver_bridge.py`, its test, and the
+recorded output `cyphersolver_bridge.json`; no source texts). The note itself is on Zenodo,
+doi:10.5281/zenodo.24963905 (not opened from here: doi.org, arXiv and voynichswarm.com did not answer this host).
+
+**Claim.** Mutual information between the last glyph of a word and the first glyph of the next, minus the mean of
+100 position-matched word shuffles: within a line, and across a line break inside a paragraph. On ZL3b (this
+repository's `parse_ivtff.py`, 34,774 tokens) the within-line excess is 0.193 bits and the across-break excess
+-0.002 (3,387 break pairs): share retained -0.010; IT2a -0.011. Medieval verse in its native lines drops too:
+the same 34,774 Old Occitan words (TrovaCor) retain 0.139 in native verse lines and 0.647 when recut into the ZL
+line and paragraph layout. So a sharp drop at line breaks is what native-line verse also does; it does not show
+that the text is verse. Zhang and Sheng's 0.679-1.297 for 29 plaintexts (as quoted in the issue) come with no
+native-line comparison.
+
+**Checked here (S: `d1_linebreak.py`).** An independent script (raw EVA last/first character, not his glyph
+grouping; null = shuffling the second word among pairs of the same Currier language, 100 shuffles, seed 1) on
+`data/ZL3b-n.words.tsv`, locus P: within-line MI 0.195, null 0.009, excess 0.186 (30,645 pairs); across-break MI
+0.038, null 0.036, excess 0.002 (3,386 pairs); share retained 0.010. The Voynich half of the claim holds with a
+cruder null. `results/b4.md` section 5 agrees: glyph I 0.195 within ZL lines against 0.171 for all consecutive pairs
+(unshuffled). His `cyphersolver_bridge.json` records `zl_tsv_byte_identical: true` and 5,049 rows, which matches the
+committed TSV. **Not checked:** the TrovaCor and 41 verse-manuscript figures, and the Zhang and Sheng and Voynich Swarm
+references.
+
+**Zenodo archive checked (10 Dec 2026).** Record 10.5281/zenodo.24963905 (created 8 Dec 2026, "Verse Lines Also End the
+Word-Boundary Link: A Control for the Line-Break Test of the Voynich Manuscript") was fetched through the Zenodo API:
+`voynich_verse_lines_data.zip` (132,414 bytes, MD5 dfab4a4a...0e16, SHA-256 ed78322e...1f17) and
+`Jaeger_2026_Voynich_verse_lines_v1.pdf` (63,863 bytes, MD5 2939513a...be48), both matching the MD5 Zenodo lists. Not
+copied here.
+- The zip's own `SHA256SUMS` (34 files) checks: 34 of 34 OK.
+- The two corpus digests the bridge requires (`ZL_SHA` bf5b6d4a...cafc, `IT_SHA` 7f27a8b0...6fb5) are the ones
+  `code/00_daten.sh` checks when it downloads ZL3b-n.txt and IT2a-n.txt.
+- `TSV_SHA` (346fea56...e26d) is the SHA-256 of `data/ZL3b-n.words.tsv` on main today. `PARSER_SHA` (44c03db1...f6c7)
+  is `parse_ivtff.py` at the pinned commit e465aaab; the file has changed since (now 27dbe6f4...2d89, the label-loci fix
+  of issue #1756), so the bridge runs only against the pinned checkout, as its README says.
+- The bridge does not hash `code/gp.py` and `code/vms.py`, which it imports from the archive. Their SHA-256 in the
+  archive's `SHA256SUMS` are c1093861...d727 and 074b6053...9b40.
+- The note's figures (`notiz/zahlen.json`: ZL within 0.193, across -0.002, ratio -0.01; IT within 0.177, ratio -0.01)
+  are the ones in `cyphersolver_bridge.json`.
+The bridge itself was not re-run here (it needs ZL3b-n.txt and IT2a-n.txt from voynich.nu and the TrovaCor checkout).
+
+**Effect on this target.** None on the verdict or on the b5 result: the held-out battery has no cross-break
+edge-glyph item. If a b6 battery adds one, score it with the within-line strength and with both native-line verse
+and recut controls (his suggestion; added to Still open in section 0).
+
 ## 0a. 28 Oct 2026: corrected parse re-run; b5 pre-registered generator bake-off
 
 **Parse fix propagated.** `parse_ivtff.py` now treats `<->` as a word break and keeps `{..}` groups. ZL locus P:
@@ -38,6 +99,55 @@ held-out items (d e g h i j k), seeds 1-5. Calibration: voynich_A scores 15/20 h
   three held-out items both fail: adjacent repeats, adjacent-page overlap, and the A-to-B drift. Next round
   (b6) should pre-register mechanisms for exactly those (a page-level reuse pool for the cipher; a drift in
   the table between scribes), with the same fit/held-out discipline. Results: results/b5.md, results/b5.json.
+
+## 0c. 29 Nov 2026: b6, mechanisms for the three page-level failures (`b6_PREREG.md`, `b6_generators.py`, `b6_tune.py`, `b6_score.py`, results/b6.md)
+
+b5's G and C plus three declared mechanisms each (G6: copy from previous page, eye stays on source, language habit
+table; C6: recent-word pool, sticky homophones, B-table slot rotation); b5 parameters frozen, new ones tuned at seed 101
+on four targets (adjacent repeats exact and LD<=1, adjacent-page Jaccard excess, first/second-half JSD), the 17 b5 fit
+items as a guard, five new held-out items H6 (d1 class-bigram MI, word MI at lag 1/5/20, A-vs-B Jaccard). The
+pre-registration is hash-checked, not committed. Seeds 1-5, scored once.
+- **Outcome 4 of the pre-registration ("neither reaches").** Targets reached by at least 3 of 5 seeds: G6 two (adjacent-page
+  Jaccard, JSD halves), C6 one (Jaccard; per-seed target counts 3, 3, 1, 0, 1 of 4). Neither reaches all four, and neither
+  gets the three together that b5 failed on: G6 overshoots adjacent repeats (exact 0.019 vs 0.0084, LD<=1 0.072 vs 0.042); C6
+  cannot move the drift (JSD 0.0035 vs 0.062: `ab_rot` 0 was chosen, the tables share 72% of homophones, so rotating
+  slot weights does nothing).
+- **Cost to what b5 had.** Guard: G 5.2 -> G6 3.4 of 17; C 15.2 -> C6 14.2. The meaningless mechanisms buy the page-level targets
+  by giving up character-level fit; the cipher keeps its character fit and gains only overlap.
+- **H6 does not discriminate and nothing carries the word-order structure.** A-vs-B Jaccard is matched by G6, C, C6 alike (and not
+  by G, so it is the one H6 item a mechanism moved). Class MI 0.040 real: G6 0.014, C6 0.021, C 0.030; lag-1 MI 0.151 real: all 0.04-0.09;
+  lag 5/20 (0.035, 0.029): C and C6 about 0 (a Latin excerpt plus a cipher keeps no page-level word-MI), G6 0.021 and 0.018 (closest).
+- Reading*: the copy-and-modify family can be made to carry page-level structure (adjacency, drift, vocabulary overlap) at
+  the price of its character statistics; the cipher family cannot be made to carry the drift or the long-range word MI by
+  these parameters. That is a statement about these six mechanisms, not the families. Not tried: tuning b5's old parameters
+  jointly with the new ones, a per-page topic pool for the cipher (drawing the plaintext from a different book per page), a
+  drift in the table (not only the slot weights) over page order, more than 80 tuning trials (the tuner stopped at 2 of 4 for both).
+  Guard values at the tuning seed and at the scoring seeds differ (G6 5 vs 3-4), so the guard rule should compare means, not one seed.
+
+## 0b. 29 Nov 2026: d1, word-class induction and word-level MI at distance (`d1_wordclass.py`, results/d1.md)
+
+Prompted by the question "what would it take to prove it is not language". The tests that were still open from
+section 7: does Voynichese carry the distributional word-class structure of language at manuscript length?
+Classes fitted on the first half (top 300 types, PPMI contexts, SVD 20, k-means), scored on the second half as
+held-out class-bigram MI minus a shuffled-order null; word MI at lags 1-50 against the same null. N = 34,774.
+- **The class structure is not empty.** k=12 excess: Voynich 0.040 bit (z 60; A 0.015, B 0.047), Latin 0.058,
+  Italian 0.237, English 0.432; global shuffle 0.0005, order-3 character chain 0.0005, within-page shuffle 0.004.
+  Removing adjacent identical tokens changes nothing (Voynich 0.039, Latin 0.061). The earlier claim "no
+  function-word or POS-like structure" is **not supported**: Voynich sits at Latin's level, 1/6 to 1/10 of the
+  Italian and English level, and far above every null.
+- **The test does not separate the live hypotheses.** Autocopist (a4) 0.034, b5 verbose slot cipher of Latin (C)
+  0.030, a word-bigram chain trained on Voynichese 0.057; the b5 drifting autocopist (G) 0.003 is too low. So the
+  signal is first-order neighbour dependence (shared affixes and slot choice between adjacent words), which both
+  copy-and-modify and a cipher of Latin reproduce, and which G's parameters lose.
+- **Lag profile.** Word MI excess at lag 1: Voynich 0.151, Latin 0.248, Italian 0.625, English 0.954; by lag 5 it
+  is 0.035 and at lag 20 0.029, and the within-page shuffle (topic only) already gives 0.028 and 0.035: nothing
+  beyond adjacency except page-level vocabulary. English/Italian chains and texts show the same drop to topic
+  level, so absence of long-range syntax does not separate Voynichese from a first-order language model either.
+- Reading*: word-order tests rule out "random words" and "random characters", and cannot rule out a language of
+  Latin-like freedom of word order. They need a positive comparator the size of Latin/Italian to mean anything,
+  and the comparators here differ by 10x. Not checked: a word-class test on the Naibbe output, V and k
+  sensitivity beyond the three k values, a Hebrew/Arabic/Greek comparator, line-boundary effects (pairs across
+  line breaks are counted).
 
 ## 0. October 2026 update (11 Oct): b1-b4 folded in, c1-c3 added, site page rewritten
 
@@ -125,7 +235,8 @@ verse and a formulaic genre; that test is listed as open on the page.
 
 **Still open.** Full re-run on a corrected parser; hybrid generator built to pass the battery; manuscript-length
 human gibberish; RBA's masking test with the missing controls; f/p rules and line effects as alphabet-neutral
-battery items; blind key test for any claimed key.
+battery items; blind key test for any claimed key; cross-line-break edge-glyph link as a battery item, with
+native-line verse and recut controls (#1520).
 
 ## 1. Verdict and confidence
 
@@ -401,4 +512,5 @@ freezes the Italian sample; run it first), `parse_ivtff.py` (IVTFF to TSV; see t
 `c2_charts.py` (writes the inline SVG charts into docs/voynich.html), `data/lb2021_wikipedia_h2.tsv`
 (Lindemann & Bowern 2021 Appendix B), `results/` (JSON and Markdown per analysis and per verification, plus
 generator samples), `NOTES_draft.md` (the synthesis agent's draft this file was edited from), `SOURCES.md`
-(the five literature sweeps with strengths and sources).
+(the five literature sweeps with strengths and sources). `d1_linebreak.py` (the #1520 line-break check) and
+`contributor_jaeger_linebreak/` (Andreas Jäger's bridge files from #1520).

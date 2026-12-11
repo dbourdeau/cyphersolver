@@ -690,6 +690,30 @@
    ],
    "what": "Known-keys step: every other Gonzaga-series key in the repo applied by sign name to the 21,766 signs of the ercole1544 transcriptions (gonzaga1549 wainut/key.tsv, gonzaga1542, capilupi1545; gonzaga1537, ercole1547 and ercole1559 could not be applied: different sign naming or no single-sign table), scored with it-cinquecento against 200 letter-permuted controls (scripts/known_keys_test.py, known_keys_test_output.txt). Reference ercole1544 key: -2.57 logp/char, best language it-modern, 200/200. The others: -3.7 to -5.2, best language la or fr-1600, and no key beats the controls clearly; none reads as Italian.",
    "result": "failed"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Brice Dudout (with AI agents), PR #1011: c. 175r transcribed twice blind to the existing transcriptions (not to the table) and arbitrated column by column against WAINUT's (A = B = W on 1,050 of 1,317 columns; edit distance to the arbitration B 5.7%, A 8.5%, W 9.8%); sense used in 16 logged places. Read with the folder's key.tsv unchanged: 293 of 340 words sure as first filed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Brice Dudout's blind shape plate on c. 175r (rule hashed before any thumbnail, amendment 1 before delivery; controls 3/3): nine signs settled and applied, F09 and F26 left open (plate defects on record). Sure words 293 -> 297 of 340.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Recount after the maintainer's reviews of 27-28 Nov (PR #1011): seven words settled by the arbiter's sense between look-alike signs (inclinatione, aiuto, conditioni, questi, quali, questa, quella) made probable; 96 = guerra from Ercole's register (Barb. lat. 5792), impresa dropped. c. 175r: 297 -> 290 of 340 sure (0.853), 41 probable, 3 restored, 6 unresolved: read in part. Recounted at the maintainer review (round 5): 290/41/3/6.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -770,6 +794,13 @@
     "role": "identification",
     "date": "2026-11-25",
     "note": "cc. 174-175 dated Mantua, 9 January 1544 from the clear copy in Ercole's register, Biblioteca Apostolica Vaticana, Barb. lat. 5792, ff. 5v-8v, which also has the end missing from the Modena leaf"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "catalogue 1556, c. 175r: two blind transcriptions, an arbitration and a blind shape plate (dudout/c175r_2711/), read in part with WAINUT's key: 290 of 340 words sure",
+    "date": "2026-11-27",
+    "source": "PR #1011"
    }
   ],
   "gaps": [
@@ -1043,6 +1074,29 @@
     "language": "it",
     "state": "decoded, not read",
     "summary": "Seems to concern the count of Mirandola and money, Sfondrato, and Farnese coming from France to the Emperor's court. The text stops at the foot of c. 120v. Decoded, not read."
+   },
+   {
+    "doc": "ercole-c175r",
+    "label": "Blind passes and arbitration (Brice Dudout, 27 Nov 2026, recounted 3 Dec 2026): Same letter, c. 175r",
+    "transcription": [
+     "dudout/c175r_2711/transcription_0175r_plate2711.txt",
+     "dudout/c175r_2711/transcription_0175r_plate2711_first.txt"
+    ],
+    "decryption": "dudout/c175r_2711/decryption_0175r_plate2711.txt",
+    "reading": "dudout/c175r_2711/reading_0175r.md",
+    "translation": "dudout/c175r_2711/translation_0175r.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.853,
+    "summary": "The Pope leans to the king and deals double with the Emperor; Farnese has gone to make a marriage alliance; the Pope's design to have Milan with the king's consent and then from the Emperor for money; a copy of a letter of Pier Luigi Farnese's wife to her brother; what is said in Rome of Ferrante's journey to England and the war.",
+    "note": "Two blind transcriptions by AI agents, a third agent's arbitration, and Brice Dudout's blind shape plate of 27 Nov 2026 (nine signs settled, controls 3/3), with LcCompany/WAINUT's key unchanged. 290 of 340 words sure (0.853); 41 probable (seven words settled by the arbiter's sense between look-alikes, context-only codes, and 96 = guerra from Ercole's register, Barb. lat. 5792 ff. 5v-8v), 3 restored, 6 unresolved (four of them in F08-F09). With probable and restored words 334 (0.982), for comparison only.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read dudout/c175r_2711/reading_0175r.md as Italian sentences against translation_0175r.md: coherent from 'e certo che po più guadagnar' to 'o de denari ‹al…›' (the Turkish fleet, the king's answer and the troops at Mirandola, the Pope's inclination and double dealing, the plan for Milan and Tuscany, the letter of Pier Luigi's wife, the war). Holes: F08-F09 ('Farnese ‹[#2]de› ito ... a ‹fordarsi› nel secreto con ‹ello› ‹le›', where PR #979 reads e, accordarsi, esso, re), 'libero ‹da›', and 41 probable words, most of them one-sign slips. The register agreements cited (f. 7r va doppiamente, f. 7v a suo fratello, the war) match aymeloglu/vatican-register.md. B: coherent with holes. Images not seen by the reviewer; the translation still marks Flanders probable and leaves inclination unmarked."
+    }
    }
   ],
   "key_file": [

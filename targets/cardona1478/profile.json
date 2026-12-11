@@ -84,7 +84,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-28"
+  "last_date": "2026-12-02"
  },
  "solution": [
   {
@@ -116,7 +116,7 @@
     "manual reconstruction",
     "contextual inference"
    ],
-   "what": "Key built by hand from lines L10-L17 only: the run in L12, L14, L17 under the gloss 'senyor de Camarasa', then 'al don Gismundo', 'la gran justicia que', 'reportaria com per esser' and the clear Catalan.",
+   "what": "Key built by hand from lines L10-L17 only: the run in L12, L14, L17 under the gloss 'senyor de Camarasa', then 'al don Gismundo', 'la gran justicia que', 'reportaria com per esser' and the clear Catalan. (2 Dec 2026: the gloss writes Ramacara; the key gives camarata.)",
    "result": "worked"
   },
   {
@@ -145,6 +145,21 @@
    ],
    "what": "Cold check after the test, by a separate AI agent (Claude Opus 5.5) from about 05:00 UTC: one fresh helper agent, shown only the page image and the 15 places where the two readers differ (no key, no reading), ruled on each (05:05-05:18 UTC; 9 for the first reader, 5 for the second, 1 not told). The word count was then redone against the decode: 67 of 103 cipher words sure, 15 probable, 21 holes. Words the key gives only with a supplied letter (ferli, stat, fet, fer, ha, hauer), words on a disputed sign (el twice, dels, e) and one word read twice from the same sign (L07 a) were taken off the sure count.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Further reading: one more blind helper agent (Claude Opus 5.5) read the glosses and L01-L09 from the image (no key, no reading). Camarata is read as the tested key gives it (the glosses write Ramacara, not Camarasa); pactat (L07) and e (L04) are read; castelvitran?o and comensat are single words across line ends. 71 of 99 sure. No key value changed; gx = s replaces the untested gx = e; the values set after the test stay probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "result": "worked",
+   "what": "PR #1196 (Andrew Beling's further reading of 2 Dec 2026) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Recount of reading_words.tsv: R 71, P 18, H 10 of 99 (0.717), as claimed; no hashed file in verification/ or plan/ touched. Camarata accepted as the tested key gives it (decision by Daniel Bourdeau, 3 Dec 2026): both decryption files give camarata at L12, L14, L17 and pactat at L07; Cammarata stays inferred. dl = a (torgar) and 8 pdd = e (comensat) added to the values proposed after the test; the 'six places / four' tally checks as sign places in the reader-1 transcription (m_ 6, 2 4). New reading review recorded (grade B, maintainer review) after reading the decryption as sentences."
   }
  ],
  "outcome": {
@@ -152,16 +167,16 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was rebuilt from the partial glosses of the time on lines L10-L17 and the clear Catalan around them, then tested on lines L01-L09 against the glosses there (held-out test passed). Every word counted as read is given by the key; 31 of the 67 also stand under a gloss of the time (4 of them only under the head gloss read after the test), 36 are given by the key where no gloss word stands. No word is counted as read from a gloss alone.",
+  "method_basis": "The key was rebuilt from the partial glosses of the time on lines L10-L17 and the clear Catalan around them, then tested on lines L01-L09 against the glosses there (held-out test passed). Every word counted as read is given by the key. Of the 71, 31 also stand under a gloss of the time that agrees (4 of them only under the head gloss read after the test); Camarata (three times) and pactat stand under glosses that write them otherwise (Ramacara, pagar), and the decode is given; the rest are given by the key where no gloss word stands. No word is counted as read from a gloss alone.",
   "contribution": [
    "transcription",
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.65,
+  "fraction_read": 0.717,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_words.tsv: cipher words only, 67 of 103 sure (82 with the 15 probable words); one model reader, recounted by a cold-check AI agent on 28 Nov 2026 (supplied letters and disputed signs made probable).",
+  "fraction_read_source": "reading_words.tsv: cipher words only, 71 of 99 sure (89 with the 18 probable words) after the further reading of 2 Dec 2026 (was 67 of 103); one model reader, with a third blind reader of the glosses and of L01-L09.",
   "codes_open": {
    "open": 0,
    "total": 0,
@@ -179,16 +194,18 @@
     "reading": "reading.md",
     "language": "ca",
     "state": "read in part",
-    "read_share": 0.65,
-    "cipher_words": 103,
-    "holes": 36,
-    "summary": "Cardona writes of a man (the son of the baron of Castellví?) who was tortured and named others, of Don Gismundo's office and his poverty, of the lord of Camarasa (three thousand florins), and of the king's 'gran justicia'.",
+    "read_share": 0.717,
+    "cipher_words": 99,
+    "holes": 28,
+    "summary": "Cardona writes of the son of the baron of (probably) Castelvetrano, who was tortured and began to confess and name others; of Don Gismundo's office and his poverty; of an agreement with the lord of Camarata (probably Cammarata in Sicily) for three thousand florins; and of the king's 'gran justicia'.",
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "The Don Gismundo clause and the appeal to Your Excellency for justice are intelligible. The opening identification, sums and names depend on glosses or restorations. Keep probable and supplied words outside the sure total. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1196): L01-L04 now run as one report (the baron's son tortured to make him say who was with him and who had it done; he has begun to confess and to name some), with probable words marked; L05, L07-L08 and L11-L17 are coherent clauses (Don Gismundo's provision; 'per hauer yo pactat ab lo senyor de Camarata a tres mil florins'; the great justice of the lord of Camarata; Don Gismundo poor; the charge and shame). L06, L09-L10 and the end of L15 keep unread words. B: coherent but raw unspaced decode, divided and normalised in the reading, with holes in three passages. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: The Don Gismundo clause and the appeal to Your Excellency for justice are intelligible. The opening identification, sums and names depend on glosses or restorations. Keep probable and supplied words outside the sure total. Reviewed repository texts only; no manuscript image check."
     }
    }
   ],
@@ -228,14 +245,14 @@
   ],
   "gaps": [
    {
-    "item": "L01-L04: castelvi, tran?o, stat, sab, acor..n, sat, torgar, e, alguns, turmentat; probable: fil, ferli, e, ha, fet, fer, el (x2), ha, dels",
+    "item": "L01-L04: castelvitran?o, alguns, turmentat; probable: fil, ferli, stat, ab, el (x2), ha (x2), fet, fer, comensat, torgar, dels",
     "blocker": "no-key-material",
-    "detail": "signs with no tested value (m_, fbar, qbar, 2, 8, pdd, dl, o), one illegible sign (L02 #5), and reader disagreements ruled only by a model helper (L01 #4, L03 #8 and #25, L04 #28)"
+    "detail": "signs with no tested value (m_, fbar, qbar, 2, gx, 8 pdd, dl, o), one blotted sign (L02 #5), and reader disagreements settled only by model readers (L01 #4, L03 #8, #25 and #30, L04 #28)"
    },
    {
-    "item": "L06-L09: son, offici, gran, carrec, hauer, pagat, camarasa, florins, aure",
+    "item": "L06-L09: son, offici, gran, carrec, ame or aure; probable: hauer, florins, camarata (L08)",
     "blocker": "no-key-material",
-    "detail": "signs b, b6, 2, 7, mx give values that do not fit; perhaps signs the readers merged"
+    "detail": "signs b, b6 and L07 #1 give values that do not fit; L08 has a struck m that one reader left out"
    },
    {
     "item": "L10 and L15 first sign (tloop); end of L15",
@@ -245,7 +262,7 @@
    {
     "item": "L16 e (and)",
     "blocker": "illegible",
-    "detail": "the second reader has no sign here; a model helper saw the sign z (cold check 28 Nov 2026): probable"
+    "detail": "the second reader has no sign here; model readers saw the sign z, one likens it to a clear y: probable"
    }
   ]
  }

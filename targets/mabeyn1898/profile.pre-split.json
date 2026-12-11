@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "target": "mabeyn1898",
+  "title": "Yildiz Palace & 7th Army to Yemen, 18 Dec 1898: HPBK 772 (System A five-digit Base-9 code, aligned to HPBK 727) and HPBK 688 (1898 reversible-pair 2-digit cipher, solved via glossed continuation HPBK 687) (Koc University HPBK; catalogue 2575)",
+  "documents": [
+    {
+      "id": "hpbk-772",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 772 (paired with clear fair copy HPBK 727; System A sheet of catalogue 2575)",
+      "date": "18 Dec 1898 (6 Kanun-i evvel 1314)",
+      "year": 1898,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary fair-copy decipherment HPBK 727 (6 Kanun-i evvel 1314) in Koc University HPBK, transcribed verbatim with token-by-token alignment in adjacent_plaintext_727.md.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 26,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_v1.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Native IIIF scans HPBK_772.jpg (2260x2881 px) and HPBK_727.jpg (2160x2896 px; frames.tsv)",
+        "corrections": 1,
+        "image_quality": "good",
+        "notes": "Raw diplomatic manuscript digits (no pre-shifted E1_/E2_ prefixes, 0 zeros). 25/26 cipher groups match impossiblebearclaw's cold blind digit transcription (siblings_human_blind_v2.txt, 2026-12-08); 1 correction applied at 15x zoom on L02 g3 (28612 -> 38612, tall-hooked rik'a 3 matching 37385/35531). Dual 4x passes transcribed all interspersed clear Ottoman text verbatim inside {...}."
+      }
+    },
+    {
+      "id": "hpbk-688",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 688 (Sheet 1 of 7th Army Marshal Abdullah Pasa's telegram from Zebid; glossed Sheet 2 continuation is HPBK 687)",
+      "date": "18 Dec 1898 (6 Kanun-i evvel 1314)",
+      "year": 1898,
+      "country": "Ottoman Empire",
+      "route": "Zebid (7th Army Marshalcy) -> Sanaa (Yemen vilayet)",
+      "places": {
+        "from": "Zebid",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary glossed Page 2 continuation sheet HPBK 687 (18 Dec 1898, Koc University HPBK) carries clerk interlinear Ottoman letters over the same 1898 reversible-pair homophonic 2-digit cipher (documented in adjacent_key_687.md and key_688.tsv).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 360,
+        "distinct": 40,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_688.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Native IIIF scans HPBK_688.jpg (2267x2888 px) and continuation sheet HPBK_687.jpg (2264x2888 px; frames.tsv)",
+        "corrections": 2,
+        "image_quality": "good",
+        "notes": "Full 23-line transcription (360 numeric groups, 40 distinct) audited at 15x/20x zoom against HPBK_688.jpg and HPBK 687; all interspersed clear Ottoman phrases transcribed verbatim inside {...}. Stage 09a applied 2 verified 20x ink corrections on L16 (27 -> 17 = ش, 74 -> 72 = و, resolving موكتد -> مشكوك)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "homophonic",
+      "polyphonic"
+    ],
+    "summary": "Catalogue 2575 combines two Ottoman telegraph systems from 18 Dec 1898: HPBK 772 uses the five-digit zero-free Base-9 (digits 1..9, 81x729) Mabeyn codebook Edition 1 (forward alphabetical, Sems-i sabah Delta_p2 = 0); HPBK 688 uses a separate 1898 reversible-pair homophonic 2-digit substitution cipher (ab <-> ba homophones over digits {1,2,4,5,6,7,8,9}, plus 111=پ, with attested polyphony on 16/61, 84, 21, 25, 99), recovered directly from its contemporary glossed Page 2 continuation HPBK 687.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "variable",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 63,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 302,
+      "kinds": [
+        "common words",
+        "word parts",
+        "phrases"
+      ],
+      "unread_groups": 6
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "sibling_key": "HPBK 772 shares Edition 1 (forward-alphabetical zero-free Base-9 codebook, Sems-i sabah Delta_p2 = 0) with mabeyn1901 (catalogue 2647) and mabeyn1902 (catalogue 2577: HPBK 595). HPBK 688 failed against hpbk1896/key.tsv (0 coherent words) and was solved by discovering its glossed Page 2 continuation HPBK 687 in Koc University ContentDM. No retroactive tools/holdout freeze is claimed because HPBK 772 and 688 were already rendered and transcribed earlier.",
+    "notes": "Synced System A codebook key.tsv (byte-for-byte identical to mabeyn1902, including Stage 09 20x fixes E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك) holds 302 anchored entries (108 Ed.1 + 194 Ed.2) plus 7 open rows (309 total). Companion key_688.tsv holds 40 anchored + 2 open entries (51, 15) for HPBK 688. On HPBK 772 (26 groups): 7 pre-existing/refined in mabeyn1901 (E1_15117, E1_15119, E1_79472, 3x E1_14722, E1_14788=ي), 8 recovered from HPBK 727 and cross-confirmed on bare HPBK 563/569, 8 fitted solely from HPBK 727, 3 open. On HPBK 688 (360 tokens): 357/360 (99.17%) decoded via key_688.tsv, 3 open tokens across 2 open types (51, 15)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary fair-copy decipherment HPBK 727 (for HPBK 772) and contemporary glossed Page 2 continuation HPBK 687 (for HPBK 688's key) filed separately in Koc University HPBK; no published edition or modern decipherment found.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Operator impossiblebearclaw supplied the cold blind digit transcription of HPBK 772 (26 groups, 0 zeros) during mabeyn1901 Stage 11 and directed the 4x/15x/20x paleographic audits and ContentDM archival search; Google Gemini performed the dual 4x diplomatic transcriptions, 15x/20x zoom audits, HPBK 727 alignment, discovery and extraction of HPBK 688's reversible-pair key from HPBK 687, full Ottoman readings/translations, replay verification, and bundle packaging.",
+    "tools": [
+      "Dual 4x/15x/20x crop inspection (Pillow)",
+      "Koc University ContentDM archival search",
+      "docs/_replay.py mechanical replay verifier",
+      "Standalone verify_2575.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 3,
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Verified catalogue entry 2575 (HPBK 772 + HPBK 727 + HPBK 688), logged native IIIF scans and SHA-256s in frames.tsv, and picked collision-free slug mabeyn1898.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Produced raw diplomatic manuscript transcription_v1.txt for HPBK 772 (26 groups, 0 pre-shifted prefixes, 0 zeros; 1 correction at 15x zoom L02 g3 28612 -> 38612) and 15x-audited 23-line transcription_688.txt (360 tokens) for HPBK 688.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching",
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned HPBK 772 against HPBK 727 and sibling mabeyn1901 Edition 1 codebook (fixing 8 previously mis-aligned entries, anchoring E1_15135/38654/85323/15118/38612 and Stage-08 E1_14788=ي after 15x zoom on HPBK 600 L04-L05; keeping 2639, E1_77629, E1_44229 open after 20x zoom on 727 L02); confirmed HPBK 688 fails under hpbk1896/key.tsv (0 coherent words), located its glossed Page 2 continuation HPBK 687 on ContentDM, recovered the 1898 reversible-pair homophonic 2-digit key (key_688.tsv, 40 anchored / 2 open), and decoded 357/360 tokens (89/92 words = 0.9674).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Measured whole-target word-level fraction_read = 0.9450 (103/109 cipher words across HPBK 772 + 688; 772=0.8235, 688=0.9674); verified 0 silent and 0 dropped words across both sheets via docs/_replay.py --check and passed all 6 gates.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-28 maintainer review (PR #1571): docs/_replay.py --check reproduces (0 unmarked; 18 words need the declared polyphony); words recounted with non-construing words as holes: 100/109 = 0.917, below the 95% bar; part methods corrected (772 read from existing decipherment, 688 key recovered based on adjacent plaintext); 688 set to read in part. Scans not re-viewed (image server not reachable from the review session).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Post-#1592 append-only follow-up: synced key.tsv & SIGN-MAP.tsv byte-for-byte with mabeyn1902 Stage 09 (E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك); audited 51 vs 15, the 3 round-28 non-construing words on HPBK 688, and all 7 occurrences of {16, 61} on HPBK 687 at 20x zoom. Resolved L16 موكتد -> مشكوك (2 ink corrections: 27->17=ش, 74->72=و, matching L05 مشكوك via reversed homophones), verified L14 تدا[ب]ير as a genuine 1898 telegraphist drop of ب (marked transparently as a hole), verified L02 ink 25 27 64 24 12 (kept bracketed [خونسج] as a hole), confirmed 51/15 conflict under strict ab=ba symmetry (kept open), tabulated all 7 HPBK 687 {16, 61} attestations refuting directional 16!=61 split, updated verify_2575.py hole-parity rule to match round-28 convention, raising target-wide read share from 100/109 (0.9174) to 101/109 (0.9266).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 maintainer review of PR #1622: replay reproduces (380 units, 0 unmarked), verify_2575.py passes, profile valid. Recount: 772 14/17 (3 holes, above the short-text floor of 2), read in part; 688 87/92 (0.946), read in part; 101/109 (0.927) overall. The L16 fix rests on two digits re-read on the image (27->17, 74->72) to give the same word as L05; the 687 table of 16/61 (7 occurrences: 61 glossed د four times and ك once, 16 glossed د) is in adjacent_key_687.md. Koc images still refused from the review session; nothing checked on the scans here. The folder holds two ciphers (772 System A, 688 reversible-pair), so it cannot be written up as one target.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "parts": [
+      {
+        "label": "HPBK 772 (18 Dec 1898, System A Ed.1 Sems-i sabah +0)",
+        "records": "HPBK 772 aligned to contemporary fair copy HPBK 727",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "23/26 groups (14/17 cipher words = 0.8235) decoded deterministically (7 pre-existing/refined including E1_14788=ي, 8 cross-confirmed on HPBK 563/569, 8 fitted solely from HPBK 727); 3 groups stay open (2639, E1_77629, E1_44229)."
+      },
+      {
+        "label": "HPBK 688 (18 Dec 1898, 1898 reversible-pair homophonic 2-digit cipher)",
+        "records": "HPBK 688 (360 numeric groups, 23 lines, Sheet 1 of Zebid dispatch)",
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial",
+        "basis": "357/360 tokens (87/92 cipher words = 0.9457 under the round-28 read bar) decoded into coherent Ottoman prose using the reversible-pair 2-digit key recovered directly from contemporary glossed Page 2 continuation HPBK 687 (key_688.tsv). Stage 09a 20x audit resolved L16 موكتد -> مشكوك (27->17, 74->72), confirmed L14 تدا[ب]ير as a 1898 telegraphist omission of ب, verified L02 [خونسج] ink as 25 27 64 24 12, kept conflicting 51/15 open, and tabulated all 7 occurrences of {16, 61} on HPBK 687 proving true reversible-pair polyphony."
+      }
+    ],
+    "method_basis": "HPBK 772 is read from its contemporary fair copy HPBK 727 (read from existing decipherment). HPBK 688 has no decipherment of its own; its reversible-pair 2-digit table was rebuilt from the interlinear glosses on HPBK 687, the glossed second page of the same despatch, and applied to 688 (key recovered based on adjacent plaintext); 688 carries most of the entry's text, so that is the entry's method.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "key extended or corrected"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured on reading.md by cipher words inside ⟦...⟧ under the round-28 read bar (counting open codes, editorial letter supplies, and bracketed non-construing runs as holes): 109 cipher words total; 8 holes (HPBK 772: 14/17 = 0.8235, 3 open-code holes; HPBK 688: 87/92 = 0.9457, 5 holes = [خونسج] on L02, كتشا[?51:ف]اتده on L06, د[?51]رتن on L11, كچه[?15:م]ا on L13, and telegraphist-drop تدا[ب]ير on L14; L16 موكتد resolved at 20x zoom to exact مشكوك via 27->17, 74->72), giving 101/109 = 0.9266 (up from round-28 100/109 = 0.9174). 19 replayed words on 688 rest on polyphonic pairs attested in HPBK 687.",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9266,
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-08"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-08",
+        "note": "Cold blind digit transcription of HPBK 772 (26 groups, 0 zeros) from native IIIF scan."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1898-12-18",
+        "covers": "HPBK 772",
+        "note": "Contemporary fair-copy decipherment HPBK 727 (6 Kanun-i evvel 1314) in Koc University HPBK."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1898-12-18",
+        "covers": "HPBK 688",
+        "note": "Contemporary interlinearly glossed Page 2 continuation HPBK 687 (6 Kanun-i evvel 1314) in Koc University HPBK."
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "key_688.tsv",
+      "SIGN-MAP.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "hpbk-772",
+        "label": "HPBK 772 (18 Dec 1898, System A)",
+        "transcription": "transcription_v1.txt",
+        "decryption": "decode_v1.txt",
+        "reading": "reading.md",
+        "reading_section": "HPBK 772",
+        "contemporary": "adjacent_plaintext_727.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 17,
+        "holes": 3,
+        "read_share": 0.8235,
+        "summary": "Yildiz Palace cipher telegram of 18 December 1898 ordering the arrest of a notorious rebel who refused submission in Yemen and the restoration of provincial security and order.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read reading.md HPBK 772 against adjacent_plaintext_727.md: follows the fair copy (the rebel refuses obedience, his arrest by force, security in the province), three open groups (the 4-digit 2639 and the two words at the illegible spot in 727). 8 of the 26 groups were fitted on 727 alone, so the agreement is by construction. Scans not viewed."
+        }
+      },
+      {
+        "doc": "hpbk-688",
+        "label": "HPBK 688 (18 Dec 1898, 1898 Reversible-Pair 2-Digit Cipher)",
+        "transcription": "transcription_688.txt",
+        "decryption": "decode_688.txt",
+        "reading": "reading.md",
+        "reading_section": "HPBK 688",
+        "contemporary": "adjacent_key_687.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 92,
+        "holes": 5,
+        "read_share": 0.9457,
+        "summary": "7th Army Marshal Abdullah Pasa's cipher telegram of 18 December 1898 from Zebid explaining why capturing the rebel leader across Tihama and Beni Mervan by overt military operations alone is uncertain, exhausting, and prohibitively costly.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "note": "Re-read after PR #1622: L16 now reads نتيجه سي مشكوك اولان بر مصلحت, the phrase of L05, after the contributor re-read two cells at 20x as 17 and 72 (not 27 and 74); not checked on the scan here. Holes: [خونسج] (L02), تدا[ب]ير (L14, ب dropped by the encipherer), 51 twice (L06, L11) and 15 (L13), unglossed on 687: 87 of 92 cipher words (0.946), read in part. Abdullah Pasha's reply from Zebid reads as continuous Ottoman.",
+          "reader_kind": "model",
+          "independent": true
+        }
+      }
+    ],
+    "notes": "No retroactive tools/holdout freeze is claimed because HPBK 772 and HPBK 688 were already rendered and transcribed during mabeyn1901 (#2647) and hpbk1896 (#2646).",
+    "gaps": [
+      {
+        "item": "HPBK 772 L02 g1 (2639)",
+        "blocker": "open-codes",
+        "detail": "genuine 4-digit group in ink (1-digit drop corresponding to itaat in HPBK 727)"
+      },
+      {
+        "item": "HPBK 772 L04 g3 & g5 (E1_77629, E1_44229)",
+        "blocker": "illegible",
+        "detail": "20x zoom on HPBK 727 L02 confirms the cursive phrase between استعماليله and الده is not securely legible; kept open rather than guessed"
+      },
+      {
+        "item": "HPBK 688 L06/L11 (51) & L13 (15)",
+        "blocker": "open-codes",
+        "detail": "20x zoom confirms ink 51 (L06 كتشا[?51:ف]اتده -> ف, L11 د[?51]رتن unclear) and 15 (L13 كچه[?15:م]ا -> م); 0 occurrences on HPBK 687 and conflicts with strict ab=ba symmetry of all 14 attested pairs, so both stay open"
+      },
+      {
+        "item": "HPBK 688 L02 ([خونسج]) & L14 (تدا[ب]ير)",
+        "blocker": "no-key-material",
+        "detail": "20x zoom confirms L02 ink is unambiguously 25 27 64 24 12 (non-construing [خونسج]) and L14 has clean parchment with 5 cells 47 61 44 95 22 (1898 telegraphist drop of ب in تدابير -> تدا[ب]ير); without an original clear draft or key sheet, both stay marked and counted honestly as holes"
+      },
+      {
+        "item": "one key, one folder: 772 is System A (the codebook of mabeyn1901); 688 is the 1898 reversible-pair table of 687, a different cipher",
+        "blocker": "not-attempted",
+        "detail": "round-31 review: the folder mixes two keys; 688 (with 687) should become its own target and 772 join the System A folder before a write-up"
+      }
+    ],
+    "codes_open": {
+      "open": 5,
+      "total": 63,
+      "tokens_open": 6
+    }
+  }
+}

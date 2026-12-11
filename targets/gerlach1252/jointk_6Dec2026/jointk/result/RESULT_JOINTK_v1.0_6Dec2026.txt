@@ -1,0 +1,11 @@
+counts O=21 W=20 Octl=42 Wctl=18
+GATE easy O controls correct: 30/30 (need 25) -> PASS
+O disputed judged k: 21/21 (need 17); O g-controls judged g: 12/12 (need 10) -> CONFIRMED
+W disputed judged k: 20/20 (need 16); W controls correct: 18/18 (need 15) -> CONFIRMED
+no-majority crops: 0
+fable O k 21 /21 W k 20 /20 Oeasy 30 /30 Og 12 /12 Wctl 18 /18
+astra O k 21 /21 W k 20 /20 Oeasy 30 /30 Og 12 /12 Wctl 18 /18
+gemini O k 21 /21 W k 20 /20 Oeasy 30 /30 Og 12 /12 Wctl 18 /18
+O non-k verdicts: []
+W non-k verdicts: []
+control misses: []

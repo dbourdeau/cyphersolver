@@ -1,0 +1,27 @@
+# Stage 11/11b/11c visual OCR & segment-boundary corrections from transcription_v2.txt (2,730 toks) -> transcription_v3.txt (2,760 toks)
+lang_id	page	v2_seg	change	visual_evidence
+C.Tel.04	p. 9 (jo_zo_p09_p10.png)	Seg 01-03	merge + insert 10 (jő) & 20 (ző)	Gergely printed jő/ző for K1 1ő (u/ü) & 2ő (o/ö): korül kev[é] hadak iránt
+C.Tel.04	p. 9 (jo_zo_p09_p10.png)	Seg 05-07	merge + insert 10 (jö) & 20 (zö)	Gergely printed jö/zö for K1 1ő/2ő: urunk részérűl is körmös kézel
+C.Tel.04	p. 9 (jo_zo_p09_p10.png)	Seg 08-09	merge + insert 20 (zö)	Gergely printed zö for K1 2ő: hadak közé kimenem
+C.Tel.04	p. 9 (jo_zo_p09_p10.png)	Seg 10-11	merge + insert 10 (jő)	Gergely printed jő for K1 1ő: kh[?24]üt az jövő hétre várok
+C.Tel.05	p. 10 (jo_zo_p09_p10.png)	Seg 05-06	merge + insert 10 (jö)	Gergely printed jö for K1 1ő: fel kelen bültetni (= beültetni)
+C.Tel.08	p. 20	Seg 04-06	merge wrapped run	Zero clear text between alutunk, va, and jha on p. 20: alutunk vajha eléb kijöhetek
+C.Tel.08	p. 21	Seg 11-12	merge wrapped run	Zero clear text between bi and zonyos on p. 21: várok bizonyos tudósí[t]ást
+C.Tel.11	p. 27 (jo_zo_p09_p10.png)	Seg 02-03	merge wrapped run	Zero clear text between kö and zikben on p. 27: az közikben való metel[és]el
+C.Tel.11	p. 27 (jo_zo_p09_p10.png)	Seg 04-05	merge + restore 43 41 (k m)	Gergely p. 27 prints 2ő. 43. 41. 50. 36. 50. 42. = közötők maral
+C.Tel.12	p. 32 (k2_k4_slips_p31_p52.png)	Seg 14-15	merge continuous run	79. 92. 90. 82. 90. 82. 90. 93. 93. 90. 18. 90. 82. = [?79] lenének készen
+C.Tel.14	pp. 38-39	Seg 19-20	merge page-break wrap	Zero clear text across p. 38-39 break: az [?163] ne legye[n] az gyűlésben
+C.Tel.19	p. 51 (k2_k4_slips_p31_p52.png)	Seg 04	restore leading 5. & trailing 15.	Gergely p. 51 prints 5. 40. 10. (had) and 31. 40. 15. (disponálván)
+C.Tel.08	p.20	Seg02+03	+3 tokens (merge)	Restored 3 dropped K1 figures (40. 43. 43.) at line end -> lejek, keszulet (42 40 23 / 40 35 29 -> 42 40 23 40 43 43 40 35 29)
+C.Tel.14	p.37	Seg02	+1 token	Restored printed K4 four-digit null 1000. (700 600 37... -> 1000 700 600 37...)
+C.Tel.14	p.37	Seg04+05	merge (100->1000)	Restored printed 1000. and merged continuous K4 run (495 600 900 100 / 34 177... -> 495 600 900 1000 34 177...)
+C.Tel.14	p.37	Seg06	+1 token	Restored printed K4 four-digit null 1000. (496 34 48... -> 1000 496 34 48...)
+C.Tel.14	p.38	Seg17	+1 token	Restored printed K4 four-digit null 1000. (173 248 247... -> 1000 173 248 247...)
+C.Tel.14	p.38	Seg18+19	merge (100->1000)	Restored printed 1000. and merged continuous K4 run (496 100 / 34 163... -> 496 1000 34 163...)
+C.Tel.17	pp.43-44	Seg01+02	merge	Merged page-wrap K4 run (...az [?273]-nek) (...34 273 / 15 20 11 -> ...34 273 15 20 11)
+C.Tel.17	p.44	Seg03	+1 token	Restored printed K4 four-digit null 1000. (600 34 271... -> 1000 600 34 271...)
+C.Tel.17	p.44	Seg05	+1 token	Restored printed K4 four-digit null 1000. (11 30 24 55... -> 1000 11 30 24 55...)
+C.Tel.17	p.44	Seg06+07	merge (100->1000)	Restored printed 1000. and merged continuous K4 run (...600 100 / 34 148 -> ...600 1000 34 148)
+C.Tel.19	p.51	Seg01	+2 tokens	Restored printed K4 nulls 1000. 800. (600 497 37... -> 1000 800 600 497 37...)
+C.Tel.19	p.51	Seg04+05	merge	Merged continuous K4 paragraph (disponalvan jo [ne]puket...) (...31 40 15 / 60 70 16... -> ...31 40 15 60 70 16...)
+C.Tel.21	p.88	Seg02	+9 tokens (new span)	Restored omitted middle H15 run ([?46] ok [?47] kelot) ((omitted) -> 46 30 15 47 15 10 16 22 28)

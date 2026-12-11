@@ -57,3 +57,11 @@ The cipher groups of the separate Latin recipe on f. 105r are outside this recor
 - [x] print: Heinemann (1903) pp. 151-152 and Lang, Zotov and Piorko (2024) searched; no reading of the note or of the alphabets
 - [x] key-rebuild: g and k proposed for F and E from the coin name on 00155; kept out of the strict decoder because the order is unconfirmed
 - [x] retry: decipher.py re-run with the strict key on all four lines (26 Nov 2026); the same four signs stay open
+
+## Further annotations in the volume (Brice Dudout, 2 Dec 2026, `dudout/`)
+
+Cipher annotations on images not cited above (00060, 00116, 00159, 00161, 00164, 00203, 00205 and most of 00155) were
+transcribed blind with this record's sign labels (81 groups). One pre-registered, time-stamped test of `key.tsv` on
+them scored 0.539 against a best of 0.330 among 200 permuted keys, which does not meet that protocol's bar; read post
+hoc with `key.tsv`, about 45 % of the new cipher words give sense (vitriol, oleum vitrioli, antimonium, minium, lapis
+philosophorum, a German recipe for whitening a reddened groschen on 00155). See `dudout/README.md`.

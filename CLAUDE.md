@@ -18,13 +18,13 @@ Finishing a cipher (read, read in part, explained, found already solved, or atte
 evidence) is the first half of the job. The second half is the write-up, and it is done in the same session:
 
 1. Run the `/writeup <folder>` skill (`.claude/skills/writeup/SKILL.md`). It lists every surface a result must
-   reach: the `docs/<slug>.html` page, the `PAGES` and `IMAGES` manifest in `docs/_manifest.py`, the README
-   results row with its write-up link, the line at the top of `docs/findings.html`, the `unpublished/solved.html` row (optional while unpublished),
+   reach: the `docs/<slug>.html` page, the `PAGES` and `IMAGES` manifest in `docs/_manifest.py`, the `results.json`
+   record with its write-up link (`python docs/_results.py --add`; the README Results tables are written from it, never edited), the line at the top of `docs/findings.html`, the `unpublished/solved.html` row (optional while unpublished),
    `SOLVED_CATALOGUE.md`, `SOLVED_RANKING.md`, `catalogue.json`, `decode_updates/queue.json` (DECODE edits to send), and the rebuild.
 2. `python docs/_check_writeup.py <slug>` must print `result: complete` before the work is reported as done.
 3. `python docs/_check_writeup.py --audit` lists finished targets that never got a write-up. The SessionStart hook
    shows it at the start of each session; the Stop hook blocks a stop once when a target this session worked on
-   reads as finished in its NOTES but has no README row and no page.
+   reads as finished in its NOTES but has no `results.json` record and no page.
 
 DECODE is always updated when the work adds anything, even without a reading. A DECODE target left "attempted,
 open" or closed unread still gets its `decode_updates/queue.json` entry in the same session: corrected metadata,
@@ -36,7 +36,9 @@ letter read; only scattered codes or externally blocked pieces open). Record the
 **"Read in part" is a stopping point only when every unread piece has an outside blocker** (no key material,
 too short, illegible, needs physical access). Otherwise keep going: work through the escalation steps in the
 writeup skill (section 0a: siblings, clear pages, known keys, print, key rebuild, retry) and aim for a full
-reading. The checker and the Stop hook enforce the `## Remaining gaps` and `## Escalation` sections in NOTES.md.
+reading. The one exception is the "read in part, open avenues" tier (README Conventions, 9 Dec 2026): at 80% of
+words read or more (measured, no counted document under 60%), with key evidence from outside the text and the cheap
+escalation steps done, the target may be written up with `workable` gaps and an "Open avenues" section, and stays open. The checker and the Stop hook enforce the `## Remaining gaps` and `## Escalation` sections in NOTES.md.
 
 If a target is genuinely not finished, or deliberately not written up (found solved by others with nothing added
 here), put `Status: in progress` or `Status: no write-up` in the first forty lines of its `NOTES.md`.
@@ -75,7 +77,7 @@ before a commit that touches `catalogue.json`. The SessionStart audit (section L
 Every profile carries `outcome.method`, George Lasry's categories (`docs/_methods.py`, `docs/glossary.html`): key
 recovered from ciphertext-only / from external plaintext / from adjacent plaintext; read after matching with an
 external key; read with known key; read from existing decipherment; not solved; not applicable. The site badge, the
-README section and the scoreboard follow it. Say what happened ("deciphered with Lasry's key", "key recovered from the
+`results.json` section (and so the README table) and the scoreboard follow it. Say what happened ("deciphered with Lasry's key", "key recovered from the
 clear passages"); do not use "read" or "solved" alone as an outcome word (`python docs/_check_terms.py <slug>`).
 Priorities (README Conventions): original ciphertext-only attempts first, external-material matches second.
 
@@ -133,4 +135,7 @@ author says they will refresh it is held until then, not written up; keep any da
 - main has two rulesets. "no force-push or delete" has no bypass: never force-push main; on a rejected push, pull and
   merge. "require pull request" lets the repo admin and deploy keys push directly; the rebuild pushes with the
   `REBUILD_DEPLOY_KEY` deploy key, because GitHub Actions cannot bypass a ruleset on a personal repo.
+- The README Results tables are written from `results.json` (`docs/_results.py`). Never edit their rows; on a merge
+  conflict inside them take either side, resolve `results.json`, and run `python docs/_results.py`. A branch that still
+  added its row to the README: add the record with `python docs/_results.py --add <key> <file>` instead.
 - Write long HTML with the Write tool, not a Bash heredoc.

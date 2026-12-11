@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "target": "forbes1760",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "audit_lexicon_pl1760.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 4,
+  "threshold": 0.25,
+  "margin": 0.12,
+  "controls": 9999,
+  "seed": 1593,
+  "result": "RESULT_v1.json",
+  "manifest": "MANIFEST_v1.sha256",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  }
+}

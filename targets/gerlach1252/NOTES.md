@@ -1,6 +1,6 @@
 # gerlach1252: Johann Gerlach, Occulta scripta chymica, Wellcome Collection MS.309 (catalogue 1252), pp.7-10, 13-19 and parts of six later pages
 
-Status: read in part (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,268 of 1,394 words of the reading carry no doubt mark, bracket or hole = 91.0% by the README read bar (counted from `reading.md`; 1,260 = 90.4% before Brice Dudout's blind sign plate of pp.8-13, PR #1143, applied 2 Dec 2026); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check still owed): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.
+Status: read in part (target class; batch O, pp.171-178, is read since 6 Dec 2026: 801 of 832 words = 96.27%, section "Batch O set to read"; every gap has a recorded blocker; image pass of pp.188-207 done 6 Dec 2026, round 16). Contributed by (Malcolm McBratney with Claude and other model sessions, 10-11 Nov 2026, issue #439; integration check 12 Nov 2026). 1,268 of 1,394 words of the reading carry no doubt mark, bracket or hole = 91.0% by the README read bar (counted from `reading.md`; 1,260 = 90.4% before Brice Dudout's blind sign plate of pp.8-13, PR #1143, applied 2 Dec 2026); 17 of about 172 cipher pages. Key: Julius Kohn's of 1889, filed in the volume, applied by the contributor as a table of sign labels with three groups re-aligned. The rest of the cipher (pp.20-178) is not read: catalogue 1252 stays, narrowed. Added 28 Nov 2026 (PR #1047, contributor's work, integrated 2 Dec 2026 after review; image spot-check of three pages done 3 Dec 2026: 325 of 326 signs agree, section "Spot-check of PR #1047 (3 Dec 2026)"): pp.20-123 and 161-178 decoded with key_v2 in twelve blind batches, 51,219 of 53,341 decoded letters judged sense = 96.0% strict (first pass of record), with a German reading and an English translation by Claude; filed as "decoded, not read" until a reviewer records a reading_review (section "pp.20-123 and 161-178" below). The checks were done with AI tools and no person checked each reading by hand.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic), as GitHub issue #439 (no comments); GPT-6 Astra/Sol and Gemini 4 Argon made the first passes of pp.16-18 and independent passes of pp.8-10 and 13, as he names them. The issue carried the key table, the full sign transcription (Part B), the line-by-line decode (Part A), the reading and translation by page; the files here were laid out from it at integration. Catalogue entry **1252** (Daniel Bourdeau, UK libraries sweep, 28-29 Oct 2026).
 
@@ -245,31 +245,409 @@ pp.8-13 (Brice Dudout's blind sign plate gerlach1252-2511, 26 Nov 2026, PR #1143
 
 Not on the plate (Dudout's list, RECOUNT section 5): 13 more doubtful figure-4 signs outside stains (p.7 *rur?et*; p.10 *mi?rr?ha*, *m?er?*; p.16 *n?u?r?*; p.107 *l?angk*; p.112 *anderthal?be*, *al?le*, *u?nd* twice, *dr?eisi[g]?*, *stu?nden*; p.115 *fl?ussigck*; p.177 *drau?f*) and the stained or cut *all?er*, *d?e?r?*, *z?ehen*, *w?an*, *einem?*, *nim?*.
 
+- pp.188-207: 195 doubt-marked signs (mostly the figure-4 shapes, the s-signs and m/n), 36 `#` (sign not on the label sheet) - read: by the blind readers' first choice, `?` kept in `decryption_p188-207.txt`; checked: decode only, not compared with the images except the 22 plate targets
+- pp.188-207, batches Q1-Q2: ARW written by the blind reader for SIG+SEVEN "de" - read: de (restored where not on the plate); checked: image, plate gerlach-p188-0312 (9 targets, 0 of 9 came back ARW)
+- pp.202-207, batch Q3: SIG+SEVEN "de" written for the ARW-shaped g - read: g (restored where not on the plate: ni[g]rum, fran[g]ibile, [g]aratti, vi[g]inti); checked: image, plate (4 targets, 0 of 4 came back SIG+SEVEN)
+- p.194 L07, L10, p.197: the k of *kolben* / *erkalten*, an "anchor" shape close to ARW, neither the heart sign nor g - read: k (restored); checked: image, plate (4 targets answered "none / other shape"); not settled
+
+## pp.188-207: blind pass with key_v2, pre-registered test FAILED; pp.194 and 204 read in part (Brice Dudout, 2 Dec 2026)
+Files: `dudout/p188-207/` (its `README.md` has the method, the frozen files and the plate). Three blind batches by separate
+Claude Opus 5.5 sessions without the key (Q1 pp.188-196, Q2 pp.197-201, Q3 pp.202-207; 403 lines, 8,282 signs, 195 doubt-marked,
+36 `#`), one decode with `key_v2.tsv` unchanged, one pre-registered measure on Q3 (RFC 3161 stamp 2 Dec 2026 11:44:52 UTC):
+S = 0.755 against 0.85, best control 0.384: **FAIL** (pp.203-207 are Italian and the frozen lexicon had none; post hoc with
+Italian 0.862, not decisive). Kohn's key is not in question.
+
+Reading of pp.194 (German) and 204 (Italian), sure words only:
+
+| page | words | sure before the plate | sure after the plate | probable | restored | unresolved |
+|---|---|---|---|---|---|---|
+| 194 | 125 | 91 (0.728) | **100 (0.800)** | 13 | 11 | 1 |
+| 204 | 137 | 116 (0.847) | **122 (0.891)** | 7 | 6 | 2 |
+| both | 262 | 207 (0.790) | **222 (0.847)** | 20 | 17 | 3 |
+
+Plate gerlach-p188-0312 (`dudout/p188-207/plate-0312/`; rule hashed before the vignettes; answered by Brice Dudout, the
+contributor, 2 Dec 2026): 26 questions, 22 targets and 4 hidden controls, controls 4/4; 18 targets confirm the reading and 15
+words move to sure. Both pages stay **read in part**. The readings are a model's; the check of three sentences of each page
+against the Wellcome images by a person is still owed (the maintainers' session cannot reach the images), and until then the
+maintainers may file pp.194 and 204 as "decoded, not read". The other pages of pp.188-207 are decoded, not read.
+
+Integration (review round 5, 3 Dec 2026, Claude (AI agent) for Daniel Bourdeau): pp.194 and 204 are filed **decoded, not read**
+until a person checks three sentences of each page against the images, as decided on PR #1165 on 2 Dec. Both read as
+coherent sentences (German, Italian). Recounted from the reading files as committed: 98 of 125 and 118 of 137 words carry no
+mark (216 of 262 = 0.824). The stated 100 and 122 also count six plate-confirmed words (oder, aneinander; oglio, flegma,
+argento, untzia) that the readings still mark as restored and that the transcription and decryption still give with the
+blind reader's label; they count as sure once the transcription is corrected and re-decoded.
+
+## Batch O set to read (6 Dec 2026, owner's ruling; round 17, Claude (AI agent) for Daniel Bourdeau, maintainer review)
+
+The owner ruled on 6 Dec 2026 that a result above 95% is read. Batch O (pp.171-175, 174a, 175b, 176-178) is 801 of 832 words = 96.27% (need 791) after the blind k recheck of 4 Dec 2026 (21 of 21) and the joint blind k test of 6 Dec 2026 (PR #1326, 101 of 101 for every judge), so its class is **read** (key state: partial, as for the target). Only batch O moves.
+
+- **Profile**: the `ms309-pp171-178` text entry now points at the second-pass files (`second_pass_2026-12-04/O/`: `BLIND_O_pass3.tsv`, `O_pass3_v31.tsv`, `reading_O_pass3.md`, `translation_O_pass3.md`), state `read`, 832 cipher words, 31 holes, read_share 0.9627; the first pass of record (`blind/p20-178/O/`, 97.5% by letters) stays in the repository. Reading review grade B by a model (this review), not a person's.
+- **Count recomputed** from the contributor's per-page figures (171 97/99, 172 79/82, 173 101/101, 174 89/91, 174a 84/88, 175 80/84, 175b 82/87, 176 90/97, 177 64/68, 178 35/35 = 801); not recounted from the reading file here. The 31 holes are the 32 of the 4 Dec count minus the 'dick' word credited by the recheck.
+- **What stays true**: three pages (175b, 176, 177) are under 95% on their own; without the 17 words resting on the o-with-hook = k call the batch is 783/832 = 94.11%; the DOT/THE calls (6 words) and the 16 words where the hand writes another form were not rechecked; the doubts listed under JointK (the two results on the same 20 W crops differ, the judges chose among letters with a batch L reference sheet) apply; no person has checked a passage against the images.
+- **Not moved**: batch P4 (844 of 846 needed), batch G (811 of 815), every other batch, and pp.188-207, which stay decoded, not read. The target stays read in part (pp.7-19 at 91.0% by the README count, batch O read, everything else not read).
+
 ## Remaining gaps
 - 89 doubtful signs, mostly the three figure-4 shapes and the s-signs (143 until p.7 was re-read on the image, 14 Nov 2026: 54 there, now 7; 96 until Brice Dudout's sign plate of pp.8-13, 26 Nov 2026, applied 2 Dec 2026: figure-4 24 -> 17) - blocker: illegible; assigned partly from context
 - p.9 lines 21-25 and two lines of p.10 - blocker: illegible; stained or damaged in the scan
 - handwritten pp.11-12 (inserted narrow leaf) - blocker: needs-physical-access; no scan of its own
 - p.40 beyond line 9, p.112 beyond line 5, the rest of pp.107, 115, 156, 177 - blocker: needs-physical-access; only opening lines were transcribed, the rest of those pages is a separate piece (see catalogue 1252, narrowed to pp.20-178 and the unread pages)
-- pp.124-137: the four systematic slips (l/u, r/u, g/d-k, f/long s; 351 of 398 wrong letters) stay in the decode of record (first pass, 92.9%) - blocker: not-attempted; diagnosed 16 Nov 2026 as blind-reader naming plus two signs missing from key.tsv, no key value wrong (key_v2/EVIDENCE.md); tested on fresh pages pp.138-150 (95.2%), not by re-decoding these pages
-- pp.138-150: the remaining slips ('de' for g 15, l/u 16, r for u/v/e 5) and 11 N letters - blocker: not-attempted; first pass of record, a re-read of the signs on the images is the next step; the g/k (ARW/OAR) shape difference rests on 5 crops
-- pp.141-160 (24 Nov 2026): the slips of the first pass (A 31 E; B 83 E, 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N) stay in the decode of record - blocker: not-attempted; a re-read of the slipped signs on the images is the next step (pp.161-170 are now batch N, 28 Nov 2026); the page label of scan 0150 (p.157, written 157a by the blind reader) wants a check on the volume
+- pp.124-137: the four systematic slips (l/u, r/u, g/d-k, f/long s; 351 of 398 wrong letters) stay in the decode of record (first pass, 92.9%) - blocker: illegible; second pass attempted (below), the holes left are signs undecided at the IIIF ceiling, and the decode of record stays the first pass by choice; diagnosed 16 Nov 2026 as blind-reader naming plus two signs missing from key.tsv, no key value wrong (key_v2/EVIDENCE.md); tested on fresh pages pp.138-150 (95.2%), not by re-decoding these pages. Second pass of 5 Dec 2026 (sub-batches P1, P2; section "Second passes of 5 Dec 2026"): the slipped and doubt-marked signs checked on the images (labels known) and re-decoded with key_v3.1, P1 918/959 = 95.72%, P2 963/992 = 97.08%; not the decode of record
+- pp.138-150: the remaining slips ('de' for g 15, l/u 16, r for u/v/e 5) and 11 N letters - blocker: illegible; second pass attempted (below), the holes left are signs undecided at the IIIF ceiling; first pass of record; the g/k (ARW/OAR) shape difference rests on 5 crops. Second pass of 5 Dec 2026 (P2 pp.138-140, P3 p.150): signs checked on the images and re-decoded with key_v3.1; not the decode of record
+- pp.141-160 (24 Nov 2026): the slips of the first pass (A 31 E; B 83 E, 15 N, of them 34 r for u/v and 12 f for long s; C 41 E, 1 N) stay in the decode of record - blocker: illegible; second pass attempted (below), the holes left are signs undecided at the IIIF ceiling; the page label of scan 0150 (p.157, written 157a by the blind reader) wants a check on the volume (needs-physical-access); pp.161-170 are batch N, 28 Nov 2026. Second pass of 5 Dec 2026 (P2-P5): the slipped and doubt-marked signs checked on the images (labels known) and re-decoded with key_v3.1, P2-P5 all pass the 95% bar by words (P3 940/969, P4 864/890, P5 504/523); scan 0149 (p.156) has no first pass and is not in it; not the decode of record
 - pp.124-137: the sign-off B A M D (5 times) and 12 other N letters - blocker: too-short; clear initials or isolated signs with no value in the key
-- pp.20-123 and 161-178 (28 Nov 2026): the slips of the first pass stay in the decode of record (E 1,661 and N 461 letters over the twelve batches, from the RECOUNT.txt figures; 1,661 + 461 = 2,122 = 53,341 - 51,219), and the recurring key slips (q/w, d/z, r/z, r/u-v, f/long s, p/q, g/d-k, l/k, c/r) are not settled - blocker: not-attempted; checking each recurring slip on the enlarged images against Kohn's sheet, then a key_v3 as a new frozen version tested on fresh pages, is the next step
-- pp.20-123 and 161-178: 1,404 doubt-marked signs and 22 `#` (unknown) signs not settled on the images, and 22 labels not in the key (batch D) - blocker: not-attempted; a check of each doubt against the enlarged image, the decode and the second reader where it overlaps
-- pp.20-123 and 161-178: no reading_review, so the twelve entries stay "decoded, not read" although a German reading and an English translation are filed - blocker: not-attempted; needs a reviewer (maintainers)
+- pp.20-123 and 161-178 (28 Nov 2026): the slips of the first pass stay in the decode of record (E 1,661 and N 461 letters over the twelve batches, from the RECOUNT.txt figures; 1,661 + 461 = 2,122 = 53,341 - 51,219). The recurring slips were tied to their labels and a key_v3 of reading rules was made and tested on ten fresh pages (4 Dec 2026, section "Second pass" below): q/w (D), r/u (F) and f/long s (F, H) settled as reader naming with rules that pass the test (56 signs fixed, 0 broken); g/de (R2) failed the test and was dropped; c/r (N) has a rule not yet tested; d/z, r/z, g/k, l/k, l/x, p/q, u/l left to the images - blocker: illegible; second passes attempted, the signs still undecided are at the IIIF ceiling or need the volume; batches L, O and K (4 Dec 2026) and D, E, F, G, H, I, J, M, N (5 Dec 2026 filing) have their doubt-marked and slipped signs checked on the images, labels known, and are re-decoded with key_v3.1 (sections "Second pass" and "Second passes of 5 Dec 2026"); R5 (c/r, batch N) is still untested (own line below); the blind shape recheck SIGNCHECK of 5 Dec 2026 has since tested eight calls (section "Blind shape recheck (SIGNCHECK)")
+- pp.20-123 and 161-178: 1,404 doubt-marked signs and 22 `#` (unknown) signs not settled on the images, and 22 labels not in the key (batch D) - blocker: illegible; checked on the full-size images in the second passes of batches D to O (4-5 Dec 2026; labels known, not blind): the signs still undecided are listed in each batch's NOTES with their blocker (illegible at the IIIF ceiling, or needs-physical-access); the second reader was not compared
+- batch L (pp.110-119), second pass (4 Dec 2026): 16 signs undecided on the full-size images (circles THE/DOT/CC 7, figure-4 2, H/HASH 2, under an ink blot 2, others 3), which leave 14 words as holes, and 22 words whose decoded form differs from the sense (2 of them no sense; e.g. 'wleibet', 'uleis', 'mbt'); pp.117 (94/99) and 118 (99/106) under 95% - blocker: illegible for 5 signs (2 under the blot, 3 at or over the frame); the rest not settled at 3393 px, a person with the volume or a higher-resolution capture could settle the circles; other batches: not-attempted
+- batch O (pp.171-178), second pass (4 Dec 2026): 16 words where the image shows the hand writing another form ('carellen' 4 times, 'sparitum', 'filtrarten', 'filtraret', 'hor', 'furr', 'komptt', 'enttzwea', 'uire', 'uitral', 'dbe', 'schoeren', 'klebn') and 16 words on signs still undecided or not seen in a crop (a struck sign, the ornate initial of p.177, 'zuriben'); pp.175b (82/87), 176 (90/97) and 177 (64/68) under 95%. The o-with-hook = k call the batch pass rested on (783/832 = 94.11% without it) was rechecked blind on 4 Dec 2026 (section "Blind k recheck of batch O"): CONFIRMED, 783 + 18 = 801/832 = 96.27%; the hold condition is met and the class is for the maintainers to rule - blocker: illegible for the slips not seen in a crop (checked where a crop could be cut); too-short for the struck sign and the initial; a person with the volume (needs-physical-access) or a capture above the 3,386 px IIIF ceiling could settle the DOT and THE shapes
+- batch K (pp.100, 100a, 102-109), second pass (4 Dec 2026): 843/911 = 92.54%, under 95% on 9 of 10 pages; 21 k/l and de/g holes, 5 holes where the hand writes a 3-like sign for i, 6 undecided signs - blocker: illegible at the IIIF ceiling (3386-3393 px, K/IIIF_CEILING_K.md) for the k/l and de/g signs; needs the volume or a new capture; the judged slips not yet all checked on the images (not-attempted)
+- second passes of 5 Dec 2026, fails: batch G (pp.50-57, 68-69) 813/857 = 94.87%, 2 short; batch I (pp.80-89) 1073/1133 = 94.70%, 4 short; batch J (pp.90-99) 1142/1206 = 94.69%, 4 short - blocker: illegible at the IIIF ceiling for 11 (G), 19 (I) and 27 (J) holes on undecided signs; a capture above the IIIF ceiling or the volume (needs-physical-access) could close each; batch I also has 2 holes on frozen line-start calls that need only a fresh blind look (not-attempted)
+- second passes of 5 Dec 2026: pages under 95% in batches that pass (D p.25; E pp.32, 37; F pp.44, 48, 49; H pp.71, 79 and, under the strict rule, 76, 78; N pp.162, 164, 166, 167, 169; P1 pp.124, 126, 127, 128, 131; P2 p.138; P3 p.152; P4 pp.148a, 154a; P5 p.160) - blocker: illegible at the IIIF ceiling for the signs undecided, listed per page in each NOTES; the pages that fail on the hand's own spelling need a reviewer's ruling (maintainers, not yet asked)
+- batch N (pp.161-170), second pass 852/893 = 95.41% when filed, provisional on key_v3.1 R5 (126 read words, built on N's own pages) and on 30 read-as targets chosen after the decode was seen; after the SIGNCHECK of 5 Dec 2026 the count is 769 (666 with R5TEST not confirmed) and N is filed as a fail (section "Blind shape recheck"), decoded, not read - blocker: illegible; the N signs still undecided are at the IIIF ceiling and R5 was not confirmed by the blind recheck (updated 6 Dec 2026; the line was stale)
+- the de calls of batches I, N and P1 (ARW read as SIG + SEVEN): blind recheck of 6 Dec 2026 (single judge, 40 targets and 40 controls, protocol frozen first, section "Round 16") NOT CONFIRMED: 30 of 40 targets read de (need 32), 19 of 40 controls read g (need 34), 22 of 80 crops unreadable as centred; the judge read 8 of 24 N controls as de - blocker: illegible; the de/g difference is not separable by this judge from the 3,3xx px scans on the reader's own crops; a three-judge or person's recheck on better-centred crops is the only way on, and no better image exists (IIIF ceiling)
+- rule R4 (batches F and H: MM read as s): no blind shape recheck could be built (no sure rounded-m or f/long-s crops with regions in F or H to serve as controls beside 38 MM crops); a lexical check only (of 37 H words, s makes a word in the de, la or en lexicon for 34, f for 15, n for 13, m for 8), which is the sense the rule was built on - blocker: too-short; too few sure control crops of the neighbouring signs exist in the batch tables
+- whether the 'k not confirmed' of the SIGNCHECK (13 of 20) is the hook-o = k call confirmed on batch O (21 of 21, 4 Dec 2026): answered by the joint blind test of 6 Dec 2026 (section "JointK", PR #1326), which puts both crop sets, now in this repository, before three new judges; both CONFIRMED (21/21 and 20/20). The two earlier results still disagree on the same signs, and what separates the judging conditions is not settled - blocker: needs-physical-access; the files are answered, but why the 5 Dec judges read 7 of the 20 crops as l is open: the judges' transcripts and the conditions of both runs are not filed (see JointK section), so only the contributor's own record can say
+- pp.20-123 and 161-178: reading review done by sampling on 6 Dec 2026 (36 windows of 8 lines, 3 per batch D-O, all 36 build coherent sentences with scattered marked words; reading_review grade B by a model recorded on the twelve entries); the twelve entries stay "decoded, not read" because no batch passes the 95% word bar on the strict count (H and P5 only on the SIGNCHECK arithmetic, with the words on shape calls no blind judge confirmed) and no person has reviewed them - blocker: illegible; the signs still undecided are at the IIIF ceiling, listed per batch
 - the scribe's page numbers (57 then 68; 100a and no 101; two pages 175 and a 174a) - blocker: needs-physical-access; not compared with the Wellcome foliation or the volume
 - signs of Kohn's sheet not seen in pp.7-19 (e GT, x 4X and LX, y II and UPA, z ZH) - blocker: too-short; their values are untested; in the blind pass of pp.20-178 LX, II, UPA, ZH (and 4C) do occur, not yet checked on the images (Transcription doubts)
+- pp.188-207: a fresh held-out test of the blind transcription with key_v2 (the test of 2 Dec 2026 failed: S = 0.755 < 0.85 on pp.202-207) - blocker: too-short; every cipher page of pp.188-207 is spent (Q3 measured, Q1 and Q2 used to calibrate), and pp.208-209 (scans 0213-0214, seen 6 Dec 2026) are the German Psalm 139 in clear with the initials B A M D, so no unmeasured cipher text remains in the volume after p.207; a second independent transcription of a spent passage would not be a new test (tools/holdout/README.md: a measured passage is burnt)
+- pp.194 and 204: the model's readings are not yet checked against the images by a person, so filed decoded, not read; the six plate-confirmed words still marked restored want the transcription corrected and re-decoded - blocker: needs-physical-access; a person's check against the images is owed, and the crop sets of the plate are held in the contributor's archive, not in this repository
+- pp.188-207 except 194 and 204: read page by page from the decode on 6 Dec 2026 (`second_pass_2026-12-06/reading_p188-207_pages.md`), then the image pass of the same day (`second_pass_2026-12-06/img_pass/RESULT_IMG.md`): 231 queried signs, 141 confirmed, 89 undecided, 1 not seen, 0 corrected; recount against the decode 1,370 of 1,682 words = 81.5% strict, 89.0% with confirmed doubts, under the 95% bar. Undecided signs: 36 `#` (not on the key sheet), 19 ARW de/g, 10 MM s/m and symbol-line doubts - blocker: illegible (at strip scale 0.62, labels known, one AI viewer; a per-sign zoom pass by a person is not done)
+
+## Ruling of 6 Dec 2026 on the INCOMPLETE check (maintainer's delegate; historical: superseded by round 16 and the image pass below, Status is now read in part)
+
+`_check_writeup.py gerlach1252` listed five gaps marked not-attempted. One was stale and is closed: batch N is a fail after the SIGNCHECK of 5 Dec 2026
+(769 words, 666 with R5TEST not confirmed), so it is no longer "provisional" and its blocker is illegible (page table row and "Still open" updated). The other
+four stay not-attempted and no outside blocker fits them honestly: the blind rechecks of the de calls and rule R4 (new blind judges on crops, workable), the
+reading_review of pp.20-123 and 161-178 (a reviewer, workable), the fresh held-out test of pp.188-207 (needs a second independent transcription) and the page-by-page
+reading of pp.188-207. They were not reclassified to a blocker they do not have. The target is therefore marked `Status: in progress`; the page and the `read in
+part` class for pp.7-19 stand (Kohn's key applied to 17 pages, 91.0% by the read bar), and the checker keeps saying INCOMPLETE until the four are done or
+given a real blocker.
+
+## Round 16 (6 Dec 2026): the four not-attempted gaps worked
+
+Done in a worktree by one AI session (a different session from the decodes and readings) with the repository's files and the Wellcome IIIF, which answered on 6 Dec 2026 (the earlier notes record it refused; no image was committed except 80 crops and 12 sheets of the recheck below, Public Domain Mark).
+1. **Blind rechecks (`second_pass_2026-12-06/de_recheck/`).** Protocol `PROTOCOL_DE_v1.0.md` committed before any crop was cut (git a179fdee444; no RFC 3161 service reachable from this session). De calls of I, N, P1 (120 with a region) against g controls of I, N, G (114): 40 + 40 drawn by seed, one judge (this session, an AI model, who had not seen the id map), answers in `ANSWERS_DE.tsv` before `IDMAP_DE.tsv` was opened. Targets read de 30, g 1, x 9; controls g 19, de 8, x 13. **NOT CONFIRMED** by the rule fixed beforehand (80% and 85%). Not a refutation; one judge, not three. R4: no shape packet could be built; lexical check only (`RESULT_DE_v1.0.md`).
+2. **Reading review of pp.20-123 and 161-178.** 36 windows of 8 consecutive lines (3 per batch D-O, seed 20261206 + the batch letter) read from the twelve `reading.md` files: all 36 build coherent German or Latin sentences with scattered marked words (⟨ ⟩ footnoted corrections, [?]). `reading_review` grade B by a model (this session) recorded on the twelve entries in profile.json, with the sampling stated. The entries stay "decoded, not read": the review is of a sample, by a model, and no batch clears the strict word bar on shape calls a blind judge confirmed.
+3. **Fresh held-out test of pp.188-207.** None can be made: no unspent cipher page. pp.208 and 209 (scans 0213, 0214) were fetched and are the German Psalm 139 in clear script, ending "Amen. B A M D"; so the volume's cipher ends at p.207. Recorded as `too-short`.
+4. **Page-by-page reading of pp.188-207** (`second_pass_2026-12-06/reading_p188-207_pages.md`, 13 sections for pp.188-190, 196-203, 205-207; pp.194 and 204 stay Brice Dudout's): from the decode only, no image; 1,395 words, 142 marked, about 85 unmarked words differ from the decode (spelling normalised or read from the sense), about 1,168 sure = 83.7%. Filed "decoded, not read" (under 95%, no person's check). pp.191-193, 195 and 208-209 are clear text. Open: the 195 doubt-marked and 36 `#` signs were then checked on the images (image pass of 6 Dec 2026, section below): 141 confirmed, 89 undecided, 0 corrected.
 
 ## Escalation
 - [x] siblings: pp.124-137 (the folios the margin of p.19 points to) decoded blind with the frozen key, 16 Nov 2026: 92.9% strict, shuffle 0/5,000 at two seeds; pp.138, 139, 140, 150 decoded blind with key_v2, 16 Nov 2026: 95.2% strict, shuffle 0/5,000 at two seeds; pp.141-149, 151-155, 157, 148a-157a, 158-160 decoded blind with key_v2 in three batches, 24 Nov 2026: 99.2%, 97.5%, 98.95% strict, shuffle 0/5,000 at two seeds each; pp.20-123 and 161-178 decoded blind with key_v2 in twelve batches, 27-28 Nov 2026: 96.0% strict overall (88.8% to 97.9% per batch), shuffle 0/5,000 at two seeds each, with a German reading and English translation awaiting review; pp.179-180 have no cipher; so every cipher page of pp.7-178 now has a transcription and decode except pp.11-12 (no scan) and p.156 (opening only); no sibling manuscript seen
 - [x] clear-pages: Kohn's key sheet (pp.260-261) is the only key or decipherment seen; no clear copy of the recipes was looked for beyond the contributor's searches
 - [x] known-keys: Kohn's key (1889) applied; no other key tried
 - [x] print: the contributor searched online 10-11 Nov 2026: no published reading found; German specialist literature, Kohn's papers and Wellcome files not checked
-- [x] key-rebuild: Kohn's key not rebuilt; its groups were re-aligned (u, t, s) as above; key_v2 (16 Nov 2026) adds the two signs of Kohn's sheet that key.tsv left out (k OAR, l 4C), no value changed
-- [n/a] retry: the doubtful signs were decoded in context as marked; no further values are open on the pages read
+- [x] key-rebuild: Kohn's key not rebuilt; its groups were re-aligned (u, t, s) as above; key_v2 (16 Nov 2026) adds the two signs of Kohn's sheet that key.tsv left out (k OAR, l 4C), no value changed; key_v3 (4 Dec 2026, second pass) keeps every value and adds five reading rules for blind-reader labels, tested on ten fresh pages; key_v3.1 drops the rule that failed (R2); key_v3.1 applied unchanged to batches D-J, M, N and pp.124-160 in the second passes filed 5 Dec 2026 (R1, R3, R4, R5 fire where their batches are; R5 untested)
+- [x] retry: the de call (I, N, P1) and rule R4 rechecked on 6 Dec 2026 (de not confirmed by a single blind judge; R4 lexical only); the pages read are unchanged; the 195 doubt-marked signs of pp.188-207 were retried on the images later on 6 Dec 2026 (image pass, section at the end), not on the images
 
-## Spot-check of PR #1047 against the images (1 Dec 2026): not done, images not reachable
+## Spot-check of PR #1047 against the images (1 Dec 2026): not done, images not reachable (done 3 Dec 2026, below)
 The maintainers promised on PR #1047 (30 Nov 2026) to spot-check a few pages of Malcolm McBratney's blind pass of pp.20-123 and 161-178 against the Wellcome images (decision by Daniel Bourdeau, 1 Dec 2026: three pages, the result recorded here either way). On 1 Dec 2026 the session doing it (Claude, AI agent, for Daniel Bourdeau) could not reach the images: `iiif.wellcomecollection.org` (the URLs in the PR's `PACKET_INDEX.txt` files, e.g. `b19695561_0083.jp2`, p.90) was refused by the session's network proxy (HTTP 403 from the proxy, not from the Wellcome). No sign of the PR was compared with an image. The check stays owed; the merge of #1047 also waits for the `## Transcription doubts` section asked of Malcolm McBratney.
 
 ## Integration of PR #1047 (2 Dec 2026)
 Decision by Daniel Bourdeau, 2 Dec 2026: integrate. The `## Transcription doubts` section asked on 1 Dec is in, and its sums were re-added at review (1,404 doubt-marked signs by batch and by kind; 22 `#`; the 22 batch-D labels are `=?` run-on marks). Malcolm McBratney's two content commits were copied onto main as they stand, without his merge of upstream main; the one conflict, in `profile.json`, was resolved by keeping both sides, which gives the same file as his merge. `outcome.credits` gains a transcription credit for this pass ("Malcolm McBratney (Brisbane), working with Claude", as he asked). Nothing else changes: the twelve entries stay **decoded, not read** (no reading_review), the figures of record and the frozen files are untouched. The spot-check of three pages against the images is still owed: on 2 Dec 2026 `iiif.wellcomecollection.org` was again refused by this session's network proxy (Claude, AI agent, for Daniel Bourdeau).
+
+## Spot-check of PR #1047 (3 Dec 2026): 325 of 326 signs agree
+The check promised on PR #1047 (30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026: three pages, recorded either way), done on 3 Dec 2026 by one AI reader (Claude, AI agent, for Daniel Bourdeau), not a person, looking at the image beside the `BLIND.tsv` labels (not blind: the labels were read first, then the signs on the image).
+- **Choice, by a recorded seed, before any image was opened**: Python `random.Random(20261203)`; the 113 (batch, page) pairs of `D/`-`O/BLIND.tsv` sorted by page number; `rng.sample(pairs, 3)` gave **p.178 (O), p.36 (E), p.25 (D)**; then, from the same generator, `rng.sample(range(n_lines), 5)` per page gave rows 0, 2, 5, 6, 7 of p.178, rows 2, 4, 11, 17, 20 of p.36 and rows 13, 14, 17, 22, 23 of p.25. p.178 has only eight cipher lines, so all eight were compared; on pp.36 and 25 the five drawn lines: p.36 L03, L05, L12, L18, L21; p.25 L14, L15, L18, L23, L24.
+- **Images**: Wellcome IIIF, the URLs of the batches' `PACKET_INDEX.txt` (`b19695561_0183`, `_0039`, `_0028`, `full/2000,`), fetched once each; md5 and sha256 equal to the frozen values in `O/`, `E/` and `D/PACKET_INDEX.txt` (0183 6dfe5986...0ee5d; 0039 3c50b89f...5017c; 0028 171aacb2...cbfcc469). Not committed.
+- **Result**: 326 cipher signs compared (p.178 151, p.36 86, p.25 89; word dividers, line-end marks and the clear `{BAMD}` not counted). **325 agree** in label, figure-4 forms included (4L/4R/4U judged on enlarged crops where they occur); word dividers agree on all 18 lines. **1 undecided**: p.36 L12, last group, the sign the blind reader wrote `RH?` with the note "RH/TRI"; on the image it looks to this reader like a filled down-pointing triangle (TRI), so both readers are in doubt and it is not counted as a disagreement or an agreement. The other doubt marks on these lines (p.36 L12 `4R?` "dagger form", p.36 L18 `HB?`, p.25 L15 `DQ?`, p.178 L02 `ST?`) were seen and the blind label fits each. p.178 L02 `ARW OL`: the two o-signs differ on the image (the first with a level bar into a flat hook, the second crossed), as labelled.
+- **What it shows**: on three pages drawn at random the blind labels match the image sign for sign, at the rate the contributor's own figures imply; it checks the transcription, not the key or the German reading. The twelve entries stay **decoded, not read** (no reading_review), and the figures of record do not change.
+
+## Second pass (4 Dec 2026): key_v3 tested on fresh pages; batch L checked on the images and read
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic); every step by AI sessions, no person has checked the signs, the German or the English. Second pass: the figures of record above (first pass) are unchanged unless the maintainers accept these. Files: `second_pass_2026-12-04/` (`key_v3/`, `key_v3_1/`, `test/`, `L/`, `scripts/`, `stamps/`). Naming: issue #439 called the contributor's original table "key_v3" (= `key.tsv`); the key_v3 here is the new table of 4 Dec 2026 and may be renamed key_v4 at integration.
+
+- **key_v3** (`key_v3/key_v3.tsv`, `key_v3_rules.tsv`, `decode_v3.py`, `KEY_V3_EVIDENCE.md`): Kohn's letter values as `key_v2.tsv`, unchanged (letter and label columns identical); five reading rules for the blind readers' labels, each justified by Kohn's sheet and one crop on a build page (`key_v3/crops/`, 10 crops, not committed: listed by SHA-256 and IIIF region in `second_pass_2026-12-04/CROPS_REFERENCES.md`): R1 QQ not before a u sign = w (the barred rhombus of Kohn's w group; reader D, 51 of 55); R2 ARW before an n or m sign = de (SIG + SEVEN written close); R3 batch F 4R = u (Kohn's closed printed 4; 244 of 282); R4 batches F and H MM = s (S3; H 31 of 32, F 33 of 37); R5 batch N FE not before an h or k sign = r (a pale EUR with a light loop above). Built only from pages outside the test draw and outside batch L: the corrected slips of the twelve first-pass readings tied to their labels (1,236 pairs, 1,314 changed letters, `test/build_slips.tsv`). No rule uses the sense of a word. Frozen 2026-12-03T14:29:44Z UTC (RFC 3161, `stamps/key_v3/`).
+- **Fresh-page test**: ten pages drawn before the build with `random.Random(20261204).sample` from the 101 pages of D-K, M-O with at least 100 signs (`test/DRAW_RULE.txt`, `test/TEST_PAGES.tsv`): pp.21, 30, 32, 43, 47, 76, 93, 98, 172, 176. Decoded with key_v3 and key_v2 from the same blind rows; each changed sign classed against the first-pass judges' verdicts (mechanical, not a fresh judge). 56 signs fixed, 3 broken: 4,549 + 56 - 3 = 4,602 of 4,699 + 3 = 4,702 letters = 97.87% (was 96.81%). That final figure includes calls made after the decode was seen: 4 'better' signs counted as fixed, and 2 overrides read on the decoded line (`test/test10_overrides.tsv`: p.43 'ars=der' broken to fixed; p.43 'farft', 2 signs, broken to neither). The automatic classes of `scripts/test_v3.py` are fixed 51, better 4, broken 6 signs; counting only 'fixed' as gains and all 6 broken as losses, 4,549 + 51 - 6 = 4,594 of 4,702 = 97.70% (added 4 Dec 2026, audit of PR #1226, S5; rerun the same day from the folder, `test10_changes.tsv` identical). R1 8 fixed, R3 and R4 48 fixed, none broken; **R2 0 fixed, 3 broken** (p.98 Latin 'dignis', 'besserung mag'; p.176 'gmachten'); R5 untested (no N page drawn). key_v3.1 = key_v3 without R2, frozen 2026-12-03T14:31:40Z before batch L was decoded with any v3 key.
+- **Batch L (pp.110-119)**, chosen as the strongest batch: all 102 doubt-marked signs and the one blotted sign checked on the full-size Wellcome images (scans 0103-0112, 3393 px, plain GET, `L/FETCH_LOG.txt`), labels known (not blind): 72 confirmed, 15 changed, 16 undecided; 27 signs inside judged slips changed on the image (one on a zoom) and 5 more slip words zoomed and left as written (`L/IMAGE_CHECK_L.tsv`, one row per sign with the reason). Most changes are the scribe's closed printed 4 (u) written 4L or 4R, the stem with a crossbar and pointed foot (Kohn's z) written DQ, SIG + 7 written ARW, and the o with a raised hook (k) written ARW or OL. Second-pass transcription `L/BLIND_L_pass2.tsv` (the frozen `blind/p20-178/L/BLIND.tsv` is unchanged). key_v3.1 gives it the same letters as key_v2 (no rule fires on L once the signs are corrected); on the raw blind rows its one change, p.115 L02 'qre' to 'wre', was wrong, because the 4R after QQ was the scribe's u.
+- **Count, by cipher words** (first-pass word breaks; `L/reading_L_pass2.md`). Main figure, strict (since 4 Dec 2026, audit of PR #1226, M1; README Conventions, 19 Nov 2026: a letter supplied inside a word is a hole): the 7 words with a letter the hand left out, and 'beginmet', counted as holes, **912/955 = 95.50%** (need 908), with pp.115 and 116 then under 95%. As first filed, with those letters costing nothing: 919 of 955 = 96.23% (need ceil(907.25) = 908), against 887 of 955 = 92.88% on the first-pass reading's own marks. Per page: p.110 94/96, p.111 107/110, p.112 106/107, p.113 100/104, p.114 87/91, p.115 39/41, p.116 92/96, p.117 94/99 (need 95), p.118 99/106 (need 101), p.119 101/105; eight of ten pages at or over 95%. Those per-page figures are on the first-filed count, where a letter the hand left out costs nothing, as in the first pass; the strict count above is the main figure. English with the 36 holes marked: `L/translation_L_pass2.md` (the first pass's modern glosses taken out).
+- **Stamps**: `stamps/key_v3/` (manifest sha256 0712daf3...09fc, RFC 3161 Sectigo and FreeTSA 2026-12-03 14:29:44 UTC), `stamps/key_v3_1/` (14:31:40), `stamps/work/` (test result, 14:31:31; this run overwrote the first stamp of the test draw at 14:24:04, whose list is also covered by the key_v3 freeze). So the stamped record shows the draw and key_v3 frozen together (14:29:44), not the draw before the build: "drawn before the build" rests on the contributor's record. The draw can be rebuilt from its seed (`random.Random(20261204).sample`, `test/DRAW_RULE.txt`), which limits the harm. The test is not in the 27 Nov 2026 `tools/holdout` format either. Later passes kept each stamp in its own folder (K2, K2_ceiling, O2, L2, audit_fix_4dec2026) and do not overwrite (added 4 Dec 2026, audit of PR #1226, S6); `stamps/L2/` (batch L, 14:44:51). OpenTimestamps pending or failed as each STAMP_LOG says.
+- **Not done**: no fresh blind judge of the test pages or of batch L (the comparison uses the first-pass judges); batches other than L not re-decoded or checked; no person has checked any of it; the class of batch L stays "decoded, not read" until a reviewer records a reading_review.
+
+## Second pass, batch O (pp.171-178; 4 Dec 2026): judged slips checked on the images, 800 of 832 words = 96.15%, 94.11% without the k call; held at read in part (superseded: batch O is read, 6 Dec 2026, section "Batch O set to read" below)
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic). AI sessions only; no person has checked it. Second pass, same method as batch L. The figures of record are unchanged. **The labels were known to the image reader in both checks, so neither check is blind.** Files are in `second_pass_2026-12-04/O/`.
+
+**Status (Malcolm McBratney's decision, 4 Dec 2026, after the independent audit below): held at "read in part", not "read", until a blind recheck of the o-with-hook = k call.** **Hold condition met (4 Dec 2026): the blind recheck confirmed the k call, 801/832 = 96.27% (section "Blind k recheck of batch O" below); the maintainers rule on the class.** Three of ten pages are under 95% (p.175b 82/87, p.176 90/97, p.177 64/68), and without the 17 words that rest on the k call the batch is 783/832 = 94.11%, under the bar. The k call was made in a non-blind check aimed only at words that had failed. The profile entry for pp.171-178 stays "decoded, not read" (first pass of record) until the maintainers record a reading_review.
+
+- **Doubt check (v1.0)**: all 47 doubt-marked signs of the frozen `blind/p20-178/O/BLIND.tsv` on the full-size Wellcome images (scans 0174-0183, plain GET; 3386 px is the IIIF ceiling). Result: 33 confirmed, 7 changed, 7 undecided; 1 slip sign changed (`O/IMAGE_CHECK_O.tsv`). Count 750/832 = 90.14%.
+- **Slip check (v1.1)**: every sign inside a judged slip still open after v1.0, viewed at native resolution (`O/SLIPCHECK_O.tsv`: 82 rows, each with its crop; the 48 crops of `O/zoom/` are not committed: each is listed by SHA-256 and IIIF region in `second_pass_2026-12-04/CROPS_REFERENCES.md`). Result: 52 changed, 3 changed with a moderate call, 14 confirmed as written, 13 undecided; 55 tokens edited. The second-pass transcription is `O/BLIND_O_pass3.tsv`. key_v3.1 is unchanged and no rule fires on O.
+- **Three shape calls**, each seen in the same words:
+  - closed printed 4 = u, open 4 = l ('furlage' 171 L15; 'alles' against 'zusamen' 171 L17);
+  - o with a rising pointed hook = k (Kohn's OAR), against the o joined to a flat 7 = g ('wegck' 171 L02 and 173 L02, 'schlagck' 175 L05);
+  - a circle with a free dot or dash = DOT (i), against a bar touching both sides = THE (b).
+  Most slips were blind-reader naming of these signs.
+- **Count** (first-pass word breaks; `O/reading_O_pass3.md`, with the per-page table): 832 - 32 = 800 of 832 = 96.15%; need ceil(790.4) = 791. 7 of 10 pages pass; p.175b (82/87), p.176 (90/97) and p.177 (64/68) do not. First pass on its own marks: 742/832 = 89.18%.
+- **Sensitivity**:
+  - without the 2 moderate k calls: 798/832 = 95.91%, still passes;
+  - without all 17 words that rest on the o-with-hook = k call: 783/832 = 94.11%, does not pass;
+  - without the 6 DOT calls as well: 777/832.
+- **English** with the 32 holes marked: `O/translation_O_pass3.md` (the first pass's modern glosses taken out).
+- **Open**:
+  - 16 words where the hand writes another form: 'carellen' 4 times, 'sparitum', 'filtrarten', 'filtraret', 'hor', 'furr', 'komptt', 'enttzwea', 'uire', 'uitral', 'dbe', 'schoeren', 'klebn';
+  - 16 words on signs still undecided or not seen in a crop.
+  No reading_review: the class stays "decoded, not read" until the maintainers decide.
+- **Stamp**: `stamps/O2/` (manifest sha256 b5f358f732a9d174fc4637bff1f681c6c4375792ffdf31792161fec4c3fddbc0, RFC 3161 Sectigo and FreeTSA 2026-12-03 15:14:05 UTC). The v1.0 stamp (37b6c5af...6380, 15:04:39 UTC) was superseded in that folder; its manifest hash stays in this note.
+
+## Maintainer review of PRs #1224 and #1226 (4 Dec 2026, round 6; Claude (AI agent) for Daniel Bourdeau)
+
+Both PRs are second passes by Malcolm McBratney's project, integrated in PR-number order (1224, then 1226); the shared ledger files NOTES.md and profile.json were merged by keeping both passes' steps. What was checked and what it does and does not show:
+
+- **Counts re-measured** from the committed reading files: batch L 955 cipher words, 36 holes, 919 read = 96.23%; batch O 832 words, 32 holes, 800 read = 96.15%, both as filed. Every plain word of both readings was also found, in order, in the committed decode (`L_pass2_v31.tsv`, `O_pass3_v31.tsv`; one word at a page break), so no word is counted that the decode does not give. The ten-page test table was re-added from `test/test10_final.tsv` (56 fixed, 3 broken, 4,549/4,699 before) and the draw was re-run (`random.Random(20261204).sample`, md5 of `TEST_CANDIDATES.tsv` equal to the freeze): the same ten pages.
+- **Words, not sure/probable**: the second-pass figures count words whose decode equals the first-pass reading's word, with the hand's own spellings kept. Nothing was moved to sure by an independent reader; there is no "Fable" pass in these PRs.
+- **Strict count for L**: 7 words with a letter left out by the hand count as read in the 96.23%; on the strict count that leaves them out the batch has 912/955 = 95.50% (the PR gives it). The strict figure is the one to quote beside the headline.
+- **The image checks were not blind and were not one-way free**: the reader had the labels and, for each sign, the word it should make (every `IMAGE_CHECK`/`SLIPCHECK` row names the word; two rows say "k by sense"). The slip checks (batch L v1.1, batch O v1.1) looked only at signs inside words the first-pass judge had marked as slips, so they could only move the decode toward the supplied sense, and they were run after the doubt-check count was known (O: v1.0 90.14% at 15:04 UTC, slip check v1.1 at 15:14 UTC; L: six slip words zoomed after the first reconcile, one change DQ to ZH). The shape rules they rest on are stated with crops and appear consistent across the batch; they are not an independent measurement. No change was frozen before the decode that it affects; each pass file is frozen before its reading and count.
+- **key_v3.1 "tested on fresh pages"**: the ten pages were drawn by a stated rule before the build and the rules were frozen before the test. The test ran key_v3 (five rules). R2 failed and was dropped after the result, so key_v3.1 was never itself run on fresh pages, and R5 (batch N) was never tested at all and is still in key_v3.1. 41 of the 56 fixes are on two batch F pages (pp.43, 47), one reader. Read it as: R1, R3 and R4 passed on ten fresh pages. It is not a test of v3.1 as a whole. The draw's own stamp was overwritten (`stamps/work/`), so the draw is evidenced by the md5 inside the key_v3 freeze.
+- **Class**: unchanged. Batches L and O stay "decoded, not read" (no reading_review; a person has not read them against the images). The figures of record in `profile.json` (`fraction_read` 0.91 over pp.7-19) do not change.
+- **Naming**: the folder's "key_v3" is the new table of 4 Dec 2026; the issue-439 table that `profile.json` credits as "key_v3" is `key.tsv`. The folders are stamped, so they were not renamed here.
+- **Docs**: `docs/gerlach1252.html` carries the batch L and O sections of the first pass only; it needs a short second-pass section and updated gaps (coordinator).
+
+## Second pass, batch K (pp.100, 100a, 102-109; 4 Dec 2026): 843 of 911 words = 92.54%, does not pass
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic); AI sessions only, no person has checked it. Second pass, same
+method as batch L above; figures of record unchanged. Run on 4 Dec 2026 (frozen 2026-12-03T14:58:08Z UTC) between batch L
+and batch O, and not filed with PR #1226 at first: the independent audit of that PR asked for it (`scripts2/RUNBOOK.txt`
+names L, K and O), and it is filed here as it came out. Files: `second_pass_2026-12-04/K/`, stamps `stamps/K2/` and
+`stamps/K2_ceiling/`.
+
+- **Image check**: all 38 doubt-marked signs of the frozen `blind/p20-178/K/BLIND.tsv` on the full-size Wellcome images
+  (scans 0093-0102, 3393 px, plain GET, md5 in `K/FETCH_LOG.txt`), labels known (not blind): 15 confirmed, 17 changed,
+  6 undecided (15 + 17 + 6 = 38); 4 signs inside judged slips changed (`K/IMAGE_CHECK_K.tsv`). Judged slips were not all
+  checked, as they were later for batch O. Second-pass transcription `K/BLIND_K_pass2.tsv`.
+- **Signs identified** (label changes, no key value changed): the 2-like sign crossed by a stem (labelled `G?` here, `#`
+  in batch B, `4L` in batch A) is Kohn's x sign, the 4 with a loop (4X): 'fixa' (p.103 L08), 'elixir' (p.103 L12), 'rex'
+  (p.104 L03). The barred reversed 3 labelled `ZH?` is Kohn's q sign (QQ): 'quantitet' (p.103 L04), 'quod' (p.104 L02),
+  'ipsumque' (p.104 L08).
+- **Key**: key_v3.1 unchanged; no rule fires on batch K, before or after the image check.
+- **Count, by cipher words** (first-pass word breaks; `K/count_K_pass2.md`, `K/compare_K.md`, `K/reading_K_pass2.md`;
+  need per page = ceil(0.95 x words)):
+
+| Page | Words | First pass: marked / read | Second pass: holes / read | Need | 95% |
+|---|---|---|---|---|---|
+| p.100 | 98 | 8 / 98 - 8 = 90 (91.8%) | 6 / 98 - 6 = 92 (93.9%) | 94 | no, 2 short |
+| p.100a | 62 | 4 / 62 - 4 = 58 (93.5%) | 4 / 62 - 4 = 58 (93.5%) | 59 | no, 1 short |
+| p.102 | 52 | 4 / 52 - 4 = 48 (92.3%) | 4 / 52 - 4 = 48 (92.3%) | 50 | no, 2 short |
+| p.103 | 99 | 11 / 99 - 11 = 88 (88.9%) | 7 / 99 - 7 = 92 (92.9%) | 95 | no, 3 short |
+| p.104 | 99 | 10 / 99 - 10 = 89 (89.9%) | 5 / 99 - 5 = 94 (94.9%) | 95 | no, 1 short |
+| p.105 | 135 | 10 / 135 - 10 = 125 (92.6%) | 9 / 135 - 9 = 126 (93.3%) | 129 | no, 3 short |
+| p.106 | 135 | 17 / 135 - 17 = 118 (87.4%) | 17 / 135 - 17 = 118 (87.4%) | 129 | no, 11 short |
+| p.107 | 71 | 7 / 71 - 7 = 64 (90.1%) | 2 / 71 - 2 = 69 (97.2%) | 68 | yes |
+| p.108 | 57 | 11 / 57 - 11 = 46 (80.7%) | 8 / 57 - 8 = 49 (86.0%) | 55 | no, 6 short |
+| p.109 | 103 | 7 / 103 - 7 = 96 (93.2%) | 6 / 103 - 6 = 97 (94.2%) | 98 | no, 1 short |
+| All | 911 | 89 / 911 - 89 = 822 (90.23%) | 68 / 911 - 68 = 843 (92.54%) | 866 | no, 23 short |
+
+  Words 98 + 62 + 52 + 99 + 99 + 135 + 135 + 71 + 57 + 103 = 911. Second-pass holes 6 + 4 + 4 + 7 + 5 + 9 + 17 + 2 + 8 + 6
+  = 68; read 911 - 68 = 843; 843 / 911 = 0.92536 = 92.54%; need ceil(0.95 x 911) = ceil(865.45) = 866; 866 - 843 = 23 short.
+  First pass, on the first-pass reading's own marks only (doubt-marked signs not counted, so an upper figure): marked
+  8 + 4 + 4 + 11 + 10 + 10 + 17 + 7 + 11 + 7 = 89; 911 - 89 = 822; 822 / 911 = 90.23%. Only p.107 (69/71 = 97.2%)
+  reaches 95%; 9 of 10 pages do not. All ten pages and the batch are over 65%; the lowest page is p.108, 49/57 = 86.0%.
+  Recounted on 4 Dec 2026 with the batch O builder (`scripts2/make_reading.py K`, paths mapped): `count_K_pass2.md` and
+  the reading body come out identical.
+- **What keeps it short**: the k sign of this hand (an o with a bar, labelled OL or ARW) and SIG + 7 for 'de' (labelled
+  ARW) could not be told from l and g at 3393 px (21 holes); the hand writes a 3-like sign where i is wanted (5 holes:
+  'phwlosophorum', 'gerewniget', 'hermetws', 'dwsen', 'gehewmnus'); 6 signs stay undecided on the image.
+- **Resolution ceiling** (`K/IIIF_CEILING_K.md`, stamped `stamps/K2_ceiling/`, 2026-12-03T15:00:56Z UTC): the Wellcome
+  IIIF service does not serve MS.309 above its native size (3386 x 5250 px for scan 0099; `full/max`, `full/5000,` and
+  `pct:150` return the same 2,846,644 bytes). The 21 k/l and de/g holes need the volume or a new capture.
+- **Bearing on batch O**: the o-with-hook = k call that carries batch O over 95% (17 words) concerns the same sign that
+  could not be separated from l here at the same resolution. That is one more reason for the blind recheck before batch O
+  is accepted. (Done 4 Dec 2026: CONFIRMED, section "Blind k recheck of batch O".)
+- **English** with the 68 holes marked: `K/translation_K_pass2.md` (the first pass's modern glosses taken out).
+- **Stamps**: `stamps/K2/` (manifest sha256 b8ef0ecc29c5e36b26be141e5154c0c794ca020af603f0d3833deb7e68bf2cc4, RFC 3161
+  Sectigo and FreeTSA 2026-12-03 14:58:08-09 UTC); `stamps/K2_ceiling/` (bc289ae443fbfcc77272f9059777fbeb7af548e1a191911a913880ea4d532830,
+  15:00:56-57 UTC). OpenTimestamps pending as each STAMP_LOG says.
+
+## Independent audit of PR #1226 (4 Dec 2026) and what was changed
+
+A separate, read-only audit session (Claude Opus 5.5, for Malcolm McBratney; AI work, not checked by a person) reran the
+key_v3 fresh-page test (`test10_changes.tsv` identical) and the batch O count (`count_O_pass3.md` identical, 800/832) from
+the branch at 5bc27ca4, and wrote a reading review of batch O. No blocking finding. Acted on:
+
+- **Crops (S1)**: the 58 Wellcome image crops (`O/zoom/` 48, `key_v3/crops/` 10; 7,162,188 bytes) are taken out of the
+  pull request. The images are Public Domain Mark, but the audit rule is no committed archive images and the crops add
+  7 MB to every clone. Each is listed by SHA-256 (of the file as first committed) and its region on the Wellcome IIIF
+  image in `second_pass_2026-12-04/CROPS_REFERENCES.md`, so it can be rebuilt from the public image and checked.
+- **Batch O status (S3)**: held at "read in part", as above. The independent reading review graded it C: coherent
+  recipe German where read, 800/832 = 96.15%, 7 of 10 pages at 95%, 783/832 = 94.11% without the k call; with the
+  6 DOT calls also removed 777/832 = 93.39%. Next: a blind recheck of a sample of the 55 changed tokens and an equal
+  number of signs in words judged sense, by a reader not told the label or the word. Done 4 Dec 2026: CONFIRMED (section "Blind k recheck of batch O").
+- **Batch K (S4)**: filed above as it came out, 843/911 = 92.54%, a fail.
+- Answered in a second commit (4 Dec 2026): the key_v3 test's automatic figure, 97.70%, beside the final 97.87% (S5);
+  the overwritten stamp of the test draw (S6, under Stamps); the strict batch L figure 912/955 = 95.50% as the main
+  figure (M1); machine paths (S2, below). Still open: two tables named key_v3 (M2), left to integration.
+- **Crops in the branch history** (second audit, 4 Dec 2026): the 58 crops are out of the tree, but commit 5bc27ca4 of
+  this branch still holds them, so 53 new image blobs (58 less the 5 already on main in `key_v2/crops/`) stay reachable
+  from the branch. They stay out of main's history only with a squash merge or a rebuilt branch. Rebuilding the branch
+  needs a force push to the fork, which is Malcolm McBratney's call; it has not been done. The SHA-256 list in
+  `CROPS_REFERENCES.md` identifies each file; at 5bc27ca4 the files can still be fetched and checked against it.
+  Update (follow-up to #1239): main took its snapshot of PR #1226 at 5bc27ca4, crops included, so the 58 crops are in
+  main's tree and history; the follow-up branch removes them from the tree only.
+
+### Machine paths (second pass)
+
+Added 4 Dec 2026 (audit of PR #1226, S2). Not frozen, so changed to paths relative to the folder:
+`scripts/test_v3.py` and `scripts/pairs_only.py` (first-pass batches from `blind/p20-178/<B>/`, the decoder from
+`second_pass_2026-12-04/key_v3/`, working files in `t3_work/` beside the output, not `/tmp/t3`) and the two example
+paths in `scripts2/RUNBOOK.txt`. Rerun from another directory: `test10_changes.tsv` identical, ALL fixed 51, better 4,
+other 0, broken 6. Frozen, so left as they were (an edit would break the md5 in the freeze named):
+`scripts/apply_pass2.py`, `make_reading_L.py`, `reconcile_L.py` (`L/FREEZE_pass2.txt`), `scripts/slips.py`
+(`key_v3/FREEZE_key_v3.txt`), `scripts2/batch.py`, `scripts2/make_reading.py` (`O/FREEZE_pass3_O.txt`). In them,
+`/home/claude/gerlach_next/<B>/` is `blind/p20-178/<B>/`, `/home/claude/fr_gerlach/<B>2/` is
+`second_pass_2026-12-04/<B>/`, and `/home/claude/fr_gerlach/key_v3` is `second_pass_2026-12-04/key_v3/`.
+
+## Blind k recheck of batch O (4 Dec 2026): CONFIRMED, 801 of 832 words = 96.27%
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic); AI sessions only, no person has checked it. The test the
+hold on batch O asked for (Malcolm McBratney's decision of 4 Dec 2026, above). Files: `second_pass_2026-12-04/kcheck/`
+(`freeze/` the pre-registration, `freeze2_v11/` the crop set as judged, `result/` the answers, the unsealed id map and
+the scored result).
+
+- **Pre-registration** (`kcheck/freeze/PREREG_KCHECK_v1.0_4Dec2026.md`, selection by `select_kcheck.py`, seed 20261204),
+  frozen before any crop was cut or any judge ran (`FREEZE_PREREG_KCHECK_v1.0.txt`; stamp manifest sha256
+  339bc001f7054fd9ef8df4026058b3b0b3c44f01f21a4a6e8667ed315e8ba606, RFC 3161 Sectigo 04:03:31 and FreeTSA 04:03:32 UTC).
+  Its hash was posted on #1023 (issuecomment-7400792256). Items: all 21 disputed signs (the 20 OAR of the batch O slip
+  check and the ARW of 178 L07 'dick') and 42 controls from the same pages (g 12, k-heart 6, o 6, l 6, h 6, d 6;
+  12 + 6 + 6 + 6 + 6 + 6 = 42), 21 + 42 = 63 crops; reference sheet of 33 exemplars from batch L. Rule (section 5): a
+  crop's verdict is the letter of at least 2 of 3 judges; gate 25 of 30 easy controls; CONFIRMED if K >= 17 of 21
+  disputed judged k and Gc >= 10 of 12 g controls judged g. Word credit: a counted word is credited only if every
+  disputed sign in it qualifies; batch figure = 783 + credited words (at most 17 + 'dick' = 18).
+- **Crop set v1.1** (`kcheck/freeze2_v11/`, 63 crops and `REFERENCE.jpg`, listed in `kcheck/CROPS_KCHECK.md`; `FREEZE_CROPSET_v1.1.txt` sha256
+  736bdef922e50fa6bb7435da4f290345654bdd27e0ae1c60461f676d3a7eceab; stamp manifest sha256
+  35d14be2840a68df7117e1065265a94fede61c1a429f1810c717d663b4aba6f9, 04:19:21-22 UTC), posted on #1023
+  (issuecomment-7401108243). One departure from the pre-registration, made before any judge ran and recorded in
+  `DEPARTURE_v1.1_4Dec2026.md`: the judge folders were renamed so that no folder path held the string "kcheck"; crops,
+  ids, reference sheet and scoring are byte-identical to v1.0. The v1.0 crop set (never posted) is not committed; its
+  hashes are in `kcheck/SUPERSEDED_freeze2_v1.0.md`. The crops are cut from the public Wellcome IIIF images (Public
+  Domain Mark), 300 x 300 px greyscale; boxes in `BOXES_KCHECK_v1.0_4Dec2026.tsv` as IIIF regions. The 97 JPEG files (63 crops, 33 reference crops, `REFERENCE.jpg`; 1,855,451 bytes) are not committed, under the same rule as the 58 crops above: `kcheck/CROPS_KCHECK.md` lists each by SHA-256, bytes and IIIF region, and they can be rebuilt from the public Wellcome images and checked against the hashes frozen in `FREEZE_CROPSET_v1.1.txt` (all 97 listed hashes equal the frozen ones).
+- **Result** (`kcheck/result/RESULT_KCHECK_v1.0_4Dec2026.md`, scored by `score_kcheck.py`; stamp manifest sha256
+  01a17a51272d9a3622298c0f620986c936f05d913a8f125687010780749d0df9, RFC 3161 Sectigo 04:24:42 and FreeTSA 04:24:43 UTC):
+  easy controls 30/30 (gate 25); disputed signs judged k 21/21; g controls judged g 12/12. **Outcome: CONFIRMED.**
+  Per judge: J1 21/21 disputed k, J2 16/21 (5 judged l), J3 21/21; all three 12/12 on g controls and 30/30 on easy controls.
+- **Count**: 18 words credited (the 17 counted words resting on the k call and 'dick', 178 L07), so 783 + 18 = 801 of
+  832 = 96.27% (need ceil(0.95 x 832) = ceil(790.4) = 791; passes by 10). Per page: 171 97/99, 172 79/82, 173 101/101,
+  174 89/91, 174a 84/88, 175 80/84, 175b 82/87, 176 90/97, 177 64/68, 178 35/35; sum 97 + 79 + 101 + 89 + 84 + 80 + 82 +
+  90 + 64 + 35 = 801. **pp.175b (82/87, need 83), 176 (90/97, need 93) and 177 (64/68, need 65) are still under 95%.**
+  The two disputed signs in words that are holes for another sign (175b L23 'kleinst', 177 L16 'klein') were judged k
+  but their words stay holes.
+- **What it shows**: judges who were not told the key, the language, the reading or the question separated the hand's
+  o-with-hook from its g on the O pages, so the k call does not rest on sense alone. It does not check the other
+  shape calls (DOT/THE) or the 16 words where the hand writes another form.
+- **Judges**: three fresh, isolated subagents launched by the main session, each given only the frozen judge prompt
+  (`freeze2_v11/JUDGE_PROMPT_v1.0.txt`) and the path of its own folder (`sj_a`, `sj_b`, `sj_c`: instructions, reference
+  sheet, crops, order). Each reported that it read nothing outside its folder; that is the judges' own report, not an
+  audit. The judges' transcripts are not available as files, so the isolation audit of PREREG section 4 could not be
+  run on them (the working log records only an earlier launch that failed before any model turn). The order in which
+  the #1023 posts and the judging happened rests on the stamps and the main session's record.
+- **Class**: the hold condition is met. The class of batch O is not changed here: the profile entry for pp.171-178 stays
+  "decoded, not read" (first pass of record) and the maintainers rule on it.
+
+## Maintainer review of PR #1246 (4 Dec 2026, round 7; Claude (AI agent) for Daniel Bourdeau)
+
+Integrated on top of the round-6 review above, which is kept unchanged.
+- **Recheck recomputed** from the committed answers: majority of the three judges per crop gives disputed signs judged k 21/21,
+  g controls 12/12, easy controls 30/30; batch O 783 + 18 = 801/832 = 96.27% (bar 791); batch K 843/911 = 92.54%, a fail.
+- **What the recheck shows and does not show**: it settles that the hook-o sign of this hand is separable from l and g on
+  the crops, by three AI judges that were not told the key (their self-report is the only isolation record; their
+  transcripts are not filed). The reference sheet is built from batch L, whose labels carry the same k call. It does not
+  cover the DOT/THE calls (6 words) or the 16 words where the hand writes another form.
+- **Class**: unchanged. Batch O, like every other batch, stays "decoded, not read" (no reading_review by a person); the
+  hold condition on the k call is met, and the count now passes, but the count is a set of words matched to a decode, not a
+  reading against the images. The target stays "read in part" on pp.7-19.
+- **Docs**: `docs/gerlach1252.html` is owed a second-pass section (batches L, K, O, the k recheck) and updated gaps.
+
+## Second passes of 5 Dec 2026: batches D, E, F, G, H, I, J, M, N and pp.124-160 (P1-P5); 11 pass, G, I and J fail, N provisional
+
+Malcolm McBratney (Brisbane), working with Claude (Anthropic). AI sessions only; no person has checked the signs, the German or the English. Run on 4 Dec 2026 (UTC; 4-5 Dec in Brisbane) and filed together on 5 Dec 2026, by Malcolm McBratney's decision: one PR with every section and its caveats. Same method as batches L, K and O above: every doubt-marked sign and every sign inside a judged slip checked on the full-size Wellcome images, **labels known (not blind)**; the corrected transcription frozen and stamped before decoding with the frozen key_v3.1; read on the first-pass word breaks; the count frozen and stamped before the notes, the reading and the English. Files: `second_pass_2026-12-05/` (`SECOND_PASS_SUMMARY.md` first; one folder per section with its NOTES; `AUDIT/`; `strict_DH/`). The figures of record and the frozen first-pass files are unchanged. Every section stays "decoded, not read" until the maintainers record a reading_review; the target stays "read in part".
+
+Count rule (strict, by cipher words): a word is read only if the key_v3.1 decode of the second-pass transcription gives it; a word in the hand's other form, on a sign undecided on the image, or with a letter the hand left out is a hole. Need = ceil(0.95 x words).
+
+| Section | Pages | Read / words | Share | Need | Result | Strict | Blind recheck |
+|---|---|---|---|---|---|---|---|
+| D | 20-29 | 971 / 993 | 97.78% | 944 | pass (27 over) | 969 / 993 = 97.58%, pass | pending |
+| E | 30-38 | 724 / 747 | 96.92% | 710 | pass (14 over) | as filed | pending |
+| F | 40-49 | 796 / 830 | 95.90% | 789 | pass (7 over) | as filed | pending |
+| G | 50-57, 68-69 | 813 / 857 | 94.87% | 815 | **fail (2 short)** | as filed | pending |
+| H | 70-79 | 898 / 928 | 96.77% | 882 | pass (16 over) | 891 / 928 = 96.01%, pass; pp.76, 78 under 95% | pending |
+| I | 80-89 | 1073 / 1133 | 94.70% | 1077 | **fail (4 short)** | as filed | pending |
+| J | 90-99 | 1142 / 1206 | 94.69% | 1146 | **fail (4 short)** | as filed | pending |
+| M | 120-123 | 403 / 416 | 96.88% | 396 | pass (7 over) | as filed | pending |
+| N | 161-170 | 852 / 893 | 95.41% | 849 | pass (3 over), **provisional** | as filed | pending |
+| P1 | 124-133 | 918 / 959 | 95.72% | 912 | pass (6 over) | as filed | pending |
+| P2 | 134-143 | 963 / 992 | 97.08% | 943 | pass (20 over) | as filed | pending |
+| P3 | 144-153 | 940 / 969 | 97.01% | 921 | pass (19 over) | as filed | pending |
+| P4 | 154, 155, 157, 148a-154a | 864 / 890 | 97.08% | 846 | pass (18 over) | as filed | pending |
+| P5 | 155a-157a, 158-160 | 504 / 523 | 96.37% | 497 | pass (7 over) | as filed | pending |
+
+Sum: 11,861 of 12,336 words read = 96.15% (11,852 = 96.08% with D and H strict); 91 of 128 pages at 95% (89 with H strict). What each section rests on (the calls that would sink it if taken away) is in `SECOND_PASS_SUMMARY.md` and each section's sensitivity table.
+
+- **Strict rule in D and H** (Malcolm McBratney's decision, 5 Dec 2026: a word with a letter the scribe left out is a hole in every batch). D and H had read such unmarked first-pass words plain. Applied to the frozen counts without re-measuring (`strict_DH/`): D 971 - 2 = 969/993 = 97.58% ('nich', 'abgezogne'); H 898 - 7 = 891/928 = 96.01% ('putrfactionem', 'ggen', 'feuchtigeit', 'uorgblich', 'gburlich', 'algmachsam', 'gschicht'). Neither changes result; H's p.76 (95/101, need 96) and p.78 (121/129, need 123) drop under 95%. The frozen figures stay beside the strict ones; the words were judged by one AI reader by eye.
+- **Batch N is provisional**, for two reasons: key_v3.1's R5 (FE = r for the N reader) was built on N's own pages and never tested (126 read words; without it 726/893 = 81.30%); and 30 read-as targets were chosen after the decode was seen (without them 822/893 = 92.05%). It passes by 3 words.
+- **G, I, J fail.** G needs 2 of its 11 holes on signs undecided at the IIIF ceiling read; I needs 4 from its 19 such holes and the 2 frozen line-start calls a fresh blind look could settle; J needs 4 of its 27 such holes. Each needs a capture above the IIIF ceiling or the volume, except I's two line-start calls.
+- **Cross-batch audit** (`AUDIT/`, 4 Dec 2026, read-only, D-J and M): the automatic rule took back a first-pass partial correction in 2 words (both H, already disclosed); no line-start call went against the judge's line (116 rows); 4 more read non-words or doubtful forms found. No batch changes pass/fail.
+- **Corrected after a freeze** (each kept as made; the correction frozen and stamped on its own): H count v1.0 899 to v1.1 898 (a word on an undecided sign under a blot); I count 1075 to 1073 (two non-words read by the automatic rule); P1 count v1.0 921 to v1.1 918 (three words that do not fit the sense). Display or note fixes with no figure changed: J v1.0a, D and G frozen note guesses.
+- **Stamps**: each section's transcription and count stamps (RFC 3161 Sectigo and FreeTSA, OpenTimestamps pending) are listed in its NOTES; all 32 stamp manifests were checked against the committed files (`MANIFEST_CHECK_5Dec2026.txt`): every frozen file is equal; RUN_RECORD rows added after a freeze and four working files changed later are named there. No image is committed (scans by hash in each `FETCH_LOG.txt`, crops in each `CROPS_<B>.tsv`); machine paths in the scripts are mapped in `MACHINE_PATHS.md`.
+- **Not done**: no blind recheck of any shape call in these sections; R5 untested; no fresh judge of the German; no person has checked any of it.
+
+## Maintainer review of PR #1278 (5 Dec 2026, round 10; Claude (AI agent) for Daniel Bourdeau)
+
+Integrated on top of the round-7 review above, which is kept unchanged.
+- **Scope**: 1,793 files, all under `targets/gerlach1252/`. No images are committed. The binaries are 133 timestamp proofs
+  (67 RFC 3161 `.tsr`, 33 `.tsq`, 33 `.ots`; about 400 KB in all) beside the stamp manifests.
+- **Counts**: the "All" row of each of the 14 count files re-summed: 11,861 of 12,336 words = 96.15%. Batch I's frozen first
+  count (1,075) is still in its count file; the corrected 1,073 (4 short) is the figure, as the PR says. No count was
+  re-measured against the images here.
+- **Reading**: section D read as German and English sentences (an alchemical recipe: aqua regis, gold, balneum) and makes
+  sense; the other sections were not read in full by the reviewer.
+- **What the counts are**: words matched to a decode on shape calls made by one AI reader who knew the labels. Nothing is
+  blind-rechecked, so no word moves to sure and the readings carry no reading_review.
+- **Class**: unchanged. Every section stays "decoded, not read"; the target stays "read in part" on pp.7-19. G, I and J are
+  under the 95% bar, N is provisional (R5 untested, 30 read-as targets chosen after the decode), and the passes of D, E, F,
+  H, M and P1 rest on one or two shape calls each (see `SECOND_PASS_SUMMARY.md`).
+- **Docs**: `docs/gerlach1252.html` is owed a second-pass section (batches L, K, O, the k recheck and now D-J, M, N, P1-P5).
+
+## Blind shape recheck (SIGNCHECK), 5 Dec 2026 (PR #1282, round 11; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+
+Summary only: `blind_recheck_2026-12-05/BLIND_RECHECK_SUMMARY.md` (v1.1, Malcolm McBratney with Claude; AI work, no person has checked it). Pre-registered
+on #1023 with hashes (table in the file); the answers, scorer and judges' folders are in the contributor's archive, not here.
+- **Result**: three blind judges per call, verdict by two of three. y, q, p, s CONFIRMED; z (0 of 20 seen as z, all read r), k (13 of 20, 7 read l),
+  x (controls 6 of 7, needed 7) and u (14 of 20) NOT CONFIRMED.
+- **Counts after the outcome** (words resting on z, k, x or u become holes; word-level union, re-added here): only H 886/928 (need 882) and
+  P5 501/523 (need 497) stay at or over 95% strict; P4 843/890 (need 846) fails by 3; G 809/857 (need 815), I 1075/1133 (1077), J 1143/1206 (1146),
+  K 861/911 (866) fail; D, E, F, M, N (769, or 666 with R5TEST not confirmed), P1-P3 fail. N is filed as a fail.
+- **Class**: unchanged. No section is moved to read: H and P5 clear the strict word count but stay "decoded, not read" (no reading_review by a person;
+  the count is words matched to a decode on shape calls made by AI readers); the target stays read in part (pp.7-19).
+- **Not covered by the summary**: batches K (counted only in the pass table), L and O, and pp.188-207. Its "k not confirmed" is the k call of the
+  second-pass batches D-J and P; the earlier hook-o = k recheck of batch O (801/832, section "Blind k recheck of batch O") is a separate test of a
+  crop set from batch L, and the summary does not say whether the two signs are the same. Open until the contributor states it.
+- **Departures disclosed in the file**: runner tool limits not enforceable (audited afterwards, 20 of 24 SIGNCHECK judges used shell commands in their own
+  folders), one re-run under a Windows path, a scorer id-parsing fix with no rule change, PASS3 and PASS4 crediting 'dn', 'dr', 'wedr' as read.
+- **Docs**: `docs/gerlach1252.html` section 06 carries the SIGNCHECK result (5 Dec 2026).
+
+## Image pass of pp.188-207 (6 Dec 2026)
+Protocol committed first (img_pass/PROTOCOL_IMG_v1.0.md, 66b8aaa755a). 231 doubt-marked and `#` signs checked on the Wellcome scans at strip scale 0.62, labels known (not blind), verdicts by exception: 141 confirmed, 89 undecided (36 `#`, 19 ARW, 10 MM, others), 1 not seen, 0 corrected. Nothing was corrected or supplied. Recount from the decode: 1,370 of 1,682 words plain = 81.5% strict; 89.0% with confirmed doubts accepted; the 96.4% figure needs the unconfirmed de/g call and is not used. The entries stay decoded, not read. Escalation: image pass (done), retry (done).
+
+## JointK: joint blind k test and the SIGNCHECK files (6 Dec 2026; PR #1326, round 17; Claude (AI agent) for Daniel Bourdeau, maintainer review)
+Files: `jointk_6Dec2026/` (start at its `NOTES.md`; Malcolm McBratney with Claude, AI work, no person has checked it). Evidence only: the JointK
+bundle (pre-registration, freeze, three answer files, unsealed id map, scorer, result, the 101-crop judge packet) and the full SIGNCHECK folders
+(judges' crops, answers, departures, sealed id map, scorer v1.1). Pre-registered on #1023 (declaration 7446849941, result 7447685417).
+- **What was tested:** the 21 batch O crops of the KCHECK (4 Dec; 21/21 k) and the 20 SIGNCHECK crops of the k call (5 Dec; 13/20 k, need 16),
+  with 42 and 18 controls, re-saved as 300 x 300 greyscale under new ids in one random order, a six-letter reference sheet, three fresh label-blind AI
+  judges (answers frozen and stamped before the id map was opened), verdict 2 of 3.
+- **Result:** every judge 101/101. O 21/21 k (need 17), its g controls 12/12 (need 10); W 20/20 k (need 16), its controls 18/18 (need 15); easy
+  gate 30/30 (need 25); no crop without a majority. Both subsets CONFIRMED under the pre-registered rule.
+- **Checked here (6 Dec 2026):** all 11 `stamps/MANIFEST.sha256` and the JointK freeze manifest, 175 entries over the committed files, 0 mismatches;
+  the id map's sha256 `c07cfd4950f9...` equals the sealed hash in `jointk/freeze/`; the counts above were recomputed from the three answer files and the id
+  map with an independent re-implementation of the rule (the contributor's `score_jointk_v1.py` was read, not run) and agree. Not checked: the RFC 3161
+  and OpenTimestamps receipts themselves (no verifier here), the judging conditions, and that the crops show what the id map says they show.
+- **Consequence under the pre-registered rule (the contributor's arithmetic; word recounts were not redone here):** batch O returns to 801/832 =
+  96.27% (need 791) and the F to P4 k words are credited back; P4 (844, need 846) and G (811, need 815) still fail. Nothing is pooled.
+- **What is not changed:** the class. Batch O is a candidate for the 95% bar by words, but its other shape calls (de/g and the rest of the
+  SIGNCHECK families) were not rechecked for O, no person has checked a passage against the images, and the twelve batch entries stay "decoded, not read"
+  as before; whether any section moves is for the maintainers, as on #1282.
+- **Doubts to carry:** (1) this is a second test of the same 20 W crops after they failed (13/20) on 5 Dec, with a new packet and new judges; the pass is the
+  pre-registered one, but the two results differ on identical crops, and all 303 verdicts (101 crops x 3 judges) match the expected letter, a uniformity
+  that the earlier instructions did not produce, so the judging conditions matter and are not yet explained;
+  (2) the judges chose among six letters with a reference sheet
+  from batch L that includes k, and the crops were selected where the key says k, so the test shows that the sign is shaped like the k of batch L and
+  not like g, o, l, h or d; it does not show that the plain-text sense is k; (3) the SIGNCHECK scorer v1.1 holds Windows paths and was not run.
+

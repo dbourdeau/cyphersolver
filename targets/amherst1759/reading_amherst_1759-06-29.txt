@@ -1,0 +1,20 @@
+# Jeffery Amherst to [Brigadier General John Prideaux], Camp at Lake George, 29 June 1759 (TNA WO 34/46B pp. 309-310, signed original; Library and Archives Canada, MG 13, reel C-12845 images 457-458, a later transcript).
+# Reading of the two cipher passages, from decryption_amherst_1759-06-29.txt with the frozen rule. Marks: [?word] = a hole: the decode differs from this word by one or two signs, or gives no word and the word is supplied from the sense (each decode is in words_amherst_1759-06-29.tsv); [they] = a word not in the cipher, supplied; batt[alions] = an abbreviation expanded; [...] = unread; the writer's spellings are kept. Plain words written in the cipher by the copyist (21st, &c) are given as written. Punctuation and capitals are ours.
+# Read by AI agents; no person has checked it. Clear text of the letter (not cipher), for context: "I am greatly obliged to you for the pleasure you have given me by your Letter of the 21st Instant in which I see every thing is going on well. The three Prisoners are a lucky incident ... than if they followed their own way and lived in a continued Riot."
+
+# [First cipher passage, p. 309]
+I marched here the 21st with [?Rangers], [?light] [?infantry], [?grenadiers], three batt[alions] of regulars and five of [?provincials],
+leaving all the rest, except those not yet come up, to secure the communication from Fort [?Edward] to this place.
+From [?that] time to this I am forwarding batteaus, whaleboats, stores &c up here, which I think will never end,
+tho' I am assured I shall have all up in six days, and ready to pass the lake, which I will do the first moment I can.
+
+# [Second cipher passage, pp. 309-310]
+A Captain Stobo and Stevens, who have been prisoners at [?Quebec], made their escape from thence the first of [?May] with three more [?prisoners] [...],
+with arms, in a cannoe. After seven days [they] [?saw] [?a] [?fleet] of fourteen ships, which must [?be] the same Bouquainuille came with.
+They took a sloop and schooner and got [?safe] to Louisburg. They declare the enemy wanted provisions [?much];
+their [?whole] force was then [?marched] to Saint Iohns, to be equally for Quebec, Montreal and Tionderoga.
+By [?this] time they [?will] [?be] assured the siege is to be carryed on, and try to [?defend] both places.
+This will stop them from sending a man your way, and will make us masters, I hope, of all Canada.
+
+# Notes: "the siege" is the siege of Quebec by Major General James Wolfe's army, which landed on the Île d'Orléans below Quebec on 27 June 1759. Stobo and Stevens: Captain Robert Stobo and Lieutenant Stevens, prisoners at Quebec, who escaped on 1 May 1759 and reached Louisbourg; Brigadier Whitmore sent them on to Wolfe (The Journal of Jeffery Amherst, ed. J. Clarence Webster, 1931, pp. 127-128, entry of 26 June 1759). St John's = Fort Saint-Jean on the Richelieu. [?infantry], [?fleet] and [?be] stand where the decode gives dlawhoms, lqkkpf and ye; the Journal entry of 26 June 1759 has "a fleet of fourteen ships". "ull" after "prisoners" is not read.
+# Counts (scripts/words.py): 203 cipher words, 180 read, 23 holes (19 words one or two signs off and 4 with no word, all marked [?word] or [...]; the supplied [they] is not counted); 0.887.

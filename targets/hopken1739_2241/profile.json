@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "hopken1739_2241",
+ "title": "Höpken and Carlson (Constantinople) to the Chancery College, 1738-41: four-digit code passages (Riksarkivet, Diplomatica Turcica I/9/23, R0003592; catalogue 2241)",
+ "documents": [
+  {
+   "id": "R0003592_00037",
+   "read": "not read",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23, image R0003592_00037 (bare four-digit spread, 1738)",
+   "date": "1738",
+   "year": 1738,
+   "country": "Ottoman Empire",
+   "route": "Constantinople -> Stockholm",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on image 37; other passages of the volume carry the chancery's interlinear gloss."
+   },
+   "length": {
+    "tokens": 308,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_img037.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF; two blind AI readers (Viktor Kvant's agents), 305 of 308 groups agreeing",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator",
+   "code"
+  ],
+  "summary": "Four-digit groups 1000-1750 for letters, syllables and words (the first Höpken-Carlson code family of hopken1735 and hopken1739).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 144,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Many passages of the volume carry the chancery's contemporary interlinear gloss; image 37 has none.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Viktor Kvant ran AI agents that transcribed, pooled a key from glosses in three volumes and ran three pre-registered held-out tests; the round-33 review (an AI model) checked the tests, the replay and the key overlap.",
+  "models": [
+   "unknown (Viktor Kvant's AI agents)",
+   "Claude Opus 5.5 (review)"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Viktor Kvant: image 37 transcribed by two blind AI readers, 308 groups, 305 agreeing.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "EM alignment",
+    "key matching"
+   ],
+   "what": "Viktor Kvant: 248-value key pooled from glosses in R0003581, R0003582 and glossed leaves of R0003592; 282 of 308 groups of image 37 get a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Viktor Kvant: pre-registered held-out tests (RFC 3161): H1 0.318 (not validated), H2 0.710 (not validated), H3 0.760 on glossed images 366+235, best control 0.261 (validated).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-33 review: the three-digit postscript (image 265) split off to hopken1739_3digit; key_sys1 compared with hopken1735 (130 of 185 shared values agree), hopken1739 (107 of 140), hopken1740 (0 of 98); holdout check valid; image 37 opened; no word count yet.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 34 (PR #1733, Viktor Kvant): word table for image 37 (reading_img037_words.tsv), replayed with 0 mismatches: 86 of 115 cipher words decode as written (74.8%), 6 emended, 23 holes; per-code source volumes in key_sys1.tsv; contributor's answer that I/9/20, I/9/21 and I/9/23 share one 1735-39 code (not checked: the pooled key is built from those volumes).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the chancery's interlinear glosses of other passages in this and two sibling volumes, applied to the bare passage of image 37.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "transcription and group decode of image 37 with a key pooled from three volumes, three pre-registered held-out tests, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1706"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "word-level count of image 37",
+    "blocker": "workable",
+    "detail": "decoded in groups (282 of 308); no reading file by cipher word"
+   },
+   {
+    "item": "source volume of each key value; key state of 1738",
+    "blocker": "workable",
+    "detail": "key pooled from three volumes whose keys disagree on part of their shared values"
+   },
+   {
+    "item": "image-37 transcription against the image",
+    "blocker": "workable"
+   },
+   {
+    "item": "rest of volume I/9/23 (bare and glossed passages)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-10",
+   "verdict": "underdetermined",
+   "notes": "Held-out test H3 validated on glossed passages (0.760 vs best control 0.261); the n-gram validation of the image-37 decode was not run (decode is in syllables, not yet a word reading)"
+  }
+ }
+}

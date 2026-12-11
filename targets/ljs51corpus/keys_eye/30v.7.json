@@ -1,17 +1,19 @@
 {
  "chain_id": "30v.7",
- "label": "by-eye sign inventory and key test; no plaintext; the 30r.4 key is a by-eye key from the compiler's plaintext, not independently confirmed",
- "signs": 81,
- "letters": null,
- "plaintext": null,
+ "label": "by-eye key from the adjacent clear line (30v l.5) and its continuation; confirmed by the compiler's solution on f. 4r l.4-7",
+ "signs": 94,
+ "letters": 94,
+ "plaintext": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف",
  "cipher_lines": {
-  "30v07": "S1 S2 S3 S4 S5 | S6 S7 | S8 S6 S9 | S7 S6 S10",
+  "30v07": "S1 S2 S3 S4 S5 | S6 S7 | S8 S21 S9 | S7 S20 S10",
   "30v08": "| S2 S11 | S6 S7 | S11 S2 S11 S12 S7 S11 S13 |",
-  "30v09": "S8 S13 S4 | S11 S2 S13 S8 S11 S14 S3 | S15 S13 S7 S7",
-  "30v10": "| S12 S11 S15 S2 | S11 S2 S11 S8 S16 S11 S13",
-  "30v11": "| S4 S17 S4 | S15 S5 S8 S2 | S6 S18 S7 S6 | S11",
+  "30v09": "S8 S13 S4 | S11 S2 S13 S8 S11 S14 S3 | S6 S13 S7 S7",
+  "30v10": "| S12 S11 S6 S2 | S11 S2 S11 S8 S16 S11 S13",
+  "30v11": "| S4 S17 S4 | S10 S5 S8 S2 | S20 S18 S7 S6 | S11",
   "30v12": "S7 | S14 S8 S4 | S11 S2 S11 S17 S10 S11",
-  "30v13": "S13 | S8 S4 S15 S19 S4 | S11 S7 S18 S11 |"
+  "30v13": "S13 | S8 S4 S15 S19 S4 | S11 S7 S18 S11 |",
+  "4r01": "S6 S7 | S20 S6 S2 S18 | S11 S2 S11 S2 S9",
+  "4r02": "S11 S13 |"
  },
  "cipher_lines_mnemonic": {
   "30v07": "Hb Zg Nn Ch Dk | Ae Z3 | Tt Ae Am | Z3 Ae Six",
@@ -59,7 +61,7 @@
   },
   {
    "label": "S6",
-   "description": "ع-head over a flat base line (ﻊ lying, ـعـ)",
+   "description": "angular head, like the numeral ٤ of the hand or a sigma, on a short base (g2.1, g6.1, g10.1, g11.3, g15.4)",
    "crop": "output/ljs51/crops/eye_30v.7/z_R.png row 1 group 2; row 2; output/ljs51/crops/eye_30v.7/z_L.png row 1"
   },
   {
@@ -79,7 +81,7 @@
   },
   {
    "label": "S10",
-   "description": "tall 6 / б (a stem curving into a loop at the foot)",
+   "description": "ع-like head over a closed ring (g4.3, g14.1, g18.5)",
    "crop": "output/ljs51/crops/eye_30v.7/z_L.png row 1, last sign; row 6"
   },
   {
@@ -104,7 +106,7 @@
   },
   {
    "label": "S15",
-   "description": "ع with its tail curving down below the line",
+   "description": "ع-like head with an open sweeping tail below the line (g19.3 only); may be a loose S10",
    "crop": "output/ljs51/crops/eye_30v.7/z_L.png row 3; output/ljs51/crops/eye_30v.7/z_R.png rows 4, 5, 7"
   },
   {
@@ -126,6 +128,16 @@
    "label": "S19",
    "description": "numeral ٨ (plain Λ)",
    "crop": "output/ljs51/crops/eye_30v.7/z_R.png row 7"
+  },
+  {
+   "label": "S20",
+   "description": "rounded head with a small loop, on a flat base line (g4.2, g15.1)",
+   "crop": "output/ljs51/crops/eye_30v.7/z_L.png row 1; row 5"
+  },
+  {
+   "label": "S21",
+   "description": "small loop on top of a long straight base line (g3.2 only)",
+   "crop": "output/ljs51/crops/eye_30v.7/z_L.png row 1"
   }
  ],
  "inventory": [
@@ -282,15 +294,16 @@
    "frequency": 0.012
   }
  ],
- "shapes_total": 19,
+ "shapes_total": 21,
  "singletons": [
   "S1",
-  "S9",
+  "S15",
   "S16",
-  "S19"
+  "S19",
+  "S21"
  ],
- "dividers_total": 20,
- "groups_total": 20,
+ "dividers_total": 23,
+ "groups_total": 23,
  "group_lengths": [
   5,
   2,
@@ -311,9 +324,923 @@
   3,
   7,
   5,
-  4
+  4,
+  2,
+  4,
+  7
  ],
- "groups": [
+ "key_test_30r4": {
+  "key_source": "keys_eye/30r.4.json (by-eye key from the compiler's plaintext, not independently confirmed)",
+  "shared_shapes": [
+   {
+    "label_30v7": "S4",
+    "mnemonic": "Ch",
+    "label_30r4": "S1",
+    "match": "same: chevron <",
+    "letter_in_30r4": "و",
+    "count_in_30v7": 7
+   },
+   {
+    "label_30v7": "S3",
+    "mnemonic": "Nn",
+    "label_30r4": "S15",
+    "match": "same: ٩",
+    "letter_in_30r4": "ت",
+    "count_in_30v7": 2
+   },
+   {
+    "label_30v7": "S6",
+    "mnemonic": "Ae",
+    "label_30r4": "S8",
+    "match": "same: ع-head on a flat base",
+    "letter_in_30r4": "س",
+    "count_in_30v7": 6
+   },
+   {
+    "label_30v7": "S7",
+    "mnemonic": "Z3",
+    "label_30r4": "S11",
+    "match": "same: numeral 3",
+    "letter_in_30r4": "غ",
+    "count_in_30v7": 9
+   },
+   {
+    "label_30v7": "S15",
+    "mnemonic": "Ay",
+    "label_30r4": "S6",
+    "match": "close: ع (30r.4 short with a curled tail; 30v.7 tail below the line)",
+    "letter_in_30r4": "ه",
+    "count_in_30v7": 4
+   },
+   {
+    "label_30v7": "S14",
+    "mnemonic": "Kf",
+    "label_30r4": "S9",
+    "match": "close: kaf ک (30v.7 adds a small ball)",
+    "letter_in_30r4": "ب",
+    "count_in_30v7": 2
+   },
+   {
+    "label_30v7": "S18",
+    "mnemonic": "Kx",
+    "label_30r4": "S13",
+    "match": "same: bar with a V-cross",
+    "letter_in_30r4": "م",
+    "count_in_30v7": 2
+   },
+   {
+    "label_30v7": "S19",
+    "mnemonic": "Ei",
+    "label_30r4": "S7",
+    "match": "same: numeral ٨",
+    "letter_in_30r4": "ح",
+    "count_in_30v7": 1
+   },
+   {
+    "label_30v7": "S12",
+    "mnemonic": "W",
+    "label_30r4": "S2",
+    "match": "close: small comb ш / ω (30r.4 rounded)",
+    "letter_in_30r4": "ج",
+    "count_in_30v7": 2
+   }
+  ],
+  "shapes_not_in_30r4": [
+   "S1",
+   "S2",
+   "S5",
+   "S8",
+   "S9",
+   "S10",
+   "S11",
+   "S13",
+   "S16",
+   "S17"
+  ],
+  "shared_occurrences": 35,
+  "shared_share": 0.432,
+  "decode_with_shared_values": [
+   "30v07  · · ت و · | س غ | · س · | غ س ·",
+   "30v08  | · · | س غ | · · · ج غ · · |",
+   "30v09  · · و | · · · · · ب ت | ه · غ غ",
+   "30v10  | ج · ه · | · · · · · · ·",
+   "30v11  | و · و | ه · · · | س م غ س | ·",
+   "30v12  غ | ب · و | · · · · · ·",
+   "30v13  · | · و ه ح و | · غ م · |"
+  ],
+  "result": "does not read. With the 30r.4 values the groups come out as ·· ت و ·, سغ, ·س·, غس· ... : no Arabic words. The 3-sign (9 times, second only to Cb) would be غ, which cannot be one of the commonest letters. The most frequent 30v.7 sign (Cb, 16 = 20%) and the third (Zg, 8) do not occur in 30r.4, and 30r.4's commonest signs (U = ا 24, Tr = ن 8, Th = ل 8) do not occur in 30v.7. The two blocks share nine sign shapes from the same stock (chevron, ٩, 3, two ع forms, kaf, ㅈ, ٨, small comb; 35 of the 81 signs) but not their values: 30v.7 is in a different alphabet, or the same stock of shapes reassigned.",
+  "note_2026_12": "made on the 27 Nov labels, before the re-read of the ayn-like signs"
+ },
+ "verdict": "consistent: 94 signs = 94 letters, 23 groups = 23 words, equal word for word to the compiler's solution on 4r l.4-7; one letter per sign; ا has two signs (S1, the opening sign, once, and S11) and د two if S15 is a sign of its own (S10 three times, S15 once). 81 signs on f. 30v l.7-13, 13 on f. 4r l.1-2.",
+ "notes": [
+  "No solution follows the block on 30v or 31r (record). Read on plain 1.4x and 2x line crops of the master, right to left; 81 signs by eye (record by eye 81; segmenter 95, which split // signs and dividers).",
+  "// stands inside groups and is counted as a sign, as the record does.",
+  "19 shapes, one of them (Cb) at 20%: the profile of a simple substitution in which Cb would be ا (about one letter in five in these verses). Not tested further without a candidate text.",
+  "Structure, not a reading: three 7-sign groups have the same pattern X Y X _ _ X Z (Cb Zg Cb W Z3 Cb //, Cb Zg Cb Tt Te Cb //, Cb Zg Cb Kk Six Cb //), each closing a run; with Cb as ا this is the shape of rhyme words الا--اف (e.g. الاكناف, the word of the answer on 30v l.5, or الاطراف). Ae Z3 occurs twice as a two-sign word and Cb Z3 Kx Cb once. Not tested further here.",
+  "The group lengths can be matched against a candidate text if one is found (the second saj' piece announced on 30r l.1-3, 'for al-Ala'i', is the record's guess; not stated).",
+  "Read 2 Dec 2026 (solve_30v/REPORT.md). The verse-corpus search found no source (best position 50 violations, planted control 12). A dictionary beam search on the 27 Nov transcription gave الاكناف, كامل الاوصاف and مفنن with a rhyme in -اف; the page has الشيخ من وسط نجد لا من الاكناف in clear on l.5, whose word lengths 5 2 3 3 2 2 7 are those of groups 1-7.",
+  "Re-read of the ayn-like signs on the master at 2x: the old S6, S10 and S15 are five shapes (S6, S10, S15, S20, S21, described under shapes). With them the clear line takes groups 1-7 with no conflict (24 of 24 letters; 22 of 24 on the old labels) and its 15 signs fix 48 of the 57 signs of groups 8-20. A second reader grouped the twelve crops blind into the same classes (S10 at g14.1 nearly closed; S21 leaning separate from S20).",
+  "After the 81 signs were read the sentence had no end (ويدعي انها ...). The end is at the top of f. 4r: l.1-2 carry 13 signs in this alphabet, من جمله الالطاف, and l.2-7 the compiler's remark (فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي) and his solution, which is the reading word for word, ويدعي and ان حوي الارداف included. The chain record had 4r l.1-2 and l.4-7 under 3v.12 and read لدن for لا من and انجى للارداف for ان حوى الارداف. F. 4 followed f. 30 when the text was written.",
+  "On 4r l.1 the second sign (ن) is drawn as a double hook, not the 3 of f. 30v; the solution fixes it. S15 and S19 occur once each, in ويدعي, which the solution confirms."
+ ],
+ "red_check": "n/a: no red gloss on this chain",
+ "plaintext_cipher_form": "الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها من جمله الالطاف",
+ "plaintext_record": "الشيخ من وسط نجد لا من الأكناف، وفي الفواحش مفنّن كامل الأوصاف، يرى دخول جهنّم إن حوى الأرداف، ويدّعي أنّها من جملة الألطاف",
+ "plaintext_source": "the compiler's solution on f. 4r l.4-7, which followed f. 30v before the leaves were disordered (the chain record had it under 3v.12). The 81 signs of f. 30v were read first, without it: groups 1-7 from the cipherer's line in clear on 30v l.5, groups 8-20 with the key those seven words give and six further signs fixed by the words (solve_30v/REPORT.md, 2 Dec 2026)",
+ "answered": "yes (the compiler, f. 4r l.4-7; found after the project had read the 81 signs of f. 30v from the clear line of 30v l.5)",
+ "plaintext_words": [
+  "الشيخ",
+  "من",
+  "وسط",
+  "نجد",
+  "لا",
+  "من",
+  "الاكناف",
+  "وفي",
+  "الفواحش",
+  "مفنن",
+  "كامل",
+  "الاوصاف",
+  "يري",
+  "دخول",
+  "جهنم",
+  "ان",
+  "حوي",
+  "الارداف",
+  "ويدعي",
+  "انها",
+  "من",
+  "جمله",
+  "الالطاف"
+ ],
+ "cipher_lines_2026_11": {
+  "30v07": "S1 S2 S3 S4 S5 | S6 S7 | S8 S6 S9 | S7 S6 S10",
+  "30v08": "| S2 S11 | S6 S7 | S11 S2 S11 S12 S7 S11 S13 |",
+  "30v09": "S8 S13 S4 | S11 S2 S13 S8 S11 S14 S3 | S15 S13 S7 S7",
+  "30v10": "| S12 S11 S15 S2 | S11 S2 S11 S8 S16 S11 S13",
+  "30v11": "| S4 S17 S4 | S15 S5 S8 S2 | S6 S18 S7 S6 | S11",
+  "30v12": "S7 | S14 S8 S4 | S11 S2 S11 S17 S10 S11",
+  "30v13": "S13 | S8 S4 S15 S19 S4 | S11 S7 S18 S11 |"
+ },
+ "alignment": [
+  [
+   "30v07",
+   1,
+   "S1",
+   "ا",
+   1
+  ],
+  [
+   "30v07",
+   2,
+   "S2",
+   "ل",
+   1
+  ],
+  [
+   "30v07",
+   3,
+   "S3",
+   "ش",
+   1
+  ],
+  [
+   "30v07",
+   4,
+   "S4",
+   "ي",
+   1
+  ],
+  [
+   "30v07",
+   5,
+   "S5",
+   "خ",
+   1
+  ],
+  [
+   "30v07",
+   6,
+   "S6",
+   "م",
+   2
+  ],
+  [
+   "30v07",
+   7,
+   "S7",
+   "ن",
+   2
+  ],
+  [
+   "30v07",
+   8,
+   "S8",
+   "و",
+   3
+  ],
+  [
+   "30v07",
+   9,
+   "S21",
+   "س",
+   3
+  ],
+  [
+   "30v07",
+   10,
+   "S9",
+   "ط",
+   3
+  ],
+  [
+   "30v07",
+   11,
+   "S7",
+   "ن",
+   4
+  ],
+  [
+   "30v07",
+   12,
+   "S20",
+   "ج",
+   4
+  ],
+  [
+   "30v07",
+   13,
+   "S10",
+   "د",
+   4
+  ],
+  [
+   "30v08",
+   1,
+   "S2",
+   "ل",
+   5
+  ],
+  [
+   "30v08",
+   2,
+   "S11",
+   "ا",
+   5
+  ],
+  [
+   "30v08",
+   3,
+   "S6",
+   "م",
+   6
+  ],
+  [
+   "30v08",
+   4,
+   "S7",
+   "ن",
+   6
+  ],
+  [
+   "30v08",
+   5,
+   "S11",
+   "ا",
+   7
+  ],
+  [
+   "30v08",
+   6,
+   "S2",
+   "ل",
+   7
+  ],
+  [
+   "30v08",
+   7,
+   "S11",
+   "ا",
+   7
+  ],
+  [
+   "30v08",
+   8,
+   "S12",
+   "ك",
+   7
+  ],
+  [
+   "30v08",
+   9,
+   "S7",
+   "ن",
+   7
+  ],
+  [
+   "30v08",
+   10,
+   "S11",
+   "ا",
+   7
+  ],
+  [
+   "30v08",
+   11,
+   "S13",
+   "ف",
+   7
+  ],
+  [
+   "30v09",
+   1,
+   "S8",
+   "و",
+   8
+  ],
+  [
+   "30v09",
+   2,
+   "S13",
+   "ف",
+   8
+  ],
+  [
+   "30v09",
+   3,
+   "S4",
+   "ي",
+   8
+  ],
+  [
+   "30v09",
+   4,
+   "S11",
+   "ا",
+   9
+  ],
+  [
+   "30v09",
+   5,
+   "S2",
+   "ل",
+   9
+  ],
+  [
+   "30v09",
+   6,
+   "S13",
+   "ف",
+   9
+  ],
+  [
+   "30v09",
+   7,
+   "S8",
+   "و",
+   9
+  ],
+  [
+   "30v09",
+   8,
+   "S11",
+   "ا",
+   9
+  ],
+  [
+   "30v09",
+   9,
+   "S14",
+   "ح",
+   9
+  ],
+  [
+   "30v09",
+   10,
+   "S3",
+   "ش",
+   9
+  ],
+  [
+   "30v09",
+   11,
+   "S6",
+   "م",
+   10
+  ],
+  [
+   "30v09",
+   12,
+   "S13",
+   "ف",
+   10
+  ],
+  [
+   "30v09",
+   13,
+   "S7",
+   "ن",
+   10
+  ],
+  [
+   "30v09",
+   14,
+   "S7",
+   "ن",
+   10
+  ],
+  [
+   "30v10",
+   1,
+   "S12",
+   "ك",
+   11
+  ],
+  [
+   "30v10",
+   2,
+   "S11",
+   "ا",
+   11
+  ],
+  [
+   "30v10",
+   3,
+   "S6",
+   "م",
+   11
+  ],
+  [
+   "30v10",
+   4,
+   "S2",
+   "ل",
+   11
+  ],
+  [
+   "30v10",
+   5,
+   "S11",
+   "ا",
+   12
+  ],
+  [
+   "30v10",
+   6,
+   "S2",
+   "ل",
+   12
+  ],
+  [
+   "30v10",
+   7,
+   "S11",
+   "ا",
+   12
+  ],
+  [
+   "30v10",
+   8,
+   "S8",
+   "و",
+   12
+  ],
+  [
+   "30v10",
+   9,
+   "S16",
+   "ص",
+   12
+  ],
+  [
+   "30v10",
+   10,
+   "S11",
+   "ا",
+   12
+  ],
+  [
+   "30v10",
+   11,
+   "S13",
+   "ف",
+   12
+  ],
+  [
+   "30v11",
+   1,
+   "S4",
+   "ي",
+   13
+  ],
+  [
+   "30v11",
+   2,
+   "S17",
+   "ر",
+   13
+  ],
+  [
+   "30v11",
+   3,
+   "S4",
+   "ي",
+   13
+  ],
+  [
+   "30v11",
+   4,
+   "S10",
+   "د",
+   14
+  ],
+  [
+   "30v11",
+   5,
+   "S5",
+   "خ",
+   14
+  ],
+  [
+   "30v11",
+   6,
+   "S8",
+   "و",
+   14
+  ],
+  [
+   "30v11",
+   7,
+   "S2",
+   "ل",
+   14
+  ],
+  [
+   "30v11",
+   8,
+   "S20",
+   "ج",
+   15
+  ],
+  [
+   "30v11",
+   9,
+   "S18",
+   "ه",
+   15
+  ],
+  [
+   "30v11",
+   10,
+   "S7",
+   "ن",
+   15
+  ],
+  [
+   "30v11",
+   11,
+   "S6",
+   "م",
+   15
+  ],
+  [
+   "30v11",
+   12,
+   "S11",
+   "ا",
+   16
+  ],
+  [
+   "30v12",
+   1,
+   "S7",
+   "ن",
+   16
+  ],
+  [
+   "30v12",
+   2,
+   "S14",
+   "ح",
+   17
+  ],
+  [
+   "30v12",
+   3,
+   "S8",
+   "و",
+   17
+  ],
+  [
+   "30v12",
+   4,
+   "S4",
+   "ي",
+   17
+  ],
+  [
+   "30v12",
+   5,
+   "S11",
+   "ا",
+   18
+  ],
+  [
+   "30v12",
+   6,
+   "S2",
+   "ل",
+   18
+  ],
+  [
+   "30v12",
+   7,
+   "S11",
+   "ا",
+   18
+  ],
+  [
+   "30v12",
+   8,
+   "S17",
+   "ر",
+   18
+  ],
+  [
+   "30v12",
+   9,
+   "S10",
+   "د",
+   18
+  ],
+  [
+   "30v12",
+   10,
+   "S11",
+   "ا",
+   18
+  ],
+  [
+   "30v13",
+   1,
+   "S13",
+   "ف",
+   18
+  ],
+  [
+   "30v13",
+   2,
+   "S8",
+   "و",
+   19
+  ],
+  [
+   "30v13",
+   3,
+   "S4",
+   "ي",
+   19
+  ],
+  [
+   "30v13",
+   4,
+   "S15",
+   "د",
+   19
+  ],
+  [
+   "30v13",
+   5,
+   "S19",
+   "ع",
+   19
+  ],
+  [
+   "30v13",
+   6,
+   "S4",
+   "ي",
+   19
+  ],
+  [
+   "30v13",
+   7,
+   "S11",
+   "ا",
+   20
+  ],
+  [
+   "30v13",
+   8,
+   "S7",
+   "ن",
+   20
+  ],
+  [
+   "30v13",
+   9,
+   "S18",
+   "ه",
+   20
+  ],
+  [
+   "30v13",
+   10,
+   "S11",
+   "ا",
+   20
+  ],
+  [
+   "4r01",
+   1,
+   "S6",
+   "م",
+   21
+  ],
+  [
+   "4r01",
+   2,
+   "S7",
+   "ن",
+   21
+  ],
+  [
+   "4r01",
+   3,
+   "S20",
+   "ج",
+   22
+  ],
+  [
+   "4r01",
+   4,
+   "S6",
+   "م",
+   22
+  ],
+  [
+   "4r01",
+   5,
+   "S2",
+   "ل",
+   22
+  ],
+  [
+   "4r01",
+   6,
+   "S18",
+   "ه",
+   22
+  ],
+  [
+   "4r01",
+   7,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r01",
+   8,
+   "S2",
+   "ل",
+   23
+  ],
+  [
+   "4r01",
+   9,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r01",
+   10,
+   "S2",
+   "ل",
+   23
+  ],
+  [
+   "4r01",
+   11,
+   "S9",
+   "ط",
+   23
+  ],
+  [
+   "4r02",
+   1,
+   "S11",
+   "ا",
+   23
+  ],
+  [
+   "4r02",
+   2,
+   "S13",
+   "ف",
+   23
+  ]
+ ],
+ "key": {
+  "S1": {
+   "ا": 1
+  },
+  "S2": {
+   "ل": 11
+  },
+  "S3": {
+   "ش": 2
+  },
+  "S4": {
+   "ي": 7
+  },
+  "S5": {
+   "خ": 2
+  },
+  "S6": {
+   "م": 7
+  },
+  "S7": {
+   "ن": 10
+  },
+  "S8": {
+   "و": 7
+  },
+  "S9": {
+   "ط": 2
+  },
+  "S10": {
+   "د": 3
+  },
+  "S11": {
+   "ا": 19
+  },
+  "S12": {
+   "ك": 2
+  },
+  "S13": {
+   "ف": 7
+  },
+  "S14": {
+   "ح": 2
+  },
+  "S15": {
+   "د": 1
+  },
+  "S16": {
+   "ص": 1
+  },
+  "S17": {
+   "ر": 2
+  },
+  "S18": {
+   "ه": 3
+  },
+  "S19": {
+   "ع": 1
+  },
+  "S20": {
+   "ج": 3
+  },
+  "S21": {
+   "س": 1
+  }
+ },
+ "measures": {
+  "signs_total": 94,
+  "letters_total": 94,
+  "aligned_pairs": 94,
+  "surplus_signs": 0,
+  "dropped_letters": 0,
+  "shapes": 21,
+  "singleton_shapes": 5,
+  "singletons": [
+   "S1",
+   "S15",
+   "S16",
+   "S19",
+   "S21"
+  ],
+  "repeated_occurrences": 89,
+  "consistency_letter": 1.0,
+  "consistency_skeleton": 1.0,
+  "shapes_with_two_or_more_letters": {},
+  "letters_with_two_or_more_shapes": {
+   "ا": [
+    "S1",
+    "S11"
+   ],
+   "د": [
+    "S10",
+    "S15"
+   ]
+  },
+  "dividers": 23,
+  "groups": 23,
+  "words": 23
+ },
+ "groups_2026_11": [
   {
    "group": 1,
    "length": 5,
@@ -718,115 +1645,5 @@
    ],
    "read_with_30r4_shared_values": "·غم·"
   }
- ],
- "key_test_30r4": {
-  "key_source": "keys_eye/30r.4.json (by-eye key from the compiler's plaintext, not independently confirmed)",
-  "shared_shapes": [
-   {
-    "label_30v7": "S4",
-    "mnemonic": "Ch",
-    "label_30r4": "S1",
-    "match": "same: chevron <",
-    "letter_in_30r4": "و",
-    "count_in_30v7": 7
-   },
-   {
-    "label_30v7": "S3",
-    "mnemonic": "Nn",
-    "label_30r4": "S15",
-    "match": "same: ٩",
-    "letter_in_30r4": "ت",
-    "count_in_30v7": 2
-   },
-   {
-    "label_30v7": "S6",
-    "mnemonic": "Ae",
-    "label_30r4": "S8",
-    "match": "same: ع-head on a flat base",
-    "letter_in_30r4": "س",
-    "count_in_30v7": 6
-   },
-   {
-    "label_30v7": "S7",
-    "mnemonic": "Z3",
-    "label_30r4": "S11",
-    "match": "same: numeral 3",
-    "letter_in_30r4": "غ",
-    "count_in_30v7": 9
-   },
-   {
-    "label_30v7": "S15",
-    "mnemonic": "Ay",
-    "label_30r4": "S6",
-    "match": "close: ع (30r.4 short with a curled tail; 30v.7 tail below the line)",
-    "letter_in_30r4": "ه",
-    "count_in_30v7": 4
-   },
-   {
-    "label_30v7": "S14",
-    "mnemonic": "Kf",
-    "label_30r4": "S9",
-    "match": "close: kaf ک (30v.7 adds a small ball)",
-    "letter_in_30r4": "ب",
-    "count_in_30v7": 2
-   },
-   {
-    "label_30v7": "S18",
-    "mnemonic": "Kx",
-    "label_30r4": "S13",
-    "match": "same: bar with a V-cross",
-    "letter_in_30r4": "م",
-    "count_in_30v7": 2
-   },
-   {
-    "label_30v7": "S19",
-    "mnemonic": "Ei",
-    "label_30r4": "S7",
-    "match": "same: numeral ٨",
-    "letter_in_30r4": "ح",
-    "count_in_30v7": 1
-   },
-   {
-    "label_30v7": "S12",
-    "mnemonic": "W",
-    "label_30r4": "S2",
-    "match": "close: small comb ш / ω (30r.4 rounded)",
-    "letter_in_30r4": "ج",
-    "count_in_30v7": 2
-   }
-  ],
-  "shapes_not_in_30r4": [
-   "S1",
-   "S2",
-   "S5",
-   "S8",
-   "S9",
-   "S10",
-   "S11",
-   "S13",
-   "S16",
-   "S17"
-  ],
-  "shared_occurrences": 35,
-  "shared_share": 0.432,
-  "decode_with_shared_values": [
-   "30v07  · · ت و · | س غ | · س · | غ س ·",
-   "30v08  | · · | س غ | · · · ج غ · · |",
-   "30v09  · · و | · · · · · ب ت | ه · غ غ",
-   "30v10  | ج · ه · | · · · · · · ·",
-   "30v11  | و · و | ه · · · | س م غ س | ·",
-   "30v12  غ | ب · و | · · · · · ·",
-   "30v13  · | · و ه ح و | · غ م · |"
-  ],
-  "result": "does not read. With the 30r.4 values the groups come out as ·· ت و ·, سغ, ·س·, غس· ... : no Arabic words. The 3-sign (9 times, second only to Cb) would be غ, which cannot be one of the commonest letters. The most frequent 30v.7 sign (Cb, 16 = 20%) and the third (Zg, 8) do not occur in 30r.4, and 30r.4's commonest signs (U = ا 24, Tr = ن 8, Th = ل 8) do not occur in 30v.7. The two blocks share nine sign shapes from the same stock (chevron, ٩, 3, two ع forms, kaf, ㅈ, ٨, small comb; 35 of the 81 signs) but not their values: 30v.7 is in a different alphabet, or the same stock of shapes reassigned."
- },
- "verdict": "no plaintext; inventory only. The 30r.4 key does not read it; no reading forced.",
- "notes": [
-  "No solution follows the block on 30v or 31r (record). Read on plain 1.4x and 2x line crops of the master, right to left; 81 signs by eye (record by eye 81; segmenter 95, which split // signs and dividers).",
-  "// stands inside groups and is counted as a sign, as the record does.",
-  "19 shapes, one of them (Cb) at 20%: the profile of a simple substitution in which Cb would be ا (about one letter in five in these verses). Not tested further without a candidate text.",
-  "Structure, not a reading: three 7-sign groups have the same pattern X Y X _ _ X Z (Cb Zg Cb W Z3 Cb //, Cb Zg Cb Tt Te Cb //, Cb Zg Cb Kk Six Cb //), each closing a run; with Cb as ا this is the shape of rhyme words الا--اف (e.g. الاكناف, the word of the answer on 30v l.5, or الاطراف). Ae Z3 occurs twice as a two-sign word and Cb Z3 Kx Cb once. Not tested further here.",
-  "The group lengths can be matched against a candidate text if one is found (the second saj' piece announced on 30r l.1-3, 'for al-Ala'i', is the record's guess; not stated)."
- ],
- "red_check": "n/a: no red gloss on this chain"
+ ]
 }

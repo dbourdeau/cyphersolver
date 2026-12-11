@@ -11,7 +11,7 @@ page `docs/ljs51corpus.html`. Counts in `texts/stats.json` (built by `build_text
 The sign ciphers compared across pieces use distinct alphabets (`keys_eye/REPORT.md`, "Shared alphabets?"). The write-up presents the
 volume as one study of one manuscript, the compiler's casebook of solved ciphers, and lists the keys per cipher
 (`keys.tsv`, one block per chain); no two ciphers are merged into one key. Two ciphers that a misbound quire split are
-one cipher each (46v.11+13r.1, 20r.8+47r.1). The two ciphers of the volume with pages of their own are not documents of
+one cipher each (46v.11+13r.1, 20r.8+47r.1), and so are 3v.12 and 49r.1 (3v.12+49r.1, 2 Dec 2026). The two ciphers of the volume with pages of their own are not documents of
 this target: f. 106v (`targets/qaysarani1350/`) and ff. 48r-48v with 21r l.1-5 (`targets/ljs51f48r/`). On the user's
 decision of 27 Nov 2026 five open ciphers were promoted to the catalogue (commit 7c7edcbb50): 3938 (1r.2), 3939
 (12v.8), 3940 (12v.11), 3941 (3v.12), 3942 (98v.10). A subsequent request added 30v.7 as catalogue 3943.
@@ -144,8 +144,8 @@ more. The cipher corrects the 20r.8 record: ترميها (not توهمها), ي�
 - 49r.1 (42 signs, new record): answered by the last 12 words of the 49r l.6-7 verses; 'فلم تنحل الا بعد تعب كثير' is its.
 - 12v.8 and 12v.11 LOSE their 13r candidates (13r l.5-8 answer 46v.11+13r.1): now unanswered. Read 1 Dec 2026 from an
   external text (section "12v.8 and 12v.11 read" below).
-- 30v.7 (81 signs, 20 groups): still unanswered after reading ff. 30r-31v and a group-length search over all 1,034
-  passages (best 9/20 lengths wrong). Next: rebuild 30r.4's key and test it here.
+- 30v.7 (81 signs, 20 groups): deciphered 2 Dec 2026 (section "30v.7 deciphered" below). Before that: unanswered after reading
+  ff. 30r-31v and a group-length search over all 1,034 passages (best 9/20 lengths wrong); the 30r.4 key does not read it.
 - 1r.2: plaintext lost (page damage). Superseded 1 Dec 2026: verse 1 of two read from the red gloss and the sign shapes, see "1r.2: verse 1 read" below.
 The published texts apply the two cross-quire joins and assign the riddle on f. 21r to 48r.8. The early master-image
 corrections are listed in `errata.json`. Later by-eye comparisons are recorded under each chain in
@@ -182,21 +182,22 @@ leaf and in Ṣafadī (editors' note p. 309). Penn/Christie's/Schoenberg descrip
 Counts at the write-up (`texts/stats.json`, from `chains_all.json` and `keys_eye/` as copied at the final build): 207
 ciphers (211 chain records, less the two merges and the two ciphers with pages of their own), 15,203 signs in the current count. The
 compiler answers 200 in full (14,832 signs, 97.6%), 3 in part, 4 not at all. Update 1 Dec 2026: 12v.8 and 12v.11 read from an
-external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Sign counts come from the key files where
-a chain is keyed (most record totals were segmenter counts), and 30v.7 is the recheck's 81. A chain that the record
+external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Update 2 Dec 2026: 30v.7 read
+(94 signs) and 3v.12 joined to 49r.1 (70 signs), so 206 ciphers, 203 read in full (15,029 of 15,200 signs, 98.9%), 3 in part. Sign counts come from the key files where
+a chain is keyed (most record totals were segmenter counts). A chain that the record
 called answered in part but whose by-eye key aligns at least 95% of its signs with the plaintext and leaves no explicitly unresolved position is counted as answered
 in full (2r.4, 4v.8, 7r.5, 7v.12, 10v.1, 11r.10, 12r.8). The decryption files follow the plaintext as enciphered (from
 the key files) for keyed chains, and the corrected chain record for the rest. The fraction read is not raised to "read":
-seven ciphers stay open, each blocked from outside (below). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
+three ciphers stay open (1r.2, 88v.10, 98v.10), each blocked from outside (below). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
 
 ## Chance tests by starting folio
 
-Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 13,838 aligned occurrences of 197 letter keys. All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
+Nine whole-cipher batches using docs/_validate.py (ar-mamluk, order 4, full effort, seed 1) covered all 14,035 aligned occurrences of 200 letter keys (rerun 2 Dec 2026 with 12v.8, 12v.11, 30v.7 and 3v.12+49r.1). All nine passed against both controls. The f. 63v branch rule was too short alone and passed pooled with ff. 61–72. The f. 14v undotted-class system falls outside the single-letter model; the pilot alignment triggers its polyphony cutoff. The companion ciphers at f. 48r (including f. 21r) and f. 106v passed separately. Batch verdicts apply to groups. See validation_batches.json for memberships, input hashes and scores. Reproduce with `python targets/ljs51corpus/validate_batches.py`.
 
 ## 12v.8 and 12v.11 read from an external text (1 Dec 2026; `solve_12v/REPORT.md`)
 
 The two verses "each in a different pen" that al-ʿAlāʾī "solved and wrote nothing on" (12v l.4-7) are a two-verse
-epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/853), found by isomorph search of the classical
+epigram (ṭawīl) of ʿAbd al-Ṣamad ibn al-Muʿadhdhal (Basra, d. c. 240/854–5), found by isomorph search of the classical
 Arabic poetry corpus (`lang` ar-classical-poetry; text and attribution from aldiwan.net via the Ashaar dataset, whose record
 links poetry.dctabudhabi.ae poem 53826 (did not resolve); not checked against a printed edition):
 تكلفني إذلال نفسي لعزها / وهان عليها أن أهان لتكرما — تقول سل المعروف يحيى بن أكثم / فقلت سليه ربَّ يحيى بن أكثما.
@@ -217,12 +218,47 @@ The gutter S1 of l.12 and a faint S13 on l.13 have no box (sign list: 32 of 34 p
 above the line, un-lettered (J, K, T of line 1 have no box); line 2 had no lettered box, seven lettered (sign_relabels.json
 adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the Y D M of line 2.
 
+## 30v.7 deciphered (2 Dec 2026; `solve_30v/REPORT.md`, `keys_eye/30v.7.json`)
+
+The block that follows "then he wrote to him after that" (30v l.6) opens with the cipherer's own line of l.5 without
+its first word and goes on in rhymed prose on -اف:
+الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل الاوصاف يري دخول جهنم ان حوي الارداف ويدعي انها
+("The shaykh is from the middle of Najd, not from its edges; in lewdness versatile and of perfect qualities; he thinks
+entering Hell worth it if he gets hold of the hindquarters, and claims that they ..."). 81 signs = 81 letters, 20
+groups = 20 words, 21 signs for 19 letters, one letter per sign.
+How: the verse-corpus search found no source (50 violations; control 12); blind annealing fixed only ا, ل and the
+rhyme pattern; a dictionary beam search gave الاكناف, كامل الاوصاف, مفنن; الاكناف pointed to the clear line of l.5, whose
+word lengths 5 2 3 3 2 2 7 are groups 1-7. On the 27 Nov labels the line had 2 conflicts in 24, all on S6. Re-read at
+2x, the twelve ayn-like signs under S6, S10, S15 are five shapes (S6 م, S10 د, S15 once, S20 ج, S21 س); a second reader
+grouped the twelve crops blind into the same classes. With them the line fits 24 of 24 and its 15 signs fix 48 of the
+57 signs of groups 8-20; the words fix the other six (ح, ص, ر, ه, and the two signs of ويدعي).
+Its end and its solution (found the same day, after the reading): the block runs on at the top of f. 4r, l.1-2, 13
+signs in the same alphabet, من جمله الالطاف (94 signs, 23 groups in all), and 4r l.2-7 is the compiler's remark and
+solution: فاحضرها الشيخ شهاب الدين الي فحللتها سريعا وهي / الشيخ من وسط نجد لا من الاكناف وفي الفواحش مفنن كامل
+الاوصاف يرى دخول جهنم ان حوى الارداف ويدعي انها من جملة الالطاف. It equals the reading word for word (`verify.py`).
+The chain record had these lines under 3v.12, with لدن for لا من and انجى للارداف for ان حوى الارداف.
+Two joins of text follow. F. 4 followed f. 30 (30v l.13 → 4r l.1). And 3v.12, now the two rows of 3v l.12-13 only (28
+signs, 8 groups), is the first part of 49r.1: its groups take هتفن ضحى على بان بسلع سواجع كم سلين, the first eight
+words of the verses on 49r l.6-7, with the 49r.1 sign values; so f. 49 followed f. 3 (read by eye on one crop; joint
+key file and second reader owed). With 46v→13r, 20r→47r and 48v→21r that makes five joins; the quire structure has
+not been examined.
+Outcome for 30v.7: key recovered from adjacent plaintext, then confirmed by the compiler's solution. Written up on 2 Dec
+2026 on the user's decision ("Build pages now"), with catalogue 3943 and 3941 taken out; the joint key of 3v.12+49r.1 is
+`keys_eye/3v.12+49r.1.json` (70 signs = 70 letters) and the sign boxes of f. 3v are in `reviewed_boxes.json`
+(`solve_30v/boxes_3v.py`, not reviewed by a person). Brice Dudout had shown from the catchword of 30v that the cipher ran
+on to a lost or displaced page (`dudout/codicology/`, J23, 28 Nov), and his pre-registered free decipherment of the 81 signs
+was measured as a failure with no reading (`dudout/f30v7b/`, 29 Nov). He is asked to review (PR 1184).
+The 3v rows have had a second model reader (blind shape matching) and no person.
+98v.10 tried the same day and not read (solve_30v/REPORT.md): transcription unchanged on a re-check, no text in the
+volume with its repeat pattern, the dictionary search undecided. The stain shared by 98v and 99r shows they have faced
+each other since the stain, not that f. 99 followed f. 98 in the text. On 3 Dec 2026 a letter 5-gram search proposed a
+text for all 51 signs (four lines of rajaz about an old fur cloak); see "98v.10: a proposed reading" below. It is a
+proposal, not a reading: not adopted.
+
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 30v.7 (catalogue 3943; f. 30v l.7-13, 81 signs) - blocker: too-short; single-use alphabet, no plaintext anywhere in the book (group-length search over all 1,034 passages: closest window differs in 9 of 20 lengths)
-- 3v.12 (catalogue 3941; ff. 3v-4r, 42 signs) - blocker: no-key-material; the written verses do not take the signs as a simple substitution (best 25 of 42, chance level), single-use alphabet
 - 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
-- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet
+- 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing; 3 Dec 2026: a model search proposed a text for all 51 signs (`reading_98v.10.md`), checked for signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ/ص/س) and S17 (ث/د) unresolved, five single-use shapes, no Arabist, no outside copy known
 
 ## Escalation
 - [x] siblings: the whole volume searched for each open cipher's plaintext (page pass, gap checks, recheck; the 1,034-passage group-length search for 30v.7); the misbound quire found 46v.11+13r.1, 20r.8+47r.1, 48r.8 and 49r.1
@@ -232,7 +268,8 @@ adds). Sign list: 81 of 89 placed. Open: boxes for J, the K T of line 1 and the 
 - [x] key-rebuild: 199 tables in keys.tsv, including the taṣḥīfī classes and the tree rule. The sign-alphabet keys come from the compiler's plaintext and await independent confirmation. 21 sign alphabets have 1,291 agreements in 1,296 red-letter comparisons. The test of 3v.12 as a simple substitution gave a chance-level fit.
 - [x] retry (1r.2, 1 Dec 2026): siblings (42v.3 uses the same sign set with another key: 4 of 54 letters agree), known texts (the casebook plaintexts, five Mamluk corpora, 788,143 verses, OpenITI 700-900 AH: not a known text), key rebuild from the red gloss (verse 1 read), then verse 2 retried with that key, shape matching, a dictionary search and a metre search: no line that scans
 - [x] retry: the unanswered chains rechecked on the masters (recheck_unanswered.jsonl, chains_missed.jsonl): 46v.11, 48r.8 and 49r.1 answered, 12v.8/12v.11 lost their candidates
-- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); to run next on 30v.7, 3v.12 and 98v.10
+- [x] outside-text search (1 Dec 2026): isomorph search of the open ciphers against the classical Arabic poetry corpus (788,143 verses) and the Mamluk corpora, with a planted positive control (solve_12v/): 12v.8 and 12v.11 read (two verses of Abd al-Samad ibn al-Muadhdhal); run on 30v.7 on 2 Dec 2026 (no source; best 50 violations against 12 for the control); still to run on 3v.12 and 98v.10
+- [x] retry (30v.7, 2 Dec 2026): clear-pages again with a shorter window (the clear line of 30v l.5 is groups 1-7), then a re-read of the look-alike signs on the master and the key rebuilt from that line: deciphered (solve_30v/REPORT.md). The same two moves (a clear line that covers only part of the cipher; look-alike signs lumped under one label) are to be tried on 3v.12 and 98v.10, whose written solutions "do not fit"
 
 ## Transcription doubts
 - 105v.6 heading mark - read: unresolved; checked: image, decode. The verse runs left to right. Its signs restore كم قد حللت من الالغاز معجمة at the damaged opening of the clear copy. The isolated pointed mark on the heading line could be a heading device or a prefix before كم. All 129 signs from line 6 onward align with the verse; the heading mark has no established value.
@@ -999,3 +1036,51 @@ few boxes; 106v l.7 (the damaged line) cannot be matched box by box and is left 
 Q W where the transcription has W Q (الاكانف); recheck_2x.md reads it as the scribe's transposition, so it was left as
 transcribed (the box order may come from overlapping boxes). Settled 2 Dec 2026: the page has Q W (re-read at 4x), the transcription is corrected and the transposition withdrawn (targets/ljs51f48r/NOTES.md, Correction). Open: the shape grouping (shapes/page.py) predates the
 companions, so their signs show "not grouped by shape"; a second reader has not checked their boxes.
+
+## Dudout's review of 12v.8, 12v.11 and 1r.2 (PR 1184, 2 Dec 2026)
+
+Brice Dudout's comment was checked against the master images the same day.
+
+- Accepted: 240 AH = 854-5 CE; 12v.11 سليه رب = "ask Him, the Lord of" (not a vocative), and the sentence on her power cut; 1r.2
+  5.2 is the ل sign (S6), 5.4 is the ف sign (S11), a divider ends line 2, لعدم for لعلمه on line 8 (and the next words then read
+  المامه بالمترجم فحلل[ت], read here), the proposed verse 2 is marked rejected, the count of new signs is withdrawn.
+- Already fixed on main when he wrote: the four slipped labels of 12v.11, with their counts.
+- Open: 1r.2 3.8 (س) and 4.7 (ز) look like one sign (زوره?); 6.1; 3.9 is و by shape and red letter; whether 12v.11 S11 and S13 are
+  one sign; a printed edition of the verses; Mrayati vol. 3; the mixed groups in shapes.html (he offers a list).
+- Not changed: the method label of 1r.2 (the red letters stand beside the signs, so "adjacent plaintext" is the nearest of
+  Lasry's categories).
+
+## Dudout's review of 30v.7 and 3v.12+49r.1 (PR 1184, second comment, 2 Dec 2026)
+
+Dudout could not break either reading. Dudout's own transcription of 30v (27 Nov) and blind shape classes (29 Nov, hashed only locally)
+read our text with no conflict, and Dudout rebuilt the joint key from their own transcription. Checked against the master images:
+
+- Accepted: 49r l.6 برجع for يرجع; S15 = S12 in the joint key (23 shapes); the catchword of 30v is no evidence for the join.
+- Probable: 30v.7 S15 = S10 (label kept); the ن of 4r l.1 is the 3 shape.
+- Open: S6b = S6 (Dudout's plate) or not (the earlier model reader); how f. 3 closed a quire; no Arabist.
+
+## 98v.10: a proposed reading, checked by a model session (3 Dec 2026; `reading_98v.10.md`, `keys_eye/98v.10.json` "proposed_reading")
+
+Status: proposed, not adopted. The class of the target and the outcome of 98v.10 (not solved) do not change.
+
+Daniel Bourdeau put a model-found reading of the 51 signs to Brice Dudout on 3 Dec 2026 (PR 1184): لي فروه لم ارضها طولا جعلت
+عرضها عتيقه خبرتها فاعجب ور?ت ارضها, four lines of short rajaz (a a b a). The scores and controls he gave (best -174.7
+against -178.5 for the best of 100 shuffles; two blind model ratings) are recorded as reported: the scripts (`solve_98v/`) are not
+in the repository and were not re-run here. Dudout's check (a separate Claude session that had not seen the text transcribed the
+lines blind from the 2339 x 2959 px image; he checked every difference himself):
+
+- Confirmed: the same 51 signs and 12 groups (S5 is one sign; S9 in group 7 is the two triangles; no divider at the ends of
+  lines 11 and 12); a word in every group; the rajaz metre and the rhyme; the أرضها pun (verb from رضي, then a noun).
+- Rejected: رثّت (the earlier choice for sense): it makes أرضها the subject and the rhyme vowel changes from fatḥa to ḍamma
+  (iṣrāf). ورثتُ and وردتُ keep the fatḥa.
+- Unresolved: S17 (ث or د), so the last verb; S15 (خ, ص or س: خبرتُها, صبرتُها, سبرتُها all scan). S7, S10, S14, S15 and S17 occur
+  once. One sign per letter is an assumption. His guess that ورثتُ plays on أرض "shivering" (Lisān al-ʿArab) is a guess.
+- No outside copy known: line 9 calls it the compiler's own verse (من نظمي). He advised publishing the last verb as unresolved.
+
+Who has looked: a model found it, a second model session transcribed and checked it, Dudout directed that check and read the
+images. No Arabist and no other person has checked the Arabic, above all line 4. Under the read bar and the 19 Nov rule (sure
+words only) the last verb is not sure, so nothing here is "read". A page, if one says anything, must say "proposed reading,
+unresolved last verb".
+
+Next: publish `solve_98v/`; a poetry-corpus search for the verse (the way 12v.8 and 12v.11 were found); an Arabist for lines 2
+and 4; S15 and S17 are the only places a new image check could help.

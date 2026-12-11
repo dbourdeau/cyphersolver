@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "target": "tocht1676",
+  "title": "Jacob van der Tocht to Gaspar Fagel, headquarters near Anklam, 21/31 August 1676: a numeric cipher passage with a reported contemporary gloss (Nationaal Archief 3.01.18 inv. 270; catalogue 4424)",
+  "documents": [
+    {
+      "id": "nl-hana-3.01.18-270-0108",
+      "read": "read",
+      "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0107-0108 (cipher on 0108 left; docket on 0109 left)",
+      "date": "21/31 August 1676",
+      "year": 1676,
+      "country": "Netherlands",
+      "route": "Anklam -> The Hague",
+      "places": {
+        "from": "Anklam",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Reported by the contributor: a contemporary Dutch gloss over all four cipher lines (vandergalien/period_gloss.md); not seen here (image server refused from this session); the catalogue vetting of 6 Dec 2026 saw no continuous reading.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 77,
+        "unit": "code groups",
+        "measured": true,
+        "file": "vandergalien/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief scan 0108 (3500 px IIIF), by the contributor",
+        "image_quality": "unknown",
+        "notes": "Contributor's transcription (OpenAI Codex), with four doubtful groups kept as alternatives; not checked on the image here."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "One- and two-digit numbers and a few letters for letters (homophones: 10, 11, 12 = k), three-digit numbers for words (377 dat, 394 heeft, 424 van) and a code for a title (133 den Churf: Branden).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 60,
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "titles"
+      ]
+    },
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Reported by the contributor: the interlinear gloss over the cipher on scan 0108 left; the sibling letter on scan 0087 is glossed too",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "archive decipherment",
+    "tools": [
+      "contributor's replay (code/replay.py, not run here)",
+      "word-by-word check of the ledger against key.json (round 29)"
+    ],
+    "human_role": "Craig Vander Galien directed AI agents that transcribed the passage and its gloss, aligned a key from the glossed sibling 0087 and replayed it; the maintainer review (round 29) checked the ledger against the key but could not open the image.",
+    "models": [
+      "OpenAI Codex and Anthropic Claude (contributor's agents)",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Contributor: the four cipher lines of scan 0108 left transcribed (77 groups) and the interlinear gloss over them transcribed separately (vandergalien/period_gloss.md).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "key from source",
+      "what": "Contributor: 130 values aligned from the glossed sibling letter on scan 0087; decoded alone they read 20 of 26 words of the target (comparison/sibling-only/).",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "key from source",
+      "what": "Contributor: six values added from the target's own gloss (17, 87, 0, 31, 417, 419); 25 of 26 words spelled; duysent stays a hole (first group blotted).",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer review (round 29): every sure word of words.tsv rebuilt from the values of key.json and key_extensions.tsv for its groups (script): 25 of 25 agree; 133 counted as three words on the sibling gloss. Image not opened: the Nationaal Archief image server was refused from this session, so the gloss the contributor reports (and the catalogue vetting did not see) is unconfirmed.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Brice Dudout (issue #1656, with AI agents; not checked on the image here) reports independently, on a 5,000 px copy of scan 0108, a decipherment of the time over each of the four cipher lines; his reading of the gloss agrees in substance with the contributor's, with spelling differences and a different last word (geextrasoort / geexcuseert). Recorded in round 32; the image check still decides it.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "On the contributor's report, a contemporary gloss stands over every cipher line of scan 0108 left; his key, aligned on the glossed sibling 0087, reproduces it. Not yet confirmed on the image.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.962,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "vandergalien/words.tsv: 25 read of 26 total cipher words (133 counted as three words); the hole is duysent (first group blotted). Sibling key alone: 20 of 26.",
+    "codes_open": {
+      "open": 0,
+      "total": "unknown",
+      "tokens_open": 0
+    },
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the interlinear gloss over the cipher on scan 0108 left and over the sibling on scan 0087 (as reported by the contributor)",
+        "date": "1676",
+        "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0108"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "catalogue 4424: transcription, gloss collation, key aligned from the sibling 0087, word ledger, reading and translation, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1601"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "independent report of the contemporary gloss over the cipher on scan 0108 left, and of a third glossed Van der Tocht letter (scans 0158-0159), with AI agents; not checked on the image here",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1656"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "the gloss and the digits on scan 0108 left, and the sibling 0087, not seen here",
+        "blocker": "workable",
+        "detail": "the scans are online but the Nationaal Archief hosts are refused by this session's network proxy (not an outside blocker); the catalogue vetting saw no continuous gloss; Brice Dudout (issue #1656) independently reports the gloss"
+      },
+      {
+        "item": "duysent: first group blotted (?38/58)",
+        "blocker": "illegible",
+        "detail": "the reported gloss gives the word"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "nl-hana-3.01.18-270-0108",
+        "label": "Cipher passage, scan 0108 left",
+        "transcription": "vandergalien/transcription.txt",
+        "decryption": "vandergalien/decryption.txt",
+        "contemporary": "vandergalien/period_gloss.md",
+        "reading": "vandergalien/reading_nl.md",
+        "translation": "vandergalien/translation_en.md",
+        "language": "nl",
+        "state": "read",
+        "read_share": 0.962,
+        "summary": "Van der Tocht reports in confidence that the Elector of Brandenburg, short of a thousand rixdollars, had to approach one of his servants who had grown rich, and that they would be excused.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 29",
+          "date": "2026-12-09",
+          "note": "reading_nl.md read as Dutch against decryption.txt and the reported gloss: one coherent sentence; one hole (duysent, blotted group). Not compared with the image.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      }
+    ],
+    "key_file": [
+      "vandergalien/key.json",
+      "vandergalien/key_extensions.tsv"
+    ],
+    "notes": "Issue #1601 by Craig Vander Galien (CraigVG). In progress: the image check of the gloss is owed before a write-up."
+  }
+}

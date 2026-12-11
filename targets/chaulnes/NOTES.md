@@ -1,5 +1,7 @@
 # Louis XIV to the duc de Chaulnes, Versailles, 10 July 1690 — attempted 2026-09-16, not solved
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: 300 groups of a Croissy-type one-part code; the ciphertext-only anneal failed its matched control. Needs the minute in AE Rome Corr. 331-332.
+
 Cryptiana "French Cipher to Ambassador in Rome (1690)"; Tomokiyo's article `louisxiv.htm` §4B; Klausis Krypto
 Kolumne 31 Jan 2019 ("Can you decipher this letter written by Louis XIV?", 13 comments, unbroken). The letter,
 signed *Louis*, countersigned *Colbert* (de Croissy), was offered by the Paris dealer Traces Écrites in 2017

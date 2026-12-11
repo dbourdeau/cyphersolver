@@ -10,3 +10,5 @@ Brice Dudout, with Claude Opus 5.5 agents, 30 Nov 2026. The oldest telegram in t
 
 Sheet 1 of the same form (no. 00304, Chinese, in the “Laisaosang” condenser table) is sent to `targets/laisaosang1915`
 in a separate pull request. See NOTES.md, section "Telegram 00304, 1 January 1915".
+
+Update 4 Dec 2026: `plates-3011-0112/` holds the five pages of 30 Nov - 1 Dec 2026 (rules, answers, scoring, changed groups); `reading.md`, `translation.md` and `emendations.tsv` give the state after them, which is the one published on the Wenmi page on 1 Dec 2026.

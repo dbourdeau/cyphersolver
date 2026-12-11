@@ -338,3 +338,54 @@ Looked at by one AI reader (Claude), not by a person.
   six U3 words (Pauline, Quarrel, Ink, Rodneyed, Abel, Viola) were recorded as a rejected test and are not entered in any
   key. U3 still has no key: the six words stay holes.
 - **Official Records pages and the Stager register.** Nothing new beyond the 12-13 Nov checks already recorded above.
+
+## 6 Dec 2026: 1862 code words from the Official Records (Brandon Murphy - zoomequipd, with Claude)
+
+Folder `addition_2026-12-06/`; its README has the method, the tests and the list of printed volumes.
+
+- **Method.** Each telegram of mssEC 01, 02, 03 and 15 (and, after the third test, mssEC 24) is looked up
+  in the Official Records (archive.org OCR, 16 volumes) and aligned with its printed text; a ledger word standing against other printed words
+  gives a code word and its meaning. Of 999 telegrams of twelve words or more, 643 were found in print;
+  they are 518 different printed telegrams, since some were copied into two ledgers.
+- **Result.** `addition_2026-12-06/key_1862_with_mssEC24.tsv`: 212 code words, 88 of them on two or more
+  telegrams, copies counted once (37 in filling A, 51 in filling E), 124 on one only. Examples:
+  Alvord = Buell (24 telegrams), Shylock = Nashville (15), Sermon = Bowling Green (12), Rampant = enemy (15),
+  Humming = Richmond (12), Juno = Gordonsville (7). William Echols's eleven values were not fed in and all
+  come out again.
+- **Two fillings.** February-March, and the western traffic after it, use one filling (A); eastern traffic
+  from April uses another (E). Alden = Halleck in A, Banks in E; Camden = Thomas / Banks; widow =
+  reinforcements / telegraph. Plum (1882, vol. 1, pp. 47-48) says the eastern departments had their own
+  ciphers with other arbitraries; he prints no list for 1862, and none of the words is in Bates (1907).
+  Cryptiana and O'Brien were not searched. E may itself be more than one cipher (Arno
+  and Camden have two meanings inside it).
+- **Tests: the bar was not met.** The key built from the build days was frozen and scored on telegrams set
+  aside beforehand. Test 1 (held-out days): 0.67 of 293 places agree with the print, 0.71 for the entries
+  on two or more telegrams; shuffled keys reach 0.08 and 0.16; the bar was 0.85. Test 2 (undated telegrams,
+  rule fixed beforehand): 0.71 on 17 places, too few to decide. Most misses of test 1 are addresses and
+  signatures that the scoring rule could not line up, seen after the fact; that is a diagnosis, not a pass.
+  The split also leaks: 16 of the 143 held-out telegrams found in print are copies of telegrams in the
+  build part. Test 3 (mssEC 24, a ledger not used before, copies removed, stricter scoring fixed
+  beforehand): 0.83 on 47 places for the entries on two or more telegrams, shuffled 0.32; one hit short.
+  Across the tests an entry on two or more telegrams agrees in 0.71 to 0.83 of places, an entry on one
+  telegram in about one place in three.
+- **Applied text.** `addition_2026-12-06/decoded/mssEC15_applied.txt`: mssEC 15 with the meanings in
+  brackets after the code words (the format of `decoded/mssEC25.txt`), 306 telegrams, 1,115 words marked
+  (930 from entries on two or more telegrams, 185 marked `?`). Not an edited reading: unknown code words, commencement words and nulls stand as they are.
+  Every entry therefore stands on its own telegram count, and none is offered as certain.
+- **The three 1862 Received ledgers are not twins.** mssEC 01 and 02 hold mostly different telegrams (12
+  shared out of 214 on the build days); the one shared pair I read has the same code word in both. I
+  found no decoded copy among them.
+- **Not done.** mssEC 22, the ledgers from August 1862, an applied text for mssEC 01 and 24, the
+  commencement and null words, and edited readings. The method only reaches words that occur in a
+  telegram that was printed, so the lists cannot be completed this way.
+
+For the maintainers: `_check_reading.py` scores the texts listed in `profile.json` (`outcome.texts`), which
+I do not edit, so the applied text is not scored; whether to list it is yours to decide. The gap "1862
+coded ledgers" and the escalation steps "print" and "key rebuild for
+1862" above are worked in part by this; I have left those lines as they stand.
+
+## Transcription doubts
+
+- whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
+- Borman, Bormen (mssEC 15 p. [36] lines 3 and 8, 16 Feb 1862) - read: Bremen, both; checked: image, decode, print; on the image the two words are written alike, B-r-e-m-e-n with a cramped "re"; the print has Grant at both places and Bremen = Grant in 6 telegrams. The applied text keeps the transcription's spellings, being the key's unedited output. (6 Dec 2026)
+- rampart, ramparts (mssEC 24 p. [6] line 12 and p. [7] line 5) - read: rampants, rampant; checked: image (these two places), decode, print, and for p. [6] the copy of the same telegram in mssEC 15 p. [103], which reads "rampant" in ink; the pencil word has n before t at both places. Rampant and Rampart in `key_1862_with_mssEC24.tsv` (15 and 11 telegrams, = enemy) are one code word; the other places in mssEC 24 were not looked at. (6 Dec 2026)

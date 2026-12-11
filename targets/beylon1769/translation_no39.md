@@ -1,0 +1,9 @@
+# English translation, no. 39
+
+Translation of `reading_no39.md`, keeping its holes: unread groups are `[number]`, words resting on a value guessed from context are `[?word]`. Translator: Claude (Anthropic). No person has checked it.
+
+[1047] … 15 July [769].
+
+My abbé [614] has shown me, Sir, your letter of the [346] sixth of this month. I found in it with great pleasure every proof that your friendship continues. Mine for you will always be the same. [410] thank you for your promise to keep me informed of all that happens at the Diet. My curiosity in this is assuredly roused only by the attachment, as lively as it is respectful, that I have vowed for life to Sweden and to the royal house; for I must in no way meddle in what concerns the business of M. de Modène; I often regret that it did not remain mine; that is the only feeling I can allow myself. I therefore ask you not to take the orders of the Queen or of the Crown Prince on what you will have to tell me. You are placed to know the matters of interest [494], and you are sure enough that I shall make no use of them in any respect, not to fear extending your details. It is [1152] a correspondence from you to me that I wished to pursue with certainty, and, for my own instruction, the movement of the important deliberations of the Estates. Nor would I wish, for your sake, that M. de Modène could in any case suspect your correspondence with me; harm is sooner done than good. You will therefore be good enough, Sir, to direct accordingly the correspondence you promise me; if I do not answer you often, my abbé will do it, and you will be no [?less] persuaded of my [79] to [695] exactness, and of the pleasure with which I shall at all times seize the occasion to [?convince] you of the constancy of the very sincere feelings that you have [?inspired] in me, and with which I have the honour to be, Sir, your very humble servant.
+
+Signed the baron de Breteuil. (null, marks the end)

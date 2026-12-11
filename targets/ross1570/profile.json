@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "target": "ross1570",
+ "title": "John Leslie, Bishop of Ross, to the Duke of Norfolk, Chatsworth, 11 October [1570] (BL Cotton MS Caligula C III f. 474, catalogue 933): f. 474 deciphered in the Norfolk cipher (key: Tomokiyo, re-discovered independently), validated against the clear copy f. 102 (M 0.8615, controls 0.0615), read in part (76.8 % of characters sure)",
+ "documents": [
+  {
+   "id": "bl-calig-c3-f474",
+   "read": "read in part",
+   "shelfmark": "London, British Library, Cotton MS Caligula C III f. 474 (anc. 515); Planta 1802 item 224",
+   "date": "11 October [1570] (endorsed 'xi Octobris 1575', a wrong year; the clear copy f. 102 is dated 1571 in the margin)",
+   "year": 1570,
+   "country": "England",
+   "route": "John Leslie, Bishop of Ross (at Chatsworth) -> Thomas Howard, Duke of Norfolk",
+   "places": {
+    "from": "Chatsworth",
+    "to": "unknown"
+   },
+   "language": "Scots English",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "A partial interlinear decipherment of the time on line 1 (in part wrong), used as a crib. Contemporary clear copies of the whole letter: BL Cotton MS Caligula C III f. 102r-v and SP 53/5, analysed in CSP Scotland III (Boyd, 1903) no. 521. f. 102 was read after the key was frozen and used only to validate it.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1421,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "British Library images used privately; not published",
+    "image_quality": "good",
+    "notes": "Two passes (Claude agents, the second blind), arbitration rule hashed before the passes (agreement 93.6 %, 1,289 of 1,377 signs); then corrected by Fable 5.2 and by the answers of a blind sign sheet (Brice Dudout, 3 of 3 controls passed). tokens = characters of the reading (Fable's count), not signs. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Simple substitution with one sign per letter (about 22 letter values), a few homophones (a, u/w, w) and two nulls, plus a small nomenclator of 14 one-sign codes (and, the, to, in, I, me, he, your, but, quhilk, the two queens, Cecil, the Duke). No word division. Scots English.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 42,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 14,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The Norfolk Cipher key of Tomokiyo (BL Caligula C II ff. 66-75, cryptiana mary.htm, which also names f. 474 as using it). Hand comparison with key.tsv after the reading: 21 of 21 letters agree; of our 14 codes 6 agree, 4 differ or are unclear (me, your, the, Norfolk), 4 are absent from his key (he, quhilk, Queen of Scots, Cecil). Our key was recovered independently (Fable did not know his key); not used.",
+  "notes": "distinct_symbols counts the entries of key.tsv (letters, homophones, nulls, codes and open signs)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Tomokiyo, https://cryptiana.web.fc2.com/code/mary.htm (section BL Cotton MS Caligula C III, 'no.224 (f.515)'): f. 474 is in the Norfolk Cipher, 'the key is the same as that of C II, f.66-75', 'Undeciphered; partial decryption on the first line'; content printed in Froude, History of England vol. 10 pp. 120-121 (from SP 53/5) and CSP Scotland III (Boyd, 1903) no. 521, from the clear copies SP 53/5 and Calig. C III f. 102.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout chose the target, set the rules (frozen arbitration rule, blind second pass, pre-registrations, 95 % rule), sent a text-only package to Fable and adopted its answer mechanically, and answered a blind sheet on the shape of 17 doubtful signs (3 of 3 hidden controls passed). The key and the reading come from an AI reading (Fable 5.2); no person has checked them.",
+  "models": [
+   "Claude Fable 5.2 (Anthropic, via the API): alphabet, corrections to the transcription, nomenclator and reading, independent AI reading",
+   "Claude Opus 5.5 (Anthropic, claude-opus-5-5) agents: both transcription passes of the cipher, the blind pass B and the third reading of the clear copy, the sign sheet, counts and measure scripts"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Private BL images of Cotton Caligula C III f. 474 and of the clear copy f. 102r-v (zooms), used privately and not published.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Arbitration rule hashed and stamped (freetsa) before two passes of the cipher, B blind: 23 lines, agreement 93.6 % (1,289 of 1,377); arbitrated consensus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "First pre-registered test (v1, key learned on L01-L12, measured once on L13-L23 against a lexicon): M = 0.8457 < 0.85, best of 200 controls 0.5433; not validated, not measured again.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "Blind sheet of 20 questions on doubtful signs (rule hashed and stamped before the answers): Brice Dudout answered; 3 of 3 hidden controls passed; 6 signs answered with a shape, 10 'none' (left open), 1 no answer. Applied by a frozen mechanical rule, no word promoted. A second pre-registration (v2) written for the reading of that day was never measured because the key changed (below).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "technique": [
+    "contextual inference",
+    "language-model scoring"
+   ],
+   "what": "Text-only package to Claude Fable 5.2 through the API (no clear copy, no Boyd, no provenance; 8 thumbnails of f. 474): complete alphabet with homophones, nulls and a 14-code nomenclator, corrections to the transcription, full reading. Adopted mechanically, except three values overruled by the blind sheet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Third pre-registration (v3) frozen before the clear copy was opened (freetsa 20:49:23 GMT). One measurement of the 195 sure words against the contemporary clear copy Cotton Caligula C III f. 102r-v (two passes, B blind, 30 disagreements settled by a blind third reading): M = 0.8615 (168/195) vs best of 200 permuted alphabets 0.0615 (mean 0.0056); threshold M >= 0.85 and >= max + 0.30 met, with a small margin on 0.85. Not repeated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading in the sure / {probable} / [restored] / ‹unresolved› notation: 1,421 characters, sure 1,091 (76.8 %), probable 257, restored 35, unresolved 38 (Fable's count, made before three replacements by the blind sheet, not redone). Under 95 %: read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "literature search",
+   "what": "Tomokiyo's page (cryptiana mary.htm) names f. 474 (his f. 515) as the Norfolk Cipher, same key as Caligula C II ff. 66-75, undeciphered, with Froude vol. 10 pp. 120-121 (from SP 53/5) for the content; CSP Scotland III no. 521 (Boyd, 1903) analyses it from the clear copies. Read after the reading was frozen. Comparison of key.tsv with his key: 21 of 21 letters agree; of 14 codes 6 agree, 4 differ, 4 absent. CSP III no. 520 and Wright not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "After the measure, the clear copy confirms D, V, K, the Duke's sign, 'me', 'he', 'but' and 'and', corrects L15 ('well': Cecil is favourable) and shows that L09 '{k}eipar' is Leicester, not the Lord Keeper of Fable's reading. Not fed back into the measured reading.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key recovered independently; matches the published key (Tomokiyo's Norfolk Cipher key: 21 of 21 letters agree, found after the reading). Alphabet and nomenclator were recovered by an AI reading (Fable 5.2) from the cipher transcription, the context of the letter and the partial interlinear decipherment of the time on line 1; Fable did not know Tomokiyo's key. The clear copy f. 102 was kept out and used only to validate (pre-registered, one measurement).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.768,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "reading.md: 1,091 of 1,421 characters sure (Fable's count before three replacements by the blind sheet, not redone); a cipher code counts for its letters and all codes are probable. Under the 95 % rule, so read in part. Reviewer's recount (5 Dec 2026): 1,091 sure letters in the L01-L23 text, as claimed. By words the share is lower: about 200 of 369 words carry no probable, restored or unresolved sign (the validation tests 195), roughly 54 %; read in part on either count.",
+  "first_break": false,
+  "verification": [
+   "independent clear copy",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered test (not docs/_validate.py), third attempt: M = 0.8615 (168 of 195 sure words confirmed by the contemporary clear copy Cotton Caligula C III f. 102r-v) vs best 0.0615 of 200 permuted alphabets (mean 0.0056); required M >= 0.85 and M >= best + 0.30. The margin on 0.85 is +0.012. Earlier attempts: v1 failed (0.8457 < 0.85), v2 never measured (the key changed first). Run once, not repeated. Only sure words are tested; the nomenclator stays probable."
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "https://cryptiana.web.fc2.com/code/mary.htm: identified f. 474 (his f. 515) as the Norfolk Cipher with the same key as Caligula C II ff. 66-75, and noted it undeciphered with a partial decryption on line 1; his key matches ours (found after the reading, not used).",
+    "date": "2026-12-04"
+   },
+   {
+    "who": "boyd",
+    "role": "prior solution",
+    "note": "CSP Scotland III no. 521 analyses the content from the clear copies SP 53/5 and Calig. C III f. 102; f. 474 not identified as the cipher original. Froude, History of England vol. 10 pp. 120-121 (from SP 53/5) prints it too (cited by Tomokiyo, not seen).",
+    "date": "1903"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "transcription of the cipher in two passes (Claude agents, one blind), the pre-registered validation, the blind sign sheet and the write-up; the key and the reading are Fable 5.2's (independent AI reading, not checked by a person).",
+    "date": "2026-12-04"
+   }
+  ],
+  "sign_check": [
+   {
+    "date": "2026-12-04",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 16,
+    "controls": 3,
+    "controls_passed": 3,
+    "corrected": 6,
+    "unresolved": 10,
+    "not_counted": 0,
+    "rule": "NOTES, Sign checks, 4 Dec 2026; validation/v2-not-measured/PREREG-v2.md section 1 and PLANCHE-EFFETS.tsv, written and stamped (freetsa 17:24:40 GMT) before the answers",
+    "rule_hash": "cd7b838a80faac851cfdf7c9614e1e14dd80c54b0db571c5bb05fdff7cb5fb75",
+    "sheet_faults": "none found",
+    "note": "17 doubtful signs, 20 questions with 3 hidden controls. 6 answered with a shape (q18 uninformative: the two forms are the same), 10 'none' (sign left open), q09 not answered (not counted among the 16). The checker is the contributor. The sheet and its thumbnails (BL images) and the control key are not published. Answers: validation/v2-not-measured/reponses-ross-0412-chat.txt. Three of Fable's values were overruled by the sheet (L11 q07, L13 q06, L21 q02)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 nomenclator codes, probable only; the clear copy confirms several after the measure",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "unresolved signs, line ends and the subscription (L23)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "nomenclator signs absent from or differing from Tomokiyo's key (he, quhilk, Queen of Scots, Cecil; me, your, the, Norfolk)",
+    "blocker": "no-key-material"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "bl-calig-c3-f474",
+    "label": "Ross to Norfolk, Chatsworth, 11 Oct [1570]",
+    "transcription": "transcription.txt",
+    "translation": "translation.md",
+    "cipher_markup": "{}",
+    "clear_markup": "‹›",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.768,
+    "summary": "Ross reports from Chatsworth that Mary has dealt privately with Cecil, who promises to be her friend and advises how to win Elizabeth's favour; Cecil and Mildmay confer on the articles; the court's answer is due; Ross is sounded on Mary marrying the Earl of Angus and says she never will marry a Scotsman; Cecil has told him secretly that he could like well of Norfolk's marriage but it is not the time; Ross will work to unite Cecil and Norfolk.",
+    "note": "1,421 characters: 76.8 % sure, 18.1 % probable (mostly nomenclator codes), 2.5 % restored, 2.7 % unresolved. AI reading (Fable 5.2), not checked by a person. Content known from CSP Scotland III no. 521.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 10)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replaces the contributor's own preliminary review. Read reading.md L01-L23 with translation.md: a letter of Ross to Norfolk (Mary's private dealing with Cecil, Cecil and Mildmay on the articles, the court's answer 'this Tuesday', the Angus marriage refused, Cecil's secret remark on Norfolk's marriage, knitting Norfolk and Cecil together) comes out as continuous Scots English, matching the content printed in CSP Scotland III no. 521. Grade B, not A: every nomenclator code is probable (about 18 % of the letters), a few passages resist (L03, L04, L09, L12, L16, L17, L22-L23) and only about 54 % of the words are fully sure. Doubtful in the frozen reading, as NOTES records: 'keipar' (L09) is Leicester, not the Lord Keeper; 'force' (L18) for 'fear'. The reviewer recounted 1,091 sure letters (as claimed) but did not re-run the validation or check the transcription against the BL images (none in the repository). A model's reading, not checked by a person."
+    },
+    "decryption": "reading.md"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or derivative in the repository: BL images are used privately. Credit: British Library, Cotton MS Caligula C III f. 474 and f. 102. Key and reading by Claude Fable 5.2 (API), transcription and measures by Claude Opus 5.5 agents, not checked by a person. Cipher and key already known (Tomokiyo); content already printed (Froude, Boyd). Date of the letter not settled (1570 working date). Key licence CC BY 4.0."
+ }
+}

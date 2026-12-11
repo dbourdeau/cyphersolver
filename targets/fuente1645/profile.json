@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "target": "fuente1645",
+  "title": "The Marquis of La Fuente to the Count of Peñaranda, Venice, 29 December 1645: cipher postscript with its plain copy of the time (AHNOB FRIAS,C.28,D.1; catalogue 6173)",
+  "documents": [
+    {
+      "id": "frias-c28-d1-29dec1645",
+      "read": "not read",
+      "shelfmark": "Archivo Histórico de la Nobleza, FRIAS,C.28,D.1 (PARES 3964726), frames 11 right and 12 left, sides 8-9; plain copy on frame 13 right, folio 10",
+      "date": "Venice, 29 December 1645",
+      "year": 1645,
+      "country": "Italy",
+      "route": "Gaspar de Teves, Marquis of La Fuente (Venice) -> Gaspar de Bracamonte, Count of Peñaranda (Münster)",
+      "places": {
+        "from": "Venice",
+        "to": "Münster"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "The plain copy of the time on the next folio, numbered 10 (frame 13 right), dated Venice 29 December: 'Despues de hauer escrito a V.E. me auisa un amigo que en las ultimas cartas ...' (Brice Dudout, issue #1635; seen on the PARES image in the round-32 review, 9 Dec 2026).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 127,
+        "unit": "mixed",
+        "measured": false,
+        "file": "unknown"
+      },
+      "transcription": {
+        "by": "unknown",
+        "image_quality": "good",
+        "notes": "No transcription in the repository yet. The contributor reports a blind reading of 127 cipher words (28 Oct 2026), not filed."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "unknown"
+    ],
+    "summary": "Numbers with signs and marks (frame 11: '134 28 + 15 ...'); the contributor reports a key of the Spanish 'cifra general' of 1645 (K1 family). Not checked here.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": "unknown",
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "diacritics": {
+      "used": "unknown"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The plain copy of the time on folio 10 (frame 13 right) of the same unit",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "key from archive",
+    "human_role": "Brice Dudout directed AI agents that read the postscript blind with a key of the 1645 cifra general frozen before the plain copy was opened (his report); the maintainer review (round 32) looked at frames 11 and 13 on PARES.",
+    "models": [
+      "contributor's AI agents (Claude)",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-10-28",
+      "kind": "key from source",
+      "what": "Contributor (issue #1635, his report, not filed): the postscript read blind with a key of the 1645 'cifra general' (K1 family), frozen before the plain copy was opened: 119 of 127 words by sense, 107 of 127 identical to folio 10; the differences copyist paraphrases (noticias / ultimas cartas; comisarios / Diputados) and eight then-unknown codes.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer review (round 32): frames 11-13 of PARES 3964726 fetched and looked at. Frame 13 right, folio 10, carries a plain copy dated Venice 29 December beginning 'Despues de hauer escrito a V.E. me auisa un amigo que en las ultimas cartas que se han recibido de Paris escriue el embax[ad]or que en q[uan]to a la Paz no halla mayor disposicion', with the Barberini benefices and 'Contarini no escriue' further down, as the contributor says. The cipher (frame 11 right, bottom, and frame 12 left) was not transcribed or compared here.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "unknown",
+    "method": "read from existing decipherment",
+    "method_basis": "A plain copy of the time of the postscript stands on the next folio (frame 13 right, folio 10), seen here; no transcription or comparison is in the repository yet.",
+    "contribution": [
+      "catalogue correction"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "catalogue 6173: the plain copy of the time of the 29 December postscript on folio 10 (frame 13 right), and a blind reading with a 1645 key (his report, files not yet sent), with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1635"
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "the plain copy of the postscript on folio 10 of FRIAS,C.28,D.1",
+        "date": "1645",
+        "published": false
+      }
+    ],
+    "gaps": [
+      {
+        "item": "transcription of the cipher postscript (frames 11 right and 12 left) and of the plain copy (frame 13 right)",
+        "blocker": "workable",
+        "detail": "images online on PARES; the contributor's transcription, key and blind reading are not yet in the repository"
+      }
+    ],
+    "notes": "Issue #1635 by bdudout (Brice Dudout). In progress: the transcription and the comparison with folio 10 are owed before a write-up and before catalogue 6173 is removed.",
+    "verification": [
+      "contemporary decipherment"
+    ]
+  }
+}

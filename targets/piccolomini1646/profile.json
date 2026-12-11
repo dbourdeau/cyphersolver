@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "piccolomini1646",
- "title": "Two Italian cipher letters to Ottavio Piccolomini, c. 1646 (catalogue 2358; SOA Zámrsk, RA Piccolomini inv. 24874 and 24876): Vlnas's 2017 key for the neighbouring inv. 24873 applied; both letters decoded, not yet read, writer not identified",
+ "title": "Two Italian cipher letters to Ottavio Piccolomini, c. November 1646. New readings of the Low Countries and Bavarian orders.",
  "documents": [
   {
    "id": "24874",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24874 (one frame; Vlnas 2017 appendix B21)",
-   "date": "c. 1646 (undated on the frame; the neighbouring 24873_2 is dated 1646)",
+   "date": "Probably after 13 November 1646. The writer refers to his letter of the thirteenth.",
    "year": 1646,
    "country": "unknown",
-   "route": "unidentified writer (probably the writer of inv. 24873) -> Ottavio Piccolomini",
+   "route": "Probably Camillo Boccamaggiore to Ottavio Piccolomini. The photographed page has no subscription.",
    "language": "Italian",
    "pages": 1,
    "cleartext_in_document": "separate passages",
@@ -32,17 +32,17 @@
     "source": "Vlnas 2017 appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb): photographs of a microfilm-reader screen, 2200 x 1650 px, about 15-20 px per letter; originals in SOA Zámrsk, Rodinný archiv Piccolominiů",
     "image_quality": "poor",
     "corrections": 5,
-    "notes": "Two passes from different crops (2.3x strips; 2.4-3x zooms), reconciled on the image. Independent blind copy of 7 lines (220 signs) before the solver's files were opened: over the 357 signs compared in both letters, about 7 solver errors and about 15 unresolved signs after settling; three errors fell in read words (L09 politico, dal; L12 avertimenti). Those places are now written as the passes saw them and marked in the reading. Length: one token per sign (scripts/signs.py; [?] counts as one, '?' doubt marks as none); distinct leaves out [?]."
+    "notes": "Two passes from different crops (2.3x strips; 2.4-3x zooms), reconciled on the image. Independent blind copy of 7 lines (220 signs) before the solver's files were opened: over the 357 signs compared in both letters, about 7 solver errors and about 15 unresolved signs after settling; three errors fell in read words (L09 politico, dal; L12 avertimenti). Those places are now written as the passes saw them and marked in the reading. Length: one token per sign (scripts/signs.py; [?] counts as one, '?' doubt marks as none); distinct leaves out [?]. The second-reading/frame-24874.tsv edition resolves different joins, represents 633 cipher signs and treats a possible clear S.A. separately. The length field refers to the named first-edition file."
    }
   },
   {
    "id": "24876",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24876 (one frame; Vlnas 2017 appendix B22)",
-   "date": "c. 1646 (undated on the frame)",
+   "date": "Probably 25 November 1646, from correspondence calendar no. 923. Undated on the frame.",
    "year": 1646,
    "country": "unknown",
-   "route": "unidentified writer (another hand than 24874) -> Ottavio Piccolomini",
+   "route": "Probably Camillo Boccamaggiore, Schrobenhausen, to Ottavio Piccolomini.",
    "language": "Italian",
    "pages": 1,
    "cleartext_in_document": "separate passages",
@@ -71,10 +71,10 @@
    "id": "24873",
    "read": "not read",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24873 (frames 24873, 24873_1, 24873_2)",
-   "date": "13 [?November] 1646 (24873_2, in clear)",
+   "date": "13 November 1646 (dateline and correspondence calendar no. 920).",
    "year": 1646,
    "country": "unknown",
-   "route": "unidentified writer -> Ottavio Piccolomini",
+   "route": "Camillo Boccamaggiore, Lamerdingen, to Ottavio Piccolomini.",
    "language": "Italian",
    "pages": 3,
    "cleartext_in_document": "separate passages",
@@ -130,9 +130,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No reading of inv. 24874 or 24876 found: Vlnas 2017 (appendix B21, B22: not deciphered, no text printed), the catalogue vetting of 6 Nov 2026 (DECODE dumps, Lasry's list, Tomokiyo, HistoCrypt 2018) and a web search. Vlnas 2017 ch. 4.2 deciphers the neighbouring inv. 24873 and prints the key used here.",
-   "found": "not found",
+   "exists": "partial",
+   "where": "Toegel et al., Der Kampf um den besten Frieden (1981), nos. 920 and 923, summarize the neighboring letter of 13 November and the probable match for 24876 of 25 November. No full Italian text located for 24874 or 24876. Vlnas (2017) deciphered 24873 and published the key.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -147,10 +147,11 @@
    "scripts in this folder (mechanical decryption, mark check and word counts, sign counts)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "OpenAI Codex (GPT-6), including separate image readings of each target and a signature and archival check."
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-11-06"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -212,10 +213,28 @@
    "kind": "reading",
    "what": "Reading review, independent of the solver: each cipher sentence read against the translation and three lines per letter against the photograph. 24874: 2 of 6 cipher sentences read, the others have holes or guesses (sentence check in Italian: 1 of 8 clean). 24876: 1 of 3 reads, with holes at its head (0 of 2 scored clean). Holes in most sentences, so both letters were lowered from \"read in part\" to \"decoded, not read\" and the target to \"not read\".",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Read selected joins against both photographs in independent passes. The second reading connects the Bavarian orders, the reply to complaints and the wish for peace in 24876. A comparison with the archived signatures and published regesta identifies the 13 November sibling and supports the 25 November identification. The summaries were found after the independent image readings.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Extended the independent reading of 24874 across all 20 physical rows. A second blind copy of the five opening lines recovered the letter of the thirteenth and the reception of Piccolomini’s offer. The fixed-key check reproduces the raw output and requires all proposed departures to be marked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review of PR #1698 (round 33): check.py and check_frame.py replayed (15 spans; 633 signs, 110 words, 16 repairs, output identical to decryption-24874.txt); four repaired words of 24876 left unbracketed in lettura-24876.txt marked; word measure 92/111 and 38/48 (0.818 over both); readings read as Italian sentences against the translations (coherent, holes scattered; grade B); photographs not seen (theses.cz refused by the session's proxy). Class read in part, the gaps blocked by the resolution of the only images.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "V. Vlnas's key (2017, ch. 4.2, table 3), recovered by him from the neighbouring letter inv. 24873 and not applied by him to 24874 or 24876 (his appendix B21, B22), was applied unchanged to both letters; our additions are 0 as a null, f as long s and class tokens for the s/5 and g/q/9 homographs.",
@@ -255,32 +274,71 @@
     "role": "verification",
     "note": "one independent AI reader, blind on 11 lines of the two letters and 2 held-out lines; no human palaeographer",
     "date": "2026-11-06"
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1697",
+    "note": "Second reading of the two frames, marked sign comparisons and identification of the dated correspondence with OpenAI Codex."
    }
   ],
   "texts": [
    {
     "doc": "24874",
     "label": "inv. 24874 (Vlnas 2017 appendix B21)",
-    "transcription": "transcription_24874.txt",
-    "decryption": "decryption_24874.txt",
-    "reading": "reading_24874.md",
-    "translation": "translation_24874.md",
+    "transcription": [
+     "transcription_24874.txt",
+     "second-reading/frame-24874.tsv"
+    ],
+    "decryption": [
+     "decryption_24874.txt",
+     "second-reading/decryption-24874.txt"
+    ],
+    "reading": "second-reading/lettura-24874.txt",
+    "translation": "second-reading/24874.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "An outline only (the letter is decoded, not read). The writer, reporting for someone he calls 'l'arciduca mio signore', says that 'Sua [...]' (the title is a hole) took great consolation from Piccolomini's [?letter] and wishes 'una giusta et per [...] relatione', since Piccolomini knows best which advices are needed; the middle mentions a 'modo et governo' and 'the political government'. The clear tail announces the coming of Don Miguel de Salamanca. Archduke Leopold Wilhelm was named governor of the Spanish Netherlands at the end of 1646, which fits, but the text does not name him.",
-    "note": "Reviewed 6 Nov 2026 against the translation and the photograph, independently of the solver. The cipher part has six sentences, and only two read: 'Desidera dunque una giusta et per [...] relatione, mentre lei sa meglio queli avertimenti [?che siano] necessarii' (one hole, one guess) and 'Di quelo so tralascio per non tediarla.' The middle (L03-L09: 'gran consolazione dalla di lei [?lettera] ... si esibisce di darli parte minutamente ... dal governo politico') gives an outline, but its two sentences carry 7 and 6 holes or guesses each. The opening has 11 holes or guesses in its 22 words (L01-L03). The close does not build a sentence either: L14-L20 have 10 holes in 33 words, and there is a hole in every clause. With language 'it', the sentence check finds 1 of 8 cipher sentences clean, and 15% on the file. Of the 76 words decoded verbatim, 43 rest on an s/5 or g/q/9 choice made by sense. Three sampled lines (L03-L05) match the photograph as far as letters 15-20 px high allow. Most sentences have holes, so the letter is decoded, not read. A further pass on L01-L03 and L14-L20, ideally from a clean scan, may change that. Words 116: 76 decoded verbatim from the signs (65.5%), of which 33 with no s/i or g/q/u/v class choice; 6 with a marked repair; 7 guessed from context; 27 holes. 'dal' (L09) rests on a doubtful sign."
+    "state": "read in part",
+    "summary": "The writer expects Piccolomini has received his letter of the thirteenth. The archduke was gratified by Piccolomini’s letter and offer of an account of military and civil government in the Low Countries, and wants a detailed report. The writer closes by promising news of Salamanca.",
+    "note": "Twenty manuscript lines, 110 cipher words after rejoining eight line splits. On the revised sign copy 94 words require no repair under the key, including ordinary homograph choices, and 16 have an explicit repair. L03 titulature, L07 la, L13 io/so and a probable clear abbreviation on L14 remain uncertain. The 116-unit first edition is independently reproducible.",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (GPT-6), full-frame independent model reading and a second blind reading of L01–05",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "independent": true
+    },
+    "cipher_words": 111,
+    "holes": 19,
+    "read_share": 0.829
    },
    {
     "doc": "24876",
     "label": "inv. 24876 (Vlnas 2017 appendix B22)",
-    "transcription": "transcription_24876.txt",
-    "decryption": "decryption_24876.txt",
-    "reading": "reading_24876.md",
-    "translation": "translation_24876.md",
+    "transcription": [
+     "transcription_24876.txt",
+     "second-reading/passages.tsv"
+    ],
+    "decryption": [
+     "decryption_24876.txt",
+     "second-reading/decryption.tsv"
+    ],
+    "reading": "second-reading/lettura-24876.txt",
+    "translation": "second-reading/24876.md",
     "language": "it",
-    "state": "decoded, not read",
-    "summary": "Two cipher passages between clear news (the letter is decoded, not read). Block A is fragments: Bavaria, 'so that we must fight', complaints already answered. Block B, with holes at its head: 'the Duke of Bavaria wants peace by all means, so that he [?can] consider the advantage we shall have'. The clear text reports prisoners' news of the enemy and, from Vienna, a journey to Linz and then Ratisbona. Fits Bavaria's moves toward a separate truce in late 1646 (Ulm, March 1647); context only.",
-    "note": "Reviewed 6 Nov 2026 against the translation and the photograph, independently of the solver. The cipher has 50 words in three sentences, and every sentence has holes. Block B holds after three opening holes and one guess: '[...] [...] [...] duca di Baviera vuoglia in tutti modi la pace, sì che [?puol] considerare l'avantaggio che noi havremo.' Block A does not build sentences. 'di Baviera non [?vengono] [...] [...] lo che si dobiamo battere [...] [...] [...] di lamentationi' has 6 holes or guesses in 17 words. 'tutta già se li risponde [...] [...] [...] et il dovere [...]' has 4 in 12. With language 'it', the sentence check finds no clean cipher sentence. Its clean sentences on the file (28%) are all in the clear passages, which are draft readings and are not counted. It also skips the second sentence of block A as too fragmentary to score. Of the 32 words decoded verbatim, 18 rest on an s/5 or g/q/9 choice made by sense. The sampled lines of both blocks match the photograph as far as letters 15-20 px high allow. Only one of three sentences reads, so the letter is decoded, not read, until block A reads. Words 50: 32 decoded verbatim from the signs (64.0%), of which 14 with no class choice; 4 with a marked repair; 2 guessed; 12 holes. Another hand than 24874, same key."
+    "state": "read in part",
+    "summary": "Bavaria sends orders to fight and letters of complaint. The writer reports a reply according to need and duty, then passes on what others say about the duke of Bavaria wanting peace. The last lines point to the advantage this would give.",
+    "note": "Two cipher blocks, 47 words on the second segmentation. Of these, 37 agree with the new sign copy using the key and its ordinary homograph choices, and ten contain explicit repairs. The V. E. expansion is uncertain and excluded from the count. The separate 50-unit first pass and its checks remain available.",
+    "reading_review": {
+     "grade": "B",
+     "by": "OpenAI Codex (GPT-6), with an independent model copy and reading from the original frame",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-10"
+    },
+    "cipher_words": 48,
+    "holes": 10,
+    "read_share": 0.792
    },
    {
     "doc": "24873",
@@ -296,40 +354,28 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "Neither letter builds sentences yet: 24874 reads in 2 of 6 cipher sentences, 24876 in 1 of 3",
+    "item": "24874: 19 bracketed words (16 explicit repairs, the io/so homograph on L13 and la on L07)",
     "blocker": "illegible",
-    "detail": "Decoded verbatim, not read share: 24874 76 of 116 words (65.5%), 24876 32 of 50 (64.0%) (scripts/check_marks.py); with no s/i or g/q/u/v class choice 33 and 14. Open: 24874 L01-L03 and L14-L20, 24876 block A, ideally from a clean scan."
+    "detail": "The only images are Vlnas's photographs of a microfilm-reader screen (2200 x 1650 px, a letter about 15-20 px high): the damaged title on L03, blotted letters, f/p and t/6 look-alikes. A clean scan would have to be ordered from SOA Zámrsk (not done)."
    },
    {
-    "item": "Holes: 27 words in 24874 (mostly L01-L03) and 12 in 24876",
+    "item": "24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi)",
     "blocker": "illegible",
-    "detail": "Letters are 15-20 px high on the microfilm-screen photographs; a clean scan from SOA Zámrsk (not ordered) should raise both letters much further."
-   },
-   {
-    "item": "About 15 unresolved signs (24874 L08, L19; 24876 L04, L07)",
-    "blocker": "illegible",
-    "detail": "Unresolved by the independent check at 3-4x; all in holes or in marked words."
+    "detail": "Same photographs; the expansion V. E. of a clear abbreviation is conjectural and outside the count."
    },
    {
     "item": "s/5 and g/q/9 homographs",
     "blocker": "illegible",
-    "detail": "Most read words depend on a class choice by sense; strictly class-free: 33 of 116 and 14 of 50 words."
+    "detail": "Chosen by sense and counted as sure, as in the November edition; in 24874 only 46 of 110 cipher words carry neither a repair nor a class sign."
    },
    {
-    "item": "Clear passages",
-    "blocker": "not-attempted",
-    "detail": "Given as draft readings from the photograph only; not counted."
-   },
-   {
-    "item": "Writer and dates",
-    "blocker": "not-attempted",
-    "detail": "Writer not identified; the signature of 24873_2 is not legible on the photograph. 24874 and 24876 are undated."
-   },
-   {
-    "item": "Held-out test",
-    "blocker": "too-short",
-    "detail": "14 groups of the 24873_2 postscript, chosen and scored by the solver; no external decipherment."
+    "item": "Clear passages around the cipher",
+    "blocker": "illegible",
+    "detail": "Given as draft readings from the photographs (second-reading/24874.md, 24876.md); outside the cipher count."
    }
-  ]
+  ],
+  "fraction_read": 0.818,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Word measure (research/reading_audit/v10_relabel.measure_text) on second-reading/lettura-24874.txt and lettura-24876.txt, leaving out the clear abbreviations S. A. and V. E. (2 tokens each): 24874 92 of 111 words sure, 24876 38 of 48 (after the review of 10 Dec 2026 bracketed the four repaired words tuttavia, in, particolare, il that the reading had left unmarked); 130 of 159 (0.818). On the contributor's cipher-word basis 94/110 and 37/47."
  }
 }

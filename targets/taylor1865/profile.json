@@ -1299,7 +1299,8 @@
     {"date": "2026-11-24", "kind": "verification", "what": "Integration (maintainers, AI agent), owner's decision: fr. 0071 set to read by the short-text floor (14 cipher words, 2 holes, SELMA and MONTGOMERY; floor_used recorded). The other sheets' documents stay read in part, so the target class stays read in part.", "result": "worked"},
     {"date": "2026-11-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Blind sign sheet D (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents (Claude): 12 glyphs of vol. 196 fr. 0018 where the glyph read in the aided alignment differs from the letter COME RETRIBUTION predicts; rule hashed before the thumbnails (4b0bc29d...); controls 3/3. 7 glyphs re-read as the key predicts, 4 divergences confirmed as the clerk's own, g5p1 answered 'none / other form'. Words without [?] in fr. 0018: before 28 of 44, after 34 of 44 (MOBILE, THAN, SENT, EAST, BUT, FURLOUGHS); glyphs agreeing with the key 185 -> 192 of 203. Key and alignment unchanged.", "result": "worked"},
     {"date": "2026-11-25", "kind": "verification", "technique": ["manual reconstruction"], "what": "Blind follow-up sheet E (dudout/sign_check_2511d/), Brice Dudout reader, built and scored by AI agents: 3 targets on fr. 0018, under the 8-sign minimum, so recorded here and in NOTES, not in outcome.sign_check. g5p1, g17p5 and g28p1 all answered Z (g5p1 against Z / T / L); controls 3/3. No word changes: words without [?] stay 34 of 44 (BRIGADES stays marked for g4p1); glyphs agreeing with the key 192 -> 193 of 203. The committed rule is redacted (a quoted remark); hash of the original rule 12d17840398aed22eb547e18bdf7b0575aa3a5b5148db51b582701b8550b60e3, declared, not checked. The 'TL' option shown on three questions is g5p1 itself, so the Z call rests on the choice of Z over T and L.", "result": "worked"},
-    {"date": "2026-11-26", "kind": "verification", "what": "Integration of PR #982 (maintainers, AI agent): owner-files.patch applied (six [?] marks removed in v196-0018-beauregard_read_measure.txt and _reading.md); fr. 0018 read_share 0.6364 -> 0.7727 (28 -> 34 of 44 sure words), under the owner rule of 25 Nov that a blind shape call may move read_share when NOTES and a step give the counts. State of fr. 0018 set by the house bar: 'decoded, not read' -> 'read in part' (44 cipher words, above the short-text floor, all read by sense in coherent sentences, 34 sure). The contributor's 300-letter rule is his own and not applied. Target class unchanged (read in part).", "result": "worked"}
+    {"date": "2026-11-26", "kind": "verification", "what": "Integration of PR #982 (maintainers, AI agent): owner-files.patch applied (six [?] marks removed in v196-0018-beauregard_read_measure.txt and _reading.md); fr. 0018 read_share 0.6364 -> 0.7727 (28 -> 34 of 44 sure words), under the owner rule of 25 Nov that a blind shape call may move read_share when NOTES and a step give the counts. State of fr. 0018 set by the house bar: 'decoded, not read' -> 'read in part' (44 cipher words, above the short-text floor, all read by sense in coherent sentences, 34 sure). The contributor's 300-letter rule is his own and not applied. Target class unchanged (read in part).", "result": "worked"},
+    {"date": "2026-12-05", "kind": "verification", "technique": ["key matching", "contextual inference"], "what": "Maintainer review of PR #1354 (kovapete, with an AI model): proposed reading of groups 5-13 of the upper telegram on vol. 11 fr. 0046 (39 letters, group 6 taken as one letter M), filed in fr0046a_2026-12-06/ and in NOTES as proposed, not applied to v11-0046a-maury_reading.md or to read_share. Recomputed here: with COME RETRIBUTION over the cipher letters only, the 87 letters of the proposed transcription decrypt to ONE OF THE TRAINS OUT A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN BALES OF COTTON FOR THE RAIL ROAD COMPANY, so the arithmetic holds. Not shown: seven of the 39 letters (W in groups 5, 10, 11, T in 12, 13, I in 7, 8) were recorded by none of the four blind readers of 15 Nov and are chosen to fit the key, and group 6 as one letter rests on the same fit; the images were not re-read and no blind check of those seven letters exists. The reading stays a proposal until a blind sign sheet on those letters (as sheets D and E on fr. 0018) or a person's check settles them.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -1464,6 +1465,14 @@
         "date": "2026-11-15",
         "note": "the provisional readings of PR #388 (8, 9, 13, 17 March, 10 April, 18 January) come out with the same keys on the blind transcriptions; order of events by the contributor's record",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/676"
+      },
+      {
+        "who": "kovapete",
+        "role": "solution",
+        "note": "proposed reading of groups 5-13 of the upper telegram on vol. 11 fr. 0046 (OUT A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN), with an AI model; a proposal, not yet applied to the reading",
+        "date": "2026-12-06",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1354",
+        "covers": "fr. 0046 upper telegram, groups 5-13"
       }
     ],
     "texts": [
@@ -1705,7 +1714,13 @@
         "state": "read in part",
         "read_share": 0.7727,
         "summary": "Provisional brigade/furlough telegram; extensive glyph uncertainty retained.",
-        "note": "Known key applied, contextual reconstruction; no full prior plaintext located in bounded OR49/1 and47/2 searches. Cipher-only word measure in v196-0018-beauregard_read_measure.txt; 10/44 marked after sheets D and E of 25 Nov 2026 (was 16/44 after sheet A of 24 Nov, 22/44 before; dudout/sign_check_2411/, dudout/sign_check_2511d/). 44 cipher words, all read by sense in coherent sentences, 34 sure: read in part by the house bar (state set at integration, 26 Nov 2026; was 'decoded, not read'). Overall target remains in progress. Source, method, uncertainty and manuscript/printed variants: v196-0018-beauregard_reading_notes.md."
+        "note": "Known key applied, contextual reconstruction; no full prior plaintext located in bounded OR49/1 and47/2 searches. Cipher-only word measure in v196-0018-beauregard_read_measure.txt; 10/44 marked after sheets D and E of 25 Nov 2026 (was 16/44 after sheet A of 24 Nov, 22/44 before; dudout/sign_check_2411/, dudout/sign_check_2511d/). 44 cipher words, all read by sense in coherent sentences, 34 sure: read in part by the house bar (state set at integration, 26 Nov 2026; was 'decoded, not read'). Overall target remains in progress. Source, method, uncertainty and manuscript/printed variants: v196-0018-beauregard_reading_notes.md.",
+        "reading_review": {
+          "grade": "B",
+          "by": "an AI agent, maintainer review round 17: read the decryption as sentences; not a person's check",
+          "date": "2026-12-06",
+          "note": "Reads as a provisional brigade and furlough instruction with 10 of 44 cipher words still marked after sheets D and E; the glyph uncertainty is recorded in the entry. No person has checked it against the images."
+        }
       },
       {
         "doc": "v11-0077b",

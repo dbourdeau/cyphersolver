@@ -1,6 +1,6 @@
 # Sega 1591b: Filippo Sega, Bishop of Piacenza, Paris, early January 1591, duplicate (AAV Francia 32, ff. 49v-54v), read in part with Meister key 65
 
-Status: read in part (Brice Dudout, 29 Oct 2026, submitted 10 Nov 2026; 1,319 enciphered words, 1,091 read in their sense = 82.7%: 886 certain, 205 probable, 3 restored, 225 unresolved; below Daniel Bourdeau's 95% rule; the copy is incomplete).
+Status: read in part (Brice Dudout, 29 Oct 2026, submitted 10 Nov 2026; updated 3 Dec 2026 with an independent reading by Fable (Anthropic API): 1,324 enciphered words, 1,143 read in their sense = 86.3%; sure words only (README rule) 885/1,324 = 66.8%: 885 certain, 258 probable, 3 restored, 178 unresolved; below Daniel Bourdeau's 95% rule; the copy is incomplete).
 
 Contributed by Brice Dudout (Europe chiffrée), 10 Nov 2026. Not in the catalogue (it belongs to the withdrawn no. 881, "Sega, Francia 32"); submitted as a new cipher with solution, read in part.
 Published write-up (partial reading, unresolved words shown in place): https://bdudout.github.io/europe-chiffree/en/documents.html#sega1591-dupl
@@ -24,7 +24,7 @@ No new measurement for this letter (it has no contemporary decipherment). The ke
 
 ## Reading
 
-1,319 enciphered words: 886 certain (67.2%), 205 probable (15.5%), 3 restored (0.2%), 225 unresolved (17.1%). Read in their sense: 1,091 (82.7%; 1,094 = 82.9% if the 3 restored words are counted). Below Daniel Bourdeau's 95% threshold: read in part. Share read by page (%, restored included, from the final count of 29 Oct 2026): 49v 93.3, 50r 95.8, 50v 95.2, 51r 96.2, 51v 82.8, 52r 76.7, 52v 84.7, 53r 74.9, 53v 73.6, 54r 72.5, 54v 83.5. The opening blocks B1-B5 (all enciphered segments from f. 49v to f. 50v line 9, 205 words) read at 94.6% (171 certain, 23 probable, 1 restored, 10 unresolved) after Brice Dudout's blind re-reading of four signs (plate C08); the denser pages ff. 51v-54v are much weaker. The copy is incomplete: f. 54v ends inside the cipher, with no subscription.
+1,324 enciphered words: 885 certain (66.8%), 258 probable (19.5%), 3 restored (0.2%), 178 unresolved (13.4%). Read in their sense: 1,143 (86.3%; 1,146 = 86.6% if the 3 restored words are counted). Below Daniel Bourdeau's 95% threshold: read in part. Share read by page (%, restored included, count of 3 Dec 2026): 49v 93.3, 50r 95.8, 50v 95.2, 51r 96.2, 51v 84.4, 52r 80.6, 52v 90.7, 53r 80.3, 53v 80.2, 54r 79.3, 54v 90.2. Update of 3 Dec 2026: 47 readings from an independent reading by Fable (Anthropic API, run of 11 Nov 2026; it saw no images; key 65 unchanged) are applied, all as probable and not yet reviewed by a person (see the conventions below); the count of 29 Oct 2026 was 1,091 of 1,319 words (82.7%). The opening blocks B1-B5 (all enciphered segments from f. 49v to f. 50v line 9, 205 words) read at 94.6% (171 certain, 23 probable, 1 restored, 10 unresolved) after Brice Dudout's blind re-reading of four signs (plate C08); the denser pages ff. 51v-54v are much weaker. The copy is incomplete: f. 54v ends inside the cipher, with no subscription.
 
 Each of the 88 blocks was frozen before it was decoded; one final count was made at the end of the letter (no stopping when the running share crossed 95%). Brice Dudout chose, on 29 Oct 2026, to publish the whole letter as a partial reading with the missing words visible, rather than only its better-read opening.
 
@@ -32,8 +32,8 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 
 ## Remaining gaps
 
-- 225 unresolved words, two thirds of them on the dense pages ff. 51v-54r (pale ink, show-through from the verso, pairs that do not align with the key) - blocker: needs-physical-access; only the DECODE study images were used, a better image or the original at the AAV is needed to settle the signs.
-- Signs absent from Meister's printed key: the long s with a crook (6 times, always before a noun), a delta at the head of a clause where the sense calls for che, and a few single marks (crossed looped stroke, triangle on a bar, barred f) - blocker: open-codes; kept unresolved rather than guessed.
+- 178 unresolved words (225 before the update of 3 Dec 2026), most of them on the dense pages ff. 51v-54r (pale ink, show-through from the verso, pairs that do not align with the key) - blocker: needs-physical-access; only the DECODE study images were used, a better image or the original at the AAV is needed to settle the signs.
+- Signs absent from Meister's printed key: the long s with a crook (7 times, always before a noun; read il in 5 places by Fable, probable), a delta or bare 6 at the head of a clause where the sense calls for che (read che in 25 places by Fable, probable), and a few single marks (crossed looped stroke, triangle on a bar, barred f) - blocker: open-codes; kept unresolved rather than guessed.
 - The end of the letter: the copy stops at the foot of f. 54v inside the cipher, with no subscription - blocker: needs-physical-access; the original or a decifrato of this letter is not among the DECODE records of Francia 32.
 
 ## Escalation
@@ -54,3 +54,15 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 ## contributed Francia 32 transcriptions
 
 [Prabal Gupta's Francia 32 files](../sega1590/francia32/README.md) ([PR #823](https://github.com/dbourdeau/cyphersolver/pull/823)) contain the sign rows, the literal output and the two checks against contemporary decipherments. R5615 supplies a second transcription and mechanical key-65 decode of ff. 49v–54v. The document's existing reading and word count are the basis for its partial classification.
+
+## Update of 3 Dec 2026: independent reading by Fable
+
+Independent reading by Fable (Anthropic API, 3 Dec 2026 update), applied at best as probable, not reviewed by a person: a bare 6 that the key gives as u, where the sense calls for che, is read {che} (code b; the b/6 confusion is declared in the transcription headers) in 25 places; 8 stray bare digits are dropped or rejoined as duplicates of the strip joins (generale, causa, le, perdite, l'ultimo, particolar, protetione, queli; one lone "a" between "sono" and "state" removed); omega = in (2); the long s with a crook = il (5); barred 4 = gli (1); word divisions duranti, dala trascuragine, caduta di, leuati ("le uati" in the first count). Nineteen other sense readings suggested by Fable (e.g. difenderli, Lenoncort, sono, pretesti) would change a digit as read without a declared confusion and stay unresolved. The 47 readings were proposed by Fable from the frozen transcription, the per-block readings and the key (no images); of the 8 dropped digits, 7 pass Fable's word-level control (7 against 0.06 on average, at most 1, under permuted keys). None is promoted to certain: nothing was checked again on the images. Count: 1,091/1,319 (82.7%) -> 1,143/1,324 (86.3%); the word total changes because some unresolved strings now split into several words and two strings merge. Fable's own estimate of the ceiling without better images is about 88%.
+
+### Integration check (3 Dec 2026, maintainer review round 5, PR #1209)
+
+`reading.md` recounted line by line against main: among certain words the only change is the double-counted "le" of
+f. 54v removed (886 -> 885); probable +53 and unresolved -47, consistent with the PR's 885 / 258 / 3 / 178 of 1,324.
+No word became certain on Fable's reading. The figure of record is the sure-word share, **885 / 1,324 = 66.8 %**
+(`profile.json` `fraction_read` 0.668; the 0.827 left on main from before the 19 Nov rule and the PR's 0.863 counted
+probable words). Read in part. The 47 readings were read in their sentences and fit; not checked on the images.

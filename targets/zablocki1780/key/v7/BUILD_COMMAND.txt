@@ -1,0 +1,12 @@
+Key v7 build, run once for the key of record (exit 0), cwd /home/claude/zablocki1780:
+python3 -I -B /home/claude/zab_p1/v7/scripts/build_v7.py v7 --p 66,83,96,111,121,131,151,160,180,188,214,224,236 --mode syll_init --protect 4 --noread --outdir /home/claude/zab_p1/v7/key
+build_v7.py was written by: python3 -I make_build_v7.py /home/claude/zablocki1780/scripts/build_v6_4.py build_v7.py
+Regression (F8), run before the key of record, exit 0: same command with tag regr and
+  --leave 301,70,309,172,181,187,189,192,206,208,211,213,215,216,218,222,227,228,230,232,235,237,251,253,254,256,257 --outdir /home/claude/zab_p1/v7/regress
+  -> key_v7_regr.tsv and key_v7_regr_preaudit.tsv = key_v6_3.tsv and key_v6_3_preaudit.tsv, 0 differing rows of 1,704 each.
+Alignment of the 24 new pairs (scorer A, key v6.4 anchor, --no-controls), cwd /home/claude/zab_p1/v7/align:
+  python3 -I scripts/cut_clear.py CLEAR_No<N>.txt src/CLEAR_cut_No<N>.txt
+  python3 -I to_holdout.py TRAIN <N> CIPHER_No<N>.txt src/CLEAR_cut_No<N>.txt conv   (to_holdout.py v1.0 md5 6e08954287ccba71a27a7ef3114c9826)
+  python3 -I -B /home/claude/zablocki_scorer/scorer_A.py --key key_v6_4.tsv --cipher in/cipher_No<N>.txt --clear in/clear_No<N>.txt --name No<N> --out out --no-controls
+Export for scoring: python3 -I export_key.py key_v7.tsv key_v7_SP.tsv (export_key.py v1.0 md5 103fe87b08e55ac33dd585a7fdb521ff)
+Blind copies: /home/claude/zab_p1/returns, stamp manifest sha256 bb30d8a1f9a6b868403f59744897e438a3d747b8c9bf8f44484ac1cd35a54290

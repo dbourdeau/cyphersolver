@@ -100,3 +100,4 @@ Humillimos siervos y vasallos que sus imperiales pies y manos besan. Prothonotar
 - *[?…] ducados de oro*: a numeral with a superscript sign before *ducados*, not resolved (R9769 f. 569v l. 1).
 - *[?possessiones]*: written *porse-|siones* across the line, one stroke uncertain.
 - *mandasse azer*, *quitancas*, *nuevecientos*, *requiriere*, *Ynsspruch*: as written.
+- The July treaty distinguishes the 5,000, 18,000 and 38,000 ducats and gives a close parallel for *possessiones*. [Treaty articles and limits of the restorations](august_key_check.md)

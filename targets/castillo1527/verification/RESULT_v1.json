@@ -1,0 +1,57 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "Castillo 1527, fresh recto-only automatic fit transferred to the entire verso",
+ "measured_at": "2026-12-10T15:24:09Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "cc5290e0f292101c316474851cc7f4ff6ebca1ba5d9029dec17b64abf5c4657b",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "5a964a24df2a308267c79bf956cd591bc4ffb64e4a6e45a12dd267786bb989ff",
+  "recto_key_v1.tsv": "641a785cd3d25cf9af3f098f483e1b41a37a4b909eea580a46a8c67b446539da",
+  "verso_v1.txt": "14383203270654b785c3dc7f22c6cd5a31fa97b0f2fb8e3ffa295a19e29101b1",
+  "../../alcudia1837/verification/lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a",
+  "recto_v1.tsv": "76fc81bcf7a8eb5b39a56661712dde4c46df8bcc4e3dbf262fcbca1331f781e0",
+  "../transcription.tsv": "7d205a3233b3bf46f41a58eb2a462ecbdb8dfb2ed6f40459d7ad8a62c3082aff",
+  "extract_recto_key_v1.py": "b7f1784204adbab8136ca2f6f003dba7e6483feec0410996aaf97f4daff72423",
+  "../trial.py": "a957890a710a52215e0a7b7d32ad7de43fd402ba31b6e511e88d487eea5738a8",
+  "../../sp53/fasthomo.py": "6540a8fcd94544bafb1c88af872272eba2b4240523e344884135162575fe0dff",
+  "../../../lang/lm.py": "c563c7f0a006c1305203bcd93ee481af62675d765a8bd111f5ca4d7cbc66abb4",
+  "../../../lang/models.json": "af9a8408dda5d416d3518901e74adb731d57d9b7a871a876a33e731303b36db7",
+  "../../../lang/sources.json": "52f2c891c690de476ed568aad0c38585ecf4ce1dbb48471d596d67a6cbd06de2"
+ },
+ "git": {
+  "manifest_commit": "5c9f40d2ce78274f2e0865de2b7497a97dff73a1",
+  "manifest_commit_on_remote": [],
+  "issue_comment": "https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7590967207",
+  "rfc3161": null,
+  "head_at_measure": "5c9f40d2ce78274f2e0865de2b7497a97dff73a1"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.13.12",
+ "metric": "lex",
+ "groups": 241,
+ "coverage": 0.9502,
+ "score": 0.4192,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.2795,
+  "p95": 0.2009,
+  "mean": 0.1179,
+  "sd": 0.0469,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 6.43,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

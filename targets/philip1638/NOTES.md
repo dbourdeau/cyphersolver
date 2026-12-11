@@ -1,8 +1,8 @@
 # Philip IV to the Count of Siruela, Madrid, 20 November 1638 (catalogue 841, AGS EST,LEG,3594,312)
 
-Status: in progress (read in part: 868 words, 561 sure, 180 probable, 81 restored, 46 unresolved, recount of 27 Nov 2026 after review on #1024; below the 95% read bar).
+Status: in progress (read in part: 851 words, 544 sure, 241 probable, 50 restored, 16 unresolved, reading N9 of 3 Dec 2026 with Fable's independent reading integrated; below the 95% read bar. N8 of 27 Nov 2026: 868 words, 561 sure, 180 probable, 81 restored, 46 unresolved).
 
-Contributed by Brice Dudout (Europe chiffrée), 28 Oct and 27 Nov 2026. Not published.
+Contributed by Brice Dudout (Europe chiffrée), 28 Oct, 27 Nov and 3 Dec 2026. Not published.
 
 ## Document
 
@@ -42,8 +42,10 @@ n = z, m = p beside m = s): it is the key the reading uses (`outcome.key_file`).
 ## Reading
 
 `reading.md`, line by line; English translation in `translation.md`. Count by `count_words.py` (one mark per word,
-the weakest; a word cut at a line end counted once): **868 words: 561 sure, 180 probable, 81 restored, 46 unresolved,
-307 holes, 0.646 sure**; 0.854 sure + probable.
+the weakest; a word cut at a line end counted once): **851 words: 544 sure, 241 probable, 50 restored, 16 unresolved,
+307 holes, 0.639 sure**; 0.922 sure + probable; 0.981 all but unresolved (reading N9, 3 Dec 2026; see the next
+section). N8 (27 Nov 2026): 868 words, 561 sure, 180 probable, 81 restored, 46 unresolved, 0.646 sure, 0.854 sure +
+probable.
 
 Recount of 27 Nov 2026, after Daniel Bourdeau's review (#1024), with one rule for values outside the validated key:
 - Before: 868 words (884 when the halves of a word cut at a line end were counted apart), 742 sure, 42 probable,
@@ -63,6 +65,61 @@ Recount of 27 Nov 2026, after Daniel Bourdeau's review (#1024), with one rule fo
   ([entendiendo] for "en se g u n do", [esa] for "s h|t a", [hallado], [t]as for 32 = ci).
 - ʒ = a is in K3k (line 193), so its words stay sure.
 Before 27 Nov (reading C07, 28 Oct): 758 sure, 8 probable, 57 restored, 61 unresolved, by the old split.
+
+## Fable reading of 11 Nov 2026, integrated 3 Dec 2026 (reading N9)
+
+An independent reading by Fable (Anthropic API, 11 Nov 2026; it saw no image and received the transcription, K3k,
+K3k_read, the C07 reading and the declared pairs 148/149, 150/151, 308/309) proposed about 65 values in five levels
+and about 30 transcription corrections. It is not independent of C07 (C07 was among its inputs), so no word becomes
+sure because Fable agrees with us. Rules used for N9:
+- a value from Fable alone is marked {x}; a word whose sign was corrected on the image is marked {x} too (one reader,
+  an AI agent, not a person);
+- a value that contradicts a period clear is left out;
+- the frozen `transcription.txt` (SHA-256 568ba1dd…), `decryption.txt` and both key files are unchanged; the image
+  corrections are listed below and in "## Transcription doubts".
+
+**Values taken from Fable** (all {x}): 304 puerto (×4), 282 ocasión (×2), 168 emperador, 236 libertad, 324 cuando,
+149 después, 113 conformidad (zones of the nomenclator, which runs in alphabetical order: Fable measured 0.995
+agreement between code and initial, against at most 0.71 for shuffled lists); the two-digit syllable grid 62 fin,
+64 fun, 65 man, 70 ban, 76 den, 81 ten (K3k has 81 = te; ten fits 4 of 4: tenido, intentaron, entender, entendido);
+86 = qui beside que (quiero ×2, quien, aquí ×3); n = d (admitir ×2, advertido, advierte, Serenidad, podría,
+esquadras; none gives a word with z, the value in key_K3k_read); bis armada and 160 embajador (L36 only) from the
+consulta 3594,311; P̲ Génova (×3), H̲ gracias (×3), nos trata(r) (×5, in place of "usar"), pul vuestra (×3), clu bien
+(×2), pel vos (×2), nafs = tengo / tenga without "que" (×3; the K3k value "que tengo" comes from the embassy hands and
+gives no sentence here).
+Fable's reading of the passages also replaces several unmarked words of N8 that built no sentence: L01 "del estado"
+(41 8 179 = de-l estado, not "de los Estados"), L21 "en segundo ... la tiene [ro]ta conmigo", L27 "mi bisagüelo [lo]s
+libró", L28 "[y]o les defendí desta misma tiranía", L36 "se casual la junta" (36 30 39 50 = se ca su al, all K3k),
+L57 "se haga un hospital", L60 "vos irés e[je]cutando".
+
+**Left out:** 191 Francia stays [Francia] (restored): 3594,146 has 191 = luego in its period clear (Medina de las
+Torres); C̲ guerra stays restored (K3k writes guerra with another sigil); lest is restored [socorrer] (Fable gives
+alternatives); 160 in L44, pul and 238 in L64 (Fable: no sentence); the codes Fable left open (A̲, 264, 300, 100, 258,
+197, 392, cli, cla, loc, lis, bus, vn, 6); bat in L02 (Fable: "hallan"): the image shows bat; 88 in L17 (Fable: 85/86
+que): the image shows 83, a code without a value (read [que]); 47 in L12 (Fable: "o li"): the image shows 43;
+2 in L51, 27 in L63 and 9 in L67-68 (Fable: ʒ, 20, 0, 8): the image shows the signs as transcribed, or cannot settle
+them, so those words stay restored.
+
+**Image check of 3 Dec 2026** (PARES 3588323, images 01-03, 963 px; crops enlarged; not reproduced here). Of the 33
+places of 11 Nov, 31 were looked at (L64 at hi pul 238 and L65 were not: no question of sign shape); with the two of
+27 Nov, every place but those two has now been seen.
+Signs read otherwise than in `transcription.txt` (the words they touch are {x}):
+- L07 `208 37 48 x ho` is `208 37 43 x ho`: habiendo sido uno (Fable's prediction);
+- L12 `A̲ 15 47 85 43` is `A̲ 15 43 85 43`: "‹A̲›[t]odo quedo advertido" (Fable: o li quedo);
+- L16 `lat` is `lac` = Sicilia, the value of 3594,149 with its clear 148 (Fable's prediction);
+- L17 `88` is `83` (a code without a value; not Fable's 85/86);
+- L29 `65̊` is a crossed 25 with a first stroke before it (625 or 25): the year 1625 of the Franco-Savoyard attack on
+  Genoa (Fable's prediction);
+- L42 `263` is `269` = Nápoles in K3k: "tomado en Nápoles" (Fable had "en mente", without a sentence);
+- L43 `λ 16 ℰ 45 an 3 ℰ 18` is `λ 16 ꝓ 45 an 3 ℰ 16`: "En la parte" (Fable's prediction);
+- L47 `ilt` is `nlt` (no dot, first stroke n): nlt = avisa in K3k, "se os avisará" (Fable's prediction; L50 ilt has
+  its dot and is aunque);
+- L57 `39 m 20 8 46` is `39 ut 20 8 46`: ut = mu in K3k, "que alargue su muelle" (Fable had ‹pelle›);
+- L59 `+` is `4` (= i): "un instant[e]".
+Signs confirmed as transcribed: L02 bat, L13 no sign between 43 and 255 (do[y]), L22 ge (same form as ye in L03, so
+read re: precisamente), L36 36 30 39 50 45 222, L39 265 m, L41 166 25 mal, L45 238, L51 2, L56 vn, L58 3 with a
+small r above (ce[rr]ado), L60 pel 11 ye λ ℓ (no sign missing: irés), L63 27, L68 9. Still open on the image: L52 the
+second figure of ℰ 1? is cut by the page edge (15 would give tomar); L67 the sign after 321 (9 or a).
 
 ## Nomenclator codes read through contemporary clears (27 Nov 2026)
 
@@ -91,8 +148,8 @@ in 3594,156.
 ## Transcription doubts
 
 The 33 places flagged on 11 Nov 2026 (`A-REVOIR-IMAGE`, from the decode, before the image was looked at). Two were
-checked on the image on 27 Nov 2026; the other 31 are not checked, and their words keep the marks they have in the
-reading. The PARES images are 963 px wide.
+checked on the image on 27 Nov 2026 and 31 on 3 Dec 2026 (results in the section above; the entries below are those
+of 27 Nov and are kept as they were). The PARES images are 963 px wide.
 - 36 bat ꝓ (L02) - read: bat (= razón); not checked on the image; checked: decode; a sigil other than bat ("hallan") would fit the sense
 - 208 37 48 x ho (L07) - read: 48; not checked on the image; checked: decode; 43 for 48 would give "sido uno"
 - A̲ (L07, L12, L13) - read: A̲, unresolved; not checked on the image; checked: decode; three uses that one value does not fit; L13 may be H̲
@@ -129,18 +186,16 @@ reading. The PARES images are 963 px wide.
 
 ## Remaining gaps
 
-- 32 codes with no attestation in a letter with a clear - blocker: open-codes; 282 (×2, "ocasión" from the consulta
-  only), bis ("Armada", same), P̲ (×3, "Génova" from the sense), A̲ (×3), cli, du, 392, lat, 6, 76, go, ge, lest, 236,
-  lis, 168, 324, cla, loc, bus, 160 (×2, "embajador" from the consulta only), 264, 300, 100, pul (×4), clu (×2), 64,
-  258, 197, pel (×2), 113, 149; most are words of the royal voice (vuestra, vos, Génova, embajador, gracias) that the
-  ambassadors' letters to the King do not use, and no other royal despatch in this cipher with its clear copy is known
-- 180 probable words, 138 of them resting on the values added to the key after the test - blocker: no-key-material;
-  making them sure needs a new key, with these values in it, tested on a clear not used yet
-- 31 of the 33 transcription doubts of 11 Nov 2026 not checked on the image - blocker: not-attempted; list under
-  "## Transcription doubts"; most are questions of sense or of codes, not of sign shape; if
-  every shape question went the expected way the count would gain a few sure words (11 Nov count: at most 4) and the
-  letter would stay below the read bar, so a blind sheet was not built (27 Nov 2026); the two places checked on
-  27 Nov ("du" line 13, "go" line 21) show the transcribed signs
+- 32 codes with no attestation in a letter with a clear - blocker: open-codes; 15 of them now have a value from
+  Fable's reading or from the image (282, bis, P̲, 236, 168, 324, 160 in L36, pul, clu, 64, 76, pel, 113, 149, and lat,
+  which the image shows as lac = Sicilia), counted probable; still open: A̲ (×3), cli, 392, 6, go, lest, lis, cla, loc, bus, 160 in L44, 264, 300, 100,
+  258, 197, 83, vn; most are words of the royal voice that the ambassadors' letters to the King do not use, and no
+  other royal despatch in this cipher with its clear copy is known
+- 241 probable words (61 more than in N8): 138 rest on the values added to the key after the test, most of the new
+  ones on values from Fable's reading of 11 Nov 2026 alone - blocker: no-key-material; making them sure needs a new
+  key, with these values in it, tested on a clear not used yet
+- ten signs read otherwise on the image on 3 Dec 2026 by one reader (an AI agent) - blocker: not-attempted (by a person); the words
+  they touch are probable until a person looks at the same places; `transcription.txt` is left frozen
 
 ## Escalation
 
@@ -152,6 +207,19 @@ reading. The PARES images are 963 px wide.
   1644-45) have another nomenclator (88, 250, 294 differ) and were not used; genes1638 K3f is the same family
 - [ ] print: no edition of the despatch searched beyond the PARES record and catalogue 841
 - [x] key-rebuild: K3k learnt on declared pairs and frozen before its held-out test (K3h, K3j failed); values added
-  after the test are in key_K3k_read.tsv and count as probable
-- [ ] retry: the unread groups were not retried with a new key; not yet tried either: the original sent to Genoa and
+  after the test are in key_K3k_read.tsv and count as probable; alphabetical bracketing of the nomenclator and the
+  syllable grid (Fable, 11 Nov 2026) used for reading N9, values counted probable
+- [ ] retry: the unread groups were regraded with Fable's values on 3 Dec 2026 (reading N9) but not with a new
+  tested key; not yet tried either: the original sent to Genoa and
   Siruela's own papers
+
+### Integration check of reading N9 (3 Dec 2026, maintainer review round 5, PR #1205)
+
+Reproduced: `count_words.py` gives 851 words, 544 sure, 241 probable, 50 restored, 16 unresolved (0.639 sure, 0.922
+sure + probable). Every word that is unmarked in N9 but was not sure in N8 (L01 "del estado", L21 "en segundo ...
+conmigo", L25 "otras", L27 "bisagüelo ... libró", L36 "casual", L57 "su", L60 "irés", ...) was checked against
+`decryption.txt` and `key_K3k.tsv`: each rests on validated K3k values, none on a value from Fable alone or on a sign
+corrected on the image (L07 "uno" is `x ho`, the corrected 43 is in {sido}). The frozen files are unchanged. Still
+doubtful as Spanish: L36 "haciendo se casual la junta", L44 "me conforma", L45 "hechos estos ligas", L64 "la
+mani‹pul› liga". The images were not compared by the reviewer; the ten image corrections rest on one reader (an AI
+agent), as the gap above says.

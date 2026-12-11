@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "target": "paets1673_feb",
+  "title": "Adriaan Paets (Madrid) to Grand Pensionary Gaspar Fagel, 1-2 February 1673: complete numeric cipher duplicaet on scans 0027R-0031R (Nationaal Archief 3.01.18 inv. 385, catalogue 4332; glossed original on scans 0021R-0027L)",
+  "documents": [
+    {
+      "id": "1673-02-01",
+      "read": "read",
+      "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0027R-0031R (unglossed duplicaet; glossed original on scans 0021R-0027L; blank leaves on 0032; docket on 0033L); catalogue 4332",
+      "date": "1673-02-01",
+      "year": 1673,
+      "country": "Netherlands",
+      "route": "Adriaan Paets (Dutch ambassador, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+      "places": {
+        "from": "Madrid",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "pages": 9,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Scans 0027R-0031R are an unglossed duplicate ('duplicaet'); scans 0021R-0027L in the same inventory (NL-HaNA 3.01.18 inv. 385) hold the complete contemporarily glossed original of this exact 1-2 February 1673 despatch.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1532,
+        "distinct": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_1673-02-01.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0027 through 0031 (2000 px high-resolution crops; CC0 1.0 Public Domain)",
+        "image_quality": "good",
+        "notes": "216 numeric runs (1,532 code groups, 87 distinct) covering 100% of all nine pages (0027R-0031R). Second transcription pass on 0029R-0031R (112 runs) and cross-check of 0027R-0029L (104 runs) against the glossed original on 0021R-0023R (VERIFY.md). No human has checked the scans."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Four monoalphabetic numeric letter alphabets switched by section via single-digit indicators (6: 10-32 forward; 3: 10-32 shifted; 5: 33-55 forward; 9: 77-56 reversed) plus 3-digit nomenclator codes. No homophones within a section.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "commas"
+    },
+    "distinct_symbols": 87,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 20,
+      "kinds": [
+        "names",
+        "titles",
+        "places",
+        "common words"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "Same multi-alphabet numeric system as paets1673_mar (catalogue 4333) and the other 1673 Paets despatches in NL-HaNA 3.01.18 inv. 385."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Complete contemporary interlinear decipherment on the original letter at NL-HaNA 3.01.18 inv. 385 scans 0021R-0027L (only 0027L was seen in the initial pass on 0029R-0031R; the full glossed original on 0021R-0027L was discovered during follow-up inspection of inv. 385).",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "minimumnz (contributor) directed the AI sessions that recovered the letter tables on 0029R-0031R, discovered the glossed original on 0021R-0027L during follow-up, transcribed all nine pages 0027R-0031R, and produced the Dutch reading and English translation.",
+    "tools": [
+      "decode.py (stateful deterministic key application)",
+      "Nationaal Archief IIIF crops"
+    ],
+    "models": [
+      "LLM vision and cryptanalysis sessions"
+    ],
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-08"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Downloaded Nationaal Archief IIIF scans NL-HaNA_3.01.18_385_0027 through 0031 at 2000 px, and subsequently scans 0021 through 0026 during follow-up inspection of inv. 385.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "crib",
+      "what": "Initial pass recovered Alphabets C (33-55) and D (77-56) on unglossed scans 0029R-0031R and confirmed Alphabet D plus codes 137, 194, 255 against scan 0027L.",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Follow-up transcribed the remaining opening pages 0027R-0029L (104 runs, 821 tokens), bringing coverage to 100% of all nine pages (216 runs, 1,532 tokens, 87 distinct) and verifying Alphabets A (indicator 6) and B (indicator 3).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Located the complete contemporarily glossed original of this despatch on scans 0021R-0027L of inv. 385, attesting all 20 three-digit nomenclator codes (settling 136 vs 156 at 30L-23) and confirming all four letter tables (VERIFY.md).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "verification",
+      "what": "Maintainer review of PR #1468: recounted 287 of 295 cipher words (0.9729) from reading and decryption (every run of the decryption appears in the reading except the 8 slips and one spelling, genoechsaem corrected to genoegsaem); decode.py reproduces decryption byte for byte; Alphabets A-D are regular sequences and the 20 code values come from the glossed original, so the key is not fitted to the sense. Flagged: pass 2 on 0027R-0029L was made with the gloss at hand and shows no slip in 821 tokens against 8 in 711 on 0029R-0031R.",
+      "result": "worked"
+    },
+    {"date": "2026-12-08", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1518 tokens, 100 types, nl-modern order 4: reading -3.077 per letter; random keys -5.191 (z 9.9); key annealed onto shuffled ciphertext best -3.575 (mean -3.611, z 15.4); annealer on the real text -3.102. Verdict: pass.", "result": "worked"},
+    {"date": "2026-12-08", "kind": "verification", "technique": ["key matching"], "what": "Key replay added (replay.py, docs/_replay.py): key.tsv applied to transcription_1673-02-01.txt by decode.py's rule (indicators left out) and compared with the cipher words of reading_1673-02-01.md, section by section. Words: 409, 402 exact (98.3%), 7 marked (the bracketed encipherer slips), 0 unmarked, 0 dropped; units: 1,528, 1,519 exact (99.4%), 9 marked. Result: reproduces, every difference marked.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-08", "model": "nl-modern", "file": "validation.tsv", "tokens": 1518, "types": 100, "tokens_per_type": 15.18, "score": -3.077, "nulls": {"random keys": {"n": 200, "mean": -5.191, "sd": 0.212, "max": -4.577, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.611, "sd": 0.035, "max": -3.575, "z": 15.4, "p": 0.1429}}, "power": -3.102, "verdict": "pass", "notes": "claimed per-occurrence score -3.077; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -3.102"}, 
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Alphabets C (33-55) and D (77-56) were first recovered on unglossed duplicate scans 0029R-0031R, with the end of the glossed original on 0027L as a partial anchor; Alphabets A (6) and B (3) were verified on 0027R-0029L; follow-up inspection located the complete contemporarily glossed original at scans 0021R-0027L in the same file, confirming all four tables A (6), B (3), C (5), D (9) and all 20 three-digit nomenclator codes.",
+    "first_break": false,
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "verification": ["contemporary decipherment", "historical consistency", "statistical test"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "key recovery, complete 9-page transcription of duplicate scans 0027R-0031R (216 runs, 1,532 tokens), identification of glossed original on 0021R-0027L, Dutch reading with italic cipher markup, and English translation",
+        "date": "2026-12-08",
+        "source": "https://github.com/minimumnz",
+        "published": false
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "complete contemporary interlinear decipherment on the original letter at NL-HaNA 3.01.18 inv. 385 scans 0021R-0027L",
+        "date": "1673",
+        "published": false
+      }
+    ],
+    "texts": [
+      {
+        "doc": "1673-02-01",
+        "label": "1-2 February 1673, complete unglossed duplicaet on scans 0027R-0031R (216 cipher runs)",
+        "transcription": "transcription_1673-02-01.txt",
+        "decryption": "decryption_1673-02-01.txt",
+        "reading": "reading_1673-02-01.md",
+        "translation": "translation_1673-02-01.md",
+        "language": "nl",
+        "state": "read",
+        "cipher_markup": "*",
+        "summary": "Paets protests Spain's tepid Charleroi reply to France and England and secures assurances for Monterey (0027R-0028R); reports Spanish promises to follow the Emperor, dismisses Swedish truce proposals, and celebrates the capture of Coevorden (0028R-0029L); refutes Charles II's Aachen-guarantee claim (0030L); and appends Queen Regent Mariana's 2 Feb 1673 formal reply refusing a unilateral rupture while revealing Spain has offered to follow the Emperor's banners and finalized entry terms at Vienna (0030R-0031R).",
+        "read_share": 0.9729,
+        "cipher_words": 295,
+        "holes": 8,
+        "note": "Counted strictly over *italicized* cipher words in reading_1673-02-01.md (each *{code}* counts as 1 cipher word): 287 sure cipher words of 295 (0.9729). Eight holes: the 8 encipherer slips on 0029R-0031R (gep[o]rt, m[y]n, g[a]randeurs, com[p]agnon, ve[r]cla[r]in[ge], int[e]rpretatie, as[s]is[t]eren, bannier[en]). Zero unglossed codes and zero untranscribed pages.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (maintainer review, 8 Dec 2026)",
+          "date": "2026-12-08",
+          "reader_kind": "model",
+          "note": "Read as sentences by the maintainer review (a model): the decryption runs on without word spaces and the nomenclator codes are glossed, but it is continuous Dutch with Latin and French tags across all nine pages; grade B because of the unspaced runs and the eight encipherer slips."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue 4332 (NL-HaNA 3.01.18 inv. 385, scans 0027R-0031R). 100% of all nine pages transcribed; complete contemporarily glossed original located on scans 0021R-0027L in the same folder.",
+    "fraction_read": 0.9729,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_1673-02-01.md: 287 sure *italicized* cipher words of 295 (8 holes: 8 encipherer slips on 0029R-0031R)",
+    "codes_open": {
+      "open": 0,
+      "total": 20,
+      "tokens_open": 0
+    },
+    "gaps": []
+  }
+}

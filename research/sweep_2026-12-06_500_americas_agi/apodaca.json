@@ -1,0 +1,69 @@
+[
+  {
+    "counted": true,
+    "year": 1818,
+    "date": "30 April 1818",
+    "title": "Juan Ruiz de Apodaca to José García de León, cipher passages in dispatch no. 48, 30 April 1818",
+    "correspondents": "Juan Ruiz de Apodaca, viceroy of New Spain → José García de León (address attributed in the PARES catalogue)",
+    "place": "Mexico City → Spanish Ministry of State",
+    "language": "Spanish",
+    "region": "Americas",
+    "period": "1801-1850",
+    "shelfmark": "Archivo General de Indias, ESTADO,32,N.10 (ES.41091.AGI/14.2.13//ESTADO,32,N.10), PARES 64073, dispatch no. 48",
+    "folio_note": "PARES lists 26 folios for the complete unit including copies of enclosures. Cipher folio numbers were not independently located.",
+    "cls": "D",
+    "status": "Official finding aid explicitly identifies cipher in the April dispatch. No full reading of the exact dispatch located.",
+    "why": "Viceroy’s report on the Napoleonic expatriate enterprise linked to Charles and Henri Lallemand and Galveston.",
+    "importance": 4,
+    "solvability": 4,
+    "difficulty": 2,
+    "score_note": "A key is known for separate 1818 Apodaca traffic. The April 30 dispatch and its possible key remain to be compared at image level.",
+    "verify": "Identify the cipher in the digitized dispatch separately from its copied enclosures. Check the April 1818 correspondence and Narváez chapter I, section 3 for a matching key or previously published plaintext.",
+    "source": "Archivo General de Indias, Secretaría de Estado y del Despacho de Estado, PARES",
+    "seen": "catalogue",
+    "access": "archive",
+    "access_note": "PARES metadata identifies unrestricted online scans. The image viewer could not be opened in this pass.",
+    "needs_archive_scan": "yes",
+    "repository": "agi",
+    "links": [
+      {
+        "label": "Official AGI item description with cipher notation",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/64073"
+      },
+      {
+        "label": "Published Lallemand documentary edition, other letters and ciphered reports",
+        "href": "https://bagn.archivos.gob.mx/index.php/legajos/article/download/1944/1930"
+      },
+      {
+        "label": "Lohmann and Narváez, sections XXXIV and editorial appendix on the 1818 key",
+        "href": "https://www.academia.edu/111426792/Historia_de_la_Criptograf%C3%ADa_en_la_Am%C3%A9rica_Espa%C3%B1ola"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-06",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "not online",
+        "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/64073",
+        "extent": "One exact identified dispatch no. 48; the 26 folios listed include other enclosures. Unrestricted scans listed, but browser and archive tool could not open them to locate the exact passages.",
+        "cipher": "AGI item description says ‘Parte de la carta va cifrada’ for dispatch no. 48 and lists its enclosures separately."
+      },
+      "prior_art": {
+        "decode": "No matching published record located via date, author and ESTADO,32,N.10 searches.",
+        "tomokiyo": "No exact dispatch reading located with these identifiers.",
+        "lasry": "No entry in the active catalogue or leads under the exact PARES record or correspondent/date.",
+        "edition": "Guzmán’s AGN documentary edition of the Lallemand case prints different incoming reports and Apodaca’s 31 July 1818 dispatch. The April 30 no. 48 record was not identified in that edition. Lohmann’s reproduced Apodaca traffic comes from a different dated dispatch, April 1818 no. 414, in the México series.",
+        "literature": "Checked PARES, the AGN Lallemand edition, and Lohmann’s published key discussion with Narváez’s editorial updates. The 2019 Narváez monograph’s referenced chapter was not accessible for review and merits exact comparison."
+      },
+      "key_check": "Lohmann gives an alphabet for Apodaca’s separate confidential 1818 traffic to Guerra. Narváez reports additional key documentation in his 2019 book chapter I, section 3. No application to this exact outgoing dispatch to Estado, or item-specific reading, was found.",
+      "duplicates": "Distinct dispatch by date, number, archival reference and correspondent from Apodaca no. 414, its duplicate, and the July 31 dispatch in the AGN documentary edition.",
+      "searches": [
+        {
+          "query": "Apodaca Lallemand 30 abril 1818 nº 48 ESTADO 32 N.10 64073 cifra descifrada Narváez",
+          "result": "Exact primary inventory confirms cipher. Relevant key literature and same-case documentary edition found without an exact full reading."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

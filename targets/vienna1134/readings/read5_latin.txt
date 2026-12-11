@@ -1,0 +1,72 @@
+# ÖNB Cod. 1134, fol. 86r-87r (c181-c183): Latin recipes, pass 5 (glyph classifier trained on lectionary letters)
+# RESULT: NEGATIVE. The classifier fails the 70% held-out bar (it reaches about 52%), so this pass adds NO readings.
+#   The readings of read4_latin.txt stand unchanged (electuary 86r L27-86v L04 read in part; the rest unread).
+# Tools (work\h1\): page.py (deskew, line tracking, component-to-line assignment), seg.py (word alignment and
+#   letter cuts), extract.py (labelled set), em.py (forced-alignment re-cutting, 3 rounds), cls.py (CNN, HOG),
+#   evalcls.py / width_eval.py (held-out tests), decode.py (lattice + lexicon forced alignment + recipe word LM),
+#   spot.py, write5.py. Contact sheets: work\h1\sheet_<letter>.png. Alignment checks: work\h1\align\.
+# Format (if rows existed): canvas line | letters (classifier top-1) | reading | English | high/mid/low
+
+## Rows
+
+None. A trial decode of c181 L00-L11, c182 L00-L03 and c183 L00-L05 was run (work\h1\dec_run_18x.txt) and then
+stopped. Its "readings" (e.g. c182 L00 "dicit t tam mei nec et cepe eam mane tamen") are the word model talking:
+the classifier's own top-1 letters (e.g. "beiilii t baao iiala moi") do not support them. Not one word passed the
+test "the classifier's top letters spell it". Spot check on words already read: acacia (c181 L07) was ranked
+first in its span, but its top-1 letters were "aimealia"; uino, bono, mirra, libani, cassia, piret, galbani,
+anacardi were either placed in the wrong span or had top-1 letters unrelated to the word (work\h1\spot_log.txt).
+
+## Measured
+
+| page | words | high | mid | {LM} | low |
+|---|---|---|---|---|---|
+| c181 (86r) | not counted | 0 | 0 | 0 | all |
+| c182 (86v) | not counted | 0 | 0 | 0 | all |
+| c183 (87r) | not counted | 0 | 0 | 0 | all |
+
+No change from read4_latin.txt.
+
+## Classifier
+
+Data
+- Lines: c007 L01-L16, L18-L25 (24 lines); c090 L01-L10; c176 L01-L10 (44 lines aligned with the Vulgate).
+- Lines found by deskew + period grid + curve tracking; words placed by a DP over ink pieces with the known word
+  list (word boxes are good: checked on work\h1\align\*.png); letters cut by a DP with known letter count
+  (column ink + width prior), then re-cut 3 times by forced alignment with the classifier (em.py).
+- 1,238 labelled letter glyphs (i 189, e 146, a 109, t 98, s 91, u 88, o 66, c 59, l 55, r 50, d 50, p 47, n 43,
+  m 34, b 29, h 23, et 14, q 12, x 12, g 9, f 9, y 3, z 2) + 1,018 "junk" straddling segments. Short of the
+  1,500 target. Electuary words from 86r/86v could not be added: spotting them needs the classifier that failed.
+- Contact sheets after re-cutting: roughly 80% of e and a glyphs are clean single letters; the rest are cut inside
+  letters or span two.
+
+Accuracy (train on two lectionary canvases, test on the third)
+- CNN (2-channel fixed-scale window + segment mask, 3 conv layers, augmentation, 40 epochs):
+  held-out c007 top-1 51.9%, top-3 74.3% (603 glyphs); held-out c090 top-1 52.1%, top-3 71.8% (309 glyphs);
+  c176 not finished.
+- HOG + SVM baseline: c007 46.4%, c090 44.0%.
+- Option (a), keep only glyphs whose cut width is within 40% of the expected width (per-letter median x word
+  unit; 1,106 of 1,238 kept): held-out c007 top-1 44.3% (45.8% on the width-consistent test glyphs). No gain.
+- In-sample check: free Viterbi decoding of 60 lectionary words that were in the training set gives letter-string
+  similarity 0.47 to the true word. The model cannot read even its own training pages word by word.
+- work\h1\eval_clean.txt (21-26%) is from a 1-epoch debug run and is invalid; it is marked so in the file.
+
+Why it failed
+- Segmentation, not the letter shapes: the confusions (t, l, s, o -> i; e, a -> u) are fragments cut inside
+  letters. The hand is joined: ink-minimum cuts fall inside letters, and forced alignment with a weak model
+  reinforces its own cuts.
+- Too little clean data per class (g 9, f 9, q 12, x 12, y 3, z 2) for 22 classes.
+- On the recipe pages the gap between words is not bimodal (gaps 0.15-0.45 x line spacing on c181), so even
+  word boxes are uncertain there, and the free decoder prefers few, wide segments (mostly read as m).
+
+Not tried
+- Option (b): whole-word template matching (DTW or sliding window against word images built from lectionary
+  exemplars), restricted to lex_latrecipes.txt, with a margin test. This avoids letter cuts and is the next step.
+- Hand-cut labels: a few hundred letters cut by hand (from alphabet_sheet crops) to train a cleaner model
+  before any forced alignment.
+
+## Contents
+
+Unchanged from read4_latin.txt: on 86r L27 - 86v L04 a compound medicine opening with ℞ (reubarbari, gariofili,
+cinamomi, ... piretri, cassia, carpobalsami, sagapini, galbani, mirra, libani, anacardi, agarici, ...), with
+quantities on 86v L01-L04. No new recipe headings (Contra / Ad ...), ingredients or preparation steps were read in
+this pass.

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "target": "manderstrom1768",
+  "title": "Christopher Manderström to Duke Karl, Stockholm, 27 October 1768: a Swedish syllabary cipher postscript with its interlinear gloss (Riksarkivet K 370, A0073765)",
+  "documents": [
+    {
+      "id": "K370_00040R",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Hertig Karl d.y., SE/RA/710003/03/010/K 370 (image series A0073765), images 00039-00040 (cipher on 00040 right)",
+      "date": "Stockholm, 27 Oct 1768",
+      "year": 1768,
+      "country": "Sweden",
+      "route": "Christopher Manderström (Stockholm) -> Duke Karl of Södermanland",
+      "places": {
+        "from": "Stockholm",
+        "to": "unknown"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "The contemporary decipherment written under every cipher line on 00040 right",
+        "partial": false
+      },
+      "length": {
+        "tokens": 116,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two AI readers by the contributor, 162/162 tokens agree (116 code groups, 46 separators). Checked here against the IIIF image of 00040: all twelve lines and their glosses agree."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Three-digit groups whose last two digits are 01-29: an alphabetical Swedish table of letters and syllables (rows 2-9 run a to v), row 1 holding U-syllables and two person codes (121 C., 125 B.H.); four word separators 000, 0x0, x0x, xxx; ring and dots written over a group for å, ä, ö.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 56,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "names"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "digit_groups": {
+      "width": "3",
+      "separation": "dots"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The interlinear decipherment of the time under every cipher line on 00040 right",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "archive decipherment",
+    "tools": [
+      "contributor's manderstrom_1768.py (not run here)",
+      "key replay in round 28 (decryption.txt)"
+    ],
+    "human_role": "Viktor Kvant (contributor) found the letter, wrote a locked plan and directed AI agents that transcribed it and rebuilt the table from the gloss; the maintainer review (round 28) checked the transcription and the gloss on the image and replayed the table.",
+    "models": [
+      "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Plain letter (00039-00040 left) and the twelve cipher lines with their gloss transcribed by two AI readers, 162/162 tokens agree (contributor's record, Zenodo 10.5281/zenodo.25002845).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "55 code values rebuilt from the interlinear gloss; the values sort alphabetically by code (Kendall tau 0.9922, z = +10.16 over 1,000 permutations, his figures); two groups read as writer's slips (507 for 707 nn in henne, 818 re for 815 r in korset).",
+      "technique": [
+        "plaintext matching",
+        "key-structure hypothesis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer check (round 28): the twelve lines and their glosses compared with the IIIF image of 00040 at full size: groups and gloss agree; the table applied to the transcription gives the gloss word for word except spelling (å/ä/ö, vänn for va-n, korset for ko-re-s-t, henne with the slip 507).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 162 tokens, 60 types, sv-modern order 4: reading -2.213 per letter; random keys -4.391 (z 7.8); key annealed onto shuffled ciphertext best -2.115 (mean -2.21, z -0.1); annealer on the real text -2.136. Verdict: underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer replay (round 28, docs/_replay.py): the key reproduces the reading with 909 declared as va/wa (Wanoch) and the slip in korset marked; statistical test on sv-modern underdetermined (162 tokens, 2.7 per type: a syllabary this short cannot be told from a fitted key by the letter model), as expected; the gloss is the verification.",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer image check (round 28): the group in det, line 9, transcribed 829 by the contributor, reads 827 on a full-resolution crop of 00040; 827 is not in the table and occurs once; transcription corrected, reading de[t] marked; replay reproduces with every difference marked (51 words, 2 marked); read share 0.962.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Claims review (round 28): the count had included the marks a. C. and a. D. u as words; declared as clear markup and recounted: 48 cipher words, 46 read, 2 holes, 0.958. Replay unchanged (reproduces, every difference marked).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-09",
+      "model": "sv-modern",
+      "file": "validation.tsv",
+      "tokens": 162,
+      "types": 60,
+      "tokens_per_type": 2.7,
+      "score": -2.213,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.391,
+          "sd": 0.281,
+          "max": -3.642,
+          "z": 7.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.21,
+          "sd": 0.051,
+          "max": -2.115,
+          "z": -0.1,
+          "p": 0.4286
+        }
+      },
+      "power": -2.136,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.213; polyphony 0.012; 0 unread tokens left out; annealer on the real text from random keys reached -2.136"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Every cipher word has its contemporary decipherment written under it on the same page; the table was rebuilt from that gloss and agrees with it.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.958,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.txt: 48 cipher words, 46 read, by research/reading_audit/v10_relabel.py (the marks a. C. and a. D. u in ⟨⟩, not counted); two holes, ko[r]set (the writer's slip 818, re) and de[t] (827, not in the table, line 9); the gloss gives every word",
+    "codes_open": {
+      "open": 0,
+      "total": 55,
+      "tokens_open": 0
+    },
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "found the letter, transcription, table rebuilt from the gloss, translation, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1556"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "the marks 'a. C.' (line 8) and 'a. D. u' (line 12), written among the numbers, unexplained",
+        "blocker": "too-short",
+        "detail": "not numbers of the table; each occurs once"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "K370_00040R",
+        "label": "Cipher postscript, 00040 right",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "contemporary": "contemporary_gloss.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "sv",
+        "state": "read",
+        "read_share": 0.958,
+        "summary": "Manderström tells Duke Karl that he could not meet B.H. (Brita Horn, in the contributor's identification), but sent her by Wanoch a letter with the cross and the star, naming not C. but only an absent friend who never forgets his B.H. The plain letter around it is about a jewel commission at the goldsmith Suther's workshop.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 28",
+          "date": "2026-12-09",
+          "note": "Read against the gloss on the image: coherent Swedish; two marked letters (ko[r]set, a writer's slip the gloss corrects; de[t], where the image has 827, not in the table).",
+          "reader_kind": "model",
+          "independent": false
+        },
+        "clear_markup": "⟨⟩"
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Issue #1556 by Viktor Kvant (Precatio). The identification of B.H. as Brita Margareta Horn and of C. as Duke Karl is the contributor's; not checked here against a source."
+  }
+}

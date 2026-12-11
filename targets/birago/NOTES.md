@@ -1,5 +1,7 @@
 # Lodovico Birago to the Duke of Nevers, Saluzzo, 13 November 1571 (BnF fr. 3251 f. 119) — numeric cipher paragraph
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: the two-digit design is narrowed but the 228 letter tokens are below what the annealer can solve on matched controls. Not yet tried: the Ceppo-Nevers key of the 5 April 1571 sibling (targets/birago1571).
+
 Tomokiyo's unsolved list ("Lodovico Birago to Duke of Nevers (1571)"); his 2024 blog post calls it a candidate
 variable-length figure cipher and says "once the continuous stream of figures can be broken into tokens, homophonic
 solvers may readily decipher this". No comments on the post, no GitHub prior art (checked 2026-09-16).

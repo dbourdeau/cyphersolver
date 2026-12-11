@@ -14,6 +14,10 @@ controls 6/7): 17 bracketed words of 1915 are now read as written on the forms a
 held back: sacrificed, Korea, devoted, have, cable, once and tell are sure; {throw} ("I could throw"), {done},
 {yourself} and {write} are probable (curly braces).
 
+Updated 2 Dec 2026 (9 Mar 1915 row only): the middle of the telegram, groups 7-14, after the proposal of
+Willy Nilsson (@WillyNilsson), issue #1145, compared with Brice Dudout's transcriptions (see `dudout/1915-1145/`).
+Group 8 stays unread; groups 7 and 13 are supplied, groups 10-12 and 14 probable.
+
 | Date | From → to | Reading |
 |---|---|---|
 | 17 Feb 1915 | Tokyo → Laisaosang (Sun → Ching-ling) | Your letter of the eight received. My life is [s]afe again, I [ha]ve to thank you. Did you get my l[a]st cable? |
@@ -25,7 +29,7 @@ held back: sacrificed, Korea, devoted, have, cable, once and tell are sure; {thr
 | 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. Answer. |
 | 6 Mar 1915 | Tokyo → Laisaosang | I a[pp]rehend you going to desert me. Is it true? Tell definitely once for all to me. I shall a[pp]reciate you more for the honesty. |
 | 7 Mar 1915 | Tokyo → Laisaosang | Why not give me comforts? |
-| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going … I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (middle passage not deciphered) |
+| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going to [se]nd you t… cable. Two of {yours came in at once, one for Iwas, one for} m[e]. [N]othi[n]g {had happened}. I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (groups 7-14 after issue #1145 by Willy Nilsson, see NOTES) |
 | 11 Mar 1915 | Tokyo → Laisaosang | What make ye cabled me so urgent yesterday? Re[p]ly by ci[p]her. Must write it at home, never do it in office, for [t]hey see. You don't use code book, so they can get our secrets by guessing. Write me often, [p]lease do. |
 | 12 Mar 1915 | Tokyo → Laisaosang | Shall I tell father that you coming by Korea? Answ[er]. |
 | 15 Mar 1915 | Tokyo → "Miss Nit", steamer Korea (wireless) | Who coming with you? Do father know when to meet ye? Are you land Kobe or Yoko? Re[p]ly [q]uick so that I may know what to do for your landing. Love. |

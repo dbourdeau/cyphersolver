@@ -224,23 +224,41 @@
       "kind": "verification",
       "what": "At the write-up: NARA M34 roll 16 frames 0232 and 0241 fetched and three open numbers looked at enlarged, with no overlay: 163 (232R16), 103 (24103) and 531 (24106) are each clear and as transcribed. A crop of frame 0232 was made for the page.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "prediction",
+      "what": "Held-out test of key.tsv as merged on 24 Nov 2026 on a letter outside the ten key sources: Eustis to Barlow, 25 Sep 1812 (Clements Library, catalogue 770), 88 numbers with a decipherment of the time above them, transcribed by two blind AI readers who agree on all 88. Protocol written first; manifest 9223b3ca...d609 frozen 22:07:39 UTC and stamped by FreeTSA (RFC 3161) 22:07:44 UTC; one run of tools/holdout/measure.py, metric group, pass mark 0.85, margin 0.30, 200 shuffled controls (verification/). Score 0.721, not validated; best control 0.081, z 44.7. Of 86 counted numbers 62 agree, 16 are not in the key, 8 disagree (each differs from the gloss by a letter or by the division, on our reading, not scored). The miss is coverage and does not rule the key out.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "key from source",
+      "what": "The 15 numbers of the Eustis letter that the key lacked (1400 nr, 1043 bal, 145 who, 438 ost, 1696 temp, 1570 lation, 1581 small, 986 fli, 520 any, 580 proper, 913 fac, 1544 ilities, 1231 aff, 4 citizen, 192 such) added to key.tsv, witness Eus-Sep, grade P (L for 1400, 1581 and 1231, which the decipherer marked), with 16 occurrences in key_evidence.tsv. Key coverage only: none of the 15 occurs in Barlow's passages and none of their open numbers occurs in the Eustis letter, so no reading changes. Added after the test, so not covered by it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "result": "worked",
+      "what": "Follow-up to PR #1201 (decision by Daniel Bourdeau, 3 Dec 2026): catalogue 770 (Eustis to Barlow, 25 Sep 1812) removed from catalogue.json as found deciphered at the time and listed in CATALOGUE.md as resolved; archive request ar-354 closed (scans supplied by the Clements Library); page re-read against NOTES section 11 and the profile and updated (659 numbers, 638 valued; the held-out test, 0.721 against 0.85, stated as not validated)."
     }
    ],
   "outcome": {"validation": {"date": "2026-11-23", "model": "en-modern", "file": "validation.tsv", "tokens": 101, "types": 68, "tokens_per_type": 1.49, "score": -2.064, "nulls": {"random keys": {"n": 200, "mean": -2.859, "sd": 0.124, "max": -2.603, "z": 6.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.901, "sd": 0.014, "max": -1.879, "z": -11.6, "p": 1.0}}, "power": -1.827, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.064; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -1.827"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "No key sheet is known: the key was recovered from the decipherments of the time of ten other letters in the same code (key.md: the State Department's decipherment of Barlow's despatch of 29 Sep 1811, the clerks' writing between the lines of five later despatches, and the decipherments between the lines of Monroe's and Madison's letters to Barlow and of Barlow's letter to Madison), and then applied to the two passages here, which carry none.",
+    "method_basis": "No key sheet is known: the key was recovered from the decipherments of the time of ten other letters in the same code (eleven since 2 Dec 2026, NOTES section 11) (key.md: the State Department's decipherment of Barlow's despatch of 29 Sep 1811, the clerks' writing between the lines of five later despatches, and the decipherments between the lines of Monroe's and Madison's letters to Barlow and of Barlow's letter to Madison), and then applied to the two passages here, which carry none.",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "parts": [
       {
-        "label": "Key: 623 values of the Paris legation code, and 21 more numbers seen inside words (key.tsv, key_evidence.tsv)",
+        "label": "Key: 638 values of the Paris legation code, and 21 more numbers seen inside words (key.tsv, key_evidence.tsv)",
         "method": "key recovered based on adjacent plaintext",
         "extent": "partial",
-        "basis": "every value written or implied by a decipherer of 1811-1813; all sources re-read by two AI readers each on 21 Nov 2026; 290 values rest on one occurrence"
+        "basis": "every value written or implied by a decipherer of 1811-1813, and 15 from the decipherment above Eustis to Barlow of 25 Sep 1812 (hand not identified; three of them marked by the decipherer, grade L); the ten earlier sources re-read by two AI readers each on 21 Nov 2026; 304 values rest on one occurrence"
       },
       {
         "label": "Barlow to Monroe, 25 Sep 1812 (64 numbers), no decipherment",
@@ -292,13 +310,25 @@
         "role": "pointer",
         "note": "The Papers of James Madison, Presidential Series 5:354-57, prints Barlow to Madison, 26 Sep 1812, with Madison's decipherment between the lines and identifies the hand; the manuscript images were read for the key",
         "source": "https://founders.archives.gov/"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the decipherment written above the numbers of Eustis to Barlow, 25 Sep 1812 (William L. Clements Library, War of 1812 collection), hand not identified: fifteen values of key.tsv",
+        "date": "1812"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "catalogue 770 (Clements Library sweep, Oct 2026), whose verify note asked for the comparison of the Eustis letter with the Barlow code",
+        "date": "2026-10-28"
       }
     ],
     "gaps": [
       {
         "item": "815 (twice), 1567, 1404 (25 Sep); 624, 706, 103 (Bassano): seven numbers with no value in any decipherment of the time",
         "blocker": "no-key-material",
-        "detail": "each occurs only in these passages; no sheet of this code is known and no other letter in the code with a decipherment is online (checked 24 Nov 2026); each has a value from the sense (proposals.tsv), marked [?] in the readings; by their place in the word list (remarks only; the test failed its control) five fit and 706 and 103 are in doubt (NOTES section 10). Material that could add occurrences or test the readings, not online: Eustis to Barlow, 25 Sep 1812 (catalogue 770, Clements Library, not digitised); the note Bassano received (French foreign ministry archives, CP Etats-Unis 69 f. 350), which would test the reading of the second letter; the second copy of Monroe to Barlow, 16 Jun 1812 (lead 1279, Princeton) and the French decipherment of Barlow's letter of 26 Sep 1812 (CP 68 f. 346), copies of key letters that contain none of the open numbers, so they could only check the key's values."
+        "detail": "each occurs only in these passages; no sheet of this code is known and no other letter in the code with a decipherment is online (checked 24 Nov 2026); each has a value from the sense (proposals.tsv), marked [?] in the readings; by their place in the word list (remarks only; the test failed its control) five fit and 706 and 103 are in doubt (NOTES section 10). Material that could add occurrences or test the readings, not online: the note Bassano received (French foreign ministry archives, CP Etats-Unis 69 f. 350), which would test the reading of the second letter; the second copy of Monroe to Barlow, 16 Jun 1812 (lead 1279, Princeton) and the French decipherment of Barlow's letter of 26 Sep 1812 (CP 68 f. 346), copies of key letters that contain none of the open numbers, so they could only check the key's values. Eustis to Barlow, 25 Sep 1812 (catalogue 770), seen on 2 Dec 2026 from Clements Library scans, contains none of the open numbers (NOTES section 11)."
       },
       {
         "item": "163, the day in 'my note of the [163]th June'",

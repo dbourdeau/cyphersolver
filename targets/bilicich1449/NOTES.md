@@ -1,6 +1,6 @@
 # Bilicich, Penn Ms. Codex 88 f. 80r (catalogue 897)
 
-Status: in progress (first pass, 30 Oct 2026; transcription of the cryptogram unconfirmed sign by sign)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (first pass, 30 Oct 2026; transcription of the cryptogram unconfirmed sign by sign)
 
 ## What it is
 Penn Libraries (Kislak) Ms. Codex 88, Sebenico (Šibenik), 1449-53: Guillaume de Lanicia, *Via salutis* plus a miscellany

@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "target": "santacruz1625",
+ "title": "Philip IV to the 2nd Marquis of Santa Cruz, 1625: D.28 and D.86 deciphered at the time (D.29, D.93), D.94 second paragraph read in part",
+ "catalogue_ids": [
+  5485,
+  5450,
+  5451
+ ],
+ "documents": [
+  {
+   "id": "D28",
+   "read": "not applicable",
+   "shelfmark": "AHNOB SANTA CRUZ,C.49,D.28 (PARES 12820500, frame 3)",
+   "date": "4 May 1625",
+   "year": 1625,
+   "country": "Spain",
+   "route": "Philip IV -> Álvaro de Bazán, 2nd Marquis of Santa Cruz",
+   "places": {
+    "from": "Aranjuez",
+    "to": "Genoa"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "D.29 (frame 5), filed by PARES as 'probable descifrado de D.30', deciphers the whole of D.28; D.30 is a partly enciphered duplicate.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 447,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_D28.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images (Archivos Estatales), not reproduced",
+    "image_quality": "good",
+    "notes": "lines 6-11 (the passage shared with D.30) are a working transcription, not proof-read"
+   }
+  },
+  {
+   "id": "D86",
+   "read": "not applicable",
+   "shelfmark": "AHNOB SANTA CRUZ,C.49,D.86 (PARES 12821088, frames 51-53)",
+   "date": "11 Aug 1625",
+   "year": 1625,
+   "country": "Spain",
+   "route": "Philip IV -> Álvaro de Bazán, 2nd Marquis of Santa Cruz",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "D.93, 'Descifrado de D.92' (PARES 12874290); D.86 is the same letter as D.92 enciphered again with other homophones.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription_D86_opening.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images (Archivos Estatales), not reproduced",
+    "image_quality": "good",
+    "notes": "opening (51 tokens) and closing (64 tokens) only; the whole letter is about three pages"
+   }
+  },
+  {
+   "id": "D94",
+   "read": "read in part",
+   "shelfmark": "AHNOB SANTA CRUZ,C.49,D.94 (PARES 12874290, frame 13)",
+   "date": "11 Aug 1625",
+   "year": 1625,
+   "country": "Spain",
+   "route": "Philip IV -> Álvaro de Bazán, 2nd Marquis of Santa Cruz",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "D.95, 'descifrado parcial de D.94': the first paragraph and the first words of the second only.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 142,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_D94_par2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES images (Archivos Estatales), not reproduced",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Philip IV's cipher of 1624-26 with Santa Cruz: homophonic syllabary of letter groups (fre = que, san = la, xor = po), numbers of one to three digits for letters and syllables (8 = a, 36 = r, 37 = s), single signs (Q = n, barred p and q) and a nomenclator (112 = duque de Feria, 207 = Nápoles, 213 = navío, 221 = orden).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 300,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "distinct_symbols is an estimate over the 20 training pairs (220 groups kept in key.tsv with >= 2 attestations and >= 60% agreement). Different from cipher A of 1630-32 (targets/santacruz1630) and from key B of 1632."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "D.29 (decipherment of D.28) and D.93 (decipherment of D.92 = D.86) in the same fonds; D.95 deciphers D.94 paragraph 1 only. No edition of D.94 paragraph 2 found.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-10-28",
+  "last_date": "2026-12-09",
+  "human_role": "Brice Dudout chose the series and set the rules (protocols hashed before measurement, one measurement per held-out pair, RFC 3161 timestamp for the D.28 test) and answered a blind proof-reading of 12 sign forms (Oct 2026). AI agents transcribed, aligned, measured, read and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-10-28",
+   "kind": "access",
+   "what": "PARES item lists of SANTA CRUZ C.49 read; every 1625 cipher letter marked without decipherment checked on the frames.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key of 1624-26 rebuilt by EM alignment of contemporary cipher/decipherment pairs of the same fonds (K1 to K8, 20 pairs for K8).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out pairs, one measurement each (words fully recovered): K3 0.80, K4 0.715, K6 0.717, K7 0.756, K8 0.537 (another hand); controls p99 <= 0.31.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "verification",
+   "what": "D.86 found to be D.92 enciphered again; D.75, D.76, D.133 of 1625 found to be duplicates of deciphered letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "D.28 decoded with K8: its text is D.29 from first to last line (PARES links D.29 to D.30).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered, timestamped held-out test of K8 on D.28 (167 tokens never used) against D.29: 0.781 of words (controls max 0.301); threshold 0.85 missed, margin met.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "D.94 paragraph 2 read by the sense with K8: 72 words, 55 sure, 11 probable, 3 restored, 3 unresolved.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "parts": [
+   {
+    "label": "D.28 (catalogue 5485)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "D.29 deciphers the whole letter (identified by decoding D.28 with key.tsv)."
+   },
+   {
+    "label": "D.86 (catalogue 5450)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Same text as D.92, deciphered in D.93."
+   },
+   {
+    "label": "D.94 paragraph 1 (catalogue 5451)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "D.95, partial decipherment of the time."
+   },
+   {
+    "label": "D.94 paragraph 2 (catalogue 5451)",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "key.tsv from 20 contemporary cipher/decipherment pairs of the same fonds; 55/72 words sure."
+   }
+  ],
+  "method_basis": "key.tsv (K8) rebuilt from 20 contemporary cipher/decipherment pairs of 1624-25 in the same fonds; it identifies the decipherments of D.28 and D.86 and reads D.94 paragraph 2 in part.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.764,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md, D.94 paragraph 2 only (the one passage with no decipherment of the time): 72 words, 55 sure, 11 probable, 3 restored, 3 unresolved = 55/72 = 76.4% (91.7% with the probable words). D.28 and D.86 are read in their contemporary decipherments D.29 and D.93.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "D.29 identified as the decipherment of D.28 and D.86 as a re-encipherment of D.92 (D.93); key of 1624-26 rebuilt (K8) with held-out tests; D.94 paragraph 2 read in part (76.4% sure).",
+    "date": "2026-12-09"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "D.94 paragraph 2: codes ‹tes›, ‹47›, ‹cro›",
+    "blocker": "open-codes",
+    "detail": "single occurrences with no value in the training pairs"
+   },
+   {
+    "item": "D.94 paragraph 2: 11 probable words on ambiguous signs (7 = h/∅, 9 = e/i, barred p = u/b)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "D.86: middle pages not transcribed",
+    "blocker": "not-attempted",
+    "detail": "not needed to identify D.93 as its decipherment"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "D94",
+    "label": "D.94, second paragraph, Madrid, 11 August 1625",
+    "transcription": "transcription_D94_par2.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.764,
+    "summary": "The Duke of Feria offered, through Antonio Ferrer, Grand Chancellor of Milan, artillery pieces for the ships; the King orders Feria to hand them over to Martolosi, who is to receive them and carry them to Spain in his ships; Santa Cruz is to arrange it.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "date": "2026-12-09",
+     "note": "Read as sentences against translation.md: one coherent Spanish paragraph of 1625 consistent with D.95 and with PARES ('sobre artillería'). 55/72 words sure; 11 probable words rest on ambiguous signs and 3 codes stay open, hence B."
+    }
+   },
+   {
+    "doc": [
+     "D28",
+     "D86"
+    ],
+    "label": "D.28 and D.86: decodings used to identify their decipherments of the time",
+    "transcription": "transcription_D28.txt",
+    "decryption": "decryption.txt",
+    "language": "es",
+    "state": "decoded, not read"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Catalogue 5487 (C.51 D.76, 1632) is the triplicate of D.68 deciphered in D.69, as targets/santacruz1632 already states: the row can be closed. Held-out test details: validation/validation.txt."
+ }
+}

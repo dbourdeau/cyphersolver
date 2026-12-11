@@ -1534,6 +1534,13 @@
         "note": "the copybook survey and image list (targets/biermann1675) that the letters were chosen from; on issue 424 the two corrected numerals of the 4 May letter, the count of 54 open-code tokens and the four-syllable d row",
         "date": "2026-11-12",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/424"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "date": "2026-11-17",
+        "note": "copybook letters of 30 March and 10 April 1675 (images 115L-116R, 129L): two blind transcription passes settled on the image, decoded once with Malcolm McBratney's map v4 unchanged; 30 March read in part, 170 of 202 cipher words; 9 Feb, 18 May and 22 May found to carry no cipher; sent 7 Dec 2026",
+        "source": "evidence/blind/copybook_0330_0410_2026-11-17/README.md"
       }
     ],
     "gaps": [
@@ -2316,6 +2323,41 @@
         "language": "de",
         "state": "decoded, not read",
         "summary": "(Navy, military) The said sailors to be got in hand and sent over little by little as they are obtained, with the first opportunities; good captains and [?] lieutenants to be taken on; the recruiting [?] does not go forward. English by Claude, unchecked. Strict judge 104/117 = 88.89% (by words 33/46); blind transcription by Claude Fable; shuffle 0/5,000 at two seeds. A blind re-test of our key: our non-blind first reader decoded this P.S. on 12 Nov 2026 (33/51, parked)."
+      },
+      {
+        "doc": "1675-03-30",
+        "label": "Biermann to Klingenberg, 30 March 1675, copybook (images 115L-116R): blind decode with map v4 unchanged, contributed by Brice Dudout (17 Nov 2026)",
+        "transcription": [
+          "texts/1675-03-30_klingenberg_transcription_blind.tsv"
+        ],
+        "decryption": "texts/1675-03-30_klingenberg_decryption_blind.txt",
+        "reading": "texts/1675-03-30_klingenberg_reading.md",
+        "translation": "texts/1675-03-30_klingenberg_translation.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.842,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Brice Dudout, 7 Dec 2026; reader_kind: model; not a person",
+          "reader_kind": "model",
+          "date": "2026-12-07",
+          "note": "Read as sentences: the German cipher passages, set in the clear text of the copybook, build coherent sentences (the allies' slowness on the resolution against Sweden, the declaration of war and the levy money; the Swedish ambassador pressing; Gioë's report from Moscow), with 16 holes in place ([n] a code without a v4 value, <x> letters that make no word) and 16 probable words marked {x}, each one or two letters off its decode (listed under the reading). Graded B: 170 of 202 cipher words sure (0.842), under 95%. Transcription: two blind passes by Claude readers, settled on the image; a person checked three K/X/x groups and two controls only."
+        },
+        "summary": "(Diplomatic) The States and allies slow to carry out the resolution against Sweden, the declaration of war and the levy money; the Swedish ambassador presses for his ultimata; a project to be handed to him after the hunt, an express to Sweden; Chancellor Brandt; Gioë reports from Moscow that the States' envoy has not arrived. English by Claude, unchecked.",
+        "note": "read_share is by words (170/202 cipher words decoded letter for letter to the intended word; 458/552 groups = 0.830). Map v4 (Malcolm McBratney) frozen and unchanged; shuffle, 200 at seed 20261118: 0 at or above the real decode."
+      },
+      {
+        "doc": "1675-04-10",
+        "label": "Biermann to Klingenberg, 10 April 1675, copybook (image 129L): blind decode with map v4 unchanged, contributed by Brice Dudout (decoded, not read: four lines, too short to count as a reading)",
+        "transcription": [
+          "texts/1675-04-10_klingenberg_transcription_blind.tsv"
+        ],
+        "decryption": "texts/1675-04-10_klingenberg_decryption_blind.txt",
+        "reading": "texts/1675-04-10_klingenberg_reading.md",
+        "translation": "texts/1675-04-10_klingenberg_translation.md",
+        "language": "de",
+        "state": "decoded, not read",
+        "summary": "(Diplomatic) Four lines: all rests on the resolution to be taken further. Strict 10/14 words (14/24 groups); shuffle 0/200. English by Claude, unchecked."
       }
     ],
     "key_file": [

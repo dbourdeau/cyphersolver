@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Huang Xing&rsquo;s three-kana telegrams, May 1916 — Read</title>
-<meta name="description" content="Three telegrams of May 1916 between Huang Xing in Tokyo and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100, B03050731100), written&hellip;" data-full="Three telegrams of May 1916 between Huang Xing in Tokyo and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100, B03050731100), written as the standard Chinese telegraph code in three romanised kana. Decoded with Satoshi Tomokiyo&rsquo;s formula: Huang Xing&rsquo;s reply of 25 May from this project&rsquo;s own transcription, correcting the 1916 decode, and the two telegrams of 20 May as read by Harumi-Matsuba, with 86 of 229 groups needing a spelling correction.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
+<title>Huang Xing&rsquo;s three-kana telegrams, May 1916 — cipher, known key applied, partial</title><!-- title: Huang Xing&rsquo;s three-kana telegrams, May 1916 — Read #0497a2 -->
+<meta name="description" content="Four telegrams of May 1916 between Huang Xing and Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100&hellip;" data-full="Four telegrams of May 1916 between Huang Xing and Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100, B03050731100, B03050731200)&hellip;">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-09-15">
-<meta name="last-modified" content="2026-11-07">
+<meta name="last-modified" content="2026-12-08">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,10 +17,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/huangxing.html">
-<meta property="og:title" content="Huang Xing&rsquo;s three-kana telegrams, May 1916 — Read">
-<meta property="og:description" content="Three telegrams of May 1916 between Huang Xing in Tokyo and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100, B03050731100), written&hellip;">
+<meta property="og:title" content="Huang Xing&rsquo;s three-kana telegrams, May 1916 — cipher, known key applied, partial">
+<meta property="og:description" content="Four telegrams of May 1916 between Huang Xing and Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/huangxing_telegram.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Huang Xing’s three-kana telegrams, May 1916","description":"Four telegrams of May 1916 between Huang Xing and Wang Kan in Japan and the anti-Yuan leaders at Zhaoqing, relayed through the Japanese Foreign Ministry (JACAR B03050731500, B03050089100…","url":"https://cyphersolver.com/huangxing.html","mainEntityOfPage":"https://cyphersolver.com/huangxing.html","inLanguage":"en","image":["https://cyphersolver.com/huangxing_telegram.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Harumi-Matsuba"},{"@type":"Person","name":"Brice Dudout"},{"@type":"Person","name":"saberwatchmanga"}],"datePublished":"2026-09-15T08:54:49Z","dateModified":"2026-12-08"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Huang Xing three-kana","item":"https://cyphersolver.com/huangxing.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top" class="pg-huangxing">
@@ -31,12 +33,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -60,25 +63,26 @@
   <h1>Huang Xing&rsquo;s three-kana telegrams</h1>
 <div class="parties"><figure class="party sender"><img src="portrait_huang-xing.jpg" width="192" height="192" decoding="async" alt="Huang Xing" title="Huang Xing: Photograph, c. 1910s. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Huang Xing</figcaption></figure></div><!-- /parties -->
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-  <p class="sub">Three telegrams of May 1916 between Huang Xing and the anti-Yuan leaders in Guangdong, written as romanised kana, decoded with Satoshi Tomokiyo&rsquo;s formula; one decode filed in 1916 is corrected by the cipher.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-15">15 September 2026</time> &middot; updated <time datetime="2026-11-07">7 November 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: complete &middot; <a href="atlas.html#slug=huangxing">On the map</a></p><!-- /outcome -->
-<p class="credits">With <a href="contributors.html#harumi-matsuba">Harumi-Matsuba</a> (solution, key corrected) and <a href="contributors.html#tomokiyo">Satoshi Tomokiyo</a> (key or decipherment used) and <a href="contributors.html#saberwatchmanga">saberwatchmanga</a> (identification) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
-<div class="seal solved" aria-hidden="true"><span>known key</span></div>
+  <p class="sub">Four telegrams of May 1916 between Huang Xing, Wang Kan and the anti-Yuan leaders in Guangdong, written as romanised kana, decoded with Satoshi Tomokiyo&rsquo;s formula; one decode filed in 1916 is corrected by the cipher.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-15">15 September 2026</time> &middot; updated <time datetime="2026-12-08">8 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: partial (85% of the cipher coherent by tokens or lines, not the word count) &middot; <a href="atlas.html#slug=huangxing">On the map</a></p><!-- /outcome -->
+<p class="credits">With <a href="contributors.html#harumi-matsuba">Harumi-Matsuba</a> (solution; verification for the reply’s 1916 decode, which the cipher corrects) and <a href="contributors.html#dudout">Brice Dudout</a> (transcription and solution for Wang Kan’s telegram) and <a href="contributors.html#tomokiyo">Satoshi Tomokiyo</a> (key or decipherment used) and <a href="contributors.html#saberwatchmanga">saberwatchmanga</a> (identification) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<figure class="mapsnip"><a href="atlas.html#slug=huangxing" aria-label="Where these letters travelled: open them on the Atlas"><svg viewBox="0 0 720 277" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="720" height="277"/><path class="ms-land" fill-rule="evenodd" d="M579.9,-16.2L579.0,-14.1L577.8,-8.3L572.7,-7.3L570.6,-4.2L570.2,-1.0L571.8,6.8L571.2,12.7L570.8,14.5L567.4,18.8L565.9,22.6L565.1,27.0L565.8,29.7L569.3,35.2L566.1,36.2L563.5,38.7L563.0,42.6L562.1,44.0L557.9,46.3L555.9,48.6L554.2,47.6L554.8,46.8L554.6,42.1L558.4,37.4L556.9,36.1L554.6,36.2L553.8,39.0L552.1,40.3L552.4,41.7L553.4,42.9L552.5,44.5L549.5,42.1L546.4,42.4L544.7,44.5L544.2,49.5L541.5,53.0L540.6,53.1L539.5,51.8L540.0,47.4L541.5,46.6L538.9,45.0L536.9,45.5L532.3,51.3L531.4,53.4L522.2,52.5L515.4,53.8L518.7,51.8L518.4,50.7L515.0,50.7L514.0,49.5L513.3,51.7L512.7,51.3L512.4,47.3L513.2,46.5L511.7,46.1L510.2,47.3L507.9,52.1L512.9,56.2L512.4,58.0L505.1,60.3L499.3,70.3L496.0,71.5L492.6,70.5L488.1,63.0L487.7,58.5L490.6,56.4L492.1,54.3L492.2,53.1L491.4,52.6L486.8,53.0L482.6,50.7L475.6,51.7L471.7,54.6L464.2,56.2L459.9,58.3L458.2,57.8L453.1,59.1L449.7,57.5L448.2,58.0L447.2,59.4L445.8,65.8L440.1,62.4L432.9,64.0L430.6,62.9L428.5,63.5L428.1,59.0L429.6,56.8L434.6,56.5L447.5,46.6L453.7,40.1L456.8,38.7L461.8,37.8L463.3,39.5L466.7,38.7L471.8,38.7L488.8,34.8L490.1,35.2L489.5,37.4L490.9,38.3L495.9,38.8L499.0,37.0L501.7,34.4L500.6,30.9L501.4,28.8L505.5,24.9L510.3,18.7L511.0,15.3L510.6,11.2L512.3,8.3L519.1,6.0L519.4,7.3L513.2,12.5L514.4,14.0L514.9,17.1L518.1,18.5L519.4,18.2L521.8,15.3L533.3,10.9L537.6,6.8L541.2,0.8L546.4,-1.9L548.5,-4.1L550.2,-9.9L554.2,-16.1L554.2,-16.2ZM477.2,59.0L481.2,59.4L481.7,65.6L482.6,66.1L477.5,69.5L475.5,72.3L474.7,75.4L471.5,72.1L466.9,71.1L462.1,73.6L460.1,78.1L458.2,79.7L457.7,82.0L455.1,83.5L452.9,83.3L453.8,81.0L450.7,80.7L450.7,79.3L449.9,78.4L451.0,74.7L449.5,74.1L449.6,72.4L444.2,73.9L452.9,68.2L455.0,63.3L457.1,61.6L459.8,64.3L460.6,64.3L466.2,62.9L467.0,61.1L466.4,59.3L468.0,59.3L471.4,57.5L473.1,57.3L477.2,59.0ZM430.5,68.5L434.9,70.2L437.9,68.9L439.4,69.7L439.7,71.3L437.3,75.0L442.4,75.4L441.7,77.5L443.1,78.6L442.5,79.9L443.9,80.7L439.0,88.0L436.2,97.6L436.2,101.0L434.5,105.4L430.6,104.8L430.2,105.7L431.1,107.7L425.3,111.7L426.7,107.5L425.4,102.5L426.7,101.8L426.5,100.4L424.7,100.2L423.4,102.8L423.1,105.4L424.5,107.5L423.8,109.0L418.3,107.2L417.6,105.2L419.6,104.6L420.0,102.2L418.2,99.4L418.2,94.2L421.1,92.1L424.5,85.6L422.6,84.9L423.6,83.8L423.3,82.2L420.9,78.0L418.9,76.5L417.3,77.8L418.0,81.9L420.2,81.9L420.3,84.3L418.9,84.6L416.2,83.2L412.2,86.4L413.1,83.8L411.1,81.4L411.0,78.4L413.1,81.2L415.3,81.9L414.1,79.1L409.5,75.5L410.0,73.9L413.2,74.2L413.1,72.3L417.9,69.7L420.7,69.2L422.4,65.8L425.7,64.3L428.9,65.3L430.5,68.5ZM288.2,248.0L286.7,251.9L285.8,259.4L284.4,258.7L282.1,252.2L278.5,249.1L277.2,246.4L274.9,239.4L275.9,235.3L275.8,231.3L282.9,217.8L288.7,208.9L293.3,206.8L294.5,205.3L296.4,204.8L301.0,208.4L301.3,209.8L299.7,212.3L299.8,217.0L296.7,224.8L293.8,239.1L290.4,245.4L288.2,248.0ZM145.0,290.7L146.1,292.5L146.2,293.2L121.5,293.2L121.9,292.5L125.5,292.2L127.4,290.9L133.5,290.7L135.4,289.6L137.2,289.9L137.9,290.9L137.9,289.6L140.7,290.9L140.7,289.4L141.6,288.3L145.0,290.7ZM387.0,-16.2L391.8,-12.8L396.0,-4.7L406.1,10.1L407.3,13.5L408.0,18.7L406.9,25.5L407.1,29.9L407.8,30.5L409.4,29.9L409.3,31.5L407.3,38.8L404.3,44.0L401.0,45.3L394.4,45.3L393.1,46.6L393.4,49.1L388.5,48.1L387.7,46.6L383.1,47.6L382.1,48.7L383.5,50.5L383.2,51.5L381.9,52.0L380.4,49.5L378.7,49.9L378.5,51.2L379.8,53.0L377.6,55.7L375.4,54.3L376.7,52.5L376.6,50.8L373.4,53.3L371.6,56.0L369.6,54.9L367.5,56.7L367.1,58.0L366.4,58.1L365.7,55.2L362.7,52.3L363.1,51.5L366.4,51.8L365.5,50.8L367.2,49.9L364.8,49.9L363.0,44.5L365.8,38.8L367.6,37.7L365.8,37.0L365.8,36.4L369.1,34.4L369.5,32.8L368.1,32.0L368.6,30.5L366.5,27.9L366.7,22.9L365.8,19.5L364.4,20.1L361.4,19.5L361.1,18.2L362.0,16.6L365.8,14.3L367.1,14.1L369.9,15.3L371.2,17.4L372.7,15.4L371.2,14.8L369.3,11.4L370.0,9.6L368.1,7.2L368.2,5.5L366.8,2.8L367.8,1.8L364.1,0.2L361.7,1.0L360.6,2.4L359.6,0.3L358.0,0.3L355.6,-1.6L354.5,-1.1L352.9,1.3L349.8,2.8L349.1,0.8L344.6,-0.6L348.3,-2.8L347.7,-3.1L340.3,-3.9L343.0,-5.5L343.0,-7.3L345.7,-10.9L349.1,-12.5L352.5,-13.0L347.1,-14.9L347.0,-15.9L347.1,-16.2L297.2,-16.2L297.3,-15.8L292.6,-14.9L290.4,-13.6L289.8,-16.2L240.7,-16.2L239.3,-13.0L240.7,-8.6L242.4,-6.8L245.8,-4.7L253.3,-3.4L257.0,-3.9L258.9,-2.4L261.1,3.1L259.6,4.1L259.1,9.1L261.3,11.2L266.2,12.3L270.5,12.0L272.4,10.4L272.2,8.8L278.3,4.4L277.6,3.4L284.6,1.0L288.8,2.6L291.2,4.7L293.6,5.0L297.2,7.0L301.7,7.3L303.1,5.9L307.1,8.0L311.7,8.0L310.3,9.3L310.6,11.5L308.6,13.3L309.6,14.5L309.6,15.3L307.1,17.2L305.6,16.9L304.5,15.1L301.3,15.1L288.8,20.8L285.4,20.5L286.5,23.6L285.0,23.2L284.0,24.0L283.6,27.9L283.0,28.6L279.5,29.9L278.6,28.9L278.6,27.0L276.5,27.5L275.4,28.8L276.5,30.4L278.0,31.0L274.8,33.0L273.7,34.9L270.0,37.4L265.9,42.1L264.7,45.2L262.9,46.8L262.2,49.4L262.6,51.0L264.7,51.0L268.0,53.8L273.4,55.9L277.8,58.8L281.2,69.0L286.3,79.1L286.7,82.0L286.1,84.9L292.9,88.7L293.8,89.7L293.8,92.3L298.7,95.8L300.3,98.6L300.4,100.5L297.7,100.4L293.0,97.9L287.7,97.8L285.1,95.2L281.3,93.9L274.4,96.6L276.6,97.1L281.0,95.3L284.0,96.0L285.1,98.6L288.9,100.2L293.0,104.1L297.4,106.7L299.3,109.3L300.6,113.2L294.0,115.3L288.1,119.1L286.7,121.8L285.5,122.5L280.3,121.8L276.8,124.3L281.0,123.3L282.9,126.0L286.8,125.5L290.4,123.3L291.8,123.3L294.2,124.4L297.7,128.5L303.4,130.3L295.3,136.6L297.9,136.1L300.7,134.2L301.4,134.5L301.8,136.4L301.1,142.3L300.1,142.3L298.3,140.2L295.7,140.5L294.5,142.3L297.6,144.2L297.7,145.2L297.2,145.7L295.7,145.5L297.4,146.8L297.0,148.1L294.7,150.2L296.7,155.9L295.3,155.4L291.9,157.1L291.2,154.9L290.2,155.3L287.5,160.0L284.6,160.5L285.7,162.4L282.3,167.5L282.6,170.2L279.3,174.3L277.9,175.2L275.9,178.7L275.2,182.2L273.5,183.5L272.2,183.2L271.5,179.3L269.8,181.3L268.1,180.3L268.8,183.0L271.0,184.2L272.2,187.8L266.3,192.3L261.8,191.2L264.5,193.9L268.6,193.1L269.0,194.4L267.4,199.8L268.6,203.0L268.1,203.3L265.7,201.9L262.3,202.0L261.8,202.7L262.2,203.7L263.9,205.6L259.5,205.9L258.5,207.2L259.1,209.4L258.5,210.5L254.7,212.0L255.8,213.4L255.0,215.5L249.9,216.3L246.9,215.4L245.8,216.5L245.8,217.8L243.4,218.0L243.9,219.1L246.1,219.4L246.5,221.5L243.4,225.4L242.0,225.4L240.4,228.2L238.1,228.2L237.6,229.0L238.0,229.8L236.7,232.3L236.1,230.3L235.6,230.3L232.6,232.4L230.2,231.3L229.5,234.5L226.2,236.2L227.2,237.3L225.0,238.9L224.7,241.7L224.0,242.6L220.9,242.2L219.6,243.6L215.2,245.1L212.2,244.3L211.1,244.8L210.2,246.4L208.5,246.4L206.0,244.8L201.0,248.0L199.6,247.8L199.1,246.1L198.2,245.9L196.7,248.0L196.8,249.5L193.8,248.5L192.8,249.3L193.8,251.6L192.8,253.2L187.6,251.6L189.2,249.8L186.6,248.2L183.6,244.1L183.2,241.5L183.6,239.7L182.2,240.2L181.2,241.0L181.1,242.8L179.5,243.3L182.6,248.5L182.6,251.6L183.2,252.4L182.6,254.5L177.0,256.8L176.1,254.7L175.0,256.1L174.2,259.5L173.4,260.0L172.2,258.9L169.1,261.7L166.6,260.0L166.8,258.7L165.8,258.4L166.2,261.3L165.0,262.3L159.9,260.5L158.9,262.6L157.6,262.6L155.0,265.2L151.1,266.4L146.8,266.0L146.5,267.3L143.3,268.0L140.5,270.9L138.9,270.6L138.2,268.8L137.8,271.6L135.2,273.7L134.7,275.3L134.9,276.6L137.5,276.9L137.9,277.7L136.8,279.7L139.6,282.1L138.8,284.7L137.3,285.9L134.1,286.3L131.5,285.9L130.8,283.9L132.1,284.1L132.0,283.3L130.4,282.3L129.4,280.5L129.7,279.0L127.6,275.6L128.3,273.5L127.9,272.2L129.3,268.8L131.3,268.1L131.4,266.5L130.0,266.5L129.0,265.2L128.0,265.7L126.6,263.4L125.6,263.1L125.9,265.6L123.2,267.0L119.4,267.2L120.1,265.6L119.7,264.7L115.0,264.1L112.7,261.8L112.4,259.7L110.9,259.7L111.2,264.1L110.5,264.4L108.6,263.1L107.6,265.2L101.4,266.2L100.0,267.7L95.7,269.8L94.9,273.5L92.2,275.1L90.9,274.3L88.4,275.1L85.4,274.3L86.4,278.5L83.6,282.0L83.8,284.2L83.1,285.9L78.2,290.7L75.5,291.5L74.8,293.2L-14.2,293.2L-14.2,-16.2ZM477.3,54.7L475.6,56.4L474.7,54.7L476.8,54.6L477.3,54.7ZM334.8,216.0L334.0,219.7L332.4,219.9L331.7,218.5L333.5,218.1L334.8,216.0ZM329.0,221.0L326.0,220.9L326.0,220.4L327.0,219.9L327.3,218.9L329.7,219.7L329.0,221.0ZM351.1,213.6L348.5,213.7L348.7,211.5L349.4,212.6L351.1,213.6ZM390.9,182.6L385.3,186.0L385.8,187.8L384.2,188.9L384.3,190.7L382.2,191.7L383.4,186.1L386.5,183.5L385.6,182.9L385.9,181.9L387.9,182.7L388.6,182.2L390.9,178.8L391.8,180.0L390.9,182.6ZM401.3,165.2L399.9,165.0L400.1,162.3L400.6,162.1L401.3,165.2ZM407.7,157.2L406.6,158.5L403.6,156.6L411.1,152.2L411.4,153.6L407.8,156.2L407.7,157.2ZM424.3,123.9L421.9,123.9L421.0,121.8L422.6,120.5L424.5,121.8L425.0,122.1L424.3,123.9ZM429.1,121.7L427.8,121.8L427.8,121.0L428.9,117.3L430.5,114.7L430.5,117.8L429.1,121.7ZM396.7,83.0L399.1,83.3L399.8,85.1L398.4,85.3L397.8,86.1L396.9,85.9L396.4,84.9L396.7,83.0ZM418.3,90.1L415.5,92.6L414.9,91.8L415.8,91.0L415.2,90.0L415.6,87.2L417.9,86.9L418.3,90.1ZM420.9,88.8L419.6,88.8L418.9,88.2L420.7,87.1L422.0,87.2L420.9,88.8ZM463.2,27.5L461.3,27.8L460.6,27.0L460.9,26.0L462.2,25.2L463.2,27.5ZM533.5,1.1L532.0,1.0L532.7,0.7L533.3,-1.3L532.3,-1.6L532.3,-3.1L535.8,-7.0L535.1,-3.1L536.8,-2.9L535.8,-0.2L533.5,1.1ZM485.3,58.5L483.7,59.9L482.4,59.8L481.6,58.5L483.9,55.5L486.3,54.4L485.0,56.7L485.3,58.5ZM402.5,82.0L401.3,80.2L402.9,77.3L403.9,79.6L402.5,82.0ZM408.3,75.9L406.6,76.5L407.8,74.1L409.4,73.6L408.3,75.9ZM405.3,61.2L404.3,61.9L404.0,60.9L404.3,58.0L406.1,58.6L405.3,61.2ZM406.7,56.4L406.6,58.1L405.2,57.2L406.0,53.3L407.7,52.0L408.1,54.4L406.7,56.4ZM446.8,64.0L448.2,64.6L450.0,64.6L448.9,65.6L446.8,65.3L446.8,64.0ZM397.7,50.2L396.4,51.2L394.1,49.2L397.4,46.8L397.7,50.2ZM387.7,48.9L388.0,51.7L386.9,51.8L386.3,50.7L385.5,51.3L384.8,48.9L385.9,48.2L387.7,48.9ZM368.9,75.0L362.3,75.9L361.3,74.4L363.7,72.0L369.6,70.5L371.6,71.0L372.0,72.3L371.2,73.9L368.9,75.0ZM364.2,55.1L361.3,57.5L360.4,56.7L360.6,56.0L362.4,54.1L363.8,54.3L364.2,55.1ZM366.2,2.4L366.1,4.7L365.4,4.6L364.1,2.0L364.7,1.1L366.2,2.4ZM300.3,103.9L299.1,104.4L295.5,103.0L292.9,101.5L291.1,98.8L294.6,99.6L296.3,101.5L300.3,103.9ZM306.5,128.8L302.7,128.0L301.8,125.9L306.2,127.0L306.8,127.7L306.5,128.8ZM271.4,201.9L270.4,202.7L269.7,202.4L270.0,199.0L270.8,198.8L271.7,199.8L271.4,201.9ZM137.9,272.9L138.3,273.3L139.8,273.0L139.5,274.8L136.1,273.8L137.9,272.9ZM98.4,270.7L96.4,272.9L95.7,272.9L96.7,269.9L98.4,270.7ZM291.6,159.2L289.9,159.7L289.9,158.4L290.9,157.4L291.6,159.2ZM171.9,264.6L170.8,263.0L171.7,261.8L172.9,262.1L172.0,263.0L171.9,264.6ZM189.0,254.7L187.3,254.7L186.7,254.2L189.6,252.7L189.0,254.7ZM361.3,51.3L360.4,51.7L359.0,49.1L360.0,48.2L361.3,49.7L361.3,51.3Z"/><path class="ms-rt" style="stroke-width:2.0" d="M167.4,241.0Q396.5,207.0 552.6,35.9"/><path class="ms-rt" style="stroke-width:1.6" d="M552.6,35.9Q323.5,69.9 167.4,241.0"/><circle class="ms-dot" cx="167.4" cy="241.0" r="4.2"/><text class="ms-lbl" x="174.4" y="235.0" text-anchor="start">Zhaoqing</text><circle class="ms-dot" cx="552.6" cy="35.9" r="4.2"/><text class="ms-lbl" x="559.6" y="29.9" text-anchor="start">Tokyo</text></svg></a><figcaption>3 letters on the map &middot; <a href="atlas.html#slug=huangxing">open on the Atlas</a> &middot; Land: Natural Earth</figcaption></figure><!-- /mapsnip -->
+<div class="seal partial" aria-hidden="true"><span>known key</span></div>
 </section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The telegrams</a><a href="#cipher">The three-kana rule</a><a href="#reply">Huang Xing’s reply</a><a href="#may20">The telegrams of 20 May</a><a href="#corrections">How much was corrected</a><a href="#checks">What was checked here</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The telegrams</a><a href="#cipher">The three-kana rule</a><a href="#reply">Huang Xing’s reply</a><a href="#may20">The telegrams of 20 May</a><a href="#wangkan">Wang Kan’s telegram</a><a href="#corrections">How much was corrected</a><a href="#checks">What was checked here</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; complete</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial (85% of the cipher coherent by tokens or lines, not the word count)</span></p>
 <dl>
-  <dt>The telegrams</dt><dd>Two telegrams of 20 May 1916 to Huang Xing in Tokyo, from the Military Affairs Council and from six of its members at Zhaoqing, and Huang Xing&rsquo;s reply of 25 May. All three went through Japanese hands: the consul at Zhaoqing and the Foreign Ministry relayed them.</dd>
-  <dt>Where</dt><dd>Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR: B03050731500 frame 0246 (the reply, with a decode on frame 0247); B03050089100 frames 0076&ndash;0078 (the 20 May stream, with 1916 worksheets); a second copy of the stream in B03050731100, images 24&ndash;26.</dd>
+  <dt>The telegrams</dt><dd>Two telegrams of 20 May 1916 to Huang Xing in Tokyo, from the Military Affairs Council and from six of its members at Zhaoqing, and Huang Xing&rsquo;s reply of 25 May; and Wang Kan&rsquo;s telegram of 23 May to Cen Chunxuan, to be passed on to Li Liejun and Lin Hu. All four went through Japanese hands (the fourth as reported in its covering minute): the consul at Zhaoqing and the Foreign Ministry relayed them.</dd>
+  <dt>Where</dt><dd>Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR: B03050731500 frame 0246 (the reply, with a decode on frame 0247); B03050089100 frames 0076&ndash;0078 (the 20 May stream, with 1916 worksheets); a second copy of the stream in B03050731100, images 24&ndash;26 (frames 0030&ndash;0032); Wang Kan&rsquo;s telegram in B03050731200, view 30.</dd>
   <dt>The cipher</dt><dd>Each character&rsquo;s four-digit standard telegraph code is written as three kana by a fixed arithmetic rule, and the kana are sent as romaji in ten-letter words.</dd>
-  <dt>How it was decoded</dt><dd>Tomokiyo identified the rule in September 2026. The reply was decoded here from this project&rsquo;s own transcription with one correction. The 20 May telegrams were transcribed, corrected and read by Harumi-Matsuba, and checked here with an independent decoder.</dd>
-  <dt>Credit</dt><dd>Satoshi Tomokiyo (the formula); Harumi-Matsuba (<a href="https://github.com/dbourdeau/cyphersolver/issues/48" rel="noopener">issue #48</a>, the 20 May telegrams and the reply&rsquo;s addressees); saberwatchmanga (the 1916 print of the first telegram).</dd>
-  <dt>What it says</dt><dd>Welcome and thanks from the Council; the Zhaoqing leaders&rsquo; plans to march on Jiangxi and Hunan; Huang Xing asks when Zhang Shizhao sails for Japan.</dd>
-  <dt>Still open</dt><dd>Five garbled groups of the first telegram filled from its print, four of the second inferred; 86 of the 229 groups of the 20 May stream read only after correcting a misspelling. All transcriptions were made by AI and not checked by a person.</dd>
+  <dt>How it was decoded</dt><dd>Tomokiyo identified the rule in September 2026. The reply was decoded here from this project&rsquo;s own transcription with one correction. The 20 May telegrams were transcribed, corrected and read by Harumi-Matsuba, and checked here with an independent decoder. Wang Kan&rsquo;s telegram failed a pre-registered test of the code and was decoded afterwards.</dd>
+  <dt>Credit</dt><dd>Satoshi Tomokiyo (the formula); Harumi-Matsuba (<a href="https://github.com/dbourdeau/cyphersolver/issues/48" rel="noopener">issue #48</a>, the 20 May telegrams and the reply&rsquo;s addressees); saberwatchmanga (the 1916 print of the first telegram); Brice Dudout (<a href="https://github.com/dbourdeau/cyphersolver/pull/1481" rel="noopener">PR #1481</a>, Wang Kan&rsquo;s telegram, with Claude agents).</dd>
+  <dt>What it says</dt><dd>Welcome and thanks from the Council; the Zhaoqing leaders&rsquo; plans to march on Jiangxi and Hunan; Huang Xing asks when Zhang Shizhao sails for Japan; Wang Kan urges Li Liejun and Lin Hu to advance on Pingxiang.</dd>
+  <dt>Still open</dt><dd>Partial, and still being worked on: 279 of 328 groups (0.851) deciphered as written. The reply is complete (46 of 46) and Wang Kan&rsquo;s telegram meets the 95% bar (51 of 53, two holes); the two telegrams of 20 May are partial (85 of 108 and 97 of 121), because 38 of their groups decode only after a spelling emendation of what both copies carry, 5 are filled from the print and 4 inferred. Open work: a person&rsquo;s check of the stream on the images, and a search for a third copy. All transcriptions and the image checks were made by AI and not checked by a person.</dd>
 </dl>
 </div>
 
@@ -104,38 +108,49 @@
 
 <h2 id="reply"><span class="num">03</span> Huang Xing&rsquo;s reply</h2>
 <figure class="creveal" data-src="reveal/huangxing.json"></figure>
-<p>A decoder written here from the rule alone, with the repository&rsquo;s own telegraph-code table, was run on the transcription of frame 0246 made here on 15 September, before the rule was known. With one change, Tomokiyo&rsquo;s reading of O HI as CHI, all 46 groups decode:</p>
+<p>A decoder written here from the rule alone, with the repository&rsquo;s own telegraph-code table, was run on the transcription of frame 0246 made here on 15 September, before the rule was known. With one change, Tomokiyo&rsquo;s reading of O HI as CHI, all 46 groups decode (the typed form on frame 0246 has KONUCHIKE, so the O HI was a misreading made here, checked on 8 December 2026):</p>
 <p class="zh">隱印崧<span class="g">詔鬯</span>行諸兄鑒：正<span class="g">寄函</span>間，適接<span class="g">哿</span>電，敬悉一切。護國軍能速入湘贑，甚好。行嚴何日東渡？望速啓行，先電示。興。<span class="g">徑</span></p>
 <p>&ldquo;To Yin, Yin, Song, Zhao, Chang and Xing, brothers: just as I was sending a letter, your telegram of the 20th arrived, and I have noted everything. It is very good that the National Protection Army can move quickly into Hunan and Jiangxi. What day does Xingyan cross east? I hope he sets out soon; wire me first. Xing, the 25th.&rdquo; 哿 and 徑 are the rhyme characters for the 20th and the 25th, and 徑 matches the date of Ishii&rsquo;s telegram.</p>
-<p><b>The 1916 decode, corrected.</b> Harumi-Matsuba pointed out (issue #48) that the cipher disagrees with the text this page gave in September, taken from the cursive decode on frame 0247. The decoder here confirms it from an independent transcription. The addressees are 詔 and 鬯, not 誥 or 蕘 and 邕; the second clause is 正寄函, not 正發書; and there is no 章 before 行嚴, which is an interlinear gloss on the decode and is not in the cipher. The text printed in 近代史資料 no. 50 agrees with the cipher on all of these, but lacks the 速 of 能速入湘, which the cipher and the Japanese copy both have. The six addressees are courtesy names: Lin Hu (隱青), Li Genyuan (印泉), Cheng Zikai (崧生), Wen Qun (詔雲), Yang Yongtai (暢卿, written 鬯) and Zhang Shizhao (行嚴). Harumi-Matsuba identified them from the 1916 staff lists of 軍務院考實; the footnote in 近代史資料 has four of them and other names for the fourth and fifth.</p>
+<p><b>The 1916 decode, corrected.</b> Harumi-Matsuba pointed out (issue #48) that the cipher disagrees with the text this page gave in September, taken from the cursive decode on frame 0247. The decoder here confirms it from an independent transcription. The addressees are 詔 and 鬯, not 誥 or 蕘 and 邕; the second clause is 正寄函, not 正發書; and there is no 章 before 行嚴, which is an interlinear gloss on the decode and is not in the cipher. The text printed in 近代史資料 no. 50 lacks the 速 of 能速入湘, which the cipher and the Japanese decode both have. The six addressees are courtesy names: Lin Hu (隱青), Li Genyuan (印泉), Cheng Zikai (崧生), Wen Qun (詔雲), Yang Yongtai (暢卿, written 鬯) and Zhang Shizhao (行嚴). Harumi-Matsuba identified them from the 1916 staff lists of 軍務院考實; the footnote in 近代史資料 has four of them and other names for the fourth and fifth.</p>
 
 <h2 id="may20"><span class="num">04</span> The telegrams of 20 May</h2>
-<p>Harumi-Matsuba transcribed the stream with Claude from the JACAR images, compared it with blind transcriptions by OpenAI Codex (three, according to the header of sankana/romaji_raw.txt; four, according to the profile) (94.6% letter agreement for the run made after the corrections), and decoded it with the same rule into 229 groups (<a href="https://github.com/Harumi-Matsuba/sankana-public" rel="noopener">sankana-public</a>, 20 October 2026). An earlier public audit of the same stream, saberwatchmanga&rsquo;s <a href="https://github.com/saberwatchmanga/sun-circle-cipher-1916" rel="noopener">sun-circle-cipher-1916</a> (10 October), found that the first telegram had been printed in 1916 and left the second unresolved.</p>
-<p><b>Telegram 1</b>, groups 0&ndash;107, the Council&rsquo;s welcome. Printed in 1916 in 護國軍紀事 no. 5 as 軍政府歡迎黃克強電, so this is a check, not a new reading. The decoded text matches the print in 102 of 107 characters. The differences are 我, only in the print, and three places where the telegram reads 慮, 提挈公 and 查 against the print&rsquo;s 憂, 教言 and 察:</p>
-<p class="zh">黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉起討賊，正慮綆短，適逢公歸。願承不遺，俯賜提挈。公首倡共和，富有方略，各國情勢，考查復殷，將來內政外交，諸賴指導。大局所繫，惟公圖之。唐繼堯　岑春煊　梁啓超　劉顯世　陸榮廷　龍濟光　呂公望　蔡鍔　李烈鈞　陳炳焜　哿</p>
-<p><b>Telegram 2</b>, groups 108&ndash;228, from six at Zhaoqing. No print has been found, and the continuous reading is new:</p>
-<p class="zh">公抵日，喜甚。潤輔當告公近形，以定進行方略。軍務院僅擁虛名，委員、代表等會皆未組織。協和軍旬內可齊，卽由韶入贑。非俟幹卿協和兵入湘<span class="u">贑</span>，吾人恐難發言。馮段調停。此間暫置代理參謀事，源專任之。虎任第四<span class="u">師</span>長，收集<span class="u">舊部</span>約萬，亦卽出贑。<span class="u">楷</span>調粤中湘軍卽<span class="u">出</span>湘。釗擬來東，面達近情。虎、源、<span class="u">楷</span>、羣、<span class="u">泰</span>、釗。哿</p>
-<p>&ldquo;Glad you have reached Japan. Runfu will tell you how things stand here, so that we can settle our plans. The Military Affairs Council exists only in name: its committees and the delegates&rsquo; meeting are not yet organised. The Xiehe army will be assembled within ten days and enter Jiangxi by Shaozhou. Unless Ganqing and the Xiehe troops enter Hunan and Jiangxi, we can hardly make ourselves heard. Feng and Duan are mediating. For now the acting chief of staff&rsquo;s duties here are given to Genyuan. Hu becomes commander of the 4th Division, gathers about ten thousand of his old troops, and also marches into Jiangxi. Kai will move the Hunan troops in Guangdong and march into Hunan. Zhao will come east to report in person.&rdquo; The signatures are Lin Hu, Li Genyuan, Cheng Zikai, Wen Qun, Yang Yongtai and Zhang Shizhao, the same six that Huang Xing&rsquo;s reply addresses. The consul&rsquo;s cover note confirms that Li Genyuan was among the senders. Who &ldquo;Runfu&rdquo; is has not been settled, and Lin Hu&rsquo;s title does not match later staff lists, which make him commander of the 6th National Protection Army. (This background is not from the sources and was not checked here.)</p>
+<p>Harumi-Matsuba transcribed the stream with Claude from the JACAR images, compared it with three blind transcriptions by OpenAI Codex and with saberwatchmanga&rsquo;s transcription (94.6% letter agreement for the independent run, as the profile has it), and decoded it with the same rule into 229 groups (<a href="https://github.com/Harumi-Matsuba/sankana-public" rel="noopener">sankana-public</a>, 20 October 2026). An earlier public audit of the same stream, saberwatchmanga&rsquo;s <a href="https://github.com/saberwatchmanga/sun-circle-cipher-1916" rel="noopener">sun-circle-cipher-1916</a> (10 October), found that the first telegram had been printed in 1916 and left the second unresolved.</p>
+<p><b>Telegram 1</b>, groups 0&ndash;107, the Council&rsquo;s welcome. Printed in 1916 in 護國軍紀事 no. 5 as 軍政府歡迎黃克強電, so this is a check, not a new reading. The decoded text, with the contributor&rsquo;s corrections (October count), matches the print in 102 of 107 characters. Underlined: the 23 groups counted as holes since 8 December 2026 (18 emended, 5 filled from the print; see section 06). The differences are 我, only in the print, and three places where the telegram reads 慮, 提挈公 and 查 against the print&rsquo;s 憂, 教言 and 察:</p>
+<p class="zh">黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉<span class="u">起</span>討賊，正慮綆短，適<span class="u">逢</span>公<span class="u">歸</span>。<span class="u">願</span>承<span class="u">不</span>遺，俯賜提挈。公首<span class="u">倡</span>共和，<span class="u">富</span><span class="u">有</span><span class="u">方</span><span class="u">略</span>，<span class="u">各</span><span class="u">國</span>情勢，考查<span class="u">復</span><span class="u">殷</span>，將來內政<span class="u">外</span>交，諸賴指導。<span class="u">大</span>局所繫，惟公圖之。唐繼堯　<span class="u">岑</span>春<span class="u">煊</span>　梁啓超　劉<span class="u">顯</span><span class="u">世</span>　陸榮廷　龍濟光　呂公望　蔡鍔　<span class="u">李</span><span class="u">烈</span>鈞　<span class="u">陳</span>炳焜　哿</p>
+<p><b>Telegram 2</b>, groups 108&ndash;228, from six at Zhaoqing. No print has been found, and the continuous reading is new. Underlined: the 24 holes (20 emended, 4 inferred):</p>
+<p class="zh">公抵日，喜甚。潤輔<span class="u">當</span>告公近形，以<span class="u">定</span>進行方略。軍務院<span class="u">僅</span>擁虛名，委員、代表等會皆未組織。協<span class="u">和</span>軍旬內可<span class="u">齊</span>，卽<span class="u">由</span><span class="u">韶</span>入贑。<span class="u">非</span>俟幹<span class="u">卿</span><span class="u">協</span><span class="u">和</span><span class="u">兵</span>入湘<span class="u">贑</span>，吾人<span class="u">恐</span>難<span class="u">發</span>言。馮段調停。此間<span class="u">暫</span>置<span class="u">代</span>理參<span class="u">謀</span>事，源專任之。虎任第四<span class="u">師</span>長，收集<span class="u">舊</span>部約萬，亦卽出贑。楷調粤中湘軍卽<span class="u">出</span>湘。釗擬來東，面達近情。虎、源、<span class="u">楷</span>、羣、<span class="u">泰</span>、釗。<span class="u">哿</span></p>
+<p>&ldquo;[We are] very glad that you have reached Japan. Runfu will tell you of the recent situation, so that the plan of action can be settled. The Military Affairs Council holds only an empty name; the committee, the delegates&rsquo; meeting and the rest are not yet organised. The Xiehe Army can be assembled within ten days and will then enter Jiangxi from Shao[zhou]. Unless we wait until Ganqing&rsquo;s Xiehe troops enter Hunan and [?Jiangxi], we fear we can hardly speak out. Feng and Duan are mediating. Here the business of acting chief of staff is provisionally arranged, [Li Gen]yuan taking it alone. [Lin] Hu is made commander of the Fourth Division, gathers his old units, about ten thousand, and will also go out into Jiangxi at once. [Cheng Zi]kai is moving the Hunan troops in Guangdong to [?go out] into Hunan at once. [Zhang Shi]zhao plans to come east to report the recent situation in person.&rdquo; (<code translate="no">texts/t2-0520_en.md</code>) The signatures are Lin Hu, Li Genyuan, Cheng Zikai, Wen Qun, Yang Yongtai and Zhang Shizhao, the same six that Huang Xing&rsquo;s reply addresses. The consul&rsquo;s cover note confirms that Li Genyuan was among the senders. Who &ldquo;Runfu&rdquo; is has not been settled, and Lin Hu&rsquo;s title does not match later staff lists, which make him commander of the 6th National Protection Army. (This background is not from the sources and was not checked here.)</p>
 
-<h2 id="corrections"><span class="num">05</span> How much was corrected</h2>
+<h2 id="wangkan"><span class="num">05</span> Wang Kan&rsquo;s telegram</h2>
+<p>A fourth telegram in the same code is in B03050731200, view 30: a typed sheet headed by hand &ldquo;別電 No. 20&rdquo;, 33 groups of romanised kana in 3 columns and 11 rows, stamped 電送第一九五八號. The covering minute on view 29 was reported to this project as a telegram of Wang Kan (王侃) to Cen Chunxuan of 23 May 1916, relayed by the Foreign Ministry through the consul at Zhaoqing. That minute is not transcribed here. The dispatch stamp of view 30 is transcribed 五年五月廿[二]日 in the contributor&rsquo;s frozen transcription, the second digit uncertain, so it does not confirm 23 May. Brice Dudout sent the sheet&rsquo;s transcription and reading in <a href="https://github.com/dbourdeau/cyphersolver/pull/1481" rel="noopener">PR #1481</a>, made with Claude agents and not checked by a person.</p>
+<p><b>The test failed.</b> Before transcribing, the contributor wrote down a test in advance and had it timestamped by a third party (DigiCert), asking whether the sheet is in this code. The decode of the blind transcription had to contain one of four expected terms (張勳, 李烈鈞, 林虎, 江西). It contained none: 31 of 55 triples gave a character, and the verdict by the bar was &ldquo;other code&rdquo;. The bar was badly chosen. The telegram names its addressees by courtesy names (協和, 隱青) and writes 贑 for Jiangxi, the decoder had no rule for the typed syllable &ldquo;yi&rdquo;, and the &ldquo;same code&rdquo; verdict needed at least 60 triples, more than the sheet holds. The verdict is kept as it stands. The test was run with the contributor&rsquo;s own kit, not the repository&rsquo;s held-out tools, so it is a timestamped notice, not a registered held-out test.</p>
+<p><b>The reading, made afterwards.</b> With &ldquo;yi&rdquo; read as the kana i, as the formula already reads &ldquo;ye&rdquo; as e, and a hand-drawn circle before the inserted row read as o, all 53 triples give a character:</p>
+<p class="zh">請轉協和、隱青二公鑒：有贑人陽謀獨立，暗引張軍。萬望二公分途速進，<span class="u">併</span>肩注力萍鄉，準備<span class="u">內</span>應。贑微二公莫治，異口同聲，望風翹企。侃。</p>
+<p>&ldquo;Please pass on to the two gentlemen Xiehe (Li Liejun) and Yinqing (Lin Hu): there are men of Jiangxi who make a show of planning independence while secretly bringing in Zhang&rsquo;s army. I earnestly hope that you two will advance quickly by separate routes and, [?shoulder to shoulder], bring your strength to bear on Pingxiang, and be ready for a rising from [?within]. Without you two Jiangxi cannot be set in order; with one voice all look to you and wait on tiptoe. Kan.&rdquo; (the contributor&rsquo;s translation, <code translate="no">texts/wangkan-0523_en.md</code>) It agrees with telegram 2 above (協和軍旬內可齊，卽由韶入贑). Two characters are counted as unread (<span class="zh" style="font-size:1rem"><span class="u">underlined</span></span>): 併, a conjecture one letter off the typed group, which gives 佛 and no sense; and 內, which needs the circle that both transcribers left out of the group. The seven characters that use &ldquo;yi&rdquo; are counted as read: 51 of 53. &ldquo;Zhang&rsquo;s army&rdquo; is not identified in the telegram itself; the covering minute&rsquo;s Japanese summary, as reported, names Zhang Xun&rsquo;s army and Jiangxi feigning independence. That summary and nine sample groups were known to the contributor before the test, so the reading&rsquo;s agreement with the minute is not an independent check. Two independent AI transcriptions agree on all 33 groups. Chinese printed collections were not searched for the text.</p>
+
+<h2 id="corrections"><span class="num">06</span> How much was corrected</h2>
 <table class="kt">
-<tr><th></th><th>reply</th><th>telegram 1</th><th>telegram 2</th></tr>
-<tr><td>decoded as written (H)</td><td>45</td><td>60</td><td>73 + end mark</td></tr>
-<tr><td>after correcting a misspelling (M)</td><td>1</td><td>43</td><td>43</td></tr>
-<tr><td>filled from the print</td><td>&mdash;</td><td>5</td><td>&mdash;</td></tr>
-<tr><td>inferred from context (I)</td><td>&mdash;</td><td>&mdash;</td><td>4</td></tr>
+<tr><th></th><th>reply</th><th>telegram 1</th><th>telegram 2</th><th>23 May</th></tr>
+<tr><td>read as written, in at least one copy (H)</td><td>46</td><td>85</td><td>96 + end mark</td><td>51 (7 with &ldquo;yi&rdquo; = i)</td></tr>
+<tr><td>only after an emendation of what both copies carry (M, a hole)</td><td>&mdash;</td><td>18</td><td>20</td><td>1 (內: needs the circle read as o)</td></tr>
+<tr><td>filled from the print (a hole)</td><td>&mdash;</td><td>5</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>inferred from context (I, a hole)</td><td>&mdash;</td><td>&mdash;</td><td>4</td><td>1</td></tr>
 </table>
-<p>The rule itself is exact, but the romaji of the 20 May stream is not: 86 of its 229 groups decode only after a misspelling in the romaji is corrected. A dropped or misread kana shifts every later group, so the stream as written goes wrong early. The two copies agree in 114 of 126 words, so most of the errors were already in the transmission. The corrections are listed with their reasons and certainty in the contributor&rsquo;s <code translate="no">corrections.csv</code>. How far they can be trusted differs between the telegrams. In the first, the print was in view when they were made, so their agreement with it proves little; the fair test is the 59 groups that needed no correction, of which 54 match the print and the other five are the wording differences above. In the second there is no outside check except five spellings that the second copy writes as corrected. Its 43 corrected groups are graded M and the four inferred ones I (<span class="zh" style="font-size:1rem"><span class="u">underlined</span></span> above where the reading is inferred or of medium certainty, as the contributor marks them).</p>
+<p>The rule itself is exact, but the romaji of the 20 May stream is not. A dropped or misread kana shifts every later group, so the stream as written goes wrong early. The contributor corrected 40 telegraph words (listed with reasons and certainty in <code translate="no">corrections.csv</code>) and graded every group touched by a corrected word M: 86 of the 229 groups, 43 in each telegram. The page first counted those 86 as read.</p>
+<p><b>Recounted on 8 December 2026, on the owner&rsquo;s decision.</b> The rule that 95% of the cipher must give sense is now applied strictly. An emended group counts as read only under the rule of 14 November 2026 for one-digit slips, or when the change only corrects our own misreading of the image. Group by group, 39 of the 86 have their kana exactly as written and read as they stand. 47, and two groups graded as written, depend on a spelling change. Each of these 49 was looked at on the JACAR images of both copies (by an AI agent). 11 read as written in the second copy or on the image, where the first transcription had misread the hand: for example 情, where a small o is written above the a, and 光, where both copies have <i>aitataitek</i>. The other 38 are holes. In 34 both copies carry the misspelling and the image shows it, except in two (當 and 由), where an n or u could not be decided on the image. In the other four a first-place e is taken as the old kana we. None meets the 14 November rule, because in the telegraph code one group is one character and so a whole word, which the rule excludes. They count as holes, with the 5 print-filled groups and the 4 inferred ones (underlined in section 04). Telegram 1 gives 85 of 108 groups (0.787) and telegram 2 97 of 121 (0.800 of its 120 characters); both are partial. The target as a whole is partial: 279 of 328 groups (0.851) deciphered as written. The verdict and evidence for each group are in <code translate="no">mcheck_2026-12-08.csv</code>. The holes wait for a person&rsquo;s look at the images and for a search for a third copy, so this page is marked as still in progress.</p>
+<p>In telegram 1 the print was in view when the corrections were made, so their agreement with it proves little; the fair test is the 59 groups the contributor left uncorrected (October count), of which 54 match the print and the other five are the wording differences above. In telegram 2 there is no outside check.</p>
 
-<h2 id="checks"><span class="num">06</span> What was checked here</h2>
+<h2 id="checks"><span class="num">07</span> What was checked here</h2>
 <ul>
 <li>A decoder was written from the rule alone (<code translate="no">threekana.py</code>), with this repository&rsquo;s telegraph-code table rather than the contributor&rsquo;s converter or table.</li>
 <li>The reply, from this project&rsquo;s own transcription of 15 September with Tomokiyo&rsquo;s one correction: 46 of 46 groups, the contributor&rsquo;s text exactly.</li>
-<li>The contributor&rsquo;s final table: all 219 coded groups decode to the contributor&rsquo;s character, 219 of 219. This checks the rule and the code table. It does not check the transcription or the 86 corrections, which were not redone.</li>
+<li>The contributor&rsquo;s final table: all 219 coded groups decode to the contributor&rsquo;s character, 219 of 219. This checks the rule and the code table, not the transcription or the corrections.</li>
+<li>The image check of 8 December 2026: frame 0246 of the reply reads KONUCHIKE, so Tomokiyo&rsquo;s correction undoes a misreading made here. The 49 spelling-dependent groups of the 20 May stream were looked at on frames 0076&ndash;0078 of B03050089100 and frames 0030&ndash;0032 of B03050731100. The result is in section 06.</li>
 <li>Telegram 1 against the print as transcribed by saberwatchmanga: 102 of 107, as claimed (刪 and 删 counted as one character).</li>
-<li>The second copy: B03050731100 was fetched, and images 24&ndash;26 are Ōta&rsquo;s telegram no. 42 with the same romaji.</li>
+<li>The second copy: B03050731100 was fetched, and images 24&ndash;26 (frames 0030&ndash;0032) are Ōta&rsquo;s telegram no. 42 with the same romaji.</li>
+<li>Wang Kan&rsquo;s telegram: the contributor&rsquo;s decoder was re-run (31 of 55 triples as in the failed test; 53 of 53 with the two conventions), and the three timestamp tokens were checked to stamp the files they name (the certificate chain was not verified). The image of view 30 and the covering minute were not seen here.</li>
 </ul>
-<p>Nobody has checked the transcriptions letter by letter: the reply&rsquo;s was made by Claude here, and the stream&rsquo;s by Claude for the contributor, compared only with other AI transcriptions.</p>
+<p>Nobody has checked the transcriptions letter by letter: the reply&rsquo;s was made by Claude here, and the stream&rsquo;s by Claude for the contributor, compared only with other AI transcriptions. The image check of 8 December was also an AI agent&rsquo;s.</p>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
@@ -214,8 +229,9 @@ To brothers Yin[qing] (Lin Hu), Yin[quan] (Li Genyuan), Song[sheng] (Cheng Zikai
 (Yang Yongtai) and Xing[yan] (Zhang Shizhao): just as I was sending a letter, your telegram of the 20th arrived, and I
 have respectfully noted everything. That the National Protection Army can enter Hunan and Jiangxi quickly is very good.
 On what day does Xingyan cross east? I hope he sets out soon; wire me first. Xing. The 25th.</pre></details>
-<h3>Military Affairs Council to Huang Xing, 20 May 1916 (groups 0-107)</h3>
+<h3>Military Affairs Council to Huang Xing, 20 May 1916 (groups 0-107) <span class="st partial">read in part</span></h3>
 <p>The Military Affairs Council welcomes Huang Xing&#x27;s arrival in Japan and asks for his guidance on domestic and foreign affairs, signed by Tang Jiyao, Cen Chunxuan, Liang Qichao and others; already printed in 1916 (護國軍紀事 no. 5). Transcription and corrections contributed by Harumi-Matsuba (issue #48).</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (79% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/stream_t1_groups.txt">stream_t1_groups.txt</a></p><pre translate="no"># B03050089100 fr. 0076-0078, telegram 1 of 20 May 1916: final kana triples 0-107 from sankana/groups.csv (Harumi-Matsuba, CC BY 4.0)
 ソカホ カエタ ラコツ カアタ ウイチ レウホ ハエタ サエハ レウサ スケハ カアセ イキト シコヌ ニコセ ネコノ ヘアネ ワエノ ハアヒ ツウシ スエナ スエナ ラアネ イクニ サキテ テカシ セイネ テケツ ニウス ワイシ フキヒ スイノ ヘエニ ヘカハ カアセ ニアシ ヱケタ イコト アクホ ヘオナ カエヘ テキチ キアノ イウス カアセ オオハ カオヒ カエセ タオチ ニアウ シシケ シシオ ウコセ タヌキ ナクタ ワカト サクツ ムイヌ チカニ ラクエ ヒケホ ヤイヘ アアス カオソ キクサ ハコテ アエヌ セオス テアソ イイス ヤクヘ ハケツ ヤエハ イカヌ フアタ ワケテ カアセ ナカソ アキヒ タアシ フケタ ハアヒ ヤクヌ シエト リアソ チウチ タカサ テケシ サアナ ヱケソ アウヘ レコテ ニキヒ ラエナ ソウナ リエハ カイタ タイテ カアセ シクサ ルアサ メクタ チアフ リオツ メエヌ レオテ リアツ リコチ タカス</pre></details>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/sankana/romaji_raw.txt">romaji_raw.txt</a></p><pre translate="no"># JACAR B03050089100 コマ0076-0078 ローマ字原文（字どおりの転写。画像から読んだもの）。1行=用紙の1行（3語）
@@ -336,9 +352,14 @@ garbled in transmission and are filled from that print; they are carried by the 
 cipher&#x27;s wording is kept where it differs from the print (慮 for 憂, 提挈公 for 教言, 查 for 察; no 我). 删 = the 15th,
 哿 = the 20th.
 
+Marked 8 Dec 2026 (maintainer, owner&#x27;s decision on the read bar): `[x]` is a hole, a character the key does not
+give for the kana as written. In this telegram: the five print-filled groups (48-50, 52, 58) and the 18 groups that
+read only after a spelling emendation that the image of both copies does not support (NOTES, &quot;Owner&#x27;s decision, 8 Dec
+2026&quot;). 85 of 108 characters are read from the cipher as written (0.787).
+
 ## Reading
 
-黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉起討賊，正慮綆短，適逢公歸。願承不遺，俯賜提挈。公首倡共和，富有方略，各國情勢，考查復殷，將來內政外交，諸賴指導。大局所繫，惟公圖之。唐繼堯、岑春煊、梁啓超、劉顯世、陸榮廷、龍濟光、呂公望、蔡鍔、李烈鈞、陳炳焜。哿</pre></details>
+黃克強先生鑒：奉删電，知公抵日，歡躍逾恆。堯等碌碌庸才，勉[起]討賊，正慮綆短，適[逢]公[歸]。[願]承[不]遺，俯賜提挈。公首[倡]共和，[富][有][方][略]，[各][國]情勢，考查[復][殷]，將來內政[外]交，諸賴指導。[大]局所繫，惟公圖之。唐繼堯、[岑]春[煊]、梁啓超、劉[顯][世]、陸榮廷、龍濟光、呂公望、蔡鍔、[李][烈]鈞、[陳]炳焜。哿</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/texts/t1-0520_en.md">t1-0520_en.md</a></p><pre translate="no"># Military Affairs Council to Huang Xing, 20 May 1916: English
 
 Translation of `t1-0520_reading.md` (23 Oct 2026).
@@ -352,8 +373,9 @@ will deign to lend us your hand. You first called for the republic and are rich 
 situation of the powers closely; in the future, domestic and foreign affairs will all depend on your guidance. The
 whole situation hangs on it; we look to you alone to plan it. Tang Jiyao, Cen Chunxuan, Liang Qichao, Liu Xianshi,
 Lu Rongting, Long Jiguang, Lü Gongwang, Cai E, Li Liejun, Chen Bingkun. The 20th.</pre></details>
-<h3>Lin Hu, Li Genyuan and four others to Huang Xing, 20 May 1916 (groups 108-228)</h3>
+<h3>Lin Hu, Li Genyuan and four others to Huang Xing, 20 May 1916 (groups 108-228) <span class="st partial">read in part</span></h3>
 <p>The six at Zhaoqing report that the Military Affairs Council holds only a name, its committees not yet organised; the Xiehe army will soon enter Jiangxi from Shaozhou; Lin Hu takes the Fourth Division; and Zhang Shizhao plans to come east to report in person. Transcription and corrections contributed by Harumi-Matsuba (issue #48).</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (80% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/stream_t2_groups.txt">stream_t2_groups.txt</a></p><pre translate="no"># B03050089100 fr. 0076-0078, telegram 2 of 20 May 1916: final kana triples 108-228 from sankana/groups.csv (Harumi-Matsuba, CC BY 4.0)
 カアセ イキト シコヌ ナウフ ウクツ ミキシ ネエチ ウアシ タキト カアセ ヘイホ ラクタ アコト マウソ ヘアノ ケキニ シオノ ウコセ ネアテ サウツ レクト カエニ キコチ エアテ タイニ マアホ タオセ アクト ケウト ツウシ シオシ クオト チキホ フケホ フコツ サクシ タオチ ネアテ シエニ カオソ タクネ ソアヌ タウヘ ウオタ ヱコナ カエソ テアス ヱカヒ カウホ ラアヒ タオヘ サクシ タオチ カオセ カエソ ミカヌ テアシ タコト アカニ ワクノ レアシ クケナ セカノ オクノ ヒクホ セクタ カオノ ニエス レオヒ シクタ フケサ アクト ウコホ タケヒ セコス アキノ ミウナ ヤウヘ アキテ アキヒ エカト アキテ ツエス ナエチ ヤキサ レイフ キイサ レイセ ユウニ ヘイソ ヌカセ ルイト アカヌ タウヘ サキフ テアス ニクヘ セクタ ヌキツ アイフ ミカヌ ネアテ タウヘ サテフ ミカヌ メカノ キイセ アアス チケヒ ヱコヒ ヘアヌ ヘイホ ワカト エカト ミウナ ヌクヘ ムクフ ヌアタ メカノ タカス オワリ</pre></details>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/sankana/romaji_raw.txt">romaji_raw.txt</a></p><pre translate="no"># JACAR B03050089100 コマ0076-0078 ローマ字原文（字どおりの転写。画像から読んだもの）。1行=用紙の1行（3語）
@@ -473,9 +495,15 @@ character is the group&#x27;s value, 43 of them after a spelling correction of t
 groups that are inferred, not decoded (164, 211, 223, 225), are `[?x]`. Signatures: 虎 Lin Hu, 源 Li Genyuan, 楷 Cheng
 Zikai, 羣 Wen Qun, 泰 Yang Yongtai, 釗 Zhang Shizhao; 哿 = the 20th.
 
+Marked 8 Dec 2026 (maintainer, owner&#x27;s decision on the read bar): `[x]` is a hole, a character the key does not
+give for the kana as written (a spelling emendation that the image of both copies does not support, or the first-place
+e taken as the old kana we), `[?x]` an inferred group. 96 of 120 characters are read from the cipher as written
+(0.800); see NOTES, &quot;Owner&#x27;s decision, 8 Dec 2026&quot;. The sentence above about 43 corrected groups describes the
+contributor&#x27;s grading, which this marking replaces.
+
 ## Reading
 
-公抵日，喜甚。潤輔當告公近形，以定進行方略。軍務院僅擁虛名，委員、代表等會皆未組織。協和軍旬內可齊，卽由韶入贑。非俟幹卿協和兵入湘[?贑]，吾人恐難發言。馮段調停。此間暫置代理參謀事，源專任之。虎任第四師長，收集舊部約萬，亦卽出贑。楷調粤中湘軍卽[?出]湘。釗擬來東，面達近情。虎、源、[?楷]、羣、[?泰]、釗。哿</pre></details>
+公抵日，喜甚。潤輔[當]告公近形，以[定]進行方略。軍務院[僅]擁虛名，委員、代表等會皆未組織。協[和]軍旬內可[齊]，卽[由][韶]入贑。[非]俟幹[卿][協][和][兵]入湘[?贑]，吾人[恐]難[發]言。馮段調停。此間[暫]置[代]理參[謀]事，源專任之。虎任第四[師]長，收集[舊]部約萬，亦卽出贑。楷調粤中湘軍卽[?出]湘。釗擬來東，面達近情。虎、源、[?楷]、羣、[?泰]、釗。[哿]</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/texts/t2-0520_en.md">t2-0520_en.md</a></p><pre translate="no"># Lin Hu, Li Genyuan and four others to Huang Xing, 20 May 1916: English
 
 Translation of `t2-0520_reading.md` (23 Oct 2026), same holes.
@@ -491,13 +519,220 @@ it alone. [Lin] Hu is made commander of the Fourth Division, gathers his old uni
 go out into Jiangxi at once. [Cheng Zi]kai is moving the Hunan troops in Guangdong to [?go out] into Hunan at once.
 [Zhang Shi]zhao plans to come east to report the recent situation in person. Hu, Yuan, [?Kai], Qun, [?Tai], Zhao.
 The 20th.</pre></details>
+<h3>Wang Kan to Cen Chunxuan, to be passed on to Li Liejun and Lin Hu, 23 May 1916 (B03050731200 view 30)</h3>
+<p>Wang Kan asks that Li Liejun and Lin Hu be told that men of Jiangxi feign independence while bringing in Zhang&#x27;s army, and urges the two to advance quickly by separate routes on Pingxiang; Jiangxi cannot be set in order without them.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/wangkan0523/wangkan_groups.txt">wangkan_groups.txt</a></p><pre translate="no"># Wang Kan to Li Liejun and Lin Hu, 23 May 1916 (JACAR B03050731200, view 30): the 33 typed groups in reading order
+# (row by row; the circled row 9 at its insertion mark). Two independent AI transcriptions agree on all 33 groups.
+# The hand-drawn circle before group 24 (soyikehe) is not included here; see wangkan.py.
+seusoneki sesakushi taochireku tayekofu akenokaase reuhoshike shiteasu akanireyi tsusekosu wikitatsu kechishiyi tarayetera kutsuneate ruyitoshi kusaakeno kaasesau hiheyehihe uhaheanoa yesomuyeta hikichisa konaruuna heusemiye nakaanuka soyikehe teasurayi saakenoka aserukeno hiyiteuka sutakanota animukate shikusaye yesemuyine akoteakose</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/wangkan0523/validation/TRANSCRIPTION-frozen-L731200-v30.txt">TRANSCRIPTION-frozen-L731200-v30.txt</a></p><pre translate="no"># Source : v-30.png (double page ; page de droite = feuille dactylographiee ; page de gauche vide)
+# En-tete manuscrit (haut gauche de la feuille) : 別電 No. 20 [lecture des deux caracteres cursifs probable, &quot;No. 20&quot; net]
+# Cachet ovale vertical sous le texte : [?]目付了 (1er caractere incertain)
+# Cachet rectangulaire, ligne 1 : 電送第 一九五八 號 (chiffres manuscrits) + un signe manuscrit apres 號 (non lu)
+# Cachet rectangulaire, ligne 2 : 五 年 五 月 廿[二] 日 前/後 二 時 [?]十 分發 (二 ecrit sous 廿 ; chiffre des dizaines de minutes non lu ; ni 前 ni 後 visiblement barre)
+# Marges du scan : &quot;REEL No. 1-0955&quot;, compteur &quot;0096&quot;, logo JACAR
+# Ordre : ligne par ligne, de gauche a droite ; la ligne entouree (L9) est placee au signe d&#x27;insertion, apres nakaanuka
+# Position physique donnee en fin de ligne : LxCy = ligne x, colonne y de la feuille
+seusoneki # L1C1
+sesakushi # L1C2 ; 3e lettre surchargee (frappe double, corps de lettre plein) avec un trait fin au-dessus a gauche : s ou k
+taochireku # L1C3
+tayekofu # L2C1 ; frappe : 6e lettre surchargee (o melange a a ou u) ; correction : &quot;o&quot; manuscrit au-dessus
+akenokaase # L2C2
+reuhoshike # L2C3
+shiteasu # L3C1
+akanireyi # L3C2
+tsusekosu # L3C3
+wikitatsu # L4C1
+kechishiyi # L4C2
+tarayetera # L4C3
+kutsuneate # L5C1
+ruyitoshi # L5C2
+kusaakeno # L5C3
+kaasesau # L6C1
+hiheyehihe # L6C2
+uhaheanoa # L6C3
+yesomuyeta # L7C1 ; frappe : une lettre de plus en tete, noircie a l&#x27;encre (illisible, hampe haute possible) ; correction : suppression
+hikichisa # L7C2
+konaruuna # L7C3
+heusemiye # L8C1 ; frappe : 1re lettre surchargee k/h ; correction : &quot;h&quot; manuscrit au-dessus
+nakaanuka # L8C2 ; suivi de griffonnages manuscrits ratures, d&#x27;un signe d&#x27;insertion (caret) et d&#x27;un caractere dactylographie isole et barre (illisible)
+soyikehe # L9C1 ; ligne entouree a la main et reliee au caret de L8 ; precede d&#x27;un &quot;O&quot; (cercle) hors alignement de colonne, pris pour une marque : sinon osoyikehe
+teasurayi # L9C2 ; ligne entouree
+saakenoka # L9C3 ; ligne entouree
+aserukeno # L8C3
+hiyiteuka # L10C1
+sutakanota # L10C2
+animukate # L10C3 ; frappe : 2e lettre surchargee m/n ; correction : &quot;n&quot; manuscrit au-dessous
+shikusaye # L11C1
+yesemuyine # L11C2
+akoteakose # L11C3</pre></details>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/wangkan0523/validation/TRANSCRIPTION-second-independent.txt">TRANSCRIPTION-second-independent.txt</a></p><pre translate="no"># L731200 v-30 (page de droite) — passe 2, transcription INDÉPENDANTE (aucune autre transcription consultée)
+# Source unique : v-30.png (5064 x 3480, image bilevel). Recadrages x4 (bandes par colonne), x6 (par ligne), x8 à x12 (endroits corrigés).
+# Aucune lecture du sens. Ordre ci-dessous = ordre PHYSIQUE de la feuille (ligne par ligne, de gauche à droite).
+# Les corrections manuscrites sont APPLIQUÉES dans le groupe ; la frappe d&#x27;origine est décrite en note.
+#
+# Géométrie (pixels de l&#x27;image entière) : pas de frappe 24 px/lettre ; hauteur d&#x27;x 21 px ; hampe (h, k) 30 px ;
+# interligne normal ~118 px ; marge gauche de la colonne 1 à x = 2741-2744.
+# La ligne 9 est frappée à DEMI-interligne (lignes de base : L8 y~1739, L9 y~1798, L10 y~1858) : ligne ajoutée après coup
+# entre L8 et L10, puis entourée à la plume d&#x27;une boucle qui englobe ses 3 groupes.
+#
+# (a) ORDRE VOULU PAR L&#x27;INSERTION : la boucle forme une pointe qui monte entre L8C2 (nakaanuka) et L8C3 (aserukeno),
+#     avec un signe d&#x27;insertion « ^ » juste dessous (x~3440, y~1745-1760). Juste après « nakaanuka » : petit gribouillis
+#     hachuré (biffure) ; entre la pointe et « aserukeno » : un caractère frappé et surchargé/biffé, illisible (aspect « # »).
+#     Ordre de lecture voulu, à mon avis (assez sûr) :
+#     ... L8C1 heusemiye, L8C2 nakaanuka, [L9C1, L9C2, L9C3], L8C3 aserukeno, L10C1 hiyiteuka ...
+#
+# (b) CERCLE DEVANT L9C1 : anneau fermé, x = 2716-2736 (largeur 21 px), y = 1773-1799 (hauteur 27 px).
+#     - « o » dactylographié voisin (2e lettre de soyikehe) : largeur 20 px, hauteur 21 px -&gt; le cercle est aussi large mais
+#       ~6 px plus haut (x1,3) ; il dépasse vers le HAUT seulement : son bas est sur la ligne de base (y~1798-1799).
+#       Il reste plus bas qu&#x27;une hampe (30 px).
+#     - Position : son bord gauche est 28 px à gauche du « s » (bord gauche x = 2744), soit 1 pas de frappe + 4 px :
+#       il est DANS LA MARGE, hors de l&#x27;alignement de la colonne (le « s » de soyikehe est aligné sur le « h » de L8C1
+#       et de L10C1). Blanc cercle-« s » : 7 px (blanc normal entre lettres : ~5 px).
+#     - Trait : épaisseur 5-6 px, comme la frappe ET comme la plume de la boucle et du « ^ » (4-5 px) ; nettement plus
+#       épais que les corrections de lettres (o, h, n manuscrits : 2-3 px, cursives penchées, placées au-dessus/au-dessous).
+#       Forme un peu irrégulière (sommet pointu, vide intérieur pentagonal), non identique au « o » de la machine.
+#     - Il est À L&#x27;INTÉRIEUR de la boucle : le trait supérieur de la boucle se termine par un crochet juste au-dessus de lui
+#       (x~2720, y 1762-1771), le trait inférieur le contourne par la gauche (x 2705-2712).
+#     AVIS : indécidable sur l&#x27;image seule. Légère préférence pour une simple MARQUE (rond de renvoi tracé avec la plume
+#     de la boucle) : hors colonne, hors grille de 4 px, plus haut qu&#x27;un « o », trait et main différents des trois vraies
+#     corrections de lettres. Contre : il est posé exactement sur la ligne de base, à ~1 pas du « s », englobé par la boucle,
+#     et aucun rond correspondant n&#x27;est visible au point d&#x27;insertion (seulement « ^ »). Estimation : marque ~60 %, lettre ~40 %.
+#     Les deux lectures sont à tester : « soyikehe » (retenue ci-dessous) / « osoyikehe ».
+#
+seusoneki # L1C1
+sesakushi # L1C2 DOUTE : 3e lettre empâtée (frappe surchargée, aspect « s » avec un point blanc en bas) ; un trait de plume épais part de son angle haut-gauche et monte de ~20 px (hampe ajoutée ? -&gt; h/k/t possibles, ou simple bavure). « s » retenu par défaut.
+taochireku # L1C3
+tayekofu # L2C1 5e lettre : frappe d&#x27;origine surchargée (« a » ou « u » empâté) ; « o » manuscrit fin au-dessus -&gt; o. Petit trait oblique de plume devant le « t » (hors texte).
+akenokaase # L2C2
+reuhoshike # L2C3
+shiteasu # L3C1
+akanireyi # L3C2 petit tiret de plume dans la marge à gauche (hors texte)
+tsusekosu # L3C3
+wikitatsu # L4C1
+kechishiyi # L4C2
+tarayetera # L4C3
+kutsuneate # L5C1
+ruyitoshi # L5C2
+kusaakeno # L5C3
+kaasesau # L6C1
+hiheyehihe # L6C2
+uhaheanoa # L6C3
+yesomuyeta # L7C1 une lettre NOIRCIE devant le « y » (pâté plein, à l&#x27;emplacement de la 1re lettre de la colonne, avec un trait montant vers la droite) : lettre supprimée, illisible ; le groupe restant commence au 2e pas de frappe.
+hikichisa # L7C2 léger doute c/o sur la 5e lettre : anneau presque fermé (boucle du « c » bouchée, étranglement à droite) ; « c » retenu ; « hikiohisa » non exclu.
+konaruuna # L7C3 petite tache au-dessus du 2e « u » (bruit)
+heusemiye # L8C1 1re lettre : frappe surchargée très noire (« k » ou « h » repassé) ; « h » manuscrit cursif au-dessus -&gt; h.
+nakaanuka # L8C2 suivi d&#x27;un gribouillis biffé, puis pointe de la boucle + « ^ » = POINT D&#x27;INSERTION de la ligne 9
+aserukeno # L8C3 précédé (à ~4 pas) d&#x27;un caractère frappé biffé illisible
+soyikehe # L9C1 LIGNE ENTOURÉE (à insérer après L8C2). Cercle dans la marge devant le « s » : marque ou lettre « o » (voir (b)) ; variante « osoyikehe ».
+teasurayi # L9C2 ligne entourée
+saakenoka # L9C3 ligne entourée (fin de la boucle)
+hiyiteuka # L10C1
+sutakanota # L10C2
+animukate # L10C3 2e lettre : frappe surchargée (« m » probable, repassé) ; « n » manuscrit au-dessous -&gt; n. Frappe d&#x27;origine probable : amimukate.
+shikusaye # L11C1
+yesemuyine # L11C2
+akoteakose # L11C3</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/wangkan0523/wangkan_out.txt">wangkan_out.txt</a></p><pre translate="no"># yi = i, circle = o
+請轉協和隱青二公鑒有贑人陽謀獨立暗引張軍萬望二公分途速進佛肩注力萍鄉準備內應贑微二公莫治異口同聲望風翹企侃
+# 53 triples, 53 with a character, 0 kana left over
+ 1 se-u-so       6153 請
+ 2 ne-ki-se      6567 轉
+ 3 sa-ku-shi      588 協
+ 4 ta-o-chi       735 和
+ 5 re-ku-ta      7148 隱
+ 6 ye-ko-fu      7230 青
+ 7 a-ke-no         59 二
+ 8 ka-a-se        361 公
+ 9 re-u-ho       7003 鑒
+10 shi-ke-shi    2589 有
+11 te-a-su       6371 贑
+12 a-ka-ni         86 人
+13 re-i-tsu      7122 陽
+14 se-ko-su      6180 謀
+15 wi-ki-ta      3747 獨
+16 tsu-ke-chi    4539 立
+17 shi-i-ta      2542 暗
+18 ra-ye-te      1714 引
+19 ra-ku-tsu     1728 張
+20 ne-a-te       6511 軍
+21 ru-i-to       5502 萬
+22 shi-ku-sa     2598 望
+23 a-ke-no         59 二
+24 ka-a-se        361 公
+25 sa-u-hi        433 分
+26 he-ye-hi      6634 途
+27 he-u-ha       6643 速
+28 he-a-no       6651 進
+29 a-ye-so        154 佛
+30 mu-ye-ta      5144 肩
+31 hi-ki-chi     3137 注
+32 sa-ko-na       500 力
+33 ru-u-na       5493 萍
+34 he-u-se       6763 鄉
+35 mi-ye-na      3294 準
+36 ka-a-nu        271 備
+37 ka-o-so        355 內
+38 i-ke-he       2019 應
+39 te-a-su       6371 贑
+40 ra-i-sa       1792 微
+41 a-ke-no         59 二
+42 ka-a-se        361 公
+43 ru-ke-no      5459 莫
+44 hi-i-te       3112 治
+45 u-ka-su       3976 異
+46 ta-ka-no       656 口
+47 ta-a-ni        681 同
+48 mu-ka-te      5116 聲
+49 shi-ku-sa     2598 望
+50 ye-ye-se      7364 風
+51 mu-i-ne       5062 翹
+52 a-ko-te        120 企
+53 a-ko-se        170 侃</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/texts/wangkan-0523_reading.md">wangkan-0523_reading.md</a></p><pre translate="no"># Wang Kan to Li Liejun and Lin Hu, 23 May 1916 (B03050731200 view 30): reading
+
+Written 8 Dec 2026 (Claude Fable 5.2) from `../wangkan0523/wangkan_out.txt` (the 33 typed groups decoded with the
+three-kana formula and the telegraph code). Punctuation is mine; the cipher has none. Every character is the group&#x27;s
+value except those in brackets. `[?x]` = not the value of the groups as transcribed: a conjecture ([?併]), or a
+value that needs a mark outside the transcription ([?內], the circle read as o; marked in the maintainer review of
+8 Dec 2026). The typed syllable &quot;yi&quot; is read as the kana i throughout, a stated romanisation like the formula&#x27;s &quot;ye&quot;
+for e, and is not marked word by word.
+
+**Read after a failed test.** The pre-registered test on this telegram failed by its own bar
+(`../wangkan0523/validation/`); the reading uses two conventions fixed afterwards (&quot;yi&quot; = i; the circle before the
+inserted row = o). See NOTES, &quot;Wang Kan&#x27;s telegram of 23 May 1916&quot;.
+
+## Reading
+
+請轉協和、隱青二公鑒：有贑人陽謀獨立，暗引張軍。萬望二公分途速進，[?併]肩注力萍鄉，準備[?內]應。贑微二公莫治，異口同聲，望風翹企。侃。
+
+## Notes
+
+- 協和 = Li Liejun, 隱青 = Lin Hu (courtesy names, as in the other telegrams of this target). 侃 = the sender,
+  Wang Kan.
+- `[?併]肩`: the group as typed (a-ye-so, code 0154) gives 佛, and 佛肩 makes no sense here and was not found as a
+  name. One letter off (a-ye-se, code 0164) gives 併; 併肩 &quot;shoulder to shoulder&quot; fits the sentence. A conjecture.
+- 張軍, &quot;Zhang&#x27;s army&quot;: not identified in the telegram.
+- Characters that depend on the &quot;yi&quot; convention: 陽 暗 萬 應 微 治 翹; on the circle read as o: [?內] (marked in the maintainer review of 8 Dec 2026: the circle is not in the transcription, so 內 counts as unread).
+- Two independent AI transcriptions agree on all 33 groups. Doubts on single letters that both note: group 2, third
+  letter (s; k, h or t possible), which bears on 協; group 20, fifth letter (c or o), which bears on 注.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/huangxing/texts/wangkan-0523_en.md">wangkan-0523_en.md</a></p><pre translate="no"># Wang Kan&#x27;s telegram of 23 May 1916: English
+
+Translation of `wangkan-0523_reading.md` (8 Dec 2026). Same marks.
+
+## Translation
+
+Please pass on to the two gentlemen Xiehe (Li Liejun) and Yinqing (Lin Hu): there are men of Jiangxi who make a show
+of planning independence while secretly bringing in Zhang&#x27;s army. I earnestly hope that you two will advance quickly
+by separate routes and, [?shoulder to shoulder], bring your strength to bear on Pingxiang, and be ready for a rising
+from [?within]. Without you two Jiangxi cannot be set in order; with one voice all look to you and wait on tiptoe. Kan.</pre></details>
 <!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/huangxing.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">07</span> Sources</h2>
+<h2 id="sources"><span class="num">08</span> Sources</h2>
 <ul>
-<li>JACAR (Japan Center for Asian Historical Records), Diplomatic Archives of the Ministry of Foreign Affairs: <a href="https://www.jacar.archives.go.jp/das/meta/B03050731500" rel="noopener">B03050731500</a> (袁世凱帝制計画一件（極秘）／反袁動乱及各地状況 第十五巻, 1.6.1.75-1_015, frames 0244&ndash;0248); <a href="https://www.jacar.archives.go.jp/das/meta/B03050731100" rel="noopener">B03050731100</a> (same volume, images 24&ndash;26); <a href="https://www.jacar.archives.go.jp/das/meta/B03050089100" rel="noopener">B03050089100</a> (特定人ノ発受郵便物取調 vol. 3, frames 0076&ndash;0081).</li>
+<li>JACAR (Japan Center for Asian Historical Records), Diplomatic Archives of the Ministry of Foreign Affairs: <a href="https://www.jacar.archives.go.jp/das/meta/B03050731500" rel="noopener">B03050731500</a> (袁世凱帝制計画一件（極秘）／反袁動乱及各地状況 第十五巻, 1.6.1.75-1_015, frames 0244&ndash;0248); <a href="https://www.jacar.archives.go.jp/das/meta/B03050731100" rel="noopener">B03050731100</a> (same volume, images 24&ndash;26, frames 0030&ndash;0032); <a href="https://www.jacar.archives.go.jp/das/meta/B03050089100" rel="noopener">B03050089100</a> (特定人ノ発受郵便物取調 vol. 3, frames 0076&ndash;0081); <a href="https://www.jacar.archives.go.jp/das/meta/B03050731200" rel="noopener">B03050731200</a> (views 29&ndash;30, Wang Kan&rsquo;s telegram; neither view was seen here: the transcription is the contributor&rsquo;s, <a href="https://github.com/dbourdeau/cyphersolver/pull/1481" rel="noopener">PR #1481</a>, files in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/huangxing/wangkan0523">targets/huangxing/wangkan0523/</a>).</li>
 <li>S. Tomokiyo, <a href="https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm" rel="noopener">&ldquo;Solution of Two Chinese Cipher Telegrams Archived in Japan (1916)&rdquo;</a>, Cryptiana (the formula, added 23 September 2026), and his blog post <a href="https://cryptiana.blogspot.com/2021/12/chinese-coded-telegram-1916-from-huang.html" rel="noopener">&ldquo;Chinese Coded Telegram (1916) from Huang Xing&rdquo;</a>.</li>
 <li>Harumi-Matsuba, <a href="https://github.com/Harumi-Matsuba/sankana-public" rel="noopener">sankana-public</a> (data CC BY 4.0, code MIT), and <a href="https://github.com/dbourdeau/cyphersolver/issues/48" rel="noopener">issue #48</a>, 20 October 2026.</li>
 <li>saberwatchmanga, <a href="https://github.com/saberwatchmanga/sun-circle-cipher-1916" rel="noopener">sun-circle-cipher-1916</a>, 10 October 2026.</li>
@@ -509,13 +744,13 @@ The 20th.</pre></details>
 
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Harumi-Matsuba and saberwatchmanga, “Huang Xing’s three-kana telegrams, May 1916”, Cyphersolver, posted 15 September 2026, updated 7 November 2026, repository commit 84978fc995, https://cyphersolver.com/huangxing.html.</p>
-<p class="citebtns"><button type="button" data-copy="Harumi-Matsuba and saberwatchmanga, “Huang Xing’s three-kana telegrams, May 1916”, Cyphersolver, posted 15 September 2026, updated 7 November 2026, repository commit 84978fc995, https://cyphersolver.com/huangxing.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-huangxing,
-  author = {Harumi-Matsuba and saberwatchmanga},
+<p class="citetext">Harumi-Matsuba, Brice Dudout and saberwatchmanga, “Huang Xing’s three-kana telegrams, May 1916”, Cyphersolver, posted 15 September 2026, updated 8 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/huangxing.html.</p>
+<p class="citebtns"><button type="button" data-copy="Harumi-Matsuba, Brice Dudout and saberwatchmanga, “Huang Xing’s three-kana telegrams, May 1916”, Cyphersolver, posted 15 September 2026, updated 8 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/huangxing.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-huangxing,
+  author = {Harumi-Matsuba and Brice Dudout and saberwatchmanga},
   title = {Huang Xing’s three-kana telegrams, May 1916},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 September 2026, updated 7 November 2026, repository commit 84978fc995},
+  note = {posted 15 September 2026, updated 8 December 2026, repository commit e9c4eb1cba},
   url = {https://cyphersolver.com/huangxing.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -523,11 +758,11 @@ The 20th.</pre></details>
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Telegram images: Diplomatic Archives of the Ministry of Foreign Affairs of Japan, via JACAR; 20 May readings &copy; Harumi-Matsuba, CC BY 4.0</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sunintercepts.html" rel="prev">&larr; Sun Yat-sen wires 1916&ndash;17</a><a href="gongmi1916.html" rel="next">Huang Xing 共密 telegrams June&ndash;July 1916 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+huangxing&amp;page=https%3A%2F%2Fcyphersolver.com%2Fhuangxing.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sunintercepts.html" rel="prev">&larr; Sun Yat-sen wires 1916&ndash;17</a><a href="gongmi1916.html" rel="next">Huang Xing 共密 telegrams June&ndash;July 1916 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+huangxing&amp;page=https%3A%2F%2Fcyphersolver.com%2Fhuangxing.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=c498d39b" defer></script>
-<script src="zoom.js?v=c498d39b" defer></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body>
 </html>

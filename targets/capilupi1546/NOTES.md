@@ -2,6 +2,8 @@
 
 Status: in progress (Brice Dudout, 12 Nov 2026; integration check 13 Nov 2026). System Y is read in part (strict share 91.8 % since 02r was recoded at the merge of PR #984; 91.2 % before), several steps are untried, and no write-up page has been made.
 
+- **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 191 of 211 cipher words sure (90.5%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
+
 - **System Y** (the cursive hand: images 02r, 04r, 05r, 05v, 06r, 06v, 07r) is read in part. Strict share (README rule, sure words only): 635 of 692 = **91.8 %** with 02r recoded (PR #984, 26 Nov 2026); 631 of 692 = 91.2 % before. The contributor's own figure counts the probable words as read: 670/692 = 96.8 % (668/692 = 96.5 % before).
 - **By document, strict:** 02r 95.3 % (122/128 since PR #984; 92.2 % before), 04r 96.6 %, 05r-05v 87.3 %, 06r-07r 90.6 %. 04r (118 words) reaches the 95 % bar and is read. 02r is over it in sure words, but stays read in part: every gain on 02r comes from sign checks and the interlinear rule, and a sign check does not change a class (see Integration of PR #984).
 - **System X** (images 03r and 09r, about 1,400 digits) is a different hand and system and is not attacked.
@@ -153,6 +155,56 @@ PR #521 adds `dudout/KEY-1555.json`, `dudout/lexicon_1555.txt` and `dudout/HASHE
 - **Frozen key = key used.** An own longest-code-first decoder (written from KEY-1555.json, not importing the contributor's code) decodes the seven Y transcriptions to exactly the text of `decryption.txt` (02r, 04r, 05r, 05v, 06r, 06v, 07r: 0 differing characters). The 1-2 digit entries of the JSON equal the table in `key.txt`.
 - **What stays as before.** The key file carries no external timestamp: that it was frozen before the run is by the contributor's record. The test validates the key as a system on a sibling folio, not each word. The contributor accepts the strict 91.2 % (read in part) and a second value for code 11 (PR #521 text). The other gaps below are unchanged, so the target stays in progress.
 
+## Catalogue 2188: Camillo Capilupi, Bolduch, 11 Dec 1545, in the same key (issue #1650, Jason Alan Merchant, round 34)
+
+From issue #1650 (comments of 10 Dec 2026, 16:24 to 16:34) by jasonm-ai, Jason Alan Merchant (Houston, TX). He
+reports that catalogue 2188 decodes with `dudout/KEY-1555.json`, used unchanged. The letter is Biblioteca Estense,
+Autografoteca Campori, Lettera C, Capilupi Camillo, cc. 44-47, with digit runs on 44r, 44v, 46r and 46v inside clear
+Italian, and it is dated in clear 'Da Bolduch alli xi di decemb. 1545'. One key, one folder, so it is filed here, beside
+the documents of catalogue 1555, in `merchant_2188/`. His files come from gist jasonm-ai/9d8c7b0444649abdbc7acb1941b5e9e5,
+revision 27e50bd: his notes (`NOTES_merchant.md`), both transcription passes, the decodes, the reading, the measures, the
+clear text, the decoder, and his addenda for capilupi1545 and for system X. The English translation
+(`merchant_2188/translation.md`) was made in this review. His tools: Gemini (Google) made the digit transcription and
+the image re-check, and Claude Opus 5.5 did the decoding, measures, reading and counts. No human palaeographer has
+checked the work.
+
+**Checked here.**
+- **The key reproduces his decode.** Run here with the frozen `dudout/measure_1555.py` and `lexicon_1555.txt` (hashes
+  as in `dudout/HASHES-1555.md`, checked), on his Pass-1 digits put into the measure's one-digit-per-token format
+  (`merchant_2188/measure_input_*.txt`). The results: 46r + 46v M = 0.821 (200 controls, max 0.152), PASS; 44r-44v M =
+  0.764 (max 0.130); all of 2188 M = 0.778 (max 0.135); Pass-2 digits, all of 2188, M = 0.796. These are his figures,
+  within 0.003 (his "all" run treats line ends slightly differently). The decoded text is his: 46r gives "mi cennò che
+  si potria [f]orse tentare [ch]e il titolo restase a la Signoria Vostra, dese al priore una pensione finché havese dal
+  papa qualche altro contracambio".
+- **The key was partly fitted on this letter.** The capilupi1546 build set included "Camillo Capilupi cc. 44r-44v (a
+  working dossier of ours, not submitted)" (How it was done, item 3), and these are the 44r-44v of 2188. So 44r-44v (162
+  of the 211 words) are not a test of the key. Only 46r-46v (49 words, 348 digits) were held out of the build. Even
+  there the test is weakened, because Gemini had applied the key to 46r before writing Pass 1, as his notes say. 46v is
+  the cleanest test (22 words).
+- **Counts.** His reading has 211 cipher words: 195 sure, 1 probable, 14 restored, 1 unresolved. 16 holes were recounted
+  in `reading.md` (1 on 44r, 11 on 44v, 2 on 46r, 2 on 46v). On the house rule, corrected tokens are holes. The six
+  Pass-2 changes were made after the decode, with the sense in view, and four of them fall on 2188 words (*maestà*,
+  *l'uficio*, *chiesa*, *Milano*). So the strict figure is the Pass-1 count: **191 sure of 211 cipher words (90.5%)**.
+  The held-out 46r-46v have 45 of 49 sure (91.8%). Under 95%: read in part.
+- **The digits were not checked on the image.** The Estense IIIF host (edl-jarvis.cultura.gov.it) is refused by this
+  session's network proxy. That is not an outside blocker, so a second reading of the digits and of the clear text on
+  the image is a workable gap.
+- **Prior art.** The catalogue entry (2188, split from lead 2163 on 4 Nov 2026) lists no decipherment. His searches are
+  reported as Gemini's. Ours: no folder, profile or issue other than #1650 names 2188 in this repository (grep of
+  `targets/*`). Chiesi's essay on the Capilupi-Gonzaga letters, named in the catalogue's `verify`, is still unseen.
+
+**Outcome for 2188.** The documents are decoded with a key recovered from other letters of the same system (this
+folder's key) and are read in part (90.5% strict). 46r-46v are a held-out decode, with the limits above. In his comment of 10 Dec 2026 (20:36 UTC, issue #1650) he asked for a claim while he looks for a blind second transcription of 44r-46v; it is recorded in `catalogue.json` (round 35, `_check_catalogue.py --claim 2188`, Jason Alan Merchant, until 24 Dec 2026). He also confirms the 191/211 (90.5%) count. The target as a whole stays in progress, and no page
+is made.
+
+**His other two notes**, kept in `merchant_2188/`:
+- **System X (03r, 09r), keyless attack, negative.** He tested 698 layouts of 1-2 digit codes against controls, and
+  none reaches the level of a right layout. He read 27 glosses from the image (one reader), and no layout fits them.
+  This was recorded and not re-run, and it does not change the system X gap. His glosses suggest 91 = n, 95 = c, 87 =
+  l, 06 = r, 70 = a and 8 = i, which is a lead for a guided reconstruction.
+- **capilupi1545 c. 48 and c. 49r**, re-transcribed (Gemini) and read with this key. This is recorded in
+  `../capilupi1545/NOTES.md`. Both pages were in the build set, so neither is a test of the key.
+
 ## Remaining gaps
 
 - **System X (03r, 09r).** Blocker: too-short. About 1,400 digits in another system; the glosses are partial and not alignable. A table or a clear copy would open it.
@@ -163,10 +215,14 @@ PR #521 adds `dudout/KEY-1555.json`, `dudout/lexicon_1555.txt` and `dudout/HASHE
 - **Date (1545 or 1546).** Blocker: needs-physical-access. The docket year conflicts with the content.
 - **Carta mapping of the image labels.** Blocker: needs-physical-access.
 - **A human reader of transcription and reading.** Blocker: not-attempted.
+- **Catalogue 2188 (cc. 44-47), read in part, 191 of 211 cipher words sure (90.5%, Pass-1 digits; issue #1650).** The
+  digits and the clear text are a single machine transcription (Gemini), and the four post-decode corrections are not
+  blind. Blocker: workable. Make a blind second reading of 44r-46v on the Estense images. The host is refused only by
+  this session's proxy. Settle the 14 restored words and ‹cotzichi› (44v). Check Chiesi for prior art.
 
 ## Escalation
 
-- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here.
+- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here).
 - [x] clear-pages: the second-hand glosses of 03r and 09r recorded (partial, not alignable). No clear text or gloss on the Y folios.
 - [ ] known-keys: no table of Ippolito or Camillo for this system is known. The 1556 and 1560 tables mentioned in capilupi1545 were not tried.
 - [ ] print: no printed edition checked. Nothing found in the repository, the issues or catalogue 1555.
@@ -180,6 +236,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 - **Claude Opus 5.5:** transcription and arbitration, protocol, failed key attempts, gate, measure, count and reading.
 - **Claude Fable 5.2 (API):** the key proposal.
 - **WAINUT (LcCompany, capilupi1545):** the transcriptions of Camillo Capilupi's c. 48 and c. 49r, which were part of the build set, and the Estense manifest of cc. 80a-80h.
+- **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
 - **Daniel Bourdeau:** catalogue 1555.
 - **The Biblioteca Estense Universitaria** holds the originals.
 
@@ -198,6 +255,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 | `dudout/MESURE-1555-H.txt` | verbatim output of the single run on 05r |
 | `dudout/KEY-1555.json` | the frozen key (SHA-256 76ab7684...955e), PR #521 |
 | `dudout/lexicon_1555.txt` | the word list of the measure (SHA-256 328049d3...d533), PR #521 |
+| `merchant_2188/` | catalogue 2188 (issue #1650, Jason Alan Merchant): his notes, two transcription passes, decodes, reading, measures, Gemini's clear text, decoder, addenda; our measure inputs and English translation |
 | `dudout/HASHES-1555.md` | hashes and the re-run command, PR #521 |
 | `profile.json` | the target profile |
 

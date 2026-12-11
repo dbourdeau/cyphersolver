@@ -1,6 +1,6 @@
 # Florence 1414: letters to the Signoria in the "Cifra Decemviri di Balìa 1414"
 
-Status: in progress (blocked: the ciphertexts are not online; ASF photographs needed)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (blocked: the ciphertexts are not online; ASF photographs needed)
 
 Session of 23 September 2026. Catalogue entry 335. Goal set by Daniel: read the 1414 letters past the read bar
 (95%), as was done for the 1425 Ricasoli letter (`targets/florence1429/`), where Gabbrielli had rebuilt only part of the key.

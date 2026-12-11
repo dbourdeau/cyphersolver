@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "target": "wulf1765",
+ "title": "Swedish consuls at Salé, 1764 and 1775-1776: the 3-digit consular code of P. C. Wulf and J. M. Wenström (Riksarkivet R0003632 and R0003633, leads 2314 and 2366)",
+ "documents": [
+  {
+   "id": "R0003632_11-13",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Maroccana, SE/RA/2112/II/I (image series R0003632), images 00011-00013",
+   "date": "Salé, 21 April 1764 (clear copy on 00007-00010; docketed 13 Aug 1764, received 8 Aug); the contributor dates it 1765",
+   "year": 1764,
+   "country": "Morocco",
+   "route": "Peter Christian Wulf (Salé) -> the Kanslipresident (Stockholm)",
+   "places": {
+    "from": "Salé",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The clear letter on 00007-00010 of the same volume: same opening, same receipt note; checked here on 00007, which carries the text his decode gives",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2790,
+    "distinct": 332,
+    "unit": "code groups",
+    "measured": true,
+    "file": "reading/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two AI readers by the contributor, 14,746/14,753 digits agree (99.95%), adjudicated; not compared with the images here."
+   }
+  },
+  {
+   "id": "R0003633_15-19",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Maroccana, SE/RA/2112/II/II (image series R0003633), images 00015-00016, 00018-00019",
+   "date": "Salé, 6 Nov 1775 and 20 Feb 1776",
+   "year": 1775,
+   "country": "Morocco",
+   "route": "Johan Magnus Wenström (Salé) -> the Kanslipresident (Stockholm)",
+   "places": {
+    "from": "Salé",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment written above the digit rows (lead 2366)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 313,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two AI readers by the contributor, 14,746/14,753 digits agree (99.95%), adjudicated; not compared with the images here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "Three-digit groups 100-799 written without separators: a Swedish nomenclator of letters, syllables and words (380 n, 384 r, 157 de, 212 kejsare, 447 fred), no nulls.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 320,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "3",
+   "separation": "contiguous"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Wenström's letters carry interlinear decipherments; Wulf's letter on 00011-00013 has its clear copy on 00007-00010 (lead 2314 vetting, 6 Nov 2026; checked on 00007 here)",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "contributor's semi-Markov EM (not run here)"
+  ],
+  "human_role": "Viktor Kvant (contributor) directed AI agents that transcribed 18 page crops, rebuilt the key from Wenström's glossed pages and applied it to Wulf's letter; the maintainer review (round 28) found the clear copy of Wulf's letter in the volume.",
+  "models": [
+   "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "18 crops of R0003632 and R0003633 transcribed by two AI readers, 99.95% digit agreement (contributor's record, Zenodo 10.5281/zenodo.25002870).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "320-code key rebuilt by EM from Wenström's glossed pages 00015-00016 and Wulf's 00014; scored on Wenström's 00019 against its gloss (SM 0.7798, z +13.58) and applied to Wulf's 00011-00013 (92.8% of groups with a value, his figures).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer check (round 28): image 00007 of R0003632 opened: it is the clear text of the letter on 00011-00013 (opening 'Till underdånigst efterlefnad af Eders Excellences', Scheffer in Paris, six Swedish seamen freed for 5,200 pesos duros, Jacob Beneder's request for the vice-consulate at Tangier), docketed 13 Aug 1764, as the lead 2314 vetting of 6 Nov 2026 predicted. The decode can be checked against it; nothing in it is new text.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 30) of PR #1610: his transcription of the clear copy 00007R-00010R (dated Salée 21 April 1764) filed; lines 1-9 of 00007R agree with the image. His row alignment of the Wenström-trained decode of 00011-00013 against it filed, not re-run: SequenceMatcher 0.7312 (0.7767 with honorifics expanded), 1,748 of 2,482 valued tokens exact and 302 partial; candidate values for the 94 unvalued codes from the clear copy.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching",
+    "beam/DP decoding"
+   ],
+   "what": "Round 31: word-level reading of Wulf's letter (00011-00013) against the clear copy, by wulf_words.py (banded edit alignment of the key's output with the clear copy; the cipher's own text set up as the copy plus 23 listed edits where the cipher has words the copy abbreviates or leaves out: the Kanslipresident's title written out 10 times, the salutation, the closing, three sums in words, a few changed words). 848 cipher words: 824 read (0.972), 24 holes; 619 given by the key exactly, 205 given by the copy where the key's output differs; of the 109 words in the cipher only, 85 given by the key, 24 holes (the salutation and closing, the unvalued codes 649, 103, 612, 133, 522, 296, 786, two variant codes 638 and 729 in Commendeur, and 8 words of unknown extent). 83 groups fall between words, 59 of them codes 172, 747, 449, 110, 745, 775 at clause ends (punctuation, not words). reading/words.tsv, reading/summary.json.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Round 31: Kvant's key extended from the clear copy (reading/key_clearcopy.tsv): a value kept unless the copy letters under the code, under copy words only, give another value in at least 2 occurrences and more than half; same for unvalued codes. 42 values corrected (e.g. 557 KOM not ÄGE, 629 UNDER not DER, 156 TEN not CTA, 755 REN not RENVO, 474 OR not ORDRE, 312 NÖD not SULENWARI), 34 filled (e.g. 773 Kongl. May:t, 780 AMBASSAD), 53 still unvalued. Not tested on held-out text: a test needs a freeze pushed first (tools/holdout).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Round 31: the clear copy compared with the images (R0003632 00008 left and the upper halves of 00008 right, 00009 left, 00010 left; lbiiif IIIF at 1800 px). Two misreadings in the contributor's transcription, both now agreeing with the cipher: 00008L line 8 'och min Specification' (not 'een'), 00010L line 2 'på några åhrs tid' (not 'någon wiss'). The rest of 00008-00010 not compared.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Round 31: images R0003632 00014, 00018, 00022, 00024 and R0003633 00013, 00023, 00024, 00027 opened (IIIF). Each carries a few rows of the same 3-digit code inside a clear letter, most with a decipherment written over the rows (00022, 00024 of R0003632; 00023 of R0003633), 00018 a single row without one. Not transcribed: these passages stay outside the reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 32 (PR #1636): the contributor's word-level reading file of Wulf's letter (818 words, 800 sure by his count) replays the 2,790 groups exactly. He counts formulaic title words the key gives only in part (Högwälborne from HÖYWÄL·RNE, Herr from HE·) as sure; by the read bar they are holes, so the round 31 count stands, 824 read of 848 cipher words (0.972). Target unchanged: in progress for the other passages in the same code.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round 37 (N14): the other cipher passages opened at full resolution (lbiiif regions). Transcribed: R0003632 00018 (1 row, 17 groups), 00022 left (2 rows) and right (3 rows), 00024 right (4 rows, gloss lines between them), R0003633 00013 right (9 rows, 202 groups, gloss above each row; codes 784, 801, 804, 820, 912, 975 above Kvant's 100-799 range). R0003633 00023, 00024, 00027: the digit rows are struck through with heavy hatching and cannot be read (checked at full resolution); the clear text between them is the decipherment. File reading/other_passages_transcription.txt.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N16): held-out test H1 frozen before any decode of the held-out rows: the extended key (reading/key_clearcopy.tsv, column final, 350 values -> verification/key_v1.tsv) against R0003633_00013 right rows 1-9 (202 groups), metric char against the gloss above the rows, threshold 0.70, margin 0.30, 200 controls, seed 17641. verification/MANIFEST_v1.sha256 (hash 72c847181e4543b308999e6dfc967ed5744cb018961b11b82d41bd5bbecb0646), committed 10 Dec 2026. Not measured: measure.py needs the freeze commit on GitHub (or an RFC 3161 stamp; the TSA hosts are refused by this session's network).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N17): the clear copy compared with the images where not done before (lower halves of 00008R, 00009L, 00010L; 00009R, 00010R in full). It agrees with Kvant's transcription except 00008R line 19, where 'af' after 'tanka' is struck through on the image; the cipher has 417 213 there (417 unvalued, 213 A), i.e. TANK+A with no 'af'. COPY_FIXES in wulf_words.py now drops it; rerun: 823 read of 847 cipher words (0.9717), before 824 of 848. No key value changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N15 and N14 glosses): reading/count_glosses.py files the glosses as the reading by words: Wenström's glossed pages 00015-00016 and 00019 (= 00018; spelling differences only) from Kvant's files 620 words, the gloss of 00013 right 67 words, the clear text between the struck rows of 00024 left and 00027 left (transcribed here, reading/struck_passages_clear_text.txt) 175 words: 862 gloss words, all read. Wulf's unglossed rows in R0003632 decoded with the frozen key after the freeze (reading/other_passages_3632_decode.txt; e.g. 00024 right R1 ... MED FRED S PRE SE N TE R NE), not yet built into words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out test H1 measured once with tools/holdout/measure.py after the freeze reached main (PR #1800): extended key (key_v1.tsv) on Wenström R0003633 00013 right, rows 1-9 (202 groups), metric char against the gloss: score 0.6562, controls best 0.3073, mean 0.2005, z 10.17, 0/200 at or above, coverage 0.901. Manifest 72c84718...0646. Verdict NOT VALIDATED (under the 0.70 threshold; margin 0.35 over the best control).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series; Wulf's letter has its clear copy in the same volume.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "transcription of both volumes' cipher pages, the shared key rebuilt and applied to Wulf's letter, with AI agents",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1559"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key, not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows",
+    "blocker": "workable"
+   },
+   {
+    "item": "R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching",
+    "blocker": "workable",
+    "detail": "the digits themselves: illegible"
+   },
+   {
+    "item": "The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 8 words of unknown extent",
+    "blocker": "open-codes",
+    "detail": "8 of the 24 are words of unknown extent; each unvalued code is outside the clear copy's text; 133 is SWERIGE by the copy twice but the two spans differ by a letter"
+   },
+   {
+    "item": "Held-out test H1 of the extended key frozen (verification/, 10 Dec 2026) but not measured: measure.py needs the freeze commit on GitHub",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003632_11-13",
+    "label": "Wulf, Salé 1764, 00011-00013 (his raw decode)",
+    "transcription": [
+     "contributor_kvant/D/3632_011_R.tsv",
+     "contributor_kvant/D/3632_012_L_s1.tsv",
+     "contributor_kvant/D/3632_012_L_s2.tsv",
+     "contributor_kvant/D/3632_012_L_s3.tsv",
+     "contributor_kvant/D/3632_012_R_s1.tsv",
+     "contributor_kvant/D/3632_012_R_s2.tsv",
+     "contributor_kvant/D/3632_012_R_s3.tsv",
+     "contributor_kvant/D/3632_013_L.tsv"
+    ],
+    "decryption": "contributor_kvant/avkodning_wulf_1765.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "summary": "Wulf reports the peace concluded with Morocco, six Swedish seamen freed for 5,200 pesos, Jacob Beneder's request to be Swedish vice-consul at Tangier, the shortfall of funds sent through Hans Wittfoth, and further matters in his decode (Tetuan, the ship Magdalena, the Sultan's request for Swedish craftsmen) that are still to be checked against the clear copy.",
+    "note": "Raw decode with unvalued groups as ·; the clear copy of the same letter is on 00007-00010."
+   }
+  ],
+  "key_file": "contributor_kvant/nyckel_marocko_1765.tsv",
+  "notes": "Issue #1559 by Viktor Kvant (Precatio), on leads 2314 and 2366 (both closed by vetting on 6 Nov 2026: 2366 read, glossed; 2314 partly read, clear copy probable). Round 31 (9 Dec 2026): Wulf's letter counted word by word against the clear copy: 824 of 848 cipher words read (0.972); the target stays in progress for the untranscribed sibling passages and Wenström's pages. Round 37 (10 Dec 2026): one struck word dropped from the clear copy, 823 of 847; Wenström's glosses and the struck-row clear text counted (862 words, all read); Wulf's other rows decoded, not yet counted; a held-out test of the extended key frozen, not measured.",
+  "fraction_read": 0.972,
+  "fraction_read_unit": "words"
+ }
+}

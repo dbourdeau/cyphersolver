@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "forbes1760",
+ "title": "Unknown to Forbes, secretary to Crown Grand Treasurer Teodor Wessel, Warsaw, autumn 1771 (AP Łódź, Archiwum rodziny Bartoszewiczów 39/592/0/1.7/363; catalogue 1593): Polish letter substitution recovered from Training lines, validated on blind Holdout (contributed by impossiblebearclaw with Google Gemini)",
+ "documents": [
+  {
+   "id": "aplo-592-363",
+   "read": "read in part",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów (zesp. 592), 39/592/0/1.7/363 (szukajwarchiwach unit 6537648, 4 scans; cipher on p. 2)",
+   "date": "Warsaw, 6 [November?] 1771 (internal Bar Confederation references to Branicki at Białystok and Ogiński's rout; catalogue placeholder year 1760)",
+   "year": 1771,
+   "country": "Poland-Lithuania",
+   "route": "Warsaw -> Bielsko/Biała",
+   "places": {
+    "from": "Warsaw",
+    "to": "Biała"
+   },
+   "language": "Polish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key, interlinear gloss, or printed reading found in catalogue 1593, SOLVED_CATALOGUE.md, GitHub Issues/PRs, Pułaski (1909), or Konopczyński.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 766,
+    "distinct": 38,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_human.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Master archival JPEGs of unit 6537648 (2332x2980 on cipher p. 2; frames.tsv)",
+    "corrections": 685,
+    "image_quality": "good",
+    "notes": "766 cipher tokens (38 distinct case-folded symbols) across H01 and L01..L22. Blind v1 (transcription_v1.txt, 758 tokens) was frozen via FreeTSA RFC 3161 before Holdout (L16..L22) was sliced; full sign-by-sign human paleographic review completed by impossiblebearclaw on 2026-12-07 and refined on 2026-12-10 by splitting straight-stem d (10 tokens -> s) from round o_ac/ó (12 tokens -> n) plus 3 scan-verified z=i restorations."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Strict two-row Polish alphabetical reciprocal involution (cyfra dwurzedowa: a<->o, a_og<->p, b<->q, c<->r, c_ac<->s, d<->s_ac, e_og<->t, f<->w, g<->x, h<->y, i<->z, k<->l_bar, m<->n, n/n-acute<->o_ac/o-acute, plus e, u, l, l-stroke; 0 polyphony).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": true,
+   "note": "Polish ogonki, acutes, and superscript +, caron, and dot marks select distinct plaintext letters (a_og=p, e_og=t, c_ac=s, h_plus=l, a_plus=ł, z_plus=n, o_ac/ó=n)."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 3,
+   "per_letter": {
+    "n": 3,
+    "w": 2
+   }
+  },
+  "nomenclator": {
+   "present": false,
+   "entries": 0,
+   "kinds": [],
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
+  "sibling_key": "none known",
+  "notes": "Complete zero-polyphony two-row Polish alphabetical involution (38 active signs, 0 open signs): straight-stem d (d<->ś, -> s) separated from round o_ac/ó (ń/n<->ó, -> n), explaining the Page 1 author warning ('dwie litery sobie podobne, coraz inszą znaczą'). Round-32 reading.md: 122/143 (85.3%) clean cipher words (0 silent, 0 dropped, 0 polyphony in replay.json); strict verbatim word_audit.tsv: 104/143 (72.7%); blind v1: 57/141 (40.4%); AI v2: 104/141 (73.8%)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Checked Cyphersolver catalogue 1593, SOLVED_CATALOGUE.md, GitHub Issues/PRs, Pułaski (1909), and Konopczyński; no prior reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Operator impossiblebearclaw supplied the 4 archival scans, orchestrated the workflow, performed a full sign-by-sign human paleographic review of all 23 lines on 2026-12-07, and on 2026-12-10 identified the palaeographic split between straight-stem d (s) and round o_ac/ó (n) plus 3 z=i restorations; Google Gemini performed blind v1 transcription, key recovery, FreeTSA pre-registration, statistical validation, and translation.",
+  "tools": [
+   "3.64 MB 18th-century Polish corpus and order-4 character LM",
+   "Official tools/holdout freeze.py, measure.py (9,999 shuffled controls + FreeTSA RFC 3161), and check.py",
+   "Official docs/_validate.py (pl-1790 order-4 character n-gram validation) and standalone verify_1593.py"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Blind two-pass transcription of Training lines (H01, L01..L15, 536 tokens) with 4x paleographic split of ls_e/ls_u, l_bar/z, g/a_og, and w_dbl; Holdout (L16..L22) quarantined.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Recovered Polish reciprocal/diacritic substitution key (33 anchored, 7 open) on Training lines alone using 1760 Polish 4-gram LM and clear-text Polish syntactic constraints.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Official tools/holdout (9,999 shuffled controls, FreeTSA RFC 3161): Holdout L16..L22 (222 tokens) lex=0.3704 vs best control 0.1852 (z=11.55, 0/9,999, VALIDATED).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Full sign-by-sign human paleographic review of all 23 lines (H01, L01..L22) by impossiblebearclaw against native scan (transcription_human.txt, 766 tokens, 37 types, 0 open signs), identifying Korsykę (L10), Wda Kaliski (L03, L08), uśmierzyło/widzę (L02-03), fl. (L07), Generalnosci (L14), resolucyą (L18), Xiązę (L19), and poprowadzony (L21).",
+   "result": "worked"
+  },
+  {"date": "2026-12-10", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 766 tokens, 38 types, pl-1790 order 4: reading -2.822 per letter; random keys -6.125 (z 6.9); key annealed onto shuffled ciphertext best -3.616 (mean -3.671, z 12.7); annealer on the real text -2.977. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer re-run (round 20): verify_1593.py passes all checks (95/144, 57/141, 104/141; holdout RESULT_v1 VALIDATED z 11.55); tools/holdout/check.py lists forbes1760 as ok (order shown by RFC 3161 token); reading_review regraded B; Remaining gaps, Escalation and Transcription doubts added to NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round-32 palaeographic upgrade by impossiblebearclaw: split straight-stem d (10 tokens -> s, d<->ś) from round o_ac/ó (12 tokens -> n, ń/n<->ó), restored 3 scan-verified z=i readings (L03 kaliski, L07 kilka, L13 hetmanie) and L01 przyszło (a_og c i h c_ac i a_plus a across cancelled false start) in transcription_human.txt (766 tokens, 38 types, 0 polyphony); built zero-polyphony replay.py (0 silent, 0 dropped) and Round-32 reading.md (122/143 = 85.3%).",
+   "result": "worked"
+  },
+  {"date": "2026-12-10", "kind": "verification", "what": "Project review of PR #1705 (round 33). Recounted reading.md: 143 cipher words, 21 with a bracket, 122 read (85.3%); v10_relabel.measure gives 0.808 because it counts each bracket in a word (29 hole marks). The rise from 95 to 122 is partly the split (d -> s, ó -> n), przyszło and three z = i, and partly a change of count: words the reference lexicon lacks but which are Polish of the time (pieniądzę, mianego, Wda) now count; lexicon count 104 of 143. verify_1593.py PASS, _check_profile valid, _replay --check reproduces (14 of 766 signs marked, 0 unmarked), holdout check valid (v1 untouched); _validate not re-run (pl-1790 corpus not local), contributor's pass recorded. The split was made after the decode was seen; the comparison plate is too coarse to judge it and szukajwarchiwach was not reachable from this session, so it rests on the contributor's review. Page updated. Class unchanged: read in part, under the bar.", "result": "worked"}
+ ],
+ "outcome": {
+  "validation": {"date": "2026-12-10", "model": "pl-1790", "file": "validation.tsv", "tokens": 766, "types": 38, "tokens_per_type": 20.16, "score": -2.822, "nulls": {"random keys": {"n": 200, "mean": -6.125, "sd": 0.475, "max": -4.925, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.671, "sd": 0.067, "max": -3.616, "z": 12.7, "p": 0.1429}}, "power": -2.977, "verdict": "pass", "notes": "claimed per-occurrence score -2.822; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.977"},
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key recovered from Training cipher words constrained by surrounding clear Polish sentences on Page 2, then validated blind on quarantined Holdout lines L16..L22.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md (v10_relabel.py cipher_markup=⟦⟧; verbatim word_audit.tsv in bundle)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.853,
+  "verification": ["statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "date": "2026-12-06"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Full 23-line sign-by-sign paleographic review against native Page 2 scan (transcription_human.txt)",
+    "date": "2026-12-07"
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "SIGN-MAP.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "aplo-592-363",
+    "transcription": "transcription_human.txt",
+    "decryption": "decode_human.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "pl",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 143,
+    "holes": 21,
+    "read_share": 0.853,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Re-read reading.md (edition of 10 Dec 2026) and translation.md as Polish against decode_human.txt: the thread holds on every line (suspicion of correspondence; the Voivode of Kalisz on unpaid troops and Corsica; Branicki ill at Białystok; Ogiński routed and Bielak blamed; the Primate led toward Moscow). 143 cipher words, 21 with a supplied letter (recounted here), 122 read (85.3%); a few unbracketed words are odd spellings (piesa for piesza) and [d]omgłosić is not a clear word. The d/ó split and przyszło rest on the contributor's look at the scan; the scans could not be opened here. B, not A: under the bar and not checked against the scans."
+    },
+    "summary": "Warsaw dispatch (autumn 1771) to Forbes, secretary to Crown Grand Treasurer Teodor Wessel at Bielsko/Biała, reporting Voivode of Kalisz Ignacy Twardowski's remarks on Crown Foot Guard pay arrears and French designs on Corsica, Branicki's grave illness at Białystok, Ogiński's rout at Stołowicze (blamed on Tatar General Józef Bielak), and Prince Primate Gabriel Podoski crossing the Vistula at Bielany under a 200-man Russian escort."
+   }
+  ],
+  "notes": "Zero-polyphony 38-sign key (d -> s, o_ac/ó -> n; 0 silent, 0 dropped in replay.json). Round-32 reading.md: 122/143 (85.3%) clean cipher words; strict verbatim word_audit.tsv: 104/143 (72.7%). The human edition was made after the holdout lines were decoded, so its share is not a blind figure; blind v1 gave 40.4% and the holdout test (z = 11.55) is on the frozen v1 key.",
+  "human_check": {
+   "date": "2026-12-10",
+   "by": "impossiblebearclaw",
+   "passage": "Page 2 cipher sheet (H01, L01..L22, all 23 lines)",
+   "result": "corrected",
+   "note": "Full sign-by-sign palaeographic review by native Polish speaker against native scan 39_592_0_1.7_363_32481462.jpg: resolved cursive d polyphony by splitting straight-stem d (10 tokens -> s) from round o_ac/ó (12 tokens -> n) and restored 3 scan-verified z=i readings (L03 kaliski, L07 kilka, L13 hetmanie); comparison plate at reports/audit_crops/p2_d_vs_o_ac_and_z_fixes.png."
+  },
+  "gaps": [
+   {
+    "item": "21 of 143 cipher words in reading.md carry bracketed scribal slips, omissions, or blot gaps (all marked transparently; 0 silent, 0 dropped in replay.json)",
+    "blocker": "no-key-material",
+    "detail": "no second copy or printed edition known to compare the slips against; corrected or probable, not sure, under the 19 Nov 2026 rule"
+   },
+   {
+    "item": "Month of the date in heading H01 ('6 [torn] ada')",
+    "blocker": "needs-physical-access",
+    "detail": "torn edge; October/November rests on the content (Branicki, Ogiński)"
+   },
+   {
+    "item": "Signs after '5' (L16) and after 'po' (L07), read as ducats and fl. from context",
+    "blocker": "illegible",
+    "detail": "one occurrence each, no better image"
+   },
+   {
+    "item": "Pages 1 (clear Polish letter) and 3 (address) not reviewed here",
+    "blocker": "needs-physical-access",
+    "detail": "transcribed by the contributor's model from the same four scans; not part of the cipher count"
+   }
+  ]
+ }
+}

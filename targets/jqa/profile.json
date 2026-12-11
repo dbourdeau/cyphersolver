@@ -569,6 +569,15 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (Andrew Beling's proposal, morris1813 PR #200): code_table.tsv 251 u (universally), M -> son, H; 257 soon, C -> speci, H, from the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription in ../morris1813/beling/key/); added to overrides.tsv. 251 u rested on one group at M35 roll 3 frame 0198 that probably reads 451; 1076.251 sea-son at 0173 fits son. 257 speci fits speci-al (0190), spec-ulations (0187) and e-speci-ally in Everett and Crawford; 'soon' at 0103 (257 with the doubling cross: son -> soon written with a 7?) and 0188 (unmarked) is an anomaly of unproven cause. Frames not seen here (catalog.archives.gov refused by the session proxy, 1 Dec 2026). The jqa readings and counts are not re-derived from the table and do not change; the decryption files of crawford1813 and everett1825 still print 257=soon in e-[257]-ally and will read speci when regenerated.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Dispatch No. 55 (22 June 1811), PR #1348 by Andrew Beling with AI agents, integrated after maintainer review (round 17). Frame 0103 blocks re-labelled No. 55 (they were headed 'No. 53?'); the clerk's partial decipherment on frames 0101-0102 identified as the source of the sixth group of the half line Ford left blank (854 do). The M97 sheet scored 119/135 and 216/234 against the clerk's copy on two blind transcriptions (largest of 1,000 shuffled controls 0.133 and 0.150), with the seven half-line groups excluded; verify.py reruns this. The wording 'governed by hospodars' needs the first digit of 1229 supplied and is a conjecture; the verb is not established. The film frames were not looked at in this review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -723,6 +732,12 @@
     "role": "verification",
     "date": "2026-11-22",
     "note": "Held-out test of code_table.tsv on Adams's despatches of 1810 (beling1810/, PR #904). Registered result a miss: agreement 0.730 against a mark of 0.80 (shuffled tables at most 0.125). After the miss: each fresh blind reading alone about 0.81 (post hoc, outside both plans); second round on the groups two blind readers agree on, 0.853. With AI agents; no person has checked it. No table value changed."
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-05",
+    "note": "No. 55 (22 June 1811): the clerk's partial decipherment of the half-line Ford omitted identified (frames 0101-0102); the M97 sheet checked against the clerk's copy with the seven disputed groups excluded (119/135 and 216/234); conjectured 'governed by hospodars' recorded as unproven, with the 1998 published sense credited to Paul Cernovodeanu (Revue roumaine d'histoire XXXVII, p. 22 n. 17). PR #1348, with AI agents; no person has checked it."
    }
   ],
   "texts": [

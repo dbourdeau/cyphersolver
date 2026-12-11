@@ -81,19 +81,97 @@
   },
   {
    "date": "2026-09-15",
-   "kind": "statistics", "technique": ["crib testing"],
+   "kind": "statistics",
+   "technique": [
+    "crib testing"
+   ],
    "what": "Observed the alphabet (no j p q x y) and primed consonants matching Russian transliteration; dotted initialism groups noted as a possible crib.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Contributor's transcription v3.4 (issue #1402, Anton Zaytsev, published 7 Oct 2026): 26 lines, 978 letters, six sections ending at underlined letters, nine dotted consonant groups, word-final marks, from the two photographs plus the 2015 d3.ru and 2017 Ernst transcriptions, the print scans and scans from S. I. Aleshnikov (BFU). Filed under contributor_antalez/. Letter count 978 reproduced here; the six section sizes he gives (166, 169, 162, 169, 169, 143) are not reproduced from the underlines (184, 165, 159, 165, 188, 117 with the dotted groups). Not compared with the images (the cursive n/u/v/w problem stands).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "hypothesis",
+   "what": "Contributor's claim (issue #1402): not a substitution; the text is the GDR song 'Einheitslied' (Keller / Asriel), cut into six consecutive pieces of about 169 letters, each jumbled inside a 13 x 13 square; found by a letter-count sieve over about 1,700 GDR songs and other texts (S2: 168 of 169 letters used; 19-33 letters unaccounted for in the best news windows, 1-13 for the song). Recorded as his claim: the lyrics are not in the repository (copyright) and their host is blocked from the review environment, so the fit and his null test were not re-run here; the letter order inside a square is not recoverable by his own account.",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "unknown"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "Contributor's key (PR #1464, Craig Vander Galien; found with AI tools by his account): in each 13 x 13 square take cells in snake order with advances 2,3,...,12,1 cyclically per pass, passes repeated on the remaining cells, third advance of pass 11 set to 5; song letters written in visit order, grid copied out by rows. Scores on transcript v3.4 with Zaytsev's section sizes: 905/978 regular and 938/978 with the deviation against a reconstructed wording (seven edits derived from the same sheets), 391 and 402 against the published lyrics plus title; S1 155/166 on the published text with no edits. Schedule searched on S2, deviation informed by S4 and S5, so not held out. 36 cells absent, 40 signs disputed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Offline review check: transcript SHA-256 equals the filed copy; a key written from his description reproduces index_in_square of all 1,014 cells in alignment.tsv with the deviation (36 cells differ without); the match flags add to his table (402 and 938 of 978); his section sizes are reproduced as cuts inside lines (the earlier mismatch came from cutting at the underlines). The lyrics host returns 403 and verify.py was not run, so the match against the song is not re-run here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "result": "partial",
+   "what": "Issue #1402 comment (Craig Vander Galien, 9 Dec 2026): verify.py run unchanged on the fetched lyrics, exit 0 (verse digest as pinned; 402/978 published, 938/978 reconstructed, as filed). Retrospective held-out test: route, training gaps and one stride deviation fitted on S1-S3 alone (320/497 on the published text) give the filed corrected key; S4-S6 at fixed positions 66, 17, 11 (5 with the filed S6 gap), 94/481 against a control maximum of 69; local alignment of the frozen decipherment against the whole published song S4 157/169, S5 163/169 (above all 10,000 controls), S6 only with the filed damage placement. Checked here offline: the SHA-256 of the corrected key's 169 cell indices equals his frozen-permutation hash (34456ea2...); the fixed-position S4-S6 figures are those verify.py asserts. Not checked: the fit, controls and alignments (scripts not filed); lyrics host still 403. Class stays not read; read bar on words owed."
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "result": "partial",
+   "what": "Issue #1402 comment (Youngwoo Yoon, 10 Dec 2026): word audit from the filed alignment.tsv and word lengths taken from the verifier's normalised lyrics: 122 of 170 published tokens within the squares fully supported (35 more outside the squares; 122 of 205 for the song). Reproduced here: alignment.tsv hash as asserted; his script prints 122 supported lines; 938 and 402 of 978 recomputed from the TSV. Not checked: the word lengths (lyrics host refused). Two retrospective S6 checks (2015 witness 'wurieheu' at line 25; a slip on line 24) not scored here; the 2015 text confirmed, the 688 px photograph inconclusive. Class stays not read (under 95% of words)."
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "A transcription from the two published photographs was attempted and abandoned as too error-prone, so no cryptanalysis was possible; the claimed Synodal Bible source was never published.",
-  "contribution": ["none"],
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Contributor's positional key for the six squares (PR #1464) fitted to the Einheitslied text identified by Zaytsev; the key and its fit are recorded as proposed, the match against the lyrics not re-run here.",
+  "contribution": [
+   "transcription"
+  ],
   "class": "not read",
   "verification": [
    "none"
   ],
-  "notes": "Blocked on transcription, not cryptanalysis."
+  "notes": "Transcription exists (v3.4, Zaytsev); key proposed by Vander Galien, fitted on the same text and scored against a reconstructed wording; on 9 Dec 2026 he reported a run of the filed verifier on the published lyrics and a retrospective held-out test on S4-S6 (not repeated here, lyrics host blocked); read bar not measured on words; class stays not read until then.",
+  "credits": [
+   {
+    "who": "zaytsev",
+    "role": "solution",
+    "note": "transcription v3.4 (978 letters), the identification of the song Einheitslied, the six 13 x 13 squares and their sizes, and the mark interpretation; issue #1402, lyrics fit not yet checked here",
+    "date": "2026-12-07",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1402"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key corrected",
+    "note": "the shared positional key for the six squares and the cell alignment (PR #1464, 8 Dec 2026; made with AI tools under his direction); Zaytsev had held the order not recoverable; not yet checked against the lyrics here",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1464"
+   }
+  ],
+  "key": "partial"
  }
 }

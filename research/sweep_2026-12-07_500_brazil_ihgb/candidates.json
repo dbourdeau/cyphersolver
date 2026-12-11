@@ -1,0 +1,69 @@
+[
+  {
+    "counted": true,
+    "year": 1935,
+    "date": "4 January 1935",
+    "title": "Cipher telegram from Conquista, Bahia, to Calmon, 4 January 1935",
+    "correspondents": "Sender unidentified → Calmon (given name unspecified)",
+    "place": "Conquista, Bahia, Brazil",
+    "language": "Portuguese",
+    "region": "Americas",
+    "period": "1901-1950",
+    "shelfmark": "Instituto Histórico e Geográfico Brasileiro, Fundo Wanderley Pinho, BR RJIHGB 098-03-DL1505.005",
+    "folio_note": "One item, one page. Analytical inventory PDF p. 874, bottom row. The AtoM item is in the correspondence series.",
+    "cls": "C",
+    "status": "The IHGB item description and analytical inventory both explicitly identify one cipher telegram. Neither source records a reading or provides a scan.",
+    "why": "A dated telegram from Conquista preserved in the Wanderley Pinho correspondence, one of several distinct uses of cipher in the fonds.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "Ranked from the exact archival descriptions. The telegram image is needed to assess cipher type and payload length.",
+    "verify": "Request the single leaf and inspect for ciphertext, annotations or an accompanying reading. Compare the payload with identified translated telegrams in the same fonds to establish whether they share a system.",
+    "source": "Instituto Histórico e Geográfico Brasileiro, official AtoM item and analytical inventory for the Wanderley Pinho fonds.",
+    "seen": "finding aid",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "access_note": "The public AtoM item and the complete analytical inventory were checked. No public telegram image or transcription was located.",
+    "links": [
+      {
+        "label": "IHGB AtoM item DL1505.005",
+        "href": "https://atom.ihgb.org.br/index.php/telegrama-cifrado"
+      },
+      {
+        "label": "IHGB analytical inventory, PDF p. 874",
+        "href": "https://www.ihgb.org.br/wp-content/uploads/2024/12/Inventario-Analitico-do-Fundo-Wanderley-Pinho.pdf#page=874"
+      },
+      {
+        "label": "IHGB cipher search results",
+        "href": "https://atom.ihgb.org.br/index.php/informationobject/browse?topLod=0&sort=relevance&repos=&query=cifrado"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "not online",
+        "where": "https://atom.ihgb.org.br/index.php/telegrama-cifrado; https://www.ihgb.org.br/wp-content/uploads/2024/12/Inventario-Analitico-do-Fundo-Wanderley-Pinho.pdf#page=874",
+        "extent": "One item and one page. PDF p. 874 bottom row records Conquista, 4 January 1935, with blank sender and Calmon in the recipient column.",
+        "cipher": "Telegrama cifrado."
+      },
+      "prior_art": {
+        "decode": "Searched the catalogue and project lead files for the fonds and identifier, and indexed DECODE records for Calmon and Wanderley Pinho. No matching entry or reading was found.",
+        "tomokiyo": "No matching discussion found in indexed Cryptiana search using Calmon, Wanderley Pinho and the shelfmark.",
+        "lasry": "No matching item or cipher report found in indexed literature.",
+        "edition": "The analytical inventory gives only the description 'Telegrama cifrado.' The same inventory expressly flags a translation where present in the different undated DL1532.061, PDF p. 1609. No published edition or reading of the 4 January telegram surfaced.",
+        "literature": "Exact identifier and Calmon/Conquista/date searches returned archival descriptions and unrelated secondary material. No decipherment or contemporary plaintext was located."
+      },
+      "key_check": "No matching key has been located. The same fonds' Hegouet-related DL1532.061 includes a translation, but its system and relation to this wire cannot be determined without the source images.",
+      "duplicates": "The entire analytical inventory returns only this exact production date for the 4 January 1935 telegram. DL1505.004 is a 2 January tax draft by Wanderley Pinho to Inocêncio Calmon. DL1505.006 is an 8 January telegram by Antônio asking Zeca to await his letter. Neither is described as a copy or reading. The undated Wildeberger telegram has a named subject and location Rio de Janeiro, with different reference DL1528.080. No existing case matched this item, date and place.",
+      "searches": [
+        {
+          "query": "\"DL1505.005\" Calmon Conquista \"1935\"; Wanderley Pinho \"4 de janeiro de 1935\" telegrama decipher",
+          "result": "Official item and full analytical inventory only. The inventory call number, date, extent and recipient agree across the checks. No matching reading located."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

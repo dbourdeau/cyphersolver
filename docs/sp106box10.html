@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Venetian Cifer, SP 106/10 (c. 1623&ndash;24) &mdash; Not read</title>
-<meta name="description" content="Two Italian letters in TNA SP 106/10 (DECODE R664, R660), written half in clear and half in a three-figure syllabic code that a Jacobean English codebreaker called the Venetian Cifer." data-full="Two Italian letters in TNA SP 106/10 (DECODE R664, R660), written half in clear and half in a three-figure syllabic code that a Jacobean English codebreaker called the Venetian Cifer. His interlinear glosses and his own grid of the code (R658) rebuild it as a systematic syllabary of 117 values, checked on his glossed strings (46 of 46 groups). Phrases of the letters are deciphered; neither is decoded through yet.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
+<title>The Venetian Cifer, SP 106/10 (1624) — cipher, known key applied, text not read</title>
+<meta name="description" content="Two Italian letters of 1624 in TNA SP 106/10 (DECODE R664, R660), half in clear and half in the three-figure code a Jacobean English codebreaker called the Venetian Cifer, decoded through with his&hellip;" data-full="Two Italian letters of 1624 in TNA SP 106/10 (DECODE R664, R660), half in clear and half in the three-figure code a Jacobean English codebreaker called the Venetian Cifer, decoded through with his grid and read in part.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-09-20">
-<meta name="last-modified" content="2026-10-23">
+<meta name="last-modified" content="2026-12-09">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,10 +17,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/sp106box10.html">
-<meta property="og:title" content="The Venetian Cifer, SP 106/10 (c. 1623&ndash;24) &mdash; Not read">
-<meta property="og:description" content="Two Italian letters in TNA SP 106/10 (DECODE R664, R660), written half in clear and half in a three-figure syllabic code that a Jacobean English codebreaker called the Venetian Cifer.">
+<meta property="og:title" content="The Venetian Cifer, SP 106/10 (1624) — cipher, known key applied, text not read">
+<meta property="og:description" content="Two Italian letters of 1624 in TNA SP 106/10 (DECODE R664, R660), half in clear and half in the three-figure code a Jacobean English codebreaker called the Venetian Cifer, decoded through with his&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/sp106box10_lead.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, 1624","description":"Two Italian letters of 1624 in TNA SP 106/10 (DECODE R664, R660), half in clear and half in the three-figure code a Jacobean English codebreaker called the Venetian Cifer, decoded through with his…","url":"https://cyphersolver.com/sp106box10.html","mainEntityOfPage":"https://cyphersolver.com/sp106box10.html","inLanguage":"en","image":["https://cyphersolver.com/sp106box10_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Andrew Aymeloglu"}],"datePublished":"2026-09-20T21:56:57Z","dateModified":"2026-12-09"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"SP 106/10 Venetian Cifer","item":"https://cyphersolver.com/sp106box10.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top">
@@ -31,12 +33,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -55,27 +58,27 @@
 <section class="hero">
 <div class="hero-ms" aria-hidden="true" style="--fl:0.92;--fd:0.94"><img src="sp106box10_lead.jpg" width="1100" height="163" decoding="async" alt=""></div><!-- /hero-ms -->
   <div class="cipherstrip" translate="no">211 433 436 154 253 319 152 560 &middot; 240 &middot; 468 434 516 146 456 461 252 359<br>del la lo ro si cu re za &middot; et &middot; quel le de nu o ve se n<br>&ldquo;della loro sicurezza&rdquo; &middot; &ldquo;et &hellip; quelle de nuovo senza&rdquo;</div>
-  <p class="kicker">London, intercepted Italian letters &middot; three-figure syllabic code &middot; c. 1623&ndash;24 &middot; code rebuilt from the codebreaker&rsquo;s own grid; decoded, not read</p>
+  <p class="kicker">Venice &rarr; The Hague and London &rarr; Venice, intercepted Italian letters &middot; three-figure syllabic code &middot; 1624 &middot; deciphered with the codebreaker&rsquo;s own grid; partial</p>
   <h1>The &ldquo;Venetian Cifer&rdquo; of a Jacobean codebreaker&rsquo;s file, TNA SP 106/10</h1>
-<p class="readjump"><a href="#texts">Go to the transcriptions &darr;</a></p><!-- /readjump -->
-  <p class="sub">Two intercepted Italian letters in a three-figure syllabic code, rebuilt from the English codebreaker&rsquo;s own glosses and grid; phrases are deciphered, but the letters are not yet decoded through, so nothing reads as text yet.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-20">20 September 2026</time> &middot; updated <time datetime="2026-10-23">23 October 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: none (key obtained, text not read)</p><!-- /outcome -->
-<p class="credits">Credits &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
-<div class="seal stuck" aria-hidden="true"><span>known key</span></div>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">Two intercepted Italian letters in a three-figure syllabic code, decoded through with the English codebreaker&rsquo;s own grid, extended and corrected: the Venetian Senate to its ambassador at The Hague in September 1624, and the ciphered lines of its London ambassador&rsquo;s dispatch of July 1624, deciphered in part (201 of 266 cipher words sure).</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-20">20 September 2026</time> &middot; updated <time datetime="2026-12-09">9 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#known" title="read with known key">known key applied</a> &middot; Extent: partial (76% of cipher tokens valued, not the word count)</p><!-- /outcome -->
+<p class="credits">With <a href="contributors.html#aymeloglu">Andrew Aymeloglu</a> (solution, key corrected, identification) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<div class="seal partial" aria-hidden="true"><span>known key</span></div>
 </section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The documents</a><a href="#systemb">Values from the interlinear glosses</a><a href="#method">Method, and the check that the alignment is…</a><a href="#grid">The codebreaker’s own table of “the Venetian…</a><a href="#date">Date</a><a href="#open">What is uncertain, and what remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The documents</a><a href="#systemb">Values from the interlinear glosses</a><a href="#method">Method, and the check that the alignment is…</a><a href="#grid">The codebreaker’s own table of “the Venetian…</a><a href="#reading">The two letters decoded through (December 2026)</a><a href="#date">Date</a><a href="#open">What is uncertain, and what remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; none (key obtained, text not read)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Known key applied &middot; partial (76% of cipher tokens valued, not the word count)</span></p>
 <dl>
-  <dt>The letters</dt><dd>Two Italian letters, sender and recipient unknown, written half in clear and half in code, intercepted in London. They sit in a file dated 1623&ndash;24.</dd>
+  <dt>The letters</dt><dd>Two Italian letters written half in clear and half in code, copied by an English codebreaker. R664: the Venetian Senate to Alvise Contarini, ambassador at The Hague, [27 September 1624]. R660: Alvise Valaresso, ambassador in England, to the Doge and Senate, London, 19 July 1624 (only the ciphered passages are copied). Neither sheet has a date, signature or address; both are identified from the Calendar of State Papers, Venice.</dd>
   <dt>Where</dt><dd>The National Archives, Kew, SP 106/10 ff. 167&ndash;169 and 139&ndash;140 (DECODE R664, R660); the codebreaker&rsquo;s grid f. 125 (R658) and glossed strings f. 182 (R702 p. 2). DECODE lists them as anonymous ciphertexts, &ldquo;1558/1625&rdquo;.</dd>
   <dt>The cipher</dt><dd>One three-figure group per syllable. Each consonant takes five groups in a row, one per vowel <em>a e i o u</em>; a few groups are whole words, with a superscript letter for the ending.</dd>
-  <dt>How it was deciphered</dt><dd>About 45 values were aligned from the codebreaker&rsquo;s syllables written above the groups. His own grid of the code then gave 117 values and corrected four of them.</dd>
-  <dt>What it says</dt><dd>Fragments: <em>della loro sicurezza</em>, <em>et hoggi terzo giorno quelle de nuovo senza</em>, and on his sheet <em>i colonelli</em>, <em>che possiamo prometter</em>, <em>di 24 di maggio</em>.</dd>
-  <dt>Still open</dt><dd>Neither letter has been transcribed group by group and decoded through with the table; the writers are not identified. Checked on 23 October 2026: R664&rsquo;s file holds two decoded phrases and one clear line, not the letter, so R664 is decoded, not read; R658 (the codebreaker&rsquo;s grid), R702 p. 2 (his worksheet of glossed strings) and R701 p. 1 (his heading and word list) are working papers, not prose. No document of this entry reads yet. The way on is to transcribe R664 and R660 group by group and decode them with the rebuilt code.</dd>
-  <dt>Credit</dt><dd>The values are the contemporary codebreaker&rsquo;s.</dd>
+  <dt>How it was deciphered</dt><dd>About 45 values were first aligned from the codebreaker&rsquo;s syllables written above the groups, and his own grid of the code then gave 117 values. In December 2026 Andrew Aymeloglu, with Claude, transcribed both letters group by group (blind passes, frozen before decoding), decoded them through with the table extended to 148 values and corrected in five places, and identified them.</dd>
+  <dt>What it says</dt><dd>R664: the Senate is pleased that Captain Scot set out at the first order and wants the same of the colonels Thinen and Ver; Contarini is to look in the camp for a colonel fit to command a regiment; his dispatches, sent in a large packet under a false name, now arrive unopened, and he should change the false names now and then. R660: the French marriage before any other league, the Pope&rsquo;s dispensation, the English Catholics &ldquo;imutabilmente Spagnoli&rdquo;.</dd>
+  <dt>Still open</dt><dd>R664: 173 of 213 cipher words sure, 35 probable (inferred values, edits, digits in doubt), 5 code groups with no value. R660: 28 of 53 sure, 22 probable, 3 holes. The clear texts in Venice (Senato, Secreta; Dispacci Inghilterra) would settle the probable words; no Italian edition was found, and the registers were not seen.</dd>
+  <dt>Credit</dt><dd>The code values are the contemporary codebreaker&rsquo;s. Transcription, decoding, key extension, reading, translation and identification: Andrew Aymeloglu, with Claude (December 2026); the first alignment and the table from the grid: this project (September 2026).</dd>
 </dl>
 </div>
 <p>These letters were one part of a single codebreaker&rsquo;s working file, which this site first treated as one entry. The file holds several different ciphers, and each now has its own page: the two-figure nomenclator of his key sheet R725 (<a href="sp106r725.html">sp106r725</a>, which also dates the file), a second three-figure code used in a Venetian secretary&rsquo;s letter of 1625 (<a href="sp106r722.html">sp106r722</a>), a letter-and-figure syllabary (<a href="sp106r704.html">sp106r704</a>), and a 1645 royalist letter that only shares the box (<a href="sp106r931.html">sp106r931</a>).</p>
@@ -110,76 +113,260 @@ One whole line of R664 stands in the clear, and it is about the cipher itself:</
 The alignment produced one apparent contradiction, and its resolution supports the rest: group 252 was glossed <em>sen</em> in one line and <em>se</em> in another, and 359 <em>za</em> in one line and <em>n</em> in two others.
 Both resolve if the word <em>senza</em> runs over the end of line 41 (<code translate="no">252 se</code> + <code translate="no">359 n</code> closing the line, <code translate="no">560 za</code> opening line 42), which is what the manuscript shows.
 After that correction no value conflicts with any other across lines 34&ndash;45.
-The images came from DECODE with the project&rsquo;s login and had to be rotated before transcription. The codebreaker did the cryptanalysis four hundred years ago; the work here was to find the sheets on which he wrote it down, transcribe them and apply them.</p>
+The images came from DECODE with the project&rsquo;s login and had to be rotated before transcription. The codebreaker did the cryptanalysis four hundred years ago; the work here was to find the sheets on which he wrote it down, transcribe them and apply them, and to extend his table where he left gaps.</p>
 
 <h2 id="grid"><span class="num">04</span>The codebreaker&rsquo;s own table of &ldquo;the Venetian Cifer&rdquo;</h2>
 <figure class="creveal" data-src="reveal/sp106box10.json"></figure>
 <p>Seven more records of the box, which DECODE lists as another set of anonymous ciphertexts (catalogue item 62), are his worksheets. On R701 he heads a list of word groups <em>&ldquo;Wordes marked with letters in the Venetian Cifer&rdquo;</em>: 369&deg; <em>nostro</em>, 467&deg; <em>questo</em>, 430<sup>a</sup> <em>passata</em>. The same words stand in the side column of R658, and R658 is
 his table of the code of R660 and R664: every group from 136 to 565, with a count of its occurrences below it and his value above it.</p>
-<figure data-credit="The National Archives, Kew, SP 106/10 f. 125, via DECODE R658 (rotated here)"><img src="sp106box10_grid.jpg" width="1100" height="622" decoding="async" alt="Part of the R658 grid: columns of three-figure groups with counts below and syllables above, and a word list at the right" loading="lazy"><figcaption>R658 (SP 106/10 f. 125, turned the right way up), groups 251&ndash;565: <em>sa sca stra sta</em> over 251&ndash;551, <em>se sce stre ste</em> over 252&ndash;552; <em>te ti to tu</em> over 261&ndash;264, <em>tre tri tro tru</em>, <em>ve vi vo</em>, <em>ze zi zo zu</em>; 165 <em>che</em>, 465 <em>quel</em>; at the right 467 <em>questo</em>, 568 <em>vostro</em>, 440 <em>Spagn&hellip;</em> <span class="credit">Image: The National Archives, Kew, SP 106/10 f. 125, via DECODE R658 (rotated here).</span></figcaption></figure>
+<figure data-credit="The National Archives, Kew, SP 106/10 f. 125, via DECODE R658 (rotated here)"><img src="sp106box10_grid.jpg" width="1100" height="622" decoding="async" alt="Part of the R658 grid: columns of three-figure groups with counts below and syllables above, and a word list at the right" loading="lazy"><figcaption>R658 (SP 106/10 f. 125, turned the right way up), groups 251&ndash;565: <em>sa sca stra sta</em> over 251&ndash;551, <em>se sce stre ste</em> over 252&ndash;552; <em>te ti to tu</em> over 261&ndash;264, <em>tre tri tro tru</em>, <em>ve vi vo</em>, <em>ze zi zo zu</em>; 165 <em>che</em>, 465 <em>quel</em>; at the right 467 <em>questo</em>, 568 <em>vostro</em>, 540 <em>Spagn&hellip;</em> (first read as 440) <span class="credit">Image: The National Archives, Kew, SP 106/10 f. 125, via DECODE R658 (rotated here).</span></figcaption></figure>
 <p>The grid shows how the code was made. Each consonant takes five consecutive rows in the order <em>a e i o u</em>, and each hundreds column a different consonant: 151&ndash;155 <em>ra&hellip;ru</em>, 251&ndash;255 <em>sa&hellip;su</em>, 351&ndash;355 <em>sca&hellip;scu</em>, 551&ndash;555 <em>sta&hellip;stu</em>;
 260&ndash;264 <em>ta&hellip;tu</em>, 360&ndash;364 <em>tra&hellip;tru</em>, 460&ndash;463 <em>va&hellip;vo</em>, 560&ndash;564 <em>za&hellip;zu</em>; 433&ndash;437 <em>la&hellip;lu</em>, 142&ndash;146 <em>na&hellip;nu</em>, 242&ndash;246 <em>pa&hellip;pu</em>, 442&ndash;446 <em>pra&hellip;pru</em>, 542&ndash;545 <em>qua&hellip;quo</em>;
 the row x56 holds the bare vowels, x57&ndash;x59 single consonants (357 <em>l</em>, 359 <em>n</em>, 459 <em>r</em>), and a handful of groups are whole words (339 <em>liga</em>, 340 <em>lettere</em>, 439 <em>per</em>, 165 <em>che</em>, 465 <em>quel</em>), their ending given by a superscript letter.
 With the table, the code has 117 values, 102 of them written by the codebreaker and 15 predicted by the pattern.</p>
 <p>The check is R702, where he wrote out group strings with his own glosses. Every one of its 46 groups is in the table, and every string decodes to his gloss:</p>
-<div class="cipherstrip" translate="no">356 318 436 143 435 &rarr; i&middot;co&middot;lo&middot;ne&middot;li &ldquo;i colonelli&rdquo; &middot; 341 433 436 154 &rarr; del&middot;la&middot;lo&middot;ro<br>252 359 518 253 &rarr; se&middot;n&middot;do&middot;si &ldquo;sendosi&rdquo; &middot; 167 252 459 253 &rarr; con&middot;se&middot;r&middot;si &ldquo;conservarsi&rdquo;<br>165 245 556 253 156 526 445 534 261 459 &rarr; che&middot;po&middot;s&middot;si&middot;a&middot;mo&middot;pro&middot;me&middot;te&middot;r &ldquo;che possiamo prometter&rdquo;</div>
+<div class="cipherstrip" translate="no">356 318 436 143 435 &rarr; i&middot;co&middot;lo&middot;ne&middot;li &ldquo;i colonelli&rdquo; &middot; 341 433 436 154 &rarr; del&middot;la&middot;lo&middot;ro<br>252 359 518 253 &rarr; se&middot;n&middot;do&middot;si &ldquo;sendosi&rdquo; &middot; 167 252 459 [459] 253 &rarr; con&middot;se&middot;r&middot;(r)&middot;si &ldquo;conservarsi&rdquo;<br>165 245 556 253 156 526 445 534 261 459 &rarr; che&middot;po&middot;s&middot;si&middot;a&middot;mo&middot;pro&middot;me&middot;te&middot;r &ldquo;che possiamo prometter&rdquo;</div>
 <p>The same sheet glosses <em>di 24 di maggio</em>, <em>del campo</em>, <em>per nome suo</em>, <em>sono capitate</em> and <em>efficacia</em>: the letter he was working on was written in late May and spoke of a camp and of colonels.
 The table also corrects four values first aligned on R664 alone: 260 is <em>ta</em>, 262 <em>ti</em>, 263 <em>to</em> and 459 <em>r</em> (they had been taken as <em>mento</em>, <em>to</em>, <em>ti</em> and <em>v</em>), and 316 <em>ta</em> does not fit the <em>ca&hellip;cu</em> run it stands in.</p>
 <p>The 1625 letter of the same file (<a href="sp106r722.html">sp106r722</a>) is in a code built the same way but with another table (R701 p. 3: 244 <em>ra</em>, 245 <em>re</em>, 366&ndash;370 <em>la&hellip;lu</em>; here 244 is <em>pi</em>, 245 <em>po</em>, 433&ndash;437 <em>la&hellip;lu</em>). The words R701 lists under &ldquo;the Venetian Cifer&rdquo; are the words of R658&rsquo;s side column, so on the sheets&rsquo; own evidence the name belongs to this code.</p>
 
-<h2 id="date"><span class="num">05</span>Date</h2>
-<p>No date has been found in these two letters. The file they sit in is dated to 1623&ndash;24 by the vocabulary of the codebreaker&rsquo;s other key, R725 (<em>Marques Inichiosa</em>, the Spanish ambassador of 1623&ndash;24; <em>C. Barberino</em>, cardinal from October 1623; <em>Palatinato</em>; see <a href="sp106r725.html">sp106r725</a>), and R702 adds a 24 May and colonels, which would fit 1624. The date is taken as c. 1623&ndash;24, not proved for these letters.</p>
+<h2 id="reading"><span class="num">05</span>The two letters decoded through (December 2026)</h2>
+<p>Andrew Aymeloglu, working with Claude, transcribed R664 and R660 group by group. Two AI passes read the whole text from the images and a third the 27 lines where they differed; a majority rule fixed beforehand chose the reading, and the result was frozen and hashed before any decoding. The text was then decoded with the table above, which he extended to 148 values from the codebreaker&rsquo;s glosses and word list and, for 15 values, from the layout of the grid and the sense. Each value is graded by where it comes from: a word counts as sure only when every value in it is one the codebreaker wrote (his grid, or a gloss both full readers saw). He then read the 34 doubted digit groups himself from enlarged crops showing no candidate reading; 19 agree in full and are counted as settled.</p>
+<p>He corrected five values of the table: 557 is <em>t</em> (gloss and <em>Scot</em>), 526 <em>gni</em> (<em>bisogni</em>), 465 <em>qual</em>, 411 <em>-oni</em> (<em>informationi</em>, <em>conditioni</em>), and 451 is taken as <em>spa</em> (<em>dispaci</em>) where the grid has <em>stra</em>, an inference; the side list&rsquo;s <em>Spagn-</em> is 540, not 440. In R660 the groups 315&ndash;317 carry <em>d</em>-syllables where R664 has <em>ca ce ci</em>; <code translate="no">key-r660.tsv</code> holds the ten values that differ in the London letter or occur only there.</p>
+<p><b>R664, the Senate to Alvise Contarini at The Hague.</b> In this extract a starred word is probable (not counted as read) and «&hellip;» marks words the sheet has in clear:</p>
+<blockquote translate="no"><p><i>il repiego preso da voi di mandar li vostr{o&gt;i}* dispaci* in pacheto grande* soto a nome suposito* si vede sin qui che serve al{&gt;le}* intentioni et alla mira che si ha* della loro sicureza, havendo* nella* setimana passat{o&gt;a}* riceute* doi mani* di lettere vostre &hellip; senza che siano* state* aperte, quello che non e sucesso* da molti mesi in qua; «onde potrete continuare nel modo cominciato, osservando pero il» mutar alle volte i* nomi supositi.</i></p></blockquote>
+<p>&ldquo;The expedient you have taken of sending your dispatches in a large packet under a false name is seen so far to serve the purposes and the aim, which is their safety. In the past week we have received two sets of your letters, of the 26th of last month and the 2nd of this, and the day before yesterday those of the 9th, without their having been opened, which has not happened for many months. You can therefore go on as you have begun, taking care, however, to change the false names from time to time.&rdquo; The letter opens with Captain Scot, who set out at the Senate&rsquo;s first order, and the two colonels <em>Thinen et Ver</em>, who are to come at once; Contarini is to ask in the camp for a colonel fit to command a regiment of some thousands of foot. 213 cipher words: 173 sure, 35 probable, 5 holes (code groups 447, 429, 110, 179, 278 with no value).</p>
+<p><b>R660, Alvise Valaresso from London.</b> The codebreaker copied only the ciphered lines of the dispatch. They follow the calendar&rsquo;s summary phrase by phrase: the marriage to be concluded before any other league, a league offensive and defensive, the arts of Spain, the Pope&rsquo;s dispensation granted on conditions, the English Catholics <em>imutabi[l]mente Spagnoli</em>, the secretary of &ldquo;Mas&rdquo; (Mansfeld in the calendar). 53 cipher words: 28 sure, 22 probable, 3 holes.</p>
+<p><b>Identification.</b> Neither sheet has a date, signature or address. R664 names <em>capitan Scot</em> and <em>li duoi coloneli Thinen et Ver</em> and answers letters <em>del 2</em>: Contarini&rsquo;s dispatch of 2 September 1624 (<i>Calendar of State Papers, Venice</i>, xviii, no. 564) names Lieutenant-Colonels Tinen and Vere and Captain Scoth, and the Senate&rsquo;s letter to him of 27 September (no. 590) has the substance of the opening. R660 follows no. 507, Valaresso&rsquo;s dispatch of 19 July 1624. The calendar gives English summaries only. The codebreaker may be Thomas Phelippes, who in January 1625 was reported by the ambassador Pesaro to have shown &ldquo;a copy apparently of a letter of your Serenity to the Hague in the last cipher&rdquo; (no. 840); that is an inference, and the hands were not compared.</p>
+<p><b>Checked in the review of 9 December 2026:</b> the checking script reproduces the counts; the Italian of both readings was read as sentences (R664 construes throughout; R660 is a set of fragments that construe with the clear words around them). The images were not re-viewed in the review.</p>
 
-<h2 id="open"><span class="num">06</span>What is uncertain, and what remains</h2>
+<h2 id="date"><span class="num">06</span>Date</h2>
+<p>The sheets carry no date. The reading dates them from the calendar: R660 is Valaresso&rsquo;s dispatch of 19 July 1624 and R664 the Senate&rsquo;s letter of 27 September 1624 (section 05). The earlier estimate of c. 1623&ndash;24 came from the vocabulary of the codebreaker&rsquo;s other key, R725 (<em>Marques Inichiosa</em>, <em>C. Barberino</em>, <em>Palatinato</em>; see <a href="sp106r725.html">sp106r725</a>); R702 adds a 24 May and colonels.</p>
+
+<h2 id="open"><span class="num">07</span>What is uncertain, and what remains</h2>
 <ul>
 <li>The values aligned from the glosses are <strong>C</strong> where a whole word fixes them (<em>della loro sicurezza</em>, <em>senza</em>, <em>quelle de nuovo</em>, <em>che</em>, <em>et</em>, <em>volte</em>, <em>lettere</em>, <em>vostre</em>) and <strong>M</strong> for single-syllable values seen once (245, 316, 344, 356, 357, 544).</li>
-<li>The grid table is <strong>H</strong> for the 102 values the codebreaker wrote and <strong>M</strong> for the 15 predicted from the pattern; 440 <em>Spagn&hellip;</em> and 556 (<em>s</em> on R702, unclear on the grid) are <strong>M</strong>.</li>
-<li>Groups seen but not valued on R664 f. 1: 233, 312, 367, 439, 477, 534, 551, 556, 566. Several dozen more stand on ff. 2&ndash;3.</li>
-<li>Not done: a group-by-group transcription of R664 and R660, decoded through with the table; a search of the Venetian and Domestic calendars for the letters; the writers.</li>
+<li>The grid table is <strong>H</strong> for the 102 values the codebreaker wrote and <strong>M</strong> for the 15 predicted from the pattern; 540 <em>Spagn-</em> (U grade in <code translate="no">aymeloglu/key.tsv</code>) and 556 (<em>s</em> on R702, unclear on the grid) are <strong>M</strong>.</li>
+<li>After the December 2026 reading: five code groups in R664 (447, 429, 110, 179, 278) and one in R660 (469<sup>i</sup>) have no value on the grid or in a gloss, and two R660 words have a supplied letter (<em>imutabi[l]mente</em>, <em>soste[n]tar</em>).</li>
+<li>35 probable words in R664 and 22 in R660 rest on inferred values, edits of the frozen transcription, word groups with no raised ending, or digits still in doubt; the clear texts in Venice (Senato, Secreta, Deliberazioni; Dispacci Inghilterra) would settle them. The rest of Valaresso&rsquo;s dispatch, in clear, is also in Venice.</li>
+<li>Who wrote the worksheets: Phelippes is an inference from the calendar, the hands were not compared. The transcription is by AI passes; a person read the 34 doubted groups, not the rest.</li>
 </ul>
 
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
-<h3>R664, ff. 167-169, intercepted letter (passages only) <span class="st stuck">decoded, not read</span></h3>
-<p>An Italian intercept written half in clear, half in the three-figure syllabic &#x27;Venetian Cifer&#x27;, glossed by the English codebreaker. Only passages are deciphered (&#x27;della loro sicurezza&#x27;, &#x27;et hoggi terzo giorno quelle de nuovo senza&#x27;); the letter has not been transcribed through.</p>
-<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
-<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/texts/R664_fragments.md">R664_fragments.md</a></p><pre translate="no"># R664 (SP 106/10 ff. 167-169): the passages deciphered so far (copied verbatim from NOTES.md, 22 Oct 2026)
+<h3>R664, ff. 167-169: the Senate to Alvise Contarini at The Hague, [27 September 1624] (Aymeloglu, 9 Dec 2026) <span class="st partial">read in part</span></h3>
+<p>The Senate is pleased that Captain Scot set out at the first order and wants the same of the two colonels Thinen and Ver; Contarini is to ask in the camp for a colonel fit to command a regiment; his dispatches, sent in a large packet under a false name, now arrive unopened, and he is to go on, changing the false names now and then.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (81% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/transcription_R664.txt">transcription_R664.txt</a></p><pre translate="no"># TNA SP 106/10 ff. 167-169 (DECODE R664): the Senate to Alvise Contarini at The Hague, [27 September 1624]
+# The number rows as read from the images, frozen before decoding (transcription.txt, SHA-256 3337dee487d1c364826aff05048a27969fc442f086b9e2391ef4756729864f5d).
+# &quot;...&quot;: clear Italian on the worksheet; ~123~ a struck group; (123) a group written above the row; 369^o a raised ending; {a/b} a doubtful digit.
+U1	213 (253) ~256~ (156) 534 152 551 262 254 517 556 224 262 211 433 445 359
+U2	261 560 211 147 156 359 {3/2}54 557 252 359 518 253 111 444
+U3	536 369^o 318 533 359 515 349^o 153 254 437 263 517 242 &quot;.&quot;
+U4	459 262 152 439 238 467^o 447 443 554 366 436 551 ~263~ 263
+U5	369^o 433 356 552 251 312 152 556 253 536 516 253 516 151 260
+U6	366 435 519 456 356 318 436 143 435 557 259 356 143 359
+U7	240 461 459 156 465 356 46{2/3} 318 534 261 536 318 357 252
+U8	142 263 517 152 457 475 315 152 165 356 534 517 156
+U9	261 252 143 461 359 424 145 466^o 310 145 315 154 167
+U10	252 459 460 459 253 433 369^a 133 262 156 240 468 261 &quot;.&quot;
+U11	5{1/8}3 536 144 456 165 234 116 15{4/9} 211 433 246 157 435
+L12	315 537 144 226 316 359 560 &quot;essendo ben conveniente che&quot; ~4{5/3}6~
+L13	456 157 435 424 262 111 252 459 462 262 456 368 143 152
+L14	553 {1/7}45 143 356 429 117 254 526 156 157 252 359 262 &quot;questo concetto&quot;
+L15	&quot;potete portar al Sig. P^e [Principe written above] quando vi ne parlasse con aggiunger&quot;
+L16	&quot;che anzi stimiamo che S S sia per&quot; 256 317 260 459 435 156
+L17	461 144 459 156 254 517 556 224 459 321 436 154 ~5?6~
+L18	117 263 &quot;. et con altri anchora che vi parlassero di questo affare usarete li mid^i concetti.&quot;
+L19	&quot;Da quanto ci scrivete nelle vre lre del. 2. vedemo&quot; 368 238 462
+L20	156 242 152 359 560 165 245 556 253 156 53{6/9} 445 534
+L21	261 459 317 517 315 460 459 515 468 434 121 465 165
+L22	519 145 165 245 556 253 252 459 462 45{9/3} 317 439 315 245
+L23	211 434 369^e 535 435 262 256 &quot;ma aggiungendoci voi di creder che&quot;
+L24	439 315 153 165 255 115 357 261 459 143 368 251 152
+L25	118 145 533 359 315 262 254 425 262 &quot;[blot]me vi ne veniva anco&quot;
+L26	&quot;scritto.&quot; 210 315 358 245 245 361 261 443 359 516 459
+L27	320 227 459 533 262 411 252 462 227 556 252 465 165
+L28	159 477 145 165 439 318 436 143 436 460 434 556 252
+L29	156 427 461 459 142 459 477 359 152 426 349 517
+L30	{1/2}79 456 278 535 434 224 359 262 &quot;et da voi attenderemo quello&quot;
+L31	&quot;potreste incontrare&quot; 434 167 517 262 411 211 254 425 &quot;g{e/i}&quot;
+L32	263 240 434 443 261 359 253 411 110 &quot;possiamo, occorrendo,&quot;
+L33	&quot;darvi gli ordini necessarij.&quot;
+L34	&quot;Il Repiego preso da voi di&quot; 533 359 515 459 435 568 517 451
+L35	317 320 24{2/9/7} 165 263 133 359 516 254 263 156 145 534 255
+L36	245 253 26{3/9} 253 461 516 253 359 544 165 252 459 461 111
+L37	320 261 359 262 411 240 111 433 535 151 165 253 233
+L38	~210~ (211) 433 436 154 253 319 152 560 312 359 518 367 433
+L39	252 262 533 142 430 153 316 477 261 518 356 533 {1/?}44
+L40	517 340 568^e 516 26 211 430 240 518 211 318 152 359 261
+L41	240 &quot;hoggi terzo giorno&quot; 468 434 516 146 456 461 252 359
+L42	560 165 521 145 451 261 156 439 261 468 436 165 368 256
+L43	255 316 556 254 515 536 357 262 534 253 320 542 &quot;onde&quot;
+L44	&quot;potrete continuare nel modo cominciato, osservando pero il&quot;
+L45	5{3/8}7 260 459 111 434 463 357 261 3{5/6}6 145 535 255 245 253 262</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/decryption_R664.txt">decryption_R664.txt</a></p><pre translate="no"># TNA SP 106/10 ff. 167-169 (DECODE R664): the Senate to Alvise Contarini at The Hague, [27 September 1624]
+# Output of key.tsv on transcription_R664.txt with edits.tsv applied, line by line, unedited.
+# The letters are the key&#x27;s output, in order; word division is editorial, and a word that runs on ends its line with -.
+# &quot;...&quot;: words the worksheet has in clear. &lt;nn&gt;: a group with no value. !: a group changed by edits.tsv. Struck groups are left out.
+U1 siame restati sodisfati della pron-
+U2 teza del capitan scot sendosi al pri-
+U3 mo nostro comandamento risoluto di pa-
+U4 rtire per esser questo &lt;447&gt; presto per lo stato
+U5 nostro la istesa haveressimo desiderata
+U6 per li duoi coloneli thinen
+U7 et ver a quali vi cometemo col se-
+U8 nato di repplicare che imedia-
+U9 te se ne vengano quando hanno caro con-
+U10 servarsi la nostra gratia et quel te-
+U11 sti!monio che hebero della publi-
+L12 ca munificenza &quot;essendo ben conveniente che&quot;
+L13 obligati al servitio non ne re-
+L14 stino ne i &lt;429&gt; bisogni absenti &quot;questo concetto&quot;
+L15 &quot;potete portar al Sig. P^e [Principe written above] quando vi ne parlasse con aggiunger&quot;
+L16 &quot;che anzi stimiamo che S S sia per&quot; ecitarli a
+L17 venir a sodisfar il loro de!-
+L18 bito &quot;. et con altri anchora che vi parlassero di questo affare usarete li mid^i concetti.&quot;
+L19 &quot;Da quanto ci scrivete nelle vre lre del. 2. vedemo&quot; non esser vi
+L20 aparenza che possiamo prome-
+L21 terci di cavar da quelle armi qualche-
+L22 duno che possi servirci per capo
+L23 delle nostre militie &quot;ma aggiungendoci voi di creder che&quot;
+L24 per cariche subalterne non sare-
+L25 bono mancati sogeti &quot;[blot]me vi ne veniva anco&quot;
+L26 &quot;scritto.&quot; dal campo potrete prender
+L27 informationi se vi fosse qualche-
+L28 duno che per colonelo valesse
+L29 a governar un regimente di
+L30 &lt;179&gt; o &lt;278&gt; mile fanti &quot;et da voi attenderemo quello&quot;
+L31 &quot;potreste incontrare&quot; le conditioni del soge &quot;g{e/i}&quot;-
+L32 to et le pretensioni &lt;110&gt; &quot;possiamo, occorrendo,&quot;
+L33 &quot;darvi gli ordini necessarij.&quot;
+L34 &quot;Il Repiego preso da voi di&quot; mandar li vostro dispa-
+L35 ci in pacheto grande soto a nome su-
+L36 posito si vede sin qui che serve al
+L37 intentioni et alla mira che si ha
+L38 della loro sicureza havendo nella
+L39 setimana passato riceute doi mani
+L40 di lettere vostre de 26 del passato et do del corente
+L41 et &quot;hoggi terzo giorno&quot; quelle de nuove sen-
+L42 za che siano sta!te aperte quello che non e
+L43 sucesso da molti mesi in qua &quot;onde&quot;
+L44 &quot;potrete continuare nel modo cominciato, osservando pero il&quot;
+L45 mutar alle volte i nomi supositi</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/reading_R664.md">reading_R664.md</a></p><pre translate="no"># Reading: TNA SP 106/10 ff. 167-169 (DECODE R664): the Senate to Alvise Contarini at The Hague, [27 September 1624] (Andrew Aymeloglu, 9 Dec 2026)
 
-Not a full text: the letter has never been transcribed group by group (NOTES.md, Remaining gaps). These are the
-only passages of R664 written out in the repository: group transcription above, decoding below.
+Built from `transcription_R664.txt` and `decryption_R664.txt`. Each block starts at the codebreaker&#x27;s line named in its label (U1-U11 are his unnumbered first page, which comes before line 12).
 
-R664 f. 1 line 44 is wholly clear:
+Marks: an unmarked word is what the key gives for the groups; word division, capitals and punctuation are editorial. «...» encloses words the worksheet has in clear, in the first blind reader&#x27;s spelling. `word*` is probable and is not counted as read: it rests on a value inferred here, on a digit a blind reader doubted and a person has not confirmed, on an edit of the frozen transcription, or on a word group written without its raised ending. `{x&gt;y}` inside a word: the key gives x and the reading takes y. `[l]` inside a word is a supplied letter and `[447]` a code group with no value; both are holes. `{26}` is a number written as a number.
 
-&gt; &quot;potrete continuare nel modo cominciato, osservando però il [mutamento … alle volte … col … numeri suppositi]&quot;
+Count (`verify.py`): 213 cipher words, 173 sure, 35 probable, 5 holes.
 
-Line 38:
+IT[U1]: sia{me&gt;mo}* restati sodisfati della pronteza del capitan* Scot*, sendosi al primo nostro comandamento risoluto di partire per esser questo [447] presto per lo stato nostro.
 
-    211 433 436 154 253 319 152 560 312 359 518 367 433
-    del la  lo  ro  si  cu  re  za  ·   n   do  ·   la
-    → &quot;della loro sicurezza … -ndo … la&quot;
+IT[U5]: la istesa haveressimo* desiderata per li duoi coloneli Thinen et Ver, a quali vi cometemo col Senato di repplicare che imediate se ne vengano quando* hanno* caro conservarsi la nostra gratia* et quel testimonio* che hebero* della publica munificenza*, «essendo ben conveniente che» obligati al servitio non ne restino ne i [429] bisogni absenti.
 
-Line 41: `240 | hoggi terzo giorno | 468 434 516 146 456 461 252 359` + line 42 `560`
-→ &quot;et hoggi terzo giorno quelle de nuovo senza…&quot;. The one apparent conflict (252 sen/se, 359 za/n) resolves when
-*senza* runs over the line break (252 se + 359 n + 560 za), which confirms the alignment.</pre></details>
-<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/texts/R664_fragments.md">R664_fragments.md</a></p><pre translate="no"># R664 (SP 106/10 ff. 167-169): the passages deciphered so far (copied verbatim from NOTES.md, 22 Oct 2026)
+IT[L14]: «questo concetto potete portar al sig. principe quando vi ne parlasse, con aggiunger che anzi stimiamo che s. s. sia per» ecitarli a venir a sodisfar il loro debito*, «et con altri anchora che vi parlassero di questo affare usarete li medesimi concetti.»
 
-Not a full text: the letter has never been transcribed group by group (NOTES.md, Remaining gaps). These are the
-only passages of R664 written out in the repository: group transcription above, decoding below.
+IT[L19]: «da quanto ci scrivete nelle vostre lettere del 2 vedemo» non esser vi aparenza che possiamo* prometerci di cavar da quelle armi* qualcheduno* che possi servirci* per capo delle nostre militie; «ma aggiungendoci voi di creder che» per cariche subalterne non sarebono mancati sogeti, «come vi ne veniva anco scritto,» dal campo potrete prender informationi* se vi fosse* qualcheduno che per colonelo valesse a governar un regiment{e&gt;o}* di [179] o [278] mile fanti; «et da voi attenderemo quello potreste incontrare,» le conditioni del sogeto et* le pretensioni, [110] «possiamo, occorrendo, darvi gli ordini necessarij.»
 
-R664 f. 1 line 44 is wholly clear:
+IT[L34]: «il repiego preso da voi di» mandar li vostr{o&gt;i}* dispaci* in pacheto grande* soto a nome suposito* si vede sin qui che serve al{&gt;le}* intentioni et alla mira che si ha* della loro sicureza, havendo* nella* setimana passat{o&gt;a}* riceute* doi mani* di lettere vostre de {26} del passato* et do del corente, et «hoggi terzo giorno» quelle de nuove, senza che siano* state* aperte, quello che non e sucesso* da molti mesi in qua; «onde potrete continuare nel modo cominciato, osservando pero il» mutar alle volte i* nomi supositi.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/translation_R664.md">translation_R664.md</a></p><pre translate="no"># English translation: the Senate to Alvise Contarini at The Hague, [27 September 1624] (TNA SP 106/10 ff. 167-169, DECODE R664)
 
-&gt; &quot;potrete continuare nel modo cominciato, osservando però il [mutamento … alle volte … col … numeri suppositi]&quot;
+Follows `reading_R664.md` block by block. `[447]`, `[429]`, `[179]`, `[278]` and `[110]` are code groups with no value; words in square brackets after them are guesses from the sense or from Hinds&#x27;s calendar and are not read. Round brackets are the translator&#x27;s.
 
-Line 38:
+EN[U1]: We are satisfied with the readiness of Captain Scot, who at our first command resolved to leave so as to be [447] soon for our state.
 
-    211 433 436 154 253 319 152 560 312 359 518 367 433
-    del la  lo  ro  si  cu  re  za  ·   n   do  ·   la
-    → &quot;della loro sicurezza … -ndo … la&quot;
+EN[U5]: We should have wished the same of the two colonels Thinen and Ver. With the Senate we charge you to tell them again that they are to come at once if they care to keep our favour and the proof they have had of the public munificence, since it is only right that men bound to the service should not stay away in the [429] [?present] needs.
 
-Line 41: `240 | hoggi terzo giorno | 468 434 516 146 456 461 252 359` + line 42 `560`
-→ &quot;et hoggi terzo giorno quelle de nuovo senza…&quot;. The one apparent conflict (252 sen/se, 359 za/n) resolves when
-*senza* runs over the line break (252 se + 359 n + 560 za), which confirms the alignment.</pre></details>
+EN[L14]: You can put this to the Prince when he speaks to you of it, adding that we think rather that His Lordship will urge them to come and do their duty; and with others who speak to you of this business you will use the same language.
+
+EN[L19]: From what you write in your letters of the 2nd we see that there is no prospect of our drawing from those forces someone who could serve us as head of our militia. But as you add that you believe men would not be wanting for subordinate posts, as was also written to you, you can enquire in the camp whether there is someone who, as colonel, would be fit to command a regiment of [179] or [278] thousand foot; and we shall wait to hear from you what you find, the man&#x27;s terms and his claims, [110] [?so that] we can, if need be, give you the necessary orders.
+
+EN[L34]: The expedient you have taken of sending your dispatches in a large packet under a false name is seen so far to serve the purposes and the aim, which is their safety. In the past week we have received two sets of your letters, of the 26th of last month and the 2nd of this, and the day before yesterday those of the 9th, without their having been opened, which has not happened for many months. You can therefore go on as you have begun, taking care, however, to change the false names from time to time.</pre></details>
+<h3>R660, ff. 139-140: Alvise Valaresso to the Doge and Senate, London, 19 July 1624, the ciphered passages (Aymeloglu, 9 Dec 2026) <span class="st partial">read in part</span></h3>
+<p>The ciphered lines of Valaresso&#x27;s report on the French marriage: the French want the marriage before any other league, the English press for an offensive and defensive league with it, the Pope&#x27;s dispensation is granted, the English Catholics are unchangeably Spanish, and Mansfeld&#x27;s secretary asks what becomes of his master if France goes to war with Spain without him.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (53% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/transcription_R660.txt">transcription_R660.txt</a></p><pre translate="no"># TNA SP 106/10 ff. 139-140 (DECODE R660): Alvise Valaresso to the Doge and Senate, London, 19 July 1624, the passages copied
+# The number rows as read from the images, frozen before decoding (transcription.txt, SHA-256 3337dee487d1c364826aff05048a27969fc442f086b9e2391ef4756729864f5d).
+# &quot;...&quot;: clear Italian on the worksheet; ~123~ a struck group; (123) a group written above the row; 369^o a raised ending; {a/b} a doubtful digit.
+L1	&quot;Nel voler pr^a. concluder il matrimonio.&quot; 165 242 251 459 156 112 156 339
+L2	&quot;che sono disposti di ceder qualche cosa del primo rigore premono&quot; 320 558 145
+L3	176 533 362 536 144 456 113 318 439 456 225 253 460 420 317 225 253 460
+L4	&quot;Replica che queste erano&quot; 434 156 459 262 316 540
+L5	&quot;tanto piu si sporgeva comodo&quot; 156 540^i 31 534 354 433 459 462
+L6	321 436 459 &quot;venero tutti concetti che gli confirmo.&quot;
+L7	&quot;disse che la dispensa del Papa&quot; 256 151 156 318 459 315 260 167 &quot;certe&quot;
+L8	&quot;conditioni le quali di securo&quot; 456 261 152 116 210 152 ~116~ ~210~ ~152~
+L9	&quot;che artificiosamente&quot; 317 558 357 424 465 165 217 226 319 357 260 &quot;nel negocio&quot;
+L10	&quot;tutte le altre cose mi ha confessato che questi Catholici&quot; 254 145 356 537
+L11	260 117 349 ~268~ ~320~ ~261~ ~152~ ~253~ 540^i &quot;che alcuni dessi in sua presenza&quot;
+L12	&quot;ardirono&quot; 254 552 260 459 268 320 261 152 253 217 469^i
+L13	&quot;il mal de Cat.^ci consiste nel solo timore&quot; 321 252 134 260 153 217 533 556 (240)
+L14	&quot;Insta pur per sapere quello se fara dal suo Padroni mentre&quot; 433 249 &quot;senza&quot;
+L15	&quot;Valensi di lui&quot; 536 461 151 434 121 111 540 &quot;.&quot;</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/decryption_R660.txt">decryption_R660.txt</a></p><pre translate="no"># TNA SP 106/10 ff. 139-140 (DECODE R660): Alvise Valaresso to the Doge and Senate, London, 19 July 1624, the passages copied
+# Output of key.tsv and key-r660.tsv on transcription_R660.txt with edits.tsv applied, line by line, unedited.
+# The letters are the key&#x27;s output, in order; word division is editorial, and a word that runs on ends its line with -.
+# &quot;...&quot;: words the worksheet has in clear. &lt;nn&gt;: a group with no value. !: a group changed by edits.tsv. Struck groups are left out.
+L1 &quot;Nel voler pr^a. concluder il matrimonio.&quot; che pasar a altra liga
+L2 &quot;che sono disposti di ceder qualche cosa del primo rigore premono&quot; in uno
+L3 col matrimonio anco per ofesiva et difesiva
+L4 &quot;Replica che queste erano&quot; le arti de spagna
+L5 &quot;tanto piu si sporgeva comodo&quot; a spagnoli di! mescolarvi
+L6 il lor &quot;venero tutti concetti che gli confirmo.&quot;
+L7 &quot;disse che la dispensa del Papa&quot; era acordata con &quot;certe&quot;
+L8 &quot;conditioni le quali di securo&quot; oterebe dal re
+L9 &quot;che artificiosamente&quot; diulga qualche dificulta &quot;nel negocio&quot;
+L10 &quot;tutte le altre cose mi ha confessato che questi Catholici&quot; sono imu-
+L11 tabimente spagnoli &quot;che alcuni dessi in sua presenza&quot;
+L12 &quot;ardirono&quot; sostetar l interesi di &lt;469&gt;
+L13 &quot;il mal de Cat.^ci consiste nel solo timore&quot; il segretari di mas et
+L14 &quot;Insta pur per sapere quello se fara dal suo Padroni mentre&quot; la francia &quot;senza&quot;
+L15 &quot;Valensi di lui&quot; movera le armi al spagna</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/reading_R660.md">reading_R660.md</a></p><pre translate="no"># Reading: TNA SP 106/10 ff. 139-140 (DECODE R660): Alvise Valaresso to the Doge and Senate, London, 19 July 1624, the passages copied (Andrew Aymeloglu, 9 Dec 2026)
+
+Built from `transcription_R660.txt` and `decryption_R660.txt`. Each block starts at the codebreaker&#x27;s line named in its label; the dispatch between the blocks was not copied.
+
+Marks: an unmarked word is what the key gives for the groups; word division, capitals and punctuation are editorial. «...» encloses words the worksheet has in clear, in the first blind reader&#x27;s spelling. `word*` is probable and is not counted as read: it rests on a value inferred here, on a digit a blind reader doubted and a person has not confirmed, on an edit of the frozen transcription, or on a word group written without its raised ending. `{x&gt;y}` inside a word: the key gives x and the reading takes y. `[l]` inside a word is a supplied letter and `[447]` a code group with no value; both are holes. `{26}` is a number written as a number.
+
+Count (`verify.py`): 53 cipher words, 28 sure, 22 probable, 3 holes.
+
+IT[L1]: «nel voler prima concluder il matrimonio» che* pasar a altra* liga
+
+IT[L2]: «che sono disposti di ceder qualche cosa del primo rigore, premono» in uno* col* matrimonio anco* per ofesiva* et* difesiva*.
+
+IT[L4]: «replica che queste erano» le arti de* Spagna*
+
+IT[L5]: «tanto piu si sporgeva comodo» a Spagnoli* di* mescolarvi il lor «veneno. tutti concetti che gli confirmo.»
+
+IT[L7]: «disse che la dispensa del papa» era acordata con «certe conditioni le quali di securo» oterebe dal Re
+
+IT[L9]: «che artificiosamente» diulga* qualche dificulta* «nel negocio»
+
+IT[L10]: «tutte le altre cose. mi ha confessato che questi catholici» sono imutabi[l]mente Spagnoli*, «che alcuni d&#x27;essi in sua presenza ardirono» soste[n]tar l* interesi di* [469]
+
+IT[L13]: «il mal de catolici consiste nel solo timore.» il segretari* di* Mas et «insta pur per sapere quello se fara dal suo padrone mentre» la Francia* «senza valersi di lui» movera le armi* al spagn{a&gt;olo}*.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/translation_R660.md">translation_R660.md</a></p><pre translate="no"># English translation: Alvise Valaresso to the Doge and Senate, London, 19 July 1624, the passages copied (TNA SP 106/10 ff. 139-140, DECODE R660)
+
+Follows `reading_R660.md` block by block. The codebreaker copied only the lines that hold cipher, so each block is a fragment of the dispatch; `...` marks where the dispatch runs on uncopied. `[469]` is a code group with no value. Round brackets are the translator&#x27;s.
+
+EN[L1]: ... in wishing to conclude the marriage first, before passing to another league ...
+
+EN[L2]: ... (the English,) who are disposed to yield something of their first rigour, press, together with the marriage, for an offensive and defensive one as well.
+
+EN[L4]: I replied that these were the arts of Spain ...
+
+EN[L5]: ... the more convenient it became for the Spaniards to mix their poison in it. All ideas which he confirmed (the calendar: &quot;The ambassador fully agreed with all this&quot;).
+
+EN[L7]: He said that the Pope&#x27;s dispensation was granted, with certain conditions which he would certainly obtain from the King ...
+
+EN[L9]: ... that some difficulty in the business is being put about by design ...
+
+EN[L10]: ... all the other things. He admitted to me that these Catholics are unchangeably Spanish, that some of them dared in his presence to uphold the interests of [469] ...
+
+EN[L13]: The harm done to the Catholics consists in fear alone. The secretary of Mas(feld; the cipher gives only Mas, and the calendar has Mansfeld) and ... keeps pressing to know what will be done about his master while France, without making use of him, takes up arms against the Spaniard.</pre></details>
 <h3>R658, f. 125, the codebreaker&#x27;s grid of the code <span class="st found">not prose</span></h3>
 <p>The codebreaker&#x27;s own grid of every group 136-565 with his counts and values, rebuilt here as a systematic syllabary of 117 values.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/cat62/venetian_code.tsv">venetian_code.tsv</a></p><pre translate="no"># System B, the &quot;Venetian Cifer&quot; (R701 p.1 heading), three-figure syllabic code.
@@ -460,28 +647,30 @@ His heading &quot;Wordes marked with letters in the Venetian Cifer&quot;: 369° 
 
 His heading &quot;Wordes marked with letters in the Venetian Cifer&quot;: 369° nostro, 340° misura(?), 467° questo, 369ᵉ nostre,
 420&#x27; altri, 233ʳ esser, 121ᶜ, 430ᵃ passata (p. 3 belongs to sp106r722, p. 2 is a separate letter cipher, not part of this entry).</pre></details>
-<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/cat62/venetian_code.tsv">venetian_code.tsv</a></p>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/cat62/venetian_code.tsv">venetian_code.tsv</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/key.tsv">key.tsv</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sp106box10/aymeloglu/key-r660.tsv">key-r660.tsv</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/sp106box10.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">07</span>Sources</h2>
+<h2 id="sources"><span class="num">08</span>Sources</h2>
 <ul>
 <li>The National Archives, Kew, State Papers 106, box 10, ff. 125, 139&ndash;140, 167&ndash;169, 175, 182.</li>
 <li>DECODE (de-crypt.org) records <a href="https://de-crypt.org/decrypt-web/RecordsView/664" rel="noopener">664</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/660" rel="noopener">660</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/658" rel="noopener">658</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/702" rel="noopener">702</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/701" rel="noopener">701</a>. Images are login-only and are not reproduced beyond the details shown here.</li>
-<li>The partial decipherment used here is the contemporary one, written on the documents themselves; no modern edition of SP 106/10 was found. The published transcriptions of SP 106 cover volumes 1&ndash;4 only.</li>
+<li>The values come from the codebreaker&rsquo;s own grid and glosses, extended and corrected in <code translate="no">aymeloglu/key.tsv</code> (148 values, 15 of them inferred); no modern edition of SP 106/10 was found. The published transcriptions of SP 106 cover volumes 1&ndash;4 only.</li>
+<li>Allen B. Hinds (ed.), <i>Calendar of State Papers Relating to English Affairs in the Archives of Venice</i>, vol. 18, 1623&ndash;1625 (1912), nos. 507, 564, 590, 840: English summaries of the letters, used for the identification.</li>
+<li>Reading of December 2026: Andrew Aymeloglu, with Claude (<a href="https://github.com/dbourdeau/cyphersolver/pull/1554">PR #1554</a>); files in <code translate="no">targets/sp106box10/aymeloglu/</code>.</li>
 </ul>
 
 <p class="muted">Working files and the code table are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sp106box10">targets/sp106box10/</a>. Images from DECODE are not committed.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, c. 1623–24”, Cyphersolver, posted 20 September 2026, updated 23 October 2026, repository commit 84978fc995, https://cyphersolver.com/sp106box10.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, c. 1623–24”, Cyphersolver, posted 20 September 2026, updated 23 October 2026, repository commit 84978fc995, https://cyphersolver.com/sp106box10.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sp106box10,
-  author = {Daniel Bourdeau},
-  title = {The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, c. 1623–24},
+<p class="citetext">Andrew Aymeloglu, “The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, 1624”, Cyphersolver, posted 20 September 2026, updated 9 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/sp106box10.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Aymeloglu, “The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, 1624”, Cyphersolver, posted 20 September 2026, updated 9 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/sp106box10.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sp106box10,
+  author = {Andrew Aymeloglu},
+  title = {The “Venetian Cifer” of a Jacobean codebreaker’s file, TNA SP 106/10, 1624},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 20 September 2026, updated 23 October 2026, repository commit 84978fc995},
+  note = {posted 20 September 2026, updated 9 December 2026, repository commit e9c4eb1cba},
   url = {https://cyphersolver.com/sp106box10.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -489,11 +678,11 @@ His heading &quot;Wordes marked with letters in the Venetian Cifer&quot;: 369° 
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Manuscript rights: The National Archives, Kew, via DECODE</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sp106r725.html" rel="prev">&larr; SP 106/10 key sheet R725 1623&ndash;24</a><a href="sp106r704.html" rel="next">SP 106/10 letter-and-figure 1623&ndash;24 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+sp106box10&amp;page=https%3A%2F%2Fcyphersolver.com%2Fsp106box10.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="majesty1624.html" rel="prev">&larr; Report to a Majesty on Bethlen 1624 1624</a><a href="kurtzalthan1624.html" rel="next">Kurtz to Althan 1624 1624 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+sp106box10&amp;page=https%3A%2F%2Fcyphersolver.com%2Fsp106box10.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=c498d39b" defer></script>
-<script src="zoom.js?v=c498d39b" defer></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body>
 </html>

@@ -21,7 +21,7 @@ Status: read (key recovered from ciphertext-only, ~97% of cipher words read, 23 
 
 Consonants are left in clear and the vowels are replaced, mostly by digits: 4=a, 8=e, 3=i/y, 7=o, 2=u, read off
 p01 ("l4s m3sm4s p4l4br4s qu8 s7n p4rt3c2l4r8s" = las mismas palabras que son particulares). Also 5 = s, 6 = b/v,
-and a looped sign (`{G}` in the transcription) = l (lo, los), h once. Word division is kept; a few clear
+and a looped sign (`{G}` in the transcription) = l in the standalone words lo and los, but t inside words (tiempos, todos, estremos, Doctor, otras); the transcriber's legend says it may be a scribal variant of t. One word, `{G}guie` (l. 15), is left unresolved. The l/t split is read from context and not checked against the images; `decoded_A.txt` (corrected 7 Dec 2026, after the audit in #1444) follows it. Word division is kept; a few clear
 glosses are written above cipher words. No nomenclator.
 
 ## Side lead

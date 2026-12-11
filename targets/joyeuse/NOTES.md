@@ -1,5 +1,7 @@
 # Cardinal de Joyeuse → Villars, admiral de France, Rome, 15 February 1594 (BnF 500 de Colbert 33, f. 539)
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: 358 tokens transcribed at glyph level; the letter-layer attack failed against matched controls, and no key or second letter in the same cipher was found.
+
 Session 2026-09-16. Fetched, transcribed at glyph level, attacked on the letter layer against three matched controls; **not solved**. Short-list candidate 5 of 2026-09-16
 ("Gallica figure-cipher siblings"), together with `targets/cocquet/` and Blancmesnil (see below).
 
@@ -109,6 +111,29 @@ The same regime as SP 53 and Bordeaux this week, at a third of their length.
 What would reopen it: the key, or a second Joyeuse letter in the same cipher (Joyeuse's 1594 despatches from Rome are in
 BnF fr. 3623-3625 and 500 Colbert 33 passim; not searched), or Viète's own decipherment if it survives elsewhere in the
 volume (the volume is "despatches deciphered by Viète" — f. 539 is an original he apparently did not break).
+
+## Issue #1650 (9 Dec 2026, Jason Alan Merchant) - five corrections, applied 10 Dec 2026
+
+Jason Alan Merchant (@jasonm-ai) made a second reading of the Gallica full-resolution image and reports that it
+agrees with `ct_f539.txt` on most lines, with five corrections, on L2, L4, L5, L6 and L7. Only one is in the issue text:
+L4 "3015" should be "30 Lr" (a number 30 and a sign, not a four-digit number). The other four are in a GitHub
+attachment that this session cannot fetch. Not yet checked against `img/c544_f539.jpg` and not applied to
+`ct_f539.txt`. If confirmed, the L4 correction removes the only four-digit number from the transcription. The verdict does
+not change: the attack ran on the letter layer, with numbers as wildcards.
+
+**Round 34 (10 Dec 2026).** His file `4-joyeuse-f539-corrections.md` (gist jasonm-ai/6c93e7522cd52beba7e2b4f5de5061a1,
+revision 6d2b7c6) gives all five corrections. Each was checked here on the full-size view 544 (openapi.bnf.fr IIIF,
+3790 px), and each was confirmed:
+- L2 `Ez#pi` -> `pi`: the cross-stroke above π is the descender of the line-1 `dia_` above it.
+- L5 `al#` -> `al` and L6 final `Ez` dropped: the same effect, descenders from the `dia_` of the line above.
+- L4 `3015` -> `30 Lr`: the digits 30, then an L-stroke joined to a hook, as after `30` on L5.
+- L7 opening `3:` -> `3#`: the marks are crosses, not dots.
+
+The corrections are applied to `ct_f539.txt`, and the net token count is unchanged (358). His uncertain points are
+left as they were (L1 `dia obar` / `dia v obar`, L4 `b:`, the L4 `dia# W7 ... Zi` span, L10 `H`/`H+` and `x#`/`lam#`,
+L8 final `Lg`/`u`). The solver runs were not repeated. The changed tokens are one number and four marks, and the
+attack treated numbers as wildcards, so the verdict stands. His untested observation is recorded: 209 occurs here and
+on f. 553 (ij^c ix), which may mean the two letters share a nomenclature.
 
 ## Files
 

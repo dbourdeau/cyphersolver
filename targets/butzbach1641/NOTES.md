@@ -1,6 +1,6 @@
 # butzbach1641: numeric cipher sheet in HStAD D 4 Nr. 76/6 (Landgraf Philipp of Hesse-Butzbach, "Varia")
 
-Status: read in part, with the key found in the same file (read with known key). 98 of 124 words sure = 79.0 % (95 on 17 Nov 2026; 97 after the blind shape check of 18 Nov 2026; "mittwoch" made sure by the blind shape check of 25 Nov 2026).
+Status: read in part, with the key found in the same file (read with known key). 98 of 124 words sure = 79.0 % (95 on 17 Nov 2026; 97 after the blind shape check of 18 Nov 2026; "mittwoch" made sure by the blind shape check of 25 Nov 2026). Verso (a second letter, on the private colour scan of 25 Nov 2026): 82 of 113 words sure = 72.6 %, read in part (`verso/reading.md`).
 
 ## Source
 
@@ -19,6 +19,12 @@ about 5700 x 7700 px, received as mirror images), for private study. It is not p
 here. The reading counted in this folder is still the microfilm reading; the blind check of 25 Nov 2026 was answered on
 the new scan, and Brice Dudout's re-reading of it (with the verso, a second letter in the same cipher) is to come in a
 separate pull request. What it gives is known here only from his comment on PR #781.
+
+The verso is now in this folder (`verso/`, below). Reference of the new scan: Hessisches Staatsarchiv Darmstadt, D 4 Nr. 76/6,
+colour photographs of the sheet of view 13, recto and verso, made by the archive's Fotowerkstatt and sent on 25 Nov 2026 (two TIFF
+files, 5733 x 7721 px for the recto and 5713 x 7676 px for the verso once flipped, 762 dpi, 16-bit RGB). Conditions: free new
+photography for private study, granted by Dr. Rainer Maaß; the images are not shared and are not in the repository. Analysis of
+the images with an AI assistant was not raised with the archive (see CONTRIBUTING, conditions of use of the images).
 
 Date: 1641 (file), 1633/34 suggested by Brice Dudout, not checked. The file is dated by a 1641 almanac it contains, but
 it is a collection of ciphers (it also holds a "Union" alphabet of 1618-1620 and items of Ludwig V, d. 1626). The content
@@ -56,6 +62,11 @@ noch, bishero); one 398 on a slip is unresolved. An overbar doubles a letter.
 | `decryption.txt` | its output, with the count of numbers in and off the key |
 | `blind_check/` | blind shape checks of 17 Nov 2026 (microfilm) and 25 Nov 2026 (new scan): sheets (questions and boxes), answer keys, answers as exported, SHA-256 values; why 19 places were prepared and 15 asked in the first |
 | `reading.md` | reading (sure / {probable} / [restored] / ‹unresolved›), count, the 11 unresolved places, translation |
+| `verso/prereg_2026-11-25.md` | key check on the verso, measures and thresholds written and hashed before decoding (French, as written) |
+| `verso/transcription.txt` | verso, lines 1-21, read on the private colour scan (second pass, 26 Nov 2026) |
+| `verso/decryption.txt` | `python3 decode.py verso/transcription.txt` |
+| `verso/reading.md` | verso: reading, count, the key check, translation |
+| `blind_check/selection_rule_2026-11-25.md`, `blind_check/selection_rule_addendum_2026-11-25.md` | text of the selection rule of the 25 Nov sheet (SHA-256 `90e1082c…`) and of its addendum (French, as written) |
 
 ## Transcription
 
@@ -96,6 +107,24 @@ Brice Dudout's blind answer on one boxed number; there is no independent transcr
 - l. 26 "gräfliche", first numbers - read: 17 27 11 16 21 19 13 18 15, sure; checked: image, decode, transcription (pass 1 `17 27 ??`; blind check 18 Nov: 17 confirmed)
 - slip S2 398 - read: ‹398› unresolved; checked: image (three digits), decode (off the key, no value), transcription (both passes read 398)
 
+## The verso: a second letter in the same cipher
+
+The new scan shows the back of the sheet, which the microfilm does not: about 21 lines of the same two-digit cipher, with
+nomenclator codes (85, 180, 53, 398) and numbers written in clear ("10 oder 1200 mann", "150 pferden"), above a torn edge and a
+fragment of red wax. A key check was pre-registered before it was decoded (`verso/prereg_2026-11-25.md`): 337 of 338 numbers below
+40 in the key, 57 of 59 legible words German (one reader, a plausibility check). Off the strip, 37 = i is deduced from two words
+(`key.tsv`); 36 has no value.
+
+The verso is a letter of 24 December ("den {uier} und zwantzigsten decembris", no year), two days after the recto. Citing a letter
+"vom 24 nouembris", the writer asks whether Philippsburg can hold "noch sechs wochen"; if not, the troops and munitions are to be
+saved and the rest destroyed so that the enemy cannot use it. Sending 1200 men and about 150 horses is being weighed, if they are
+enough to drive off the enemy and provision the place. It ends "bit umb {eheste} {resolution} ‹398› / {pleibt} sein {diener} ‹…›";
+398 is the code that stands in the recto's subscription ("meines ‹398›").
+
+Count (`verso/reading.md`): lines 1-21, 113 words, 82 sure, 21 probable, 10 unresolved = 72.6 %, read in part. It rests on one
+reader's transcription of a private scan, not blind. A blind shape check on 5 of its numbers (26 Nov 2026, rule hashed before the
+crops, 3 of 3 controls) made "decembris" and "den" (l. 17) sure and confirmed "wochpn", "ocer" and "bassant" as written.
+
 ## Reading and count
 
 See `reading.md`. 124 words: 98 sure, 15 probable or restored, 11 unresolved (after the blind checks of 18 and 25 Nov 2026). By the repository rule (sure words only)
@@ -116,13 +145,18 @@ options. Sheets (questions and boxes), answer keys, answers and SHA-256 values: 
   stays unresolved. "tag", "mittwoch" and "also" were left open by his remarks; "die" (dhe) and the 11 of "Zabern" were
   confirmed as written and stay probable. A first sheet of 19 places was replaced the same evening, unanswered (README).
   No selection rule was written and hashed before the answers.
+- 26 Nov 2026, on the verso (private colour scan): 8 questions, 5 targets and 3 hidden controls, 3 of 3 controls as
+  expected; rule hashed before the crops (`2145703d…813d`). decembris and den (l. 17) made sure (80 -> 82 of 113 on the verso);
+  wochen, oder and bas|sant confirmed as written with the cipher's spellings (wochpn, ocer, bassant), still probable.
+  Files `blind_check/*_2026-11-26.json`, `blind_check/SHA256SUMS_2026-11-26`.
 - 25 Nov 2026, on the private colour scan: 9 questions, 6 targets and 3 hidden controls, 3 of 3 controls as expected.
   The fifth number of "mittwoch" was seen as 31 (w): mittwoch made sure (97 -> 98 sure). The other answers bear on
   words of the new-scan reading only and are not counted here: the end of "gesch…" seen as 24 and 23, which Brice
   Dudout reads as "geschossen" on the new scan; the last number of "Hagenaw" seen as 31; the middle number of
   "decembris" seen as 22 ("decemmris", stays probable); the sign after it matched none of the shapes offered. A
   selection rule is reported as written and hashed before the crops (`90e1082c…1136c`); its text and the addendum are
-  not in the repository, so the hash rests on the author's statement.
+  now in `blind_check/` (`selection_rule_2026-11-25.md` hashes to that value). Git cannot show that the rule came before
+  the answers; that rests on the author's statement.
 - Neither check is `outcome.sign_check`: the first had no rule hashed before the answers, the second has 6 target signs,
   under the minimum of 8. Both are recorded here and as solution steps (18 and 25 Nov 2026).
 - Not a second reading: no person other than the contributor has checked the reading against the image.
@@ -139,7 +173,8 @@ Transcription, decoding and reading: Claude (Anthropic) for Brice Dudout (L'Euro
 shape checks answered by Brice Dudout, 18 and 25 Nov 2026.
 New scan: Hessisches Staatsarchiv Darmstadt, D 4 Nr. 76/6, new colour scan of view 13 and its verso, 25 Nov 2026; the
 free new photography was granted by Dr. Rainer Maaß and delivered by K. Weber (Fotowerkstatt), as Brice Dudout reports.
-Private study, not shared and not included; AI analysis was not raised with the archive.
+Private study, not shared and not included; AI analysis was not raised with the archive. Verso: transcription, decoding and reading by
+Claude (Anthropic) for Brice Dudout, 25-26 Nov 2026.
 
 Reading review: recorded in the profile as the integration review of PR #781 (an AI agent, for the maintainers; not a
 person), 25 Nov 2026. The contributor's own note (Claude for Brice Dudout, 17 Nov 2026, grade B) said: known key; two
@@ -150,6 +185,8 @@ passes by the same reader; not a second reader.
 - l. 20, first word; l. 24 end of "gesch‹…›"; l. 26 fourth word and "all‹…›"; l. 27 last word; l. 28 "wer‹…›"; slip S1 second word - blocker: illegible; blot, hole and cut slip on the microfilm. A private colour scan now exists (25 Nov 2026); the re-reading on it is to come in a follow-up pull request (Brice Dudout reports "geschossen" for l. 24 and the date on the slips)
 - slip S2: the number 398 (off the key, three digits, read the same in both passes) - blocker: no-key-material; legible but no value known
 - slip S2: "sammigerku…" - blocker: no-key-material; legible, the decode gives no sense
+- verso: the codes 85, 180, 53 and 398 - blocker: no-key-material; no nomenclator table found in the file
+- verso: groups in l. 4, 6, 10-11 and 21 - blocker: illegible; fold, struck word, crowded groups on the private scan; a blind shape check on five other numbers is prepared
 
 ## Escalation
 - [x] siblings: the 68 views of the file were fetched; the key strip is on view 11; the sheet lying above the cipher on view 13 is a different, vowel-sign key and does not fit

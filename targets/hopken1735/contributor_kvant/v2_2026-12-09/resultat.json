@@ -1,0 +1,191 @@
+{
+  "sekunder": 126.9,
+  "traning": {
+    "spans": 90,
+    "unika_koder": 191,
+    "lasta": 191,
+    "traffade_tokens": 613,
+    "totala_tokens": 707,
+    "traff_andel": 0.867
+  },
+  "full_ct_nyckel": {
+    "spans": 183,
+    "unika_koder": 234,
+    "lasta": 234,
+    "traffade_tokens": 1072,
+    "totala_tokens": 1316,
+    "traff_andel": 0.8146
+  },
+  "grind_a_00186": {
+    "namn": "Grind A: 00186 (utelämnad)",
+    "spans": 27,
+    "tokens": 138,
+    "tackta": 127,
+    "tackning": 0.9203,
+    "sm": 0.7509,
+    "noll_sm_medel": 0.2206,
+    "noll_sm_max": 0.2852,
+    "z_sm": 14.04,
+    "slar_alla_nollor_sm": true,
+    "bpt": 3.5952,
+    "noll_bpt_medel": 4.8428,
+    "noll_bpt_sd": 0.2446,
+    "z_bpt": 5.1,
+    "slar_alla_nollor_bpt": true
+  },
+  "extra_00110_112L_ct": {
+    "namn": "Extra kontroll: 00110-112L CT (nov 1735)",
+    "spans": 66,
+    "tokens": 471,
+    "tackta": 417,
+    "tackning": 0.8854,
+    "sm": 0.6846,
+    "noll_sm_medel": 0.1404,
+    "noll_sm_max": 0.2098,
+    "z_sm": 16.4,
+    "slar_alla_nollor_sm": true,
+    "bpt": 3.9869,
+    "noll_bpt_medel": 5.051,
+    "noll_bpt_sd": 0.1874,
+    "z_bpt": 5.68,
+    "slar_alla_nollor_bpt": true
+  },
+  "grind_b": {
+    "totala_tokens": 1462,
+    "unika_koder": 235,
+    "kanda_koder_freq_ge_6": 74,
+    "bpt": 4.4774,
+    "noll_bpt_medel": 4.6989,
+    "noll_bpt_sd": 0.0438,
+    "z": 5.06,
+    "p_varde": 0.0476,
+    "domare_niva": "svag",
+    "enbokstav_ratt": 1,
+    "enbokstav_tot": 13,
+    "exempel": [
+      {
+        "kod": "1045",
+        "frek": 55,
+        "blind": "t",
+        "tranad": "n",
+        "ratt": false
+      },
+      {
+        "kod": "1062",
+        "frek": 81,
+        "blind": "r",
+        "tranad": "r",
+        "ratt": true
+      },
+      {
+        "kod": "1115",
+        "frek": 12,
+        "blind": "i",
+        "tranad": "a",
+        "ratt": false
+      },
+      {
+        "kod": "1126",
+        "frek": 11,
+        "blind": "d",
+        "tranad": "g",
+        "ratt": false
+      },
+      {
+        "kod": "1132",
+        "frek": 17,
+        "blind": "a",
+        "tranad": "e",
+        "ratt": false
+      },
+      {
+        "kod": "1212",
+        "frek": 20,
+        "blind": "t",
+        "tranad": "d",
+        "ratt": false
+      },
+      {
+        "kod": "1220",
+        "frek": 15,
+        "blind": "w",
+        "tranad": "a",
+        "ratt": false
+      },
+      {
+        "kod": "1323",
+        "frek": 11,
+        "blind": "d",
+        "tranad": "t",
+        "ratt": false
+      },
+      {
+        "kod": "1331",
+        "frek": 11,
+        "blind": "u",
+        "tranad": "a",
+        "ratt": false
+      },
+      {
+        "kod": "1501",
+        "frek": 16,
+        "blind": "n",
+        "tranad": "s",
+        "ratt": false
+      },
+      {
+        "kod": "1632",
+        "frek": 19,
+        "blind": "r",
+        "tranad": "m",
+        "ratt": false
+      },
+      {
+        "kod": "1701",
+        "frek": 6,
+        "blind": "g",
+        "tranad": "r",
+        "ratt": false
+      },
+      {
+        "kod": "1715",
+        "frek": 11,
+        "blind": "e",
+        "tranad": "i",
+        "ratt": false
+      }
+    ]
+  },
+  "grind_c_traning": {
+    "namn": "Grind C (strikt träningsnyckel)",
+    "spans": 22,
+    "tokens": 131,
+    "tackta": 120,
+    "tackning": 0.916,
+    "bpt": 4.1736,
+    "noll_bpt_medel": 4.9057,
+    "noll_bpt_sd": 0.1787,
+    "z_bpt": 4.1,
+    "slar_alla_nollor_bpt": true
+  },
+  "grind_c_full": {
+    "namn": "Grind C (utökad full CT-nyckel)",
+    "spans": 22,
+    "tokens": 131,
+    "tackta": 130,
+    "tackning": 0.9924,
+    "bpt": 3.5587,
+    "noll_bpt_medel": 4.914,
+    "noll_bpt_sd": 0.1608,
+    "z_bpt": 8.43,
+    "slar_alla_nollor_bpt": true
+  },
+  "prov_00186": {
+    "pred": "porteneiskullaeraofffensivesedanhönförwissomfredenemedlertidellankeisochåändrasidanwarföreochrysslandwiskullaellerkunnagitförportendemendestågemältatsomdeararernasmärdaståntiskullbakakaskulländeafararerdeneatemedlertidlmöjlraharenmediationförlikministdeengeltskeochhöskullbass",
+    "facit": "porteneijskullaageraoffensivesedanhonblefförwissadomfredenemellankeijsarenochfrankrikeåandrasijdanhwarföreochhururysslandwilliaellerkunnakrigportendemendastaklagomålattsomdetartarernesmarchedaguestantilbakakallandeaftartarernedemineatemployerahärenmediationförlikningdeengelskaochholländskaambassadeurs"
+  },
+  "prov_bar_c": {
+    "traning": "skullerharistosladegiömältligeochskehönehansimamkoskapenhömharifrånswenhanresideraharnerawaslahöraporerochändrahabiltministreeigiörawidwaslahöereomosswiddesshösaatwiengeltskebasseuathaneimäblifwarapeskullerfremändeministreriderasskullawarakordenner",
+    "full": "lleradharistortkiördedeklagogiömålligeochskehofwentehansimamkonuninghonomharifrånswenhanräsideraharnerawartkiördehofraporterochandrahabilministereigiörawidwartkiördehofteräomosswiddessadeurshofsaatwiengelskeändskaambassadeursadeuhathaneimåbliwarapelleradfremandeministerriderasskullewarakordewenner"
+  }
+}

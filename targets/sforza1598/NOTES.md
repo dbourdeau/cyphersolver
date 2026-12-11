@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi cart. 1598 and 1591 (catalogue 1311; DECODE R5297-R5298, R5476-R5587)
 
-Status: in progress. Triage done and catalogue 1311 split into sign families, ids 2628-2645 (14 Nov 2026); nothing read yet. Sibling of catalogue 1310 (`targets/sforza1597`).
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Triage done and catalogue 1311 split into sign families, ids 2628-2645 (14 Nov 2026); nothing read yet. Sibling of catalogue 1310 (`targets/sforza1597`).
 
 ## Fetched (14 Nov 2026, DECODE cookie, `fetch_all.py`)
 203 records in `list1598.json`: 110 letters (record_type 1) and 93 key sheets (record_type 2). PDFs in `pdf/`, renders in
@@ -425,3 +425,9 @@ Not checked: the rows against the DECODE images; the language, clear-text and pl
 
 ## Contributed readings (PR #929, merged 24 Nov 2026)
 24 Nov 2026: PR #929 (prabal-rje) added strictly aligned Italian readings with English translations of R5521, R5523 and R5524 (`outside_prabal-rje_2026-11-19/readings/`). Our review recounted them with its own aligner against `key/*_decode.txt`: R5521 1,126 words, 691 sure (not 693: two words "Re" on page 2 are not given by the decode at their place), 435 holes; R5523 116, 84, 32; R5524 135, 89, 46; with each bare [...] sized from the decode (an estimate) 691 of 1,294, 84 of 135 and 89 of 157. R5521, a letter of Ludovico Sforza from Milan of 20 July (year lead 1492), reads as coherent chancery Italian throughout and agrees on three points with Berzeviczy 1914, no. CLXVII (2 July 1492), which does not print it; R5523 holds as sentences for two thirds; R5524 does not build sentences and stays "decoded, not read" by the review (a model's reading; the rows not checked against the DECODE images). `profile.json` is not yet updated: the texts stay "decoded, not read" and the class, method and parts are unchanged, because R5521 (family P, catalogue 2643) and R5523 (family E, 2632) stand on two keys, and whether to fold them as parts of this target or split them into targets of their own is an owner decision under the one-key rule, to be taken with the three keys of `targets/sforza1597` (PR #928); the owner is also to rule whether the sure words of R5521 pages 2 and 3 (524 of the 691), whose key tables come from the contributor's own frozen read, count as given by the key.
+
+## 8 Dec 2026: family C split off and written up
+Family C (catalogue 2630; R5502-R5506, R5514, R5515, R5517, R5518) has its own key, so it moved to `targets/brandolini1453`
+(one key, one entry): the letters are signed in cipher by Tiberto Brandolini and written to Francesco Sforza from Fosa near the
+Mirandola, January-February 1453. Three image-checked reading passes (7-8 Dec), NOTES, profile, key and full texts are there,
+with the write-up `docs/brandolini1453.html`; catalogue 2630 removed. The family C steps of 14-15 Nov above stay here as the log.

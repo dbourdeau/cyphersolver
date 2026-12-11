@@ -1,6 +1,6 @@
 # Reading: Vaudreuil to the minister, Montréal, 16 Apr 1759 (ANOM COL C11A 104 ff.75-76)
 
-Decoded with the 1757 Vaudreuil table (ANOM COL C11E 10 f.289, LAC e001295274; `key/key274.json` + `key/overrides.json`) and
+Conventions: Decoded with the 1757 Vaudreuil table (ANOM COL C11E 10 f.289, LAC e001295274; `key/key274.json` + `key/overrides.json`) and
 read as sentences against the images (LAC e000874976-77). Orthography modernised (the cipher spells phonetically). `[...]` = supplied from the sense, not from the group as written; `[?]` = groups read but not
 understood. Clear on the page: the date line "A Montréal le 16 avril 1759", "M. de Vaudreuil", "Monseigneur" (in the heading, twice in the text and in the
 closing formula), the endorsement under the heading (not read here), and the closing formula and signature.
@@ -11,9 +11,9 @@ Dans la crainte de nous trouver l'année prochaine dans la même disette que cel
 en vivres pour lui, de les remplacer dans l'instant et de lui faire des nouveaux envois de quelques ports que ce soit.
 
 ## f.75v
-J'ai l'honneur, Monseigneur, de vous prévenir de cette représaille et de vous supplier de vou[loi]r bien faire fournir aux
+J'ai l'honneur, Monseigneur, de vous prévenir de cet arrangement et de vous supplier de vou[loi]r bien faire fournir aux
 correspondants de ce munitionnaire les navires dont ils auront besoin; supposé qu'ils ne puissent en trouver, le munitionnaire
-payera au Roi en Canada le fret de ces navires suivant le cours de cette année; les [?] [?] sont trop grands pour qu'il puisse payer,
+payera au Roi en Canada le fret de ces navires suivant le cours de cette année; les risques sont trop grands pour qu'il puisse payer,
 à quelque prix que ce soit, ce fret acquis,
 
 ## f.76r

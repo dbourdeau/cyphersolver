@@ -131,7 +131,7 @@
     ],
     "sessions": 6,
     "first_date": "2026-11-11",
-    "last_date": "2026-11-12"
+    "last_date": "2026-11-25"
   },
   "solution": [
     {
@@ -259,6 +259,24 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 2295 tokens, 26 types, it-cinquecento order 4: reading -2.33 per letter; random keys -4.835 (z 4.7); key annealed onto shuffled ciphertext best -2.958 (mean -2.966, z 95.3); annealer on the real text -2.323. Verdict: underdetermined.",
       "result": "partial"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Blind sign plate a (letter B, c. 33r; contributor Brice Dudout, two passes on the same page; rule REGLE-SELECTION.md hashed before any crop, files in dudout/sign_check_2511/). 13 targets and 2 controls (8/S, z/l), both controls passed in both passes; 12 of 15 answers the same in the two passes. Ten targets were d/t questions with twin options and are not conclusive, so 3 conclusive targets remain and the plate gets no sign_check record: B16 u38 = 8 (u), B10 u35 = l, B10 u29 = z (r). Words of letter B by the README word rule: before 154 of 166 = 0.928, after 156 of 166 = 0.940 (viver and di read in reading_B.md; valli, contradicted by the z, becomes [?uarli]; meglio and vedeti stay holes, vedeti resting on letters seen by a model). Letter A and the class are unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Blind sign plate b (letter A verso, c. 31v; contributor Brice Dudout, one pass; rule REGLE-SELECTION-b.md and its amendment hashed before any crop). No d/t question. 10 targets and 3 controls (8, S, l), controls 3 of 3. Nine targets give the reading's shape (8 six times, l three times); T7 (V13 u28) is S, so the u of raguagliato rests on sense. Words of letter A by the README word rule: before 344 of 367 = 0.937, after the same (the plate confirms emendations already in reading_A.md and closes no hole). Units of the verso with the blind classes: 658 of 703 = 93.60% before, 670 = 95.31% after. Recorded in outcome.sign_check.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -301,8 +319,8 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_A.md and reading_B.md, README word rule: letter A 344 words read and 23 holes (0.937), letter B 154 read and 12 holes (0.928), both 498 of 533 = 0.934; holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread.",
-    "fraction_read": 0.934,
+    "fraction_read_source": "reading_A.md and reading_B.md, README word rule (sure words: every unread, doubtful or supplied word is a hole): letter A 344 words read and 23 holes (0.937), letter B 156 read and 10 holes of 166 (0.940, after the plate a edits of 25 Nov 2026: viver and di read; before, 154 and 12, 0.928), both 500 of 533 = 0.938; holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread. Labelled other figures, not the read share (dudout/RECOMPTE-2511.md, 25 Nov 2026): read by sense (sure + probable + restored words, d/t by context) letter A 353 of 364 = 0.970, letter B 162 of 166 = 0.976, both 515 of 530 = 0.972; units with the blind classes and the two plates' answers: A verso 670 of 703 = 95.31%, B 730 of 755 = 96.69%, both 2,229 of 2,368 = 94.13%.",
+    "fraction_read": 0.938,
     "verification": [
       "key confirms",
       "historical consistency"
@@ -335,6 +353,13 @@
         "note": "lead row 17 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1564 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
         "date": "2026-10-29",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "Two blind sign plates of 25 Nov 2026 (dudout/sign_check_2511/): plate a, letter B c. 33r, two passes, 3 conclusive targets (viver read, valli withdrawn); plate b, letter A verso c. 31v, 10 targets, controls 3 of 3; recount in dudout/RECOMPTE-2511.md",
+        "date": "2026-11-25",
+        "source": "PR #995"
       }
     ],
     "gaps": [
@@ -399,18 +424,43 @@
         "translation": "translation_B.md",
         "language": "it",
         "state": "read in part",
-        "read_share": 0.928,
+        "read_share": 0.94,
         "summary": "Four days later. The second retreat of 'this coward Astolfo' was forty miles as foretold, with twelve guns lost; Pinerolo and Turin are relieved; there is no money. Men from Mirandola have raided the Cremonese and sacked Piadena and another place. He breaks off to keep company with 'your prince of Luzara', who must be put to bed after supper.",
         "reading_review": {
           "grade": "A",
-          "by": "the integration reader (a Claude model, 12 Nov 2026): a model reading, not a person; it replaces the contributor's own entry and is not independent of the model-assisted work",
-          "date": "2026-11-12",
-          "note": "Read as sentences against the translation. Coherent throughout. Holes: a place-name after 'Castel', the end of the last sentence but one ('non mi lassa ... com[...]gie'), one clause whose words are doubtful ('per le valli meglio la comodita'), and three supplied letters."
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Re-read reading_B.md as Italian sentences after the plate a edits of PR #995, against translation_B.md: coherent throughout (Astolfo's second retreat of forty miles, the twelve guns lost, Pinerolo and Turin relieved, no money, the Mirandola raid on the Cremonese, the evening with the prince of Luzara); 'non mi lassa viver di com[...]gie' now reads up to the lost sign. Holes: '[?uarli] [?meglio] la [?comodità]' (valli, contradicted by the plate's z, withdrawn; the clause is not understood), the place after 'Castel', [?vedeti], one unread sign after 'aciò' and three supplied letters. Replaces the integration reader's review of 12 Nov 2026 (grade A). Images not seen by the reviewer."
         },
         "note": "read_share 0.928 is our count of the README word rule on reading_B.md (154 words read and 12 holes, 166 in all). By cipher units letter B is 94.97% (blind d/t) to 95.89% (non-blind d/t)."
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Filed as read in part: 0.934 of the two letters by the README word rule (A 0.937, B 0.928), under the 95% bar; by cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor."
+    "notes": "Filed as read in part: 0.938 of the two letters by the README word rule (A 0.937, B 0.940 after the blind sign plate a of 25 Nov 2026; 0.934 with B 0.928 before), under the 95% bar; by cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor.",
+    "sign_check": [
+      {
+        "date": "2026-11-25",
+        "checker": "Brice Dudout",
+        "checker_kind": "project",
+        "model_roles": [
+          "rule",
+          "thumbnails",
+          "sheet",
+          "scoring"
+        ],
+        "signs_checked": 10,
+        "controls": 3,
+        "controls_passed": 3,
+        "as_transcribed": 1,
+        "corrected": 9,
+        "unresolved": 0,
+        "not_counted": 0,
+        "rule": "dudout/sign_check_2511/REGLE-SELECTION-b.md (in French) and REGLE-SELECTION-b-AVENANT.md, written 25 Nov 2026 before any crop and before the answers (example shape for l replaced in the amendment, before the sheet was sent); NOTES paragraph left to the maintainers",
+        "rule_hash": "37d00bd6 (REGLE-SELECTION-b.md) and 83cde36f (amendment): full SHA-256 in the .sha256 files beside them",
+        "sheet_faults": "none found",
+        "note": "Plate b, letter A verso (c. 31v). What the model (Claude) did: wrote the selection rule (every E unit of the page that a shape can settle; no d/t question; options of different values only; example shapes from sure places, checked distinct in zoom before the hash); cut the crops from six IIIF blocks of the Estense image by a script: the horizontal span of each sign set by the model on the image, the vertical span found from the ink around the line's baseline, three boxes (T2, T3, T7) set by eye to avoid a neighbouring stroke and a stain; built the HTML page (13 questions, order drawn with seed 20261126, one boxed sign, no gloss, reading or place shown, options 'none / other shape', 'cannot tell apart', 'illegible', 'not a sign', a remark field); scored the exported answers against the hidden key (key-2511b.json) after the answers. The checker is the contributor of the reading. Answers: dudout/sign_check_2511/reponses-rossi1537-2511b.json; results: results-2511b.tsv. Crops and images stay private (Estense). No class or state change."
+      }
+    ]
   }
 }

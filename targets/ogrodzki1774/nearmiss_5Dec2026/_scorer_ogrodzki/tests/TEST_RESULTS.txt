@@ -1,0 +1,51 @@
+TEST RUN 2026-12-05T13:52:23Z
+== 1. three readers (order A,B,C)
+CONVERT_LOG ogrodzki_convert.py v1; readers in order: A, B, C
+reader A: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerA.txt sha256 504781f0d7294470c3e61e50e534078852e708ad5045d816178450a083be5b2b
+reader B: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerB.txt sha256 de6ebdfb8cdaa4bb5d170585077ddfee3c1246bc087e4a0d42d9ce0d19e6e25f
+reader C: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerC.txt sha256 da92b31762148b5741b2e9b33f344288f089d00752703addd0b7c072ff9da128
+page	scored_lines_written	groups_written	stood	holes	dropped	unscored_lines	file	sha256
+s587R	11	26	23	3	3	0	tx_s587R.txt	d4705ddb61e98cdad6752a9e6b67e480e4315782e2f6024bd75336ce8bb504fb
+s584	1	2	2	0	0	1	tx_s584.txt	4d2883f47bbff9515a50271fd651bd51dc01e08e5d047e12b97e92cfaa8f0137
+s582L	1	2	2	0	0	0	tx_s582L.txt	c5a737be1a4e55909f76b2de93b4db1a437ec97a952b975ed95627dc1523bd76
+s582R	1	2	2	0	2	0	tx_s582R.txt	e307192d4118eafe0b47d7f46b2d40cc9587f3b5303865c2190701b284405a21
+(groups, stood, holes and dropped count scored L-lines only; CW excluded as decode.py skips it)
+PASS s587R 's587R01 10 21 30'  [equal counts -> positional; each position 2-of-3]
+PASS s587R 's587R02 317^ 503_a 160½'  [marks agree in A,B; C differs (no dash, _b) -> A/B value stands]
+PASS s587R 's587R03 548_b^'  [mark order and case normalised (548^_B = 548_b^); C's 548_b is a different value]
+PASS s587R 's587R04 [...]'  [664_b / 664_c / 664: same figures, different marks -> no 2 agree -> hole]
+PASS s587R 's587R05 88? 77'  [88? kept (both agreeing readers doubtful); 77 bare (one agreeing reader not doubtful)]
+PASS s587R 's587R06 1 2 3 4'  [counts 4,5,4 -> ref C (median, earlier on tie); B's lone 9: present 1, absent 2 -> dropped]
+PASS s587R 's587R07 5 8 6 7'  [counts 3,4,5 -> ref B; 8 given by B and C -> stands; C's lone 9 dropped]
+PASS s587R 's587R08 [...] 12'  [[...] counts as present: 3 present, values 13/14 -> hole]
+PASS s587R 's587R09 40 41'  [line absent in C; A's extra 42: present 1, absent 2 (B and C) -> dropped]
+PASS s587R 's587R10 50 [...]'  [two readers only, 51/52 -> hole]
+PASS s587R 's587R11 60 62'  [{del:} dropped, {ins:} inline]
+PASS s584 "# not scored (outside the plan's lines): s584L01 700 701"  [s584 L01 excluded (plan s.2)]
+PASS s584 's584L02 702 703'  [agreed]
+PASS s582L 's582L01 800 801'  [agreed]
+PASS s582L 'CW 182'  [catchword kept (decode.py skips CW)]
+PASS s582R 's582R01 Proces 10'  [counts 2,2,1 -> ref A; a word agreed by 2 stands as text (decode.py class X)]
+PASS s582R '# no group left: s582R03'  [line in A only: every position dropped -> comment, so decode.py gets no empty label]
+17 pass, 0 fail
+== 2. determinism
+PASS identical on rerun
+== 3. frozen decode.py --dash cut on the test tx (plumbing only; groups invented)
+s587R11  cza ·
+
+dash rule: cut  counts: {'S': 15, 'null': 4, 'X': 3, 'N': 4}
+groups 26; nulls 4; non-null 22; S 15 (15/22 = 0.682); S+P 15 (0.682); N 4
+s582R01   ab
+
+dash rule: cut  counts: {'X': 1, 'S': 1}
+groups 2; nulls 0; non-null 2; S 1 (1/2 = 0.500); S+P 1 (0.500); N 0
+== 4. make_packet copy (paths only) on the test tx
+page_A	s587R	22	4	4
+page_B	s584	1	0	0
+page_C	s582L	2	0	0
+page_D	s582R	2	1	0
+# page_A: a Polish diplomatic letter of the 1770s, decoded group by group. Each group is separated by ' | '.
+# Groups shown: 22. Of these, 4 are shown as ∅ (the group's value is cut to nothing by a mark on the manuscript) and 4 have no value (shown as [number]).
+# Nulls (dummy groups) are already removed. Line labels are manuscript lines.
+L01  ab | ap
+L02  ∅ | dzie | ł

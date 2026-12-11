@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "wohlgemuth1803",
+ "title": "Captain Wohlgemuth's cipher line in a correspondence register, 5 pluviôse an XI (25 January 1803), catalogue 7273",
+ "documents": [
+  {
+   "id": "wohlgemuth-an11",
+   "read": "read in part",
+   "shelfmark": "Register of correspondence of Captain Wohlgemuth, 67e demi-brigade de ligne (not located); printed in Chercheurs et curieux no. 36, March 1954, p. 97, question 1",
+   "date": "1803-01-25",
+   "year": 1803,
+   "country": "France",
+   "language": "French",
+   "route": "A line in Captain Wohlgemuth's own register of correspondence, interrupting the clear text under 5 pluviôse an XI.",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel plaintext; the clear text of the register around the line is not printed."
+   },
+   "length": {
+    "tokens": 10,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Chercheurs et curieux no. 36 (March 1954), p. 97, from the register; checked on the scan of the page posted by Klaus Schmeh (Cipherbrain, 10 Jan 2017).",
+    "notes": "Nine figure groups and one sign the 1954 editor marks illegible; the clear letters de, ts and St. are not counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Partial substitution: the five vowels and l, m, n, r replaced by the figures 1-9 in that order; the other letters written in clear.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Cipherbrain post of 10 Jan 2017 and its comments: the line is repeated, not deciphered. The later 1954 issues of Chercheurs et curieux are not checked."
+  },
+  "inputs": [
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Youngwoo Yoon chose the item, matched Thomas Ernst's 1904 postcard alphabet to it and wrote the reading with OpenAI ChatGPT.",
+  "models": [
+   "OpenAI ChatGPT (GPT-6), contributor's",
+   "Claude Opus 5.5 (maintainers' review)"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Thomas Ernst's alphabet of a 1904 French postcard (1-9 = a e i o u l m n r) applied to the line: MARIE LE IOUR de LA, IE, AUL after St. (contributor).",
+   "result": "partial"
+  },
+  {
+   "kind": "statistics",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "All 362,880 assignments of the same nine letters ranked by n-gram counts from six Gutenberg French texts: rank 1 with 4- and 5-grams, 6 with 3-grams (contributor).",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "5 pluviôse an XI = 25 January 1803, the Conversion of St Paul, agrees with St. [P]AUL and LONOER ts ON (contributor).",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-10",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Maintainers' review: print checked on the scan; Ernst's comments read; decryption recomputed; the rank test rerun with this repository's models gives rank 111 (fr-modern) and 28 (fr-grand-siecle) of 362,880, so the rank depends on the corpus; date conversion checked by hand. 5 of 8 cipher words read.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Thomas Ernst's alphabet of a French postcard of 1904 (vowels then l, m, n, r = 1 to 9) gives MARIE LE IOUR de LA, IE and AUL in this line.",
+  "contribution": [
+   "decipherment with ambiguous key"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.625,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md, cipher words (8), holes marked [?WORD] and [x] (3)",
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "MEUAIA (725131)",
+    "blocker": "workable"
+   },
+   {
+    "item": "LONOER ts ON (648429 ts 48)",
+    "blocker": "workable"
+   },
+   {
+    "item": "illegible sign before 156",
+    "blocker": "illegible"
+   },
+   {
+    "item": "later 1954 issues of Chercheurs et curieux",
+    "blocker": "workable"
+   },
+   {
+    "item": "the original register",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "wohlgemuth-an11",
+    "label": "Youngwoo Yoon's partial reading: Wohlgemuth, 5 pluviôse an XI",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "state": "read in part",
+    "cipher_words": 8,
+    "holes": 3,
+    "summary": "A private line in an officer's register: 'Je [?] marie le jour de la [conversion?] St [P]aul', written under 25 January 1803, the feast of the Conversion of St Paul.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (maintainers' review)",
+     "date": "2026-12-10",
+     "note": "One sentence; five words read, the verb and the feast word do not read as printed, the P is the illegible sign."
+    }
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "yoon",
+    "role": "solution",
+    "note": "Matched the alphabet, partial reading and date check, with OpenAI ChatGPT (GPT-6).",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1744"
+   },
+   {
+    "who": "ernst",
+    "role": "key or decipherment used",
+    "note": "The same nine-figure alphabet, found on a French postcard of 1904.",
+    "date": "2026-09-10",
+    "source": "https://klausschmeh.net/who-can-solve-this-encrypted-postcard-from-1904/"
+   }
+  ]
+ }
+}

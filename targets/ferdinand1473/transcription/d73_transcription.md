@@ -13,7 +13,7 @@ paragraph at the foot of the recto (`../decryption/d73_clear.md`), with which th
 
 **System.** Not the alphabet of /64 (1473), though some shapes recur (`4`, `6`, `2`, `oo`, `+`). The signs are
 largely of the "bar" type: o's and crosses on a horizontal stroke, signs with dots or colons, plus `me` (a
-syllable or word sign, five times). Strokes `/` and `//` separate groups.
+syllable or word sign, five times). The original pass treated both `/` and `//` as separators. A [later comparison](../decryption/print_1914.md) found that most double strokes stand where the text requires *o*.
 
 Sign labels:
 

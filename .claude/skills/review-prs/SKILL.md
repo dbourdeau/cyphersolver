@@ -1,0 +1,286 @@
+---
+name: review-prs
+description: Run a full review round over every open pull request and issue in dbourdeau/cyphersolver - triage by who owes the next move, verify each submission in a scratch worktree, decide, post comments, merge, close stale threads, write up what landed and report. Use when the user types /review-prs. Arguments, any order - `auto` (the user pre-approves the routine outward steps listed below), PR or issue numbers to limit the round, `prs` or `issues` to do only one kind, `dry` to stop after the review drafts, `unattended` for a scheduled run that never asks (implies `auto`).
+argument-hint: "[auto] [unattended] [dry] [prs|issues] [N ...]"
+disable-model-invocation: true
+---
+
+# Review round: every open PR and issue
+
+Arguments: `$ARGUMENTS`. The house rules this follows are in `CONTRIBUTING.md` ("Review and merging", "How credit
+is recorded"), README Conventions ("Open items, and closing issues", the read bar, the vetting bar) and
+`.github/CODEOWNERS`. Read the sections you need; do not work from memory of them.
+
+Two maintainers: Daniel Bourdeau (`dbourdeau`, the owner; this session posts as him) and Brice Dudout (`bdudout`).
+Write in plain English in every comment; contributors are often not native speakers.
+
+## What `auto` approves, and what it never does
+
+Without `auto`, every outward step waits for the decision table in step 4. With `auto`, the user's invocation is
+their approval, for this round only, of:
+
+- posting the review comments drafted in step 3 (on PRs and issues);
+- approving the CI run of a first-time contributor whose diff touches only `targets/`;
+- merging a PR whose verdict is **merge** (step 3 bar met, both required checks green on the final head), including
+  the fast-forward `git push origin HEAD:main` that waives the code-owner review (step 5);
+- closing a contributor's thread that is stale under the four-day rule, with the closing comment;
+- pushing a maintainer commit to a PR branch (a `reading_review` block, a merge of main) when that is all the PR lacks;
+- the integration branch and PR of step 6;
+- the close-outs of step 0b and step 5 (closing what is finished, each with its comment).
+
+Even with `auto`, stop and ask (one AskUserQuestion with all of them together, at the step-4 point) for:
+
+- closing, merging or approving anything authored by `bdudout` (he is a maintainer; Daniel decides each time);
+- anything the review marks **doubtful**, or a verdict other than merge / request changes / close stale;
+- held material: State Papers Online (Gale) material from a signed-in session, BnF fr. 3029 / fr. 3092 (never
+  republish or send to DECODE without asking), contributed transcriptions not yet cleared for DECODE;
+- a repository-setting change (rulesets, merge methods, secrets, workflows' permissions), a force-push (never), a
+  push refused by the permission classifier (report it with the exact command; do not retry another way);
+- closing an issue that carries a contributor's unanswered question.
+
+## `unattended` (scheduled runs)
+
+A scheduled task starts `/review-prs auto unattended` four times a day (set up by Daniel on 10 Dec 2026, full auto
+chosen: merges included). In this mode:
+
+- **Never call AskUserQuestion** and never wait for an answer. Everything on the stop-and-ask list above is left
+  undone and listed in the report under **"Needs Daniel"**, with the proposed action and the exact command. Do the
+  rest of the round.
+- **One run at a time.** First thing, before setup: the lock is `$(git rev-parse --git-common-dir)/review-prs.lock`.
+  If it exists and its mtime is under 8 hours old, print "previous round still running" and stop. Otherwise write
+  the current time and session into it, and delete it at the end of step 8, also when the round stops early or
+  fails (an older lock is a crashed run: take it over and say so in the report).
+- **Nothing new, nothing done.** Always run the step-0b close-out first. Then, if triage shows no "our move" and no "stale" item, and there is nothing in the
+  open integration PR to refresh, write a two-line report, release the lock and stop.
+- **One integration PR.** Before step 6, look for an open PR by dbourdeau whose head branch starts with `review-`
+  (`gh pr list --author dbourdeau --search "head:review-"`). If there is one, work on that branch (merge
+  `origin/main` into it, plain push) instead of opening another.
+- **Merge waits are bounded.** Wait at most 30 minutes for a PR's checks; if they are still pending, leave it for
+  the next run and say so.
+- Send the report with SendUserFile, `status: "proactive"`, so it reaches Daniel's phone.
+
+The user may also say "make these decisions for me" mid-round: then decide conservatively, write the reason into
+each comment, and still ask for the list above.
+
+## 0. Setup
+
+1. `git status -sb` in the shared checkout and leave it alone: other sessions use it. All work happens in scratch
+   worktrees under the scratchpad (`<sp>` below).
+2. `git fetch origin --prune` then
+   `git -c core.longpaths=true worktree add <sp>/rv-main -b review-<YYYYMMDD> origin/main`.
+3. Snapshot and triage:
+   `python .claude/skills/review-prs/triage.py <sp>/review [numbers...] [--prs-only|--issues-only]`.
+   It writes `snapshot.json` (every thread, comments, reviews, commits, files, checks) and `triage.json` and prints
+   the buckets: **our move**, **stale** (author silent 4+ days after our last comment), **dbourdeau's own, waiting
+   on bdudout**, **waiting on author**, **standing** (Daniel's own issues). Commits count as an author's reply.
+4. Read the last round's lessons before starting: the `pr-review-round-recipe` memory and the `## Lessons` list at
+   the end of this file.
+
+Do nothing with "waiting on author" threads under four days (unless the author pushed and the bucket is wrong:
+spot-check the newest few). "Waiting on bdudout": list them in the report only.
+
+## 0b. Close out what finished
+
+Every round, before reviewing anything new, close the threads whose work has landed. Nothing stays open on GitHub
+to carry open items: they go in the target's NOTES.md (`## Remaining gaps`, `## Escalation`) and profile.json
+(README Conventions, "Open items, and closing issues").
+
+1. **Landed integration PRs.** List the integration PRs merged in the last 30 days:
+   `gh pr list --state merged --author dbourdeau --search "head:review-" --json number,body,mergedAt,mergeCommit`.
+   Each body carries a `## Carries` section (step 6) with one line per thread: `Closes #N`, `Supersedes #N` or
+   `Records #N`. For every one of those threads still open, close it with a comment: "Landed on main in #<int>
+   (<merge commit short sha>): <what of theirs went in, and the page link if written up>. Still open: <list, or
+   'nothing'>; recorded in `targets/<folder>/NOTES.md`. Thank you, <name>. Reopen at any time." Use `gh pr close`
+   for a superseded PR, `gh issue close --reason completed` for an issue.
+2. **Merged PRs and their issues.** For PRs merged in the last 7 days
+   (`gh pr list --state merged --search "merged:>=<date>" --json number,body,closingIssuesReferences`): any issue
+   in `closingIssuesReferences`, or named as the PR's subject in its body ("solution for #N", "for issue N") and
+   fully answered by it, that is still open: close it with a comment linking the PR. Partly answered: comment what
+   is left, and leave it open.
+3. **Integration PR closed unmerged**: its threads are not done. Reopen nothing; note them for this round's review.
+4. Brice's threads (author `bdudout`) are never closed here: list them under "Needs Daniel" (or ask, without
+   `unattended`).
+5. Then run triage again (step 0.3) so the buckets reflect the closes.
+
+## 1. Read every "our move" and "stale" thread in full
+
+`gh pr view N --comments` / `gh issue view N --comments`. For each, write one line in `<sp>/review/plan.md`:
+what is asked, what we promised last, and what kind it is:
+
+- **PR, new or updated result** (a reading, a key, a transcription, a new target): full review, step 2.
+- **PR, tooling / site / docs**: code review (`/code-review` level medium on the PR is fine), step 2 light.
+- **Issue, solution or new cipher submitted in the issue**: treat as a PR we build ourselves (intake): verify like a
+  PR, and if it passes, the integration branch of step 6 adds the target. Credit the submitter.
+- **Issue, lead or vetting**: check against the vetting bar; a passing lead is promoted only by
+  `python docs/_check_catalogue.py --promote <id>` in the integration branch, never by hand.
+- **Issue, correction or question**: check the claim against the sources and the repo, answer, fix in step 6.
+  A question fully answered in our comment, with nothing left for the author or for us, is closed with that
+  comment (step 5). A correction we decline is closed with the reason. A correction we make goes in the
+  integration PR's `## Carries` as `Closes #N`.
+- **Stale** (four-day rule): no review; draft the closing comment (step 3, last bullet).
+- "Working on: catalogue N" notices: check `python docs/_check_catalogue.py --claim` rules (3 live claims each,
+  14 days) and record the claim in the integration branch; reply in one line, and list it as `Records #N` in the
+  integration PR (it closes when that lands; the claim itself lives in the catalogue).
+- Whatever a thread leads to, write its closing route in `plan.md`: merged directly, carried by the integration PR
+  (`Closes` / `Supersedes` / `Records`), answered and closed now, stale close, or left open with who owes the move.
+
+## 2. Verify (parallel reviewers)
+
+Fetch every PR head once: `git fetch origin "+refs/pull/*/head:refs/remotes/pr/*"`.
+
+Spawn reviewer agents (Agent tool, general-purpose), at most **4 at a time**, each with **its own worktree**
+(`git -c core.longpaths=true worktree add --detach <sp>/rv-N pr/N`) and one or a few PRs. Each writes
+`<sp>/review/out/<N>.md` as it goes (append, so a rate limit loses nothing). Brief each agent with this checklist
+and the paths, not your opinion of the PR:
+
+1. **Scope.** Files touched; whether it stays inside `targets/<folder>/` (contributors) or touches owned shared
+   files; whether a branch is stacked on another PR. One key, one entry (writeup skill section 0).
+2. **Checkers, on the PR head in its worktree:** `python docs/_check_profile.py <folder>`,
+   `python docs/_check_terms.py <folder>`, `python docs/_check_writeup.py --gate`, and for a finished target
+   `python docs/_check_writeup.py <slug>`. Record failures verbatim. CI's `gate` and `reading` results are in
+   `triage.json`; read the failing job log with `gh run view --log-failed`.
+3. **Reproduce the numbers.** Recount every count the PR states (tokens read, figures, words, controls, held-out
+   scores) from the committed files; rerun any replay or solver script it ships, if it runs in under ~10 minutes.
+   A claim that cannot be reproduced from the repo is a request-changes point.
+4. **Read the reading.** Does the decipherment build sentences in the stated language (`lm.best_language`)? Does
+   it meet the read bar (95% of tokens read as sense) if it says "read"? Is "decoded, not read" / "read in part"
+   used honestly, with `## Remaining gaps` and `## Escalation` in NOTES.md?
+5. **Prior art and contamination.** Search DECODE, Tomokiyo, Lasry (GL.htm), the printed calendar or edition, and
+   a web search, for an existing decipherment. If one exists: credit it, `outcome.method` must say so, and record
+   when it was found.
+6. **Credits.** `outcome.credits` and `outcome.provenance` in profile.json, ids from `contributors.json`; the lead's
+   finder gets the `new cipher` credit; never credit from git authorship alone.
+7. **`reading_review`.** A reading merges only with a review graded A or B by someone other than its author. The
+   reviewer agent grades it and writes the block with `"by": "PR review of #N (AI agent, for the maintainers); not
+   a person"`: never Daniel's name. The contributor's self-grade does not count.
+8. **Images.** Where the PR transcribes from a scan, open the scan (routes in the access memories) and check a
+   sample of figures, more where the PR flags doubt. If the source refuses every route, say so.
+9. **Held material and privacy.** Flag anything in the held list above, personal data, local paths, or secrets.
+10. **Verdict**, one of: **merge** · **merge after maintainer fix** (say the exact fix, e.g. add reading_review,
+    merge main) · **request changes** (numbered, each with what would satisfy it) · **doubtful** (needs Daniel) ·
+    **close** (duplicate, superseded, out of scope; say why) · **hold** (author promised a refresh; keep their date).
+11. **Draft comment**: plain English, what we checked and reproduced, the verdict, numbered asks. No praise
+    padding. Thank the contributor once.
+
+Tooling PRs: run the code review and any tests; the same verdict list applies.
+
+For issues: one agent can take several. Same out-file format.
+
+## 3. Decide and draft
+
+Read every `out/<N>.md` yourself and check the verdict against the evidence in it (an agent's confident merge with
+an unreproduced count is not a merge). Then draft in `<sp>/review/comments/<N>.md`:
+
+- merge: a short comment of what was verified; the reading_review commit if needed.
+- request changes: numbered list.
+- stale (four-day rule): "Closing under our four-day rule (README Conventions, 'Open items, and closing issues'):
+  no reply since <date>. Still open: <list>. Reopen at any time, or open a new PR, and we will pick it up."
+  Record the open items in the target's NOTES.md (`## Remaining gaps`) in step 6 if the thread carried any.
+- intake from an issue: say what we will add and how they are credited; the issue closes when the integration PR
+  lands.
+
+If `dry` was given: write the report (step 8) with the drafts and stop.
+
+## 4. Decision table
+
+Show one table: number, author, kind, verdict, the outward action proposed, and anything needing Daniel. Then:
+
+- without `auto`: one AskUserQuestion — "Approve all recommended" (Recommended) / "Approve all but the
+  bdudout and doubtful items" / "Let me pick" / "Post nothing". On "Let me pick", ask per group, not per item.
+- with `auto`: ask only about the stop-and-ask list, in one AskUserQuestion; carry on with the rest meanwhile.
+- with `unattended`: ask nothing; the stop-and-ask items go to the report's "Needs Daniel" section.
+
+## 5. Act
+
+In this order, each from the scratch worktrees, never the shared checkout:
+
+1. **Approve CI** for first-time contributors whose diff is only `targets/`
+   (`gh api -X POST repos/dbourdeau/cyphersolver/actions/runs/<id>/approve`); come back to their review when CI
+   reports.
+2. **Maintainer fixes on PR branches**: push the `reading_review` commit or a merge of `origin/main` to the PR
+   branch (plain push; never rebase or force). Fork branches accept it only when "allow edits by maintainers" is
+   on; otherwise do the fix in the integration branch after merge.
+3. **Post comments** (`gh pr comment N --body-file`, `gh issue comment`). Request-changes and hold verdicts end here.
+4. **Merge**, one PR at a time, oldest first:
+   - Try `gh pr merge N --rebase`. Merges are rebase-only on this repo; squash is off and stays off.
+   - If the ruleset refuses (code-owner review, merge commits on the branch): in a worktree on the PR head, merge
+     `origin/main` (conflicts in generated files: take main's — `docs/*.html`, `_dates.json`, README counts; on a
+     README Results conflict fix `results.json` and run `python docs/_results.py`), push to the PR branch, wait
+     for `gate` and `reading` to pass on that head (`gh pr checks N --watch` in the background), then
+     `git push origin HEAD:main` as a fast-forward. GitHub marks the PR merged. Main moves often: expect to repeat.
+   - If the push is refused by the permission classifier, stop merging, and give Daniel the exact commands.
+   - A branch carrying a commit that must stay out of main: open a fresh PR from a new branch with the good commits.
+   - After each merge, close the issues it answers (as in step 0b.2), with a comment linking the PR.
+5. **Close** stale threads with their comment (`gh pr close N --comment` / `gh issue close N --comment`), and
+   superseded or duplicate ones, and questions fully answered this round (closing comment = the answer, plus
+   "reopen if this doesn't settle it").
+
+## 6. Integrate what landed
+
+In `<sp>/rv-main` on `review-<date>`, after `git merge --ff-only origin/main`:
+
+- **Write-ups.** For each merged or intake target that now reads as finished (NOTES says read / read in part /
+  explained / closed), run the `/writeup <folder>` skill, starting with its section 0a escalation (a third of
+  "finished" targets turned out workable in past rounds). Several targets: write-up agents, one per one or two
+  targets, each editing only its own target's files and page, and returning the shared-ledger edits
+  (`SOLVED_CATALOGUE.md`, `SOLVED_RANKING.md`, `docs/_manifest.py`, `results.json`, `docs/findings.html`,
+  `decode_updates/queue.json`, `catalogue.json` outcome) as exact old/new text in `<sp>/review/wu/<slug>.json`.
+  Apply the shared edits yourself, once; renumber SOLVED_* once by score (competition ranking) and fix the
+  "N rows" header. Every new page gets its claims review (`.claude/skills/writeup/claims-review.md`, a separate
+  read-only agent), then `python docs/_check_writeup.py --reviewed <slug> --claims-reviewed`.
+- **Pages changed under a merged PR**: re-read the page against the new NOTES/profile and run
+  `--reviewed <slug>`.
+- **DECODE queue**: every merged target adds its `decode_updates/queue.json` entry, even unread (contributed
+  transcriptions carry a hold note until the contributor agrees).
+- **Leads and claims** from issues: `--promote` / `--claim` through `_check_catalogue.py`; `python
+  docs/_check_catalogue.py` must print `result: valid`.
+- **Corrections** from issues, and the open items of closed stale threads into NOTES.md.
+- Build from `docs/` with `PYTHONUTF8=1` in this worktree; commit only the new pages' generated files,
+  `_dates.json`, `_page_sources.json`, `contributors.html` and touched notices; `git checkout -- docs` the rest of
+  the build output **in this worktree only**, then `python docs/_check_writeup.py --gate`.
+- Edit `profile.json` and `docs/keys.json` by text insertion, never a JSON re-dump. Files are CRLF
+  (`core.autocrlf=true`): scripts read with `newline=''`.
+- Stage by explicit path; commit with `git commit -m ... -- <paths>`.
+- Open the integration PR (`gh pr create`, ending with the attribution line) and request `bdudout`. Its body has a
+  `## Carries` section, one line per thread it settles, so a later round can close them (step 0b):
+  `Closes #N` for an issue it resolves (solution added, lead promoted, correction made); `Supersedes #N` for an
+  original PR whose content it applies instead of merging it; `Records #N` for a claim notice or a stale thread
+  whose open items it writes into NOTES. GitHub closes `Closes #N` issues by itself on a normal merge, but not
+  always on the fast-forward push, and never closes superseded PRs: step 0b does both. When stacking onto an open
+  integration PR, add lines to its `## Carries` (`gh pr edit --body-file`), never drop one. Daniel's own result changes need Brice's review. If an earlier
+  integration PR is still open, stack onto it rather than opening a competing one, and say so.
+
+## 7. Checks before reporting
+
+- `python docs/_check_writeup.py <slug>` prints `result: complete` for every written-up target.
+- `python docs/_check_writeup.py --gate`, `python docs/_check_catalogue.py` and `_check_profile.py` on each touched
+  folder pass in the integration worktree.
+- Re-run `triage.py` and confirm every "our move" item moved to another bucket or is listed as left, with why.
+- Every thread in `plan.md` has its closing route carried out: closed, in `## Carries`, or listed as left.
+
+## 8. Report and clean up
+
+Write `<sp>/review/REPORT.md`: counts per bucket; a table of every item handled (number linked, author, verdict,
+what was done); merged PRs; written-up targets with their pages; closed threads (step 0b close-outs listed
+separately); the integration PR link; what is
+left and who owes it; anything refused or blocked, with the command for Daniel; and, at the top, a **Needs Daniel**
+section (empty if nothing). Send it with SendUserFile and give the short version in the reply. Release the run lock.
+
+Then `git worktree remove` every `<sp>/rv-*` worktree you created (keep the integration worktree until its PR is
+pushed), and delete the `refs/remotes/pr/*` refs (`git for-each-ref --format='%(refname)' refs/remotes/pr |
+xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `pr-review-round-recipe` memory.
+
+## Lessons from past rounds
+
+- One giant `gh pr list --json comments,reviews,commits` exceeds GitHub's GraphQL node limit; triage.py views PRs
+  one at a time.
+- `gh pr merge --admin` and `git push origin HEAD:main` were each refused by the classifier in one round and
+  allowed in another: if refused, report, don't work around.
+- Force-push to a PR branch is refused: bring a branch up to date by merging main.
+- An integration PR with merge commits is not rebase-mergeable; it lands by the fast-forward push.
+- While an integration PR waits for Brice, every merge to main can conflict with it (`contributors.json`,
+  `queue.json`, a page): keep both sides.
+- Agents on a model that hits its limit can't be resumed: start fresh ones on the `out/` files.
+- digital.tcl.sc.edu (USC) has answered no route; say so instead of promising an image check.
+- Windows worktrees deep under Temp need `git -c core.longpaths=true`.
+- Parallel write-up agents can share one worktree only with disjoint files and no commits; the coordinator commits.

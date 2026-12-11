@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Biermann to Klingenberg (1675) &mdash; Read in part</title>
-<meta name="description" content="German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes." data-full="German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes. Malcolm McBratney, working with Claude, rebuilt the key from the letters alone and read eleven of the 27 letters in part, 77.5% of 4,709 tokens under maps frozen before each letter.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
+<title>Biermann to Klingenberg (1675) — ciphertext-only break, partial</title><!-- title: Biermann to Klingenberg (1675) &mdash; Read in part #51d5c0 -->
+<meta name="description" content="German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes." data-full="German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes. Malcolm McBratney, working with AI agents, rebuilt the key from the letters alone and read eleven of the 27 letters in part, 77.5% of 4,709 tokens under maps frozen before each letter. Brice Dudout applied the same key, unchanged, to two further copybook letters: 30 March 1675 read in part (170 of 202 cipher words sure), 10 April decoded but not read.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-11-12">
-<meta name="last-modified" content="2026-11-19">
+<meta name="last-modified" content="2026-12-07">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -14,10 +14,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/klingenberg1675.html">
-<meta property="og:title" content="Biermann to Klingenberg (1675) &mdash; Read in part">
+<meta property="og:title" content="Biermann to Klingenberg (1675) — ciphertext-only break, partial">
 <meta property="og:description" content="German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes.">
 <meta property="og:image" content="https://cyphersolver.com/klingenberg1675_lead.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Biermann to Klingenberg: German cipher letters, 1675","description":"German letters of the Danish chancery secretary Conrad Biermann to Paul von Klingenberg at The Hague, 1675, in a three-layer cipher of letter signs, a syllable table and numbered word codes.","url":"https://cyphersolver.com/klingenberg1675.html","mainEntityOfPage":"https://cyphersolver.com/klingenberg1675.html","inLanguage":"en","image":["https://cyphersolver.com/klingenberg1675_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Malcolm McBratney"},{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-11-12T11:58:07Z","dateModified":"2026-12-07"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Biermann to Klingenberg 1675","item":"https://cyphersolver.com/klingenberg1675.html"}]}</script>
 <!-- social:end -->
 </head><body id="top">
 <header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
@@ -27,12 +29,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -53,22 +56,22 @@
 <p class="kicker">Copenhagen &rarr; The Hague &middot; letter signs, syllable table and word codes, mixed with clear German &middot; February&ndash;July 1675</p>
 <h1>Biermann to Klingenberg, 1675</h1>
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
-<p class="sub">The key of the German letters to Paul von Klingenberg was rebuilt from the ciphertext alone; eleven letters read in part, 77.5% of their tokens, under maps frozen before each letter was decoded (by the contributor&rsquo;s record); 22 further passages are set out apart and not counted in that figure, and two more passages were decoded on 16 November 2026 but not read.</p>
-<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-12">12 November 2026</time> &middot; updated <time datetime="2026-11-19">19 November 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (78% of cipher tokens valued, not the word count)</p><!-- /outcome -->
-<p class="credits">Contributed by <a href="contributors.html#mcbratney">Malcolm McBratney</a> (solution, transcription) &middot; Also credited &middot; <a href="contributors.html#bourdeau">Daniel Bourdeau</a> (pointer to a source)</p><!-- /credits --></section>
+<p class="sub">The key of the German letters to Paul von Klingenberg was rebuilt from the ciphertext alone; eleven letters read in part, 77.5% of their tokens, under maps frozen before each letter was decoded (by the contributor&rsquo;s record); 22 further passages are set out apart and not counted in that figure, two more passages were decoded on 16 November 2026 and a postscript on 24 November, none of them read; and two further copybook letters, of 30 March and 10 April, were decoded with the same key by Brice Dudout, the first read in part (170 of 202 cipher words) and the second not read.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-12">12 November 2026</time> &middot; updated <time datetime="2026-12-07">7 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (77.5% of cipher tokens valued, not the word count)</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#mcbratney">Malcolm McBratney</a> (solution, transcription) and <a href="contributors.html#dudout">Brice Dudout</a> (transcription) &middot; Also credited &middot; <a href="contributors.html#bourdeau">Daniel Bourdeau</a> (pointer to a source)</p><!-- /credits --></section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#cipher">The cipher</a><a href="#counts">What was counted</a><a href="#reading">The 4 May letter</a><a href="#drafts">The drafts</a><a href="#further">The 22 further passages</a><a href="#error">Corrections made on the way</a><a href="#open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (78% of cipher tokens valued, not the word count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (77.5% of cipher tokens valued, not the word count)</span></p>
 <dl>
-<dt>The letters</dt><dd>Outgoing letters of the secretary Conrad Biermann of the Danish German Chancery to Paul von Klingenberg, Danish plenipotentiary at The Hague: 24 in the copybook (6 February to 24 June 1675) and 3 drafts from the unit that follows it, 27 in all, plus 22 further passages of the drafts units (section 06) and two more passages of the drafts unit, decoded but not made into a reading (images 134R&ndash;136L and 41R&ndash;43R, section 06). Clear German and cipher alternate inside the sentence.</dd>
+<dt>The letters</dt><dd>Outgoing letters of the secretary Conrad Biermann of the Danish German Chancery to Paul von Klingenberg, Danish plenipotentiary at The Hague: 24 in the copybook (6 February to 24 June 1675) and 3 drafts from the unit that follows it, 27 in all, plus 22 further passages of the drafts units (section 06) and two more passages of the drafts unit, decoded but not made into a reading (images 134R&ndash;136L and 41R&ndash;43R, section 06), a postscript decoded the same way (images 72L&ndash;72R), and two further copybook letters, 30 March (read in part) and 10 April (decoded, not read), taken from five copybook letters that were not in the folder (section 06; none of these is in the count of record). Clear German and cipher alternate inside the sentence.</dd>
 <dt>Where</dt><dd>Rigsarkivet, Copenhagen, Tyske Kancelli, Udenrigske Afdeling, Almindelig del, Conrad Biermanns kopibog over udg&aring;ende skrivelser til danske ministre i udlandet, 1675 (unit S-1418; Arkivalieronline images 43&ndash;256), and the Koncepter unit &ldquo;1675&ndash;76 Koncepter til Skrivelser fra Conrad Biermann, 1675 Juli&ndash;Sept&rdquo; (images 267&ndash;280). Unsolved Catalogue no. 465, narrowed to the letters still unread. No DECODE record.</dd>
 <dt>The cipher</dt><dd>Three layers inside one word: 29 letter signs; a syllable table in alphabetical order, 432&ndash;525; and numbers for words, names and frequent word parts, of which 106 have a value in the final map. A different key from the one that reads Biermann&rsquo;s letters to H&oslash;eg and Meyercron.</dd>
 <dt>How it was read</dt><dd>By Malcolm McBratney, working with AI agents. Signs, syllables and word values were rebuilt from the letters themselves in four frozen maps; each count of record uses the map frozen before that letter was first decoded (by the contributor&rsquo;s record). The intended words were written after decoding by the same model that built the key, and the transcriber knew the key.</dd>
 <dt>What it says</dt><dd>The Scanian War in the spring of 1675: the King&rsquo;s reply on the allies&rsquo; demand that he break with Sweden without subsidies for his fleet; lists of regiments and boatmen; the Elector of Brandenburg.</dd>
-<dt>Still open</dt><dd>Word codes with no value; the sign for c against g in the drafts; sixteen letters used to build the key and not counted; the 22 further passages judged by a single model, their readings and AI English unchecked by a German reader; nine of the ten passages the first reader parked are not shown (the tenth, 134R&ndash;136L, has a separate blind decode, not yet turned into a reading); the 41R&ndash;43R decode has 18 codes with no value and a doubtful code 485; Klingenberg&rsquo;s own papers, not checked.</dd>
-<dt>Credit</dt><dd>Malcolm McBratney, working with AI agents (pull request #455, issue #424): key, transcriptions, readings. The copybook survey and image list from which the letters were chosen are in <code translate="no">targets/biermann1675</code> (repository work, with Brice Dudout&rsquo;s reading of the H&oslash;eg and Meyercron letters). Review corrected two numerals, the count of open codes and the syllable table. The 22 further passages and the blind second readings are pull request #490, their German readings and English translations pull request #496 (Malcolm McBratney, working with AI agents). The two blind sibling decodes of 16 November 2026 are by the same contributor with AI models (images 41R&ndash;43R: pull request #695); the project&rsquo;s check of that one was made by a model session, not a person.</dd>
+<dt>Still open</dt><dd>Word codes with no value; the sign for c against g in the drafts; sixteen letters used to build the key and not counted; the 22 further passages judged by a single model, their readings and AI English unchecked by a German reader; nine of the ten passages the first reader parked are not shown (the tenth, 134R&ndash;136L, has a separate blind decode, not yet turned into a reading); the 41R&ndash;43R decode has 18 codes with no value and a doubtful code 485; the 72L&ndash;72R postscript has 6; the 30 March letter has 16 holes and 16 probable words and the 10 April one is four lines; Klingenberg&rsquo;s own papers, not checked.</dd>
+<dt>Credit</dt><dd>Malcolm McBratney, working with AI agents (pull request #455, issue #424): key, transcriptions, readings. The copybook survey and image list from which the letters were chosen are in <code translate="no">targets/biermann1675</code> (repository work, with Brice Dudout&rsquo;s reading of the H&oslash;eg and Meyercron letters). Review corrected two numerals, the count of open codes and the syllable table. The 22 further passages and the blind second readings are pull request #490, their German readings and English translations pull request #496 (Malcolm McBratney, working with AI agents). The two blind sibling decodes of 16 November 2026 are by the same contributor with AI models (images 41R&ndash;43R: pull request #695); the project&rsquo;s check of that one was made by a model session, not a person. The postscript of 72L&ndash;72R (24 November 2026, pull request #931) is by the same contributor. The copybook letters of 30 March and 10 April 1675 were transcribed blind and decoded by Brice Dudout (<em>L&rsquo;Europe chiffr&eacute;e</em>, with AI agents) on 17 November 2026 with Malcolm McBratney&rsquo;s key and maps unchanged, and sent on 7 December 2026; the key is the contributor&rsquo;s, not his. A person (Brice Dudout) checked three sign groups and two controls against the image.</dd>
 </dl>
 </div>
 
@@ -158,6 +161,18 @@
 </ul>
 <p>Code 485 is mu in the syllable table, but it gives &ldquo;mu&rdquo; where &ldquo;ni&rdquo; is wanted at two places in 41R&ndash;43R and is right at one. The image shows 485 at both places, so it is not a slip of the blind reader: either the clerk wrote 485 for 488 (ni) or 485 has a second value. The key was not changed, and both words stay holes.</p>
 
+<h3>Two more copybook letters, 30 March and 10 April 1675 (Brice Dudout)</h3>
+<p>Five copybook letters to Klingenberg were not in the folder: 9 February, 30 March, 10 April, 18 May and 22 May 1675. On the images, 9 February (image 50R), 18 May (186L&ndash;187L) and 22 May (190L&ndash;190R) carry no cipher at all. Brice Dudout read the other two with Malcolm McBratney&rsquo;s key as it stands (<code translate="no">key.tsv</code>, <code translate="no">words_v4.json</code>, <code translate="no">table_M3.json</code> and the decoder and shuffle scripts unchanged): the plan was written before any transcription, two blind transcription passes were made (564 of 583 aligned groups agree) and settled on the image, the text was frozen, and decoded once. Neither letter is in the count of record or pooled with the eleven letters.</p>
+<ul>
+<li><b>30 March</b> (images 115L&ndash;116R, 552 groups): 170 of 202 cipher words sure (0.842; 458 of 552 groups, 0.830), read in part, under the 95% bar. The reading sets the German cipher passages in the copybook&rsquo;s clear text: the allies&rsquo; slowness on the resolution against Sweden, the declaration of war and the levy money, the Swedish ambassador pressing, and Gio&euml;&rsquo;s report from Moscow. It has 16 holes (a code with no value in map v4, or letters that make no word) and 16 probable words, each one or two letters off its decode and marked; the sentence check scores it 0.552, marginal. A reader (an AI agent, not a person) graded the reading B. Of 200 shuffled keys (seed 20261118), none scored at or above the real decode.</li>
+<li><b>10 April</b> (image 129L, 24 groups): four lines, 10 of 14 words sure (14 of 24 groups), filed as decoded, not read; no shuffled key reached the real decode either.</li>
+<li><b>What was not settled.</b> Eighteen codes with no value in map v4 turn up in the two letters (340, 139, 702, 16 twice, 67, 115, 205, 98, 416, 208, 174, 5, 399, 136, 405, 71, 327, and one &ldquo;0&rdquo; group); no value is proposed. The decode reads &ldquo;resolution&rdquo; as re-so-hu-ti-on three times and re-so-lu-ti-on once; the hu/lu question is left to the key&rsquo;s owner. The reviewer, Brice Dudout, checked three K, X and x groups and two controls against the image (17 November 2026; the controls were right, and on 10 April the first hooked saltire is X, o, the second K, s); the rest of the transcription was not compared with the image by a second person.</li>
+</ul>
+
+<h3>The postscript of 72L&ndash;72R, decoded on 24 November 2026</h3>
+<p>Pull request #931 (Malcolm McBratney, working with AI agents) adds the postscript on images 72L&ndash;72R of unit 260195, which belongs to the draft of images 68R&ndash;72L (late July 1675, estimated, the fourth passage of the table). The first reader had parked it on 12 November (33 of 51 units, 64.7% strict). It was transcribed blind from two crops of image 48574280 with a neutral sign sheet, frozen, and decoded once under the unchanged key: 117 tokens, 111 valued, 6 holes, 4 struck groups not decoded. A separate judging pass gives 104 sure, 4 one letter off and 9 no-sense units of 117 (88.89%); by words, 33 of 46 (71.7%), and 27 of 46 (58.7%) when the six words on a doubt-flagged token are held as probable. The shuffle control (5,000 shuffles at each of two seeds) had none at or above the real score. The six codes with no value are 98, 243, 385, 211, 292 and 255. It is filed as decoded, not read: no person has reviewed the reading, the clear German around it is not transcribed, and its sentence check is 0.569, marginal.</p>
+<p>The project&rsquo;s check, by a model session and not a person, reproduced the decode and compared every token with the image without finding a difference. It passes on, as a model&rsquo;s reading of the image (probable): the clear word before the second run looks like &ldquo;nigst&rdquo; (probably &ldquo;schleunigst&rdquo; across the line end), not the &ldquo;nicht&rdquo; of the frozen transcription; the two signs read as z where n is wanted look like a y-shaped sign with a flat top bar, so what is open is that sign&rsquo;s value in the drafts; and 459 is between 9 and 4 in its last figure. The frozen files were not changed.</p>
+
 <h2 id="error"><span class="num">07</span> Corrections made on the way</h2>
 <ul>
 <li>Open codes in the 4 May letter: 54 tokens, not 42 (12 stood inside glossed words).</li>
@@ -174,6 +189,7 @@
 <li>Clear text between the cipher passages, read approximately.</li>
 <li>A second reader of the intended words (a German reader; the blind readers knew the key), and blind second transcriptions of the eleven letters (the 22 further passages have them).</li>
 <li>The 22 further passages: a German reader&rsquo;s check of the readings and the AI English; the word-layer control script; the ten parked passages (for nine the transcriptions were not sent; 112R&ndash;113 is illegible; 134R&ndash;136L has a separate blind decode, not yet turned into a reading; a blind attempt on 253R&ndash;254L failed); the images of twenty of them compared.</li>
+<li>The 30 March and 10 April letters: 16 holes and 16 probable words in the first, 18 codes with no value across both, the hu/lu question in &ldquo;resolution&rdquo;, and a second person to compare the transcription with the images; the 10 April letter is four lines and not read. The 72L&ndash;72R postscript: six codes with no value, the value of the bar-topped y-like sign, the clear German, and a reader to review it.</li>
 <li>The 41R&ndash;43R decode: 18 codes with no value in map v4 (327 three times, 416 twice and others), the 485 entry, and three struck lines; the clear text between its cipher runs, which its reading file leaves out, and a reader to review it.</li>
 <li>Klingenberg&rsquo;s own legation archive (Rigsarkivet guide nos. 278 and 327) may hold these letters deciphered; it was not checked, so priority is not established.</li>
 </ul>
@@ -11556,6 +11572,255 @@ English by Claude (Anthropic) for Malcolm McBratney, 24 Nov 2026. UNCHECKED: not
 ### 72R
 
 1-4: the recruiting [292] [does] not go forward [255] [who] can bring the men to hand</pre></details>
+<h3>Biermann to Klingenberg, 30 March 1675, copybook (images 115L-116R): blind decode with map v4 unchanged, contributed by Brice Dudout (17 Nov 2026) <span class="st partial">read in part</span></h3>
+<p>(Diplomatic) The States and allies slow to carry out the resolution against Sweden, the declaration of war and the levy money; the Swedish ambassador presses for his ultimata; a project to be handed to him after the hunt, an express to Sweden; Chancellor Brandt; Gioë reports from Moscow that the States&#x27; envoy has not arrived. English by Claude, unchecked.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (84% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-03-30_klingenberg_transcription_blind.tsv">1675-03-30_klingenberg_transcription_blind.tsv</a></p><pre translate="no">image	line	tokens	clear_word_before
+115L	1	C 497 x w 161 318 A 300~ 120 318	-
+115L	2	E y o I 478 B E A 507 y 445	-
+115L	3	y 450 B 507 [so_wol_in_erwünschter] 514	-
+115L	4	I y 523 E 465 318 A 422 210 78	-
+115L	5	489 x 482 487 y 497 504 480	-
+115L	6	508 x 487 y 120 447~ # 476 498	-
+115L	7	E 500 y H 230 137 K 215 117	-
+115L	8	521 F 480 y H 318 K 508 495	-
+115L	9	478 E A 507 y 517 A - 235~ E	-
+115R	10	A 51 427 381&quot; E [in_deme_nicht_allein]	-
+115R	11	340 E 117 K 507 411~ 414 A 139 E	-
+115R	12	{triangle Δ} 389 451 K 505 y H 702 78 476	-
+115R	13	y 78 y 389 78 - 478 16 F 150 463	-
+115R	14	y C 478 E K 502 L 114 61 318 368	-
+115R	15	216 517 502 y 447 210 45 153 161	-
+115R	16	D I 508 481 506 120 E y w L	-
+115R	17	478 # 462 497 504 465 508 x y	-
+115R	18	D y o - 476&quot; K 503 H L 498 y	-
+115R	19	78 L 120 Z [nunmehr] 502 I 439	-
+115R	20	78 y 124 481 488 E A 476&quot; y 78	-
+115R	21	A 153 414 461 I 507 517 488 H	-
+115R	22	124 507 I 482 F~ A 503 462 L	-
+115R	24	[schliessen_müssen_ermelten] 45 140	ent-
+115R	25	392~ 78 K 507 A y 124 33 153	-
+115R	26	318 466 H L 78 461 -~ L 394 67~	-
+115R	27	106 B 78 K P 499 115 # L 414	-
+115R	28	K 507 I 477 y 414 145 [damit]	-
+115R	30	[gristen_also_dass] 318 45 B y 487	be-
+115R	31	A 461 I - 517 488 H 506 78 y	-
+115R	32	394 E F~ P 497 K 502 y 158 124	-
+115R	33	382 210 205 419 [in_hoffnung_darauf]	-
+115R	34	254 98 416 506 78 y 153 K 476	-
+115R	35	y H K L 200 E K 132 K 477 L	-
+116L	36	⊥ 507 497 504 465 508 X y 414	-
+116L	37	232 461 I 507 y [dieses_ist] 140	-
+116L	38	208 174 368 414 232~ 472 y 487	-
+116L	39	y [und_dabey] 525 389 K 507 462 y	-
+116L	40	78 G~ 415 224 B x 43 D y 507	-
+116L	41	A 230 E y 514 y 140 o I 478	-
+116L	42	B E A 507 y 252 E 414 476&quot; y	-
+116L	43	H 478 # 462 482 505 497 K 11	-
+116L	44	120 74 403 295 [vorgedachte] 447 #	-
+116L	45	476 496 508 X y 232 5 215 295	-
+116L	46	209 [ohne] 452 A 487 A y 389 525	-
+116L	47	H 382 399 159 481 16 462 y 161	-
+116L	48	33 369 364 156 E x 437 496 K	-
+116L	49	503 E A L 117 453 y 140 [massen]	-
+116L	50	[sie_denn] 136 230 296 [aus_des_Chur-]	-
+116L	57	[werden] 311 E y 409 403 392 140	ent-
+116L	58	442 y L ⊥ 477 A - 496 y w	-
+116L	59	L 216 522 B 78 y 145 224 392	-
+116L	60	254 E C 452 # 510 74 56 445 y	-
+116R	61	488 512 y 449 78 K # 462 462	-
+116R	62	y 474&quot; y 507 451 514 498 503 E	-
+116R	63	497 y 405 y [So_würdt_auch_mein]	-
+116R	69	364 468~ K L 525 A 500 P 510	nach
+116R	70	A 124 210 522 B 78 y [Sonsten_soll]	-
+116R	72	[M._Gioë] 150 484 K 474 w 117 498	dass
+116R	73	# F 507 L 409 1 158 502 I -	-
+116R	74	K L 369 364 [malcontant_dass] 295	-
+116R	75	300 318 X [verlangst_dahin] 447 K	-
+116R	76	508 488 E A 507 A 71 33 27 369	-
+116R	77	394 78 455 y 140 [und_dass_er_M.]	-
+116R	79	[mer] 216 475 y C L [gute_verträ-]	schlim-
+116R	80	[stung_gegeben_in] 78 451 F A 203 E	-
+116R	81	158 A 159 200 E y [genugsam] # 497	-
+116R	82	448 L 414 389 478 E 497 y	-</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-03-30_klingenberg_decryption_blind.txt">1675-03-30_klingenberg_decryption_blind.txt</a></p><pre translate="no">image	line	clear_word_before	decode
+115L	1	-	f re m d ihr der r staten und der
+115L	2	-	e n a l li i e r te n co
+115L	3	-	n du i te [so_wol_in_erwünschter] vo
+115L	4	-	l n zi e hu der r gegen schweden ge
+115L	5	-	no m me ne n re so lu
+115L	6	-	ti m ne n und de c la ri
+115L	7	-	e ru n g des krieg s als be
+115L	8	-	za h lu n g der s ti pu
+115L	9	-	li e r te n we r b geld e
+115R	10	-	r vor kommen müss e [in_deme_nicht_allein]
+115R	11	-	[340] e be s te zeit zu r [139] e
+115R	12	-	{triangle Δ} ver fa s su n g [702] ge la
+115R	13	-	n ge n ver ge b li [16] h auß hi
+115R	14	-	n f li e s se t sondern auch der alhie
+115R	15	-	an we se n de schweden ambassadeur auf ihr
+115R	16	-	u l ti ma ta und e n d t
+115R	17	-	li c he re so hu ti m n
+115R	18	-	u n a b la s si g t ri n
+115R	19	-	ge t und t [nunmehr] se l bi
+115R	20	-	ge n mit ma ni e r la n ge
+115R	21	-	r auf zu ha l te we ni g
+115R	22	-	mit te l me h r si he t
+115R	24	ent-	[schliessen_müssen_ermelten] ambassadeur den
+115R	25	-	sie ge s te r n mit sich auf
+115R	26	-	der ja g t ge ha b t ein [67]
+115R	27	-	mahl i ge s p ro [115] c t zu
+115R	28	-	s te l le n zu lassen [damit]
+115R	30	be-	[gristen_also_dass] der ambassadeur i n ne
+115R	31	-	r ha l b we ni g ta ge n
+115R	32	-	ein e h p re s se n da mit
+115R	33	-	nach schweden [205] werde [in_hoffnung_darauf]
+115R	34	-	in [98] [416] ta ge n auf s la
+115R	35	-	n g s t sein e s könig s le t
+116L	36	-	z te re so hu ti o n zu
+116L	37	-	er ha l te n [dieses_ist] den
+116L	38	-	[208] [174] alhie zu er ke n ne
+116L	39	-	n [und_dabey] zu ver s te he n
+116L	40	-	ge i worden das i m fall u n te
+116L	41	-	r des e n vo n den a l li
+116L	42	-	i e r te n kein e zu la n
+116L	43	-	g li c he me su re s nehmen
+116L	44	-	und so wol die [vorgedachte] de c
+116L	45	-	la ra ti o n er [5] als die
+116L	46	-	subsidien [ohne] fe r ne r n ver zu
+116L	47	-	g nach [399] über ma [16] he n ihr
+116L	48	-	sich nicht wenig werden e m ba ra s
+116L	49	-	si e r t be fi n den [massen]
+116L	50	-	[sie_denn] [136] des wegen [aus_des_Chur-]
+116L	57	ent-	[werden] ruptur e n wie wol sie den
+116L	58	-	ca n t z le r b ra n d
+116L	59	-	t an ze i ge n lassen das sie
+116L	60	-	in e f fe c tu so viel co n
+116R	61	-	ni ve n do ge s c he he
+116R	62	-	n ko n te fa vo ri si e
+116R	63	-	re n [405] n [So_würdt_auch_mein]
+116R	69	nach	wenig ji s t zu r ru p tu
+116R	70	-	r mit schweden ze i ge n [Sonsten_soll]
+116R	72	dass	[M._Gioë] auß mo s ko d be ri
+116R	73	-	c h te t wie man da se l b
+116R	74	-	s t nicht wenig [malcontant_dass] die
+116R	75	-	staten der o [verlangst_dahin] de s
+116R	76	-	ti ni e r te r [71] sich noch nicht
+116R	77	-	ein ge fu n den [und_dass_er_M.]
+116R	79	schlim-	[mer] an ku n f t [gute_verträ-]
+116R	80	-	[stung_gegeben_in] ge fa h r sei e
+116R	81	-	da r über sein e n [genugsam] c re
+116R	82	-	di t zu ver li e re n</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-03-30_klingenberg_reading.md">1675-03-30_klingenberg_reading.md</a></p><pre translate="no"># Biermann to Klingenberg, Copenhagen, 30 March 1675 (copybook S-1418, images 115L-116R): reading
+
+Decoded once with the map v4 of this folder (`key.tsv`, `maps/words_v4.json`, `maps/table_M3.json`, frozen, unchanged),
+from a transcription made by two blind readers and arbitrated on the image (`1675-03-30_klingenberg_transcription_blind.tsv`).
+Word division is the judge&#x27;s (`1675-03-30_klingenberg_judging_blind.tsv`). Strict count: 170 of 202 cipher words decode
+letter for letter to the intended word (458 of 552 groups): read in part.
+
+Marks: plain = a cipher word that decodes letter for letter (sure), or a clear word of the copybook; `{x}` = probable: the
+decode is one or two letters off the intended word (the decode is given in the list below); `[n]` = a code with no value
+in v4 (a hole); `&lt;x&gt;` = decoded letters that make no word (a hole); `(…)` = clear text of the copybook not transcribed here. Punctuation is ours.
+
+## Reading
+
+(… leicht ermessen,) wie fremd ihr {der} staten und deren alliierten conduite so wol in erwünschter {vollziehung} {der}
+gegen schweden genommenen {resolutionen} und declarierung des kriegs als bezahlung der stipulierten werbgelder vorkommen
+müsse.
+
+In deme nicht allein [340] beste zeit zur [139] verfassung [702] gelangen {vergeblich} auß hinfliesset, sondern auch der
+alhie anwesende schweden ambassadeur auf ihr ultimata und endtliche {resolution} unablassig tringet.
+
+Und &lt;t&gt; nunmehr selbigen mit manier langer aufzu {halten} wenig mittel mehr sihet.
+
+Dahero Ihr Königl. Maytt. sich endlich entschliessen müssen, ermelten ambassadeur, den sie gestern mit sich auf der jagt
+gehabt, ein [67] mahliges {project} zu stellen zu lassen.
+
+Damit (…) also dass der ambassadeur innerhalb wenig tagen {einen} {expressen} damit nach schweden [205] werde, in Hoffnung
+darauf in [98] [416] tagen aufs langst seines königs letzte {resolution} zu erhalten.
+
+Dieses ist den [208] [174] alhie zu erkennen und dabey zu verstehen {gegeben} worden: das im fall unter {dessen} von den
+alliierten keine zulangliche mesures nehmen und so wol die vorgedachte declaration er [5] als die subsidien ohne fernern
+verzug nach [399] {übermachen}, ihr sich nicht wenig werden embarassiert befinden.
+
+Massen sie denn [136] deswegen aus des Churfürsten von Brandenburg unlängst eingeschickten Schreiben die Ausbringung
+der schwed. Schiffe und Güter in Ihrer Königl. Maytt. Häfen durch die Vorländ. Capers betreffend, also wie nebengehende
+ehrfürchtige Abschrift ausweiset, ent- werden ruptur &lt;en&gt;.
+
+Wie wol sie den cantzler brandt anzeigen lassen, das sie in effectu so viel conniuendo geschehen konte favorisieren [405].
+
+So würdt auch mein Hochgeehrter Herr Estats Rath aus beygeschlossener Copia einer an den Statthalter General an den Resident le Maire abgelassenen
+ordre ersehen, welcher gestalt dieselbe darinnen nach {wenigist} zur ruptur mit schweden zeigen.
+
+Sonsten soll Ich demselben auch nicht verhalten, dass M. Gioë auß {moskow} berichtet, wie man daselbst nicht wenig
+malcontant, dass die staten dero verlangst dahin destinierter [71] sich noch nicht eingefunden.
+
+Und dass er, M. Gioë, weil er albereit von dessen schlimmer ankunft gute Verträstung gegeben, in gefahr seie darüber seinen
+genugsam credit zu verlieren.
+
+## Probable words: decode -&gt; intended word (16 of the 32 units the judge classed N)
+
+derr -&gt; der (twice); volnziehu -&gt; vollziehung; resolutimnen -&gt; resolutionen; vergebli[16]h -&gt; vergeblich; resohutimn -&gt;
+resolution; resohution -&gt; resolution; halte -&gt; halten; pro[115]ct -&gt; project; eine -&gt; einen; hpressen -&gt; expressen;
+gei -&gt; gegeben; desen -&gt; dessen; überma[16]hen -&gt; übermachen; wenigjist -&gt; wenigist; moskod -&gt; moskow.
+
+## Holes (the other 16 N units)
+
+[340]e (die), [139]e, [702], &lt;t&gt;, [67]mahliges, [205], [98], [416], [208], [174], er[5], [399], [136], &lt;en&gt;, [405]n, [71].
+The decoded letters next to a hole are kept in the list, not in the text.
+
+English: `1675-03-30_klingenberg_translation.md`.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-03-30_klingenberg_translation.md">1675-03-30_klingenberg_translation.md</a></p><pre translate="no"># Biermann to Klingenberg, Copenhagen, 30 March 1675 (copybook S-1418, images 115L-116R): English translation
+
+English by Claude (Anthropic), not checked by a German reader; holes as in the reading.
+
+&gt; [… one may easily judge] how strange the conduct of the States and their allies must appear, both in carrying out the
+&gt; resolutions taken against Sweden and the declaration of war, and in paying the stipulated levy money; for not only does
+&gt; the best time for [139] preparation [702] reach flow away in vain, but the Swedish ambassador here presses without pause
+&gt; for his ultimata and final resolution, and [one] now sees few means left to hold him off much longer with good manners.
+&gt; His Royal Majesty has therefore had to resolve to have a [67]-time project handed to that ambassador, whom he had with him
+&gt; at the hunt yesterday, so that the ambassador [205] an express to Sweden with it within a few days, hoping to have his
+&gt; king&#x27;s last resolution within [98] [416] days at the latest. The [208] [174] here have been given to know and to understand
+&gt; this: that if in the meantime the allies take no adequate measures and, without further delay, [5] the said declaration
+&gt; and remit the subsidies to [399], they will find themselves not a little embarrassed, inasmuch as they [136] on that
+&gt; account [… on the Elector of Brandenburg&#x27;s letter about the bringing-in of Swedish ships and goods into His Majesty&#x27;s
+&gt; ports by privateers, as the enclosed copy shows …] rupture, although they let Chancellor Brandt know that in effect they
+&gt; could favour as much as could be done by connivance [405]. [The enclosed copy of an order to the resident le Maire shows]
+&gt; at least towards a rupture with Sweden. M. Gioë reports from Moscow how [displeased] they are there that the States&#x27; [71]
+&gt; long destined there has not yet arrived, and that he, [having given good assurance] of his arrival, is in danger of
+&gt; losing his credit over it.</pre></details>
+<h3>Biermann to Klingenberg, 10 April 1675, copybook (image 129L): blind decode with map v4 unchanged, contributed by Brice Dudout (decoded, not read: four lines, too short to count as a reading) <span class="st stuck">decoded, not read</span></h3>
+<p>(Diplomatic) Four lines: all rests on the resolution to be taken further. Strict 10/14 words (14/24 groups); shuffle 0/200. English by Claude, unchecked.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-04-10_klingenberg_transcription_blind.tsv">1675-04-10_klingenberg_transcription_blind.tsv</a></p><pre translate="no">image	line	tokens	clear_word_before
+129L	1	[unterworffen_fällt,_in_deme] 261 153	-
+129L	2	295 497 504 465 508 K~ 487 K~ 74	-
+129L	3	254 327 [ferner] 156 78 489 x 482	-
+129L	4	y 156 0~ y 427 419 [der_neulich_also]	-</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-04-10_klingenberg_decryption_blind.txt">1675-04-10_klingenberg_decryption_blind.txt</a></p><pre translate="no">image	line	clear_word_before	decode
+129L	1	-	[unterworffen_fällt,_in_deme] alle auf
+129L	2	-	die re so hu ti s ne s so
+129L	3	-	in [327] [ferner] werden ge no m me
+129L	4	-	n werden [0] n kommen werde [der_neulich_also]</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-04-10_klingenberg_reading.md">1675-04-10_klingenberg_reading.md</a></p><pre translate="no"># Biermann to Klingenberg, Copenhagen, 10 April 1675 (copybook S-1418, image 129L): reading
+
+Same method and marks as `1675-03-30_klingenberg_reading.md`. 24 groups; 10 of 14 cipher words decode letter for letter
+(14 of 24 groups): read in part.
+
+&gt; … daher Ich jetzt auf dessen Relation vom 12/2 dieses desto weniger zu antworten fällt, in deme **alle auf die
+&gt; resohutisness[?resolution …] so in [327]** ferner **werden genommen werden [0]n kommen werde**, der neulich also …
+
+Two saltire-like signs (after 508 and after 487) were read K (s) on the image, as their upper arm is hooked; the plain
+saltire X (o) would give &quot;resolution e[…]&quot;. The arbitration was made before decoding. A human review on the image
+(17 Nov 2026, `../evidence/blind/copybook_0330_0410_2026-11-17/HUMAN_REVIEW_2026-11-17.md`) reads the first sign X (o),
+which gives &quot;resohutione&quot;, still not sure because of 465 = hu, and confirms K (s) for the second. The count stays 10/14.
+
+English: `1675-04-10_klingenberg_translation.md`.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/texts/1675-04-10_klingenberg_translation.md">1675-04-10_klingenberg_translation.md</a></p><pre translate="no"># Biermann to Klingenberg, Copenhagen, 10 April 1675 (copybook S-1418, image 129L): English translation
+
+English by Claude (Anthropic), not checked by a German reader; holes as in the reading.
+
+&gt; … in that all [rests] on the resolution [?] which will further be taken in [327] … will come.</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/key.tsv">key.tsv</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/maps/table_M3.json">table_M3.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/maps/words_v3.json">words_v3.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/maps/words_v4.json">words_v4.json</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/klingenberg1675/emendations.tsv">emendations.tsv</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
@@ -11571,13 +11836,13 @@ English by Claude (Anthropic) for Malcolm McBratney, 24 Nov 2026. UNCHECKED: not
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/klingenberg1675"><code translate="no">targets/klingenberg1675/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Malcolm McBratney, “Biermann to Klingenberg: German cipher letters, 1675”, Cyphersolver, posted 12 November 2026, updated 19 November 2026, repository commit 84978fc995, https://cyphersolver.com/klingenberg1675.html.</p>
-<p class="citebtns"><button type="button" data-copy="Malcolm McBratney, “Biermann to Klingenberg: German cipher letters, 1675”, Cyphersolver, posted 12 November 2026, updated 19 November 2026, repository commit 84978fc995, https://cyphersolver.com/klingenberg1675.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-klingenberg1675,
-  author = {Malcolm McBratney},
+<p class="citetext">Malcolm McBratney and Brice Dudout, “Biermann to Klingenberg: German cipher letters, 1675”, Cyphersolver, posted 12 November 2026, updated 7 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/klingenberg1675.html.</p>
+<p class="citebtns"><button type="button" data-copy="Malcolm McBratney and Brice Dudout, “Biermann to Klingenberg: German cipher letters, 1675”, Cyphersolver, posted 12 November 2026, updated 7 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/klingenberg1675.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-klingenberg1675,
+  author = {Malcolm McBratney and Brice Dudout},
   title = {Biermann to Klingenberg: German cipher letters, 1675},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 12 November 2026, updated 19 November 2026, repository commit 84978fc995},
+  note = {posted 12 November 2026, updated 7 December 2026, repository commit e9c4eb1cba},
   url = {https://cyphersolver.com/klingenberg1675.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -11585,10 +11850,10 @@ English by Claude (Anthropic) for Malcolm McBratney, 24 Nov 2026. UNCHECKED: not
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Rigsarkivet, Copenhagen, TKUA, Tyske Kancelli, Conrad Biermanns kopibog 1675 and the Koncepter unit that follows it (Arkivalieronline); key, transcriptions and readings contributed by Malcolm McBratney with AI models</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="hernannunez1674.html" rel="prev">&larr; Hern&aacute;n N&uacute;&ntilde;ez 1674 1674</a><a href="beuningen1676.html" rel="next">Van Beuningen to Fagel 1676 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+klingenberg1675&amp;page=https%3A%2F%2Fcyphersolver.com%2Fklingenberg1675.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="paets1675-mar.html" rel="prev">&larr; Paets to Fagel 1675 (27 Mar) 27 Mar 1675</a><a href="paets1675-jun.html" rel="next">Paets to Fagel 1675 (20 Jun) 20 Jun 1675 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+klingenberg1675&amp;page=https%3A%2F%2Fcyphersolver.com%2Fklingenberg1675.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=c498d39b" defer></script>
-<script src="zoom.js?v=c498d39b" defer></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body></html>

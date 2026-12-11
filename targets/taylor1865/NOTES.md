@@ -790,3 +790,41 @@ and the alignment are unchanged. Merged as PR #982; integrated 26 Nov 2026.
 - **Redactions (declared, not checked):** the committed `sheet-D-answers.json` (remark at q11) and `sheet-E-rule.md`
   (the same remark quoted) are redacted; the original hashes are 61d312fe... and 12d17840... The glyphs on the NARA
   frame and the new boxes for groups 26-49 were not checked by the integration review.
+
+## 6 December 2026 - fr. 0046 upper telegram: proposed reading of the nine unread groups (pending review)
+
+Contributed by Peter Kovacs (kovapete), who directed the work, with an AI model (Claude, Anthropic); not checked by
+a person. Builds on the blind transcriptions and partial reading of Andrew Beling (15 Nov) and the folder of WAINUT.
+Files and evidence: `fr0046a_2026-12-06/README.md`.
+
+- **Proposal.** Groups 5-13 hold 39 letters: group 6 is one letter (M), its second stroke a flourish. The phase is
+  then fixed from outside the stretch (group 14 reads BALES only at key index 8), and with COME RETRIBUTION, unchanged,
+  the telegram reads: "ONE [?OF] THE [?TRAINS] from Mobile last night brought OUT [?A] [?CARLOAD] [?OF] PRIVATE
+  FREIGHT FOR MR GOODMAN and quite a number of BALES OF COTTON FOR THE RAIL ROAD COMPANY." This explains the
+  PRIVATE/GOODMAN candidates noted in `v11-0046a-maury_decryption.txt` "at a phase one place behind".
+- **Letters.** 32 of 39 were recorded by at least one blind reader of 15 Nov; the 7 others are W (groups 5, 10, 11),
+  T (12, 13) and I (7, 8). See `## Transcription doubts` below.
+- **Prior print.** Not found in OR I/49/2 (full text: "Goodman", "private freight") or on csa-railroads.com.
+- **Secondary AI assessment (non-blind).** ChatGPT (OpenAI), given the proposal and the images, reproduced the
+  arithmetic and alignment and supported the reading, leaving the two I letters and group 6 uncertain (as reported by
+  the contributor; report not attached). Not a blind check and not a person's.
+- **Not changed:** key, other readings, `profile.json`, catalogue.
+
+## Transcription doubts
+
+- I (fr. 0046 upper, group 7 letter 6 and group 8 letter 1) - read: I; checked: image, decode, transcription (four blind
+  readers read C, D, G, F, T, L); a small hook and a separate tall loop, where the clerk's plain I (groups 9, 10) is one
+  stroke; read as C the words give CARLOUD IF. Unresolved: marked [?CARLOAD] [?OF].
+- M (fr. 0046 upper, group 6) - read: one letter M; checked: image, decode, transcription (readers MC, MG, MC, TK); the
+  second stroke is taken as a flourish because the phase requires 39 letters in groups 5-13. Unresolved: marked [?A].
+- W (fr. 0046 upper, group 5 letter 2, group 10 letter 1, group 11 letter 2) - read: W; checked: image, decode,
+  transcription (readers N, J, I, H); same shape as the W of group 2 (OF), which no reader recorded either.
+- T (fr. 0046 upper, group 12 letter 2, group 13 letter 6) - read: T; checked: image, decode, transcription (readers I,
+  F, J); this clerk's T for F confusion, `## The clerk's capitals`.
+
+- **Maintainer review (5 Dec 2026, PR #1354).** Recomputed the arithmetic with COME RETRIBUTION over the cipher letters only:
+  the 87 letters of `fr0046a_2026-12-06/v11-0046a-maury_transcription.txt` (groups 1-21, group 6 as one letter) give the
+  proposed text, so the stretch reads as the contributor shows. Not settled: seven of the 39 letters (W in groups 5, 10, 11,
+  T in 12, 13, I in 7, 8) were recorded by no blind reader and are chosen to fit; group 6 as one letter rests on the same
+  fit. The proposal is therefore filed here and not applied to `v11-0046a-maury_reading.md`, its `read_share` or the
+  profile's reading entries. A blind sign sheet on those seven letters, or a person's look at the frame, would settle it.

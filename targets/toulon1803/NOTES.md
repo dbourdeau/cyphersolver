@@ -209,7 +209,7 @@ Sweeping inventories `317` and `318` located **eight St Petersburg ciphered disp
 7. `NL-HaNA_2.01.08_318`, scan `0447` (decipherment `0448`): Dirk van Hogendorp, No. 33, St Petersburg, 18 October 1803 (`112` groups; Hogendorp continued using item `34313` in October–December 1803 before courier delivery of the 5 August 1803 replacement book `R1035`).
 8. `NL-HaNA_2.01.08_318`, scan `0478` (decipherment `0479–0480`): Dirk van Hogendorp, No. 43, St Petersburg, 6 December 1803 (`224` groups).
 
-Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: seven-series code with double overbars).
+Other Batavian legation files mentioned in the `34313` archival note were also inspected in `NA 2.01.08` and ruled out as different codebooks: Paris (`inv. 214`, Schimmelpenninck: per-digit marked code `34312`), Madrid (`inv. 328`, Meyners: five-series code lacking `^` and `"`), and Constantinople (`inv. 347`, Dedem 1803: first described here as a seven-series code with double overbars; the pre-registered PREREG-347b test of PR #1575 (Brice Dudout, 9 Dec 2026, pass 0.886) shows it is the five-series marked nomenclator of `dedem1799` (DECODE R1895), extended; see `targets/dedem1799/NOTES.md` section 5). Either way it is not item `34313`.
 
 ### 2. Refutation of Berlin `R1944–R1946` and Sillem's `R1942` paraphrase conjecture
 

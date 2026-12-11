@@ -1,0 +1,10 @@
+# Reading — Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (7 August [1774/1778], Catalogue #4555)
+
+Du 7. Aout.
+
+Conventions (review of 8 Dec 2026): the reading follows the key output of `key.tsv` on `transcription_v1.txt`; Borch's
+spelling is kept as written (*envoier*, *exorbitament*, the name *Ennin* for Hennin); accents, apostrophes and word
+division are editorial. `[?code]` is an unvalued code; a bracketed word or letters is supplied where the key output
+does not give it, and counts as a hole. Words in {braces} are cursive numeral words written outside the code.
+
+⟦Très pressant [?87] toujours dans l'espérance que la bonté [paternelle] ne me laissera manquer de rien, j'ai continué mon voyage et suis arrivé à [?458] sans vous parler jamais un mot d'argent. Cependant, malgré une parsimonie souvent rigide, malgré tous les soins que nous prîmes pour ne dépenser que le nécessaire, nous sommes sur les [dents]. Si mon cher père n'a pas la bonté de nous envoier de l'argent aussit[?558] que faire se pourra, nous risquons la [?946] [ou] du moins beaucoup de désagréments. Nous n'avons ici aucune [?139], Monsieur Ennin excepté, et ce Monsieur même ne me paraît pas être de ceux qui se font un plaisir d'aider les étrangers du côté de la bourse ; et quand même il le ferait, quelle humiliation pour nous de n'être venu à [?458] de si loin que pour mendier d'abord un secours pécuniaire ! Il vous p[a]raîtra peut-être étonnant que dans⟧ {far.} ⟦mois et demi nous [?642]ons dépensé⟧ {Mo. qual.} ⟦ducats ; mais le [?498] que Monsieur l[?392] va vous envoier vous prouvera que nous avons été économes autant qu'il nous a été possible de l'être. Le père Orl[?598]ski, en vous parlant du bon marché de la [?120], entendait assurément le peu de [besoin] qu'il y a de briller du côté des [?109]s ; mais la bouche et le logement y est exorbitament cher. Nous payons⟧ {Lan qual.} ⟦francs de France pour⟧ {Xe}⟦e chambre à⟧ {far.} ⟦lits par jour, et⟧ {pal.} ⟦francs pour le [?190] ; ce qui fait que nous nous passons déjà depuis quelques jours de [?110] pour être en ét[?596] de payer les [?190]s avant que l'argent [?169].⟧

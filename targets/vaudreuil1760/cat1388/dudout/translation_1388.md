@@ -37,10 +37,10 @@ and blowing up that fort as six to seven thousand English approached, and withdr
 have the forces and other help near him to support him, but the thing seems very difficult.
 3. for the {defen}ce of Niagara, which is to be besieged by ten thousand men. You have seen that this {post} and those of the
 Belle-Rivière are to help one another, and to give preference to the {defen}ce of Niagara as the main and most essential one,
-the key of the river of the upper country. By this arrangement I [...] that of our enemies, who want to join their army of the
+the key of the upper country. By this arrangement I [...] that of our enemies, who want to join their army of the
 Ohio to the one they are to send to Niagara. M. Pouchot, captain in the Béarn regiment, is to take up the command there again. I
 have given him my instructions for every case; he will above all try to oppose the enemy's landing.
-4. for the {defen}ce of La Présentation, to keep our communication on Lake Ontario, and to {set} limits to the very ambitious
+4. for the {defen}ce of La Présentation, to keep our communication on Lake Ontario, and to set limits to the very ambitious
 designs of our enemies, who announce ten thousand men for that side and want by that way to push on to Montréal with an even
 stronger army.
 This winter I had two corvettes built, of ten twelve-pounders each, which will serve for the transports to Niagara and will
@@ -54,13 +54,13 @@ this position? I have confined myself to having such materials prepared during t
 any extraordinary {consumption} of food. M. de Pontleroy will stay in Quebec to carry on the most urgent works as far as our
 situation allows.
 The safety of this capital much occupies those who do not share my views; from this come arguments and talk which creep in and
-gradually become public. But the objects I have in view are at this {moment} the most pressing. Indeed, my Lord, it is quite
+gradually become public. But the objects I have in view are at this moment the most pressing. Indeed, my Lord, it is quite
 certain that our frontiers and the {posts} I mean to {defen}d will be attacked; it is even to be feared that most will give way
 to the enemy's too great superiority. But it is my policy to do my best to keep them; to abandon them would sound ill in every
 respect:
 1. all our Indians, seeing no more Frenchmen, would find themselves obliged to join the English;
 2. the English, no longer busy far away, would no longer be bound to hard and painful marches, or to finding means of easing and
-speeding the transport of the [...] of their army; they could unite and push forward rapidly as far as they liked;
+speeding the transport of the supplies of their army; they could unite and push forward rapidly as far as they liked;
 3. finally, if we had peace, they would find themselves at little cost in {possession} of the {posts} we had evacuated, and so of
 the immense extent of country that depends on them.
 It is not the same with Quebec. I {believe} indeed the English have an inordinate desire to conquer it. But 1. it is not at all
@@ -73,7 +73,7 @@ be, it cannot reach Quebec before the fate of the battle the English are to give
 Whatever the outcome of that battle, my Lord, I shall always keep the freedom to go to Quebec myself with most of our troops and
 all the militia and Indian nations I can gather in the three governments. I shall leave at Carillon only what is indispensable,
 and the armed xebecs. Once at Quebec I shall give the enemy battle, and do so again until I have forced him to withdraw, or until,
-overwhelmed by his excessive superiority, he has entirely reduced me. Given my determination to oppose the landing, [it] will be
+overwhelmed by his excessive superiority, he has entirely reduced me; my determination to oppose the landing, [it] will be
 all the more in place since I should not have enough powder, bombs, shot etc. to sustain a siege for six days. If I have the
 success I hope for, I shall at once march all these [forces] to Carillon to stop the enemy there, or prevent him from wintering
 there if he had taken {possession} of it.
@@ -84,7 +84,7 @@ My position is a thorny one. However {well considered} my arrangements, I cannot
 always do my best, I shall watch over everything, and it will be only to the insufficiency of my forces, the exhaustion of the
 colony's resources and the enemy's extreme superiority that he will owe his successes, if he has any.
 Could I, my Lord, have stronger reasons to wish for the arrival, very early in the spring, 1. of the battalions I have had the
-honour to ask of you; 2. of munitions [...] etc.; 3. of food? This last object above all, though placed last, occupies [and]
+honour to ask of you; 2. of munitions, artillery etc.; 3. of food? This last object above all, though placed last, occupies [and]
 worries the colonists and the troops in general. I make it, my Lord, my most laborious industry and my constant care. I have
 taken from the Canadians even their own food; I have taken by {auth}ority all the meal of the mills; I appealed in the King's name,
 with the most urgent entreaties, to the tithes of the parish priests; the Bishop was good enough to help by his exhortations to
@@ -94,7 +94,7 @@ nations of the upper country in general suffer in their most urgent needs. The E
 expect that the southern nations will come to Presqu'île and all the northern ones to this town? I dare not count on it. And if
 they came, could I keep them, being destitute of everything, and above all of {provisions}? They would probably {withdraw};
 pressed by their needs, they would turn to the English, who, welcoming them, would get the same services from them as we do.
-I study the movements of the English and {prepare} everything to march our troops, militia and Indians {as soon} as I know they
+I study the movements of the English and prepare everything to march our troops, militia and Indians {as soon} as I know they
 are on the way. If I sent them off too early, once their food was eaten I should have no means left at all. It is all the more to
 be wished that you have provided, my Lord, for sending the colony a supplement to the provisions asked for by M. Bigot and by
 the contractor, since most of our inhabitants have no grain to sow their fields.

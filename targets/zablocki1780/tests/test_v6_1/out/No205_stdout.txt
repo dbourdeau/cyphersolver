@@ -1,0 +1,14 @@
+controls for No205: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No205   (key <workdir>/zablocki1780/key/key_v6_1.tsv; cipher <workdir>/zablocki_test_v6_1/in/cipher_No205.txt; clear <workdir>/zablocki_test_v6_1/in/clear_No205.txt)
+groups: 724 scored, 53 stops/marks counted only {'3381': 6, '3371': 2, '3380': 9, '3378': 30, '3377': 3, '3373': 3}; unsure 5; wavy 0; A11 cut leaves out 9 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 466 / 724 = 64.4%   65% line: NOT MET
+R with glimpsed lines removed (A12): 448 / 692 = 64.7%   65% line: NOT MET
+K (A7): S+P precision, short values out = 0.9191; A7 shuffle max = 0.1614 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov

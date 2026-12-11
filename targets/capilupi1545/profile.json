@@ -225,7 +225,15 @@
    "kind": "sibling key",
    "what": "Full-texts audit: the digits of c. 48r and c. 49r decoded mechanically with the frozen key of system Y held in capilupi1546 (dudout/KEY-1555.json, longest code first; scripts/decode_digits.py -> decryption_c48.txt, decryption_c49r.txt). c. 49r decodes to nearly continuous Italian (l'ambasciador di Francia ha deto ... mostrando di voler ad ogni modo pace col re ...), c. 48r to Italian runs broken by the blot and by undivided strings. Both pages were in the build set of that key and the digits are a single first pass, so this is not an independent test and both are listed as decoded, not read.",
    "result": "partial",
-   "technique": ["key matching"]
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Issue #1650 (Jason Alan Merchant): a second transcription of c. 48r and c. 49r (Gemini, from Estense crops; it could see the first pass), filed in ../capilupi1546/merchant_2188/. 49r: 332 of 337 digits agree, and a seventh cipher line (49r_07, 4970698054754326 -> 'gridisersenoa', unresolved) is missing from transcription_c49r.txt. Read with KEY-1555: 49r 50 of about 54 words sure on his count; 48r 30 of about 41. Not checked on the image (the host is refused by the session proxy). States unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {

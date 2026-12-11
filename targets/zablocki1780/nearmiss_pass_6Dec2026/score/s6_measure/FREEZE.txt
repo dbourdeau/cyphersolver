@@ -1,0 +1,12 @@
+2026-12-05T16:02:21Z
+run: python3 -I -B -X utf8 reading_stage/measure_1792.py (sha256 85d82c7d...fc86) /home/claude/zab_upstream BATCHES_measure.tsv s5_lint/r1792/linted s5_lint/r1792/readers MEASURE_1792.tsv; once; rc=0. BATCHES_measure.tsv = BATCHES_1792.tsv without R19, R21, R33, R36 (amendment 3 (2), list argument only). Amendment 3 (1): raw readings of R04 R06 R16 R17 R20 R27 R28 R30 R34 R45 hardlinked unchanged into s5_lint/r1792/linted before the run (their hashes: s5_lint/LINKED_CLEAN_READINGS.txt).
+md5:
+61605601027341e0edbe6285e2893119  ./BATCHES_measure.tsv
+6de20ef1432ce2f9cf81c587a817d640  ./MEASURE_1792.tsv
+c62a5b5b16850e444b84e0452318d277  ./MEASURE_RUN.txt
+10561f8d2e4a59df41c15c3f5126918a  ./REPORT_TABLE.md
+sha256:
+c4019bffc389ef76ad34da3e74a10322f3584b01e8b9bb2a497a06e6a8947dae  ./BATCHES_measure.tsv
+2920ad7fc1679a866360db8fe13292fecbfada834e40891b874791e456219b2a  ./MEASURE_1792.tsv
+66823a373aaa03e0e21244315585fdd301cd22a76e686c9da5e398040c8b0345  ./MEASURE_RUN.txt
+7a2933131123b72ddcb5a95c0ac6e1ad73914ac1afb3044998e0db918e97e4b8  ./REPORT_TABLE.md

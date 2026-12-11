@@ -1,0 +1,259 @@
+{
+ "planche": "darmstadt-0112",
+ "seeds": {
+  "questions": 1865121,
+  "options": 1865122
+ },
+ "images": {
+  "R": "RECUS-ARCHIVES/stadta-darmstadt-45-57-landsberg-nr23-2026-11-30/20261130_093945_recto-1865.jpg"
+ },
+ "forms": {
+  "Ft": {
+   "lecture": "t (une barre courte)",
+   "ex": [
+    [
+     "R",
+     [
+      1837,
+      459,
+      1881,
+      504
+     ],
+     "R03 comp. 53"
+    ],
+    [
+     "R",
+     [
+      2064,
+      461,
+      2103,
+      502
+     ],
+     "R03 comp. 56"
+    ],
+    [
+     "R",
+     [
+      2166,
+      465,
+      2208,
+      500
+     ],
+     "R03 comp. 59"
+    ]
+   ]
+  },
+  "FT": {
+   "lecture": "T (deux barres / barre longue)",
+   "ex": [
+    [
+     "R",
+     [
+      1766,
+      459,
+      1811,
+      500
+     ],
+     "R03 comp. 52"
+    ],
+    [
+     "R",
+     [
+      2104,
+      461,
+      2153,
+      498
+     ],
+     "R03 comp. 57"
+    ],
+    [
+     "R",
+     [
+      1691,
+      327,
+      1747,
+      362
+     ],
+     "R01 comp. 3"
+    ]
+   ]
+  },
+  "Fl": {
+   "lecture": "l bouclé",
+   "ex": [
+    [
+     "R",
+     [
+      1503,
+      380,
+      1560,
+      441
+     ],
+     "R02 atlas R17"
+    ],
+    [
+     "R",
+     [
+      1605,
+      817,
+      1652,
+      859
+     ],
+     "R08 comp. 200"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "code": "D1",
+   "cible": [
+    "R",
+    [
+     1608,
+     383,
+     1650,
+     431
+    ]
+   ],
+   "ctx": [
+    1553,
+    373,
+    1705,
+    441
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "R02, dernier signe de « l+t » ({leicht})",
+   "lecture_actuelle": "Ft"
+  },
+  {
+   "code": "D2",
+   "cible": [
+    "R",
+    [
+     2186,
+     594,
+     2236,
+     637
+    ]
+   ],
+   "ctx": [
+    2131,
+    584,
+    2291,
+    647
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "R05, « t » de « Ooot.r » ({untereinander})",
+   "lecture_actuelle": "Ft"
+  },
+  {
+   "code": "D3",
+   "cible": [
+    "R",
+    [
+     1714,
+     746,
+     1763,
+     787
+    ]
+   ],
+   "ctx": [
+    1659,
+    736,
+    1818,
+    797
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "R07, « T » de « 8rcT6.t » ({großes})",
+   "lecture_actuelle": "FT"
+  },
+  {
+   "code": "K1",
+   "cible": [
+    "R",
+    [
+     1599,
+     325,
+     1676,
+     362
+    ]
+   ],
+   "ctx": [
+    1544,
+    315,
+    1731,
+    372
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "contrôle : R01 titre, 1er signe (S de Statuten)",
+   "controle": "Ft"
+  },
+  {
+   "code": "K2",
+   "cible": [
+    "R",
+    [
+     2208,
+     460,
+     2254,
+     498
+    ]
+   ],
+   "ctx": [
+    2153,
+    450,
+    2309,
+    508
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "contrôle : R03 « tTr » (t de streng)",
+   "controle": "FT"
+  },
+  {
+   "code": "K3",
+   "cible": [
+    "R",
+    [
+     1641,
+     461,
+     1686,
+     510
+    ]
+   ],
+   "ctx": [
+    1586,
+    451,
+    1741,
+    520
+   ],
+   "options": [
+    "Ft",
+    "FT",
+    "Fl"
+   ],
+   "lieu": "contrôle : R03 « -l-8T » (l, atlas R58)",
+   "controle": "Fl"
+  }
+ ]
+}

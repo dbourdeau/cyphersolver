@@ -1,0 +1,162 @@
+[
+  {
+    "counted": true,
+    "year": 1600,
+    "date": "Undated. The archives label the volume 'ohne Datum'. Year 1600 is an index placeholder based on the sixteenth- and seventeenth-century range of identified contents, with no date assigned to this leaf.",
+    "title": "Anonymous geometric ciphertext leaf in the Saxon chancery cipher collection, Dresden fol. 61r",
+    "correspondents": "Unknown writer and addressee",
+    "place": "Place of writing unknown. Held in Dresden.",
+    "language": "Unknown",
+    "region": "Germany",
+    "period": "unknown",
+    "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08485/04, fol. 61r",
+    "folio_note": "Frame 0073 right, leaf numbered 61; verso is on the left of frame 0074.",
+    "cls": "B",
+    "status": "One full leaf of continuous geometric ciphertext with slash-delimited groups and a separated final group. The three-sided and corner glyphs are inflected by several dot counts. Visible text and neighboring full images furnished no attached or interlinear plaintext. The writer, addressee, date and whether the text was actually sent are unknown.",
+    "why": "A substantial standalone cipher text within a volume mostly consisting of keys and test material. The leaf is undated and its purpose is unknown.",
+    "importance": 1,
+    "solvability": 3,
+    "difficulty": 2,
+    "score_note": "Clear, repeated geometric signs and word-like separators make the approximately 18 lines suitable for transcription and pattern analysis.",
+    "verify": "Complete transcription of the fol. 61r shapes and dot counts and test a keyed or mixed grid alphabet. Several conventional alphabet orderings and the documented Dresden comparison grid yield no connected reading. The original use of this sheet is unverified.",
+    "source": "Sächsisches Staatsarchiv, official digital facsimile of Loc. 08485/04",
+    "seen": "image",
+    "access": "online",
+    "links": [
+      {
+        "label": "Official full-size image of fol. 61r, frame 0073",
+        "href": "https://www.archiv.sachsen.de/digitalisate/7cd9a362-53de-469a-ba4f-b1122a9f93aa/fullsize/0073.jpg"
+      },
+      {
+        "label": "Official full-size image of fol. 61v and adjacent key, frame 0074",
+        "href": "https://www.archiv.sachsen.de/digitalisate/7cd9a362-53de-469a-ba4f-b1122a9f93aa/fullsize/0074.jpg"
+      },
+      {
+        "label": "Saxon State Archives inventory and viewer",
+        "href": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7cd9a362-53de-469a-ba4f-b1122a9f93aa#digitalisat"
+      },
+      {
+        "label": "Anne-Simone Rous, exact register references, pp. 244–246",
+        "href": "https://nasg.publia.org/nasg/article/download/781/695#page=2"
+      },
+      {
+        "label": "Dresden's comparison geometric cipher table, Loc. 08236/10 fol. 103r",
+        "href": "https://www.archiv.sachsen.de/digitalisate/4b44be9e-6373-4daf-9eaa-87aebfbbab8d/fullsize/0122.jpg"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "facsimile",
+        "where": "https://www.archiv.sachsen.de/digitalisate/7cd9a362-53de-469a-ba4f-b1122a9f93aa/fullsize/0073.jpg",
+        "extent": "One recto with about 18 closely set horizontal cipher lines and a spaced final group. Frame 0074 shows the verso and a separate leaf with an alphabet.",
+        "cipher": "Primary image shows rows of systematically repeated angular glyphs distinguished by interior dots, with slash separators and a correction. There is no visible plaintext on the cipher face, and only show-through on its verso. The facing alphabet occupies separate fol. 62r."
+      },
+      "prior_art": {
+        "decode": "Local DECODE records and repository indices checked through known.py on 08485/04, 8485/4, the archival title fragment, and the image GUID. Earlier repo passes found the key collection at register level. No indexed record matched this cipher page.",
+        "tomokiyo": "Indexed searches for the exact Dresden shelfmark and geometric or pigpen cipher did not surface a Cryptiana treatment of this page.",
+        "lasry": "Indexed searches for the exact Dresden shelfmark, geometric cipher and DECODE/HistoCrypt literature found no Lasry work on this leaf.",
+        "edition": "Anne-Simone Rous's full 2011 article discusses this exact volume and identifies other encoded or reconstructed material by folio, including fols. 52, 68 and 78. It does not cite fol. 61 or print the geometric passage. No bounded edition of this undated, unattributed leaf surfaced.",
+        "literature": "The Rous article was read for exact register citations. Its fol. 103 example of a Kästchenchiffre belongs to another Dresden unit, Loc. 08236/10. Index queries on the shelfmark and title did not bring up an exact reading."
+      },
+      "key_check": "Reviewed all 145 public frames at preview size and 62 selections at full size. Neighboring f. 62r and preceding ff. 58r–59r have mixed sign inventories, and f. 34r contains some naked angles without the full dotted series. Transcribed the first six lines of f. 61r. Tried 2,304 ordered 3×3 grid variants covering six alphabet strings, eight grid orientations, two allocation conventions, dot and writing directions. No connected reading. Also compared Rous’s Loc. 08236/10 f. 103r geometric grid, which uses similar angular families but numbers paired with symbols in the worked encipherment examples. The f. 61r text contains no such numbers and uses unmarked shapes and consecutive dotted shapes, while the comparison's left row labels have one to three dots. A fallback spot check of its geometric ordering under single-alphabet interpretations and tested shifts produced no connected reading. Follow-up direct comparisons with the complete symbol table in Loc.08236/10 f.106r, frame0129, likewise found no connected reading. Sampled beginning/middle/end compounds do not have exact table cells; free-standing dots in row6 cannot be silently composed with the angular rows. Nearby frames0124–0128 and0130–0132 are numeric nomenclators. See research/sweep_2026-12-07_500_europe_german_swiss/KEY_COMPARISON.md for exact lookup strings.",
+      "duplicates": "Local known.py and active JSON searches by 08485/04, 8485/4, archive title and scan GUID found prior register mentions but no existing ciphertext entry for f. 61r. The interlinearly read f. 78r letter and keys at ff. 114–115 are different documents.",
+      "searches": [
+        {
+          "query": "08485/04 8485/4 verborgene Ziffern archive GUID 7cd9a362",
+          "result": "Exact local volume matches only in prior collection-level notes, no cipher row or DECODE record for this page."
+        },
+        {
+          "query": "Dresden Loc. 8485 geometric cipher Kästchenchiffre pigpen folio 61",
+          "result": "Rous and archive source located. Rous's specific geometric key example is held in another manuscript."
+        },
+        {
+          "query": "08485/04 Chiffre Dresden Cryptiana Tomokiyo Lasry DECRYPT",
+          "result": "No indexed publication of a reading for the exact cipher leaf surfaced."
+        }
+      ]
+    }
+  },
+  {
+    "counted": true,
+    "year": 1698,
+    "date": "27 [month enciphered] 1698",
+    "title": "Anonymous French letter in geometric cipher from the Beichlingen papers, 27 [month enciphered] 1698",
+    "correspondents": "Unknown writer → unknown addressee",
+    "place": "Place of writing unknown. Held in Dresden.",
+    "language": "French in the clear portions",
+    "region": "Germany",
+    "period": "1651-1700",
+    "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08572/11, Teil 2, Chiffern packet, unnumbered folded sheet after fol. 1071, frames 1198–1200",
+    "folio_note": "Frame 1198 right shows the body and frame 1199 shows the folded reverse and date. Frame 1200 shows the fold turned. The next packet begins with fol. 1072 at frame 1201.",
+    "cls": "B",
+    "status": "Dated folded correspondence with clear French alternating with substantial geometric ciphertext. The day's numeral and the year are written in clear on the reverse, with the month in cipher. No reading of the cipher stretches was found in the packet. No correspondent can be securely assigned.",
+    "why": "A separately located late seventeenth-century cipher letter, with original word contexts in clear French and a substantial body and closing still in geometric signs.",
+    "importance": 2,
+    "solvability": 3,
+    "difficulty": 3,
+    "score_note": "Legible shapes and several French context phrases support transcription. Many different combinations of outline and interior symbol remain to be interpreted.",
+    "verify": "Transcribe the geometric glyphs and their interior marks as separate features. Confirm whether any exact letter parallel survives once the month, names, or places are recovered.",
+    "source": "Sächsisches Staatsarchiv official digital facsimile and item description",
+    "seen": "image",
+    "access": "online",
+    "links": [
+      {
+        "label": "Archive full-size image of mixed French and cipher body, frame 1198",
+        "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1198.jpg"
+      },
+      {
+        "label": "Archive full-size image of cipher continuation and date, frame 1199",
+        "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1199.jpg"
+      },
+      {
+        "label": "Archive image of preceding numeric keys, frame 1197",
+        "href": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1197.jpg"
+      },
+      {
+        "label": "Archive catalogue and viewer",
+        "href": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fe662e72-6774-4d7c-bb36-be0f5694cae4#digitalisat"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "facsimile",
+        "where": "https://www.archiv.sachsen.de/digitalisate/fe662e72-6774-4d7c-bb36-be0f5694cae4/fullsize/1198.jpg",
+        "extent": "One folded sheet. The recto alternates substantial cipher runs and clear French, and ends with three wholly ciphered lines. The reverse continues with ciphered groups, including four signs between the clear 27 and 1698.",
+        "cipher": "Repeated corner, three-sided and closed geometric frames enclose combinations of dots, crosses, circles, dashes, Arabic figures and other marks. Clear French is embedded in the body as the same hand's text, including the writer's acknowledgment of the letter of the 22nd of the previous month. Some characters showing through on the reverse are mirroring from the front, and no gloss or separate clear reading was found in this packet."
+      },
+      "prior_art": {
+        "decode": "Indexed DECODE search on exact archival location and the Beichlingen papers found no match for the 1698 leaf. R5139 is the separate numeric Flemming–Danish court key that also names Wackerbarth, dated 1700–1728 and held in another file.",
+        "tomokiyo": "Indexed Cryptiana/Tomokiyo searches for this call number, Beichlingen, and 1698 geometric cipher yielded no exact reading.",
+        "lasry": "Indexed exact-reference and cipher-literature searches yielded no Lasry reading of this dated sheet. The Dresden key R5139 in the same general diplomatic context has numeric ciphertext values.",
+        "edition": "Searched the exact repository shelfmark, combination of 1698 and packet name, and two distinctive clear French phrases in indexed correspondence editions. No exact passage matched. A phrase with similar language in Stasiewicz's Louis XIV–Lubomirski edition is dated 2 March 1674, from a French archive, and acknowledges a letter written at the beginning of that year, whereas this 1698 sheet explicitly answers a letter of the 22nd of the preceding month. The author and addressee are unknown, limiting the coverage of named correspondence editions.",
+        "literature": "Checked Anne-Simone Rous's Dresden cipher study for relevant named examples. It discusses a separately located geometric cipher table in Loc. 08236/10, f. 103r and other numerical nomenclators, with no edition of this Beichlingen packet letter."
+      },
+      "key_check": "Checked every page in the Chiffern packet, frames 1195–1200. Frames 1196 and 1197 give alias words or numeric tables, with tag examples using numbers. These have no mappings for the framed complex signs here. The few enlarged figures on the reverse of the actual letter repeat four geometric signs without attaching any plaintext equivalents. A conventional pigpen grid has no values for the independent interior +, circled dot, hash, equals, 2 and 3 variants seen in the beginning, middle and end of the letter. The Dresden comparison table from Loc. 08236/10 f. 103r has angular dot-count row labels paired with Arabic columns and has no map for this witness's diverse filled forms. No compatible key, same-message plaintext, or worked reading was identified. Follow-up direct comparisons with the complete symbol table in Loc.08236/10 f.106r, frame0129, likewise found no connected reading. Sampled beginning/middle/end compounds do not have exact table cells; free-standing dots in row6 cannot be silently composed with the angular rows. Nearby frames0124–0128 and0130–0132 are numeric nomenclators. See research/sweep_2026-12-07_500_europe_german_swiss/KEY_COMPARISON.md for exact lookup strings.",
+      "duplicates": "Searched catalogue and leads for exact shelfmark, digitization GUID, Beichlingen and the 1698 year. Lead 1687 concerns Wackerbarth's 20 February 1703 letter, directly verified at frames 0900–0903 with continuous interline German decipherment. It mentions the additional Chiffren packet without identifying any of its contents. The newly inspected 1698 folded letter differs in date, writing and cipher type. Dresden Loc. 08485/04 fol. 61r is a different leaf with plain and dotted open shapes only.",
+      "searches": [
+        {
+          "query": "Dresden Loc. 08572/11 Beichlingen 1698 Chiffren geometric cipher",
+          "result": "Official collection record found. Local record addresses only the distinct 1703 Wackerbarth witness."
+        },
+        {
+          "query": "vos sentimens sur ce qui me regarde la lettre 1698 chiffre",
+          "result": "An analogous passage dated 1674 differs in both the date and the incoming letter it acknowledges. No exact parallel."
+        },
+        {
+          "query": "comme vous me l’escrivez de pouvoir me les faire connoistre lettres",
+          "result": "Indexed French correspondence editions yielded no exact match."
+        },
+        {
+          "query": "Beichlingen 1698 DECODE Cryptiana French geometric cipher 08572/11",
+          "result": "No exact item surfaced in indexed prior-art searches."
+        }
+      ]
+    }
+  }
+]

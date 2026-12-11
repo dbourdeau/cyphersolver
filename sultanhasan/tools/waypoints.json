@@ -1,0 +1,252 @@
+{
+ "note": "Model coordinates (x right, z down, origin sahn centre, metres; y up from the street base). y null = any level. Positions with x null are not yet traced and count as not reached.",
+ "start": {
+  "name": "street in front of the portal",
+  "x": -33.3,
+  "y": 0.0,
+  "z": -58.5
+ },
+ "points": [
+  {
+   "name": "portal recess (door platform)",
+   "x": -40.2,
+   "y": 5.6,
+   "z": -44.65
+  },
+  {
+   "name": "domed vestibule behind the portal",
+   "x": -43.6,
+   "y": null,
+   "z": -37.9,
+   "eye": [
+    -44.6,
+    -35.65
+   ]
+  },
+  {
+   "name": "bent corridor to the sahn",
+   "x": -35.5,
+   "src": "on the shortest walkable path from the vestibule to the sahn through the traced plan (free space eroded by 0.6 m): it runs NE from the vestibule, then along the west side to the sahn corner",
+   "y": 1.9,
+   "z": -20.0,
+   "eye": [
+    -35.5,
+    -17.5
+   ]
+  },
+  {
+   "name": "sahn",
+   "x": -10.0,
+   "y": 1.9,
+   "z": 10.0,
+   "eye": [
+    -9.0,
+    7.75
+   ]
+  },
+  {
+   "name": "qibla iwan",
+   "x": 29.0,
+   "y": 1.9,
+   "z": -0.16,
+   "eye": [
+    31.5,
+    -0.16
+   ]
+  },
+  {
+   "name": "west iwan",
+   "x": -23.8,
+   "y": 1.9,
+   "z": -0.26,
+   "eye": [
+    -23.8,
+    -0.26
+   ]
+  },
+  {
+   "name": "north iwan",
+   "x": -0.1,
+   "y": 1.9,
+   "z": -22.7,
+   "eye": [
+    -0.1,
+    -22.45
+   ]
+  },
+  {
+   "name": "south iwan",
+   "x": -0.12,
+   "y": 1.9,
+   "z": 22.5,
+   "eye": [
+    -0.12,
+    23.25
+   ]
+  },
+  {
+   "name": "madrasa court SE",
+   "x": 32.37,
+   "y": 1.9,
+   "z": 23.03,
+   "eye": [
+    32.62,
+    23.03
+   ]
+  },
+  {
+   "name": "madrasa court NE",
+   "x": 32.18,
+   "y": 1.9,
+   "z": -23.19,
+   "eye": [
+    32.18,
+    -22.94
+   ]
+  },
+  {
+   "name": "madrasa court NW",
+   "x": -22.51,
+   "y": 1.9,
+   "z": -27.77,
+   "eye": [
+    -20.51,
+    -27.77
+   ]
+  },
+  {
+   "name": "madrasa court SW",
+   "x": -14.27,
+   "y": 1.9,
+   "z": 25.7,
+   "eye": [
+    -14.52,
+    25.45
+   ]
+  },
+  {
+   "name": "student cells, SE madrasa",
+   "x": 24.3,
+   "src": "the largest traced room next to the court (free space of walls3d.json eroded by 0.6 m); Coste XXI draws cells round each madrasa court",
+   "z": 31.1,
+   "y": 1.9,
+   "eye": [
+    23.8,
+    31.1
+   ]
+  },
+  {
+   "name": "student cells, NE madrasa",
+   "x": 24.1,
+   "src": "the largest traced room next to the court (free space of walls3d.json eroded by 0.6 m); Coste XXI draws cells round each madrasa court",
+   "z": -31.3,
+   "y": 1.9,
+   "eye": [
+    23.6,
+    -31.3
+   ]
+  },
+  {
+   "name": "student cells, NW madrasa",
+   "x": -24.4,
+   "src": "the largest traced room next to the court (free space of walls3d.json eroded by 0.6 m); Coste XXI draws cells round each madrasa court",
+   "z": -21.4,
+   "y": 1.9,
+   "eye": [
+    -24.65,
+    -20.9
+   ]
+  },
+  {
+   "name": "student cells, SW madrasa",
+   "x": -27.6,
+   "src": "the largest traced room next to the court (free space of walls3d.json eroded by 0.6 m); Coste XXI draws cells round each madrasa court",
+   "z": 22.4,
+   "y": 1.9,
+   "eye": [
+    -27.6,
+    22.4
+   ]
+  },
+  {
+   "name": "mausoleum chamber",
+   "x": 57.6,
+   "y": 2.6,
+   "z": 0.4
+  },
+  {
+   "name": "roof terrace",
+   "x": -50.0,
+   "y": 31.0,
+   "z": 0.0
+  },
+  {
+   "name": "foot of the north minaret (roof)",
+   "x": 37.5,
+   "y": 31.0,
+   "z": -29.5
+  },
+  {
+   "name": "foot of the south minaret (roof)",
+   "x": 37.5,
+   "y": 31.0,
+   "z": 29.5
+  },
+  {
+   "name": "upper-storey cell, NE madrasa (15 m)",
+   "x": 23.6,
+   "y": 15.0,
+   "z": -31.3,
+   "src": "the same cell as the ground-floor waypoint, on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, SE madrasa (21 m)",
+   "x": 23.8,
+   "y": 21.0,
+   "z": 31.1,
+   "src": "the same cell as the ground-floor waypoint, on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, NW madrasa (9 m)",
+   "x": -24.65,
+   "y": 9.0,
+   "z": -20.9,
+   "src": "the same cell as the ground-floor waypoint, on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, SW madrasa (9 m)",
+   "x": -27.6,
+   "y": 9.0,
+   "z": 22.4,
+   "src": "the same cell on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, SW madrasa (15 m)",
+   "x": -27.6,
+   "y": 15.0,
+   "z": 22.4,
+   "src": "the same cell on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, SW madrasa (21 m)",
+   "x": -27.6,
+   "y": 21.0,
+   "z": 22.4,
+   "src": "the same cell on a storey floor (storeys assumed, C)"
+  },
+  {
+   "name": "upper-storey cell, SW madrasa (27 m)",
+   "x": -27.6,
+   "y": 27.0,
+   "z": 22.4,
+   "src": "the same cell on a storey floor (storeys assumed, C)"
+  }
+ ],
+ "dropped": [
+  {
+   "name": "mausoleum roof at the dome drum",
+   "why": "walls3d.json (Coste XXI/XXII, A-) puts the drum's outer face 13.4 m from the centre and the block's 14.0 m: a 0.6 m ledge behind the cornice and cresting, not a terrace"
+  }
+ ],
+ "note_eye": "eye: where tools/detail_shots.mjs stands for the 8 views: the most open point (farthest from any wall) within 2.5 m of the waypoint"
+}

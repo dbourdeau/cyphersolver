@@ -1,0 +1,1978 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ogiński&rsquo;s despatches from Vienna (1772&ndash;1774) — ciphertext-only break, partial</title><!-- title: Ogiński&rsquo;s despatches from Vienna (1772&ndash;1774) #25b8f7 -->
+<meta name="description" content="Ogiński&rsquo;s cipher despatches from Vienna to the King of Poland, 1772&ndash;1774 (AGAD Zbi&oacute;r Popiel&oacute;w 317): a code for the French &ldquo;p.l.r.&rdquo; series was recovered from the&hellip;" data-full="Ogiński&rsquo;s cipher despatches from Vienna to the King of Poland, 1772&ndash;1774 (AGAD Zbi&oacute;r Popiel&oacute;w 317): a code for the French &ldquo;p.l.r.&rdquo; series was recovered from the ciphertext and frozen; one of four held-out blocks passes and reads in part. The Polish series stays not read.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
+<meta name="date" content="2026-12-05">
+<meta name="last-modified" content="2026-12-06">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/oginski1772.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/oginski1772.html">
+<meta property="og:title" content="Ogiński&rsquo;s despatches from Vienna (1772&ndash;1774) — ciphertext-only break, partial">
+<meta property="og:description" content="Ogiński&rsquo;s cipher despatches from Vienna to the King of Poland, 1772&ndash;1774 (AGAD Zbi&oacute;r Popiel&oacute;w 317): a code for the French &ldquo;p.l.r.&rdquo; series was recovered from the&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/portrait_stanisaw-august-poniatowski.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ogiński’s cipher despatches from Vienna, 1772–1774 (AGAD Zbiór Popielów 317)","description":"Ogiński’s cipher despatches from Vienna to the King of Poland, 1772–1774 (AGAD Zbiór Popielów 317): a code for the French “p.l.r.” series was recovered from the…","url":"https://cyphersolver.com/oginski1772.html","mainEntityOfPage":"https://cyphersolver.com/oginski1772.html","inLanguage":"en","image":["https://cyphersolver.com/portrait_stanisaw-august-poniatowski.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Malcolm McBratney"},{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-12-05T14:52:53Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Ogiński at Vienna 1772–74","item":"https://cyphersolver.com/oginski1772.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="cipherstrip" translate="no">13 154 43 918 3074 106 2204 184 12 2577 4 218 326 2022 135<br>a mi- s- dans une ca- -is se a part~ , et je &middot; (326 is a null; the reading takes this as &ldquo;[...] a mis dans une caisse &agrave; part, et je [connois]&rdquo;)</div>
+<p class="kicker">Vienna &rarr; the King of Poland (French series) and the ministry in Warsaw (Polish series) &middot; one-part code &middot; 1772&ndash;1774 &middot; key recovered from the ciphertext, one block deciphered in part</p>
+<h1>Ogiński&rsquo;s cipher despatches from Vienna, 1772&ndash;1774</h1>
+<div class="parties"><figure class="party recipient"><img src="portrait_stanisaw-august-poniatowski.jpg" width="192" height="192" decoding="async" alt="Stanisław August Poniatowski" title="Stanisław August Poniatowski: Portrait by Marcello Bacciarelli, 1764. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Stanisław August Poniatowski</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">A code for the French series of the Polish envoy&rsquo;s despatches was recovered from the ciphertext and frozen; one of four held-out blocks passes the test and builds sentences in part, and the Polish series is not read.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-05">5 December 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p class="outcome">Method &middot; Polish p.l.m. series 1772: <a href="glossary.html#extkey" title="read after matching with key from external sources">external key matched</a> (none) &middot; Polish series 1774: <a href="glossary.html#extkey" title="read after matching with key from external sources">external key matched</a> (none) &middot; French p.l.r. series: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> (partial) &middot; <a href="atlas.html#slug=oginski1772">On the map</a></p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#mcbratney">Malcolm McBratney</a> (solution) and <a href="contributors.html#dudout">Brice Dudout</a> (verification) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used) &middot; <a href="contributors.html#agad">Archiwum Główne Akt Dawnych (Warsaw)</a> (pointer to a source)</p><!-- /credits -->
+<figure class="mapsnip"><a href="atlas.html#slug=oginski1772" aria-label="Where these letters travelled: open them on the Atlas"><svg viewBox="0 0 720 277" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="720" height="277"/><path class="ms-land" fill-rule="evenodd" d="M251.6,-15.8L251.0,-12.2L247.1,-10.2L245.4,-6.9L248.4,-4.7L248.7,-1.9L243.1,0.8L242.3,11.4L239.0,12.5L236.9,8.3L235.4,0.8L228.9,0.6L226.8,-3.0L227.1,-6.9L225.9,-10.5L223.9,-11.6L223.4,-13.8L229.4,-14.7L231.9,-18.3L232.2,-19.9L234.9,-20.5L236.0,-19.1L236.0,-14.1L238.3,-13.3L240.4,-18.8L239.2,-20.8L245.4,-24.9L251.7,-23.3L252.3,-22.4L250.9,-19.4L251.6,-15.8ZM217.4,-10.8L220.6,-2.8L219.8,2.5L217.2,4.7L213.8,4.7L205.8,1.7L203.5,-3.9L203.5,-8.3L211.2,-10.8L215.1,-9.4L217.4,-10.8ZM-17.7,-27.7L-17.7,-27.7L-17.7,-22.4L-17.2,-22.4L-9.3,-18.8L-0.4,-9.7L3.7,5.3L7.0,14.4L17.0,19.9L27.4,30.5L25.1,33.2L31.0,44.6L24.1,41.0L17.1,41.5L23.7,42.4L31.1,48.5L33.6,52.1L35.0,57.0L29.7,64.0L33.8,66.7L35.6,66.2L38.8,62.3L47.6,62.6L53.3,64.5L58.3,68.4L59.3,70.3L59.8,76.2L57.0,85.8L53.8,89.4L50.6,90.0L51.5,93.6L49.9,94.7L45.8,94.4L42.1,96.6L44.8,97.8L45.3,98.9L44.6,101.1L36.3,103.8L38.2,103.3L41.1,106.1L44.6,106.9L54.0,106.9L53.6,111.9L47.4,115.5L45.8,118.8L42.5,118.8L32.4,123.5L25.3,121.8L14.8,123.5L3.7,119.6L5.3,121.8L0.5,124.3L-7.1,124.6L-5.9,127.1L-7.3,127.9L-12.8,126.8L-14.2,127.9L-17.7,126.2L-17.7,100.5L-14.2,96.4L-17.7,99.2ZM737.7,-27.7L737.7,304.6L716.8,304.6L714.9,302.7L705.3,299.1L699.5,291.3L696.8,292.4L693.3,291.3L690.6,288.8L688.0,283.8L677.9,278.9L677.7,277.8L683.4,275.0L679.5,272.8L682.1,271.1L688.3,275.5L695.9,272.5L696.3,269.4L695.2,269.2L695.2,267.2L699.3,260.9L700.9,255.3L702.3,253.9L703.4,254.8L703.6,257.0L705.3,252.8L710.8,252.8L703.6,244.5L700.6,244.0L698.1,237.6L701.6,238.2L706.2,235.9L711.0,237.0L709.9,232.9L724.7,226.5L725.0,224.6L723.4,220.2L720.2,220.2L718.6,222.6L714.0,223.8L711.9,223.5L715.6,220.4L712.4,221.0L705.3,225.4L694.0,225.7L690.5,229.8L685.3,231.0L680.7,235.7L676.6,234.3L671.7,237.0L663.7,238.2L656.1,244.8L652.5,250.6L649.3,252.3L654.0,247.6L654.1,245.1L653.1,243.1L650.1,247.8L646.3,250.1L646.5,255.6L649.3,263.6L653.6,270.6L657.1,274.2L663.7,271.9L666.9,272.8L669.7,270.6L676.8,272.2L673.6,281.1L664.4,283.0L661.0,280.2L657.3,280.2L655.4,283.6L651.8,285.8L650.6,288.6L644.0,288.3L639.6,290.8L636.2,295.8L629.7,299.9L625.1,298.8L621.5,295.5L624.4,285.5L623.3,280.2L620.5,277.8L616.9,277.8L612.1,273.3L606.6,273.9L604.9,271.9L616.0,262.2L618.5,261.7L625.4,256.7L624.0,252.6L621.2,253.7L617.1,250.3L604.3,253.1L596.4,248.1L592.8,247.6L591.9,246.5L595.7,245.4L596.0,243.4L590.7,242.3L588.0,239.8L602.2,242.0L606.1,238.2L602.2,239.5L596.7,237.6L594.8,233.7L594.8,228.2L591.6,221.8L594.2,229.6L593.5,237.3L587.5,237.0L588.0,233.7L585.2,237.9L574.6,240.1L572.1,247.8L564.3,258.9L557.2,262.8L553.8,263.1L553.3,266.4L554.6,268.1L555.6,273.6L552.6,287.4L543.6,289.7L544.1,288.6L543.6,285.2L544.3,283.6L541.4,283.8L540.7,285.2L541.3,288.3L539.3,294.9L540.7,294.9L536.3,302.4L536.4,304.6L297.3,304.6L296.7,303.5L302.9,303.2L294.3,294.1L292.8,291.0L293.0,283.8L292.1,280.8L286.6,274.7L282.4,273.6L281.2,278.6L276.4,287.4L274.4,287.4L270.3,280.0L268.4,269.7L273.0,265.6L270.3,261.7L267.5,263.4L262.9,261.7L259.7,265.3L249.1,270.0L251.0,268.1L250.1,267.8L246.2,270.6L245.4,276.4L248.4,281.9L250.7,283.8L249.8,287.2L248.4,288.6L246.4,287.7L245.9,290.8L248.5,304.6L248.5,304.6L197.0,304.6L193.4,301.8L184.1,299.1L180.3,301.0L177.6,304.6L5.4,304.6L6.9,295.2L8.1,292.4L9.7,291.6L8.5,289.7L6.9,292.2L7.8,278.6L9.7,268.3L14.1,272.5L16.6,280.5L19.1,283.0L17.5,280.5L14.8,270.0L7.6,263.4L7.4,261.7L10.6,262.5L9.3,257.5L8.5,246.7L4.2,245.6L-2.9,240.9L-8.2,231.2L-7.0,226.5L-10.1,223.2L-8.5,220.4L-2.0,221.5L-6.1,219.0L-12.8,219.9L-15.5,219.0L-16.0,217.1L-14.2,214.6L-16.3,213.0L-17.7,213.1L-17.7,184.2L-14.6,181.9L-8.0,181.9L-6.6,183.9L-5.0,180.6L-3.4,182.5L4.4,181.9L2.6,180.6L1.2,177.8L0.8,166.7L-3.2,158.7L-4.3,155.9L-4.1,153.4L6.5,153.4L7.0,158.7L8.6,161.4L26.0,163.9L36.3,159.8L36.6,159.2L31.1,158.1L30.8,156.7L32.2,152.9L39.8,148.4L50.8,144.6L53.8,142.1L57.0,137.6L56.3,136.5L56.8,124.1L58.4,120.2L60.2,118.8L72.2,114.9L89.6,106.1L97.6,106.9L103.6,106.1L99.9,104.7L96.5,105.5L92.4,104.4L90.0,101.9L95.1,100.2L102.2,104.1L104.7,103.8L99.9,100.2L102.9,100.0L98.8,94.4L100.2,91.1L108.2,80.6L113.4,63.1L115.5,64.0L118.5,62.6L123.8,58.7L126.8,54.0L136.2,50.1L149.7,49.3L152.3,52.3L156.4,53.7L153.8,51.0L154.8,46.0L156.6,43.2L164.0,42.1L170.8,42.4L173.6,46.5L172.5,48.5L174.1,49.6L176.4,44.6L179.3,47.4L179.3,50.7L180.0,39.9L181.6,37.1L186.5,38.2L192.0,37.7L198.8,44.9L202.1,46.2L199.5,44.9L193.8,37.7L188.0,35.7L186.5,33.8L186.7,26.6L184.4,25.2L182.1,25.8L182.1,22.7L187.4,20.8L187.6,18.8L182.6,11.9L182.3,6.4L180.7,2.5L182.5,1.7L182.1,-3.0L181.6,-5.5L172.9,-10.5L174.1,-21.0L172.7,-25.5L172.8,-27.7L217.5,-27.7L215.6,-27.1L215.1,-27.7L211.9,-27.7L211.7,-27.4L209.2,-18.0L204.4,-17.2L206.4,-15.0L198.8,-7.5L200.2,-1.4L196.5,5.0L200.5,6.1L201.2,6.9L200.7,8.0L201.6,11.4L204.1,12.2L206.4,15.2L206.6,17.7L203.7,20.8L208.5,20.2L209.7,22.4L212.4,21.6L219.0,24.9L223.9,23.3L224.8,26.0L223.9,28.8L220.4,31.6L221.3,33.5L230.8,35.2L237.9,29.9L243.4,29.1L251.7,20.8L259.7,22.4L261.8,26.0L267.2,29.9L272.1,29.6L273.7,33.2L274.6,37.9L276.0,39.3L287.2,43.8L286.8,38.8L275.7,37.1L275.5,33.8L273.9,32.1L273.9,30.2L281.3,35.7L283.6,36.0L299.8,29.9L315.7,25.8L322.3,18.6L328.1,17.2L334.7,13.6L349.2,10.5L353.4,10.5L361.2,15.0L361.9,16.3L355.6,13.0L359.6,21.9L362.7,23.5L372.8,23.0L375.4,21.9L380.7,16.3L382.1,13.0L382.7,8.3L390.3,7.5L395.3,3.3L401.3,-5.0L403.1,-11.1L401.5,-3.6L393.7,6.6L399.0,8.6L404.3,8.0L405.2,-6.6L402.0,-16.3L401.3,-27.7L312.3,-27.7L312.3,-27.7L309.3,-25.2L305.8,-26.9L290.7,-26.0L289.7,-25.2L290.2,-22.4L286.8,-23.0L280.6,-16.9L280.4,-14.1L282.9,-8.6L280.1,-5.0L273.5,-5.8L264.9,-3.6L257.2,-5.3L258.1,-7.2L258.6,-14.7L250.9,-27.7ZM-7.0,165.9L-6.8,167.3L-7.5,167.5L-10.9,167.3L-10.5,164.8L-7.0,165.9ZM589.5,247.8L598.5,251.2L588.0,248.1L587.2,245.1L589.5,247.8ZM296.2,5.5L288.9,3.3L289.7,-0.6L290.5,-2.2L296.9,2.2L296.2,5.5ZM271.8,23.3L271.8,26.0L267.7,24.4L265.7,26.9L262.0,23.5L262.4,18.8L263.4,16.1L266.6,14.4L267.9,16.6L270.9,18.3L269.5,21.0L271.8,23.3ZM251.2,6.9L247.8,7.2L244.7,9.1L243.6,8.6L246.2,4.4L251.2,6.9ZM228.4,7.5L236.9,11.4L237.4,15.0L231.9,16.3L224.5,12.5L224.8,7.8L228.4,7.5ZM207.1,9.1L202.5,8.6L201.9,4.4L206.0,6.4L207.1,9.1ZM219.0,13.0L218.3,13.0L217.0,10.2L222.9,1.7L219.0,13.0ZM216.8,-15.5L215.4,-15.5L215.8,-21.3L217.7,-18.3L216.8,-15.5ZM228.7,22.2L226.0,22.2L223.9,20.8L225.3,19.1L227.8,19.9L228.7,22.2ZM176.8,10.2L175.7,12.5L175.9,8.6L177.7,4.4L178.6,4.7L177.3,8.9L181.8,9.1L176.8,10.2ZM7.9,258.1L7.2,260.3L4.6,256.2L4.2,253.9L7.9,258.1ZM10.1,125.4L6.7,128.2L1.2,126.0L5.6,123.2L10.1,125.4ZM115.5,59.5L113.7,61.5L112.3,60.4L115.5,56.5L115.5,59.5ZM291.3,283.6L289.1,284.1L284.7,280.2L287.0,276.6L291.3,283.6ZM298.9,301.0L297.5,302.1L293.0,297.1L290.0,291.3L298.9,301.0ZM285.2,283.8L285.4,293.5L284.3,292.2L282.4,285.8L282.9,282.5L282.0,278.9L282.7,278.6L285.2,283.8ZM98.8,96.4L101.0,98.9L98.8,99.4L94.4,97.2L98.8,96.4Z"/><path class="ms-rt" style="stroke-width:3.2" d="M318.9,194.1Q393.4,163.1 401.1,82.8"/><circle class="ms-dot" cx="318.9" cy="194.1" r="6.0"/><text class="ms-lbl" x="325.9" y="188.1" text-anchor="start">Vienna</text><circle class="ms-dot" cx="401.1" cy="82.8" r="6.0"/><text class="ms-lbl" x="408.1" y="76.8" text-anchor="start">Warsaw</text></svg></a><figcaption>12 letters on the map &middot; <a href="atlas.html#slug=oginski1772">open on the Atlas</a> &middot; Land: Natural Earth</figcaption></figure><!-- /mapsnip -->
+<div class="seal partial" aria-hidden="true"><span class="long">ciphertext-only</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#book">The book and its two series</a><a href="#frkey">The French code</a><a href="#test">The held-out test</a><a href="#block">The block that reads: s70R</a><a href="#polish">The Polish series and the crib</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; 1 of 4 held-out blocks passes, one deciphered in part</span></p>
+<dl>
+<dt>The letters</dt><dd>A bound book of the despatches of the Polish envoy at Vienna, 1772&ndash;1774, in two series: Polish letters to the ministry in Warsaw and French letters headed &ldquo;p.l.r.&rdquo;, addressed to the King.</dd>
+<dt>Where</dt><dd>AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 1/12/0/-/317, 323 scans; the key card is in unit 454. No DECODE record for either unit was found in the public search. The images are not reproduced here.</dd>
+<dt>The cipher</dt><dd>French series: a one-part code of 1,088 recovered values (letters, syllables, one alphabetical word list, numbers, months, places, persons), with null bands, and a digit after a word that strikes letters from its end. Polish series: the cabinet&rsquo;s own key card N. 54, matched to the book.</dd>
+<dt>How it was obtained</dt><dd>French key: built from training scans only, frozen, then tested once on four held-out blocks. The contributor files it as recovered from the ciphertext; the &ldquo;No I&rdquo; word list of unit 453 was used as a crib on training data (see section 05). Polish key: matched from the cabinet&rsquo;s card.</dd>
+<dt>Result</dt><dd>French: block s70R passes (112 of 120 = 93.3% strict, word-control rank 1 at both seeds); s76L, s98R and s289L fail. Polish: 1 of 7 held-out letters passes (8 held out in all, one of them French) and none reads. The one passage that builds sentences is s70R (grade B, deciphered in part).</dd>
+<dt>What it says</dt><dd>As far as s70R reads, the envoy reports on pressing for the return of the salt mines and on Kaunitz, Russia and the Confederates.</dd>
+<dt>Still open</dt><dd>Three failed French blocks, unvalued person codes, the Polish series, a person&rsquo;s check of every image and of the key, and the clear copies of the time.</dd>
+<dt>Credit</dt><dd>Malcolm McBratney, with Claude agents, did the key work, the tests and the s70R reading. The cabinet&rsquo;s key card is a contemporary source; Brice Dudout checked 21 codes of it and pointed out its second copy. <b>No person has checked the transcriptions, the keys or the reading.</b></dd>
+</dl>
+</div>
+
+<h2 id="book"><span class="num">01</span> The book and its two series</h2>
+<p>The unit is titled &ldquo;Zbi&oacute;r samych cyffer i&uacute;&#380; decyfrowanych list&oacute;w do korrespondencyi z JW. Ogińskim Pos&#322;em Polskim w Wiedniu nale&#380;&#261;cych&rdquo;: a collection of cipher texts of letters already deciphered, from the correspondence with the Polish envoy at Vienna. It is a folio book of 323 scans with pasted slips lying over one another. The title says the letters were deciphered at the time, but no clear copy was found in the ZbPop inventory.</p>
+<p>The book holds two series. The Polish letters (&ldquo;p.l.m.&rdquo;, opening &ldquo;Prze&#347;wietne Ministerium&rdquo;) are written to the ministry; the French letters headed &ldquo;p.l.r.&rdquo; (read by the contributor as &ldquo;pour le Roi&rdquo;) are written to the King and run over scans about 4&ndash;158 and 285&ndash;294. They use different codes: the Polish key does not fit the French series (it decodes the French letter T3-3 at 0 of 28).</p>
+<p>The envoy is named in the title only as &ldquo;JW. Ogiński&rdquo;. Michał Kazimierz Ogiński, the hetman, is ruled out (a Bar confederate &eacute;migr&eacute; in 1771&ndash;76); that the envoy was Andrzej Ignacy Ogiński (1740&ndash;1787) is our inference: the IH PAN activity report (Kwartalnik 68/3, 2023) names Andrzej Ogi&#324;ski for the 1772 Vienna mission, but the forename Ignacy and the dates 1740&ndash;1787 are not checked here, so the page names no person as the sender. The French series is addressed to the King (the despatches say &ldquo;Votre Majest&eacute;&rdquo;), who in 1772 was Stanisław August.</p>
+
+<h2 id="frkey"><span class="num">02</span> The French code</h2>
+<p>The key file (<code translate="no">plr/freeze/freeze6/KEY_FR_v1.tsv</code>) holds 1,088 codes, each marked sure or probable with its source. It is a one-part code: 10&ndash;67 letters, 101&ndash;198 syllables, 199&ndash;216 Polish-name syllables, 401&ndash;456 numbers, 475&ndash;484 months, 500&ndash;999 and 2000&ndash;3299 one alphabetical word list, 5000&ndash;5139 places and 6000&ndash;6135 persons. A digit after a word code strikes that many letters from the end of the word. Codes ending in 0, and the bands listed in the decoder, are nulls.</p>
+<p>Person codes 6007, 6031, 6133 and the words 2221 and 2223 have no value. Values that had been supplied from history rather than read (464 and the surnames at 6007, 6031, 6105, 6133) were removed before the freeze.</p>
+
+<h2 id="test"><span class="num">03</span> The held-out test</h2>
+<p>The key was built from training scans only; scans 70, 76, 90&ndash;101 and 289 were kept out whole. The test was registered before any key work: four sheets drawn by a seeded walk (s98R, s70R, s76L, s289L), two blind readers per sheet (disagreements count as unread), the first 120 non-null groups judged by a blind judge as sure, probable or not (S, P, N), and a word-level control (J) against 5,000 key shuffles at two seeds. A sheet passes with at least 65% strict (78 of 120) and J rank 1 at both seeds; sheets are never pooled. The readers and the judge were Claude agents (Fable, Anthropic API), so their readings are probable at most.</p>
+<table>
+<tr><th>Held-out block</th><th>Strict</th><th>J</th><th>J rank, seeds 20261112 / 7</th><th>Gate</th></tr>
+<tr><td>s70R (No 32, 8 Aug 1772)</td><td>112/120 = 93.3%</td><td>1.000</td><td>1 / 1</td><td>pass</td></tr>
+<tr><td>s76L</td><td>95/120 = 79.2%</td><td>0.989</td><td>246 / 285</td><td>fail (J)</td></tr>
+<tr><td>s98R (No 40, 28 Sep 1772)</td><td>71/120 = 59.2%</td><td>0.987</td><td>189 / 228</td><td>fail</td></tr>
+<tr><td>s289L (1774)</td><td>74/120 = 61.7%</td><td>0.976</td><td>2335 / 2394</td><td>fail</td></tr>
+</table>
+<p>The contributor reads the losses as mostly reading, not key: s98R&rsquo;s crop is faint, and s289L&rsquo;s cuts the line ends. J reaches rank 1 only on the block with no uncovered letter, a limit stated before the test (departure D4); that explanation is the contributor&rsquo;s and was not tested here. The 1774 block s289L fails, so the French key is not shown to hold for the 1774 letters.</p>
+<p><b>How the order is shown.</b> The pre-registration, the key freeze and the result were posted as comments on issue #1023 (the contributor gives the key freeze at 07:10:17 UTC and the result at 07:16:41 UTC on 5 December 2026), and each folder under <code translate="no">plr/freeze/</code> and <code translate="no">plr/test_h1/</code> carries SHA256SUMS with RFC 3161 tokens and an OpenTimestamps proof. The test is not in the <code translate="no">tools/holdout</code> format (<code translate="no">tools/holdout/check.py</code> finds no result for it), so the order rests on those stamps and the contributor&rsquo;s record. Four departures from the plan (D1&ndash;D4) were each posted before the step they change.</p>
+
+<h2 id="block"><span class="num">04</span> The block that reads: s70R</h2>
+<figure class="creveal" data-src="reveal/oginski1772.json"></figure>
+<p>s70R is a pasted cipher slip of about 22 lines, with a lower sheet showing under its edges; the order of slip and lower sheet is not certain. The reading was written after the test was scored, on an adjudicated transcription (reader B, with 13 doubts listed, 12 settled on the image by an AI reader and one left open), so it carries no test weight. A reader graded it B: coherent in outline, not to the 95% bar of words read as sense. About 85 of 135 sentences are clean by the contributor&rsquo;s own count and 41% by the checker&rsquo;s lexicon; many words are context guesses, and five codes are unvalued. Only the 120-entry window is judged blind.</p>
+<p>The opening of the slip, with the key&rsquo;s supplied letters in square brackets and guesses marked ?:</p>
+<blockquote translate="no"><p>[...] a mis dans une caisse &agrave; part, et je connois trop la fa&ccedil;on de penser g&eacute;n&eacute;reuse de l&rsquo;Imp&eacute;ratrice-Reine et de [l&rsquo;]Empereur pour vouloir s&rsquo;approprier cet argent. J&rsquo;ai parl[&eacute;] ensuite au [6031], qui fait semblant d&rsquo;ignorer, quoique je suis moralement s&ucirc;r que la Russie savoit la conf&eacute;rence avant qu&rsquo;elle f&ucirc;t faite.</p></blockquote>
+<blockquote><p>[...] has put in a separate chest, and I know too well the generous way of thinking of the Empress-Queen and of the Emperor for them to want to appropriate this money. I then spoke to [6031], who pretends to know nothing, although I am morally sure that Russia knew of the conference before it took place.</p></blockquote>
+<p>The thread: he asked the same unnamed person (code 6031, unvalued) whether he would exert himself [?with the court of France] to have the salt mines restored to the King; the answer was that he could do nothing without orders from his court. His conclusions are that the restitution must be pressed, that Russia must speak in the King&rsquo;s favour, and that the court of Vienna let its wishes be known (the list in conclusion 4 names Kaunitz&rsquo;s advice and two person codes) and said plainly that it would not mind the King being with Russia. He says he will speak to Prince Kaunitz in a day or two. (That the salt mines are Wieliczka and Bochnia, occupied by Austria in 1772, is the reading&rsquo;s own context note; this background was not checked here.) Conclusions 3 and 4 are partly garbled in the reading, and the lower-sheet fragments are held apart because their place is uncertain.</p>
+
+<h2 id="polish"><span class="num">05</span> The Polish series and the crib</h2>
+<p>The Polish series uses the cabinet&rsquo;s key card N. 54, &ldquo;Cyfra z Dworem, z JmPanem Ogińskim w Wiedniu y z JmPanem Burzyńskim w Angliy y Hollandyi&rdquo;, in unit 454 (scan 13, tables 14&ndash;21, a second copy at folios 31&ndash;35): a one-part Polish code transcribed as 1,652 entries (key_v3; key_v4 is the current best). Eight letters were held out in three rounds. One passes, T3-1 (s165R): 78 of 107 = 72.9% strict, with its controls ranking first; seven fail (five under the 65% line, one on a ciphertext-shuffle control, and the French letter T3-3 at 0 of 28). The key had been adjusted between rounds (key_v3 made 58 changes, 11 of them from letters already spent), and the transcriber knew the key throughout. None of these letters builds sentences, so the Polish series is not read, and no figure here is a read share. Brice Dudout checked 21 of the 1,652 codes against the card; that is not a check of the reading.</p>
+<p><b>The crib.</b> The contributor files the French key as recovered from the ciphertext alone. The &ldquo;No I&rdquo; word list of unit 453 was used as a crib on training data, so the label is the contributor&rsquo;s and whether the key counts as ciphertext-only is for the paper&rsquo;s reviewers; the held-out sheets were not used for it. The French key was recovered by audited AI solver rounds on training scans (frequency and pattern analysis, crib testing, language-model scoring), with held-back training windows scored blind as the key grew (75.0, 95.0, 90.8 and 89.2% strict at the last check).</p>
+
+<h2 id="open"><span class="num">06</span> What remains uncertain</h2>
+<ul>
+<li>s76L, s98R and s289L are not read, and the French series beyond s70R has been tested on three more blocks only.</li>
+<li>Person codes 6007, 6031, 6133 and words 2221 and 2223 have no value; one s70R group (c06 L2, &ldquo;841?&rdquo;) stays doubtful; the order of the slip and the lower sheet is uncertain.</li>
+<li>No person has checked any transcription against the images; there is no blind second transcription for the Polish pass (T3-1) and the key was known to its transcriber.</li>
+<li>The cabinet&rsquo;s French cipher card and the contemporary clear copies are not located. Dr Jakub Bajer&rsquo;s edition of the King&rsquo;s 1772 correspondence with Ogiński was announced, not found published; if it prints the despatches in clear, the 1772 readings would not be first, and it would become a check text.</li>
+<li>The Polish control J needs a corpus (Wolne Lektury) that is not in the repository, so the one Polish pass cannot be rerun from it alone.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>s70R, No 32, Vienne 8 Août 1772 (French p.l.r. series) <span class="st partial">read in part</span></h3>
+<p>No 32, Vienna, 8 August 1772, to the King (the slip starts mid-sentence). As far as it reads: money has been put in a separate chest and Ogiński trusts that the Empress-Queen and the Emperor will not appropriate it; he asks an unnamed person (code 6031, unvalued) to help get the salt mines restored to the King, and draws conclusions on Kaunitz, Russia and the Confederates. Grade B, written after the test, partly read; many words are context guesses.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense; the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/reading/TX_s70R_adjudicated.txt">TX_s70R_adjudicated.txt</a></p><pre translate="no"># AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+# s70R adjudicated transcription for the reading (written after the H1 test was scored; no test weight).
+# Base: reader B; changes from reader A or the image are listed in READING_s70R.md. Catchwords (c05L5 2021, c06L5 2291) and the partly covered lower-layer lines (c05L6, c06L6, c07L6) are left out.
+s70R_c01 L1: 13 154 43 918 3074 106 2204 184 12 2577 4 218 326 2022 135 856 5 3026
+s70R_c01 L2: 145 2103 1 113 2593 4 184 37 2158 4 113 6114 2023 113 6072 2629 3131 2799
+s70R_c01 L3: 509 2685 5 2215 668 576 219 244 5143 795 222 249 2212 2575 2018
+s70R_c01 L4: 2883 1 514 6031 174 2106 2 2816 1 563 913 2217 218 294 86 2719 135 2882
+s70R_c01 L5: 155 177 146 2338 2888 1 172 145 5101 2808 1 53 145 847 1 591 5 2708 1 2144 4
+s70R_c02 L1: 2106 1 219 4658 2896 135 2291 506 987 2835 1 158 3131 1 54 2569 2799 2037 892 2351
+s70R_c02 L2: 1 2629 2105 2754 2272 2803 3125 2299 219 326 2198 2295 12 2759 573 597 2106 2 949
+s70R_c02 L3: 2688 913 585 2631 3125 2299 168 2018 2849 1 2588 5 2198 118 1771 3019 218 1869 1343
+s70R_c02 L4: 2304 2715 1 158 2635 1 54 184 153 147 36 113 665 807 2805 949 2545 113 183 887 219
+s70R_c02 L5: 246 2471 222 2018 822 2 157 2504 3018 2335 161 3008 913 2208 3119 2273 838
+s70R_c03 L1: 2 2832 172 135 191 178 219 226 497 683 222 446 2198 2111 2656 2824 1 145 2782
+s70R_c03 L2: 2 25 193 3008 1 949 2803 x 1619 904 172 2223 5006 2377 66 2649 3 158 2304
+s70R_c03 L3: 2617 146 126 62 53 219 341 84 222 447 219 227 2198 2021 2065 6 171 145 5101
+s70R_c03 L4: 2575 1 2016 2112 113 3125 2299 2571 2221 222 448 219 2016 1 2074 2237
+s70R_c03 L5: 5 2012 171 145 891 113 2839 1 2512 2708 1 3104 1 158 13 2016 1 2568 146 2366
+s70R_c04 L1: 4 113 145 5101 219 246 222 449 219 683 145 891 2267 13 2106 2 856 6 3022
+s70R_c04 L2: 2568 2273 857 171 146 6027 992 2 13 + 341 2897 2568 183 2311 113 2799 2096
+s70R_c04 L3: 2018 224 2568 2657 2051 1 116 6133 218 226 2568 2267 595 116 2 992 1 2568
+s70R_c04 L4: 6007 218 2471 2807 2568 2267 581 2 563 2204 184 2338 949 842 + 168 2515
+s70R_c04 L6: 907 4 2912 2105 2322 2828 1 2541 13 3125 2299 219 741 456 2515 2267 13 987 2 2134 2 53
+s70R_c05 L1: 815 2718 158 2825 117 681 1 172 3125 2299 2825 594 145 5101 219 694 135 2267 506
+s70R_c05 L2: 3133 4 2321 1 3133 2022 815 2616 2127 218 684 496 2023 107 2377 2021 2569
+s70R_c05 L3: 2571 10 2194 598 2053 171 145 12 5070 1 2272 807 122 43 184 2604 3032 4 45 218
+s70R_c05 L4: 321 2304 2571 135 2272 3117 3 2511 3032 4 47 219 3149 5146 107 2377
+s70R_c06 L1: 89 146 2709 4 2568 3997 2 563 515 2518 21 2197 2272 116 6027 2631 177
+s70R_c06 L2: 2047 10 994 3 2203 145 2761 2715 1 3128 153 2105 219 5149 731 841? 222
+s70R_c06 L3: 5149 714 85 573 597 2106 2 3019 107 2718 2602 4 2105 2191 4 2202 21 2338
+s70R_c06 L4: 221 714 2194 26 2723 4 2575 937 2522 573 937 514 6027 219 226 146 2311 113
+s70R_c07 L1: 2022 146 2859 1 2338 113 2396 162 62 65 0/? 294 2967 3149 2719 145 2162 113 146 2789
+s70R_c07 L2: 1 169 178 3012 102 2771 2888 1 2273 613 47 219 229 5146 2913 146 6007 158 3131 1 54
+s70R_c07 L3: 617 2077 106 189 219 229 2022 135 158 2291 506 2569 971 2 2363 3 113 107 172 2194
+s70R_c07 L4: 2011 1 43 2208 219 2964 3149 718 135 153 2882 592 2291 2888 1 145 2604 3 19 113
+s70R_c07 L5: 158 2617 2291 148 178 2335 943 47 329 2463 159 2356 2 3022 57 663 174 153 3104</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/reading/DECODE_s70R_slip.tsv">DECODE_s70R_slip.tsv</a></p><pre translate="no"># AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+# unedited output of the frozen KEY_FR_v1 + dec.py on TX_s70R_adjudicated.txt
+line	groups	decode
+c01L1	13 154 43 918 3074 106 2204 184 12 2577 4 218 326 2022 135 856 5 3026	a mi- s- dans une ca- -is se a part~ , et je connois~ trop
+c01L2	145 2103 1 113 2593 4 184 37 2158 4 113 6114 2023 113 6072 2629 3131 2799	la façon~ de pen~ se r- généreuse~ de l&#x27;Impératrice-Reine et de Empereur pour vouloir s&#x27;
+c01L3	509 2685 5 2215 668 576 219 244 5143 795 222 249 2212 2575 2018	ap propr~ ier cet argent . ¶ j&#x27;ai parler en
+c01L4	2883 1 514 6031 174 2106 2 2816 1 563 913 2217 218 294 86 2719 135 2882	suite~ au [6031] qui fait~ sembl~ ant d&#x27; ignorer , quoique je suis
+c01L5	155 177 146 2338 2888 1 172 145 5101 2808 1 53 145 847 1 591 5 2708 1 2144 4	mo- ra- le ment sur~ que la Russie savoi~ t- la conférenc~ avant~ quelle~ fut~
+c02L1	2106 1 219 4658 2896 135 2291 506 987 2835 1 158 3131 1 54 2569 2799 2037 892 2351	faite~ . je lui ai dites s&#x27;il~ ne vouloi~ t- pas s&#x27; employer cour_de_France moi~
+c02L2	1 2629 2105 2754 2272 2803 3125 2299 219 326 2198 2295 12 2759 573 597 2106 2 949	pour faire rendre le salines Votre Majesté . il m&#x27; a répondu après avoir fait~ des
+c02L3	2688 913 585 2631 3125 2299 168 2018 2849 1 2588 5 2198 118 1771 3019 218 1869 1343	protestations d&#x27; attachement pour Votre Majesté qu&#x27; en son~ pat~ il fe- tout ,
+c02L4	2304 2715 1 158 2635 1 54 184 153 147 36 113 665 807 2805 949 2545 113 183 887 219	mais qu&#x27;il~ ne pouvoi~ t- se me le r- de ces choses sans des ordres de sa- cour .
+c02L5	246 2471 222 2018 822 2 157 2504 3018 2335 161 3008 913 2208 3119 2273 838	¶ en combi~ na- nt toutes mes no- tions d&#x27; ici Voilà les conclu~
+c03L1	2 2832 172 135 191 178 219 226 497 683 222 446 2198 2111 2656 2824 1 145 2782	-sions que je ti- re- . ¶ 1 il faute pres ser~ la rest~
+c03L2	2 25 193 3008 1 949 2803 x 1619 904 172 2223 5006 2377 66 2649 3 158 2304	i- tu- tion~ des salines , crainte que [2223] Autrichiens n&#x27; y pren~ ne mais
+c03L3	2617 146 126 62 53 219 341 84 222 447 219 227 2198 2021 2065 6 171 145 5101	point le go- u- t- . ¶ 2 . il est essentiel~ que la Russie
+c03L4	2575 1 2016 2112 113 3125 2299 2571 2221 222 448 219 2016 1 2074 2237	parle~ elles faveur de Votre Majesté parce_que [2221] ¶ 3 . elle~ étoit inform~
+c03L5	5 2012 171 145 891 113 2839 1 2512 2708 1 3104 1 158 13 2016 1 2568 146 2366	-ée que la cour_de_Vienne de Sir~ oit quelle~ vien~ ne a elle~ par le moyen~
+c04L1	4 113 145 5101 219 246 222 449 219 683 145 891 2267 13 2106 2 856 6 3022	de la Russie . ¶ 4 . la cour_de_Vienne l&#x27; a fait~ connoi~ tre
+c04L2	2568 2273 857 171 146 6027 992 2 13 + 341 2897 2568 183 2311 113 2799 2096	par les conseil que le Prince_de_Kaunitz donn~ a , par sa- manière de s&#x27; exprimer
+c04L3	2018 224 2568 2657 2051 1 116 6133 218 226 2568 2267 595 116 2 992 1 2568	en par prétendre entretien~ du [6133] , par l&#x27; avis du donne~ par
+c04L4	6007 218 2471 2807 2568 2267 581 2 563 2204 184 2338 949 842 + 168 2515	[6007] , sauver par l&#x27; artic~ ant -is se ment des Confédérés , qu&#x27; on
+c04L6	907 4 2912 2105 2322 2828 1 2541 13 3125 2299 219 741 456 2515 2267 13 987 2 2134 2 53	croy~ faire matières seulemen~ offr- a Votre Majesté . § on l&#x27; a dit~ for~ t-
+c05L1	815 2718 158 2825 117 681 1 172 3125 2299 2825 594 145 5101 219 694 135 2267 506	clair qui ne seroit fa- ch~ que Votre Majesté seroit avez la Russie . je l&#x27; ai
+c05L2	3133 4 2321 1 3133 2022 815 2616 2127 218 684 496 2023 107 2377 2021 2569	vrai.4 marque~ vrai et clair plusieurs fois , et ce n&#x27; est pas
+c05L3	2571 10 2194 598 2053 171 145 12 5070 1 2272 807 122 43 184 2604 3032 4 45 218	parce_que j&#x27; avois envie que la a le choses fu- s- se pie- telle~ s- ,
+c05L4	321 2304 2571 135 2272 3117 3 2511 3032 4 47 219 3149 5146 107 2377	mais parce_que je le voy~ ois telle~ s- . ce n&#x27;
+c06L1	89 146 2709 4 2568 3997 2 563 515 2518 21 2197 2272 116 6027 2631 177	le quel~ par ant aux or e- il le du Prince_de_Kaunitz pour ra-
+c06L2	2047 10 994 3 2203 145 2761 2715 1 3128 153 2105 219 5149 731 841? 222	[2047] [994].3 ir- la réponse qu&#x27;il~ voudra me faire . conduite ¶
+c06L3	5149 714 85 573 597 2106 2 3019 107 2718 2602 4 2105 2191 4 2202 21 2338	après avoir fait~ tout ce qui peut-~ faire huma~ in e- ment
+c06L4	221 714 2194 26 2723 4 2575 937 2522 573 937 514 6027 219 226 146 2311 113	: j&#x27; k- rai~ parler demain où après demain au Prince_de_Kaunitz . le manière de</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/reading/DECODE_s70R_lower.tsv">DECODE_s70R_lower.tsv</a></p><pre translate="no"># AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+# unedited output of the frozen KEY_FR_v1 + dec.py on TX_s70R_adjudicated.txt
+line	groups	decode
+c07L1	2022 146 2859 1 2338 113 2396 162 62 65 0/? 294 2967 3149 2719 145 2162 113 146 2789	et le soulage~ ment de nos nu- u- x- , quoique la gloire de le réussi~
+c07L2	1 169 178 3012 102 2771 2888 1 2273 613 47 219 229 5146 2913 146 6007 158 3131 1 54	qua- re- tom be- -roit sur~ les autre s- . le [6007] ne vouloi~ t-
+c07L3	617 2077 106 189 219 229 2022 135 158 2291 506 2569 971 2 2363 3 113 107 172 2194	base être ca- te- . et je ne lui ai pas dignit~ mot~ de ce que j&#x27;
+c07L4	2011 1 43 2208 219 2964 3149 718 135 153 2882 592 2291 2888 1 145 2604 3 19 113	écri~ s- ici . je me suis avec lui sur~ la pie-.3 d- de
+c07L5	158 2617 2291 148 178 2335 943 47 329 2463 159 2356 2 3022 57 663 174 153 3104	ne point lui li- re- mes dépêche s- ni- mon~ tre t- celles qui me vient</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/reading/READING_s70R.md">READING_s70R.md</a></p><pre translate="no">AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+
+# READING_s70R v1.0 5Dec2026: Ogiński to the King, No 32, Vienne 8 Août 1772 (AGAD ZbPop 317, scan 70 right)
+
+**Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight.** The H1 figure (112/120 = 93.3% strict, J rank 1 at both seeds) stands on the blind consensus alone, in test_h1/. This file was made afterwards, from the s70R crops viewed at full scale. No other held-out block (s76L, s98R, s289L) was viewed this way.
+
+## Files
+
+- **Transcription:** `TX_s70R_adjudicated.txt`. It starts from blind reader B. Every change is listed under &quot;Transcription doubts&quot; below.
+- **Decryption:** `DECODE_s70R_slip.tsv` (the slip, crops c01-c06) and `DECODE_s70R_lower.tsv` (the lower sheet seen in c07). Both are the unedited output of the frozen `freeze/freeze6/KEY_FR_v1.tsv` with `dec.py`.
+- **Conventions in the reading below:**
+  - `[abc]` marks letters or words the key does not give: supplied, or a correction of the key&#x27;s form.
+  - `[?word]` marks a value proposed from context alone.
+  - `[...]` marks a hole.
+  - `[6031]` marks a code with no value.
+  - Spelling follows the key (connois, savoit, étoit).
+
+## Layout of the scan
+
+- The block is a pasted cipher slip of about 22 lines. Two catchwords sit at slip feet: 2021 &quot;est&quot; under c05 and 2291 &quot;lui&quot; under c06.
+- Under the slip edges, lines of a lower sheet show: one under c05, one under c06, and five lines plus &quot;29&quot; in c07.
+- The order of the slip parts and the lower sheet is not certain. They are given here in crop order.
+- The lower-sheet line under c05 seems to continue the slip&#x27;s last words (&quot;ce n&#x27;[est] pas ...&quot;).
+
+## Reading (French)
+
+**Slip, crops c01-c05:**
+
+[...] a mis dans une caisse à part, et je connois trop la façon de penser généreuse de l&#x27;Impératrice-Reine et de [l&#x27;]Empereur pour vouloir s&#x27;approprier cet argent.
+
+J&#x27;ai parl[é] ensuite au [6031], qui fait semblant d&#x27;ignorer, quoique je suis moralement sûr que la Russie savoit la conférence avant qu&#x27;elle fût faite. Je lui ai dit[es] s&#x27;il ne vouloit pas s&#x27;employer [?auprès de la] cour de France [?avec] moi pour faire rendre le[s] salines [à] Votre Majesté. Il m&#x27;a répondu, après avoir fait des protestations d&#x27;attachement pour Votre Majesté, qu&#x27;en son [?particulier] il fe[roit] tout, mais qu&#x27;il ne pouvoit se mêler de ces choses sans des ordres de sa cour.
+
+En combinant toutes mes notions d&#x27;ici, voilà les conclusions que je tire.
+
+1. Il faut[e] presser la restitution des salines, crainte que [2223] Autrichiens n&#x27;y prenne[nt] [?mais] point le goût.
+
+2. Il est essentiel que la Russie parle [?en] faveur de Votre Majesté, parce que [2221].
+
+3. Elle étoit informée que la cour de Vienne desiroit qu&#x27;elle vienne à elle par le moyen de la Russie.
+
+4. La cour de Vienne l&#x27;a fait connoître par les conseil[s] que le Prince de Kaunitz donna, par sa manière de s&#x27;exprimer en [?par] prétendre entretien du [6133], par l&#x27;avis du [?] donné par [6007], [?sauver], par l&#x27;artic[le de l&#x27;?an]éantissement des Confédérés, qu&#x27;on croy[oit] faire matières seulement offr[ir] à Votre Majesté. On l&#x27;a dit fort clair, qu&#x27;[on] ne seroit [pas] fâch[é] que Votre Majesté se[r]oit av[ec] la Russie.
+
+Je l&#x27;ai [?] marqué vrai et clair plusieurs fois, et ce n&#x27;est pas parce que j&#x27;avois envie que [la a] le[s] choses fussent [?pires] telles, mais parce que je le[s] voyois telles. Ce n&#x27;[est] ...
+
+**Lower-sheet line under c05, partly covered:** ... [?est] pas d&#x27;ex[812] parmi [?] eux un petit murmure, [...] craindre ...
+
+**Slip, crop c06:**
+
+... le quel, parlant aux oreilles du Prince de Kaunitz pour ra[2047] [994][...] la réponse qu&#x27;il voudra me faire. [?Conduite.]
+
+Après avoir fait tout ce qui peut [se] faire humainement, j&#x27;[ir]ai parler demain ou après-demain au Prince de Kaunitz. L[a] manière de [lui] ...
+
+**Lower-sheet line under c06, partly covered, groups uncertain:** ... mais je ne cherche [...] ...
+
+**Lower sheet, crop c07:**
+
+... et le soulagement de nos [?maux], quoique la gloire de le réussir [?] retomberoit sur les autres. Le [6007] ne vouloit [?pas] être [?]. Et je ne lui ai pas di[t] mot de ce que j&#x27;écris ici. Je me suis [?accordé] avec lui sur le [?pied] de ne point lui lire mes dépêches ni montrer celles qui me viennent.
+
+## Translation (English)
+
+**Slip, crops c01-c05:**
+
+[...] has put in a separate chest, and I know too well the generous way of thinking of the Empress-Queen and of the Emperor for them to want to appropriate this money.
+
+I then spoke to [6031], who pretends to know nothing, although I am morally sure that Russia knew of the conference before it took place. I asked him whether he would not exert himself [?with the] court of France [?with] me to have the salt mines restored [to] Your Majesty. He answered, after protesting his attachment to Your Majesty, that [?privately] he would do everything, but that he could not meddle in these matters without orders from his court.
+
+Putting together all I have learned here, these are the conclusions I draw.
+
+1. The restitution of the salt mines must be pressed, for fear that [2223] Austrians [?should] get the taste for them.
+
+2. It is essential that Russia speak [?in] Your Majesty&#x27;s favour, because [2221].
+
+3. She [Russia] was informed that the court of Vienna wished her to come to it through Russia. [The pronouns are as decoded; &quot;she&quot; and &quot;it&quot; are not certain.]
+
+4. The court of Vienna made this known:
+   - by the advice that Prince Kaunitz gave;
+   - by his manner of expressing himself [...] the conversation of [6133];
+   - by the opinion [...] given by [6007];
+   - [?] by the article [?on the annihilation] of the Confederates, which they thought to offer Your Majesty only as [...] matters.
+
+   It was said quite plainly that [they] would not be sorry for Your Majesty to be with Russia.
+
+I have [?] stated this as true and plain several times, and it is not because I wished things to be [?] so, but because I saw them so. It is not ...
+
+**Lower-sheet line under c05:** ... [?is] not [...] among them a little murmuring, [...] to fear ...
+
+**Slip, crop c06:**
+
+... which, speaking in the ears of Prince Kaunitz to [...] the answer he will be pleased to give me. [?Conduct.]
+
+Having done all that can humanly be done, I shall go and speak to Prince Kaunitz tomorrow or the day after. The way of [?him] ...
+
+**Lower-sheet line under c06:** ... but I am not seeking [...] ...
+
+**Lower sheet, crop c07:**
+
+... and the relief of our [?ills], although the glory of succeeding in it would fall back on others. [6007] did not want to be [?]. And I have not said a word to him of what I write here. I have [?agreed] with him on the [?footing] of not reading him my despatches nor showing him those that come to me.
+
+## Context (not part of the reading)
+
+In 1772 Austria occupied the royal salt mines of Wieliczka and Bochnia before the partition treaty. The decoded text is about pressing for their restitution, about Prince Kaunitz, Russia&#x27;s role, and the Bar Confederates. The person codes [6007], [6031] and [6133] were valued in training only from history and were removed before the freeze. They stay unvalued here. [6031] is someone asked to act through the court of France; the French ambassador is a guess and is not used.
+
+## Transcription doubts
+
+- c01 L1, 2577 (A &quot;2577?&quot;, B &quot;25?7&quot;). Read: 2577. Checked: image, decode (&quot;part&quot;), both transcriptions.
+- c02 L1/L5, 892, 246 and 4658: B marked these doubtful; A gave the same digits. Read as A. Checked: image, transcriptions.
+- c03 L3, 126 (A 226, B 126). Read: 126. Checked: image.
+- c04 L4, 2807 (A 2807, B 2897). Read: 2807. Checked: image.
+- c04 L5, the interlinear insertion &quot;2322.2828.1&quot; above 2105/2541 (B took it as a line; A omitted it). Read: inserted after 2105 (&quot;matières seulement&quot;). Checked: image.
+- c04 L5, 456 (A 486, B 456). Read: 456. Checked: image.
+- c05 L3, 598 (A 598, B 596). Read: 598. Checked: image.
+- c06 L1, 3997 (A &quot;3197?&quot;, B &quot;39?97&quot;). Read: 3997. Checked: image.
+- c06 L2, 2761 (A 2261, B 2761). Read: 2761. Checked: image.
+- c06 L2, the group before 222 (A &quot;821?&quot;, B &quot;87?&quot;). Read: 841?, doubtful (&quot;conduite&quot;). Checked: image; the doubt stays.
+- c06 L4, 26 and 146 (A 26/146, B 25/145). Read: 26, 146. Checked: image.
+- c07 L3, 617 and 106 (A 617?/106, B 6?17/108). Read: 617, 106. Checked: image.
+- c07 L5, 148 (A 145, B 148). Read: 148. Checked: image.
+- Left out of the reading&#x27;s transcription:
+  - the catchwords c05 L5 (2021) and c06 L5 (2291);
+  - the partly covered lower-sheet lines c05 L6 and c06 L6 (given above as fragments, from reader B);
+  - c07 L6 (&quot;29&quot;).
+
+The checks were done with AI tools and no person checked each record by hand.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/reading/READING_s70R.md">READING_s70R.md</a></p><pre translate="no">AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person.
+
+# READING_s70R v1.0 5Dec2026: Ogiński to the King, No 32, Vienne 8 Août 1772 (AGAD ZbPop 317, scan 70 right)
+
+**Reading written after the H1 test was scored (Malcolm, 5 Dec 2026), so it carries no test weight.** The H1 figure (112/120 = 93.3% strict, J rank 1 at both seeds) stands on the blind consensus alone, in test_h1/. This file was made afterwards, from the s70R crops viewed at full scale. No other held-out block (s76L, s98R, s289L) was viewed this way.
+
+## Files
+
+- **Transcription:** `TX_s70R_adjudicated.txt`. It starts from blind reader B. Every change is listed under &quot;Transcription doubts&quot; below.
+- **Decryption:** `DECODE_s70R_slip.tsv` (the slip, crops c01-c06) and `DECODE_s70R_lower.tsv` (the lower sheet seen in c07). Both are the unedited output of the frozen `freeze/freeze6/KEY_FR_v1.tsv` with `dec.py`.
+- **Conventions in the reading below:**
+  - `[abc]` marks letters or words the key does not give: supplied, or a correction of the key&#x27;s form.
+  - `[?word]` marks a value proposed from context alone.
+  - `[...]` marks a hole.
+  - `[6031]` marks a code with no value.
+  - Spelling follows the key (connois, savoit, étoit).
+
+## Layout of the scan
+
+- The block is a pasted cipher slip of about 22 lines. Two catchwords sit at slip feet: 2021 &quot;est&quot; under c05 and 2291 &quot;lui&quot; under c06.
+- Under the slip edges, lines of a lower sheet show: one under c05, one under c06, and five lines plus &quot;29&quot; in c07.
+- The order of the slip parts and the lower sheet is not certain. They are given here in crop order.
+- The lower-sheet line under c05 seems to continue the slip&#x27;s last words (&quot;ce n&#x27;[est] pas ...&quot;).
+
+## Reading (French)
+
+**Slip, crops c01-c05:**
+
+[...] a mis dans une caisse à part, et je connois trop la façon de penser généreuse de l&#x27;Impératrice-Reine et de [l&#x27;]Empereur pour vouloir s&#x27;approprier cet argent.
+
+J&#x27;ai parl[é] ensuite au [6031], qui fait semblant d&#x27;ignorer, quoique je suis moralement sûr que la Russie savoit la conférence avant qu&#x27;elle fût faite. Je lui ai dit[es] s&#x27;il ne vouloit pas s&#x27;employer [?auprès de la] cour de France [?avec] moi pour faire rendre le[s] salines [à] Votre Majesté. Il m&#x27;a répondu, après avoir fait des protestations d&#x27;attachement pour Votre Majesté, qu&#x27;en son [?particulier] il fe[roit] tout, mais qu&#x27;il ne pouvoit se mêler de ces choses sans des ordres de sa cour.
+
+En combinant toutes mes notions d&#x27;ici, voilà les conclusions que je tire.
+
+1. Il faut[e] presser la restitution des salines, crainte que [2223] Autrichiens n&#x27;y prenne[nt] [?mais] point le goût.
+
+2. Il est essentiel que la Russie parle [?en] faveur de Votre Majesté, parce que [2221].
+
+3. Elle étoit informée que la cour de Vienne desiroit qu&#x27;elle vienne à elle par le moyen de la Russie.
+
+4. La cour de Vienne l&#x27;a fait connoître par les conseil[s] que le Prince de Kaunitz donna, par sa manière de s&#x27;exprimer en [?par] prétendre entretien du [6133], par l&#x27;avis du [?] donné par [6007], [?sauver], par l&#x27;artic[le de l&#x27;?an]éantissement des Confédérés, qu&#x27;on croy[oit] faire matières seulement offr[ir] à Votre Majesté. On l&#x27;a dit fort clair, qu&#x27;[on] ne seroit [pas] fâch[é] que Votre Majesté se[r]oit av[ec] la Russie.
+
+Je l&#x27;ai [?] marqué vrai et clair plusieurs fois, et ce n&#x27;est pas parce que j&#x27;avois envie que [la a] le[s] choses fussent [?pires] telles, mais parce que je le[s] voyois telles. Ce n&#x27;[est] ...
+
+**Lower-sheet line under c05, partly covered:** ... [?est] pas d&#x27;ex[812] parmi [?] eux un petit murmure, [...] craindre ...
+
+**Slip, crop c06:**
+
+... le quel, parlant aux oreilles du Prince de Kaunitz pour ra[2047] [994][...] la réponse qu&#x27;il voudra me faire. [?Conduite.]
+
+Après avoir fait tout ce qui peut [se] faire humainement, j&#x27;[ir]ai parler demain ou après-demain au Prince de Kaunitz. L[a] manière de [lui] ...
+
+**Lower-sheet line under c06, partly covered, groups uncertain:** ... mais je ne cherche [...] ...
+
+**Lower sheet, crop c07:**
+
+... et le soulagement de nos [?maux], quoique la gloire de le réussir [?] retomberoit sur les autres. Le [6007] ne vouloit [?pas] être [?]. Et je ne lui ai pas di[t] mot de ce que j&#x27;écris ici. Je me suis [?accordé] avec lui sur le [?pied] de ne point lui lire mes dépêches ni montrer celles qui me viennent.
+
+## Translation (English)
+
+**Slip, crops c01-c05:**
+
+[...] has put in a separate chest, and I know too well the generous way of thinking of the Empress-Queen and of the Emperor for them to want to appropriate this money.
+
+I then spoke to [6031], who pretends to know nothing, although I am morally sure that Russia knew of the conference before it took place. I asked him whether he would not exert himself [?with the] court of France [?with] me to have the salt mines restored [to] Your Majesty. He answered, after protesting his attachment to Your Majesty, that [?privately] he would do everything, but that he could not meddle in these matters without orders from his court.
+
+Putting together all I have learned here, these are the conclusions I draw.
+
+1. The restitution of the salt mines must be pressed, for fear that [2223] Austrians [?should] get the taste for them.
+
+2. It is essential that Russia speak [?in] Your Majesty&#x27;s favour, because [2221].
+
+3. She [Russia] was informed that the court of Vienna wished her to come to it through Russia. [The pronouns are as decoded; &quot;she&quot; and &quot;it&quot; are not certain.]
+
+4. The court of Vienna made this known:
+   - by the advice that Prince Kaunitz gave;
+   - by his manner of expressing himself [...] the conversation of [6133];
+   - by the opinion [...] given by [6007];
+   - [?] by the article [?on the annihilation] of the Confederates, which they thought to offer Your Majesty only as [...] matters.
+
+   It was said quite plainly that [they] would not be sorry for Your Majesty to be with Russia.
+
+I have [?] stated this as true and plain several times, and it is not because I wished things to be [?] so, but because I saw them so. It is not ...
+
+**Lower-sheet line under c05:** ... [?is] not [...] among them a little murmuring, [...] to fear ...
+
+**Slip, crop c06:**
+
+... which, speaking in the ears of Prince Kaunitz to [...] the answer he will be pleased to give me. [?Conduct.]
+
+Having done all that can humanly be done, I shall go and speak to Prince Kaunitz tomorrow or the day after. The way of [?him] ...
+
+**Lower-sheet line under c06:** ... but I am not seeking [...] ...
+
+**Lower sheet, crop c07:**
+
+... and the relief of our [?ills], although the glory of succeeding in it would fall back on others. [6007] did not want to be [?]. And I have not said a word to him of what I write here. I have [?agreed] with him on the [?footing] of not reading him my despatches nor showing him those that come to me.
+
+## Context (not part of the reading)
+
+In 1772 Austria occupied the royal salt mines of Wieliczka and Bochnia before the partition treaty. The decoded text is about pressing for their restitution, about Prince Kaunitz, Russia&#x27;s role, and the Bar Confederates. The person codes [6007], [6031] and [6133] were valued in training only from history and were removed before the freeze. They stay unvalued here. [6031] is someone asked to act through the court of France; the French ambassador is a guess and is not used.
+
+## Transcription doubts
+
+- c01 L1, 2577 (A &quot;2577?&quot;, B &quot;25?7&quot;). Read: 2577. Checked: image, decode (&quot;part&quot;), both transcriptions.
+- c02 L1/L5, 892, 246 and 4658: B marked these doubtful; A gave the same digits. Read as A. Checked: image, transcriptions.
+- c03 L3, 126 (A 226, B 126). Read: 126. Checked: image.
+- c04 L4, 2807 (A 2807, B 2897). Read: 2807. Checked: image.
+- c04 L5, the interlinear insertion &quot;2322.2828.1&quot; above 2105/2541 (B took it as a line; A omitted it). Read: inserted after 2105 (&quot;matières seulement&quot;). Checked: image.
+- c04 L5, 456 (A 486, B 456). Read: 456. Checked: image.
+- c05 L3, 598 (A 598, B 596). Read: 598. Checked: image.
+- c06 L1, 3997 (A &quot;3197?&quot;, B &quot;39?97&quot;). Read: 3997. Checked: image.
+- c06 L2, 2761 (A 2261, B 2761). Read: 2761. Checked: image.
+- c06 L2, the group before 222 (A &quot;821?&quot;, B &quot;87?&quot;). Read: 841?, doubtful (&quot;conduite&quot;). Checked: image; the doubt stays.
+- c06 L4, 26 and 146 (A 26/146, B 25/145). Read: 26, 146. Checked: image.
+- c07 L3, 617 and 106 (A 617?/106, B 6?17/108). Read: 617, 106. Checked: image.
+- c07 L5, 148 (A 145, B 148). Read: 148. Checked: image.
+- Left out of the reading&#x27;s transcription:
+  - the catchwords c05 L5 (2021) and c06 L5 (2291);
+  - the partly covered lower-sheet lines c05 L6 and c06 L6 (given above as fragments, from reader B);
+  - c07 L6 (&quot;29&quot;).
+
+The checks were done with AI tools and no person checked each record by hand.</pre></details>
+<h3>s165R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, T3-1: decoded with key_v3; the blind judge scored 78/107 = 72.9% strict on the first 120 groups and the controls pass, but the reading file has holes and guesses and no translation, so it is shown decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_t3_1_s165R.txt">TX_t3_1_s165R.txt</a></p><pre translate="no"># TEST3 letter T3-1 (s165R). Top layer is a continuation sheet marked &quot;3&quot; pasted over the head of No 17 (z Wiednia 9 Sept 1772); the No 17 header shows above it. DEVIATION recorded: the text transcribed is this sheet (the visible top layer filed with No 17), not No 17&#x27;s first page, which it covers. One AI reader (tx/t3_165_w0.jpg, w1). Marks: _x letter under group; ^ stroke(s) under group (not applied); ? doubtful.
+t1L01 403 457 375 479 360 473 1539 124 516 1161 2006.5 4212^ 357 432 1029 747
+t1L02 908 653 254 426_a 347 1514_c 121 223 345 113 227 187 145 615 932 {Tacyta tom pierwszy niewiem gdzie się podział.}
+t1L03 1329 1402 1093_a 1291 406 62 204 61 124 1297 363 1029 346 1161^ 49 2464 1968
+t1L04 932 439 1237_a 475 124 475 103 1749_b 427 1029 360 1344_d 1171 402 1599 1094_a 1276
+t1L05 124 178 653 103 360 106 410 1276 2464 782 1664_a 249 125 1742 4150 353 306
+t1L06 473 94 254 1599 113 57 475 1303 126 2006.5_a 73 1029 119 491 94 1911 1630 2026
+t1L07 1344_d 377 69 364 95 377 455 312 450 363 1897 653 124 475 129 441 96 457
+t1L08 204 55 311 61 270 121 5362^ 50 2624^ 1742^ 341 93 2465 715 3642 306 473</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test3/DECODE_t3_1_s165R.tsv">DECODE_t3_1_s165R.tsv</a></p><pre translate="no">t1L01	1	403	są	S
+t1L01	2	457	wy	S
+t1L01	3	375	ra	S
+t1L01	4	479	zo	S
+t1L01	5	360	ne	S
+t1L01	6	473	za	S
+t1L01	7	1539	myśl	S
+t1L01	8	124	y	S
+t1L01	9	516	·	NULL
+t1L01	10	1161	eh	P
+t1L01	11	2006.5	względem	S
+t1L01	12	4212^	Prussy	P
+t1L01	13	357	na	S
+t1L01	14	432	szy	S
+t1L01	15	1029	[...]a	N
+t1L01	16	747	·	NULL
+t1L02	1	908	·	NULL
+t1L02	2	653	·	NULL
+t1L02	3	254	do	S
+t1L02	4	426_a	sz	S
+t1L02	5	347	ły	S
+t1L02	6	1514_c	mię	S
+t1L02	7	121	w	S
+t1L02	8	223	ca	S
+t1L02	9	345	ło	S
+t1L02	10	113	s	S
+t1L02	11	227	ci	S
+t1L02	12	187	·	NULL
+t1L02	13	145	·	NULL
+t1L02	14	615	·	NULL
+t1L02	15	932	ale	S
+t1L02 CLEAR {Tacyta tom pierwszy niewiem gdzie się podział.}
+t1L03	1	1329	JchmcPanowie	S
+t1L03	2	1402	Konfederaci	S
+t1L03	3	1093_a	daremn	S
+t1L03	4	1291	ie	S
+t1L03	5	406	si	S
+t1L03	6	62	e	S
+t1L03	7	204	bi	S
+t1L03	8	61	e	S
+t1L03	9	124	y	S
+t1L03	10	1297	in	S
+t1L03	11	363	no	S
+t1L03	12	1029	[...]a	N
+t1L03	13	346	łu	S
+t1L03	14	1161^	eh	P
+t1L03	15	49	ą	S
+t1L03	16	2464	;	S
+t1L03	17	1968	·	NULL
+t1L04	1	932	ale	S
+t1L04	2	439	to	S
+t1L04	3	1237_a	gor	S
+t1L04	4	475	ze	S
+t1L04	5	124	y	S
+t1L04	6	475	ze	S
+t1L04	7	103	o	S
+t1L04	8	1749_b	[po]w	P
+t1L04	9	427	sze	S
+t1L04	10	1029	[...]a	N
+t1L04	11	360	ne	S
+t1L04	12	1344_d	inter	P
+t1L04	13	1171	es	S
+t1L04	14	402	sa	S
+t1L04	15	1599	nie	S
+t1L04	16	1094_a	dba	S
+t1L04	17	1276	ią	P
+t1L05	1	124	y	S
+t1L05	2	178	·	NULL
+t1L05	3	653	·	NULL
+t1L05	4	103	o	S
+t1L05	5	360	ne	S
+t1L05	6	106	p	S
+t1L05	7	410	su	S
+t1L05	8	1276	ią	P
+t1L05	9	2464	;	S
+t1L05	10	782	·	NULL
+t1L05	11	1664_a	oneg	S
+t1L05	12	249	da	S
+t1L05	13	125	y	S
+t1L05	14	1742	Poseł	S
+t1L05	15	4150	Francuski	P
+t1L05	16	353	mi	S
+t1L05	17	306	ka	S
+t1L06	1	473	za	S
+t1L06	2	94	ł	S
+t1L06	3	254	do	S
+t1L06	4	1599	nie	S
+t1L06	5	113	s	S
+t1L06	6	57	c	S
+t1L06	7	475	ze	S
+t1L06	8	1303	iu	S
+t1L06	9	126	z	S
+t1L06	10	2006.5_a	względe	S
+t1L06	11	73	i	S
+t1L06	12	1029	[...]a	N
+t1L06	13	119	u	S
+t1L06	14	491	zy	S
+t1L06	15	94	ł	S
+t1L06	16	1911	sposób	S
+t1L06	17	1630	ow	S
+t1L06	18	2026	zęby	N
+t1L07	1	1344_d	inter	P
+t1L07	2	377	re	S
+t1L07	3	69	g	S
+t1L07	4	364	nu	S
+t1L07	5	95	m	S
+t1L07	6	377	re	S
+t1L07	7	455	wo	S
+t1L07	8	312	ko	S
+t1L07	9	450	wa	S
+t1L07	10	363	no	S
+t1L07	11	1897	·	NULL
+t1L07	12	653	·	NULL
+t1L07	13	124	y	S
+t1L07	14	475	ze	S
+t1L07	15	129	z	S
+t1L07	16	441	ty	S
+t1L07	17	96	m	S
+t1L07	18	457	wy	S
+t1L08	1	204	bi	S
+t1L08	2	55	c	S</pre></details>
+<h3>s167R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, T3-2: decoded with key_v3; 78/108 = 72.2% strict but the ciphertext-shuffle control ranks 6, so it fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_t3_2_s167R.txt">TX_t3_2_s167R.txt</a></p><pre translate="no"># TEST3 letter T3-2 (replacement, see SELECTION_TEST3_ADDENDUM): s167R slip &quot;No 6, z Wiednia 10 Junij 1772, odebr. 20 Junij&quot;. One AI reader (tx/t3_167_0..2.jpg). Small ticks above most groups (later checking marks) ignored. Marks: _x letter under group; ^ underline/strokes under group (not applied); ? doubtful. A stray &quot;3.&quot; at the start of line 6 (edge, cut) omitted.
+t2L01 {Donoszę JWWPanu że trzy listy Jego, to iest No 11. 12. et 13. odebrałem z duplikatami oraz No 14. y 15.} 898 684 135 1615 1576^ 1161 1706 45 129 5333 353?
+t2L02 698 932 435 1693^ 1599 1734^ 103 1767 1662^ 310 1015 105 357 129 357 245 360 1925^ 475
+t2L03 5354 2427 1869 {a w tym momencie No 16. ale tylko duplikatę, która ieszcze mi nie iest wydecyfrowana. Za doniesienie mnie o Zarębie y o innych krajowych wiadomościach jak nayuniżeniey dziękuię.}
+t2L04 15 137 563 2465 1275 126 435 270 1519_c 223 254 435 124 372
+t2L05 393 362 55 372 1539 360 270 254 1605 1332 1599 120 1515_d 95 2464 2509 4267 46 1797
+t2L06 429 110 366 362 47 1419 120 972 407 336 306 95 2463 1426.5_a 61 121 223 335
+t2L07 435 375 129 1615 4192^ 125 251 369 100 255 1291 2464 1877 3694 205 4134 231
+t2L08 204 103 376 1599 1100^ 436 270 475 1029 224 932 1100^ 435 270 475 1537^ 50 2465
+t2L09 3698 1337 1216 207 407 4192 1694^ 124 341 475 124 1624 46 1324^ 435 275 2023^</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test3/DECODE_t3_2_s167R.tsv">DECODE_t3_2_s167R.tsv</a></p><pre translate="no">t2L01 CLEAR {Donoszę JWWPanu że trzy listy Jego, to iest No 11. 12. et 13. odebrałem z duplikatami oraz No 14. y 15.}
+t2L01	1	898	·	NULL
+t2L01	2	684	·	NULL
+t2L01	3	135	·	NULL
+t2L01	4	1615	od	S
+t2L01	5	1576^	Nayiaśnieyszy	S
+t2L01	6	1161	eh	P
+t2L01	7	1706	Pan	S
+t2L01	8	45	a	S
+t2L01	9	129	z	S
+t2L01	10	5333	Duplikata	S
+t2L01	11	353?	mi	S
+t2L02	1	698	·	NULL
+t2L02	2	932	ale	S
+t2L02	3	435	te	S
+t2L02	4	1693^	ostatek	P
+t2L02	5	1599	nie	S
+t2L02	6	1734^	podobny	P
+t2L02	7	103	o	S
+t2L02	8	1767	[p]rzez	P
+t2L02	9	1662^	omylny	S
+t2L02	10	310	kę	S
+t2L02	11	1015	b[...]	N
+t2L02	12	105	o	S
+t2L02	13	357	na	S
+t2L02	14	129	z	S
+t2L02	15	357	na	S
+t2L02	16	245	czo	S
+t2L02	17	360	ne	S
+t2L02	18	1925^	taki	S
+t2L02	19	475	ze	S
+t2L03	1	5354	Numero	S
+t2L03	2	2427	14	S
+t2L03	3	1869	·	NULL
+t2L03 CLEAR {a w tym momencie No 16. ale tylko duplikatę, która ieszcze mi nie iest wydecyfrowana. Za doniesienie mnie o Zarębie y o innych krajowych wiadomościach jak nayuniżeniey dziękuię.}
+t2L04	1	15	·	NULL
+t2L04	2	137	·	NULL
+t2L04	3	563	JMPani Salmour	S
+t2L04	4	2465	.	S
+t2L04	5	1275	ia	P
+t2L04	6	126	z	S
+t2L04	7	435	te	S
+t2L04	8	270	go	S
+t2L04	9	1519_c	miey	S
+t2L04	10	223	ca	S
+t2L04	11	254	do	S
+t2L04	12	435	te	S
+t2L04	13	124	y	S
+t2L04	14	372	po	S
+t2L05	1	393	ry	S
+t2L05	2	362	ni	S
+t2L05	3	55	c	S
+t2L05	4	372	po	S
+t2L05	5	1539	myśl	S
+t2L05	6	360	ne	S
+t2L05	7	270	go	S
+t2L05	8	254	do	S
+t2L05	9	1605	nieść	S
+t2L05	10	1332	ieszcze	S
+t2L05	11	1599	nie	S
+t2L05	12	120	u	S
+t2L05	13	1515_d	mie	S
+t2L05	14	95	m	S
+t2L05	15	2464	;	S
+t2L05	16	2509	·	NULL
+t2L05	17	4267	·	NULL
+t2L05	18	46	a	S
+t2L05	19	1797	równie	S
+t2L06	1	429	szę	S
+t2L06	2	110	r	S
+t2L06	3	366	pa	S
+t2L06	4	362	ni	S
+t2L06	5	47	a	S
+t2L06	6	1419	kray	S
+t2L06	7	120	u	S
+t2L06	8	972	bardzo	P
+t2L06	9	407	sią	S
+t2L06	10	336	lę	S
+t2L06	11	306	ka	S
+t2L06	12	95	m	S
+t2L06	13	2463	,	S
+t2L06	14	1426.5_a	któr	S
+t2L06	15	61	e	S
+t2L06	16	121	w	S
+t2L06	17	223	ca	S
+t2L06	18	335	le	S
+t2L07	1	435	te	S
+t2L07	2	375	ra	S
+t2L07	3	129	z	S
+t2L07	4	1615	od	S
+t2L07	5	4192^	Moskwa	P
+t2L07	6	125	y	S
+t2L07	7	251	de	S
+t2L07	8	369	pe	S
+t2L07	9	100	n	S
+t2L07	10	255	du	S
+t2L07	11	1291	ie	S
+t2L07	12	2464	;	S
+t2L07	13	1877	·	NULL
+t2L07	14	3694	·	NULL
+t2L07	15	205	bo	S
+t2L07	16	4134	Austrya	S
+t2L07	17	231	cy	S
+t2L08	1	204	bi	S
+t2L08	2	103	o	S
+t2L08	3	376	rą	S
+t2L08	4	1599	nie	S
+t2L08	5	1100^	dla czego	S
+t2L08	6	436	tę	S
+t2L08	7	270	go	S
+t2L08	8	475	ze	S
+t2L08	9	1029	[...]a	N
+t2L08	10	224	cą	S
+t2L08	11	932	ale	S
+t2L08	12	1100^	dla czego	S
+t2L08	13	435	te	S
+t2L08	14	270	go	S
+t2L08	15	475	ze	S
+t2L08	16	1537^	muszę	S
+t2L08	17	50	ą	S
+t2L08	18	2465	.	S
+t2L09	1	3698	·	NULL</pre></details>
+<h3>s285R <span class="st stuck">decoded, not read</span></h3>
+<p>French series, T3-3: decoded with the Polish key, which does not fit (0/28); decoded, not read. The French key of plr/ was not yet recovered at that test.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_t3_3_s285R.txt">TX_t3_3_s285R.txt</a></p><pre translate="no"># TEST3 letter T3-3 (s285R): &quot;No 7 p.l.r., Vienne ce 25 May 1774, reçue le 1 Juin&quot;. Hand B (glyph rule: undotted loop = 3, dotted = 5). Top layer 5 lines, then covered by slip No 5. One AI reader (tx/t3_285_*.jpg). Many doubtful digits. Symbols (cross, asterisk) and a struck-out group omitted; interlinear &quot;107. 472.&quot; above line 2 omitted (later hand). ? doubtful.
+t3L01 2476 2961 693 3353? 5326? 2333 77 150 2499 2897 5147? 684 361 11423? 1 2018? 2?
+t3L02 693 2077? 1 3266 2839 219 3761 160 222 237 2212 2025? 1 2018? 2 2044 2333 5134?
+t3L03 114 557 46 3001 113 183 2299 99 2206 2267 6042 172 113 183 2299 6114 793 219 160
+t3L04 771 2719 2273 2761 46 175 2295 2517 2072 992 1 221 1 2851? 21 2394 1 2021 1 918? 172 943?
+t3L05 514 2346 2466 2670 3155? 2999 3069 11 2636? 2018? 547?</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test3/DECODE_t3_3_s285R.tsv">DECODE_t3_3_s285R.tsv</a></p><pre translate="no">t3L01	1	2476	·	NULL
+t3L01	2	2961	·	NULL
+t3L01	3	693	·	NULL
+t3L01	4	3353?	·	NULL
+t3L01	5	5326?	Uleyma albo Duchowieństwo Tureckie	S
+t3L01	6	2333	·	NULL
+t3L01	7	77	k	S
+t3L01	8	150	·	NULL
+t3L01	9	2499	·	NULL
+t3L01	10	2897	·	NULL
+t3L01	11	5147?	Drewitz	S
+t3L01	12	684	·	NULL
+t3L01	13	361	nę	S
+t3L01	14	11423?	[11423]	N
+t3L01	15	1	·	NULL
+t3L01	16	2018?	·	NULL
+t3L01	17	2?	·	NULL
+t3L02	1	693	·	NULL
+t3L02	2	2077?	·	NULL
+t3L02	3	1	·	NULL
+t3L02	4	3266	·	NULL
+t3L02	5	2839	·	NULL
+t3L02	6	219	bri	S
+t3L02	7	3761	·	NULL
+t3L02	8	160	·	NULL
+t3L02	9	222	bry	S
+t3L02	10	237	cho	S
+t3L02	11	2212	·	NULL
+t3L02	12	2025?	zdrowy	P
+t3L02	13	1	·	NULL
+t3L02	14	2018?	·	NULL
+t3L02	15	2	·	NULL
+t3L02	16	2044	żywość	P
+t3L02	17	2333	·	NULL
+t3L02	18	5134?	Saldern Poseł	P
+t3L03	1	114	s	S
+t3L03	2	557	Marienwerder albo Kwidzyn	P
+t3L03	3	46	a	S
+t3L03	4	3001	·	NULL
+t3L03	5	113	s	S
+t3L03	6	183	·	NULL
+t3L03	7	2299	·	NULL
+t3L03	8	99	n	S
+t3L03	9	2206	·	NULL
+t3L03	10	2267	·	NULL
+t3L03	11	6042	[6042]	N
+t3L03	12	172	·	NULL
+t3L03	13	113	s	S
+t3L03	14	183	·	NULL
+t3L03	15	2299	·	NULL
+t3L03	16	6114	[6114]	N
+t3L03	17	793	·	NULL
+t3L03	18	219	bri	S
+t3L03	19	160	·	NULL
+t3L04	1	771	·	NULL
+t3L04	2	2719	·	NULL
+t3L04	3	2273	·	NULL
+t3L04	4	2761	·	NULL
+t3L04	5	46	a	S
+t3L04	6	175	·	NULL
+t3L04	7	2295	·	NULL
+t3L04	8	2517	Aprilis	S
+t3L04	9	2072	·	NULL
+t3L04	10	992	biegły	P
+t3L04	11	1	·	NULL
+t3L04	12	221	bru	S
+t3L04	13	1	·	NULL
+t3L04	14	2851?	·	NULL
+t3L04	15	21	·	NULL
+t3L04	16	2394	·	NULL
+t3L04	17	1	·	NULL
+t3L04	18	2021	zatym	S
+t3L04	19	1	·	NULL
+t3L04	20	918?	·	NULL
+t3L04	21	172	·	NULL
+t3L04	22	943?	appetyt	S
+t3L05	1	514	·	NULL
+t3L05	2	2346	·	NULL
+t3L05	3	2466	:	S
+t3L05	4	2670	·	NULL
+t3L05	5	3155?	·	NULL
+t3L05	6	2999	·	NULL
+t3L05	7	3069	·	NULL
+t3L05	8	11	·	NULL
+t3L05	9	2636?	·	NULL
+t3L05	10	2018?	·	NULL
+t3L05	11	547?	Hrabia Finckenstein	S</pre></details>
+<h3>s221R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, TEST1 A: first-pass ledger with key_v1; 60/110 = 54.5% strict on the blind judge, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_s221R_v1.txt">TX_s221R_v1.txt</a></p><pre translate="no"># ZbPop 317 scan 221 right page, No 4ta z Wiednia d. 28 Kwietnia 1772 (Prześwietne Ministerium). Held-out draw 12.
+# One reader (AI), from max image at 2.5x/3.75x crops. Lines = manuscript cipher lines 1-8 after the clear opening (&quot;... Moy nienaduszczono [?] Oyczyze.&quot;).
+# Marks: ? doubtful digit; ^ underline/strokes under the group (meaning under this card&#x27;s rules not established, value taken as written); sub-letters none seen.
+s221R01 363 441 1525 1275 79 360 366 364 20?? 363 1302 372 249 450 360 2463
+s221R02 124 1907 260 1513 44 372 126 357 362 47 1650 2465 839 147 1790?
+s221R03 207 95 439 267 113 227 62 124 125 1613 427 112 1599 124 5117 103 454
+s221R04 1767 1367 243 93 2465 2474 2539 932 439 1925 1525 1599 1769 114
+s221R05 436 106 365 824 2466 475 121 435 99 241 113 441 59 312 354 127
+s221R06 357 1532 127 362 97 1362 1624 1030 2465 147 1238 2544 1654 1974^
+s221R07 1291 270 1597? 249 357 2006.5 121 362 413 227 47 1993 1 4134 55 311 1029
+s221R08 254 4209 74 2465 44 121 1534 125 5332 124 254 1576^ 1161 1706 44 410</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test1/LEDGER_s221.tsv">LEDGER_s221.tsv</a></p><pre translate="no">line	pos	group	key_value	key_status	ledger
+s221R01	1	363	no	S	S
+s221R01	2	441	ty	S	S
+s221R01	3	1525	Minister	S	S
+s221R01	4	1275	ia	P	P
+s221R01	5	79	l	S	P
+s221R01	6	360	ne	S	S
+s221R01	7	366	pa	S	S
+s221R01	8	364	nu	S	S
+s221R01	9	20??	20??	N	N
+s221R01	10	363	no	S	S
+s221R01	11	1302	it	S	P
+s221R01	12	372	po	S	S
+s221R01	13	249	da	S	S
+s221R01	14	450	wa	S	S
+s221R01	15	360	ne	S	S
+s221R01	16	2463	,	P	P
+s221R02	1	124	y	S	P
+s221R02	2	1907	Skarb	S	P
+s221R02	3	260	fi	S	P
+s221R02	4	1513	Miasto	S	P
+s221R02	5	44	a	S	S
+s221R02	6	372	po	S	S
+s221R02	7	126	z	S	S
+s221R02	8	357	na	S	S
+s221R02	9	362	ni	S	S
+s221R02	10	47	a	S	S
+s221R02	11	1650	odebrałem	S	S
+s221R02	12	2465	.	P	P
+s221R02	13	839	·	NULL	NULL
+s221R02	14	147	·	NULL	NULL
+s221R02	15	1790?	[ra]da	P	P
+s221R03	1	207	by	S	S
+s221R03	2	95	m	S	S
+s221R03	3	439	to	S	S
+s221R03	4	267	gę	S	P
+s221R03	5	113	s	S	P
+s221R03	6	227	ci	S	P
+s221R03	7	62	e	S	P
+s221R03	8	124	y	S	P
+s221R03	9	125	y	S	P
+s221R03	10	1613	ob	S	S
+s221R03	11	427	sze	S	S
+s221R03	12	112	r	S	S
+s221R03	13	1599	nie	S	S
+s221R03	14	124	y	S	S
+s221R03	15	5117	Xiąże de Kaunitz	P	P
+s221R03	16	103	o	S	P
+s221R03	17	454	wi	S	P
+s221R04	1	1767	[p]rzez	P	P
+s221R04	2	1367	kłaść	S	P
+s221R04	3	243	cze	S	P
+s221R04	4	93	ł	S	P
+s221R04	5	2465	.	P	P
+s221R04	6	2474	·	NULL	NULL
+s221R04	7	2539	·	NULL	NULL
+s221R04	8	932	ale	S	S
+s221R04	9	439	to	S	S
+s221R04	10	1925	taki	S	S
+s221R04	11	1525	Minister	S	S
+s221R04	12	1599	nie	S	S
+s221R04	13	1769	[p]rzy	P	P
+s221R04	14	114	s	S	S
+s221R05	1	436	tę	S	S
+s221R05	2	106	p	S	S
+s221R05	3	365	ny	S	S
+s221R05	4	824	·	NULL	NULL
+s221R05	5	2466	:	P	P
+s221R05	6	475	ze	P	P
+s221R05	7	121	w	S	S
+s221R05	8	435	te	S	S
+s221R05	9	99	n	S	S
+s221R05	10	241	cza	S	S
+s221R05	11	113	s	S	S
+s221R05	12	441	ty	S	S
+s221R05	13	59	d	S	P
+s221R05	14	312	ko	S	S
+s221R05	15	354	mo	S	S
+s221R05	16	127	z	S	S
+s221R06	1	357	na	S	S
+s221R06	2	1532	mówić	S	S
+s221R06	3	127	z	S	S
+s221R06	4	362	ni	S	S
+s221R06	5	97	m	S	S
+s221R06	6	1362	kiedy	S	S
+s221R06	7	1624	on	S	S
+s221R06	8	1030	[...]ace	N	N
+s221R06	9	2465	.	P	P
+s221R06	10	147	·	NULL	NULL
+s221R06	11	1238	·	NULL	NULL
+s221R06	12	2544	·	NULL	NULL
+s221R06	13	1654	odpoczywać	S	P
+s221R06	14	1974^	wiedzieć	S	P
+s221R07	1	1291	ie	S	S
+s221R07	2	270	go	S	S
+s221R07	3	1597?	nędza	S	P
+s221R07	4	249	da	S	P
+s221R07	5	357	na	S	P
+s221R07	6	2006.5	względem	S	S
+s221R07	7	121	w	S	S
+s221R07	8	362	ni	S	S
+s221R07	9	413	słą	P	P
+s221R07	10	227	ci	S	S
+s221R07	11	47	a	S	S
+s221R07	12	1993	woysko	S	S
+s221R07	13	1	·	NULL	NULL
+s221R07	14	4134	Austrya	P	P
+s221R07	15	55	c	S	S
+s221R07	16	311	ki	S	S
+s221R07	17	1029	[...]a	N	N
+s221R08	1	254	do	S	S
+s221R08	2	4209	Portugalia	P	N
+s221R08	3	74	i	S	S
+s221R08	4	2465	.	P	P
+s221R08	5	44	a	S	S
+s221R08	6	121	w	S	S
+s221R08	7	1534	może	S	S
+s221R08	8	125	y	S	P
+s221R08	9	5332	Depesza	S	S
+s221R08	10	124	y	S	S
+s221R08	11	254	do	S	S</pre></details>
+<h3>s160R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, TEST1 B: first-pass ledger with key_v1; 72/112 = 64.3% strict on the blind judge, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_s160R_v1.txt">TX_s160R_v1.txt</a></p><pre translate="no"># ZbPop 317 scan 160 right page: No 3tio, z Wiednia 25 Aprilis 1772, odebr. 5 May (header reads &quot;No 3tio&quot;; HELDOUT list said &quot;No 6&quot;). Held-out draw 2 (item 1), seed 20261204 per CONTROL_PREREG.md.
+# One AI reader, from max image rotated -1.6 deg (tx/rot-1.6.jpg). Clear words in {}. Marks: ? doubtful; _N digit N written under the group (taken as rule 4: cut N letters at the end); ^ underline or strokes under the group (not applied).
+s160R01 {Wtym tygodniu odebrałem zaległe Listy} 1422 1174 1909 61 45
+s160R02 {mianowicie No 1mo oraz No 2do, 3tio et 4to} 1615 73 1966 254
+s160R03 1527_3 {pisane. oraz List} 45 1525 73 103 251 2440 2515 2465
+s160R04 {Posyłam Duplikate} 1535 78? 621 1534 125 5332 124 410? 53 {Nu-}
+s160R05 {mero} 2415 2464 832 1538 357 1769 1917 243 362 62 1426.5 63
+s160R06 124 1771_3 300 337 440 366 57 124 291 363 121 1909 1990 375 121
+s160R07 1909 127 1097_4 103 450 362 121 1344^ 1171 402 1029 1919 1029 2463
+s160R08 135 1628 277 113 363 264 249 1296 475 1344_4 377 69 364 95 377
+s160R09 455 312 450 57 203 250 1769 1537 362 2465 126? {dla krotkości}
+s160R10 {czasu} 1175 369 250 231 75 354 75 1029 254 1422 45 618 758 941
+s160R11 254 1525 1303 97 457 270 439 450 57 1599 354 275 96 2464
+s160R12 139 1335 475 357 59 229 97 371 402 73 349 345 349 97 229
+s160R13 303 452 270 254 249 57 2465 2474 2543 1303 126 433 97?
+s160R14 121 4242 1291 357 2006 1937 207 56 270^ 439^ 457^ 95^ 1911_3 312
+s160R15 324 365 96 2463 2475 1757_2 241 1291 59 360 270 1615 1170 450
+s160R16 362 45 1419 1303 824 205 1599 1976 125 1332 1127 247 439 121</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test1/LEDGER_s160.tsv">LEDGER_s160.tsv</a></p><pre translate="no">line	pos	group	key_value	key_status	ledger
+s160R01	1	1422	Krol	P	P
+s160R01	2	1174	ew	S	S
+s160R01	3	1909	ski	S	S
+s160R01	4	61	e	S	S
+s160R01	5	45	a	S	S
+s160R02	1	1615	od	S	S
+s160R02	2	73	i	S	S
+s160R02	3	1966	WPana	S	S
+s160R02	4	254	do	S	S
+s160R03	1	1527_3	mnie	S	S
+s160R03	2	45	a	S	S
+s160R03	3	1525	Minister	S	S
+s160R03	4	73	i	S	S
+s160R03	5	103	o	S	S
+s160R03	6	251	de	S	S
+s160R03	7	2440	25	S	S
+s160R03	8	2515	Martij	S	S
+s160R03	9	2465	.	P	P
+s160R04	1	1535	moy	S	S
+s160R04	2	78?	·	NULL	NULL
+s160R04	3	621	·	NULL	NULL
+s160R04	4	1534	może	S	P
+s160R04	5	125	y	S	S
+s160R04	6	5332	Depesza	S	S
+s160R04	7	124	y	S	P
+s160R04	8	410?	su	S	P
+s160R04	9	53	b	S	S
+s160R05	1	2415	3	S	S
+s160R05	2	2464	;	P	P
+s160R05	3	832	·	NULL	NULL
+s160R05	4	1538	·	NULL	NULL
+s160R05	5	357	na	S	P
+s160R05	6	1769	[p]rzy	P	P
+s160R05	7	1917	Świat	S	P
+s160R05	8	243	cze	S	P
+s160R05	9	362	ni	S	P
+s160R05	10	62	e	S	P
+s160R05	11	1426.5	który	P	P
+s160R05	12	63	e	S	P
+s160R06	1	124	y	S	P
+s160R06	2	1771_3	Przyiac	S	P
+s160R06	3	300	ha	S	P
+s160R06	4	337	li	S	P
+s160R06	5	440	tu	S	P
+s160R06	6	366	pa	S	P
+s160R06	7	57	c	S	P
+s160R06	8	124	y	S	P
+s160R06	9	291	gra	S	P
+s160R06	10	363	no	S	P
+s160R06	11	121	w	S	P
+s160R06	12	1909	ski	S	P
+s160R06	13	1990	Woiewoda	S	S
+s160R06	14	375	ra	S	P
+s160R06	15	121	w	S	P
+s160R07	1	1909	ski	S	P
+s160R07	2	127	z	S	P
+s160R07	3	1097_4	desper	S	P
+s160R07	4	103	o	S	P
+s160R07	5	450	wa	S	P
+s160R07	6	362	ni	S	P
+s160R07	7	121	w	S	P
+s160R07	8	1344^	interkyza	P	P
+s160R07	9	1171	es	S	P
+s160R07	10	402	sa	S	P
+s160R07	11	1029	[...]a	N	N
+s160R07	12	1919	swoi	S	P
+s160R07	13	1029	[...]a	N	N
+s160R07	14	2463	,	P	P
+s160R08	1	135	·	NULL	NULL
+s160R08	2	1628	·	NULL	NULL
+s160R08	3	277	glo	S	S
+s160R08	4	113	s	S	S
+s160R08	5	363	no	S	S
+s160R08	6	264	ga	S	P
+s160R08	7	249	da	S	S
+s160R08	8	1296	im	S	S
+s160R08	9	475	ze	P	P
+s160R08	10	1344_4	inter	P	P
+s160R08	11	377	re	S	S
+s160R08	12	69	g	S	S
+s160R08	13	364	nu	S	S
+s160R08	14	95	m	S	S
+s160R08	15	377	re	S	P
+s160R09	1	455	wo	S	S
+s160R09	2	312	ko	S	S
+s160R09	3	450	wa	S	S
+s160R09	4	57	c	S	S
+s160R09	5	203	bę	S	S
+s160R09	6	250	dą	S	S
+s160R09	7	1769	[p]rzy	P	P
+s160R09	8	1537	muszę	S	P
+s160R09	9	362	ni	S	P
+s160R09	10	2465	.	P	P
+s160R09	11	126?	z	S	P
+s160R10	1	1175	ex	S	S
+s160R10	2	369	pe	S	S
+s160R10	3	250	dą	S	P
+s160R10	4	231	cy	S	S
+s160R10	5	75	i	S	S
+s160R10	6	354	mo	S	S
+s160R10	7	75	i	S	S
+s160R10	8	1029	[...]a	N	N
+s160R10	9	254	do	S	S
+s160R10	10	1422	Krol	P	P
+s160R10	11	45	a	S	S
+s160R10	12	618	·	NULL	NULL
+s160R10	13	758	·	NULL	NULL
+s160R10	14	941	ani	S	S
+s160R11	1	254	do	S	S
+s160R11	2	1525	Minister	S	S
+s160R11	3	1303	iu	S	S
+s160R11	4	97	m	S	S
+s160R11	5	457	wy	S	S
+s160R11	6	270	go	S	S
+s160R11	7	439	to	S	S
+s160R11	8	450	wa	S	S
+s160R11	9	57	c	S	S
+s160R11	10	1599	nie	S	S
+s160R11	11	354	mo	S	S
+s160R11	12	275	gle	S	S</pre></details>
+<h3>s163R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, TEST2 C: decoded with key_v2; 59/109 = 54.1% strict, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_s163R_v1.txt">TX_s163R_v1.txt</a></p><pre translate="no"># ZbPop 317 s163R, &quot;No 4&quot; p.m., z Wiednia d. 12 Maia 1772, odebr. 23 ejusd. PREREG_TEST2 letter 1. One AI reader, from max image crops tx/s163_top.jpg, tx/s163_mid.jpg.
+# Marks: ^ = strokes/underline marks under the group (= or ≡), not applied; _N digit written under the group; ? doubtful.
+s163R01 {Dziękuię iak naymocniey JWWMPanu za informacyą o odbieraniu Listow; Xiąże Generał zaraz wczasie mi ią kommunikował, y według tego} 1911 120
+s163R02 372 113 436 373 1291 356 184 2475 {Jakoż u Mnie wszystkie Numera od początku aż do dzisieyszey datty znayduią się. Choć gdzieś Oryginał zawieruszył, to duplikata znalazła się.} 1422 1174 1909 1029 183 2475
+s163R03 3612 198 1445^ 45 5354 2406 919 902 5354 2424 2467 {ktory dziś wespoł} 129 5354 2423 1650 328 1324^ 1297 410 95 345 328 2424 1628
+s163R04 1615 1525 74 1954 1291 251 102 386 2464 {od JWWMPana, z tym ktory mi ie dnia dzisieyszego nie mniey iako} 5354 2411 372 59 1534^ 95
+s163R05 121 341 113 365 97 902 377 113 404 96 1120? 475 59 92 {odebrałem też także Duplikate No 6. Listu JWWMPana; Duplikate} 5354 2423 1444
+s163R06 120 1422 1174 1909 1161 2463 125 1444 234 214 110 259 91 59 438
+s163R07 {Pisał do Mnie} 5295 475 5134 1336 1599 95 5121 61 125 1757 406 92
+s163R08 1422 45 2026 1624 125 129 1775 910 74 372 121 391 227 92 254 4242^
+s163R09 125 1109_5? 979^ 1167 1916 44 1422 1174 1909 1161 2464 1628 1615 371 402 343
+s163R10 95 475 1036 407 439 1599 113 433 345 2463 1968 932 1715 1574 354
+s163R11 475 129 1136 1029 1769 2247 99 2464 3695 1628 375 129 2475 4134 231</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test2/DECODE_s163R.tsv">DECODE_s163R.tsv</a></p><pre translate="no">s163R01 CLEAR {Dziękuię iak naymocniey JWWMPanu za informacyą o odbieraniu Listow; Xiąże Generał zaraz wczasie mi ią kommunikował, y według tego}
+s163R01	1	1911	sposób	S
+s163R01	2	120	u	S
+s163R02	1	372	po	S
+s163R02	2	113	s	S
+s163R02	3	436	tę	S
+s163R02	4	373	pu	S
+s163R02	5	1291	ie	S
+s163R02	6	356	my	S
+s163R02	7	184	·	NULL
+s163R02	8	2475	·	NULL
+s163R02 CLEAR {Jakoż u Mnie wszystkie Numera od początku aż do dzisieyszey datty znayduią się. Choć gdzieś Oryginał zawieruszył, to duplikata znalazła się.}
+s163R02	9	1422	Krol	P
+s163R02	10	1174	ew	S
+s163R02	11	1909	ski	S
+s163R02	12	1029	[...]a	N
+s163R02	13	183	·	NULL
+s163R02	14	2475	·	NULL
+s163R03	1	3612	·	NULL
+s163R03	2	198	·	NULL
+s163R03	3	1445^	listownie	P
+s163R03	4	45	a	S
+s163R03	5	5354	Numero	S
+s163R03	6	2406	1o	S
+s163R03	7	919	az	S
+s163R03	8	902	ad	S
+s163R03	9	5354	Numero	S
+s163R03	10	2424	11	S
+s163R03	11	2467	/	P
+s163R03 CLEAR {ktory dziś wespoł}
+s163R03	12	129	z	S
+s163R03	13	5354	Numero	S
+s163R03	14	2423	10	S
+s163R03	15	1650	odebrałem	S
+s163R03	16	328	·	NULL
+s163R03	17	1324^	iestem	S
+s163R03	18	1297	in	S
+s163R03	19	410	su	S
+s163R03	20	95	m	S
+s163R03	21	345	ło	S
+s163R03	22	328	·	NULL
+s163R03	23	2424	11	S
+s163R03	24	1628	·	NULL
+s163R04	1	1615	od	S
+s163R04	2	1525	Minister	S
+s163R04	3	74	i	S
+s163R04	4	1954	um	S
+s163R04	5	1291	ie	S
+s163R04	6	251	de	S
+s163R04	7	102	n	S
+s163R04	8	386	·	NULL
+s163R04	9	2464	;	P
+s163R04 CLEAR {od JWWMPana, z tym ktory mi ie dnia dzisieyszego nie mniey iako}
+s163R04	10	5354	Numero	S
+s163R04	11	2411	5o	S
+s163R04	12	372	po	S
+s163R04	13	59	d	S
+s163R04	14	1534^	moie	S
+s163R04	15	95	m	S
+s163R05	1	121	w	S
+s163R05	2	341	ła	S
+s163R05	3	113	s	S
+s163R05	4	365	ny	S
+s163R05	5	97	m	S
+s163R05	6	902	ad	S
+s163R05	7	377	re	S
+s163R05	8	113	s	S
+s163R05	9	404	se	S
+s163R05	10	96	m	S
+s163R05	11	1120?	dosyc	P
+s163R05	12	475	ze	P
+s163R05	13	59	d	S
+s163R05	14	92	ł	S
+s163R05 CLEAR {odebrałem też także Duplikate No 6. Listu JWWMPana; Duplikate}
+s163R05	15	5354	Numero	S
+s163R05	16	2423	10	S
+s163R05	17	1444	list	S
+s163R06	1	120	u	S
+s163R06	2	1422	Krol	P
+s163R06	3	1174	ew	S
+s163R06	4	1909	ski	S
+s163R06	5	1161	eh	P
+s163R06	6	2463	,	P
+s163R06	7	125	y	S
+s163R06	8	1444	list	S
+s163R06	9	234	che	S
+s163R06	10	214	blo	S
+s163R06	11	110	r	S
+s163R06	12	259	fe	S
+s163R06	13	91	l	S
+s163R06	14	59	d	S
+s163R06	15	438	·	NULL
+s163R07 CLEAR {Pisał do Mnie}
+s163R07	1	5295	Łowczy Koronny	S
+s163R07	2	475	ze	P
+s163R07	3	5134	Saldern Poseł	P
+s163R07	4	1336	Imie	S
+s163R07	5	1599	nie	S
+s163R07	6	95	m	S
+s163R07	7	5121	Imperatorowa Rossyjska	S
+s163R07	8	61	e	S
+s163R07	9	125	y	S
+s163R07	10	1757	[pr]óba	P
+s163R07	11	406	si	S
+s163R07	12	92	ł	S
+s163R08	1	1422	Krol	P
+s163R08	2	45	a	S
+s163R08	3	2026	zęby	N
+s163R08	4	1624	on	S
+s163R08	5	125	y	S
+s163R08	6	129	z	S
+s163R08	7	1775	?	N
+s163R08	8	910	am	S
+s163R08	9	74	i	S
+s163R08	10	372	po	S
+s163R08	11	121	w	S
+s163R08	12	391	ro	S
+s163R08	13	227	ci	S
+s163R08	14	92	ł	S
+s163R08	15	254	do	S
+s163R08	16	4242^	Warszawa	P
+s163R09	1	125	y	S
+s163R09	2	1109_5?	doc	S
+s163R09	3	979^	bezpieczny	P
+s163R09	4	1167	en	S
+s163R09	5	1916	stwo	S</pre></details>
+<h3>s164R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, TEST2 D: decoded with key_v2; 44/107 = 41.1% strict, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_s164R_v1.txt">TX_s164R_v1.txt</a></p><pre translate="no"># ZbPop 317 s164R top layer = slip &quot;No 5to p.l.O.&quot;, z Wiednia d. 23 May 1772, odebr. 26 Junij (covers the No 17 header under it).
+# PREREG_TEST2 letter 2. DEVIATION (recorded before decoding): the rule named s164R as &quot;No 17&quot; from the header strip; the legible top-layer letter on that scan is No 5to (23 May 1772), not previously decoded; it is used. One AI reader (tx/s164_top.jpg, tx/s164_mid.jpg).
+# Marks: _x letter under group (cut rule 4); _N digit under group; ^ strokes; ? doubtful.
+s164R01 {Ile czuię w sobie} 129 1503 61 362 47 475 1344_4 1171 402 357 427 1925 1494 372
+s164R02 1539 365 1029 103 407 69 361 347 377 479 340 231 73 2463 441 338 129
+s164R03 1591_5? 255 1292 1953 269 121 1913^ 435 241 360 124 1317 1161 1966 1774 75
+s164R04 2465 854 147 {No 7mo y z duplikatu oraz No 8vo odebrałem, nie mniey No 10mo} 1615 143 3627 1576 1161 1706 45 3472 854 2465 {i uważam doniosł że wszystkie listy mnie doszły. Data zaś listu de No 1mo iest 10 Februarij. W Cyfrach że były omyłki łatwo temu wierzyć, poki się obeznamy z Cyfrą y poki długie listy pisywać będziemy y gęste, to inaczey być nie może. Jednak spodziewam się że im daley tym mniey będzie omyłek.} 439 229 357
+s164R05 427 576 371 402 92 129 4139 44 1698 439 126 402 354 127 440 424
+s164R06 1029 901 2465 142 2476 1527^ 55 121 1755 1147 362 69 256 407 1599 1030 121
+s164R07 277 1976 372 1513_c 227 56 1418 2539 2026 1572_c 1797_c 425 111 366 363 2463
+s164R08 2637 932 1426.5_b 129 373 5363_a 61 396 247 379 247 56 354 475 2465 1816 3423</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test2/DECODE_s164R.tsv">DECODE_s164R.tsv</a></p><pre translate="no">s164R01 CLEAR {Ile czuię w sobie}
+s164R01	1	129	z	S
+s164R01	2	1503	martwić	S
+s164R01	3	61	e	S
+s164R01	4	362	ni	S
+s164R01	5	47	a	S
+s164R01	6	475	ze	P
+s164R01	7	1344_4	inter	P
+s164R01	8	1171	es	S
+s164R01	9	402	sa	S
+s164R01	10	357	na	S
+s164R01	11	427	sze	S
+s164R01	12	1925	taki	S
+s164R01	13	1494	mało	S
+s164R01	14	372	po	S
+s164R02	1	1539	myśl	S
+s164R02	2	365	ny	S
+s164R02	3	1029	[...]a	N
+s164R02	4	103	o	S
+s164R02	5	407	sią	S
+s164R02	6	69	g	S
+s164R02	7	361	nę	S
+s164R02	8	347	ły	S
+s164R02	9	377	re	S
+s164R02	10	479	zo	P
+s164R02	11	340	lu	S
+s164R02	12	231	cy	S
+s164R02	13	73	i	S
+s164R02	14	2463	,	P
+s164R02	15	441	ty	S
+s164R02	16	338	·	NULL
+s164R02	17	129	z	S
+s164R03	1	1591_5?	nay	S
+s164R03	2	255	du	S
+s164R03	3	1292	ię	S
+s164R03	4	1953	ul	P
+s164R03	5	269	gi	S
+s164R03	6	121	w	S
+s164R03	7	1913^	Starosta	S
+s164R03	8	435	te	S
+s164R03	9	241	cza	S
+s164R03	10	360	ne	S
+s164R03	11	124	y	S
+s164R03	12	1317	Jasnie Wielmożny	S
+s164R03	13	1161	eh	P
+s164R03	14	1966	WPana	S
+s164R03	15	1774	[P]rzyiaźń	P
+s164R03	16	75	i	S
+s164R04	1	2465	.	P
+s164R04	2	854	·	NULL
+s164R04	3	147	·	NULL
+s164R04 CLEAR {No 7mo y z duplikatu oraz No 8vo odebrałem, nie mniey No 10mo}
+s164R04	4	1615	od	S
+s164R04	5	143	·	NULL
+s164R04	6	3627	·	NULL
+s164R04	7	1576	Nayiaśnieyszy	S
+s164R04	8	1161	eh	P
+s164R04	9	1706	Pan	S
+s164R04	10	45	a	S
+s164R04	11	3472	·	NULL
+s164R04	12	854	·	NULL
+s164R04	13	2465	.	P
+s164R04 CLEAR {i uważam doniosł że wszystkie listy mnie doszły. Data zaś listu de No 1mo iest 10 Februarij. W Cyfrach że były omyłki łatwo temu wierzyć, poki się obeznamy z Cyfrą y poki długie listy pisywać będziemy y gęste, to inaczey być nie może. Jednak spodziewam się że im daley tym mniey będzie omyłek.}
+s164R04	14	439	to	S
+s164R04	15	229	co	S
+s164R04	16	357	na	S
+s164R05	1	427	sze	S
+s164R05	2	576	Kwilecki Poseł	S
+s164R05	3	371	pi	S
+s164R05	4	402	sa	S
+s164R05	5	92	ł	S
+s164R05	6	129	z	S
+s164R05	7	4139	Berlin	P
+s164R05	8	44	a	S
+s164R05	9	1698	·	NULL
+s164R05	10	439	to	S
+s164R05	11	126	z	S
+s164R05	12	402	sa	S
+s164R05	13	354	mo	S
+s164R05	14	127	z	S
+s164R05	15	440	tu	S
+s164R05	16	424	sly	P
+s164R06	1	1029	[...]a	N
+s164R06	2	901	ac	S
+s164R06	3	2465	.	P
+s164R06	4	142	·	NULL
+s164R06	5	2476	·	NULL
+s164R06	6	1527^	mniemać	S
+s164R06	7	55	c	S
+s164R06	8	121	w	S
+s164R06	9	1755	[pr]awo	P
+s164R06	10	1147	dzien	S
+s164R06	11	362	ni	S
+s164R06	12	69	g	S
+s164R06	13	256	dy	S
+s164R06	14	407	sią	S
+s164R06	15	1599	nie	S
+s164R06	16	1030	[...]ace	N
+s164R06	17	121	w	S
+s164R07	1	277	glo	S
+s164R07	2	1976	wiem	S
+s164R07	3	372	po	S
+s164R07	4	1513_c	Mia	S
+s164R07	5	227	ci	S
+s164R07	6	56	c	S
+s164R07	7	1418	·	NULL
+s164R07	8	2539	·	NULL
+s164R07	9	2026	zęby	N
+s164R07	10	1572_c	paś	P
+s164R07	11	1797_c	rów	S
+s164R07	12	425	sza	S
+s164R07	13	111	r	S
+s164R07	14	366	pa	S
+s164R07	15	363	no	S
+s164R07	16	2463	,	P
+s164R08	1	2637	·	NULL
+s164R08	2	932	ale	S
+s164R08	3	1426.5_b	któ	P
+s164R08	4	129	z	S
+s164R08	5	373	pu	S
+s164R08	6	5363_a	przyszł	S
+s164R08	7	61	e	S
+s164R08	8	396	rze	S</pre></details>
+<h3>s208R <span class="st stuck">decoded, not read</span></h3>
+<p>Polish series, TEST2 E (1774, hand B): decoded with key_v2; 42/109 = 38.5% strict, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/transcription/TX_s208R_v1.txt">TX_s208R_v1.txt</a></p><pre translate="no"># ZbPop 317 s208R, No 8 p.l.m., z Wiednia d. 25 Maja 1774, odebr. 1 Junij. PREREG_TEST2 letter 3 (replacement: s199R No 7 has only 49 groups on its top layer (16+16+17), under the 60 minimum; No 5 and No 3 on s199 are covered; next 1774 letter in scan order = s208R No 8).
+# Hand B (&#x27;ʒ&#x27; hand). Glyph rule frozen in tx/TX_s197R_v2_partial.txt: undotted loop = 3, dotted = 5; &#x27;2&#x27; written as a z-form; &#x27;4&#x27; as an m-form. Read from tx/s208_A.jpg and tx/s208_B.jpg (2x). One AI reader; many digits doubtful (?).
+# Disclosure: the opening groups (106 396 1917_b 64 116 360 1525 1303 96) repeat the address formula already seen on s197R and s199R No 7; I recognised it while transcribing.
+# Marks: _x letter under group; ^ mark under group not a clear letter (not applied); ? doubtful.
+s208R01 139 622 2247 2361 5416? 179 106 396 1917_b 64 116 360 1525 1303 96 172 791 332 457 116 403? 343?
+s208R02 362 120 1141 2296 5350^ 357 1693 957? 62 120 5112_a 1916_a 47 1329^ 1630 121 113 237 61 99 221
+s208R03 1599 204_b 253? 61 2436 2520? 2463 46 357 125 2400_c? 1162 119 5112 47 1325 96 1679 2463
+s208R04 1426.5 97 126 335? 229 360 1342^ 76 231 74 354 1291 124 373 997? 433 1360? 345 491
+s208R05 1467 2467 2463 697 152 1599 372 433 394 97 440 229 96 1532 2463 205 441 1029 437
+s208R06 402 356? 1029 375? 231 74 125 913 231? 351 99 439 122 120 491 450 1467 24 1426.5_a 62 1761
+s208R07 1367_b 249 360 1015 125 5117 1697 2463 125 1426.5_a 62 2002_c 73 1467 121 5332_a 124 354?</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/results/test2/DECODE_s208R.tsv">DECODE_s208R.tsv</a></p><pre translate="no">s208R01	1	139	·	NULL
+s208R01	2	622	·	NULL
+s208R01	3	2247	·	NULL
+s208R01	4	2361	·	NULL
+s208R01	5	5416?	[5416]	N
+s208R01	6	179	·	NULL
+s208R01	7	106	p	S
+s208R01	8	396	rze	S
+s208R01	9	1917_b	Świ	S
+s208R01	10	64	ę	S
+s208R01	11	116	t	S
+s208R01	12	360	ne	S
+s208R01	13	1525	Minister	S
+s208R01	14	1303	iu	S
+s208R01	15	96	m	S
+s208R01	16	172	·	NULL
+s208R01	17	791	·	NULL
+s208R01	18	332	kry	S
+s208R01	19	457	wy	S
+s208R01	20	116	t	S
+s208R01	21	403?	są	S
+s208R01	22	343?	łe	S
+s208R02	1	362	ni	S
+s208R02	2	120	u	S
+s208R02	3	1141	dywan	S
+s208R02	4	2296	·	NULL
+s208R02	5	5350^	miałem honor	S
+s208R02	6	357	na	S
+s208R02	7	1693	ostatek	P
+s208R02	8	957?	assygnacya	P
+s208R02	9	62	e	S
+s208R02	10	120	u	S
+s208R02	11	5112_a	Cesarz Niemieck	P
+s208R02	12	1916_a	stw	S
+s208R02	13	47	a	S
+s208R02	14	1329^	JchmcPanowie	S
+s208R02	15	1630	ow	S
+s208R02	16	121	w	S
+s208R02	17	113	s	S
+s208R02	18	237	cho	S
+s208R02	19	61	e	S
+s208R02	20	99	n	S
+s208R02	21	221	bru	S
+s208R03	1	1599	nie	S
+s208R03	2	204_b		S
+s208R03	3	253?	di	S
+s208R03	4	61	e	S
+s208R03	5	2436	22	S
+s208R03	6	2520?	Maij	S
+s208R03	7	2463	,	P
+s208R03	8	46	a	S
+s208R03	9	357	na	S
+s208R03	10	125	y	S
+s208R03	11	2400_c?	1w	S
+s208R03	12	1162	ei	S
+s208R03	13	119	u	S
+s208R03	14	5112	Cesarz Niemiecki	P
+s208R03	15	47	a	S
+s208R03	16	1325	Jego	S
+s208R03	17	96	m	S
+s208R03	18	1679	osci	P
+s208R03	19	2463	,	P
+s208R04	1	1426.5	który	P
+s208R04	2	97	m	S
+s208R04	3	126	z	S
+s208R04	4	335?	le	S
+s208R04	5	229	co	S
+s208R04	6	360	ne	S
+s208R04	7	1342^	instrument	S
+s208R04	8	76	k	S
+s208R04	9	231	cy	S
+s208R04	10	74	i	S
+s208R04	11	354	mo	S
+s208R04	12	1291	ie	S
+s208R04	13	124	y	S
+s208R04	14	373	pu	S
+s208R04	15	997?	bliski	S
+s208R04	16	433	ta	S
+s208R04	17	1360?	kędy	S
+s208R04	18	345	ło	S
+s208R04	19	491	zy	P
+s208R05	1	1467	łem	S
+s208R05	2	2467	/	P
+s208R05	3	2463	,	P
+s208R05	4	697	·	NULL
+s208R05	5	152	·	NULL
+s208R05	6	1599	nie	S
+s208R05	7	372	po	S
+s208R05	8	433	ta	S
+s208R05	9	394	rza	S
+s208R05	10	97	m	S
+s208R05	11	440	tu	S
+s208R05	12	229	co	S
+s208R05	13	96	m	S
+s208R05	14	1532	mówić	S
+s208R05	15	2463	,	P
+s208R05	16	205	bo	S
+s208R05	17	441	ty	S
+s208R05	18	1029	[...]a	N
+s208R05	19	437	ti	S
+s208R06	1	402	sa	S
+s208R06	2	356?	my	S
+s208R06	3	1029	[...]a	N
+s208R06	4	375?	ra	S
+s208R06	5	231	cy	S
+s208R06	6	74	i	S
+s208R06	7	125	y	S
+s208R06	8	913	ar	S
+s208R06	9	231?	cy	S
+s208R06	10	351	me	S
+s208R06	11	99	n	S
+s208R06	12	439	to	S
+s208R06	13	122	w	S
+s208R06	14	120	u	S
+s208R06	15	491	zy	P
+s208R06	16	450	wa	S
+s208R06	17	1467	łem	S
+s208R06	18	24	·	NULL
+s208R06	19	1426.5_a	któr	P
+s208R06	20	62	e	S</pre></details>
+<h3>s76L <span class="st stuck">decoded, not read</span></h3>
+<p>French series, held-out block: the frozen key decodes the 120-entry window at 79.2% strict, but J rank is 246 at seed 20261112 and 285 at seed 7, so it fails the gate; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/transcription_h1/CONSENSUS_H1_s76L.txt">CONSENSUS_H1_s76L.txt</a></p><pre translate="no">s76L_1.1 1 29 2049 219 1864 4512 326 2198 184 865 1 189 113 107 171 2291 2291 975 218
+s76L_1.2 2416 709 2304 2267 2185 21 207 124 171 135 158 107 146 2617 107 2715 1 N? 2 113
+s76L_1.3 634 2629 3125 2299 219 693 2431 5747 2964 222 N? 135 188 3009 2204 146 2629 1
+s76L_1.4 65 12 2273 2348 44 2099 2 43 0/ 327 83 1949 2212 N? 3 62 191 2764 113 2267
+s76L_1.5 2054 1 113 5022 2356 113 101 19 132 64 174 671 2295 2186 4 31 178 113 2849 1 556
+s76L_2.1 2022 508 103 3008 1 158 2273 637 44 113 3125 2299 2273 2576 2885 2021 1 221 715
+s76L_2.2 485 2417 158 949 2062 5 2027 2617 185 200 3015 219 1869 3153 2272 2787 N? 2
+s76L_2.3 2504 2755 2 43 514 N? 219 227 1864 2197 2021 579 1 665 2267 3073 898 113 145
+s76L_2.4 2577 4 113 6105 0/ 324 88 591 5 2183 2198 2018 2021 2577 4 25 3073 918 2208 2629
+s76L_2.5 145 5101 218 495 693 718 135 908 2 44 171 107 2291 113 6105 938 1 14 145 2782 2 25 148
+s76L_3.1 N? 1 949 2803 5740 2022 946 2787 514 2768 2023 171 2267 613 174 2583 2 177
+s76L_3.2 2568 5121 509 2622 14 145 635 1 2503 1 514 2768 219 4321 6145 3249 2018 2883
+s76L_3.3 1 2198 2295 13 1850 938 1 185 135 158 2806 1 43 2791 113 107 172 145 5101 13
+s76L_3.4 835 171 12 3125 2299 3033 2605 3 29 113 2565 113 145 5079 219 495 1910 246
+s76L_3.5 2888 1 2719 3 135 2759 1 2204 171 2394 3 +? 714 823 2198 2074 2133 219 228 75
+s76L_4.1 2912 3156 497 222 185 107 152 158 124 2021 3133 218 1427 135 153 N? 1 918 2335
+s76L_4.2 2209 47 171 145 891 3132 2729 3 177 2839 12 639 45 N? 5 43 219 227 2304 2016
+s76L_4.3 1 2858 1 171 107 2144 3 3043 2568 146 107 157 27 113 145 5101 219 2963 697 85
+s76L_4.4 222 1816 2461 793 146 6027 158 153 992 1 113 2761 13 2256 2 153 155 2203 21 218
+s76L_4.5 691 685 N? 966 2 2335 514 114 557 43 3001 1 114 47 168 3073 898 113 6105 579 1
+s76L_5.1 2208 0/ 2419 3157 3001 1 114 49 168 2515 3132 2270 2754 2 2272 2787 2839 591 4
+s76L_5.2 171 113 153 2575 219 224 2967 2321 1 2718 2858 1 171 3125 2299 2018 2853 178 113
+s76L_5.3 63 521 14 2267 2246 3 2623 1 113 145 5101 219 2431 694 682 713 222 135 2295 218
+s76L_5.4 3091 5 2636 2575 514 6027 0/ 1869 2719 135 2882 14 113 154 2888 1 326 284 171
+s76L_5.5 145 507 1 2021 2106 219 3157 5262 84 2417 11 29 997 321 31 23 2265 219 492
+s76L_5.6 1361 2418 753</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/test_h1/out/WIN_s76L_codes.tsv">WIN_s76L_codes.tsv</a></p><pre translate="no">1	s76L	1.1	29	n-
+2	s76L	1.1	2049	ent
+3	s76L	1.1	2198	il
+4	s76L	1.1	184	se
+5	s76L	1.1	865.1	conten~
+6	s76L	1.1	189	te-
+7	s76L	1.1	113	de
+8	s76L	1.1	107	ce
+9	s76L	1.1	171	que
+10	s76L	1.1	2291	lui
+11	s76L	1.1	2291	lui
+12	s76L	1.1	975	dis
+13	s76L	1.2	2304	mais
+14	s76L	1.2	2267	l&#x27;
+15	s76L	1.2	2185	honnêtetés
+16	s76L	1.2	21	e-
+17	s76L	1.2	207	xi-
+18	s76L	1.2	124	ge-
+19	s76L	1.2	171	que
+20	s76L	1.2	135	je
+21	s76L	1.2	158	ne
+22	s76L	1.2	107	ce
+23	s76L	1.2	146	le
+24	s76L	1.2	2617	point
+25	s76L	1.2	107	ce
+26	s76L	1.2	2715.1	qu&#x27;il~
+27	s76L	1.2	N?	?
+28	s76L	1.2	113	de
+29	s76L	1.3	634	bons
+30	s76L	1.3	2629	pour
+31	s76L	1.3	3125	Votre
+32	s76L	1.3	2299	Majesté
+33	s76L	1.3	N?	?
+34	s76L	1.3	135	je
+35	s76L	1.3	188	ta-
+36	s76L	1.3	3009	toi
+37	s76L	1.3	2204	-is
+38	s76L	1.3	146	le
+39	s76L	1.3	2629.1	pou~
+40	s76L	1.4	65	x-
+41	s76L	1.4	12	a
+42	s76L	1.4	2273	les
+43	s76L	1.4	2348	ministre
+44	s76L	1.4	44	s-
+45	s76L	1.4	2099.2	extérieur~
+46	s76L	1.4	43	s-
+47	s76L	1.4	2212	j&#x27;ai
+48	s76L	1.4	N?	?
+49	s76L	1.4	62	u-
+50	s76L	1.4	191	ti-
+51	s76L	1.4	2764	-rer
+52	s76L	1.4	113	de
+53	s76L	1.4	2267	l&#x27;
+54	s76L	1.5	2054.1	envoye~
+55	s76L	1.5	113	de
+56	s76L	1.5	5022	[5022]
+57	s76L	1.5	2356	monde
+58	s76L	1.5	113	de
+59	s76L	1.5	101	ba-
+60	s76L	1.5	19	d-
+61	s76L	1.5	132	ho-
+62	s76L	1.5	64	w-
+63	s76L	1.5	174	qui
+64	s76L	1.5	671	certainement
+65	s76L	1.5	2295	m&#x27;
+66	s76L	1.5	2186.4	honn~
+67	s76L	1.5	31	o-
+68	s76L	1.5	178	re-
+69	s76L	1.5	113	de
+70	s76L	1.5	2849.1	son~
+71	s76L	1.5	556	amitié
+72	s76L	2.1	2022	et
+73	s76L	2.1	508	am
+74	s76L	2.1	103	bi-
+75	s76L	2.1	3008.1	tion~
+76	s76L	2.1	158	ne
+77	s76L	2.1	2273	les
+78	s76L	2.1	637	bonté
+79	s76L	2.1	44	s-
+80	s76L	2.1	113	de
+81	s76L	2.1	3125	Votre
+82	s76L	2.1	2299	Majesté
+83	s76L	2.1	2273	les
+84	s76L	2.1	2576	paroles
+85	s76L	2.1	2885	suivant
+86	s76L	2.1	2021.1	es~
+87	s76L	2.1	221	:
+88	s76L	2.2	158	ne
+89	s76L	2.2	949	des
+90	s76L	2.2	2062.5	espér~
+91	s76L	2.2	2027	ez
+92	s76L	2.2	2617	point
+93	s76L	2.2	185	si
+94	s76L	2.2	3015	tôt
+95	s76L	2.2	2272	le
+96	s76L	2.2	2787	revenus
+97	s76L	2.2	N?	?
+98	s76L	2.3	2504	nt
+99	s76L	2.3	2755.2	rendu~
+100	s76L	2.3	43	s-
+101	s76L	2.3	514	au
+102	s76L	2.3	N?	?
+103	s76L	2.3	2197	il
+104	s76L	2.3	2021	est
+105	s76L	2.3	579.1	arrivé~
+106	s76L	2.3	665	ces
+107	s76L	2.3	2267	l&#x27;
+108	s76L	2.3	3073	un
+109	s76L	2.3	898	courrier
+110	s76L	2.3	113	de
+111	s76L	2.3	145	la
+112	s76L	2.4	2577.4	part~
+113	s76L	2.4	113	de
+114	s76L	2.4	6105	[6105]
+115	s76L	2.4	591.5	avant~
+116	s76L	2.4	2183	hier
+117	s76L	2.4	2198	il
+118	s76L	2.4	2018	en
+119	s76L	2.4	2021	est
+120	s76L	2.4	2577.4	part~</pre></details>
+<h3>s98R <span class="st stuck">decoded, not read</span></h3>
+<p>French series, held-out block (No 40, 28 Sep 1772): 59.2% strict, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/transcription_h1/CONSENSUS_H1_s98R.txt">CONSENSUS_H1_s98R.txt</a></p><pre translate="no">s98R_1.1 1326 794 352 89 496 2453 N? 5208 5249 2974 495 692 N? 1667 2975 2198
+s98R_1.2 1427 3252 2839 219 2465 N? 407 2452 2393 146 898 2544 1 2295 13 509 2622 1
+s98R_1.3 146 2507 1 433 116 N? 402 933 3125 2299 + 2465 492 2304 2359 1 101 46 159
+s98R_1.4 943 110 5010 579 2 14 2208 146 428 D 396 2022 2295 15 2755 2 146 2507 1
+s98R_2.1 N? N? N? 47 82 695
+s98R_2.2 541 43 113 648 174 145 901 3 2767 2711 2462 219 5163 222 3547 135 158 2695 3 2791 N? N?
+s98R_2.3 514 2262 4 107 171 143 891 2593 4 184 13 2105 592 2272 2869 2018 815 2 195 2021
+s98R_2.4 1 N? 2851 1 149 63 2964 3152 219 267 2304 2198 2021 908 2708 1 158 3128 2569 N?
+s98R_2.5 2077 146 155 N? 146 113 2267 2263 3111 2272 2578 5 43 D 394 714 823 2016 1 158 N?
+s98R_3.1 2267 13 2617 2077 113 663 1 3111 N? 2071 324 3452 219 2568 661 135 908 2 N? N?
+s98R_3.2 46 2708 1 158 118 177 168 1532 25 N? 3005 2272 402 613 43 887 46 5147 3252 N?
+s98R_3.3 229 219 314 654 2208 3019 146 2356 2021 875 2 62 84 2492 171 145 2682 4 N?
+s98R_3.4 877 1 113 2577 1 3074 2049 178 145 5101 2023 146 6122 2249 2963 2198 2021 13 N?
+s98R_3.5 908 171 2358 113 183 27 N? 39 29 2377 2074 2617 116 2814 5 D 2695 1 2198 599 N?
+s98R_4.1 992 1 3073 103 27 146 53 871 13 3125 2299 5347 222 N? 145 5101 3129 N? N?
+s98R_4.2 2021 1 174 195 36 2267 2087 113 145 877 1 3249 5363 12 2202 196 189 145 N? N?
+s98R_4.3 891 15 2173 1 2203 2827 2657 3 2832 2629 973 N? 2019 2272 N? 2967 219 N?
+s98R_4.4 1564 2304 667 N? 21 2696 1 2272 2639 53 514 2363 3 D 1964 2563 2805 1 N?
+s98R_4.5 2759 2034 171 2267 5005 2649 3 158 621 + 2629 198 171 2291 6122 506 N?
+s98R_5.1 53 145 5091 692 2453 218 2896 3149 2022 3119 107 174 13 2621 2002 1 145 N?
+s98R_5.2 2813 29 113 877 1 14 5074 722 N? N? 272 219 3157 514 2782 1 107 2851 N?
+s98R_5.3 949 854 1 46 219 2963 2631 101 641 1 148 2019 492 4125 2299 2602 N? 597 N?
+s98R_5.4 2272 2331 2237 43 113 6029 2962 3247 222 1467 2495 135 2882 2133 3 54 N?
+s98R_5.5 171 146 965 3096 4 3086 506 53 508 2333 1 154 139 64 46 142 2051 5 2272
+s98R_6.1 2802 N? 46 113 145 2062 5 25 107 2962 3247 2629 168 3073 906 609 513 181 107 N?
+s98R_6.2 158 2782 2 13 2617 2201 167 159 2465 3149 219 492 514 2352 856 6 3021 53 2515 N?
+s98R_6.3 669 174 3103 625 3 2091 4 2019 949 2545 609 2202 117 2335 2897 3262 5148 N?
+s98R_7.1 345 1697 13 183 2593 4 2832 1 714 1897 2475 219 222 2416 2194 514 2709 2858
+s98R_7.2 1 172 100 159 1 2263 119 53 N? 146 3121 1 113 5124 172 662 1 62 25 113 5074
+s98R_7.3 398 1413 219 249 135 2291 2887 4 N? 6 21 3019 14 2106 2 913 613 47
+s98R_7.4 N? 172 609 3125 2299 3102 625 3 2295 2202 114 176 36 1567 2492 3697
+s98R_7.5 219 498 2198 2021 3133 171 135 974 1 506 2208 2335 854 1 44 823 3073</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/test_h1/out/WIN_s98R_codes.tsv">WIN_s98R_codes.tsv</a></p><pre translate="no">1	s98R	1.1	N?	?
+2	s98R	1.1	N?	?
+3	s98R	1.1	2198	il
+4	s98R	1.2	2839	Sire
+5	s98R	1.2	N?	?
+6	s98R	1.2	407	sept
+7	s98R	1.2	2393	non_seulement
+8	s98R	1.2	146	le
+9	s98R	1.2	898	courrier
+10	s98R	1.2	2544.1	ordinaire~
+11	s98R	1.2	2295	m&#x27;
+12	s98R	1.2	13	a
+13	s98R	1.2	509	ap
+14	s98R	1.2	2622.1	porte~
+15	s98R	1.3	146	le
+16	s98R	1.3	2507.1	Numéro~
+17	s98R	1.3	433	trente
+18	s98R	1.3	116	du
+19	s98R	1.3	N?	?
+20	s98R	1.3	402	deux
+21	s98R	1.3	933	de_la_part_de
+22	s98R	1.3	3125	Votre
+23	s98R	1.3	2299	Majesté
+24	s98R	1.3	2304	mais
+25	s98R	1.3	2359.1	Messieur~
+26	s98R	1.3	101	ba-
+27	s98R	1.3	46	s-
+28	s98R	1.3	159	ni-
+29	s98R	1.4	943	dépêche
+30	s98R	1.4	579.2	arriv~
+31	s98R	1.4	14	a
+32	s98R	1.4	2208	ici
+33	s98R	1.4	146	le
+34	s98R	1.4	428	vingt-six
+35	s98R	1.4	2022	et
+36	s98R	1.4	2295	m&#x27;
+37	s98R	1.4	15	a
+38	s98R	1.4	2755.2	rendu~
+39	s98R	1.4	146	le
+40	s98R	1.4	2507.1	Numéro~
+41	s98R	2.1	N?	?
+42	s98R	2.1	N?	?
+43	s98R	2.1	N?	?
+44	s98R	2.1	47	s-
+45	s98R	2.2	541	age
+46	s98R	2.2	43	s-
+47	s98R	2.2	113	de
+48	s98R	2.2	648	calomnie
+49	s98R	2.2	174	qui
+50	s98R	2.2	145	la
+51	s98R	2.2	901.3	couv~
+52	s98R	2.2	2767	[2767]
+53	s98R	2.2	2711	quelquefois
+54	s98R	2.2	135	je
+55	s98R	2.2	158	ne
+56	s98R	2.2	2695.3	puis~
+57	s98R	2.2	2791	rien
+58	s98R	2.2	N?	?
+59	s98R	2.2	N?	?
+60	s98R	2.3	514	au
+61	s98R	2.3	2262.4	juste~
+62	s98R	2.3	107	ce
+63	s98R	2.3	171	que
+64	s98R	2.3	143	ko-
+65	s98R	2.3	891	cour_de_Vienne
+66	s98R	2.3	2593.4	pen~
+67	s98R	2.3	184	se
+68	s98R	2.3	13	a
+69	s98R	2.3	2105	faire
+70	s98R	2.3	592	avec
+71	s98R	2.3	2272	le
+72	s98R	2.3	2869	starosties
+73	s98R	2.3	2018	en
+74	s98R	2.3	815.2	cla~
+75	s98R	2.3	195	ve-
+76	s98R	2.3	2021.1	es~
+77	s98R	2.4	N?	?
+78	s98R	2.4	2851.1	son~
+79	s98R	2.4	149	lo-
+80	s98R	2.4	63	v-
+81	s98R	2.4	2304	mais
+82	s98R	2.4	2198	il
+83	s98R	2.4	2021	est
+84	s98R	2.4	908	croire
+85	s98R	2.4	2708.1	quelle~
+86	s98R	2.4	158	ne
+87	s98R	2.4	3128	voudra
+88	s98R	2.4	2569	pas
+89	s98R	2.4	N?	?
+90	s98R	2.5	2077	être
+91	s98R	2.5	146	le
+92	s98R	2.5	155	mo-
+93	s98R	2.5	N?	?
+94	s98R	2.5	146	le
+95	s98R	2.5	113	de
+96	s98R	2.5	2267	l&#x27;
+97	s98R	2.5	2263	-inski
+98	s98R	2.5	3111	vis-à-vis
+99	s98R	2.5	2272	le
+100	s98R	2.5	2578.5	particulièr~
+101	s98R	2.5	43	s-
+102	s98R	2.5	823	comme
+103	s98R	2.5	2016.1	elle~
+104	s98R	2.5	158	ne
+105	s98R	2.5	N?	?
+106	s98R	3.1	2267	l&#x27;
+107	s98R	3.1	13	a
+108	s98R	3.1	2617	point
+109	s98R	3.1	2077	être
+110	s98R	3.1	113	de
+111	s98R	3.1	663.1	celle~
+112	s98R	3.1	3111	vis-à-vis
+113	s98R	3.1	N?	?
+114	s98R	3.1	2071	état
+115	s98R	3.1	2568	par
+116	s98R	3.1	661	cause
+117	s98R	3.1	135	je
+118	s98R	3.1	908.2	croi~
+119	s98R	3.1	N?	?
+120	s98R	3.1	N?	?</pre></details>
+<h3>s289L <span class="st stuck">decoded, not read</span></h3>
+<p>French series, held-out block (1774): 61.7% strict, fails; decoded, not read.</p>
+<p class="muted">A mechanical decode with holes in most sentences: shown so that the transcription and the key can be checked and improved, not as a reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/transcription_h1/CONSENSUS_H1_s289L.txt">CONSENSUS_H1_s289L.txt</a></p><pre translate="no">s289L_1.1 2106 2888 1 146 823 36 107 2588 2273 403 2696 13 5121 697 218 160 97 2194 588 2 46
+s289L_1.2 N? 1 2853 113 108 113 2682 2709 4 46 2851 2273 2617 46 113 153 36 521 47 2629 2267 591 2
+s289L_1.3 116 123 36 107 2152 113 3019 146 N? 514 153 218 691 2993 447 2491 2709 4 46 2851 2273 2617
+s289L_1.4 6 46 113 2859 1 502 2273 2629 2267 591 2 2578 5 116 823 39 107 113 5024 431 150 N? N? 19
+s289L_1.5 2025 2524 46 2851 3019 15 2106 2 966 43 697 218 2022 30 699 2022 555 N? 852 4 177 2
+s289L_2.1 2639 21 2358 156 36 N? 4 113 153 2105 19 2027 2332 2 2509 2765 955 2273 2888 1 665 19 202
+s289L_2.2 N? 47 2466 2022 155 2295 2242 1 506 2023 3101 3 2723 4 826 2021 107 2715 1 2807 3 177 2273
+s289L_2.3 522 2 158 36 2022 552 36 2018 2816 N? 150 N? 219 222 793 31 23 2202 47 142 487 190 77 1163
+s289L_2.4 219 67 5148 693 2991 709</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/test_h1/out/WIN_s289L_codes.tsv">WIN_s289L_codes.tsv</a></p><pre translate="no">1	s289L	1.1	2106	faites
+2	s289L	1.1	2888.1	sur~
+3	s289L	1.1	146	le
+4	s289L	1.1	823	comme
+5	s289L	1.1	36	r-
+6	s289L	1.1	107	ce
+7	s289L	1.1	2588	patience
+8	s289L	1.1	2273	les
+9	s289L	1.1	403	trois
+10	s289L	1.1	2696	puissances
+11	s289L	1.1	13	a
+12	s289L	1.1	5121	Varsovie
+13	s289L	1.1	2194	j&#x27;
+14	s289L	1.1	588.2	attend~
+15	s289L	1.1	46	s-
+16	s289L	1.2	N?	?
+17	s289L	1.2	2853	soit
+18	s289L	1.2	113	de
+19	s289L	1.2	108	ci-
+20	s289L	1.2	113	de
+21	s289L	1.2	2682	premièrement
+22	s289L	1.2	2709.4	quel~
+23	s289L	1.2	46	s-
+24	s289L	1.2	2851	sont
+25	s289L	1.2	2273	les
+26	s289L	1.2	2617	point
+27	s289L	1.2	46	s-
+28	s289L	1.2	113	de
+29	s289L	1.2	153	me
+30	s289L	1.2	36	r-
+31	s289L	1.2	521	-able
+32	s289L	1.2	47	s-
+33	s289L	1.2	2629	pour
+34	s289L	1.2	2267	l&#x27;
+35	s289L	1.2	591.2	avantage~
+36	s289L	1.3	116	du
+37	s289L	1.3	123	ga-
+38	s289L	1.3	36	r-
+39	s289L	1.3	107	ce
+40	s289L	1.3	2152	général
+41	s289L	1.3	113	de
+42	s289L	1.3	3019	tout
+43	s289L	1.3	146	le
+44	s289L	1.3	N?	?
+45	s289L	1.3	514	au
+46	s289L	1.3	153	me
+47	s289L	1.3	447	2
+48	s289L	1.3	2709.4	quel~
+49	s289L	1.3	46	s-
+50	s289L	1.3	2851	sont
+51	s289L	1.3	2273	les
+52	s289L	1.3	2617.6	point.6
+53	s289L	1.4	46	s-
+54	s289L	1.4	113	de
+55	s289L	1.4	2859.1	soulage~
+56	s289L	1.4	502	ab
+57	s289L	1.4	2273	les
+58	s289L	1.4	2629	pour
+59	s289L	1.4	2267	l&#x27;
+60	s289L	1.4	591.2	avantage~
+61	s289L	1.4	2578.5	particulièr~
+62	s289L	1.4	116	du
+63	s289L	1.4	823	comme
+64	s289L	1.4	39	r-
+65	s289L	1.4	107	ce
+66	s289L	1.4	113	de
+67	s289L	1.4	5024	Dantzig
+68	s289L	1.4	431	vingt-huit
+69	s289L	1.4	N?	?
+70	s289L	1.4	N?	?
+71	s289L	1.4	19	d-
+72	s289L	1.5	2025	eux
+73	s289L	1.5	2524	objet
+74	s289L	1.5	46	s-
+75	s289L	1.5	2851	sont
+76	s289L	1.5	3019	tout
+77	s289L	1.5	15	a
+78	s289L	1.5	2106.2	fait~
+79	s289L	1.5	966	différent
+80	s289L	1.5	43	s-
+81	s289L	1.5	2022	et
+82	s289L	1.5	2022	et
+83	s289L	1.5	555	[555]
+84	s289L	1.5	N?	?
+85	s289L	1.5	852.4	conf~
+86	s289L	1.5	177	ra-
+87	s289L	2.1	2639	pri
+88	s289L	2.1	21	e-
+89	s289L	2.1	2358	Monsieur
+90	s289L	2.1	156	mu-
+91	s289L	2.1	36	r-
+92	s289L	2.1	N?	?
+93	s289L	2.1	113	de
+94	s289L	2.1	153	me
+95	s289L	2.1	2105	faire
+96	s289L	2.1	19	d-
+97	s289L	2.1	2027	ez
+98	s289L	2.1	2332.2	mêm~
+99	s289L	2.1	2509	oi
+100	s289L	2.1	2765	-res
+101	s289L	2.1	955	détail
+102	s289L	2.1	2273	les
+103	s289L	2.1	2888.1	sur~
+104	s289L	2.1	665	ces
+105	s289L	2.1	19	d-
+106	s289L	2.1	202	wi-
+107	s289L	2.2	N?	?
+108	s289L	2.2	47	s-
+109	s289L	2.2	2022	et
+110	s289L	2.2	155	mo-
+111	s289L	2.2	2295	m&#x27;
+112	s289L	2.2	2242.1	instruir~
+113	s289L	2.2	506	ai
+114	s289L	2.2	2023	et
+115	s289L	2.2	3101.3	vér~
+116	s289L	2.2	2723.4	rai~
+117	s289L	2.2	826	comment
+118	s289L	2.2	2021	est
+119	s289L	2.2	107	ce
+120	s289L	2.2	2715.1	qu&#x27;il~</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/key/KEY.tsv">KEY.tsv</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/oginski1772/plr/freeze/freeze6/KEY_FR_v1.tsv">KEY_FR_v1.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/oginski1772.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 1/12/0/-/317 (<a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17716126">scans</a>) and 454, the key card (<a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17716246">scans</a>). The images are linked, not reproduced.</li>
+<li>Pre-registration, key freeze and result posted on <a href="https://github.com/dbourdeau/cyphersolver/issues/1023">issue #1023</a>; the files are under <code translate="no">targets/oginski1772/plr/</code>.</li>
+<li>J. Schiller-Walicka, activity report of the IHN PAN for 2022, <i>Kwartalnik Historii Nauki i Techniki</i> 68/3 (2023), pp. 257&ndash;270, on Bajer&rsquo;s edition (found in the prior-art search; read from the PDF text).</li>
+<li>Prior-art search: <code translate="no">targets/oginski1772/PRIOR_ART.md</code> and <code translate="no">plr/PRIOR_ART.md</code>.</li>
+</ul>
+<p class="muted">The transcriptions, keys, test files, reading and translation are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/oginski1772">targets/oginski1772/</a>. AI work, not checked by a person.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Malcolm McBratney and Brice Dudout, “Ogiński’s cipher despatches from Vienna, 1772–1774 (AGAD Zbiór Popielów 317)”, Cyphersolver, posted 5 December 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/oginski1772.html.</p>
+<p class="citebtns"><button type="button" data-copy="Malcolm McBratney and Brice Dudout, “Ogiński’s cipher despatches from Vienna, 1772–1774 (AGAD Zbiór Popielów 317)”, Cyphersolver, posted 5 December 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/oginski1772.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-oginski1772,
+  author = {Malcolm McBratney and Brice Dudout},
+  title = {Ogiński’s cipher despatches from Vienna, 1772–1774 (AGAD Zbiór Popielów 317)},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 5 December 2026, updated 6 December 2026, repository commit e9c4eb1cba},
+  url = {https://cyphersolver.com/oginski1772.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Despatches and key card: AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 1/12/0/-/317 and 454 (images linked, not reproduced); key work and test by Malcolm McBratney with Claude</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="forbes1760.html" rel="prev">&larr; Unknown to Forbes 1771 autumn 1771</a><a href="borch1777.html" rel="next">Jan Borch to his son 1777 8 June 1777 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+oginski1772&amp;page=https%3A%2F%2Fcyphersolver.com%2Foginski1772.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
+</body></html>

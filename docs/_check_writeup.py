@@ -8,7 +8,7 @@ Run from anywhere:
 
   python docs/_check_writeup.py <slug>          every surface for one write-up (slug = docs/<slug>.html)
   python docs/_check_writeup.py --audit         finished targets with no write-up, and other drift
-  python docs/_check_writeup.py --gate          CI gate: fail on a head, link or markup violation that is not in the baseline
+  python docs/_check_writeup.py --gate          CI gate: fail on a head, link, markup or reading-verdict violation not in the baseline
                                                 (docs/_audit_baseline.json; --gate --write-baseline refreshes it)
   python docs/_check_writeup.py --reviewed <slug> [<slug> ...] | --all  [--claims-reviewed]
                                                 record that the page was re-read against the current NOTES.md and
@@ -28,7 +28,10 @@ Exit code 1 from <slug> or --audit when something is missing; the hook modes alw
 A partial outcome ("read in part") is a stopping point only when it is justified: the folder's NOTES.md carries a
 `## Remaining gaps` section (every unread piece with a blocker type) and an `## Escalation` checklist (every
 standard move done or marked n/a with a reason), and profile.json has outcome.fraction_read and outcome.gaps.
-See partial_problems() and the writeup skill, section 0a.
+See partial_problems() and the writeup skill, section 0a. The "read in part, open avenues" tier (README Conventions,
+9 Dec 2026) also admits gaps marked "workable" when at least 80% of words are read (measured, 60% per counted
+document), the key has evidence from outside the text, and the cheap escalation steps are done; the page then needs
+an "Open avenues" section. See open_avenues_ok(); audit section U lists these targets.
 
 A reading (class "read" or "read in part") lists its doubtful signs in NOTES.md "## Transcription doubts", each with
 its reading and its checks (enlarged image, decoded text, independent transcription where one exists), or "- none:
@@ -54,10 +57,11 @@ SITE = 'https://cyphersolver.com/'
 SITE_RE = r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/'
 SURVEYS ={'solved', 'highlights', 'top25', 'ljs51corpus'}
 INDEX_PAGES = {'siena1421'}   # a page that only lists the write-ups a split series became (Siena, Concistoro 2308)
-TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
+TOOL_PAGES = {'atlas', 'keys', 'key-evolution', 'secret', 'indus-bench', 'glossary', 'contributors', 'contribute', 'further', 'archives', 'coverage', 'findings', '404', 'method', 'method-fr', 'corrections', 'films', 'iceberg'}   # interactive and reference pages, not write-ups
 # Research notes on a lead, kept out of the write-ups on purpose: Ibn Ezra's 1139 letter stays lead 2885 in
 # research/ibnezra1139, not a catalogue entry or target (owner's decision, 26 Nov 2026). Still term-checked.
 NOTE_PAGES = {'ibnezra1139'}
+OUTCOME_LINE_SKIP = {'solved', 'highlights', 'top25', 'ljs51corpus'}   # SURVEYS in _build_site.py: built with no outcome line on purpose
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
@@ -89,20 +93,13 @@ def dates():
     try: return json.loads(read(HERE / '_dates.json')).get('pages', {})
     except json.JSONDecodeError: return {}
 
-def readme_rows():
-    """Rows of README's Results tables: section, target cell, where cell, linked slugs, linked repo dirs."""
-    rows, sect = [], None
-    for line in read(ROOT / 'README.md').splitlines():
-        if line.startswith('## '): sect = None
-        if line.startswith('### '): sect = line[4:].strip(); continue
-        if not sect or not line.startswith('| ') or line.startswith('| Target') or line.startswith('|---'): continue
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) < 4: continue
-        where = cells[-1]
-        rows.append(dict(section=sect, target=cells[0], where=where, line=line,
-                         slugs=set(re.findall(SITE_RE + r'([a-z0-9-]+)\.html', where)),
-                         dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
-    return rows
+def results_rows():
+    """Records of the results ledger (results.json, read through docs/_results.py): section, target cell, where
+    cell, the row as the README shows it, linked slugs, linked repo dirs."""
+    import _results as R
+    return [dict(section=r['section'], target=r['target'], where=r['where'], line=r['line'], slugs=r['slugs'], dirs=r['dirs'])
+            for r in R.rows()]
+readme_rows = results_rows      # the name before 2 Dec 2026, when the rows were parsed out of README.md
 
 def catalogue():
     try:
@@ -137,6 +134,7 @@ BLOCKERS = {
     'illegible': 'the scan cannot be read, and no better image exists',
     'needs-physical-access': 'only the archive holds the missing leaf, key or better image',
     'open-codes': 'the letter reads but nomenclator code groups do not (still workable)',
+    'workable': 'could still be worked; allowed only in the "read in part, open avenues" tier (README Conventions, 9 Dec 2026)',
     'not-attempted': 'not yet worked (never allowed at close)',
 }
 EXTERNAL = {'no-key-material', 'too-short', 'illegible', 'needs-physical-access'}   # blockers outside the session
@@ -154,6 +152,14 @@ PARTIAL = re.compile(r'status:\s*\**\s*(read in part|partly read|partial)|\bread
 
 READ_BAR = 0.95    # README Conventions, "The read bar"; no field standard exists (DECODE status is owner-assigned)
 
+# "Read in part, open avenues" (README Conventions, 9 Dec 2026, owner's decision): a partial reading may be written up
+# with gaps that are still workable when at least 80% of the counted documents' cipher words are read (measured, strict
+# count), no counted document is under 60%, the key has evidence from outside the text it reads, and the cheap
+# escalation steps were done. The target stays open; see open_avenues_ok().
+OPEN_AVENUES = re.compile(r'status:\s*\**\s*read in part,?\s*(?:with\s+)?open avenues', re.I)
+OA_SHARE, OA_DOC_FLOOR = (4, 5), (3, 5)          # 80% overall, 60% per counted document, as exact fractions
+OA_OPEN_STEPS = {'key-rebuild', 'retry'}          # escalation steps that may stay open in this tier
+
 
 def read_bar(folder):
     """(meets, reasons_not) for the read bar: coherent share >= 0.95, no gap not-attempted, every document read."""
@@ -163,7 +169,12 @@ def read_bar(folder):
     frac = out.get('fraction_coherent', out.get('fraction_read'))
     why = []
     if not isinstance(frac, (int, float)): why.append('no numeric fraction_read')
-    elif frac < READ_BAR: why.append(f'{frac:.2f} < {READ_BAR} of text reads')
+    elif frac < READ_BAR:
+        # a target whose every text is "read" under the short-text floor (README Conventions, 19 Nov 2026) meets the bar
+        import _texts
+        ts = out.get('texts') or []
+        if not (ts and all((t.get('state') or 'read') == 'read' and _texts.floor_problem(t) is None for t in ts)):
+            why.append(f'{frac:.2f} < {READ_BAR} of text reads')
     if any((g.get('blocker') == 'not-attempted') for g in out.get('gaps') or []): why.append('a gap is not-attempted')
     docs_open = [d.get('id') for d in prof.get('documents') or [] if d.get('read') in ('read in part', 'not read')]
     if docs_open: why.append('documents not read in full: ' + ', '.join(map(str, docs_open[:4])))
@@ -182,9 +193,10 @@ def section(text, name):
     m = re.search(rf'^##\s+{name}\b.*?$(.*?)(?=^##\s|\Z)', text, re.M | re.S | re.I)
     return m.group(1) if m else None
 
-def partial_problems(folder):
+def partial_problems(folder, open_avenues=False):
     """(is_partial, problems, open_blockers) for a folder. Partial = profile outcome 'read in part', or no
-    profile outcome and the NOTES head says read in part."""
+    profile outcome and the NOTES head says read in part. open_avenues=True applies the "read in part, open avenues"
+    tier's escalation rule: key-rebuild and retry may stay open (listed as "- [ ] ..." or not listed)."""
     notes = read(tdir(folder) / 'NOTES.md')
     try: prof = json.loads(read(tdir(folder) / 'profile.json') or '{}')
     except ValueError: prof = {}
@@ -213,6 +225,7 @@ def partial_problems(folder):
     else:
         for k, what in ESCALATION:
             m = re.search(rf'^\s*[-*]\s*\[(x|n/?a)\]\s*{k}\b(.*)$', esc, re.M | re.I)
+            if not m and open_avenues and k in OA_OPEN_STEPS: continue
             if not m: probs.append(f'escalation step "{k}" not done ({what})')
             elif m.group(1).lower().startswith('n') and len(m.group(2).strip(' :-')) < 10:
                 probs.append(f'escalation step "{k}" marked n/a without a reason')
@@ -220,6 +233,69 @@ def partial_problems(folder):
     if 'fraction_read' not in out: probs.append('profile.json outcome.fraction_read missing (share of tokens read)')
     if not out.get('gaps'): probs.append('profile.json outcome.gaps missing (mirror the Remaining gaps list)')
     return True, probs, set(blockers) - EXTERNAL
+
+def claims_open_avenues(folder):
+    """Whether the head of the folder's NOTES.md gives the status "read in part, open avenues"."""
+    return bool(OPEN_AVENUES.search('\n'.join(read(tdir(folder) / 'NOTES.md').splitlines()[:40])))
+
+def open_avenues_counts(out):
+    """(words read, words counted, per-text rows) over the counted texts of a profile outcome: every outcome.texts
+    entry whose state is read or read in part ('decoded, not read' and 'not prose' are left out). A row is
+    (name, read, total, read_share), with read and total None when the entry does not carry measured cipher_words and holes."""
+    rows = []
+    for t in out.get('texts') or []:
+        if (t.get('state') or 'read') not in ('read', 'read in part'): continue
+        n, h = t.get('cipher_words'), t.get('holes')
+        name = str(t.get('label') or t.get('doc'))
+        ok = isinstance(n, int) and isinstance(h, int) and not isinstance(n, bool) and 0 < n and 0 <= h <= n
+        rs = t.get('read_share')
+        rows.append((name, n - h if ok else None, n if ok else None, rs if isinstance(rs, (int, float)) else None))
+    good = [r for r in rows if r[1] is not None]
+    return sum(r[1] for r in good), sum(r[2] for r in good), rows
+
+def open_avenues_ok(folder):
+    """(ok, reasons_not) for the "read in part, open avenues" tier (README Conventions, 9 Dec 2026):
+    0. NOTES.md status "read in part, open avenues" and profile outcome.class "read in part";
+    1. at least 80% of words read, measured (outcome.fraction_read_method "measured"; every counted text in
+       outcome.texts carries cipher_words and holes, counted by the read-bar rules);
+    2. no counted text under 60% (one under it is marked "decoded, not read" and so left out of the count);
+    3. outcome.key_evidence: evidence for the key from outside the text it reads;
+    5. the gaps and escalation of a partial reading (partial_problems), with only key-rebuild and retry allowed open.
+    Condition 4 (the reading check) and 6 (the usual write-up) are checked by check_slug like any other reading."""
+    try: prof = json.loads(read(tdir(folder) / 'profile.json') or '{}')
+    except ValueError: return False, ['profile.json unreadable']
+    out = prof.get('outcome') or {}
+    why = []
+    if not claims_open_avenues(folder): why.append('NOTES.md status is not "read in part, open avenues"')
+    if out.get('class') != 'read in part': why.append('profile.json outcome.class is not "read in part"')
+    if out.get('fraction_read_method') != 'measured': why.append('outcome.fraction_read_method is not "measured"')
+    got, total, rows = open_avenues_counts(out)
+    if not rows: why.append('no counted text in outcome.texts (state read or read in part)')
+    for name, r, n, rs in rows:
+        if r is None:
+            why.append(f'{name}: no measured cipher_words and holes in outcome.texts')
+        elif rs is not None and abs(rs - r / n) > 0.01:
+            why.append(f'{name}: read_share {rs:.3f} does not match {r} of {n} cipher words')
+        elif r * OA_DOC_FLOOR[1] < n * OA_DOC_FLOOR[0]:
+            why.append(f'{name}: {r} of {n} words read ({r / n:.0%}), under the 60% floor per document '
+                       '(mark it "decoded, not read": it is then left out of the count)')
+    if total and got * OA_SHARE[1] < total * OA_SHARE[0]:
+        why.append(f'{got} of {total} words read ({got / total:.1%}), under 80%')
+    ev = out.get('key_evidence')
+    if not isinstance(ev, str) or len(ev.strip()) < 20 or ev.strip().lower() == 'unknown':
+        why.append('outcome.key_evidence missing (evidence for the key from outside the text it reads: a held-out '
+                   'passage, a key table, a parallel clear text, a reply or copy, a key from DECODE, print or a sibling)')
+    part, probs, _ = partial_problems(folder, open_avenues=True)
+    if not part: why.append('not a partial reading')
+    why += probs
+    return not why, why
+
+def avenues_or_partial(folder):
+    """partial_problems() for the audit and the Stop hook, with a target that passes the open-avenues tier
+    reported as (True, [], set(), True): it is justified and its workable gaps are not owed."""
+    part, probs, open_b = partial_problems(folder)
+    if part and claims_open_avenues(folder) and open_avenues_ok(folder)[0]: return True, [], set(), True
+    return part, probs, open_b, False
 
 # README Conventions, "Doubtful signs are checked, not carried" (20 Nov 2026; Bordeaux 1653 CTTS pilot): every sign the
 # transcriber (person or model) was unsure of is listed in NOTES.md "## Transcription doubts" with what settled it.
@@ -269,7 +345,7 @@ def page_on_main(slug):
     return False
 
 def key_words(target_cell):
-    """The name to look for in the ranking and catalogue tables: the README target cell up to the first comma."""
+    """The name to look for in the ranking and catalogue tables: the ledger's target cell up to the first comma."""
     t = re.sub(r'[*`\[\]]', '', target_cell).split(',')[0].split(' → ')[0].strip()
     return t[:40]
 
@@ -480,6 +556,18 @@ def gate_violations():
                           ('summary', lambda: summary_problems(s))):
             pr = fn()
             if pr: out[check][s] = pr
+    out['readings'] = reading_violations()
+    return out
+
+def reading_violations():
+    """{target folder: [problems]} from docs/_reading_verdict.py: a rejected reading, a key file and pairs file that
+    disagree with no clean key replay, a stale stored statistical test. Audit section T; gated against the baseline,
+    so the cases known on 5 Dec 2026 (research/reading_audit/KEY_PAIRS_2026-12-05.md) pass and a new one fails."""
+    import _reading_verdict as RV
+    out = {}
+    for pp in sorted(TARGETS.glob('*/validation.tsv')):
+        pr = RV.routine_problems(RV.target(pp.parent.name, sentences=False))
+        if pr: out[pp.parent.name] = pr
     return out
 
 def gate(write_baseline=False):
@@ -494,7 +582,7 @@ def gate(write_baseline=False):
     for c, v in cur.items():
         for s, pr in v.items():
             if s in base.get(c, []): continue
-            bad += 1; print(f'GATE {c}: docs/{s}.html: ' + '; '.join(pr))
+            bad += 1; print(f'GATE {c}: ' + (f'targets/{s}/' if c == 'readings' else f'docs/{s}.html') + ': ' + '; '.join(pr))
     ledger, rows = load_ledger(), readme_rows()
     drift = [s for s in sorted(manifest()[0]) if s not in SURVEYS and ledger_problems(s, ledger, rows)]
     print(f'gate: {bad} new violation(s); baseline holds ' + ', '.join(f'{c} {len(base.get(c, []))}' for c in cur)
@@ -576,6 +664,19 @@ def check_slug(slug):
     if page:
         item('<section class="hero">' in page, 'page has a <section class="hero"> (kicker, h1, sub, meta)')
         item('<p class="meta">' in page, 'hero has the <p class="meta"> byline the builder stamps')
+        # the builder adds the outcome and credits lines from the profile; a slug the builder cannot match to its
+        # folder (paets1673-feb vs paets1673_feb, 8 Dec 2026) builds a page without them and nothing else notices
+        profs = [f for f in _page_folders(slug, rows) if (tdir(f) / 'profile.json').exists()]
+        if profs and slug not in FAMOUS:
+            item('<p class="outcome">' in page or slug in OUTCOME_LINE_SKIP, f'hero has the outcome line the builder adds from {"/".join(profs)}/profile.json '
+                 '(missing: the build did not link the page to its profile; see profile_slug() in _build_site.py, then rebuild)')
+            cred = []
+            for f in profs:
+                try: cred += (json.loads(read(tdir(f) / 'profile.json') or '{}').get('outcome') or {}).get('credits') or []
+                except ValueError: pass
+            if cred:
+                item('<p class="credits">' in page, 'hero has the credits line the builder adds from outcome.credits '
+                     '(missing: the page is not linked to its profile, or no credited name is in contributors.json)')
         item(bool(re.search(r'<title>.+</title>', page)) and 'name="description"' in page, 'title and meta description')
         for prob in head_problems(slug) or [None]:
             item(prob is None, prob or 'title, h1 and Sources belong to this page (not copied from another)')
@@ -606,7 +707,7 @@ def check_slug(slug):
     item(slug in images, 'IMAGES entry in docs/_manifest.py (None is allowed, a lead figure is better)')
     item(slug in dates(), 'docs/_dates.json has the page (created by the first build)')
     mine = [r for r in rows if slug in r['slugs']]
-    item(bool(mine), f'README.md results row links {SITE}{slug}.html')
+    item(bool(mine), f'results.json record links {SITE}{slug}.html')
     findings = read(HERE / 'findings.html')
     reg = re.search(r'<h2 id="recent">.*?(?=\n<h2|\n<!-- |\Z)', findings, re.S)
     item(bool(reg) and f'href="{slug}.html"' in reg.group(0), 'findings.html has a <li> linking the page')
@@ -671,10 +772,27 @@ def check_slug(slug):
             if soft:
                 item(False, f'{folder}: readability notes' + ''.join(f'\n         - {p}' for p in soft), warn=True)
     for folder in sorted(folders):
-        part, probs, _ = partial_problems(folder)
-        if part:
-            item(not probs, f'{folder}: "read in part" is justified (gaps with blockers, escalation checklist, coverage)'
-                 + ''.join(f'\n         - {p}' for p in probs))
+        part, probs, open_b = partial_problems(folder)
+        if not part: continue
+        claims = claims_open_avenues(folder)
+        oa, oa_why = open_avenues_ok(folder) if (claims or 'workable' in open_b) else (False, [])
+        if oa: part, probs, open_b = partial_problems(folder, open_avenues=True)
+        item(not probs, f'{folder}: "read in part" is justified (gaps with blockers, escalation checklist, coverage)'
+             + ''.join(f'\n         - {p}' for p in probs))
+        # "read in part, open avenues" (README Conventions, 9 Dec 2026): "workable" gaps only in this tier
+        if claims or 'workable' in open_b:
+            item(oa, f'{folder}: the "read in part, open avenues" tier holds (80% of words measured, 60% per counted '
+                 'document, key evidence from outside the text, siblings/clear-pages/known-keys/print done; '
+                 '"workable" gaps are allowed only in this tier)' + ''.join(f'\n         - {p}' for p in oa_why))
+        if oa and page:
+            heads = [re.sub('<[^>]+>', '', h).strip().lower() for h in re.findall(r'<h2[^>]*>(.*?)</h2>', page, re.S)]
+            item(any(h.startswith('open avenues') for h in heads),
+                 f'{folder}: the page has an "Open avenues" section (h2) listing the next steps on the workable gaps')
+            try: got, total, _ = open_avenues_counts(json.loads(read(tdir(folder) / 'profile.json')).get('outcome') or {})
+            except ValueError: got = total = 0
+            text = re.sub(r'(?<=\d)[,\u2009\u202f ](?=\d{3}\b)', '', re.sub('<[^>]+>', ' ', page))
+            item(bool(re.search(rf'\b{got}\s+of\s+{total}\b', text)),
+                 f'{folder}: the page states the extent ("read in part · {got} of {total} words")')
     # doubtful signs are checked, not carried (README Conventions, 20 Nov 2026): hard for pages first built from
     # DOUBTS_FROM (or not built yet), a warning on older pages
     first = (dates().get(slug) or {}).get('first')
@@ -797,7 +915,7 @@ def _html_slugs():
     return {p.stem for p in HERE.glob('*.html')} - {'index', 'catalogue', 'writeups'} - TOOL_PAGES - NOTE_PAGES
 
 def finished_unwritten(pages=None, rows=None, dirs=None, html_slugs=None):
-    """(gaps, on_main): targets finished in their notes with no README row and no page, as (folder, why); and those
+    """(gaps, on_main): targets finished in their notes with no results.json record and no page, as (folder, why); and those
     whose page exists on main only. The shared checkout is often on a stale branch, so a page that exists on main
     counts as written up and is only mentioned. Audit section A, and all the Stop hook needs of the audit."""
     pages = manifest()[0] if pages is None else pages
@@ -823,15 +941,15 @@ def audit(brief=False):
 
     # 1. finished in the notes, nowhere else
     gaps, on_main = finished_unwritten(pages, rows, dirs, html_slugs)
-    print(f'A. Finished in NOTES.md, no README row and no site page: {len(gaps)}')
+    print(f'A. Finished in NOTES.md, no results.json record and no site page: {len(gaps)}')
     for d, why in gaps: print(f'   {d}/   (notes say: "{why}")')
     if on_main: print(f'   (written up on main, not in this checkout: {", ".join(on_main)})')
     problems += len(gaps)
 
-    # 2. README rows with a repo link but no write-up page
+    # 2. results.json records with a repo link but no write-up page
     notes_only = [r for r in rows if not r['slugs'] and r['dirs']
                   and r['section'].split(' ')[0] in ('Solved:', 'Read', 'Explained:', 'Partly', 'Found')]
-    print(f'B. README results rows with no write-up page (notes only): {len(notes_only)}')
+    print(f'B. results.json records with no write-up page (notes only): {len(notes_only)}')
     if not brief:
         for r in notes_only: print(f'   [{r["section"][:22]}] {key_words(r["target"])}  ->  {", ".join(sorted(r["dirs"]))}/')
 
@@ -841,29 +959,39 @@ def audit(brief=False):
     for e in cat: print(f'   #{e.get("id")} {str(e.get("title", ""))[:60]}  (outcome: {e.get("outcome")})')
     problems += len(cat)
 
-    # 4. site pages / README / manifest drift
+    # 4. site pages / results.json / manifest drift, and the README tables written from results.json
     drift = []
-    for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but README has no row linking it')
+    for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but results.json has no record linking it')
     # a 'This page has moved' stub left where a target was split or renamed is not a write-up
     moved = {s for s in html_slugs - set(pages) if '<title>Moved: ' in (HERE / f'{s}.html').read_text(encoding='utf-8', errors='replace')[:600]}
     for s in sorted(html_slugs - set(pages) - SURVEYS - INDEX_PAGES - moved): drift.append(f'docs/{s}.html exists but has no PAGES entry in _manifest.py')
-    for s in sorted(listed_slugs - html_slugs): drift.append(f'README links {s}.html, which does not exist in docs/')
+    for s in sorted(listed_slugs - html_slugs): drift.append(f'results.json links {s}.html, which does not exist in docs/')
     for s in sorted(set(pages) - set(images) - SURVEYS): drift.append(f'{s} has no IMAGES entry (add one, or None)')
-    print(f'D. Manifest / README / docs drift: {len(drift)}')
+    import _results as R
+    drift += [f'results.json: {x}' for x in R.problems()]
+    if R.sync_readme(check=True): drift.append('README.md Results tables differ from results.json: run python docs/_results.py')
+    print(f'D. Manifest / results.json / README / docs drift: {len(drift)}')
     for x in drift: print('   ' + x)
     problems += len(drift)
 
     # 5. partial readings still workable: unjustified, or with gaps not blocked from outside (informational)
-    workable = []
+    workable, avenues = [], []
     for d in dirs:
-        part, probs, open_b = partial_problems(d)
-        if part and (probs or open_b): workable.append((d, probs, open_b))
+        part, probs, open_b, oa = avenues_or_partial(d)
+        if oa: avenues.append(d)
+        elif part and (probs or open_b): workable.append((d, probs, open_b))
     print(f'E. "Read in part" targets still workable (unjustified, or gaps not blocked from outside): {len(workable)}')
     for d, probs, open_b in workable:
         why = f'{len(probs)} check(s) fail' if probs else 'open gaps: ' + ', '.join(sorted(open_b))
         print(f'   {d}/  ({why})')
         if not brief:
             for p in probs: print(f'      - {p}')
+    # "read in part, open avenues" (README Conventions, 9 Dec 2026): written up with workable gaps, still open to work
+    print(f'U. "Read in part, open avenues" (written up at 80% or more with workable gaps; open to reopen, informational): {len(avenues)}')
+    for d in avenues:
+        try: got, total, _ = open_avenues_counts(json.loads(read(tdir(d) / 'profile.json')).get('outcome') or {})
+        except ValueError: got = total = 0
+        print(f'   {d}/  ({got} of {total} words read)')
     # 6. the read bar, both ways (informational)
     ready, below = [], []
     for d in dirs:
@@ -876,26 +1004,32 @@ def audit(brief=False):
     print(f'F. Read bar (README Conventions): read in part but meeting the bar: {len(ready)}; classed read but below it: {len(below)}')
     for d in ready: print(f'   reclass to read?  {d}/')
     for d, why in below: print(f'   below the bar     {d}/  ({"; ".join(why)})')
-    # 7. outcome method (README Conventions): every classified target sits in the README section of its method, and
+    # 7. outcome method (README Conventions): every classified target sits in the results.json section of its method, and
     # every page whose target has a profile carries a method (the badge is derived from it by _build_site.py)
     import _methods as M
     paths = M.profile_paths()
     drift = []
-    for r in readme_rows():
-        want = M.section_of(r['section'])
-        if not want or len(r['dirs']) != 1: continue
-        folder = next(iter(r['dirs'])).split('/')[-1].lower()
+    # A record is compared when it links one folder. Until 2 Dec 2026 this loop never fired: it tested the heading
+    # without its "### " against M.SECTION, which has it. A folder that holds several items (napoleon: the letter
+    # read with the known key, and two it could not attack) passes when one of its records sits in the profile's section.
+    import _results as R
+    filed = {}
+    for r in R.rows():
+        if r['method'] and len(r['dirs']) == 1: filed.setdefault(next(iter(r['dirs'])).split('/')[-1].lower(), []).append(r)
+    for folder, recs in filed.items():
         prof = M.load(paths[folder]) if folder in paths else None
         out = (prof or {}).get('outcome') or {}
-        got = out.get('method')
-        if prof and want != got and want not in {x.get('method') for x in out.get('parts') or []}:
-            drift.append(f'{key_words(r["target"])}: README section "{want}" but profile method is {got!r}')
+        got = {out.get('method')} | {x.get('method') for x in out.get('parts') or []}
+        if not prof or any(r['method'] == out.get('method') for r in recs): continue
+        for r in recs:
+            if r['method'] not in got:
+                drift.append(f'{key_words(r["target"])}: results.json section "{r["section"]}" but profile method is {out.get("method")!r}')
     for s in sorted(pages):
         if s in SURVEYS or s in FAMOUS: continue
         prof = M.load(paths[s]) if s in paths else None
         if prof and ((prof.get('outcome') or {}).get('method') not in M.METHODS):
             drift.append(f'{s}.html: profile.json has no outcome.method (run docs/_classify_outcomes.py)')
-    print(f'G. Outcome method (README Conventions): README section or page without a matching profile method: {len(drift)}')
+    print(f'G. Outcome method (README Conventions): results.json section or page without a matching profile method: {len(drift)}')
     for x in drift: print('   ' + x)
     # 8. images: every figure credited to its own source; a snip of the cipher on every page (informational)
     try: skip = json.loads(read(HERE / '_explore_skip.json') or '{}')
@@ -1027,6 +1161,18 @@ def audit(brief=False):
     for d, dp in new_bad:
         print(f'   {d}/  ({dp[0][:110]}' + (f'; +{len(dp) - 1} more' if len(dp) > 1 else '') + ')')
     problems += len(new_bad)
+    # 15. reading verdict (docs/_reading_verdict.py, 5 Dec 2026): data files only, ~2-15 s for every target. The cases
+    # in the baseline are known (research/reading_audit/KEY_PAIRS_2026-12-05.md); a new one counts as a problem
+    rv = reading_violations()
+    try: known = set(json.loads(read(BASELINE) or '{}').get('readings', []))
+    except ValueError: known = set()
+    fresh = [d for d in rv if d not in known]
+    print(f'T. Reading verdict (docs/_reading_verdict.py: rejected, key file and pairs file disagreeing with no clean replay, '
+          f'stale statistical test): {len(rv)} targets, {len(fresh)} not in the baseline (fix: rerun the target\'s '
+          f'mk_validation.py or correct the key, then python docs/_validate.py <folder> --write)')
+    for d in (rv if not brief else fresh):
+        print(f'   {d}/  ' + ('NEW  ' if d in fresh else '') + '; '.join(rv[d])[:160])
+    problems += len(fresh)
     return problems, gaps
 
 # ---------------------------------------------------------------------------
@@ -1115,7 +1261,7 @@ def hook_stop():
     mine = [(d, why) for d, why in gaps if touched(d)]
     if mine:
         names = ', '.join(d for d, _ in mine)
-        reason = (f'Write-up check: {names} reads as finished in NOTES.md ("{mine[0][1]}") but has no README results row '
+        reason = (f'Write-up check: {names} reads as finished in NOTES.md ("{mine[0][1]}") but has no results.json record '
                   f'and no site page. Before stopping, either run the /writeup skill for it now (every surface, then '
                   f'`python docs/_check_writeup.py {mine[0][0]}` must print "complete"), or, if it is not finished, put '
                   f'"Status: in progress" at the top of targets/{mine[0][0]}/NOTES.md so the check stops asking.')
@@ -1136,14 +1282,16 @@ def hook_stop():
     part = []
     for d in dirs:
         if not (touched(d) if transcript else re.search(rf'[ /]{re.escape(d)}/', status)): continue   # no mtime fallback here
-        is_part, probs, open_b = partial_problems(d)
+        is_part, probs, open_b, _ = avenues_or_partial(d)
         if is_part and (probs or open_b): part.append((d, probs, open_b))
     if not part:
         print(json.dumps({'suppressOutput': True})); return
     lines = [f'{d}: ' + ('; '.join(probs[:6]) if probs else 'gaps still open by choice: ' + ', '.join(sorted(ob)))
              for d, probs, ob in part]
     reason = ('Partial-reading check: "read in part" is a stopping point only when every unread piece has an outside '
-              'blocker (no-key-material, too-short, illegible, needs-physical-access). ' + ' | '.join(lines) +
+              'blocker (no-key-material, too-short, illegible, needs-physical-access), or when it meets the '
+              '"read in part, open avenues" tier (80% of words measured, 60% per counted document, key evidence from '
+              'outside the text, cheap escalation steps done; README Conventions, 9 Dec 2026). ' + ' | '.join(lines) +
               '. Keep working the escalation steps (siblings, clear-pages, known-keys, print, key-rebuild, retry) '
               'toward a full reading, and record each gap and step in NOTES.md "## Remaining gaps" / "## Escalation" '
               'and profile.json outcome.gaps. If the work genuinely has to stop now, put "Status: in progress" '

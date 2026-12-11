@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "kurtzalthan1624",
+ "title": "Johann Jakob Kurtz von Senftenau to Michael Adolf von Althan, Buda, 8 October 1624: three cipher passages (HHStA Türkei I Kt. 109 Kv. 3, regest 59173; catalogue 1227 in part)",
+ "documents": [
+  {
+   "id": "16241008a",
+   "read": "read",
+   "shelfmark": "HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 3, fol. 64r-65v (Hungaricana regest 59173; QhoD o:kuse.l.hbg.16241008a)",
+   "year": 1624,
+   "date": "1624-10-08",
+   "route": "Buda -> Vienna",
+   "places": {
+    "from": "Buda",
+    "to": "Vienna"
+   },
+   "country": "Holy Roman Empire",
+   "language": "German",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time on the four images or in the edition (QhoD regest: without plaintext). The letter to the Emperor of the same day (QhoD o:kuse.l.hbg.16241008, in another cipher, with its chancery copy) treats the same matter; it was consulted for the reading, nothing was supplied from it."
+   },
+   "length": {
+    "tokens": 1035,
+    "distinct": 25,
+    "unit": "symbols",
+    "file": "transcription_x.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind transcriptions by Claude for Andreas Jäger from the QhoD facsimiles (x: contributor_jaeger/lanes/D_fehlend_x, 1,035 signs; y: lanes/D_rest_y, 1,036 signs), each with a neutral sign list and no key or decipherment; the two decrypt to texts differing in 4 of 1,036 letters.",
+    "image_quality": "good",
+    "notes": "Not compared with the images by the project: gams.uni-graz.at was refused by the review session's network on 8 Dec 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution in digits and drawn signs: 25 sign types on 1,035 signs (index of coincidence 0.072): 23 letter signs, one per letter, a large word sign (inferred: ihr May.) and an abbreviation mark; the 1,035 signs carry 1,031 letters; written without word division inside a German letter otherwise in clear.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "The Hungaricana regest says without decipherment and the QhoD edition (Stoyanova, Cziráki and Kurz, 2024) prints the three passages as [chiffre]; the archive's information system was not reachable for the contributor, so a separate decipherment in the HHStA is not excluded.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andreas Jäger directed the work and takes responsibility for the claims (issue #1498).",
+  "models": [
+   "Claude (Anthropic) through Claude Code, 7-8 Dec 2026, made the two blind sign transcriptions, the reading file and the translation for the contributor; Python scripts (standard library) solved the cipher by simulated annealing against a 6-gram character model of the clear text of the QhoD Kurtz edition and ran the controls."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "Two independent blind transcriptions (x, y) of the three passages from the QhoD facsimiles, each with a neutral sign list without values and no key or decipherment: 1,035 and 1,036 signs, 25 sign types.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "statistics",
+   "what": "Index of coincidence 0.072 on 1,035 signs over 25 types: one sign per letter, a simple substitution, unlike the homophonic main system of Kurtz's other letters.",
+   "result": "worked",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "solver",
+   "what": "Simulated annealing (12,000 steps, 40 restarts) against a 6-gram character model of the clear text of the QhoD Kurtz edition (cipher passages removed): the best run decrypts all three passages into German; values stable in 4-8 of the 10 best runs (key_system2.tsv).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "what": "Three other letters of the edition (24 Sep 1623, 18 Mar 1624, 25 May 1624), re-enciphered with random keys of the same kind and removed from the model: recovered completely in the best run (27, 34 and 20 of 40 runs above 90%).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "what": "With the parallel letter to the Emperor of the same day and the Althan letter removed from the model, and at most four signs per letter, the solver returns the same text (99.9%, 24 of 25 signs).",
+   "result": "worked",
+   "technique": [
+    "simulated annealing"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Transcription y solved separately: its text differs from x's in 4 of 1,036 letters.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "reading",
+   "what": "Reading file (word division, choice between x and y on the images, every change with its reason): 30 = y (sy bey, not se bee), [NEU_CC] a word sign read as ihr May. from the sense, [NEU_KUERZ] an abbreviation mark after grosg; two writer's slips corrected (unbegsundte, aufhaltunh) and a missing i supplied (glechfals). The negation wanted in 'sich vor meiner entlassung in ainige tractation einzulassen' is not in the cipher; the chancery copy of the letter to the Emperor has 'kheinen anfang'.",
+   "result": "worked",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Maintainer review (issue #1498, filed as targets/kurtzalthan1624, split from the main-system letters in targets/kurtz1623 because the cipher is different): key replay of key_system2.tsv on transcription x against reading_de.md (replay.py): 1,031 of 1,033 valued signs exact, 3 words marked, 0 unmarked differences. Read share recounted: 189 cipher words (the word sign as one word), 5 holes, 184 read (97.4%); the contributor's two-transcription count gives 181 sure (95.8%). Images not compared (GAMS refused by the review network). The solver and controls were not rerun here; a 1:1 substitution that turns 1,035 signs into fluent German needs no further statistical test.",
+   "result": "worked",
+   "technique": [
+    "other"
+   ]
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "verdict": "not applicable",
+   "notes": "The lang/ German corpora (de-dta-1630-1670) are not cached in the review environment and their hosts were refused on 8 Dec 2026, so the test could not run. The key is a one-to-one substitution of 25 signs that turns 1,035 signs into fluent German; the contributor's matched controls (three re-enciphered letters recovered completely; the same key with the parallel letter removed from his model) stand in for it."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The second system (simple substitution, 25 signs) was solved by simulated annealing against a character model of the clear text of the Kurtz edition, with no plaintext of these passages, no key and no crib: the passages have no decipherment of the time. The model's corpus contained the clear text of the same-day letter to the Emperor on the same matter; with that letter and this one removed from the corpus the solver returns the same key (24 of 25 signs, 99.9% of the text). Three values (30 = y, a word sign, an abbreviation mark) were set from the sense in the reading.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "jaeger",
+    "role": "solution",
+    "note": "blind transcriptions, key by simulated annealing, controls, reading and translation (with Claude)",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1498"
+   },
+   {
+    "who": "aymeloglu",
+    "role": "pointer",
+    "note": "found the three catalogue 1227 items online in the QhoD edition (issue #1101)",
+    "date": "2026-11-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1101"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "word sign [NEU_CC] (passages 1 and 3), read [?ihr May.]",
+    "blocker": "too-short",
+    "detail": "Occurs twice; no plaintext; the Emperor fits both places and the clear text's form is 'ihr May.', but the exact expansion stays open."
+   },
+   {
+    "item": "unbeg[r]undte, aufhaltun[g], gle[i]chfals (passages 1 and 3)",
+    "blocker": "no-key-material",
+    "detail": "Writer's slips (s and r overwritten; the h sign for g; i left out) seen on the image by the contributor's model; under a key rebuilt here each corrected word counts as a hole."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "16241008a",
+    "language": "de",
+    "state": "read",
+    "summary": "Kurtz, detained at Buda during the Habsburg-Ottoman negotiation of 1624, tells Count Michael Adolf von Althan, one of the imperial commissioners, that the Turks hold him 'as a pledge and hostage' to gain more in the talks; the commissioners' resolve [not] to negotiate before his release (the negation is wanted by the sense, not written in the cipher) has 'made the vizier rather perplexed'; and, in the highest secrecy, that he has means [from the Emperor?] to pay part of the damage claims but advises against starting, since claimants would never end.",
+    "read_share": 0.9735,
+    "cipher_words": 189,
+    "holes": 5,
+    "transcription": "transcription_x.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5, maintainer review",
+     "date": "2026-12-08",
+     "reader_kind": "model",
+     "note": "Read the decryption against the reading and the contributor's reading file: the three passages construe as German sentences joined to the clear text before and after them (the edition's text in the contributor's file); the holes are scattered. The missing negation in passage 1 is in the cipher as written and is noted, not supplied."
+    }
+   }
+  ],
+  "key_file": [
+   "contributor_jaeger/key_system2.tsv"
+  ],
+  "fraction_read": 0.9735,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_de.md",
+  "first_break": true,
+  "codes_open": {
+   "open": 1,
+   "total": 1,
+   "tokens_open": 2
+  }
+ }
+}

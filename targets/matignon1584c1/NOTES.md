@@ -1,9 +1,10 @@
 # Matignon's Cipher-1, 1584: BnF fr. 15568 ff. 151r-152r (catalogue 2840) and fr. 15567 f. 24 (catalogue 2838)
 
-Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is decoded, not read (0.409). The
+Status: in progress. ff. 151r-152r are read in part (strict share 0.541, 373/689 whole words). f. 24 is read in part (Viktor Kvant, round 34: 89 of 114 words; its clear paragraph is the period decipherment). The
 siblings fr. 15567 f. 54 (decoded, not read, 0.530) and fr. 3255 f. 85 (already deciphered interlinearly in the
 period) were tested on 17 Nov 2026 and fail the bar (see Remaining gaps). **No person has checked this work.** The
-transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout.
+transcriptions, arbitrations, readings and reviews were made by Claude Opus 5.5 (Claude Code) for Brice Dudout, and, for
+`contributor_tydverk/` and `verification/`, by Viktor Kvant with AI agents (PR #1720, issue #1721, 10 Dec 2026).
 
 **17 Nov 2026, after Daniel's review of PR #709:**
 - **Interlinear glosses on f. 151r.** They are in letters, in a period hand, and were missed in the first pass. Over
@@ -103,8 +104,10 @@ is recorded as checked sign by sign on the enlarged scans, so each stays open.
   occurrences.
 - f. 151r ll. 1-4, 10-22 and f. 151v ll. 1-6, 10-27: 230 unresolved words. Blocker: transcription. Confusable shapes
   are 6/6^, ſt/ſ, ρ/ꝩ, e/ʒ.
-- f. 24: ll. 1, 11 and 12 are pass 2 only. The glosses over ll. 3-8 are not transcribed. The clear paragraph and the
-  facing address leaf are not transcribed. Blocker: not attempted.
+- f. 24: recount Viktor Kvant's word table against the period decipherment (`contributor_tydverk/f24_clear.txt`); the
+  glosses over ll. 3-8 and the facing address leaf are not transcribed. Blocker: workable.
+- ff. 151v-152r: a reading by the read bar with key_v2 (validated on f. 151v in H4) or with `key.tsv`; the two keys to
+  be compared sign by sign. Blocker: workable.
 - fr. 15567 f. 54 (Tomokiyo: same cipher; last line all nulls) and fr. 3255 f. 85 ("la renprynse de Perigueux",
   d'Aubeterre): single pre-registered measures on 17 Nov 2026 with key_D unchanged. f. 54r ll. 3-12, 432 signs:
   0.743 (200 controls: max 0.347), decoded, not read (strict share 0.530, 44/83). Tomokiyo built his table partly
@@ -151,12 +154,54 @@ interlinear decipherment is recorded as that leaf's plaintext in `profile.json`.
   not a person).
 - "## Transcription doubts" added from the doubts this file states; none is checked on the enlarged scans yet.
 
+## Round 34 (10 Dec 2026): Viktor Kvant's f. 24 reading and held-out runs (PR #1720, issue #1721)
+
+Viktor Kvant (GitHub Precatio, ORCID 0009-0005-3886-6007, Tydverk) sent the same two catalogue items (2838, 2840) as a
+new folder `targets/matignon1584`, without reference to this one. One key, one folder: his commits were cherry-picked
+with `-x` and the files moved in review, unchanged, to `contributor_tydverk/` (README, `key.tsv` of 55 entries,
+`transcription.txt` of f. 24 ll. 1-12 and f. 151r ll. 1-8, `reading_words.tsv`, `f24_clear.txt`, `relabel_checks.md`,
+`verify_replay.py`, whose results path now points to `../verification/`) and `verification/` (four `tools/holdout`
+runs with RFC 3161 tokens; this folder had none). Generated in review from his word table and README:
+`contributor_tydverk/decryption_f24.txt`, `reading_f24.txt`, `decryption_f151.txt`, `reading_f151.txt` (W as decoded,
+W_typo in [ ], HOLE as [...]) and `translation_f24_en.txt`, `translation_f151_en.txt` (his translations).
+
+- **f. 24's clear paragraph is the decipherment of its cipher.** Seen at the Gallica image in review (openapi.bnf.fr,
+  view 29): the ten clear lines give the cipher's text ("Il court icy ung bruit dont beaucoup de gens de bien se sont
+  scandalisez, qui est que l'on veult faire bailler le regiment d'Oraizon a la Marque ..."), with a drawn empty box
+  after "bonne" where the cipher has a smudged span. It is not word for word in every line (the cipher reads "dans ces
+  prouinces que gens", the clear "[d'assez, struck through] personnes que gens"). This settles the earlier gap "clear
+  paragraph not transcribed" (`f24_clear.txt`, contributor's transcription, checked against the image only in outline).
+  Brice Dudout's decode of 17 Nov agrees where it reads ("court ici un ... dont beaucoup").
+- **Readings** (`verify_replay.py`: 0 mismatches). Strict count of the word table: **f. 24 89 of 114 words (78.1%)**,
+  **f. 151r ll. 1-8 62 of 91 (68.1%)**; the contributor's 102/114 and 75/91 count 26 emended words as read. On f. 24 the
+  period decipherment gives most of the emended and unread words, which then count as read (a word is read when the
+  plain text beside it gives it); that recount is owed. Four of the emendations are a for g (ung, gens twice,
+  regiment): `P4` (= a) seems to conflate a 4-shaped g sign with the plain 4, a point for the key or the transcription.
+  The f. 24 text entry in `profile.json` is now his reading (read in part); Dudout's `f24/` files stay. f. 151r ll. 1-8
+  are also inside Dudout's reading of ff. 151r-152r (0.541), which remains the text entry for that letter.
+- **Held-out runs** (`tools/holdout/check.py matignon1584c1`: 4 results valid, order shown by the RFC 3161 tokens; the
+  TSA chain not verified). H1 (f. 151r ll. 1-8, Tomokiyo's table as key_v1): 0.5360 vs best control 0.3551, not
+  validated. key_v2 was then calibrated on Tomokiyo's table, f. 24 against its decipherment and the burnt H1 lines.
+  H2 (f. 151r ll. 9-16): 0.3619 vs 0.2449, not validated. H3 (f. 151v ll. 1-6): 0.5813 vs 0.3415, margin 0.240 under
+  0.25, not validated. H4 (about the middle 15 lines of f. 151v, key_v2 unchanged): 0.5151 vs 0.2432, margin 0.272,
+  VALIDATED. H4's margin was lowered to 0.20 after H3 missed 0.25; H4 passes the old bar too. Four runs, one pass.
+- **"Untouched" holds for the contributor only.** Dudout's whole transcription and partial decode of ff. 151r-v have
+  been in this folder since 17-27 Nov (`texts/reading_marked.txt`), and H3's lines lie inside his measured portion C
+  (f. 151v ll. 1-9). key_v2's header names its sources (Tomokiyo, f. 24, H1) and the contributor does not cite this
+  folder, so H4 stands as a test of key_v2, with that caveat.
+- **Correction:** the address is not established as Bellièvre's (catalogue 2838): the clear text names "M.r de
+  Bellieure et moy" in the third person, and the facing address leaf is to Villeroy (attribution uncertain, Dudout).
+  The endorsement on f. 24v ("Memoire en chifre de M. de Matignon / du X.e janvier 1584") is the contributor's reading,
+  not seen in review.
+- Method stays "read with known key" (Tomokiyo's table, already identified for these leaves); class stays in progress:
+  f. 151v and f. 152r have no reading by the read bar yet beyond Dudout's 0.541 over ff. 151r-152r.
+
 ## Escalation
 
 - [x] known-keys: Tomokiyo's Matignon's Cipher-1 table applied and extended. It is a different cipher from the
   Mayenne-Forget Cipher-1 (`matignon1586`), Matignon's Cipher-3 (`matignon1586c3`) and the tuple cipher
   (`matignon1586tuple`).
-- [x] clear-pages: interlinear glosses on f. 151r ll. 1, 3 and f. 24 l. 1 used as checks. There is no decipherment on
+- [x] clear-pages: the clear paragraph of f. 24 is the period decipherment of its cipher (Viktor Kvant, round 34; seen at the image in review); interlinear glosses on f. 151r ll. 1, 3 and f. 24 l. 1 used as checks. There is no decipherment on
   the neighbouring leaves (fr. 15568 views 157-164).
 - [x] print: no printed decipherment found; Tomokiyo gives no reading.
 - [x] siblings: fr. 15567 f. 54 and fr. 3255 f. 85 transcribed (two blind passes, arbitrated) and measured on 17 Nov

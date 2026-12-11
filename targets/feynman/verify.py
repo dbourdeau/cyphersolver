@@ -10,17 +10,17 @@ C2 = ('XUKEXWSLZJUAXUNKIGWFSOZRAWURORKXAOSLHROBXBTKCMUWDVPTFBLMKEFVWMUXTVTWUIDDJ
       'FWKBIUXPXUGOWLFPWUSCH')
 C3 = ('WURVFXGJYTHEIZXSQXOBGSVRUDOOJXATBKTARVIXPYTMYABMVUFXPXKUJVPLSDVTGNGOSIGLWURPKFCV'
       'GELLRNNGLPYTFVTPXAJOSCWRODORWNWSICLFKEMOTGJYCRRAOJVNTODVMNSQIVICRBICRUDCSKXYPDMD'
-      'ROJUZICRVFWXIFPXIVVIEPYTDOIAVRBOOXWRAKPSSZTZKVROSWCRCFVEESOLWKTOBXAUXVB')
-# Housman, A Shropshire Lad LXII, lines 19-32 (line breaks as printed)
+      'ROJUZICRVFWXIFPXIVVIEPYTDOIAVRBOOXWRAKPSZXTZKVROSWCRCFVEESOLWKTOBXAUXVB')
+# Housman, A Shropshire Lad LXII, lines 15-24. Spacing follows the enciphered words.
 P2 = """Why, if 'tis dancing you would be,
-There's brisker pipes than poetry.
-Say, for what were hop-yards meant,
+There is brisker pipes than poetry.
+Say, for what were hop yards meant,
 Or why was Burton built on Trent?
 Oh many a peer of England brews
 Livelier liquor than the Muse,
 And malt does more than Milton can
 To justify God's ways to man.
-Ale, man, ale's the stuff to drink
+Ale, man, ale is the stuff to drink
 For fellows whom it hurts to think:"""
 # Feynman, Phys. Rev. 91, 1291 (1953), "Atomic Theory of the λ Transition in Helium", opening sentences
 P3 = """The behavior of liquid helium, especially below the lambda transition, is very curious.
@@ -31,14 +31,16 @@ def enc_word(w, alpha):
     out = ''.join(alpha[ord(c) - 65] for c in w)
     return out[::-1] if len(w) % 2 == 0 else out
 
-def encrypt(text, alphabets=(A1, A2), reset='line', tokens=r"[A-Za-z']+|-"):
+def encrypt(text, alphabets=(A1, A2), reset='line', tokens=r"[A-Za-z']+|-", word_alphabets=None):
     ct = []; k = 0
     units = text.split('\n') if reset == 'line' else re.split(r'(?<=[.?!:])\s+', text)
-    for line in units:
+    for line_number, line in enumerate(units, 1):
         k = 0
         for tok in re.findall(r"[A-Za-z][A-Za-z']*(?:-[A-Za-z']+)*", line):
             w = re.sub('[^A-Z]', '', tok.upper())
-            ct.append(enc_word(w, alphabets[k % 2])); k += 1
+            index = (word_alphabets or {}).get((line_number, k + 1), k % 2)
+            ct.append(enc_word(w, alphabets[index]))
+            k += 1
     return ''.join(ct)
 
 def compare(name, got, want):
@@ -51,6 +53,7 @@ def compare(name, got, want):
     return got == want
 
 if __name__ == '__main__':
-    ok2 = compare('Cipher #2', encrypt(P2), C2)
+    # Vierra identifies BREWS (line 5, word 7) as a second use of A2.
+    ok2 = compare('Cipher #2', encrypt(P2, word_alphabets={(5, 7): 1}), C2)
     ok3 = compare('Cipher #3', encrypt(P3), C3)
     print('EXACT MATCH #2:', ok2, ' #3:', ok3)

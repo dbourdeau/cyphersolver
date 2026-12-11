@@ -46,3 +46,7 @@
   Content corrections: "un commerce immense" (not fortune); "profité" (not probité); the favoured man is the munitionnaire
   (butcher's boy, 480 unconfirmed); "sans lui on" (260 275 156) is not a name; Montcalm portrait gains "un excellent jurisconsulte".
 - Write-up first held for the owner, then made the same day on his word ("Publish now"): page docs/tremais1759.html, ledgers, catalogue entry 1392 removed; claims review by a separate agent, 15 findings, all applied.
+
+## 8 Dec 2026
+
+Query from Dave Noël (Le Devoir) on the nouvelle-france.org record 27542 (this letter). Checked the one Héritage route not tried: C11A reels C-4550 to C-4555 (search with `q0.0=%22C11A%22`; manifest `https://heritage.canadiana.ca/iiif/oocihm.lac_reel_c4554/manifest`). They are typed inventory cards (one per document, with transcript page numbers), filmed by the Public Archives; C-4554 runs vol. 100 to 113-2, vol. 104(2) at frames ~635-675. Frame 639 = card of the 22 Sept cipher letter, summarised from its decipherment; frames 641-645 go on to Bernier (pp. 528-537) and Pontleroy. No card for the 6 Nov letter, consistent with the C-2402 transcript omitting it. Route closed.

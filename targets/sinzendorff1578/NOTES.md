@@ -1,6 +1,6 @@
 # Johann Joachim von Sinzendorff, Constantinople, 3-7 September 1578, to Rudolf II: a despatch wholly in cipher
 
-Status: in progress (blocked: the ciphertext is not online; HHStA photographs of Türkei I 37-2 ff. 1-8 needed)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (blocked: the ciphertext is not online; HHStA photographs of Türkei I 37-2 ff. 1-8 needed)
 
 Session of 24 September 2026. Catalogue entry 343. Goal set by Daniel: solve it. Sibling target: catalogue 342,
 `targets/ungnad1576/` (Ungnad's 1576 despatch, blocked the same way).

@@ -145,19 +145,34 @@
     "notes": "No pre-registered held-out test: the page has about 400 signs and is the only text in this system in the album, and the key was built on the whole page. The check is a blind independent solve plus 75 words of continuous German, far beyond the unicity distance of a simple substitution. validation.tsv is ready for docs/_validate.py (de-1740s); it was not run here (no numpy on the contributor's machine).",
     "gaps": [
       {
-        "item": "surname of the signer ('Paul M…ll…ieur', 9 signs)",
+        "item": "fol. 28r, the signer's surname ('Paul M…ll…ieur', 9 signs)",
         "blocker": "open-codes",
-        "detail": "Eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified."
+        "detail": "eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified (no search of the album's member register, canvases 160-169, is recorded)"
       },
       {
-        "item": "year 178?",
+        "item": "fol. 28r, the year 178?",
         "blocker": "illegible",
         "detail": "digits disguised (7 turned, 8 plain); first and last signs alike"
       },
       {
-        "item": "sign in weni?e",
+        "item": "fol. 28r, the fifth sign of weni?e",
         "blocker": "illegible",
-        "detail": "The reading proposes wenige; the fifth sign remains open in the raw decryption."
+        "detail": "the reading proposes wenige; the sign, a flourished 8 between t and g, remains open in the raw decryption"
+      },
+      {
+        "item": "fol. 28r, the probable words not listed above (the page has 11 probable and 2 unresolved words in all)",
+        "blocker": "not-attempted",
+        "detail": "a sign check of those places against the image has not been done after the arbitration of the two passes"
+      },
+      {
+        "item": "fol. 31r (square-sign name of 5 + 7 signs)",
+        "blocker": "not-attempted",
+        "detail": "a separate entry in the album, not worked; fol. 24r is filed as the sibling kronauer1784b (issue #1738)"
+      },
+      {
+        "item": "fol. 37r, 51r, 78v",
+        "blocker": "not-attempted",
+        "detail": "not yet located among the canvases"
       }
     ],
     "credits": [

@@ -1,0 +1,329 @@
+{
+ "schema_version": 1,
+ "target": "qing1909t331",
+ "title": "Liu Yulin and the Opium Commission delegates (Shanghai) to the Qing Foreign Ministry, 26 February 1909: telegram 331 in the Hong code book (晚清國際會議檔案 vol. 7, item 138)",
+ "documents": [
+  {
+   "id": "item138-t331",
+   "read": "read",
+   "shelfmark": "First Historical Archives of China, Shanghai International Opium Commission papers; facsimile in 晚清國際會議檔案 (Guangling shushe, 2008), vol. 7, item 138, pp. 3843-3845 (docket and two telegraph forms marked 331)",
+   "date": "1909-02-26",
+   "year": 1909,
+   "country": "China",
+   "route": "Liu Yulin and fellow delegates (Shanghai) -> Ministry of Foreign Affairs (Peking)",
+   "places": {
+    "from": "Shanghai",
+    "to": "Beijing"
+   },
+   "language": "Chinese",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Item 139 of the same file: the decode, on a form of Duanfang's office, of the delegates' Hong telegram to Duanfang of the same day, which repeats the list of China's three proposals; also the delegates' clear letter of the 10th day (item 143) and the receiving docket's summary.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 127,
+    "distinct": 113,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Read here from the facsimile PDF (Wikimedia Commons) at 150-500 dpi; compared with the rougher transcription in the 7 Dec 2026 sweep row",
+    "image_quality": "fair",
+    "notes": "Nine doubtful figures listed in NOTES (Transcription doubts); two pairs (0004/0007, 7520/7530) are probably one code each. Length: 9 clear groups (address 外務部丞參堂均鑒 and the marker 洪) and 118 body groups, counted by decode.py; --measure gives 128 tokens because it also counts a number in the header comments."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The Qing Foreign Ministry's Hong (洪) code book of 1902: four-digit groups, one character each, a one-part code whose values run through the radicals in a fixed sequence (not the Kangxi order of the public telegraph code) with stroke count rising inside each radical; a few common characters in a front section and rare ones at the end. Address and book marker in the public Chinese Telegraph Code.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 104,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decode of telegram 331 found in the file, the edition or online; the plaintext used is the decode of a different telegram (item 139). Catalogue 7153 (vetted 8 Dec 2026) recorded it as open.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "brute.py",
+   "hill.py",
+   "cand.py",
+   "decode.py"
+  ],
+  "human_role": "Daniel Bourdeau set the goal (solve catalogue 7153); Claude (AI agent) transcribed, found the parallel decode and rebuilt the book; no person has checked the figures or the reading yet. Andrew Beling (with AI agents) supplied the second key (PR #1682); maintainers' review 10 Dec 2026.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Docket and two telegraph forms transcribed from the facsimile: address and marker 洪 in public code, 118 body groups; struck lines at the foot of form 1 give 7182 for a doubtful group of form 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "what": "Public Chinese Telegraph Code, all 10,000 constant additive keys (digitwise and mod 10,000) scored with a Chinese unigram model (brute.py): no reading.",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "what": "Repeats at distances 8, 11, 15, 16 and 19 (0751 4633 4413 4508 twice, 7831 7071 twice) rule out a periodic additive; a code with fixed values.",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "what": "Per-position digit substitution with digit transposition, hill-climbed with the unigram model (hill.py): no reading.",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Neighbouring pages read: item 139 is the decode of the delegates' Hong telegram to Duanfang of the same day; item 141 Duanfang's reply; item 143 the delegates' clear letter of the 10th day; the docket of 331 carries a cursive summary. Wang Dong 2025 identifies the Hong book (Foreign Ministry, 1902) but not its layout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "what": "The repeated 0751 4633 4413 4508 is 各租界禁 of item 139; 34 groups match item 139's list of the three proposals one for one, and 各國陸續提議 / 共計決議九款 / 均經允從 / 明日會事告竣 follow from items 139 and 143 and the docket: 75 groups fixed.",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "what": "Sorted by code, the fixed values run through the radicals in a fixed sequence with stroke count rising inside each radical: a one-part code in a radical order other than the public code's.",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Tested the form of the 1916 共密/容密/辰密 codes (public code book with page, column and row numbers renumbered; targets/chenmi1916): with the 洪 values a public-code page maps to several 洪 pages (17 -> 14 and 16, 39 -> 41 and 44), so the Hong book is an independent arrangement, not a renumbered public code.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Remaining groups placed from item 143's wording (主席布倫德, 慰勞, 彙案報告, the names) and the docket summary, each only where the code position agrees (cand.py): 38 probable groups; 113 of 118 body groups read, 5 open.",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Second key to the same book recovered independently (Andrew Beling, with AI agents; hong7150/): catalogue 7150 (Sheng Xuanhuai, item 108) aligned one for one with its clear text printed in 愚齋存稿 卷23 附 電奏補遺 (1939), 218 values frozen on 9 Dec 2026 before it was applied to any other 洪 telegram. Test planned, hashed and stamped (RFC 3161, DigiCert, 10 Dec 2026 04:09:29 GMT) before it ran: on this telegram the 7150 key gives the reading for 28 of the 29 grade C groups it covers (25 same, 3 variant characters; 1,000 shuffled keys at most 4) and 10 of the 14 grade P groups; it has none of the 5 open codes. The code-level comparison had been made about a quarter of an hour before the stamp, without a plan, so this is a measurement, not a blind test; the key itself was time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was first committed (23:34 GMT).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Code order tested on the 218 values of the 7150 key, which do not come from code position (hong7150/tests_2026-12-09, same stamp): code-adjacent pairs with the same radical 0.401 and stroke order rising inside a radical 0.780, against at most 0.055 and 0.644 in 10,000 shuffled keys (pass mark set in advance). The order described in NOTES holds.",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "prediction",
+   "what": "The upstream values that the 7150 key lacks (41 C, 23 P), added to it, applied to catalogue 7144, 7145 and 7148: decoded share up by 7-8 points (to 57.8%, 50.9%, 46.5%), but 1 hit in 19 new adjacent pairs against a shuffled 99th percentile of 2 (miss); the three stay decoded, not read.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "The five codes on which the two keys disagree, checked at the 7150 images and print (hong7150/README.md): 0144 允 confirmed (the 7150 key's 遽 was an alignment slip); 1026 將, 4152 現 and 5893 答 fixed by 7150 and its print and by the code order, against 多, 甚, 表 (P), listed for the maintainers' decision; 0240 其 untouched (the 7150 key's 優 withdrawn; 厚 possible if a 7150 group read 0440 is 0240). Four more slipped stretches found by a cold check after the tests give 0183 及 and 0388 代 as here and 6981 電 (open here), not tested. key.tsv not changed.",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1682 (round 33): the three values of the 7150 key that differ from probable values here adopted (1026 將, 4152 現, 5893 答 for 多, 甚, 表; grade C), the nine probable values it confirms regraded C, and three transcription corrections taken on the blind readings and the 7150 key (group 27 0007 -> 0004 三; 6422 -> 6421 贊; 1215 -> 1211 大; the decode is unchanged at those places). Recounted by the read bar, with probable values as holes: 89 of 118 body groups (75.4%), read in part; the 9 Dec count of 113 of 118 had counted the 38 probable groups as read. 0240 其 stays probable; 6981 電 from the 7150 stretches re-aligned after the tests is not counted.",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "not applicable",
+   "notes": "no Chinese model in lang/; a one-part code where each group carries one character, and 75 of the 113 values are fixed by the parallel decoded telegram (item 139), not fitted, so a permutation test on a character model would not add to that check"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The Hong book values were rebuilt from the decode of the delegates' same-day Hong telegram to Duanfang filed next to it (item 139), whose list of proposals the body repeats word for word, with the delegates' clear letter (item 143) and the docket summary for the rest, checked against the code's radical order.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.754,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decryption.txt and reading.md (10 Dec 2026 review): 89 of 118 body groups read (grade C: 76 fixed by a parallel text, 10 probable values confirmed by the independent 7150 key, 3 values taken from it); 24 probable groups (grade P, context and code position) and 5 open groups are holes. The 9 Dec count, 113 of 118, counted the probable groups as read.",
+  "codes_open": {
+   "open": 5,
+   "total": 103,
+   "tokens_open": 5
+  },
+  "verification": [
+   "independent clear copy",
+   "key confirms",
+   "historical consistency",
+   "independent verification"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decode of the delegates' Hong telegram to Duanfang of 26 Feb 1909, written out in Duanfang's office (item 139 of the same file)",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_07.pdf#page=9"
+   },
+   {
+    "who": "yuzhai-editors",
+    "role": "key or decipherment used",
+    "note": "printed the clear text of catalogue 7150 (愚齋存稿 卷23 附 電奏補遺, 1939), from which the second, independent key in hong7150/ was recovered",
+    "date": "1939"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents: second key to the 洪 book from catalogue 7150 and its print (hong7150/), tests of the two keys against each other, five disagreements and four transcription differences listed for the maintainers' decision",
+    "date": "2026-12-10"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "item138-t331",
+    "label": "Liu Yulin and colleagues to the Foreign Ministry, Shanghai, 26 February 1909 (telegram 331)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "read in part",
+    "read_share": 0.754,
+    "summary": "On the last day of the International Opium Commission at Shanghai, the Chinese delegates report that nine resolutions were passed and that China's three proposals (opium dens and morphine-laced opium pills banned in the foreign settlements, joint penal statutes on morphine and syringe smuggling) were all accepted, and ask the Ministry to receive the American president, Bishop Brent, with thanks: he is now on his way to Peking.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent, maintainers' review of 10 Dec 2026, round 33; did not build the reading)",
+     "reader_kind": "model",
+     "date": "2026-12-10",
+     "note": "Re-read after the 10 Dec changes (three values from the 7150 key, three transcription corrections): every sentence forms and agrees with items 139 and 143 and the docket summary; 現將到京 ... 以答其意 reads better than the 9 Dec 甚多 ... 以表其意. Grade B: 24 of the 118 groups are probable values (holes) and 5 are open, so most sentences carry a hole. No person has read it."
+    },
+    "cipher_words": 118,
+    "holes": 29
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "24 probable groups (grade P: context and code position; 麟 7520/7530, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉), not in the 7150 key; 0240 其 has no 7150 value",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 1424 (after 麟等): 得, 後 or 徑 by code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 6981 (堂憲[…]示): 訓 fits the sense, not the code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 2133 ([…]次美主席): 此 fits the sense, not the code position",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "group 3720 ([…]代回堂): first figure doubtful; 懇 guessed",
+    "blocker": "illegible"
+   },
+   {
+    "item": "group 4749 (closing group after 玉麟等)",
+    "blocker": "open-codes"
+   }
+  ],
+  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. These values, added to the 7150 key, were tried on three of the delegation's other Hong telegrams (catalogue 7144, 7145 and 7148: items 106, 107 and 131 of vol. 7): the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were not tried. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; printed witness noted in the 7 Dec 2026 Shanghai sweep; aligned with the cipher by Andrew Beling, issue #1683 and PR #1682): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",
+  "key_evidence": "An independent key to the same 洪 book, recovered by Andrew Beling with AI agents from catalogue 7150 (Sheng Xuanhuai, item 108) aligned with its clear text printed in 愚齋存稿 卷23 (1939), frozen and RFC 3161 time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was first committed (23:34 GMT): it gives this reading for 28 of the 29 grade C groups it covers (1,000 shuffled keys at most 4) and 10 of the 14 probable groups (PR #1682, hong7150/)."
+ }
+}

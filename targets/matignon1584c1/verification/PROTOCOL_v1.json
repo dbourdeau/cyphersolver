@@ -1,0 +1,19 @@
+{
+  "name": "matignon1584 (cat. 2838 / 2840) H1: Tomokiyo Matignon Cipher-1 key_v1 -> untouched bare BnF fr. 15568 f. 151 L01-L08 (400 tokens)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 15840110,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "Key transcribed directly from S. Tomokiyo's published reconstruction of Matignon's Cipher-1 (derived from BnF fr. 15567 f. 24 & f. 54); bare BnF fr. 15568 f. 151 (#2840) was never opened or decoded prior to freeze. Holdout is Blind Reader B's verbatim unedited 400-token transcription of f. 151 L01-L08, cross-checked blind against independent Reader A (350/400 = 87.50% exact match; 370/400 = 92.50% after unifying visual DOT3/VDOT & C4/CZ pairs)."
+}

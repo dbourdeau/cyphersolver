@@ -185,6 +185,18 @@
    "kind": "verification",
    "what": "A second AI agent, not shown the work, transcribed No. 35 (62 of 62, 54 of 54) and three of the fifteen despatches (457 of 460 legible numbers, 427 of 427 words the same), re-ran the test (identical), and estimated that about two thirds of the firm entries are right. It could not pair numbers and words independently. Rebuilding the table gave the same best alignment but one different run of sixteen; six entries change grade.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: status checked against the numbers (54 of 54 words read from the period decipherment; the in-progress status only awaited a page), reading re-graded A, page docs/grantham1778.html and ledgers written.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "DECODE records 653 and 655 (printed Ciphers D and E of 1750, SP 106/8) opened through de-crypt.org: full-size images of the deciphering tables for 1701-2300. Firm entries of the partial table (1701 of, 1707 to, 1802 a, 2001 or) disagree with both printed tables (D: 1701 Cape St. Vincent, 1707 in his Name; E: 1802 on the contrary, 2001 Countess of / County of). Neither is the code of 1778.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
@@ -219,7 +231,11 @@
     "note": "Andrew Beling, with AI agents. Not an independent solution: the text is the office's decipherment of 1778. Added here: the received original located (SP 94/205 ff. 268r-268v) and transcribed with that decipherment, the comparison with the Harvard duplicate, the 62 numbers accounted for, and a preliminary partial table from fifteen despatches with a pre-stated test (one part missed). No person has checked the image readings."
    }
   ],
-  "validation": {"date": "2026-11-15", "verdict": "not applicable", "notes": "The text is the office clerk's decipherment of 1778, not a key applied to the numbers, and each of the 62 numbers occurs once, so a key fitted to shuffled numbers would read as well: the n-gram test of a key cannot run. The test that was run is the pre-stated one in tests/ (table from fifteen other despatches against No. 35: 11 of 16 in order, shuffled tables at most 6; the tail test missed its mark)."},
+  "validation": {
+   "date": "2026-11-15",
+   "verdict": "not applicable",
+   "notes": "The text is the office clerk's decipherment of 1778, not a key applied to the numbers, and each of the 62 numbers occurs once, so a key fitted to shuffled numbers would read as well: the n-gram test of a key cannot run. The test that was run is the pre-stated one in tests/ (table from fifteen other despatches against No. 35: 11 of 16 in order, shuffled tables at most 6; the tail test missed its mark)."
+  },
   "texts": [
    {
     "doc": "N35",
@@ -233,11 +249,11 @@
     "read_share": 1.0,
     "reading_review": {
      "grade": "A",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-15",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. The sentences are the office clerk's of 1778, transcribed by three AI readings that agree on all 54 words; they read as plain English with no hole. The placing of words on numbers (reading/n35_account.tsv) is ours and half of it is by order only."
+     "by": "maintainer write-up sweep (Claude Opus 5.5)",
+     "date": "2026-12-09",
+     "note": "Re-read at write-up: the 54 words are the office clerk's decipherment of 1778 as transcribed (three blind AI readings agree); they form two plain English sentences with no hole. The placing of words on numbers (n35_account.tsv) is the contributor's and is not part of the reading. Replaces the author's preliminary self-check of 15 Nov 2026."
     },
-    "summary": "Grantham has no reason to think the Spanish court's sentiments changed since his last letter; he expects Floridablanca to propose Santander for the establishment of the packet boats, in which case a vice-consul or agent should be appointed to reside there. Spain was then neutral between Britain and France; a Falmouth to Santander packet service was approved in September 1778.",
+    "summary": "Grantham sees no change in the sentiments he reported in his last letter; he expects Floridablanca to propose Santander for the establishment of the packet boats, in which case a vice-consul or agent should be appointed to reside there. Spain was then neutral between Britain and France; a Falmouth to Santander packet service was approved in September 1778.",
     "note": "Deciphered at the time: the text is the clerk's. reading/n35_account.tsv sets each of the 62 numbers against it (firm, one-crib, placed by order, taken as null)."
    }
   ],

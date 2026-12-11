@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "target": "madero1911",
+  "title": "Madero-era telegrams of May 1911 in the R. Domínguez key sheet (v22, CEHM-Carso CMXV.16.1557.1): Madero to Robles Domínguez and Werther to Wagner, 24 May 1911 (BNDM, catalogue 7102 and 7103)",
+  "documents": [
+    {
+      "id": "bndm-7102",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de Mexico, Archivo Francisco I. Madero, AMA Ms.M/T.1419 c.13, system 000105174",
+      "date": "24 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "Francisco I. Madero (Ciudad Juarez) -> Alfredo Robles Dominguez (Mexico City)",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the sheet or in the sources checked; catalogue 7102 lists it as open. https://repositorio.unam.mx/contenidos/3212",
+        "partial": false
+      },
+      "length": {
+        "tokens": 54,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_dudout_7102_7105/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Nacional Digital de Mexico, IIB-UNAM, https://repositorio.unam.mx/contenidos/3212 (screen capture by Brice Dudout, study copy, not redistributed; CC BY-NC-ND 4.0)",
+        "image_quality": "fair",
+        "notes": "Typed copy, two cipher spans (30 + 24 letters) inside clear Spanish; two passes agree letter for letter."
+      },
+      "places": {
+        "from": "Ciudad Juarez",
+        "to": "Mexico City"
+      }
+    },
+    {
+      "id": "bndm-7103",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de Mexico, Archivo Francisco I. Madero, AMA Ms.M/T.1442, system 000105683",
+      "date": "24 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "F. Werther (Mexico City, via Galveston) -> A. Wagner, Hotel Sheldon, El Paso",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the sheet or in the sources checked; catalogue 7103 lists it as open. https://repositorio.unam.mx/contenidos/3240",
+        "partial": false
+      },
+      "length": {
+        "tokens": 271,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_dudout_7102_7105/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Nacional Digital de Mexico, IIB-UNAM, https://repositorio.unam.mx/contenidos/3240 (screen capture by Brice Dudout, study copy, not redistributed; CC BY-NC-ND 4.0)",
+        "image_quality": "fair",
+        "notes": "Western Union copy, very pale typing; two passes differ on two letters (c/o), kept as ?. Only the body sheet was captured; the catalogue calls it a two-sheet telegram, and the other sheet was not seen. All 271 cipher letters of the captured sheet are decoded (147 plain letters)."
+      },
+      "places": {
+        "from": "Mexico City",
+        "to": "El Paso"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polygraphic"
+    ],
+    "summary": "Digraphic table: a pair (row letter + column letter) stands for one plain sign; three row letters share one table row, so each plain sign has three homophonic row letters. The archive key sheet 'R. Domínguez' (v22) of CMXV.16.1557.1, applied as it is; not recovered from the ciphertext.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue 7102, 7103, 7105 list them as open; no PR, issue or target of the repository names these ids (checked 9 Dec 2026). The key sheets themselves are the archive's.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Brice Dudout directed the work, captured the images in his browser and decided what to publish. Claude (Opus agents) made two independent transcriptions; Claude (Sonnet) arbitrated them, chose the keys by addressee or by structural fit before decoding, froze and timestamped the protocol, ran the single measure and wrote this up. No human palaeographer checked the transcriptions.",
+    "models": [
+      "Claude Opus 5.5 (Anthropic), two transcription passes",
+      "Claude Sonnet 5.5 (Anthropic), arbitration, protocol, measure, reading, write-up",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Two independent transcriptions of eight screen captures (UNAM viewer), arbitrated (ARBITRAGE.md) and frozen before any decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "statistics",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Structural fit of each archive sheet to the typed letters (share of letters parsed as row+column pairs), computed before decoding: v22 covers 100 % of 7102 and 92 % of 7103; v12 (the Clave G.A. card of mccarty1911) covers 94 % of 7105.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "PRE-REGISTERED SINGLE MEASURE (PREREG-0912, DigiCert timestamp 9 Dec 2026 22:02 UTC), on the whole lot of six telegrams with the keys of SELECTION-0912.tsv: car 0.516 over 436 letters against a best control of 0.266 (200 shuffled keys): margin +0.250, threshold 0.85 and +0.30. NOT VALIDATED. Six pieces: 7102, 7103, 7105, and 7104, 7107, 7108 (sheet v19 'Bonilla Gobernadores', too incomplete, car 0.22-0.57).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "AFTER the failed measure, the three pieces whose decoding is Spanish were read: 7102 5/5 sure = 100 %; 7103 8/17 sure = 47 % (59 % with probable); 7105 3/6 sure = 50 % (83 % with probable). This selection is post hoc and must be read as such.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "literature search",
+      "what": "No prior reading found in the repository (PRs, issues, targets) on 9 Dec 2026; the printed edition of the Madero archive was not checked for 1911 telegrams.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer review (round 32): 7102 and 7103 re-decoded with key_v22_dominguez.tsv by script (greedy and least-leftover pairing): 7102 gives oaxaca felix diaz | benito juarez with no leftover letter; every cipher span of 7103 decodes, its 271 cipher letters giving 147 plain letters, so the whole captured sheet is decoded (the earlier 'only the first 146 of 271 letters' compared plain with cipher letters); the faulty pairs sit inside elecciones, ejecutivo, expedirase, minimo, legal, diciembre and declaracion. Count unchanged: 13 read of 22 total cipher words (7102 5 of 5, 7103 8 of 17). The contributor's key_v12 sheet is the Clave G.A. card of targets/mccarty1911 pair for pair (150 of 150), so 7105 was moved there (one key, one target). Images not opened: repositorio.unam.mx is refused by this session's network proxy.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-09",
+      "verdict": "fail",
+      "notes": "Contributor's own pre-registered measure (PREREG-0912, frozen and timestamped before decoding), on the whole lot of six: car 0.516 vs best of 200 controls 0.266, margin +0.25 (< +0.30). The pieces published here (7102, 7103 here; 7105 now in targets/mccarty1911) were chosen after the measure; they are not validated. Not docs/_validate.py."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The archive key sheet 'R. Domínguez' (v22) of CMXV.16.1557.1, in González Garza's papers (CEHM-Carso), applied as it is to telegrams in the Madero archive (BNDM): chosen for 7102 by its addressee and for 7103 by structural fit before decoding; the Spanish that comes out (names, an election calendar) is the evidence; the pre-registered measure on the whole lot failed.",
+    "key_evidence": "Structural fit before decoding (100 % of the letters of 7102 and 92 % of 7103 parse as pairs of the sheet) and the sense of the decoded Spanish; the sheet's label names the addressee of 7102. The pre-registered measure on the lot of six failed, and no held-out test was run.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "transcription from the UNAM images, choice of keys, pre-registered measure (failed), partial reading of 7102 and 7103 (post-hoc selection), with AI agents; 7105 now in targets/mccarty1911",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "catalogue 7102-7108 (the telegrams listed as open) and the CMXV.16.1557.1 key-sheet matter of targets/mccarty1911, hernandez1911 and dallas1911",
+        "date": "2026-12-08"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "7103: the faulty pairs inside elecciones, ejecutivo, expedirase, minimo, legal, diciembre and declaracion, the doubtful letter of tres, and the probable iniciativa (the sheet gives o)",
+        "blocker": "workable",
+        "detail": "very pale typing; the letters can be checked on the UNAM image (repositorio.unam.mx/contenidos/3240), which this session's network proxy refuses (not an outside blocker)"
+      },
+      {
+        "item": "7103: the second sheet of the telegram (the catalogue calls it a two-sheet telegram)",
+        "blocker": "workable",
+        "detail": "not captured by the contributor; the UNAM viewer is refused by this session's proxy"
+      },
+      {
+        "item": "the key: no held-out test of sheet v22 on this traffic",
+        "blocker": "workable",
+        "detail": "the contributor's lot measure failed (0.516 against 0.266, margin under +0.30); a glossed telegram in the R. Domínguez key, or a decipherment of the time in BNDM or CEHM, would test it"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "bndm-7102",
+        "label": "Madero to A. Robles Dominguez, Ciudad Juarez, 24 May 1911 (BNM Ms.M/T.1419)",
+        "transcription": "contributor_dudout_7102_7105/transcription.txt",
+        "decryption": "contributor_dudout_7102_7105/decryption.txt",
+        "reading": "contributor_dudout_7102_7105/reading.md",
+        "translation": "contributor_dudout_7102_7105/translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 1.0,
+        "summary": "Madero to Robles Domínguez: try to prevent Félix Díaz from going to the governorship of Oaxaca; we must support Benito Juárez. All five cipher words decode (54 letters); post-hoc selection.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (Sonnet), for Brice Dudout",
+          "date": "2026-12-09",
+          "note": "Read as Spanish: two clauses, all names; short; key sheet used as is."
+        },
+        "cipher_words": 5,
+        "holes": 0
+      },
+      {
+        "doc": "bndm-7103",
+        "label": "F. Werther to A. Wagner, Hotel Sheldon, El Paso, Mexico 24 May 1911 (BNM Ms.M/T.1442)",
+        "transcription": "contributor_dudout_7102_7105/transcription.txt",
+        "decryption": "contributor_dudout_7102_7105/decryption.txt",
+        "reading": "contributor_dudout_7102_7105/reading.md",
+        "translation": "contributor_dudout_7102_7105/translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.47,
+        "summary": "Werther to Wagner at El Paso: Number 4 instructs Barra to make known the plan of the elections: the Executive's initiative to Congress, the convocation, primaries on 5 November, secondaries two weeks later, a declaration on the 15th; accepts Hernández. 8 of 17 cipher words sure; the faulty pairs keep 9 holes.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (Sonnet), for Brice Dudout",
+          "date": "2026-12-09",
+          "note": "Coherent election calendar; 9 of 17 cipher words are probable, restored or unresolved. Round-32 review: the whole captured sheet is decoded, not only its first part."
+        },
+        "cipher_words": 17,
+        "holes": 9
+      }
+    ],
+    "fraction_read": 0.591,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "contributor_dudout_7102_7105/reading.md, by cipher words: 7102 5 read of 5, 7103 8 read of 17 = 13 read of 22 total cipher words (0.591). Counted again in the round-32 review; 7105 (Clave G.A. card) moved to targets/mccarty1911.",
+    "key_file": "contributor_dudout_7102_7105/key_v22_dominguez.tsv",
+    "notes": "Three of six letter telegrams of the BNDM Madero set, read in part; selection after a FAILED pre-registered measure (0.516, margin +0.25 < 0.30). 7104, 7107 and 7108 attempted with sheet v19, not read; 7106 numeric code, no key. Images are CC BY-NC-ND and not in this PR; URLs in the document records."
+  }
+}

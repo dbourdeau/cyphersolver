@@ -1,0 +1,19 @@
+{
+  "name": "villafranca1837 (cat. 2422) H1: VILLAVICENCIO 12x27 Vigenere on untouched img_20.jpg L01-L06 (142 tokens, ph0=11 locked from img_19 L14-L15)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 18370821,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "Keyword VILLAVICENCIO (12 symbols: v,i,ll,a,v,i,c,e,n,c,i,o) over Villafranca's explicit 27-letter alphabet (img_07) derived solely from img_10 (and verified on img_19 L14-L15). Held-out passage img_20.jpg L01-L06 (142 tokens, zero [X] cross-outs) was blind-transcribed independently by two isolated readers (139/142 = 97.9% exact match, 211/214 = 98.6% on full img_20) and never decrypted prior to freezing. Starting phase ph0=11 was locked strictly from the end of img_19 L15 (...tener ocasion de pres ending at ph=10). Lexicon = verbatim upstream lang/lexicons/es.json.gz (30,520 words)."
+}

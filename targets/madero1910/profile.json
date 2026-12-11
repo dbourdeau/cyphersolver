@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "target": "madero1910",
+  "title": "Five messages about the Madero campaign in May and June 1910",
+  "documents": [
+    {
+      "id": "4437",
+      "shelfmark": "Archivo de Don Francisco I. Madero, SHCP, caja 18, ff. 324–325",
+      "date": "19 May 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "language": "Spanish",
+      "read": "read in part",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 57,
+        "unit": "letters",
+        "measured": true,
+        "file": "groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Narváez, ed., Epistolario II (2021), as printed and digested in the project sweep.",
+        "image_quality": "no images"
+      }
+    },
+    {
+      "id": "4438",
+      "shelfmark": "Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 328",
+      "date": "25 May 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "language": "Spanish",
+      "read": "read in part",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 158,
+        "unit": "letters",
+        "measured": true,
+        "file": "groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Narváez, ed., Epistolario II (2021), as printed and digested in the project sweep.",
+        "image_quality": "no images"
+      },
+      "places": {
+        "from": "Mexico City",
+        "to": "Monterrey"
+      }
+    },
+    {
+      "id": "4439",
+      "shelfmark": "Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 329",
+      "date": "25 May 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "language": "Spanish",
+      "read": "read in part",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 69,
+        "unit": "letters",
+        "measured": true,
+        "file": "groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Narváez, ed., Epistolario II (2021), as printed and digested in the project sweep.",
+        "image_quality": "no images"
+      },
+      "places": {
+        "from": "Mexico City",
+        "to": "Monterrey"
+      }
+    },
+    {
+      "id": "4440",
+      "shelfmark": "Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 466",
+      "date": "18 June 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "language": "Spanish",
+      "read": "read in part",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 114,
+        "unit": "letters",
+        "measured": true,
+        "file": "groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Narváez, ed., Epistolario II (2021), as printed and digested in the project sweep.",
+        "image_quality": "no images"
+      },
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
+      }
+    },
+    {
+      "id": "4441",
+      "shelfmark": "Archivo de Don Francisco I. Madero, SHCP, caja 18, f. 492",
+      "date": "20 June 1910",
+      "year": 1910,
+      "country": "Mexico",
+      "language": "Spanish",
+      "read": "read in part",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 113,
+        "unit": "letters",
+        "measured": true,
+        "file": "groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Narváez, ed., Epistolario II (2021), as printed and digested in the project sweep.",
+        "image_quality": "no images"
+      },
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Gronsfeld on the 27-letter Spanish alphabet with Ñ. Repeating signed four-digit shifts by message.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": true,
+      "note": "Ñ is a separate alphabet letter."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No reading of these five items found: Narváez prints them as unread (2021, technical note pp. xcvi-xcvii) and his 2011 paper prints the first block of 4438 without a reading. The April key 2331 was published by him for other correspondents."
+    },
+    "inputs": [
+      "transcription",
+      "cleartext context",
+      "published key",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "Requested continuing research and contributions on open catalogue items.",
+    "models": [
+      "OpenAI Codex (GPT-6)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  "solution": [
+    {
+      "kind": "literature search",
+      "what": "Matched the source passages and examined the published April example and the family-system conjecture.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "Tested period-four uniform-sign digits in an exhaustive search on the shared Spanish model after blind period-four/eight recovery.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Recovered a different planted key on same-length Spanish. Repeated the full search on five shuffles.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Forward-encrypted each candidate. Preserved the printed groups and marked every word touched by an edit.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "Maintainers' review (round 33, 10 Dec 2026): the 2331 cycle re-applied by an independent script reproduces Narváez's two worked examples (SALIO -> UDÑJQ, FELIXDIAZ -> DBIHVAFZX) and the literal decryptions of 4437, 4438a and 4440; a docs/_replay.py adapter was added to replay.py (phase taken from the forward alignment): 474 of 511 printed letters exact, 37 marked, 0 unmarked; 50 of 79 words exact, the reading brackets 31 (48 of 79 counted read).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Narváez published 2331 in April material. May uses it in both directions. June uses 1323. A separate ciphertext-only run reproduced the shifts.",
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "key confirms"
+    ],
+    "contribution": [
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.607595,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py checks that every word touched by a disagreement is bracketed. The remaining 48 of 79 words align throughout.",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "narvaez",
+        "role": "key or decipherment used",
+        "source": "https://www.academia.edu/65710361/AFIM_Epistolario_de_Don_Francisco_I_Madero_Tomo_2",
+        "note": "Published April key for other correspondents and the transcription used here."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "The 6 December 2026 Americas sweep brought these five edition entries into the ledger."
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "date": "2026-12-10",
+        "note": "Matched and reconstructed the family keys and partial readings with OpenAI Codex."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "4437",
+        "label": "ff. 324–325 (19 May 1910)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "groups.tsv",
+        "decryption": "4437.alignment.txt",
+        "reading": "4437.es.txt",
+        "translation": "4437.en.txt",
+        "summary": "Madero reports hearing that members of the Puebla garrison sympathized with his candidacy.",
+        "read_share": 0.444444,
+        "cipher_words": 9,
+        "holes": 5,
+        "note": "Every word with a local alignment discrepancy is counted as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "Coherent Spanish sentence once the phase is resynchronised after the missing letter; 5 of 9 words carry an emendation of the printed text (one letter or a phase slip each), so the sentence is sure in sense but raw on the letter count. Holes 5 of 9."
+        }
+      },
+      {
+        "doc": "4438",
+        "label": "f. 328 (25 May 1910)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "groups.tsv",
+        "decryption": [
+          "4438a.alignment.txt",
+          "4438b.alignment.txt"
+        ],
+        "reading": [
+          "4438a.es.txt",
+          "4438b.es.txt"
+        ],
+        "translation": [
+          "4438a.en.txt",
+          "4438b.en.txt"
+        ],
+        "summary": "Madero requests shipment of printing type and a rotary press and discusses travel around a demonstration.",
+        "read_share": 0.565217,
+        "cipher_words": 23,
+        "holes": 10,
+        "note": "Every word with a local alignment discrepancy is counted as a hole.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "Both passages build plain telegraphic Spanish (send the type bought from El Centinela; the rotary press; the Sunday trip); every bracketed word differs from the key output by one or two letters of the printed text. Holes 10 of 23."
+        }
+      },
+      {
+        "doc": "4439",
+        "label": "f. 329 (25 May 1910)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "groups.tsv",
+        "decryption": "4439.alignment.txt",
+        "reading": "4439.es.txt",
+        "translation": "4439.en.txt",
+        "summary": "Madero reports hearing of sympathy among regiments on his route.",
+        "read_share": 0.666667,
+        "cipher_words": 9,
+        "holes": 3,
+        "note": "Every word with a local alignment discrepancy is counted as a hole.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "Coherent telegram sentence; the bracketed words follow the edition's duplicated group NXSGW and two letter slips. Holes 3 of 9."
+        }
+      },
+      {
+        "doc": "4440",
+        "label": "f. 466 (18 June 1910)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "groups.tsv",
+        "decryption": "4440.alignment.txt",
+        "reading": "4440.es.txt",
+        "translation": "4440.en.txt",
+        "summary": "Madero asks Rafaela to tell Dr. Vázquez Gómez that it would be undignified to negotiate while imprisoned.",
+        "read_share": 0.722222,
+        "cipher_words": 18,
+        "holes": 5,
+        "note": "Every word with a local alignment discrepancy is counted as a hole.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "Coherent sentence matching Madero's 30 June letter to Vázquez Gómez; brackets are single-letter or short-run emendations of the printed text. Holes 5 of 18."
+        }
+      },
+      {
+        "doc": "4441",
+        "label": "f. 492 (20 June 1910)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "groups.tsv",
+        "decryption": "4441.alignment.txt",
+        "reading": "4441.es.txt",
+        "translation": "4441.en.txt",
+        "summary": "Elías de los Ríos asks Rafaela whether she received the manifesto and the letter to Díaz, and whether she delivered them to the journalist. The June 15 covering letter for those documents identifies Rafael Martínez.",
+        "read_share": 0.6,
+        "cipher_words": 20,
+        "holes": 8,
+        "note": "Every word with a local alignment discrepancy is counted as a hole.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "Coherent telegram; the firm Zirión Saravia y Cía decodes untouched; brackets are letter slips in the printed text. Holes 8 of 20."
+        }
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Bracketed words in all five documents",
+        "blocker": "needs-physical-access",
+        "detail": "The original leaves or photographs are required to attribute and resolve the printed discrepancies."
+      }
+    ]
+  }
+}

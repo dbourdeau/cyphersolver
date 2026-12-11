@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "walpole1769",
+ "title": "Robert Walpole (Paris) to Sir John Goodricke (Stockholm), 8 October 1769 (Chicago History Museum, CHS MSS Alpha Walpole, Robert B0020C)",
+ "documents": [
+  {
+   "id": "8oct1769",
+   "shelfmark": "Chicago History Museum Research Center, Small Manuscripts, CHS MSS Alpha Walpole, Robert B0020C (Gunther Estate Purchase 1923.1000)",
+   "date": "8 Oct 1769",
+   "year": 1769,
+   "country": "France",
+   "route": "Paris -> Stockholm",
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "A full English text is written line by line above the code groups; it could not be tied to the groups group for group (NOTES.md, tests 1-7)."
+   },
+   "length": {
+    "tokens": 419,
+    "distinct": 328,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CHM scan received 4 Dec 2026 (page_1.jpg, pages_2-3.jpg, pages_4-5.jpg)",
+    "image_quality": "good",
+    "notes": "419 groups including three catchwords repeated at page and column turns (416 without). 6280, 4419 and 5700 lie outside the range of the other groups and are unexplained."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Numerical code of 1- to 4-digit groups (7 to 3581, three outliers), about one group per English word, with no one-part order detected.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 328,
+  "digit_groups": {
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "not applicable",
+  "sibling_key": "none",
+  "notes": "Probably a British diplomatic code of the period; whether it is the code of Walpole's despatches to Weymouth (TNA SP 78) is not known."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "An English text is written above the code on the leaf itself; whether it is a decipherment of these groups is not established. No other reading known (catalogue 1541 vetting, 29 Oct 2026).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "The user ordered the scan from the Chicago History Museum and supplied the PDF; asked the model to identify the catalogue item and attack it, and chose to pursue the Kew search and the alignment model.",
+  "tools": [
+   "stdlib Python JPEG extraction from the PDF",
+   ".NET System.Drawing crops",
+   "rank-correlation and repeat tests with shuffled controls",
+   "EM and span DP alignment (tools/em_align.py, tools/span_align.py)",
+   "TNA Discovery API"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "what": "Scan received from the CHM; identified as catalogue 1541 / ar-683 from archive_requests.json and catalogue.json.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Transcribed 45 lines of groups with the English line above each (transcription.tsv); key readings checked on full-resolution crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ],
+   "what": "Line-by-line alignment of the English to the groups: repeated groups stand under unrelated words (3518 under business / papists / might / received).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "One-part code: Spearman correlation of group value with the alphabetical place of the word (-0.06, inside the shuffled 95% band).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Code plus a per-line additive: repeated within-line differences 43 against a shuffled median of 39.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "statistical test"
+   ],
+   "what": "Whole-stream proportional alignment (about 1.1 words per group): 12 repeated groups meet the same content word against a shuffled 95th percentile of 9.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Hard-EM monotone alignment, then a span model (0-3 words per group) fitting one codebook, each against shuffled controls (12 and 20 runs).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "literature search",
+   "what": "TNA Discovery: Walpole's decoded cipher despatches to Weymouth, 1769-70 (SP 78/278/57, 278/92; SP 78/281), not online; SP 78/279/16 shows that 'Canada papists' in the English is probably a misreading for the Canada paper (reconnaissances).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "An English text stands above the code on the leaf, but no test could tie it to the groups and no key is in hand; the codebook could not be rebuilt from this letter alone.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "key": "none",
+  "verification": [
+   "none"
+  ],
+  "notes": "Next: Walpole's decoded despatches in TNA SP 78/278 and the Bodleian Goodricke papers (MS. Eng. hist. c. 62) for the same code."
+ }
+}

@@ -43,7 +43,9 @@ Follow-up done on 13 November 2026 by one of our AI agents (not yet rechecked by
 - Unsettled 1757 numerals, p. 506 6?0 (670 or 690, read “rt”) and p. 518 2?5 (read “em”) - blocker: needs-physical-access; the LAC copy is ambiguous and the readers disagree, so both are withheld from the key; the French originals at Vincennes would settle them.
 - Conflicting 1757 values, chiefly 63 written over “s” where the usual reading is “vivres”: the sibling letters now show 63 = vivres and 83 = s throughout 1758, so this is a slip; whether the encipherer's or the copyist's - blocker: needs-physical-access (the original at Vincennes).
 
-Outside the declared units, and not counted as gaps in them: the clear text of the covering letter, the full Lévis 1759 sequence, and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted).
+- A clean held-out test of the extended table needs code W figures it has never seen. The ones known to exist are Montcalm's letters at Vincennes: SHD GR A1 3498 (23 Feb 1758, with the memoir on the limits "en chiffre") and GR A1 3540 (12 Apr 1759, piece 40; the LAC copy gives only the clear between brackets) - blocker: needs-physical-access (SHD order or visit).
+
+Outside the declared units, and not counted as gaps in them: the clear text of the covering letter and a fuller prior-publication check (RAPQ 1924–1927 searched on 14 November 2026; other printed collections not exhausted). The full Lévis 1759 sequence is now transcribed (follow-up of 3 December 2026); its 200-group passage on Vaudreuil (copy pp. 308-310, ANOM original p. 373) that the period interlinear French does not render is decoded in part: on the original, 156 of 200 groups are read with their value unchanged, 8 as spelling variants, 12 otherwise, 20 supplied and 4 not read (follow-up of 3 December 2026). What would close it: more code W text with a decipherment, for the 22 groups without a value.
 
 ## Escalation
 
@@ -70,7 +72,7 @@ Outside the declared units, and not counted as gaps in them: the clear text of t
   s = 83 eight times), so the 63 for "s" on p. 517 is a slip, not a homophone. A comparison with the French originals
   was not possible (not online).
 
-The LAC copies supplied adjacent plaintext, so this was source alignment, not ciphertext-only cryptanalysis. Further key recovery should use the untranscribed Lévis cipher pages and the French originals.
+The LAC copies supplied adjacent plaintext, so this was source alignment, not ciphertext-only cryptanalysis. Further key recovery should use the French originals (the Lévis cipher pages are now transcribed: follow-up of 3 December 2026).
 
 ## Independent recheck, 13 November 2026
 
@@ -187,3 +189,108 @@ HathiTrust and BAnQ were not needed. Downloads: `sources/raw/montcalm_followups_
 - 63 for "s" (p. 517): settled as a slip by the siblings (above). 139/159 at p. 510: 159 = une three times and
   139 = toujours once in May 1758, which supports the copyist's "sic pro 159".
 
+## Follow-up of 3 December 2026: Lévis to Berryer, 10 November 1759
+
+Andrew Beling, with AI agents. Nothing here changes the declared units 179 and 180, their readings or the 1757 index.
+Files: `support/levis1759/` (run `python3 -I run_all.py` there; standard library only) and `key/W_v2_levis1759.tsv`.
+
+**The letter.** The chevalier de Lévis to the Marine minister Berryer, "Canada 10 9bre 1759", ANOM COL F3 15
+(Collection Moreau de Saint-Méry), original pages 370-375; copy for the Public Archives of Canada on LAC reel C-10523,
+copy pp. 300-318, cipher on pp. 307-318 ([frame 345](https://heritage.canadiana.ca/view/oocihm.lac_reel_c10523/345)).
+It reports the defeat of 13 September, the retreat, Montcalm's death and the plans for the winter. **Who read it
+first:** the ministry's clerk wrote French over the figure lines; the copyist for the Public Archives of Canada copied
+figures and French; H.-R. Casgrain printed the letterbook text (to Belle-Isle, 1 Nov 1759, ending "Semblable lettre à
+M. Berryer") in *Lettres du chevalier de Lévis* (1889), pp. 239-249. We add the 1,454 figure groups, the test below,
+values for code W, and a passage of the cipher that the clerk's French does not render.
+
+**Transcription.** Two AI readers transcribed the figures of pp. 307-318 blind from the 4160-pixel LAC frames
+(`support/levis1759/transcriptions/figures_reader_A.tsv`, `figures_reader_B.tsv`): 178 lines, 1,454 groups each,
+1,269 identical. 169 of the 185 differences are one looped glyph that A read as 5 and B as 9. We read it as 5 by rule,
+not group by group: the copyist writes the same form in "le 15 Octobre" (p. 318, as in Casgrain's print) and in "500
+hommes" (p. 312, in the French under the figures; Casgrain has "cinq cents"). Of the other 16, 15 were settled on the
+image and one (309.3.6, A 757, B 737) was marked uncertain after the test; 8 groups carry "?" in
+`figures_settled.tsv` (see "Transcription doubts"). The registered test ran on
+`figures_settled_heldout_2026-12-03.tsv`, which has 757 at 309.3.6 (a group with no value in the 1757 index, so the
+score does not depend on it). `gloss_A_frozen.tsv` is reader A's transcription of the French under the figures; a
+cold check compared 24 of its lines with the images and found spelling variants only.
+
+**Registered held-out test: failed.** We froze the 1757 index unchanged (`key/W_1757_attestations.tsv`, SHA-256
+7b6d9209...), a scorer and a pass mark, and stamped the manifest's hash with FreeTSA (RFC 3161) at 06:29:02 UTC on
+3 Dec 2026 (`support/levis1759/heldout_2026-12-03/`). The token proves when the plan existed. That the transcriptions
+were made after it rests on local file times (protocol 01:28 EST; reader files 01:30-01:41; run 01:43). Before the
+freeze, the agent had looked at copy pp. 309 and 318 to plan the crops (p. 309 at 01:24 EST), without decoding.
+Measure: for each copy page 308-317, the decode of its figures against the French under them (difflib ratio, a-z only),
+weighted by length (p. 318 has no French under its 20 groups and gets no score); 1000 shuffled tables. Pass mark: 0.55
+and at least the best control plus 0.20. One run: **0.2997, best control 0.2458: failed.** Cause, found after the run:
+from p. 308 the French under the figures runs ahead of them, by about three lines on p. 308 and by more than a page from
+p. 309, so the page-by-page comparison set each page's figures against another page's French. The protocol had assumed
+that figures and French stay on the same page, as they do on p. 307 (the calibration page, 0.6667). The failure is a
+fault of the measure; it neither shows nor rules out that the letter is in code W.
+
+**Post hoc, not a pass.** Scored over pp. 308-318 as one text, the same frozen index gives 0.639 against shuffled
+tables averaging 0.129, best 0.195 (200 controls; `results/posthoc_whole_text.json`). This measure was chosen after
+the failure. It supports, but does not show, that the letter is in code W.
+
+**A passage the French does not render.** The drift has a cause. From copy p. 308 line 13 group 4 to p. 310 line 5
+group 2 (200 groups; on the original, ANOM F3 15 p. 373, viewer image 645, figure lines 1.6 to 18.4) the figures decode
+with the 1757 index to a passage on Vaudreuil, while the French over them, on the original and in the copy, goes on
+with the letterbook text ("en attendant les secours ... Je compte être bien secondé par M. de Bourlamaque"). So the
+interlinear French renders the clear despatch, not these figures; whether the ministry deciphered them elsewhere was
+not checked. The groups on either side are letterbook text.
+
+**The passage on the original (`support/levis1759/original_2026-12-03/`).** We froze code W v2 as it stood (1757
+index plus `key/W_v2_levis1759.tsv`) with a protocol and a FreeTSA stamp (11:41:07 UTC, 3 Dec 2026) before opening the
+original at full resolution. A fresh blind AI reader (reader C), who had seen neither the key, our readings nor the
+LAC transcription, transcribed the 19 figure lines of p. 373 from ANOM's full-resolution images; the agent that knew the key settled every
+group on the image, with reader C's transcription kept beside it. Over the same 222 groups the LAC copy differs from the settled original in 6 (the copyist read
+this clerk's 5 as 4 three times, his open 3 as 0 twice, an 8 as 6 once), the original settles 2 groups the copy left
+uncertain, and 3 digits stay unsettled. Decoded with
+the frozen table, 178 of the 200 groups have a value. **156 of 200 (0.78) are read with their value unchanged, 8 more as
+spelling or sound variants, 12 are read otherwise (each listed), 20 are supplied and 4 are not read** (`reading_annotation.txt`). The valued groups spell
+the judgement: "j'ai toujours été très bien avec luy ... mais par la place que j'o[cu]pe je ne puis, Monsei[g]neur, me
+dis[pens]er de vous faire [connaî]tre le [car]actère du gouvern[eur] ... [ses] intentions [sont] bonnes, mais [il] est
+sans talents pour la guerre, sans [ferme]té ..., et peu de portée dans l'esprit ... il n'y [a] [rien] que je ne fasse au
+monde pour le porter à agir pour le bien [de la] colonie". The text, the English and every departure are in
+`support/levis1759/PASSAGE_308-310.md`. This is decoded in part, not read: the supplied words are guesses and no
+person has checked the reading.
+
+**Print.** The passage, or its substance in Lévis's words, was not found in print (Casgrain I-XII, his *Montcalm et
+Lévis* of 1891, the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, the Dictionary of Canadian Biography,
+Internet Archive full text; RAPQ after 1942, Google Books and Gallica not searched). No clear text by Lévis gives a crib
+for its critical clauses; partial parallels and Bougainville's cipher "M. de Vaudreuil, connu sans talent" (18 Mar
+1759, Casgrain III p. 104) are in `support/levis1759/CHECKS_2026-12-03.md`.
+
+**Code W v2 (`key/W_v2_levis1759.tsv`).** The letter's figures were aligned with the French as one text (banded dynamic
+programming seeded with the 1757 index, `scripts/align_w2.py`), leaving out lines 308.14-310.4 (193 groups; the
+passage above plus a few letterbook groups). The French is the clear despatch, not a group-by-group decipherment (it
+writes "M. l'Intendant" where the figures spell "M. Bigot"), so only values whose occurrence sits between two 1757
+groups that match the French are kept (`grade_w2.py`); three long spans were rejected on review (`select_v2.py`). Of
+the 166 groups of the letter not in the 1757 index, 154 occur in the aligned text. 62 get a value: 14 with several
+witnesses (7 from two or more places in this letter, 7 also in the 1756-58 sibling values of 14 Nov 2026, counting only
+sibling occurrences outside this letter) and 48 with a single witness; where other, unanchored occurrences of the same
+group align differently, the grade says how many (25 groups). Two are in conflict and get none (24: "use" here,
+"causedes" in May 1758; 411: "fer" here, "ferme" in May 1758). The other groups stay unsettled, with their evidence, in
+`support/levis1759/results/W_v2_unsettled.tsv`. With the sibling values, the extended table (1757 index plus
+`key/W_v2_levis1759.tsv`) has 417 groups. These additions come after the test and are not covered by it. A clean test
+needs code W figures the table has never seen: Montcalm's letters at Vincennes, SHD GR A1 3498 (23 Feb 1758) and
+GR A1 3540 (12 Apr 1759), not found online.
+
+**Also checked (3 Dec 2026).** The Lévis papers on Héritage (MG18 K8, reels C-362 to C-365 and C-929, 4,155 frames)
+were paged for cipher by an AI agent (thumbnails, then full size for every flag); the only cipher found is three Marine
+letters to Montcalm in code I (C-363 frames 768-773 and 799-801), which Casgrain III prints. No other code W text was
+found in the frames paged. Record: `support/levis1759/CHECKS_2026-12-03.md`.
+
+## Transcription doubts
+
+For the 1757 units see `DIGIT_AUDIT.md` and "Remaining gaps". For the Lévis 1759 figures (`support/levis1759/`),
+groups left with "?" in `transcriptions/figures_settled.tsv`, each looked at on the LAC frame (decode not used to
+settle them):
+- 307.10.4 `1?9` (A 189, B 199); 309.3.3 `?23` (A 423, B ?23; first digit an odd 4-like form); 309.3.6 `7?7` (A 757,
+  B 737; middle digit flat-topped; 737 = "place" in the 1757 index would give "par la place que j'occupe");
+  311.5.1 `?85` (A ?85, B 185); 313.5.1 `?49` (A 549, B ?49); 314.4.9 `5?0` (A 5?0, B 580); 316.3.6 `10?` (A 105,
+  B 103); 316.7.7 `42?` (A 422, B 423).
+- The looped glyph read as 5 by rule in 169 places (see "Transcription").
+- On the ANOM original (`support/levis1759/original_2026-12-03/figures_original_settled.tsv`, image 645, settled by
+  eye on the image, reader C's blind transcription beside it): 3.7 `77?` (copy 777, reader C 774; a dot between the
+  second 7 and the last digit); 8.10 `2?8` (copy 278, reader C 218); 13.4 `88?` (copy 880, reader C 8?2; ink blot).
+  The original settles the copy's 309.3.3 as 523 and 309.3.6 as 737.

@@ -47,7 +47,7 @@ word alone: 2.11 م, 3.1 غ, 3.8 س, 3.11 ه.
 | 3.5 |  | ر | gloss ر |
 | 3.6 | yes | ذ | gloss: curl with a dot |
 | 3.7 |  | و | gloss و; sign of 2.12 |
-| 3.8 | yes | س | word (سوره); gloss faint |
+| 3.8 | yes | س? | word (سوره); gloss faint; same shape as 4.7 ز (Dudout, 2 Dec 2026): ز possible, زوره |
 | 3.9 |  | و | gloss و; sign of 2.12 |
 | 3.10 |  | ر | group (crossed loop); reviewer: ر fits |
 | 3.11 |  | ه | reviewer: ه probable |
@@ -865,3 +865,6 @@ Five routes worked through (2 Dec 2026, night). None of them gave verse 2.
    it has no copy of this page. No second witness is known online.
 State: verse 2 not deciphered. What changed tonight: 5.2 is now doubtful (ل by sign), which weakens شريف; the
 division is confirmed; verse form is no longer assumed for verse 2.
+
+Corrections of 2 Dec 2026 after Brice Dudout's review (5.2 = ل sign, 5.4 = ف sign, divider at the end of line 2, لعدم on line 8): see
+the last section of NOTES.md. They replace what is said above on those points.

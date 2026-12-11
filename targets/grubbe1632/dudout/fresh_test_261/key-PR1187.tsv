@@ -1,0 +1,67 @@
+# grubbe1632 working key (Grubbe to Gustav II Adolf, 30 Oct 1632, Riksarkivet R0000791 images 259/260).
+# Sources: "gloss 259" = the contemporary letter-by-letter glosses over the first three cipher rows of image 259 (gloss259_pairs.tsv; frozen as measure/KEY-G259.json, 28 codes);
+# "Salvius 1633" = the key of targets/oxenstierna1633/key.tsv (PR #1141), used here as a HYPOTHESIS, not validated on this letter;
+# "sense" = inferred from the sense of this letter only. Codes 85, 45 (and the glossed 14) of KEY-G259 are 7s badly formed by the hand of 259 (sign plate, 2 Dec 2026): they do not occur in 260.
+code	value	source	count_260	note
+12	z	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade inferred
+14	s	gloss 259 / sense / Salvius 1633, see note	1	the only 14 of 260 (line 20, "hasard"); the glossed "14" of 259 is a 17 (plate), so this value now rests on the sense
+15	s	gloss 259	30	votes 3xs; Salvius 1633: s
+16	s	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade glossed
+17	s	gloss 259 + sign plate	21	glossed s on 259, where 259 writes the second 7 like a 4 (14): blind sign plate of 2 Dec 2026
+18	m	sense	1	temmeligen
+19	m	gloss 259	18	votes 3xm; Salvius 1633: m
+22	f	Salvius 1633 key (hypothesis)	17	targets/oxenstierna1633/key.tsv grade glossed
+23	f	sense	4	fotfolket, effective, efter (4)
+24	e	Salvius 1633 key (hypothesis)	13	targets/oxenstierna1633/key.tsv grade glossed
+25	e	gloss 259	45	votes 3xe; Salvius 1633: e
+26	e	Salvius 1633 key (hypothesis)	13	targets/oxenstierna1633/key.tsv grade glossed
+27	l	gloss 259	23	votes 1xl; Salvius 1633: l
+28	l	gloss 259	8	votes 1xl; Salvius 1633: l
+30	r	gloss 259	44	votes 2xr; Salvius 1633: r
+31	r	gloss 259	11	votes 4xr; Salvius 1633: r
+32	r	gloss 259	1	votes 1xr; Salvius 1633: r
+33	y	sense	1	fyra
+37	x	sense	1	sexton
+44	k	sense	14	kunna, fotfolket, knechtar (14 occurrences)
+46	d	Salvius 1633 key (hypothesis)	21	targets/oxenstierna1633/key.tsv grade inferred
+47	d	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade inferred
+50	c	Salvius 1633 key (hypothesis)	11	targets/oxenstierna1633/key.tsv grade glossed
+51	i	gloss 259	30	votes 1xi; Salvius 1633: i
+52	i	Salvius 1633 key (hypothesis)	14	targets/oxenstierna1633/key.tsv grade inferred
+53	i	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade inferred
+54	p	gloss 259	5	votes 1xp
+55	p	sense	1	one occurrence, from the sense
+56	p	gloss 259	1	votes 1xp; Salvius 1633: p
+57	v/w	Salvius 1633 key (hypothesis)	18	targets/oxenstierna1633/key.tsv grade inferred
+60	u	gloss 259	22	votes 1xu; Salvius 1633: u
+61	y/ü	sense	6	ühr, Churfyrsten (6)
+62	u	gloss 259	3	votes 1xu; Salvius 1633: u
+63	o	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade inferred
+64	o (u)	gloss 259 / sense / Salvius 1633, see note	10	gloss u (faint, once) on 259; Salvius o; the reading takes o in "fotfolket"
+65	o	gloss 259	24	votes 3xo; Salvius 1633: o
+66	h	gloss 259	38	votes 1xh
+67	h	gloss 259	6	votes 2xh
+70	b	gloss 259	9	votes 1xb; Salvius 1633: b
+72	a	gloss 259	22	votes 3xa; Salvius 1633: a
+73	a	gloss 259	1	votes 1xa; Salvius 1633: a
+74	a (e)	gloss 259 / sense / Salvius 1633, see note	73	glosses a x4 (å/ä normalised), e x1; the reading takes e where the sense wants it
+75	g	gloss 259 + sign plate	24	glossed g twice on 259, where 259 writes the 7 like an 8 or a 4 (85, 45): blind sign plate of 2 Dec 2026; also g in the Salvius key
+77	g	Salvius 1633 key (hypothesis)	3	targets/oxenstierna1633/key.tsv grade inferred
+78	n	gloss 259	11	votes 1xn; Salvius 1633: n
+79	n	gloss 259	52	votes 3xn; Salvius 1633: n
+80	n	Salvius 1633 key (hypothesis)	2	targets/oxenstierna1633/key.tsv grade glossed
+81	t	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade glossed
+82	t	Salvius 1633 key (hypothesis)	41	targets/oxenstierna1633/key.tsv grade glossed
+83	t	gloss 259	20	votes 1xt
+88	(null)	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade inferred
+94	(null)	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade glossed
+97	-	none	1	not valued; skipped in the reading (the Salvius 1633 key has nulls 84-99, but not 97)
+99	(null)	Salvius 1633 key (hypothesis)	1	targets/oxenstierna1633/key.tsv grade glossed
+1253	-	none	3	nomenclator; gloss on 259 "Gallits?" or "Cellits?" (troops of Celle, or Gallas?): unresolved
+9987	-	none	1	nomenclator, not glossed: unresolved
+?	-	none	3	blotted group
+aa	-	none	1	unresolved in the count; Salvius 1633 aa. = medh would give "sigh medh honom" (not counted)
+dg	till	sense	1	read from the sense
+ee	ej	sense	1	read from the sense (Salvius 1633 ee. = intet)
+rr	och	Salvius 1633 key (word)	11	Salvius 1633 rr. = och; the gloss on 259 is illegible
+uu	-	none	1	unresolved in the count; Salvius 1633 uu. = af would give "efter een deel af fotfolket" (not counted)

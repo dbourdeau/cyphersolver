@@ -1,0 +1,67 @@
+scorer A report: No123   (key key_v7.tsv; cipher cipher_No123.txt; clear clear_No123.txt)
+groups: 724 scored, 55 stops/marks counted only {'3371': 4, '3377': 10, '3381': 3, '3378': 38}; unsure 10; wavy 1; A11 cut leaves out 0 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 635 / 724 = 87.7%   65% line: MET
+R with glimpsed lines removed (A12): 607 / 694 = 87.5%   65% line: MET
+K (A7): S+P precision, short values out = 0.9318; A7 shuffle max = 0.1002 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   724   670   635   2102 |   94.8%   92.5%   87.7%   76.6%
+full        SP    strict              no  in    without |   450   396   369   1658 |   93.2%   88.0%   82.0%   60.4%
+full        SP    strict              no  out   with    |   723   669   634   2100 |   94.8%   92.5%   87.7%   76.5%
+full        SP    strict              no  out   without |   450   396   369   1658 |   93.2%   88.0%   82.0%   60.4%
+full        SP    strict              yes in    with    |   724   675   636   2105 |   94.2%   93.2%   87.8%   76.7%
+full        SP    strict              yes in    without |   450   401   370   1661 |   92.3%   89.1%   82.2%   60.5%
+full        SP    strict              yes out   with    |   723   674   635   2103 |   94.2%   93.2%   87.8%   76.6%
+full        SP    strict              yes out   without |   450   401   370   1661 |   92.3%   89.1%   82.2%   60.5%
+full        SP    A9+A11 second line  no  in    with    |   721   670   635   2102 |   94.8%   92.9%   88.1%   76.6%
+full        SP    A9+A11 second line  no  in    without |   446   396   369   1658 |   93.2%   88.8%   82.7%   60.4%
+full        SP    A9+A11 second line  no  out   with    |   720   669   634   2100 |   94.8%   92.9%   88.1%   76.5%
+full        SP    A9+A11 second line  no  out   without |   446   396   369   1658 |   93.2%   88.8%   82.7%   60.4%
+full        SP    A9+A11 second line  yes in    with    |   721   675   636   2105 |   94.2%   93.6%   88.2%   76.7%
+full        SP    A9+A11 second line  yes in    without |   446   401   370   1661 |   92.3%   89.9%   83.0%   60.5%
+full        SP    A9+A11 second line  yes out   with    |   720   674   635   2103 |   94.2%   93.6%   88.2%   76.6%
+full        SP    A9+A11 second line  yes out   without |   446   401   370   1661 |   92.3%   89.9%   83.0%   60.5%
+full        SPT   strict              no  in    with    |   724   693   653   2199 |   94.2%   95.7%   90.2%   80.1%
+full        SPT   strict              no  in    without |   447   416   385   1752 |   92.5%   93.1%   86.1%   63.8%
+full        SPT   strict              no  out   with    |   723   692   652   2197 |   94.2%   95.7%   90.2%   80.1%
+full        SPT   strict              no  out   without |   447   416   385   1752 |   92.5%   93.1%   86.1%   63.8%
+full        SPT   A9+A11 second line  no  in    with    |   721   693   653   2199 |   94.2%   96.1%   90.6%   80.1%
+full        SPT   A9+A11 second line  no  in    without |   444   416   385   1752 |   92.5%   93.7%   86.7%   63.8%
+full        SPT   A9+A11 second line  no  out   with    |   720   692   652   2197 |   94.2%   96.1%   90.6%   80.1%
+full        SPT   A9+A11 second line  no  out   without |   444   416   385   1752 |   92.5%   93.7%   86.7%   63.8%
+A12_netted  SP    strict              no  in    with    |   694   640   607   2017 |   94.8%   92.2%   87.5%   76.0%
+A12_netted  SP    strict              no  in    without |   434   380   354   1595 |   93.2%   87.6%   81.6%   60.1%
+A12_netted  SP    strict              no  out   with    |   693   639   606   2015 |   94.8%   92.2%   87.5%   75.9%
+A12_netted  SP    strict              no  out   without |   434   380   354   1595 |   93.2%   87.6%   81.6%   60.1%
+A12_netted  SP    strict              yes in    with    |   694   645   608   2020 |   94.3%   92.9%   87.6%   76.1%
+A12_netted  SP    strict              yes in    without |   434   385   355   1598 |   92.2%   88.7%   81.8%   60.2%
+A12_netted  SP    strict              yes out   with    |   693   644   607   2018 |   94.2%   92.9%   87.6%   76.0%
+A12_netted  SP    strict              yes out   without |   434   385   355   1598 |   92.2%   88.7%   81.8%   60.2%
+A12_netted  SP    A9+A11 second line  no  in    with    |   691   640   607   2017 |   94.8%   92.6%   87.8%   76.0%
+A12_netted  SP    A9+A11 second line  no  in    without |   430   380   354   1595 |   93.2%   88.4%   82.3%   60.1%
+A12_netted  SP    A9+A11 second line  no  out   with    |   690   639   606   2015 |   94.8%   92.6%   87.8%   75.9%
+A12_netted  SP    A9+A11 second line  no  out   without |   430   380   354   1595 |   93.2%   88.4%   82.3%   60.1%
+A12_netted  SP    A9+A11 second line  yes in    with    |   691   645   608   2020 |   94.3%   93.3%   88.0%   76.1%
+A12_netted  SP    A9+A11 second line  yes in    without |   430   385   355   1598 |   92.2%   89.5%   82.6%   60.2%
+A12_netted  SP    A9+A11 second line  yes out   with    |   690   644   607   2018 |   94.2%   93.3%   88.0%   76.0%
+A12_netted  SP    A9+A11 second line  yes out   without |   430   385   355   1598 |   92.2%   89.5%   82.6%   60.2%
+A12_netted  SPT   strict              no  in    with    |   694   663   625   2114 |   94.3%   95.5%   90.1%   79.7%
+A12_netted  SPT   strict              no  in    without |   431   400   370   1689 |   92.5%   92.8%   85.9%   63.6%
+A12_netted  SPT   strict              no  out   with    |   693   662   624   2112 |   94.3%   95.5%   90.0%   79.6%
+A12_netted  SPT   strict              no  out   without |   431   400   370   1689 |   92.5%   92.8%   85.9%   63.6%
+A12_netted  SPT   A9+A11 second line  no  in    with    |   691   663   625   2114 |   94.3%   96.0%   90.5%   79.7%
+A12_netted  SPT   A9+A11 second line  no  in    without |   428   400   370   1689 |   92.5%   93.5%   86.5%   63.6%
+A12_netted  SPT   A9+A11 second line  no  out   with    |   690   662   624   2112 |   94.3%   95.9%   90.4%   79.6%
+A12_netted  SPT   A9+A11 second line  no  out   without |   428   400   370   1689 |   92.5%   93.5%   86.5%   63.6%
+
+per-status precision, headline line (S+P strict, short in): {"S": {"valued": 510, "hits": 485, "precision": 0.951}, "P": {"valued": 160, "hits": 150, "precision": 0.9375}}
+per-status precision, S+P+T strict, short in: {"S": {"valued": 510, "hits": 485, "precision": 0.951}, "P": {"valued": 160, "hits": 150, "precision": 0.9375}, "T": {"valued": 23, "hits": 18, "precision": 0.7826}}
+
+controls (K = S+P precision short out; R = S+P hit rate strict): mean / max / p95 / rank of real
+  A7_key_shuffle_seed20261203        K 0.0799 / 0.1002 / 0.0947 / 1 of 101   R 0.1233 / 0.1602 / 0.1465 / 1 of 101
+  A14a_key_shuffle_seed20261112      K 0.0802 / 0.1161 / 0.0948 / 1 of 5001   R 0.1231 / 0.1878 / 0.1478 / 1 of 5001
+  A14a_cipher_shuffle_seed20261112   K 0.1716 / 0.1970 / 0.1843 / 1 of 5001   R 0.2427 / 0.2762 / 0.2555 / 1 of 5001
+  A14a_key_shuffle_seed7             K 0.0802 / 0.1146 / 0.0952 / 1 of 5001   R 0.1230 / 0.1851 / 0.1478 / 1 of 5001
+  A14a_cipher_shuffle_seed7          K 0.1720 / 0.2020 / 0.1869 / 1 of 5001   R 0.2431 / 0.2680 / 0.2555 / 1 of 5001
+class I: no I values in this key, line not produced (never part of R).

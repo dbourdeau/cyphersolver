@@ -1,5 +1,7 @@
 # Dhofari cave panel KMD 28–31
 
+Status: attempted, open (status line added 9 Dec 2026). Not a cipher: KMD 28-30 is a published alphabet exercise in Dhofari Script 1a. KMD 31 is open; zy{ṣ}l is proposed here, unconfirmed (see Remaining gaps).
+
 Four painted columns at site D2, Dhofar, Oman. The date of painting is unknown. The field survey recorded the panel in 1991–92. KMD 28–30 preserve an alphabet exercise in Dhofari Script 1a. The function of the rightmost column, KMD 31, remains open. [OCIANA record, photographs and tracing](https://ociana.osu.edu/inscriptions/46218)
 
 ## Published readings

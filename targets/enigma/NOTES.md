@@ -1,6 +1,6 @@
 # "KR Blitz" Enigma message, OB Oberrhein IIa → OKW, 10 January 1945 (TARGETS.md no. 19)
 
-Session started 16 Sept 2026. Status: **attempt in progress**. The first ciphertext-only pass is partial and has not produced a convincing plaintext.
+Status: in progress (first pass interrupted 17 Sept 2026; status line restated 9 Dec 2026). Not deciphered: the Enigma I / UKW B search has covered 32 of 60 wheel orders with no German plaintext; the other orders, the left-wheel step and the other reflectors are not searched (see Remaining gaps and Escalation).
 
 ## Source
 
@@ -115,3 +115,18 @@ TU, UV); a random text gives 3.7. Recounted here: 15 (14-15 under the other read
 test p about 5e-06, uniform-letter test p about 1e-05. The count itself holds; his reading (human-made letters, not
 Enigma) is an inference, and his 17 controls were not re-run. Possible explanations still to separate: a hand-made
 or tampered form, a copying habit in the transcription, or a non-Enigma system. Worth checking on the form image.
+
+## Remaining gaps
+
+- The whole message (97 letters) - blocker: not-attempted; 28 of the 60 Enigma I / UKW B wheel orders of the main97 pass are not searched, nor the left-wheel step variants (kleft 0..3), the 92-letter variant or UKW C (Friederes's 2023 search of the other reflectors also found nothing)
+- A clear copy - blocker: needs-physical-access; the recipient's copy (OKW) or the sender's file (BA-MA RH 19 XIV, OB Oberrhein) could hold the plaintext; neither is online
+- Authenticity of the form - blocker: not-attempted; the alphabet-sequence excess of issue #182 (15 consecutive pairs against 3.7 expected) is not yet checked on the form image
+
+## Escalation
+
+- [n/a] siblings: a single message; no other traffic of this net in this key is known
+- [n/a] clear-pages: the form carries no clear text beyond its header
+- [n/a] known-keys: no key list for January 1945 of this net is published
+- [x] print: Schmeh 2019 and 2021, Tomokiyo's unsolved list and Friederes 2023 (thesis, bomm) checked; no reading
+- [ ] key-rebuild: ciphertext-only search of 32 of 60 wheel orders done, no plaintext; the rest not run
+- [ ] retry: not reached

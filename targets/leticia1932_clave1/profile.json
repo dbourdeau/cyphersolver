@@ -1,0 +1,302 @@
+{
+ "schema_version": 1,
+ "target": "leticia1932_clave1",
+ "title": "Leticia crisis telegrams in the War Ministry's numeric Clave No. 1, Sept-Nov 1932: No. 143, Pasto No. 17 and Tunja No. 359",
+ "documents": [
+  {
+   "id": "garv224-143",
+   "read": "read",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.4, f. 151r (telegram No. 143)",
+   "date": "25 September 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "Lt-Col. Paz, Puerto Asís -> Ministro de Guerra, Bogotá",
+   "places": {
+    "from": "Puerto Asís",
+    "to": "Bogotá"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 144,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_no143.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "garv231-55",
+   "read": "read",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.1, f. 55r (Oficial No. 17)",
+   "date": "14 October 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "2nd Lt. Alberto Lara, Pasto -> Ministro de Guerra, Bogotá",
+   "places": {
+    "from": "Pasto",
+    "to": "Bogotá"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found in GARV..2.2.1-2.4.1.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 360,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_garv231_f55.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "year": 1932,
+   "country": "Colombia",
+   "language": "Spanish",
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   },
+   "id": "no359",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..3.1.4 f. 178r (Orden Público #359)",
+   "date": "18 November 1932",
+   "route": "Comandante Torrente, Regimiento Bolívar, Tunja -> Jefatura Civil y Militar, Puerto Asís",
+   "places": {
+    "from": "Tunja",
+    "to": "Puerto Asís"
+   },
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription_garv314_f178_no359.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "code"
+  ],
+  "summary": "Clave No. 1 del Ministerio de Guerra para los Comandos superiores (GARV..2.3.1 ff. 4r-6r): numbers 1-99 for letters, 2 to 5 homophones each (with RR, LL, Ñ), and 100-209 a word code (f. 6r; f. 4r the same list in alphabetical order).",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Key in the same fonds (GARV..1.1.4); contemporary clear texts of five telegrams in the file; Daniel Bourdeau's sample reading of ff. 149 and 153 (research/latam_vetting, 28 Oct 2026). No prior reading of No. 143 or of GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 (catalogue 1526 as of 27 Nov 2026: 'not worked'; no other pull request or issue). Lot 2 (GARV..1.1.4 ff. 33r-46r, 2.2.4, 3.1.4) seen 9 Dec 2026: no other key in 1.1.4; nothing in 2.2.4 not already read.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated; on 9 Dec 2026 Brice Dudout proofread by eye the fifteen doubtful signs of lot 2 (proofreading_c03.txt).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Presidency key of 7 June 1932 transcribed (GARV..2.2.1 ff. 6r, 6v, 8r-10r, 9r): a five-alphabet letter cipher, so it cannot apply to the numeric No. 143 (as the frozen draft protocol foresaw). The War Ministry's numeric Clave No. 1 (GARV..2.3.1 ff. 4r-6r) matches No. 143 (numbers 1-99 plus 146, 159, 181) and is transcribed instead, before any decoding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered single measurement (protocol, key, transcriptions hashed and RFC 3161-timestamped by DigiCert 07:43:08 GMT before decoding) on No. 143 + Pasto No. 17, 504 numbers: S = 0.994 vs best of 200 permuted keys 0.091.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "No. 143 deciphered in full (26 words, all certain); Pasto No. 17 read (59 words, 57 certain); Tunja No. 359 (lot 2) read in part (33 words, 29 certain after proofreading).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 28): split from leticia1932 (one key, one entry). Read share recounted with probable words as holes: 112 of 118 (0.949). Held in progress: the Clave No. 1 telegrams GARV..2.3.2 ff. 75r-76r and 2.4.1 f. 46r are not attempted, and the RFC 3161 tokens of the C02 test are not in the repository.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The War Ministry's Clave No. 1, a key sheet filed in another file of the fonds (GARV..2.3.1 ff. 4r-6r) and not connected with No. 143 before, fits its numbers (1-99 plus 146, 159, 181) and reads it; the transcription of No. 143 was frozen and timestamped before the key was found.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.949,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Words, probable and unresolved as holes: No. 143 26/26, Pasto No. 17 57/59, Tunja No. 359 29/33: 112 of 118 = 0.949. Unread: GARV..2.3.2 ff. 75r-76r and 2.4.1 f. 46r (about 600 numbers), not attempted.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered test (validation_c02.txt; not docs/_validate.py): key of No. 143 frozen and timestamped before decoding; one measurement on 504 numbers (No. 143 + Pasto No. 17): S = 0.994 vs best of 200 permuted keys 0.091; criterion >= 0.85 and >= best + 0.30. The reference was written from the decoding (3 tokens changed), so S near 1 was almost given for the true key: the PASS mainly shows that random keys give nothing; the main evidence is that the transcription of No. 143 was frozen and timestamped (06:49:42 GMT) before the key was found. The RFC 3161 tokens are kept by the contributor and are not in the repository, so the order of events rests on the contributor's record until they are committed."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Clave No. 1 del Ministerio de Guerra (GARV..2.3.1 ff. 4r-6r)",
+    "date": "1932",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "No. 143 (f. 151) and Pasto No. 17 read with the War Ministry's Clave No. 1 after a pre-registered, timestamped test; Tunja No. 359 read; the key identified in GARV..2.3.1",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "catalogue entry 1526 (numeric telegram No. 143 open)",
+    "date": "2026-10-28"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "garv224-143",
+    "label": "No. 143, Puerto Asís 25 Sept 1932, Lt-Col. Paz to the Minister of War (GARV..2.2.4 f. 151r, numeric Clave No. 1)",
+    "transcription": "transcription_no143.txt",
+    "decryption": "decryption_1932b.txt",
+    "reading": "reading_1932b.md",
+    "translation": "translation_1932b.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "Second-hand intelligence: the commander of the Puerto Ospina garrison reports that on the 17th a Peruvian seaplane landed on the water at Güepí, with orders to put the Güepí-Puerto Pantoja track in order to reinforce Güepí with troops and a gun, and to reconnoitre constantly. Güepí and Puerto Pantoja were Peruvian: the orders are most probably Peruvian, not Paz's.",
+    "floor_used": true,
+    "cipher_words": 26,
+    "holes": 0,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (maintainer review, round 28)",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read reading_1932b.md N143 against translation_1932b.md: one coherent report (the commander of the Ospina garrison; a Peruvian seaplane at Güepí on the 17th; orders to clear the Güepí-Puerto Pantoja track and reinforce Güepí with troops and a gun). 26 words, no hole."
+    }
+   },
+   {
+    "doc": "garv231-55",
+    "label": "Official No. 17, Pasto 14 Oct 1932, 2nd Lt. Alberto Lara to the Minister of War (GARV..2.3.1 f. 55r, numeric Clave No. 1, clear words interspersed)",
+    "transcription": "transcription_garv231_f55.txt",
+    "decryption": "decryption_1932b.txt",
+    "reading": "reading_1932b.md",
+    "translation": "translation_1932b.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.966,
+    "summary": "Lara reports a brawl of two drunken soldiers of his platoon in Pasto, the town council's protest, and asks that the Junín battalion, Major Tribiño, the garrison commander and the Contraloría prosecutor report on his conduct.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (maintainer review, round 28)",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read F55 in reading_1932b.md: a coherent official report with clear words interspersed; two probable words counted as holes (57 of 59)."
+    }
+   },
+   {
+    "doc": "no359",
+    "label": "No. 359, Tunja 18 Nov 1932, ratings of 2nd Lt. Alberto Lara (GARV..3.1.4 f. 178r, numbers mixed with clear words)",
+    "transcription": "transcription_garv314_f178_no359.txt",
+    "decryption": "decryption_lot2.txt",
+    "reading": "reading_lot2.md",
+    "translation": "translation_lot2.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.879,
+    "summary": "The Bolívar regiment's ratings of 2nd Lt. Alberto Lara (intelligence, memory, military spirit), sent to the Jefatura at Puerto Asís on request.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (maintainer review, round 28)",
+     "date": "2026-12-09",
+     "independent": false,
+     "note": "Read N359: a list of ratings that construes; 29 of 33 words certain, three probable and one unresolved (the number before 'merece'); 'dirigido' rests on the sense after the proofreading of '01'."
+    }
+   }
+  ],
+  "key_file": "key_minguerra_clave1.tsv",
+  "gaps": [
+   {
+    "item": "GARV..2.3.2 ff. 75r-76r (Pasto, 16 Oct 1932, about 600 numbers) and GARV..2.4.1 f. 46r, in Clave No. 1",
+    "blocker": "not-attempted",
+    "detail": "the key is in hand; not yet transcribed"
+   },
+   {
+    "item": "No. 359: three probable words and one unresolved number; Pasto No. 17: two probable words",
+    "blocker": "illegible",
+    "detail": "proofread by Brice Dudout (proofreading_c03.txt in leticia1932)"
+   }
+  ]
+ }
+}

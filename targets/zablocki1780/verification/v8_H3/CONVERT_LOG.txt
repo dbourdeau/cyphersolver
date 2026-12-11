@@ -1,0 +1,17 @@
+run: 2026-12-04T12:09:25Z  cwd /c/cb/h3/measure  python Python 3.14.5
+command: bash scripts/convert_h3.sh
+note: third run. Runs 1 (12:08:44Z) and 2 gave the same 13 lines, but their W1 check missed the CRLF files; W1 now runs sed on every listed file and counts changes by md5. Nothing else changed.
+H3 311 scorer groups 438 holdout tokens 438 notes 3
+H3 316 scorer groups 645 holdout tokens 645 notes 2
+H3 317 scorer groups 505 holdout tokens 505 notes 1
+H3 318 scorer groups 607 holdout tokens 607 notes 3
+H3 324 scorer groups 1080 holdout tokens 1080 notes 0
+H3 325 scorer groups 561 holdout tokens 561 notes 1
+H3 328 scorer groups 507 holdout tokens 507 notes 0
+H3 334 scorer groups 696 holdout tokens 697 notes 1
+H3 337 scorer groups 630 holdout tokens 630 notes 0
+H3 338 scorer groups 319 holdout tokens 322 notes 4
+H3 339 scorer groups 721 holdout tokens 721 notes 0
+H3 340 scorer groups 474 holdout tokens 480 notes 9
+H3 344 scorer groups 626 holdout tokens 626 notes 1
+W1: CRLF changed to LF in 79 files

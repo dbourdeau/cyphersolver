@@ -1,0 +1,4 @@
+Draw rule (written before the draw, 4 Dec 2026):
+- Candidates: TEST_CANDIDATES.tsv (every page of batches D-K, M-O with >=100 sign tokens; batch L excluded because it is the step-3 batch and is held out too).
+- Python: rows = candidate rows in file order; rng = random.Random(20261204); test = rng.sample(rows, 10).
+- The 10 drawn pages and all of batch L are excluded from the evidence used to build key_v3.

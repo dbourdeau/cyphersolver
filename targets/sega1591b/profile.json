@@ -80,10 +80,11 @@
   ],
   "attack": "published key",
   "first_date": "2026-10-29",
-  "last_date": "2026-10-29",
+  "last_date": "2026-12-03",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Fable 5.2 (Anthropic API), independent reading of the unresolved words, run by Brice Dudout"
   ]
  },
  "solution": [
@@ -113,6 +114,24 @@
    ],
    "what": "Integration review (pull request #377): key.tsv compared with targets/sega1590/key.tsv (values identical); lines 1-4 of f. 49v re-decoded sign by sign with key 65 and matched decryption.txt; marks in reading.md recounted (205 probable, 3 restored, 224-225 unresolved, consistent with the contributor's final count).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Independent reading by Fable (Anthropic API, run of 11 Nov 2026, no images, key 65 unchanged) of the 225 unresolved words: 47 readings applied as probable (che for a bare 6 x25, stray digits dropped x8, omega = in x2, long s = il x5, barred 4 = gli, word divisions); 1,143 of 1,324 words read in their sense (86.3%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Maintainer review round 5 of PR #1209: reading.md recounted line by line against main (certain 886 -> 885, the double-counted 'le' of f. 54v; probable +53, unresolved -47, consistent with the PR's 885/258/3/178); no word moved to certain. fraction_read restated by the README rule (sure words only): 0.668, not the 0.863 sure + probable of the PR.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -123,9 +142,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.827,
+  "fraction_read": 0.668,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: enciphered words of ff. 49v-54v, 1,319 words: 886 certain + 205 probable read in their sense (1,091), 3 restored and 225 unresolved counted unread.",
+  "fraction_read_source": "reading.md, enciphered words of ff. 49v-54v, sure words only (README rule of 19 Nov 2026): 885 certain of 1,324 = 0.668. With probable words 1,143/1,324 = 0.863 (885 certain + 258 probable; 3 restored and 178 unresolved unread), after the update of 3 Dec 2026 with Fable's independent reading (PR #1209); 29 Oct 2026: 886 certain, 1,091/1,319 = 0.827 with probables.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -135,7 +154,7 @@
    {
     "who": "dudout",
     "role": "new cipher with solution",
-    "note": "duplicate of early Jan 1591 (Francia 32 ff. 49v-54v, DECODE R5615) transcribed in 88 frozen blocks and read in part with Meister key 65 (82.7%); English translation",
+    "note": "duplicate of early Jan 1591 (Francia 32 ff. 49v-54v, DECODE R5615) transcribed in 88 frozen blocks and read in part with Meister key 65 (82.7%; 86.3% after the update of 3 Dec 2026); English translation",
     "date": "2026-11-10"
    },
    {
@@ -155,6 +174,13 @@
     "date": "2026-11-19",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/823",
     "note": "R5615 supplies a second transcription and mechanical key-65 decode of ff. 49v–54v. The document's existing reading and word count are the basis for its partial classification."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "47 readings from an independent reading by Fable applied as probable, 225 -> 178 unresolved words (PR #1209)",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1209"
    }
   ],
   "texts": [
@@ -169,23 +195,26 @@
     "state": "read in part",
     "summary": "Sega on League Paris under Navarre's blockade: passports that angered Navarre, Cardinal de Gondi refusing the oath, Brissac's mission, a request for troops and victuals, Saint-Denis, plots at Orleans, Nantes and Chalon, a divided Union and the plan to put Paris under the protection of the Holy See.",
     "reading_review": {
+     "reader_kind": "model",
+     "independent": false,
      "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-11-10",
-     "note": "Read as sentences from reading.md and translation.md (not re-deciphered, not re-checked against the images): ff. 49v-51r read as continuous Italian sentences with scattered holes; from f. 51v the sentences keep their sense but holes are frequent and kept in place; translation bracketed where the cipher is not read."
-    }
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "date": "2026-12-03",
+     "note": "reading.md after PR #1209 read as Italian sentences: ff. 49v-51r continuous with scattered holes; from f. 51v the sense holds but holes are frequent. The 47 readings from Fable are all braced (che for a bare 6, il for the crooked long s, stray digits dropped, word divisions) and fit their sentences ('et che se Umena non è presto', 'la caduta di questa uila', 'tra il parlamento et gli Sedeci'). Recount of plain words line by line against main: the only change among certain words is the double-counted 'le' of f. 54v removed (886 -> 885); no word became certain on Fable's reading. 885 of 1,324 = 66.8% sure."
+    },
+    "read_share": 0.668
    }
   ],
   "gaps": [
    {
-    "item": "225 unresolved words, mostly ff. 51v-54r",
+    "item": "178 unresolved words, mostly ff. 51v-54r",
     "blocker": "needs-physical-access",
     "detail": "pale ink and show-through on the DECODE study images; a better image or the original at the AAV is needed"
    },
    {
-    "item": "signs absent from Meister's printed key (long s with a crook x6, delta at the head of a clause, single marks)",
+    "item": "signs absent from Meister's printed key (long s with a crook x7, read il in 5 places; delta or bare 6 at the head of a clause, read che in 25 places; single marks)",
     "blocker": "open-codes",
-    "detail": "kept unresolved rather than guessed"
+    "detail": "readings by sense kept at best probable; remaining cases kept unresolved rather than guessed"
    },
    {
     "item": "end of the letter (copy stops at the foot of f. 54v)",

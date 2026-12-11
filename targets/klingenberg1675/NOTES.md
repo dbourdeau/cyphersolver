@@ -228,3 +228,26 @@ An independent reader checked the page against this folder. Changed:
 - "The word the judge intends" is defined where first used: the intended word, the model's gloss written after decoding.
 - The quotation from the 4 May reading is given as the file has it, with `[?de] auß ... [?schwerlich]`.
 - One spelling, Høeg, throughout.
+
+## Copybook letters of 30 March and 10 April 1675, blind decode with map v4 unchanged (Brice Dudout, 17 Nov 2026; sent 7 Dec 2026)
+
+Brice Dudout (L'Europe chiffrée), working with Claude (Anthropic). Of the copybook letters to Klingenberg, five were not in
+this folder: 9 Feb, 30 Mar, 10 Apr, 18 May, 22 May 1675. On the images, 9 Feb (50R), 18 May (186L-187L) and 22 May
+(190L-190R) carry no cipher at all. The other two were read with Malcolm McBratney's key exactly as it stands here: credit
+for the key is his.
+
+- Preregistered before any transcription; key.tsv, words_v4.json, table_M3.json and the #695 `decode_once.py` and
+  `shuffle.py` unchanged. Two blind transcription passes (564/583 aligned groups agree), settled on the image, frozen before one
+  decode. Evidence: `evidence/blind/copybook_0330_0410_2026-11-17/`.
+- 30 March (images 115L-116R, 552 groups): 170 of 202 cipher words sure (0.842; 458/552 groups = 0.830), read in part.
+  10 April (129L, 24 groups): 10 of 14 (14/24), four lines only, filed "decoded, not read". Shuffle, 200 at seed 20261118:
+  0 at or above the real decode for both letters.
+- Codes with no value in v4 met here: 340, 139, 702, 16 (twice), 67, 115, 205, 98, 416, 208, 174, 5, 399, 136, 405, 71, 327;
+  one "0" group. The decode reads "resolution" as re-so-hu-ti-on three times and re-so-lu-ti-on once; the hu/lu question is
+  left to the key's owner. No value is proposed here.
+- Human review on the image (17 Nov 2026, `HUMAN_REVIEW_2026-11-17.md`): three K/X/x groups and two controls (both right).
+  On 10 April the first hooked saltire is X (o), the second K (s); counts unchanged.
+- The reading of 30 March (`texts/1675-03-30_klingenberg_reading.md`) gives the clear text of the copybook and the
+  decoded cipher words in sentences; the 16 decode slips are marked `{word}` (probable) and listed with their decode, the
+  16 holes stay in place (`[n]`, `<x>`). `docs/_check_reading.py`: 0.552, marginal (was 0.27 in the first layout, which
+  mixed decode and intended word in one token). Counts unchanged.

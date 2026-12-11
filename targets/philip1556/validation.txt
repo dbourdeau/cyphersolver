@@ -1,0 +1,16 @@
+# philip1556 — validation of key G: two pre-registered single measurements, both NOT passed
+Criterion fixed in advance for both: S (characters, difflib) >= 0.85 AND S >= best of 200 shuffled-key controls + 0.30.
+Normalisation: lower case, no accents, v->u, j/y->i, h dropped, letters only.
+Freezes were timestamped with RFC 3161 (DigiCert, http://timestamp.digicert.com). The .tsq/.tsr files are kept in the contributor's dossier and can be supplied on request.
+
+1) Key G (Luo table + Tomokiyo + Meister + panel), frozen file sha256 0881c883f5e6b9084353919eeb40c98c0b06adf44796fe98d20a08ee3cc9b861.
+   PREREG sha256 6844e67e…, DigiCert 2026-12-08 23:53:16 GMT. Amendment 1 (23:53:53 GMT): the first reserved portion, PARES 3564710 image 01, turned out to carry no interlinear gloss, so it was empty. Replacement portion fixed before examination: the glossed segments of 3564710 images 03-04 and of 3564683 image 01 (lower part). The holdout transcription and gloss were frozen at 23:54:54 GMT.
+   Held out: Figueroa's letters of 4 Sept 1556 (AGS Estado 1385/39 and 1385/41-42), 5 segments, 178 gloss characters.
+   Result: S = 0.747; controls max 0.444, median 0.337; margin 0.303. FAIL (S < 0.85).
+   Post hoc (not valid): "Sa" is a code for "para"; bare 9 = ta in Figueroa's hand; 8 / 8. / 8' are hard to tell apart at 1283 px.
+
+2) Key G2 (G + Figueroa-hand corrections: 9 = ta, 9+ = gra, 3 = ci, c, = i, Z' = co, t = no, w = cre, Sa = para, Dap = duque d'Alva), frozen file sha256 e3aa8491…
+   PREREG-G2 sha256 60898831…, DigiCert 2026-12-08 23:57:27 GMT. Held out: all glossed segments of AGS Estado 1385/45 (PARES 3564773, Figueroa to Juana, 15 Sept 1556), image 01, named from a 300 px layout view before the gloss content was read.
+   NOT RUN: the portion holds only 115 normalised gloss characters, below the 150 minimum written into the PREREG. The transcription and gloss are kept (sha256 ad8a7bf1…, 2e73bbf5…). The measurement script was not executed on them.
+
+Conclusion: key G is identified (same system as Tomokiyo's 1556 Figueroa cipher and Meister p. 217), but it is not validated under the contributor's rule.

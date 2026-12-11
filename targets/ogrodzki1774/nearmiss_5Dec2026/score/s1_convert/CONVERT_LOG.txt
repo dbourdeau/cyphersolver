@@ -1,0 +1,10 @@
+CONVERT_LOG ogrodzki_convert.py v1; readers in order: Fable, Gemini, Astra
+reader Fable: /home/claude/nearmiss_5Dec/ogrodzki1774/readers/ogrodzki1774_fable.txt sha256 05d3d88c060e94b879fb6d6b53f4f341c4d58960752f23a467ddcc7c4700c79b
+reader Gemini: /home/claude/nearmiss_5Dec/ogrodzki1774/readers_in/ogrodzki1774_gemini.txt sha256 8d5ede2b90a30b839b37e15d9cf1ca3aa488868d961257c128cd838a80b471e5
+reader Astra: /home/claude/nearmiss_5Dec/ogrodzki1774/readers_in/ogrodzki1774_astra.txt sha256 4247f11f5dfbc1e881a6b90f19e3994d6f63c6ec41a0b25190ae8288884fc606
+page	scored_lines_written	groups_written	stood	holes	dropped	unscored_lines	file	sha256
+s587R	18	366	340	26	0	0	tx_s587R.txt	96c90fb6b87eea7098d02b4fd5f4842a1cdb0f7004b2e19de9bdeff0d861cb47
+s584	16	363	362	1	0	1	tx_s584.txt	ec3b99327764694ee957c0ca57b8d34b04133e6baa098795c6238b158483be35
+s582L	27	613	588	25	1	0	tx_s582L.txt	68b79f000177edafc0249ea1390886c776d92bbcfcc4d03e6e837866554e6d77
+s582R	15	296	272	24	0	0	tx_s582R.txt	1ca0a3f2a6769ca5789c3a19085c1de4e7d4573b04c1e2d90088a8a943f80c45
+(groups, stood, holes and dropped count scored L-lines only; CW excluded as decode.py skips it)

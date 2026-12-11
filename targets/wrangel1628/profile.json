@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "target": "wrangel1628",
+  "title": "Herman Wrangel to Gustav II Adolf, 20 August 1628: six cipher lines without gloss in a German letter from the Prussian campaign (catalogue 5304, Riksarkivet R0002229)",
+  "documents": [
+    {
+      "id": "R0002229_00334R_bare",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/34, fol. 56r-v (image series R0002229, images 334 right and 335 left; the six lines on 334 right)",
+      "date": "20 Aug 1628 (header '20 Aug: 628')",
+      "year": 1628,
+      "country": "Sweden",
+      "route": "Herman Wrangel (Prussian theatre of the Polish-Swedish War) -> Gustav II Adolf",
+      "language": "German",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "The chancery gloss over the other cipher lines of 334 right and 335 left; the gloss over lines 2-3 of 334 right runs on into the content of the six lines in condensed form ('hat sich zugetragen dz vier Compagni / Cosacken und dreij compagnie Dragoner in dorff vol versteckt')",
+        "partial": true
+      },
+      "length": {
+        "tokens": 121,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two AI readers by the contributor, 121/121 groups agree on the six lines. Compared here with the full-size IIIF image of 334 right (round 29): agrees; the group after 30 in line 4 is heavily overwritten (read 34 by him)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-digit and three-digit groups 10-112 for letters, the alphabet laid in two halves: a-m on even groups and n-z on the odd groups beside them (10/12/14 a, 11/13/15 n; 16/18/20 b, 17/19/21 o ...), two to four homophones a letter. No nomenclator groups in the six lines. Elsewhere in the letter three-digit groups above the letter range stand for names (on the image the gloss writes a word over some of them); none in the six lines; not collected here.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 35,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "dots"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Interlinear chancery gloss on the other cipher lines of the letter; over lines 2-3 it runs on into a condensed rendering of the six lines",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "tools": [
+      "contributor's gustav2adolf_finalize_and_export.py (not run here)",
+      "key replay in round 29 (decryption.txt)"
+    ],
+    "human_role": "Viktor Kvant (contributor) wrote a locked plan and directed AI agents that transcribed the leaf, rebuilt the table from the gloss and read the six lines; the maintainer review (round 29) replayed the table, compared the lines with the image and recounted.",
+    "models": [
+      "AI agents run by the contributor (Gemini, per his credit line on issue #1594; models for this deposit not named)",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "334 right and 335 left transcribed by two AI readers (477 groups, SM 0.998; 121/121 on the six target lines), contributor's record, Zenodo 10.5281/zenodo.25003755.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "Letter table rebuilt by EM from the glossed lines of 334 right, tested on the glossed 335 left (his figure SM 0.658 raw EM), then regularised into a two-half alphabet (a-m even, n-z odd groups).",
+      "technique": [
+        "plaintext matching",
+        "key-structure hypothesis"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "His de17 test on the six lines: 3.4536 bits per letter against 6.7269 +/- 0.22 for 1,000 permutations (z +14.88), his figures, not re-run.",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer replay (round 29): key.tsv on the 121 groups gives the German of his reading letter for letter; two letters differ from the sense ([h]inten, 36 e; D[o]rff, an overwritten 34 e) and are holes; the last two words 'wi Dra-' run into the next glossed line ('guner im dorf kommen'), not 'wider a[nkommen]' as his reading has it.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer image check (round 29, IIIF full size): the six lines agree with the transcription; the gloss over lines 2-3 runs past those lines' own cipher into a condensed version of the six lines ('hat sich zugetragen dz vier Compagni', 'Cosacken und dreij compagnie Dragoner in dorff vol versteckt'), so the lines were deciphered at the time in summary.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 121 tokens, 35 types, de-modern order 4: reading -2.866 per letter; random keys -6.528 (z 7.6); key annealed onto shuffled ciphertext best -2.885 (mean -3.118, z 1.1); annealer on the real text -2.753. Verdict: underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Statistical validation (docs/_validate.py, de-modern; de-1640s not available here): 121 tokens, 35 types; reading -2.866 per letter, random keys -6.528 (z 7.6), shuffled refit best -2.885 (z 1.1). Verdict underdetermined: six lines are too short for a letter model to tell the key from a fitted one; the gloss on the neighbouring lines is the verification.",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-09",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 121,
+      "types": 35,
+      "tokens_per_type": 3.46,
+      "score": -2.866,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.528,
+          "sd": 0.481,
+          "max": -5.024,
+          "z": 7.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.118,
+          "sd": 0.221,
+          "max": -2.885,
+          "z": 1.1,
+          "p": 0.1429
+        }
+      },
+      "power": -2.753,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.866; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.753"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The letter table was rebuilt from the chancery gloss over the other cipher lines of the same letter and applied to the six lines that carry no gloss of their own.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.92,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.txt: 25 cipher words, 23 read, 2 holes ([h]inten, D[o]rff), by research/reading_audit/v10_relabel.py measure_text",
+    "codes_open": {
+      "open": 0,
+      "total": 35,
+      "tokens_open": 0
+    },
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "transcription, letter table rebuilt from the gloss, reading and translation, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1572"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "[h]inten (line 4): 36 (e) where the sense wants h",
+        "blocker": "illegible",
+        "detail": "a writer's slip, read as written and counted as a hole"
+      },
+      {
+        "item": "D[o]rff (line 4): the group after 30 is heavily overwritten (read 34, e)",
+        "blocker": "illegible",
+        "detail": "the overwritten figure cannot be read with certainty on the IIIF image; the sense wants o"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0002229_00334R_bare",
+        "label": "Six unglossed lines, 334 right",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.92,
+        "summary": "Wrangel reports that, after he had sent dragoons towards Liebenau, four companies of Cossacks and three of dragoons hid in a hollow behind the village to fall on his returning dragoons. The six lines continue a passage whose start and end carry the chancery gloss.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 29",
+          "date": "2026-12-09",
+          "note": "Read as German sentences against the image and the gloss on the neighbouring lines: coherent; two letters marked as holes; the run-on into line 7 corrected (his 'wider a[nkommen]' is 'wi Dra-guner').",
+          "reader_kind": "model",
+          "independent": false
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Issue #1572 by Viktor Kvant (Precatio), Zenodo 10.5281/zenodo.25003755 (shared with issues #1573 and #1574)."
+  }
+}

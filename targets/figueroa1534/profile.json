@@ -251,7 +251,7 @@
   ],
   "sessions": 3,
   "first_date": "2026-11-11",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -325,6 +325,12 @@
    "kind": "reading",
    "what": "Shape sheet 312e (20 targets where a split class decides a word, 3 controls from the 1547 clear copy; PREREG and answer key frozen by SHA-256 before the sheet was built) answered by Brice Dudout: controls 3/3 shapes and 3/3 dot counts, so the answers were applied by the pre-registered rules. Rules met: five ɏ-like targets are the closed '4' form (ñ: mañana, señores, campaña, España, enseñoreada); three are the 'yr' form (su); escrebí / escrebir take the 1545 table's cre sign; two 'te' signs, two 'fa' signs, 'bo' in Bonifacio. Blind re-labels by seven sub-agents (378 signs, shape only, no values) for the two classes that reached their threshold: the 'yr' form (su) on 16 of 281 ɏ signs, the dotted n (fa) on 33 of 97 dotted n / caret signs, matching the earlier labels except one. New transcription ARB8e frozen before decoding; key K4 unchanged, no measurement. Strict recount: sure only 42-58% per letter (37-54% before), 68-80% with probable words (60-75%); unread words 1,156 of 4,954 (1,419 of 4,821); clean share up for 242, 296, 364, 351-353 and down for 312 (0.366 to 0.244, hole rate 0.321 to 0.254). No letter is read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Round 26 (issue #1386): the 1548 letter to Alba (AGS Estado 1380, ff. 7-8; Craig Vander Galien's edition) moved with its files and three steps to targets/eraso1552/ (folder figueroa1548/), because it is in the same Imperial cipher of 1544-1554 with the same frozen key as the Eraso memorandum (one key, one entry). It stays an item of catalogue entry 744.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -365,6 +371,13 @@
     "role": "transcription",
     "note": "Pull request: validation and transcriptions made with Claude agents.",
     "published": false
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "note": "AGS Estado 1380, ff. 7-8 only (Figueroa to Alba, 20 Aug 1548): sign ledger, Spanish adaptations of the key, Spanish reading and English translation, with AI tools",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
    }
   ],
   "gaps": [

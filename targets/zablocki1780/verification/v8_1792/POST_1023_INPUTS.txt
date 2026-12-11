@@ -1,0 +1,22 @@
+```text
+1792 read-bar test, zablocki1780, key v8: decode and reading inputs frozen (prereg c323b5cf..., comment 7399628534 above).
+39 fresh key-naive blind cipher copies, one per piece, each frozen by (md5sum; date -u); all 39 stamped together:
+  copies folder manifest SHA-256 11a180be89ac874b8d4203bce6e90f89ff9e1503f67b5def9f993810d7bd2fe1, RFC 3161 FreeTSA 03:35:25Z and Sectigo 03:35:26Z; OpenTimestamps submitted.
+Input folder (copies, key, decoder, counter, list, N3 list, batches and decoys, reader brief, lint and its test, reader-pack script, deviations):
+  FREEZE_INPUTS_1792.txt  SHA-256 1125c0763f44173c8fc237cf6711aed18ac5050dbbda86e1b80216e29829a476  (md5 8aba395ff4910ef044a965a6a2979d07)
+  frozen Fri Dec  4 03:37:07 UTC 2026 by one command (md5sum; sha256sum; date -u); folder stamp (99 files) SHA-256 2247813ac9213f285bbdf06195af20d07c3e9b4cfe36d95d9e98be5d1b0b3a6b,
+  RFC 3161 FreeTSA 03:37:16Z and Sectigo 03:37:17Z; OpenTimestamps submitted.
+  key_v8.tsv            f90fb1b2c1577a71cc610aa2164e5175afbe45acda89417d21a38df68f57cf82
+  decode.py             3b1e42e9b194854bd6dee1a24a16b4e0ecf8efe4bde7f023b592131559bcfe80
+  v10_relabel.py        20c1a062b73a9cd613dfd33324b7bf439db70962674f1f2751fa902b3a421fb1
+  v2_score.py           cd3f63d5221c9916598883481ee2ddb7e187065ef808a3fd5f58379175553b2c
+  LIST.tsv              acdca69be7759ee5ea2f38b9e34d228b4e48e0a20e81c4586b6db1dd3befdd98
+  N3_FALLBACK_1792.tsv  28a98d27be4d2ceba249207812410222e354a192be369b2f70f735a07cbeef9f  (212 lettered groups without a key line of their own)
+  BATCHES_1792.tsv      408a255c8a20210a340ca1c9ed789e9abef4af290c7380345354e717a1a445c7  (8 batches, one permuted-key decoy each, seeds 20261204+b)
+  READER_BRIEF_1792 v1.0 4Dec2026.md  1adf800ad6be87c85f892323e2a40d0df5984eeddb0024df3f6c849ae39c7b33
+  lint_1792.py          8a7498137b46b5205d9a7f01ca01d0d6f539780ea9c70708421e1ac288ddd908
+  make_reader_packs.py  fad9da10b0638b02fc677a3c6321dc56c0b5e71d12d97a5e21cca984b21bf9f1
+  DEVIATIONS_1792.md    8a68ab280a06bb993b3134911bff0d777fb180c785cbdd6888ad2d1a5c60a5e9  (15 departures, logged with times)
+Posted before the one decode run and before any reading. Next: one decode run, frozen and stamped; C2 rerun; readers blind with decoys; lint; measure per piece, never pooled.
+AI agents did this work; no person has checked it.
+```

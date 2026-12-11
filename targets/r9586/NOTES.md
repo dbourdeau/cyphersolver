@@ -1,6 +1,6 @@
 # Castelcicala to Naples, two undated letters in a second code (ASNa Esteri 2337, DECODE R9586, R9588)
 
-Status: in progress (transcribed 21 Sept 2026, not attacked; the pencil glosses are an untried crib). Written up in docs/r9586.html as attempted, not solved.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (transcribed 21 Sept 2026, not attacked; the pencil glosses are an untried crib). Written up in docs/r9586.html as attempted, not solved.
 
 Split on 14 Oct 2026 from `castelcicala1816` under the one-key rule (George Lasry, 14 Oct 2026): one entry per key.
 The old entry included these two letters because they share the sender, the busta and the catalogue items (166 and

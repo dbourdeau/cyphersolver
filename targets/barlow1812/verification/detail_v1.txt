@@ -1,0 +1,96 @@
+idx	number	key_value	reference	verdict
+1	1510	m	m	agree
+2	778	r	r	agree
+3	1244	he	he	agree
+4	1400	-	nr	not_in_key
+5	152	y	y	agree
+6	249	will	wil	disagree
+7	182	so	so	agree
+8	1387	n	n	agree
+9	631	of	of	agree
+10	1043	-	bal	not_in_key
+11	133	ti	ti	agree
+12	1311	more	more	agree
+13	145	-	who	not_in_key
+14	1562	inter	inte	disagree
+15	1397	nd	nd	agree
+16	761	s	s	agree
+17	494	to	to	agree
+18	71	establish	establish	agree
+19	1528	him	him	agree
+20	1630	self	self	agree
+21	322	at	at	agree
+22	438	-	ost	not_in_key
+23	1051	end	end	agree
+24	1240	has	has	agree
+25	1123	it	it	agree
+26	1114	in	in	agree
+27	1668	con	con	agree
+28	1696	-	temp	not_in_key
+29	1570	-	lation	not_in_key
+30	494	to	to	agree
+31	1353	exp	exp	agree
+32	23	or	or	agree
+33	1691	t	t	agree
+34	1581	-	small	not_in_key
+35	540	arm	arms	disagree
+36	513	and	and	agree
+37	986	-	fli	not_in_key
+38	1166	net	nts	disagree
+39	494	to	to	agree
+40	1700	the	the	agree
+41	256	unitedstates	?	skipped
+42	177		?	skipped
+43	520	-	any	not_in_key
+44	580	-	proper	not_in_key
+45	130	aid	aid	agree
+46	23	or	or	agree
+47	913	-	fac	not_in_key
+48	1544	-	ilities	not_in_key
+49	143	which	which	agree
+50	1554	may	may	agree
+51	1048	be	be	agree
+52	1114	in	in	agree
+53	223	your	your	agree
+54	690	power	power	agree
+55	494	to	to	agree
+56	1231	-	aff	not_in_key
+57	428	ord	ord	agree
+58	1528	him	him	agree
+59	23	or	or	agree
+60	520	-	any	not_in_key
+61	44	other	other	agree
+62	1052	ent	ent	agree
+63	1059	er	er	agree
+64	569	pri	pri	agree
+65	864	se	s	disagree
+66	1115	ing	ing	agree
+67	4	-	citizen	not_in_key
+68	1114	in	in	agree
+69	192	-	such	not_in_key
+70	510	an	an	agree
+71	218	under	under	agree
+72	1693	take	tak	disagree
+73	1115	ing	ing	agree
+74	733	on	on	agree
+75	600	their	their	agree
+76	673	own	own	agree
+77	1223	ac	ac	agree
+78	642	count	count	agree
+79	249	will	will	agree
+80	1048	be	be	agree
+81	1223	ac	acc	disagree
+82	1055	ep	ep	agree
+83	1692	t	ta	disagree
+84	1097	ble	ble	agree
+85	494	to	to	agree
+86	1700	the	the	agree
+87	1205	govern	govern	agree
+88	1422	ment	ment	agree
+counts {'agree': 62, 'not_in_key': 16, 'disagree': 8, 'skipped': 2}
+alternatives (information only):
+  idx 20: 1630 -> 1620: key value -; reference self
+  idx 42: 177 -> 197: key value assure; reference ?
+  idx 49: 143 -> 1143: key value -; reference which
+  idx 50: 1554 -> 1354: key value -; reference may
+  idx 62: 1052 -> 1032: key value -; reference ent

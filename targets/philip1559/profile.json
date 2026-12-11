@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "target": "philip1559",
+ "title": "Philip II to Juana of Austria, Brussels, 24 April 1559: the Cateau-Cambrésis treaty papers, deciphered with Luo's table of cipher B (catalogue 4734)",
+ "documents": [
+  {
+   "id": "ags-est-leg518-24",
+   "read": "read in part",
+   "shelfmark": "AGS, Estado, Negociación de Flandes, leg. 518, doc. 24 (panel printed by Luo 2025, p. 111); catalogue 4734",
+   "date": "24 April 1559",
+   "year": 1559,
+   "country": "Belgium",
+   "route": "Philip II (Brussels) -> Juana of Austria, regent of Spain",
+   "places": {
+    "from": "Brussels",
+    "to": "Valladolid (regent's court)"
+   },
+   "language": "Spanish",
+   "pages": "unknown",
+   "cleartext_in_document": "unknown",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment seen. Luo lists docs. 24-25 together; whether doc. 25 is a decipherment of the time is not known."
+   },
+   "length": {
+    "tokens": 381,
+    "distinct": 92,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "facsimile panel in Luo 2025 (Estudios Románicos 34, p. 111)",
+    "image_quality": "unknown",
+    "notes": "Viktor Kvant: a blind first pass with geometric labels and an adjudicated transcription; 63 of 381 glyphs relabelled after the key was applied; not compared with the facsimile by the maintainer review (revistas.um.es refused by its session's proxy)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Luo's cipher B (1554-1559): a homophonic alphabet, a syllabary in which a base sign gives the consonant and a dot or subscript the vowel (above a, below e, right i, subscript 6 o, subscript o u), double letters (ll, rr, and ss added from this letter), dotted nulls, and a few word signs (el, para).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 92,
+  "diacritics": {
+   "used": true,
+   "note": "a dot above, below or right, or a subscript 6 or o, sets the vowel of a syllable sign"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "notes": "Key from Luo 2025, pp. 109-110, as transcribed by the contributor (key_cifrario_b.tsv); not compared with the printed table here."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Luo 2025 prints the table of cipher B and this panel without a reading. Catalogue vetting of 7 Dec 2026: no reading in DECODE, Tomokiyo, Lasry, Gachard vol. I or Hume; Marías 2025 notes that letters deciphered in Luo's research were not edited, so a reading may exist in unpublished work. Doc. 25 not seen.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Viktor Kvant chose catalogue 4734 and submitted the transcription, key application and reading (PR #1647, issue #1648). The maintainer review (Claude, for Daniel Bourdeau) filed it, replayed it, compared the blind and adjudicated transcriptions and recounted.",
+  "models": [
+   "Viktor Kvant's tools (models not named in the PR)"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Viktor Kvant: blind first pass of the nine lines of Luo's panel with geometric labels and no values (blind_pass1_transcription.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Luo's table applied to the blind pass: lexicon share 0.6085 against 200 shuffled keys (mean 0.268, max 0.424). Not pre-registered.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Adjudicated transcription (63 glyphs relabelled after decoding) and reading: 154 of 155 words by the contributor's table; four additions to Luo's table (ss, a2, c_o, u_v).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review: replay 381 glyphs, 0 mismatches; unedited key output made (scripts/decrypt.py); blind and adjudicated compared, 45 of 153 words rest on glyphs relabelled after decoding; facsimile and Luo's table not reachable from the session (proxy), so those words are holes until compared: 107 of 153 (69.9%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 33 (PR #1673): his relabel_checks.md (every relabel of the 45 words checked by him against Luo 2025 p. 111 and pp. 109-110), BLOT_AL removed from the key, verify_replay 162 rows, 381 glyphs, 0 mismatches. revistas.um.es still refused by the session's network proxy, so the relabels are not checked here; count stays 107 of 153.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Luo's published table of cipher B (2025, pp. 109-110), the key identified for Juana of Austria's regency correspondence, applied by the contributor to the panel Luo assigns to system B, with four additions (ss, a2, c_o, u_v).",
+  "key_evidence": "Luo 2025, pp. 109-110 (the table, from aligned letters of the time); the blind pass decoded with it scores 0.6085 on a Spanish lexicon against a best of 0.424 for 200 shuffled keys.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "key_file": "key_cifrario_b.tsv",
+  "first_break": "unknown",
+  "provenance": "contributed",
+  "fraction_read": 0.699,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md: 153 cipher words, 107 sure; holes: 45 words containing a glyph relabelled after the key was applied (not compared with the facsimile) and [Al]va (blot). The contributor counts 154 of 155 (his table splits sumario and sustancia), 152 of 153 in whole words.",
+  "verification": [
+   "none"
+  ],
+  "texts": [
+   {
+    "doc": "ags-est-leg518-24",
+    "label": "Philip II to Juana of Austria, Brussels, 24 April 1559 (AGS Estado 518, doc. 24)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_key_output.txt",
+    "reading": "reading.md",
+    "translation": "decryption.txt",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.699,
+    "cipher_words": 153,
+    "holes": 46,
+    "summary": "Philip II sends the regent the papers of the peace of Cateau-Cambrésis: a summary of the Anglo-French agreement, the principal treaty, the treaty on private persons, a schedule excluding Rogandolfo and Don Juan de Luna from the peace, and the Alba-Montmorency agreement on poor prisoners; the summary may go to viceroys and ministers, the principal treaty only to the Council.",
+    "reading_review": {
+     "grade": "A",
+     "by": "maintainer review (Claude, for Daniel Bourdeau)",
+     "date": "2026-12-09",
+     "note": "Continuous, coherent Spanish of the period from start to end; the marked words are holes for an unchecked transcription, not for the sense."
+    }
+   }
+  ],
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "transcription (blind pass and adjudication), application of Luo's table with four additions, reading and translation (PR #1647, issue #1648); in progress pending the facsimile check",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1647"
+   },
+   {
+    "who": "luo",
+    "role": "key or decipherment used",
+    "note": "table of cipher B (pp. 109-110) and the facsimile panel of doc. 24 (p. 111)",
+    "source": "W. Luo, Estudios Románicos 34 (2025), pp. 105-114, doi:10.6018/ER.615151"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "catalogue 4734 with the Luo panel (vetting of 7 Dec 2026)",
+    "date": "2026-12-07"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "45 words with a glyph relabelled after decoding",
+    "blocker": "workable",
+    "detail": "compare each relabel with Luo's panel, p. 111; refused only by this session's proxy"
+   },
+   {
+    "item": "[Al]va (line 4)",
+    "blocker": "illegible",
+    "detail": "ink blot on the printed panel; the original at Simancas could settle it"
+   },
+   {
+    "item": "key provenance of a2, c_o, u_v",
+    "blocker": "workable",
+    "detail": "tagged as Luo's in the key file, called additions in the README; check against Luo pp. 109-110"
+   },
+   {
+    "item": "doc. 25 and Luo's unpublished decipherments",
+    "blocker": "workable",
+    "detail": "a decipherment of the time or an existing reading would decide the contamination question"
+   }
+  ]
+ }
+}

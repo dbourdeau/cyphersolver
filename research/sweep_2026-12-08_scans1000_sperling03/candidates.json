@@ -1,0 +1,74 @@
+[
+  {
+    "year": 1678,
+    "date": "22 June 1678",
+    "title": "Göran Sperling to Charles XI from Malmö, 22 June 1678, with numerical cipher",
+    "correspondents": "Göran (Jöran) Sperling → Charles XI of Sweden",
+    "place": "Malmö",
+    "language": "Swedish",
+    "region": "Scandinavia",
+    "period": "1651-1700",
+    "shelfmark": "Riksarkivet, Kollegiers m fl, landshövdingars, hovrätters och konsistoriers skrivelser till Kungl Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/8, AID R0003390, frames 361r–362l, signed dispatch of 22 June 1678",
+    "source": "Riksarkivet, Sweden",
+    "folio_note": "Archival page 108 and verso, on frames 361 right and 362 left. The copy carries the Malmö 22 June 1678 docket, is marked Doublet, and repeats the date in the signed closing.",
+    "cls": "B",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open numerical cipher in a dated Swedish military dispatch.",
+    "why": "This report from Malmö preserves several substantial numerical blocks, including both sides of a page turn. Period readings in neighboring reports offer material for reconstructing the code.",
+    "score_note": "The contemporary readings in other dispatches from this series provide cribs. Recovering a complete key would require further reconstruction.",
+    "verify": "Compare any further witnesses of the same dispatch and test a reconstructed nomenclator against both halves of the running numbered passages.",
+    "links": [
+      {
+        "label": "Riksarkivet viewer, dated cipher opening",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0003390_00361"
+      },
+      {
+        "label": "Archive scan, opening",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003390_00361/full/max/0/default.jpg"
+      },
+      {
+        "label": "Archive scan, continuation and signed closing",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003390_00362/full/max/0/default.jpg"
+      },
+      {
+        "label": "Neighboring cipher with contemporary glosses",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0003390_00359"
+      },
+      {
+        "label": "Riksarkivet volume manifest",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003390/manifest"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0003390_00361/full/max/0/default.jpg",
+        "extent": "Archival page 108 and verso, on frames 361 right and 362 left. The copy carries the Malmö 22 June 1678 docket, is marked Doublet, and repeats the date in the signed closing.",
+        "cipher": "Multiple bare dot-separated three-, two-, and one-digit runs occupy approximately eleven lines across both pages. The first substantial run begins 135·203·25·149·23·170·99·62·28·47·71·101·27·66·107·80·75·89·46·36. Ciphertext recurs after the page turn, including 28·62·33·98·64·35·97·67·71·31·42·34·66·101·63·24·105."
+      },
+      "prior_art": {
+        "decode": "Exact date, name, and place searches surfaced no matching reading.",
+        "tomokiyo": "Exact searches did not surface an indexed Cryptiana reading.",
+        "lasry": "Exact date, correspondent, and archival identifiers did not surface a published reading.",
+        "edition": "No exact reading surfaced in the accessible articles and historical editions indexed by date and correspondent.",
+        "literature": "The Swedish National Archives facsimiles establish date, signature, and the open numeric extent."
+      },
+      "key_check": "The nearby 19 June cipher is read in period in a duplicate and has a different text. Period readings from related correspondence offer cribs. No complete applicable code table was located in the project or indexed sources.",
+      "duplicates": "No matching clear witness was found in the adjoining June sequence. The 19 June report and nearby 27 June plain report have distinct dates and text. The current repository search did not locate this date and witness.",
+      "searches": [
+        {
+          "query": "Göran, Jöran or Jørgen Sperling, Karl XI, Malmö, 22 June or Junii 1678, chiffer, R0003390, SE/RA/1134/12/1/8",
+          "result": "Exact date and correspondent searches surfaced background to the Malmö correspondence but no exact reading or catalogue record."
+        }
+      ]
+    }
+  }
+]

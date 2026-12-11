@@ -1,0 +1,12 @@
+Held-out test of key.tsv (K8) on D.28 <-> D.29 — one measurement, pre-registered
+Key: key.tsv = K8, SHA-256 873703cc3a7c7316d0e4124d17fc48e119ecfe6afae89826bec12873a23dee49, frozen 2026-10-28 15:21:06 CET (20 contemporary cipher/decipherment pairs of 1624-25), unchanged since.
+Protocol: PREREG-C10.md (French), SHA-256 in PREREG-C10.sha256 of our working folder; RFC 3161 timestamp by DigiCert: PREREG-C10.tsq / PREREG-C10.tsr (Time stamp: 9 Dec 2026 18:08:01 GMT).
+  Check: openssl ts -reply -in PREREG-C10.tsr -text ; openssl ts -query -data PREREG-C10.md -sha256 -cert | cmp - PREREG-C10.tsq (nonce differs: compare the message imprint).
+Held-out part: D.28 lines 5-6 and 11-17 (167 tokens), never used to build or test any key; D.28 lines 1-4 were decoded before the protocol (to identify D.29) and are excluded; the passage of D.28 that D.30 also enciphers is excluded (D.30<->D.29 was a training pair).
+Order: D.28 held-out frozen (FROZEN.txt), then the matching clear of D.29 transcribed and frozen, then one run of scripts/score_heldout.py.
+Score S = share of words of the clear whose letters are all recovered (LCS alignment of the decoding with the clear); controls = 200 keys with the values shuffled (seed 1).
+Criterion fixed in advance: PASS if S >= 0.85 and S >= best control + 0.30.
+Result (MESURE-C10.txt): S = 0.781 (73 words, 320 letters; letters 0.872); controls median 0.205, max 0.301.
+Verdict: FAIL on the absolute threshold (0.781 < 0.85); the margin over the controls is met (+0.48). Earlier held-out tests of the same key family: 0.80 (K3, D.79), 0.715 (K4, D.72), 0.756 (K7, D.125), 0.537 (K8, D.120, another hand).
+Run: cd targets/santacruz1624/dudout && python3 scripts/score_heldout.py key.tsv validation/D28_holdout_cipher.txt validation/D29_holdout_clear.txt scripts
+Note: in this PR the two comment lines at the top of key.tsv were translated into English; the 220 value lines are byte-identical to the frozen file (SHA-256 above is that of the frozen file with its original French header).

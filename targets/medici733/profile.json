@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "target": "medici733",
+  "title": "Cardinal Giulio de’ Medici, Florence, 14 May 1522, document 733",
+  "documents": [
+    {
+      "id": "MAP137-733",
+      "read": "not read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, cc. 741r–741bisv",
+      "date": "1522-05-14",
+      "year": 1522,
+      "country": "Italy",
+      "language": "Italian",
+      "route": "From Florence. The recipient is unidentified.",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel plaintext of the cipher passages located."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF scans of 741r/v. The coordinate export from last_line.py covers all 38 cipher-bearing lines and groups 820 of 1,107 candidate positions under 92 repeated full shapes. LAST-LINE.md documents the comparisons. CLEAR-PASSAGES.md records the surrounding Italian."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Drawn signs with detached bars, curls, ticks and dots. Several sign sequences recur across and within faces, including two groups of six and five signs flanking a short variable passage. Sign values and system remain unknown.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The project review and sources described in claim #1664 give a date but no key or reading for 733."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "The contributor selected the target and requested transcription from the archive scans.",
+    "models": [
+      "OpenAI Codex (GPT-6), including an independent model pass on sign boundaries and repetition."
+    ]
+  },
+  "solution": [
+    {
+      "kind": "verification",
+      "what": "Compared twelve signs across the faces. Moving one loop two places aligns all twelve bases and eleven full forms. After excluding the discovery passages, none of ten eligible occurrences of this loop has its immediate flanks together on the opposite face. Its value remains unknown.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Recorded position-level shapes on all 38 cipher-bearing lines. The lower recto was independently segmented in two passes. Competing boundaries and uncertain signs have been retained.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared both faces and registered show-through for a seven-sign repeat. An independent reading reproduced it and compared 184 versus 185 candidate positions on the final seven verso rows.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared the two scans for five further sites of repetition, distinguishing full marked signs from repeated bases with differing modifiers. The six- and five-sign runs on r10 and v5 recur in the same order.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Grouped 771 foreground units into 83 provisional sign families. An independent pass inspected ring, three and zigzag variants. Three copies of a passage resolve a split compound and show-through on verso line 8.",
+      "result": "partial"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Fit a fixed letter to each classified sign family on the recto. The held-out verso produced no verified reading. Under the same coverage mask, a synthetic homophonic control recovered 88 of 278 exposed test letters. The favorable 734 control with known nulls removed recovered 111 of 116.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1755 (round 34): order_check.py and loop_context.py rerun and reproduce (loop flanks 0/10 against 18/456); DECODE R5899 and R5900 confirmed on the live record pages as ASFi_SIVol2_15 and _16, dated 1522, Italian, no correspondent. Both key sheets and the filza 25 folios added to Remaining gaps.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Checked the last verso line against the registered recto. Three marked signs recur together on r8, r16 and v15. Four additional last-line signs match earlier exemplars. Withdrew v15.17 as reverse ink and the uncertain rectangle pairing at v15.19.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "none"
+    ],
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "transcription",
+        "note": "Coordinate-level sign descriptions and repeat comparison with OpenAI Codex.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1664"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+PACKET_MANIFEST ogrodzki1774 v1.0 5Dec2026 (built 2026-12-05T12:56:53Z)
+Source: AGAD Warsaw, Zbiór Popielów 84 (Ogrodzki to Psarski at Spa, 1774; catalogue 434 as corrected in NOTES). Key (NOT in packet): Zbiór Popielów 454 scans 22-26.
+Images are hardlinks to /home/claude/bb_ogrodzki/img/s58N.jpg; each equals the archive _max file byte for byte (re-fetched and compared 5 Dec 2026, then the check copies deleted).
+
+## Files (sha256)
+a39dd79c530fbb35c84308b660fb6d9b2c71c6217175f88f981b9add7556d224  01_ZbPop84_s587R.jpg
+0d9b0c187b6223bf0969f57f7d947e5751dd7ce31304c764aeeebbf33f501885  02_ZbPop84_s584.jpg
+214b92c7c03e49ea3fc28b55a0a6f875e2ca7729c08c9d5963d545b8cd054e0c  03_ZbPop84_s582L.jpg
+214b92c7c03e49ea3fc28b55a0a6f875e2ca7729c08c9d5963d545b8cd054e0c  04_ZbPop84_s582R.jpg
+5f155b063b317abda22f7b846c0ae74060a923c3068c0c79d804a3479e2fa979  README.txt
+9bc68c31d9fa56686d8d57621cbaf3349c2b4bf5ae07a72247720cde47f277d2  TEMPLATE.txt
+
+## Pages in reading order (archive reference -> packet file -> template lines)
+1  ZbPop 84 scan 587, right page (No 2, Warsaw 5 Nov 1774, foliated 582), cipher lines after the clear opening -> 01_ZbPop84_s587R.jpg -> L01-L18 (18) [R4 page A]
+2  ZbPop 84 scan 584 (No 1, Warsaw 8 Oct 1774) -> 02_ZbPop84_s584.jpg -> L01-L17 (17); L01 NOT scored (used in the 3 Dec fit test) [R4 page B = L02-L17]
+3  ZbPop 84 scan 582, left page (= scan 585) -> 03_ZbPop84_s582L.jpg -> L01-L27 + CW (28) [R4 page C]
+4  ZbPop 84 scan 582, right page (= scan 585), cipher lines before the clear text -> 04_ZbPop84_s582R.jpg -> L01-L15 (15) [R4 page D]
+Template lines: 18 + 17 + 28 + 15 = 78 (77 manuscript lines + 1 catchword). Scored lines: 18 + 16 + 28 + 15 = 77.
+Line counts come from the line labels of the frozen R4 transcriptions (bb_ogrodzki/r4/tx_*.txt, FREEZE_TX_R4.txt); no group content was copied.
+s587 and s582 show two pages each; s587L (held-out R2 page) and the clear-text areas are visible in the images but are outside the template. 03 and 04 are two hardlinks to the same scan 582.
+Not in packet: key, decode, reading, judge files, catalogue text, expected words.

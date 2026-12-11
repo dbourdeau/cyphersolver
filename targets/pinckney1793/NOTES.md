@@ -320,9 +320,11 @@ control, the 9 March 1808 passage). Key v5 is used as it stands and is not chang
 - **Decode** (`ct/lear_18071108.txt`, `ct/lear_18071231.txt`, `texts/*_decryption.txt`, `decode_v5.tsv`): 222 of 281 groups
   have a key v5 value (0.790). Seven more take local values kept out of the key (`local_values.tsv`): five from the pencil
   decipherment of the postscript (894 only, 1455 cu, 573 rity, 742 can, 1333 na) and two fixed by recurrence (374 first, three
-  places; 988 tri, two). 48 groups have no value.
+  places; 988 tri, two). 48 groups have no value. Since 3 Dec 2026 eight more groups (11 occurrences) take local values from
+  the 1793 clear text (issue #1138, section below; `local_values_1138.tsv`), and 37 groups have no value.
 - **Readings** (`texts/lear_18071108_reading.txt`, `texts/lear_18071231_reading.txt`): plain words are key values, word° holds
-  a local value, [?word:n] is a guess for group n, [n] a group with neither. read_share 0.792 and 0.777: read in part. The
+  a local value, [?word:n] is a guess for group n, [n] a group with neither. read_share 0.792 and 0.777 (0.833 and 0.830 since
+  3 Dec 2026, issue #1138): read in part. The
   passages read as continuous English inside Lear's clear sentences.
 - **Control.** The first reader's figure (0.950 against a shuffled maximum of 0.947, share of decoded letters covered by a word
   list) is withdrawn: it scored how word-like each table value is alone, which shuffling keeps, so it could not fail. The second
@@ -340,14 +342,17 @@ control, the 9 March 1808 passage). Key v5 is used as it stands and is not chang
   aside there); in "ten thousand [?dollar]s", the number is key values, but "ten" (1340) is a weak single fit in key v5 (grade S1)
   and the plural "s" (800) is grade S2; "dollars" and "presents" are guesses; Tri and first are
   fixed by their other occurrences, "follow" and "struggle" are guesses; the nation "at present not wel(l) [?dis][?pos]ed toward
-  us" is Britain by context only, and "urged" and "disposed" are partly guessed.
+  us" is Britain by context only, and "urged" and "disposed" are partly guessed (since 3 Dec 2026, issue #1138: "urged" is a key value
+  plus the local value 1324 ged, and the verb reads "[?af]fected", 180 = fect a local value and 1477 = af a conjecture).
 
-What the passages say (key values; guesses marked in the readings; "ten" is a weak key value, S1): Lear was [?oblig]ed to [?make presents] of ten thousand
-[?dollar]s [?among] the [?principal] men which [1232] [180]ed the thing; he had reason to think the Algerines would be ur[?ged] on by the
-representa[?tions] of a nation at present not well [?dispos]ed toward us; the English consul has done all in his power to [?hur]t
+What the passages say (key values and local values; guesses marked in the readings; "ten" is a weak key value, S1; as read since
+the issue #1138 values of 3 Dec 2026): Lear was [?oblig]ed to [?make presents] of ten thousand
+[?dollar]s [?among] the [?principal] men which effected the thing; he had reason to think the Algerines would be urged on by the
+representa[?tions] of a nation at present not well [?af]fected toward us; the English consul has done all in his power to [?hur]t
 us; this [?sy]stem of [?pira]cy cannot last long, Tripoli will quit it first, and here there will be a strou[?ggle]; he found so
-much secret [?work]ing to involve the United States in war; the Dey [?dre]ads the [?breach] of peace among the powers of Europe,
-knowing that one nation at [?least] will [?call] him (the Dey, from context) to an ac[?count], and there is no [?dou]bt a latent flame in this [?country];
+much secret [?work]ing to involve the United States in war; notwithstanding all this the Dey dreads the [?breach] of peace among the powers of Europe,
+knowing that one nation at [?least] will [?call] him (the Dey, from context) to an account, and there is no [?dou]bt a latent flame in this country,
+which will [?break] [?ou]t [?up]on the first favorable occasion;
 the only real security in this sea is a naval force.
 
 Established history, from print checked on 14 Nov 2026: in October 1807 an Algerine frigate took the ship Eagle, the brig Violet
@@ -415,13 +420,61 @@ the places named, and the frame images (founders.archives.gov and catalog.archiv
 `local_values.tsv`, the readings, read_share or class) until that outside check is made. When it is, they go in as local
 values with their 1793 source, key v5 unchanged.
 
+#### Outside check attempted, 3 Dec 2026: blocked, nothing applied
+
+One AI reader (Claude), 3 Dec 2026, with founders.archives.gov allowed in the session's network. The PTJ text of Pinckney to
+Jefferson, 15 Aug 1793 (Founders Online, Jefferson 01-26-02-0620), could not be read: both the document page and the
+Founders API (`/API/docdata/...`) answered with an AWS WAF bot check (HTTP 202, `x-amzn-waf-action: challenge`, empty
+body), retried once a second apart; no browser session (Claude in Chrome) was available to this agent, and no CAPTCHA or
+challenge was attempted. The NARA frames (catalog.archives.gov, frames 0135, 0136, 0148, 0178, 0179, 0183, 0305) were refused
+by the session's network. The edition text Andrew Beling aligned on 10 Nov 2026 (`beling/key/scripts/code16_align_cribs_2026_11_10.py`,
+`sources/raw/pinckney_edition_texts_2026-11-10/1793-08-15_TP_to_Jefferson_FO.txt`) was not committed, so it could not stand in;
+none of the eight groups is among the values his aligner accepted (`beling/key/code16_aligned_values.tsv`), which neither
+supports nor contradicts them (his acceptance rule needed known groups on both sides or two agreeing occurrences).
+Result: not checked; none of the eight values applied; `local_values.tsv`, the readings, read_share (0.792 and 0.777) and the
+class are unchanged; the report and its credit stay as recorded above. Next: open 01-26-02-0620 in a browser session and
+compare its words at the five places on frames 0135-0136 (line 4 g3-4 urged; line 14 g12 notwithstanding; lines 10, 15, 26
+this country; line 17 g11 on this occasion; R5 g14-15 the full effect of the treaty).
+
+#### Values applied, 3 Dec 2026: Andrew Beling's check of the 1793 clear text (issue #1138)
+
+Andrew Beling (GitHub ajbeling), in https://github.com/dbourdeau/cyphersolver/issues/1138 (3 Dec 2026, 02:15 UTC), reports that
+he checked all eight values against the PTJ text of Pinckney to Jefferson, 15 Aug 1793 (PTJ 26:673-675, on Founders Online) and
+the NARA images (M30 roll 2 frames 0135, 0136, 0148, 0178-0180, 0183, 0305; M23 roll 9 frames 0182-0197). He quotes the clear
+words at each place: "Neutral situation, notwithstanding all the deductions", "the full effect of the treaty of peace", "I have
+urged every thing", "this country" (three times), "on this occasion, prudence", the gloss "drew", "on account of the algerines",
+"whereby". He says all eight hold, and that the cut inside 1324 494, 1318 1466 and 1232 180 is inferred. Two more places from
+him, checked here against `transcription/pinckney_m30.tsv`: frame 0136 L3 "materia-ly ben [1232] it(t) ing 894 1262" stands as
+70 675 1230 1232 1362 134 894 1262 (ben-ef-it-ing), so 1232 = ef and 180 = fect, and 894 = only (a local value from the 1808
+pencil) gains a second witness; frame 0136 L12 "their treat [489] I told him" stands as 332 290 489 753 1292 1475 525. 489 cannot
+be "ies" in both places: in Lear P5 800 = s follows it ("difficult-[489]-s"), so 489 is "ie" or "ies", a doubtful division.
+
+Every position he quotes matches our transcription. Our session still did not see the PTJ text or the frames (Founders Online
+bot check). **Decision by Daniel Bourdeau, 3 Dec 2026:** Andrew Beling's check, by a second party who did not make the proposal,
+is accepted as the outside verification, and the values go in as local values with their 1793 basis; key v5 stays frozen.
+
+- **Where.** `local_values_1138.tsv` (target root, a project file in the format of Beling's `local_values.tsv`). Beling's
+  `beling/round_2026-11-14_lear1807/local_values.tsv` is listed in his `beling/SHA256SUMS.txt`, so it was not edited; the new
+  file extends it for the two Lear readings only. Values: 7 notwithstanding; 1232+180 effect (one two-group value; 1232 ef and
+  180 fect from 0136 L3); 1324 ged; 827 country; 61 occasion; 1318 dre; 731 count; 264 where; 489 ie(s), doubtful (kept as a
+  guess in the reading). Credit: proposal Willy Nilsson, with OpenAI Codex; check Andrew Beling.
+- **Readings.** `texts/lear_18071108_reading.txt` and `texts/lear_18071231_reading.txt` edited by hand with word° marks (Beling's
+  `scripts/decode_lear1807.py` is a contributor's script and was not run; `texts/lear_1807*_decryption.txt` and `decode_v5.tsv`
+  still show these groups as `?`). 11 group occurrences gain a value (7 twice, 180 twice, 1232, 1324, 827, 61, 1318, 731, 264);
+  the open groups go from 48 to 37. P3 now reads "not wel(l) [?af:1477]fect°ed toward us", "affected", 1477 = af a conjecture
+  (one occurrence, no gloss); P1 reads "since our late difference [511] with notwithstanding° his pro[?fes]sion to the [34]",
+  where the frame of the sentence is still unclear.
+- **Recount** (`research/reading_audit/v10_relabel.py` share(), as before): 8 Nov 0.792 -> 0.833 (20 of 24), 31 Dec 0.777 -> 0.830
+  (161 of 194); the nine reading files 1,565 of 1,653 (0.947, was 1,553 of 1,652). The Lear texts stay read in part; the class
+  (already solved) and the method do not change.
+
 ## Remaining gaps
 
 - Pinckney 28 Aug 1793, group 447 (first word of the passage, before "regiments") - blocker: too-short; single occurrence in all 15 coded Pinckney frames on M30 roll 2 and in none of the six other Code No. 16 letters, no decoding; Pinckney's own copy (PrC, Pinckney Family Papers, South Carolina Historical Society) not online
 - Pinckney 28 Aug 1793, ?55 668 800 (a general's name ending -at-s; the editors' [Dunda]s) - blocker: illegible; the first digits of ?55 are in the binding gutter, and 668 = at in Eaton 1801, Pinckney 1795 and the Bey's letter of 1802, so the groups do not spell Dundas (234 time and 501 secret are closed: attested in Lear 1813)
 - Pinckney 28 Oct and 18 Dec 1795 (M31 roll 7 frames 0111, 0177), line ends and several groups - blocker: illegible; binding gutter and a shadowed last line, the NARA JPEG is the only image
 - Eaton 22 Oct 1802 (T303 roll 2 frame 0320), six interlinear words - blocker: illegible; blotted on the film; the passage repeats the 9 Oct postscript, which reads
-- Lear 8 Nov and 31 Dec 1807, 48 groups with no key or local value (guesses marked in the readings) - blocker: no-key-material; not in key v5, no other occurrence with a decipherment, the Lear family key unprinted, the Madison Papers' printed series not yet at late 1807
+- Lear 8 Nov and 31 Dec 1807, 37 groups with no key or local value (guesses marked in the readings) - blocker: no-key-material; not in key v5, no other occurrence with a decipherment, the Lear family key unprinted, the Madison Papers' printed series not yet at late 1807; eight groups took local values from the 1793 clear text on 3 Dec 2026 (issue #1138); 489 has only a doubtful ie(s) and 1477 (af) is a conjecture
 - Lear 9 Mar 1808 (M23 roll 10 frame 0014), 113 groups decoded preliminarily only - blocker: illegible; one stained copy, the two readings differ in 7 groups; not counted in the readings
 - Code No. 16 groups without a value (about 1,600 elements; 537 in key v4, 549 in v5; 598 and 640 carry conflicting values, see the integration check of 12 Nov 2026) - blocker: no-key-material; the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer (contributor's notes)
 
@@ -435,3 +488,4 @@ values with their 1793 source, key v5 unchanged.
 - [x] retry: 447/497 re-read at 2x on frame 0140; every open group searched in all transcribed frames; 11 Nov 2026: the 28 Aug 1793 passage regraded with the six other Code No. 16 letters (PR #399), 447 and 672 searched in them (absent)
 - [x] print (14 Nov 2026, Lear 1807): Founders Online Early Access prints the groups as numbers only; Naval Documents vol. 6, American State Papers, Foreign Relations vol. 3 and Irwin (1931) searched: not decoded there; the Madison Papers' printed series ends at 30 Sep 1807
 - [x] clear-pages (14 Nov 2026, Lear 1807): frames either side on M23 rolls 9 and 10 and the 1808 letters paged; only the postscript has a decipherment (frame 0008)
+- [x] clear-pages (issue #1138, Lear 1807): Willy Nilsson's eight values checked against the PTJ clear text of 15 Aug 1793 and the NARA frames by Andrew Beling (3 Dec 2026), our own attempt having been blocked by the Founders Online bot check; accepted and applied as local values (decision by Daniel Bourdeau, 3 Dec 2026)

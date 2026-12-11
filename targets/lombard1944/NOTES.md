@@ -14,11 +14,13 @@ https://scienceblogs.de/klausis-krypto-kolumne/2022/01/14/eine-verschluesselte-n
 **No image, crop or derivative is included here** (SHD, rights reserved): the images were consulted for study only.
 
 ## Context
-"Lombard" is the radio operator Jean Cendral, trained in England, parachuted on 1-2 April 1944, in the Vercors until
+"Lombard" is, by the two sources below, the radio operator Jean Cendral, trained in England, parachuted on 1-2 April 1944, in the Vercors until
 14 July 1944, one of the operators of the Britière radio post at Saint-Agnan (Bulletin no. 94 of the Vercors veterans'
 association, Nov. 1996, "Les radios du Vercors",
 https://www.vercors-resistance.fr/wp-content/uploads/2019/05/Bulletin_n°94_novembre_1996.pdf; Albertelli, as cited by
 Thomas, also names Cendral). His London correspondent was Colonel Lejeune, "Delphin".
+The identification is theirs and is not certain: Brice Dudout reports that p. 11 of the same bulletin has a note by
+A. Darier, "Lombard : celui-ci est inconnu" (section "Corrections reported on PR #1118" below).
 "Bob" is Captain Robert Bennes, air-operations officer of the Vercors (same bulletin). The message reports a landing
 ground at Vassieux, 1,000 by 400 m, flat, fit for a Lysander and perhaps a Hudson.
 
@@ -124,3 +126,21 @@ ShadowWolf, TWo, Max Baertl and Paolo Bonavoglia are in the Cipherbrain comments
 `decipherment-1944.txt` (the decipherment of the time, not ours), `reading.md`, `translation.md`; `prereg/`
 (pre-registration, scripts, frozen transcriptions in French, manifest and timestamp); `measure/` (grids, controls,
 the single measure, the letter differences).
+
+## Corrections reported on PR #1118 (Brice Dudout, 2 Dec 2026) [contributor's report, not checked here]
+
+Brice Dudout, https://github.com/dbourdeau/cyphersolver/pull/1118#issuecomment-7361643908 (2 Dec 2026, 23:09 UTC):
+
+1. **FF.** TWo's comment 2 on Schmeh's German post reads "Free French section of SOE", that is the RF Section, not
+   Buckmaster's F Section. `profile.json` had "FF = SOE French Section" in TWo's credit, and the docstring of `decrypt.py`
+   had "SOE F Section"; the typed decipherment itself says only "FF SECTION". Changed: the credit note now gives TWo's words
+   as Brice quotes them, and the docstring says "FF Section" as the sheet does. `prereg/PREREG.md` ("section F") is frozen
+   in `prereg/MANIFEST.sha256` with a timestamp and is not edited; this note corrects it.
+2. **Lombard.** p. 11 of bulletin no. 94 has a note by A. Darier, "Lombard : celui-ci est inconnu"; Brice suggests
+   "perhaps Jean Cendral". Changed: the Context section and `route` now give Cendral as the identification of the bulletin's
+   list and of Albertelli as cited by Thomas, with Darier's note beside it.
+
+Both sources were to be read before the change. On 3 Dec 2026 neither could be reached from the session (scienceblogs.de
+and www.vercors-resistance.fr refused by the session's network; web.archive.org refused too, though the Wayback index lists
+captures of both), so TWo's wording and p. 11 rest on Brice's quotation. Recorded with credit to Brice Dudout (decision by
+Daniel Bourdeau, 3 Dec 2026). The keys, the reading and the counts do not change.

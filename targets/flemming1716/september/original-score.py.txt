@@ -1,0 +1,41 @@
+"""Apply the existing historical-French test to all pre-frozen numeric runs."""
+import csv
+import hashlib
+import importlib.util
+import random
+import re
+from pathlib import Path
+
+here = Path(__file__).resolve().parent
+root = here.parents[1]
+script = root / 'output/new_targets_2026-12-03/manteuffel1716/scripts/score.py'
+keyfile = root / 'output/dresden_six_papers_2026-12-06/repo/targets/flemming1716/key/key_v1.tsv'
+assert hashlib.sha256(keyfile.read_bytes()).hexdigest() == '4efc0bd898b4ed8ee0056868ef149b61e4832011d4f498382fa2e9ead805a1e6'
+loader = importlib.util.spec_from_file_location('french', script)
+french = importlib.util.module_from_spec(loader)
+loader.loader.exec_module(french)
+lines = [line for line in (here / 'blind.txt').read_text().splitlines() if not line.startswith('#')]
+text = re.sub(r'\{cancelled:[^}]+\}', '', ' '.join(lines))
+runs = [part.split() for part in re.split(r'\{[^}]+\}', text) if part.strip()]
+with keyfile.open() as f:
+    key = {row['number']:row['value'] for row in csv.DictReader(f, delimiter='\t') if row['kind'] != 'code'}
+
+def score(mapping):
+    words = []
+    for run in runs:
+        letters = ''.join(mapping.get(sign, ' ') for sign in run)
+        words.extend(letters.split())
+    return french.score(words)
+
+actual, covered, total = score(key)
+nums = sorted(key, key=int)
+values = [key[n] for n in nums]
+rng = random.Random(1716)
+controls = []
+for _ in range(1000):
+    shuffled = values.copy()
+    rng.shuffle(shuffled)
+    controls.append(score(dict(zip(nums, shuffled)))[0])
+print(f'{len(runs)} numeric runs; {sum(len(r) for r in runs)} groups')
+print(f'Raw frozen dictionary coverage: {covered}/{total} = {actual:.4f}')
+print(f'1000 shuffled keys, seed 1716: median {sorted(controls)[500]:.4f}, maximum {max(controls):.4f}, at or above raw {sum(v >= actual for v in controls)}')

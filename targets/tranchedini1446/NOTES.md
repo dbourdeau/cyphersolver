@@ -1,6 +1,6 @@
 # Nicodemo Tranchedini (and Boccaccino Alamanni), Florence, to Francesco Sforza, 27-29 Nov 1446 and 19-22 Feb 1448 (BnF italien 1583 ff. 134, 139; DECODE R7905, R7908; italien 1585 ff. 28, 30), catalogue 1308 and lead 1317
 
-Status: in progress. Leaves identified, the cipher located (two of the five leaves of the lead) and f. 139 transcribed once (778 signs, rough); no reading yet. Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). f. 139 is decoded in part, not read.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Leaves identified, the cipher located (two of the five leaves of the lead) and f. 139 transcribed once (778 signs, rough); no reading yet. Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). f. 139 is decoded in part, not read.
 
 ## What the five DECODE records of the lead really are (images seen 4 Nov 2026)
 

@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "bowdoin1806",
+ "title": "James Bowdoin to Thomas Jefferson, Paris, 22 August 1806: three code groups in the State Department code (WE028, the = 1385)",
+ "documents": [
+  {
+   "id": "bowdoin1806",
+   "read": "read in part",
+   "shelfmark": "Library of Congress, Thomas Jefferson Papers, series 1, item mtj1.036_0745_0752 (folio stamps 29430-29432), images 0748-0751",
+   "date": "22 Aug 1806",
+   "year": 1806,
+   "country": "United States",
+   "route": "James Bowdoin, Paris -> Thomas Jefferson",
+   "places": {
+    "from": "Paris",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Bowdoin's retained copy of the letter in his letterbook (Bowdoin College, George J. Mitchell Department of Special Collections & Archives, Bowdoin Family Papers, M015.1 vol. 2, pp. 88-92) writes 11 of the 15 code places in clear and keeps the same figures at the other 4 (letterbook.tsv). The Jefferson Papers early-access text (Founders Online, Jefferson/99-01-02-4192) prints the groups as figures with no decipherment.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 53,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "groups.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LoC tiles, images 0748-0751",
+    "image_quality": "good",
+    "notes": "One AI reader (the contributor's agent) for 0748-0750, agreeing with the Founders transcription; 0751 read at maintainer review by an AI agent. 15 occurrences of three groups: A 3 x 5 numbers, B 11 x 3, C 1 x 5 = 53 numbers, 13 distinct (counted from groups.tsv)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "The State Department's numerical code of 1,600 numbers for words, syllables and letters (the = 1385), whose sheet survives at NARA M97 roll 13 frames 1056-1057 (Weber's WE028), used here for three names only.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1600,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "the State Department code sheet as transcribed in ../morris1813/beling/key/codebook_M97_13_transcription.csv (also the key of everett1825 and the code of jqa and crawford1813)",
+  "notes": "distinct_symbols = the 13 different numbers of the three groups. 451 is the single letter U/V on the sheet."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Bowdoin's own letterbook copy (Bowdoin College M015.1 vol. 2, pp. 88-92) gives the three names in clear at 11 of the 15 places; seen on a library scan of 8 Dec 2026, after the reading, and not used for it. No printed decipherment found: the Jefferson Papers early-access text prints the groups as figures. Erving to Madison, 22 June 1807, believes Bowdoin used 'Mr. Monroe's cypher' (targets/erving1807/fo_99-01-02-1802.txt).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling chose the letter and the rule for the shuffled-table check; an AI agent read the images, decoded and checked. No person has checked the groups against the images.",
+  "tools": [
+   "check.py (decode and 1,000 shuffled tables)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Andrew Beling (PR #1582): the 13 distinct numbers of the three code groups read on images 0748-0750 (eleven occurrences), agreeing with the Founders transcription; groups.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Andrew Beling: the WE028 sheet (morris1813/beling/key) applied unchanged: A = lord la U/V dal E (Lord Laudale = Lauderdale, der not written), B = his lord ship, C = lord ya R mou th. Rule set before the decode (890 lord and 184 his): 0 of 1,000 shuffled tables meet it. The contributor's context guess had A and C the other way round.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Maintainer review: images 0751-0752 read (four more B on 0751, none on 0752) and 0750 checked; check.py rerun; moved from research/ to a target; count 27 read of 30 cipher words (the three Lau[der]dale are holes: the table has der = 828 and Bowdoin did not write it).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling: Bowdoin's retained copy in his letterbook (Bowdoin College M015.1 vol. 2, pp. 88-92), read on a library scan by two AI readers (one blind): at 11 of the 15 code places it has the words in clear, 10 of them at the same place and with the words the key gives (his Lordship 8, Lord Yarmouth 1, Lord Lauderdale 1) and 1 two words earlier in the same sentence, inside a parenthesis the copy revises; at the other 4 it has the same figures. A third AI reader, who had not built the files, read the pages again before seeing letterbook.tsv and agrees. letterbook.tsv, letterbook_check.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Maintainer review of PR #1665: letterbook_check.py and check.py rerun (4 places with the same figures, 11 in clear, 10 at the same place; decode unchanged); the count stays 27 read of 30 cipher words (the letterbook writes der in clear but adds no group). The scan was not seen at review. Page updated.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The State Department code sheet (WE028, NARA M97 roll 13), not identified on this letter, was found by Andrew Beling to give the three groups as Lord Lau(der)dale, his Lordship and Lord Yarmouth, the British negotiators in Paris in August 1806; Erving's 1807 remark that Bowdoin probably used Mr. Monroe's cypher pointed to it.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, cipher words in ⟦ ⟧ (research/reading_audit/v10_relabel.measure_text, cipher_markup ⟦⟧): 27 read of 30 cipher words; the holes are the three Lau[der]dale.",
+  "codes_open": {
+   "open": 0,
+   "total": 13,
+   "tokens_open": 0
+  },
+  "verification": [
+   "historical consistency",
+   "matched control",
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "Andrew Beling, with AI agents: the groups transcribed and read with the WE028 sheet, and the shuffled-table check",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1582"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-10-31",
+    "note": "Andrew Beling's own transcription of the State Department code sheet (NARA M97 roll 13, targets/morris1813/beling/key)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the State Department's code sheet itself, NARA M97 roll 13 frames 1056-1057 (Weber, WE028)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Lau[der]dale, three occurrences (0748 lines 1 and 19, 0750 lines 19-20)",
+    "blocker": "illegible",
+    "detail": "Bowdoin's own omission: the table has der = 828 and the cipher has no group for it; nothing can supply it (no blocker type for a writer's omission; as in fersen1677)"
+   }
+  ],
+  "key_file": "../morris1813/beling/key/codebook_M97_13_transcription.csv",
+  "texts": [
+   {
+    "doc": "bowdoin1806",
+    "label": "Bowdoin to Jefferson, Paris, 22 Aug 1806: the code groups in their clear context",
+    "transcription": "groups.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.9,
+    "cipher_words": 30,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Bowdoin, US minister to Spain then in Paris, reports his contacts with Lord Lauderdale, the British plenipotentiary negotiating a general peace with France, through his secretary Sullivan: his Lordship's assurances that nothing hostile to the United States was intended, the projets forwarded by Lord Yarmouth, and his little hope that the negotiation would ripen into peace.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the 15 occurrences in reading.md in their clear sentences on images 0750-0751 and in groups.tsv: each fills its sentence as a person ('I sent Mr. Sullivan my private Secry. to Lord Lau[der]dale', 'Upon wch. his Lordship gave me the fullest assurances', 'several projets which had been forwarded by Lord Yarmouth'). The three holes are the writer's omitted der."
+    }
+   }
+  ]
+ }
+}

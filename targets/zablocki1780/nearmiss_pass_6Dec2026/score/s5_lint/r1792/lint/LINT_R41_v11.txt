@@ -1,0 +1,13 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch7/READING_R41.md; copy inputs/copies/CIPHER_No296.txt; key inputs/key_v8.tsv
+words 575 (split words joined); groups 853 (punctuation 51); N3 groups 8
+first-pass alignment: FAILS at word 224 of 575, line L23: a reçu par Courier des dépêchés officielle[s] expédi[ée]s
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 4
+  L23	a
+  L33	n
+  L36	armées
+  L37	méprises
+after corrections: whole piece aligns
+LINT CLEAN

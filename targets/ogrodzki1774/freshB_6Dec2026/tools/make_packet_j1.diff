@@ -1,0 +1,22 @@
+2,3c2,3
+< sys.argv=['x','/home/claude/bb_ogrodzki/keySpa/key_spa_v4.tsv','/dev/null']
+< src=open('/home/claude/bb_ogrodzki/r4/decode.py').read().split("if __name__=='__main__':")[0]
+---
+> sys.argv=['x','C:/cb/p6/j1/tools/key_spa_v4.tsv','NUL']
+> src=open('C:/cb/p6/j1/tools/decode.py',encoding='utf-8').read().split("if __name__=='__main__':")[0]
+6c6
+< names={'s587R':'page_A','s584':'page_B','s582L':'page_C','s582R':'page_D'}
+---
+> names={'s584':'page_B'}
+10c10
+<     for l in open(f'/home/claude/nearmiss_5Dec/ogrodzki1774/score/s1_convert/tx_{t}.txt'):
+---
+>     for l in open(f'C:/cb/p6/j1/score/s1_convert/tx_{t}.txt',encoding='utf-8'):
+24c24
+<     open(f'/home/claude/nearmiss_5Dec/ogrodzki1774/score/s3_packet/{nm}.txt','w').write(hdr+'\n'.join(out)+'\n')
+---
+>     open(f'C:/cb/p6/j1/score/s3_packet/{nm}.txt','w',encoding='utf-8').write(hdr+'\n'.join(out)+'\n')
+26c26
+< open('/home/claude/nearmiss_5Dec/ogrodzki1774/score/s3_packet/PACKET_MAP_PRIVATE.tsv','w').write('packet\tpage\tgroups_shown\tempty\tunread\n'+'\n'.join(summary)+'\n')
+---
+> open('C:/cb/p6/j1/score/s3_packet/PACKET_MAP_PRIVATE.tsv','w',encoding='utf-8').write('packet\tpage\tgroups_shown\tempty\tunread\n'+'\n'.join(summary)+'\n')

@@ -1,0 +1,46 @@
+recount from body: words 890, holes 26, read 864, need ceil(0.95 x 890) = 846
+read words 864
+s call (S3 for MM): 20 words; without them 864 - 20 = 844 / 890 = 94.83% (fails, 2 short)
+    154.06 gleslein; 154.08 gleselein; 155.16 flisen; 155.17 giset; 157.05 waser; 157.13 weisen; 148a.08 waser; 148a.22 muset; 149a.07 giset; 149a.09 waser; 149a.15 gefese; 149a.19 das; 149a.21 laset; 150a.02 laset; 151a.10 disem; 151a.12 weisen; 152a.13 laset; 153a.06 dise; 153a.06 weise; 154a.14 grosen
+u call (4U for 4L/4R): 18 words; without them 864 - 18 = 846 / 890 = 95.06% (passes)
+    154.02 uon; 154.08 uol; 154.14 puluer; 154.16 puluers; 154.17 uon; 155.01 puluers; 155.06 uolget; 155.08 puluer; 155.11 puluers; 155.11 souil; 155.22 puluer; 148a.10 daruon; 148a.14 gut; 148a.21 neuen; 149a.11 uor; 149a.13 neuen; 150a.14 genug; 151a.18 tut
+MM>S3: 18 words; without them 864 - 18 = 846 / 890 = 95.06% (passes)
+    155.16 flisen; 155.17 giset; 157.05 waser; 157.13 weisen; 148a.08 waser; 148a.22 muset; 149a.07 giset; 149a.09 waser; 149a.15 gefese; 149a.19 das; 149a.21 laset; 150a.02 laset; 151a.10 disem; 151a.12 weisen; 152a.13 laset; 153a.06 dise; 153a.06 weise; 154a.14 grosen
+4R>4U: 17 words; without them 864 - 17 = 847 / 890 = 95.17% (passes)
+    154.02 uon; 154.08 uol; 154.14 puluer; 154.16 puluers; 154.17 uon; 155.01 puluers; 155.06 uolget; 155.11 puluers; 155.11 souil; 155.22 puluer; 148a.10 daruon; 148a.14 gut; 148a.21 neuen; 149a.11 uor; 149a.13 neuen; 150a.14 genug; 151a.18 tut
+moderate: 14 words; without them 864 - 14 = 850 / 890 = 95.51% (passes)
+    154.06 gleslein; 154.08 gleselein; 155.16 flisen; 155.23 ertznei; 157.09 waser; 149a.05 tut; 151a.11 teil; 151a.16 geschwinde; 152a.03 in; 152a.18 hasenfusichen; 153a.04 sublimiret; 153a.14 christall; 153a.22 philosophorum; 153a.23 mache
+#>4X: 2 words; without them 864 - 2 = 862 / 890 = 96.85% (passes)
+    155.14 borax; 150a.20 bixe
+SEVEN>-: 2 words; without them 864 - 2 = 862 / 890 = 96.85% (passes)
+    151a.16 geschwinde; 152a.18 hasenfusichen
+RH>SQ: 2 words; without them 864 - 2 = 862 / 890 = 96.85% (passes)
+    153a.06 allewege; 153a.21 das
+II>S3: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    154.06 gleslein
+HASH>S3: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    154.08 gleselein
+4U>4R: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    154.13 miteinander
+4L>4U: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    155.08 puluer
+SQ>RH: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    157.09 waser
+[...1]>TRI: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    149a.05 tut
+4U>4L: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    149a.22 saltze
+ST>-: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    152a.03 in
+ST>4C: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.04 sublimiret
+k call (OAR): 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.12 klar
+ARW>OAR: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.12 klar
+ARW>OL: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.14 christall
+NINE>EIGHT: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.22 philosophorum
+SIG>SIX: 1 words; without them 864 - 1 = 863 / 890 = 96.97% (passes)
+    153a.23 mache

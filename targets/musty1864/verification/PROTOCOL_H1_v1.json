@@ -1,0 +1,15 @@
+{
+ "name": "musty1864 H1: figure key recovered from diary pages 2-6 only, measured on pages 7-12",
+ "manifest": "MANIFEST_H1_v1.sha256",
+ "train": "train_tokens_v1.txt",
+ "heldout": "heldout_tokens_v1.txt",
+ "key": "key_v1.tsv",
+ "script": "heldout_musty.py",
+ "lexicon": "/usr/share/dict/words (web2), sha256 be41ad97963bf8dabedd5871d5d691596175269d540956b0f9965a885c2bbab9, plus a and i",
+ "metric": "share of held-out tokens whose decoding is in the word list",
+ "null": "all 362,879 other assignments of the nine frozen letters to the figures 1-9 (letters written plain stay plain)",
+ "threshold": 0.75,
+ "pass": "score >= threshold AND no other assignment scores as high as the frozen key",
+ "timestamp": {"rfc3161": "MANIFEST_H1_v1.sha256.tsr"},
+ "result": "RESULT_H1_v1.json"
+}

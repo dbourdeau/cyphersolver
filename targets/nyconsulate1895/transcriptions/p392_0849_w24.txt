@@ -1,0 +1,24 @@
+# NARA M1486 Roll 83 f.0849 — Strictly Visual Interlinear Crib Transcription
+# Header: I Expedition, St Petersbourg, le 2 Septembre 1902, No. 392, signed Pr. Obolensky, to Consulate General NY
+# Single-page complete circular (7 lines: 10 + 12 + 12 + 12 + 12 + 12 + 11 = 81 groups = 162 digits = 54 triples)
+# Clear Russian decipherment at bottom (Разборъ):
+# "Посольство наше въ Константинополѣ снабжено ключемъ Морскаго Министерства № 394."
+CT_L01: 44 00 83 06 42 86 58 54 25 11
+CT_L02: 22 00 30 59 48 98 06 53 01 37 48 41
+CT_L03: 29 02 07 36 59 83 92 90 57 01 58 60
+CT_L04: 76 46 42 26 59 72 07 15 73 62 05 73
+CT_L05: 82 71 85 69 00 68 19 50 53 41 09 10
+CT_L06: 65 93 39 52 47 55 71 98 74 04 36 00
+CT_L07: 74 73 53 55 30 48 53 00 75 82 70
+
+# Strictly visual interlinear vertical bigrams visible under L01-L04 (first 24 triples, Lit. A Block 1)
+# Notice the clerk's swooping arcs grouping every 3 digits!
+BG_SEQ: пн оа сш ое ?н -о лп ?о ол ве -? -с ?и ?о аа ?б -о ?е ви -о ?- ок ?л ?ш
+# Stage 9 visual audit against f0849/s04-s06: clerk's double bars '||' mark exact 24-col Lit. A blocks
+# (B01 = k=00..23, B02 = k=24..47, B03 = k=48..53). Spelling '№' as 'номер-' yields 9/9 (100%) exact match
+# and 0 conflicts vs key381_seed.json across B01-B02; 6-triple tail B03 (k=48..53) is quarantined.
+B01_R1: п о с о л ь с т в о - н а ш е - в - к о н с т а
+B01_R2: н т и н о п о л е - с н а б ж е н о - к л ю ч е
+B02_R1: м - м о р с к а г о - м и н и с т е р с т в а -
+B02_R2: н о м е р - т р и с т а - д е в я н о с т о - ч
+PT_CLEAR: посольство-наше-в-константинополе-снабжено-ключем-морскаго-министерства-номер-триста-девяносто-четыре.

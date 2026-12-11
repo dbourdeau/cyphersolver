@@ -400,7 +400,15 @@
    }
   ],
   "key_file": "route.py",
-  "credits": [],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "issue #1123: telegram 29 uses the same route as 30 and 45 (one route for the three telegrams on p. 85; the \"to to\" goes away and the dispatch starts with its address), and \"take\" is plain text, not a code word (open arbitraries 7 -> 6); both adopted by the maintainers in PR #1148",
+    "date": "2026-11-30",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1123"
+   }
+  ],
   "notes": "Transposition with whole words: no substitution key to test token by token."
  }
 }

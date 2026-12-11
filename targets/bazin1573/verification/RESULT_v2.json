@@ -1,0 +1,59 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "bazin1573 H2: unchanged key_v1 (bdc960fd...) on held-out Sire dispatch p. 197 lines L01-L15 (3-reader blind shape majority vote with drop-line exemplar sheet)",
+ "measured_at": "2026-12-06T00:01:18Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "9d967d50f0710b65142e45e16c10cd3ca8d9432c8c7b79c1580a30db86a1363d",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "542b2ecfa632dc2290f5c65831c90ecca8745654656c5c009da9eb98c5f02098",
+  "key_v1.tsv": "bdc960fdf2b53ab36a3060fbccb3dcee4683386046709b5edf738baee7355c4f",
+  "shape_guide.md": "71bee8592862a484b88d9a4f585ecfc7700f4df0335e690b86432f5791e517c8",
+  "reader_D.txt": "18227dedeb7a10e08dd87a474e0122b7462bb7ff099ca31dbe8274a492c0e479",
+  "reader_E.txt": "00265ca2ce9e6c01c0d8ef8d14c32fde18d5798b46bd8a8421d8240510accbb5",
+  "reader_F.txt": "773e4c78f07c916dda46e995eb0df27e0e15435f2bb86d7e5ae63ef617e6665c",
+  "combine_3way.py": "bb8317cb089a1061cd91a43c6eb5a549a736cf42367cc2c2d98e53c0133c2a9b",
+  "holdout_v2.txt": "c3d9c76239577ed74671d6e454b2bc9a623b2b032f255e24c7c1749c4afaa90e",
+  "lexicon_fr_v1.txt": "7bd8e0f28047ef302ccc18a403f92874c2db546b013dfbba68e3e39cfb1e128a"
+ },
+ "git": {
+  "manifest_commit": "e68c84f83d1c7919f802c145dc731be2b489f18e",
+  "manifest_commit_on_remote": [
+   "fork/bazin1573"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-05T23:59:53Z"
+  },
+  "head_at_measure": "e68c84f83d1c7919f802c145dc731be2b489f18e"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.12",
+ "metric": "lex",
+ "groups": 772,
+ "coverage": 0.9909,
+ "score": 0.5034,
+ "controls": {
+  "n": 200,
+  "seed": 15730916,
+  "best": 0.2782,
+  "p95": 0.2259,
+  "mean": 0.1336,
+  "sd": 0.0496,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.46,
+ "criterion": {
+  "threshold": 0.4,
+  "margin": 0.2,
+  "bar": 0.4782
+ },
+ "verdict": "VALIDATED"
+}

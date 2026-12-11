@@ -1,0 +1,111 @@
+# ÖNB Cod. 1134, hand 2 (charm hand), fifth pass (read5): a glyph classifier trained on the two passages of this hand
+# that are aligned with printed texts, then used to re-read doubtful words.
+#
+# Training text (labels certain up to the crib's own fills):
+#   88v (c186) l.10-32 = Adam of St Victor, "Salve mater salvatoris" (AH 54 no. 245), diplomatic text of
+#   sweep_session/transcription_C.md (saved as plain text in work/h2/salve_mater.txt; C's reading is the complete
+#   sequence, so it was not fetched again online). C's l.9 (half charm) was left out.
+#   89r (c187) L05-L22 = Isidore, Etym. VII.1-5 (read_c187_c188.txt); only words marked as confirmed letter by letter
+#   are labelled; unread groups, capitals, '?' signs, abbreviation marks and crowded {fills} count for the cuts only.
+#
+# Tools (work/h2/): lines2.py + linefit.py (line tracing by a band-to-band shift field, quadratic fit), strips.py,
+#   cribs.py (glyph-level labels), seg.py (first cut: word DP on column gaps + per-word DP for n-1 cuts),
+#   linealign.py (line-level forced alignment with a CNN, EM inside each page, gap and skip costs), seedalign.py
+#   (realignment with a model trained on the hand-curated seed), cnn.py (small CNN, 58x32 input + width), feat.py
+#   (HOG/zoning, used for the first SVM/kNN baseline in train.py), evalcnn.py / evalcur.py / censustest.py /
+#   censuscv.py (the accuracy tables below), tstrips.py (strips of the pages to re-read, rescaled: 85r x1.04,
+#   85v x0.82, 88r/89v x1.0), readline.py (free decode and forced scoring of candidates), lexscan.py (lexicon x LM).
+# Data: work/h2/glyphs_labelled.npz (1,820 labelled glyphs, normalised 58x32), glyph_meta_seed.json/glyph_imgs_seed.pkl
+#   (cuts), curated_la3.txt (401 hand-checked good cuts, indices into glyph_meta_la3.json), sheet_<l>.png (contact
+#   sheets of the seed set), model_read.pt (reading model), tsigns.csv (census test signs re-classified).
+#
+# Format: cNNN Lnn | letters (classifier top letters on the forced cut) | reading | English | high/mid/low | changed?
+# {LM} = placed by the language model; none was accepted on that basis in this pass.
+
+## c180 (85v)  (strips: census baselines on work/r180/desk.png, scale 0.82, ink threshold 0.82 x local background)
+c180 L09 | aue . el no[n/m] del pe(r)e 7 del | Ave. El nom del pere et del | Hail. In the name of the Father and of the | high | no (control: secure line; free decode gives "aiueir elnon deil pee a des", and on the word spans the forced scores rank del (3/3 letters top-1) and pere (4/4) first over the lexicon)
+c180 L25 | e r a s | eras [..] le Diu par la p.. | you will be ... God, by the ... | mid (eras); rest as read4 | yes: read4 "e t a Y" unread. Forced cut: e 1.00, r 0.99, a 0.96, s 0.88 (all top-1); etas -2.9, eres -8.6, estas -11.1 behind eras -0.9. The census measured the 4th sign as the Y-fork (= s), which agrees. On the gray crop the 2nd sign is a "4"-shape whose right stroke rises; r (4-form) fits, t not excluded by eye, so mid, not high. Old French "eras" = future 2 sg. of estre.
+c180 L27 | e n a u a [t/f] . | [a] en avant(?) .. ne lor loit noi[re] | ... henceforth(?) ... | low (unchanged) | no: "enavat"/"enavant" are the best forced fits (-9.3/-11.5) but the last letter is not top-1 (f 0.44 / i 0.38), so not accepted; read4's "a e~ ne va~t" stays
+c180 L01 | e l . n r e i i d c o f s i t r d i o .. | Di[u] me doint [s/l]a ... | God grant me ... | low (unchanged) | no: the faint ink breaks the signs; the free decode is not stable enough to choose s/l in "[s/l]a"
+c180 L02-L08, L10-L24, L26, L28-L33 | free decode in work/h2/dec_180.txt; lexicon scan of L01-L05 in work/h2/scan_180.txt | as read4 | | as read4 | no: no word reached top-1 agreement on every letter together with a sense that fits the line; the scan was stopped after L05 (its lexicon picks were modern recipe words such as auec, humeurs, manieres with 3-7 of 8 letters agreeing)
+
+## c185 (88r)
+c185 L01-L41 | not worked | as read4 | | as read4 | no: the line tracer gave duplicated and merged lines on 88r (work/h2/tprev_185_0.png); there was no time left to fix the lines and map them to read4's numbering
+
+## c184 (87v)
+c184 all lines | not worked | as transcription_J | | as J | no
+
+## c188 (89v)  (strips by the line tracer, ink threshold 0.76; tracer line T = read_c187_c188 line L-1 from L23 on)
+c188 L23 | ... m a t . . G a u d e  m a t~ p i e t a t i s . G a u d e ... | [..] mater [..]. Gaude mater pietatis. Gaude [..] | ... Rejoice, mother of mercy. Rejoice ... | mid (unchanged) | no
+c188 L24 | g u r o a | t m e t r s  ·  g p a u d e i  u a o  c a a s r t a t c s | [..]itatis. Gaude [..] [n/u]itatis. Gaude virgo castitatis | ... Rejoice ... Rejoice, virgin of chastity | low for the two unread words | no: the word after Gaude has 6 signs (t-like stem, u, n, a p-like sign, o, Z = r after o); fulgor, tutor, honor, color, decor, amor were scored and none gets its letters top-1 (amor wins on score with 4 glyphs over 6 signs: rejected). The next word ends -itatis certainly (t a t i s all top-1); its start is n/u + i with an abbreviation mark: unitatis (-18.5) and veritatis written u~:tatis (-20.9) remain open.
+c188 L25 | (n/s) i (t/f) a t i s | -?itatis. Per merit(a) tue pietatis me commendo ... claritatis | | low (unchanged) | no: bonitatis, sanitatis and nitatis were scored; only -atis is top-1
+c188 L02-L20, L22, L26-L41 | not worked | as read_c187_c188 | | as before | no
+
+## c179 (85r)
+c179 all lines | not re-read word by word | as read4 | | as read4 | no. The census test signs of 85r and 85v were re-classified (work/h2/tsigns.csv): the CNN agrees with the census classifier's first class on 68 of 191 signs; 61 of the disagreements are confident (p >= 0.8), most of them d->e, s->e and l->t/s. None was carried into a reading in this pass, because each needs the word's crop and context checked.
+
+## Measured
+
+Word totals are read4's (c179, c180, c185) and read_c187_c188's (c188); 87v has no word count. Only one word changed.
+
+| page | words | high | mid | {LM} | low (incl. unread) |
+|---|---|---|---|---|---|
+| c180 (85v) | 225 | 40 | 63 (+1: eras) | 0 | 122 |
+| c185 (88r) | 589 | 245 | 43 | 0 | 301 (not worked this pass) |
+| c184 (87v) | not counted | | | | (not worked) |
+| c188 (89v) | about 320 | 0 | about 22 | 0 | about 298 (L23-L25 worked, no change) |
+| c179 (85r) | 144 | 61 | 34 | 1 (vie, read4) | 49 (not re-read) |
+
+## Classifier
+
+Labelled set
+- Line tracing and dewarped strips for 88v (C l.N = strip N+1) and 89r (L = strip L+1); 23 + 17 crib lines.
+- Cuts: first pass seg.py (column-gap word DP + per-word cut DP); then linealign.py: the whole line is force-aligned
+  in one DP over a 2-px grid with CNN log-probabilities, free skips of blank columns, paid skips of ink between
+  words, and a penalty for a glyph spanning a blank run; three EM rounds inside each page; then seedalign.py, one
+  realignment with a CNN trained on the hand-curated seed (below).
+- 1,820 labelled glyphs (88v 1,207, 89r 613): i 257, s 201, a 189, u 146, e 140, t 138, r 101, o 95, l 95, n 74,
+  p 71, c 67, m 60, d 43, 9 (con/-us) 30, g 29, b 27, h 18, f 17, et 11, x 6, q 4, z 1.
+- Contact sheets of the automatic cuts showed about half of them were bad after the first rounds (sheet_d: about 13
+  good of 43). Bad cuts were dropped by eye for e d o l t s a r u n: 401 good cuts remain (curated_la3.txt:
+  e 48, d 13, o 30, l 29, t 69, s 71, a 57, r 23, u 36, n 25; 277 on 88v, 124 on 89r). Main error sources: C's
+  diplomatic text is partly filled from the crib (one word, "creaturis oīb⁹", has more signs on the page than in C),
+  the left of some lines is too faint to binarise ("luna", 88v l.24), and the line ends run into the gutter.
+- The 1,820-glyph seed set (sheet_<l>.png) is not curated.
+
+Accuracy (CNN; group accuracy = argmax inside the group; census figures from g2_census.md, leave-one-out on 85r/85v)
+
+| group | census | curated 88v->89r | curated 89r->88v | curated pooled CV | seed 88v->89r | seed 89r->88v | on census signs: seed model | seed + census folds |
+|---|---|---|---|---|---|---|---|---|
+| e/d | 0.62-0.68 | 0.69 (13) | 0.85 (48) | 0.95 | 0.77 (57) | 0.86 (126) | 0.78 (97) | 0.85 |
+| o/e | 0.73 | 0.89 (19) | 0.81 (59) | 1.00 | 0.80 (83) | 0.84 (152) | 0.78 (79) | 0.86 |
+| e/d/o | 0.59-0.62 | 0.70 | 0.75 | 0.97 | 0.72 | 0.75 | 0.66 (116) | 0.77 |
+| l/t | 0.67-0.81 | 0.54 (28) | 0.59 (70) | 0.90 | 0.81 (74) | 0.78 (159) | 0.78 (64) | 0.83 |
+| t/s | 0.77-0.82 | 0.92 (51) | 0.66 (89) | 0.96 | 0.91 (119) | 0.84 (220) | 0.79 (56) | 0.77 |
+| l/t/s | 0.63-0.67 | 0.73 (59) | 0.62 (110) | 0.92 | 0.81 (153) | 0.76 (281) | 0.70 (82) | 0.72 |
+| l/d | 0.87 | 0.83 (12) | 0.97 (30) | 0.93 | 0.90 (48) | 0.92 (90) | 0.89 (63) | 0.95 |
+| all classes | - | 0.77 (10 cl.) | 0.61 | 0.88 | 0.51 (21 cl.) | 0.46 (20 cl.) | - | - |
+
+- "curated pooled CV": 5 folds by line over both pages. It is high partly because the curated glyphs are the
+  clean, typical shapes; the cross-page and census columns are the honest ones.
+- "seed" columns: the seed realignment used a model that had seen curated glyphs of both pages, so the cut positions
+  are not fully independent of the test page (the labels are).
+- "on census signs": the 198-204 census S/M boxes of 85r/85v, cut from the census boxes on the deskewed images
+  (boxes take in neighbour strokes); "seed + census folds" adds the other census signs (5 folds by line) to training.
+- First baseline (HOG+zoning, SVM/kNN, first-pass cuts): all-class 0.24-0.29, e/d 0.75-0.77, o/e 0.61, l/t/s
+  0.42-0.53: no better than the census until the cuts were fixed.
+- Verdict: e/d and o/e beat the census clearly (e/d 0.78-0.86 against 0.62-0.68; o/e 0.78-0.86 against 0.73, the
+  census's o/e being at its majority rate), l/d a little (0.89-0.95 against 0.87); t/s and l/t are about the same;
+  l/t/s gains 5-7 points. On the faint 85v ink, whole-word free decoding is still unstable (85v L09, a secure line,
+  comes out "aiueir elnon deil pee a des"), so the classifier is usable to rank candidates, not to read unaided.
+
+## Changes
+1. c180 L25: "e t a Y" (unread) -> eras (mid): all four letters are the classifier's top letter on the forced cut
+   (e 1.00, r 0.99, a 0.96, s 0.88); etas, eres, estas score lower. Not checked against the rest of the line's sense.
+2. No other reading changed. Words scored and not accepted (top letters do not spell them): c180 L27 en avant;
+   c188 L24 fulgor/honor/amor ... for the word after "Gaude", unitatis/veritatis for the next word; c188 L25
+   bonitatis/sanitatis.
+3. Not worked in this pass: 88r (line tracing failed there), 87v, 89v L02-L20 and L26-L41, 85r words; 85v lines other
+   than L01, L09, L25, L27 have only the free decode (work/h2/dec_180.txt).
+4. Census test signs re-classified (work/h2/tsigns.csv): 68/191 agree with the census's first class. These are the
+   letters to re-check first in the next pass, word by word with the crop.

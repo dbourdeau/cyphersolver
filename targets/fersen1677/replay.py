@@ -1,0 +1,58 @@
+"""Adapter for docs/_replay.py: key.tsv applied to transcription_5786.txt / transcription_5787.txt, against
+reading_5786.txt / reading_5787.txt.
+
+Two-digit groups are letters or nulls, three-digit groups nomenclator words (key.tsv). Clear passages of the letter
+([PLAIN: ...] in the transcription, ⟨...⟩ in the reading) are left out on both sides. Nulls
+mark most word ends but not all, so words are counted over the reading.
+"""
+import os, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DIVIDED = False
+SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_5786.txt, transcription_5787.txt',
+           'reading': 'reading_5786.txt, reading_5787.txt'}
+POLYPHONY = {}
+DOCS = ('5786', '5787')
+
+
+def _key():
+    K = {}
+    for l in open(os.path.join(HERE, 'key.tsv'), encoding='utf8'):
+        if l.startswith('#'):
+            continue
+        c, v, kind, _ = l.rstrip('\n').split('\t')
+        K[c] = None if kind == 'null' else v
+    return K
+
+
+def mechanical():
+    K = _key()
+    out = []
+    for d in DOCS:
+        word = []
+        for line in open(os.path.join(HERE, f'transcription_{d}.txt'), encoding='utf8'):
+            if line.startswith('#'):
+                continue
+            body = line.rstrip('\n').split('\t', 1)[1].strip('`')
+            for part in re.split(r'(\[PLAIN:[^\]]*\])', body):
+                if part.startswith('[PLAIN:'):
+                    continue                      # clear text: left out on both sides
+                for t in part.split():
+                    if t.isdigit():
+                        v = K.get(str(int(t)), None)
+                        if v is None and str(int(t)) in K:      # a null reads as nothing
+                            continue
+                        word.append((t, v))
+        out.append((d, [word]))
+    return out
+
+
+def reading():
+    res = {}
+    for d in DOCS:
+        txt = open(os.path.join(HERE, f'reading_{d}.txt'), encoding='utf8').read()
+        txt = '\n'.join(l for l in txt.splitlines() if not l.startswith('#') and not l.startswith('<!--'))
+        txt = re.sub(r'⟨[^⟩]*⟩', ' ', txt)               # clear text: left out on both sides
+        txt = re.sub(r'\[\?([^\]]*)\]', lambda m: '[' + m.group(1) + ']', txt)
+        res[d] = txt
+    return res

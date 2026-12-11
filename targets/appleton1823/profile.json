@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "appleton1823",
- "title": "John J. Appleton to John Quincy Adams, Cadiz, 6 Aug 1823: 18 code groups in the JQA code (catalogue 637)",
+ "title": "John J. Appleton to John Quincy Adams, Cadiz, 6 Aug 1823: 18 code groups and a coded leaf in the JQA code (catalogue 637)",
  "documents": [
   {
    "id": "appleton1823",
@@ -33,6 +33,37 @@
     "image_quality": "good",
     "notes": "Contributed by WAINUT (27 Oct 2026). Read twice from the frame, the second time independently; agrees with Manning's printed groups. Measured with docs/_check_profile.py --measure --digits."
    }
+  },
+  {
+   "id": "appleton1823-leaf2",
+   "read": "read in part",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 22, leaf endorsed \"with Mr Appleton's Despatch of 6 & 8th Aug. 1823\" (M31 reel 24 frames 0149-0150; read from a NARA scan of the original, request 27-13981) (catalogue 637)",
+   "date": "6-8 Aug 1823",
+   "year": 1823,
+   "country": "United States",
+   "route": "Cadiz -> Washington",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Not found printed in clear; Manning III (1925) does not print this leaf (per WAINUT's NOTES; the volume itself not consulted)."
+   },
+   "length": {
+    "tokens": 93,
+    "distinct": 67,
+    "unit": "code groups",
+    "measured": true,
+    "file": "appleton1823_leaf2_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA scan of the original, Spainv22-002.tif (recto), delivered 3 Dec 2026",
+    "corrections": 7,
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude Opus 5.5 agent from the colour scan before decoding (one declared exception, prereg-leaf2/). Version 2: seven doubtful places settled by Brice Dudout on a blind letter-by-letter review sheet (3 controls, all right), plus his remark that the ring after 137 is after the group. Image not included (research use)."
+   }
   }
  ],
  "system": {
@@ -61,7 +92,7 @@
     "names",
     "titles"
    ],
-   "unread_groups": 1
+   "unread_groups": 3
   },
   "nulls": {
    "present": "unknown"
@@ -70,8 +101,8 @@
   "word_division": "none",
   "doubled_letters": "unknown",
   "sibling_key": "the JQA code, ../jqa/code_table.tsv (rebuilt there from the State Department clerk's decodes and Ford's printed decipherments of JQA's 1811-1812 despatches), applied unchanged",
-  "distinct_symbols": 17,
-  "notes": "distinct_symbols = distinct groups in appleton1823_transcription.txt (python docs/_check_profile.py --measure --digits). Marks: diamond after a group = plural; a raised double dot after 192, meaning unclear."
+  "distinct_symbols": 77,
+  "notes": "distinct_symbols = distinct groups in appleton1823_transcription.txt (17) and appleton1823_leaf2_transcription.txt (67), 77 together (python docs/_check_profile.py --measure --digits). Marks: diamond after a group = plural; a raised double dot after 192, meaning unclear."
  },
  "conditions": {
   "prior_solution": {
@@ -86,16 +117,18 @@
    "sibling key"
   ],
   "attack": "sibling key",
-  "human_role": "WAINUT set the task (catalogue 637) and the rules; the AI agents fetched the frames, transcribed, decoded, read and verified. No target-specific human intervention.",
+  "human_role": "WAINUT set the task (catalogue 637) and the rules; the AI agents fetched the frames, transcribed, decoded, read and verified. No target-specific human intervention. Second leaf (3 Dec 2026): Brice Dudout obtained the NARA scan of the original, set the rules (pre-registration, 95% rule, no image published) and answered the blind review sheet on seven doubtful places; Claude Opus 5.5 agents transcribed, decoded, measured, read and wrote up.",
   "tools": [
-   "../appleton1823/decode.py (applies ../jqa/code_table.tsv; wrong-key controls)"
+   "../appleton1823/decode.py (applies ../jqa/code_table.tsv; wrong-key controls)",
+   "prereg-leaf2/measure.py (pre-registered measure; lexicon and bigrams from ../jqa Ford texts via mklex.py)"
   ],
   "models": [
-   "AI language-model agents (WAINUT); a vision-capable language model for the transcription"
+   "AI language-model agents (WAINUT); a vision-capable language model for the transcription",
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (second leaf: transcription, pre-registered measure, review sheet, reading, write-up)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-10-27",
-  "last_date": "2026-10-27"
+  "last_date": "2026-12-03"
  },
  "solution": [
   {
@@ -155,6 +188,48 @@
    "kind": "verification",
    "what": "Reading review: appleton1823_reading.md read as a sentence against the group-by-group decryption; coherent, three marked holes in 15 words (seven?, dollars?, 192); grade A recorded, state stays read in part. The frame was not re-opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "what": "Brice Dudout (dudout): NARA scanned the original leaf for him (RG 59, Despatches from Spain vol. 22, request 27-13981, delivered 3 Dec 2026); research use, image not republished.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "dudout (Claude Opus 5.5 agent): second coded leaf transcribed from the scan before decoding: 10 lines, 93 groups, 9 plural diamonds; the verso's figures are show-through of recto line 1. Microfilm misreadings corrected (970<> = 97<> x3, 1048 = 1042, 126 = 136).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "dudout: pre-registered test of ../jqa/code_table.tsv alone on transcription v1 (prereg-leaf2/, plan SHA-256 and RFC 3161 stamp 20:49:43 UTC before decoding; contributor's record, not the tools/holdout format): MEASURE 0.596 vs best of 200 shuffled tables 0.213 (+0.383); the plan's absolute mark 0.85 is missed, so by the plan a MISS. The plan stated beforehand that the measure gives 0.47-0.68 on everett1825, crawford1813, ellis1839. One declared departure: table values of line 1 looked up to settle 97<>/970<>.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "dudout: decode.py applied ../jqa/code_table.tsv unchanged to the leaf: 91 of 93 groups valued; read in part (56 of 67 words sure by the contributor's count before review).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "dudout: blind letter-by-letter review sheet on the seven doubtful places (10 target questions, 3 known-answer controls, all right), answered by Brice Dudout; a model wrote the rule (NOTES), cut the thumbnails, built and scored the sheet. Transcription v2: 63->65, 19?->1190, 468->488, ?5?->551, 1479->1179, 347->3447, 1378->137~<> (struck sign, ring after the group). Read counts before/after by the contributor's count: 56 -> 61 sure of 67. The measure was not re-run. No sign_check record (rule not hashed before the answers).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "dudout: second leaf read in part (appleton1823_leaf2_reading.md): 48 of 67 cipher words sure by the read bar (read_share 0.716; 61 by the contributor's count); open: 3447 and 530 (a verb), grade-M and support-column values marked {}.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -166,12 +241,12 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "appleton1823_reading.md: 12 of the 15 words of the cipher read (3 holes: seven?, dollars?, 192); read_share 0.8.",
-  "fraction_read": 0.8,
+  "fraction_read_source": "Both documents, by the read bar: appleton1823 12 of 15 cipher words (0.8), appleton1823-leaf2 48 of 67 (0.716): 60 of 82 = 0.732.",
+  "fraction_read": 0.732,
   "codes_open": {
-   "open": 1,
-   "total": 17,
-   "tokens_open": 1
+   "open": 3,
+   "total": 77,
+   "tokens_open": 3
   },
   "verification": [
    "matched control"
@@ -200,6 +275,12 @@
     "role": "key or decipherment used",
     "note": "printed decipherments in Writings of John Quincy Adams vols 3-4, aligned in targets/jqa to rebuild the code table used here",
     "source": "Ford, Writings of John Quincy Adams, vols 3-4"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "second coded leaf (93 groups) transcribed from a scan of the original: NARA, RG 59, Despatches from Spain vol. 22 (request 27-13981; image not included); read in part with the JQA table applied unchanged; pre-registered test (a miss on the 0.85 mark); review sheet answered by Brice Dudout",
+    "date": "2026-12-03"
    }
   ],
   "gaps": [
@@ -209,9 +290,14 @@
     "detail": "each occurs once in this text and has no clerk decode; Appleton's other despatches on M31 reels 24-27 may repeat them (retry not done)"
    },
    {
-    "item": "second coded leaf on frame 0150",
-    "blocker": "illegible",
-    "detail": "bleed-through on the microfilm; the original volume would allow a transcription"
+    "item": "second coded leaf: groups 3447 and 530 (the verb of 'those who ... the resolutions')",
+    "blocker": "open-codes",
+    "detail": "3447 is outside the table's numbering; 530 has no value (slot 529 ed < 530 < 533 either); the Cortes' debate of 4 Aug 1823 or Manning vol. 3 may give the wording (not consulted)"
+   },
+   {
+    "item": "second coded leaf: grade-M and support-column values (resolutions, Ultramar, Spanish, point, treat, set, aside, basis, unsuitable)",
+    "blocker": "open-codes",
+    "detail": "fixed by the sense here, holes under the read bar until the table grades them"
    }
   ],
   "texts": [
@@ -232,9 +318,29 @@
      "date": "2026-11-14",
      "note": "Read appleton1823_reading.md against appleton1823_decryption.txt, group by group. The 18 groups make one clause that continues the clear sentence: \"[?seven] millions of [?dollars]; that Lafitte was [192], and that he had a part in England.\" 14 groups give their word from the table unchanged (la-fit-te joined), 648 millions rests on the clerk decode and slot recorded in NOTES section 3, not on the table value April; seven and dollars are slot-only and marked [?], 192 is open. Three holes in 15 words, so read in part (read_share 0.8). The frame was not re-opened in this pass."
     }
+   },
+   {
+    "doc": "appleton1823-leaf2",
+    "label": "Appleton to J. Q. Adams, Cadiz, coded leaf with the despatch of 6 & 8 Aug 1823 (catalogue 637), from the original",
+    "transcription": "appleton1823_leaf2_transcription.txt",
+    "decryption": "appleton1823_leaf2_decryption.txt",
+    "reading": "appleton1823_leaf2_reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.716,
+    "summary": "The Cortes at Cadiz, besieged by the French: the Ultramar commission had reported resolutions to invite the Spanish American governments to send ministers to Spain or a neutral point of Europe and treat even on the basis of independence; the Cortes set them aside as untimely; their authors had meant to submit the whole to the mediation of England.",
+    "note": "67 cipher words: 48 sure by the read bar (grade-M, support-column values and supplied letters are holes), 19 holes, two of them open groups (3447, 530; extent unknown). By the contributor's count (a table value at any grade counts as sure when the sense fixes it): 61 sure (0.910), 4 probable, 2 open. Pre-registered test of the table: a miss by the plan (0.596 < 0.85; +0.383 over the best control).",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (for Brice Dudout)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-03",
+     "note": "appleton1823_leaf2_reading.md read as English sentences against appleton1823_leaf2_decryption.txt, group by group: three coherent sentences that match the Cortes' debate of 4 Aug 1823 reported in the Gaceta Espanola. The seven doubtful signs were settled by a person (Brice Dudout) on a blind review sheet, but the reading itself was made by the agent that wrote the folder; many words rest on grade-M or support-column values, and the verb ‹3447 530› is open. Grade B; not independent. The other maintainer may regrade."
+    }
    }
   ],
   "key_file": "../jqa/code_table.tsv",
-  "notes": "Contributed by WAINUT (catalogue 637). Same code as ../jqa; nothing there is changed. Proposed table changes (not applied) are in NOTES.md."
+  "notes": "Contributed by WAINUT (catalogue 637). Same code as ../jqa; nothing there is changed. Proposed table changes (not applied) are in NOTES.md. Second coded leaf added 3 Dec 2026 by Brice Dudout from a NARA scan of the original (NOTES, last section)."
  }
 }

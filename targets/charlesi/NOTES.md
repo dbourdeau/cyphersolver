@@ -1,5 +1,7 @@
 # Charles I in the Isle of Wight — the two unread letters (1648)
 
+Status: attempted, open (21 Sept 2026; status line added 9 Dec 2026). Both letters (22 May and 1 Aug 1648) remain unread: the published Biermann/Bosbach/Brown key and the Titus cipher are excluded, and the texts are too short to break without the key.
+
 Four of the King's ciphered letters from his captivity were solved in 2021 by Norbert Biermann,
 Thomas Bosbach and Matthew Brown, working in the comments of Klaus Schmeh's Cipherbrain blog, and
 their reconstructed nomenclator is published. Two letters remain unread:

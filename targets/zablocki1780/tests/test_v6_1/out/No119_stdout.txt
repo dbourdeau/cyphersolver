@@ -1,0 +1,14 @@
+controls for No119: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No119   (key <workdir>/zablocki1780/key/key_v6_1.tsv; cipher <workdir>/zablocki_test_v6_1/in/cipher_No119.txt; clear <workdir>/zablocki_test_v6_1/in/clear_No119.txt)
+groups: 595 scored, 36 stops/marks counted only {'3377': 9, '3378': 18, '3381': 5, '3371': 3, '3383': 1}; unsure 11; wavy 0; A11 cut leaves out 7 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 393 / 595 = 66.0%   65% line: MET
+R with glimpsed lines removed (A12): 379 / 568 = 66.7%   65% line: MET
+K (A7): S+P precision, short values out = 0.9635; A7 shuffle max = 0.1497 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov

@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "borch1778 (cat. 4554) H2 - Blind Sibling Holdout (#4555, pp. 633-634, 695 groups) with Stage-07b frozen key_v2",
+ "measured_at": "2026-12-08T11:18:15Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "2cdca09057bc5e3cafd91aff804ec7216840bdfbb1f7e0cfba49fa208b8f75b4",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "30a56be0f5fb2f98e7da8fd4a79b1c38aad84ce2e225312cf14b3e345a547f78",
+  "key_v2.tsv": "78c27ad392879a0a5df2809fc3f152e4ebcec616760e300bda87c817ba571bef",
+  "holdout_v2.txt": "7398bb8f92c9487273c9e7afff13845878e33a90b2af871695812b21dc33d31e",
+  "lexicon_v1.txt": "23914696005a77f058b3ba1458b0ce04f26c6be60bc2ca7a221baf4d3219240b"
+ },
+ "git": {
+  "manifest_commit": "058b608026dba26eb0caf8e553b2b800e0ac74e0",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-08T11:17:57Z"
+  },
+  "head_at_measure": "058b608026dba26eb0caf8e553b2b800e0ac74e0"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 695,
+ "coverage": 0.8331,
+ "score": 0.541,
+ "controls": {
+  "n": 9999,
+  "seed": 4555,
+  "best": 0.3085,
+  "p95": 0.2333,
+  "mean": 0.1769,
+  "sd": 0.0337,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 10.79,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.5585
+ },
+ "verdict": "NOT VALIDATED"
+}

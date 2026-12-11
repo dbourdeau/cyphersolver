@@ -1,6 +1,6 @@
 # Giuliano Caprile (Eger) to Bonaventura Pistofilo, 9 March 1519: the 1519 two-tier cipher (catalogue 157, R1128) — NOTES
 
-Status: in progress (written up in docs/caprile1519.html as attempted, not solved; R1128 not read; the key is still rebuildable from the 1882 sibling decipherments). 27 Oct 2026: a 19th-century reconstruction of this key is printed in Cremonini 2017 (found by Michael Brackx, issue #121); the originals are ASMo Cifrario b. 8 fasc. 4
+Status: in progress (R1128 read in part, 3 Dec 2026, by Brice Dudout, `dudout/`, PR #1208: 51 of about 169 words sure; the write-up is HELD: docs/caprile1519.html is the old page and is not redone until the key-sheet step is done; it stays in progress because the known-keys step is open: the archivists' key sheet, ASMo Cifrario b. 8 fasc. 4, is not yet applied as a whole to R1128). 27 Oct 2026: a 19th-century reconstruction of this key is printed in Cremonini 2017 (found by Michael Brackx, issue #121); the originals are ASMo Cifrario b. 8 fasc. 4
 
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. This folder held the whole
 Caprile/Cistarelli file (ASMo Ungheria b. 4, DECODE R1128–R1139) with three ciphers. It now keeps the **1519 two-tier
@@ -12,12 +12,15 @@ Shared material stays here: `decode/` (DECODE record pages R1126–R1140), `vest
 the generic annealers `anneal.py` and `fastanneal.py` (also imported by the other two folders), `knownkeys.py` (known-keys
 test for R1128 and R1137), and the images (`img/`, git-ignored; main checkout `targets/caprile1519/img/`).
 
-Left to do: transcribe R1132 (8 pp.) against 6b and R1131 against 5b, refit the 1519 table (the factorised rebuild from
-R1130/R1133 failed, `syl_fact.py`), then R1128.
+Left to do (updated 3 Dec 2026): apply the archivists' key sheet (ASMo Cifrario b. 8 fasc. 4) as a whole to R1128 (known-keys step);
+a UV or raking-light photograph for the faded right half. The earlier plan (transcribe R1132 against 6b and R1131 against 5b,
+refit the 1519 table; the factorised rebuild failed, `syl_fact.py`) was overtaken by Brice Dudout's K08 syllabary.
 
-**Verdict.** R1128 (9 Mar 1519, seven lines of cipher and a clear postscript, about Caprile's own lawsuit) is **not
-read**. Of the other 1519 letters in the same cipher, R1129–R1135 were read at the time or in 1882 (clear copies filed as
-"b"/"c", or interlinear glosses). Attempted, open; the key material exists, so this is work left, not an outside block.
+**Verdict (updated 3 Dec 2026).** R1128 (9 Mar 1519, nine lines of cipher (286 columns in the full transcription) and a clear
+postscript, about Caprile's own lawsuit) is **read in part**: key from external plaintext (K08, trained on the 1882 sibling
+decipherments), 51 of about 169 words sure; the faded right half is traces only. Of the other 1519 letters in the same cipher,
+R1129-R1135 were read at the time or in 1882 (clear copies filed as "b"/"c", or interlinear glosses). Before 3 Dec 2026 this
+entry read "seven lines, not read, attempted, open"; that is superseded by the section of 3 Dec 2026 below.
 
 ASMo, Ambasciatori, Ungheria b. 4 (Caprile 1519–20 file = "b. 4/23"; 1520–21 file = "b. 4/28"; Cistarelli = "b. 4/26").
 DECODE R1128–R1139 (R1137 is Cistarelli). Images fetched with the shared cookie into `img/` (git-ignored). Vestigia
@@ -52,7 +55,7 @@ between the cipher lines are an interlinear gloss ("questa cavalcata respondere 
   sono state cavate solo nel 1882". The "b"/"c" items of nos. 3–8 and 10 are those 1882 decipherments (7b is a pencil
   copy beginning "Sire, quantunque io tenga per certo…"). No. 1 (R1128) has none.
 
-## R1128 (9 Mar 1519), attempted 21 Sept and 2 Oct 2026, not read
+## R1128 (9 Mar 1519), attempted 21 Sept and 2 Oct 2026 (not read then; read in part on 3 Dec 2026, see below)
 
 Two-tier sign cipher of 1519 (9 lines, 183 columns in `t1519.txt`). Its clear part and no. 2 (V1854, "In un'altra mia ve
 mandai in zifra…") show the subject is Caprile's own lawsuit at Rome ("le ragioni mie … l'adversario").
@@ -127,17 +130,38 @@ Contributor's provisional evidence, not a reading:
 - 2026-10-14: split (one key per entry). The 1520–21 files moved to `../caprile1520/`, the R1137 files to
   `../cistarelli1520/`; `knownkeys.py` now reads `../cistarelli1520/r1137_transcription.txt`.
 
+## 3 Dec 2026: R1128 read in part (`dudout/`, PR #1208, Brice Dudout)
+
+Brice Dudout's folder `dudout/` (README and `R1128_reading.md` there) reads R1128 in part with his **K08 syllabary**: the
+upper sign gives a vowel and an index, the base a consonant group chosen by that index, bracket-L signs code words. K08 was
+trained by EM against the 1882 decipherments of R1129-R1134, seeded with `pairX/` and the `t1133_full.txt`/R1131
+transcriptions here, plus one cell (9/n = fa) from the archivists' key sheet (ASMo Cifrario b. 8 fasc. 4). Check on
+R1135/10b: 0.771 of characters against 0.334 for the best of 200 shuffled keys (R1135 had served before: not held out).
+The faded right half was transcribed blind from new ASMo photographs (Opus passes A, B, C; an independent pass F by Fable,
+Anthropic API). The decryption re-made from key and transcription with `dudout/decode_r1128.py` is identical.
+
+- Readable left part: 75 words, **51 sure (68.0 %)**, 6 probable, 4 restored, 14 unresolved.
+- Whole letter, about 169 words (estimate): 51 sure (about 30.2 %), 10 probable, 4 restored, about 104 unresolved.
+- Maintainer review (3 Dec 2026): *quale* (l. 1) and *sempre* (l. 8), moved to sure by the contributor because pass B and
+  Fable's pass F agree on all their columns, are counted probable: two model passes are not a blind human call (25 Nov
+  rule), and a reading by Fable never moves a word to sure. {et} {contra} (l. 1) rest on Fable alone.
+- Gist: "uno altro, per il che non mi è parso [tempo]" (l. 2), "io mi ho lassato transcorrere più in ..." (l. 4), "mia
+  {lite}" (l. 6), the subscription "da quel vero et devotissimo suo [humil] servitore" (l. 7) and "o in altro che la si degni
+  comandarmi, che ... {sempre}" (l. 8). Michael Brackx's fragment v30 (issue #121) has the same words in l. 2-3; Brice's come
+  from his own key and transcription.
+
 ## Remaining gaps
 
-- R1128 (9 Mar 1519, two-tier cipher, 183 columns, 78 column types, 39 code words) - blocker: left-open; known keys (`knownkeys.py r1128`): the R1130/4c syllabary covers 32 % of columns and scores like a random key (LM -3.22 vs -3.24), fixed1519 covers 13 %, key1519_ann is fitted on R1128 itself (no evidence); the 1882 sibling decipherments (R1129-R1135) still allow a key rebuild (R1131/R1132 against 5b/6b), so the key material exists and the gap is work, not an outside blocker; next (27 Oct 2026): (1) get ASMo Cifrario b. 8 fasc. 4 (and b. 5 fasc. 1) photographed, or transcribe Cremonini 2017 figs. 17.1-17.2 as far as the print allows (an access request to ASMo); (2) re-transcribe R1128 with the upper signs re-attached to their bases (Brackx's column-shift diagnosis, issue #121); (3) then R1132 against 6b
+- R1128, faded right half of lines 1-8 (about 104 words, estimate) - blocker: needs-physical-access; traces only on the DECODE, Vestigia and new ASMo photographs; needs a UV or raking-light photograph of the original
+- R1128, readable left part: 14 unresolved and 10 probable or restored words - blocker: not-attempted; syllables that make no word under K08, trained on the 1882 sibling decipherments and not held-out-tested; cells &/q, 9r/q and a/7 never or weakly seen in training. Next: apply the archivists' key sheet (Cifrario b. 8 fasc. 4, newly photographed at ASMo) as a whole; only one cell is used so far. Earlier gap (before 3 Dec 2026): R1128 unread, "left-open", key rebuildable from R1131/R1132 against 5b/6b; Brackx's column-shift diagnosis (issue #121) was taken into Brice Dudout's re-transcription C10
 
 ## Escalation
 
 - [x] siblings: R1126-R1140 and Vestigia files opened; 1882 b/c decipherments found for R1129-R1135 (2 Oct 2026)
 - [x] clear-pages: b/c items identified as 1882 decipherments; R1135 interlinear gloss; R1128 has none
-- [ ] known-keys: reopened 27 Oct 2026: Cremonini 2017 prints the ASMo archivists' 19th-century key (b. 8 fasc. 4, figs. 17.1-17.3; pointer from Brackx, issue #121), not yet applied. Earlier, 2 Oct 2026 (`knownkeys.py`): the 1519 tables (pairX syllabary, fixed1519, key1519_ann) on R1128 give no signal against a random-key control; the 1520-21 key (`../caprile1520/key21.json`) is another system; Fantini's 1517-18 letters (jantini1517) are the same family but not this key
+- [ ] known-keys: 3 Dec 2026: one cell (9/n = fa) of the archivists' key sheet, newly photographed at ASMo, is in Brice Dudout's K08; the sheet is not yet applied as a whole. Reopened 27 Oct 2026: Cremonini 2017 prints the ASMo archivists' 19th-century key (b. 8 fasc. 4, figs. 17.1-17.3; pointer from Brackx, issue #121), not yet applied. Earlier, 2 Oct 2026 (`knownkeys.py`): the 1519 tables (pairX syllabary, fixed1519, key1519_ann) on R1128 give no signal against a random-key control; the 1520-21 key (`../caprile1520/key21.json`) is another system; Fantini's 1517-18 letters (jantini1517) are the same family but not this key
 - [x] print: ASMo inventory; nothing printed for R1128 (the letter); for the key, Cremonini 2017 figs. 17.1-17.3 (low resolution) and Somogyi, Kéziratos szöveg(re)produkció p. 237 (system described; reported by Brackx, not checked)
-- [x] key-rebuild: seeded EM on R1133/7c (one letter per column) and R1130/4c (syllabary); factorised syllabary rebuild (failed)
+- [x] key-rebuild: seeded EM on R1133/7c (one letter per column) and R1130/4c (syllabary); factorised syllabary rebuild (failed); 3 Dec 2026: Brice Dudout's K08 syllabary by EM on the 1882 decipherments of R1129-R1134 (works in part, `dudout/`)
 - [x] retry: R1128 decoded with every 1519 table (2 Oct 2026); nothing reads. Still open as work: the key from R1131/R1132 against 5b/6b
 
 ## 28 Oct 2026: Brackx's gist (issue #121), taken in

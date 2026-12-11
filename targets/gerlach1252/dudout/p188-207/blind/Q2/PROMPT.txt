@@ -1,0 +1,36 @@
+BLIND TRANSCRIPTION: Gerlach, Occulta scripta chymica (Wellcome MS.309), batch Q2
+
+You are given page images (scan0202.jpg scan0203.jpg scan0204.jpg scan0205.jpg scan0206.jpg ) and SHEET.md, a sheet of sign labels with shape descriptions, all in
+/Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/gerlach1252/p188-207/blind/Q2/packet/. Images: Wellcome Collection IIIF, Public Domain Mark, 2000 px wide.
+The sheet deliberately gives no letter values. Do not look anything up, do not open any other file or folder
+(in particular nothing under "Documents/Veille cyber", no key, no reading, no decode, no other batch), do not use the web,
+and do not try to decipher, guess words or "correct" signs to make sense. Write what is on the page, sign by sign.
+You may make zoomed crops for yourself with Python PIL in your scratch folder /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/gerlach1252/p188-207/blind/Q2/scratch/
+(run: /usr/bin/python3 -I script.py, with sys.path.append("/Users/bdudout/Library/Python/3.9/lib/python/site-packages")
+at the top of the script; keep scripts in the scratch folder, never inside packet/). Do not use the "timeout" command.
+
+TASK
+Transcribe every cipher line on every page into one tab-separated file, BLIND.tsv, using only the labels in SHEET.md and
+the conventions in its "How to write them" section. Some pages mix cipher with ordinary Latin/German script: transcribe the
+cipher lines; for ordinary-script lines write one row with tokens "{clear}" and a short note (do not copy long clear text).
+Larger-hand cipher headings are cipher: transcribe them and say "heading, larger hand" in notes.
+
+BLIND.tsv FORMAT (UTF-8, tab-separated, one manuscript line per row, header row first)
+scan	page	line	tokens	clear_before	notes
+- scan: the image number (e.g. 0207).
+- page: the scribe's page number as written at the top corner of the page, copied exactly.
+- line: L01, L02 ... counted from the top of the written block; count each written line, including short ones.
+- tokens: the labels for that line, separated by single spaces; word divider " , "; "=" at line end for a run-on word;
+  "?" after a doubtful label; "#" for a sign not on the sheet; "[...]" for illegible or damaged parts.
+- clear_before: any ordinary-script word, initials or number beside this line (margin numbers, initials such as
+  letters with dots or colons), copied exactly; empty if none. Clear text inside the line goes in tokens within { }.
+- notes: optional; describe any "#" sign, damage, headings, or a doubt (name the look-alike set, e.g. "4U/4L").
+  Ignore writing that shows through from the facing page at the image edges.
+
+RULES
+- Work page by page, line by line; do not skip a line.
+- Zoom in on every figure-4 sign, the s-like signs (S3 / MM) and the o-with-tail signs (SIG, ARW, OAR).
+- Do not edit BLIND.tsv after you hand it over.
+- Write BLIND.tsv as /Volumes/SPOF_2/Archives-Veille-cyber/dechiffrements-europe/gerlach1252/p188-207/blind/Q2/BLIND.tsv. Then delete your scratch crops (move the scratch folder to the Trash with
+  "mv <folder> ~/.Trash/"), and report the BLIND.tsv sha256 (shasum -a 256), its row count, and one line on anything you
+  could not do. Do not report any guessed words or meanings.

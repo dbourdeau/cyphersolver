@@ -1,0 +1,41 @@
+{
+ "test1": {
+  "truth_groups": 68,
+  "accuracy": 0.9833,
+  "coverage": 0.8824,
+  "null_p99": 0.2167,
+  "null_max": 0.2667,
+  "passed": true
+ },
+ "test2": {
+  "pooled_groups": 195,
+  "coverage": 0.8308,
+  "wordshare": 0.5556,
+  "null_p99": 0.2346,
+  "null_max": 0.3025,
+  "passed": false,
+  "per_letter": {
+   "4316": {
+    "groups": 35,
+    "no_value": 5,
+    "coverage": 0.8571,
+    "wordshare": 0.8,
+    "decode": "contamos e romper amanam a egocasao"
+   },
+   "4296": {
+    "groups": 130,
+    "no_value": 20,
+    "coverage": 0.8462,
+    "wordshare": 0.5273,
+    "decode": "as potencas do cotinete estao mu ciosas a gran de luenia qe a nglaterra a ter na america e e por isso que eseao agora a amsade do nosso amo "
+   },
+   "4297": {
+    "groups": 30,
+    "no_value": 8,
+    "coverage": 0.7333,
+    "wordshare": 0.3636,
+    "decode": "tatisce com o prnipe de lee"
+   }
+  }
+ }
+}

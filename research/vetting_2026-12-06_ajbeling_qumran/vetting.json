@@ -1,0 +1,322 @@
+{
+  "3875": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library, plate 901, fragment 14, imaged object IAA-901-14 (https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-14). Direct-light 924 nm recto, catalog number 6136, 1215 ppi and 7216 × 5412 exposure, Shai Halevi. Retrieved four native 600 × 700 px regions, covering the entire fragment at x=2940–4139, y=1560–2959. IIIF: https://iaa.iiifhosting.com/iiif/7bb249e070b35f6e577204f09b0d1d7c85c914f01ee08e6801c6548f91018b3/info.json.",
+      "extent": "One small fragment with three partial lines. The native-resolution mosaic shows three rows of discrete ink signs, a strong slash-shaped crack to the right and a markedly dark, thick vertical mark near the left end of the bottom row. A contrast stretch was used to inspect the same pixels. No Hebrew decipherment is written between these lines. The exact identity of the erased sign is not established by these pixels.",
+      "cipher": "Cryptic B signs in all three lines. Their identification and readings are in the edition of Emmanuel Oliveiro, §5.1.13, p. 178. He prints Hebrew and translation, represents the erasure before the last shin by a crossed-out x, and discusses an inserted yod."
+    },
+    "prior_art": {
+      "decode": "Live DECODE helper queries for 4Q362, Oliveiro and Qumran all returned zero rows; keyword results alone are weak.",
+      "tomokiyo": "Site-restricted Cryptiana query used Qumran, Cryptic B, Oliveiro and 4Q362; no entry naming this fragment or resolving its erased sign surfaced.",
+      "lasry": "Checked George Lasry’s listed decipherments on Cryptiana (https://cryptiana.web.fc2.com/code/GL.htm) for Qumran and searched his name with the fragment identification. No item-specific reading by Lasry was found.",
+      "edition": "Emmanuel Oliveiro, “Cracking Another Code of the Dead Sea Scrolls,” Dead Sea Discoveries 33 (2026), pp. 159–185, §5.1.13 at p. 178. The publisher PDF held by the University of Groningen (https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf#page=21) was opened at the printed page. Oliveiro reads the passage and offers two possibilities for the erased letter and word division.",
+      "literature": "Queries with the specific fragment, erasure, Cryptic B, HistoCrypt and Cryptologia led back to Oliveiro. Brice Dudout’s blind form comparison (https://github.com/dbourdeau/cyphersolver/pull/868 and merged #1133) reported none of the three exemplars yod, vav or he as a match. It did not identify a different letter or settle the erasure."
+    },
+    "key_check": "Oliveiro publishes a table of Cryptic B letterforms (Table 1, printed pp. 166–168) and applies the system to this very fragment on p. 178. No original alphabet appears on this recto. I checked the printed transcription and its qualifications against the correct image, without attempting a new decipherment.",
+    "duplicates": "known.py on “4Q362 fragment 14”, “IAA 901 fragment 14” and “Oliveiro” found the lead and its own originating sweep. Other Qumran lead numbers concern different fragments or signs. Live GitHub open-issue and open-PR searches on 3875, 4Q362 and Oliveiro all returned zero. The closed prior comparison is explicitly credited.",
+    "searches": [
+      {
+        "query": "“4Q362” “fragment 14” “Oliveiro” erased yod correction",
+        "result": "Found the published text at §5.1.13 with the two explicitly distinguished readings."
+      },
+      {
+        "query": "“Cracking Another Code of the Dead Sea Scrolls” Oliveiro University of Groningen publisher version",
+        "result": "University deposit has the final journal pages. The printed p. 178 corresponds to PDF page 21 including the institutional cover sheet."
+      },
+      {
+        "query": "George Lasry, HistoCrypt, Cryptologia, Qumran 4Q362 Oliveiro fragment 14 erased",
+        "result": "The published specialist edition and subsequent reporting appeared. No superseding identification of this trace was located."
+      },
+      {
+        "query": "Leon Levy or SQE IAA-901-14 924 nm and closed cyphersolver PR 868",
+        "result": "The cited earlier shape test used 924 nm. The public SQE record identifies a native-resolution recto of this exact fragment, unlike the originally linked group plate."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro already transcribes and translates line 3, but leaves the erased sign and adjacent word division explicitly unresolved. His preferred reconstruction uses ashrei; he also considers asher followed by a word beginning with the inserted yod. The published alternative survives. This verdict records prior reading of the passage and does not resolve the residual sign.",
+    "supersedes": "The December 5 unvetted note awaited the article page or an identifiable image. The complete final edition at p. 178 and the precise fragment’s native 924 nm recto are now checked together."
+  },
+  "3876": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-7",
+      "extent": "4Q362 edition fragment 7, IAA object 901-7. Inspected the complete fragment at native scale from the direct 924 nm recto, using a 900 × 1320 region of the 7216 × 5412 exposure. Three lines survive. The lower edge cuts through the third line.",
+      "cipher": "In the first line the trace at the left edge of this right-to-left text is clipped. It lies immediately to the left of a rounded divided sign. Two kinked signs recur farther right. The second line has an upright group of tall strokes; no parallel plaintext or alphabet is inscribed on this fragment."
+    },
+    "prior_art": {
+      "decode": "DECODE returned no rows for 4Q362, IAA 901-7 or Oliveiro. The precise IAA object is catalogued in SQE.",
+      "tomokiyo": "Cryptiana searches on the manuscript number and Oliveiro located no separate reading of 4Q362 fragment 7.",
+      "lasry": "Lasry’s list was checked for Qumran and 4Q362; neither the list nor searches for HistoCrypt or Cryptologia readings supplied a value for the terminal trace on line 1.",
+      "edition": "Emmanuel Oliveiro, Dead Sea Discoveries 33 (2026), p. 176, §5.1.7, transcribes and translates three lines. He reports the older exposure PAM 41.692 shows ki at the start. The trace at the other end of line 1 suggests aleph to him; zayin offers preferable verbs but is otherwise unattested in 4Q362. https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf#page=19",
+      "literature": "The earlier DJD 28 plate XLI supplies the edition numbering. In the ranked Qumran sweep Brice Dudout, with Claude, reports three hidden controls correct. For 3876 the options were aleph, nun and yod and his answer was indeterminate. Zayin was absent from the offered choices. No later published resolution was identified."
+    },
+    "key_check": "Oliveiro’s table 1 and the ensuing sign descriptions already provide the Cryptic B alphabet used in the transcription. He records no other zayin in 4Q362. No new key or new value was found in this vetting.",
+    "duplicates": "known.py for 4Q362 fragment 7 and IAA 901 fragment 7 finds the originating survey and the lead. Other queue rows refer to other numbered pieces, including fragment 14 (3875), fragment 18 (3878), fragment 6 (3880), and 4Q363 fragment 6 (3874).",
+    "searches": [
+      {
+        "query": "4Q362 IAA 901 fragment 7 decipher residual line 1",
+        "result": "The native IAA image shows the terminal mark abutting the broken left edge, and Oliveiro prints its unresolved reading."
+      },
+      {
+        "query": "Oliveiro Cryptic B fragment 7 zayin aleph PAM 41.692",
+        "result": "The edition reports the older exposure preserves the beginning of the line. His discussion leaves two possibilities at the opposite edge."
+      },
+      {
+        "query": "4Q362 901-7 palaeography HistoCrypt Cryptologia Brice Dudout",
+        "result": "The documented blind comparison offered three shapes without zayin and yielded no choice. No independent published solution of the trace was located."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro already reads surrounding words on p. 176, §5.1.7. The last line-1 sign remains ambiguous between aleph and possible zayin in the edition. This scoped verdict records the existing decipherment and leaves the damaged sign open."
+  },
+  "3878": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-21",
+      "extent": "Edition fragment 18 equals IAA 901-21. Checked the direct 924 nm recto at native resolution in a 1230 × 1330 region of the 7216 × 5412 frame. All three surviving writing lines are visible, with damage above the first and at both ends.",
+      "cipher": "On line 2 the first sign in reading order survives as a partially curved stroke on the right edge of the fragment. To its left are a small kinked sign and a broad rounded sign open on the right. The line continues with upright strokes farther left. No decipherment is added between these lines."
+    },
+    "prior_art": {
+      "decode": "The live DECODE queries IAA 901-21, Qumran and 4Q362 produced no rows. The relevant recto is object IAA-901-21 in Scripta Qumranica Electronica.",
+      "tomokiyo": "Searches of Cryptiana for 4Q362, fragment 18 and its modern editor returned no alternative decipherment of this line.",
+      "lasry": "The Lasry corpus of solutions did not include 4Q362 or Qumran. Searches for published HistoCrypt and Cryptologia readings did not identify a paper on the disputed first letter of line 2.",
+      "edition": "Oliveiro, Dead Sea Discoveries 33 (2026), p. 180, §5.1.17, identifies three lines, including “in the tents of Jacob” in line 3. Line 2 lacks its initial letter in the transcription; the apparatus considers lamed or nun. If nun, he proposes two different restorations by comparison with 1QS 7:2 and Deut 9:10. https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf#page=23",
+      "literature": "Dudout’s 29 Nov 2026 blind shape comparison in PR #868 reports nun among lamed, nun and he; the controls were qof, shin and mem. This later morphology check supplies a preference, not a Hebrew reading of the word. Searches found no independent edition resolving the surviving trace."
+    },
+    "key_check": "Oliveiro’s published sign table gives the Hebrew equivalents. Full lamed forms can be checked elsewhere in the same hand. A fragmentary curved stroke at the broken edge cannot supply the missing parts of this sign by itself. No word restoration or revised key is offered.",
+    "duplicates": "The IAA identifier 901-21 and Oliveiro’s fragment number 18 match one DB row and its survey source. Lead 3876 covers IAA 901-7. Lead 3889 covers Oliveiro fragment 20 (IAA 901-22). Neither concerns this fragment despite the common group plate.",
+    "searches": [
+      {
+        "query": "4Q362 edition fragment 18 IAA 901-21 lamed nun transcription",
+        "result": "Oliveiro explicitly preserves two possible letters and translates portions of all three lines."
+      },
+      {
+        "query": "Oliveiro 4Q362 fragment 18 tents of Jacob inscriptions 1QS",
+        "result": "The “tents of Jacob” identification concerns line 3. The two parallels on the preceding line require restoration and cannot decide the surviving stroke."
+      },
+      {
+        "query": "IAA 901 fragment 21 scholarly re-reading Dudout Lasry Cryptiana",
+        "result": "A documented shape test preferred nun at the right edge. No independent edition identifying the missing word was located."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro §5.1.17 (p. 180) established readings in all three lines. The right-edge trace in line 2 remains lamed or nun; the subsequently reported blind preference for nun does not close the word. This is a partly read fragment with a named residual uncertainty."
+  },
+  "3879": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Israel Antiquities Authority, direct 924 nm recto, https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-1",
+      "extent": "Native region 1430 × 1950 of a 7216 × 5412 photograph, SQE image 6125. The piece narrows to a point. There are four visible inked bands on this exposure. Oliveiro’s five-line transcription also draws on earlier exposures for the upper lines.",
+      "cipher": "At the bottom two short dark forms remain side by side near the pointed end. The form on the right meets the right-hand break and has a curved stroke opening onto that break. The form to its left has a horizontal and short upright stroke. Above are much longer rows. No decipherment is penned between the visible lines."
+    },
+    "prior_art": {
+      "decode": "The specific live DECODE search for IAA 901-1 returned no rows. Prior searches on 4Q362 and Oliveiro also returned none. SQE identifies the object directly.",
+      "tomokiyo": "Searches of Cryptiana for Qumran, 4Q362 and the unmatched sign in fragment 2 did not locate an additional reading.",
+      "lasry": "Lasry’s public solutions list had no Qumran or 4Q362 entry. Searching the grave passage with HistoCrypt and Cryptologia did not locate another published identification.",
+      "edition": "Emmanuel Oliveiro, Dead Sea Discoveries 33 (2026), p. 174, §5.1.2. His five-line transcription reads a bet beside the unresolved trace in line 5, gives no translation of that line, and translates lines 2–4. He mentions zayin or samek because neither has a secure instance elsewhere in this manuscript. https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf#page=17",
+      "literature": "The plate in Stephen Pfann’s DJD 28 provides the numbering. Oliveiro cites PAM 41.374 and 41.692 for additional traces in lines 1–2. Brice Dudout with Claude, PR #868, reported that the line-5 shape fitted none of het, bet or nun. The test did not offer zayin or samek."
+    },
+    "key_check": "Oliveiro’s table 1 supplies the Cryptic B alphabet. He found no morphological match for the line-5 remnant among his other signs. A process of elimination does not establish either missing value; no new assignment was made.",
+    "duplicates": "The exact fragment-2 title and its IAA shelfmark identify this ranked survey record. DB 3885 (fragment 3), 3880 (fragment 6), and the five passages in #1361/#1362 concern other pieces. Numerals in group-plate references are not duplicate identifications.",
+    "searches": [
+      {
+        "query": "4Q362 fragment 2 line 5 Oliveiro zayin samek prior reading",
+        "result": "The p. 174 edition leaves an open circle beside bet. Zayin and samek are suggestions in the note."
+      },
+      {
+        "query": "IAA 901-1 Qumran grave inscription HistoCrypt Cryptologia Lasry",
+        "result": "The decipherment and the readings of the better-preserved lines belong to Oliveiro. No subsequent settled value for line 5 was located."
+      },
+      {
+        "query": "DB 3879 Dudout Nov 2026 blind test fragment 2 sign",
+        "result": "Dudout rejected the three offered comparisons. Neither conjectured reading was among those comparisons."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro §§5.1.2 and its note publish the partially read fragment: grave language on lines 2 and 4, and bet on line 5 beside an undefined sign. Neither the paper nor the later reported shape test identifies that sign."
+  },
+  "3880": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Israel Antiquities Authority, direct 924 nm recto, https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-9",
+      "extent": "Native region 810 × 1160 of the 7216 × 5412 exposure, SQE image 6131. Three rows of writing survive. A small mark sits to the right of the main group in the top row. The right-hand margin is largely blank; the opposite edge clips all three rows.",
+      "cipher": "The second row includes several looped or upright forms, with partial ink at the sloping left break. The next row lower down has only a few strokes. The original bears no interlinear decipherment. The surviving shape does not give a complete outline of the terminal letter."
+    },
+    "prior_art": {
+      "decode": "DECODE returned no rows for IAA 901-9. The exact recto and its infrared lighting information are available from the SQE object record.",
+      "tomokiyo": "Tomokiyo’s indexed materials yielded no separate reading for 4Q362 fragment 6 or its line-2 verbal ending.",
+      "lasry": "The Lasry published-solutions list has no entry on the Qumran Cryptic B fragment. A search for the fragment-6 verb in HistoCrypt or Cryptologia located no resolution.",
+      "edition": "Oliveiro, p. 175, §5.1.6, transcribes the three lines but translates only line 2, as “they will break out …”. His note describes a possible right arm of vav, bearing a dot at its end rather than a taper. He compares the non-tapering arms of the vav on 4Q362 fragment 9, line 2. https://pure.rug.nl/ws/portalfiles/portal/1536541346/dsd-article-p159_4.pdf#page=18",
+      "literature": "Dudout’s blind comparison with Claude, reported 29 Nov 2026 in the discussion of PR #868, could not distinguish vav, yod and resh. The three successful hidden controls on the same plate establish no reading of this particular sign."
+    },
+    "key_check": "Oliveiro’s published alphabet already yields his tentative reading of the verb. His comparison to fragment 9 line 2 is a published parallel. Its IAA image was available locally. The present check assigns no new value at the broken edge.",
+    "duplicates": "Oliveiro fragment 6 is IAA 901-9. The similarly numbered comparison specimen, Oliveiro fragment 9, is IAA 901-11. DB 3881 concerns a different line of fragments 9–10. DB 3874 describes fragment 6 of a different manuscript, 4Q363. Neither issue #1361 nor PR #1362 includes lead 3880.",
+    "searches": [
+      {
+        "query": "4Q362 fragment 6 terminal vav IAA 901-9 published transcription",
+        "result": "Oliveiro’s §5.1.6 prints a proposed reading and explicitly qualifies the damaged final letter."
+      },
+      {
+        "query": "Qumran they will break out 4Q362 fragment 9 line 2 comparison",
+        "result": "The cited comparison is a separate fragment with non-tapering vav arms. It is part of the editor’s reasoning, not a separate witness to fragment 6."
+      },
+      {
+        "query": "DB 3880 ranked Qumran survey 924 nm terminal sign",
+        "result": "The blind options vav, yod and resh produced an indeterminate answer. The published suggestion remains possible."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro provides a partial transcription and a tentative translation of line 2. The last trace may be vav; the editor and the later blind shape test leave the verbal ending uncertain. Keep the fragment partly read with that uncertainty explicit."
+  },
+  "3881": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Israel Antiquities Authority 901-11 and 901-12, direct recto infrared photographs at 924 nm, original-scale crops. Records: https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-11 and https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-12 . Oliveiro, p. 177, section 5.1.9.",
+      "extent": "The edition presents fragments 9 and 10 as four short lines. This lead concerns line 3 alone. The two separately mounted pieces retain ink signs cut by the edges and breaks. The 1954 group photograph PAM 40.975 was also inspected in overview.",
+      "cipher": "Cryptic B signs in a damaged Hebrew manuscript. Oliveiro treats the two pieces as formerly joined on PAM 40.975 and transcribes line 3 with uncertainty about the first sign and space. He identifies the fourth sign as bet and gives no translation of this line. The old photograph's join is his identification."
+    },
+    "prior_art": {
+      "decode": "The public DECODE search for 4Q362, Oliveiro and Qumran in the companion vetting pass returned no records. The photographed pieces are located by IAA plate number.",
+      "tomokiyo": "An exact 4Q362 query with Tomokiyo and Cryptiana did not locate a separate reading for fragments 9 and 10.",
+      "lasry": "A search by Lasry, Qumran and 4Q362 found no competing publication of line 3. The decipherment and alphabet are credited to Emmanuel Oliveiro.",
+      "edition": "Emmanuel Oliveiro, Cracking Another Code of the Dead Sea Scrolls, Dead Sea Discoveries 33 (2026), p. 177, section 5.1.9 and note 45. Full article https://doi.org/10.1163/15685179-bja10074 . Opened and inspected the printed page. He credits an anonymous reviewer for identifying the join.",
+      "literature": "The joint transcription appears in Oliveiro's edition. His note describes uncertainty in the word break and shapes of aleph. The fourth sign is identified. The earlier group photograph and the IAA manuscript list do not supply plaintext."
+    },
+    "key_check": "Oliveiro's published Cryptic B alphabet in table 1 was used by the editor. The difficulty is interpreting damaged or anomalous signs and spacing within his decipherment.",
+    "duplicates": "No catalogue entry for 4Q362. The database lead search and known.py found the ranked Qumran sweep and other passages from this manuscript, including 3882 on fragment 8, and 3869 on a separately attributed scrap. No second lead on joined fragments 9 and 10 line 3. Live open GitHub searches for 3881, 3882, Oliveiro and 4Q362 returned no issues or PRs.",
+    "searches": [
+      {
+        "query": "4Q362 PAM 40.975 Oliveiro fragments 9 10",
+        "result": "The primary edition gives a partial transcription and credits the join to a reviewer."
+      },
+      {
+        "query": "IAA B-279122 PAM 40.975 scanned infrared negative",
+        "result": "The Leon Levy record identifies the February 1954 recto photograph by Najib Anton Albina. The unlabelled overview is insufficient for an independent word break."
+      },
+      {
+        "query": "known.py 4Q362, IAA 901, Oliveiro, PAM 40.975; comparison of all 4Q362 lead rows",
+        "result": "Matched the ranked passage lead and its edition reference. Fragment 8 and the other 4Q362 leads concern separate material."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro, p. 177 section 5.1.9 line 3, gives a partial reading in his deciphered Cryptic B alphabet. The fourth sign is bet. Spacing and the aleph readings remain unsettled, and the translation slot is blank."
+  },
+  "3882": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "Israel Antiquities Authority 901-10, direct 924 nm infrared recto photograph, two original-scale adjoining regions. https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-10 . Oliveiro p. 176, section 5.1.8.",
+      "extent": "One irregular fragment, numbered 8 in the edition and 10 on IAA plate 901. The printed edition transcribes three surviving lines. The lead singles out the middle line, where several strokes are incomplete.",
+      "cipher": "Ink signs in Cryptic B on a highly damaged surface. The central writing is interrupted and only parts of several signs survive. In the editor's discussion, the fourth sign can be he or ayin. Only the bottoms of the two letters near the end remain."
+    },
+    "prior_art": {
+      "decode": "Public DECODE queries for the manuscript designation, its editor and Qumran in the companion pass returned zero records. The primary citation is the Dead Sea Discoveries edition.",
+      "tomokiyo": "Searching Tomokiyo / Cryptiana with 4Q362 brought up no independent reading for plate 901 fragment 10.",
+      "lasry": "A Lasry query with the manuscript and script name did not identify a reading of this line by Lasry. The published reading is by Emmanuel Oliveiro.",
+      "edition": "Emmanuel Oliveiro, Cracking Another Code of the Dead Sea Scrolls, Dead Sea Discoveries 33 (2026), p. 176, section 5.1.8, line 2 and its note. Inspected the printed transcription, translation and note. https://doi.org/10.1163/15685179-bja10074",
+      "literature": "Oliveiro gives a tentative translation meaning 'because their children'. His commentary considers he and ayin for the fourth sign and aleph or lamed for two later positions. He prefers two lameds from the stroke angle."
+    },
+    "key_check": "Table 1 of Oliveiro's paper gives his recovered monoalphabetic Cryptic B key. Individual readings here depend on fragmentary lower strokes. His preferred reading is already in print.",
+    "duplicates": "known.py and a search of the catalogue and all 4Q362 leads identified the original ranked survey. No other lead is on IAA 901-10 line 2. Adjacent lead 3881 is IAA 901-11 and 901-12. Live searches for 3882, 3881, 4Q362 and Oliveiro returned no open issues or PRs.",
+    "searches": [
+      {
+        "query": "Oliveiro 4Q362 fragment 8 901 photograph Cryptic B he ayin lamed",
+        "result": "The edition's p. 176 both translates the line and preserves the alternative letter choices."
+      },
+      {
+        "query": "Israel Antiquities Authority IAA-901-10, recto direct infrared 924 nm",
+        "result": "The IAA metadata provided the individual photograph. Examined the native-scale fragment, including the damage along the middle writing."
+      },
+      {
+        "query": "known.py 4Q362 Oliveiro IAA 901, followed by 4Q362 catalogue and lead-row comparison",
+        "result": "Fragment 8 line 2 occurs as this one lead. Other plate 901 fragments have separate entries."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro published the partial Hebrew reading and translation at p. 176, section 5.1.8. He offers alternatives for the broken signs and favors two lameds near the end. The damage prevents certainty."
+  },
+  "3885": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "IAA plate 901 fragment 2 direct 924 nm infrared recto at native scale, https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-2 ; printed edition p. 174, §5.1.3.",
+      "extent": "Five printed lines. The lead is line 4. Inspected original-scale regions containing the lower three lines, including the right edge where the line begins. The lobed fragment narrows below this line.",
+      "cipher": "Several distinct ink signs remain to the left of the broken and cracked right-hand edge. The printed line marks an unidentified sign at its opening and gives האנשים at its end."
+    },
+    "prior_art": {
+      "decode": "Public DECODE searches for 4Q362, Oliveiro and Qumran in the companion project pass returned no records. This item is located through the IAA plate catalogue.",
+      "tomokiyo": "The manuscript-specific search with Tomokiyo and Cryptiana in the companion pass found no reading of this passage on IAA 901-2.",
+      "lasry": "The companion 4Q362 and Lasry lookup found no competing publication on IAA 901-2. The credited reader is Emmanuel Oliveiro.",
+      "edition": "Emmanuel Oliveiro, Cracking Another Code of the Dead Sea Scrolls, Dead Sea Discoveries 33 (2026), p. 174, §5.1.3. Oliveiro prints a partial Hebrew transcription and translates the end as “the men.” His line note suggests that the preceding word could be the first member of a construct phrase. דברי האנשים is an example he offers. Its opening is conjectural. https://doi.org/10.1163/15685179-bja10074",
+      "literature": "The ranked survey identified the unresolved sign. The later blind shape checks concern other lines and fragments. None of the listed checks addresses fragment 3 line 4."
+    },
+    "key_check": "The published Cryptic B sign table explains the assigned Hebrew letters. A fragmentarily preserved sign at the edge prevents confirming the proposed opening.",
+    "duplicates": "The repository and catalogue search found the ranked survey, the prior blocked vetting note and separate 4Q362 passages. Other numbered fragments on the same plate have their own entries. No second row on fragment 3 line 4 was identified. Live title/body searches for the two IDs found no open issues or pull requests. Manuscript and surname searches returned #1361 and #1362, both covering 3875, 3876, 3878, 3881 and 3882 only.",
+    "searches": [
+      {
+        "query": "4Q362 fragment 3 line 4 unknown sign Oliveiro 901-2",
+        "result": "Oliveiro prints a partial Hebrew transcription and translates the end as “the men.” His line note suggests that the preceding word could be the first member of a construct phrase. דברי האנשים is an example he offers. Its opening is conjectural."
+      },
+      {
+        "query": "known.py 4Q362, IAA-901-2, Oliveiro; checked the ranked log and PAM 43.697 project",
+        "result": "The repository and catalogue search found the ranked survey, the prior blocked vetting note and separate 4Q362 passages. Other numbered fragments on the same plate have their own entries. No second row on fragment 3 line 4 was identified."
+      },
+      {
+        "query": "GitHub repository open issues and pull requests with 3885, 4Q362 and Oliveiro",
+        "result": "Live title/body searches for the two IDs found no open issues or pull requests. Manuscript and surname searches returned #1361 and #1362, both covering 3875, 3876, 3878, 3881 and 3882 only."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro identified the end of line 4 as “the men” (האנשים), p. 174. The preceding damaged word is an editorial suggestion and its first sign is unassigned."
+  },
+  "3889": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with an AI research agent",
+    "seen": {
+      "kind": "scan",
+      "where": "IAA plate 901 fragment 22 direct 924 nm infrared recto at native scale, https://sqe-api.deadseascrolls.org.il/v1/imaged-objects/IAA-901-22 ; printed edition p. 180–181, §5.1.19.",
+      "extent": "Three lines in the editor’s transcription. The upper two rows on the original-scale recto contain visible groups of ink signs. Very little of the following line remains at the lower edge.",
+      "cipher": "Cryptic B. The printed transcription marks an unidentified trace at the start of each line. It assigns several letters on lines 1–2. Line 3 consists entirely of an unidentified trace. A minute black mark is visible below the second line."
+    },
+    "prior_art": {
+      "decode": "Public DECODE searches for 4Q362, Oliveiro and Qumran in the companion project pass returned no records. This item is located through the IAA plate catalogue.",
+      "tomokiyo": "The manuscript-specific search with Tomokiyo and Cryptiana in the companion pass found no reading of this passage on IAA 901-22.",
+      "lasry": "The companion 4Q362 and Lasry lookup found no competing publication on IAA 901-22. The credited reader is Emmanuel Oliveiro.",
+      "edition": "Emmanuel Oliveiro, Cracking Another Code of the Dead Sea Scrolls, Dead Sea Discoveries 33 (2026), p. 180–181, §5.1.19. The transcription is on p. 180 and its translation and notes continue on p. 181. Oliveiro translates line 2 as “… the mouth that” and leaves the translation spaces for lines 1 and 3 blank. He cites 1 Kings 19:18 as a comparison. On line 1 he takes the margin as evidence for the end of the word צד. https://doi.org/10.1163/15685179-bja10074",
+      "literature": "The repository note for PAM 43.697 fragment 50 compares a pe on IAA-901-22 line 2 with a sign on the different scrap. It describes the narrower bowl and slanted stem. That earlier comparison does not assign the unidentified trace of any of these three lines."
+    },
+    "key_check": "Oliveiro uses his published alphabet in the two upper rows. The line 2 pe has already been used as a reference shape in the repository; the remaining traces do not acquire values from that comparison.",
+    "duplicates": "The four-sign scrap PAM 43.697 fragment 50 (lead 3869) uses IAA-901-22 line 2 as a comparison. It is a different artefact. No other lead covers the three lines of Oliveiro fragment 20. Live title/body searches for the two IDs found no open issues or pull requests. Manuscript and surname searches returned #1361 and #1362, both covering 3875, 3876, 3878, 3881 and 3882 only.",
+    "searches": [
+      {
+        "query": "4Q362 fragment 20 lines 1–3 IAA 901-22 Oliveiro",
+        "result": "The transcription is on p. 180 and its translation and notes continue on p. 181. Oliveiro translates line 2 as “… the mouth that” and leaves the translation spaces for lines 1 and 3 blank. He cites 1 Kings 19:18 as a comparison. On line 1 he takes the margin as evidence for the end of the word צד."
+      },
+      {
+        "query": "known.py 4Q362, IAA-901-22, Oliveiro; checked the ranked log and PAM 43.697 project",
+        "result": "The four-sign scrap PAM 43.697 fragment 50 (lead 3869) uses IAA-901-22 line 2 as a comparison. It is a different artefact. No other lead covers the three lines of Oliveiro fragment 20."
+      },
+      {
+        "query": "GitHub repository open issues and pull requests with 3889, 4Q362 and Oliveiro",
+        "result": "Live title/body searches for the two IDs found no open issues or pull requests. Manuscript and surname searches returned #1361 and #1362, both covering 3875, 3876, 3878, 3881 and 3882 only."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Oliveiro pp. 180–181 assigns several signs and gives a partial translation on line 2. Each of lines 1–3 retains an unidentified sign. Line 3 has only the trace and no translation."
+  }
+}

@@ -1,0 +1,83 @@
+key v6.1 build report
+token counts: pairs N left out=46, pairs P left out=2, pairs X left out=18, pairs tokens=2167, pairs unsure group left out=5, v5 N left out=85, v5 T left out=25, v5 X left out=45, v5 tokens=1382, v5 unsure group left out=11
+codes (types) 871: S 168, P 189, T 468, N 46
+codes by where seen: pairs=359, pairs+v5=288, v5=224
+v6 codes 726, all still present True; new codes not in v6: 145 (of which with a letter under the group: 30)
+values changed from v6 (normalised value differs): 36
+  3	v6 -s-/T	-> v6.1 He-/P	other: hen|s
+  63	v6 il/T	-> v6.1 il_a_été/T	other: il
+  111	v6 -berg/T	-> v6.1 insist-/T	other: berg
+  140	v6 -ssan-/T	-> v6.1 issue/T	other: ssan
+  266	v6 -li-/T	-> v6.1 lit-/P	other: li
+  282	v6 -rances/T	-> v6.1 long-/T	other: rances
+  321	v6 -ha-/T	-> v6.1 mi-/P	other: ha
+  323	v6 -mum/T	-> v6.1 mu-/T	other: mum
+  368	v6 man-/T	-> v6.1 mandé/T	other: man
+  454	v6 mo-/T	-> v6.1 mon/T	other: mo
+  501	v6 pas/T	-> v6.1 n'est/T	other: pas
+  601	v6 -no-/T	-> v6.1 or-/T	other: no
+  615	v6 ob-/T	-> v6.1 observer/T	other: ob
+  673	v6 -pe-/T	-> v6.1 -p-/T	other: pe
+  1443	v6 -tol-/T	-> v6.1 -to-/T	other: tol
+  1466	v6 tems/T	-> v6.1 temps/P	other: tems
+  1487	v6 -b-/T	-> v6.1 tombe/T	other: b
+  1520	v6 tra-/T	-> v6.1 trait/T	other: tra
+  1540	v6 trou-/T	-> v6.1 trouve/P	other: trou
+  1550	v6 Her-/P	-> v6.1 -t-/P	other: her
+  1637	v6 savoir/P	-> v6.1 voir/P	other: savoir
+  1706	v6 VMté/S	-> v6.1 Votre_Majesté/P	other: sa majeste|vmte
+  1810	v6 Aca-/T	-> v6.1 Ac-/P	other: aca
+  1812	v6 -u-/T	-> v6.1 Ac-/T	other: u
+  2118	v6 arrivé/T	-> v6.1 arriv-/P	other: arrive
+  2126	v6 -ations/T	-> v6.1 -ation/P	other: ations
+  2250c	v6 -z-/T	-> v6.1 -ber-/P	other: z
+  2284	v6 crimi-/T	-> v6.1 -scrire/T	other: crimi
+  2322	v6 celles/T	-> v6.1 celle/P	other: celles
+  2428	v6 Cte/T	-> v6.1 Comte/P	other: cte
+  2436	v6 consen-/T	-> v6.1 concili-/T	other: consen
+  2776	v6 deman-/S	-> v6.1 demande/P	other: deman
+  2826	v6 devoir/T	-> v6.1 devoit/P	other: devoir
+  3018	v6 -es/S	-> v6.1 -s/S	other: es|tes
+  3153	v6 eus-/T	-> v6.1 -euse/P	other: eus
+  3184	v6 facul-/T	-> v6.1 -fa-/T	other: facul
+status changed with the same or a new value: 63 (raised 61, lowered 2)
+codes with a letter under the group: 65; of these the bare number is also in the key for 38; codes split (bare number and lettered form carry different values): 32
+  32=hors	32b=ho-
+  63=il_a_été	63c=il_a
+  426=mieux	426b=-mi-
+  428=mille	428a=mill-
+  642=ordinaire	642b=ordina-
+  784=plus	784a=plu
+  878=Prusse	878c=pru-
+  884=puisque	884b=puis-
+  1115=-ne	1115b=rég-
+  1201=réussir	1201a=Reuss
+  1204=rien	1204b=-ri-
+  1244=saisi	1244a=sai-
+  1246=sauroit	1246c=sa-
+  1302=toujours	1302a=-serv-
+  1536=trop	1536a=Trô-
+  1615=vérité	1615a=véri-
+  2163=autre	2163a=autr-
+  2163=autre	2163b=aut-
+  2170=avec	2170a=aven-
+  2250=Berlin	2250c=-ber-
+  2252=Brandebourg	2252f=-bourg
+  2305=capable	2305c=capa-
+  2308=car-	2308a=-ca-
+  2404=circonspection	2404a=cir-
+  2405=circonstances	2405i=cir-
+  2418=commende-	2418c=command-
+  2770=de_la	2770a=de_l'
+  2775=demain	2775c=dem-
+  2778=démi-	2778a=dem-
+  2781=De-	2781a=-den-
+  3221=fait	3221a=fai-
+  3300=fut	3300a=fu-
+codes with more than one value seen: 170
+--- alphabetical audit (scripts/audit_alpha_v6_1.py; full list key/key_v6_1_alpha_audit.txt). key/key_v6_1.tsv = audited key; key/key_v6_1_preaudit.tsv = two-context build, figures above ---
+S/P codes audited: 352 (not audited, stops/marks/numerals or no letters: 5: 3371 3377 3378 3380 3381)
+adjacent S/P pairs in alphabetical order before the audit (first letter): 338 of 351
+longest alphabetical chain: 339; dropped to T: 13
+key after audit: 871 codes: S 165, P 179, T 481, N 46
+3/5 twin codes merged: 0 (none attempted). Class I (interpolated) values: none made.

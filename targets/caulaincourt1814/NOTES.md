@@ -1,6 +1,6 @@
 # Caulaincourt to Napoleon, Congress of Châtillon, 1814: the undeciphered letter of 25 February (AN AF/IV/1676 no. 131) and its keyed siblings
 
-Status: in progress (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
 
 Catalogue no. 534, archive request ar-240. Contributed by Jean-Loko (archive visit of 7 Nov 2026, photographs),
 with Claude Code (Claude Opus 5.5 and Sonnet 5.5) for the transcriptions and the key alignment.

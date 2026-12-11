@@ -1,0 +1,78 @@
+{
+ "C": {
+  "params_new": {
+   "p_pool": 0.09354540832699718,
+   "p_sticky": 0.3149250911530715,
+   "ab_rot": 0
+  },
+  "params_b5": {
+   "nomen": 1348.6013286409604,
+   "p_single": 0.5142255402262244,
+   "homo": 23.086368390063022,
+   "overlap": 0.7220370039859895,
+   "p_null": 0.035076195108044994
+  },
+  "target_matches": 2,
+  "guard_fit_matches": 15,
+  "b5_fit_matches": 16,
+  "target_values": {
+   "d_adj_exact": 0.008454835648347855,
+   "d_adj_ld1": 0.03609122019958014,
+   "j_jacc_excess": 0.04125953292894842,
+   "k_jsd_halves": 0.0029843667557400543
+  },
+  "real_targets": {
+   "d_adj_exact": 0.008426077703965721,
+   "d_adj_ld1": 0.04218790440859287,
+   "j_jacc_excess": 0.03697201973557625,
+   "k_jsd_halves": 0.06242046018626923
+  },
+  "tol_targets": {
+   "d_adj_exact": 0.0008426077703965722,
+   "d_adj_ld1": 0.0050187727013609185,
+   "j_jacc_excess": 0.007538348596256735,
+   "k_jsd_halves": 0.020536470972993947
+  },
+  "tuning_seed": 101,
+  "trials": 121,
+  "prereg_sha256": "6f34c9ba56dba9a26a22869244aead1c8a335b92c3570fff28542097b667778e"
+ },
+ "G": {
+  "params_new": {
+   "w_prev": 0.212104539033965,
+   "p_stay": 0.13316577274736002,
+   "p_lang": 1
+  },
+  "params_b5": {
+   "p_reuse": 0.2598400989288002,
+   "w_page": 0.5060619010201797,
+   "w_sect": 0.26903593547103466,
+   "habit": 0.026487410961650238,
+   "p_n1": 0.6245141677978139
+  },
+  "target_matches": 2,
+  "guard_fit_matches": 5,
+  "b5_fit_matches": 7,
+  "target_values": {
+   "d_adj_exact": 0.01982011447260834,
+   "d_adj_ld1": 0.0913818479149632,
+   "j_jacc_excess": 0.037541202293866524,
+   "k_jsd_halves": 0.060849520277589
+  },
+  "real_targets": {
+   "d_adj_exact": 0.008426077703965721,
+   "d_adj_ld1": 0.04218790440859287,
+   "j_jacc_excess": 0.03697201973557625,
+   "k_jsd_halves": 0.06242046018626926
+  },
+  "tol_targets": {
+   "d_adj_exact": 0.0008426077703965722,
+   "d_adj_ld1": 0.0050187727013609185,
+   "j_jacc_excess": 0.007538348596256735,
+   "k_jsd_halves": 0.020536470972993992
+  },
+  "tuning_seed": 101,
+  "trials": 121,
+  "prereg_sha256": "6f34c9ba56dba9a26a22869244aead1c8a335b92c3570fff28542097b667778e"
+ }
+}

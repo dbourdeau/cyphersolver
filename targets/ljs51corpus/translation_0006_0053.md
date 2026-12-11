@@ -24,7 +24,7 @@ the Arabic).
 | 2r.4 | 2r l.4-9 | low | medium |
 | 2v.3 | 2v l.3-7; pt 3r l.4-5 | medium | medium |
 | 3r.7 | 3r l.7-11; pt 3v l.5-8 | low | low |
-| 3v.12 | 3v l.12-4r l.2; pt 4r l.4-7 | medium | medium |
+| 3v.12 | 3v l.12-13; pt 49r l.6-7 | high | see 3v.12+49r.1 in translation_supplement.md |
 | 4r.9 | 4r l.9-13; pt 4v l.1 | high | high |
 | 4v.4 | 4v l.4-6; pt 5v l.5 | high | high |
 | 4v.8 | 4v l.8-5r l.2; pt 5v l.7-8 | medium | medium |
@@ -77,9 +77,9 @@ Totals: 40 chains; 39 with a plaintext translated (1r.2 has none). Translation c
 
 **Note:** genre and theme unknown; the lower half of f. 1r (l.10-13 and a heading beginning باب) is faint and not read.
 
-**Technique note (line below the block):** ثم الالف واحدا لعدم اللامة [?] المذكر في ال[?] - "then the alif [written]
-as one [sign], because of the absence of the lāma [?] mentioned in the [...]". المذكر is more likely "mentioned"
-(al-madhkūr) than "masculine"; لامة may stand for lām-alif (the record's own suggestion). The rest of the line is not read.
+**Technique note (end of l.7 and l.8):** وجعل اللام الف [..] واحدا لعدم المامه بالمترجم فحلل[ت..] - "and he made the lam-alif
+one [sign] for lack of acquaintance with ciphers, and I solved [it]" (2 Dec 2026; لعدم as Brice Dudout read it; the
+start of l.8 is worn).
 
 ---
 
@@ -194,28 +194,12 @@ they were solved, given what we relied on in them: few alifs, rare words, parono
 
 ---
 
-## 3v.12 (f. 3v l.12-13 and 4r l.1-2; plaintext f. 4r l.4-7)
+## 3v.12 (f. 3v l.12-13; continued on f. 49r l.1-4)
 
-**Arabic plaintext:**
-
-الشيخ من وسط نجد لدن الاكناف وفي الفواحش مفنن كامل الاوصاف / يرى دخول جهنم انجى للارداف ويدعي انها من جملة الالطاف
-
-**Translation:**
-
-> The shaykh, from the middle of Najd, pliant of flanks (ladn al-aknāf),
-> and in obscenities versatile, perfect in his qualities;
-> he holds that entering Jahannam (Hell) is safest for the buttocks (al-ardāf),
-> and claims that it is among the [divine] favours (al-alṭāf).
-
-**Metre:** not identified (monorhyme in -āf; the lines are long and do not scan as a classical metre as recorded).
-
-**Note:** obscene satire (mujūn/hijāʾ) of a "shaykh from Najd", composed by the patron ("from his fortunate verse");
-the joke turns on Hell as preferable for the buttocks, implying a pathic. "Jahannam" may carry a second, obscene
-sense; not established. Source: the patron's own verse per the compiler; not checked.
-
-**Technique note:** 3v l.9-11 (before the block): "... and the dropped yāʾ; then he, may God support him, wrote on the
-matter from his fortunate verse." 4r l.2-3: "Shaykh Shihāb al-Dīn brought it to me and I solved it quickly; and it is
-[the following]." 4r l.12-13 (after the next block): "and he made the riddle in two forms" (صيغتين, word doubtful).
+Corrected on 2 Dec 2026. The two rows on 3v l.12-13 are the first eight words of the cipher that ends on 49r l.1-4; it
+is translated as 3v.12+49r.1 in `translation_supplement.md`. The signs of 4r l.1-2 and the text of 4r l.4-7, which
+this entry used to give, are the end and the solution of 30v.7 and are translated there (`translation_0054_0077.md`).
+The earlier entry also read لدن for لا من and انجى للارداف for ان حوى الارداف.
 
 ---
 
@@ -739,16 +723,16 @@ verse in a different pen, to make it harder, and he said: he will solve it. And 
 
 **Translation:**
 
-> She says: "Ask Yaḥyā ibn Aktham for a favour." I said: "Ask him yourself, O lord [of Yaḥyā ibn Aktham]."
+> She says: "Ask Yaḥyā ibn Aktham for a favour." I said: "Ask Him, the Lord [of Yaḥyā ibn Aktham]."
 
 **Metre:** ṭawīl (scanned here).
 
-**Note:** the cipher stops at رب; the verse ends ربَّ يحيى بن أكثما, a repeat of the name in the first hemistich, which
-the cipherer left for the reader to supply (bracketed in the translation). Yaḥyā ibn Aktham (d. 857) was chief judge
-under al-Maʾmūn, accused throughout his career of pederasty (English Wikipedia): the point is that she, not the poet,
-has power over him. Source as for 12v.8.
+**Note:** the cipher stops at رب; the verse ends ربَّ يحيى بن أكثما, a repeat of the name in the first hemistich, which is
+not in the cipher (bracketed in the translation). ربَّ is taken with the pronoun of سليه: ask Him, the Lord of Yaḥyā, that
+is, ask God and not the judge (after Brice Dudout, 2 Dec 2026; not checked by an Arabist). Yaḥyā ibn Aktham (d. 857) was
+chief judge under al-Maʾmūn (English Wikipedia). The source of the verse is the one given for 12v.8.
 
-**Technique note:** as for 12v.8: "They are two verses, each verse in a different pen, to make it harder"; 12v l.11
+**Technique note:** this is the second of the "two verses, each verse in a different pen, to make it harder"; 12v l.11
 "and the second".
 
 ---

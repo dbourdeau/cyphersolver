@@ -1,0 +1,74 @@
+[
+  {
+    "year": 1628,
+    "date": "20 August 1628",
+    "title": "Herman Wrangel to Gustav II Adolf, six unglossed cipher lines in a dispatch from the Polish campaign",
+    "correspondents": "Herman Wrangel → Gustav II Adolf of Sweden",
+    "place": "Prussian theater of the Polish–Swedish War; exact dateline place needs confirmation",
+    "language": "German",
+    "region": "Central Europe",
+    "period": "1611-1650",
+    "shelfmark": "Riksarkivet, SE/RA/1133/1133.07/34, Skrivelser till Gustav II Adolf, fol. 56r–v; R0002229 frames 334 right and 335 left",
+    "folio_note": "The target is six consecutive unglossed lines on frame 334 right only, from the row starting 60·14·53·46·74 through the row starting 73·70·24·79. Frame 335 left supplies the date and signature and continues the same letter, with glosses.",
+    "cls": "C",
+    "status": "The manuscript has interlinear German readings for its first three numeric lines and many later fragments. Six consecutive full-width numeric rows in the opening section lack equivalent glosses. No parallel reading or exact key was identified for those rows.",
+    "why": "A coherent unglossed passage in a field marshal’s dispatch to the Swedish king in 1628. The surviving period readings in the same hand provide evidence for recovering the missing text.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "score_note": "Dotted numeric groups are clear, and substantial period German cribs occur elsewhere in the letter. No complete key was identified.",
+    "verify": "Transcribe the six rows and collate later German interlinear glosses by group. Seek a sender’s draft for the same date and compare the relevant edition entries by sender and recipient.",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "source": "Swedish National Archives, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/34",
+    "links": [
+      {
+        "label": "Riksarkivet exact scan, cipher on right",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0002229_00334"
+      },
+      {
+        "label": "Direct archive image, cipher on right",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002229_00334/full/1550,/0/default.jpg"
+      },
+      {
+        "label": "Archive image with conclusion and signature",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002229_00335/full/1550,/0/default.jpg"
+      },
+      {
+        "label": "Swedish Royal Academy edition directory",
+        "href": "https://www.vitterhetsakademien.se/publikationer/publikationskatalog/rikskansleren-axel-oxenstiernas-skrifter-och-brevvaxling.-senare-avdelningen.html"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0002229_00334/full/1550,/0/default.jpg",
+        "extent": "Visually examined the exact letter on frame 334 right and frame 335 left at 1550 pixels. The first three numeric rows carry interlinear decipherment, then six consecutive rows lack glosses. Subsequent annotations include Dragoner and Gubernator.",
+        "cipher": "Dotted numerical groups, usually two digits and occasionally longer. Unglossed first line opens 60·14·53·46·74·22; final unglossed line opens 73·70·24·79. The adjudicated scope is six lines only."
+      },
+      "prior_art": {
+        "decode": "Indexed DECODE searches for exact date, shelfmark, sender and receiver yielded no matching document or key. R4122 is catalogued for Gustaf Horn and Banér, around 1630–31, with different correspondents and Swedish readings.",
+        "tomokiyo": "No work located under sender, date, scan ID or shelfmark in indexed Cryptiana searches.",
+        "lasry": "No exact result from indexed Lasry and HistoCrypt searches for sender, receiver and date.",
+        "edition": "The Royal Academy identifies AOSB II:9 as Wrangel and others to Chancellor Axel Oxenstierna, a different recipient. AOSB I:4 collects the chancellor’s correspondence. No exact edition or reading surfaced in date and correspondent searches or indexed searches of the Swedish General Staff’s Polska kriget. A physical sender’s draft remains unchecked.",
+        "literature": "The earlier repository scan sweep documented the partially annotated manuscript but excluded it from the open-item count. No publication of the six rows was found."
+      },
+      "key_check": "The same witness contains contemporary crib material, but no complete key was identified. The near-period Horn–Banér key R4122 describes a different form and intended recipients, with two-digit alphabet ranges plus separate signs, whereas these German lines repeatedly use longer dotted numbers. Its archived key file was unavailable for a full mechanical test.",
+      "duplicates": "Immediate neighboring 19 and 22 August dispatches begin or end either side of the exact cipher witness and are different letters. No matching clear copy was located. Exact case absent from comparison worktree HEAD 6031c5b3e5 and site search. The earlier repository sweep records this as excluded at the time.",
+      "searches": [
+        {
+          "query": "SE/RA/1133/1133.07/34 R0002229_00334; Herman/Hermann Wrangel, Gustav/Gustaf Adolf, 20 August / 20 augusti / 20/8 1628",
+          "result": "Official images establish the text and dates. Indexes yielded no exact distinguishable reading."
+        },
+        {
+          "query": "AOSB II:9 Bref från Herman Wrangel; AOSB I:4; Sveriges krig 1611–1632, Bd 2, Polska kriget",
+          "result": "The AOSB edition is centered on the chancellor as addressee or author. Indexed exact-date searches of the military history yielded no matching passage."
+        }
+      ]
+    }
+  }
+]

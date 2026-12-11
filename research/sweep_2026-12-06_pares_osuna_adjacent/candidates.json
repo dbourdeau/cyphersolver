@@ -1,0 +1,78 @@
+[
+  {
+    "year": 1648,
+    "date": "9 March 1648",
+    "title": "Cardinal Gil de Albornoz to the Count of Oñate, Rome, 9 March 1648",
+    "correspondents": "Cardinal Gil de Albornoz → Íñigo Vélez de Guevara y Tassis, Count of Oñate",
+    "place": "Rome",
+    "language": "Spanish",
+    "region": "Spain",
+    "period": "1611-1650",
+    "shelfmark": "AHNOB, OSUNA,CT.8,D.2, f. 1r, PARES frame 2",
+    "folio_note": "Six cipher lines follow the reference to the ambassador’s house. The blank left margin and surviving docket contain no decipherment.",
+    "cls": "A",
+    "status": "Cipher survives in an autograph draft. No contemporary or published reading identified.",
+    "why": "One exact cipher passage in the Rome–Naples correspondence. A published cipher table gives some plausible Spanish on a short sample.",
+    "importance": 3,
+    "solvability": 4,
+    "difficulty": 3,
+    "score_note": "The complete unit is digitized. A published related key may help recover the passage.",
+    "verify": "Check all six lines against key K1 and compare with any matching 9 March letter in the recipient’s papers.",
+    "links": [
+      {
+        "label": "PARES description",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939457"
+      },
+      {
+        "label": "PARES viewer",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939457"
+      },
+      {
+        "label": "Cipher on f. 1r",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/showimg/6270586"
+      },
+      {
+        "label": "Comparable keys K1 and K2",
+        "href": "https://cyphersolver.com/albornoz1648.html"
+      }
+    ],
+    "seen": "image",
+    "source": "PARES, 6 December 2026 sweep of neighboring Osuna diplomatic papers",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-06",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "PARES 3939457. Dated docket frame 1 (6270585), ciphertext and signed closing frame 2 (6270586), f. 1r.",
+        "extent": "Six lines between clear Spanish passages.",
+        "cipher": "Numerals, letters and signs follow the reference to the ambassador’s house and precede the prayer in clear. The left margin is blank and neither frame contains a decipherment."
+      },
+      "prior_art": {
+        "decode": "The neighboring-unit DECODE RecordsList correspondent search found no match for Oñate or Albornoz. The indexed search for their names with 3939457 found no exact record.",
+        "tomokiyo": "Indexed Spanish cipher material was checked for the correspondents, exact date or shelfmark, with no matching reading.",
+        "lasry": "Searches joining the correspondents and date with Lasry, DECRYPT, and HistoCrypt found no reading. The published 24 July Albornoz solution concerns a different sender, date, and folio.",
+        "edition": "Exact date, shelfmark, and Puerto Hércules searches located the PARES description and no edition. The glosses in OSUNA,CT.8,D.1 are for Oñate’s letters in the opposite direction.",
+        "literature": "Martín Monge, Tiempos Modernos 34, p. 104, cites an Albornoz letter of the same date to the Marqués de los Balbases, CT.9,D.4. No reading of this Oñate dispatch appeared in date and shelfmark searches."
+      },
+      "key_check": "K1 and K2/K2b were applied to a limited hand-transcribed sample. K1 gives plausible Spanish, including Cardenal and paraqui, with gaps and uncertain transcribed signs. K2/K2b yielded no coherent phrase. No full reading was found.",
+      "duplicates": "known.py found only this sweep’s new notes for 3939457, 6270586, OSUNA,CT.8,D.2, and 9 March 1648. The July royal letter and nearby glossed Oñate dispatches differ in date, shelfmark or direction.",
+      "searches": [
+        {
+          "query": "3939457; 6270586; OSUNA,CT.8,D.2; 9 March 1648",
+          "result": "No matching ledger entry or reading."
+        },
+        {
+          "query": "Albornoz Oñate 9 de marzo de 1648 Puerto Hércules decipherment edition",
+          "result": "PARES description only. The same-date letter discussed by Martín Monge is to Balbases."
+        },
+        {
+          "query": "Albornoz Oñate cipher DECODE Cryptiana Lasry HistoCrypt",
+          "result": "No matching reading."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

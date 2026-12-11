@@ -1,0 +1,5 @@
+# Catargiu's cipher telegrams to Prince Carol, 1873
+
+The National Archives' Royal House inventory identifies original cipher telegrams sent by Interior Minister Lasc?r Catargiu to Prince Carol during his trip abroad in June?July 1873. The 16 folios cover both the telegram subgroup and a report. The cipher subgroup counts once. Its exact dates, cipher lengths and any separately filed decipherments need an archive scan. [Official inventory, p. 84, item 1](https://biblioteca-digitala.ro/reviste/carte/arhivele-nationale/casa-regala-documente-oficiale_1866-1900-inventar-arhivistic_vol-I_2003.pdf#page=100)
+
+The published English abridgment of Carol's memoirs was checked around June and July 1873. The 1997 diplomatic collection has a French consular report dated 8 July that gives context but belongs to a different route. The unabridged German memoirs and the Interior Ministry registers remain to be checked. No scans were downloaded. [Memoirs](https://www.gutenberg.org/cache/epub/48509/pg48509-images.html) ? [French report](https://biblioteca-digitala.ro/reviste/carte/arhivele-nationale/independenta-romaniei-constiinta-europeana_1997.pdf#page=152)

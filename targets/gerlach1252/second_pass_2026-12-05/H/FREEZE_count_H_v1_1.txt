@@ -1,0 +1,25 @@
+batch H second pass: count v1.1 frozen BEFORE the NOTES, reading and translation were rewritten for it (Code Breaking project, Malcolm McBratney, with Claude)
+frozen: 2026-12-04T13:32:43Z
+supersedes the v1.0 count (FREEZE_count_H.txt, freeze_count/, 13:28:56Z: 928/29/899), kept unchanged. Error found after the v1.0 freeze, while writing the notes: words_H.py read a word whose letters matched even when one of its signs was undecided on the image; one word affected, 78.23 'der' (SIG? under the ink blot), now a hole. words_H.py corrected (undecided checked first) and manual_H.json given its blocker; no other word changed (diff of words_H.tsv: 1 line)
+count: 928 words, 30 holes, 898 read = 96.77%, need ceil(0.95 x 928) = 882
+--- md5
+6c478aa59747bc9b5c0f85a9521690ed  count_H_pass2.md
+a7008639f029103e04a49fc409afc404  reading_H_pass2_body.md
+0a2e8d5cef9af1b8cacf57e8d86083be  words_H.tsv
+6046b59c9b2ad4ae7e2b842119392280  manual_H.json
+cd8a2b0887ffdde2ac0b82be5dbeef97  H_pass2_v31.tsv
+03f92c44c6918d631780b752d9f3c6f6  BLIND_H_pass2.tsv
+241ba361c3f9a674c1fb2b2cbffa6986  IMAGE_CHECK_H.tsv
+51476cc53a31600ff619cc2249ff9c0b  scripts/words_H.py
+464003d39898fb234d1e0a7d89fd3c69  scripts/make_reading_H.py
+8b7410351b2a995e4d20fc71a03dcf49  scripts/sens_H.py
+51d2d973238f528d32101822a6886a26  key_v3_1/FREEZE_key_v3.txt
+1b390fd70447de60ff741658a1faf0bc  key_v3_1/FREEZE_key_v3_1.txt
+1fdc6cf548143eb654dd802fa32e28b2  key_v3_1/decode_v3.py
+c1c38947161162c74c750ae315eb47b4  key_v3_1/key_v3.tsv
+d54e060e50f65b42c785ac40d086ccff  key_v3_1/key_v3_rules.tsv
+--- sha256
+e2940caec949ba78585e2e51e7699991f18b70c4a579da66f1512c4011e55255  count_H_pass2.md
+6842acfb8c3b6450db6359c33612939e76b9db90c84dbf5035cf5a091735d847  reading_H_pass2_body.md
+91bbca2e7c0869c6d0183f210b491e9a2dbf3f54373d1725e639a6106dd311a4  words_H.tsv
+ff8a5493844ce7fe817e5a789973bc4099398ea3fa27ebec7ac62ae0b9095cdc  manual_H.json

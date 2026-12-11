@@ -1,4 +1,4 @@
-Status: in progress (Brice Dudout, 9 Nov 2026; the Cobham alphabet passes a held-out test on DECODE R8489 f. 78v, 0.917 vs best of 200 shuffled keys 0.284; codes 22, 26, 27 and the square identified from the f. 78r gloss; R8490 cipher re-read in part: 35/43 cipher words = 81% (21 sure, 14 probable, 0 restored, 8 unresolved), 41/49 = 84% with the codes, below the 95% rule). Next step: the 8 unresolved words of R8490 (ll. 9, 10, 12, 19, 33, 34), then R8492.
+Status: in progress (Brice Dudout, 3 Dec 2026). All four letters are read in part, below the 95% bar: R8490 35/43 = 81%; R8492 20/55 = 36%; R8495 12/38 = 32% (13/38 = 34% counting the independent Fable reading of R07, probable); R8496 26/32 = 81% (revised from 18/30, see `reading_R8496.md`). These shares count sure and probable words; by the README rule of 19 Nov 2026 (sure words only) R8496 is 10/32 = 31%. The documents stay "decoded, not read". Follow-up to PR #1140: `adjudication_PR1140_en.md`, `plate_0212_en.md`, `fable_0212_en.md`.
 
 # Cobham 1588: an independent check of the key, and four codes (Brice Dudout, with Claude)
 
@@ -75,3 +75,23 @@ Word table, classes and passages: `reading_R8490.md` (the French working file is
 - Readings: `reading_R8492.md` (36%), `reading_R8495.md` (32%), `reading_R8496.md` (60%): read in part, class unchanged. French worksheets with word-by-word justification: `frozen/LECTURE-<R>.md`.
 - Codes: only the dotted .V. of f. 88r l. 6 is new, and it occurs once; nothing measured.
 - No DECODE image or crop is in this folder.
+
+## 3 Dec 2026: follow-up to PR #1140 (Prabal's review of our transcriptions)
+
+Asked by Daniel on PR #1140 (3 Dec): our own files, kept beside our frozen files, so that each contributor keeps their own.
+
+- `adjudication_PR1140_en.md`: English table of the 36 transcription differences of PR #1140, each checked on the image
+  (ours 6, his 12, undecided 18). French reference, hashed: `frozen/ADDENDUM-ARBITRAGE-PR1140.md` (+ `.sha256`).
+- `plate_0212_en.md`: protocol and results of the two blind shape plates of 2 Dec. French references, hashed:
+  `frozen/plate-0212/` and `frozen/ADDENDUM-PLANCHE-0212.md` (3/3 controls; E18a pos. 2 = 7, so `{7|I}` holds; *Ihon* and
+  *Ladi* sure); `frozen/plate-fable-0212/` (with freetsa time stamps) and `frozen/ADDENDUM-PLANCHE-FABLE-0212.md`
+  (1/2 controls; no effect applied).
+- `reading_R8496.md`: revised counts, 26 of 32 cipher words = 81% (10 sure, 16 probable, 1 restored, 5 unresolved). The
+  word count is 32 because the frozen run `F c V A h r L {Q|7} O I W {U|v} u 8 R` (C06) divides, with Γ = e, into
+  *for / the / Ladi / ‹…›* instead of *forth / ‹…›*; no sign changed.
+- `fable_0212_en.md`: independent reading by Fable (Anthropic API) of E14, E24b, R07 and R14, all probable, not checked by a
+  person: R07 = {letters} (R8495 13/38 = 34%); R14 pos. 1-2 = clear "to"; E14 is not a 7 ("or" in clear); E24b ⅃ = a
+  variant of E (*France*).
+- E18a, E14, E24b, R07 and R14 in Prabal's files are his to change; we only report our readings.
+
+Frozen files of 9 and 13 Nov are unchanged. No DECODE image, crop or derivative is in this folder.

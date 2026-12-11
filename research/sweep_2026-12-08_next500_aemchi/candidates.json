@@ -1,0 +1,138 @@
+[
+  {
+    "year": 1948,
+    "date": "1948-01-22",
+    "title": "Pedro de Alba to the Mexican embassy in Buenos Aires, telegram 126 with an unread quotation",
+    "correspondents": "Pedro de Alba, Mexican ambassador in Santiago, to the Embassy of Mexico in Buenos Aires. The quoted dispatch is referred to as no. 50161.",
+    "place": "Santiago, Chile to Buenos Aires, Argentina",
+    "language": "Spanish in the accompanying worksheet. Cipher consists of five-letter groups.",
+    "region": "Americas",
+    "period": "1901-1950",
+    "shelfmark": "Acervo Historico Diplomatico Genaro Estrada, Mexico SRE, Mexico embassy in Chile, AEMCHI-1-3, telegram 126, PDF p. 428 (fol. 271), with p. 430 continuation and pp. 432-433 worksheets",
+    "folio_note": "The first cipher sheet contains eight rows. Its citation frame is partly read in the worksheet, while the long quotation is replaced with a reference to telegram 50161. The next cipher sheet and the last worksheet contain concluding words.",
+    "cls": "C",
+    "status": "Online cipher is visible. The local worksheet identifies the quotation's source but does not give its text. No separate reading of the quotation was matched.",
+    "why": "This is a bounded unread passage in a named and numbered transmission whose framing text and neighboring worksheets supply comparison material.",
+    "importance": 2,
+    "solvability": 4,
+    "difficulty": 3,
+    "score_note": "The file preserves many same-period parallel cipher/plain pairs and explicit token glosses. The original incoming dispatch may provide another route to the quoted text.",
+    "verify": "Transcribe the eight rows on PDF p. 428 and separate its first three framing groups. Compare the closing material on pp. 430 and 433. Locate incoming telegram 50161 in Mexican diplomatic records and compare any exact counterpart.",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "seen": "image",
+    "source": "Secretaria de Relaciones Exteriores, Archivo de la Embajada de Mexico en Chile, AEMCHI-1-3 official scans. Page numbers refer to the downloadable PDF.",
+    "links": [
+      {
+        "label": "Official archive inventory",
+        "href": "https://portales.sre.gob.mx/acervo/acervo/74-acervo-historico-diplomatico/servicios/516-chile-asilo-11"
+      },
+      {
+        "label": "Official scans, use PDF pages 428-434",
+        "href": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing PDF pp. 428, 430, 432-434",
+        "extent": "Eight rows on p. 428, with introductory words on p. 432. The visible continuation p. 430 and mapping p. 433 are context. The separate numbered telegram 127 on p. 434 has its own reading.",
+        "cipher": "The first three groups LIZEJ FEPUM DENOG match the heading, request to communicate and opening quotation punctuation on p. 432. The following eight-line body begins LIZEJ PALUB LAJIF FEHAJ KILUP. The 126 worksheet substitutes a source telegram pointer for this run."
+      },
+      "prior_art": {
+        "decode": "No exact DECODE match surfaced for AEMCHI-1-3 telegram 126, the cipher incipit, or the January 1948 Santiago route.",
+        "tomokiyo": "No matching Cryptiana result for the reference, sender and date.",
+        "lasry": "No matching historical cipher publication identified this outgoing message or the full text of the quotation.",
+        "edition": "The 699-page digitized file was screened. The worksheet supplies the quoted wire number, but a matching incoming text was not identified. Indexed date, names, wire number and route found no matching continuous reading.",
+        "literature": "The SRE inventory establishes the file provenance. Searches with Pedro de Alba, General Guevara, Buenos Aires and telegram 50161 did not bring up a reading of the quotation."
+      },
+      "key_check": "Nearby worksheets preserve many Spanish-to-letter-group correspondences in the 1948 traffic. The partial worksheets on pp. 432-433 map the introduction and closing material but do not give the running quotation visible on p. 428.",
+      "duplicates": "The separate telegram 127 on p. 434 is fully readable using the lower p. 432 worksheet and contributes no target. Its reference to the same incoming dispatch is contextual. The p. 428 quotation alone counts here.",
+      "searches": [
+        {
+          "query": "\"AEMCHI-1-3\" \"1948\" \"50161\" telegrama Pedro de Alba",
+          "result": "Official PDF confirmed. No matching incoming plaintext surfaced."
+        },
+        {
+          "query": "\"Pedro de Alba\" \"General Guevara\" \"22 de enero de 1948\" telegrama Santiago Buenos Aires",
+          "result": "Indexed sources did not identify the exact dispatch."
+        },
+        {
+          "query": "Official AEMCHI file PDF pp. 428-434, 126 against 127",
+          "result": "Matched the p. 432 lower worksheet to no. 127. The upper worksheet leaves no. 126 quotation referenced rather than written out."
+        }
+      ],
+      "verdict": "open"
+    }
+  },
+  {
+    "year": 1947,
+    "date": "Late June 1947, between the adjacent 27 and 30 June dispatches",
+    "title": "Coded closing groups of Rafael Urdaneta’s Santiago radiogram no. 48 on Raúl Juliet and the Rio conference",
+    "correspondents": "E. Rafael Urdaneta, Mexican chargé d’affaires ad interim in Santiago → Secretaría de Relaciones Exteriores, Mexico City",
+    "place": "Santiago, Chile, to Mexico City, Mexico",
+    "language": "Spanish in the clear portion. The closing passage uses five-letter groups.",
+    "region": "Americas",
+    "period": "1901-1950",
+    "shelfmark": "Acervo Histórico Diplomático Genaro Estrada, Archivo de la Embajada de México en Chile, AEMCHI-1-3, outgoing radiogram no. 48",
+    "folio_note": "PDF p. 188, physical folio pencilled 123. Target only the short cipher run after the clear sentence ending ARMAMENTOS. Compare duplicate-free radiogram no. 49 on PDF pp. 190, 192 and 194 and its worksheets pp. 196–198.",
+    "cls": "B",
+    "status": "Ciphertext visually confirmed. The message has a short coded suffix after readable Spanish reporting remarks by Chilean foreign minister Raúl Juliet. Nearby worksheets give examples for the same system. No exact complete reading for the suffix surfaced.",
+    "why": "The seven visible five-letter groups follow overt commentary on armaments. Nearby coded reports and embassy worksheets provide known-plaintext pairs from the same workflow and may recover the missing ending.",
+    "importance": 2,
+    "solvability": 4,
+    "difficulty": 2,
+    "score_note": "Short target with substantial local codebook evidence in adjacent sheets. Several individual letters should be checked against the high-resolution scan.",
+    "verify": "Transcribe the final line directly from PDF p. 188. The known equivalent BECOX = EN surfaces on the worksheet for no. 49 at p. 198. Compare the rest to the code mappings across pp. 1–350 and test any recovered text against the corresponding press report, not just its general subject.",
+    "source": "Official Mexico foreign ministry diplomatic inventory and original Transradio embassy scan, AEMCHI-1-3 PDF p. 188.",
+    "links": [
+      {
+        "label": "Official diplomatic archive finding-aid entry",
+        "href": "https://portales.sre.gob.mx/acervo/acervo/74-acervo-historico-diplomatico/servicios/516-chile-asilo-11"
+      },
+      {
+        "label": "Official linked scan, PDF page 188",
+        "href": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing#page=188"
+      },
+      {
+        "label": "Pedro de Alba's later account of the Rio conference",
+        "href": "https://www.memoriapoliticademexico.org/Textos/6Revolucion/IM/1958-militarismo-Alba.pdf#page=181"
+      }
+    ],
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing#page=188",
+        "extent": "PDF p. 188, radiogram no. 48. Last line after ARMAMENTOS only.",
+        "cipher": "At the foot of the radiogram the continuous Spanish gives way to seven masked five-letter groups. BECOX is reliably legible and appears similarly in the neighboring coded radiogram no. 49."
+      },
+      "prior_art": {
+        "decode": "No exact indexed reference found.",
+        "tomokiyo": "No exact reference found.",
+        "lasry": "No exact reference found.",
+        "edition": "Searches for AEMCHI-1-3 together with no. 48, Juliet, Urdaneta and the Santiago-Rio conference context surfaced contextual history and the official folder only.",
+        "literature": "The nearby no. 49 continues the diplomatic subject. Its paired worksheets do not establish the precise sequence of the earlier dispatch’s suffix. Pedro de Alba's later account discusses armaments and the outcome of the Rio conference but does not give the suffix of this June radiogram."
+      },
+      "key_check": "Multiple worksheet and transmitted-form pairs within AEMCHI-1-3 provide code equivalents. p. 198 supplies BECOX = EN, but a complete match for the counted sequence has yet to be established.",
+      "duplicates": "One counted passage in outgoing no. 48. No. 49 has its own number and clear worksheets. Do not count no. 49 or the overt section of no. 48 as still open.",
+      "searches": [
+        {
+          "query": "\"AEMCHI-1-3\" \"48\" \"Juliet\" junio 1947 descifrado telegrama",
+          "result": "No complete exact reading located."
+        },
+        {
+          "query": "\"Urdaneta\" \"juliet\" \"armamentos\" junio 1947 Santiago México telegrama Río Janeiro",
+          "result": "Contextual material, no complete exact reading located."
+        }
+      ]
+    }
+  }
+]

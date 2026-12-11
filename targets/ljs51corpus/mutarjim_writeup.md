@@ -1,5 +1,8 @@
 # Shihāb al-Dīn Aḥmad al-Mutarjim and his correspondence in Penn LJS 51
 
+Update, 2 Dec 2026: 3v.12 is not his (its remark belongs to 30v.7), so there are 28 ciphers, and 12v.8, 12v.11 and 30v.7
+now have plaintexts. The text below is the survey as it stood; the page `docs/ljs51-mutarjim.html` is current.
+
 Draft of 30 Nov 2026, written from `NOTES.md`, `people_survey.md` (row 4), `identity_readings.md`, `prior_art_2.md`,
 `chains_all.json` and the eight `translation_*.md` files. Nothing here is new transcription. Readings are model readings
 checked on the master TIFFs; no human Arabist has reviewed them. Status: draft for review, not on the site.

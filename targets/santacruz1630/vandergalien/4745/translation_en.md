@@ -1,0 +1,9 @@
+# English translation — D.214
+
+A provisional translation of the marked Spanish. Italics indicate clear manuscript text. Square brackets mark uncertainty; ellipsis denotes an unresolved group or word. The syntactically unclear clause near "reputation" is left open.
+
+*Most Serene Lady, in another letter of this date I tell Your Highness what occurs to me* […] [concerning] the proposal that the Queen Mother [wishes] to make to the [Prince] of [Orange]. [Here] it has seemed appropriate to me to add that [if] [there] nothing is expected of the design put forward by the Marquis of Santa Cruz, on account of the difficulties recognized in the expedition (so many circumstances would have to coincide for it to be attempted and achieved), if [God] [should] be pleased that it turn out well and that the passage of the [relief force] might be kept secure, in this case, [without] Your Highness doing anything in the [negotiation] of [peace], I [would be glad] for Your Highness to give me your opinion and that of the [ministers] [over there] [on] this matter. For, [if] the aforementioned plan [succeeds], our affairs would improve and it [might] be possible to […] [gain an advantage in] the [terms]. And if [God] has granted Don Antonio de Oquendo the good [outcome] that I hope for from His mercy, it seems that the enemy might pay for the opportunity of getting out of […] [loss] […] reputation, and that [peace] might be concluded in [good] [form].
+
+*May Our Lord preserve Your Highness. Madrid, [day blank], September 1631.*
+
+The apparently corrupt or unestablished words in the clause about the terms and reputation make its exact meaning uncertain. The movement from the proposed expedition to the hopes for Oquendo and negotiating from a stronger position is supported by the surrounding securely decoded clauses; the translation is not itself the counting text.

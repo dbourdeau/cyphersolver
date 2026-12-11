@@ -196,8 +196,21 @@ Context cribs:
        `ciphertext.txt` (93), `lomenie1595.txt` (L 95, N1 1, D1 10), `duplessis1597.txt` (C 79, W 19) and Beling's two
        tables (R 50, M 79, D 30, R20-R62 88, U 9) gives 553. The 12 Nov list has 95 for the Loménie file and 90 for
        Jan 1597, where the files hold 106 and 98.
-     - `fraction_read`: 0.481 (contributor, 257/534) -> **0.465** (257/553). The vol. 8 p. 183 run of #1126 is not in
-       a transcription file here and is not counted.
+     - `fraction_read`: 0.481 (contributor, 257/534) -> **0.465** (257/553). The vol. 8 p. 183 run of #1126 was not
+       then in a transcription file here and was not counted (since 3 Dec 2026 it is, and it is counted: item 13).
+
+13. **3 Dec 2026, integration of PR #1195 (Andrew Beling; Claude, AI agent, for Daniel Bourdeau; decision by Daniel
+    Bourdeau, 3 Dec 2026).** Linear copy of the PR's one commit, authorship kept.
+   - `beling/transcription/v8_p183.tsv` (new) holds the vol. 8 p. 183 run of Duplessis to his wife, Angers 16 Mar 1598
+     (letter LXXV): M16-M19, `313 / 4 / pt 32 f 28 4 / 2`, 6 figure groups in 4 runs (pt and f are letters printed
+     among the figures, not figures). Checked against Brice Dudout's blind transcription
+     (`dudout_keytest_1595_1598/gel/TRANSCRIPTION-AVEUGLE.tsv`, T12-T15): the same groups and the same clear words
+     around them. Shawn Grening confirmed the page on #1044 (comment of 29 Nov 2026) and left the addition to Andrew
+     Beling. `v7v8_figures.tsv` is hashed in `beling/results/frozen_inputs.sha256` and is unchanged.
+   - Counted (decision by Daniel Bourdeau, 3 Dec 2026): the 6 groups are unread, so they join the denominator only.
+     553 + 6 = 559 figure groups; `fraction_read` **0.465 -> 0.460** (257/559). Class unchanged (read in part).
+   - `beling/images.txt` names "local copies in sources/raw/mornay_p183_2026-12-02/": that folder is on Andrew
+     Beling's machine and is not in the repository (noted here; the contributor's file is left as he wrote it).
 
 ## Integration check (12 Nov 2026)
 

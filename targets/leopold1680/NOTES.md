@@ -2,7 +2,7 @@
 
 **Outcome (4 Nov 2026): not solved; transcribed, one control failed. The cipher system is not established.**
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 ## Source
 
@@ -18,7 +18,8 @@ Madrid, BNE, RES/261/58, "Carta cifrada del Emperador Leopoldo I a Carlos II de 
 An autograph letter by Leopold I, in Spanish, to the young Charles II, written from Prague (where the court had gone
 from the plague in Vienna). Clear opening: "Ser.mo [Rey?] ... He recibido la carta de V. Magd. de 8 de febrero y
 holgado de veer en ella"; then about 20 lines of number groups; clear closing: "Guarde Dios a V. Magd. como deseo.
-Praga 14 de Abril 1680. Buen tío y hermano de V. Magd. Leopoldo." No interlinear decipherment, no margin gloss, no
+Praga 14 de Abril. Buen tío y hermano de V. Magd. Leopoldo." (The year is not written in the closing; 1680
+comes from the BNE title. Checked on the image 7 Dec 2026.) No interlinear decipherment, no margin gloss, no
 key sheet, no claro on any of the 10 pages.
 
 ## The cipher
@@ -47,13 +48,25 @@ English, Spanish and German. A Huntington record that surfaced in the vetting se
   homophonic key) the same code gets 4-22% of letters and scores -487 to -540 against a true plaintext at about
   -380, so the search does not reach the answer at this size. The output on the letter is not evidence of anything.
 
+## Transcription doubts
+
+Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them against, so all stay marked.
+- 181? (line 6, group 4) - read: 181; checked: image; heavy stroke through the group, 181 or 111 possible; unresolved
+- 75? (line 11, last group) - read: 75; checked: image; struck through at the line end; unresolved
+- 45? (line 14, group 6) - read: 45; checked: image; 45 or 40; unresolved
+- 104? (line 15, group 3) - read: 104; checked: image; overwritten by the stroke; unresolved
+- 120? (line 19, group 2) - read: 120; checked: image; the middle figure is blotted; unresolved
+
 ## Remaining gaps
 
-- The whole letter. Blocker: no-key-material (no table for the Leopold-Charles II correspondence is held or online).
+- The whole letter. Blocker: no-key-material (no key matched to this exchange; [three candidate sheets and places to seek copies](key_search.md)).
 
 ## Escalation
 
-- Siblings: none deciphered. RES/261/73 (catalogue 1600) is a different letter in the same BNE series, not yet looked at.
+The November leads below record the starting position. The [December checks](key_search.md) update the sibling, key, print and archive searches.
+
+- Siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a
+  cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling.
 - Known keys: Reichskanzlei numeric ciphers (Grana 1664 and 1668, in Pribram and Landwehr's Leopold-Pötting edition)
   and the Spanish court's general cipher of the 1680s are untested candidates; no table available online.
 - Print: Auer's chapter "Die Verwendung von Chiffren in der diplomatischen Korrespondenz des Kaiserhofes im 17. und
@@ -65,5 +78,11 @@ English, Spanish and German. A Huntington record that surfaced in the vetting se
 
 ## Files
 
-`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `img/` (images, git-ignored).
+`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
 Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
+
+## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
+
+Cg.52 starts at 100. The letter contains 160 certain groups below 100, ruling out direct use of that general code. The 1664 Grana excerpt gives *F G CA* and *I F CA MA* on certain digit runs, both absent in two Spanish comparison texts. No reading is proposed from it or from the isolated Cg.51 title. [Key comparisons and source references](key_search.md) · [Reproduce the counts](check_candidates.py)
+
+Láng locates Leopold I's key collection in Kt. 16, fasc. 23. Three DECODE sheets (R1673, R1687, R1688) have variable-length, digits-only descriptions in both relevant fields. The assignments remain untested. The source note identifies a same-year letter from Charles to Leopold, both directions of the 1680 Grana correspondence, and where royal letters were copied for the Spanish Council of State. No clear copy of this letter has been found.

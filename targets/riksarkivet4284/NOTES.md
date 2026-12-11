@@ -120,7 +120,7 @@ decipherment and agrees the letter is decoded, not read.
 
 ## Escalation
 - [x] siblings: all 14 records of catalogue 207 opened; 70 Chifferklaver key records R4259-R4329 fetched
-- [ ] clear-pages: not done — the key-test leaf (four phrases over letter-cipher signs) not used
+- [x] clear-pages: the key-test leaf read (Brandon Murphy, PR #1336, 5 Dec 2026): a plain shift of 14 in a 24-letter alphabet over the four phrases, no numbers; an exercise, no crib and no key of R4284 (`../riksarkivet1628/keytest_leaf.md`)
 - [x] known-keys: **R4325's alphabet strip fits** (Moulekhi, 25 Oct 2026; checked on the image here); earlier only R4310 and R4296 had been tried
 - [x] print: 1888 edition no. 296 found (Beling, #893); a parallel text of another copy, with Lars Grubbe's decipherment of the time
 - [x] key-rebuild: blind homophonic annealing on Latin (21 Sept 2026), no result

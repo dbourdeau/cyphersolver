@@ -16,9 +16,11 @@ Lit. A's gloss (`key_1741.tsv`). (4) Lit. B, volume I/9/29 images 81 right and 8
 (section "Lit. B of volume I/9/29" below). (5) The Khan of Crimea's letter to the King of Sweden, volume I/9/28 images 227-229
 (catalogue 2244, WAINUT, PR #503, filed first as `hopken1742` and folded in here at the integration of 13 Nov 2026: it applies
 `key_1741.tsv` byte for byte): a glossed French extract, read from its contemporary gloss and tested against the frozen key
-(section "The Khan of Crimea's letter" below); like Lit. A it is a glossed document and is not counted in the headline. **Headline share: the three bare documents only, 1,092 of 1,260 words (86.7%)**:
-79 of 94 (84.0%) for the Castellane letter, 900 of 997 (90.3%) for the reply with its continuation and 113 of 169 (66.9%) for Lit. B; the glossed pages are where
-the key comes from and are not counted in it.
+(section "The Khan of Crimea's letter" below); like Lit. A it is a glossed document and is not counted in the headline. (6) The bare dispatch of 1/12 Sep 1741, volume I/9/27
+images 90L-95L (Viktor Kvant, issue #1589, PR #1636; rounds 29, 32 and 37). **Headline share: the four bare documents only, 1,750 of 2,014 words (86.9%)**
+(10 Dec 2026, round 37; before it 1,092 of 1,260, 86.7%):
+79 of 94 (84.0%) for the Castellane letter, 900 of 997 (90.3%) for the reply with its continuation, 113 of 169 (66.9%) for Lit. B and 658 of 754 (87.3%)
+for the 1741 dispatch; the glossed pages are where the key comes from and are not counted in it.
 
 Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582). Two copies of the same despatch, both marked
 duplicate, in the same encipherment: images 321-331 (the chancery decipherer struck the groups through and wrote the
@@ -546,6 +548,34 @@ rewrites the first line of `reading_sv.txt` if it is run again. Hole rate of `re
 (`research/reading_audit/v2_score.py`, fr): 0.003 before, 0.029 after (the new header paragraph is scored with the
 text). On the page, "3 have a marked repair" and "23 carry a marked repair" now name the marked files.
 
+## Bare dispatch of 1/12 September 1741: the gloss test, the running text of 90L-92R, the texts and the page (round 37, 10 Dec 2026)
+
+Maintainer session, from the issue #1589 close-out list (items N7, N8). Files in `kvant_1741sep/r37_2026-12-10/`.
+
+- **Context-only values tested (N7).** `test_context_values.py` (output `test_context_values.tsv`) takes the 33 values of his
+  provenance file marked context-only (1075 re among them) and the two groups with no value (1473, 1303) and looks each up in
+  every gloss this folder holds: his transcription of the glossed leaves R0003636 8 and 134-136 (`glossed_part1/2.tsv`),
+  `key_1741.tsv`, `key_1742.tsv` (the Khan's gloss), the Lit. A pairings and 1083 *fle* from the glossed continuation of Lit. A
+  (R0003635 image 149 right, reply continuation section). **18 confirmed** (1034 un, 1083 fle, 1135 ad, 1158 it,
+  1314 ru, 1329 ck, 1525 u, 1571 dre, 1608 bu, 1678 ve, 1792 slu, 1884 is; with a different cut 1021 nd/inder, 1079 ed/d,
+  1738 f/ff, 1863 dro/dr; 1903 *Persien* = the Khan's French gloss *Perse*; 1055 = *gua* in key_1741, which gives
+  *guarantie*, the period spelling of his *garantie*); **2 refuted**, each against a key value seen once (1398 sam, key
+  *yr*; 1496 gon, key *ha*, and *gre* in *malgre* of the reply continuation); **13 unseen** (1047, 1064, 1075,
+  1136, 1280, 1476, 1478, 1539, 1772, 1773, 1775, 1805, 1830) and 1473, 1303 unseen too. None of the 15 unseen groups is on
+  his glossed lines, so his leaves 8 and 134-136 cannot settle them: the round 29 and 32 hope that they would is not borne
+  out. The words read by the round 32 rule already used the key_1741 confirmations; the test adds three: *Persien* (94R),
+  *guarantie* (90L) and *flere* (93R). **Recount: 658 read of 754 words (0.873)**, was 655.
+- **Glossed leaves checked.** His transcription of 8L L01-L02 and 135L L01-L02 compared with the images (IIIF 1,100 px): the
+  groups agree, except 135L L01 g10, 1318 in his file, which looks like 1013 at that size (not settled). No independent
+  transcription of the four glossed images was made here: his 2,019 glossed groups stand as his.
+- **Running text and translation (N8).** `make_running_90L-92R.py` writes `reading_00090L-00092R.txt` (his marked words with
+  the clear words of his transcription put back in place, one line per cipher line; 507 words, 439 read); the English
+  `translation_00090L-00092R.txt` was made here from that Swedish text. 90L-93R is one dispatch; 94R-95L the Grand Vizier's
+  answer on a Swedish minister to Persia.
+- **Profile and page.** The dispatch (90L-95L, 1,825 groups) is a document and a text in `profile.json`; the headline share
+  of the bare documents is now 1,750 of 2,014 words (86.9%). `docs/hopken1740.html`: glance box, readings, counts, open
+  items and sources updated, the page title says four bare documents (manifest title changed with it).
+
 ## Remaining gaps
 
 - 7 words with a value conflict (322 r15 i, 324 l01 Ryska gränsen, 325 l14 bewijs, 326 l01 slutande, 328 r08 försäkra, 328 l09 aldrahögstes, 328 l18 allernådigst) - blocker: open-codes; both copies agree on the digits, the word reads from the gloss, probably slips of the encipherer or a homophone not separated
@@ -580,6 +610,9 @@ text). On the page, "3 have a marked repair" and "23 carry a marked repair" now 
 - Reply continuation (50 right to 54 right, contributed 16 Nov 2026): 63 groups with no key value, most read as marked context guesses, three groups unread (1194, 1096 twice, 1428 in "d[1428]s"), about 20 new guessed values (1000, 1047, 1168, 1223, 1383, 1456, 1519, 1586, 1634, 1746, 1791 and others) - blocker: open-codes; from the sense only; 1083 = fle and 1605 = ou are read from the glossed continuation of Lit. A (R0003635 image 149 right), 1083 and 1678 = ve at two places each, but key_1741.tsv still marks 1678 as mixed (ve 1, we 1)
 - Reply continuation: places that do not give the expected word (tecon and insiconer: 1778 con where tenue and insinuer need 1774 nu, digits clear, twice; la l'accommodement), two doubtful digits read by sense (51L-04 g1, 52L-03 g11), 16 doubtful groups (51R-07 g3 1500? over 1300) - blocker: open-codes; misread digits or slips of the encipherer; "mal ha" now reads malgre with 1496 = gre
 - Reply continuation: the human check is self-reported and covers eight rows of 157 (50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17, 54R-04); no second reader of the rest, and not run through _check_reading.py (checker share 0.56 earlier, shape reading) - blocker: needs-physical-access
+
+- Bare dispatch of 1/12 Sep 1741, I/9/27 images 90L-95L (issue #1589, rounds 29, 32, 37): 13 context-only values that no gloss in this folder holds (1539 sw, 1772 scha, 1280 bri, 1773 qua, 1136 sy, 1047, 1064, 1075, 1476, 1478, 1775, 1805, 1830; `kvant_1741sep/r37_2026-12-10/test_context_values.tsv`), 2 refuted against single-witness key values (1398 sam / yr in [?samma], 1496 gon / ha in [?någon]), the groups 1886 1384 1415 and 1496 1282 1809 that give no word in 94R, and 1473, 1303 (no value) - blocker: open-codes; 658 read of 754 words (round 37); none of the unseen groups is on the contributor's glossed leaves 8 and 134-136; the other glossed runs of I/9/25-27 (images 54, 100, 240, 286, 329) would test them and were not opened
+- 1741 dispatch: his digits compared with the images only on 90L L01-L02 (round 32) and his glossed transcription on 8L L01-L02 and 135L L01-L02 (round 37; 135L L01 g10 1318 or 1013, not settled at 1,100 px) - blocker: needs-physical-access (a second reader of the digits, as for the other 1741 pages: every reader so far is an AI agent; a full collation on the IIIF images is still to do)
 
 ## Not part of this target (not worked)
 
@@ -717,3 +750,64 @@ read here on the full-size image (R0003636 image 51, row 7: 1248 1227 1500 1408 
 **Human check.** The contributor reports having checked eight rows digit by digit against the images, all matching: 50R-05, 51L-03, 51R-07, 52L-03, 52R-13, 53L-11, 54L-17 and 54R-04 (self-reported; recorded as outcome.human_check).
 
 Caveats: about 20 values are new guesses; 1428 is [?ee], [?e] or [?e'] by context, so its value is not fixed by this text; the check_marks.py count is the contributor's marking run here, not an independent one.
+
+## Bare dispatches of 1/12 September 1741, vol. I/9/27 images 93L-95L (issue #1589, Viktor Kvant, round 29)
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1589, 9 Dec 2026**, with a Zenodo deposit
+10.5281/zenodo.25009416 (CC BY 4.0; downloaded 9 Dec 2026, SHA256SUMS checked for the files copied; PDF report not
+copied). Files in `kvant_1741sep/` (his files in `kvant_1741sep/contributor_kvant/`). His gist could not be reached from
+here. Same volume as the Castellane exchange (I/9/27 = R0003636, catalogue 2248), Höpken and Carlson to the chancery
+president, dated "1/12 Sept. 1741".
+
+- **Which key.** He rebuilt a 280-group table from the glossed leaves of R0003636 (images 8, 134-136; 2,019 glossed
+  groups), without opening this folder. Compared here: it shares 238 groups with `key_1741.tsv` and agrees on 159; most
+  of the rest differ only by v/w, å/a, ö/o or by where his EM cut a value (skri/skrif, medbrag/bra). Applied unedited to his
+  transcription of images 93L-95L, `key_1741.tsv` gives a value to 579 of the 597 groups and the same Swedish text
+  (`kvant_1741sep/decryption_key_1741.txt`, ours and his line by line). **This folder's second code; the dispatches belong
+  here.** His glossed leaves 8 and 134-136 are among the glossed runs of I/9/25-27 that "Not part of this target" names as
+  the material that would confirm the context values: his table is new key material from them (not filed here: his glossed
+  transcription is not in the deposit).
+- **Two texts.** 94R-95L (233 groups): the Grand Vizier's answer on a Swedish minister to Persia; Castellane gives leave to
+  use "the said person". 93L-93R (364 groups): the Porte's haste to have Azov demolished, Russia dropping the restitution
+  of slaves for the imperial title ("en munfull wäder"); the convention means nothing, "hwardera parten hafwa i sinnet at
+  bedraga den andra". 93L begins mid-sentence: his later comment (9 Dec 2026, issue #1589) says 90L-92R (6 more bare pages,
+  1,228 groups) precede it as one dispatch; those files (gist and a Zenodo v2 "staged") are not in hand.
+- **Recount** by the read bar, with values he inferred from the bare text's own context counted as holes unless a gloss
+  (his EM table, or `key_1741.tsv` and this folder's notes) gives them: 94R-95L 87 of 98 words (0.888), 93L-93R 140 of 148
+  (0.946); together 227 of 246 (0.923). His counts were 93 of 101 and 150 of 154 sure. Context-only values counted as
+  holes: 1539 sw (Swensk, twice), 1903 persien, 1772 scha, 1280 bri, 1893 sam (ny in key_1741, confirmed), 1773 qua, 1136
+  sy (twice). From key_1741: 1713 grefwen (his hole: "grefwen Castelane"), 1667 dr (ändr[i]ng), 1127 ft (haft, where he
+  reads hafwa from context). Readings `kvant_1741sep/reading_*.txt`, translations beside them.
+- **His validation** (his figures, not re-run): frozen EM on the held-out glossed leaf 136R, coverage 95.0%, SM 0.771;
+  sv18 permutation tests on the bare pages z +7.88 and +9.99. The independent check here is stronger: a key built
+  elsewhere, before his work, gives the same text.
+- **Not done in round 29:** the transcription was not compared with the images; these two texts are not yet in
+  `profile.json` texts or in the headline share (the three bare documents of 1741 above), because the full dispatch
+  (90L-93R) is expected; when it arrives, add both as texts, recount the headline and update the page.
+
+Gaps added: the context-only values above (open-codes; the glossed runs of I/9/25-27 would settle them); 1886 1384 1415
+and 1496 1282 1809 (two places in 94R that give no word), 1075, 1473, 1303 (no value) - blocker: open-codes.
+
+## Bare dispatch of 1/12 September 1741, all ten pages 90L-95L (PR #1636, round 32)
+
+Files: `kvant_1741sep/r31_2026-12-09/` (`bare_10pages_D.tsv` 1,825 groups; `glossed_part1.tsv`, `glossed_part2.tsv`, his
+transcription of the glossed leaves 8 and 134-136; `key_hopken_1741_provenance.tsv`; `reading_10pages_marked.tsv`, 754
+words; README, SHA256SUMS).
+
+- **Transcription.** The six new pages 90L-92R (1,228 groups) precede 93L as he said: one dispatch over 90L-93R, then
+  94R-95L. Lines 1 and 2 of 90L compared with the image here (IIIF, R0003636_00090): the 24 groups agree with his file.
+  Nothing else compared.
+- **Replay.** The reading's groups are the transcription's, dispatch by dispatch (the two files order 93L-93R and
+  94R-95L differently).
+- **Count** (`kvant_1741sep/count_r31.py`, output `.out`). His file: 640 sure, 54 context-only, 16 probable, 19
+  supplied, 25 holes. A context-only word is read here when every context-only group in it has a value confirmed in
+  `key_1741.tsv` (built from the 1740 glosses before his work) and the key gives the word: 15 such words (*tilrustningar*,
+  *underrättelse*, *ordres*, *slut*, *sluta* twice, *sluten*, *uti*, *tyckte*, *upskiuta*, *huru* twice, *andre*,
+  *contribuera*, *feck*). **655 read of 754 cipher words (0.869)**; by page 0.83 to 0.90; 93L-93R 133 of 148, 94R-95L 84 of
+  99 (round 29 had 140 of 148 and 87 of 98 from his earlier files, where some words were not yet marked). Under the bar:
+  read in part.
+- **His glossed leaves 8 and 134-136** are the glossed runs this folder's notes named as the material that would confirm
+  the context values. Not yet used here to extend `key_1741.tsv`.
+- **Not done this round:** the dispatch is not yet in `profile.json` texts or on the page; the readings of 90L-92R need a
+  running text and a translation, and the headline share a recount with the whole dispatch. The page is unchanged and
+  still describes 93L-95L as in round 29.

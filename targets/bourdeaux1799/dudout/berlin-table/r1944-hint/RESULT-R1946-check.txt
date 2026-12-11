@@ -1,0 +1,6 @@
+# Counter-check, descriptive, NOT pre-registered (7 Dec 2026): R1946 (Bourdeaux, Berlin, 7 Feb 1801, No. 20) with TABLE-BERLIN-H.tsv. Groups and clear from targets/toulon1803/R1946_transcription.txt and R1946_solution.txt (tttzqw), mark ^ read as v. Files not copied here.
+seed=1800 score=0.7586 mots_decodes=29 groupes=194 mots_clair=243 ctrl_max=0.4138 ctrl_moy=0.2615 ecart=0.3448
+seed=1801 score=0.7586 mots_decodes=29 groupes=194 mots_clair=243 ctrl_max=0.4074 ctrl_moy=0.2600 ecart=0.3512
+# HIGH codes of TABLE-BERLIN.tsv that stand in targets/toulon1803/R1946_alignment.tsv with confidence 'high': 26; same or overlapping value: 2; different: 24 (no better agreement at offsets -3..+3).
+variant ^->v and "->: (their double mark read as our two dots), seed=1800 score=0.7857 mots_decodes=42 groupes=194 mots_clair=243 ctrl_max=0.3636 ctrl_moy=0.2293 ecart=0.4221
+# Reading: not settled. The LCS score rests mostly on frequent short words (van, de, te, het) and the controls are high; the group-by-group alignment disagrees. Either R1946 is not in this code, or one of the two alignments (ours or toulon1803's) is wrong on these codes.

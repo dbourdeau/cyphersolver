@@ -16,6 +16,17 @@ Sicily cannot pay for its infantry, its galleys and the fort of La Goleta withou
 
 A base sign is a consonant and a small digit above it adds the vowel (1 to 5 and 6 to 0 both run a, e, i, o, u); a sign with no digit is a single letter; a further sign marks a doubled or palatal consonant; two shapes are nulls. See `key.tsv`.
 
+**The doubling sign (10 Dec 2026, audit note of issue #1444).** The audit of 7 Dec 2026
+(`research/audit_frostbyrne_2026-12-07/`) noted that the sign `s` has no single key value. That is so by design, not an
+inconsistency between the files: `key.tsv`, `decryption.txt` (where it is printed `=`) and `contributor_notes.md` all give
+it as one sign for the four doubled consonants of the period spelling, ss, ll, rr and ñ (the old nn), with the consonant
+supplied by the word. Its 13 uses, checked here against `reading.md`: 10 admit only one of the four (desse twice,
+señaladamente, necessaria, allá, Perpiñán, Navarra, assiento, querríamos, sucediesse); 2 admit ss or ll and the syntax
+chooses (p1.15 *dessa infantería*, since *della infantería* does not construe; p1.25 *della fuere menester*, since *dessa*
+needs a noun, `doubtful_places.md`); 1 is the doubtful *[?allí]* of p1.10, already marked. No count changes. The value is the
+contributor's, from the solver and the reading, not from a period key; `key.tsv` and `doubtful_places.md` now say this,
+and the page says the sign has no letter of its own.
+
 ## What the reading rests on beyond the key
 
 `decryption.txt` is `key.tsv` applied to `transcription.txt` (checked here on all 31 cipher lines, VERIFICATION.md). The reading leaves the key at the places listed in `doubtful_places.md`; most of them are the clear misspellings of a writer or a syllable written twice. The name "Anguillara" comes from the string "lannuilara" with one sign differing, and is supported by Capasso, "Il governo di Don Ferrante Gonzaga in Sicilia", Archivio Storico Siciliano n.s. 31 (1906), pp. 387 and 409, read by the contributor in the Internet Archive text (the project did not open it). One value rests on its four uses: g with the digit 6 gives "ha" (all four in "haver"); without it the reading would have 10 holes.

@@ -1,12 +1,7 @@
-# Feynman cipher no. 3: decryption (copied from NOTES.md, "Independent decryption")
+# Feynman cipher no. 3 — dictionary decryption
 
-Copied verbatim from NOTES.md: the output of `decrypt.py` (two alternating alphabets, even-length words reversed,
-Viterbi word segmentation). Solution first published by David Vierra, May 2023. Bracketed letters garble at the two
-ciphertext slips.
+Output of `decrypt.py` with the Beale Gutenberg dictionary and David Vierra’s published alphabets.
 
-THE BEHAVIOR OF LIQUID HELIUM ESPECIALLY BELOW THE LAMBDA TRANSITION IS VERY CURIOUS THE MOST SUCCESSFUL
-THEORETICAL INTERPRET[ATION]S SO FAR HAVE BEEN LARGELY PHENOMENOLOGICAL IN THIS PAPER AND ONE OR TWO TO FOLLOW THE
-PROBLEM WILL BE STU[DIED] ENTIRELY FROM FIRST PRINCIPLES
+THE BEHAVIOR OF LIQUID HELIUM ESPECIALLY BELOW THE LAMBDA TRANSITION IS VERY CURIOUS THE MOST SUCCESSFUL THEORETICAL INTERPRET GWU NO S SO FAR HAVE BEEN LARGELY PHENOMENOLOGICAL IN THIS PAPER AND ONE OR TWO TO FOLLOW THE PROBLEM WILL BE STUDIED ENTIRELY FROM FIRST PRINCIPLES
 
-Check (`verify.py`): 228/231 positions match; the 3 mismatches are one letter in "phenomenological" and a transposed
-pair in "principles" (encoder or transcription slips).
+The word segmentation breaks up INTERPRETATIONS. The witness differs from re-encryption only at position 110 within that word. STUDIED and PRINCIPLES both match in full. See [verification and sources](../NOTES.md).

@@ -181,6 +181,12 @@
    ],
    "what": "Issue #1157 (Jcode1956, 2 Dec 2026): Jimmy Apples' own decipherment of code E (from the ciphertext alone, by his statement), published on X on 5 Oct 2026 by his statement (post number decodes to 4 Oct 16:57 UTC; post and Tomokiyo's Cryptiana record not seen, hosts blocked), repository commits dated 15 Oct 2026. Decision by Daniel Bourdeau, 2 Dec 2026: recorded as prior art with both dates, no ranking; CC0 files imported into apples/ at commit d3cc75b; contamination record updated (published online before Lasry's report; whether Lasry saw it is to be asked). Own key comparison: 228 groups in both keys, 211 the same with accents set aside, 17 differ (6 different words: 262, 849, 941, 1038, 1043, 1210; the rest syllable cuts); 14 only in Lasry's, 4 only in his. Third witness for the #1122 places noted. Lasry's reading, key, counts and class unchanged; his check.py read, not run.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "what": "Brice Dudout's report (issue #1157, 2 Dec 2026), not checked here: Jimmy Apples' code-E key on f. 21r (Emperor to War, 20 June 1859) gives groups above 1396, 11 of 78 groups with an entry and none of the code-E function words, so f. 21r is another code, as Lasry's own control found; f. 16 probably the same, untested. Recorded in NOTES (decision by Daniel Bourdeau, 3 Dec 2026); nothing else changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -235,6 +241,13 @@
     "date": "2026-10-05",
     "source": "https://x.com/apples_jimmy/status/2106790735647539352",
     "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "issue #1157: Apples' key.tsv compared with Lasry's key (219 shared groups, 181 identical as written); his key applied to f. 21r (Brescia, 20 Jun 1859) does not fit (groups above 1396, 11 of 78 groups with an entry, no code-E function word), so f. 21 is another code. No claim on the code-E telegrams",
+    "date": "2026-12-02",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1157#issuecomment-7356115871"
    }
   ],
   "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. 84.1% identified, 50 ?; 2 cipher pages only in part. Telegrams of 1859 were partly printed in the press (he cites L Echo saumurois 28 June 1859) - external plaintext available for f35r. 22 Oct 2026, reading audit: the token table (four pages) and the report excerpts read; Krajcovic's corrections are not prose; fraction_read 0.841 (Lasry's figure) -> about 0.31, what the repository shows. Prior art (recorded 2 Dec 2026, issue #1157): Jimmy Apples published his own decipherment of the same code on X on 5 Oct 2026 (by his statement), before Lasry's report of 10 Oct; his files are in apples/. Whether Lasry knew of it is not known.",

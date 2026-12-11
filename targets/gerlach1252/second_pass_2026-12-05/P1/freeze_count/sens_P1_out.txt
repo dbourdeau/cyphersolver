@@ -1,0 +1,47 @@
+recount from body: words 959, holes 38, read 921, need ceil(0.95 x 959) = 912
+read words 921
+u call (4U for 4L/4R): 157 words; without them 921 - 157 = 764 / 959 = 79.67% (fails, 148 short)
+4L>4U: 130 words; without them 921 - 130 = 791 / 959 = 82.48% (fails, 121 short)
+moderate: 76 words; without them 921 - 76 = 845 / 959 = 88.11% (fails, 67 short)
+4R>4U: 27 words; without them 921 - 27 = 894 / 959 = 93.22% (fails, 18 short)
+    126.01 uon; 126.02 furlage; 126.24 zum; 130.11 euch; 131.07 und; 131.10 und; 131.11 unten; 131.11 auf; 131.15 uoller; 131.22 und; 132.06 und; 132.11 und; 132.12 und; 132.13 unten; 132.14 und; 132.19 und; 133.01 und; 133.06 heraus; 133.07 und; 133.13 kupfern; 133.14 luft; 133.17 zugesigelt; 133.19 und; 133.21 nun; 133.22 feur; 133.23 und; 133.23 unten
+k call (OAR): 26 words; without them 921 - 26 = 895 / 959 = 93.33% (fails, 17 short)
+    124.06 ewigckeit; 124.07 ewigckeit; 125.01 armoniack; 125.10 mercket; 125.14 kolben; 126.23 kolben; 127.04 wegck; 127.10 fertigck; 127.21 klein; 128.25 kil; 129.01 stecken; 129.02 ecken; 129.04 kleine; 130.10 kan; 130.17 kleinern; 130.19 stecken; 130.21 kleinen; 130.22 deckel; 131.05 kleiner; 131.18 konnet; 131.23 kesel; 132.05 kesel; 133.05 komme; 133.13 kupfern; 133.13 deckeln; 133.15 mercket
+ARW>OAR: 24 words; without them 921 - 24 = 897 / 959 = 93.53% (fails, 15 short)
+    124.06 ewigckeit; 124.07 ewigckeit; 125.10 mercket; 125.14 kolben; 126.23 kolben; 127.10 fertigck; 127.21 klein; 128.25 kil; 129.01 stecken; 129.02 ecken; 129.04 kleine; 130.10 kan; 130.17 kleinern; 130.19 stecken; 130.21 kleinen; 130.22 deckel; 131.05 kleiner; 131.18 konnet; 131.23 kesel; 132.05 kesel; 133.05 komme; 133.13 kupfern; 133.13 deckeln; 133.15 mercket
+ARW>SIG SEVEN: 23 words; without them 921 - 23 = 898 / 959 = 93.64% (fails, 14 short)
+    124.01 den; 125.13 den; 126.02 gschwinde; 126.03 dem; 126.10 den; 126.17 gemeldet; 126.24 andern; 127.01 aderlein; 127.03 der; 127.04 der; 127.07 gemeldet; 127.11 den; 127.12 dem; 127.19 den; 128.06 den; 130.02 der; 130.02 anderthalbe; 130.12 deckel; 130.17 wider; 130.20 den; 130.22 deckel; 132.11 linde; 132.20 umbwunden
+de call (SIG SEVEN for ARW): 23 words; without them 921 - 23 = 898 / 959 = 93.64% (fails, 14 short)
+    124.01 den; 125.13 den; 126.02 gschwinde; 126.03 dem; 126.10 den; 126.17 gemeldet; 126.24 andern; 127.01 aderlein; 127.03 der; 127.04 der; 127.07 gemeldet; 127.11 den; 127.12 dem; 127.19 den; 128.06 den; 130.02 der; 130.02 anderthalbe; 130.12 deckel; 130.17 wider; 130.20 den; 130.22 deckel; 132.11 linde; 132.20 umbwunden
+i call (DOT for THE): 9 words; without them 921 - 9 = 912 / 959 = 95.10% (passes)
+    125.02 sublimiret; 125.06 regis; 125.08 ir; 125.10 fleis; 127.01 ein; 127.20 weis; 128.16 ein; 132.01 gleich; 132.01 in
+THE>DOT: 9 words; without them 921 - 9 = 912 / 959 = 95.10% (passes)
+    125.02 sublimiret; 125.06 regis; 125.08 ir; 125.10 fleis; 127.01 ein; 127.20 weis; 128.16 ein; 132.01 gleich; 132.01 in
+MM>S3: 8 words; without them 921 - 8 = 913 / 959 = 95.20% (passes)
+    131.09 schlise; 132.05 kesel; 132.05 waser; 132.07 grosen; 132.10 waser; 132.15 dreifus; 132.17 fase; 133.10 nasen
+s call (S3 for MM): 8 words; without them 921 - 8 = 913 / 959 = 95.20% (passes)
+    131.09 schlise; 132.05 kesel; 132.05 waser; 132.07 grosen; 132.10 waser; 132.15 dreifus; 132.17 fase; 133.10 nasen
+p call (SEVENX/SEVEN): 4 words; without them 921 - 4 = 917 / 959 = 95.62% (passes)
+    124.09 proces; 127.18 es; 130.11 kupferne; 132.21 setzet
+HASH>H: 4 words; without them 921 - 4 = 917 / 959 = 95.62% (passes)
+    127.11 nun; 127.17 geflosenen; 128.13 nicht; 130.17 kleinern
+SEVEN>SEVENX: 2 words; without them 921 - 2 = 919 / 959 = 95.83% (passes)
+    124.09 proces; 130.11 kupferne
+OL>OAR: 2 words; without them 921 - 2 = 919 / 959 = 95.83% (passes)
+    125.01 armoniack; 127.04 wegck
+#>RH: 2 words; without them 921 - 2 = 919 / 959 = 95.83% (passes)
+    125.22 wen; 131.19 wen
+4L>4R: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    124.05 dafur
+SIG>ARW: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    124.05 tag
+DQ>LEO: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    125.19 wol
+SEVENX>SEVEN: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    127.18 es
+CC>THE: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    130.04 bret
+SQ>RH: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    132.09 warmen
+SEVENX>ST: 1 words; without them 921 - 1 = 920 / 959 = 95.93% (passes)
+    132.21 setzet

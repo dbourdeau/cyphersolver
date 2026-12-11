@@ -1,0 +1,11 @@
+[
+ {
+  "id": 1897,
+  "what": "vetting.seen.cipher of 11 Nov 2026 says no decipherment is written between the lines or in the margins of any page. PR #1384 reports faint interlinear glosses on the ciphered addresses of all three originals (Vestigia 2807 and 2808 image 4, 2809 image 2) and a gloss on the opening cipher line of no. 24; annotator and date unknown. The 1490 Bakocz alphabet fits them (mesere Mafeo, reuerendo domino, Triviliensi), checked with research/buda1492_lanterio/replay.py against the contributor's sign labels; the images were not re-opened in round 18. Proposed replacement wording for vetting.seen.cipher and vetting.key_held is in README.md of this folder. Whether the verdict stays open (the running ciphertext is unread) is for the next vetting pass. Round 20 (PR #1397): the clear text of no. 22 (DF 295774) reads 'Alberto e facto re de polonia' (two readers, Vestigia 2807 image 1, per the PR), so the letter is dated on or after 27 Aug 1492 (election of John Albert), not the pencilled '1491?'; its 'date' field says only 'others 15th c., undated'. Proposed date field below; the election date comes from the contributor's account of Matthias of Miechow, Godlewski and the Vestigia record, none re-opened in round 20.",
+  "fields": {
+   "correction_note": "Corrected 7 Dec 2026 (round 18, PR #1384): vetting.seen.cipher says no decipherment is written on any page; faint interlinear glosses on the three ciphered addresses are reported (research/buda1492_lanterio/); the vetting text is not yet rewritten",
+   "date": "18 Oct 1492 (DF 295776); DF 295774 on or after 27 Aug 1492 (clear text names John Albert as king of Poland; election date from Polish sources, not re-opened); DF 295775 undated"
+  },
+  "seen": "Contributor's report and replay.py only; Vestigia images not re-opened in round 18"
+ }
+]

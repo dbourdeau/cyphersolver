@@ -1,0 +1,75 @@
+[
+ {
+  "year": 1902,
+  "date": "1 January 1902",
+  "title": "Cipher postcard to Fritz Salmen, 1 January 1902",
+  "correspondents": "Unidentified sender → Fritz Salmen",
+  "place": "Dortmund → Dortmund",
+  "region": "Germany",
+  "period": "1901-1950",
+  "language": "German",
+  "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 930, cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21",
+  "folio_note": "A dated New Year card has eleven lines of variable-length numeric groups on the clover-illustrated face. The first line starts 125913 and the separate address side names Fritz Salmen in Dortmund.",
+  "cls": "B",
+  "status": "Partial decipherment published for this exact card. The opening and much of the closing are read. The middle remains unresolved.",
+  "why": "Eleven lines of numeric groups survive, with a secure partial reading that can anchor work on the unresolved middle.",
+  "importance": 1,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Use the published shared alphabet and partial reading to isolate the middle. Preserve source punctuation and uncertain group divisions.",
+  "verify": "Compare the full numeric field against the accepted exact-card partial and document the unresolved central span.",
+  "source": "Tobias Schrödel cryptographic postcard collection, original photographs via HCPortal.",
+  "links": [
+   {
+    "label": "HCPortal record",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/930"
+   },
+   {
+    "label": "Exact original facsimile",
+    "href": "https://api.hcportal.eu/media/2850/conversions/cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21_pic-large.jpg"
+   },
+   {
+    "label": "Other side of the same card",
+    "href": "https://api.hcportal.eu/media/2851/conversions/cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21_adr-large.jpg"
+   },
+   {
+    "label": "Published partial reading for HCP930",
+    "href": "https://crackciphers.com/problem/134/solution/1"
+   }
+  ],
+  "seen": "scan",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "vetting": {
+   "gate": 1,
+   "date": "2026-12-08",
+   "by": "dbourdeau with Codex",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/2850/conversions/cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21_pic-large.jpg",
+    "extent": "A dated New Year card has eleven lines of variable-length numeric groups on the clover-illustrated face. The first line starts 125913 and the separate address side names Fritz Salmen in Dortmund.",
+    "cipher": "A dated New Year card has eleven lines of variable-length numeric groups on the clover-illustrated face. The first line starts 125913 and the separate address side names Fritz Salmen in Dortmund."
+   },
+   "prior_art": {
+    "decode": "No exact running reading was located in the corresponding HCPortal record, the complete HCPortal AI Decipherment Register, the public JOPPA5/hcsolve repository or the current Cyphersolver catalogue.",
+    "tomokiyo": "No exact running reading was located in the corresponding HCPortal record, the complete HCPortal AI Decipherment Register, the public JOPPA5/hcsolve repository or the current Cyphersolver catalogue.",
+    "lasry": "No exact running reading was located in the corresponding HCPortal record, the complete HCPortal AI Decipherment Register, the public JOPPA5/hcsolve repository or the current Cyphersolver catalogue.",
+    "edition": "The HCPortal scan presents eleven lines on the illustrated face. The accepted exact-card partial on Crackciphers covers the opening and closing, with no running middle.",
+    "literature": "Crackciphers solution 134-1 reports a German opening and closing for HCP930 and explicitly marks the middle unresolved."
+   },
+   "key_check": "The published Salmen and Braun number alphabet gives secure anchors on this card. Group boundaries and the unresolved middle still need testing.",
+   "duplicates": "Exact HCPortal ID 930 and the dated clover illustration distinguish this card from companion cards. The two scanned faces are one object.",
+   "searches": [
+    {
+     "query": "HCPortal 930 Fritz Salmen 1 January 1902 decipherment, exact appearance in HCPortal AI register and JOPPA5/hcsolve",
+     "result": "No exact running reading was located in the corresponding HCPortal record, the complete HCPortal AI Decipherment Register, the public JOPPA5/hcsolve repository or the current Cyphersolver catalogue."
+    },
+    {
+     "query": "Crackciphers Salmen HCP930",
+     "result": "Problem 134 solution 1 lists the exact New Year card and leaves the middle unresolved."
+    }
+   ]
+  }
+ }
+]

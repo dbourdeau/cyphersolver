@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "santinelli1659",
+ "title": "Francesco Maria Santinelli (Vienna) to Queen Christina, 19 May 1659: a cipher letter in Riksarkivet K 413 (R0003475)",
+ "documents": [
+  {
+   "id": "R0003475_images_194R-195R",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Azzolino collection, SE/RA/710003/04/~/K 413 (Nr 20; image series R0003475), images 00194R, 00195L, 00195R (00196R: a sworn deposition on Santinelli and Queen Christina's signature on polize)",
+   "date": "1659-05-19",
+   "year": 1659,
+   "country": "Austria",
+   "route": "Francesco Maria Santinelli (Vienna) -> Queen Christina",
+   "places": {
+    "from": "Vienna",
+    "to": "unknown"
+   },
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [],
+    "source": "none; the clear Italian around the cipher passages gives context only",
+    "partial": false
+   },
+   "length": {
+    "tokens": 219,
+    "distinct": 98,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two AI readers, A-B ratio 0.9817 (219 tokens), adjudicated by the contributor; counts re-made from his files. Image 00195 compared with the transcription here (right page lines 1-2 and the dateline): agrees."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Dot-separated number groups: 64 distinct groups up to 150 (155 tokens) read as letters or syllables with homophones, and 34 distinct groups above 150 (64 tokens) for words (272 x6, 471 x5, 469 x4, 378 x4, 478 x4); the phrase 471 388 469 413 recurs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 98,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_counts.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) found the letter in a sweep of unscreened Riksarkivet volumes, filed a locked plan and a Zenodo deposit; AI agents transcribed and ran the blind test. The maintainer review (round 18) recounted the transcription and compared a page with the image.",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Images 00194R, 00195L, 00195R read by two AI readers, 219 tokens, A-B ratio 0.9817 (contributor's record, Zenodo 10.5281/zenodo.24899817).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "what": "Blind run with a 17th-century Italian 5-gram model: 2.8556 bits per character against 3.0288 +/- 0.1085 for 20 shuffled nulls, z 1.60, seed agreement 6 of 64 symbols (contributor's figures, not re-run); no key.",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay of the counts from his files: 219 tokens, 98 distinct, 155 tokens in 64 groups up to 150 and 64 tokens in 34 groups above 150; image 00195 compared on the dateline and the lines around 471 388 469: agrees.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "No record of K 413 Nr 20 or of this letter in the repository (grep); the paging sweep of 11 Nov 2026 sampled K 413 images 2-142 and 154-294 sheet by sheet and saw clear drafts only, which fits a letter at 194-196 being missed. DECODE, Tomokiyo, Lasry and the Santinelli literature not searched here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Date, place and signature quoted in the contributor's comment of 7 Dec on issue #1377 checked against his transcription: 195_R L15 'Di Vienna li 19. Magg.o 1659', L17 'Humil.mo devot.mo obb.mo servo Fr.co Maria Santinelli'. The addressee (Queen Christina) rests on the collection (Azzolino, K 413 Nr 20) and the form of address. The cipher is not read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Round 31: K 413 (R0003475) 00170-00215 opened (IIIF, 360 px; 00183-00215 at 600 px): the Santinelli dossier (00181 wrapper, 00182 'Papiers divers regardant le marquis F. M. Santinelli 1657-1659', papers to 00215). No cipher seen besides 00194-00195; not checked at full resolution.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "One letter of 219 tokens; the blind test (z 1.6) is far below the repository's bar, so no key and no reading.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher",
+    "note": "transcription of three images, historical identification and a blind test of the cipher passages, with AI agents",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the key: one short letter (219 tokens); sister dispatches of Santinelli in K 413 or the Azzolino collection could carry the same table",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "other cipher letters in K 413 (the volume was sampled, not read page by page)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "prior art (DECODE, Tomokiyo, Lasry, literature on Santinelli and Monaldeschi)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [],
+  "key_file": null,
+  "notes": "Issue #1377. The contributor's remark that linking 2-3 further Santinelli dispatches in the same 20-519 key should make it solvable is a suggestion, not tested."
+ }
+}

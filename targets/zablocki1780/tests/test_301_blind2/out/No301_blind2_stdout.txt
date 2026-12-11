@@ -1,0 +1,14 @@
+controls for No301_blind2: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No301_blind2   (key <workdir>/zablocki1780/key/key_v6_3.tsv; cipher in/cipher_No301.txt; clear in/clear_No301.txt)
+groups: 403 scored, 29 stops/marks counted only {'3378': 13, '3380': 2, '3377': 2, '3381': 9, '3371': 3}; unsure 10; wavy 0; A11 cut leaves out 4 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 345 / 403 = 85.6%   65% line: MET
+K (A7): S+P precision, short values out = 0.9556; A7 shuffle max = 0.1176 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   403   358   345   1116 |   96.4%   88.8%   85.6%   66.8%

@@ -1,0 +1,13 @@
+# CV v2 (09/12/2026) — transcriptions neuves avec positions (cle/v2/chiffre : 9 agents sans glose ; cle/v2/glose : 5 agents sans chiffre),
+# noms selon les décisions de Brice (planches DM1/DM2) ; alias pbar->rho, k->R ; EM dur à contrainte x (tools/align_v2.py, init KEY-A-FABLE sûr/probable) ;
+# score = tools/mesure_v2.py (LCS/décodé, jetons glosés seulement — règle de couverture fixée avant la CV) ; 200 témoins (permutations).
+CV L1: jetons_gloses=398/638 car_dec=363 car_glose=982 S=0.758 rappel=0.280 temoins max=0.662 moy=0.552 cle=52
+CV L2: jetons_gloses=728/937 car_dec=663 car_glose=1531 S=0.775 rappel=0.336 temoins max=0.637 moy=0.541 cle=54
+CV L3: jetons_gloses=132/211 car_dec=119 car_glose=291 S=0.697 rappel=0.285 temoins max=0.632 moy=0.512 cle=55
+CV L5: jetons_gloses=879/1210 car_dec=791 car_glose=1769 S=0.692 rappel=0.309 temoins max=0.627 moy=0.536 cle=50
+CV L6: jetons_gloses=145/190 car_dec=126 car_glose=307 S=0.722 rappel=0.296 temoins max=0.581 moy=0.482 cle=56
+CV poolée (pondérée) S=0.732
+# En échantillon (clé apprise sur tout, 55 labels) : L1 0,777 · L2 0,773 · L3 0,713 · L5 0,700 · L6 0,746 (témoins max 0,56-0,61).
+# Clé Fable (sûr+probable) sur les mêmes données : 0,664-0,739 (témoins max 0,56-0,61).
+# Métrique locale (diagnostic seulement : LCS mot par mot sous la fenêtre x du mot), en échantillon : 0,48-0,51, témoins max 0,28-0,35.
+# Verdict : nettement sous 0,85, et le seuil relatif (max témoins + 0,30) exigerait S ≈ 0,91-0,96 avec cette métrique. Pas de gel, pas de mesure.

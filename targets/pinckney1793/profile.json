@@ -592,6 +592,30 @@
    ],
    "what": "Contributor's report (issue #1138, Willy Nilsson with OpenAI Codex, 1 Dec 2026), not checked here: aligning Pinckney's 15 Aug 1793 letter (M30 roll 2 frames 0135-0136) with its clear transcript in PTJ 26, and the 25 Sep, 25 Nov and 17 Dec 1793 interlinears, proposes for Lear's 1807 passages 7 = notwithstanding, 1232 180 = effect (one two-group value), 1324 = ged, 827 = country, 61 = occasion, 1318 = dre, 731 = count, 264 = where. Checked against the repository only: every group and position cited stands in pinckney_m30.tsv and decode_v5.tsv, and the 1793 neighbours fit key v5; 264 = where and 1318 = drew are already in the October key.tsv, 61 beside 'occasion' in Eaton 1801. Not checked: the PTJ clear text and the frame images (founders.archives.gov and catalog.archives.gov not reached). Decision by Daniel Bourdeau, 2 Dec 2026: recorded as a contributor's report; values not applied and read_share unchanged until the outside check.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Outside check of issue #1138 attempted: the PTJ clear text of Pinckney to Jefferson, 15 Aug 1793 (Founders Online, Jefferson 01-26-02-0620) was to be compared with frames 0135-0136 at the five places named (urged, notwithstanding, this country, on this occasion, the full effect of the treaty). Blocked: the Founders page and API answered with an AWS WAF bot check (no browser session available to this agent; no challenge attempted), and catalog.archives.gov (the frames) was refused by the session's network; Beling's 10 Nov 2026 edition text was never committed. Nothing applied: local_values.tsv, the readings, read_share 0.792 and 0.777 and the class unchanged; key v5 untouched.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issue #1138 values applied (decision by Daniel Bourdeau, 3 Dec 2026: Andrew Beling's check accepted as the outside verification). Andrew Beling (issue #1138, 3 Dec 2026) checked Willy Nilsson's eight values against the PTJ clear text of Pinckney to Jefferson, 15 Aug 1793 (PTJ 26:673-675) and the NARA frames (M30 roll 2 0135, 0136, 0148, 0178-0180, 0183, 0305; M23 roll 9 0182-0197), quoting the clear words at each place; every position he quotes was found in transcription/pinckney_m30.tsv, including 0136 L3 1230 1232 1362 134 894 (ben-ef-it-ing only: 1232 = ef, 180 = fect) and 0136 L12 290 489 753 (treat-[489] I). Our session did not see the clear text or the frames (Founders Online bot check). Added as local values for the Lear readings in a project file, local_values_1138.tsv (Beling's local_values.tsv is in his SHA256SUMS and was left unedited): 7 notwithstanding, 1232+180 effect (1232 ef, 180 fect), 1324 ged, 827 country, 61 occasion, 1318 dre, 731 count, 264 where; 489 ie(s) recorded as doubtful (Lear P5 has 800 = s after it), kept as a guess. Key v5 unchanged. Readings edited by hand (Beling's decode script not run; the decryption files and decode_v5.tsv still show these groups as ?): 11 group occurrences gain a value, 48 open groups become 37; P3 becomes [?af:1477]fect-ed, 1477 a conjecture. Recount with research/reading_audit/v10_relabel.py share(): 8 Nov 0.792 -> 0.833 (20 of 24), 31 Dec 0.777 -> 0.830 (161 of 194); nine files 1,565 of 1,653 (0.947). Class (already solved) and method unchanged; the Lear texts stay read in part.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Claims review of the page and records after the issue #1138 update (a separate reader): the source of the eight values stated exactly (five from the PTJ clear text of 15 Aug 1793: 7, 1232+180, 1324, 827, 61; three from the interlinear decodings of Sep-Dec 1793: 1318 frame 0148, 731 frames 0178-0179, 264 frames 0178 and 0183); groups and places kept apart in the counts (222 of 281 places by key; 11 places by the seven earlier local groups; 11 places by the eight #1138 groups; 37 without a value); a note that the decryption files and decode_v5.tsv predate the values; the 31 Dec summary names the local values; fraction_read written 0.947; Willy Nilsson's credit role becomes key corrected (decision by Daniel Bourdeau, 3 Dec 2026). No count changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -605,8 +629,8 @@
   "class": "already solved",
   "key": "partial",
   "fraction_read_method": "measured",
-  "fraction_read_source": "The seven reading files (texts/*_reading.txt), counted with research/reading_audit/v10_relabel.py share(): 1,384 words read and 51 holes or doubtful words, 1,384 of 1,435. For the 28 Aug 1793 passage alone, reading_pinckney_17930828.tsv: 58 groups, 56 with a reading (39 attested in another letter of the code, 17 the editors' only), 2 open. Since 14 Nov 2026 also texts/lear_18071108_reading.txt and texts/lear_18071231_reading.txt: 169 words, 48 holes; nine files 1,553 of 1,652.",
-  "fraction_read": 0.94,
+  "fraction_read_source": "The seven reading files (texts/*_reading.txt), counted with research/reading_audit/v10_relabel.py share(): 1,384 words read and 51 holes or doubtful words, 1,384 of 1,435. For the 28 Aug 1793 passage alone, reading_pinckney_17930828.tsv: 58 groups, 56 with a reading (39 attested in another letter of the code, 17 the editors' only), 2 open. Since 14 Nov 2026 also texts/lear_18071108_reading.txt and texts/lear_18071231_reading.txt: 169 words, 48 holes; nine files 1,553 of 1,652. Recounted 3 Dec 2026 with the same share() after the issue #1138 local values (local_values_1138.tsv): the two Lear files 20 of 24 and 161 of 194 (181 words, 37 holes); nine files 1,565 of 1,653 (0.947).",
+  "fraction_read": 0.947,
   "codes_open": {
    "open": 2,
    "total": "unknown",
@@ -683,10 +707,18 @@
    },
    {
     "who": "nilsson",
-    "role": "pointer",
-    "note": "issue #1138: eight values for Lear's 1807 passages from the 1793 Pinckney witnesses (contributor's report, not checked here; values not applied); \"OpenAI Codex (gpt-6.2-astra, Ultra) performed the document comparison and proposed the readings. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\"",
+    "role": "key corrected",
+    "note": "issue #1138: eight values for Lear's 1807 passages from the 1793 Pinckney witnesses, applied on 3 Dec 2026 as local values (local_values_1138.tsv) after Andrew Beling's check; \"OpenAI Codex (gpt-6.2-astra, Ultra) performed the document comparison and proposed the readings. Willy Nilsson (@WillyNilsson) initiated and coordinated the work\" (role key corrected since the values were applied, decision by Daniel Bourdeau, 3 Dec 2026)",
     "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1138"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "issue #1138: checked Willy Nilsson's eight values against the PTJ clear text of 15 Aug 1793 (Founders Online) and the NARA images (M30 roll 2, M23 roll 9), quoting the clear words at each place; added the 0136 L3 witness (1232 = ef, 180 = fect) and 489 = ie(s)",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1138",
+    "covers": "the Lear 1807 local values of issue #1138"
    }
   ],
   "gaps": [
@@ -716,9 +748,9 @@
     "detail": "the original key (Lear family papers) is unprinted and was sold in 2010 to an unnamed buyer, per the contributor's notes"
    },
    {
-    "item": "Lear 8 Nov and 31 Dec 1807: 48 groups with no key or local value (the readings mark guesses for most of them)",
+    "item": "Lear 8 Nov and 31 Dec 1807: 37 groups with no key or local value (the readings mark guesses for most of them)",
     "blocker": "no-key-material",
-    "detail": "the groups are not in key v5 and occur nowhere else with a decipherment; the Lear family key is unprinted; the Madison Papers' printed series has not reached late 1807"
+    "detail": "the groups are not in key v5 and occur nowhere else with a decipherment; the Lear family key is unprinted; the Madison Papers' printed series has not reached late 1807; 489 has a doubtful value ie(s) from the 1793 text (issue #1138) and stays a guess; 1477 (af in \"affected\") is a conjecture"
    },
    {
     "item": "Lear 9 Mar 1808 (M23 roll 10 frame 0014), 113 groups decoded preliminarily only",
@@ -726,7 +758,7 @@
     "detail": "one stained copy; two readings agree on 106 of 113 groups; 0.717 with key v5; not read and not in outcome.texts (beling/round_2026-11-14_lear1807/lear_18080309/)"
    }
   ],
-  "notes": "The 28 Aug 1793 passage was read before by the Jefferson Papers editors, and the six later letters by the clerks of the time. Added by the project: 447 for the printed 497; the 1793 groups checked against Taylor's decodings (30 of 58 attested); a full transcription of Pinckney's 15 coded frames on M30 roll 2. Added by Andrew Beling, with AI agents (PR #399, beling/): Code No. 16 identified as Weber's '663' code and found in six further letters (Pinckney 1795, Eaton 1801-02, Lear 1813), transcribed with their contemporary decipherments; a key of 537 graded groups (v4, the key behind the texts; v5 of the follow-up, PR #413, has 549 and changes 1366, 631 and 598 and drops 640; 598 and 640 carry conflicting values across key.tsv, v4 and v5, NOTES integration check of 12 Nov 2026); tests with a key frozen beforehand (Pinckney 1795 0.886 pass, Eaton 1801 0.80 below the 0.85 bar, Eaton 22 Oct 1802 0.898 on a repeated passage; a fourth, declared on Pinckney's frame 0178 of 25 Nov 1793, failed at 0.724 against the 0.85 bar: the printed text used as truth lacks the last paragraph of the clerk's Explication, and the 0.948 against the full Explication is post hoc); nine regrades in the 28 Aug 1793 passage (H 30 to 39). Pinckney's frames on M30 roll 2 without a contemporary decoding (1,982 groups) are decoded with that key in beling/decodes/, 81% of groups covered: decoded, not read, and not listed in texts. Until 11 Nov 2026 this was part of the record legation1788, which keeps Short's Code No. 10 and Carmichael's Code No. 13, different codes. Added 14 Nov 2026 by Andrew Beling, with AI agents (beling/round_2026-11-14_lear1807/): Tobias Lear's coded passages to Madison of 8 Nov and 31 Dec 1807 (281 groups, two copies each on M23 rolls 9 and 10), printed by the Madison Papers' Early Access as bare numbers, read with key v5 unaltered (222 of 281 groups); read in part (0.79, 0.78); the postscript agrees with the pencil decipherment of the time. Lear's 9 Mar 1808 passage is decoded preliminarily only and not counted.",
+  "notes": "The 28 Aug 1793 passage was read before by the Jefferson Papers editors, and the six later letters by the clerks of the time. Added by the project: 447 for the printed 497; the 1793 groups checked against Taylor's decodings (30 of 58 attested); a full transcription of Pinckney's 15 coded frames on M30 roll 2. Added by Andrew Beling, with AI agents (PR #399, beling/): Code No. 16 identified as Weber's '663' code and found in six further letters (Pinckney 1795, Eaton 1801-02, Lear 1813), transcribed with their contemporary decipherments; a key of 537 graded groups (v4, the key behind the texts; v5 of the follow-up, PR #413, has 549 and changes 1366, 631 and 598 and drops 640; 598 and 640 carry conflicting values across key.tsv, v4 and v5, NOTES integration check of 12 Nov 2026); tests with a key frozen beforehand (Pinckney 1795 0.886 pass, Eaton 1801 0.80 below the 0.85 bar, Eaton 22 Oct 1802 0.898 on a repeated passage; a fourth, declared on Pinckney's frame 0178 of 25 Nov 1793, failed at 0.724 against the 0.85 bar: the printed text used as truth lacks the last paragraph of the clerk's Explication, and the 0.948 against the full Explication is post hoc); nine regrades in the 28 Aug 1793 passage (H 30 to 39). Pinckney's frames on M30 roll 2 without a contemporary decoding (1,982 groups) are decoded with that key in beling/decodes/, 81% of groups covered: decoded, not read, and not listed in texts. Until 11 Nov 2026 this was part of the record legation1788, which keeps Short's Code No. 10 and Carmichael's Code No. 13, different codes. Added 14 Nov 2026 by Andrew Beling, with AI agents (beling/round_2026-11-14_lear1807/): Tobias Lear's coded passages to Madison of 8 Nov and 31 Dec 1807 (281 groups, two copies each on M23 rolls 9 and 10), printed by the Madison Papers' Early Access as bare numbers, read with key v5 unaltered (222 of 281 groups); read in part (0.79, 0.78; 0.83 and 0.83 since the issue #1138 local values of 3 Dec 2026); the postscript agrees with the pencil decipherment of the time. Lear's 9 Mar 1808 passage is decoded preliminarily only and not counted.",
   "texts": [
    {
     "doc": "pinckney_17930828",
@@ -855,14 +887,15 @@
     "reading": "texts/lear_18071108_reading.txt",
     "summary": "In the middle of a clear sentence (\"you may be assured that the ...\"), Lear says in code that the English consul at Algiers has done all in his power to hurt the United States since their late difference; the end of the passage is not read.",
     "language": "en",
-    "read_share": 0.792,
+    "read_share": 0.833,
     "state": "read in part",
     "reading_review": {
      "grade": "B",
      "by": "Author's agents (Andrew Beling, with AI agents)",
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by contributor's second agent (independent transcription and decode), applied by the packaging agent. Continues Lear's clear sentence. 'English consul here has done al(l) in his power to ...t us' is key values; the verb is a guess ending in t (hurt). The end, 'difference [511] with [7] his pro...sion to the [34]', is not read."
-    }
+    },
+    "note": "The decryption files and decode_v5.tsv were built before 3 December 2026 and still show the eight groups of issue #1138 as ?; their values are in local_values_1138.tsv and the readings."
    },
    {
     "doc": "lear_18071231",
@@ -870,16 +903,17 @@
     "transcription": "ct/lear_18071231.txt",
     "decryption": "texts/lear_18071231_decryption.txt",
     "reading": "texts/lear_18071231_reading.txt",
-    "summary": "In the despatch on the settlement of the Algerine seizure of three American vessels. Plain words are key v5 values; guesses in [?..] marks, as in the reading file: \"I was [?oblig]ed to [?make presents] of ten thousand [?dollar]s [?among] the [?principal] men which [1232] [180]ed the thing\" (\"ten\", group 1340, is a weak single fit in key v5, grade S1; the unit and the presents are guesses); the Algerines \"would be ur[?ged] on by the representa[?tions] of a nation at present not wel{+l} [?dis][?pos]ed toward us\" (Britain by context only; the passage does not name it); Lear thinks it \"im[?possib]le that this [?sy]stim of [?pi][?ra]cy can last long\": Tripoli will quit it first, Tunis will [?follow], \"but here there will be a strou[?ggle]\"; he found \"so much secret [?work]ing to involve us in war\"; \"he [?dre]ads the [?breach] of peace [?among] the powers of Europe, knowing that one nation at [?least] will [?call] him to an ac[?count]\" (\"he\" and \"him\" taken as the Dey from context), and there is \"no [?dou]bt a latent flame in this [?country]\"; and, in the postscript (deciphered at the time), the only real security in this sea is a naval force.",
+    "summary": "In the despatch on the settlement of the Algerine seizure of three American vessels. Plain words are key v5 values or local values (urged, effected, notwithstanding, dreads, account, country: issue #1138); guesses in [?..] marks, as in the reading file: \"I was [?oblig]ed to [?make presents] of ten thousand [?dollar]s [?among] the [?principal] men which effected the thing\" (\"effect\", 1232 180, a local value from the 1793 clear text, issue #1138; \"ten\", group 1340, is a weak single fit in key v5, grade S1; the unit and the presents are guesses); the Algerines \"would be urged on by the representa[?tions] of a nation at present not wel{+l} [?af]fected toward us\" (Britain by context only; the passage does not name it); Lear thinks it \"im[?possib]le that this [?sy]stim of [?pi][?ra]cy can last long\": Tripoli will quit it first, Tunis will [?follow], \"but here there will be a strou[?ggle]\"; he found \"so much secret [?work]ing to involve us in war\"; \"notwithstanding all this he dreads the [?breach] of peace [?among] the powers of Europe, knowing that one nation at [?least] will [?call] him to an account\" (\"he\" and \"him\" taken as the Dey from context), and there is \"no [?dou]bt a latent flame in this country\"; and, in the postscript (deciphered at the time), the only real security in this sea is a naval force. The decryption files and decode_v5.tsv were built before 3 December 2026 and still show the eight groups of issue #1138 as ?; their values are in local_values_1138.tsv and the readings.",
     "language": "en",
-    "read_share": 0.777,
+    "read_share": 0.83,
     "state": "read in part",
     "reading_review": {
      "grade": "B",
      "by": "Author's agents (Andrew Beling, with AI agents)",
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by contributor's second agent (independent transcription and decode), applied by the packaging agent. Each passage continues the clear sentence before it and makes sense with it. Key values carry the frame of every sentence; about a fifth of the words are guesses at unknown groups, marked [?word:group] (among them dollars, presents, follow, struggle, call, disposed). The postscript agrees with the pencil decipherment of 1808 in all 13 key values."
-    }
+    },
+    "note": "The decryption files and decode_v5.tsv were built before 3 December 2026 and still show the eight groups of issue #1138 as ?; their values are in local_values_1138.tsv and the readings."
    }
   ],
   "key_file": [
@@ -899,7 +933,7 @@
     "label": "Lear's coded passages of 8 Nov and 31 Dec 1807 (281 groups)",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "Code No. 16 key v5 (549 groups rebuilt from the other letters' decipherments), unaltered: 222 of 281 groups; the postscript was deciphered at the time and its 13 key values agree; read_share 0.79 and 0.78"
+    "basis": "Code No. 16 key v5 (549 groups rebuilt from the other letters' decipherments), unaltered: 222 of 281 group places have a key value; local values kept out of the key at 22 more places (seven code groups at 11 places: the 1808 pencil of the postscript and two fixed by recurrence; and since 3 Dec 2026 eight code groups at 11 places from Pinckney's letters of 1793, issue #1138); 37 places have none; the postscript was deciphered at the time and its 13 key values agree; read_share 0.83 and 0.83"
    }
   ]
  }

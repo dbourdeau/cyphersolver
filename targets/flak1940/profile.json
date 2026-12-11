@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "flak1940",
- "title": "Radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the double-transposition keys of twenty-two days and of a second message of 9 April (NARA RG 242, T405 roll 9): keys recovered by Harumi-Matsuba (17 May, 4 June), Jacob Houtrouw (nineteen days) and las7 (28 May, second message of 9 April)",
+ "title": "Radio messages of Flugabwehrkommando Schwarzwald, April to June 1940, and the double-transposition keys of twenty-two days and of a second message of 9 April (NARA RG 242, T405 roll 9): keys recovered by Harumi-Matsuba (17 May, 4 June), Jacob Houtrouw (nineteen days) and Seiji Sakurai (GitHub las7) (28 May, second message of 9 April)",
  "documents": [
   {
    "id": "t405r9-0993",
@@ -164,7 +164,7 @@
    },
    "transcription": {
     "by": "unknown",
-    "source": "The GitHub account las7's transcription of the cipher form, posted in issue #1153 (1 Dec 2026); the issue does not say how it was made or whether it was fixed before the key search; no human has compared it with the image for the project",
+    "source": "Seiji Sakurai (GitHub las7)'s transcription of the cipher form, posted in issue #1153 (1 Dec 2026); the issue does not say how it was made or whether it was fixed before the key search; no human has compared it with the image for the project",
     "image_quality": "unknown",
     "notes": "Second message of 9 April (GSMU 074, 9/4 0040, enciphered 00:30, headed \"1. TEIL\"): 191 letters on the form = indicator QTUPI + 186 letters of text (measured with --letters); its key is not the 9 April key of houtrouw/keys.txt."
    },
@@ -742,7 +742,7 @@
    },
    "transcription": {
     "by": "unknown",
-    "source": "The GitHub account las7's transcription of the cipher form, posted in issue #1152 (1 Dec 2026); the issue does not say how it was made or whether it was fixed before the key search; no human has compared it with the image for the project",
+    "source": "Seiji Sakurai (GitHub las7)'s transcription of the cipher form, posted in issue #1152 (1 Dec 2026); the issue does not say how it was made or whether it was fixed before the key search; no human has compared it with the image for the project",
     "image_quality": "unknown",
     "notes": "GSMU 0163, 28.5. 2000, received 21:35: 192 letters on the form = indicator NQYEI + 187 letters of text (measured with --letters)."
    },
@@ -854,7 +854,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Harumi-Matsuba set the task and the rules and directed the checks; Anthropic Claude (Claude Fable 5.1) transcribed the images, fitted the plaintext, wrote the known-plaintext tools and decrypted; OpenAI Codex read the images blind as a second reader. That is the work on 17 May 1940. 4 June 1940: Brice Dudout directed Claude Opus agents, which transcribed frames 0863-0867 from the images, wrote the solver, ran the held-out test and wrote the reading (dudout/README.md). Nineteen days, 9 April to 1 June 1940: Jacob Houtrouw directed the work, designed the tests and verified; AI models (Claude Opus 5.5 and Claude Fable 5.2, named per day in houtrouw/<day>_issue.md) read the frame images, made the cribs, wrote and ran the search and wrote the readings. No human has checked the transcriptions. The project re-ran the decryption of all twenty-two days (and the second message of 9 April) with its own code, with trigram controls for 17 May and the nineteen days; it has seen no 17 May image, and compared frame 0863 (4 June) and frames 1114 and 0931 (2 and 23 May) with the NARA images. 28 May and the second message of 9 April (issues #1152 and #1153, 1 Dec 2026): the GitHub account las7 sent the transcriptions, keys, decryptions and readings, found with an own known-plaintext search written and run with Claude; the project re-ran both decryptions with its own code and has not compared the transcriptions with the images.",
+  "human_role": "Harumi-Matsuba set the task and the rules and directed the checks; Anthropic Claude (Claude Fable 5.1) transcribed the images, fitted the plaintext, wrote the known-plaintext tools and decrypted; OpenAI Codex read the images blind as a second reader. That is the work on 17 May 1940. 4 June 1940: Brice Dudout directed Claude Opus agents, which transcribed frames 0863-0867 from the images, wrote the solver, ran the held-out test and wrote the reading (dudout/README.md). Nineteen days, 9 April to 1 June 1940: Jacob Houtrouw directed the work, designed the tests and verified; AI models (Claude Opus 5.5 and Claude Fable 5.2, named per day in houtrouw/<day>_issue.md) read the frame images, made the cribs, wrote and ran the search and wrote the readings. No human has checked the transcriptions. The project re-ran the decryption of all twenty-two days (and the second message of 9 April) with its own code, with trigram controls for 17 May and the nineteen days; it has seen no 17 May image, and compared frame 0863 (4 June) and frames 1114 and 0931 (2 and 23 May) with the NARA images. 28 May and the second message of 9 April (issues #1152 and #1153, 1 Dec 2026): Seiji Sakurai (GitHub las7) sent the transcriptions, keys, decryptions and readings, found with an own known-plaintext search written and run with Claude; the project re-ran both decryptions with its own code and has not compared the transcriptions with the images.",
   "models": [
    "Claude",
    "GPT"
@@ -1033,7 +1033,7 @@
     "crib testing",
     "plaintext matching"
    ],
-   "what": "The GitHub account las7 (issues #1152 and #1153) recovered the keys of 28 May 1940 (frame 0905; A 26, B 23) and of the second message of 9 April 1940 (frame 1121; A 21, B 18), both tried twice without a key by Jacob Houtrouw, by an own known-plaintext search (simulated annealing on a word template from the recipient's clear copy, frames 0906 and 1120, X separators unknown; for 9 April also a column-rotation polish), written and run with Claude. By the issues: 187 and 186 letters, each with one letter that does not make its word (FUEWF, STRIX); the published 9 April key does not decrypt the second 9 April message; the contributor's conjecture that its key is that of 8 April.",
+   "what": "Seiji Sakurai (GitHub las7) (issues #1152 and #1153) recovered the keys of 28 May 1940 (frame 0905; A 26, B 23) and of the second message of 9 April 1940 (frame 1121; A 21, B 18), both tried twice without a key by Jacob Houtrouw, by an own known-plaintext search (simulated annealing on a word template from the recipient's clear copy, frames 0906 and 1120, X separators unknown; for 9 April also a column-rotation polish), written and run with Claude. By the issues: 187 and 186 letters, each with one letter that does not make its word (FUEWF, STRIX); the published 9 April key does not decrypt the second 9 April message; the contributor's conjecture that its key is that of 8 April.",
    "result": "worked"
   },
   {
@@ -1043,6 +1043,12 @@
     "key matching"
    ],
    "what": "Integration check (2 Dec 2026): both keys are permutations; with the decoder of houtrouw/decode.py (las7/check.py) the two transcriptions give the contributor's decryptions letter for letter (0 differences in 187 and 186 letters), and the reviewer's own encipherment of his plaintexts reproduced both transcriptions; the 9 April key of houtrouw/keys.txt gives no text on the second 9 April message in either order; the new key lengths match no other day on file. Reading review (Claude (AI agent) for Daniel Bourdeau, maintainer review): both read as German sentences, one declared letter each that does not make its word. Recount: 15,445 of 15,547 letters for the target (99.3%), class stays read. Recorded and credited to the GitHub account las7, with the note that the issues ask for the credit \"Seiji Sakurai (@heapsmasher)\" and that the project asked the author to confirm (decision by Daniel Bourdeau, 2 Dec 2026). Not checked: the transcriptions against the NARA images of frames 0905 and 1121, and the clear copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Credit settled: the author answered from the GitHub account las7 on issues #1152 and #1153 (2 Dec 2026, 22:55 UTC), \"please credit as Seiji Sakurai\"; the two keys, transcriptions and readings are now credited to Seiji Sakurai (GitHub las7) in NOTES, profile, page, contributors list and ledgers (decision by Daniel Bourdeau, 3 Dec 2026). The second account named in the issues is not linked, since the answer does not mention it. Recorded beside it, as Brice Dudout's report (issue #1152, 2 Dec 2026, descriptive): a comparison of the 46 keys of 23 days found no rule between them, so each day is broken on its own. No key, reading or count changes.",
    "result": "worked"
   }
  ],
@@ -1060,7 +1066,7 @@
   ],
   "method": "key recovered based on adjacent plaintext",
   "key": "recovered",
-  "method_basis": "Contributors' method, the same on all twenty-two days (and the second message of 9 April): the plaintext beside the ciphertext on the reel was fitted to the letter counts and a known-plaintext search recovered the two keys of the day. 17 May 1940 (Harumi-Matsuba): from the recipient's fair copy of frame 0993, keys from part 4; the project verified that the keys decrypt all six parts with its own code, but did not repeat the search or see the images. 4 June 1940: key published first by Harumi-Matsuba; Brice Dudout, by his record, recovered it the same day from the teleprinter copy on frame 0862 (parts 1 and 2) and tested it on part 4, held out; the project's decoder gives his strings and frame 0863 agrees with the NARA image. Nineteen days, 9 April to 1 June 1940 (Jacob Houtrouw, issue #602): the clear copy of each message as the crib, second key first; the project's decoder gives his plain texts on every day and two cipher frames of 84 were compared with the images; the search was not repeated. 28 May and the second message of 9 April 1940 (las7, issues #1152 and #1153): the clear copy of each message (frames 0906 and 1120) as the crib; the project's decoder gives his decryptions and the images were not compared; the search was not repeated.",
+  "method_basis": "Contributors' method, the same on all twenty-two days (and the second message of 9 April): the plaintext beside the ciphertext on the reel was fitted to the letter counts and a known-plaintext search recovered the two keys of the day. 17 May 1940 (Harumi-Matsuba): from the recipient's fair copy of frame 0993, keys from part 4; the project verified that the keys decrypt all six parts with its own code, but did not repeat the search or see the images. 4 June 1940: key published first by Harumi-Matsuba; Brice Dudout, by his record, recovered it the same day from the teleprinter copy on frame 0862 (parts 1 and 2) and tested it on part 4, held out; the project's decoder gives his strings and frame 0863 agrees with the NARA image. Nineteen days, 9 April to 1 June 1940 (Jacob Houtrouw, issue #602): the clear copy of each message as the crib, second key first; the project's decoder gives his plain texts on every day and two cipher frames of 84 were compared with the images; the search was not repeated. 28 May and the second message of 9 April 1940 (Seiji Sakurai (GitHub las7), issues #1152 and #1153): the clear copy of each message (frames 0906 and 1120) as the crib; the project's decoder gives his decryptions and the images were not compared; the search was not repeated.",
   "contribution": [
    "key recovered",
    "transcription"
@@ -1120,7 +1126,7 @@
    {
     "who": "las7",
     "role": "solution",
-    "note": "keys of 28 May 1940 and of the second message of 9 April 1940, transcriptions and readings; issues #1152 and #1153. The issues ask for the credit \"Seiji Sakurai (@heapsmasher)\"; the project asked the author on 2 Dec 2026 to confirm that both accounts are theirs, and the credit is changed when they answer",
+    "note": "keys of 28 May 1940 and of the second message of 9 April 1940, transcriptions and readings; issues #1152 and #1153. Credit name Seiji Sakurai, confirmed by the author from the GitHub account las7 on both issues on 2 Dec 2026 (decision by Daniel Bourdeau, 3 Dec 2026)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1152",
     "date": "2026-12-01"
    }
@@ -1152,7 +1158,7 @@
     "detail": "84 cipher frames; the project compared two of them (1114 and 0931) and has no human reader for the rest"
    },
    {
-    "item": "3 May (frames 1100-1105): Jacob Houtrouw's sealed attempts found no key (also tried by Harumi-Matsuba, 11 Nov 2026: no key lengths stood out); the second message of 9 April and 28 May, also missed by him, were keyed by las7 on 1 Dec 2026",
+    "item": "3 May (frames 1100-1105): Jacob Houtrouw's sealed attempts found no key (also tried by Harumi-Matsuba, 11 Nov 2026: no key lengths stood out); the second message of 9 April and 28 May, also missed by him, were keyed by Seiji Sakurai (GitHub las7) on 1 Dec 2026",
     "blocker": "no-key-material",
     "detail": "two attempts with the clear copy as crib missed; the other days of the reel are other keys and stay with catalogue 704"
    },
@@ -1162,7 +1168,7 @@
     "detail": "the issues do not say the transcriptions were fixed before the key search; no human reader of the frames is available to the project"
    }
   ],
-  "notes": "Keys, transcriptions and reading by Harumi-Matsuba; checked by the project with its own decryption against his transcriptions, not against the images. 1,016 of 1,023 letters make sense as plaintext. Nineteen more days (9 April to 1 June 1940) by Jacob Houtrouw, issue #602: keys, transcriptions and readings his, checked by the project with its own decoder against his transcriptions and on two frames against the images. 28 May and the second message of 9 April 1940 by the GitHub account las7, issues #1152 and #1153: keys, transcriptions and readings theirs, checked by the project with its own decoder against their transcriptions, not against the images.",
+  "notes": "Keys, transcriptions and reading by Harumi-Matsuba; checked by the project with its own decryption against his transcriptions, not against the images. 1,016 of 1,023 letters make sense as plaintext. Nineteen more days (9 April to 1 June 1940) by Jacob Houtrouw, issue #602: keys, transcriptions and readings his, checked by the project with its own decoder against his transcriptions and on two frames against the images. 28 May and the second message of 9 April 1940 by Seiji Sakurai (GitHub las7), issues #1152 and #1153: keys, transcriptions and readings theirs, checked by the project with its own decoder against their transcriptions, not against the images.",
   "fraction_read": 0.993,
   "fraction_read_method": "measured",
   "fraction_read_source": "Contributor's count: 7 of the 1,023 letters of text are wrong as plaintext (contributor_reading.md); 1,016 of 1,023 = 99.3%. With frames 0863-0867 (dudout/decryption.txt): 6 of their 928 letters are wrong as plaintext (5 doubtful in the transcription, 1 a slip of the sender), so 1,938 of 1,951 = 99.3%. With the nineteen days of issue #602 (houtrouw/): 79 of their 13,215 letters do not make their words and 8 are lost, so 15,074 of 15,174 = 99.3%. With 28 May and the second message of 9 April (las7/, measured with --letters: 187 and 186 letters, one letter each that does not make its word): 15,445 of 15,547 = 99.3%.",

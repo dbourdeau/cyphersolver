@@ -16,7 +16,7 @@ received by Sun Yat-sen's circle in Tokyo for the Foreign Ministry. The copies a
 MOFA of Japan, 1.6.1.4-2-1-2, 特定人ノ発受郵便物取調, digitised by JACAR:
 
 - vol. 1, JACAR **B03050087600** (8 Jan – 11 Mar 1915): eleven telegrams, 17 Feb – 11 Mar 1915;
-- vol. 1, JACAR **B03050087700** (Mar 1915 – Feb 1916): four telegrams, 12 Mar – 7 Jul 1915;
+- vol. 1, JACAR **B03050087700** (Mar 1915 – Feb 1916): four telegrams, 12 Mar – 7 Jul 1915; it also holds the 6 and 7 Mar forms (image 2, frame 0222) and the 9 Mar form (image 5, frame 0225), seen here 3 Dec 2026, so the file opens on 6 Mar and the per-file counts above are not right as they stand (not recounted: whether B03050087600 also holds copies of 6-9 Mar was not checked);
 - vol. 3, JACAR **B03050089000** (29 Apr – 22 May 1916): seven telegrams, 1 – 13 May 1916.
 
 Among the Chinese-code telegrams they form a separate family: ten-letter words of mixed letters with recurring groups
@@ -64,7 +64,7 @@ deciphered.
 | 3 Mar 1915 | Tokyo → Laisaosang | Thirst[y] for hearing from you. Answer. |
 | 6 Mar 1915 | Tokyo → Laisaosang | I a[pp]rehend you going to desert me. Is it true? Tell definitely once for all to me. I shall a[pp]reciate you more for the honesty. |
 | 7 Mar 1915 | Tokyo → Laisaosang | Why not give me comforts? |
-| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going … I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (middle passage not deciphered) |
+| 9 Mar 1915 | Tokyo → Laisaosang (30 words) | Joy and ho[p]e return to me with your cable yest[er]day. Many thank[s]. I just going to [se]nd you t… cable. Two of {yours came in at once, one for Iwas, one for} m[e]. [N]othi[n]g {had happened}. I am well and sound usual. E[x]ecu[t]e your agreement at once, I b[i]d you eagerly. Your father su[r]prised me by a call this morning. (groups 7-14 after issue #1145 by Willy Nilsson, see NOTES) |
 | 11 Mar 1915 | Tokyo → Laisaosang | What make ye cabled me so urgent yesterday? Re[p]ly by ci[p]her. Must write it at home, never do it in office, for [t]hey see. You don't use code book, so they can get our secrets by guessing. Write me often, [p]lease do. |
 | 12 Mar 1915 | Tokyo → Laisaosang | Shall I tell father that you coming by Korea? Answ[er]. |
 | 15 Mar 1915 | Tokyo → "Miss Nit", steamer Korea (wireless) | Who coming with you? Do father know when to meet ye? Are you land Kobe or Yoko? Re[p]ly [q]uick so that I may know what to do for your landing. Love. |
@@ -96,7 +96,7 @@ Soong Ching-ling married Sun on 25 Oct 1915, joined him in Shanghai 19 May 1916.
 ## What remains uncertain (contributor)
 
 - About 45 of 750 letters corrected (6%) in the eleven complete telegrams of the initial 1915 sample.
-- Eight words in the middle of 9 Mar 1915; one word on 25 Feb ("throw of[f] …") and the end of "de[vou]t"; one group
+- Eight words in the middle of 9 Mar 1915 (his page; since PR #1180 one group, see "Integration of PR #1180"); one word on 25 Feb ("throw of[f] …") and the end of "de[vou]t"; one group
   on 7 Jul 1915.
 - 1916 names: "Chang Ki" (Zhang Ji?), "Tai" (Dai Jitao?).
 - "Laisaosang" and Yung's Chinese name are unidentified. Sender/recipient rest on cross-checks.
@@ -131,8 +131,41 @@ and nothing outside confirms them (the copies carry no translation; no cipher tr
 this repository). The entry is now **decoded, not read**. What would lift it: the 1916 forms transcribed from the
 JACAR images and the confusions tested letter by letter against the key, as was done for 20 and 26 Feb and 7 Jul 1915.
 
+## 9 March 1915 checked on the image (3 Dec 2026)
+
+Checked by one AI reader (Claude, AI agent, for Daniel Bourdeau), not a person, on the JACAR PDF of B03050087700 (55 images,
+fetched once from www.jacar.archives.go.jp, `/das/image/B03050087700`; sha256 4508b3d1...ab3f3; not committed), image 5 =
+microfilm frame 0225, rendered at 200 and 400 dpi; also images 2 and 4 (frames 0222, 0224).
+
+- **The location is right.** Image 5 holds the Imperial Government Telegraphs forwarding form: Class P, Original office Tokio,
+  No. 1030, **Words 30/26**, Date 9/3 1915, Time 6.20 pm, address in clear "Laisaosang Shanghai", stamped "Copy"; six lines of
+  three ten-letter groups. The left form on the same image is its continuation (marked "2" in Remarks, no header, "Copy"): two
+  lines of three groups, signed in Japanese 頭山滿 under "Signature of Sender". So **24 groups**, as the issue says. The header has
+  two figures; with 24 groups and a two-word address the second, 26, is the count charged; "30" is the first figure and not the
+  length of the body. Our "30-word telegram" came from that header and is corrected here (the page's reading table, which is
+  Brice Dudout's, keeps his "(30 words)").
+- **6 and 7 March** are on image 2 (frame 0222) of the same file: 6/3/15, 8 am, No. 06604, Words 13/12, ten groups beginning
+  "Ruggioyovd heaberoble"; 7/3/15, 7.40 pm, No. 07504, Words 4, two groups "myhvelbrno wosewjeilc". The issue is right that they
+  are in B03050087700 (the documents list above now says so).
+- **The 24 groups.** Willy Nilsson's transcription (issue #1145) was compared with the image group by group: every group has ten
+  letters; on groups 1-6 and 15-24 the letters he gives fit the image and decode to Brice Dudout's published words; in groups 7-14
+  no letter he gives is contradicted by the image, and the positions he marks `?` are indistinct here too (the copy's minims u, n, v,
+  w, r and the c/e and o/e loops run together on the bilevel scan). One position goes his proposal's way: group 13, letter 4, which
+  he transcribes `o` against the `e` that "menothingh" needs, looks like `e` here (not certain). The ciphertext is now in
+  `ciphertext_9mar1915.txt`, as he gives it; its literal decode is `texts/check_9mar1915.txt`.
+- **Image 4 (frame 0224)**, lower form: a Tokyo forwarding form of 10 March to Eling, Shanghai, in plain English, "Nothing happened
+  perfectly well thanks", as the issue says. Frames 0226-0227 (the delivery forms with times) were not looked at closely here.
+- **The partial reading** (decision by Daniel Bourdeau, 2 Dec 2026, applied now that the form is confirmed): groups 7-14, after
+  Dudout's "I just goin[g]", are recorded as **"to s[e]nd you t[...] [...] two of your[s came in] at once, one f[o]r [Iwa-], one
+  for [me]. [Nothing had happened]."**, graded: *to send you t*, *two of you*, *at once one for*, *one for* **probable** (they rest on
+  the letters, with single cursive slips); group 8 **open**; *[s came in]*, *[Iwa-]*, *[Nothing had happened]* **conjectural** (they
+  rest on the delivery forms and the separate plain reply, not on the letters). Not a sure word among them: the image does not settle
+  the middle beyond doubt, so the page reading, which is Brice Dudout's, is unchanged and waits for his comment; the counts of
+  record do not change. Credit: Willy Nilsson with OpenAI Codex (issue #1145), as he asked. His comment came as PR #1180 and is applied (section
+  "Integration of PR #1180" below), with his grades in place of these.
+
 ## Remaining gaps
-- 9 Mar 1915, eight cipher words in the middle of the 30-word telegram - blocker: illegible (transmission garble, per the contributor's check of the form; the form was not among frames 0163-0220 of B03050087600 inspected here 20 Oct 2026); not code groups but cipher words the known key does not turn into English (copying errors on the form, per the contributor); form not seen here, workable from JACAR B03050087600
+- 9 Mar 1915, group 8 of the 24-group telegram (header "Words 30/26"), and the letters supplied or probable in groups 7 and 10-14 - blocker: illegible; the form is JACAR B03050087700 image 5 (frame 0225), seen here 3 Dec 2026 (section "9 March 1915 checked on the image"); ciphertext in `ciphertext_9mar1915.txt` (Willy Nilsson's transcription, issue #1145, fits the image); by Brice Dudout's grading (PR #1180, applied 3 Dec 2026) group 9 is sure, groups 10, 11, 12 and 14 probable, groups 7 and 13 supplied, group 8 unread: 34 of 47 sure (72.3%), 46/47 read as sense (his count); the cursive of the copy (u/n/v/w/r minims) does not settle the indistinct letters on the 400-dpi bilevel scan
 - 25 Feb 1915, the word after "throw of[f]" and the end of "de[vou]t" - blocker: illegible (transmission garble). Checked here 20 Oct 2026 on B03050087600 p. 47 (frame 0209): the form is clear; the word is ejotrubuvd = of|eliag|and, five letters corrupt between "of" and "and"; "de[vou]t" is dogocl, n and a written g and c
 - 7 Jul 1915, one group between "Lovesick" and "in torture" - blocker: illegible (transmission garble); key gives lovesickxa instorture, checked on image 50 here; the copy is corrupt at this point
 - May 1916 telegrams (B03050089000), decoded, not read (v3 check 23 Oct 2026: 17% of letters emended look-alikes, 0.31 explicit holes) - blocker: illegible; 27 Oct 2026: the blind transcriptions and the letter-by-letter emendation table asked for are in `dudout/` (pull request #161): the emendations are systematic cursive pairs (n/v x23, i/r x18, r/i x7, y/h x6), but still 17% of letters, over the 3% limit; decided 28 Oct 2026 (Daniel Bourdeau): the 3% rule stands, so the May 1916 telegrams stay decoded, not read (copying and transmission confusions on the Japanese copies, as on the 1915 forms checked here; no translation on the copies to confirm the emended letters)
@@ -143,11 +176,11 @@ JACAR images and the confusions tested letter by letter against the key, as was 
 - [n/a] known-keys: a single reciprocal key covers every telegram; there is no other key for this family to try
 - [x] print: contributor checked Yang Tianshi 2001, Zhu Jiulin 2016, Chang & Halliday 1986 and the project's sunintercepts page; none prints these telegrams
 - [n/a] key-rebuild: the key is complete (all 26 letters assigned); the open words fail on copying, not on the key
-- [x] retry: 7 Jul retried on image 50; on 20 Oct 2026 B03050087600 was fetched and the 25 Feb form read (garbled word, see above); the 9 Mar form was not found in its frames 0163-0220
+- [x] retry: 7 Jul retried on image 50; on 20 Oct 2026 B03050087600 was fetched and the 25 Feb form read (garbled word, see above); the 9 Mar form was not found in its frames 0163-0220; on 3 Dec 2026 it was found in B03050087700 image 5 (frame 0225), as issue #1145 said, and its groups were checked on the image
 
 ## Files
 
-- `ciphertext_checked.txt`: the three telegrams transcribed here; `decipher.py`: the key; `validation.tsv`: letter pairs
+- `ciphertext_checked.txt`: the three telegrams transcribed here; `ciphertext_9mar1915.txt`: the 9 Mar 1915 telegram (Willy Nilsson's transcription, issue #1145, checked on the image 3 Dec 2026; kept apart because its provenance differs and `?` marks indistinct letters), deciphered unchanged in `texts/check_9mar1915.txt`; `decipher.py`: the key; `validation.tsv`: letter pairs
   for `docs/_validate.py`.
 - Page: `docs/rosamonde1915.html`; figure `docs/rosamonde1915_lead.jpg` (crop of B03050087600 image 52 from the
   contributor's repository); reveal `docs/reveal/rosamonde1915.json`.
@@ -242,6 +275,29 @@ propose "read in part"; the decision is the owner's (compare the May 1916 decisi
   blocker: illegible (copying or transmission confusions)
 - "him" and "the bearer" are not identified; which sister is meant is not said
 
+### Update 4 Dec 2026: plates of 30 Nov - 1 Dec 2026
+
+Brice Dudout read five more pages on the three sheets (rules hashed before the pages, answers, scoring and the list of
+changed groups in `dudout/00304/plates-3011-0112/`; the key is unchanged). Mentions to keep: 150a **contrôles 11/12 ;
+seuil abaissé après coup par le relecteur (Brice Dudout)**; mots-0112 **lecture du relecteur (transcription libre)**;
+elim-0112 **page non aveugle, attendu affiché ; pièges 3/3 rejetés**; l6-0112 **planche aveugle, contrôles 3/3 (C02
+hésitant a/o)**. `reading.md`, `translation.md` and `emendations.tsv` are updated; `transcription.txt` and
+`decryption.txt` are kept as filed, and the letters read since are in `plates-3011-0112/groups-00304-0112.tsv`.
+
+Sheet 2: "… {go with the} bearer* to see Chu ‹…› I cable* him {that your} mother and sister are forcing you to marry*
+one whom you don't [like]; {you asked me} for hel[p], so {I ask him to} consul[t] [t]o [p]lan with you to take you
+[o]ver to" - Sheet 3: "Ja[p]an for me. See him now, {for I want} {you to cable} me [result] of the meeting."
+(* = sure but fragile, u/n/w.)
+
+| | sure | probable | supplied | unread | share |
+|---|---|---|---|---|---|
+| sheet 2 (18) | 8 | 4 | 5 | 1 | 8/18 |
+| sheet 3 (6) | 2 | 2 | 2 | 0 | 2/6 |
+| **both** | **10** | 6 | 7 | 1 | **10/24 = 0.417** (was 5/24) |
+
+With sheet 1 (33/40, `targets/laisaosang1915`), the telegram has 43 of 64 units sure. It stays read in part. The
+sections above are the state of 30 Nov 2026 and are kept as filed.
+
 ## 1915 readings after the blind whole-word plates of 2 Dec 2026 (added 2 Dec 2026)
 
 Contributed by Brice Dudout, with Claude Opus 5.5 agents. Relecture aveugle mots entiers, Brice Dudout, planches
@@ -312,3 +368,45 @@ Willy Nilsson (@WillyNilsson), with OpenAI Codex (GPT-6.2 Astra, Ultra) and a se
 - **Checked here from the issue text alone** (review of 2 Dec 2026, scratch script, not committed): the key of `decipher.py` (au bg cs eo fj hy ir kz lt mw nv qx; d, p unchanged) applied to the issue's 24-group transcription gives exactly its literal output, and groups 1-6 and 15-24 give Brice Dudout's published words, so the transcription is of this telegram and the gap is groups 7-14.
 - **Proposed reading of groups 7-14** (after "I just goin[g]"): "to s[e]nd you t... two of your[s came in] at once, one f[o]r [Iwa-], one for [me]. [Nothing had happened]." By the issue's own table, 47 of the 80 positions agree with both the transcription and the proposal, 6 differ, 14 are indistinct and 13 have no proposal. Groups 7, 9, 11 and 13 rest on the letters ("to s[e]nd you t", "..two of you", "once one for", "m[e] nothing h"); group 8 is entirely open; group 12 ("[Iwa-]") and group 14 ("[ad happened]", 3 agree, 3 differ, 4 untested; `qq` for `pp`, as on 6 Mar) rest on context: the delivery forms of frames 0226-0227 (an inquiry to "Iwa-" received 3.38 pm on 9 Mar, one to Rosamonde at 4 pm) and the plain reply of 10 Mar on frame 0224 ("Nothing happened perfectly well thanks"). Under this project's conventions most of it would be probable or conjectural, not sure.
 - **What is owed**: a look at B03050087700 images 4-6 (frames 0224-0227) to confirm the form, the 24 groups, the header figure and the 6-7 March location; then the ciphertext into `ciphertext_checked.txt`, the gap re-worded, and the reading of groups 7-14 marked sure / probable / conjectural. The page reading is changed only after Brice Dudout has commented (the reading is his).
+
+## 9 March 1915, groups 7-14: Brice Dudout's comment on issue #1145 (added 2 Dec 2026)
+
+Contributed by Brice Dudout, with Claude Opus 5.5 agents. Credit for the proposal and the location of the form:
+**Willy Nilsson (@WillyNilsson), issue #1145** (with OpenAI Codex). Files: `dudout/1915-1145/` (README and
+`groups-9mar-g7-g14.tsv`).
+
+- **Location**: see "9 March 1915 checked on the image" above (B03050087700, image 5, frame 0225; 24 groups). His
+  agents also saw on frame 0226 the 3.38 pm delivery form to "Iwa— Toyama Reinanzaka Tokio" (not looked at closely here).
+- **Groups**, key unchanged, compared with the consensus transcription and Brice Dudout's two re-readings:
+  group 7 *to [se]nd you t* supplied (the c that *send* needs is seen by Nilsson only); group 8 unread; group 9 sure;
+  groups 10 *(you)rs came in at*, 11 *once, one for* and 14 *(h)ad happened* probable, as in our own unpublished
+  proposals of 30 Nov; group 12 *Iwas, one for* probable, better than our *I was [h]ome for* (Brice read c = s in
+  position 4 twice; the consensus is corrected e -> c; position 6 is u/w for v); group 13 *m[e]. [N]othi[n]g h*
+  supplied (three letters differ on each of our readings; the reply of 10 Mar supports it).
+- **Reading**: "I just going to [se]nd you t… cable. Two of {yours came in at once, one for Iwas, one for} m[e].
+  [N]othi[n]g {had happened}. I am well and sound usual." *Iwa—* is not identified.
+- **Count** (the middle counted in groups, as in the tables above): 9 Mar from 33 sure / 0 probable / 6 supplied /
+  8 unread to **34 / 4 / 8 / 1** of 47; read as sense 83.0% -> 97.9%; sure and probable 80.9%. The 15 telegrams of
+  1915: 273 sure and 6 probable of 316, 3 unread groups (was 10). The 22 telegrams: 356 / 8 / 110 / 3 of 477.
+- Trimmed at the integration (3 Dec 2026, see below): the bullet confirming the location and a bullet of points left
+  to the maintainer, which main had already done (the gap reworded; the 24 groups in `ciphertext_9mar1915.txt`).
+
+## Integration of PR #1180 (3 Dec 2026)
+Decision by Daniel Bourdeau, 3 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau. Brice Dudout's commit is
+copied as it stands, with the trim above; the `profile.json` conflict (his solution step of 2 Dec and ours of 3 Dec at
+the same place) is resolved by keeping both.
+- Checked here: the key of `decipher.py` applied to every column of `dudout/1915-1145/groups-9mar-g7-g14.tsv`: each
+  `cipher_required` decodes to the proposal (tosendyout, twoofyou, rscameinat, onceonefor, iwasonefor, menothingh,
+  adhaxxened, qq = pp as on 6 Mar); his consensus columns differ where he grades a group supplied (group 13: three
+  letters off). Not checked: any letter against the JACAR image beyond the check of 3 Dec above.
+- **His 9 Mar row is applied** in `texts/readings_dudout.md`, the table under "The telegrams" and the page, with his
+  grades: main deferred only until his comment, and this pull request is that comment. His grades differ from ours of
+  3 Dec (stricter on groups 7 and 13, supplied where we said probable; more generous on 10, 12 and 14, probable where we
+  said conjectural, because his own readings support the letters there); both are defensible and the reading is his,
+  so his grades stand in his table. "Iwas" (group 12) replaces our "[Iwa-]".
+- **Count.** By the read bar (19 Nov 2026: only sure words count) 9 Mar 1915 is **34 of 47 sure (72.3%)**, read in
+  part; his figure of 46/47 (97.9%) is read as sense (sure, probable and supplied), and 38/47 (80.9%) sure and
+  probable. The middle is counted in groups, not words, as before (47 units). Over the 15 telegrams of 1915, his count
+  gives 273 sure and 6 probable of 316 (86.4% sure). Class and states unchanged.
+- His row keeps "(30 words)": main found on the image that the telegram has 24 groups ("30" is a header figure, 26
+  charged); whether his row may say "(24 groups)" is asked on the pull request.

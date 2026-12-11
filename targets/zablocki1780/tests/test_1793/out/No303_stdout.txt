@@ -1,0 +1,14 @@
+controls for No303: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No303   (key <workdir>/zablocki1780/key/key_v6_2.tsv; cipher in/cipher_No303.txt; clear in/clear_No303.txt)
+groups: 381 scored, 29 stops/marks counted only {'3378': 16, '3382': 1, '3380': 7, '3381': 4, '3371': 1}; unsure 14; wavy 0; A11 cut leaves out 7 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 302 / 381 = 79.3%   65% line: MET
+K (A7): S+P precision, short values out = 0.9304; A7 shuffle max = 0.1375 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   381   319   302    925 |   94.7%   83.7%   79.3%   50.5%

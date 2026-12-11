@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "target": "amherst1759",
+ "title": "Amherst and Prideaux's letter cipher, June 1759: Prideaux to Amherst, 8 June (deciphered at the time) and Amherst to Prideaux, 29 June 1759 (Stobo's escape from Quebec, the coming siege), five-alphabet cipher rebuilt from the first",
+ "documents": [
+  {
+   "id": "prideaux_1759-06-08",
+   "read": "read",
+   "shelfmark": "The National Archives (UK), WO 34/46B pp. 253-254; Library and Archives Canada, MG 13, reel C-12845 images 409-410 (later transcript)",
+   "date": "8 June 1759",
+   "year": 1759,
+   "country": "British North America",
+   "route": "Brigadier General John Prideaux, Little Falls (Mohawk River), to Major General Jeffery Amherst",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 445,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_prideaux_1759-06-08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Canadiana Heritage, reel C-12845 (public viewer); the reel shows a later neat transcript, not the 1759 manuscript",
+    "image_quality": "good",
+    "notes": "Two blind AI transcriptions agree on 443 of 445 signs (first choices); the two differences, and the signs a reader marked doubtful, settled on the image by agents that had not seen the key. Passage 1 260 signs, passage 2 185. Token counts are cipher signs (letters and &), counted from the settled transcription; word-group gaps and comment lines not counted."
+   },
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Decipherment of the time in the margin of each passage, 'in another hand' (the copyist's note); hand not identified."
+   }
+  },
+  {
+   "id": "amherst_1759-06-29",
+   "read": "read in part",
+   "shelfmark": "The National Archives (UK), WO 34/46B pp. 309-310; Library and Archives Canada, MG 13, reel C-12845 images 457-458 (later transcript)",
+   "date": "29 June 1759",
+   "year": 1759,
+   "country": "British North America",
+   "route": "Amherst, Camp at Lake George, to [Prideaux] (addressee inferred)",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 879,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_amherst_1759-06-29.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Canadiana Heritage, reel C-12845 (public viewer); later neat transcript",
+    "image_quality": "good",
+    "notes": "Two blind AI transcriptions agree on 865 of 881 signs (first choices; reader A 881, reader B 879; transcriptions/apply_settled.py --counts): 16 differences (12 single signs, 3 signs in one reading only, one 't i' against 'h'), settled on the image by an agent that had seen neither key nor decode; 29 further signs a reader marked doubtful or with a second choice settled the same way by another (SETTLED2.tsv; two changed, E18 and E29). Word groups kept as the copyist wrote them. Token count = cipher signs (535 + 344) in the settled transcription; plain items written by the copyist (21st, &ca, a raised t) left out. Two settled signs (D6, D7) then changed where a blind reader's reading gives the word with the key (transcriptions/DECODE_CHANGES.tsv)."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the copy. Not in print. Amherst's outgoing letters of June-August 1759 (WO 34/80) not checked. His Journal (Webster 1931, pp. 127-128) gives the same news in clear, not the letter."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Five alphabets used in turn. The 25-sign alphabet (a-z without j and v, plus &) written in five rows and read by columns, slid by 1, 2, 3, 4, 5: plain number 5g+c goes to cipher number 5c+g+1+(i mod 5).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "notes": "Prideaux writes evenly spaced letters with no word division; Amherst keeps word division in groups, sometimes running two or three words into one group. The count restarts at each passage; in the Amherst letter it slips between lines (dropped or added signs)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Prideaux's two passages carry the decipherment of the time in the margin. The Amherst letter has none on the copy; WO 34/80 (Amherst's outgoing letters) unchecked.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling set the aim (British cipher work of the 1759 campaign) and the rules (blind double transcription, frozen and stamped tests). AI agents found the letters on the film, transcribed, rebuilt the rule, ran the tests and read the letter. No person has checked any of it.",
+  "tools": [
+   "Python (scripts/decode.py, mk_decryption.py, words.py, compare_gloss.py; verification/run_tests.py)",
+   "PIL (crops)",
+   "FreeTSA RFC 3161 timestamp"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-03"
+ },
+ "solution": [
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Amherst to Wolfe, 7 Aug 1759 (Doughty and Parmelee, The Siege of Quebec vol. 6, 1901): 'my Cypher for Col. Williamson'. Led to the Amherst Papers on film.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "what": "WO 34/46B paged on Canadiana Heritage, reel C-12845 (images 200-588 on contact sheets at 450 px): cipher found at images 409-410 (Prideaux, 8 June 1759, margin decipherment) and 457-458 (Amherst, 29 June 1759, none).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Passage 1 of Prideaux (260 signs) aligned with its margin text: period 5 and its multiples give no conflict in the first 60 letters, every other period 1-29 conflicts (scripts/period_check.py). The five tables give the rule 5c+g+1+(i mod 5) over a 25-sign alphabet; passage 1 decodes to the margin text but for a few signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "Two AI readers transcribed images 409, 410, 457, 458 blind (no key, not seeing each other): 1,308 of 1,326 signs agree; merged with every difference left as '?'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen tests (verification/, manifest 375f5d34...8235, FreeTSA 07:10:49 UTC 3 Dec 2026), one run. Test 1, Prideaux passage 2 against its margin text: 0.891 (pass mark 0.85; best of 1,000 shuffles 0.164), passed. Test 2, Amherst letter, word coverage: 0.814 with the phase chosen per line (pass mark 0.75; best of 200 shuffles 0.271), passed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "The 18 differences between the blind readings settled on the image by an agent that had seen neither the key nor a decode: 10 sure, 8 probable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Each settled doubt decoded both ways with the key (after the tests): at D6 (457 l5) and D7 (457 l6) the reading of one blind reader gives 'secure' and 'Fort' where the settler's probable reading gives 'securo' and 'cort'; those two were changed (transcriptions/DECODE_CHANGES.tsv). At D16 (458 l7) g would give 'be' for 'ye', but the settler read q as sure; kept.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Cold check by an agent that had not built the folder: its own implementation of the rule reproduces both decryptions; it found mis-keyed rows in the word table (count corrected from 179 to 180 of 203), wrong agreement figures, and 29 signs the readers had marked doubtful or with a second choice that the merge had dropped. Those 29 were settled blind on the image by another agent (7 sure, 22 probable); two changed (E18 g, E29 &), no word count changed by them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Amherst's letter read from the settled decode word by word (words_amherst_1759-06-29.tsv): 180 of 203 cipher words, 23 holes (19 one or two signs off, 4 without a word). Stobo and Stevens's escape from Quebec on 1 May, Bougainville's fleet, the French force at St John's, the coming siege.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "The Journal of Jeffery Amherst (Webster 1931) pp. 127-128, 26 June 1759: Stobo and Stevens's escape, the fleet of fourteen ships, Bougainville, Louisbourg, in clear; pp. 123-124, 21 June: Rangers, light infantry, regulars and provincials. No printed or online reading of the cipher found; known.py, catalogue, issue #542 and open pull requests checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "access",
+   "what": "Rest of WO 34/46B (images 589-733), vols 47, 21, 38 and part of 43 paged for other letters in this cipher or Amherst's Williamson cipher: none; Wolfe's letters to Amherst 1758-59 are in clear. Amherst's letter book WO 34/80 is not online.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-03",
+   "verdict": "not applicable",
+   "notes": "periodic five-alphabet cipher whose phase is set per line: not a fixed token-to-letter key, so the annealing nulls do not apply; tested instead by the two frozen held-out tests in verification/ (0.891 and 0.814, both passed)"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The rule was rebuilt from the decipherment of the time in the margin of Prideaux's first passage, tested on his second passage against its margin text and on Amherst's undeciphered letter by word coverage, both frozen and stamped first.",
+  "parts": [
+   {
+    "label": "Prideaux to Amherst, 8 June 1759",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "decipherment of the time in the margin of both passages"
+   },
+   {
+    "label": "Amherst to Prideaux, 29 June 1759",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "rule rebuilt from Prideaux's glossed passage 1; 180 of 203 cipher words read"
+   }
+  ],
+  "first_break": "unpublished prior",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/words.py: Amherst letter, 180 of 203 cipher words read, 23 holes (19 words one or two signs off, 4 with no word); Prideaux's letter is read from the decipherment of the time and not counted.",
+  "fraction_read": 0.887,
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: the cipher's rule rebuilt from Prideaux's glossed passage, tested, and Amherst's letter of 29 June 1759 read in part",
+    "date": "2026-12-03"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: images 409, 410, 457, 458 transcribed twice blind and settled on the image",
+    "date": "2026-12-03"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherment of the time in the margin of Prideaux to Amherst, 8 June 1759 (WO 34/46B pp. 253-254), 'in another hand', presumably at Amherst's headquarters",
+    "date": "1759"
+   },
+   {
+    "who": "lac",
+    "role": "transcription",
+    "note": "the Public Archives of Canada transcript of WO 34/46B (MG 13, reel C-12845), the only text of these letters read here; its copyist marked the margin decipherments 'in another hand'",
+    "date": "unknown"
+   },
+   {
+    "who": "webster",
+    "role": "verification",
+    "note": "The Journal of Jeffery Amherst (1931): Amherst's own entries of 21 June (pp. 123-124) and 26 June 1759 (pp. 127-128) give the news of the cipher letter in clear",
+    "date": "1931",
+    "published": true,
+    "source": "https://archive.org/details/journalofjeffery00amhe"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "23 holes in Amherst's letter of 29 June 1759 (19 words one or two signs off, 4 with no word)",
+    "blocker": "needs-physical-access",
+    "detail": "at 17 of the 19 slips no blind reader saw another sign on the film (at two, a reader's second choice, not taken by the blind settler, would give Rangers and saw); the original at Kew (WO 34/46B pp. 309-310) would show whether the slips are the copyist's; a clear copy may be in WO 34/80"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "prideaux_1759-06-08",
+    "label": "Prideaux to Amherst, Little Falls, 8 June 1759: two cipher passages",
+    "transcription": "transcription_prideaux_1759-06-08.txt",
+    "decryption": "decryption_prideaux_1759-06-08.txt",
+    "reading": "reading_prideaux_1759-06-08.txt",
+    "language": "en",
+    "state": "read",
+    "summary": "A prisoner taken at Oswegatchie reports thirty cannon sent to Niagara by the snow, batteaus of provisions, two armed sloops on Lake Ontario, 300 men at Frontenac, La Galette to be destroyed at the British approach and an island fortified at the rapids; Prideaux's captured express has given away his design on Niagara.",
+    "note": "Read from the decipherment of the time in the margin (104 words); the decode with the rebuilt rule agrees in 84 words, every difference a sign or two (gloss_compare_prideaux_1759-06-08.tsv).",
+    "cipher_words": 104,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 6)",
+     "date": "2026-12-04",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_prideaux_1759-06-08.txt against the margin gloss and the decryption: two coherent English passages (cannon and batteaus to Niagara, two sloops, 300 men at Frontenac, the express taken, howitzers at Fort Stanwix). The reading is the decipherment of the time, so sense is not in doubt; the rebuilt rule decodes 84 of the 104 gloss words exactly (re-run with scripts/compare_gloss.py), the rest a sign or two off. The gloss itself was read from the images by one model reader only and was not checked by a person."
+    }
+   },
+   {
+    "doc": "amherst_1759-06-29",
+    "label": "Amherst to [Prideaux], Camp at Lake George, 29 June 1759: two cipher passages",
+    "transcription": "transcription_amherst_1759-06-29.txt",
+    "decryption": "decryption_amherst_1759-06-29.txt",
+    "reading": "reading_amherst_1759-06-29.txt",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.887,
+    "cipher_words": 203,
+    "holes": 23,
+    "summary": "Amherst reports his march to Lake George and his preparations to cross the lake; the escape of Captain Stobo and Lieutenant Stevens from Quebec on 1 May, the French fleet that brought Bougainville, the enemy's want of provisions and the concentration of their force at St John's for Quebec, Montreal and Ticonderoga; the siege of Quebec will keep the French from sending a man against Prideaux.",
+    "note": "Holes marked [?word] and [...]; word table words_amherst_1759-06-29.tsv.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 6)",
+     "date": "2026-12-04",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_amherst_1759-06-29.txt against decryption_amherst_1759-06-29.txt and words_amherst_1759-06-29.tsv. Coherent period English throughout (march to Lake George, Stobo and Stevens, the fleet with Bougainville, St John's, the siege of Quebec) and consistent with Amherst's Journal entries of 21 and 26 June. Counting re-run with scripts/words.py: 203 cipher words, 180 read exactly as decoded, 23 holes; the 19 words one or two signs off are counted as holes, not as read, so 0.887 is a sure-words-only share. Doubtful: the 23 marked places ([?infantry], [?fleet], [?be] and others are supplied from sense and the Journal), the copyist's slips, per-line phase choice (tested against shuffled controls with the same freedom). Frozen tests re-run: RESULT.txt reproduced byte for byte; the FreeTSA stamp of MANIFEST.sha256 (3 Dec 2026 07:10:49 UTC) verifies. Page images not seen by the reviewer."
+    }
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No person has checked the transcription, the rule or the reading. Every sign read is the Public Archives of Canada copyist's. Amherst's outgoing letters (WO 34/80) not checked for a clear copy of 29 June, so the reading is not claimed as the first."
+ }
+}

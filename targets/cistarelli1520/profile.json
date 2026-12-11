@@ -32,7 +32,7 @@
     "image_quality": "fair",
     "notes": "584 numeric groups and 83 other signs; group boundaries inferred (no spaces)."
    },
-   "read": "not read"
+   "read": "read in part"
   },
   {
    "id": "V1908",
@@ -109,17 +109,21 @@
    "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code with Opus 5, and posed the problem with /goal. No target-specific intervention recorded.",
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code with Opus 5, and posed the problem with /goal. No target-specific intervention recorded. 11 Nov 2026: Brice Dudout ran Fable through the Anthropic API on the transcription and checked 9 of its digit emendations blind on the image; 3 Dec 2026: he arbitrated V1908 lines 7 and 27 from four readings.",
   "tools": [
    "subagent transcription",
-   "n-gram annealing"
+   "n-gram annealing",
+   "Anthropic API (Fable, transcription only)",
+   "blind shape check (planche)"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "claude-fable-5-2",
+   "claude-opus-5.5"
   ],
   "sessions": 2,
   "first_date": "2026-09-21",
-  "last_date": "2026-10-28"
+  "last_date": "2026-12-03"
  },
  "solution": [
   {
@@ -212,32 +216,67 @@
    ],
    "what": "Issue #843: Chimdindu Denalex Orakwue found an alphabetical step of five for the primary numeric series, with 50 unused and 96 for u/v. The separately filed table and secondary values reproduce all 27 submitted lines on the unchanged transcriptions. 675 of 708 tokens have a value. This is coverage of transcribed tokens, not a reading share.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Independent reading by Fable (Anthropic API, claude-fable-5-2) from the transcription only, no image (Brice Dudout's run): values beyond the step-of-five spine y = n, x = m, h = r, u = l, isolated 5 = i, gl = p, 97 = s (regrouping '9 70' as '97 0', L14, L15, L18), 99 = z, 84 = e, n = d, m = c; digit emendations and word division (dudout/fable-0312/).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind shape check by Brice Dudout of 9 of Fable's digit emendations on the R1137 P2 image (95/45, 96/86, 90/40): 9/9 confirmed, both control questions right.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading v2 (dudout/fable-0312/reading.md): Fable's values and nine further emendations taken as probable, c = u added (uoleuo; V1908 l. 7 quello); V1908 lines 7 and 27 arbitrated from four readings (Daniel's file, Vestigia, two blind passes on an ASMo photograph): 'quello meglioramento che poti portare', 'mando per'. R1137 P2: 87 of 162 cipher words sure (53.7 %), 58 probable, 2 restored, 15 unresolved. Agrees with Orakwue on y, x, h, u; differs on 84 (e vs r) and the isolated 5 (i vs a). Not validated: V1908 lines 28-32 too faded to transcribe. Maintainer review (3 Dec 2026): circa (L16) uses m = c, Fable's value, so it is probable: 86 of 162 sure (53.1 %).",
+   "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-03", "verdict": "not applicable", "notes": "no statistical test run: the key is a contributor's table (Orakwue) extended by values from an independent model reading (Fable); the only unseen cipher, V1908 lines 28-32, is too faded to transcribe, so the key is unvalidated and the page says so"}, 
   "method": "key recovered from ciphertext-only",
   "method_basis": "Orakwue inferred the numeric progression from ciphertext and compared it with the earlier ciphertext-only anneal. The resulting partial table gives isolated phrases, with several lines still undeciphered as prose.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "fraction_read": 0,
+  "fraction_read": 0.531,
   "fraction_read_method": "measured",
-  "fraction_read_source": "No group of R1137 is claimed as read; the anneal fragments (lettere per, presto, saria meglio) are grade M at best and are not a reading (f37_*.txt, r1137_crib_out.txt).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "dudout/fable-0312/reading.md and MOTS-v2.tsv: R1137 P2, 86 of 162 cipher words sure (README rule, 19 Nov 2026; 87 as contributed, circa moved to probable in maintainer review, 3 Dec 2026, because m = c is Fable's value); 145 of 162 (89.5 %) with the 59 probable words, which rest on Fable's values and emendations. V1908 lines 7 and 27: 7 words, all probable. Before 3 Dec 2026: 0, no group claimed as read.",
   "verification": [],
-  "notes": "Attempted, open. Language signal above a shuffled control (-2.69 vs -3.05 per token), but fragments only. Blockers: transcription noise (14 % disagreement on a spot-check) on the only image, no key in the series, archive or decade. Split 14 Oct 2026 from caprile1519. 28 Oct 2026: V1908 (catalogue 846) joined, same cipher; not read.",
+  "notes": "Read in part from 3 Dec 2026 (before that, attempted, open). Ciphertext-only anneal: language signal above a shuffled control (-2.69 vs -3.05 per token), fragments only. Blockers: transcription noise (14 % disagreement on a spot-check) on the only image, no key in the series, archive or decade. Split 14 Oct 2026 from caprile1519. 28 Oct 2026: V1908 (catalogue 846) joined, same cipher; not read. 3 Dec 2026 (Brice Dudout, with Claude; dudout/fable-0312/): reading v2 on Orakwue's spine and Fable's independent values, read in part, 86/162 sure (53.1 %; 87 as contributed), 145/162 with probable words (89.5 %); key not validated.",
   "gaps": [
    {
     "item": "R1137, 584 two-digit groups",
     "blocker": "needs-physical-access",
-    "detail": "the DECODE image does not settle the digits (13/92 groups disagree between two readings); no key exists; cribs = controls; a better photograph from ASMo (b. 4/26 no. 3) is the next step (judgement, not proven)"
+    "detail": "the DECODE image does not settle the digits (13/92 groups disagree between two readings); no key exists; cribs = controls; a better photograph from ASMo (b. 4/26 no. 3) is the next step (judgement, not proven). 3 Dec 2026: read in part on the step-of-five key; the 15 unresolved words of P2 depend on the digits (L02-L06, L08, L10, L19)"
    },
    {
     "item": "V1908 (14 Oct 1520), line 7 and about six cipher lines at the foot",
     "blocker": "needs-physical-access",
-    "detail": "only a photograph of an old photocopy exists online; lines 28-34 are lost in its dark bands; Brice Dudout has asked ASMo for the original (28 Oct 2026); the R1137 anneal key does not read the legible line"
+    "detail": "only a photograph of an old photocopy exists online; lines 28-34 are lost in its dark bands; Brice Dudout has asked ASMo for the original (28 Oct 2026); the R1137 anneal key does not read the legible line. 3 Dec 2026: lines 7 and 27 decoded (7 probable words); lines 28-32 remain too faded on the ASMo photograph (two blind passes agree on 0.742 of groups)"
+   },
+   {
+    "item": "R1137 P2: 59 probable words resting on Fable's values beyond the spine (84 = e, isolated 5 = i, gl = p, 97 = s, 99 = z, n = d, m = c, c = u) and on nine unchecked digit emendations",
+    "blocker": "needs-physical-access",
+    "detail": "the only unseen cipher in this system, V1908 lines 28-32, is too faded to transcribe, so the values cannot be tested; the emendations need a better image of R1137 P2 (ASMo b. 4/26 no. 3)"
    }
   ],
   "credits": [
@@ -254,9 +293,57 @@
     "date": "2026-11-21",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/843",
     "note": "Identified the alphabetical progression and filed the 29-value table and literal replay."
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "date": "2026-12-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1212",
+    "note": "Reading v2: values beyond the step-of-five spine from an independent reading by Fable (Anthropic API), blind check of 9 emendations, V1908 lines 7 and 27 arbitrated. Files: dudout/fable-0312/."
    }
   ],
   "provenance": "mixed",
-  "key_file": "orakwue-step5/key.tsv"
+  "key_file": [
+   "orakwue-step5/key.tsv",
+   "dudout/fable-0312/key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "R1137",
+    "label": "R1137 P2, Eger, 25 Jul 1520 (reading v2, Brice Dudout, 3 Dec 2026)",
+    "transcription": "dudout/fable-0312/T5.txt",
+    "decryption": "dudout/fable-0312/decryption.txt",
+    "reading": "dudout/fable-0312/reading.md",
+    "reading_section": "R1137",
+    "translation": "dudout/fable-0312/reading.md",
+    "state": "read in part",
+    "language": "it",
+    "clear_markup": "⟨⟩",
+    "note": "86 of 162 cipher words sure (87 as contributed; circa moved to probable in maintainer review because m = c is Fable's value); {probable} words rest on Fable's values or unchecked emendations and are holes under the README rule.",
+    "read_share": 0.531,
+    "summary": "Cistarelli reports that he holds 2,000 ducats in coin to change into gold at the fair, gives the rates in pinci (12 and below, 110, 111½), says he had about 2,000 changed at the last fair through messer Antonio, a Venetian, and that the rest cannot be changed before the fair of 8 September.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-03",
+     "note": "Read reading.md (R1137 section) against decryption.txt and T5.txt: lines 9-24 run as Venetian-coloured Italian about changing 2,000 ducats in coin into gold at the fair ('li quai {uoleuo} a {questa} <firpa> canbiare in oro', 'la {fierra} {pasata} ne feci cambiare {circa} dua milla, li quali per megio de mesiere {antonio} ueneciano mi {costorno} {pinci} {cento} {ondese} {e} {mezo}', 'non se {poteriano} {poi} {canbiare} se {non} a questa altra fiera {si} faca a li oto de setenbre'); lines 2-8 hold unresolved runs. Checked word by word that sure words use only spine values: circa (L16, m = c, Fable's value) was counted sure and is now probable (86 sure). Doubtful: 84 = e and the isolated 5 = i against Orakwue's r and a; 'pinci' unidentified; nine digit emendations by Fable not seen on the image. B: coherent with holes. Images not seen by the reviewer."
+    }
+   },
+   {
+    "doc": "V1908",
+    "label": "V1908, Kraków, 14 Oct 1520, lines 7 and 27 (Brice Dudout, 3 Dec 2026)",
+    "transcription": "dudout/fable-0312/T5.txt",
+    "decryption": "dudout/fable-0312/decryption.txt",
+    "reading": "dudout/fable-0312/reading.md",
+    "reading_section": "V1908",
+    "translation": "dudout/fable-0312/reading.md",
+    "state": "decoded, not read",
+    "language": "it",
+    "clear_markup": "⟨⟩",
+    "note": "Lines 7 and 27 only, 7 words, all probable; lines 28-32 not transcribed."
+   }
+  ]
  }
 }

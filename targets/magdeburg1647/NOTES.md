@@ -112,9 +112,9 @@ German with Latin phrases, reports from the envoys at Osnabrück in 1647. Holes 
 
 ## Remaining gaps
 
-- Prior art of f.204 ("Annotata ad Num. 40", frame 233) - blocker: not-attempted; f.204 lies in the frames 226-259 Annotationes run linked to the margin notes of the Nr. 529 diary, and diary No. 40 was outside the ranges searched; Nr. 529 No. 40, the Nr. 545 fair copy and Nr. 546 are still to check (contributor's correction of 14 Nov 2026, follow-up promised).
+- Prior art of f.204 ("Annotata ad Num. 40", frame 233): the contemporary working-diary draft was found at Nr. 529 f. 128v (frame 0140, PR #1351, 5 Dec 2026; the third territory is Magdeburg, the year 1645, `nr529/no40_1645/`); the Nr. 545 fair copy, Nr. 546 and any printed edition are still to check - blocker: not-attempted; the entry below is the 14 Nov 2026 note: f.204 lies in the frames 226-259 Annotationes run linked to the margin notes of the Nr. 529 diary, and diary No. 40 was outside the ranges searched; Nr. 529 No. 40, the Nr. 545 fair copy and Nr. 546 are still to check (contributor's correction of 14 Nov 2026, follow-up promised).
 - The hand: g/q, c/e, t/l and final f/n confusions cap every slip at 26-46% (f.7, f.101, f.102, f.104, f.204; the blind fourth reader b198 says the same of its own transcription) - blocker: not-attempted; the key is complete (the envoys' own table, frame 168), so a careful third transcription of the slips at full size with the frame-51 glossed reference is workable. The integration check found reader 2 closer to the image than reader 1 on f.204 lines 1-3 (below). Was marked "illegible" in `profile.json`; it is not.
-- Clear drafts for f.102, f.104 and f.204 - blocker: not-attempted; Nr. 529 searched only in the frames listed in `nr529/README.md`; Nr. 543 (Krull's draft reports), 537, 538, 540, 546 not checked.
+- Clear drafts for f.102, f.104 and f.204: found for f.204 (Nr. 529 f. 128v) and for f.104 (office copy, Nr. 540 Bd. 4 f. 148r, PR #1351), not yet read against the slips' figures of record; f.102 still has none - blocker: not-attempted; Nr. 529 searched only in the frames listed in `nr529/README.md`; Nr. 543 (Krull's draft reports), 537, 538, 540, 546 not checked.
 - Frame 278 of Nr. 530 ("Signatura catalogi sive clavis": a sign table and a long cipher passage with interlinear glosses) and frames 5, 6 - blocker: not-attempted; 23 gloss pairs of frame 278 now agree with the worksheet key (146/153 letters, PR #578, not blind), but its cipher passage is not read as a text and its signs are not used for the name signs; frames 5, 6 not compared.
 - The 1645 annexes Nos. 31 and 32 (f.210-212): delta lines, the Elbe clause, zeta, the 27/72 year, the secretary's surname - blocker: not-attempted; 16 items in `nr540/f210_gaps.tsv`, the clear copies are in Nr. 540 Bd. 1.
 - Nos. 20, 21, 22, 23 gamma (frames 250-259) and Nos. 3, 20 (frames 161-162): holes and marked repairs in most lines, strict 54-57% on the three with a word ledger - blocker: not-attempted; the hand again, and clear copies in Nr. 540 or drafts in Nr. 529 not yet searched for them. No. 29 (frames 244-245) and the cipher in the letters of frames 186, 203, 252, 281 are filed as blind decodes of 16 Nov 2026 (below); frames 15-28 and 283 are not filed.
@@ -126,7 +126,7 @@ German with Latin phrases, reports from the envoys at Osnabrück in 1647. Holes 
 ## Escalation
 
 - [x] siblings: the five bare slips and the two training slips of Nr. 530 found and decoded; frame 278: 23 gloss pairs checked against the key (PR #578), passage unread; eight more annexes (frames 161-162, 240-243, 250-259) decoded by Andrew Beling, 14 Nov 2026; No. 29 and the letters of frames 186, 203, 252, 281 transcribed blind and decoded 16 Nov 2026 (`blind16/`), crediting Beling's hold (open)
-- [x] clear-pages: Nr. 529 clear drafts found for f.5, f.6, f.7 and f.101 (frames 875, 881-882, 532); not for f.102, f.104, f.204 in the frames searched; Nr. 540 Bd. 1 holds the clear copies of the 1645 annexes Nos. 31 and 32 (frames 633-634, 648-650; PR #578), not yet searched for the other annexes (open)
+- [x] clear-pages: Nr. 529 clear drafts found for f.5, f.6, f.7 and f.101 (frames 875, 881-882, 532); not for f.102 in the frames searched; f.204 has its draft at Nr. 529 f. 128v and f.104 its office copy at Nr. 540 Bd. 4 f. 148r (PR #1351, 5 Dec 2026, comparisons only, no re-reading yet); Nr. 540 Bd. 1 holds the clear copies of the 1645 annexes Nos. 31 and 32 (frames 633-634, 648-650; PR #578), not yet searched for the other annexes (open)
 - [x] known-keys: the envoys' own key (frame 168, AMPHICTYONES) equals KEY_v2 in all 12 pairs; decoding the slips with it gives the same letters
 - [ ] print: Acta Pacis Westphalicae and older Magdeburg histories not searched page by page
 - [x] key-rebuild: not needed (the key is complete)
@@ -570,3 +570,143 @@ read. No image or derivative is filed (LASA licence).
   - Rule, key and answers are in one commit, so their order rests on the contributor's record. The key files were
     redacted before publication; the original hash is given for sheet D only. Not checked: the glyphs on view 244.
 - **Next.** An eye check of the extension family by family, then view 245.
+
+## 4 Dec 2026: second pass (SP2) on f.5 and f.6v, name signs valued (Malcolm McBratney, with Claude)
+
+By an AI agent (Claude) for Malcolm McBratney; not checked by a person who reads seventeenth-century German.
+No existing file changed except `profile.json` (notes of f5 and f7, two file entries, one solution step). **The figures below are a
+second pass, not the figures of record**: f.5 46/54 and f.7 (= f.6v) 70/82 of 14 Nov stay of record unless the maintainer accepts these.
+
+**What was done.**
+- **Name signs** (`gloss/name_signs_SP2.tsv`): the four-page Catalogus booklet of the envoys (Nr. 530 frames 3, 4, 5, 6; frame 3 is
+  the page the earlier work used, frames 4-6 were not yet used) values 13 of the 14 signs of f.5 and f.6v, and the Nr. 529 drafts
+  agree for 11 of them: Frankreich and Schweden (frame 3), legatus (frame 3, a single hook; the doubled hook of the slip is read as
+  the plural, by inference), Imperator (frame 3), Oxenstierna and Salvius (frame 4), Conte d'Avaux, Secretarius, Cammer-Secretarius
+  (frame 5), Servien and Longueville (frame 6). The house-with-M sign of f.5 is valued from the draft only ("Graf Trautmansdorff").
+  Frame 278 was looked at, not used. Nr. 543 (Krull's draft reports), 537, 538, 540 and 546 were not opened.
+- **Blind second transcription of frame 11** (`transcriptions/f7_frame11_R6_blind.txt`, reader R6): made before any earlier f.7
+  transcription, decode or reading was opened, frozen (md5 ea0ca1fc..., 2026-12-03T14:25:34Z) and stamped (Sectigo and FreeTSA
+  RFC 3161 14:25:39 GMT, `openssl ts -verify` OK; OpenTimestamps submitted; `timestamps/SP2_4Dec2026/s2a_f6v_blind_freeze/`). It knew
+  the key and the draft words quoted in this file. Alignment with R3 (`agreement_R6_R3.txt`, `scripts/align_R6_R3.py`): 43 of R6's
+  80 words identical; the rest are the known look-alikes and line-end divisions, plus R6's own word-seeking letters. No blind reader
+  was possible for frame 8 (this reader had seen R5 first).
+- **The drafts read again** (Nr. 529 frame 875 right, fol. 801r; frame 882 left, fol. 807v), including what the 13 Nov pair files
+  did not use: on fol. 801r the margin insertion "+: undt dieses zwar in originali ... communiciret:", the interlinear "lieffe" (doubtful)
+  and "daraus erkennen könte"; on fol. 807v the words before the gutter ("niemals da|zu gelangen können", "exem|plo",
+  "Por|tugiesischen", "nach Schweden gehe[n]") and the margin note "gleichsamb wie der Duc de Longueville zwischen dem Conte d'Avaux
+  undt Mons. Servien". The slip carries an insertion mark (a dot and a long stroke) where the draft has its insertion sign, before
+  `hnel` on f.5 and before `otdrqu` on f.6v; R5 and R3 had read that mark as cipher f.
+- **Image checks** (frame 8): `erdnfd` begins with t, not e (`trdnfd`); `digdf` has y, not g, as its third letter.
+
+**Counts** (cipher words, R5 / R3 division; `counts_SP2.txt`, `scripts/count_SP2.py`, ledgers `units/f5_ledger_SP2.tsv`, `units/f7_ledger_SP2.tsv`):
+
+| doc | 14 Nov | gained (draft gives the word) | SP2 | bar ceil(0.95 n) | without the probable gain | with name signs as units |
+|---|---|---|---|---|---|---|
+| f.5 | 46/54 = 0.8519 | 7 (1 probable: lieffe) | 53/54 = 0.9815 | 52 | 52/54 = 0.9630 | (53 + 4)/(54 + 4) = 57/58 = 0.9828 |
+| f.6v | 70/82 = 0.8537 | 8 (1 probable: gleich) | 78/82 = 0.9512 | 78 | 77/82 = 0.9390 | (78 + 10)/(82 + 10) = 88/92 = 0.9565 |
+
+f.5 passes the read bar on the second pass, with one word to spare without the probable gain. f.6v passes by exactly one word, and
+only with the probable "gleich". The 14 Nov table counted 5 signs on f.5 and 9 on f.6v; this pass counts 4 (the "{|:}" is clear
+punctuation) and 10 (the Longueville sign the 14 Nov transcription marked after a deletion).
+
+### Remaining gaps (SP2)
+- f.5 `bre` (= sid, [?sie]; the draft has "die") - blocker: not-attempted (a second reader on frame 8 line 11).
+- f.6v `apdefl` ([?zweene]), `cerltd` ([?dritte]; the draft has the numeral 3), the second `qgfdn` ([?cönen]; the draft "könte"),
+  `ugf` (a name after "Gustaf"; the draft is cut at the gutter after "H. Gu") - blocker: not-attempted for the first three (a person's
+  check of frame 11); externally blocked for `ugf` (the gutter of Nr. 529 fol. 807v; a flat photograph or the original is needed).
+- The f.5 house-with-M sign has no Catalogus entry found in frames 3-6 (draft only) - blocker: not-attempted (frame 278, other key volumes).
+- The probable gains (lieffe, gleich) rest on one reader's reading of the draft and of the insertion mark - blocker: not-attempted
+  (a person who reads the hand).
+
+### Escalation (SP2)
+- [x] clear-pages: Nr. 529 frames 875 and 882 read again in full, margins and gutter included
+- [x] known-keys: the Catalogus booklet (frames 3-6) used for the name signs
+- [x] retry: blind second transcription of frame 11
+- [ ] siblings and other volumes: Nr. 543, 537, 538, 540, 546 not opened in this pass
+
+## Maintainer review of the second pass (3 Dec 2026, review round 5)
+
+By Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); not a person.
+
+- **Accepted:** the words the re-read Nr. 529 drafts give (the margin insertion of fol. 801r, the gutter words and margin
+  note of fol. 807v), on the same footing as the 14 Nov 2026 figures of record (a repair the clear draft confirms counts as
+  read); the 13 Catalogus-valued name signs and the Trautmansdorff sign from the draft; the f.5 sign count of 4, since the
+  `{|:}` ... `{:|` of `transcriptions/f5_frame8_R5.txt` is the period's bracket pair inside clear text, not a name sign.
+  The image re-reads `trdnfd` and `diydf` are taken as transcription corrections.
+- **Not accepted as sure:** the reading of a leading glyph as an insertion mark. The PR grades it probable for `fotdrqu`
+  (gleich, f.6v) but counts the same reading as sure for `fhnel` (undt, f.5), where it needs an f/n repair as well. Both
+  are graded alike here: probable, so holes under the 19 Nov 2026 rule. The case for the mark is good (at both places the
+  slip has a stray leading glyph exactly where the draft has its insertion sign, and dropping it gives the draft's word),
+  but it rests on one AI reader's look at two glyphs, not blind; a person's check of those two glyphs on frames 8 and 11
+  would settle it.
+- **lieffe** stays probable (the draft word itself is doubtful), as the PR has it.
+
+Figures of record (sure words only; units = cipher words plus name signs, the convention of the 14 Nov read shares):
+
+| doc | cipher words | with name signs as units | bar (units) | state |
+|---|---|---|---|---|
+| f.5 | 46 + 5 = 51/54 = 0.9444 | (51 + 4)/(54 + 4) = 55/58 = 0.9483 | 56 | read in part, one unit short |
+| f.6v ("f.7") | 70 + 7 = 77/82 = 0.9390 | (77 + 10)/(82 + 10) = 87/92 = 0.9457 | 88 | read in part, one unit short |
+
+If both insertion-mark words are confirmed, f.5 reaches 56/58 (0.9655) and f.6v 88/92 (0.9565), both read; with lieffe too
+f.5 57/58. The target stays in progress and read in part either way (the other slips are far below the bar).
+
+Re-run here: `scripts/count_SP2.py` reproduces `counts_SP2.txt`; the ledgers, name-sign table and readings agree with the
+counts. Not checked here: the images (LASA licence; none filed) and the draft readings; one AI reader, not a person.
+Note for the write-up: these read shares count draft-confirmed letter repairs as read (the 14 Nov convention of this
+folder, also behind f.101's 0.973); under the 16 Nov 2026 rule a corrected letter is a hole, so that convention should be
+stated on the page.
+
+## Person's check (4 Dec 2026)
+
+Recorded by Claude (AI agent) for Malcolm McBratney. The person is Malcolm McBratney, project owner and the contributor of
+record of PR #1223; he is not independent of the second pass and his look was not blind. Nothing below changes a figure or
+a class: the maintainer re-grades.
+
+**What was asked.** The maintainer review of 3 Dec 2026 (round 5, merged with PR #1223 via #1225) graded the reading of a
+leading glyph as an insertion mark probable at both places it occurs, and said a person's check of those two glyphs on
+frames 8 and 11 would settle it. The two calls are:
+
+| slip | frame | cipher word | call | word | file |
+|---|---|---|---|---|---|
+| f.5 | 8 (line 3) | `fhnel` | first glyph is the insertion mark (a dot and a long stroke), not cipher f; `hnel` read undt (n for f) | undt | `units/f5_ledger_SP2.tsv`, `readings/f5_SP2.md` |
+| f.6v ("f.7") | 11 left | `fotdrqu` | first glyph is the insertion mark (a dot and a long stroke), not cipher f; `otdrqu` = gleich | gleich | `units/f7_ledger_SP2.tsv`, `readings/f7_SP2.md` |
+
+**What the person said.** Malcolm McBratney, in chat on 4 Dec 2026 at 13:45-13:47 Brisbane time (03:45-03:47 UTC), after
+looking at the two disputed glyphs on frames 8 and 11: "I've read it and they are fine proceed on that basis". That is
+his statement in full; it confirms both calls as made. It does not cover lieffe (f.5), which rests on the Nr. 529 draft,
+not on frames 8 or 11, and stays probable.
+
+**What each page becomes if the maintainer accepts the two calls as sure** (one unit gained on each page; bar = ceil(0.95 n)):
+
+| doc | measure | figure of record (3 Dec) | with the call accepted | bar | against the bar |
+|---|---|---|---|---|---|
+| f.5 | cipher words | 51/54 = 0.9444 | 52/54 = 0.9630 | ceil(0.95 x 54) = ceil(51.3) = 52 | 52 = 52: meets the bar, no unit to spare |
+| f.5 | with 4 name signs as units | 55/58 = 0.9483 | 56/58 = 0.9655 | ceil(0.95 x 58) = ceil(55.1) = 56 | 56 = 56: meets the bar, no unit to spare |
+| f.6v | cipher words | 77/82 = 0.9390 | 78/82 = 0.9512 | ceil(0.95 x 82) = ceil(77.9) = 78 | 78 = 78: meets the bar, no unit to spare |
+| f.6v | with 10 name signs as units | 87/92 = 0.9457 | 88/92 = 0.9565 | ceil(0.95 x 92) = ceil(87.4) = 88 | 88 = 88: meets the bar, no unit to spare |
+
+Arithmetic: 51 + 1 = 52, 52 / 54 = 0.96296; 55 + 1 = 56, 56 / 58 = 0.96552; 77 + 1 = 78, 78 / 82 = 0.95122;
+87 + 1 = 88, 88 / 92 = 0.95652. With lieffe also accepted (not asked here) f.5 would be 57/58.
+
+**What stays as it is.** The share is only one of the read-bar conditions; the other f.5 and f.6v holes (`bre` on f.5;
+`apdefl`, `cerltd`, the second `qgfdn` and `ugf` on f.6v) and their blockers are unchanged (see "Remaining gaps (SP2)").
+`profile.json` keeps class, states, read_share and reading reviews as the maintainer set them on 3 Dec; one solution step
+records this check. The target stays in progress either way (the other slips are far below the bar).
+
+## Maintainer review of PR #1240 (4 Dec 2026, round 7; Claude (AI agent) for Daniel Bourdeau)
+The check above is integrated as filed and no figure is moved. It is the contributor's own statement, not blind, one chat
+sentence with no description of what the glyphs show and no crop; the folder carries no evidence that he reads
+seventeenth-century German script. So both insertion-mark calls stay probable and holes (f.5 51/54, f.6v 77/82, one unit under
+the bar each), and the targets stay "read in part". The maintainers may accept the check; the table above gives the
+figures if they do. A second reader of the two glyphs (a person who reads the script, or a crop and description filed with
+the statement) would settle it without that question. No docs page exists for this target yet.
+
+## Maintainer review of PR #1339 (5 Dec 2026, round 17; Claude (AI agent) for Daniel Bourdeau)
+Andrew Beling's PR adds three folders, nr529/no33_1645 (26 March 1645), nr540/no36_1645 (16 April) and nr540/no37_1645 (23 April), each pairing the cipher annex with a contemporary clear text (the working diary in Nr. 529 for No. 33; the clear sheets of Nr. 540 Bd. 1 for Nos. 36 and 37) and replaying selected tokens against this folder's key.tsv unchanged. The three verify.py scripts run here and pass (No. 33: 21 frozen rows, 8 word examples, 24 key letters; No. 36: 38 rows, 13 anchored comparisons, literal output hash as filed; No. 37: two alignments, five tokens). The pairings and every clear-copy reading (Neutralität, explorandi animo, der armen Lande und Leuten, Gloxin, popularis, Doctor Ohlhafen, Syndicus Mindensis à Salvio, impatroniren) were taken from the PR's own transcriptions and links; the Landesarchiv images were not re-read in this review, so the date and pairing claims stand as the contributor's identification. No figure of record moves: the added readings are comparisons for single passages, the PR itself gives no whole-sheet percentage, and the folder stays in progress, read in part. Corrections to earlier cipher readings recorded in the PR (the armies and Mecklenburg of the older No. 36 trial, and the November conjectures in No. 33, are superseded locally by the clear copies) are local to those passages. Still open: the exact copyist, the unread places of No. 33 (epsilon is a provisional match), and the whole-sheet transcription of the hand, which remains the limit. No docs page exists for this target.
+
+## Maintainer review of PR #1344 (5 Dec 2026, round 17; Claude (AI agent) for Daniel Bourdeau)
+Andrew Beling's PR adds nr540/no34_1645 (2 April 1645, twelve entries, clear copy A 1 Nr. 540 Bd. 1 ff. 617r-618r against the cipher annex A 1 Nr. 530 f. 208r-v) and nr540/no35_1645 (diary ending 9 April, four entries, clear copy ff. 626r-v against cipher f. 207r-v). Both verify.py scripts run here and pass (nine and nine selected comparisons replayed against the unchanged key.tsv). The folio pairings, the clear readings in the tables (immediat-Staedte, Lampadio, Pistorij, Wolffius, verius armistitium quam pax and the others) and the dates are the contributor's, taken from the Landesarchiv images and not re-read in this review. Two statements are worth keeping apart from the evidence: that the cover date of No. 34 follows an Old Style diary calendar is the contributor's inference, and the day numeral of the No. 35 covering letter 'resembles 2' while the diary closes on 9 April, so the dating of No. 35 rests on the diary, not the cover. No cipher alphabet or sign value changes (the o-degree sign in beta and gamma of No. 34 reads Dennemarck and Lampadius in the clear, a conflict left for a glyph comparison), and no figure of record moves. The earlier transcription 'mediat' against the clear 'immediat' (No. 34, epsilon) is recorded as a local transcription difference only. No docs page exists for this target.
+
+## Maintainer review of PR #1351 (5 Dec 2026, round 17; Claude (AI agent) for Daniel Bourdeau)
+Andrew Beling's PR adds nr529/no40_1645 (the slip f.204, Annotata ad No. 40, against the working-diary margin at Nr. 529 f. 128v, frame 0140: Bremen, Halberstadt and Magdeburg as compensation for Sweden, Brandenburg keeping Pomerania; year 1645) and nr540/no22_1646 (the slip f.104 against the office copy Ad diarium No. 22 at Nr. 540 Bd. 4 f. 148r, frame 0157: the Brandenburg informant's report that Magdeburg was offered, the Swedish side's contrary report and Secretary Mylonius, and zu vindiciren), and a line in each of nr529/README.md and nr540/README.md. Both verify.py scripts run here and pass (f.204: seven cipher lines, eight sign positions, four sequences; f.104: sixteen R3 lines and five anchors). This closes two of the remaining gaps in part: f.204 and f.104 now have clear counterparts, which the NOTES and profile gaps now say (f.102 still has none). It also corrects the earlier second-reader conjecture for the third territory of f.204 (Verden or Minden) to Magdeburg, and fixes the year of f.204 as 1645 and the f.104 slip's diary as No. 22 of 1646 (not the 1645 No. 22 of frames 250-259). What it does not do: the two slips were not re-read against their clear texts, so no figure of record (f.204 19/52 b198, f.104 b198) and no state moves; the exact date of the f.204 slip and the beneficiary represented by the star stay open; the readings of the names are the contributor's from the Landesarchiv images and were not re-read in this review. The comparison with the figures of record is the next step and would change the state of those two slips only through the re-reading loop described under the 14 Nov 2026 section. No docs page exists for this target.

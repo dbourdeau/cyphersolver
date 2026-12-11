@@ -1,0 +1,52 @@
+{
+ "manual": {
+  "36|12|⟨zu⟩": "zu",
+  "36|19|⟨leucoi⟩": "leucoy",
+  "36|20|⟨cheiri⟩": "cheyri",
+  "36|23|⟨ocimi⟩": "ocymi",
+  "37|9|⟨chariophillorum⟩": "charyophillorum",
+  "38|4|[?]more": "more",
+  "38|5|fle[?]gmate": "flegmate"
+ },
+ "manual_why": {
+  "36|12|⟨zu⟩": "the auto rule left it open only because 'ru' (the old decode) occurs across 'mer und' on the next line; the pass-2 decode gives 'zu'",
+  "36|19|⟨leucoi⟩": "y for i in Latin (Kohn's II sign, seen on the image): a spelling, no letter supplied",
+  "36|20|⟨cheiri⟩": "as leucoy",
+  "36|23|⟨ocimi⟩": "ocymi: the classical spelling of ocimum/ocymum",
+  "37|9|⟨chariophillorum⟩": "y for i, as 37.01 chariophyllati",
+  "38|4|[?]more": "the doubled m-o pair is not on the page (IMAGE_CHECK 38 L04 idx 8-9)",
+  "38|5|fle[?]gmate": "the doubled l-e pair is not on the page (IMAGE_CHECK 38 L05 idx 9-10)"
+ },
+ "strict_holes": {
+  "30|3|⟨spitzen⟩": ["spitzen", "the hand leaves out a letter: decoded *spizen* (z confirmed on the image); strict rule"],
+  "30|24|⟨tzwentzick⟩": ["tzwentzick", "the hand leaves out a letter: decoded *tzwenzick* (both z confirmed); strict rule"],
+  "31|2|⟨darfstu⟩": ["darfstu", "the hand leaves out a letter: decoded *darfsu* (signs confirmed); strict rule"],
+  "32|3|⟨philosophische⟩": ["philosophische", "the hand leaves out a letter: decoded *philosophisce* (no h sign, confirmed); strict rule"],
+  "32|17|⟨gebrauchen⟩": ["gebrauchen", "the hand leaves out a letter: decoded *gebrauhen* (no c sign, confirmed); strict rule"],
+  "35|11|⟨nach⟩": ["nach", "the hand leaves out a letter: decoded *nac* (confirmed); strict rule"],
+  "37|22|⟨margaritarum⟩": ["margaritarum", "the hand leaves out a letter: decoded *margaritarm* (confirmed); strict rule"]
+ },
+ "scribal": {
+  "31|22|⟨ubel⟩": "*udel*: a d-type sign (circle with dot and rising tail) for b, confirmed (moderate)",
+  "32|5|⟨verglichen⟩": "*uorglichen*: vor- for ver-, the leo o confirmed",
+  "32|9|⟨gebrauchen⟩": "*gebracchen*: CC for the u sign, confirmed (no stem)",
+  "32|12|⟨mercurium⟩": "*merccrium*: CC for the u sign, confirmed (moderate)",
+  "34|8|⟨den⟩": "*dan*: a clear square (a)",
+  "35|16|⟨borras⟩": "*borros*: leo o, confirmed",
+  "36|4|⟨augment⟩": "*augmemt*: a clear asterisk (m) for n",
+  "36|17|⟨elixir⟩": "*eyixir* (heading): the Roman II (y) for l, confirmed",
+  "37|7|⟨muscate⟩": "*muscwte*: a slanted box (w), confirmed (moderate)",
+  "37|13|⟨myrrhe⟩": "*myrxhe*: the looped L (x) for the second r, confirmed",
+  "37|21|⟨ophirici⟩": "*ophirizi*: the z sign (ZH) for c",
+  "38|4|⟨postea⟩": "*posteo*: leo o for a, confirmed"
+ },
+ "nosense": {
+  "34|21|[?]": "an ampersand (&) before 'mal', a sign not in Kohn's key (IMAGE_CHECK_E_hash.tsv); stays unread",
+  "37|2|[?]": "decoded *amoraty* (pass 1 *amoratm*; the last sign is the Roman II, y); no sense (perhaps amaraci, not credited)",
+  "37|4|[?]": "decoded *tarnabady* (pass 1 *tarnabadm*; last sign Roman II); drug name not identified",
+  "38|9|[?]": "decoded *m*: a lone asterisk between commas, on the page (confirmed); a word left short by the scribe"
+ },
+ "not_a_word": ["31|8|[?]", "32|6|[?]", "32|15|[?]", "33|23|[?]", "36|9|[?]", "36|16|[?]"],
+ "not_a_word_why": "section-end flourishes (hooked '?' with dots), seen on the image (IMAGE_CHECK_E_hash.tsv): no letter, not a cipher word",
+ "skip_pages": ["39"]
+}

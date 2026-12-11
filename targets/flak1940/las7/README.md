@@ -1,10 +1,10 @@
 # flak1940/las7: the keys of 28 May 1940 and of the second message of 9 April 1940 (issues #1152 and #1153)
 
-Sent by the GitHub account `las7` in two issues of 1 Dec 2026 (https://github.com/dbourdeau/cyphersolver/issues/1152,
+Sent by Seiji Sakurai from the GitHub account `las7` in two issues of 1 Dec 2026 (https://github.com/dbourdeau/cyphersolver/issues/1152,
 https://github.com/dbourdeau/cyphersolver/issues/1153), as text: for each message the transcription of the cipher form, the
-two keys, the decryption, a reading, a German text and an English translation. The issues ask for the credit "Seiji Sakurai
-(@heapsmasher)", a different GitHub account; on 2 Dec 2026 the project asked the author to confirm that both accounts are the
-same person, and until they answer the credit is to the `las7` account (decision by Daniel Bourdeau, 2 Dec 2026). By the
+two keys, the decryption, a reading, a German text and an English translation. The credit is Seiji Sakurai (GitHub `las7`), as
+the author asked from this account on both issues on 2 Dec 2026 (decision by Daniel Bourdeau, 3 Dec 2026); the second account
+named in the issues is not linked, and the folder keeps the account name. The `*_issue.md` files are the issues as filed. By the
 issues, the keys were found with the contributor's own known-plaintext search for double transposition (simulated annealing
 on a word template from the clear copy, then a column-rotation polish), "written and run with Claude (Anthropic) as an AI
 assistant". The plain texts are on the reel as the recipient's clear copies (frames 0906 and 1120), so no unknown text was

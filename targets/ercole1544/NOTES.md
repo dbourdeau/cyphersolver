@@ -2,11 +2,11 @@
 
 Read in part (key recovered based on adjacent plaintext). Written up 30 Nov 2026; the status line below is the contributor's.
 
-Triage, 24 Nov 2026 (integration round, AI agent): not written up. The words in clean sentences are 19-23% per letter, far under the read bar, and most gaps are `not-attempted` with the material online (Estense IIIF). Next step: a fresh pass of c. 175r and G02-G07 with the frozen key, then the siblings cc. 88-92 and 93-98 against the table, then Murphy, Furlotti and Solmi for the codes [L^22] and [L^30]. The reading review of 3 Nov 2026 is by an agent working for the contributor; a page needs a review by someone outside that work.
+Triage, 24 Nov 2026 (integration round, AI agent; superseded: written up 30 Nov 2026, page docs/ercole1544.html): not written up then. The words in clean sentences are 19-23% per letter, far under the read bar, and most gaps are `not-attempted` with the material online (Estense IIIF). Next step: a fresh pass of c. 175r and G02-G07 with the frozen key, then the siblings cc. 88-92 and 93-98 against the table, then Murphy, Furlotti and Solmi for the codes [L^22] and [L^30]. The reading review of 3 Nov 2026 is by an agent working for the contributor; a page needs a review by someone outside that work.
 
 Fuller reading, 25 Nov 2026 (Andrew Aymeloglu, last sections and `aymeloglu/`): cc. 174r-175v dated Mantua, 9 January 1544 from the clear copy in Ercole's register (Vatican, Barb. lat. 5792). Recounted 29 Nov 2026 after Daniel Bourdeau's review (words where an AI settled a look-alike sign, and words on register-valued codes, count as probable): on a second transcription 1,001 of 1,340 word units are sure (74.7%) and 601 of 779 on cc. 78r-79r (77.2%), both read in part; with the probable words, 95.3% and 93.8%. Not yet reviewed.
 
-Status, 3 Nov 2026: key confirmed on a contemporary decipherment; neither letter is read. cc. 78r-79r and cc. 174r, 174v, 175v are read in part. c. 175r is decoded, not read. Of the seven letters of catalogue 1554, letter 2 (c. 114r) is read in part (Brice Dudout, 12 Nov 2026, last section) and six are decoded, not read (section below). Prior art is open: see below. Nothing here is claimed as new.
+Status, 3 Nov 2026: key confirmed on a contemporary decipherment; neither letter is read. cc. 78r-79r and cc. 174r, 174v, 175v are read in part. c. 175r was decoded, not read in WAINUT's pass and is read in part in Brice Dudout's blind passes (3 Dec 2026, last section). Of the seven letters of catalogue 1554, letter 2 (c. 114r) is read in part (Brice Dudout, 12 Nov 2026, last section) and six are decoded, not read (section below). Prior art is open: see below. Nothing here is claimed as new.
 
 Contributed by WAINUT. The work was done with AI language-model agents. An independent agent made the blind check and the final check named below.
 
@@ -434,4 +434,16 @@ These are the doubts of the second transcription (`aymeloglu/transcription_*.txt
 
 ## Integration, 30 Nov 2026 (PR #979 linear copy)
 
-The three commits of PR #979 were cherry-picked onto main (the merge commit left out; the profile.json credit lists kept on both sides). The two aymeloglu readings (4 May 1544, cc. 78r-79r; 9 Jan 1544, cc. 174r-175v) carry a `reading_review` recorded by an AI agent for the maintainers (grade B, read in part; not a person): the weak sentences of the May reading (62% clean in the write-up checker's warning) are those with several marked holes. The shares 0.772 and 0.747 are the contributor's recount of 29 Nov (made with Claude, disclosed), not recounted here. WAINUT (PR #221) is the first solver; `prior_solution.used` is true. Still not written up: no page and no README row.
+The three commits of PR #979 were cherry-picked onto main (the merge commit left out; the profile.json credit lists kept on both sides). The two aymeloglu readings (4 May 1544, cc. 78r-79r; 9 Jan 1544, cc. 174r-175v) carry a `reading_review` recorded by an AI agent for the maintainers (grade B, read in part; not a person): the weak sentences of the May reading (62% clean in the write-up checker's warning) are those with several marked holes. The shares 0.772 and 0.747 are the contributor's recount of 29 Nov (made with Claude, disclosed), not recounted here. WAINUT (PR #221) is the first solver; `prior_solution.used` is true. Written up 30 Nov 2026: page docs/ercole1544.html and its README row (updated 3 Dec 2026 for c. 175r).
+
+## c. 175r: Brice Dudout's blind passes, arbitration and plate (PR #1011; maintainer review, round 5, 3 Dec 2026)
+
+`dudout/c175r_2711/` (see `dudout/README.md`, last sections): two blind transcriptions by AI agents (blind to the
+existing transcriptions, not to the table), an arbitration, and Brice Dudout's blind shape plate of 27 Nov 2026
+(controls 3/3, nine signs settled), read with WAINUT's `key.tsv` unchanged. c. 175r: 290 of 340 words sure (0.853),
+41 probable, 3 restored, 6 unresolved: read in part (`outcome.texts`, its own entry beside WAINUT's decoded-only one).
+The three points of our 27-28 Nov reviews are answered: the class is stated on sure words; the seven words the arbiter
+settled by sense between look-alikes are probable; the register Barb. lat. 5792 ff. 5v-8v is cited, `96` = guerra
+replaces the *impresa* proposal, and F08 is compared with the PR #979 reading (four holes kept: `[#2]de`, `fordarsi`,
+`ello`, `le`, read there as e, accordarsi, esso, re). Recounted here: 290/41/3/6. All 25 lines of `dudout/SHA256SUMS`
+check. Catalogue 1556 as a whole stays read in part. Not checked: the signs on the Estense image, the register at F08.

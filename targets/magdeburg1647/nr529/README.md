@@ -39,3 +39,5 @@ Frames searched (page tops on contact sheets, then the full page where a heading
 - The key (KEY_v2) was recovered from ciphertext alone on 12 Nov 2026, before we knew of these drafts. The drafts confirm it against contemporary plaintext, the fifth independent check after the Catalogus, the postscript glosses, the AMPHICTYONES worksheet and the second reader.
 - f.5, f.6, f.7 and f.101 are **not first for content**: their text exists in clear in Nr. 529. The readings of these slips are kept as checks of key and transcription, not as new text.
 - f.102, f.104 and f.204: no clear draft found in the frames searched. Priority for their content is not established.
+
+The December 2026 follow-up found the contemporary draft for f. 204 at Nr. 529 f. 128v. It names the third territory as Magdeburg and dates the slip to May 1645. [No. 40 manuscript comparison](no40_1645/READING.md)

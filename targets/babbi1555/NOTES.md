@@ -1,6 +1,6 @@
 # babbi1555: Francesco Babbi's figure cipher, Ferrara to Cosimo I, 1551-55 (lead 2347)
 
-Status: not read. Key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
+Status: in progress (not read). Key partly recovered from the decipherments of the time (445 cc. 367/368, 444 cc. 126/127) and
 tested twice under plans frozen and stamped by FreeTSA before each run. The first test passed its rule only thinly.
 The second test's rule was chosen after round 1's result had been seen, and it uses a different measure (slip
 similarity); under it the second test passed clearly. The two bare pages, 445 c. 386 and 402 A c. 675, decode into
@@ -204,6 +204,65 @@ None of them changes how the tables were built beyond the 66 vote above.
   were built without it. `key.tsv` can be set beside it by whoever holds it.
 - No edition of Babbi's letters or study of his cipher was found in the lead's prior-art search.
 
+## Issue #1650, round 35 (10 Dec 2026): lead 2330, 67 = quel and the 456 c. 281r addendum, from Jason Alan Merchant
+
+From issue #1650 by jasonm-ai (Jason Alan Merchant), comment of 10 Dec 2026, 20:36 UTC, and his gist
+jasonm-ai/1ff9ed3facec7ba3335d3ec07d5081d6 (revision c3f8c59, 10 Dec 2026, 20:33 UTC). The gist's files are in
+`lead2330/` unchanged, except that his `NOTES.md` is renamed `CONTRIBUTOR_NOTES.md`. He worked with Google Gemini
+(transcriptions, the 281r alignment) and Anthropic Claude (decode, controls, grading). No person has checked it.
+
+**One key, one folder.** Lead 2330's 427 cc. 48r and 237r decode in this folder's round-2 table, so they are filed
+here as `lead2330/`, not as a target of their own. The third piece of lead 2330, 426 c. 160 (with its decipherment of
+the time at c. 159), was not touched.
+
+**67 = quel(lo), not u: checked, he is right.** In `freeze/babbi/align_445_368.txt` L01 the slip words "che con quel
+cap.no" stand over the five tokens 20 92 93 67 52, so 67 sits under "quel". All four places of 67 in
+`freeze/babbi/round2/align_444_127.txt` fall inside a "quel"/"quello" of the 126 slip (the EM aligner split the word
+and gave 67 a letter). The one bare-page place, 445 c. 386 L01, decodes "...obstante [67] che scrissi hiero...", where
+"quel che scrissi hieri" fits. 67 thus pairs with 66 = questo as a word sign. The frozen tables and the counts above are
+not changed (the 386 word stays a hole, now `[?quel]` in sense); the value is a lead for a third frozen round.
+
+**456 c. 281r addendum** (`lead2330/babbi1555_addendum_456_281r.md`, `lead2330/babbi1555_456_281r_alignment.txt`): a
+Gemini transcription and alignment of the Pero Gelido avviso of Nov 1556 against its interlinear decipherment. It
+reports 21 table symbols with the same values and no conflict, and new values: 18 = q (4 places, independent of
+"cinquanta" on 675), 30 = i, 40 = o, 11 = f, 22 = z, 50 = u, and word signs 23 et, 43/93 con, 42/92 che, 53 come,
+38 non, 52 per, 68 quale, 51 corte, 44 cardinale, 75 Re, 76 regina, y3 il. Not checked here: neither the image nor the
+alignment was seen by a person, and he asks for an image check of 18, 42/92, 43/93 and 38. Recorded as a lead.
+
+**Lead 2330, 427 cc. 48r and 237r (June 1554).** What was checked here:
+- `lead2330/p2dec.py` run on his `transcription_427_237r.txt` gives `decryption_427_237r_pass2.txt` byte for byte
+  (lines L01-L19). The 48r decryption was re-derived from his Pass-2 cut with the round-2 table plus his added values and
+  word signs: it equals `decryption_427_48r.txt` word for word.
+- The 48r decode is plain Italian for most of its length straight from the figures ("ho riceuta la lettera del [3^6]
+  per quel [52] gabriello il quale habita a modena et non [72] ... con sr achille del lodrone ... ma non sa niente
+  essendo più presto a sospetto che altrimenti"). That a table rebuilt on 1555 pages gives this on a bare 1554 leaf is
+  good evidence that the leaf is in the same system.
+- The extended table is not tested: the letter values 18, 30, 40, 11, 22, 50, the 9u = o rule and the word signs 38,
+  52, 53, 55, 65, 67, 68, 72, 84, 93, y3, 23 are outside the frozen round-2 table. His control (character-trigram score
+  above 300 shuffled tables on each leaf) shows Italian-like output, not the values.
+- **Counts, made here.** c. 48r: 101 words on the Pass-2 cut (cut words joined, overdotted null pairs left out),
+  10 holes by his own marks ([3^6], [52], [72] twice, [7^3], [69], an{+da}ndo, <b>ocha, metter[mi], mancere<bb>e):
+  91 read of 101 total cipher words, 90.1%, read in part. Counting as holes also the words that need a sign outside the
+  frozen round-2 table (this folder's rule for the bare pages), 46 more words are holes: about 50%. c. 237r: 163 words
+  in his line-by-line reading, 37 holes by his marks (8 unread stretches, the open signs 7^8 and 7^3, the doubtful
+  [?Re...], [?qua], [?casa], and 24 words with a letter he restores against the decode or marks as doubtful): 126 read of 163 total cipher
+  words, 77.3%, not the "about 90%" he gives. With the strict rule it is lower still. So 48r is read in part and 237r is
+  decoded, not read.
+- The transcriptions are Gemini's. Pass 1 of 48r was blind; Pass 2 was made after decoding and is not blind. Only 48r
+  L04 and seven lines of 237r were checked on the image, by him. The ASF PAD images could not be opened from this
+  session (connection refused by the archive host through this session's network), so no figure was checked here.
+- Writer: Francesco Babbi at Ferrara, probable, on his evidence (hand compared with 444 c. 113r, "questo Duca",
+  Achille de Lodron at Ferrara on 3 Jun 1554, the bishop of Lodève). Not checked here.
+- Prior art: no catalogue entry, issue, edition or study found by him; the lead's vetting of 6 Nov 2026 found none.
+
+**Footnote of the second ASF sweep.** He reports that the note "Testo in cifra probabilmente si riferisce alla carta
+precedente" is note 8 of filza 426, c. 122 (inventory vol. VI p. 123), and that in filza 427 note 8 belongs to c. 47
+and reads only "Con annotazione sull'indirizzo" (p. 134), c. 48 having no note. The lead's own vetting (6 Nov 2026)
+already says "427 c. 48 and c. 237 have no note". The inventory PDF could not be opened from here; the sweep README now
+carries his correction as his report.
+
+Remaining gaps and next steps for these files are listed under Remaining gaps and Untried below.
+
 ## Remaining gaps
 
 - 445 c. 386 and 402 A c. 675: the holes in `reading/` (45 and 66 words) - blocker: needs-physical-access; the two pairs
@@ -212,6 +271,13 @@ None of them changes how the tables were built beyond the 66 vote above.
 - 402 A c. 675: 14 places still open in the settled transcription - blocker: illegible; dark page, spread ink, no
   other image.
 - 402 A c. 675: the date - blocker: no-key-material; rests on two decoded phrases, no outside source found.
+- lead 2330, 427 c. 48r: open signs 3^6, 7^3, 69, and 52 and 72 (doubtful), and the words that rest on values outside the
+  frozen table - blocker: workable; a third frozen round with 67 = quel, 18 = q and the 281r values, tested on a glossed page
+  not used to build it, would settle the added values. The ASF register (Cifrari, F. III) is not online.
+- lead 2330, 427 c. 237r: 37 holes of 163 words, 24 of them one-figure restorations against the decode - blocker: workable;
+  the Gemini transcription is checked on the image for seven lines only, by the contributor; the PAD images are public, and
+  only this session's network refused the archive host.
+- lead 2330: 426 c. 160 (decipherment of the time at c. 159) - blocker: not-attempted.
 
 ## Escalation
 
@@ -229,6 +295,8 @@ None of them changes how the tables were built beyond the 66 vote above.
 
 ## Untried
 
+- An image check of the 456 c. 281r alignment (18, 42/92, 43/93, 38 = non) and of the Pass-2 changes on 427 c. 48r
+  (lead 2330, issue #1650).
 - The small brown-ink notes in the right margin of the 402 A c. 675 image ("Ca", "80", "850", "2272" and others). They
   may be on another sheet showing past the edge. Nobody has looked at them.
 - 402 A c. 845, the Babbi insert sent "via il Sarto" named in the lead's `verify` field (not on the PAD carte 845-846).
@@ -248,6 +316,10 @@ None of them changes how the tables were built beyond the 66 vote above.
   `S_GLYPHS.md`.
 - Dots: several attachments on 675 (L02, L04, L08, L17) were judged from blurred crops; a dot above the 1 before the
   dotted 7 on L02 is taken as the 1's own i-dot.
+- lead 2330, 427 c. 48r and c. 237r - read: Gemini's settled transcriptions (48r Pass 1 blind, Pass 2 after decoding);
+  checked: image for 48r L04 and 237r L01, L06, L08, L10, L11, L18, L19, by the contributor only; not checked here (archive
+  host refused by this session's network). Open on 237r: one extra sign in "Se?bastiano", the "-nare" vowel, the blotted 24
+  of "fore?sterie" and "Lodeua", the opening of L19.
 
 ## Checks
 
@@ -278,4 +350,6 @@ None of them changes how the tables were built beyond the 66 vote above.
 - `reading/`: the two readings in the repository's marks (not frozen).
 - `slips/`: the slip readings with the independent check's fixes (not frozen).
 - `key.tsv`: the round-2 table with votes.
+- `lead2330/`: Jason Alan Merchant's files for lead 2330 (427 cc. 48r, 237r) and the 456 c. 281r addendum, as in his gist
+  (issue #1650, round 35); his notes are `CONTRIBUTOR_NOTES.md`.
 - `count_words.py` (not frozen; its cut-word join was fixed after the cold check of 28 Nov 2026), `rerun.py`.

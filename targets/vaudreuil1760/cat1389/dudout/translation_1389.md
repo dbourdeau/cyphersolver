@@ -8,7 +8,7 @@ manuscripts. "The minister" is Nicolas-René Berryer, secretary of state for the
 
 My Lord,
 I have the honour to send you herewith a copy 1. of the letter the Marquis de Montcalm wrote me on 27 February last; 2. of a
-memorandum giving on one side the Marquis de Montcalm's reflections and on the other my answers; 3. of the summary of the [...]
+memorandum giving on one side the Marquis de Montcalm's reflections and on the other my answers; 3. of the summary of the plan
 of my general operations for this campaign, which I handed to the Marquis de Montcalm. You will see from all these papers, my
 Lord, what the Marquis de Montcalm's opinion was.
 I have the honour to point out to you, for yourself alone, my Lord, that the Marquis de Montcalm's way of thinking has been public;

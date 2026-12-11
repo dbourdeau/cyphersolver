@@ -406,6 +406,24 @@
    "kind": "verification",
    "what": "Read shares recounted for the cipher-words-only rule (README Conventions, 16 Nov 2026), by hand on each reading: every reading file holds the telegram text only (the ledger's operator heading and post-signature check words are already outside the body), and the whole body is decoded cipher, so there is no clear text to remove. T1-T11 665 words 0 holes (1.0); U1 34/0 (1.0); U2 25 words, 1 hole [?unity] (0.962); U3 35 words, 6 holes (0.854); McPhail 261 words, 3 holes (0.989); Grant 58/0 (1.0). Recorded figures unchanged and reproduced by v10_relabel.py (no declaration needed, the whole body is cipher); states unchanged (U3 read in part, the others read); class not read unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "what": "Brandon Murphy (PR #1379, with Claude agents): ledger telegrams of mssEC 01, 02, 03, 15 and 24 aligned word by word with their printed texts in the Official Records (archive.org OCR, 16 volumes), by script, after William Echols's hand method (issue #352). 212 code words, 88 on two or more telegrams (copies counted once), in two fillings (A: Feb-Mar 1862 and western traffic; E: eastern traffic from April). Echols's eleven values were not fed in and all eleven are reproduced. Meanings are printed-parallel matches, not a recovered book.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "control",
+   "what": "Three tests with rules written beforehand (frozen locally, not in the freeze registry of issue #1023, so notices not verified freezes): held-out days of the four ledgers 0.669 of 293 places agree (entries on two or more telegrams 0.706 of 262; best of 100 shuffled keys 0.078-0.156); undated telegrams 0.706 of 17 places (too few); mssEC 24 with copies removed 0.830 of 47 places (shuffled 0.319). Bar 0.85 not met in any; entries on one telegram agree about one time in three. The split leaks (16 of 143 held-out telegrams found in print are copies of build telegrams).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "what": "Transcription doubts checked on the Huntington images by the contributor: Borman/Bormen (mssEC 15 p. [36]) is Bremen; rampart(s) (mssEC 24 pp. [6], [7]) is rampant(s); Whole (mssEC 01 p. 83) stays doubtful (Whale = cavalry by the print). Maintainer review (round 18): the eleven Echols values re-checked in key_1862_with_mssEC24.tsv (all present, filling A); SHA256SUMS verified; applied text equals the transcription apart from the glosses and headings, 1,115 glosses (185 with ?) as claimed. The printed Official Records volumes were not re-fetched here, so the alignment itself was not re-run.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -459,7 +477,7 @@
    {
     "who": "echols",
     "role": "identification",
-    "note": "eleven code words of the February 1862 filling (Alden = Halleck, Alvord = Buell, Saffron = Columbus and others) matched to the Official Records; issue #352",
+    "note": "eleven code words of the February 1862 filling (Alden = Halleck, Alvord = Buell, Saffron = Columbus and others) matched to the Official Records; issue #352; his method was run by script over five ledgers in PR #1379 (Brandon Murphy), and his eleven values came out again",
     "date": "2026-11-09"
    },
    {
@@ -497,6 +515,13 @@
     "published": true,
     "source": "https://archive.org/details/warofrebellion013202rootrich/page/n402/mode/1up",
     "note": "Second printed McPhail witness, OR I/32 II p394; visually checked after initial two-witness collation."
+   },
+   {
+    "who": "murphy",
+    "role": "key or decipherment used",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1379",
+    "note": "Brandon Murphy with AI agents: 212 1862 code words matched to the Official Records (88 on two or more telegrams), mssEC 15 with glosses; entries on one telegram are candidates only; the three tests did not meet their bar. Printed-parallel matches, not a recovered cipher book."
    }
   ],
   "texts": [

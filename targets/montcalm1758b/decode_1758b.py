@@ -2,7 +2,7 @@
 
 Reads transcriptions/figures_reconciled.txt and key/code_B_table.tsv (build_key_table.py) and writes
 results/decode_line_by_line.txt. Every value that the printed letters do not show (status "inferred" in the table)
-is printed as [?value]; a place where the two readings of the figures differ is printed as value1|value2.
+is printed as [?value]; any unresolved alternatives in the current figure transcription are printed as value1|value2.
 Deterministic, standard library only:  python decode_1758b.py
 """
 import csv, pathlib, re
@@ -29,7 +29,7 @@ def main():
     out, n, n_inf, n_alt = [], 0, 0, 0
     out.append('# Montcalm to Bougainville, 21 Nov 1758: decode with code B (key/code_B_table.tsv), made by decode_1758b.py.')
     out.append('# Each line: label, then group=value; [?x] = value inferred from the code\'s order (not shown by the printed')
-    out.append('# letters); a|b = the two readings of the figures differ (34 first reading, 35 blind reading). Then the line run together.')
+    out.append('# letters); a|b = unresolved figure alternatives. Then the line run together.')
     for line in open(HERE / 'transcriptions' / 'figures_reconciled.txt', encoding='utf-8'):
         m = re.match(r'(P\dL\d):\s*(.*)', line.strip())
         if not m:
@@ -50,7 +50,7 @@ def main():
         out.append(f'{m.group(1)}: ' + '  '.join(pairs))
         out.append(f'{m.group(1)} run: ' + ' '.join(run))
     out.append('')
-    out.append(f'# {n} groups; {n_inf} with an inferred value; {n_alt} where the two readings of the figures differ.')
+    out.append(f'# {n} groups; {n_inf} with an inferred value; {n_alt} with unresolved figure alternatives.')
     (HERE / 'results').mkdir(exist_ok=True)
     (HERE / 'results' / 'decode_line_by_line.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
     print('\n'.join(out))

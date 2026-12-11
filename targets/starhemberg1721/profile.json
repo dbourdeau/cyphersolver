@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "starhemberg_1720-12-21",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, S, Starhemberg (von), Guido, cc. 13-14 (postscript on 13v)",
       "date": "21 December 1720 (date not checked at full scale)",
       "year": 1720,
@@ -36,7 +36,7 @@
     },
     {
       "id": "starhemberg_1721-05-31",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, S, Starhemberg (von), Guido, cc. 17-18 (cipher on 17r)",
       "date": "31 May 1721",
       "year": 1721,
@@ -255,6 +255,32 @@
       "kind": "verification",
       "what": "Limits found at integration: the glossed groups of 31 May are the key's own source; the 14 Jun and 21 Dec transcriptions were not compared with any image (only short record ids known); the value of 20 and the group 23 in 'acquistati' are unsettled.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "access",
+      "technique": [
+        "other"
+      ],
+      "what": "Full Estense record ids of the 14 Jun 1721 and 21 Dec 1720 letters found in our catalogue enumeration of 15 Nov 2026 (4f2940f8-efe8-423f-add5-bdb1bc9ae895, 7667c7b4-5601-4fdd-accd-b7eb68426022); manifests and full-resolution regions fetched by plain GET. The glosses of all three letters transcribed diplomatically (one reader, not blind); code values recorded with their evidence (second_pass/). The 15 Jan 1721 letter of the same file has no cipher.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "reading",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Declared second pass, counted in cipher words (second_pass/count_words.py): rules R1 doubling mark, R2 20 = q (gloss 'qui' over 20 5 3), R3 glossed code values applied where unglossed (89, 80, 108, 11), R4 24 = z (gloss 'nazione'), R5 + = h (parecchio, by sense). Words read W0 (record) to W1: 21 Dec 4/6 to 6/6; 31 May 16/21 to 20/21; 14 Jun 66/80 to 71/80 (need 76). Rules await the maintainer; the record figures are unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "what": "Maintainer review (round 5) of the declared second pass (PR #1222): count_words.py re-run reproduces COUNTS_WORDS_v1.0_4Dec2026.txt; rules R1 (doubling mark), R2 (20 = q, gloss 'qui'), R3 (gloss code values applied unglossed) and R4 (24 = z, gloss 'nazione') accepted as values from the period glosses; R5 (+ = h, sense only) not accepted. Recount without R5 (pass2_units_accepted_2026-12-03.tsv): 21 Dec 6/6 and 31 May 20/21 read, 14 Jun 70/80 read in part; target stays read in part. Glosses and full-scale readings not compared with the images here (host refused from the sandbox).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -297,8 +323,8 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "units.tsv and counts.txt (scripts/build.py): 372 of 426 cipher units over the three letters give the key value as transcribed. Of the 159 units with no contemporary gloss, 138 (86.8%). Codes, the doubling mark, doubts and emended units are not counted.",
-    "fraction_read": 0.873,
+    "fraction_read_source": "second_pass/COUNTS_WORDS_accepted_2026-12-03.txt (second_pass/count_words.py over units.tsv, words_v1.0_4Dec2026.tsv and pass2_units_accepted_2026-12-03.tsv): 96 of 107 cipher words read (6/6, 20/21, 70/80), a word given by the period gloss counting as read, under the rules R1-R4 accepted at the maintainer review of 3 Dec 2026 (R5 not). Unit-level figure of the first pass: 372 of 426 cipher units (counts.txt, scripts/build.py); of the 159 units with no gloss, 138.",
+    "fraction_read": 0.897,
     "codes_open": {
       "open": 6,
       "total": 14,
@@ -344,13 +370,20 @@
         "note": "lead row 21 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1568 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
         "date": "2026-10-29",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+      },
+      {
+        "who": "mcbratney",
+        "role": "transcription",
+        "note": "diplomatic transcription of the period glosses of the three letters, full record ids, and the count in cipher words with key rules R1-R4 accepted at the 3 Dec 2026 review, with Claude (Anthropic)",
+        "date": "2026-12-03",
+        "source": "PR #1222"
       }
     ],
     "gaps": [
       {
         "item": "20 = e and q: every 20 to be re-read at full scale",
         "blocker": "not-attempted",
-        "detail": "The table order explains both values; one crop gave no separate sign. holes.md."
+        "detail": "The table order explains both values; one crop gave no separate sign. holes.md. Since 3 Dec 2026: the period gloss 'qui' over 20 5 3 shows 20 = q, accepted (R2); acquistati keeps a writer's slip (23 for u)."
       },
       {
         "item": "Lindgren 2016 not seen; priority not established, the Borosini passage most at risk",
@@ -363,16 +396,18 @@
         "detail": "holes.md."
       },
       {
-        "item": "Glosses not transcribed diplomatically; clear text mostly not transcribed; date of the 1720 letter read on show-through",
-        "blocker": "not-attempted"
-      },
-      {
         "item": "One transcription, not blind; no person has compared it with the images",
         "blocker": "not-attempted"
       },
       {
-        "item": "The 1720 letter is 33 units",
-        "blocker": "too-short"
+        "item": "parecchio (14 Jun, 1r.L12): the cross + read as h by sense only (R5), one occurrence",
+        "blocker": "too-short",
+        "detail": "kept as a proposal at the 3 Dec 2026 review; counted as a hole"
+      },
+      {
+        "item": "Clear text mostly not transcribed; gloss transcription by one reader, not checked by a person",
+        "blocker": "not-attempted",
+        "detail": "second_pass/GLOSSES_diplomatic_v1.0_4Dec2026.md"
       }
     ],
     "texts": [
@@ -384,16 +419,17 @@
         "reading": "readings/starhemberg_1720-12-21.md",
         "translation": "translations/starhemberg_1720-12-21.md",
         "language": "it",
-        "state": "read in part",
-        "read_share": 0.909,
+        "state": "read",
+        "read_share": 1.0,
         "summary": "A two-line postscript in cipher: 'Lei continui di scrivermi in ziffere spesso', keep writing to me in cipher, often. The earliest dated use of this cipher among the leaves examined (cc. 3-12 and 15-16 of the file were not examined); the writer asks Riva to use it.",
         "reading_review": {
           "grade": "B",
-          "by": "Claude (Anthropic), for Malcolm McBratney: a model reading, not a person, and not independent (the session that prepared these files). Offered so the entry is complete; the reviewer's own record should replace it before merging.",
-          "date": "2026-11-12",
-          "note": "Read as sentences against the translation. Connected Italian; holes marked in place (codes, the q/e group, doubled letters emended, words read by sense)."
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the six cipher words as a sentence: 'Lei continui di scrivermi in ziffere spesso' (keep writing to me in cipher, often), coherent; three words given by the period gloss, ziffere and spesso need the doubling mark (and 24 = z), both accepted at this review. Nothing doubtful but the one-reader transcription."
         },
-        "note": "read_share is the strict share of cipher units read (counts.txt): 30 of 33 (90.9%); without a gloss 10 of 13. An earlier count by words is not used."
+        "note": "read_share counted in cipher words since the maintainer review of 3 Dec 2026 (second_pass/COUNTS_WORDS_accepted_2026-12-03.txt; key K21b, second_pass/key_K21b_pass2_v1.0_4Dec2026.tsv, rules R1-R4 accepted, R5 not): 6 of 6 cipher words; a word given by the period gloss counts as read. Unit count of the first pass (counts.txt) kept apart. read_share is the strict share of cipher units read (counts.txt): 30 of 33 (90.9%); without a gloss 10 of 13. An earlier count by words is not used."
       },
       {
         "doc": "starhemberg_1721-05-31",
@@ -403,16 +439,17 @@
         "reading": "readings/starhemberg_1721-05-31.md",
         "translation": "translations/starhemberg_1721-05-31.md",
         "language": "it",
-        "state": "read in part",
-        "read_share": 0.894,
+        "state": "read",
+        "read_share": 0.952,
         "summary": "His return to England is certain, as Ambassador. In cipher: the Duke of Modena does well to continue his devotion to the House of Austria, the more so as examples show that those who have been faithful to it have gained very great advantages; he will say more on this point when he arrives. The second half is not covered by the contemporary gloss.",
         "reading_review": {
           "grade": "B",
-          "by": "integration reviewer (an AI reader, 12 Nov 2026), reading the decryption as sentences against the translation; not a person",
-          "date": "2026-11-12",
-          "note": "Reads as one Italian sentence (\"suo Ser[enissimo] Duca fa bene di continuare la sua divotione verso l augusta Casa d Austria, tanto piu che gli essempi mostrano che [quelli che] sono stati fedeli ... hanno acquistati grandissimi vantaggi\"), the first half the gloss own text."
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the cipher passage as Italian: the Duke does well to continue his devotion to the august House of Austria, as examples show that those who were faithful to it have gained great advantages; more on this point on arrival. Coherent throughout. One hole, acquistati (23 where u is wanted). Doubtful: quelli rests on 20 = q (R2) and the doubling mark; che and questo on the code values 89 and 80 glossed in the 14 Jun letter."
         },
-        "note": "read_share is the strict share of cipher units read (counts.txt): 93 of 104 (89.4%); without a gloss 31 of 36. An earlier count by words is not used."
+        "note": "read_share counted in cipher words since the maintainer review of 3 Dec 2026 (second_pass/COUNTS_WORDS_accepted_2026-12-03.txt; key K21b, second_pass/key_K21b_pass2_v1.0_4Dec2026.tsv, rules R1-R4 accepted, R5 not): 20 of 21 cipher words; a word given by the period gloss counts as read. Unit count of the first pass (counts.txt) kept apart. read_share is the strict share of cipher units read (counts.txt): 93 of 104 (89.4%); without a gloss 31 of 36. An earlier count by words is not used."
       },
       {
         "doc": "starhemberg_1721-06-14",
@@ -423,21 +460,23 @@
         "translation": "translations/starhemberg_1721-06-14.md",
         "language": "it",
         "state": "read in part",
-        "read_share": 0.862,
+        "read_share": 0.875,
         "summary": "He asks about the South Sea affair and whether an opera company will be formed in London this year. In cipher: Borosini, in Vienna, sings tenor and has no equal in Europe; he would join the company if asked for in the name of the King or of the company, and a letter of request to Starhemberg would do. A certain Colman has arrived to serve under St Saphorin, the British minister: is he the son of 'Hoffman'? He wants all the talk of court and nation in London on Vienna's conduct towards 'Sig. Cnigt' (Robert Knight of the South Sea Company, by sense). Context: the Royal Academy of Music's recruiting of singers; (Borosini's London engagement of 1724-25 is not checked here.)",
         "reading_review": {
           "grade": "B",
-          "by": "integration reviewer (an AI reader, 12 Nov 2026), reading the decryption as sentences against the translation; not a person",
-          "date": "2026-11-12",
-          "note": "Builds Italian sentences about Borosini, Colman and Hoffman with holes in about a fifth of the cipher words; the glossed sentences are the glossator, the rest is model reading."
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the cipher passages as Italian sentences about the tenor Borosini, Colman under St Saphorin, Hoffman and the talk in London about 'Sig. Cnigt'; coherent where read. Ten holes: six unvalued codes (59, 9, 236, 62, 85, 301), three writer's slips (servi[r]ò, Sap[o]orin, d[e]l) and parecchio, whose cross = h (R5) is kept as a proposal."
         },
-        "note": "read_share is the strict share of cipher units read (counts.txt): 249 of 289 (86.2%); without a gloss 97 of 110. An earlier count by words is not used."
+        "note": "read_share counted in cipher words since the maintainer review of 3 Dec 2026 (second_pass/COUNTS_WORDS_accepted_2026-12-03.txt; key K21b, second_pass/key_K21b_pass2_v1.0_4Dec2026.tsv, rules R1-R4 accepted, R5 not): 70 of 80 cipher words; a word given by the period gloss counts as read. Unit count of the first pass (counts.txt) kept apart. read_share is the strict share of cipher units read (counts.txt): 249 of 289 (86.2%); without a gloss 97 of 110. An earlier count by words is not used."
       }
     ],
     "key_file": [
       "key.tsv",
       "overrides.tsv",
-      "unglossed.tsv"
+      "unglossed.tsv",
+      "second_pass/key_K21b_pass2_v1.0_4Dec2026.tsv"
     ],
     "notes": "Filed as read in part. No first reading is claimed: more than half of the cipher was deciphered at the time, and the article most likely to quote these letters has not been seen. codes_open counts the codes with no value from a gloss (59, 9, 62, 85, 236, 301); tokens_open counts 85, 236 and 301 only, since 59, 9 and 62 are numbers under 80 that the script classes as not in the key. The shuffled-key controls are from our own scripts; docs/_validate.py was not run. The repository's checker scripts were not run by the contributor; the checks were verified by reading them (pull request text). The contributor id mcbratney is added to contributors.json by pull request 445 (muzio1550), not by this one."
   }

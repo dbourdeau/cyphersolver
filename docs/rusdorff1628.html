@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rusdorff to Oxenstierna (1628) — Attempted</title>
-<meta name="description" content="Three letters of Johann Joachim von Rusdorff, the Palatine diplomat, to Axel Oxenstierna from The Hague, 1628 (Riksarkivet, DECODE R4333&ndash;R4335), with runs of figures inside clear German." data-full="Three letters of Johann Joachim von Rusdorff, the Palatine diplomat, to Axel Oxenstierna from The Hague, 1628 (Riksarkivet, DECODE R4333&ndash;R4335), with runs of figures inside clear German. Surveyed only: not yet transcribed or attacked. Not solved.">
-<link rel="stylesheet" href="style.css?v=c498d39b">
+<title>Rusdorff to Oxenstierna (1624 and 1628) — ciphertext-only break, partial</title>
+<meta name="description" content="Three Riksarkivet records of Johann Joachim von Rusdorff to Axel Oxenstierna (DECODE R4333&ndash;R4335): two Latin letters from London, 1624, with names in a one-letter shift, read; a German slip of&hellip;" data-full="Three Riksarkivet records of Johann Joachim von Rusdorff to Axel Oxenstierna (DECODE R4333&ndash;R4335): two Latin letters from London, 1624, with names in a one-letter shift, read; a German slip of figures, undated, not read.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
 <meta name="date" content="2026-10-15">
-<meta name="last-modified" content="2026-10-21">
+<meta name="last-modified" content="2026-12-06">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,10 +17,12 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/rusdorff1628.html">
-<meta property="og:title" content="Rusdorff to Oxenstierna (1628) — Attempted">
-<meta property="og:description" content="Three letters of Johann Joachim von Rusdorff, the Palatine diplomat, to Axel Oxenstierna from The Hague, 1628 (Riksarkivet, DECODE R4333&ndash;R4335), with runs of figures inside clear German.">
+<meta property="og:title" content="Rusdorff to Oxenstierna (1624 and 1628) — ciphertext-only break, partial">
+<meta property="og:description" content="Three Riksarkivet records of Johann Joachim von Rusdorff to Axel Oxenstierna (DECODE R4333&ndash;R4335): two Latin letters from London, 1624, with names in a one-letter shift, read; a German slip of&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/rusdorff1628_lead.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Rusdorff to Oxenstierna, 1624 and 1628","description":"Three Riksarkivet records of Johann Joachim von Rusdorff to Axel Oxenstierna (DECODE R4333–R4335): two Latin letters from London, 1624, with names in a one-letter shift, read; a German slip of…","url":"https://cyphersolver.com/rusdorff1628.html","mainEntityOfPage":"https://cyphersolver.com/rusdorff1628.html","inLanguage":"en","image":["https://cyphersolver.com/rusdorff1628_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Brandon Murphy"}],"datePublished":"2026-10-15T05:03:25Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Rusdorff to Oxenstierna 1624 and 1628","item":"https://cyphersolver.com/rusdorff1628.html"}]}</script>
 <!-- social:end -->
 </head>
 <body id="top">
@@ -31,12 +33,13 @@
     <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
       <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
     <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Kinds of key, their signs and their size, 1400 to 1950</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
     <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html">Catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
     <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
     <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
     <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
     <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
     <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
@@ -55,57 +58,728 @@
 <section class="hero">
 <div class="hero-ms" aria-hidden="true" style="--fl:0.99;--fd:0.88"><img src="rusdorff1628_lead.jpg" width="1100" height="426" decoding="async" srcset="thumbs/rusdorff1628_lead-480.webp 480w, thumbs/rusdorff1628_lead-800.webp 800w, rusdorff1628_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
   <div class="cipherstrip" translate="no">120 &middot; 65 &middot; 47 &middot; 83 &middot; 56 &middot; 103 &middot; 61 &middot; 77<br>? ? ? ? ? ? ? ?</div>
-  <p class="kicker">The Hague &rarr; Axel Oxenstierna &middot; figures inside clear German and Latin &middot; 1628 &middot; surveyed, not solved</p>
-  <h1>Rusdorff to Oxenstierna, 1628</h1>
+  <p class="kicker">London and The Hague &rarr; Axel Oxenstierna &middot; a one-letter shift in Latin, figures in German &middot; 1624 and undated &middot; partly deciphered</p>
+  <h1>Rusdorff to Oxenstierna, 1624 and 1628</h1>
 <div class="parties"><figure class="party recipient"><img src="portrait_axel-oxenstierna.jpg" width="192" height="192" decoding="async" alt="Axel Oxenstierna" title="Axel Oxenstierna: Portrait, After Michiel Jansz. van Mierevelt. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Axel Oxenstierna</figcaption></figure></div><!-- /parties -->
-  <p class="sub">Three letters from the Palatine diplomat in The Hague to the Swedish chancellor, with their secrets in runs of figures; so far they have only been opened and described.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-10-21">21 October 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained</p><!-- /outcome -->
-<div class="seal stuck" aria-hidden="true"><span>not solved</span></div>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+  <p class="sub">Three records from the Palatine diplomat to the Swedish chancellor: two Latin letters from London, 1624, whose names are written one letter off, now deciphered; and a German slip of figures that is still closed.</p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-10-15">15 October 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
+<p class="outcome">Method &middot; R4334 and R4335, London 12 Mar and 20 Apr 1624 (words in a one-letter shift): <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> (complete) &middot; R4333, German slip with numbers (undated): <a href="glossary.html#notsolved" title="not solved">not solved</a> (none) &middot; <a href="atlas.html#slug=rusdorff1628">On the map</a></p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#murphy">Brandon Murphy</a> (new cipher with solution) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<figure class="mapsnip"><a href="atlas.html#slug=rusdorff1628" aria-label="Where these letters travelled: open them on the Atlas"><svg viewBox="0 0 720 277" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="720" height="277"/><path class="ms-land" fill-rule="evenodd" d="M558.9,55.6L568.3,54.8L573.6,59.0L570.8,59.2L564.9,64.8L559.5,65.0L558.0,66.6L556.2,71.6L554.0,72.6L553.8,70.8L556.8,66.6L552.2,64.0L551.8,62.9L553.7,60.6L551.9,57.7L558.0,57.4L558.9,55.6ZM510.4,75.0L506.6,78.4L506.2,84.4L508.0,86.5L506.0,87.6L504.9,90.7L501.6,92.8L499.5,97.5L496.7,99.1L498.8,94.9L496.1,89.9L496.7,88.1L496.5,82.3L502.5,75.2L505.2,74.5L506.3,75.2L507.8,72.9L510.4,75.0ZM413.6,128.8L413.1,132.2L409.9,134.0L408.4,137.1L410.9,139.2L411.2,141.9L406.4,144.5L405.9,154.5L403.0,155.5L401.2,151.6L400.0,144.5L394.5,144.2L392.8,140.8L393.1,137.1L392.0,133.7L390.4,132.7L389.9,130.6L395.0,129.8L397.1,126.4L397.4,124.8L399.6,124.3L400.5,125.6L400.5,130.3L402.4,131.1L404.2,125.9L403.2,124.0L408.4,120.1L413.7,121.7L414.2,122.5L413.0,125.3L413.6,128.8ZM384.9,133.5L387.5,141.1L386.9,146.1L384.7,148.2L381.9,148.2L375.2,145.3L373.3,140.0L373.3,135.8L379.7,133.5L382.9,134.8L384.9,133.5ZM181.0,54.3L180.2,60.0L178.7,62.4L167.1,71.8L166.5,74.7L169.0,75.5L165.7,79.2L165.0,81.8L175.8,78.4L181.2,79.4L195.5,78.7L198.6,81.0L200.0,84.7L196.4,90.2L192.8,100.7L187.9,108.6L177.2,113.8L183.4,112.8L187.0,114.9L186.7,116.7L185.2,118.0L182.1,118.3L176.4,122.5L170.0,120.9L172.7,122.7L181.0,124.6L184.2,122.5L187.7,122.5L194.4,125.9L201.9,134.5L205.3,148.7L208.1,157.3L216.5,162.6L225.3,172.6L223.3,175.2L228.2,185.9L222.4,182.5L216.6,183.1L222.1,183.8L228.4,189.6L230.5,193.0L231.7,197.7L227.2,204.3L230.6,206.9L232.1,206.4L234.8,202.7L242.2,203.0L247.0,204.8L251.2,208.5L252.1,210.3L252.5,215.8L250.1,225.0L247.4,228.4L244.8,229.0L245.5,232.4L244.2,233.4L240.7,233.2L237.6,235.3L239.9,236.3L240.3,237.4L239.7,239.5L232.7,242.1L234.3,241.6L236.7,244.2L239.7,245.0L247.6,245.0L247.3,249.7L242.1,253.1L240.7,256.2L237.9,256.2L229.4,260.7L223.5,259.1L214.7,260.7L205.3,257.0L206.7,259.1L202.6,261.5L196.2,261.7L197.3,264.1L196.1,264.9L191.5,263.8L190.3,264.9L185.1,262.0L181.8,261.7L175.8,264.1L173.2,272.2L171.7,274.3L170.0,274.6L163.9,270.4L156.0,273.0L151.9,276.4L150.2,279.6L148.6,280.1L145.6,277.7L142.8,279.3L142.2,277.2L143.5,275.4L147.0,274.1L153.7,266.7L158.3,260.2L159.2,254.9L162.4,253.6L164.1,249.4L169.3,248.4L179.7,248.9L190.3,235.0L185.7,239.2L182.1,240.2L177.5,244.2L173.5,243.6L168.5,238.9L163.3,239.5L165.6,237.1L161.1,235.0L158.0,235.0L153.5,237.9L149.5,235.0L149.0,231.8L148.1,231.3L149.3,229.5L163.6,220.8L167.2,214.0L165.7,212.2L166.3,209.8L165.1,206.7L165.4,204.0L156.8,206.9L157.4,204.8L161.0,201.7L162.9,198.3L169.7,194.1L175.4,193.0L177.0,192.8L180.3,195.1L179.3,191.7L180.8,190.7L183.0,194.1L185.5,193.8L183.1,192.8L180.8,188.6L180.9,186.5L182.8,182.8L181.3,181.7L181.3,178.1L183.3,176.8L184.0,172.0L183.7,171.0L179.3,172.3L173.3,163.4L173.0,161.0L174.8,155.5L177.8,151.8L181.2,150.8L173.6,150.8L167.5,155.2L165.0,155.2L163.2,153.4L159.2,155.8L154.7,153.4L153.4,157.6L151.6,155.8L149.9,153.2L149.5,149.7L151.1,149.7L156.8,136.4L156.0,133.7L153.7,131.1L154.0,126.7L154.8,124.8L158.3,124.8L154.4,121.9L155.0,119.1L153.1,122.5L150.7,123.5L148.6,126.1L148.7,121.4L152.0,117.2L150.7,118.0L145.9,123.2L146.5,127.7L143.7,139.2L142.8,140.8L141.2,140.8L140.6,139.2L141.9,133.2L144.4,128.5L142.8,128.2L142.9,121.9L146.2,109.9L149.2,103.3L142.3,109.3L139.1,108.6L137.6,105.1L135.2,104.6L141.2,101.0L139.2,99.6L143.2,94.4L143.7,91.0L139.8,85.5L140.7,83.9L143.4,82.6L141.9,82.1L141.0,79.4L142.9,73.9L149.6,73.9L145.9,68.9L147.0,64.5L151.9,64.0L150.7,60.8L151.7,55.8L154.8,55.8L156.3,57.4L159.6,55.8L160.5,57.4L177.9,53.7L181.0,54.3ZM119.6,147.9L121.8,147.4L123.0,144.8L130.1,143.2L135.2,143.7L139.1,151.6L141.3,154.2L141.4,155.8L138.9,157.9L138.9,158.9L143.4,158.4L145.0,162.6L144.9,164.2L142.0,161.3L142.2,165.7L143.7,166.0L142.9,168.6L139.7,169.4L136.8,174.4L133.9,173.3L134.7,175.2L131.9,176.0L135.0,186.7L134.9,192.2L136.7,203.8L134.6,208.8L133.9,214.0L130.3,219.3L132.4,221.6L128.8,223.2L125.5,222.7L123.9,224.0L122.8,221.6L122.2,223.7L114.4,225.5L112.9,228.4L109.7,229.5L106.5,232.6L101.3,231.1L102.3,233.7L101.3,235.8L88.0,241.3L85.6,240.5L80.0,241.8L81.9,238.7L84.7,236.6L75.8,238.7L83.5,231.6L76.2,234.2L72.5,233.4L71.9,231.6L78.9,225.0L71.8,224.8L72.2,222.7L75.6,220.8L81.0,221.6L78.9,217.7L83.1,213.7L95.7,210.3L92.6,208.2L89.9,211.6L84.1,211.1L78.8,213.2L84.7,207.7L86.7,204.6L85.6,203.3L88.0,199.3L93.5,196.4L90.4,195.4L84.9,195.6L83.2,193.3L79.4,193.0L80.7,191.7L76.2,191.2L76.8,189.4L75.8,187.5L81.7,186.2L78.9,184.6L79.1,182.8L83.8,181.0L83.8,178.9L78.9,179.4L79.7,173.3L78.6,173.6L77.9,170.7L76.2,171.5L76.7,168.9L84.1,167.6L87.7,167.8L90.2,170.2L92.5,168.1L99.3,169.4L98.1,166.5L100.4,164.2L103.9,162.3L105.4,158.9L100.5,159.7L96.0,157.9L101.7,152.4L101.5,149.0L103.3,145.5L111.1,144.5L110.9,142.9L112.3,142.7L113.9,146.3L112.4,150.3L115.1,148.2L114.5,142.9L117.8,141.6L116.7,140.0L117.6,139.8L122.8,143.2L119.7,145.8L119.0,147.1L119.6,147.9ZM734.9,-26.2L734.9,303.2L203.0,303.2L202.9,301.6L199.5,294.0L198.6,291.4L198.8,289.0L207.7,289.0L208.1,294.0L209.5,296.6L224.1,299.0L232.7,295.1L233.0,294.5L228.4,293.5L228.1,292.2L229.3,288.5L235.7,284.3L244.9,280.6L247.4,278.3L250.1,274.1L249.5,273.0L250.0,261.2L251.3,257.6L252.8,256.2L262.9,252.6L277.5,244.2L284.2,245.0L289.3,244.2L286.2,242.9L283.3,243.6L279.9,242.6L277.8,240.2L282.1,238.7L288.1,242.3L290.2,242.1L286.2,238.7L288.7,238.4L285.3,233.2L286.5,230.0L293.2,220.0L297.5,203.5L299.3,204.3L301.8,203.0L306.3,199.3L308.8,194.9L316.7,191.2L328.0,190.4L330.2,193.3L333.6,194.6L331.4,192.0L332.3,187.3L333.8,184.6L340.1,183.6L345.7,183.8L348.1,187.8L347.2,189.6L348.5,190.7L350.5,185.9L352.9,188.6L352.9,191.7L353.4,181.5L354.8,178.9L359.0,179.9L363.6,179.4L369.2,186.2L372.1,187.5L369.8,186.2L365.1,179.4L360.1,177.5L359.0,175.7L359.1,168.9L357.2,167.6L355.2,168.1L355.2,165.2L359.7,163.4L359.9,161.5L355.7,155.0L355.4,149.7L354.0,146.1L355.5,145.3L355.2,140.8L354.8,138.5L347.5,133.7L348.5,123.8L347.3,119.6L347.9,107.2L353.7,108.6L355.5,110.1L356.6,106.7L358.8,104.1L361.5,102.5L363.4,104.9L364.2,96.8L362.1,96.0L360.3,96.5L357.0,104.4L352.6,105.9L349.6,103.6L349.9,101.0L354.8,94.1L366.8,92.6L374.7,81.8L379.2,80.8L384.4,77.6L382.2,80.8L382.0,82.3L383.4,85.2L383.1,90.7L379.7,97.0L379.5,107.0L382.6,109.6L388.0,109.6L389.2,111.7L388.1,115.4L386.6,117.0L383.4,118.0L381.7,115.9L380.8,116.7L380.1,117.7L378.0,126.7L374.0,127.4L375.6,129.5L369.2,136.6L370.4,142.4L367.3,148.4L370.7,149.5L371.3,150.3L370.9,151.3L371.6,154.5L373.7,155.2L375.6,158.1L375.8,160.5L373.4,163.4L377.4,162.9L378.5,165.0L380.7,164.2L386.2,167.3L390.4,165.7L391.1,168.4L390.4,171.0L387.4,173.6L388.1,175.4L396.2,177.0L402.1,172.0L406.7,171.3L413.7,163.4L420.4,165.0L422.2,168.4L426.7,172.0L430.9,171.8L432.2,175.2L432.9,179.6L434.1,181.0L443.5,185.2L443.2,180.4L433.8,178.9L433.7,175.7L432.4,174.1L432.4,172.3L438.6,177.5L440.5,177.8L454.1,172.0L467.5,168.1L473.0,161.3L477.9,160.0L483.4,156.6L495.6,153.7L499.2,153.7L505.8,157.9L506.3,159.2L501.0,156.0L504.4,164.4L506.9,166.0L515.4,165.5L517.7,164.4L522.1,159.2L523.3,156.0L523.8,151.6L530.2,150.8L534.3,146.9L539.4,139.0L540.9,133.2L539.5,140.3L533.0,150.0L537.5,151.8L541.9,151.3L542.7,137.4L540.0,128.2L539.4,116.4L539.5,106.5L540.1,101.7L544.3,96.5L545.9,88.6L550.0,82.1L562.3,78.1L563.7,81.3L571.0,88.6L573.2,94.7L578.6,97.8L582.7,96.8L589.4,90.5L589.1,80.2L588.2,76.6L588.7,73.1L590.6,67.9L591.1,64.0L592.0,62.9L591.7,61.6L588.8,60.8L587.3,63.2L585.4,63.7L580.3,61.3L579.1,57.4L576.5,53.5L576.8,51.9L579.0,50.1L576.3,50.1L575.3,46.7L576.5,44.6L575.9,43.8L576.6,41.7L576.3,39.6L580.5,37.5L585.0,36.9L584.5,34.8L586.4,34.6L589.4,32.2L605.2,30.9L606.4,29.9L606.2,27.8L622.8,30.1L628.0,32.7L641.7,33.8L644.2,30.1L643.5,25.7L644.2,24.1L648.2,26.5L651.1,22.3L654.5,23.3L657.5,22.8L660.4,18.3L674.9,21.7L675.6,19.4L672.8,17.5L668.9,13.3L659.2,13.3L652.8,8.4L650.6,4.2L652.5,5.5L653.0,2.3L650.9,0.5L646.0,3.4L635.3,6.0L631.4,4.2L621.4,7.6L621.3,6.0L622.5,2.6L622.0,1.8L619.2,7.3L616.7,7.6L612.8,6.0L614.1,9.4L610.0,11.2L608.5,9.7L601.0,13.3L592.7,15.4L590.5,17.8L575.7,18.6L571.6,22.5L569.2,23.0L568.3,22.8L571.7,19.1L571.9,17.8L568.9,15.7L567.5,12.8L566.9,12.6L565.2,16.7L560.8,17.5L560.5,14.1L562.8,12.3L561.6,11.0L562.6,8.4L557.9,7.8L551.8,4.9L551.0,2.8L548.2,4.4L545.6,2.6L544.5,-7.1L546.7,-15.3L546.7,-20.5L547.6,-20.5L546.5,-22.3L548.2,-23.4L547.1,-26.2L486.4,-26.2L486.5,-25.7L484.7,-26.2L482.6,-26.2L482.8,-25.2L481.5,-22.9L481.6,-17.9L482.5,-16.0L481.9,-15.3L482.5,-6.6L483.7,-2.9L483.3,-0.0L484.9,1.5L487.9,1.5L489.4,4.2L493.8,2.8L496.8,7.6L502.8,11.8L502.3,14.4L506.2,16.2L508.3,19.9L509.2,22.8L508.9,24.6L498.6,33.0L494.0,35.1L496.4,36.2L502.0,33.8L503.7,35.9L500.7,36.9L498.8,41.7L490.9,45.3L479.3,53.7L467.8,54.0L476.4,55.3L478.5,57.9L474.3,59.5L476.1,65.3L475.1,66.6L475.1,72.9L473.6,73.1L472.8,75.8L474.3,83.9L471.8,90.2L472.6,95.2L469.9,104.6L466.9,110.1L464.7,117.5L462.1,119.8L459.2,118.3L446.5,119.1L445.6,119.8L446.1,122.5L443.2,121.9L438.0,127.7L437.9,130.3L439.9,135.6L437.6,139.0L432.1,138.2L424.8,140.3L418.4,138.7L419.1,136.9L419.6,129.8L412.1,115.6L415.7,117.2L417.0,116.4L414.9,111.7L417.9,111.4L418.8,109.6L418.2,107.0L415.8,105.9L413.6,101.7L411.4,99.4L407.3,91.0L405.9,85.2L404.5,85.7L403.3,79.2L401.1,78.1L400.6,71.6L398.4,70.8L396.9,67.6L396.6,61.9L393.9,61.1L394.2,58.2L393.3,48.0L392.5,44.8L393.1,42.5L396.0,42.7L395.7,41.9L387.7,39.8L384.9,34.3L384.3,24.6L383.4,26.2L383.8,29.1L381.3,30.9L382.2,34.6L381.7,37.2L378.0,44.3L376.5,43.8L373.0,45.6L370.0,41.4L368.8,41.7L370.9,44.3L365.1,48.2L366.3,49.5L365.2,51.1L364.0,51.4L353.3,62.9L348.1,67.1L337.5,70.3L330.7,70.3L329.2,68.9L329.3,67.1L328.9,66.9L327.7,66.6L326.7,68.9L324.0,67.6L326.1,65.0L325.6,64.0L321.6,63.7L316.5,60.8L309.7,54.5L308.6,51.6L309.2,45.3L310.0,44.3L317.3,48.0L321.1,44.6L317.3,45.9L314.1,43.0L314.1,41.9L315.3,39.6L315.0,36.7L322.0,30.1L309.2,36.9L306.3,40.1L303.4,40.4L302.8,38.5L304.5,29.9L305.4,27.8L307.9,25.9L312.4,27.2L313.8,25.4L319.1,23.0L313.3,23.6L311.8,22.0L316.8,16.2L317.9,12.3L321.0,9.1L323.5,7.6L324.3,8.9L323.7,14.4L326.5,7.3L330.7,4.9L321.0,7.3L318.0,9.1L314.4,14.4L314.0,16.5L311.3,18.1L308.3,22.8L303.1,27.8L302.5,27.0L302.7,22.8L304.2,18.8L303.6,17.0L304.0,16.0L308.3,16.5L311.2,15.2L305.2,12.8L303.6,10.2L303.0,6.8L310.6,0.2L304.5,3.4L302.7,1.5L301.6,-0.3L301.0,-9.0L315.6,-11.1L322.0,-10.0L327.4,-11.6L330.2,-9.5L331.3,-6.6L331.9,-7.1L331.3,-10.3L339.8,-13.4L336.6,-13.7L335.9,-15.8L337.2,-19.2L335.6,-17.6L334.8,-12.6L333.2,-12.4L325.6,-13.4L324.7,-15.5L323.1,-11.8L321.4,-11.3L317.0,-12.4L305.8,-10.8L302.5,-12.9L301.2,-14.5L300.9,-19.2L306.0,-20.5L300.2,-26.2ZM196.4,300.8L196.5,302.1L195.9,302.4L193.1,302.1L193.4,299.8L196.4,300.8ZM569.0,49.0L566.5,50.3L565.5,49.3L563.8,52.2L562.0,52.7L561.0,52.2L560.1,48.2L554.9,46.1L560.8,45.3L563.7,42.2L564.9,44.3L567.5,44.8L569.0,49.0ZM573.9,56.4L572.7,56.6L569.8,54.8L571.3,52.9L573.8,53.7L573.9,56.4ZM161.8,168.6L157.8,174.1L155.1,173.9L156.5,169.9L160.5,165.0L161.2,165.5L161.8,168.6ZM150.4,137.7L147.1,136.9L146.2,133.2L146.5,131.9L147.3,130.9L149.2,131.4L150.4,134.5L150.4,137.7ZM140.4,114.3L132.5,115.6L132.7,114.3L134.3,113.8L135.0,110.4L132.4,108.3L135.6,106.2L137.9,109.1L140.7,110.4L140.4,114.3ZM135.2,125.1L136.2,130.6L135.8,132.2L132.5,133.5L133.1,131.9L132.7,129.0L129.8,131.1L131.0,127.2L135.2,125.1ZM137.6,128.2L136.5,128.2L136.1,126.1L138.5,124.0L137.6,123.5L138.0,121.9L141.2,120.1L137.6,128.2ZM211.0,4.9L209.2,2.6L210.2,-0.6L211.7,0.2L210.8,1.3L211.0,4.9ZM207.1,2.3L207.3,6.0L208.0,5.7L209.2,7.3L210.8,6.8L208.6,18.1L207.1,21.5L206.2,20.7L207.3,14.4L206.8,13.3L204.4,13.9L204.1,12.6L202.0,12.0L201.6,11.0L206.1,9.7L204.9,6.0L203.1,5.2L206.2,2.3L207.1,2.3ZM214.8,-2.9L214.1,0.5L212.8,-0.0L212.8,-2.9L214.8,-2.9ZM179.3,50.1L177.6,50.3L176.0,46.9L177.8,47.2L179.3,50.1ZM163.9,193.5L166.2,193.8L161.4,198.5L158.7,195.1L158.4,191.7L162.3,190.9L163.9,193.5ZM181.5,43.0L180.8,44.3L185.4,45.6L184.3,47.4L181.9,46.1L179.3,46.7L178.2,44.6L176.9,45.3L176.6,44.0L177.2,41.1L178.1,40.9L181.0,41.9L181.5,43.0ZM126.1,-22.9L127.0,-18.7L123.9,-22.1L123.1,-24.4L126.1,-22.9ZM186.0,38.8L184.5,40.4L183.9,38.0L181.0,36.2L182.1,35.4L186.0,38.8ZM134.2,61.3L132.2,65.8L128.9,68.4L131.2,68.7L130.9,70.3L122.8,77.3L121.1,75.8L124.3,72.9L121.4,70.8L122.4,69.5L120.9,68.2L120.9,66.1L121.8,65.0L126.3,65.8L125.5,62.9L133.6,57.7L134.2,61.3ZM135.0,83.6L135.0,88.9L141.6,89.9L142.0,91.0L137.3,96.0L136.5,91.8L132.4,91.8L130.6,88.4L127.0,87.6L125.8,85.5L128.5,83.6L127.9,82.3L131.5,81.3L131.8,79.4L133.4,80.0L135.0,83.6ZM119.1,79.2L120.9,80.5L119.6,83.1L114.5,81.3L115.2,80.0L119.1,79.2ZM118.5,93.9L116.6,93.6L116.1,87.0L118.2,87.3L118.5,93.9ZM77.6,175.7L78.3,178.9L76.7,176.8L73.6,176.2L74.9,175.2L77.6,175.7ZM553.8,9.4L551.3,8.4L551.5,6.0L552.6,6.8L553.8,9.4ZM519.1,13.3L518.0,14.7L517.1,13.6L517.5,12.0L518.7,11.8L519.1,13.3ZM522.6,7.6L525.6,9.1L528.1,11.5L527.0,13.3L524.8,13.6L524.7,16.0L520.3,15.7L519.6,11.2L520.9,10.7L520.9,12.8L522.0,12.6L522.3,10.5L521.1,9.1L521.5,8.1L522.6,7.6ZM511.7,72.9L511.4,74.5L509.9,73.1L511.4,71.3L514.2,71.8L511.7,72.9ZM472.6,115.6L471.1,117.0L470.6,115.1L470.8,108.3L474.0,100.2L475.5,99.6L479.5,88.6L481.3,88.6L480.3,89.7L480.4,91.5L476.3,102.3L472.6,115.6ZM451.1,149.0L445.0,146.9L445.6,143.2L446.3,141.6L451.7,145.8L451.1,149.0ZM430.6,165.7L430.6,168.4L427.1,166.8L425.5,169.2L422.4,166.0L422.7,161.5L423.6,158.9L426.3,157.3L427.3,159.4L429.8,161.0L428.6,163.6L430.6,165.7ZM413.3,150.3L410.5,150.5L407.8,152.4L406.9,151.8L409.1,147.9L413.3,150.3ZM394.1,150.8L401.2,154.5L401.7,157.9L397.1,159.2L390.8,155.5L391.1,151.1L394.1,150.8ZM376.2,152.4L372.4,151.8L371.9,147.9L375.3,149.7L376.2,152.4ZM386.2,156.0L385.6,156.0L384.6,153.4L389.5,145.3L386.2,156.0ZM384.4,129.0L383.2,129.0L383.5,123.5L385.2,126.4L384.4,129.0ZM394.4,164.7L392.2,164.7L390.4,163.4L391.6,161.8L393.6,162.6L394.4,164.7ZM392.8,88.6L390.4,91.0L388.3,90.2L389.3,88.9L392.8,88.6ZM350.8,153.4L349.9,155.5L350.0,151.8L351.5,147.9L352.3,148.2L351.2,152.1L354.9,152.4L350.8,153.4ZM210.7,262.5L207.8,265.2L203.2,263.1L207.0,260.4L210.7,262.5ZM299.3,200.1L297.8,201.9L296.6,200.9L299.3,197.2L299.3,200.1ZM285.3,235.0L287.1,237.4L285.3,237.9L281.5,235.8L285.3,235.0ZM556.5,8.6L559.2,8.9L560.2,10.5L558.6,11.2L559.3,13.9L557.9,13.9L555.2,10.7L556.5,8.6ZM545.8,4.4L545.6,5.7L543.6,5.7L542.2,2.6L543.1,1.5L545.8,4.4ZM300.3,-10.3L297.9,-10.0L298.4,-12.6L299.7,-13.2L300.4,-11.8L300.3,-10.3ZM302.2,10.2L302.2,13.3L300.9,13.1L300.0,11.2L300.3,6.5L302.2,10.2Z"/><path class="ms-rt" style="stroke-width:2.0" d="M224.5,241.0Q401.0,192.7 495.5,35.9"/><circle class="ms-dot" cx="224.5" cy="241.0" r="3.9"/><text class="ms-lbl" x="231.5" y="235.0" text-anchor="start">London</text><circle class="ms-dot" cx="495.5" cy="35.9" r="3.9"/><text class="ms-lbl" x="502.5" y="29.9" text-anchor="start">Stockholm</text></svg></a><figcaption>2 letters on the map &middot; <a href="atlas.html#slug=rusdorff1628">open on the Atlas</a> &middot; Land: Natural Earth</figcaption></figure><!-- /mapsnip -->
+<div class="seal partial" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#gaps">What remains</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#gaps">What remains</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Not solved &middot; text not obtained</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Partial &middot; R4334 and R4335 deciphered in full, R4333 not</span></p>
 <dl>
-  <dt>The letters</dt><dd>Johann Joachim von Rusdorff to Axel Oxenstierna, The Hague, 1628: three letters, at least one in German.</dd>
-  <dt>Where</dt><dd>Riksarkivet, Stockholm, Oxenstierna collection (volume E 701, Ser. B); DECODE R4333&ndash;R4335, &ldquo;Riksarkivet_Rusdorff_Oxenstierna_1628-1&rdquo; to &ldquo;-3&rdquo;, with no decipherment recorded. Formerly part of catalogue item 207.</dd>
-  <dt>The cipher</dt><dd>One- to three-digit numbers (8 to 107) separated by dots, set among clear words. Not the cipher of Rusdorff&rsquo;s London letters of 1625. Whether the three letters share one key is not known.</dd>
-  <dt>How it was tried</dt><dd>Not yet: the letters were opened on 21 September 2026, described and set aside.</dd>
-  <dt>Still open</dt><dd>Everything: transcription, Rusdorf&rsquo;s own copybook of these letters in Kassel, the printed Oxenstierna correspondence, the key records of the same archive.</dd>
+  <dt>The letters</dt><dd>Three records filed on DECODE as &ldquo;Rusdorff to Oxenstierna, 1628&rdquo;. R4334 and R4335 are Latin letters dated <i>Londini 12 Martii 1624</i> and <i>Londini 20&deg; Aprilis 1624</i>, not of 1628 and not from The Hague; the pages are unsigned and the sender is given as the archive has it (Rusdorff). R4333 is an undated German slip.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, Oxenstierna collection (volume E 701, Ser. B); DECODE R4333&ndash;R4335, &ldquo;Riksarkivet_Rusdorff_Oxenstierna_1628-1&rdquo; to &ldquo;-3&rdquo;. Formerly part of catalogue item 207.</dd>
+  <dt>The cipher</dt><dd>R4334 and R4335: names and sensitive words in clear Latin letters, each letter replaced by the one before it in the 23-letter Latin alphabet (<code translate="no">Qdfhr</code> is <i>Regis</i>). R4333: numbers from 8 upward separated by dots among clear German words, a different system, in no key tried.</dd>
+  <dt>Result</dt><dd>All 223 cipher words of R4334 and R4335 decode to Latin that fits its sentence (12 letters doubtful or supplied); 223 of 394 cipher units, 0.566, are deciphered overall. R4333 (171 numbers) was transcribed and attacked without a reading.</dd>
+  <dt>Prior reading</dt><dd>Already known in the archive: R4334 carries the chancery&rsquo;s own decipherment in its margin and at its foot, and a later archivist&rsquo;s note on key record R4328 states the shift. The reading and translation here are new; the clear Latin was not collated word for word and no Latinist has reviewed the translation.</dd>
+  <dt>Still open</dt><dd>R4333: no key material (17 of the 21 candidate key records need a DECODE login that does not open them); Rusdorf&rsquo;s own copybook at Kassel is not consulted; a search of the catalogue records of the printed Oxenstierna correspondence found no Rusdorf volume.</dd>
 </dl>
 </div>
 <p>These letters were filed on this site until 14 October 2026 with nine other Riksarkivet records of catalogue item 207. They are different ciphers, each with its own page: the <a href="riksarkivet1628.html">archbishop of Bremen&rsquo;s letters of 1631</a> (deciphered), <a href="decode4282.html">R4282</a> (deciphered by George Lasry), <a href="riksarkivet4284.html">R4284</a>, <a href="sweden4306.html">R4306</a> (deciphered in part by George Lasry) and <a href="oxenstierna1633.html">the E 708 letters of 1633</a>.</p>
-<p>Two more records first filed here, R4336 and R4337, are Rusdorff&rsquo;s letters from London of February 1625 in a different cipher, with their own page: <a href="rusdorff1625.html">George Lasry recovered their key</a> on 21 October 2026. That key does not fit these three: R4333 uses numbers from 8 to 107, and the 1625 table runs from 16 to 87 with codes from 187.</p>
+<p>Two more records first filed here, R4336 and R4337, are Rusdorff&rsquo;s letters from London of February 1625 in a different cipher, with their own page: <a href="rusdorff1625.html">George Lasry recovered their key</a> on 21 October 2026. That key does not fit R4333, which uses numbers from 8 upwards and was tried against it without a fit; R4334 and R4335 are in a different system altogether.</p>
 
 <h2 id="letters"><span class="num">01</span>The letters</h2>
 <figure data-credit="Riksarkivet, Stockholm, Rusdorff to Oxenstierna 1628, letter 1, image 1, via DECODE R4333"><img src="rusdorff1628_lead.jpg" width="1100" height="426" decoding="async" srcset="thumbs/rusdorff1628_lead-480.webp 480w, thumbs/rusdorff1628_lead-800.webp 800w, rusdorff1628_lead.jpg 1100w" sizes="(max-width: 1000px) 100vw, 940px" alt="Four lines of German handwriting with the figures 120. 65. 47. 83. 56. 103. 61. 77 in the middle" loading="lazy"><figcaption>A short German note on the first image of R4333, with a run of eight figure groups in the middle of the sentence. <span class="credit">Image: Riksarkivet, Stockholm, Rusdorff to Oxenstierna 1628, letter 1, image 1, via DECODE R4333.</span></figcaption></figure>
-<p>Rusdorff, the Elector Palatine&rsquo;s envoy, wrote from The Hague. DECODE has the year 1628 and nothing else: no sender, recipient or language. Its symbol set is &ldquo;Numerical&rdquo; for R4333 and &ldquo;Alphabet&rdquo; for R4334 and R4335, which may mean a second system or only a different cataloguer. The archive&rsquo;s own description says many of them carry notes that the cipher was never worked out.</p>
-
+<p>DECODE lists all three as 1628, with no sender, recipient or language, symbol set &ldquo;Numerical&rdquo; for R4333 and &ldquo;Alphabet&rdquo; for R4334 and R4335. The &ldquo;Alphabet&rdquo; was right. R4334 (one letter of 48 lines on its second image, with an address leaf to &ldquo;Axelio Oxenstiern&hellip; Regni Sueciae Cancellario&rdquo;) is dated <i>Londini 12 Martii 1624</i>; R4335 (a letter of 20 lines, followed by a copy of James I&rsquo;s commission for the French marriage treaty, Westminster 10 April 1624) is dated <i>Londini 20&deg; Aprilis 1624</i>. Neither page is signed. The 12 March letter says Robert Stewart&rsquo;s levy of 8,000 men for Poland was thwarted by the writer and Sir James Spens; in cipher it speaks of the rivalry of King James and Prince Charles over war with Spain. In April war is decreed and the Earl of Carlisle leaves for France for the marriage.</p>
+<p>The shift was found on the salutation (<code translate="no">Hkktrsqhr ds fdmdqnrd Cnlhmd</code> is <i>Illustris et generose Domine</i>) and then applied to every cipher word. It was already known in the archive: the margin of R4334 lists the cipher words in clear, and a later archivist&rsquo;s note on key record R4328 gives the shift. The reading here was made by a contributor with an AI agent (PR #1337); a second reading by other agent runs failed, so there is no independent second reading, and the margin list of R4334 is the independent witness for that letter.</p>
+<p>R4333 is a different cipher: a German slip of 15 lines with 171 numbers (62 distinct) among clear words about something done &ldquo;in der aller gr&ouml;&szlig;ten geheim&rdquo;. It was transcribed once and attacked on 5&ndash;6 December 2026: every key table in the repository, the 1625 key, the Pawe&#322; 1624 family, the Camerarius block key, four open key-box records, a blind homophonic solve and a search of the arithmetic-rows family named in R4328 gave no reading, and planted controls show that 171 numbers are too few for a blind solve.</p>
 <h2 id="gaps"><span class="num">02</span>What remains</h2>
 <ul>
-<li>All the cipher passages of the three letters. They have not been transcribed.</li>
-<li>To do: transcribe them; look for glosses; ask the Universit&auml;tsbibliothek Kassel about the third volume of Rusdorf&rsquo;s papers, which Kr&ouml;ger (1876) describes as his correspondence with Oxenstierna from 1624 to 1628, unprinted; search the printed correspondence (<i>Rikskanslern Axel Oxenstiernas skrifter och brefvexling</i>, series II) and Rusdorff&rsquo;s own printed papers; try the key records of the Chifferklaver boxes.</li>
+<li>R4333, 171 numbers: no key material. 17 of the 21 candidate Chifferklaver key records return &ldquo;Insufficient permissions to see the full image&rdquo; even to a registered DECODE account; the others were tried without a fit.</li>
+<li>R4334 and R4335: the clear Latin between the cipher words was not collated word for word (about 9 words marked <code translate="no">[?]</code>), the margin list is in a hard cursive, and no Latinist has reviewed the translation.</li>
+<li>Not done: Rusdorf&rsquo;s own copybook of his Oxenstierna letters 1624&ndash;1628 at Kassel (Kr&ouml;ger 1876 describes it as unprinted), Cuhn 1789 and Loen 1725, which exist only as catalogue records or were not found online (the full text was not searched); the printed Oxenstierna series was searched by catalogue record only and has no Rusdorff volume; the Bremen 1631 band key and the 1633 Salvius&ndash;Oxenstierna key were tried on the slip, no fit; no retry is possible without a new key.</li>
+<li>Under the one-key rule R4334 and R4335 may want a folder of their own; that is left to the maintainers.</li>
 </ul>
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>German slip with numbers (undated) <span class="st found">not prose</span></h3>
+<p>A German slip of 15 lines with runs of numbers between clear words; the clear words speak of something done in great secrecy (&quot;in der aller größten geheim etlich ...&quot;, &quot;auf ... geführt&quot;). No key found; not read.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4333/transcription.txt">transcription.txt</a></p><pre translate="no"># DECODE R4333, image 3: a slip of 15 lines, German, with runs of numbers between clear words.
+# First transcription, one reader (Claude, 5 Dec 2026), from the full-size photograph turned upright and enhanced.
+# NOT re-read by a second reader. Numbers are separated by dots on the slip.
+# [...] = clear German words; their reading is provisional and &quot;...&quot; inside them is a word not read.
+# ? after a number = doubtful digit. In this hand 9 looks like &quot;y&quot; and 7 has a flag and a long tail.
+# Other doubts: line 3 &quot;49&quot; could be 47; line 5 and 14 &quot;98&quot;; lines 5, 9, 13 &quot;69&quot;; line 10 &quot;571&quot; could be &quot;57. 1&quot;;
+# line 13 &quot;703&quot; could be 103.
+01 [Man hat hier in der aller größten geheim etlich] 385 11 30 20 35 77
+02 61 33 21 30 95 12 83 23 24 93 11 55 100 32 19 61 82
+03 70 93 61 90 34 70 38 49 73 61 84 62 30 32 99 102 88 100
+04 83? 90 61 95 [und solche ... auf] 147 [geführt, daselbst etliche ...]
+05 [... gemacht] 32 95 92 11 22 30 42 69 35 98 92 70
+06 99 55 61 77 [und weiters mit denen] 34 103 56 58 33 92 66 55
+07 [wie ich in vertrauen vernommen des nechsten sich ... und] 59 48 76 61
+08 59 10 13 30 33 95 70 62 100 55 30 84 [... wie ich]
+09 [... wird] 75 18 29 38 77 34 87 84 69 56 103
+10 30 76 77 11 18 88 21 61 20 9 12 84 95 571?
+11 28 34 77 64 30 63 72 95 [aber] 62 30 29 61 35 73 24 95
+12 12 20 9 30 33 8 20 16 34 103 61 83 57 95
+13 [Man ... sich ... ob seyn etwas] 69 47 77 703? 59 23 29
+14 24 30 33 [wie auch] 98 84 54 61 33 61 [und ...] 62 33
+15 72 70 93 61 55 18 103 56 84 34 77 62
+#
+# R4333 image 1 (a short note), the run of figures only: … ist 120. 65. 47. 83. 56. 103. 61. 77. … gutes ort geschickt</pre></details>
+<h3>12 Mar 1624, London</h3>
+<p>To Oxenstierna: the writer and Sir James Spens have thwarted Robert Stewart&#x27;s levy of 8,000 men for Poland; in cipher, the rivalry of King James and Prince Charles over war (contributor).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4334_transcription.txt">r4334_transcription.txt</a></p><pre translate="no"># DECODE R4334, image 2 (the letter). Image 1 is the address leaf.
+# One manuscript line per line. {…} = a word written in cipher, letter for letter. (x|y) = letter not settled on the image.
+# ^a ^b … = the small reference letters written above the line before cipher words; they point to the list in the left margin.
+# [x] inside a cipher word = a letter hidden by a blot, supplied from the margin list (line 31 only).
+# [?word] = clear word read with doubt. (…) = expansion. &lt;…&gt; = editorial note.
+# The cipher words were read on the images with the Latin in view (see README, &quot;How far the reading is checked&quot;).
+01 Perillustris et magnifice, D(omi)ne et Amice honoratissime,
+02 Multa sunt quæ me volentem perpulerunt ad quod inuitor literarum commercium.
+03 Suadere ad hoc poterat sola Vestri nominis celebritas; qualibus innotuisse non
+04 vltima pars habenda est felicitatis. sed palmarium referre visus sum, si meliori
+05 causæ, cui ex animo faueo, pro modulo prodessem, nunc præsertim, cum a pa-
+06 tronis suis pæne destituta hostium exponitur [?cruditati]. Monebat generosa et
+07 pæne castrensis ^a {Rtdbhæ} {Qdfhr} educatio, qui velut alter Hannibal iuratus
+08 a patre hostis Romanæ superstitionis contra eius assertores inexpiabile etiam-
+09 num bellum gerit. Ille (sic voueo sic auguror) pacem armis tandem exorabit
+10 vnde iam fidas non est quod speret inducias. Dum orbis concutitur nolo ego esse
+11 nullarum partium: dolium meum rotare institui cum Cynico: et &lt;struck word&gt; in Vestræ
+12 Illustritatis sinu deponere odium, quod mihi est aduersus &lt;struck word&gt; Euangelicæ oso-
+13 res veritatis natiuum: et conferre si quid possum ad Vestrarum rerum decus
+14 atq(ue) ornamentum, æmulus Nobilissimi viri et vere philosophi D(omi)ni ^b {Hzbnah} {Rodm-
+15 bhh} {cd} {Tnqlhrsnm} cuius nescio an magis amem fidem an industriam
+16 in vestris rebus. Referet ille quanto cum negotio tandem supplantauerimus
+17 Gigantem illum ^c {Qnadqstl} {Rsdtzqstl} octo ^d {lhkkhtl} ductorem, [?reuocatis]
+18 ex ipso itinere ^e {ehcdhtrrhnmhr} {khsdqhr} quibus ille vnice fidebat.
+19 Nolunt ^f {Qdfdr} videri ^g {dqqzrrd}, atq(ue) multi sæpe etiam sero corrigunt erro-
+20 res. Operæ pretium iam esset famam ^h {(C|G)zmshrbh} et passim in ditionibus ^i {Onkn-
+21 mhbhr} scripto, dissipari, impetrasse a ^k {Qdfd} {Lzfmæ} {Aqhszmmhæ} illum
+22 hominem ^l {Khsdqzr} {Ronmrhnmhr} pro octo ^m {lhkkhatr} {gnlhmtl} dolose,
+23 quas postea idem ^n {Qdu} edoctus earum vanitatem et hominis malam mentem
+24 retractarit, aliis in earum &lt;above the line: locum&gt; missis quæ frustrentur hiantes et ^o {Onknmtl} {ds}
+25 {Rsdtzqstl}. Quid enim vetet quæ hic lippis et tonsoribus nota sunt
+26 illic facere manifesta? Si quæras an ita faueat &lt;struck words&gt; ^p {Qdu} {mnrsdq}
+27 {Onknmn} ut octo ^q {lhkkhz} {gnlhmtl} ei cupiat dari in subsidium? Nihil minus.
+28 sed ut ^r {Rd} ab hominum nobilium et egenorum ^s {hlonqstmhszsd} redimeret ^t
+29 has secundas contentus fuit sua manu signare; rem nullius momenti apud {On-
+30 knmtl} {Oqhmbhodl} φιλάργυρον et qui tantam pecuniæ vim sine idonea
+31 ^u {[b]ztshnmd} nunquam missurus est in ^x {Aqhszmmhzl} {zc} D(omi)num decoctorem.
+32 Ita ^y {mnrsdq} {Qdu} ut magnus artifex vna fidelia dealbans duos parietes
+33 vtriq(ue) simul gratificatus est et neutri. Priores illas sine quibus non erat
+34 quicquam conari, haud facile erat nancisci, furtiua &lt;above the line: [?nempe]&gt; scriptas manu et
+35 &lt;in the margin: clam&gt; signatas authoritat(e) ^z {Ctbhr} {Kdmnuhæ} paucis ante obitum diebus. Eas ^a {Cn-
+36 lhmn} {Rodmbhn} tradidi, ut posterioribus comitatæ ad Vos venirent. Ex
+37 eo multa resciui de ^b {Bkdldmshrrhlh} {Qdfhr} in me fauore de Vestræ
+38 ^c {Hkktrsqhszshr} beneuolentia deq(ue) literis ^d {Gzlatqfh} propter itinerum incom-
+39 moda relictis quarum materiam mihi particulatim atq(ue) accurate exposuit,
+40 vniceq(ue) acquiesco. Quod vero attinet ad ^e {Mnszr} quibus ^f {Rdbqdshnqz}
+41 significanda sunt in ^g {Cnlhmh} {Rodmbhh} literis ^5 {dzr} inuenies explicatas.
+42 1. {fkhrbhs} {ghb} {æltkzshn} {hmsdq} {ozsqdl} {ds} {ehkhtl}: {ozsdq} {zagnqqds} {z} {adk-
+43 kn}, {ehkhtr} {ozbdl} {rhah} {otszs} {cdcdbnqh}. {Rszms} {oqn} {ehkhn} {Ctu}
+44 {Atbihmfzlhæ} {ds} {onotktr}: {oqn} {ozsqd} tantum ii qui nisi eo vincente
+45 ^k {rszqd} {mdptdtms}. quod futurum sit pauci ^l {chdr} {Ozqkhzldmsh} dabunt.
+46 Nec Vestra ignorabit Illustritas: quam ex animo voueo recte
+47 valere et ex animi sententia viuere meq(ue) &lt;struck word&gt; in numerum cultorum
+48 suorum amice admittere et fouere. {Knmchmh} 12 Martii 1624
+#
+# Left margin and foot of the page, in another hand of the time (a German cursive): the cipher words written out in clear,
+# keyed by the reference letters. Read with the decoded main text beside it; where the cursive alone would not settle a word it has [?].
+M a. Sueciæ Regis.
+M b. Jacobi Spencij de Wormston.
+M c. Robertum Stuartum
+M d. millium
+M e. fideiussionis literis.
+M f. Reges.
+M g. errasse.
+M h. [?Dantisci]
+M i. Polonicis
+M k. Rege magnæ Britanniæ.
+M l. literas sponsionis
+M m. millibus hominum
+M n. Rex
+M o. polonum et Stuartum
+M p. Rex noster polono
+M q. millia hominum
+M r. se
+M s. importunitate
+M t. polonum principem
+M u. Cautione
+M x. Britanniam ad
+M y. noster Rex
+M z. Ducis Lenoxiæ
+M a. D(omi)no Spentio
+M b. Clementissimi Regis
+M c. Illustritatis
+M d. Hamburgi
+M e. notas
+M f. [?secretiora]
+M g. D(omi)ni Spentij
+M 5. eas.
+M 1. gliscit hic æmulatio inter patrem et filium; pater
+M    abhorret a bello; Filius sibi pacem putat dedecori. Stant
+M    pro filio Dux Buckingamiæ et populus; pro patre
+M k. stare nequeunt. l. dies parliamenti</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4334_decoded.txt">r4334_decoded.txt</a></p><pre translate="no">01 Perillustris et magnifice, D(omi)ne et Amice honoratissime,
+02 Multa sunt quæ me volentem perpulerunt ad quod inuitor literarum commercium.
+03 Suadere ad hoc poterat sola Vestri nominis celebritas; qualibus innotuisse non
+04 vltima pars habenda est felicitatis. sed palmarium referre visus sum, si meliori
+05 causæ, cui ex animo faueo, pro modulo prodessem, nunc præsertim, cum a pa-
+06 tronis suis pæne destituta hostium exponitur [?cruditati]. Monebat generosa et
+07 pæne castrensis ^a *Sueciæ* *Regis* educatio, qui velut alter Hannibal iuratus
+08 a patre hostis Romanæ superstitionis contra eius assertores inexpiabile etiam-
+09 num bellum gerit. Ille (sic voueo sic auguror) pacem armis tandem exorabit
+10 vnde iam fidas non est quod speret inducias. Dum orbis concutitur nolo ego esse
+11 nullarum partium: dolium meum rotare institui cum Cynico: et &lt;struck word&gt; in Vestræ
+12 Illustritatis sinu deponere odium, quod mihi est aduersus &lt;struck word&gt; Euangelicæ oso-
+13 res veritatis natiuum: et conferre si quid possum ad Vestrarum rerum decus
+14 atq(ue) ornamentum, æmulus Nobilissimi viri et vere philosophi D(omi)ni ^b *Iacobi* *Spen-
+15 cii* *de* *Uormiston* cuius nescio an magis amem fidem an industriam
+16 in vestris rebus. Referet ille quanto cum negotio tandem supplantauerimus
+17 Gigantem illum ^c *Robertum* *Steuartum* octo ^d *millium* ductorem, [?reuocatis]
+18 ex ipso itinere ^e *fideiussionis* *literis* quibus ille vnice fidebat.
+19 Nolunt ^f *Reges* videri ^g *errasse*, atq(ue) multi sæpe etiam sero corrigunt erro-
+20 res. Operæ pretium iam esset famam ^h *(D|H)antisci* et passim in ditionibus ^i *Polo-
+21 nicis* scripto, dissipari, impetrasse a ^k *Rege* *Magnæ* *Britanniæ* illum
+22 hominem ^l *Literas* *Sponsionis* pro octo ^m *millibus* *hominum* dolose,
+23 quas postea idem ^n *Rex* edoctus earum vanitatem et hominis malam mentem
+24 retractarit, aliis in earum &lt;above the line: locum&gt; missis quæ frustrentur hiantes et ^o *Polonum* *et*
+25 *Steuartum*. Quid enim vetet quæ hic lippis et tonsoribus nota sunt
+26 illic facere manifesta? Si quæras an ita faueat &lt;struck words&gt; ^p *Rex* *noster*
+27 *Polono* ut octo ^q *millia* *hominum* ei cupiat dari in subsidium? Nihil minus.
+28 sed ut ^r *Se* ab hominum nobilium et egenorum ^s *importunitate* redimeret ^t
+29 has secundas contentus fuit sua manu signare; rem nullius momenti apud *Po-
+30 lonum* *Principem* φιλάργυρον et qui tantam pecuniæ vim sine idonea
+31 ^u *[c]autione* nunquam missurus est in ^x *Britanniam* *ad* D(omi)num decoctorem.
+32 Ita ^y *noster* *Rex* ut magnus artifex vna fidelia dealbans duos parietes
+33 vtriq(ue) simul gratificatus est et neutri. Priores illas sine quibus non erat
+34 quicquam conari, haud facile erat nancisci, furtiua &lt;above the line: [?nempe]&gt; scriptas manu et
+35 &lt;in the margin: clam&gt; signatas authoritat(e) ^z *Ducis* *Lenoxiæ* paucis ante obitum diebus. Eas ^a *Do-
+36 mino* *Spencio* tradidi, ut posterioribus comitatæ ad Vos venirent. Ex
+37 eo multa resciui de ^b *Clementissimi* *Regis* in me fauore de Vestræ
+38 ^c *Illustritatis* beneuolentia deq(ue) literis ^d *Hamburgi* propter itinerum incom-
+39 moda relictis quarum materiam mihi particulatim atq(ue) accurate exposuit,
+40 vniceq(ue) acquiesco. Quod vero attinet ad ^e *Notas* quibus ^f *Secretiora*
+41 significanda sunt in ^g *Domini* *Spencii* literis ^5 *eas* inuenies explicatas.
+42 1. *gliscit* *hic* *æmulatio* *inter* *patrem* *et* *filium*: *pater* *abhorret* *a* *bel-
+43 lo*, *filius* *pacem* *sibi* *putat* *dedecori*. *Stant* *pro* *filio* *Dux*
+44 *Buckingamiæ* *et* *populus*: *pro* *patre* tantum ii qui nisi eo vincente
+45 ^k *stare* *nequeunt*. quod futurum sit pauci ^l *dies* *Parliamenti* dabunt.
+46 Nec Vestra ignorabit Illustritas: quam ex animo voueo recte
+47 valere et ex animi sententia viuere meq(ue) &lt;struck word&gt; in numerum cultorum
+48 suorum amice admittere et fouere. *Londini* 12 Martii 1624</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4334_decoded.txt">r4334_decoded.txt</a></p><pre translate="no">01 Perillustris et magnifice, D(omi)ne et Amice honoratissime,
+02 Multa sunt quæ me volentem perpulerunt ad quod inuitor literarum commercium.
+03 Suadere ad hoc poterat sola Vestri nominis celebritas; qualibus innotuisse non
+04 vltima pars habenda est felicitatis. sed palmarium referre visus sum, si meliori
+05 causæ, cui ex animo faueo, pro modulo prodessem, nunc præsertim, cum a pa-
+06 tronis suis pæne destituta hostium exponitur [?cruditati]. Monebat generosa et
+07 pæne castrensis ^a *Sueciæ* *Regis* educatio, qui velut alter Hannibal iuratus
+08 a patre hostis Romanæ superstitionis contra eius assertores inexpiabile etiam-
+09 num bellum gerit. Ille (sic voueo sic auguror) pacem armis tandem exorabit
+10 vnde iam fidas non est quod speret inducias. Dum orbis concutitur nolo ego esse
+11 nullarum partium: dolium meum rotare institui cum Cynico: et &lt;struck word&gt; in Vestræ
+12 Illustritatis sinu deponere odium, quod mihi est aduersus &lt;struck word&gt; Euangelicæ oso-
+13 res veritatis natiuum: et conferre si quid possum ad Vestrarum rerum decus
+14 atq(ue) ornamentum, æmulus Nobilissimi viri et vere philosophi D(omi)ni ^b *Iacobi* *Spen-
+15 cii* *de* *Uormiston* cuius nescio an magis amem fidem an industriam
+16 in vestris rebus. Referet ille quanto cum negotio tandem supplantauerimus
+17 Gigantem illum ^c *Robertum* *Steuartum* octo ^d *millium* ductorem, [?reuocatis]
+18 ex ipso itinere ^e *fideiussionis* *literis* quibus ille vnice fidebat.
+19 Nolunt ^f *Reges* videri ^g *errasse*, atq(ue) multi sæpe etiam sero corrigunt erro-
+20 res. Operæ pretium iam esset famam ^h *(D|H)antisci* et passim in ditionibus ^i *Polo-
+21 nicis* scripto, dissipari, impetrasse a ^k *Rege* *Magnæ* *Britanniæ* illum
+22 hominem ^l *Literas* *Sponsionis* pro octo ^m *millibus* *hominum* dolose,
+23 quas postea idem ^n *Rex* edoctus earum vanitatem et hominis malam mentem
+24 retractarit, aliis in earum &lt;above the line: locum&gt; missis quæ frustrentur hiantes et ^o *Polonum* *et*
+25 *Steuartum*. Quid enim vetet quæ hic lippis et tonsoribus nota sunt
+26 illic facere manifesta? Si quæras an ita faueat &lt;struck words&gt; ^p *Rex* *noster*
+27 *Polono* ut octo ^q *millia* *hominum* ei cupiat dari in subsidium? Nihil minus.
+28 sed ut ^r *Se* ab hominum nobilium et egenorum ^s *importunitate* redimeret ^t
+29 has secundas contentus fuit sua manu signare; rem nullius momenti apud *Po-
+30 lonum* *Principem* φιλάργυρον et qui tantam pecuniæ vim sine idonea
+31 ^u *[c]autione* nunquam missurus est in ^x *Britanniam* *ad* D(omi)num decoctorem.
+32 Ita ^y *noster* *Rex* ut magnus artifex vna fidelia dealbans duos parietes
+33 vtriq(ue) simul gratificatus est et neutri. Priores illas sine quibus non erat
+34 quicquam conari, haud facile erat nancisci, furtiua &lt;above the line: [?nempe]&gt; scriptas manu et
+35 &lt;in the margin: clam&gt; signatas authoritat(e) ^z *Ducis* *Lenoxiæ* paucis ante obitum diebus. Eas ^a *Do-
+36 mino* *Spencio* tradidi, ut posterioribus comitatæ ad Vos venirent. Ex
+37 eo multa resciui de ^b *Clementissimi* *Regis* in me fauore de Vestræ
+38 ^c *Illustritatis* beneuolentia deq(ue) literis ^d *Hamburgi* propter itinerum incom-
+39 moda relictis quarum materiam mihi particulatim atq(ue) accurate exposuit,
+40 vniceq(ue) acquiesco. Quod vero attinet ad ^e *Notas* quibus ^f *Secretiora*
+41 significanda sunt in ^g *Domini* *Spencii* literis ^5 *eas* inuenies explicatas.
+42 1. *gliscit* *hic* *æmulatio* *inter* *patrem* *et* *filium*: *pater* *abhorret* *a* *bel-
+43 lo*, *filius* *pacem* *sibi* *putat* *dedecori*. *Stant* *pro* *filio* *Dux*
+44 *Buckingamiæ* *et* *populus*: *pro* *patre* tantum ii qui nisi eo vincente
+45 ^k *stare* *nequeunt*. quod futurum sit pauci ^l *dies* *Parliamenti* dabunt.
+46 Nec Vestra ignorabit Illustritas: quam ex animo voueo recte
+47 valere et ex animi sententia viuere meq(ue) &lt;struck word&gt; in numerum cultorum
+48 suorum amice admittere et fouere. *Londini* 12 Martii 1624</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/translation.md">translation.md</a></p><pre translate="no"># R4334 and R4335 in English
 
+Translation by Claude (Anthropic), 6 Dec 2026, from `r4334_decoded.txt` and `r4335_decoded.txt`. Words that stand in
+cipher in the letters are in *italics*. `[?]` marks a word whose Latin is doubtful in the transcription. The
+translation is a working one and has not been reviewed by a Latinist.
+
+## R4334: London, 12 March 1624, to Axel Oxenstierna
+
+Most illustrious and magnificent Lord and most honoured friend,
+
+Many things have driven me, and willingly, to the exchange of letters to which I am invited. The fame of your name
+alone could have urged me to it; to have become known to such men is to be counted not the least part of good
+fortune. But I thought I should carry off the prize if, in my small measure, I could be of use to the better cause,
+which I favour from my heart, now above all, when it is all but abandoned by its patrons and lies exposed to the
+cruelty [?] of its enemies. I was moved by the noble and almost camp-bred upbringing of the *King of Sweden*, who,
+like a second Hannibal sworn by his father an enemy of the Roman superstition, still wages a war without quarter
+against its champions. He (so I pray, so I foretell) will at last win peace by arms, where he now has no reason to
+hope for a truce that can be trusted. While the world is shaken I do not wish to be of no party: I have resolved to
+roll my tub with the Cynic, and to lay down in your Illustriousness&#x27;s bosom the hatred that is inborn in me against
+the haters of Gospel truth; and to bring what I can to the honour and ornament of your affairs, emulating that most
+noble man and true philosopher *Sir James Spens of Wormiston*, in whom I do not know whether I love more his loyalty
+or his diligence in your business. He will tell you with how much trouble we at last tripped up that giant *Robert
+Stewart*, leader of eight *thousand*, by the recall [?], in the middle of his journey, of the *letters of surety* on
+which alone he relied. *Kings* do not like to be seen *to have erred*, and yet many, often even late, correct their
+errors. It would now be worth while to have the report spread in writing *at Danzig* and everywhere in the *Polish*
+dominions: that that man obtained from the *King of Great Britain*, by fraud, *letters of undertaking* for eight
+*thousand men*, which the same *King* afterwards, when he had learnt how empty they were and how ill the man meant,
+took back, others being sent in their place to cheat the gaping hopes of both *the Pole and Stewart*. For what
+forbids that things known here to every barber be made plain there? Do you ask whether *our King* so favours *the
+Pole* that he wishes eight *thousand men* given him in aid? Nothing less. But to buy *himself* free of the
+*importunity* of noble and needy men, he was content to sign these second letters with his own hand: a thing of no
+weight with the *Polish prince*, who loves money and will never send so great a sum into *Britain, to* a bankrupt
+gentleman, without proper *security*. So *our King*, like a great craftsman whitewashing two walls from one pot, has
+obliged both at once and neither. The first letters, without which nothing could be attempted, were not easy to come
+by, written as they were by a stealthy hand and sealed in secret by authority of the *Duke of Lennox* a few days
+before his death. I handed them to *Sir Spens*, to come to you in company with the later ones. From him I have learnt
+much of the *most gracious King&#x27;s* favour towards me, of your *Illustriousness&#x27;s* goodwill, and of the letters left
+*at Hamburg* because of the troubles of the road, whose matter he set out to me point by point and exactly; and I am
+wholly content. As for the *signs* by which the *more secret things* are to be conveyed, you will find *them*
+explained in *Sir Spens&#x27;s* letter.
+
+1. *Rivalry is growing here between father and son: the father shrinks from war, the son thinks peace a disgrace to
+himself. For the son stand the Duke of Buckingham and the people; for the father* only those who, unless he wins,
+*cannot stand.* What will come of it, a few *days of the Parliament* will show.
+
+Nor shall your Illustriousness be left in ignorance of it: whom I heartily wish good health and a life after your
+own mind, and that you kindly admit and keep me among the number of your servants. *London*, 12 March 1624.
+
+## R4335: London, 20 April 1624, to Axel Oxenstierna
+
+*Illustrious and noble Lord,*
+
+The stubborn eagerness of the *son*, and the *outcry* of almost the whole people, have at last prevailed, and *war*
+has been decreed by the *father*; but so vaguely that no one yet knows anything certain of the *enemy, the place* or
+the time. They seem to have done so on purpose, so that before they provoke with words an *enemy* who is fully
+prepared, they may fit out their fleet, fortify the doubtful places and put everything out of danger. Meanwhile the
+negotiations *with the Spaniard on* restoring *the Palatinate and on the marriage* and so on, by which we were so long
+deluded, have been broken off and cut short; and because they will no longer be fed with the *empty hope of the
+match*, *the Earl of Carlisle, James Hay*, who went before as *ambassador* to *the Emperor*, is now ready to leave for
+France with full power to treat with the King [?] of the French *on the marriage of his sister Henrietta Maria*. Of
+his *commission*, since I have nothing else new to send your *Excellency* now, I add a copy below, praying that
+everything from this new source may turn out happily for you and for us, and giving thanks for your favour, shown in
+the royal *letter* which I have now received from Sir *Spens*: a favour I shall always strive to deserve by every
+kind of service. *London*, 20 *April* 1624.
+
+*James, by the grace of God King of Great Britain,* France *and Ireland, Defender of the Faith* etc., to all whom it
+concerns to know these things, greeting. Since He who is the author of mankind, and who by this mystery preserves and
+propagates all that would otherwise perish, through the hidden force of his providence and the kindling of his
+infinite power, has willed the first and chief bond of human society to lie in *marriage*, so that the common saying
+is no less true than it is common, that *marriages are made* in heaven: we owe thanks to his boundless goodness, as
+for other things, so because he has kept for these times (and may he graciously protect her to the threshold of a
+late old age) *the most illustrious Princess, the Lady Henrietta Maria, sister of our most serene brother Louis* the
+thirteenth, *King of the French*; by whose *marriage* (if it so please God) with our dearest *son Charles*, Prince *of
+Britain*, not only the good of the most flourishing *kingdoms* joined by this alliance but also the happiness of the
+rest of the *Christian world* may be furthered. Knowing therefore that it would be the one comfort of our *age* if we
+might see *our dearest son living* in this closest bond with such a *heroine*, endowed from heaven with such gifts
+of mind and body, our son whom [?] for that very reason we have made free of every other pact, contract
+and tie, and wholly *ours* and his own master: we choose and appoint (may it be happy and fortunate) as proctors,
+ambassadors and commissioners in so great a *business* the *illustrious* men *of* our *Council*, of long-proved virtue
+and loyalty in our service, *James, Earl of Carlisle, our councillor and kinsman*, and Henry, *Baron of Kensington*.
+To them we give all the power that would belong to *ourselves* or to our only *son* if we were acting in person: that
+in *our* name *and* that of *our son, the Prince* of Great *Britain*, they may treat, debate and settle with our *most
+serene* brother *Louis* XIII and his *most illustrious sister*, and with their appointed commissioners, proctors and
+deputies, whatever they judge to belong *to this marriage*; that they may decide with irrevocable authority all
+questions arising, whether of the *betrothal* by words *of the future* or of the *marriage* by words *of the present*
+between the said *princes*, our *dearest son* and the *most illustrious Lady Henrietta Maria*; of the time, place and
+manner of the *wedding*; of the dowry, of whatever kind it be, movables, immovables, sums of money, estates [?],
+revenues of lands; and of the other conditions and terms on which this *most wished-for alliance* between *those
+princes* is fitly to be made. They shall have the right to act by word and in writing, to draw up instruments of what
+is agreed and to give security under their seals and signatures, if those with whom they deal require it, and to
+receive bonds from them in turn on the same matters, and to do everything that shall be judged to serve the
+beginning, furthering and completing of *this marriage*; on this condition and proviso, that whatever these our
+*ambassadors* and *commissioners* shall have decided, on the whole matter together or on its parts and circumstances
+one by one, shall stand irrevocable and valid with *us and our* dearest *son*, just as if we ourselves had decided it
+all in person: which we promise on the faith of our *sign manual* and great *seal*, on our *royal word*. Given at *our
+palace of Westminster*, 10 April, in the year 1624.</pre></details>
+<h3>20 Apr 1624, London</h3>
+<p>War is decreed without enemy, place or time; the Spanish treaties are broken off; the Earl of Carlisle leaves for France for the marriage with Henrietta Maria, and a copy of his commission (Westminster, 10 April 1624) follows (contributor).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4335_transcription.txt">r4335_transcription.txt</a></p><pre translate="no"># DECODE R4335, images 1-2 (letter text, then a copy of a royal commission). Image 3 is the address leaf.
+# One manuscript line per line. {…} = a word written in cipher, letter for letter. (x|y) = letter not settled on the image.
+# [?word] = clear word read with doubt. (…) = expansion of an abbreviation. &lt;…&gt; = editorial note. æ is written as such.
+# The cipher words were read on the images with the Latin in view (see README, &quot;How far the reading is checked&quot;).
+# --- image 1 ---
+1.00 &lt;later pencil, top left&gt; d. 10 Apr. 1624
+1.01 {Hkktrsqhr} {ds} {fdmdqnrd} {Cnlhmd}
+1.02 Vicit tandem pertinax {ehkhh} alacritas et populi pæne {bnmthbhz}
+1.03 decretumq(ue) est a {Ozsqd} &lt;a sign struck out&gt; {adkktl} sed ita incertum ut necdum
+1.04 de {gnrsd} {knbn} aut tempore cuiquam constet. Id eo videntur
+1.05 consilio fecisse ut priusquam paratissimum &lt;stroke&gt; {gnrsdl} verbis la-
+1.06 cessant classem suam instruant loca dubia muniant, et extra pe-
+1.07 riculum omnia constituant. Abruptæ interea sunt atq(ue) intercisæ
+1.08 quibus diu delusi sumus tractationes cum {Ghrozmn} {cd} restituen-
+1.09 do {Ozkzshmzst} {ds} {cd} {mtoshhr} etc. et quia {tzmz}
+1.10 {Bnmhtfhh} {rod} amplius lactari nolunt, iam est in procinctu in
+1.11 Galliam {Bnldr} {Bzqkdnkzmtr} {Hzbnatr} {Gzhtr} qui antehac
+1.12 ad &lt;a sign struck out&gt; {Bærzqdl} {Kdfzstr} profectus est cum plena potestat(e)
+1.13 ut cum Galliarum [?Rege] transigat {cd} {mtoshhr} {Rnqnqhr}
+1.14 &lt;a sign struck out&gt; {Gdmqhdssæ} {Lzqhæ} : cuius {Bnllhrrhnmhr} quum aliud
+1.15 nihil suppetat quod ad vestram {Dubdkkdmshzl} nunc mittam
+1.16 noui, his subiungam, omnia precatus vobis nobisq(ue) ex hoc nouo
+1.17 fonte felicia, gratiisq(ue) actis de vestro per Regias {Khsdqzr},
+1.18 quas nunc a D(omi)no {Rodmbhn} accepi fauore &lt;above the line: fauorem&gt; quem, ego omni offi-
+1.19 ciorum genere semper studebo demereri. {Knmchmh} 20° {Zoqhkhr}
+1.20 1624
+1.21 {Hzbnatr} {Cdh} {fqzshz} {Lzfmæ} {Aqhszm(m|n)hæ} Franciæ {ds} {Ghadqmhæ}
+1.22 {Qdu} {Ehcdh} {Cdedmrnq} etc. Omnibus quorum hæc scire interest
+1.23 Salutem. Quum primum et præcipuum humanæ societatis
+1.24 vinculum in {Bnmhtfhn} esse is voluerit qui humani generis au-
+1.25 thor omnia hoc mysterio quæ alias peritura erant conseruat
+1.26 et propagat, occulta prouidentiæ suæ vi et infinitæ potestatis
+1.27 fomite ut non minus verum quam vulgo iactatum illud sit
+1.28 In cælis {ehdqh} {Bnmhtfhz} ; Gratias eius immensæ debemus
+1.29 bonitati cum pro cæteris tum quod in hæc tempora seruarit
+1.30 quam in seræ senectæ limitem gratiose etiam protegat, {Hkktr-
+1.31 sqhrrhlzl} {Oqhmbhodl} {Cnlhmzl} {G(d|h)mqhdsszl} {Lzqhzl}, {Rnqnqdl} {Rdqd-
+1.32 mhrrhlh} {eqzsqhr} {mnrsqh} {Kt(c|e)nthbh} decimitertii {fzkkhzqtl} {(Q|C)dfhr}:
+1.33 cuius {Bnmhtfhn} (si ita visum est numini) cum charissimo {mnrsqn}
+1.34 {ehkhn} {Bzqnkn} {Aqhszmmhæ} Principe non modo florentissimorum
+1.35 {Qdfmnqtl}, quæ hac affinitate uniuntur, commoda, verumetiam
+1.36 {Bgqhrshzmh} {Nqahr} reliqui procuretur felicitas. Scientes igi-
+1.37 tur vnicum id fore nostræ {æszshr} solatium, si cum tali &lt;a sign struck out&gt;
+1.38 {Gdqnhmz} tantis cælitus imbuta animi corporisq(ue) dotibus videre
+1.39 &lt;catchword&gt; liceret
+# --- image 2 ---
+2.01 liceret in hoc arctissimo {thtdmsdl} fædere {Bgzqhrrhltl} {mnr-
+2.02 sqtl} {ehkhtl}, [?quem] eam ipsam ob causam ab omni alio pacto
+2.03 contractu nexu fecimus liberum {mnrsqhptd} plane et sui
+2.04 {htqhr} ; Deligimus et constituimus (quod felix faustumq(ue) sit)
+2.05 tanti {mdfnshh} procuratores Oratores et Commissarios nostros
+2.06 Viros {Hkktrsqdr} {cd} {Bnmbkzth} nostro spectatæ iamdudum
+2.07 virtutis et fidei in ministeriis nostris {Hzbnatl} {Bnlhsdl} {Bzq-
+2.08 kdnkh} {Bnmrhkhzqhtl} {ds} {Bnmrzmfthmdtl} nostrum et
+2.09 Henricum {Azqnmdl} {cd} {Idmrhmfsnm}, quibus omnem
+2.10 damus potestatem quæ {Mnahr} {horhr} aut vnico {mnrsqn}
+2.11 {ehkhn} si coram ageremus competeret : ut {mnrsqn} {ds} {ehkhh}
+2.12 {mnrsqh} magnæ {Aqhszmmhæ} {Oqhmbhohr} nomine cum {Rd-
+2.13 qdmhrrhln} fratre nostro {Kt(c|e)nthbn} 13° eiusq(ue) {Hkktrsqhr-
+2.14 rhlz} &lt;a sign struck out&gt; {rnqnqd} eorumq(ue) certis commissariis procuratoribus
+2.15 et vicariis agant disceptent transigant, quæcunq(ue) {zc}
+2.16 {gzr} {Mtoshzr} censebunt pertinere ; quæstiones omnes
+2.17 incidentes irreuocabili authoritate definiant siue de
+2.18 {Ronmrzkhatr} per verba {cd} {ets(t|h)qn} siue de {Lzsqhln-
+2.19 mhn} per verba {cd} {oqærdms(h|d)}, inter dictos {Oqhmbhodr}
+2.20 nostrum {Bgzqhrrhltl} {ehkhtl} et {Hkktrsqhrrhlzl} {(C|B)nlh-
+2.21 mzl} {Gdmqhdsszl} {Lzqhzl}, de {Mtoshzqtl} tempore
+2.22 loco et modo, de rebus dotalitiis qualescunq(ue) eæ
+2.23 fuerint mobiles immobiles, pecuniarum summæ, [?latifun-
+2.24 diæ], prouentus agrorum, de conditionibus cæteris et le-
+2.25 gibus quibus {noszshrrhltl} hoc {eæctr} inter {dnr} {Oqhm-
+2.26 bhodr} par est iniri : ut tam verbo quam scripto ius
+2.27 habeant agendi, instrumenta conficiendi de rebus transactis
+2.28 sigillisq(ue) suis et chirographis cauendi, si ita illi quibuscum
+2.29 agent poposcerint, vicissimq(ue) ab iis super iisdem rebus
+2.30 syngraphas accipiendi, omniaq(ue) faciendi quæcunq(ue) {gt(h|i)b}
+2.31 {Bnmhtfhn} &lt;struck: pr&gt; inchoando promouendo perficiendo iudicabun-
+2.32 tur conducere ; ea lege &lt;struck: it; above: et&gt; prouisione ut quicquid hi
+2.33 {Nqzsnqdr} et {(B|K)nllhrrzqhh} nostri siue vniuersim de
+2.34 re tota siue singillatim de partibus eius et circumstan-
+2.35 tiis definierint, irreuocabile id omne et ratum maneat
+2.36 apud {mnr} {ehkhtlptd} {mnrsqtl} charissimum, perinde
+2.37 ac si ipsimet in re præsenti ea omnia definissemus
+2.38 &lt;a sign struck out&gt; quod sub {Bghqnfqzogh} magniq(ue) {Rhfhkkh} [?fide in]
+2.39 {Tdqan} {Qdfhn} promittimus. Datum e &lt;a sign struck out&gt; {Ozkzshn}
+2.40 {mnrsqn} {Tdrslnmzrsdqhh} die 10 April Anno
+2.41 1624</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4335_decoded.txt">r4335_decoded.txt</a></p><pre translate="no">1.00 &lt;later pencil, top left&gt; d. 10 Apr. 1624
+1.01 *Illustris* *et* *generose* *Domine*
+1.02 Vicit tandem pertinax *filii* alacritas et populi pæne *conuicia*
+1.03 decretumq(ue) est a *Patre* &lt;a sign struck out&gt; *bellum* sed ita incertum ut necdum
+1.04 de *hoste* *loco* aut tempore cuiquam constet. Id eo videntur
+1.05 consilio fecisse ut priusquam paratissimum &lt;stroke&gt; *hostem* verbis la-
+1.06 cessant classem suam instruant loca dubia muniant, et extra pe-
+1.07 riculum omnia constituant. Abruptæ interea sunt atq(ue) intercisæ
+1.08 quibus diu delusi sumus tractationes cum *Hispano* *de* restituen-
+1.09 do *Palatinatu* *et* *de* *nuptiis* etc. et quia *uana*
+1.10 *Coniugii* *spe* amplius lactari nolunt, iam est in procinctu in
+1.11 Galliam *Comes* *Carleolanus* *Iacobus* *Haius* qui antehac
+1.12 ad &lt;a sign struck out&gt; *Cæsarem* *Legatus* profectus est cum plena potestat(e)
+1.13 ut cum Galliarum [?Rege] transigat *de* *nuptiis* *Sororis*
+1.14 &lt;a sign struck out&gt; *Henriettæ* *Mariæ* : cuius *Commissionis* quum aliud
+1.15 nihil suppetat quod ad vestram *Excellentiam* nunc mittam
+1.16 noui, his subiungam, omnia precatus vobis nobisq(ue) ex hoc nouo
+1.17 fonte felicia, gratiisq(ue) actis de vestro per Regias *Literas*,
+1.18 quas nunc a D(omi)no *Spencio* accepi fauore &lt;above the line: fauorem&gt; quem, ego omni offi-
+1.19 ciorum genere semper studebo demereri. *Londini* 20° *Aprilis*
+1.20 1624
+1.21 *Iacobus* *Dei* *gratia* *Magnæ* *Britan(n|o)iæ* Franciæ *et* *Hiberniæ*
+1.22 *Rex* *Fidei* *Defensor* etc. Omnibus quorum hæc scire interest
+1.23 Salutem. Quum primum et præcipuum humanæ societatis
+1.24 vinculum in *Coniugio* esse is voluerit qui humani generis au-
+1.25 thor omnia hoc mysterio quæ alias peritura erant conseruat
+1.26 et propagat, occulta prouidentiæ suæ vi et infinitæ potestatis
+1.27 fomite ut non minus verum quam vulgo iactatum illud sit
+1.28 In cælis *fieri* *Coniugia* ; Gratias eius immensæ debemus
+1.29 bonitati cum pro cæteris tum quod in hæc tempora seruarit
+1.30 quam in seræ senectæ limitem gratiose etiam protegat, *Illus-
+1.31 trissimam* *Principem* *Dominam* *H(e|i)nriettam* *Mariam*, *Sororem* *Sere-
+1.32 nissimi* *fratris* *nostri* *Lu(d|f)ouici* decimitertii *galliarum* *(R|D)egis*:
+1.33 cuius *Coniugio* (si ita visum est numini) cum charissimo *nostro*
+1.34 *filio* *Carolo* *Britanniæ* Principe non modo florentissimorum
+1.35 *Regnorum*, quæ hac affinitate uniuntur, commoda, verumetiam
+1.36 *Christiani* *Orbis* reliqui procuretur felicitas. Scientes igi-
+1.37 tur vnicum id fore nostræ *ætatis* solatium, si cum tali &lt;a sign struck out&gt;
+1.38 *Heroina* tantis cælitus imbuta animi corporisq(ue) dotibus videre
+1.39 &lt;catchword&gt; liceret
+2.01 liceret in hoc arctissimo *uiuentem* fædere *Charissimum* *nos-
+2.02 trum* *filium*, [?quem] eam ipsam ob causam ab omni alio pacto
+2.03 contractu nexu fecimus liberum *nostrique* plane et sui
+2.04 *iuris* ; Deligimus et constituimus (quod felix faustumq(ue) sit)
+2.05 tanti *negotii* procuratores Oratores et Commissarios nostros
+2.06 Viros *Illustres* *de* *Conclaui* nostro spectatæ iamdudum
+2.07 virtutis et fidei in ministeriis nostris *Iacobum* *Comitem* *Car-
+2.08 leoli* *Consiliarium* *et* *Consanguineum* nostrum et
+2.09 Henricum *Baronem* *de* *Kensington*, quibus omnem
+2.10 damus potestatem quæ *Nobis* *ipsis* aut vnico *nostro*
+2.11 *filio* si coram ageremus competeret : ut *nostro* *et* *filii*
+2.12 *nostri* magnæ *Britanniæ* *Principis* nomine cum *Se-
+2.13 renissimo* fratre nostro *Lu(d|f)ouico* 13° eiusq(ue) *Illustris-
+2.14 sima* &lt;a sign struck out&gt; *sorore* eorumq(ue) certis commissariis procuratoribus
+2.15 et vicariis agant disceptent transigant, quæcunq(ue) *ad*
+2.16 *has* *Nuptias* censebunt pertinere ; quæstiones omnes
+2.17 incidentes irreuocabili authoritate definiant siue de
+2.18 *Sponsalibus* per verba *de* *fut(u|i)ro* siue de *Matrimo-
+2.19 nio* per verba *de* *præsent(i|e)*, inter dictos *Principes*
+2.20 nostrum *Charissimum* *filium* et *Illustrissimam* *(D|C)omi-
+2.21 nam* *Henriettam* *Mariam*, de *Nuptiarum* tempore
+2.22 loco et modo, de rebus dotalitiis qualescunq(ue) eæ
+2.23 fuerint mobiles immobiles, pecuniarum summæ, [?latifun-
+2.24 diæ], prouentus agrorum, de conditionibus cæteris et le-
+2.25 gibus quibus *optatissimum* hoc *fædus* inter *eos* *Prin-
+2.26 cipes* par est iniri : ut tam verbo quam scripto ius
+2.27 habeant agendi, instrumenta conficiendi de rebus transactis
+2.28 sigillisq(ue) suis et chirographis cauendi, si ita illi quibuscum
+2.29 agent poposcerint, vicissimq(ue) ab iis super iisdem rebus
+2.30 syngraphas accipiendi, omniaq(ue) faciendi quæcunq(ue) *hu(i|k)c*
+2.31 *Coniugio* &lt;struck: pr&gt; inchoando promouendo perficiendo iudicabun-
+2.32 tur conducere ; ea lege &lt;struck: it; above: et&gt; prouisione ut quicquid hi
+2.33 *Oratores* et *(C|L)ommissarii* nostri siue vniuersim de
+2.34 re tota siue singillatim de partibus eius et circumstan-
+2.35 tiis definierint, irreuocabile id omne et ratum maneat
+2.36 apud *nos* *filiumque* *nostrum* charissimum, perinde
+2.37 ac si ipsimet in re præsenti ea omnia definissemus
+2.38 &lt;a sign struck out&gt; quod sub *Chirographi* magniq(ue) *Sigilli* [?fide in]
+2.39 *Uerbo* *Regio* promittimus. Datum e &lt;a sign struck out&gt; *Palatio*
+2.40 *nostro* *Uestmonasterii* die 10 April Anno
+2.41 1624</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/r4335_decoded.txt">r4335_decoded.txt</a></p><pre translate="no">1.00 &lt;later pencil, top left&gt; d. 10 Apr. 1624
+1.01 *Illustris* *et* *generose* *Domine*
+1.02 Vicit tandem pertinax *filii* alacritas et populi pæne *conuicia*
+1.03 decretumq(ue) est a *Patre* &lt;a sign struck out&gt; *bellum* sed ita incertum ut necdum
+1.04 de *hoste* *loco* aut tempore cuiquam constet. Id eo videntur
+1.05 consilio fecisse ut priusquam paratissimum &lt;stroke&gt; *hostem* verbis la-
+1.06 cessant classem suam instruant loca dubia muniant, et extra pe-
+1.07 riculum omnia constituant. Abruptæ interea sunt atq(ue) intercisæ
+1.08 quibus diu delusi sumus tractationes cum *Hispano* *de* restituen-
+1.09 do *Palatinatu* *et* *de* *nuptiis* etc. et quia *uana*
+1.10 *Coniugii* *spe* amplius lactari nolunt, iam est in procinctu in
+1.11 Galliam *Comes* *Carleolanus* *Iacobus* *Haius* qui antehac
+1.12 ad &lt;a sign struck out&gt; *Cæsarem* *Legatus* profectus est cum plena potestat(e)
+1.13 ut cum Galliarum [?Rege] transigat *de* *nuptiis* *Sororis*
+1.14 &lt;a sign struck out&gt; *Henriettæ* *Mariæ* : cuius *Commissionis* quum aliud
+1.15 nihil suppetat quod ad vestram *Excellentiam* nunc mittam
+1.16 noui, his subiungam, omnia precatus vobis nobisq(ue) ex hoc nouo
+1.17 fonte felicia, gratiisq(ue) actis de vestro per Regias *Literas*,
+1.18 quas nunc a D(omi)no *Spencio* accepi fauore &lt;above the line: fauorem&gt; quem, ego omni offi-
+1.19 ciorum genere semper studebo demereri. *Londini* 20° *Aprilis*
+1.20 1624
+1.21 *Iacobus* *Dei* *gratia* *Magnæ* *Britan(n|o)iæ* Franciæ *et* *Hiberniæ*
+1.22 *Rex* *Fidei* *Defensor* etc. Omnibus quorum hæc scire interest
+1.23 Salutem. Quum primum et præcipuum humanæ societatis
+1.24 vinculum in *Coniugio* esse is voluerit qui humani generis au-
+1.25 thor omnia hoc mysterio quæ alias peritura erant conseruat
+1.26 et propagat, occulta prouidentiæ suæ vi et infinitæ potestatis
+1.27 fomite ut non minus verum quam vulgo iactatum illud sit
+1.28 In cælis *fieri* *Coniugia* ; Gratias eius immensæ debemus
+1.29 bonitati cum pro cæteris tum quod in hæc tempora seruarit
+1.30 quam in seræ senectæ limitem gratiose etiam protegat, *Illus-
+1.31 trissimam* *Principem* *Dominam* *H(e|i)nriettam* *Mariam*, *Sororem* *Sere-
+1.32 nissimi* *fratris* *nostri* *Lu(d|f)ouici* decimitertii *galliarum* *(R|D)egis*:
+1.33 cuius *Coniugio* (si ita visum est numini) cum charissimo *nostro*
+1.34 *filio* *Carolo* *Britanniæ* Principe non modo florentissimorum
+1.35 *Regnorum*, quæ hac affinitate uniuntur, commoda, verumetiam
+1.36 *Christiani* *Orbis* reliqui procuretur felicitas. Scientes igi-
+1.37 tur vnicum id fore nostræ *ætatis* solatium, si cum tali &lt;a sign struck out&gt;
+1.38 *Heroina* tantis cælitus imbuta animi corporisq(ue) dotibus videre
+1.39 &lt;catchword&gt; liceret
+2.01 liceret in hoc arctissimo *uiuentem* fædere *Charissimum* *nos-
+2.02 trum* *filium*, [?quem] eam ipsam ob causam ab omni alio pacto
+2.03 contractu nexu fecimus liberum *nostrique* plane et sui
+2.04 *iuris* ; Deligimus et constituimus (quod felix faustumq(ue) sit)
+2.05 tanti *negotii* procuratores Oratores et Commissarios nostros
+2.06 Viros *Illustres* *de* *Conclaui* nostro spectatæ iamdudum
+2.07 virtutis et fidei in ministeriis nostris *Iacobum* *Comitem* *Car-
+2.08 leoli* *Consiliarium* *et* *Consanguineum* nostrum et
+2.09 Henricum *Baronem* *de* *Kensington*, quibus omnem
+2.10 damus potestatem quæ *Nobis* *ipsis* aut vnico *nostro*
+2.11 *filio* si coram ageremus competeret : ut *nostro* *et* *filii*
+2.12 *nostri* magnæ *Britanniæ* *Principis* nomine cum *Se-
+2.13 renissimo* fratre nostro *Lu(d|f)ouico* 13° eiusq(ue) *Illustris-
+2.14 sima* &lt;a sign struck out&gt; *sorore* eorumq(ue) certis commissariis procuratoribus
+2.15 et vicariis agant disceptent transigant, quæcunq(ue) *ad*
+2.16 *has* *Nuptias* censebunt pertinere ; quæstiones omnes
+2.17 incidentes irreuocabili authoritate definiant siue de
+2.18 *Sponsalibus* per verba *de* *fut(u|i)ro* siue de *Matrimo-
+2.19 nio* per verba *de* *præsent(i|e)*, inter dictos *Principes*
+2.20 nostrum *Charissimum* *filium* et *Illustrissimam* *(D|C)omi-
+2.21 nam* *Henriettam* *Mariam*, de *Nuptiarum* tempore
+2.22 loco et modo, de rebus dotalitiis qualescunq(ue) eæ
+2.23 fuerint mobiles immobiles, pecuniarum summæ, [?latifun-
+2.24 diæ], prouentus agrorum, de conditionibus cæteris et le-
+2.25 gibus quibus *optatissimum* hoc *fædus* inter *eos* *Prin-
+2.26 cipes* par est iniri : ut tam verbo quam scripto ius
+2.27 habeant agendi, instrumenta conficiendi de rebus transactis
+2.28 sigillisq(ue) suis et chirographis cauendi, si ita illi quibuscum
+2.29 agent poposcerint, vicissimq(ue) ab iis super iisdem rebus
+2.30 syngraphas accipiendi, omniaq(ue) faciendi quæcunq(ue) *hu(i|k)c*
+2.31 *Coniugio* &lt;struck: pr&gt; inchoando promouendo perficiendo iudicabun-
+2.32 tur conducere ; ea lege &lt;struck: it; above: et&gt; prouisione ut quicquid hi
+2.33 *Oratores* et *(C|L)ommissarii* nostri siue vniuersim de
+2.34 re tota siue singillatim de partibus eius et circumstan-
+2.35 tiis definierint, irreuocabile id omne et ratum maneat
+2.36 apud *nos* *filiumque* *nostrum* charissimum, perinde
+2.37 ac si ipsimet in re præsenti ea omnia definissemus
+2.38 &lt;a sign struck out&gt; quod sub *Chirographi* magniq(ue) *Sigilli* [?fide in]
+2.39 *Uerbo* *Regio* promittimus. Datum e &lt;a sign struck out&gt; *Palatio*
+2.40 *nostro* *Uestmonasterii* die 10 April Anno
+2.41 1624</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/translation.md">translation.md</a></p><pre translate="no"># R4334 and R4335 in English
+
+Translation by Claude (Anthropic), 6 Dec 2026, from `r4334_decoded.txt` and `r4335_decoded.txt`. Words that stand in
+cipher in the letters are in *italics*. `[?]` marks a word whose Latin is doubtful in the transcription. The
+translation is a working one and has not been reviewed by a Latinist.
+
+## R4334: London, 12 March 1624, to Axel Oxenstierna
+
+Most illustrious and magnificent Lord and most honoured friend,
+
+Many things have driven me, and willingly, to the exchange of letters to which I am invited. The fame of your name
+alone could have urged me to it; to have become known to such men is to be counted not the least part of good
+fortune. But I thought I should carry off the prize if, in my small measure, I could be of use to the better cause,
+which I favour from my heart, now above all, when it is all but abandoned by its patrons and lies exposed to the
+cruelty [?] of its enemies. I was moved by the noble and almost camp-bred upbringing of the *King of Sweden*, who,
+like a second Hannibal sworn by his father an enemy of the Roman superstition, still wages a war without quarter
+against its champions. He (so I pray, so I foretell) will at last win peace by arms, where he now has no reason to
+hope for a truce that can be trusted. While the world is shaken I do not wish to be of no party: I have resolved to
+roll my tub with the Cynic, and to lay down in your Illustriousness&#x27;s bosom the hatred that is inborn in me against
+the haters of Gospel truth; and to bring what I can to the honour and ornament of your affairs, emulating that most
+noble man and true philosopher *Sir James Spens of Wormiston*, in whom I do not know whether I love more his loyalty
+or his diligence in your business. He will tell you with how much trouble we at last tripped up that giant *Robert
+Stewart*, leader of eight *thousand*, by the recall [?], in the middle of his journey, of the *letters of surety* on
+which alone he relied. *Kings* do not like to be seen *to have erred*, and yet many, often even late, correct their
+errors. It would now be worth while to have the report spread in writing *at Danzig* and everywhere in the *Polish*
+dominions: that that man obtained from the *King of Great Britain*, by fraud, *letters of undertaking* for eight
+*thousand men*, which the same *King* afterwards, when he had learnt how empty they were and how ill the man meant,
+took back, others being sent in their place to cheat the gaping hopes of both *the Pole and Stewart*. For what
+forbids that things known here to every barber be made plain there? Do you ask whether *our King* so favours *the
+Pole* that he wishes eight *thousand men* given him in aid? Nothing less. But to buy *himself* free of the
+*importunity* of noble and needy men, he was content to sign these second letters with his own hand: a thing of no
+weight with the *Polish prince*, who loves money and will never send so great a sum into *Britain, to* a bankrupt
+gentleman, without proper *security*. So *our King*, like a great craftsman whitewashing two walls from one pot, has
+obliged both at once and neither. The first letters, without which nothing could be attempted, were not easy to come
+by, written as they were by a stealthy hand and sealed in secret by authority of the *Duke of Lennox* a few days
+before his death. I handed them to *Sir Spens*, to come to you in company with the later ones. From him I have learnt
+much of the *most gracious King&#x27;s* favour towards me, of your *Illustriousness&#x27;s* goodwill, and of the letters left
+*at Hamburg* because of the troubles of the road, whose matter he set out to me point by point and exactly; and I am
+wholly content. As for the *signs* by which the *more secret things* are to be conveyed, you will find *them*
+explained in *Sir Spens&#x27;s* letter.
+
+1. *Rivalry is growing here between father and son: the father shrinks from war, the son thinks peace a disgrace to
+himself. For the son stand the Duke of Buckingham and the people; for the father* only those who, unless he wins,
+*cannot stand.* What will come of it, a few *days of the Parliament* will show.
+
+Nor shall your Illustriousness be left in ignorance of it: whom I heartily wish good health and a life after your
+own mind, and that you kindly admit and keep me among the number of your servants. *London*, 12 March 1624.
+
+## R4335: London, 20 April 1624, to Axel Oxenstierna
+
+*Illustrious and noble Lord,*
+
+The stubborn eagerness of the *son*, and the *outcry* of almost the whole people, have at last prevailed, and *war*
+has been decreed by the *father*; but so vaguely that no one yet knows anything certain of the *enemy, the place* or
+the time. They seem to have done so on purpose, so that before they provoke with words an *enemy* who is fully
+prepared, they may fit out their fleet, fortify the doubtful places and put everything out of danger. Meanwhile the
+negotiations *with the Spaniard on* restoring *the Palatinate and on the marriage* and so on, by which we were so long
+deluded, have been broken off and cut short; and because they will no longer be fed with the *empty hope of the
+match*, *the Earl of Carlisle, James Hay*, who went before as *ambassador* to *the Emperor*, is now ready to leave for
+France with full power to treat with the King [?] of the French *on the marriage of his sister Henrietta Maria*. Of
+his *commission*, since I have nothing else new to send your *Excellency* now, I add a copy below, praying that
+everything from this new source may turn out happily for you and for us, and giving thanks for your favour, shown in
+the royal *letter* which I have now received from Sir *Spens*: a favour I shall always strive to deserve by every
+kind of service. *London*, 20 *April* 1624.
+
+*James, by the grace of God King of Great Britain,* France *and Ireland, Defender of the Faith* etc., to all whom it
+concerns to know these things, greeting. Since He who is the author of mankind, and who by this mystery preserves and
+propagates all that would otherwise perish, through the hidden force of his providence and the kindling of his
+infinite power, has willed the first and chief bond of human society to lie in *marriage*, so that the common saying
+is no less true than it is common, that *marriages are made* in heaven: we owe thanks to his boundless goodness, as
+for other things, so because he has kept for these times (and may he graciously protect her to the threshold of a
+late old age) *the most illustrious Princess, the Lady Henrietta Maria, sister of our most serene brother Louis* the
+thirteenth, *King of the French*; by whose *marriage* (if it so please God) with our dearest *son Charles*, Prince *of
+Britain*, not only the good of the most flourishing *kingdoms* joined by this alliance but also the happiness of the
+rest of the *Christian world* may be furthered. Knowing therefore that it would be the one comfort of our *age* if we
+might see *our dearest son living* in this closest bond with such a *heroine*, endowed from heaven with such gifts
+of mind and body, our son whom [?] for that very reason we have made free of every other pact, contract
+and tie, and wholly *ours* and his own master: we choose and appoint (may it be happy and fortunate) as proctors,
+ambassadors and commissioners in so great a *business* the *illustrious* men *of* our *Council*, of long-proved virtue
+and loyalty in our service, *James, Earl of Carlisle, our councillor and kinsman*, and Henry, *Baron of Kensington*.
+To them we give all the power that would belong to *ourselves* or to our only *son* if we were acting in person: that
+in *our* name *and* that of *our son, the Prince* of Great *Britain*, they may treat, debate and settle with our *most
+serene* brother *Louis* XIII and his *most illustrious sister*, and with their appointed commissioners, proctors and
+deputies, whatever they judge to belong *to this marriage*; that they may decide with irrevocable authority all
+questions arising, whether of the *betrothal* by words *of the future* or of the *marriage* by words *of the present*
+between the said *princes*, our *dearest son* and the *most illustrious Lady Henrietta Maria*; of the time, place and
+manner of the *wedding*; of the dowry, of whatever kind it be, movables, immovables, sums of money, estates [?],
+revenues of lands; and of the other conditions and terms on which this *most wished-for alliance* between *those
+princes* is fitly to be made. They shall have the right to act by word and in writing, to draw up instruments of what
+is agreed and to give security under their seals and signatures, if those with whom they deal require it, and to
+receive bonds from them in turn on the same matters, and to do everything that shall be judged to serve the
+beginning, furthering and completing of *this marriage*; on this condition and proviso, that whatever these our
+*ambassadors* and *commissioners* shall have decided, on the whole matter together or on its parts and circumstances
+one by one, shall stand irrevocable and valid with *us and our* dearest *son*, just as if we ourselves had decided it
+all in person: which we promise on the faith of our *sign manual* and great *seal*, on our *royal word*. Given at *our
+palace of Westminster*, 10 April, in the year 1624.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/decode.py">decode.py</a></p>
+<!-- texts:end -->
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/rusdorff1628.json"></figure>
 <!-- replay:end -->
 <h2 id="sources"><span class="num">03</span>Sources</h2>
 <ul>
 <li>Riksarkivet, Stockholm: DECODE <a href="https://de-crypt.org/decrypt-web/RecordsView/4333">R4333</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4334">R4334</a>, <a href="https://de-crypt.org/decrypt-web/RecordsView/4335">R4335</a>.</li>
+<li>The contributor's notes and files: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4334_r4335/README.md">r4334_r4335/README.md</a> and <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rusdorff1628/r4333/README.md">r4333/README.md</a> (PR #1337).</li>
 <li>Kr&ouml;ger, <a href="https://archive.org/details/bub_gb_3NwPAAAAYAAJ"><i>Johann von Rusdorf, kurpf&auml;lzischer Gesandter und Staatsmann</i></a> (1876), pp. 9&ndash;10: Rusdorf&rsquo;s papers at Kassel.</li>
 </ul>
 <p class="muted">Notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rusdorff1628">targets/rusdorff1628/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “Rusdorff to Oxenstierna, 1628”, Cyphersolver, posted 15 October 2026, updated 21 October 2026, repository commit 84978fc995, https://cyphersolver.com/rusdorff1628.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “Rusdorff to Oxenstierna, 1628”, Cyphersolver, posted 15 October 2026, updated 21 October 2026, repository commit 84978fc995, https://cyphersolver.com/rusdorff1628.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-rusdorff1628,
-  author = {Daniel Bourdeau},
-  title = {Rusdorff to Oxenstierna, 1628},
+<p class="citetext">Brandon Murphy, “Rusdorff to Oxenstierna, 1624 and 1628”, Cyphersolver, posted 15 October 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/rusdorff1628.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brandon Murphy, “Rusdorff to Oxenstierna, 1624 and 1628”, Cyphersolver, posted 15 October 2026, updated 6 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/rusdorff1628.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-rusdorff1628,
+  author = {Brandon Murphy},
+  title = {Rusdorff to Oxenstierna, 1624 and 1628},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 October 2026, updated 21 October 2026, repository commit 84978fc995},
+  note = {posted 15 October 2026, updated 6 December 2026, repository commit e9c4eb1cba},
   url = {https://cyphersolver.com/rusdorff1628.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -113,10 +787,10 @@
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; Manuscript rights: Riksarkivet, Stockholm, via DECODE</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="riksarkivet4284.html" rel="prev">&larr; Riksarkivet R4284, 1628 1628</a><a href="r1874.html" rel="next">Mocenigo 1628 1628 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+rusdorff1628&amp;page=https%3A%2F%2Fcyphersolver.com%2Frusdorff1628.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sp106r704.html" rel="prev">&larr; SP 106/10 letter-and-figure 1623&ndash;24</a><a href="rota1624.html" rel="next">&ldquo;Rota&rdquo; to &ldquo;Vatron&rdquo; 1624 1624 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+rusdorff1628&amp;page=https%3A%2F%2Fcyphersolver.com%2Frusdorff1628.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="solve-replay.js?v=c498d39b" defer></script>
-<script src="zoom.js?v=c498d39b" defer></script>
-<script src="site.js?v=c498d39b"></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
 </body>
 </html>

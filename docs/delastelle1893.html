@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delastelle&rsquo;s trifid challenge (1893) — cipher, key from adjacent plaintext</title><!-- title: Delastelle&rsquo;s trifid challenge (1893) #12fe2d -->
+<meta name="description" content="The final challenge of F.-M. Delastelle&rsquo;s Cryptographie nouvelle (Paris, 1893): two sentences in a trifid with two key rounds, the first given in clear." data-full="The final challenge of F.-M. Delastelle&rsquo;s Cryptographie nouvelle (Paris, 1893): two sentences in a trifid with two key rounds, the first given in clear. The key was recovered from that first sentence alone, and the second reads in full: Delastelle&rsquo;s answer to Poe&rsquo;s maxim in The Gold-Bug.">
+<link rel="stylesheet" href="style.css?v=d9f9f77a">
+<meta name="date" content="2026-12-09">
+<meta name="last-modified" content="2026-12-09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/delastelle1893.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/delastelle1893.html">
+<meta property="og:title" content="Delastelle&rsquo;s trifid challenge (1893) — cipher, key from adjacent plaintext">
+<meta property="og:description" content="The final challenge of F.-M. Delastelle&rsquo;s Cryptographie nouvelle (Paris, 1893): two sentences in a trifid with two key rounds, the first given in clear.">
+<meta property="og:image" content="https://cyphersolver.com/delastelle1893_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Delastelle’s trifid challenge in Cryptographie nouvelle, 1893","description":"The final challenge of F.-M. Delastelle’s Cryptographie nouvelle (Paris, 1893): two sentences in a trifid with two key rounds, the first given in clear.","url":"https://cyphersolver.com/delastelle1893.html","mainEntityOfPage":"https://cyphersolver.com/delastelle1893.html","inLanguage":"en","image":["https://cyphersolver.com/delastelle1893_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-12-09T21:12:09Z","dateModified":"2026-12-09"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Delastelle’s trifid challenge 1893","item":"https://cyphersolver.com/delastelle1893.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="delastelle1893_lead.jpg" width="1170" height="247" decoding="async" srcset="thumbs/delastelle1893_lead-480.webp 480w, delastelle1893_lead.jpg 1170w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
+<div class="cipherstrip" translate="no">O J K E P B H V S S Y A K G D S W<br>L A + C R Y P T O G R A P H I E +<br>trifid &middot; rounds of 5,4 then 7 &middot; aligned by position</div>
+<p class="kicker">Paris &rarr; the readers of the brochure &middot; trifid with two key rounds &middot; 1893 &middot; key recovered from the given sentence</p>
+<h1>Delastelle&rsquo;s trifid challenge in <i>Cryptographie nouvelle</i>, 1893</h1>
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">Delastelle printed two sentences in his trifid with two key rounds, the first given in clear, and claimed the second could not be read; the first sentence alone gives the whole key, and the second reads in full.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-09">9 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: complete</p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#dudout">Brice Dudout</a> (new cipher with solution)</p><!-- /credits -->
+<div class="seal solved" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The challenge</a><a href="#cipher">The cipher</a><a href="#method">How the key was found</a><a href="#reading">The reading</a><a href="#open">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete</span></p>
+<dl>
+  <dt>The document</dt><dd>The final challenge on pp. 56&ndash;57 of F.-M. Delastelle&rsquo;s brochure <i>Cryptographie nouvelle</i> (Paris, P. Dubreuil, 1893): two sentences enciphered the same way, the first with its translation printed, the second left to the reader.</dd>
+  <dt>Where</dt><dd>The Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, digitized on the Internet Archive as BR43743 (p. 56 is image 080). The challenge first appeared in <i>Les Tablettes du chercheur</i>, 1893.</dd>
+  <dt>The cipher</dt><dd>Delastelle&rsquo;s trifid: 27 signs (+ and the letters A to Z in the order of the time, with W last), each written as three digits from 1 to 3, the digits of each block shuffled into rows and regrouped by three. It is applied twice, with blocks of 5 and 4 alternating, then blocks of 7.</dd>
+  <dt>How it was deciphered</dt><dd>Two rounds only move digits around, so the given first sentence turns into equations between unknown digits. Of 241,081 pairs of groupings tried, one leaves no contradiction, and it fixes the whole alphabet. That key re-enciphers the first sentence exactly, 111 of 111 signs.</dd>
+  <dt>What it says</dt><dd>&ldquo;La cryptographie nouvelle me semble donner un d&eacute;menti &agrave; cette assertion de l&rsquo;auteur du <i>Scarab&eacute;e d&rsquo;or</i>&rdquo;: Delastelle&rsquo;s answer to Poe.</dd>
+  <dt>Still open</dt><dd>No person has compared the transcription with the page image; one AI agent transcribed it from the image and a second compared it sign by sign. The <i>Tablettes du chercheur</i> of 1895&ndash;1896 have not been searched for a reader&rsquo;s solution.</dd>
+  <dt>Credit</dt><dd>Brice Dudout, with AI agents (Claude Opus 5.5, Anthropic): transcription, key recovery and reading, 28&ndash;29 November 2026.</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The challenge</h2>
+<p>F&eacute;lix-Marie Delastelle (1840&ndash;1902, after G&eacute;raud-Steward and Naccache), known for the bifid and trifid ciphers, set out his system in a brochure of 1893, <i>Cryptographie nouvelle, assurant l&rsquo;inviolabilit&eacute; absolue des correspondances chiffr&eacute;es</i>, built from articles he had serialized in <i>Les Tablettes du chercheur</i> in 1892&ndash;1893. The trifid is usually dated to his posthumous <i>Trait&eacute; &eacute;l&eacute;mentaire de cryptographie</i> (1902); this brochure already gives it, with a 27-symbol alphabet of three digits.</p>
+<p>On p. 54 he adds an eighth condition to Kerckhoffs&rsquo; seven: comparing a cryptogram with its translation must never reveal the key, nor let one read the untranslated part of a dispatch. Two key rounds, he says, achieve this &laquo;&nbsp;facilement et s&ucirc;rement&nbsp;&raquo;. The final challenge, addressed &laquo;&nbsp;aux cryptologues qui croient qu&rsquo;il est toujours possible d&rsquo;achever la traduction d&rsquo;un cryptogramme &agrave; demi-d&eacute;chiffr&eacute;&nbsp;&raquo;, tests the claim. Two sentences are enciphered exactly the same way. The first is translated in print. Delastelle says only that one alphabet and two key rounds were used, and that a 31-sign block (&laquo;&nbsp;+ que + l + ing&eacute;niosit&eacute; + humaine + ne + p&nbsp;&raquo;) occurs twice in the first sentence and leaves no trace in the cipher.</p>
+<figure data-credit="F.-M. Delastelle, Cryptographie nouvelle (Paris, 1893), p. 56, Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, via the Internet Archive (BR43743)"><img src="delastelle1893_sentence1.jpg" width="1170" height="247" decoding="async" alt="Four printed lines of capital letters and plus signs: the first sentence of the challenge" loading="lazy"><figcaption>The first sentence, 111 signs, whose translation Delastelle prints: &laquo;&nbsp;Edgard Po&euml; a dit que l&rsquo;ing&eacute;niosit&eacute; humaine ne peut rien cacher que l&rsquo;ing&eacute;niosit&eacute; humaine ne puisse d&eacute;couvrir&nbsp;&raquo;. <span class="credit">Image: F.-M. Delastelle, Cryptographie nouvelle (Paris, 1893), p. 56, Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, via the Internet Archive (BR43743).</span></figcaption></figure>
+<p>The first sentence paraphrases Poe&rsquo;s <i>The Gold-Bug</i> (1843), in which Legrand doubts that human ingenuity can make a cipher that human ingenuity cannot solve. The second, 104 signs, is the one to be read. No published solution was found: not in this repository, not on the web, not in the study of Delastelle by R. G&eacute;raud-Steward and D. Naccache, and not in the full-text OCR of the <i>Tablettes du chercheur</i> for 1893, which prints the challenge with only the first sentence translated, and 1894. A search of the DECODE database on 9 December 2026 found no record of it.</p>
+
+<h2 id="cipher"><span class="num">02</span> The cipher</h2>
+<p>Each of the 27 signs (+ and the letters A to Z in the order of the time, with W last: + A &hellip; V X Y Z W) has three digits from 1 to 3. One round works on blocks of signs: in a block of m signs, the three digits of each sign are written in a column, the three rows are taken one after the other, the 3m digits are cut into threes, and each three is replaced by its sign. The block sizes follow a cycle, such as 5, 4 or 7, and the last block may be short. A second round enciphers the result again with another cycle. In the plaintext, + is a word space, ++ a comma and +++ a full stop (p. 29, note).</p>
+<p>The book gives a fixed alphabet (p. 28) and &laquo;&nbsp;decimated&nbsp;&raquo; alphabets (pp. 37&ndash;40). Before the freeze the method was checked on the book&rsquo;s worked example (p. 32) and exercise 2; exercises 1, 6 and 7 were later found to decode with their printed keys too.</p>
+
+<h2 id="method"><span class="num">03</span> How the key was found</h2>
+<p>An exhaustive search over the p. 28 alphabet and every decimated alphabet, with uniform, alternating and three-cycle groupings, met in the middle on the first sentence and found no key. The challenge alphabet is none of the book&rsquo;s.</p>
+<p>The key came from an attack that needs no alphabet. A trifid round only moves digits, so two rounds together are a fixed permutation of the digit stream, whatever the alphabet. For a given pair of groupings, the known first sentence then says that each cipher digit equals one plaintext digit: an equation between two unknowns, each a sign&rsquo;s digit in a given position. Merging the equations shows at once when two different signs are forced onto the same three digits, which rules the pair out. Over all uniform pairs and alternating pairs up to 20, 241,081 combinations, exactly one has no such clash: blocks of 5 and 4 alternating, then blocks of 7. Its 81 unknowns fall into three classes, the three digit values, so the alphabet is fixed up to renaming the digits.</p>
+<p>The frozen plan allowed this alphabet-free fall-back only with uniform groupings. It was extended to alternating groupings after the freeze, still on the first sentence alone and before the second was touched; the key found is an alternating one.</p>
+<p>The rules were frozen with SHA-256 hashes before the second sentence was decoded: the key had to re-encipher the first sentence exactly, and the second had to read as French. The key gives back all 111 signs of the first sentence, and the second was decoded once. In the order 111 to 333 the signs run <code translate="no">UEWTNQFXZ+CJSOVLPKDBHMARIYG</code>.</p>
+<p>The weakness lies in the design. Because both rounds use the same alphabet, the second round adds no new unknowns, only another shuffle of the digits, and a known plaintext pins everything. Delastelle himself, in the <i>Tablettes du chercheur</i> of 1893 (pp. 132&ndash;134), shows how to find a key that turns one word into another by equating the digits of letters, and names the clash that occurs when two letters are forced onto the same digits: the principle of this attack, which he did not apply to his own challenge.</p>
+
+<h2 id="reading"><span class="num">04</span> The reading</h2>
+<figure class="creveal" data-src="reveal/delastelle1893.json"></figure>
+<figure data-credit="F.-M. Delastelle, Cryptographie nouvelle (Paris, 1893), p. 56, Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, via the Internet Archive (BR43743)"><img src="delastelle1893_lead.jpg" width="1170" height="247" decoding="async" srcset="thumbs/delastelle1893_lead-480.webp 480w, delastelle1893_lead.jpg 1170w" sizes="(max-width: 1000px) 100vw, 940px" alt="Four printed lines of capital letters and plus signs: the second sentence of the challenge" loading="lazy"><figcaption>The second sentence, 104 signs, the one Delastelle left to the reader. <span class="credit">Image: F.-M. Delastelle, Cryptographie nouvelle (Paris, 1893), p. 56, Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, via the Internet Archive (BR43743).</span></figcaption></figure>
+<blockquote><p>La cryptographie nouvelle me semble donner un d&eacute;menti &agrave; cette assertion de l&rsquo;auteur du <i>Scarab&eacute;e d&rsquo;or</i>.</p>
+<p>The new cryptography seems to me to give the lie to this assertion by the author of <i>The Gold-Bug</i>.</p></blockquote>
+<p>All 18 words read, with no holes (1.00), so the 95% bar is met outright; they come out of the key as they stand, with nothing corrected or supplied. The text, 104 signs, is under the 300 characters the pre-registration set as the minimum for a statistical language test, so the check that matters is the exact re-encipherment of the first sentence, which a wrong key could not pass. The decrypted text ends with four word signs: a full stop and one more, perhaps padding. Accents are restored in the sentence above; the alphabet has none.</p>
+<p>The answer to the challenge is the boast it was meant to protect: Delastelle hid, under a known plaintext, the claim that his new cryptography refutes Poe&rsquo;s maxim, and the sentence came out of that known plaintext.</p>
+
+<h2 id="open"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li>No person has compared the transcription with the page image. The first AI agent transcribed both sentences from crops enlarged 2.6 times; on 9 December 2026 a second AI agent compared all eight lines with the crops sign by sign, found no difference, and decoded both sentences again with its own routine. A misread sign would also show in the decode: in the first sentence it would break the exact re-encipherment, in the second it would garble a block of up to seven signs.</li>
+<li>The <i>Tablettes du chercheur</i> for 1893&ndash;1894 were checked for a printed solution by OCR only, and 1895&ndash;1896 not at all. In the 1893 volume the pages carrying the exercises were not found among those that could be opened.</li>
+<li>Exercise 8 of the brochure reads only after one printed sign is removed; that emendation is the contributor&rsquo;s.</li>
+</ul>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Final challenge, p. 56: sentence 2 (sentence 1 as control)</h3>
+<p>Sentence 1 (given): Poe said that human ingenuity can hide nothing that human ingenuity cannot discover. Sentence 2 (read): Delastelle&#x27;s &#x27;new cryptography&#x27; gives the lie to this assertion of the author of The Gold-Bug.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/delastelle1893/transcription.txt">transcription.txt</a></p><pre translate="no"># Delastelle, Cryptographie nouvelle (Paris, P. Dubreuil, 1893), p. 56, final challenge.
+# Bibliothèque Sainte-Geneviève copy, archive.org BR43743, image BSG_BR43743_080.jpg (crops in images/).
+# One line here = one printed line. &quot;+&quot; is a cipher sign (word separator). The final &quot;.&quot; is printed punctuation, not cipher.
+# Transcribed by an AI agent from the page image; no sign was doubtful (see NOTES.md, Transcription doubts).
+
+## Sentence 1 (111 signs; plaintext printed by Delastelle)
+FKKAJTMD+OP+LUDEW+CJJWXUFYXN
+KJX+C++JOWTQHTTJ+SUSESIHUSMOEAC
++XQFTABFD+W+OXQSISMZWTM+BDEXN
+TTOWOZC+UTXESULCJG+S+K+
+
+## Sentence 2 (104 signs; to be read)
+OJKEPBHVSSYAKGDSW+OESYBNXTTEE
+XXOUUXFCATSESULNFUMTCHU+CANNFC
+C+EEPVSWLSEV+ETUTMBWCWUN+EDD
+CKNQTOURNN+XUNFOU</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/delastelle1893/decryption.txt">decryption.txt</a></p><pre translate="no"># Decryption, unedited output of key.tsv (round 2 block 7 undone first, then round 1 blocks 5,4 alternating).
+# Each cipher line is followed by the plaintext signs at the same positions. A trifid spreads each plaintext
+# sign over three cipher signs, so the alignment is by position, not sign for sign.
+
+## Sentence 1 (control: equals the plaintext printed by Delastelle)
+C: FKKAJTMD+OP+LUDEW+CJJWXUFYXN
+P: EDGARD+POE+A+DIT+QUE+L+INGEN
+C: KJX+C++JOWTQHTTJ+SUSESIHUSMOEAC
+P: IOSITE+HUMAINE+NE+PEUT+RIEN+CAC
+C: +XQFTABFD+W+OXQSISMZWTM+BDEXN
+P: HER+QUE+L+INGENIOSITE+HUMAINE
+C: TTOWOZC+UTXESULCJG+S+K+
+P: +NE+PUISSE+DECOUVRIR+++
+
+## Sentence 2
+C: OJKEPBHVSSYAKGDSW+OESYBNXTTEE
+P: LA+CRYPTOGRAPHIE+NOUVELLE+ME+
+C: XXOUUXFCATSESULNFUMTCHU+CANNFC
+P: SEMBLE+DONNER+UN+DEMENTI+A+CET
+C: C+EEPVSWLSEV+ETUTMBWCWUN+EDD
+P: TE+ASSERTION+DE+L+AUTEUR+DU+
+C: CKNQTOURNN+XUNFOU
+P: SCARABEE+D+OR++++</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/delastelle1893/reading.md">reading.md</a></p><pre translate="no"># Reading: Delastelle, *Cryptographie nouvelle* (1893), p. 56, final challenge
+
+Decoded with `key.tsv` (recovered from the sentence-1 crib, `scripts/delastelle.py recover`). French; `+` in the
+cipher separates words, `++` is a comma, `+++` a full stop (Delastelle, p. 29, note). Accents restored in the
+sentences below; the cipher alphabet has none. Conventions: plain = certain; {x} probable; [x] supplied; ‹…› unread.
+There are no marks: every sign decodes with the key, and nothing was supplied or corrected.
+
+## Sentence 1 (given in clear by Delastelle; the decryption matches it exactly, 111 of 111 signs)
+
+Edgard Poë a dit que l&#x27;ingéniosité humaine ne peut rien cacher que l&#x27;ingéniosité humaine ne puisse découvrir.
+
+## Sentence 2 (the challenge: 104 signs, 18 cipher words, all read)
+
+La cryptographie nouvelle me semble donner un démenti à cette assertion de l&#x27;auteur du *Scarabée d&#x27;or*.
+
+Count: 18 cipher words (between `+` separators), 18 certain, 0 probable, 0 supplied, 0 unread: read share 1.00.
+The text ends `++++`: a full stop (`+++`) and one more `+`, perhaps padding.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/delastelle1893/translation.md">translation.md</a></p><pre translate="no"># Translation (English): Delastelle, *Cryptographie nouvelle* (1893), p. 56, final challenge
+
+No holes, no marks.
+
+## Sentence 1 (given in clear by Delastelle)
+
+Edgar Poe said that human ingenuity can hide nothing that human ingenuity cannot discover.
+
+## Sentence 2 (the challenge)
+
+The new cryptography seems to me to give the lie to this assertion by the author of *The Gold-Bug*.
+
+Summary: Delastelle hid, under a known plaintext, the boast that his &quot;new cryptography&quot; refutes Poe&#x27;s maxim that any
+cipher made by human ingenuity can be solved by it. The sentence was recovered precisely from that known plaintext.</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/delastelle1893/key.tsv">key.tsv</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/delastelle1893.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>F.-M. Delastelle, <i>Cryptographie nouvelle, assurant l&rsquo;inviolabilit&eacute; absolue des correspondances chiffr&eacute;es</i> (Paris, P. Dubreuil, 1893), pp. 54&ndash;57; Biblioth&egrave;que Sainte-Genevi&egrave;ve copy, <a href="https://archive.org/details/BR43743">Internet Archive BR43743</a> (p. 56 = image BSG_BR43743_080), public domain.</li>
+<li><i>Les Tablettes du chercheur</i> (Paris, P. Dubreuil), 1893 (<a href="https://gallica.bnf.fr/ark:/12148/bpt6k5816309t">Gallica bpt6k5816309t</a>) and 1894 (<a href="https://gallica.bnf.fr/ark:/12148/bpt6k5409250b">Gallica bpt6k5409250b</a>), searched by OCR; pp. 81, 116, 130&ndash;135, 140 and 147 of 1893 seen as images.</li>
+<li>R. G&eacute;raud-Steward and D. Naccache, &laquo;&nbsp;On the tracks of F&eacute;lix-Marie Delastelle&nbsp;&raquo;, University of Tartu repository: Delastelle&rsquo;s life and articles.</li>
+<li>Brice Dudout, with AI agents (Claude Opus 5.5, Anthropic): transcription, the pre-registration and the key recovery, 28&ndash;29 November 2026.</li>
+</ul>
+
+<p class="muted">The notes, the transcription, the key, the decryption, the reading and translation, the frozen pre-registration and the scripts are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/delastelle1893">targets/delastelle1893</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Brice Dudout, “Delastelle’s trifid challenge in Cryptographie nouvelle, 1893”, Cyphersolver, posted 9 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/delastelle1893.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, “Delastelle’s trifid challenge in Cryptographie nouvelle, 1893”, Cyphersolver, posted 9 December 2026, repository commit e9c4eb1cba, https://cyphersolver.com/delastelle1893.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-delastelle1893,
+  author = {Brice Dudout},
+  title = {Delastelle’s trifid challenge in Cryptographie nouvelle, 1893},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 9 December 2026, repository commit e9c4eb1cba},
+  url = {https://cyphersolver.com/delastelle1893.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Images: Biblioth&egrave;que Sainte-Genevi&egrave;ve copy of Cryptographie nouvelle (1893), via the Internet Archive (BR43743), public domain; transcription, key and reading by Brice Dudout with Claude Opus 5.5 agents</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="hill1893.html" rel="prev">&larr; James J. Hill to Stephen and Daly 1893 1893</a><a href="dorabella.html" rel="next">Dorabella, 1897 1897 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+delastelle1893&amp;page=https%3A%2F%2Fcyphersolver.com%2Fdelastelle1893.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=d9f9f77a" defer></script>
+<script src="zoom.js?v=d9f9f77a" defer></script>
+<script src="site.js?v=d9f9f77a"></script>
+</body>
+</html>

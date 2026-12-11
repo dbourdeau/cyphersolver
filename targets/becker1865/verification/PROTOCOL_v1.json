@@ -1,0 +1,16 @@
+{
+  "name": "darmstadt-becker-1865 H1: Stadtarchiv Darmstadt 45/57 Nr. 23 (Marie Becker nee Maurer, 1865), key built on recto R01-R20 + verso V11-V18, held-out verso V01-V10 (end of par. 5 and par. 6)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_de_v1.txt",
+  "metric": "lex",
+  "min_word": 3,
+  "min_groups": 2,
+  "threshold": 0.85,
+  "margin": 0.30,
+  "controls": 200,
+  "seed": 18651130,
+  "result": "RESULT_v1.json",
+  "_notes": "Codes: one cipher sign per token; o1/o2/o3 = a group of 1/2/3 small cursive o's (groups separated by a visible gap, double blind transcription); a trailing double quote = umlaut on the sign. '|' = the writer's comma after each word (and a number written in clear). Lexicon = cyphersolver lang/lexicons/de.json.gz (origin/main 94b4089) flattened. min_word 3 fixed from the training portion only (lex on training: 0.952 with min_word 3, 0.849 with 4). transcription_v1.txt = arbitrated transcription of both pages (lines V01-V10 = held-out)."
+}

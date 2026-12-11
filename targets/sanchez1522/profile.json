@@ -797,7 +797,35 @@
       ],
       "what": "Integration check of the second commit of PR #479 (round 4): 13 SHA-256 values match; decodes of R9610, R9614, R9640, R9647 byte-identical to the committed ones, own decoder 127 of 127 lines on R9610; counts of all readings, the pass-2 check (33 of 96, control 3/94), the R9607 re-check (same 625 runs), the R9614 vs R9613 alignment (674 of 785 sure words) and the lot-3 measure (FAIL, beats 75/200; key z 6.18) all reproduce. Strict (sure-only) shares restated. DECODE images not checked (login shell).",
       "result": "worked"
-    }
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "control",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Brice Dudout (AI agents): two blind sign plates on R9614 f. 208r (2511: 12 questions, 3 hidden controls; 2511b: the closed figure-eight sign), selection rule hashed before any thumbnail was cut. Controls 3/3 on each plate; 5/5 'y' places are the small g-like sign (new label gp = y, the y of the (r|y) pair already in the table) and 4/4 l places the stem sign of 'ellos'; the closed figure-eight is OO = g at 22 places. Extended to 78 + 22 places of the letter; 69 and 12 of them looked at by the AI agent alone, so words resting on them are probable (rule #917). Key unchanged. R9614 785 -> 789 of 1,258 -> 1,254 words sure (62.4 % -> 62.9 %), sure + probable 77.3 % -> 84.4 %; resent in PR #1204 after the review of PR #989 (dudout/PROPOSAL-2511.md, RECOMPTE-2511*.md, sign_check_2511*/).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "reading",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Brice Dudout (AI agents): R9640 ff. 139r-139v, an independent blind second transcription by Fable (Anthropic API; no key, no first pass, no reading; 54 lines, frozen as dudout/R9640_signs_pass2_fable.txt SHA-256 a30ea56d…c4ff8 before any computation; the run stopped after one request, so ff. 140r-141r were not reached). 19 dagger words move to probable: 11 confirmed by dudout/scripts/pass2_check.py (ellos x9, ello, dolerse: Fable has 9 = l where pass 1 has q) and 8 short \"y\" (Fable has g = (r|y) where pass 1 has 9), the same two splits as the R9614 sign plate 2511. Probable, not sure: an AI settles look-alike signs (rule #917); the pass2_check control on a shifted window was 19.2 %, above its 10 % bar. 15 dagger words where both passes see the same shape (z/d x9, xo/x x3, 3/c x3) are left as they were. Key unchanged; R9640 stays 702 of 1,203 = 58.4 % sure (sure + probable 71.5 % to 73.1 %); places in dudout/R9640_places_fable0312.tsv.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "control",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review round 5 of PR #1204: SHA256SUMS-2511 all 18 match; plate 2511 answers rescored from its key reproduce results.tsv (controls 3/3, A 5/5, B 4/4); both patches apply in order and count_reading.py gives 789/269/45/0/151 of 1,254 (R9614) and 702/177/85/0/239 of 1,203 (R9640); cmp9613.py 682 of 789 sure words equal. The two patches were applied to R9614_signs.txt, R9614_decode.txt, R9614_reading.txt, R9614_vs_R9613.txt, README.md and scripts/decode_lot3.py. The frozen versions of R9614_signs.txt and decode_lot3.py (both in dudout/protocol/SHA256SUMS) are kept byte for byte in dudout/protocol/frozen/. No word moved to sure on an agent-only place or on Fable's reading. Not checked: the signs on the DECODE images.",
+      "result": "worked"
+    },
+    {"date": "2026-12-11", "kind": "verification", "what": "Applied pem = mos from the two August 1523 court copies to Dudout’s deposited sign transcriptions. The 116-line R9647 decode has 50 unknown tokens (previously 54). Updated R9640 and R9647 raw decodes and two R9647 Spanish readings, haviamos and sabiamos. The original November benchmark remains a historical measurement. See ../sanchez1523/august_key_check.md for all nine 1522 occurrences.", "result": "worked", "technique": ["key matching", "plaintext matching"]}
   ],
   "outcome": {
     "method": "read from existing decipherment",
@@ -849,6 +877,11 @@
         "item": "Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656",
         "blocker": "no-key-material",
         "detail": "a third cipher, finals p/z absent from Sánchez's key; groups not in Tomokiyo's Juan Manuel table (see the lopehurtado1522 target)"
+      },
+      {
+        "item": "R9614 45 dagger and 151 unresolved words; R9640 85 dagger and 239 unresolved words (ff. 140r-141r without a second pass); R9647 119 dagger words",
+        "blocker": "not-attempted",
+        "detail": "the y/l and figure-eight label slips are settled for R9614 by the plates of 25 Nov 2026 (PR #1204), 69 + 12 of whose places were seen by the AI agent alone; a person's blind sign check on the DECODE images of those places, of R9640 ff. 140r-141r and of R9647 is not done; the 15 R9640 dagger words where both passes see the same shape (z/d, xo/x, 3/c) are a table question"
       }
     ],
     "credits": [
@@ -902,6 +935,13 @@
         "role": "transcription",
         "note": "R9610 (2 June 1522), R9614 (a copy of R9613), R9640 and R9647 transcribed blind sign by sign and read in part with the folder key, 58-63 % of their words sure (71-82 % in his count with probable words); triage of DECODE lot 2 (17 records); R9607 re-check (dudout/)",
         "date": "2026-11-12"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "R9614 sign plates 2511 and 2511b (62.4 % -> 62.9 % sure) and the R9640 ff. 139r-139v second reading by Fable (19 dagger words to probable), PR #1204",
+        "date": "2026-12-03",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1204"
       }
     ],
     "texts": [
@@ -1072,12 +1112,14 @@
         "reading": "dudout/R9614_text_es.md",
         "translation": "dudout/R9614_en.md",
         "state": "read in part",
-        "read_share": 0.624,
+        "read_share": 0.629,
         "reading_review": {
+          "reader_kind": "model",
+          "independent": false,
           "grade": "B",
-          "by": "AI agent for Brice Dudout",
-          "date": "2026-11-12",
-          "note": "dudout/R9614_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 785 sure, 187 probable, 131 probable after a label correction, 155 unresolved of 1,258 words: 62.4 % sure only by the README rule (77.3 % in the contributor's sure + probable count). Aligned word by word with the contemporary decipherment of R9613, 674 of 785 sure words are equal (85.9 %), 694 with near spellings; the decipherment was not used to settle any word, by the contributor's record."
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "date": "2026-12-03",
+          "note": "dudout/R9614_reading.txt after the sign plates 2511 and 2511b (PR #1204, patches applied in round 5) read again as Spanish sentences: 789 sure, 269 probable, 45 probable after a label correction, 151 unresolved of 1,254 words (count_reading.py reproduced): 62.9 % sure only by the README rule (84.4 % sure + probable). Words resting on places only the AI agent looked at (69 of 78 on plate 2511, 12 of 22 on 2511b) are braced, not sure (rule #917). The relabelled y and les/le build the sentences of R9613's decipherment (682 of 789 sure words aligned equal); holes remain in most paragraphs (unresolved code groups), so grade B, read in part. dudout/R9614_text_es.md was not regenerated after the plates."
         },
         "note": "Duplicate text of R9613 (one letter in two copies); its reading adds no new content, only a check of the transcription and the key on known plaintext."
       },
@@ -1085,7 +1127,8 @@
         "doc": "R9640",
         "label": "R9640, Venice, 22 October 1522 (RAH Salazar 9/26 ff. 139r-141r)",
         "transcription": [
-          "dudout/R9640_signs.txt"
+          "dudout/R9640_signs.txt",
+          "dudout/R9640_signs_pass2_fable.txt"
         ],
         "decryption": [
           "dudout/R9640_reading.txt",
@@ -1101,7 +1144,7 @@
           "grade": "B",
           "by": "AI agent for Brice Dudout",
           "date": "2026-11-12",
-          "note": "dudout/R9640_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 702 sure, 158 probable, 104 probable after a label correction, 239 unresolved of 1,203 words: 58.4 % sure only by the README rule (71.5 % in the contributor's sure + probable count). Sentences build but with many holes; the English file is a summary, not a translation."
+          "note": "dudout/R9640_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 702 sure, 158 probable, 104 probable after a label correction, 239 unresolved of 1,203 words: 58.4 % sure only by the README rule (71.5 % in the contributor's sure + probable count). Sentences build but with many holes; the English file is a summary, not a translation. 3 Dec 2026: an independent second reading of ff. 139r-139v by Fable (Anthropic API) moves 19 dagger words to probable: 702 sure, 177 probable, 85 probable after a label correction, 239 unresolved; sure only unchanged at 58.4 %, sure + probable 73.1 %. Round 5 (3 Dec 2026, Claude (AI agent) for Daniel Bourdeau): count_reading.py reproduces 702/177/85/239; no word moved to sure on Fable's reading."
         },
         "note": "Key unchanged. No decipherment imaged on the record; not in CSP Spain 2."
       },
@@ -1127,7 +1170,7 @@
           "date": "2026-11-12",
           "note": "dudout/R9647_reading.txt read as Spanish sentences from a blind sign transcription decoded with key_codes.tsv unchanged: 653 sure, 157 probable, 119 probable after a label correction, 143 unresolved of 1,072 words: 60.9 % sure only by the README rule (75.6 % in the contributor's sure + probable count). Its f. 257r is the held-out portion of the failed lot-3 measure (not used to adjust anything). The English file is a summary, not a translation."
         },
-        "note": "Key unchanged. No decipherment imaged on the record; not in CSP Spain 2."
+        "note": "The December 2026 supplement applies pem = mos on f. 257r. The reading review and read_share describe the November edition. No decipherment imaged on the record."
       }
     ],
     "key_file": [
@@ -1175,7 +1218,7 @@
         "records": "DECODE R9614",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Key unchanged, blind transcription of 145 lines; 785 of 1,258 words sure (62.4%); 674 of the sure words equal R9613's contemporary decipherment."
+        "basis": "Key unchanged, blind transcription of 145 lines; after the sign plates of 25 Nov 2026 (PR #1204) 789 of 1,254 words sure (62.9%), sure + probable 84.4%; 682 of the sure words equal R9613's contemporary decipherment."
       },
       {
         "label": "R9640 (Tomokiyo's key applied; read in part)",

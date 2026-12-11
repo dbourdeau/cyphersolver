@@ -1,0 +1,388 @@
+pos	group_idx	duplicaat_code	prima_code	canon_code	value	word_context	kind	confidence	note
+1	1	82	82	82	<null>	<leading_null_1>	NULL	HIGH	Leading null #1 before 432= (<begin>); inside cipher body bare 82 = 'de Bataafsche Republieq' (#204, D1@132, D1@312)
+2	2	110	110	110	<null>	<leading_null_2>	NULL	HIGH	Leading null #2 (round decade number)
+3	3	195	195	195	<null>	<leading_null_3>	NULL	HIGH	Leading null #3
+4	4	310	310	310	<null>	<leading_null_4>	NULL	HIGH	Leading null #4 (round decade number; contrast 310"='van' at #145, #289)
+5	5	50	50	50	<null>	<leading_null_5>	NULL	HIGH	Leading null #5 (round decade number; contrast 50x='nog' at #377)
+6	6	428~	428~	428~	<null>	<leading_null_6>	NULL	HIGH	Leading null #6
+7	7	491~	491~	491~	<null>	<leading_null_7>	NULL	HIGH	Leading null #7
+8	8	432=	432=	432=	<begin>	<start_cipher>	CTRL	CTRL	Start-of-cipher control marker; confirmed D1@8, D3@7
+9	9	466~	466~	466~	in	In	WORD	HIGH	Confirmed D5@78 ('in Frankrijk'); I-slot of ~-series
+10	10	529~	529~	529~	groot	groote	WORD	HIGH	Confirmed D1@156 ('groot-ste'), D1@245 ('In groote secretesse'), D5@10 ('groot'); groot[e] (matches D1@156,245, D5@10)
+11	11	714x	714x	714x	secret	secretesse	SYLL	HIGH	Codebook 'secret/geheim' (cf. D1@247, D3@92, D5@8); S-slot of x-series
+12	12	330~	330~	330~	es	secretesse	SYLL	HIGH	Internal repeat #359 ('in-ter-es-seer-ende'); E-slot of ~-series
+13	13	865x	865x	865x	se	secretesse	SYLL	HIGH	S-slot of x-series (near 880x='-st')
+14	14	56~	56~	56~	dien	dient	SYLL	HIGH	2-gram 56~ 240~ = 'dient' (D1@250-251, D3@79-80; 56~='dien' D1@328, D7@64)
+15	15	240~	240~	240~	t	dient	SYLL	HIGH	Confirmed D1@251, D3@80, D4@51 ('geïnsinueer-d')
+16	16	39~	39~	39~	dat	dat	WORD	HIGH	Internal repeats #37, #97; confirmed D1, D3, D4, D5, D6
+17	17	138x	138x	138x	om	om	WORD	HIGH	Internal repeats #190, #242, #253, #328, #336 ('om-trent'); confirmed D1, D5, D7
+18	18	52	52	52	d'Ottomane Porta	d'Ottoman:e Porta,	WORD	HIGH	Unmarked entity code; confirmed verbatim D5@38 ('aan d'Ottoman:e Porta'); matches D5@38
+19	19	903=	903=	903=	die	die	WORD	HIGH	Internal repeats #191, #290; confirmed D3@25, D5@90, D7@69
+20	20	24"	24"	24"	zich	zich,	WORD	HIGH	Internal repeat #107 ('op zich zelv')
+21	21	274"	274"	274"	uit	uit	WORD	HIGH	Confirmed D1@10 ('uit-er-ste')
+22	22	712~	712~	712~	hoofd	hoofde	SYLL	HIGH	Confirmed D3@110 ('Hoofd-plaats'), D5@27 ('aan het hoofd')
+23	23	839~	839~	839~	e	hoofde	SYLL	HIGH	Inflectional '-e' on 'hoofd-e' (near 848~='-er-' in ~-series)
+24	24	124~	124~	124~	der	der	WORD	HIGH	Internal repeat #372 ('het einde der Honds dagen'); confirmed D3@20, D6@43
+25	25	732x	732x	732x	sterk	sterke	SYLL	HIGH	Internal repeats #126 ('sterk-ste'), #276 ('sterk'); confirmed D3@102 ('sterk-sten')
+26	26	604x	604x	604x	e	sterke	SYLL	HIGH	Vowel sub-table 604x='e' (anchors #247 608x='u')
+27	27	888~	888~	888~	instan	instantiën	SYLL	HIGH	Confirmed D1@273 ('instan-tie'); IN-slot after 885~='informatie'
+28	28	723~	723~	723~	tie	instantiën	SYLL	PROB	Internal repeat #78 ('Residen-tie'); cf. D4@61 (722~); instan-tie-s (723~ used as -tie- here and -dentie- at #78, or 888~=instant + 723~=ie; marked PROB)
+29	29	994~	994~	994~	s	instantiën	SYLL	HIGH	Dedem plural 'instanties' (contemp. 'instantiën'); matches #334 'telken-s', #375 'Hond-s', D1@208, 258, 288
+30	30	604"	604"	604"	welke	welke	WORD	HIGH	W-slot of "-series (604"='welke', 608"='wil', 612"='-wij-')
+31	31	381~	381~	381~	haar	haar,	WORD	HIGH	H-slot of ~-series (after 358~='gedaan', 359~='gaar-')
+32	32	141x	141x	141x	onder	onder	WORD	HIGH	Internal repeat #286 ('onder aggreatie'); confirmed D3@91, D5@54
+33	33	489=	489=	489=	aan	aanvoering	SYLL	HIGH	Internal repeats #83, #277; confirmed D1, D4, D5, D6, D7
+34	34	183"	183"	183"	vo	aanvoering	SYLL	HIGH	VO-slot of "-series (after 158"='van', 160"='van het', 171"='verlaat-')
+35	35	848~	848~	848~	er	aanvoering	SYLL	HIGH	'aan-vo-er-ing'; confirmed D6@13 ('mijn-er')
+36	36	658~	658~	658~	ing	aanvoering	SYLL	HIGH	Internal repeat #139 ('verzeker-ing-en'); confirmed D1, D3, D5, D6, D7
+37	37	39~	39~	39~	dat	dat	WORD	HIGH	Internal repeats #16, #97
+38	38	999~	999~	999~	mij	mijn	SYLL	HIGH	Internal repeats #86 ('mij'), #150 ('mij'); all 4 'mijn' in R1895 are encoded as mij + n
+39	39	70x	70x	70x	n	mijn	SYLL	HIGH	Internal repeat #338 ('omtre-n-t'); confirmed D7@87 ('Geza-n-t')
+40	40	350x	350x	350x	presen	presentie	SYLL	HIGH	P-slot of x-series (between 325x='paal' and 367x='re')
+41	41	647~	647~	647~	tie	presentie	SYLL	HIGH	'presen-tie'
+42	42	577=	577=	577=	alhier	alhier	WORD	HIGH	Internal repeat #347 ('alhier'); confirmed verbatim D1@36 ('alhier')
+43	43	415"	415"	415"	voor de	voor de	WORD	HIGH	3-gram 415" 527= 399~ repeated at #200-202; V-slot right after 413"='volkomen'
+44	44	527=	527=	527=	belang	belangen	SYLL	HIGH	Internal repeat #201; confirmed D1@94 ('de belang-ens')
+45	45	399~	399~	399~	ens	belangen	SYLL	HIGH	Dedem 'belangens' (contemp. 'belangen' here, verbatim 'belangens' at #202); matches #120 'naam-ens', D1@95
+46	46	822=	822=	822=	der	der	WORD	HIGH	Internal repeat #344; confirmed D3@62 ('na-der'), D5@28 ('der')
+47	47	283~	283~	283~	ge	gecoaliseerden	SYLL	HIGH	G-slot of ~-series; 'ge-co-al-is-eer-den'
+48	48	775=	775=	775=	co	gecoaliseerden	SYLL	HIGH	C-slot of =-series (after 759= 'blijven')
+49	49	726=	726=	726=	al	gecoaliseerden	SYLL	HIGH	A-slot of =-series (before 748= 'be-')
+50	50	665~	665~	665~	is	gecoaliseerden	SYLL	HIGH	Codebook 'is' used syllabically; confirmed D1@282 ('is'), D4@21 ('is')
+51	51	924=	924=	924=	eer	gecoaliseerden	SYLL	HIGH	Confirmed D3@57 ('reserv-eer'); adjacent to 927= 'eerst'
+52	52	122~	122~	122~	den	gecoaliseerden	SYLL	HIGH	Codebook 'den' used syllabically; confirmed D1@309 ('den oorlog')
+53	53	653=	653=	653=	aller	aller	WORD	HIGH	Confirmed D1@37 ('aller-noodlottigst'); A-slot before 655= 'alsdan'
+54	54	938x	938x	938x	schaa	schadelijkst	SYLL	HIGH	Confirmed D1@158 ('schaa-de'); scha[a]-de-lijk-st (matches D1@158 schaa-de)
+55	55	888=	888=	888=	de	schadelijkst	SYLL	HIGH	Codebook 'de' used syllabically; confirmed D1@19, D5@59 ('de noodige')
+56	56	161x	161x	161x	lijk	schadelijkst	SYLL	HIGH	Internal repeat #163 ('daa-de-lijk')
+57	57	880x	880x	880x	st	schadelijkst	SYLL	HIGH	Internal repeats #65, #160, #209, #264; confirmed D1@43, D1@302, D6@50
+58	58	984x	984x	984x	is	is,	WORD	HIGH	'aller schadelijkst is'
+59	59	38~	38~	38~	dagelijks	dagelijks	WORD	HIGH	DA-slot of ~-series (right before 39~='dat', 41~='de')
+60	60	358~	358~	358~	gedaan	gedaan	WORD	HIGH	Internal repeat #141 ('verzekeringen gedaan zijnde')
+61	61	337"	537"	537"	worden	worden,	WORD	HIGH	VARIANT #61: Prima 537" CONFIRMED verbatim by D4@58 (537"='worden') and "-series W-run (528"='weer', 535"='willen', 537"='worden'); Duplicaat 337" falls in V-run (333"='vind-', 338"='voor'), a 5->3 copying slip
+62	62	207	207	207	ge	genoodperst	SYLL	HIGH	Unmarked 207 = 'ge-' in 'ge-nood-per-st' (contrast 207"='-g-', 207~='ge-')
+63	63	974~	974~	974~	nood	genoodperst	SYLL	HIGH	Confirmed D1@38 ('aller-nood-lottigst')
+64	64	487x	487x	487x	per	genoodperst	SYLL	HIGH	P-slot of x-series (after 467x='op', 474x='over')
+65	65	880x	880x	880x	st	genoodperst	SYLL	HIGH	Internal repeats #57, #160, #209, #264
+66	66	333"	333"	333"	vind	vindt	SYLL	HIGH	V-slot of "-series (between 311"='van deze' and 338"='voor')
+67	67	508"	508"	508"	t	vindt	SYLL	HIGH	Consonant sub-block of "-series (next to 514"='-d')
+68	68	467x	467x	467x	op	op	WORD	HIGH	Internal repeats #275, #316; confirmed D1@220, D3@123, D7@23
+69	69	682x	682x	682x	mij	mijn	SYLL	HIGH	'mij-n'
+70	70	751x	751x	751x	n	mijn	SYLL	HIGH	'mij-n'
+71	71	393"	393"	393"	ver	verwijdering	SYLL	HIGH	Internal repeats #137, #144, #197
+72	72	612"	612"	612"	wij	verwijdering	SYLL	HIGH	W-slot of "-series (604"='welke', 608"='wil', 612"='-wij-')
+73	73	41~	41~	41~	de	verwijdering	SYLL	HIGH	2-gram 41~ 855x matches D6@59-60 ('de Ri-dder'); internal repeats #121, #162, #229, #258
+74	74	855x	855x	855x	r	verwijdering	SYLL	HIGH	Matches D6@60 (41~ 855x)
+75	75	122x	122x	122x	ing	verwijdering	SYLL	HIGH	Closes 'ver-wij-de-r-ing'
+76	76	311"	311"	311"	van deze	van deze	WORD	HIGH	V-slot right after 310"='van' (#145, #289), parallel to 158"='van' / 160"='van het'
+77	77	923x	923x	923x	Resi	plaats [MS: Residentie-plaats]	SYLL	HIGH	Confirmed verbatim by D4@60-62 (923x 722~ 567x = 'Residentie-plaats') & R1895 cleartext line 17 ('deese residentie plaats'); 1799 decipherer shortened 'Residentie-plaats' to 'plaats'; Resi-dentie-plaats (matches D4@60 923x=Resi; abridged to 'plaats' by 1799 clerk)
+78	78	723~	723~	723~	dentie	plaats [MS: Residentie-plaats]	SYLL	PROB	Internal repeat #28 ('instan-tie-s'); cf. D4@61 (722~); Resi-dentie-plaats (cf. D4@61 722~=dentie and #28 instan-tie-s; marked PROB)
+79	79	567x	567x	567x	plaats	plaats	WORD	HIGH	4-gram 567x 740x 34x 219x matches D4@62-65 verbatim; also D3@52, 111, 125
+80	80	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #186, #216, #268, #363, #379; confirmed D1, D3, D4, D5, D6
+81	81	34x	34x	34x	moet	moeten	SYLL	HIGH	Confirmed D1@113, D4@64, D7@90
+82	82	219x	219x	219x	en	moeten	SYLL	HIGH	Internal repeats #135, #140, #274, #296, #352; confirmed D1, D4, D6, D7
+83	83	489=	489=	489=	aan	aandringen,	SYLL	HIGH	Internal repeats #33, #277
+84	84	916=	916=	916=	dringen	aandringen, [(te voldoen) = 0 tokens]	SYLL	HIGH	D-slot of =-series (after 911= 'doen'); parenthetical '(te voldoen)' in contemporary decipherment has ZERO cipher tokens (#85 starts 'ik mij' immediately)
+85	85	801~	801~	801~	ik	ik	WORD	HIGH	Internal repeats #189, #321; confirmed D1@284, D4@11, D6@24
+86	86	999~	999~	999~	mij	mij	WORD	HIGH	Internal repeats #38 ('mij-n'), #150 ('mij')
+87	87	678"	678"	678"	wel	wel	WORD	HIGH	Confirmed D3@87 ('wel-meenenden'), D3@108 ('wel'); W-slot after 675"='wat', 676"='weder'
+88	88	373"	373"	373"	tot	tot	WORD	HIGH	T-slot of "-series (before 393"='ver-')
+89	89	945"	945"	945"	mij	mijn	SYLL	HIGH	'mij-n'
+90	90	13	13	13	n	mijn	SYLL	HIGH	Unmarked 13 = 'n' in 'mij-n'
+91	91	404"	404"	404"	vertrek	vertrek	WORD	HIGH	Confirmed verbatim D3@43 ('ons vertrek'); V-slot right after 403"='verslag'
+92	92	748=	748=	748=	be	bepaald	SYLL	HIGH	Internal repeat #326 ('be-vinden'); confirmed D1@332 ('be-komen')
+93	93	325x	325x	325x	paal	bepaald	SYLL	HIGH	Confirmed D3@64 ('be-paal-de-lijk')
+94	94	900x	900x	900x	d	bepaald	SYLL	HIGH	Closes 'be-paal-d'
+95	95	549~	549~	549~	heb	heb;	WORD	HIGH	Confirmed D3@138 ('voor heb'), D6@23 ('heb ik')
+96	96	138~	138~	138~	doch	doch	WORD	HIGH	Internal repeat #365; confirmed D3@54 ('doch ik')
+97	97	39~	39~	39~	dat	dat	WORD	HIGH	Internal repeats #16, #37
+98	98	460~	460~	460~	ik	ik	WORD	HIGH	I-slot of ~-series (between 459~='en' and 466~='in')
+99	99	413"	413"	413"	volkomen	volkomen	WORD	HIGH	Internal repeat #215 ('niet volkomen'); V-slot between 409"='-vinden' and 415"='voor de'
+100	100	474x	474x	474x	over	overtuigd	SYLL	HIGH	O-slot of x-series (between 467x='op' and 487x='-per-')
+101	101	306"	306"	306"	tu	overtuigd	SYLL	HIGH	Dedem 'over-tu-ij-g-d'; T-slot between 297"='tot' and 310"='van'
+102	102	613"	613"	613"	ij	overtuigd	SYLL	HIGH	Confirmed D1@198 ('ver-sch-ij-nen'), D1@344 ('sch-ij-nt')
+103	103	207"	207"	207"	g	overtuigd	SYLL	HIGH	Confirmed D1@42 ('allernoodlotti-g-st')
+104	104	514"	514"	514"	d	overtuigd	SYLL	HIGH	Confirmed D6@91 ('ontruim-d')
+105	105	851"	851"	851"	de Porte	de Porta	WORD	HIGH	Confirmed verbatim D1@276 ('by de Porte'), D7@36 ('bij de Porta'); matches D1@276, D7@36
+106	106	543x	543x	543x	op	op	WORD	HIGH	O-slot of x-series (before 563x='persooneel-')
+107	107	24"	24"	24"	zich	zich	WORD	HIGH	Internal repeat #20
+108	108	545"	545"	545"	zelv	zelv	WORD	HIGH	Z-slot of "-series (between 537"='worden' and 552"='zoek-')
+109	109	312~	312~	312~	mij	mij	WORD	HIGH	Internal repeats #118 ('mij'), #155 ('mij-n')
+110	110	359~	359~	359~	gaar	gaarne	SYLL	HIGH	G-slot of ~-series (right after 358~='gedaan')
+111	111	917x	917x	917x	ne	gaarne	SYLL	HIGH	N-slot of x-series (before 923x='Residen-')
+112	112	860~	860~	860~	hier	hier	WORD	HIGH	Interlineated on Prima, inline on Duplicaat; H-slot of ~-series (850~='hand', 860~='hier', 862~='Hon-')
+113	113	628"	628"	628"	zou	zou	WORD	HIGH	Z-slot of "-series (620"='-zelve', 628"='zou', 631"='zijn')
+114	114	758"	758"	758"	willen	willen	WORD	HIGH	'zou willen laaten blijven'
+115	115	832~	832~	832~	laaten	laaten	WORD	HIGH	Confirmed D5@53 ('ver-laaten'); L-slot after 825~='komen'
+116	116	759=	759=	759=	blijven	blijven,	WORD	HIGH	Internal repeats #315, #380; B-slot after 748=/755= 'be-'
+117	117	459~	459~	459~	en	en	WORD	HIGH	Internal repeat #342; confirmed D1@300, D6@20
+118	118	312~	312~	312~	mij	mij,	WORD	HIGH	Internal repeats #109, #155
+119	119	265x	265x	265x	naam	naamens	SYLL	HIGH	N-slot of x-series (between 250x='-meen-' and 273x='niet')
+120	120	399~	399~	399~	ens	naamens	SYLL	HIGH	Internal repeats #45, #202 ('belang-ens'); confirmed D1@95
+121	121	41~	41~	41~	de	dezelve,	SYLL	HIGH	Internal repeats #73, #162, #229, #258
+122	122	620"	620"	620"	zelve	dezelve,	SYLL	HIGH	Z-slot of "-series (between 614"='zaak-' and 628"='zou')
+123	123	731~	731~	731~	in	indirect	SYLL	HIGH	Internal repeat #153 ('in tegendeel'); confirmed D1@17, D6@67
+124	124	832=	832=	832=	direct	indirect	SYLL	HIGH	Internal repeat #238 ('direct'); D-slot between 822= 'der' and 849= 'eens'
+125	125	116~	116~	116~	de	de	WORD	HIGH	Internal repeat #165; confirmed D1@32, D1@298
+126	126	732x	732x	732x	sterk	sterkste	SYLL	HIGH	Internal repeats #25, #276; confirmed D3@102
+127	127	34"	34"	34"	ste	sterkste	SYLL	HIGH	Confirmed D1@12 ('uit-er-ste'), D1@127 ('eenig-ste'), D1@157 ('groot-ste')
+128	128	983x	983x	983x	en	en	WORD	HIGH	Internal repeats #279, #300; confirmed D5@9 ('geheim en groot')
+129	129	423~	423~	423~	flat	flatteuste	SYLL	HIGH	F-slot of ~-series (between 399~='-ens' and 459~='en')
+130	130	262~	262~	262~	teu	flatteuste	SYLL	HIGH	'flat-teu-ste'
+131	131	393	393	393	ste	flatteuste	SYLL	HIGH	Unmarked 393 = '-ste' (contrast 393"='ver')
+132	132	476=	476=	476=	com	complimenten	SYLL	HIGH	C-slot of =-series (after 454= 'best')
+133	133	155x	155x	155x	pli	complimenten	SYLL	HIGH	P-slot of x-series (after 141x='onder')
+134	134	8~	8~	8~	ment	complimenten	SYLL	HIGH	'com-pli-ment-en'
+135	135	219x	219x	219x	en	complimenten	SYLL	HIGH	Internal repeats #82, #140, #274, #296, #352
+136	136	225x	225x	225x	en	en	WORD	HIGH	Confirmed D6@48 ('tegenkantingen en aanstookingen')
+137	137	393"	393"	393"	ver	verzekeringen	SYLL	HIGH	Internal repeats #71, #144, #197
+138	138	692"	692"	692"	zeker	verzekeringen	SYLL	HIGH	Confirmed D4@23 ('is het zeker'); Z-slot between 689"='zaaken' and 698"='zo'
+139	139	658~	658~	658~	ing	verzekeringen	SYLL	HIGH	Internal repeat #36; 2-gram 658~ 219x = '-ingen' (D1@304-305, 325-326, D6@46-47, 52-53)
+140	140	219x	219x	219x	en	verzekeringen	SYLL	HIGH	Internal repeats #82, #135, #274, #296, #352
+141	141	358~	358~	358~	gedaan	gedaan	WORD	HIGH	Internal repeat #60 ('dagelijks gedaan worden')
+142	142	743"	743"	743"	zijnde	zijnde,	WORD	HIGH	'gedaan zijnde'
+143	143	662"	662"	662"	zij	zij,	WORD	HIGH	Z-slot of "-series (after 631"='zijn')
+144	144	393"	393"	393"	ver	ver	WORD	HIGH	Internal repeats #71, #137, #197
+145	145	310"	310"	310"	van	van	WORD	HIGH	Internal repeat #289 ('onder aggreatie van die'); adjacent to 311"='van deze'
+146	146	800~	800~	800~	iets	iets	WORD	HIGH	I-slot of ~-series (800~='iets', 801~='ik', 807~='in')
+147	147	563x	563x	563x	persooneel	persooneels	SYLL	HIGH	P-slot of x-series (between 543x='op' and 567x='plaats')
+148	148	683x	683x	683x	s	persooneels	SYLL	HIGH	Internal repeat #260 ('depen-s'); confirmed D4@48 ('ge-su-s-pen-deer-d')
+149	149	47"	47"	47"	tegen	tegen	WORD	HIGH	T-slot of "-series (44"='te', 47"='tegen', 52"='-ter-')
+150	150	999~	999~	999~	mij	mij	WORD	HIGH	Internal repeats #38, #86
+151	151	44"	44"	44"	te	te	WORD	HIGH	Internal repeats #157, #224, #233, #249, #255, #310, #348
+152	152	701~	701~	701~	hebb	hebben,	SYLL	HIGH	Confirmed D5@45 ('hebben-de'); H-slot before 712~='hoofd-', 718~='-houden'; hebb[en] (matches D5@45 hebb-ende)
+153	153	731~	731~	731~	in	in	WORD	HIGH	Internal repeat #123 ('in-direct'); confirmed D6@67 ('in zijne')
+154	154	895x	895x	895x	tegendeel	tegendeel	WORD	HIGH	Consecutive x-series triplet: 894x='teffens' (#353), 895x='tegendeel' (#154), 896x='telk-' (#332)
+155	155	312~	312~	312~	mij	mijn	SYLL	HIGH	Internal repeats #109, #118
+156	156	76x	76x	76x	n	mijn	SYLL	HIGH	Internal repeat #284 ('welmeene-n-den'); confirmed D1@345 ('schij-n-t')
+157	157	44"	44"	44"	te	te	WORD	HIGH	'te rug komst'
+158	158	934x	934x	934x	rug	rug	WORD	HIGH	R-slot of x-series (923x='Residen-', 934x='rug', 938x='scha-')
+159	159	749~	749~	749~	kom	komst	SYLL	HIGH	K-slot of ~-series (before 754~='kunnen')
+160	160	880x	880x	880x	st	komst	SYLL	HIGH	Internal repeats #57, #65, #209, #264
+161	161	882=	882=	882=	da	daadelijk,	SYLL	HIGH	Confirmed D1@279 ('da-nk-en'); D-slot right before 884= 'daarom'; da[a]-de-lijk (matches D1@279 da-nk-en)
+162	162	41~	41~	41~	de	daadelijk,	SYLL	HIGH	Internal repeats #73, #121, #229, #258
+163	163	161x	161x	161x	lijk	daadelijk,	SYLL	HIGH	Internal repeat #56 ('scha-de-lijk-st')
+164	164	504=	504=	504=	als	als	WORD	HIGH	Internal repeat #252 ('als om'); confirmed D1@51, 63, 65
+165	165	116~	116~	116~	de	de	WORD	HIGH	Internal repeat #125; confirmed D1@32, D1@298
+166	166	614"	614"	614"	zaak	zaaken	SYLL	HIGH	2-gram 614" 733" = 'zaaken' repeated at #230-231
+167	167	733"	733"	733"	en	zaaken	SYLL	HIGH	Internal repeats #177, #218, #231, #368; confirmed D3, D4, D5, D7
+168	168	88x	88x	88x	maar	maar	WORD	HIGH	M-slot of x-series (85x='-lijk', 88x='maar', 95x='-mee-', 96x='meer')
+169	169	528"	528"	528"	weer	weer	WORD	HIGH	W-slot of "-series (528"='weer', 535"='willen', 537"='worden')
+170	170	207~	207~	207~	ge	geschikt	SYLL	HIGH	Internal repeat #301 ('ge-resolveerd'); confirmed D1, D3, D5, D7
+171	171	711x	711x	711x	schik	geschikt	SYLL	HIGH	S-slot of x-series (711x='-schik-', 714x='secret-', 717x='-seer-')
+172	172	834x	834x	834x	t	geschikt	SYLL	HIGH	Confirmed D5@88 ('gehesiteer-t')
+173	173	703"	703"	703"	zouden	zouden	WORD	HIGH	Z-slot of "-series (698"='zo', 703"='zouden')
+174	174	631"	631"	631"	zijn	zijn,	WORD	HIGH	Confirmed D1@181, 184, D5@76, D6@68, D7@58
+175	175	456"	456"	456"	wensch	wenschte	SYLL	HIGH	W-slot of "-series (between 415"='voor de' and 466"='-zaam-')
+176	176	593"	593"	593"	te	wenschte	SYLL	HIGH	T-slot of "-series (before 604"='welke')
+177	177	733"	733"	733"	en	en	WORD	HIGH	Internal repeats #167, #218, #231, #368
+178	178	247"	247"	247"	verlang	verlangde,	SYLL	HIGH	VER-slot of "-series (before 254"='verzoeken')
+179	179	738"	738"	738"	de	verlangde,	SYLL	HIGH	Confirmed D6@16 ('voorgaan-de')
+180	180	173~	173~	173~	en	en	WORD	HIGH	Internal repeat #192; confirmed D1, D3, D4, D7
+181	181	471"	471"	471"	zelfs	zelfs	WORD	HIGH	Z-slot of "-series (466"='-zaam-', 471"='zelfs', 481"='zullen-')
+182	182	338"	338"	338"	voor	voor	WORD	HIGH	Internal repeat #212 ('voor als nog'); confirmed D1@135, 152, D5@39
+183	183	622~	622~	622~	had	had	WORD	HIGH	H-slot of ~-series (after 549~='heb')
+184	184	655=	655=	655=	alsdan	als dan	WORD	HIGH	Single Dutch compound 'alsdan' (adjacent to 656= 'alsnog' at #213), written 'als dan' by 1799 decipherer
+185	185	884=	884=	884=	daarom	daar om	WORD	HIGH	Confirmed D1@164 ('daarom-trent'); written 'daar om' by 1799 decipherer
+186	186	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #80, #216, #268, #363, #379
+187	187	535"	535"	535"	willen	willen	WORD	HIGH	W-slot of "-series (528"='weer', 535"='willen', 537"='worden')
+188	188	254"	254"	254"	verzoeken	verzoeken,	WORD	HIGH	VER-slot of "-series (after 247"='verlang-')
+189	189	801~	801~	801~	ik	ik	WORD	HIGH	Internal repeats #85, #321
+190	190	138x	138x	138x	om	om	WORD	HIGH	Internal repeats #17, #242, #253, #328, #336
+191	191	903=	903=	903=	die	die	WORD	HIGH	Internal repeats #19, #290
+192	192	173~	173~	173~	en	en	WORD	HIGH	Internal repeat #180
+193	193	96x	96x	96x	meer	meer	WORD	HIGH	Adjacent to 95x='-mee-' (#282) in x-series
+194	194	585=	585=	585=	andere	andere	WORD	HIGH	Confirmed D1@169 ('aan andere natien'), D1@307 ('ander-en')
+195	195	760x	760x	760x	redenen	redenen	WORD	HIGH	R-slot of x-series (760x='redenen', 763x='Reiz', 772x='-resolv-')
+196	-	--	--	--	--	<clause_dash_1>	DASH	HIGH	DASH #1: Inline manuscript pause dash between 'redenen' (#195) and 'vermeenende' (#197-199); consumes ZERO plaintext words (cf. D4@9, 42, 57, D7@14)
+197	196	393"	393"	393"	ver	vermeenende	SYLL	HIGH	Internal repeats #71, #137, #144
+198	197	250x	250x	250x	meen	vermeenende	SYLL	HIGH	M-slot of x-series (between 232x='-loo-' and 265x='naam-')
+199	198	398~	398~	398~	ende	vermeenende	SYLL	HIGH	Internal repeat #361 ('interesseer-ende'); confirmed D1@227
+200	199	415"	415"	415"	voor de	voor de	WORD	HIGH	3-gram 415" 527= 399~ repeated from #43-45
+201	200	527=	527=	527=	belang	belangens	SYLL	HIGH	Internal repeat #44; confirmed D1@94
+202	201	399~	399~	399~	ens	belangens	SYLL	HIGH	Internal repeats #45, #120; confirmed D1@95
+203	202	158"	158"	158"	van	van	WORD	HIGH	Internal repeats #280, #291; confirmed D1, D5, D6
+204	203	82	82	82	de Bataafsche Republiek	de Bataafsche Republieq	WORD	HIGH	Unmarked entity code; confirmed D1@132, D1@312 (contrast leading null 82 at #1); matches D1@132,312
+205	204	454=	454=	454=	best	best	WORD	HIGH	Confirmed D3@134 ('het best')
+206	205	465~	465~	465~	en	en	WORD	HIGH	Confirmed D5@41 ('voorgestelt en belooft')
+207	206	591x	591x	591x	raad	raadzaamst	SYLL	HIGH	Internal repeat #278 ('aan-raad-en'); confirmed D3@106 ('ge-raad-en')
+208	207	466"	466"	466"	zaam	raadzaamst	SYLL	HIGH	Confirmed D1@124 ('genoeg-zaam')
+209	208	880x	880x	880x	st	raadzaamst	SYLL	HIGH	Internal repeats #57, #65, #160, #264
+210	209	742x	742x	742x	te zijn	te zijn	WORD	HIGH	Internal repeat #241 ('bij de hand te zijn'); T-slot right after 740x='te'
+211	210	580"	580"	580"	Ottomane Rijk	't Ottoman:e Rijk	WORD	HIGH	Confirmed D3@117 ('het geheele Ottoman:e Rijk'); matches D3@117
+212	211	338"	338"	338"	voor	voor	WORD	HIGH	Internal repeat #182; confirmed D1@135, 152, D5@39
+213	212	656=	656=	656=	alsnog	als nog	WORD	HIGH	Single Dutch compound 'alsnog' (adjacent to 655= 'alsdan' at #184), written 'als nog' by 1799 decipherer
+214	213	273x	273x	273x	niet	niet	WORD	HIGH	Confirmed D1@106, D1@134; N-slot after 265x='naam-'
+215	214	413"	413"	413"	volkomen	volkomen	WORD	HIGH	Internal repeat #99
+216	215	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #80, #186, #268, #363, #379
+217	216	171"	171"	171"	verlaat	verlaaten,	SYLL	HIGH	2-gram 171" 733" matches D4@66-67 verbatim; also D3@119
+218	217	733"	733"	733"	en	verlaaten,	SYLL	HIGH	Internal repeats #167, #177, #231, #368
+219	218	935~	935~	935~	maar	maar,	WORD	HIGH	M-slot of ~-series (before 950~='-paa-', 974~='-nood-')
+220	219	698"	698"	698"	zo	zo	WORD	HIGH	Confirmed D1@89, 122, D3@8, 83, D5@14, D7@10
+221	220	213x	213x	213x	om	om	WORD	HIGH	O-slot of x-series (before 219x='en')
+222	221	927=	927=	927=	eerst	eerst	WORD	HIGH	E-slot of =-series (right after 924= '-eer-')
+223	222	849=	849=	849=	eens	eens	WORD	HIGH	E-slot of =-series (right before 853= 'einde')
+224	223	44"	44"	44"	te	te	WORD	HIGH	Internal repeats #151, #157, #233, #249, #255, #310, #348
+225	224	795x	795x	795x	zi	zien	SYLL	HIGH	Z-slot of x-series (right after 789x='-ze')
+226	225	977x	977x	977x	en	zien	SYLL	HIGH	Confirmed D3@107 ('ge-raad-en')
+227	226	675"	675"	675"	wat	wat	WORD	HIGH	W-slot of "-series (675"='wat', 676"='weder', 678"='wel')
+228	227	668~	668~	668~	keer	keer	WORD	HIGH	Internal repeat #343 ('loop en keer'); K-slot right after 665~='is'
+229	228	41~	41~	41~	de	de	WORD	HIGH	Internal repeats #73, #121, #162, #258
+230	229	614"	614"	614"	zaak	zaaken	SYLL	HIGH	2-gram 614" 733" repeated from #166-167
+231	230	733"	733"	733"	en	zaaken	SYLL	HIGH	Internal repeats #167, #177, #218, #368
+232	231	825~	825~	825~	komen	komen	WORD	HIGH	Internal repeats #251, #351 ('be-komen'); confirmed D1@333, D6@37
+233	232	44"	44"	44"	te	te	WORD	HIGH	Internal repeats #151, #157, #224, #249, #255, #310, #348
+234	233	118x	118x	118x	neemen	neemen,	WORD	HIGH	Confirmed D1@115 ('te moeten neemen'); N-slot between 104x='mij' and 138x='om'
+235	234	397~	397~	397~	en	en	WORD	HIGH	Confirmed D1@58, 88, 145, 154, 163, 267; adjacent to 398~='-ende', 399~='-ens'
+236	235	898=	898=	898=	des	des	WORD	HIGH	D-slot of =-series (888= '-de-', 898= 'des', 903= 'die')
+237	236	51x	51x	51x	noodig	noodig	WORD	HIGH	Confirmed D5@60 ('noodig-e'); adjacent to 50x='nog' (#377)
+238	237	832=	832=	832=	direct	direct	WORD	HIGH	Internal repeat #124 ('in-direct')
+239	238	538=	538=	538=	bij de	bij de	WORD	HIGH	B-slot of =-series (after 527= 'belang-')
+240	239	850~	850~	850~	hand	hand	WORD	HIGH	Confirmed D6@29 ('goeder hand'), D7@17 ('geener-hand-e')
+241	240	742x	742x	742x	te zijn	te zijn	WORD	HIGH	Internal repeat #210
+242	241	138x	138x	138x	om	om	WORD	HIGH	Internal repeats #17, #190, #253, #328, #336
+243	242	822x	822x	822x	ten eersten	ten eersten	WORD	HIGH	T-slot of x-series right after 816x='te'
+244	243	676"	676"	676"	weder	weder	WORD	HIGH	Cf. D5@49; W-slot between 675"='wat' and 678"='wel'
+245	244	784~	784~	784~	hier	hier	WORD	HIGH	Internal repeat #378; confirmed D3@26
+246	245	65"	65"	65"	ter	te rug	SYLL	HIGH	Confirmed D1@183 ('ter'), D3@75 ('ter-wijl'); Dedem spelled 'ter-u-g'
+247	246	605x	608x	608x	u	te rug	SYLL	PROB	VARIANT #247 (group 246): Prima clearly writes 608x ('u' in 'ter-u-g', PROB; cf. 604x='e' at #26), while Duplicaat writes unkeyed 605x
+248	247	454x	454x	454x	g	te rug	SYLL	HIGH	Closes 'ter-u-g'
+249	248	44"	44"	44"	te	te	WORD	HIGH	2-gram 44" 754~ = 'te kunnen' repeated at #348-349
+250	249	754~	754~	754~	kunnen	kunnen	WORD	HIGH	Internal repeat #349; K-slot right after 749~='kom-'
+251	250	825~	825~	825~	komen	komen,	WORD	HIGH	Internal repeats #232, #351
+252	251	504=	504=	504=	als	als	WORD	HIGH	Internal repeat #164; confirmed D1@51, 63, 65
+253	252	138x	138x	138x	om	om	WORD	HIGH	Internal repeats #17, #190, #242, #328, #336
+254	253	979~	979~	979~	nut	nuttelooze	SYLL	HIGH	N-slot of ~-series right after 974~='-nood-'
+255	254	44"	44"	44"	te	nuttelooze	SYLL	HIGH	Codebook 'te' used syllabically in 'nut-te-loo-ze'
+256	255	232x	232x	232x	lo	nuttelooze	SYLL	HIGH	L-slot before 250x='-meen-'; cf. D1@39 ('aller-nood-lo-ttigst'); nutte-lo-se (matches D1@39 allernood-lo-t-ti-g-st)
+257	256	789x	789x	789x	se	nuttelooze	SYLL	HIGH	Confirmed D1@249 ('secretes-se'), D1@323 ('ver-ze-keringen'); right before 795x='zi-'; nutte-lo-se (matches D1@249,323 se)
+258	257	41~	41~	41~	de	depenses	SYLL	HIGH	Codebook 'de' used syllabically in 'de-pen-s'
+259	258	636x	636x	636x	pen	depenses	SYLL	HIGH	'de-pen-s(es)'
+260	259	683x	683x	683x	s	depenses	SYLL	HIGH	Internal repeat #148 ('persooneel-s'); confirmed D4@48 ('ge-su-s-pen-deer-d')
+261	260	74~	74~	74~	een	voor een [MS: eener]	SYLL	HIGH	EE-slot of ~-series (2 numbers before 76~='eenigzins'!); Dedem feminine genitive 'eener kostbaare Reiz' rendered 'voor een kostbaare Reiz' by 1799 decipherer (parallel to D3@50 'dezer Maand' -> 'van deze Maand')
+262	261	178~	178~	178~	er	voor een [MS: eener]	SYLL	HIGH	Confirmed D1@11 ('uit-er-ste'), D3@9 ('Zo 'er'); forms genitive 'een-er'
+263	262	673~	673~	673~	ko	kostbaare	SYLL	HIGH	K-slot right after 668~='keer'
+264	263	880x	880x	880x	st	kostbaare	SYLL	HIGH	Internal repeats #57, #65, #160, #209
+265	264	522=	522=	522=	baa	kostbaare	SYLL	HIGH	B-slot of =-series (before 527= 'belang-')
+266	265	367x	367x	367x	re	kostbaare	SYLL	HIGH	Confirmed D1@286 ('ge-re-usseerd'), D3@128 ('ar-re-teeren')
+267	266	763x	763x	763x	Reiz	Reiz	WORD	HIGH	R-slot right between 760x='redenen' and 772x='-resolv-'
+268	267	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #80, #186, #216, #363, #379
+269	268	755=	755=	755=	be	bespaaren,	SYLL	PROB	B-slot of =-series (between 748= 'be-' and 759= 'blijven'); inside 5-group bespaaren (755= between 748= be and 756= beur)
+270	269	401x	40x	401x	s	bespaaren,	SYLL	PROB	VARIANT #270: Duplicaat 401x CONFIRMED by x-series alphabetical run (350x='presen-', 367x='-re', 398x='-r-', 401x='-s-'); Prima 40x omitted final '1' (40x falls in M/N between 34x='moet-' and 50x='nog'; D5@2 40x is a round-number opening null); inside 5-group bespaaren (Duplicaat 401x vs Prima 40x)
+271	270	950~	950~	950~	paa	bespaaren,	SYLL	PROB	P-slot between 935~='maar' and 974~='-nood-'; cf. D7@81; inside 5-group bespaaren (cf. D7@81 950~=met; marked PROB)
+272	271	398x	398x	398x	r	bespaaren,	SYLL	PROB	R-slot right between 367x='-re' and 401x='-s-'; inside 5-group bespaaren
+273	272	911~	911~	911~	en	bespaaren,	SYLL	PROB	Closes 'be-s-paa-r-en'; inside 5-group bespaaren
+274	273	219x	219x	219x	en	en	WORD	HIGH	Internal repeats #82, #135, #140, #296, #352
+275	274	467x	467x	467x	op	op	WORD	HIGH	Internal repeats #68, #316
+276	275	732x	732x	732x	sterk	sterk	WORD	HIGH	Internal repeats #25, #126
+277	276	489=	489=	489=	aan	aanraaden	SYLL	HIGH	Internal repeats #33, #83
+278	277	591x	591x	591x	raad	aanraaden	SYLL	HIGH	Internal repeat #207; confirmed D3@106
+279	278	983x	983x	983x	en	aanraaden	SYLL	HIGH	Internal repeats #128, #300; confirmed D5@9
+280	279	158"	158"	158"	van	van	WORD	HIGH	Internal repeats #203, #291
+281	280	778"	778"	778"	wel	welmeenenden	SYLL	HIGH	W-slot of "-series (after 758"='willen')
+282	281	95x	95x	95x	mee	welmeenenden	SYLL	HIGH	Adjacent to 96x='meer' (#193) and 88x='maar' (#168) in x-series
+283	282	192x	192x	192x	ne	welmeenenden	SYLL	HIGH	N-slot of x-series (before 213x='om')
+284	283	76x	76x	76x	n	welmeenenden	SYLL	HIGH	Internal repeat #156 ('mij-n'); confirmed D1@345 ('schij-n-t')
+285	284	820=	820=	820=	den	welmeenenden	SYLL	HIGH	Internal repeat #340 ('den'); confirmed D1@232 ('wen-den'), D3@14 ('vermoe-den')
+286	285	141x	141x	141x	onder	onder	WORD	HIGH	Internal repeat #32; confirmed D3@91, D5@54
+287	286	424=	424=	424=	agg	aggreatie	SYLL	HIGH	Adjacent homophone of D3@97 (423= 666= = 'agréa-tie'); agg-re-[atie] (cf. 423= = ag in D3@97)
+288	287	666=	666=	666=	re	aggreatie	SYLL	HIGH	Confirmed D1@261 ('represen-ta-tie-n'), D3@98 ('agréa-tie'); agg-re-[atie] (French agré; matches D1@261, D3@98 666= = re)
+289	288	310"	310"	310"	van	van	WORD	HIGH	Internal repeat #145 ('ver van')
+290	289	903=	903=	903=	die	die	WORD	HIGH	Internal repeats #19, #191
+291	290	158"	158"	158"	van	van	WORD	HIGH	Internal repeats #203, #280
+292	291	920"	920"	920"	't Ottoman:e Ministerie	't Ottoman:e Ministerie,	WORD	HIGH	Diplomatic entity entry at end of "-series (sister to 851"='de Porta')
+293	292	979=	979=	979=	die	die	WORD	HIGH	Confirmed D5@25 ('Claber die aan het hoofd')
+294	293	555"	555"	555"	zulks	zulks	WORD	HIGH	Confirmed verbatim D6@77 ('zulks niet wil'), D7@44 ('zulks bij een')
+295	294	819~	819~	819~	kan	kan	WORD	HIGH	K-slot of ~-series (between 807~='in-' and 825~='komen')
+296	295	219x	219x	219x	en	en	WORD	HIGH	Internal repeats #82, #135, #140, #274, #352
+297	296	608"	608"	608"	wil	wil	WORD	HIGH	W-slot of "-series (604"='welke', 608"='wil', 612"='-wij-')
+298	297	346~	346~	346~	favori	favoriseeren,	SYLL	HIGH	F-slot of ~-series (between 330~='-es-' and 358~='gedaan')
+299	298	717x	717x	717x	seer	favoriseeren,	SYLL	HIGH	Internal repeat #360 ('inter-es-seer-ende')
+300	299	983x	983x	983x	en	favoriseeren,	SYLL	HIGH	Internal repeats #128, #279
+301	300	207~	207~	207~	ge	geresolveerd	SYLL	HIGH	Internal repeat #170 ('ge-schikt')
+302	301	772x	772x	772x	resolveer	geresolveerd	SYLL	HIGH	R-slot of x-series (760x='redenen', 763x='Reiz', 772x='-resolv-'); ge-resolveer-d (before 384~=d)
+303	302	384~	384~	384~	d	geresolveerd	SYLL	HIGH	Confirmed D1@218 ('meri-teert'), D1@241 ('gearres-teerd'), D1@315 ('gedeclar-eerd'); ge-resolveer-d (matches D1@218,241,315 384~=d)
+304	303	603=	603=	603=	ben	ben	WORD	HIGH	B-slot of =-series (after 585= 'andere'; cf. D1@2 opening null)
+305	304	104x	104x	104x	mij	mij	WORD	HIGH	Internal repeat #322; confirmed D1@92, 105, D3@58, 84, 122
+306	305	434x	434x	434x	provisioneel	provisioneel	WORD	HIGH	'mij provisioneel eenigen tijd'
+307	306	999=	999=	999=	eenig	eenigen	SYLL	HIGH	E-slot at end of =-series; Dedem 'eeni-ge' (contemp. accusative 'eenigen'); eenig-e[n] (before 235~=e)
+308	307	235~	235~	235~	e	eenigen	SYLL	HIGH	Internal repeat #330; confirmed D6@42 ('ten gevol-ge'), D7@12 ('boven-ge-melde'); eenig-e[n] (matches D1@246, D6@42, D7@12,84 235~=e)
+309	308	294"	294"	294"	tijd	tijd	WORD	HIGH	T-slot of "-series (294"='tijd', 297"='tot', 306"='-tu-')
+310	309	44"	14"	44"	te	te	WORD	HIGH	VARIANT #310: Duplicaat 44" CONFIRMED by 7 internal repeats of 44"='te' in R1895 + 10 in D1/D3/D4; Prima 14" omitted crossbar of first '4' at right margin of P2 L12
+311	310	255	255	255	Bucharest	Bucharest	WORD	HIGH	Unmarked city code; confirmed verbatim D3@46 ('na Bucharest')
+312	311	978x	978x	978x	in	in	WORD	HIGH	End of x-series (near 977x='-en', 983x='en', 984x='is')
+313	312	186	186	186	Wallachijen	Wallachijen	WORD	HIGH	Unmarked region code (sister to 255='Bucharest', 246='Egipten')
+314	313	816x	816x	816x	te	te	WORD	HIGH	Confirmed D1@112, 118, 142, 160, 224
+315	314	759=	759=	759=	blijven	blijven	WORD	HIGH	Internal repeats #116, #380
+316	315	467x	467x	467x	op	ophouden,	SYLL	HIGH	Internal repeats #68, #275
+317	316	718~	718~	718~	houden	ophouden,	SYLL	HIGH	Confirmed verbatim D7@21 ('in-houden'); H-slot right after 712~='hoofd-'
+318	317	580=	580=	580=	als	als	WORD	HIGH	Confirmed verbatim D7@60 ('even als het'); A-slot between 577= 'alhier' and 585= 'andere'
+319	318	481"	481"	481"	zullen	zullende	SYLL	HIGH	Confirmed verbatim D5@51 ('te zullen verlaaten'); Z-slot after 471"='zelfs'
+320	319	732"	732"	732"	de	zullende	SYLL	HIGH	Suffix sub-block of "-series (732"='-de', 733"='-en', 738"='-de')
+321	320	801~	801~	801~	ik	ik	WORD	HIGH	Internal repeats #85, #189
+322	321	104x	104x	104x	mij	mij	WORD	HIGH	Internal repeat #305
+323	322	501=	501=	501=	aldaar	aldaar	WORD	HIGH	A-slot of =-series (489= 'aan-', 501= 'aldaar', 504= 'als')
+324	323	401=	401=	401=	a	à	SYLL	HIGH	Confirmed verbatim D7@47 ('a-part'); heads =-series at 401=; à [portée] (matches D7@47 a-par-t)
+325	324	419x	419x	419x	portée	portée	WORD	HIGH	'à portée bevinden'
+326	325	748=	748=	748=	be	bevinden,	SYLL	HIGH	Internal repeat #92 ('be-paald'); confirmed D1@332 ('be-komen')
+327	326	409"	409"	409"	vinden	bevinden,	SYLL	HIGH	V-slot of "-series (404"='vertrek', 409"='-vinden', 413"='volkomen')
+328	327	138x	138x	138x	om	om	WORD	HIGH	Internal repeats #17, #190, #242, #253, #336
+329	328	4x	4x	4x	licht	lichtelijk	SYLL	HIGH	Heads x-series L-run; Dedem phonetic 'li-g(e)-lijk' (contemp. 'lichtelijk'); licht-e-lijk (before 235~=e, 85x=lijk)
+330	329	235~	235~	235~	e	lichtelijk	SYLL	HIGH	Internal repeat #308; phonetic velar fricative before '-lijk'; licht-e-lijk (matches 235~=e across corpus)
+331	330	85x	85x	85x	lijk	lichtelijk	SYLL	HIGH	Confirmed D1@207 ('hoog-lijk-s'), D3@66 ('bepaalde-lijk')
+332	331	896x	896x	896x	telk	telkens	SYLL	HIGH	Consecutive triplet 894x='teffens', 895x='tegendeel', 896x='telk-'
+333	332	898~	898~	898~	en	telkens	SYLL	HIGH	Confirmed D1@179 ('geraak-en'), D1@281 ('dank-en')
+334	333	994~	994~	994~	s	telkens	SYLL	HIGH	Internal repeats #29, #375; confirmed D1@208, 258, 288
+335	334	885~	885~	885~	informatie	informatie	WORD	HIGH	IN-slot of ~-series (3 numbers before 888~='instan-')
+336	335	138x	138x	138x	om	omtrent	SYLL	HIGH	Internal repeats #17, #190, #242, #253, #328
+337	336	76"	76"	76"	tre	omtrent	SYLL	HIGH	Confirmed D1@165 ('daarom-tre-n-t')
+338	337	70x	70x	70x	n	omtrent	SYLL	HIGH	Internal repeat #39 ('mij-n'); confirmed D7@87 ('Geza-n-t')
+339	338	77x	77x	77x	t	omtrent	SYLL	HIGH	Confirmed D1@47, 78, D5@44, D6@58, D7@88
+340	339	820=	820=	820=	den	den	WORD	HIGH	Internal repeat #285 ('welmeenen-den'); confirmed D1@232, D3@14
+341	340	83x	83x	83x	loop	loop	WORD	HIGH	L-slot of x-series (right before 85x='-lijk', 88x='maar')
+342	341	459~	459~	459~	en	en	WORD	HIGH	Internal repeat #117; confirmed D1@300, D6@20
+343	342	668~	668~	668~	keer	keer	WORD	HIGH	Internal repeat #228
+344	343	822=	822=	822=	der	der	WORD	HIGH	Internal repeat #46; confirmed D3@62, D5@28
+345	344	689"	689"	689"	zaak	zaaken	WORD	HIGH	Confirmed verbatim D3@21 ('der Zaaken'); zaak[en] (matches D3@21 zaak-en)
+346	-	--	--	--	--	<clause_dash_2>	DASH	HIGH	DASH #2: Inline manuscript pause dash between 'zaaken' (#345) and 'alhier' (#347); consumes ZERO plaintext words (NOT at '; —' on line 34, which lies between #364 and #365 without a cipher dash)
+347	345	577=	577=	577=	alhier	alhier	WORD	HIGH	Internal repeat #42; confirmed D1@36
+348	346	44"	44"	44"	te	te	WORD	HIGH	2-gram 44" 754~ = 'te kunnen' repeated from #249-250
+349	347	754~	754~	754~	kunnen	kunnen	WORD	HIGH	Internal repeat #250
+350	348	447=	447=	447=	be	bekomen,	SYLL	HIGH	2-gram 447= 825~ = 'bekomen' matches D6@36-37 verbatim; also D3, D5, D7
+351	349	825~	825~	825~	komen	bekomen,	SYLL	HIGH	Internal repeats #232, #251; confirmed D1@333, D6@37
+352	350	219x	219x	219x	en	en	WORD	HIGH	Internal repeats #82, #135, #140, #274, #296
+353	351	894x	894x	894x	teffens	teffens	WORD	HIGH	Consecutive triplet 894x='teffens', 895x='tegendeel', 896x='telk-'
+354	352	122"	122"	122"	U	U	WORD	HIGH	Confirmed verbatim D3@59 ('mij U dieswegens')
+355	353	160"	160"	160"	van het	van het	WORD	HIGH	V-slot right after 158"='van' (#203, #280, #291)
+356	354	76~	76~	76~	eenigzins	eenigzins	WORD	HIGH	EE-slot right after 74~='een-' (#261)
+357	355	807~	807~	807~	in	interesseerende	SYLL	HIGH	Codebook 'in' used syllabically; confirmed D4@39 ('in zijn functien'); I-slot after 800~='iets', 801~='ik'
+358	356	52"	52"	52"	ter	interesseerende	SYLL	HIGH	T-slot of "-series (47"='tegen', 52"='-ter-', 65"='ter-')
+359	357	330~	330~	330~	es	interesseerende	SYLL	HIGH	Internal repeat #12 ('secret-es-se')
+360	358	717x	717x	717x	seer	interesseerende	SYLL	HIGH	Internal repeat #299 ('favori-seer-en')
+361	359	398~	398~	398~	ende	interesseerende	SYLL	HIGH	Internal repeat #199 ('vermeen-ende'); confirmed D1@227
+362	360	403"	403"	403"	verslag	verslag	WORD	HIGH	V-slot right before 404"='vertrek' (#91)
+363	361	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #80, #186, #216, #268, #379
+364	362	911=	911=	911=	doen	doen; —	WORD	HIGH	D-slot of =-series (between 903= 'die' and 916= '-dringen')
+365	363	138~	138~	138~	doch	doch	WORD	HIGH	Internal repeat #96; confirmed D3@54
+366	364	652~	652~	652~	ik zal	ik zal	WORD	HIGH	I-slot of ~-series (right before 658~='-ing', 665~='is'); #367-368 locked as 'zoek-en' by 733"='-en'
+367	365	552"	552"	552"	zoek	zoeken	SYLL	HIGH	Z-slot of "-series (between 545"='zelv' and 555"='zulks')
+368	366	733"	733"	733"	en	zoeken	SYLL	HIGH	Internal repeats #167, #177, #218, #231
+369	367	297"	297"	297"	tot	tot	WORD	HIGH	T-slot of "-series (294"='tijd', 297"='tot', 306"='-tu-')
+370	368	782~	782~	782~	het	het	WORD	HIGH	Confirmed D1@125, 200, 254, D3@114, D4@22, D6@10
+371	369	853=	853=	853=	einde	einde	WORD	HIGH	E-slot of =-series (right after 849= 'eens')
+372	370	124~	124~	124~	der	der	WORD	HIGH	Internal repeat #24; confirmed D3@20, D6@43
+373	371	862~	862~	862~	Hon	Honds	SYLL	HIGH	HO-slot of ~-series (850~='hand', 860~='hier', 862~='Hon-')
+374	372	73x	73x	73x	d	Honds	SYLL	HIGH	Confirmed D1@175 ('gepostponeer-d'), D1@346 ('schijn-t')
+375	373	994~	994~	994~	s	Honds	SYLL	HIGH	Internal repeats #29, #334; confirmed D1@208, 258, 288
+376	374	113~	113~	113~	dagen	dagen	WORD	HIGH	DA-slot of ~-series (right before 116~='de', 122~='-den', 124~='der')
+377	375	50x	50x	50x	nog	nog	WORD	HIGH	Adjacent to 51x='noodig' (#237) in x-series
+378	376	784~	784~	784~	hier	hier	WORD	HIGH	Internal repeat #245; right after 782~='het' (#370)
+379	377	740x	740x	740x	te	te	WORD	HIGH	Internal repeats #80, #186, #216, #268, #363
+380	378	759=	759=	759=	blijven	blijven.	WORD	HIGH	Internal repeats #116, #315
+381	379	257x	257x	257x	<end>	<end_cipher>	CTRL	CTRL	End-of-cipher control marker; confirmed D1@347, D3@145, D4@68
+382	380	610=	610=	610=	<null>	<trailing_null_1>	NULL	HIGH	Trailing null #1 (round decade number)
+383	381	654=	654=	654=	<null>	<trailing_null_2>	NULL	HIGH	Trailing null #2
+384	382	193~	193~	193~	<null>	<trailing_null_3>	NULL	HIGH	Trailing null #3
+385	383	170~	170~	170~	<null>	<trailing_null_4>	NULL	HIGH	Trailing null #4 (round decade number)
+386	384	333~	333~	333~	<null>	<trailing_null_5>	NULL	HIGH	Trailing null #5 (repdigit null)
+387	385	533~	533~	533~	<null>	<trailing_null_6>	NULL	HIGH	Trailing null #6

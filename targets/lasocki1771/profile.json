@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "target": "lasocki1771",
+ "title": "Roch Lasocki (Pera) to Teodor Wessel, c. 1770-1771, system A (AP Łódź, Archiwum rodziny Bartoszewiczów, 39/592/0/1.4/138): numerical nomenclator rebuilt from the period interlinear decipherment of three pages, tested once on a fourth glossed page held out (s138), and a ten-page letter without gloss (s054-s063) decoded in part, nothing read",
+ "documents": [
+  {
+   "id": "apl-bartoszewicz-138-s054-s062",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/138, scans 54-62",
+   "date": "undated (c. 1770-1771: Russian fleet before the Dardanelles, Baron de Tott, Orlov)",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "Pera (Constantinople) -> Teodor Wessel",
+   "language": "French (ending in Polish clear, signed Lasocki)",
+   "pages": 9,
+   "read": "not read",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No interlinear decipherment on these pages; only the closing lines of s062 are in Polish clear.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3722,
+    "distinct": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/s054.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), not reproduced",
+    "image_quality": "good",
+    "notes": "One pass. s054-s057 and s062 by Claude Sonnet; s058-s061 by a Sonnet sub-agent. Audit (Claude Opus 5.5) re-read about 480 numbers of s058, s060 and s061 against the images: 2 to 4 doubtful or wrong (7/1, 3/2), about 0.5-1 %. Not checked by a person."
+   }
+  },
+  {
+   "id": "apl-bartoszewicz-138-s063",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/138, scan 63 (top)",
+   "date": "undated",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "language": "French",
+   "pages": 1,
+   "read": "not read",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/s063.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi, not reproduced",
+    "image_quality": "good",
+    "notes": "One pass by Claude Sonnet. Not checked by a person."
+   }
+  },
+  {
+   "id": "apl-bartoszewicz-138-glossed",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/138, scans 67, 68, 83 (training) and 138 (held-out test)",
+   "date": "undated",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "language": "French",
+   "pages": 4,
+   "read": "read",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Period decipherment written under each number, unit by unit. It is the period decipherer's reading, not ours.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 467,
+    "unit": "code groups",
+    "measured": true,
+    "file": "validation/my138.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi, not reproduced",
+    "image_quality": "good",
+    "notes": "Number/gloss pairs of s138 aligned twice: lines 1-9 by the contributor's agent (validation/ctrl138.txt, 191 pairs), and the whole page by the audit agent (validation/my138.txt, 457 pairs, 10 excluded). The s067, s068 and s083 pairs behind table v2 were not saved as files."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "French numerical nomenclator, one number per plaintext unit, numbers separated by dots: letters with homophones (i = 11/37/77), syllables (ra 49, en 52, ai 51, que 23, ge 202, com 17), words and names (cour 83, Russie 104, Vienne 205, la Porte 204, Roi 105, Confédération 808). Some numbers carry two or three values in the period gloss (103 Paix/Prusse/Pologne, 205 Vienne/Varsovie). About 85 distinct numbers in 3,722 groups.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 85,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 60,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "The same volume holds a second numerical system (system B: three-digit numbers, Polish plaintext) in the Pera dispatches of 3 Oct and 18 Nov 1771, catalogue 4690 and 4691. System A was not tried on them; they look different."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The period decipherer glossed scans 67, 68, 83 and 138 in the volume. catalogue.json and research/leads.json of dbourdeau/cyphersolver were searched on 8 Dec 2026 for Lasocki, Wessel, Bartoszewicz and 1.4/138: only catalogue 4690 and 4691 (system B pages of the same unit). No target and no pull request on this volume. Printed literature (Konopczyński on the Bar Confederation) not consulted.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the volume and set the rules (frozen table, RFC 3161 timestamp, one measurement on a held-out page, 95 % rule for 'read'). AI agents transcribed, aligned, built the table, measured, decoded and audited. No person has checked the transcriptions, the table or the decoding.",
+  "models": [
+   "Claude Sonnet 5.5 (Anthropic), agents run by Brice Dudout: screening, transcription, alignment, tables v1-v2, measurement, decoding",
+   "Claude Opus 5.5 (Anthropic): hostile audit, whole-page re-alignment of s138, re-measurement, transcription spot check, strict word count on s060, write-up"
+  ],
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-08"
+ },
+ "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "access",
+   "what": "Whole unit downloaded from szukajwarchiwach.gov.pl (154 scans, 1 request every 8 s). Images kept private; none in this PR.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "statistics",
+   "what": "Screening of the 154 scans: 22 pages of system A (small dotted numbers, French), 16 of system B (three-digit numbers, Polish). Four system A pages carry the period interlinear decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Table v1 (44 codes) from s067 lines 1-12; checked on s067 lines 13-19 (same page): coverage 0.79, agreement 1.00. Not an independent test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Table v2 (60 codes, several values each) from the glosses of s067, s068 and s083. Frozen: sha256 c9d8b2fc...bc52, DigiCert RFC 3161 token 17:43:08 GMT (validation/t2.tsr).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-2 (coverage >= 0.50 and agreement >= 0.85; 2000 permuted tables) measured once on held-out s138 against its period gloss: lines 1-9 only, 191 pairs, coverage 0.990, agreement 0.989; permuted tables mean 0.02, best 0.22. Passed. Pre-registration not timestamped (hash only). The pre-registration said 'whole page'; only lines 1-9 were aligned, and about ten pairs were dropped without the '?' mark the rule required.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Audit: the DigiCert token verifies (chain from the token, root DigiCert Trusted Root G4) and its imprint is the hash of table_v2.json; the 191-pair measurement replays exactly. Whole-page re-alignment of s138 (457 pairs, 10 excluded as uncertain): coverage 0.976, strict agreement 0.960 (0.966 without an abbreviation artefact), best of 2000 permuted tables 0.209. Passes the bar 0.85 and +0.30 over the best control. That bar was applied by the audit; it was not pre-registered. The disagreements are homophones or abbreviations (29 = m, 52 = ent, 15 = me). s138 had been seen at the screening stage before the freeze; every value of v2 that s138 uses is also glossed on s067, s068 or s083.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "s054-s063 transcribed (3,797 numbers, 9 illegible), decoded with table v2 plus 17 = com and 88 = france (unedited decodings in decoding/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "An independent model reader (Claude Sonnet sub-agent, decoded strings only) estimated 49 % of 1,060 words readable. Strict count by the audit on s060 (742 characters): 75 sure words of 109 (0.69), 21 probable, 3 restored, 10 unresolved. Codes 105 (Roi), 74 (y), 75 (z) and 44 (f) are glossed on s067 or s138 but are not in the frozen table. The decoder shows 103 as 'Paix' by default where the context gives 'le Roi de Prusse' or 'de Pologne'. Not a reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "catalogue.json, research/leads.json, targets and pull requests of the repository: nothing on system A. Printed literature not consulted.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "control",
+   "what": "Maintainer review (PR #1536): re-ran validation/measure.py on table_v2.json with my138.txt (whole page) and ctrl138.txt (lines 1-9); sha256 of table_v2.json and the imprint of the DigiCert reply t2.tsr (17:43:08 GMT, 8 Dec 2026) checked with openssl ts -reply. Result: 0.960 strict / 0.976 coverage on 457 pairs, best permuted 0.209; 0.989 on 191 pairs; hash and imprint match. Images not re-checked (szukajwarchiwach.gov.pl refused by this session's network).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Maintainer web search (Polish) for Lasocki, Wessel, Constantinople and cipher letters. Result: Kazimierz Pułaski's study of the Bar Confederation (chapters on Roch Lasocki in Turkey and on Wessel; mentions letters in cipher) located but not reachable from this session; not yet checked for a printed decipherment of these letters. research/sweep_2026-12-07_500_wessel/README.md adds that Pułaski's Szkice i poszukiwania historyczne, series 4 (1909) prints selected Lasocki communications; whether any of them is the s054-s063 letter is not checked. research/sweep_2026-12-07_500_wessel_followup/README.md notes French clean text on s050-s053, just before s054-s063: not yet compared.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The period decipherer wrote the plaintext under the numbers on four pages of the volume. A table built from three of them (frozen and timestamped) reproduces the gloss of the fourth (s138) at 0.96 strict agreement on the whole page. It then decodes s054-s063, which have no gloss.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.49,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Independent model reader's own estimate over s054-s063 (516 of 1,060 words). The only strict count (sure / {probable} / [restored] / <unresolved>) is on s060: 75 of 109 words sure (0.69), reading-s060.md. The 95 percent bar is not met on any page.",
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-08",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered held-out test on s138 (not docs/_validate.py), re-done on the whole page by the audit: agreement 0.960 strict on 446 covered pairs, best of 2000 permuted tables 0.209. One page, the period gloss as reference; not repeated on a second held-out page.",
+   "model": "agreement of the table value with the period gloss, pair by pair",
+   "tokens": 457,
+   "score": 0.96
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Screening, transcription of s054-s063, table v1-v2, frozen test on s138, decoding, by Claude agents (Sonnet 5.5) run by Brice Dudout; audit and whole-page re-measurement by Claude Opus 5.5. Not checked by a person. Scans: Archiwum Państwowe w Łodzi, 39/592/0/1.4/138, not reproduced.",
+    "date": "2026-12-08"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "s054-s063: about half of the words are not sure (49 % estimated, 69 % strict on s060); homophones not resolved by a word model",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Glossed values 105 Roi, 74 y, 75 z, 44 f, 29 m are outside the frozen table; a new freeze and a second held-out glossed page (s087 or s088) are needed",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "System A pages s070, s073-s077, s087-s088 not transcribed",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "apl-bartoszewicz-138-s054-s062",
+    "label": "s054-s062, Lasocki to Wessel (Pera, c. 1770-1771), letter without gloss",
+    "transcription": "transcriptions/",
+    "decryption": "decoding/",
+    "reading": "reading-s060.md",
+    "cipher_markup": "**",
+    "clear_markup": "{}",
+    "language": "fr",
+    "state": "decoded, not read",
+    "read_share": 0.49,
+    "summary": "French diplomatic letter: the Porte, mediation, the King of Prussia and the Danzig affair, a subsidy to Russia, the French ambassador and Baron de Tott, the Russian fleet and the Dardanelles, money for the confederates. The letter ends in Polish clear, signed Lasocki. Topics only; no sentence is claimed.",
+    "note": "Decoded in part. No reading_review: the state is 'decoded, not read' and no person has read it."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or crop in the repository. Working files are in French. Key licence CC BY 4.0."
+ }
+}

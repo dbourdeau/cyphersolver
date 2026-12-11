@@ -1,0 +1,23 @@
+TAMIS v0.1 — stage 1 ("Crible"), blind. Each contact sheet (planche_XX.jpg) is a grid of 48 numbered thumbnails of single archive pages. The cell label "N  vXXX[g/d]" gives the cell number, the view number and, when a spread was split, the left or right page.
+
+For each sheet you are given, open it with the Read tool and list the cells whose page LOOKS ENCIPHERED, fully or partly:
+- rows of digit groups (e.g. "47.258.12.903" or "125 36 487");
+- blocks of invented symbols or unusual signs;
+- letters in meaningless regular groups;
+- a key/nomenclator table (columns pairing words with numbers or signs).
+
+A cipher deciphered at the time often has the plaintext written small BETWEEN the cipher lines. At thumbnail scale such a page looks UNUSUALLY DARK AND DENSE, with lines packed in pairs. Compare each page with its neighbours.
+
+Other cues at thumbnail scale: very regular spacing of short groups, columns of numbers inside a letter, a texture different from normal handwriting.
+
+These are NOT cipher: ordinary letters at normal line spacing, account books with sums in a right-hand column, printed forms, covers, blank pages, colour charts.
+
+Mark each flagged cell:
+- H (clearly) ONLY if you can actually see digit groups, rows of numbers, invented signs or a key table on the thumbnail;
+- L (maybe) for a page that is only unusually dark, dense or tightly written, or for a short block you cannot make out. A page that is merely written in a tight hand, or that shows ink from the other side bleeding through, stays L at most.
+
+Only open the sheets you are given. Do not open index.tsv, crible_sonnet.tsv or any other file, and do not look for an answer key.
+
+APPEND your results to the crible_sonnet.tsv file of the same folder, one line per flagged cell: planche<TAB>case<TAB>vue<TAB>H|L.
+
+Final answer: the number of sheets read and the cells flagged H, plus the number flagged L.

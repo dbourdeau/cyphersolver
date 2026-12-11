@@ -1,0 +1,384 @@
+{
+ "note": "Step 7 (user, 1 Dec): the yardstick. Every element the sources show, with its status in the model: present (as the source shows it, within the confidence noted), approximate (there, but simplified or placed by eye), missing. Sources: Coste pl. XXI (plan, section), XXII (tomb), XXIII (sanctuary), XXIV (portal), XXV (courtyard), XXVI (exterior); photographs of 1992, 1999, 2008. Update a row whenever its element changes; python -I tools/checklist.py rebuilds CHECKLIST.md.",
+ "elements": [
+  {
+   "area": "Entrance",
+   "element": "Portal: keel-arched recess, 37.5 m high",
+   "source": "XXIV",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: muqarnas half-dome of tiered cells with a fluted conch",
+   "source": "XXIV",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: carved panel stacks on both pylons",
+   "source": "XXIV",
+   "status": "approximate",
+   "conf": "C",
+   "note": "six motif kinds drawn by rule, not the plate's own panels"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: twisted colonnettes",
+   "source": "XXIV",
+   "status": "present",
+   "conf": "C"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: inscription bands (under the cornice, under the hood, over the door)",
+   "source": "XXIV",
+   "status": "approximate",
+   "conf": "C",
+   "note": "lettering is a calligraphic rhythm, not the text"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: muqarnas cornice and fleur cresting",
+   "source": "XXIV",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: bronze-faced door leaves, grille window, door frame",
+   "source": "XXIV",
+   "status": "approximate",
+   "conf": "C",
+   "note": "leaves stand open so the door is walkable"
+  },
+  {
+   "area": "Entrance",
+   "element": "Portal: flight of steps along the facade",
+   "source": "XXIV",
+   "status": "approximate",
+   "conf": "C",
+   "note": "28 risers of 0.2 m where the plate draws 9"
+  },
+  {
+   "area": "Entrance",
+   "element": "Domed vestibule with a muqarnas dome",
+   "source": "plan XXI",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Entrance",
+   "element": "Bent corridor to the sahn",
+   "source": "plan XXI, 1908 plan",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Exterior",
+   "element": "Long street facades with full-height recessed bays and stacked windows",
+   "source": "XXVI, photographs",
+   "status": "approximate",
+   "conf": "C",
+   "note": "bays framed, not cut into the wall"
+  },
+  {
+   "area": "Exterior",
+   "element": "Muqarnas cornice and cresting along every roofline",
+   "source": "XXVI, photographs",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Exterior",
+   "element": "Straight long walls",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C",
+   "note": "middle stretch of the south wall straightened; west stretch still bends"
+  },
+  {
+   "area": "Exterior",
+   "element": "Round banded corner towers carrying the minarets",
+   "source": "XXVI, photographs",
+   "status": "approximate",
+   "conf": "C",
+   "note": "round to the roof, a square base above it"
+  },
+  {
+   "area": "Exterior",
+   "element": "Shops along the base of the qibla side",
+   "source": "XXVI",
+   "status": "approximate",
+   "conf": "C",
+   "note": "a row of 14 one-storey shops with awnings and benches, sizes by eye from XXVI"
+  },
+  {
+   "area": "Exterior",
+   "element": "Warm limestone with pink courses (Coste's period)",
+   "source": "XXV, XXVI",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Block, 28 m square, 34.5 m to the cornice",
+   "source": "XXI, XXII",
+   "status": "present",
+   "conf": "A-"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Facades: two recessed panels a side, paired windows, door recesses, rosette oculus",
+   "source": "photographs, XXVI",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Deep muqarnas cornice and cresting",
+   "source": "photographs",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Drum with windows and domed turrets",
+   "source": "photographs, XXVI",
+   "status": "approximate",
+   "conf": "C",
+   "note": "the drum lifts the dome 3.2 m above Coste's crown"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Dome",
+   "source": "XXI, photographs",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Tomb chamber: muqarnas pendentives",
+   "source": "XXII",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Tomb chamber: qibla wall with mihrab and marble panelling",
+   "source": "XXII",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Tomb chamber: painted inner dome and inscription band",
+   "source": "XXII",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Mausoleum",
+   "element": "Tomb chamber: cenotaph and its enclosure",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Minarets",
+   "element": "Two minarets, the north one shorter",
+   "source": "photographs, XXVI",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Minarets",
+   "element": "Octagonal banded shafts with framed panels",
+   "source": "photographs, XXVI",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Minarets",
+   "element": "Muqarnas balconies with pierced parapets",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Minarets",
+   "element": "Open pavilions, onion domes, finials",
+   "source": "photographs, XXVI",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Sahn",
+   "element": "Sahn 32.8 m by 31 m with four iwans",
+   "source": "plan XXI, 1908 plan",
+   "status": "present",
+   "conf": "A-"
+  },
+  {
+   "area": "Sahn",
+   "element": "Iwan arches with red-and-cream voussoir bands to the floor",
+   "source": "XXV",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Sahn",
+   "element": "Fleur cresting and red band along the sahn facades",
+   "source": "XXV",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Sahn",
+   "element": "Stacked grille windows and ablaq doorways on the sahn walls",
+   "source": "XXV",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Sahn",
+   "element": "Ablution fountain: columns, eave, drum, dome with a band",
+   "source": "XXV",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Sahn",
+   "element": "Second kiosk over a water jar",
+   "source": "XXV",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Sahn",
+   "element": "Polychrome marble paving",
+   "source": "XXV",
+   "status": "approximate",
+   "conf": "C",
+   "note": "pattern by rule"
+  },
+  {
+   "area": "Sahn",
+   "element": "Hanging lamps in the iwans",
+   "source": "XXV, photographs",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Mihrab: niche, conch, columns, gilded inlaid frame",
+   "source": "photographs, XXIII",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Minbar",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Marble dado",
+   "source": "photographs, XXIII",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Great stucco inscription frieze",
+   "source": "photographs, XXIII",
+   "status": "approximate",
+   "conf": "C",
+   "note": "a drawn band, not carved relief"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Upper windows with stucco grilles and oculus",
+   "source": "photographs, XXIII",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Dikka",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C",
+   "note": "dark timber deck on 14 slender stone columns, open below, a turned rail and a ladder (rebuilt after the 2008 photograph; three reviews had read the earlier carved tribune as a box)"
+  },
+  {
+   "area": "Qibla iwan",
+   "element": "Doors to the tomb (left, grilled) and right",
+   "source": "photographs",
+   "status": "approximate",
+   "conf": "C",
+   "note": "the left door is an open passage, not grilled, so it is walkable"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Four madrasa courts",
+   "source": "plan XXI",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Court iwans",
+   "source": "plan XXI",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Storeys of cells with windows on the courts",
+   "source": "XXI section",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Court basins",
+   "source": "plan XXI",
+   "status": "present",
+   "conf": "B"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Stairs beside each court",
+   "source": "plan XXI",
+   "status": "approximate",
+   "note": "five walkable switchback shafts placed by rule (Coste draws narrower stairs beside each court), each landing on every storey and reaching the roof",
+   "conf": "C"
+  },
+  {
+   "area": "Madrasas",
+   "element": "Upper-storey cells you can enter",
+   "source": "XXI section",
+   "status": "approximate",
+   "conf": "C",
+   "note": "four storeys (floors at 9, 15, 21, 27 m) in every madrasa block, connected room to room by doorways cut by rule and by 5 stairs that land on every storey; no source shows the upper plans"
+  },
+  {
+   "area": "Roof",
+   "element": "Roof terraces reachable on foot",
+   "source": "-",
+   "status": "approximate",
+   "conf": "C"
+  },
+  {
+   "area": "Library",
+   "element": "The library",
+   "source": "none found",
+   "status": "missing",
+   "note": "no documented position"
+  }
+ ]
+}

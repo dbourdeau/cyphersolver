@@ -1,0 +1,50 @@
+{
+ "key": "key/key_B_v3.tsv",
+ "tx": "tests/No12/TX_No12_test.txt",
+ "clear_letters": 2020,
+ "groups_all": 497,
+ "groups_scored": 481,
+ "SP_min1": {
+  "hits": 339,
+  "scored": 481,
+  "R": 0.7048,
+  "matched_letters": 764
+ },
+ "SP_min3": {
+  "hits": 103,
+  "scored": 236,
+  "R": 0.4364,
+  "matched_letters": 385
+ },
+ "SPT_min1": {
+  "hits": 400,
+  "scored": 481,
+  "R": 0.8316,
+  "matched_letters": 968
+ },
+ "SPT_min3": {
+  "hits": 139,
+  "scored": 205,
+  "R": 0.678,
+  "matched_letters": 549
+ },
+ "valued_SP": 352,
+ "controls_seed20261112": {
+  "real_hits": 339,
+  "key_shuffle_max": 138,
+  "key_shuffle_mean": 97.2,
+  "key_rank": 1,
+  "cipher_shuffle_max": 178,
+  "cipher_shuffle_mean": 161.89,
+  "cipher_rank": 1
+ },
+ "controls_seed7": {
+  "real_hits": 339,
+  "key_shuffle_max": 139,
+  "key_shuffle_mean": 97.22,
+  "key_rank": 1,
+  "cipher_shuffle_max": 176,
+  "cipher_shuffle_mean": 161.89,
+  "cipher_rank": 1
+ }
+}

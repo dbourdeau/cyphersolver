@@ -28,3 +28,5 @@ What these copies are and are not:
   cipher records is not a claim that each record was read as that whole unit.
 - These copies were not searched for f.102, f.104 or f.204; the gap in `../NOTES.md` that names Nr. 540 for those
   slips stays open.
+
+The December 2026 follow-up located the office copy for f. 104 at Nr. 540 Bd. 4, f. 148r. It identifies the parties to the conflicting reports about Magdeburg in the May 1646 diary. [No. 22 manuscript comparison](no22_1646/READING.md)

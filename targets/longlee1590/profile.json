@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "longlee1590",
- "title": "Longlée to Henri IV, duplicate of a dispatch from Madrid [Dec 1589 - Feb 1590]: unpublished, read in part (63.7% certain words; 88.7% with probable)",
+ "title": "Longlée to Henri IV, duplicate of a dispatch from Madrid [Dec 1589 - Feb 1590]: unpublished, read in part (64.0% certain words; 91.6% with probable)",
  "documents": [
   {
    "id": "bne-mss994-f67",
@@ -78,7 +78,7 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-10-29",
-  "last_date": "2026-11-12",
+  "last_date": "2026-12-03",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -165,6 +165,24 @@
    "kind": "reading",
    "what": "Review of PR #820 (Daniel Bourdeau): 'prisse' (f67v-02) and 'duc' (f67r-29), certain on the first label of untested hesitation tokens {SS|S5} and {D1|S5}, marked probable; 'de' in '{Tousinet} [de] deux' (f67r-13), with no letters in decryption.txt, marked restored. Sure words only 308/479 = 0.643 -> 305/479 = 0.637; certain + probable 0.889 -> 0.887. Still read in part.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Blind sign sheet longlee-fable-0212 on shapes proposed by a model (Fable) from the DECODE R2253 images (rule hashed and timestamped before the thumbnails, 3 hidden controls passed): 'de Parme' certain in place of 'Portugal'; 'i'ossasse affermar', 'pour', 'par estant' probable; 7 tokens of transcription.txt changed, key K4 unchanged. 479 -> 477 words; certain + probable 0.887 -> 0.901.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Independent reading by Fable (Anthropic API), not checked by a person, taken as input on Brice Dudout's instruction; words resting on it are probable at most. 'ay acheminé', '[i'ay] dicts', 'affermer', 'continuera', 'au gouuernement'. For 'continuera' and 'au gouuernement' the decrypt is kept as Brice saw the two signs (plain ∞, l, on 11 Nov 2026): the words are read from the sense as a cipher slip, as for 'fault'. Three of Fable's low-confidence proposals set aside. 475 words: 305 certain, 130 probable, 10 restored, 30 unresolved as the author counted; sure words 305/475 = 0.642 (304/475 = 0.640 with 'Parme' held probable by the review of 5 Dec 2026), certain + probable 0.916.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "what": "Maintainer review (round 12) of PR #1213: the files of sheet longlee-fable-0212 (rule, answers, hashes, timestamp) were asked for on 3 Dec 2026 and not supplied. 'Parme' held probable until they are (304/475 = 0.640 sure), the sheet's effects recorded in sign_check/sheet-longlee-fable-0212-record.md from the author's comment on #820, and the files of 20 Nov 2026 kept as dated copies beside the live ones.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -176,9 +194,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.637,
+  "fraction_read": 0.64,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure words only, over cipher words (rule of PR #728), counted on reading.md on 19 Nov 2026 after blind sign sheet J and after marking {x} the places of the decrypt audit (16 Nov 2026) where a word given as certain still differed from decryption.txt: 479 cipher words, 308 certain, 118 probable, 8 restored, 45 unresolved (estimated words per segment); 308/479 = 0.643. Certain + probable = 426/479 = 0.889. Unchanged after blind sign sheet J2 (20 Nov 2026): 'deux' became certain and 'Roisieux' probable. Review of #820 (20 Nov 2026): 'prisse' and 'duc' (first labels of untested hesitation tokens {SS|S5}, {D1|S5}) marked probable and 'de' in '{Tousinet} [de] deux' (no letters in decryption.txt) restored: 305 certain, 120 probable, 9 restored, 45 unresolved; 305/479 = 0.637; certain + probable 425/479 = 0.887. Before: 478 words, 310 certain, 107 probable, 8 restored, 53 unresolved; the profile then gave certain + probable, 417/478 = 0.872 (sure words only, as printed: 310/478 = 0.649; with the 12 audit places as holes about 298/478 = 0.623).",
+  "fraction_read_source": "Sure words only, over cipher words (rule of PR #728), counted on reading.md on 3 Dec 2026 after blind sign sheet longlee-fable-0212 and the integration of Fable's independent reading: 475 cipher words, 304 certain, 131 probable, 10 restored, 30 unresolved (estimated words per segment); 304/475 = 0.640 (the author counted 305/475 = 0.642 with 'Parme' certain; the maintainer review of 5 Dec 2026 holds 'Parme' probable until the files of sheet longlee-fable-0212 are in sign_check/). Certain + probable = 435/475 = 0.916 (f. 67r 0.954, f. 67v 0.845). Earlier: Sure words only, over cipher words (rule of PR #728), counted on reading.md on 19 Nov 2026 after blind sign sheet J and after marking {x} the places of the decrypt audit (16 Nov 2026) where a word given as certain still differed from decryption.txt: 479 cipher words, 308 certain, 118 probable, 8 restored, 45 unresolved (estimated words per segment); 308/479 = 0.643. Certain + probable = 426/479 = 0.889. Unchanged after blind sign sheet J2 (20 Nov 2026): 'deux' became certain and 'Roisieux' probable. Review of #820 (20 Nov 2026): 'prisse' and 'duc' (first labels of untested hesitation tokens {SS|S5}, {D1|S5}) marked probable and 'de' in '{Tousinet} [de] deux' (no letters in decryption.txt) restored: 305 certain, 120 probable, 9 restored, 45 unresolved; 305/479 = 0.637; certain + probable 425/479 = 0.887. Before: 478 words, 310 certain, 107 probable, 8 restored, 53 unresolved; the profile then gave certain + probable, 417/478 = 0.872 (sure words only, as printed: 310/478 = 0.649; with the 12 audit places as holes about 298/478 = 0.623).",
   "verification": [
    "matched control",
    "historical consistency"
@@ -198,7 +216,7 @@
   ],
   "gaps": [
    {
-    "item": "45 words in unresolved segments (doubtful sign shapes in this copy; 25 on f. 67r and 20 on f. 67v, where the share is higher; 20 Nov 2026)",
+    "item": "30 words in unresolved segments (doubtful sign shapes in this copy; 10 on f. 67r and 20 on f. 67v; 3 Dec 2026)",
     "blocker": "illegible"
    }
   ],
@@ -212,13 +230,13 @@
     "translation": "translation.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.637,
-    "summary": "Pierre de Ségusson, sieur de Longlée, the French resident at Madrid, wrote in cipher to Henry IV early in 1590. The packet was intercepted: its copy, “Dupp. d’une despesche”, is now in the Biblioteca Nacional de España, with two other letters of Longlée that the Spaniards had deciphered by Luis Valle de la Cerda. Those two letters (3 March and 1 April 1590) were edited by Albert Mousset in 1912 from the originals at the French Foreign Office; this one was not, and no contemporary decipherment accompanies the copy. We publish the reading as far as we could take it, gaps included: 88.7% of the words certain or probable, 63.7% certain (20 Nov 2026), below the 95% threshold we hold ourselves to. It shows an envoy of the Duke of Mercœur at Madrid asking that Philip II declare openly against Henry IV and seize the goods of royalist Frenchmen.",
+    "read_share": 0.64,
+    "summary": "Pierre de Ségusson, sieur de Longlée, the French resident at Madrid, wrote in cipher to Henry IV early in 1590. The packet was intercepted: its copy, “Dupp. d’une despesche”, is now in the Biblioteca Nacional de España, with two other letters of Longlée that the Spaniards had deciphered by Luis Valle de la Cerda. Those two letters (3 March and 1 April 1590) were edited by Albert Mousset in 1912 from the originals at the French Foreign Office; this one was not, and no contemporary decipherment accompanies the copy. We publish the reading as far as we could take it, gaps included: 91.6% of the words certain or probable, 64.0% certain (5 Dec 2026; 64.2% with 'Parme' certain, 3 Dec 2026), below the 95% threshold we hold ourselves to. It shows an envoy of the Duke of Mercœur at Madrid asking that Philip II declare openly against Henry IV and seize the goods of royalist Frenchmen.",
     "reading_review": {
      "grade": "B",
-     "by": "integration review of PR #820 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-20",
-     "note": "Grade given by the reviewer, not by the author of the reading; it replaces the contributor-side entry of 11 Nov 2026 (grade B, Claude Opus 5.5 for Brice Dudout). reading.md was read as French sentences against translation.md and recounted from its marks: 479 cipher words, 305 certain, 120 probable, 9 restored, 45 unresolved (estimated words per segment), so 305/479 = 0.637 sure (f. 67r 203/311, f. 67v 102/168). A decoder written by the reviewer from key_K4.tsv and key_K4_supplement.tsv reproduces decryption.txt on all 46 lines. F. 67r builds sentences throughout: the duplicate sent by Bayonne, no preparations beyond the fleet of sixty or eighty ships against the English, the arrival on the 21st of Tornasoni for the Duke of Mercoeur, what he is thought to ask of Philip II, Roisieux expected for Mayenne, money given to keep the war going. Its last sentence (the duke 'de Portugal', the government of the Low Countries, Savoy asking for help) is in pieces. F. 67v is coherent in clauses with a hole in most of them: Sessa to Rome, Olivares to withdraw, no dispatch since 3 November, 'la defence de l'eglise catholique'. Coherent but raw; read in part. The English is a summary, not a translation. An untested suggestion of this review, not part of the reading and not counted: lines 29 to 30 of f. 67r (decrypt 'sleducdeportugalmeconltinlera ... augoulernee / mentdespaibbas') may read 'le duc de Parme continuera encor quelque temps au gouuernement des pais bas'; it needs three sign shapes looked at on the image (f67r-29, positions 9, 19 and 41, counted from 0). Not checked against the DECODE images. A model's reading: no person has checked it."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 12)",
+     "date": "2026-12-05",
+     "note": "Grade B kept. Round-12 review of PR #1213 (follow-up to #820): reading.md was recounted from its marks with a script of the reviewer's: 475 cipher words, of which 305 plain, 130 {probable}, 10 [restored], 30 unresolved as the author gave them (f. 67r 203/90/4/10, f. 67v 102/40/6/20); read as French sentences against translation.md. F. 67r builds sentences throughout, now ending 'le duc de Parme continuera encor quelque temps au gouuernement des pais bas, celui de Sauoie demande secours', which fits Alexander Farnese in 1590. F. 67v is coherent in clauses with a hole in most of them (Sessa to Rome, Olivares, no dispatch since 3 November). 'Parme' is held probable here (304/475 = 0.640 sure) because the rule, answers and hashes of sheet longlee-fable-0212 are not in sign_check/; it returns to certain when they are. 'continuera' and 'au gouuernement' are read from the sense over two plain l (cipher slip), probable. Fable's independent proposals are probable at most. Earlier review (20 Nov 2026, grade B, integration of #820) superseded. Not checked against the DECODE images. A model's reading: no person has checked it."
     }
    }
   ],

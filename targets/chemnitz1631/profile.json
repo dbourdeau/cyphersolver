@@ -109,7 +109,7 @@
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
   ],
   "first_date": "2026-11-13",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -168,6 +168,25 @@
    ],
    "what": "Blind shape plate on the 4/7 figures (sign_check_2711/): Brice Dudout answered, AI agents built and scored; 7 targets + 3 controls, 3/3; 55 l.2 48→78, 56 l.3 24→27 and 49→79, 56 l.6 24→27 read as the open 7; sein stays 14 (probable), aber held restored (answer 4 with a remark), 57 gloss dem 73. Count 68 → 72 of 89 (0.764 → 0.809). Under 8 targets: no sign_check record.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "what": "Viktor Kvant (PR #1679): the key laid out as a four-row table with strides +24/+24/+23 from the glosses of 00057R; unglossed cells predicted from the strides and frozen (holdout v1: key from 00057R on 00058L, char 0.8042 vs 0.3007, under its 0.85 bar; holdout v2: table plus structural cells on the blind bare 00055-00056, lex 0.7770 vs 0.2252, passed; RFC 3161).",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 33): verify_replay.py 89 words, 0 mismatches; holdout check valid. Count from his provenance: 75 glossed + 8 structural = 83 of 89 (93.3%), 75 of 89 on glossed values alone; 3 inferred and 3 slips are holes. His 18 relabels of the blind transcription not checked on the images here, so the count is not adopted. Read in part, in progress.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -210,18 +229,30 @@
     "role": "pointer",
     "note": "lead 2570, Riksarkivet paging sweep of 13 Nov 2026",
     "date": "2026-11-13"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "key table in four rows with structural cells, two frozen held-out tests, reading file of 00055-00056 with provenance and relabel checks, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1679"
    }
   ],
   "gaps": [
    {
-    "item": "image 55: 5 cipher words (2 probable, 3 restored)",
-    "blocker": "not-attempted",
-    "detail": "re-read the doubtful figures on the image; test the restored values on their other occurrences"
+    "item": "images 55 and 56: 18 relabels of the blind transcription (relabel_checks.md) not checked on the images here",
+    "blocker": "workable",
+    "detail": "Riksarkivet IIIF R0000624_00055, 00056 at full size"
    },
    {
-    "item": "image 56: 12 cipher words (5 probable, 7 restored)",
-    "blocker": "not-attempted",
-    "detail": "same"
+    "item": "image 56: ge{w}ehr, ungetre{w}e (sign d for w) and fe{i}nd (inferred i stroke)",
+    "blocker": "no-key-material",
+    "detail": "the sign is never glossed on 00057R or 00058L"
+   },
+   {
+    "item": "unter{w}eilen (55), da{s} and d{e}m (56), the writer's slips",
+    "blocker": "illegible",
+    "detail": "read as written"
    },
    {
     "item": "further Chemnitz letters in Riksarkivet SE/RA/2106/F/XI/1392",
@@ -253,7 +284,7 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Writer identified from the signature ('M. Chemnitz') and the literature: Martin Chemnitz (1596-1645), sent by Gustav II Adolf to Nuremberg in October 1631. The glossed letter of image 57 is itself already read (the gloss), so it is not claimed.",
+  "notes": "Writer identified from the signature ('M. Chemnitz') and the literature: Martin Chemnitz (1596-1645), sent by Gustav II Adolf to Nuremberg in October 1631. The glossed letter of image 57 is itself already read (the gloss), so it is not claimed. Round 33 (PR #1679, Viktor Kvant): key table with structural cells tested blind; 83 of 89 by his provenance (75 on glossed values), not adopted until his 18 relabels are checked on the images.",
   "fraction_read": 0.809,
   "fraction_read_method": "measured",
   "fraction_read_source": "image 55 35/40, image 56 37/49, 72/89 after the blind plate of 27 Nov; 68/89 before"

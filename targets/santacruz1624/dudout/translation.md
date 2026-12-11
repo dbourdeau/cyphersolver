@@ -1,0 +1,2 @@
+# Translation — D.94, second paragraph (11 August 1625)
+The Duke of Feria has offered, through the Grand Chancellor of Milan, Antonio Ferrer, to give for the ships from here [two] pieces of ‹…› of those that are in the ‹…›; and I am now sending orders to the Duke to have them [given] to the ‹captain?› Martolosi, and that he go and receive them, and bring them to [Spain] in the ships under his charge. You will arrange it as is fitting.

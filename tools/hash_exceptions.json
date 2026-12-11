@@ -1,0 +1,381 @@
+{
+ "note": "Files whose SHA-256 in a hash manifest no longer matches, checked 9 Dec 2026, each with the reason. A manifest is a record of what was frozen: it is not rewritten to fit a later file, and a later deliberate edit is not undone. tools/frozen_attributes.py --verify skips these and fails on any other mismatch.",
+ "exceptions": [
+  {
+   "manifest": "targets/abel1797/frozen/PROTOCOLE.sha256",
+   "file": "targets/abel1797/frozen/PROTOCOLE.md",
+   "sha256": "ad9255426edd2bec19e3c0b7fbdc83ada456d5371bc2024862c46022242e9484",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/argumedo1921/beling/PLAN.sha256",
+   "file": "targets/argumedo1921/beling/PLAN.md",
+   "sha256": "17f94e7623447c896b3bb8a2b2554d88f3de7d80d9b6f94dbce56ab4931b5785",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/argumedo1921/beling/round2/transcription.sha256",
+   "file": "targets/argumedo1921/beling/round2/transcription.txt",
+   "sha256": "d7f87e77ef78f33b0ee3da35d7a77e64f60cbd58c66ae9c5199cafbeb7003bc9",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/becker1865/dudout/PREREG.sha256",
+   "file": "targets/becker1865/dudout/PREREG.md",
+   "sha256": "6e873b48593a123d373ab5381b9fcddddc6f2dfe95a5dc8ec08337a674e03724",
+   "kind": "edited-after",
+   "matches_commit": "81c0a3fa9b",
+   "reason": "deliberate later edit: the review round withheld the photographer's name (967be9d7639); the recorded hash matches the file at 81c0a3fa9b (2026-12-04)"
+  },
+  {
+   "manifest": "targets/becker1865/dudout/sign_check_0112/REGLE-SELECTION-v2.sha256",
+   "file": "targets/becker1865/dudout/sign_check_0112/REGLE-SELECTION.md",
+   "sha256": "6fc0ca4ab826ddf18fe266ed9542045a403a460ceeb900f26080511e34c8adbf",
+   "kind": "edited-after",
+   "matches_commit": "81c0a3fa9b",
+   "reason": "deliberate later edit: the review round withheld the photographer's name (967be9d7639); the recorded hash matches the file at 81c0a3fa9b (2026-12-04)"
+  },
+  {
+   "manifest": "targets/becker1865/dudout/sign_check_0112/REGLE-SELECTION-v2.sha256",
+   "file": "targets/becker1865/dudout/sign_check_0112/scripts/make_planche.py",
+   "sha256": "1d7bccce8a3b237278d49dae121ac6524be1d2be834b8e833cb5da685ba9ae17",
+   "kind": "edited-after",
+   "matches_commit": "81c0a3fa9b",
+   "reason": "deliberate later edit: the review round withheld the photographer's name (967be9d7639); the recorded hash matches the file at 81c0a3fa9b (2026-12-04)"
+  },
+  {
+   "manifest": "targets/boissiran1726/blind/planche-2711/REGLE-SELECTION.sha256",
+   "file": "targets/boissiran1726/blind/planche-2711/REGLE-SELECTION.md",
+   "sha256": "033239a3fcccb57e14a70bc05b83def075d3f76e9849541a6229663560779a9d",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/bonnac1753/validation/src/GEL-CHIFFRE-1753.sha256",
+   "file": "targets/bonnac1753/validation/src/NOTES-A.md",
+   "sha256": "39e62cc9ceba26590d2c4050a0cc8e37adf140aed811681e429c500c001a4924",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/champagne1590/dudout/sign_check_2511/plate_a/REGLE-SELECTION.sha256",
+   "file": "targets/champagne1590/dudout/sign_check_2511/plate_a/REGLE-SELECTION.md",
+   "sha256": "25dae0245571bc4853becf036508b9029bcf39b46dc2f63f98d4d868c6cd23d6",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/champagne1590/dudout/sign_check_2511/plate_a/REGLE-SELECTION.sha256",
+   "file": "targets/champagne1590/dudout/sign_check_2511/plate_a/scripts/boxes.py",
+   "sha256": "a5b3015d29a397b4bd3de5fd81affbb75e5265a9330410cd210f4cacaa31964e",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/champagne1590/dudout/sign_check_2511/plate_b/REGLE-SELECTION.sha256",
+   "file": "targets/champagne1590/dudout/sign_check_2511/plate_b/REGLE-SELECTION.md",
+   "sha256": "65ca1dc6ef31de77fc9922b0be0bbf333b4187b9d2c00e5c7dd901b214c554ae",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/champagne1590/dudout/sign_check_2511/plate_b/REGLE-SELECTION.sha256",
+   "file": "targets/champagne1590/dudout/sign_check_2511/plate_b/scripts/boxes.py",
+   "sha256": "b6802d2894cc917552e3f4aaed9e98bcf38ac118fb718379a4ae38fa5c003499",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/chauni1567/dudout/planche-0212/REGLE-SELECTION.sha256",
+   "file": "targets/chauni1567/dudout/planche-0212/REGLE-SELECTION.md",
+   "sha256": "6d1b750d089c1c4f2741ec8b5ea60bda0844066e0686c8ee0fe9bfdda2cdad52",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/cobham1588/dudout/frozen/plate-0212/REGLE-SELECTION.sha256",
+   "file": "targets/cobham1588/dudout/frozen/plate-0212/REGLE-SELECTION.md",
+   "sha256": "ca20d349767e66f36fdc6c4e56504a1a5585455179d65a3c4dacf9aa989682d5",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/cobham1588/dudout/frozen/plate-fable-0212/REGLE-SELECTION.sha256",
+   "file": "targets/cobham1588/dudout/frozen/plate-fable-0212/REGLE-SELECTION.md",
+   "sha256": "60abfb7b5f14be77e0b8834fdb38d9b96aead3ebbb543af04e46f080f43be139",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/diede1730/frozen/1149-1/PREREG-1730-A1.sha256",
+   "file": "targets/diede1730/frozen/1149-1/scripts/mklex.py",
+   "sha256": "79b9a5bd4d6492a09ba2df83c862ae0074bee16b3150a5c34238b7ed160e0aff",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/diede1730/frozen/1149-1/PREREG-1730.sha256",
+   "file": "targets/diede1730/frozen/1149-1/PREREG-1730.md",
+   "sha256": "318b1c222464706f5aabd804f359e6ed390053fb661cb98880ddcf23d843b9be",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/ercole1544/dudout/c175r_2711/sign_check_2711/REGLE-SELECTION.sha256",
+   "file": "targets/ercole1544/dudout/c175r_2711/sign_check_2711/REGLE-SELECTION.md",
+   "sha256": "0f169b250a42fa49279c8dc37a0da61a59106e8cc85a44271eb03a130b37af86",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION.md",
+   "sha256": "e938ae4252c145afd717a3ce5e10860c6f6c9ae645be0a9a1fa4dc60156bfe67",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/filonardi1637/dudout/planche-0212/REGLE-SELECTION.sha256",
+   "file": "targets/filonardi1637/dudout/planche-0212/scripts/make_spec.py",
+   "sha256": "d943cc1b19a7b4a82164b436a121f1ff3a09412a6ccd451af2738310b1c35cff",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/fourquevaux1568/dudout/planche-zh-0212/REGLE-SELECTION.sha256",
+   "file": "targets/fourquevaux1568/dudout/planche-zh-0212/REGLE-SELECTION.md",
+   "sha256": "8a699d192153d0ca4c4eff082c7bf51b9bca60277b3cd8dcb5c191a8aa4f5372",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/gerlach1252/dudout/p188-207/plate-0312/REGLE-SELECTION.sha256",
+   "file": "targets/gerlach1252/dudout/p188-207/plate-0312/REGLE-SELECTION.md",
+   "sha256": "5594f468a5b8c279321ead3f2ff505f82f12d84b913dfd6edb381d3a8c74b073",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/gerlach1252/dudout/p188-207/plate-0312/REGLE-SELECTION.sha256",
+   "file": "targets/gerlach1252/dudout/p188-207/plate-0312/scripts/make_planche.py",
+   "sha256": "572b4ac2ca5dcf591c872f637f9e822c6a02894b327c1f843fd1184dc32a0c53",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/gerlach1252/dudout/p188-207/plate-0312/REGLE-SELECTION.sha256",
+   "file": "targets/gerlach1252/dudout/p188-207/plate-0312/scripts/make_spec.py",
+   "sha256": "e4f3534c079e49916b84ae3af274dc0416e3108ce357469d56a17fb92f84b3a8",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/gerlach1252/second_pass_2026-12-05/PR_EXTRA.sha256",
+   "file": "targets/gerlach1252/NOTES.md",
+   "sha256": "ac3d353a0568f01f5b33bd88c3e72a1f63635dc55cef4cdb677c0cd991247fa2",
+   "kind": "edited-after",
+   "matches_commit": "e2faf2e066",
+   "reason": "snapshot of a living file: the recorded hash matches the file at e2faf2e066 (2026-12-05); edited 9 time(s) since"
+  },
+  {
+   "manifest": "targets/gerlach1252/second_pass_2026-12-05/PR_EXTRA.sha256",
+   "file": "targets/gerlach1252/profile.json",
+   "sha256": "16f79b735597d8c5815d3e174a4bd51b9c1a0df50193d461d889a41d2086cd07",
+   "kind": "edited-after",
+   "matches_commit": "e2faf2e066",
+   "reason": "snapshot of a living file: the recorded hash matches the file at e2faf2e066 (2026-12-05); edited 8 time(s) since"
+  },
+  {
+   "manifest": "targets/hautefort1584/protocol/CHOIX-PORTION.sha256",
+   "file": "targets/hautefort1584/protocol/CHOIX-PORTION.md",
+   "sha256": "7e5f386f67c39d7b4a99540fe7262af91dc1039c455e49c178f208e71d0f3190",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/heespen1676/MANIFEST.sha256",
+   "file": "targets/heespen1676/NOTES.md",
+   "sha256": "945c7787b3d0eddf67df1ba0dea1f2bc0394a62d5685f7c4e8d3be9359ec05e1",
+   "kind": "edited-after",
+   "matches_commit": "88f32ff7c5",
+   "reason": "snapshot of a living file: the recorded hash matches the file at 88f32ff7c5 (2026-11-13); edited 2 time(s) since"
+  },
+  {
+   "manifest": "targets/heespen1676/MANIFEST.sha256",
+   "file": "targets/heespen1676/profile.json",
+   "sha256": "742cc378262eb3b94f5ca79f8aa8d63c14322bce814a8adf2c07b57a26cf5c67",
+   "kind": "edited-after",
+   "matches_commit": "88f32ff7c5",
+   "reason": "snapshot of a living file: the recorded hash matches the file at 88f32ff7c5 (2026-11-13); edited 2 time(s) since"
+  },
+  {
+   "manifest": "targets/jones1802/test_plans/2_page_and_position_tests/TEST_PLAN.sha256",
+   "file": "targets/jones1802/test_plans/2_page_and_position_tests/TEST_PLAN.md",
+   "sha256": "a95655aa269b1097e26662af6f709cd42297adcb0792e496007d369f4d7a13c9",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/jones1802/test_plans/5_package_check/TEST_PLAN.sha256",
+   "file": "targets/jones1802/test_plans/5_package_check/sample.py",
+   "sha256": "4f7285654b3fca9313e6dc35b682bff74b1b0cf774fcf6e8c24a9293e6cb2e07",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/juanmanuel1497/records/fourth_reading/PLAN_round5.sha256",
+   "file": "targets/juanmanuel1497/records/fourth_reading/PLAN_round5.md",
+   "sha256": "88e083b860af42f175d50f6e0b1074d9ffae39c463c2b827b470979b9cf445e6",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/lewenhaupt1706/protocol/PREREG-v2.part1.sha256",
+   "file": "targets/lewenhaupt1706/protocol/PREREG-v2.md",
+   "sha256": "4ed5060f75943bdeee2bb0a0ebc08b3cc47084dc5b3c4b47394a6a263daa1beb",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/magdeburg1647/timestamps/SP2_4Dec2026/s2a_f6v_blind_freeze/MANIFEST.sha256",
+   "file": "targets/magdeburg1647/timestamps/SP2_4Dec2026/s2a_f6v_blind_freeze/STAMP_LOG.txt",
+   "sha256": "7ff1deca62fa9a77922bf87e39c78640850bc72138519d202c2827b1b523e6f1",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "snapshot of a living log: the hashed state was never committed here"
+  },
+  {
+   "manifest": "targets/michell1751/key1751/frozen_keys.sha256",
+   "file": "targets/michell1751/key1751/key_cabinet_v1_frozen.tsv",
+   "sha256": "d6e71ab9b6bafd7f4576c37456ed4471537ee228f5f7a8f577459692199d2c18",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/oginski1772/plr/test_h1/SHA256SUMS",
+   "file": "targets/oginski1772/plr/test_h1/J_RESULTS.txt",
+   "sha256": "74b49e4a75a9352e134906aad3bd5e78f3fb170a39687d73c827af333263bf5a",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/ogrodzki1774/nearmiss_5Dec2026/amend1/stamps/MANIFEST.sha256",
+   "file": "targets/ogrodzki1774/nearmiss_5Dec2026/amend1/stamps/STAMP_LOG.txt",
+   "sha256": "07cc8ed7aef59e339f5ab538cded9533abd3c69b3f8072243a99a8627f23c798",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "snapshot of a living log: the hashed state was never committed here"
+  },
+  {
+   "manifest": "targets/rome1455/test/MANIFEST.sha256",
+   "file": "targets/rome1455/test/transfer_test.py",
+   "sha256": "60193f14dd932f25186e065aa5519df78301cccb82fe94d8290e2b0fcbbb8288",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/rome1455/test/MANIFEST_add1.sha256",
+   "file": "targets/rome1455/test/transfer_test.py",
+   "sha256": "60193f14dd932f25186e065aa5519df78301cccb82fe94d8290e2b0fcbbb8288",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/rossi1537/dudout/SHA256SUMS",
+   "file": "targets/rossi1537/dudout/RECOMPTE-2511.md",
+   "sha256": "be11da95b35c02c2018f7880dd021e1d9abb36f6bbcaf3af9fccc1cb94102d48",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/tellez1913/SHA256SUMS",
+   "file": "targets/tellez1913/NOTES.md",
+   "sha256": "d3f3b57540a856fec6be0eefae760c3472143bb112923bcafe026831028533a3",
+   "kind": "edited-after",
+   "matches_commit": "03bbf89fd9",
+   "reason": "snapshot of a living file: the recorded hash matches the file at 03bbf89fd9 (2026-11-23); edited 1 time(s) since"
+  },
+  {
+   "manifest": "targets/vanhaeften1798/validation/src/planche-0812/ENGAGEMENT-CLE.sha256",
+   "file": "targets/vanhaeften1798/validation/src/planche-0812/CLE-PRIVEE.json",
+   "sha256": "b48f93dc6e6035da8dbcefed21c5dcb95fd9d7f07f818a4af135329c9a49a763",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/vanhaeften1798/validation/src/validation/GEL-V3-N23.sha256",
+   "file": "targets/vanhaeften1798/validation/src/table-v3/NOTES-TABLE-v3.md",
+   "sha256": "0461ee58ce723a6c31bbf246b894bf06f7ca18b251171a751579ef0019ce0043",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/vind1647/SHA256SUMS",
+   "file": "targets/vind1647/NOTES.md",
+   "sha256": "361ca0667933b6c9b33163a2365df3042dee4e8afec8ecc4fd708d660047be9b",
+   "kind": "edited-after",
+   "matches_commit": "1e2819fb03",
+   "reason": "snapshot of a living file: the recorded hash matches the file at 1e2819fb03 (2026-11-27); edited 1 time(s) since"
+  },
+  {
+   "manifest": "targets/vind1647/SHA256SUMS",
+   "file": "targets/vind1647/profile.json",
+   "sha256": "548db52863e5c61952ca483a4910bc23aa759028b2f03dc231bcb425cdc04675",
+   "kind": "edited-after",
+   "matches_commit": "1e2819fb03",
+   "reason": "snapshot of a living file: the recorded hash matches the file at 1e2819fb03 (2026-11-27); edited 2 time(s) since"
+  },
+  {
+   "manifest": "targets/wackerbarth1717/frozen/PROTOCOLE.sha256",
+   "file": "targets/wackerbarth1717/frozen/PROTOCOLE.md",
+   "sha256": "bcd3da003a37dae063425741a2c3e41b8acd042a093d78dc66a9f7d0de69ee99",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here: the file differs from the recorded hash in the commit that added both"
+  },
+  {
+   "manifest": "targets/bonde1676/vol31_a001/timestamps/decode_ledger_controls_20261210T123948Z/MANIFEST.sha256",
+   "file": "targets/bonde1676/vol31_a001/timestamps/decode_ledger_controls_20261210T123948Z/STAMP_LOG.txt",
+   "sha256": "65ebe2a701f9eef56666f356cb71b0c72d50a79b1b4689bdf44d40f1ecb10d7d",
+   "kind": "filed-elsewhere",
+   "matches_commit": null,
+   "reason": "the stamped STAMP_LOG.txt (log of an earlier attempt at 12:38:50 UTC that got no token) is filed as covered/STAMP_LOG.txt beside it, which matches the recorded hash; the STAMP_LOG.txt at this path is the log of the 12:39:48 stamp itself (timestamps/README.md, PR #1779)"
+  }
+ ]
+}

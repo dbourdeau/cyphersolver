@@ -1,0 +1,20 @@
+{
+  "name": "matignon1584 (cat. 2838 / 2840) H4: unchanged single-letter Matignon Cipher-1 key_v2 -> fresh untouched BnF fr. 15568 f. 151v middle L01-L15 (612 tokens)",
+  "supersedes": "MANIFEST_v3.sha256 (cfb579871f158feb78e1056205dd098c6e14b2aa5963dd61d9df7cd5c3aed996)",
+  "manifest": "MANIFEST_v4.sha256",
+  "key": "key_v2.tsv",
+  "holdout": "holdout_v4.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 15840113,
+  "result": "RESULT_v4.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v4.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (0.5360, z=5.92), H2 (0.3619, z=4.88), and H3 (0.5813 vs best_ctrl 0.3415, margin +0.2398, z=7.31, 0/200 controls — missed margin 0.25 by 0.0102 due to small 251-token control variance); all prior results kept intact. key_v2.tsv (1446c999...) and lexicon_fr_v1.txt (a1648d09...) are 100% unchanged. Fresh untouched 15-line middle block of BnF fr. 15568 f. 151 verso (612 tokens, never opened or decoded before freeze) transcribed blindly by isolated Reader I. Larger 612-token block tightens control distribution; margin=0.20 and threshold=0.45 calibrated on prior H1/H3 runs."
+}

@@ -83,6 +83,19 @@ values for five signs not found on the sheet transcription (ß r, £ l, F c, tt 
 7. Counts measured with `docs/_check_profile.py --measure`: f. 102r 505 signs (94 distinct names incl. ? marks),
    f. 102v 118 signs.
 
+## Blind shape check (issue #1122, plate 154)
+
+Brice Dudout (with Claude) checked two superscripts on a blind shape plate on 30 Nov 2026 (one sign per question,
+thumbnails from elsewhere in the same hand with no value shown, rule and criteria hashed first, three hidden controls,
+3 of 3 passed; plate and hashes are with him, not in the repository). Recorded here by Claude (AI agent) for Daniel
+Bourdeau, 5 Dec 2026; the shapes were not looked at here. Credit, if used: "blind shape check, Brice Dudout,
+plate bilia1527-3011 (plate 154)".
+
+- f. 102r l. 17 group 7, superscript: **57**, so G.57 = pe (`contributed/data/key.tsv`) and "per la" stands, not "por".
+  This matches the contributor's reading; nothing changes.
+- f. 102v l. 1 group 1, superscript: **19** (o.19). Its value is still not on the key sheet (already in Remaining gaps);
+  the plate confirms the figure, not a value. No reading, count or class changes.
+
 ## Remaining gaps
 - f. 102v, seven cipher lines (118 signs): words but no sentences - blocker: no-key-material; checked on view 165 at full size and decoded with R5258 (23 Oct 2026, b24); R.29, 8?, the open rectangle and o.19 have no value on the key sheet, £, φ, mp only context values
 - f. 102v line ends at the gutter (one or two signs a line) - blocker: needs-physical-access; only the BnF microfilm scan is online, the last signs curve into the binding

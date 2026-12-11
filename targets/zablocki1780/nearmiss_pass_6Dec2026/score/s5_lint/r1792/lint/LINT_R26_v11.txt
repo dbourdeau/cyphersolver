@@ -1,0 +1,12 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch5/READING_R26.md; copy inputs/copies/CIPHER_No280.txt; key inputs/key_v8.tsv
+words 586 (split words joined); groups 797 (punctuation 59); N3 groups 5
+first-pass alignment: FAILS at word 160 of 586, line L13: -aine mais que les dit[s] Prince[s] avoi[-t]ent répondu
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 3
+  L13	-aine
+  L21	rapports
+  L24	moindre
+after corrections: whole piece aligns
+LINT CLEAN

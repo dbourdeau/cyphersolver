@@ -1,0 +1,68 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "monterrey1674 H3: key v3 (30 Mar, 8 Apr, 27 Sep, 7 Sep x2, 6 Sep, 2 Apr letter 1) on the held-out second letter of 2 Apr 1674 (f. 335r)",
+ "measured_at": "2026-12-03T08:36:01Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "458beffd0f74c23d6c69d622d25c14e07cce8d6cee2afb4316ba9c83768d944d",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "c8656fcf80c9de2e410fea4b7d61be8ca5e7320befbb3064464fb6302839fb7d",
+  "PROTOCOL_v3.md": "0f3b8bdce496a2b6dab0ef05eb6b13299873f8cb13280653c98523a9554bae80",
+  "PROTOCOL_v3_ADDENDUM.md": "827d51a782fe7581ead6c7831596dd2c450959a7d7894399019ab746bc955c6f",
+  "key_v3.tsv": "7135abfab1f6b12af4b46c3bb1eecb5cfd59822268f0a4044531eb1f3ca1d08d",
+  "MANIFEST_key_v3.sha256": "bc419f28318fdaf3f7fd0ce6212cd1ad2a3ada0958bedc167358a67552bf2d30",
+  "MANIFEST_key_v3.sha256.tsr": "bf0c49867029c85c0e01b481d1a2a6aa8e31ea3174356ca1e835fb5a1e420b4c",
+  "holdout_v3.txt": "4c7ce9c72f28234243d3bc43108f0231afcc35274495704f65d307d74226ed70",
+  "reference_v3.txt": "0f64cd00a552b82dbe0eb2206c3ce091f09599f1daa2ae3fe4aa6860238499b9",
+  "reference_source_v3.txt": "57565ab60a6f0667563b1b01be314f08253cb47dc403e8df0ec3a0303a96c777",
+  "heldout_settled_raw_v3.txt": "00a2609445194e07ca4ea8c8be509431be4ff44d4fac44c41ba7a4c0332d397d",
+  "h3_settled_v3.tsv": "f4f683f24a5e033c919c9d6705e1cbe353b009bc931be2260d00271222ba42b1",
+  "h3_disputes_v3.tsv": "a9c24fec8b43e09968f2146731f21f9f8157e6572f282a9efa3d89e1dde6c796",
+  "h3_decisions_v3.tsv": "1e761051afe3afb2d86d84adbb105a8af8cf7cdbcfd22d7c21213e7b027ae7ae",
+  "settler_notes.md": "12cb1a10be3ea139c7b2547c82cbc7cee319f2160d4ba76240fa66b2cff34e4d",
+  "prep_tokens.py": "8e1432da3733da3beccceb0e7c42f121d774014c7652e3862bf7ac91c57a983c",
+  "prep_reference.py": "00668071c759a54550eb0e245af93d79d4ba9ec94a33138e2f8a00334d13ca8c",
+  "h3_readings/R_A_h3_cipher.tsv": "0c55e0ef1cf0785b7169bb94c5cf60431262ae8c44f408d30843296bd7e0715f",
+  "h3_readings/R_A_h3_trans.tsv": "174c9e072ae52147934a35b205da9da5498a7542428912ccf185f61e8bba0fbe",
+  "h3_readings/R_B_h3_cipher.tsv": "7fae6813b30caf0f5b39adb341e89272d15a37712330910c7a5863222e6c91a8",
+  "h3_readings/R_B_h3_trans.tsv": "564de5e693be51d0802b805d78f2b011d8e854192d2f0b10cb8ce166b6f4a7d0"
+ },
+ "git": {
+  "manifest_commit": "51b3cac6353e46b06df5797b0470b4db5d90a76e",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-03T08:36:00Z"
+  },
+  "head_at_measure": "51b3cac6353e46b06df5797b0470b4db5d90a76e"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 189,
+ "coverage": 0.9841,
+ "score": 0.9041,
+ "controls": {
+  "n": 200,
+  "seed": 16740402,
+  "best": 0.3342,
+  "p95": 0.2902,
+  "mean": 0.2166,
+  "sd": 0.053,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 12.97,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

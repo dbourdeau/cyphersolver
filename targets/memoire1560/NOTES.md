@@ -2,6 +2,15 @@
 
 Status: read in part (24 Oct 2026: the second reading measures under 95% of words read as sense on the per-document bar; 98.9% of cipher words were measured earlier on cipher words only; key broken here, ciphertext only)
 
+5 Dec 2026, pairs file rebuilt (Claude Opus 5.5): `docs/_reading_verdict.py` found `validation.tsv` (11 Oct) older than
+`key.txt` (16 Nov). `mk_validation.py` rerun: 8,206 units, 7,873 read. Against `key.txt` with the polyphony declared in
+`replay.json`, 210 read tokens still differ; they are code words and emendations that `reading_152r-154r.txt` marks in
+[ ] and the pairs file drops (`Z` = *pour*, `4` = *roy*), and the key replay finds every difference marked (0
+unmarked). `docs/_validate.py --write` rerun: **underdetermined** (was weak on 11 Oct): reading -2.248 per letter; random
+keys -5.219 (z 3.6); best key fitted to shuffled ciphertext -3.038 (z 41.3), so the reading is far above overfitting;
+but the annealer on the real ciphertext from random keys reached -2.231, so the letter model cannot tell this reading
+from a fitted key on this text. Neither run passes; outcome.verification is unchanged.
+
 Lasry review (25 Sept 2026): In private communications, Lasry wrote that he independently solved it in 2023 (improved Feb 2026) but his solution has not been published. Kept in the ciphertext-only list (outcome.first_break = 'unpublished prior').
 
 Catalogue 276. BnF fr. 3157 ("Recueil de lettres et de pièces originales", Montmorency papers), item 67,

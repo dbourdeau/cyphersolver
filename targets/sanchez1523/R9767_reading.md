@@ -42,3 +42,4 @@ prosperamente guarde con cumplimiento de la monarchia. De Venecia a xvj de agost
 - Clear text of the f. 563r opening and the f. 563v close and subscription (*Humillimos siervos y vasallos que sus
   imperiales pies y manos besan. Alonso Sanchez*) read on `IMG_R9767_I45759_P1/P2.jpg`; the close also stands in R9768
   f. 566r.
+- A second occurrence of *diversas vezes* in the November 1522 correspondence supports the damaged August word. [Both sign sequences](august_key_check.md)

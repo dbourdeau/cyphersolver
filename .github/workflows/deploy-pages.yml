@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  issues: read      # the claims (docs/_claims.py) on solve pages and the home page
   pull-requests: read
   pages: write
   id-token: write

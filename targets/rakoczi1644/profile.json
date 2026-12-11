@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "target": "rakoczi1644",
+  "title": "George I Rákóczi (Sárospatak) to Queen Christina of Sweden, 22 February 1644: a Latin homophonic and nomenclator cipher read with the surviving codebook (Riksarkivet R0003533_00008-00009, catalogue 4022)",
+  "documents": [
+    {
+      "id": "f08",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Transsylvanica, SE/RA/2119/2119.5/4, item 3, R0003533_00008 right (cipher) and R0003533_00009 left (signature and dateline); catalogue 4022",
+      "date": "1644-02-22",
+      "year": 1644,
+      "country": "Hungary (Principality of Transylvania)",
+      "route": "George I Rákóczi, Prince of Transylvania -> Christina, Queen of Sweden",
+      "places": {
+        "from": "Sárospatak",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None on the leaf; the key is the surviving Swedish-Transylvanian codebook facsimile (Commons, Racozy-Chiffer-Transsylvanica.pdf).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 349,
+        "distinct": 137,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription_f08.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF scans R0003533_00008 and 00009 (2400 px); a second, independent transcription is in issue #1407 (CraigVG)",
+        "image_quality": "good",
+        "notes": "349 cipher groups counted by removing the {clear} blocks. Two independent transcriptions (PR #1435 with a blind second pass; issue #1407) agree on every group except one digit (20 or 50 in the clause before 'exclusi'), a 'D' (cipher or clear abbreviation), three fold-damaged endings and sign names; see COMPARISON_issue1407.md. Not compared with the images by a person."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "24-letter Latin alphabet with five homophones per letter (three two-digit numbers in steps of 8, a reverse-alphabet capital, a graphic sign) plus an alphabetical nomenclator numbered 115-1995 whose entries take superscript endings; clear numerals inline.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 137,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 5,
+      "max_per_consonant": 5
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 50,
+      "kinds": [
+        "common words",
+        "names",
+        "titles",
+        "places"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "notes": "The facsimile's p. 14 has three ambiguous or duplicated-looking numerals (26 for 28, 70 for 76, 55 for 15 in the regular series); the readers differ in how they use them."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue 4022 vetting (6 Dec 2026): no continuous reading in DECODE, Cryptiana, Szilagyi 1873, Wibling 1892 or the 1975 calendar; the Otvos 1848 edition was not available. Both readers searched again and found none.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "minimumnz (PR #1435) and Craig Vander Galien (issue #1407) each directed AI sessions that transcribed, applied the codebook, read and translated the letter, independently of each other; the catalogue's vetting (6 Dec 2026) had named the codebook as a likely match and held it as key_held.",
+    "tools": [
+      "decode.py (key application, PR #1435)",
+      "Python sign-alignment and word-counting scripts (issue #1407)",
+      "Riksarkivet IIIF images"
+    ],
+    "models": [
+      "AI sessions of the contributor minimumnz (transcription, decoding, reading, blind second pass)",
+      "AI tools under the direction of Craig Vander Galien (transcription, decoding, review, counting)",
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20) (replay, comparison, reading review)"
+    ],
+    "first_date": "2026-12-07",
+    "last_date": "2026-12-07"
+  },
+  "solution": [
+    {
+      "date": "2026-12-07",
+      "kind": "access",
+      "what": "Riksarkivet IIIF scans of R0003533_00008 and 00009 and the Commons facsimile of the Swedish-Transylvanian codebook, by both contributors.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "transcription",
+      "what": "Issue #1407 (CraigVG): the cipher lines transcribed slot by slot (351 slots) with fold damage left open; PR #1435 (minimumnz): 349 groups with a blind second pass on fresh strips (one difference, 1554^ti against 1154^ri, settled on an enlarged strip).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "key from source",
+      "what": "The 24-letter x 5-homophone table from p. 14 and the nomenclator entries used (50 in the PR) from pp. 2-10 and 13-14 of the facsimile, entered as key.tsv (PR) and applied by decode.py.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "reading",
+      "what": "Latin reading and English translation by each contributor, with the doubtful codes marked: the opening of Rakoczi's 1644 campaign, a request for 136,000 imperial thalers and 3,000 infantry, and that Transylvania not be excluded from the general peace so that the free exercise of religion be restored. Craig counts 91 of 120 cipher words sure (75.8%).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "verification",
+      "what": "Maintainer replay: decode.py re-run on a copy reproduces decryption_f08.txt byte for byte. The two transcriptions compared token by token: all numeric groups and endings agree except the places in COMPARISON_issue1407.md. Image R0003533_00008 viewed: the digit before 45 in the clause before 'exclusi' is hard to call at 2400 px (a looped 2 or a 5). The facsimile PDF could not be fetched here (HTTP 429), so key.tsv was not compared with it.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "access",
+      "what": "N19: the Commons codebook facsimile (Racozy-Chiffer-Transsylvanica.pdf) requested again, from the API and from upload.wikimedia.org (file and page thumbnails), three times over about 40 minutes: each answered HTTP 429 from Wikimedia's own rate limiter (shared egress of this session). key.tsv is still not compared with the facsimile.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "N20: third look (an AI reading, not a person's) at R0003533_00008 right at full resolution (2420 px crop of the right page). Fold damage: the fold runs through the superscripts over 659 and 895; over 659 '...mur' is legible with the first letters smeared, over 895 'ntes' fits the strokes, over 1220 'ii' is clear; all three agree with the PR #1435 transcription. 'D.' before 1756^i: a capital D with a full stop in the same hand and size as the clear words 'etiam juxta', not in the cipher hand, so read as clear (Domino). The group before 45.70.47 (L28): the first digit is faded; a low horizontal stroke with a small hook is visible and no flag of a 5, so it looks more like 2 than 5 (20 = a, nosqae, a slip for nosque, against issue #1407's 50); not settled.",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "sibling key",
+      "what": "N21: the two Oxenstierna letters looked for on Riksarkivet IIIF. 2119.5/1 (the 1 March 1645 letter to Johan Oxenstierna, item 49, with a period decipherment): its IIIF collection (8RuzF2M0wAN2DzAOJyd2R7) answers with an empty item list, so the volume is not digitized; the adjacent scan series R0003530 does not exist (400). E 692 item 3 (to Axel Oxenstierna, 22 Feb 1644): no scan series id is known; finding one needs sok.riksarkivet.se or data.riksarkivet.se, both refused by this session's network. R0003533 (2119.5/4) re-paged on contact sheets: besides frame 8 the cipher passages are the sign ciphers on 18, 20, 22-23 and 52-53 (another system, read in Szilágyi per lead 2243) and the numeric 1659 letter on 62 (catalogue 4023); no other letter in this key. The L20-L21 pair was not retried for want of a parallel text.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "what": "Strict word count measured for the 'read in part, open avenues' tier: the 13 cipher runs mapped word by word from decryption_f08.txt to reading_f08.md, 118 Latin words from cipher, 17 holes (the 17 already listed), 101 of 118 = 85.6%. Replaces the estimate of 17 holes in about 120 words taken from issue #1407's count.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The Swedish-Transylvanian Latin codebook (Commons facsimile Racozy-Chiffer-Transsylvanica.pdf) is not filed with this letter, not on its Riksarkivet record and not on a DECODE record for it; the catalogue vetting of 6 Dec 2026 connected it to the letter (60.42.63 = cum, 1954 = litterae plenipotentiales; held as key_held) and two independent readers then applied it line by line. That is an existing key found to fit a document it had not been tied to, so external key matched, not known key (decided 7 Dec 2026, NOTES.md Outcome method). The facsimile's own archive and date were not checked here.",
+    "key_evidence": "A key table from outside the letter: the Swedish-Transylvanian Latin codebook (Commons facsimile Racozy-Chiffer-Transsylvanica.pdf), whose alphabet (p. 14) and nomenclator (pp. 2-10, 13-14) give Latin sense to the letter's groups line by line (the opening 60.42.63 = cum, 1954 = litterae plenipotentiales, 136000 imperialibus, 3000 peditibus); two readers applied it independently and agree on the Latin clause by clause.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "independent verification"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription (349 groups), key.tsv from the codebook, decipherment, Latin reading and English translation, with a blind second pass; AI sessions, no person checked the transcription",
+        "date": "2026-12-07",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1435",
+        "published": false
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "an independent slot-by-slot transcription, decipherment, Latin reading and English translation of the whole letter, read in part (91 of 120 cipher words sure), with AI tools under his direction; made before PR #1435 and agreeing with it on every group but a few",
+        "date": "2026-12-07",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1407",
+        "published": false
+      }
+    ],
+    "gaps": [
+      {
+        "item": "the pair after 'defectum aliquem' (decodes enabsenniawsd, perhaps in absentia + a short run WSD) and the two-word phrase it stands for",
+        "blocker": "no-key-material",
+        "detail": "letters only; no codebook entry or parallel text. The 1 March 1645 letter to Johan Oxenstierna (2119.5/1 item 49, period decipherment) is in a volume that is not digitized (empty IIIF collection, checked 10 Dec 2026); the same-day letter to Axel Oxenstierna (E 692 item 3) could not be located without the Riksarkivet search, refused by this session's network"
+      },
+      {
+        "item": "codes whose entry gives no sense here or only a word family: 694 (felicitas, exercitu?), 199 (anxietas), 1037 (medicamentum), 1994 for 1944 (pacem tractare), 439 and 1562 (debito tempore), the run IIT, 1220 and the endings of 659 and 895",
+        "blocker": "open-codes",
+        "detail": "possibly slips of the enciphering or differences between the surviving codebook and the despatch"
+      },
+      {
+        "item": "fold damage at 659, 895, 1220 and the digit 20 or 50 before 'exclusi' and the sign D before 1756^i",
+        "blocker": "needs-physical-access",
+        "detail": "the images at full size, by a person. A third, AI look on 10 Dec 2026 agrees with PR #1435 on the endings of 659, 895 and 1220 and on a clear 'D.', and leans to 20 (not 50) for the faded digit; a person's look stays open"
+      },
+      {
+        "item": "key.tsv not compared with the codebook facsimile by anyone here",
+        "blocker": "workable",
+        "detail": "the Commons PDF is public; it answered HTTP 429 (Wikimedia's rate limit on this session's shared egress) on 7 and 10 Dec 2026, so the comparison is owed from another network"
+      },
+      {
+        "item": "the same-day letter to Axel Oxenstierna (Riksarkivet E 692 item 3) as a parallel text",
+        "blocker": "workable",
+        "detail": "its scan series could not be found without sok.riksarkivet.se or data.riksarkivet.se, which this session's network refuses; whether it is digitized is not known"
+      },
+      {
+        "item": "the 1 March 1645 letter to Johan Oxenstierna (2119.5/1 item 49) with its period decipherment",
+        "blocker": "needs-physical-access",
+        "detail": "volume 2119.5/1 is not digitized: its Riksarkivet IIIF collection lists no images (checked 10 Dec 2026)"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "f08",
+        "label": "22 February 1644, cipher on R0003533_00008 right (PR #1435 transcription)",
+        "transcription": "transcription_f08.txt",
+        "decryption": "decryption_f08.txt",
+        "reading": "reading_f08.md",
+        "translation": "translation_f08.md",
+        "language": "la",
+        "state": "read in part",
+        "summary": "Rakoczi tells Queen Christina that he has opened his 1644 campaign in Upper Hungary, taken the province beyond the Tisza without bloodshed but for one fortress, asks for 136,000 imperial thalers and 3,000 infantry while Torstensson is at war in distant kingdoms, and asks that Transylvania not be shut out of the general peace so that the free exercise of religion be restored.",
+        "read_share": 0.856,
+        "cipher_words": 118,
+        "holes": 17,
+        "note": "Measured 10 Dec 2026: the 13 cipher runs of the letter mapped word by word from decryption_f08.txt to reading_f08.md give 118 cipher words (15+2+4+1+14+5+27+1+2+18+6+5+18; each Latin word of a multi-word code counted). 17 holes by the strict word count (11 guessed words [?...], the two unread words of [... 2], dili{+g}ente{+r}, req{+u}irimus, imperi{+a}libus and {+u}t, each a whole hole): 101 of 118 (85.6%). Issue #1407 counts 91 sure of 120 by its own rule. The PR's own class was 'read'. 1994 for 1944 and 439/1562 are codes for whole words, so the one-digit rule does not close them.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read the Latin as sentences against the key output: it construes throughout and agrees clause by clause with the independent reading in issue #1407. B: 17 holes in about 120 cipher words, and 20 or 50 before 'exclusi' unresolved between readers. The transcription is by AI sessions only; the images and the codebook facsimile were not compared line by line here."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "PR #1435 (minimumnz) and issue #1407 (CraigVG) are two independent readings of the same letter; see COMPARISON_issue1407.md and contributor_vandergalien/. Catalogue 4022 is this single letter.",
+    "fraction_read": 0.856,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_f08.md against decryption_f08.txt, counted segment by segment on 10 Dec 2026: 118 Latin words come from cipher (each word of a multi-word code counted, e.g. Ungaria Superiore, litteras plenipotentiales), 17 of them holes; 101 of 118"
+  }
+}

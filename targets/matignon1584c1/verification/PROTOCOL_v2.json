@@ -1,0 +1,20 @@
+{
+  "name": "matignon1584 (cat. 2838 / 2840) H2: calibrated single-letter Matignon Cipher-1 key_v2 -> fresh untouched bare BnF fr. 15568 f. 151 bottom half L01-L08 (334 tokens)",
+  "supersedes": "MANIFEST_v1.sha256 (39cac136f9eadaf0e428ce21eb01a8f97b41dedabe0e0b717aa4c9ccba816c6a)",
+  "manifest": "MANIFEST_v2.sha256",
+  "key": "key_v2.tsv",
+  "holdout": "holdout_v2.txt",
+  "lexicon": "lexicon_fr_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 15840111,
+  "result": "RESULT_v2.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v2.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (RESULT_v1.json kept intact: 0.5360 vs best_ctrl 0.3551, z=5.92, 0/200 controls). Calibrated key_v2 fixes the 5 visual glyph mappings identified from bilingual f. 24 (#2838) and burnt H1 (P4->a, RI->c, SIG6->d, CG->c, LAM->u, VDOT->n) and removes the 3 multi-letter nomenclators (OVB=leroy, Q9/QC=que) from the alphabetic holdout key so shuffled controls cannot place a 5-letter word onto a frequent vowel. Calibration on burnt H1 gave 0.6211 vs best_ctrl 0.2811 (margin +0.3401, z=9.64). Tested blind on fresh untouched bottom half f. 151_bot L01-L08 (334 tokens, never opened or decoded prior to freeze)."
+}

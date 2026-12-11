@@ -125,7 +125,7 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-28",
-  "last_date": "2026-11-28"
+  "last_date": "2026-12-02"
  },
  "solution": [
   {
@@ -185,6 +185,21 @@
    ],
    "what": "Cold check after the test, by a separate AI agent (Claude Opus 5.5) from about 05:00 UTC: one fresh helper agent, shown only the page images and the 25 places where the two readers differ (no key, no reading), ruled on each (05:05-05:18 UTC; 8 for the first reader, 10 for the second, 1 neither, 6 not told). The word count was then redone against the decode: A 62 of 83, B 70 of 81 cipher words sure. A third [papa] code (A2.10) was counted; e (A1.02), spagnioli (A2.08) and de (B1.02) rest on a disputed sign and are probable; lle and llo are written as the key gives them.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Further reading: one more blind helper agent (Claude Opus 5.5) read the glosses and the hole lines from the images (no key, no reading). The decode was re-divided where the 28 Nov reading had taken gloss words: lo, dare, li and lle are now read (every letter from the tested key, signs read alike). A 65 of 83, B 71 of 81 sure. No key value changed; the values read off the glosses after the test (Nplus, hbar, fbar, o = b, lamf) stay probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "result": "worked",
+   "what": "PR #1197 (Andrew Beling's further reading of 2 Dec 2026) integrated by decision of Daniel Bourdeau, 3 Dec 2026. Recount of reading_words.tsv: A R 65, P 3, H 15 of 83; B R 71, P 3, H 7 of 81; 136 of 164 (0.829), as claimed; no hashed file in verification/ or plan/ touched. The four new words rest on signs the readers agree on, with the tested key's values. lamf = t added to the values proposed after the test; hxA (looped hx = s) and eps (= h, in the tested key) recorded as forms of known signs; 'confortata' corrected to confortato in Remaining gaps. New reading reviews recorded for both letters (grade B each, maintainer review) after reading the decryptions as sentences."
   }
  ],
  "outcome": {
@@ -199,10 +214,10 @@
    "catalogue correction",
    "sender or date identified"
   ],
-  "fraction_read": 0.805,
+  "fraction_read": 0.829,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_words.tsv: cipher words only, 132 of 164 sure (A 62/83, B 70/81); one model reader, recounted by a cold-check AI agent on 28 Nov 2026 (a third [papa] counted, disputed signs made probable).",
+  "fraction_read_source": "reading_words.tsv: cipher words only, 136 of 164 sure (A 65/83, B 71/81) after the further reading of 2 Dec 2026 (was 132 of 164); one model reader, with a third blind reader of the glosses and the hole lines.",
   "codes_open": {
    "open": 1,
    "total": 1,
@@ -220,16 +235,18 @@
     "reading": "reading_A.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.747,
+    "read_share": 0.783,
     "cipher_words": 83,
-    "holes": 21,
+    "holes": 18,
     "summary": "After Ravenna: the Council of Ten met with the Giunta; Spinelli encouraged the Signoria to hearten the Pope; to treat with the Pope they would want the ten thousand Spanish foot made up with Italians and forty thousand ducats.",
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "Letter A supports the council of ten and dealings with the French. Holes interrupt the troop and money clauses. Retain the disputed sign as uncertain in the revised count. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading_A.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1197): A1 and A2.01-03 run as sentences ('per levare li lo timore ... che no tornasero alle pratiche con francisi'; the Council of Ten held yesterday with the Giunta); A2.04-05 and A2.06-A3.01 give clauses ('dare animo a ...', 'li dece [...] fanti spagnioli, soplendo de fanti italiani', 'li quaranta milia ducati', 'So certo che ... llo fara') with holes where the open codes (papa, the Signoria) and the o-for-b words stand. B: coherent but raw unspaced decode, divided and normalised in the reading, with holes in the troop, money and Pope clauses. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: Letter A supports the council of ten and dealings with the French. Holes interrupt the troop and money clauses. Retain the disputed sign as uncertain in the revised count. Reviewed repository texts only; no manuscript image check."
     }
    },
    {
@@ -240,16 +257,18 @@
     "reading": "reading_B.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.864,
+    "read_share": 0.877,
     "cipher_words": 81,
-    "holes": 11,
+    "holes": 10,
     "summary": "The Viceroy to go to Naples and bring the army back to the field; Prospero Colonna with three hundred men at arms; the royal train fell to peasants; many principal men dead; if the French took Milan and did not restore it to the Emperor, they would come to terms with France.",
     "translation": "translation.md",
     "reading_review": {
      "grade": "B",
-     "by": "OpenAI Codex (AI text review)",
-     "date": "2026-11-28",
-     "note": "Letter B supports the journey to Naples, Prospero’s men-at-arms and losses among the principals. Gaps remain around the Milan passage. The shared key does not supply the missing connective words. Reviewed repository texts only; no manuscript image check."
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+     "date": "2026-12-03",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in reading_B.md against decryption_reader1.txt, decryption_reader2.txt and translation.md (the further reading of 2 Dec 2026, PR #1197): B1 runs as sentences (he must go to Naples to hold him and bring him back to the field; lord Prospero coming with three hundred men at arms), with 'che e' probable; B2 gives clauses (the royal train fallen into the hands of peasants; many of our principal men dead); B3 holds its frame ('Quando pigliasero ... del [...] de Milano, per non lle [...] alla Maesta Cesarea, se acordaria con Re de Francia') but is broken over the Milan clause. B: coherent but raw unspaced decode, divided and normalised in the reading, holes in B3. Images not seen by the reviewer. The PR's own checks by Andrew Beling's agents are an author note. Earlier review (of the reading before this change): grade B, OpenAI Codex (AI text review), 2026-11-28: Letter B supports the journey to Naples, Prospero’s men-at-arms and losses among the principals. Gaps remain around the Milan passage. The shared key does not supply the missing connective words. Reviewed repository texts only; no manuscript image check."
     }
    }
   ],
@@ -284,27 +303,22 @@
    {
     "item": "sign o in letter A (dubito, dubitando, delibera)",
     "blocker": "no-key-material",
-    "detail": "the key gives c (from letter B); b wanted: perhaps two shapes merged"
+    "detail": "the key gives c (from letter B and most of A); b wanted where the glosses write these words"
    },
    {
-    "item": "nostre, cossi, confortato, tutto",
-    "blocker": "no-key-material",
-    "detail": "signs hbar, fbar, lam/lamf without a tested value"
-   },
-   {
-    "item": "[papa] x3 (sign Nplus)",
+    "item": "nostre, cossi, confortata, tutto, [papa] x3",
     "blocker": "open-codes",
-    "detail": "read only from the glosses"
+    "detail": "signs hbar, fbar, lamf and Nplus valued only from the glosses, after the test: probable"
    },
    {
-    "item": "A2.04-05 la S. ad dare; A2.07 milia; A2.09 le spagnoli; A2.10 la S.; A3.01 delibera; B1.01 presa; B1.04 che le; B3.01-04 contrario, al ..., stato, la restituire",
+    "item": "A2.04 [d]; A2.07 milia; A2.09 se pagheno; A2.10 la S.; A3.01 delibera; B1.01 presa; B3.01-04 contrario, al ..., stato, restituire",
     "blocker": "illegible",
-    "detail": "decode garbled over a few signs: doubtful bars, blots, reader disagreements"
+    "detail": "decode garbled over a few signs: doubtful bars, blots, a wrong letter, reader disagreements"
    },
    {
-    "item": "A1.02 e, A2.08 spagnioli, B1.02 de",
+    "item": "A1.02 timore, A2.08 spagnioli, A2.09 se, B1.02 de, B1.04 che e",
     "blocker": "illegible",
-    "detail": "a sign the two readers disagree on, ruled only by a model helper (cold check 28 Nov 2026): probable"
+    "detail": "a sign the readers disagree on, settled only by model readers: probable"
    }
   ]
  }

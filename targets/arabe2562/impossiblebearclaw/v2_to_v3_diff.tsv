@@ -1,0 +1,32 @@
+line_id	v2_tokens	v3_tokens	visual_justification
+F54R_L01	4 8 8L 7 0 1 5 5 M H	4 8 8L 7 0 1 5 N FH	Second circle has central dot (N); final glyph is single-unit FH
+F54R_L02	0 1 7 5 1 0 1 8 X H	0 1 7 5 1 0 1 8 X 5	Final glyph is small open circle 5, matching 5 in first word
+F54R_L03	2 1 0 2 3 0 5 B S 0 9	2 1 0 2 5t 0 B 0 4	Glyph 5 is pointed 5t; 5 B S collapsed to single B; final glyph is 4
+F54R_L05	0 1 E H 1 0 0 1 F M L	0 1 E H 0 1 0 FM 1	F M joined as FM; 0 1 0 FM 1 restored on 3x strip (final bar is 1, not L)
+F54R_L07	4 5 0 0 F 1 4 5d 8 F 0 0 E 7	4 N 0 F 1 4 N 5t FM 0 FH 7	Dotted circles normalized to N; pointed 5t, FM, and FH restored on 3x strip
+F54R_L08	F 1 L M E D 0 1 H T 0 1 8 S	F 1 L M E D 0 1 H T 0 1 0 8 S	Restored dot 0 between 1 and 8 in 0 1 0 8 S on 3x strip
+F54R_L09	4 8 8L 1 5 1 H 0 F M 1 R	4 8 8L 7 5 1 H 0 FM 1 R	Glyph 4 is 7 (same as F54R_L01); F M joined as FM
+F54R_L10	0 1 5 N FH 0 1 H	0 1 5 N FH 0 1 0	Final dot is 0, not H
+F54R_L11	7 E M 7	7 EM 7	E M joined as single-unit digraph EM
+F54R_L12	LA B 1 0 1 5 7 1 0 8 H 5 0 7 5 F M <clear: غدا>	LA B 0 1 7 5 1 0 1 8 X 5 0 7 5 FM <clear: عا>	Fixed swapped 0 1 7 5 1; restored X (misread H); joined FM; clear ending is عا
+F54R_L14	2 5 F 0 4 0 FH 0 7	2 N FM 4 0 FH 7 0	Dotted/pointed N; F 0 is FM; final 7 0 order fixed
+F54R_L16	LA B 6 9 5 5 H T M 6 8 5 0 0 1 H M	LA B 8L 9 5 5t T M 8L 8 5t 0 0 1 HM	Both 6s are looped 8L; pointed 5t separated; H M joined as HM
+F54R_L17	5 L 5 L 5 0 5d H T 5 0 1 9 1 F M 8	5 L 5 L 5 0 N H T 5 0 1 9 1 FM 8	5d normalized to N; F M joined as FM
+F54R_L18	2 H M 7 LA 0 E R 2 5 H	2 HM 7 LA 0 E R 2 5t	H M joined as HM; final 5 H is single pointed 5t
+F54V_L01	9 F 0 1 5 M 5 H 1 4 1 4 8 8L 7	9 F 0 1 5 M 5t 1 4 1 4 8 8L 7	5 H is single pointed 5t
+F54V_L02	0 F M 5 5 F	0 FM 5 5 F	F M joined as FM
+F54V_L03	5 FH 1 FH 9	5 FH 1 FH 9	Both digraphs confirmed as rounded FH on 3x strip; 9 margin-clipped
+F54V_L04	F M H M 8 7 1	FM HM 8 7 1	F M and H M joined as FM HM
+F54V_L06	7 FH N 5 / 5	7 FH N 5t / FH 5t	Pointed 5t separated; hybrid word completion is FH 5t after الرقـ
+F54V_L07	F M 0 5 H 1 5 0	FM 0 5t 1 5t 0	F M joined as FM; 5 H and 5 are pointed 5t
+F54V_L09	F M 7 FH 5 F M 5 5 7 0 5 1 0 7 FH 5	FM 7 FH 5 FM 5 5t 7 0 5t 1 0 7 FH 5	F M joined as FM; pointed 5t separated from round 5
+F54V_L11	0 1 F 5 4 E H 0 1 M FH B 1 M	0 1 F 5t 4 E H 0 1 M FH B 1 M	Pointed 5t separated
+F54V_L17	5 B 8 F M FH S 5 4 B	5 B 8 FM FH S 5 4 B	F M joined as FM
+F54V_L18	7 4 7 B 4 0 5 B S	7 4 7 4 0 5 B S	Connector stroke between 7 and 4 is not a standalone B
+F55R_L01	<clear: و> D M 5 7 5 7	<clear: ودم> 5t 7 5t 7	Embedded clear Arabic ودم; pointed 5t separated
+F55R_L02	D M 0 4 8 0 2 B K M D M F M S R 0 7 5	<clear: دم> 0 4 8 0 2 <clear: بكر ودم> FM S R 0 7 5t	Embedded clear Arabic دم and بكر ودم; F M joined as FM; final 5t
+F55R_L03	F M 8 7 LA	FM 8 7 LA	F M joined as FM
+F55R_L06	7 FH 5d 5 8 8L 1 S R	7 FH N 5 8L 8 S	5d normalized to N; fixed 8L 8 order; removed trailing connector
+F55R_L16	0 M B FH 5 FH 5 N FH	0 M B FH 5 FM 5 N FH	Glyph 6 has descending mim hook (FM), distinct from FH
+F55V_L09	B 8 8L E D 8 5 F	B 8 8L E D 8 5 FM	Final glyph is FM
+F55V_L10	F M 2 T H F 7 0 2 5 H	FM 8L 2 5t FM 7 0 E 2 5t	Restored 8L, pointed 5t, FM, and small E on 4x plate

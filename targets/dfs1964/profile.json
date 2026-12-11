@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "target": "dfs1964",
+ "title": "Governor Raymundo Abarca Alarcón to Luis Echeverría, Chilpancingo, 5 November 1964: cipher circular I-396 (AGN, DFS, item 42550; catalogue 5467)",
+ "documents": [
+  {
+   "id": "I-396",
+   "read": "read in part",
+   "shelfmark": "AGN Mexico, Dirección Federal de Seguridad, caja 2851-A-60-10-08 a 69-05-20, Biblioteca Digital de los Archivos de la Represión item 42550, images 15-19 (ff. 18-22)",
+   "date": "5 November 1964",
+   "year": 1964,
+   "country": "Mexico",
+   "route": "Chilpancingo -> Mexico City",
+   "places": {
+    "from": "Chilpancingo",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of I-396 in the folder; eight other telegrams of the folder have cipher and clear copies."
+   },
+   "length": {
+    "tokens": 2108,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archive scans; two blind AI readers (Viktor Kvant's agents), 98 of 100 lines identical; not checked against the scans here (host refused)",
+    "image_quality": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit numbers 01-99 in four shifted alphabets (A = 04, 33, 60, 93): four homophones per letter, three for the end of the alphabet.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment of I-396 in item 42550 (contributor); catalogue 5467 vetting found none.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant ran AI agents that transcribed the telegram and its siblings, built the table and ran two pre-registered held-out tests; the round-33 review (an AI model) recounted the words and checked the replay and the holdout records.",
+  "models": [
+   "unknown (Viktor Kvant's AI agents)",
+   "Claude Opus 5.5 (review)"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Viktor Kvant: table rebuilt from eight cipher-and-clear pairs of item 42550; J at 42 and 69 from the shifted structure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Viktor Kvant: held-out tests (RFC 3161): H1 char 0.943 on the Oaxaca pair (best control 0.331), H2 lex 0.620 on the bare I-396 (best control 0.081); both validated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-33 review: recount by the read bar from reading.tsv: 225 W + 5 S read, 57 words with a corrected or supplied letter are holes: 230 of 287 (80.1%). Scans refused by this session's network proxy.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Table rebuilt from the cipher and clear copies of eight other telegrams in the same DFS folder, applied to I-396, which has no clear copy.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-10",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered held-out tests H1 and H2 validated; tools/holdout/check.py valid"
+  },
+  "fraction_read": 0.801,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.tsv status column: 225 W + 5 S of 287 cipher words; 57 W_typo (corrected or supplied letters) are holes; 3 line-break repetitions not counted.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "table from the item-42550 pairs and decode of circular I-396 (2,108 groups), with two pre-registered held-out tests, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1699"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "57 words with a corrected or supplied letter",
+    "blocker": "workable",
+    "detail": "writer's or telegraphist's slips per the contributor; holes by the read bar; to be seen on the scans"
+   },
+   {
+    "item": "transcription against the scans",
+    "blocker": "workable",
+    "detail": "archive host refused by this session's network proxy"
+   }
+  ]
+ }
+}

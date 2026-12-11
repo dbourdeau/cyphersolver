@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "target": "castillo1527",
+  "title": "Rodrigo del Castillo to Charles V, León, 12 May 1527. AGI, Patronato 26, ramo 5 (37), f. 179r–v",
+  "documents": [
+    {
+      "id": "179rv",
+      "shelfmark": "Archivo General de Indias, PATRONATO,26,R.5 (37), f. 179r–v",
+      "date": "12 May 1527 (archival attribution)",
+      "year": 1527,
+      "country": "Spain",
+      "language": "Spanish",
+      "pages": 2,
+      "read": "read in part",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear copy located. The Muñoz memorial and 1528 testimony relate events."
+      },
+      "length": {
+        "tokens": 599,
+        "unit": "mixed",
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Mena García, Caravelle 101 (2013), pp. 251–52; Pacífico exhibition catalogue, PDF p. 60.",
+        "image_quality": "fair",
+        "notes": "606 aligned body positions include 599 cipher positions, five ordinary handwritten abbreviations and two apparent editing marks. The heading, closing and dots are outside the alignment."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Recurring graphic signs and number-shaped groups substitute for individual Spanish letters. Five words in the body appear in ordinary cursive. The initial solver used 93 provisional labels for the mixed stream.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 93,
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Mena García published the plates and states that she could not decipher the letter. No prior line reading located in the searches logged here."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Requested pursuit of a Cyphersolver target; no sign assignments supplied.",
+    "models": [
+      "OpenAI Codex (GPT-6)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "verification",
+      "what": "Compared the voyage clause at r.4–5 against the two reproductions and Castillo's May letters. Splitting two distinct pen forms gives 13 of 15 letters from accepted words on the verso. Seven of 200 regional restarts spell con harto trabaxo. The noun remains conjectural and the full-reading count stays 116/142.",
+      "result": "partial"
+    },
+    {
+      "kind": "access",
+      "what": "Matched the exhibition recto to the first of two published plates and located the cipher verso.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Transcribed 22 recto and 14 verso lines with provisional shape labels; rechecked ticks, stems, minim counts and overstrikes.",
+      "result": "partial"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "One-letter homophonic trial with the shared Golden Age model and letter-frequency penalty. Unconditioned run 76 gave a continuous Spanish skeleton.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Same-length synthetic homophonic control and permutation of the manuscript tokens, 100 restarts each.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Read the working key against the plates. Two further source checks distinguish the probable expense and arrival narrative from the July testimony.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Brice Dudout reported a blind recto replay on a separate transcription. It agreed at 288/353 comparable positions, below the preregistered 85% threshold. Outside that trial, four heading signs give S.C.C.M. with the body key. A clear July letter supplies the expanded address.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "A 1510 royal order for Hispaniola and a dated 1519 freight account attest fleyte. The six signs at 179r.8.17–9.4 give ?le?te under the working key. The reading supplies the freight word tentatively and retains both unknown key values.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Set aside positions 60–73 and compared the day and month with the calendar. Before separating the two forms of 8, other read words gave ?inao and mar?o. Cinco was closest among the numbered days. The Santo Domingo register records a salary advance for factor Domingo de Ibarra on 17 November 1526, before Castillo presented his commission at Trujillo on 20 March 1527. The freight and landing date remain conjectural where marked.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The account that gives 530 pesos for freight mentions a 3,000-peso shipment with Fray Francisco de Bobadilla documented in June and October 1529. The 1527 date supplied by its editor is too early for the complete text. A held-out check gives bareo for the proposed barco. The cipher price remains 520 pesos.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "A model reader identified dho and dhos on isolated crops and matched them to handbook examples. The abbreviation after poblados de matched two examples of Christianos, but its expansion remains probable. A separate inspection classified five alignment entries as ordinary cursive. At that revision, excluding them gave 115 of 142 cipher words.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Recto-only evidence recovers muerte de and the final hernandes on the verso. In the opposite direction 25 of the 27 price signs are supplied by verso words. Excluding the tested spelling from training gives 31/46 exact words on the verso and 39/69 on the recto, using existing sign labels. March 1527 eyewitness testimony independently identifies the death.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "An unlabelled image comparison separated signs 40 and 423 from four lookalikes. After withholding the six containing words, this pair ranked first among all 15 two-versus-four partitions with g/c. The revised outputs alegamos and niearagua each retain a conflicting letter. Rojas’s 24 September 1528 testimony describes handling a cipher letter to the king, without an incipit to establish identity with f. 179.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "An image-only comparison separated two double-loop signs at 65 and 575 from eighteen lookalikes. With all containing words excluded, the Spanish model ranked this pair first of 190 with c/a. The second causa now reads in full. Other accepted words give ?inco for the day or ?in?o when both passages are withheld. Cinco remains probable.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The price preposition gives sor from accepted words elsewhere. Testing 276 two-letter assignments for the shared number 24 favours p/s, including p at the proposed por. No distinguishing stroke was found. Castillo’s 1 July letter independently supplies the expression de la muerte de. The local article la is well supported, but its first sign has no secure transferred value.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "Maintainers' review (round 33, 10 Dec 2026): replay.py --check reproduces 115/142 cipher words; 24 of 93 sign labels are singletons and 40 occur at most twice, so the key is fitted to its only text; Dudout's pre-registered blind replay on an independent recto transcription gave 81.6% (bar 85%, best control 11.1%). Kept in progress pending a frozen held-out test.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "Frozen verification v1 on the 241 verso signs. Fresh automatic key fitted to the original recto transcription only. Lexical coverage 0.4192, best shuffled control 0.2795, z 6.43, 0 of 200 controls at or above it. Verdict NOT VALIDATED (threshold 0.85, margin 0.30). Manifest SHA-256 cc5290e0f292101c316474851cc7f4ff6ebca1ba5d9029dec17b64abf5c4657b. The original editorial key was previously fitted on both faces.",
+      "result": "failed"
+    },
+    {
+      "kind": "verification",
+      "what": "Checked the twenty 8-like signs on the corrected Somoza corpus and with each of the 25 training documents omitted. In all 25 omissions the winning pair assigns c at 575, giving causa. Document II or XIX omitted moves the competing position 2 ahead of 65 in the uncertain landing day. A separate implementation reproduced all 26 rankings.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Re-aligned the opening to [?cómo] [?alegamos]. The three letters omo recur outside the opening. The first figure differs from the u of quisiese on both reproductions and stays unvalued. A 1545 Castilian boundary survey attests single-l alegar in the arrival sense. With both mentions omitted, the town noun gives suebios and pueblos. The first span starts and ends in the same sign. Both readings keep their former confidence grades.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1728 (round 34): holdout check --online shows the freeze (issue #1023 comment, 15:24:01Z) before the result commit; manifest hashes verify; verdict NOT VALIDATED (41.92% vs 85% bar; 0/200 controls reach it). replay.py --check gives 116/142 cipher words read (81.7%). Status kept in progress.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Independent image-only verso transcription with its own sign inventory, 14 lines and 241 substantive groups. Rule registered on #1764 mapped lines 1–7 and compared lines 8–14, giving 97/120 matching signs and 97/120 matching key values, with 20 abstentions. See verso_collation/README.md for three graphic disagreements. This checks the transcription of the same document.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1765 (round 35): compare.py reproduces 241 groups, equal line lengths on all 14 lines, 97/120 held-out signs and key values (80.83%), 20 abstentions; calendar_check.py and town_check.py reproduce; reader TSV hash matches; replay.py --check 116/142 (81.7%). Transcription check only, not key evidence; second causa kept but its graphic split is weaker (115/142 if demoted). Status kept in progress.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "capacity_phrase.py (minimumnz with OpenAI Codex, PR #1774 first commit): the 16 signs at 186-201 compared with a number plus toneladas or toneles, boundary free, unknown signs as wildcards. With the outside read words, quince/quinze toneladas cost 1 edit and veinte toneladas 2; with every que withheld both cost 1. toneles needs at least 3 edits. Dropping each of 67 outside word types in turn ties fifteen and twenty only when que is dropped; the q of 186 rests on three que witnesses (123, 336, 438).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Compared compound and alternative ship capacities across the full 16 signs. With all outside read words, only spellings of fifteen cost one edit. Without the que witnesses, five and twenty also reach one edit with a preposed a and attested variant spellings. The 1532 order concerns the factor Domingo de Ybarra’s estate, without an itemized freight or capacity.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "sign_reuse.py (minimumnz with OpenAI Codex, PR #1774 third commit): in accepted words the same letter repeats its sign in 12 of 125 pairs at distances 1-6 against a mean of 28.10 in 9,999 shuffles within face and letter (p=0.0001), 28/113 at 7 or more (mean 31.67, p=0.23); a one-parameter repeat penalty fitted on one face gains 0.042 and 0.055 bits per pair on the other. The accepted 24...24 in ciertas personas is a counterexample, so the test cannot settle [?pueblos]. Gale microfilm index locates the Rich copy of the freight account (reel 15, Rich 34, ff. 126r-131r); not seen.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1774 (round 36): capacity_phrase.py, capacity_quantities.py and sign_reuse.py rerun and reproduce every figure quoted in NOTES; replay.py --check still 116/142 (81.7%), 26 holes. The capacity and sign-reuse tests use values taken from accepted words of this letter, so they are consistency checks within the reading, not key evidence from outside the text; the capacity stays bracketed and the status stays in progress.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Checked the recto freight tens against the same-author spellings veynte and treynta and the three shared verso signs in muerte. With the entire price vocabulary excluded from the verso, 520 fits the known letters and 530 retains two conflicts even allowing one omitted letter.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Withheld all occurrences of que, nos and quinientos plus both freight and capacity spans. Two sets of signs then read ?uenos and quenos. Their relative clauses give contextual support to the first sign of the vessel capacity. Quisiese supplies the remaining q for the second passage. The literal number still has an extra sign.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "With sign values from 64 accepted recto words (cabo, Española, Truxillo and Honduras set aside), searched both faces at every offset for the five settlements in Pedrarias's report of 10 Feb 1527 and the 1528 variants. On the verso León fits only at 487 and Granada only at 492, giving l?one?ranada; no other name fits. Recto-only values give amuima?recaudo at 560-573 (PR #1806).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Corrected the hasta/fasta scoring at position 151 to score every letter with its full left context (the earlier five-letter windows skipped the candidate). With only e_asta supported elsewhere, h ranks first in both models (GA h/f/s 1/4/8). Known-letter control on 332 six-letter strings: 175 first (was 85) in GA, 217 (was 122) regional (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Tested whether the r.9.2 blot carries a letter (fleyte/fleite) or is cancelled (flete). One-letter/none ratio 3.39 GA, 12.45 regional, but i+y against none only 0.061 GA (about 0.03 regional); the preferred retained letters (s, q, n) make no freight word. Control on 282 accepted strings: 178 and 190 correct (GA). Spelling left open (PR #1823).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Searched all 66,795 recto spans with sign values from 37 verso words (price word types excluded). The 520-peso wording fits at cost 0 only at 205-231; the 530 wording costs 3 at the same span; 12 or more elsewhere; stable across 30 single-type omissions (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Located Castillo's memorial in Álvarez Rubiano 1944 as appendix 141, p. 661 (HathiTrust EF counts, Michigan and Texas); the page's four veinte and one treinta fit Somoza's 530, with a maize/fare swap left undistinguished. Compared Cereceda's F/H spellings of Hernández and tested f for the rPlus sign at all five sites; h retained (PR #1823).",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The initial letter assignments came from the two cipher faces and a Spanish language model. No historical plaintext or fixed crib was supplied to the solver.",
+    "key_evidence": "Separate Muñoz memorial, doc. LXVIII, confirms a ship taken by the factor and treasurer, a payment in the hundreds of pesos, arrival at Honduras and the departure of the governor. Its amount differs. No parallel text or recovered archival key. A dated account registers Castillo in person at Trujillo on 20 March 1527 and at León on 7 May. Cereceda dated the party’s arrival in León to 6 May and named Francisco Hernández as founder of León and Granada. Castillo’s May 20 letter repeats the naming formula for León and Granada and supports the singleton e in León.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.816901,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "word_alignment.tsv. Each probable cipher word counts as a hole. The five clear abbreviations and two editing marks are outside the cipher count.",
+    "texts": [
+      {
+        "doc": "179rv",
+        "label": "Both cipher faces of f. 179",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "transcription.tsv",
+        "decryption": "decipherment.tsv",
+        "reading": "reading_es.txt",
+        "translation": "translation_en.txt",
+        "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
+        "read_share": 0.816901,
+        "cipher_words": 142,
+        "holes": 26,
+        "note": "Partial reading under review. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
+        "clear_markup": "⟨⟩",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (Opus 5.5), maintainers' review round 33",
+          "date": "2026-12-10",
+          "note": "The Spanish builds the sentences of a report to the Emperor (the passage from Hispaniola, the boat bought for 520 pesos, Trujillo, the governor's departure for Nicaragua, León and Granada, the death of Hernández), but 27 of 142 cipher words are proposals and they fall in most sentences (opening formula, date, freight, capacity); coherent but raw. Not a check of the key."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "date": "2026-12-10",
+        "note": "Partial ciphertext-only key and working reading with OpenAI Codex. In progress."
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "covers": "independent recto transcription and heading",
+        "note": "With Claude, proposed the four-letter heading, reported two independent recto sign passes and compared them with the published key.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1671#issuecomment-7578527332"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Unresolved cipher words and three conjectural expansions of ordinary cursive",
+        "blocker": "workable",
+        "detail": "Compare remaining look-alikes with higher-resolution PARES images. See word_alignment.tsv for every probable or unread span. A frozen recto-to-verso test of a fresh fit was run (issue #1023, round 34) and missed its bar (41.92% against 85%). An independent image-only verso transcription (PR #1765) checks the transcription, not the key; v.8.2, v.12.18 and v.14.4 remain graphic doubts."
+      },
+      {
+        "item": "Ending after que [?lo]",
+        "blocker": "illegible",
+        "detail": "No further cipher body visible on the published verso. Further text or its whereabouts unknown."
+      }
+    ]
+  }
+}

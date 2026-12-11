@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "baldovino1555 H1: Mediceo 436 + 443 c.78r key -> held-out Mediceo 443 c.78v",
+ "measured_at": "2026-12-10T07:50:39Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "d54c8b574579fddba00940035a554fb81ef965ee940af6a1b6f74433ccbfa396",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "75b6e5a5a441ee29f08d99d4ea0b5138e9271a94610770e1128f0374f617f1ae",
+  "key_v1.tsv": "a828f551c9eb6b27ada6f026fdd3277ed9e1e47e27de9c60869d1fc4308c5eed",
+  "holdout_v1_c078v.txt": "0db3e6f0a47be102e02ec2ca834a858cec53479cd4d38783a8afb80aa7b40094",
+  "reference_v1_c079r.txt": "3da927a33df5ce45a94716642eb483054b3ae2218ac8c1bce8be986314867f4f"
+ },
+ "git": {
+  "manifest_commit": "e41b60a9b615ade0c73ccf388af26d0a22690f3f",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T07:50:26Z"
+  },
+  "head_at_measure": "e41b60a9b615ade0c73ccf388af26d0a22690f3f"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 871,
+ "coverage": 0.9667,
+ "score": 0.7538,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.1971,
+  "p95": 0.1492,
+  "mean": 0.1046,
+  "sd": 0.0279,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.27,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}

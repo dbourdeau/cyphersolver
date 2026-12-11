@@ -1,0 +1,13 @@
+# Additions and corrections to glosses_r4338_r4340.tsv and glosses_r4340_f32r_additions.tsv (both left unchanged),
+# from the re-read of the DECODE scans at 400 dpi on 8 Dec 2026 (one AI reader, Claude, maintainer review) and the
+# collation of R4340 with AOSB II:14, Reg.nr 4673 (its textual notes 1-18). Used by scripts/decode_r4338_r4340.py.
+doc	page_line	cipher_group	kind	value	notes
+R4340	f32r_L10	3156	nomenclator	sex	The blotted last digit: the edition's note 1 reads 3156 (the leading 1 of "13156" is the note number); the scan fits 6. Replaces 315[?5].
+R4340	f32r_L11	Qq.	function	Kongl. Mtt i Sweriges	The edition reads "i bestelling af Kungl. M:tt i Sverige" with note 1 ending at Qq, so "i Sweriges" belongs to the gloss and is not struck out.
+R4340	P3_L14	c.	function	han	Glossed "han" above the sign (not in the 25 Nov table); the edition's note 7 "c kan ee" = "han kan inthet".
+R4340	P3_L15	1780	nomenclator	huset	The gloss over 1780 reads "huset" (the 25 Nov table has "Hart."); the edition reads "dem af huset Holstein" (note 8: mm / uu / 1780 / 1917 / 2595). German Haus fits between 1763 Hamburg and 1825 Herzog.
+R4340	P3_L15	uu.	function	af	As in R4338; part of the row "uu. 1780. 1917" of the 25 Nov table.
+R4340	P3_L15	1917	nomenclator	Holstein	As glossed at P3_L28.
+R4340	P3_L13	tt.	function	wår	Glossed "war" = wår (our): the edition reads "them vår drottning" (note 6). In R4339 the edition renders tt. "oss" (key_additions_aosb.tsv).
+R4338	P1_L23	1640	nomenclator	nadh	Read 1640 on the 400 dpi scan of I26000 (the 25 Nov table has 1648): the last digit is a closed 0, its top touched by the descender of the gloss "nådh". 1640 also keeps the German alphabetical order of the nomenclator: Gnade (1640) before 1643, glossed "H. N:de" (Gnaden), which 1648 had broken.
+R4338	P2_L29	ll.	function	ähr	The sign before "ein" is ll. (two tall strokes, as in "aa. ll. rude" at P2_L32), not u.: re-read on I26001 at 400 dpi, 8 Dec 2026; the gloss "ähr" stands over "76. ll." and AOSB II:14, Reg.nr 4667, note 7 prints "1825 / 75.25.64.30.76 / ll ein 2086" with the text "hertig Jöran ähr ein Kindt". So ll. carries two glossed values, ähr here and sijn at P2_L32. Replaces the u. of the 25 Nov table.

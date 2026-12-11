@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1942,
+    "date": "1942",
+    "title": "Japanese Consulate in Dublin, 13 incoming and outgoing cipher telegrams",
+    "correspondents": "Japanese Consulate, Dublin, and parties to be identified from the telegram headers",
+    "place": "Dublin, Ireland",
+    "language": "Undetermined in the archive description",
+    "region": "Other",
+    "period": "1901-1950",
+    "shelfmark": "National Library of Ireland, Richard J. Hayes Papers, MS 22,982/10 (13 items)",
+    "folio_note": "One folder counted as a single catalogue entry. The individual dates, addresses and message numbers are not given in the public description.",
+    "cls": "C",
+    "status": "The item-level NLI description explicitly identifies all 13 telegrams as cipher. No matched reading was located. The originals and message identifiers require reading-room inspection.",
+    "why": "A specific packet of encrypted traffic from a Japanese consular post in neutral Ireland during the Second World War.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "The folder is precisely identified. Availability of the headers, codebook and US or UK decipherments cannot be established from its public description.",
+    "verify": "Obtain MS 22,982/10 and record sender, recipient, date, serial and cipher format for each telegram. Match those identifiers against NARA RG 457 Japanese diplomatic translations, the UK diplomatic decrypt series, and Japanese ministry copies before selecting an unread message.",
+    "source": "National Library of Ireland, Richard J. Hayes Papers, exact catalogue record vtls000829614.",
+    "seen": "catalogue",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "links": [
+      {
+        "label": "National Library of Ireland, MS 22,982/10",
+        "href": "https://catalogue.nli.ie/Record/vtls000829614"
+      },
+      {
+        "label": "NARA RG 457, diplomatic translations and MAGIC summaries",
+        "href": "https://www.archives.gov/research/holocaust/finding-aid/civilian/rg-457.html"
+      },
+      {
+        "label": "Documents on Irish Foreign Policy, contemporary consular context",
+        "href": "https://www.difp.ie/volume-7/1942/american-irish-relations-and-american-perspectives-on-ireland/3670/"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "not online",
+        "where": "https://catalogue.nli.ie/Record/vtls000829614 (MS 22,982/10, Manuscripts Reading Room)",
+        "extent": "One folder of 13 items dated 1942 in the public catalogue.",
+        "cipher": "The repository identifies all the incoming and outgoing telegrams in this exact folder as in cipher. The descriptions do not report plaintext or describe the symbols."
+      },
+      "prior_art": {
+        "decode": "Targeted public DECODE searches for the Japanese Consulate in Dublin, the date and the archive reference returned no matching packet or message.",
+        "tomokiyo": "Indexed Cryptiana and Satoru searches for the exact post and year did not identify this packet or a reading.",
+        "lasry": "Indexed searches of Lasry and HistoCrypt for the exact post and year did not identify a reading.",
+        "edition": "The NARA RG 457 finding aid identifies Japanese diplomatic translations and MAGIC diplomatic summaries. Its series-level information cannot establish a match to the unnumbered Irish folder. The cited Documents on Irish Foreign Policy memorandum concerns the post but supplies no reading of these telegrams.",
+        "literature": "Searches by exact shelfmark and consulate found the NLI record and general wartime literature. The published accounts consulted describe Hayes's work on German traffic. No matched translation of a telegram from the specific Japanese folder surfaced, and unindexed Allied translations remain plausible."
+      },
+      "key_check": "The archive lists the language as undetermined and does not identify a key, codes or machine. Identification requires examination of the originals.",
+      "duplicates": "Current catalogue, lead ledger and solved catalogue checked by shelfmark, collection and post. The Japanese consular records in Australia concern a different post and repository.",
+      "searches": [
+        {
+          "query": "\"22,982/10\" \"Hayes\" Japanese telegrams deciphered",
+          "result": "Exact archive record, no item-level reading."
+        },
+        {
+          "query": "\"Japanese Consulate\" Dublin 1942 Japanese telegram MAGIC cipher decipherment",
+          "result": "Contemporary consular context and Allied decrypt series, no specific match to the 13 items."
+        }
+      ]
+    }
+  }
+]

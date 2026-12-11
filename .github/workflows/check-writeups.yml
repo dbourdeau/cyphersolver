@@ -3,6 +3,8 @@
 # commit anything and uses no secrets, so it also runs on pull requests from forks. Known violations live in
 # docs/_audit_baseline.json (empty at the start); `python docs/_check_writeup.py --gate --write-baseline` refreshes it.
 # Pages whose NOTES.md or profile.json changed after their last review are listed in the log (informational).
+# It also fails when a file named in a hash manifest no longer matches its recorded SHA-256 and is not explained in
+# tools/hash_exceptions.json, or when a new manifest's folder is missing from .gitattributes (tools/frozen_attributes.py).
 name: Check write-ups
 
 on:
@@ -26,6 +28,16 @@ jobs:
         env:
           PYTHONUTF8: '1'
         run: python docs/_check_writeup.py --gate
+      - name: Hash manifests (every *.sha256 / SHA256SUMS line, and the .gitattributes rules that keep those files byte for byte)
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python tools/frozen_attributes.py --verify
+          python tools/frozen_attributes.py --check
+      - name: Sweep coverage records (sweep_coverage.json)
+        env:
+          PYTHONUTF8: '1'
+        run: python tools/build_coverage.py
       - name: Smoke tests for the shared code (lang/, checkers, ledgers)
         env:
           PYTHONUTF8: '1'

@@ -1,0 +1,17 @@
+# Reading — Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch (Naples, 17 February 1778), pp. 585-587
+
+Conventions (review of 8 Dec 2026; round 25 of 8 Dec 2026 after the check on the facsimile): the reading follows the
+key output of `key.tsv` (v3) on `transcription_v2.txt` (pp. 585-587), `decode_v3.txt`, group for group. Borch's spelling
+is kept as written (*impertinament*, *lieutenant*, *chambelan*, *injurieuse*, *reffusé*, *defence*); accents,
+apostrophes, capitals and word division are editorial. `[?code]` is an unvalued code; a bracketed word or letters
+(`[un]`, `gé[ne]raux`) is supplied where the key output does not give it, and counts as a hole. The words in {braces}
+are written in clear in the letter; {xe} is a word written in letters among the numbers, as *Xe* (un) in borch1778b,
+and is left out of the count like the clear words. The cipher words are inside the white square brackets. The
+contemporary decipherment of p. 586 L01 to p. 587 L11 on the wrapper is transcribed in `wrapper_p589.txt`.
+The leaf p. 588 is a separate letter, written at Turin: `reading_p588.md`.
+
+Ce 17 février 1778, de Naples.
+
+Mon cher Père,
+
+⟦J'ai fait⟧ {xe} ⟦coup d'état qu'il faut que je vous communique avant mon départ de Naples. Pernigoti s'étant impertinament donné ici pour lieutenant général au service de Pologne a demandé les entrées à la cour et on les lui a refusé. Le Prince Sulkowski jouissant véritablement de ce grade a été aussi reffusé par le premier secrétaire d'état, qui est [?80]ient dans la [me] sous prétexte qu'aux officiers gé[ne]raux polonois on n'avait jamais accordé ici ces distinctions. Enfin on la lui a donné comme chambelan de [?169]. Ofencé de cette conduite injurieuse à mon païs, je me suis mis en tête d'avoir les entrées comme simplement général major au service de Pologne. Le ministre m'a refusé, mais j'ai parlé à la R[ein]e et malgré sa mauvaise volonté le ministre a été obligé de m'envoyer une dépêche de la secrétairie à ce sujet. J'ai eu avant-[hi]er mes entrées, et j'ai ouvert par là cette voye à tous les officiers polonois de ce grade. La crainte de faire un coup d'[é]tourdi m['a] d'abord rete[nu un] moment, m[a]is comme le Prince Sulkowski m'assuré qu'étant rotmistrz de la première compagnie des Hussards de Litvanie j'avais le grade d'officier général, je n'ai plus balancé. J'ai bien fait relativement à ma patrie, qu'on semble mépriser un peu dans l'étranger, mais j'ai peut-être mal fait d'avoir afiché un grade que je n'ai pas. Au cas qu'on m'en blâma, je vous remets ma defence. Je dirai le reste à mon retour en Pologne au commencement d'[a]vril, c'est-à-dire dans cinquante jours, si je ne reçois pas de vos nouvelles avant.⟧

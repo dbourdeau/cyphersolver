@@ -1,0 +1,186 @@
+report
+key v6.4 build report, tag LOO_wo301, order model syll_init, protect 4, P folders asked: 66,83,96,111,121,131,151,160,180,188,214,224,236, ledger despatches left out: 301; reading contexts: read; script scripts/build_v6_4.py (E1-E9 in its head)
+own part transcription/v62parts/No199_p1.txt: ok
+own part transcription/v62parts/No202_p2.txt: ok
+P folders (FREEZE.txt check = md5 of the align file as listed in FREEZE.txt against the file on disk; and against key_v6_2_inputs.txt):
+  P66: FREEZE verifies (md5 d0801ee30cc160a416eba31aae186fa7): ok
+  P71: not in the list given, skipped
+  P83: FREEZE verifies (md5 2a2407a29f73542c652819f974fbd9d6): ok
+  P96: FREEZE verifies (md5 d0eb0440a3201cbcbd77244b938ae34f): ok
+  P111: FREEZE verifies (md5 eef24b30faee7ef0ebbd3384b2b5081e): ok
+  P121: FREEZE verifies (md5 c226cacf33b33916db97ac4f659d4511): ok
+  P131: FREEZE verifies (md5 60019ed5994e3a5cd3c5e6a562ef0e80): ok
+  P151: FREEZE verifies (md5 1505a97aef236b2405edf08e3d19ed0d): ok
+  P160: FREEZE verifies (md5 993bf05431d2fd9a88b13e3f0f73d3d4): ok
+  P180: FREEZE verifies (md5 4b066c7e456280c8801cafb9ed21c1cc): ok
+  P188: FREEZE verifies (md5 38e03c3855ebda2d453f39640c08089b): ok; ADDENDUM.md verifies, 2 tokens applied as X
+  P214: FREEZE verifies (md5 5f324e65c750aef45e5d847095fd076d): ok
+  P224: FREEZE verifies (md5 a78ce3f7a8f72e7c8cae22aed5e5122f): ok
+  P236: FREEZE verifies (md5 d93890d362d7d8387727591cdbfe3642): ok
+token counts by old source (lines; tokens; used S/P/T; X left out; N left out; unsure group left out; malformed):
+  v5                     lines  105  tokens  1382  used  1216  X   45  N  110  unsure  11  malformed 0
+  v61                    lines  151  tokens  2167  used  2097  X   19  N   48  unsure   3  malformed 0
+  own62:No199_p1         lines   20  tokens   286  used   274  X   12  N    0  unsure   0  malformed 0
+  own62:No202_p2         lines   39  tokens   506  used   483  X   11  N   12  unsure   0  malformed 0
+  P66                    lines   89  tokens  1009  used   977  X   30  N    2  unsure   0  malformed 0
+  P83                    lines   52  tokens   703  used   686  X   10  N    7  unsure   0  malformed 0
+  P96                    lines   76  tokens  1022  used   998  X   13  N   11  unsure   0  malformed 0
+  P111                   lines   38  tokens   455  used   437  X   10  N    8  unsure   0  malformed 0
+  P121                   lines   65  tokens   846  used   813  X    9  N   24  unsure   0  malformed 0
+  P131                   lines   38  tokens   472  used   457  X    7  N    8  unsure   0  malformed 0
+  P151                   lines   58  tokens   708  used   678  X   19  N   11  unsure   0  malformed 0
+  P160                   lines   60  tokens   747  used   729  X   12  N    6  unsure   0  malformed 0
+  P180                   lines   32  tokens   437  used   422  X    6  N    9  unsure   0  malformed 0
+  P188                   lines   20  tokens   249  used   239  X    6  N    4  unsure   0  malformed 0
+  P214                   lines   61  tokens   701  used   685  X   11  N    5  unsure   0  malformed 0
+  P224                   lines   69  tokens  1066  used  1040  X    8  N   18  unsure   0  malformed 0
+  P236                   lines   29  tokens   491  used   479  X    4  N    8  unsure   0  malformed 0
+  TOTAL old (v6.2)       lines 1002  tokens 13247  used 12710  X  232  N  291  unsure  14  malformed 0
+not in the token counts above: [del] tokens skipped 2 (P66); P66 unaligned tail dropped 352 tokens. Inside the counts: P96 S tokens read as P 723; P188 addendum tokens set to X 2
+new despatch No 301: LEFT OUT (--leave): ledger and hand contexts not read
+NEW EVIDENCE by despatch (scored groups = all groups less stops and marks; used = hit + slot + hand; left out = unsure + N + X):
+  No 108: scored groups 864 = hit 687 + slot 76 (no v6.2 value 39, valued but unmatched 37) + hand 7 + unsure 46 + N 21 + X 27; stops and marks skipped 53
+     no slot given: no clear text between the hits 6; run before the first or after the last hit 9; run of n groups 33
+  No 162: scored groups 572 = hit 461 + slot 49 (no v6.2 value 19, valued but unmatched 30) + hand 3 + unsure 21 + N 17 + X 21; stops and marks skipped 35
+     no slot given: no clear text between the hits 5; run before the first or after the last hit 7; run of n groups 26
+  No 185: scored groups 733 = hit 615 + slot 57 (no v6.2 value 33, valued but unmatched 24) + hand 2 + unsure 17 + N 20 + X 22; stops and marks skipped 46
+     no slot given: no clear text between the hits 10; run before the first or after the last hit 14; run of n groups 18
+  No 302: scored groups 313 = hit 255 + slot 15 (no v6.2 value 9, valued but unmatched 6) + hand 0 + unsure 13 + N 12 + X 18; stops and marks skipped 20
+     no slot given: inside the An closing cut 1; no clear text between the hits 5; run before the first or after the last hit 3; run of n groups 21
+  No 303: scored groups 381 = hit 325 + slot 24 (no v6.2 value 8, valued but unmatched 16) + hand 0 + unsure 14 + N 11 + X 7; stops and marks skipped 29
+     no slot given: clear text of n letters, over n 1; inside the An closing cut 2; no clear text between the hits 6; run of n groups 9
+  TOTAL new: scored groups 2863, used 2576 (hit 2343, slot 221, hand 12), unsure 111, N 81, X 95
+  ALL counted group tokens: old 13247 + new 2752 (unsure left out of the new count: 111) = 15999; used with a value: 12710 + 2576 = 15286
+hand proposals: entered as T contexts 643=ordonn- (1), 2073=ample (1), 2082=-ance (4), 1023=quo (2), 1377=subsides (1), 2213=-blo- (2), 3372=[stop] (1); not entered: 651 (rests on the doubtful group 645? and an unknown split); 1817 (clear word bracketed as doubtful ([Akerman?]) and the run ends in the doubtful group 373b?)
+READING CONTEXTS (E2-E5): files read 39 (b1 7, b2 11, b3a 12, b3b 9); tags 1105 = on a doubtful group, no evidence 369 + odd, left out 0 + gap 641 + Trep 95; hand rows 71 (Tnote 28, SPnote 29, lettered 14)
+  items 807 = contexts entered 735 (gap 585, Trep 79, Tnote 28, SPnote 29, lettered 14) + repeats in the same despatch not counted 72; merged with another form of the same word (E5) 21; codes with a reading context 422
+PRE-AUDIT codes (types) 2041: S 403, P 655, T 885, N 98
+ALPHABETICAL AUDIT: bare S/P codes audited 946; longest run by order model: plain 721, syll 819, syll_ij 828, syll_ij_uv 820, syll_init 819, syll_init_names 789; model used: syll_init; longest run 819; on no longest run: 89; protect threshold 4 (0 = off): kept and flagged 40; dropped to T: 49
+  out of run but kept (10 agreeing contexts of 10 seen) 2186	Angleterre	S
+  out of run but kept (5 agreeing contexts of 6 seen) 2187	Anglois	S
+  out of run but kept (6 agreeing contexts of 10 seen) 2207	-bou-	P
+  out of run but kept (4 agreeing contexts of 4 seen) 2245	but	P
+  out of run but kept (29 agreeing contexts of 33 seen) 2250	Berlin	S
+  out of run but kept (52 agreeing contexts of 53 seen) 2411	comme	S
+  out of run but kept (6 agreeing contexts of 6 seen) 2717	Chreptowicz	P
+  out of run but kept (21 agreeing contexts of 21 seen) 2830	deux	S
+  out of run but kept (5 agreeing contexts of 5 seen) 2880	Dimanche	P
+  out of run but kept (8 agreeing contexts of 9 seen) 2887	Duc	S
+  out of run but kept (48 agreeing contexts of 78 seen) 3018	-s	S
+  out of run but kept (6 agreeing contexts of 6 seen) 3303	Finckenstein	P
+  out of run but kept (78 agreeing contexts of 78 seen) 62	il	S
+  out of run but kept (5 agreeing contexts of 5 seen) 115	-im	P
+  out of run but kept (23 agreeing contexts of 25 seen) 116	in-	S
+  out of run but kept (16 agreeing contexts of 18 seen) 134	-ir	S
+  out of run but kept (9 agreeing contexts of 12 seen) 136	Is-	P
+  out of run but kept (6 agreeing contexts of 10 seen) 141	-it	P
+  out of run but kept (5 agreeing contexts of 8 seen) 266	-li-	P
+  out of run but kept (11 agreeing contexts of 14 seen) 327	Majesté	S
+  out of run but kept (10 agreeing contexts of 10 seen) 433	que	S
+  out of run but kept (10 agreeing contexts of 11 seen) 501	n'est	S
+  out of run but kept (24 agreeing contexts of 29 seen) 546	-nt	S
+  out of run but kept (12 agreeing contexts of 13 seen) 632	-oient	S
+  out of run but kept (8 agreeing contexts of 9 seen) 838	pré-	P
+  out of run but kept (5 agreeing contexts of 6 seen) 852	pri-	P
+  out of run but kept (9 agreeing contexts of 15 seen) 1010	Potocki	P
+  out of run but kept (5 agreeing contexts of 6 seen) 1033	-r	P
+  out of run but kept (10 agreeing contexts of 10 seen) 1040	qu'elle	S
+  out of run but kept (9 agreeing contexts of 12 seen) 1368	-ss-	P
+  out of run but kept (4 agreeing contexts of 5 seen) 1371	-sse-	P
+  out of run but kept (4 agreeing contexts of 4 seen) 1372	-ssi-	P
+  out of run but kept (5 agreeing contexts of 5 seen) 1385	sujet	S
+  out of run but kept (7 agreeing contexts of 7 seen) 1414	Saxe	S
+  out of run but kept (4 agreeing contexts of 5 seen) 1537	un	P
+  out of run but kept (25 agreeing contexts of 36 seen) 1550	-tz-	P
+  out of run but kept (64 agreeing contexts of 64 seen) 1560	une	S
+  out of run but kept (5 agreeing contexts of 5 seen) 1720	Varsovie	P
+  out of run but kept (13 agreeing contexts of 13 seen) 1727	Vienne	S
+  out of run but kept (6 agreeing contexts of 7 seen) 1755	-wski	P
+  dropped 1813	à	P -> T	(3 contexts)
+  dropped 2038	cette	P -> T	(3 contexts)
+  dropped 2042	-le	P -> T	(2 contexts)
+  dropped 2061	ajout-	S -> T	(3 contexts)
+  dropped 2242	bruits	P -> T	(3 contexts)
+  dropped 2247	Bavière	S -> T	(2 contexts)
+  dropped 2417	commission	P -> T	(2 contexts)
+  dropped 2426	com-	P -> T	(2 contexts)
+  dropped 2718	Constantinople	P -> T	(2 contexts)
+  dropped 2727	z	P -> T	(2 contexts)
+  dropped 2873	Dannemarc	P -> T	(3 contexts)
+  dropped 2875	Dantzig	P -> T	(3 contexts)
+  dropped 3002	-oel-	P -> T	(3 contexts)
+  dropped 3025	-dez	P -> T	(2 contexts)
+  dropped 3328	est	P -> T	(6 contexts)
+  dropped 3330	-gue	P -> T	(2 contexts)
+  dropped 33	J'ai	S -> T	(3 contexts)
+  dropped 145	Italie	P -> T	(2 contexts)
+  dropped 304	Léopol-	P -> T	(4 contexts)
+  dropped 364	Mai	S -> T	(3 contexts)
+  dropped 434	mon	S -> T	(2 contexts)
+  dropped 472	Małachowski	P -> T	(4 contexts)
+  dropped 544	nous	S -> T	(2 contexts)
+  dropped 545	-ns	P -> T	(2 contexts)
+  dropped 582	-noi-	P -> T	(3 contexts)
+  dropped 586	-som-	P -> T	(3 contexts)
+  dropped 653	os-	P -> T	(3 contexts)
+  dropped 740	par-	S -> T	(5 contexts)
+  dropped 833	Prince	P -> T	(4 contexts)
+  dropped 888	pû	S -> T	(3 contexts)
+  dropped 1008	Potemkin	S -> T	(2 contexts)
+  dropped 1011	Potzdam	P -> T	(3 contexts)
+  dropped 1242	-ti-	P -> T	(4 contexts)
+  dropped 1246	savoir	P -> T	(5 contexts)
+  dropped 1325	soy-	S -> T	(4 contexts)
+  dropped 1331	très	P -> T	(2 contexts)
+  dropped 1350	Her-	P -> T	(12 contexts)
+  dropped 1413	Sacken	P -> T	(3 contexts)
+  dropped 1420	Silésie	S -> T	(3 contexts)
+  dropped 1424	Suède	P -> T	(5 contexts)
+  dropped 1432	-ski	P -> T	(4 contexts)
+  dropped 1556	unique-	P -> T	(2 contexts)
+  dropped 1558	uns	P -> T	(3 contexts)
+  dropped 1562	usage	P -> T	(2 contexts)
+  dropped 1582	-vra	P -> T	(3 contexts)
+  dropped 1583	-vre	P -> T	(2 contexts)
+  dropped 1584	-vri-	P -> T	(2 contexts)
+  dropped 1602	-va-	P -> T	(2 contexts)
+  dropped 1737	W-	P -> T	(2 contexts)
+lettered S/P codes 93; outside the initial letter of their neighbours (report only, not changed): 0: 
+KEY AFTER AUDIT codes (types) 2041: S 392, P 617, T 934, N 98
+codes by where seen (top 12): v61=96, Rb3a=75, Rb2=64, Rb3b=57, Rb1=53, v5=52, P121=45, P66=44, L108=39, P96=39, P160=38, P151=36
+AGAINST KEY v6.3 (1703 codes: S 392, P 477, T 710, N 124): v6.4 has 2041 codes: S 392 (+0), P 617 (+140), T 934 (+224), N 98 (-26); S+P 1009 against 869 (+140)
+still present 1703, no longer present 0 (); new codes 338 (S 0, P 102, T 236, N 0; with a letter under the group 107)
+status changed 50 (raised 49, lowered 1): N->P 16, N->T 10, P->T 1, T->P 23
+S/P in v6.3 that are T or N in v6.4: 1: 1737 W-/P -> W-/T [dropped(from P)]
+values changed from v6.3 (normalised value differs): 32, of which S or P in v6.3 or in v6.4: 23 (every one listed):
+  21	v6.3 -eu-/T (3 contexts now)	-> v6.4 heure/P (6 contexts)	other: eu	audit: kept
+  136	v6.3 -mis-/T (2 contexts now)	-> v6.4 Is-/P (9 contexts)	other: mis|pris	audit: kept(out of run, protected)
+  147	v6.3 ici/T (1 contexts now)	-> v6.4 Juillet/P (2 contexts)	other: ici	audit: kept
+  181	v6.3 -kel/T (1 contexts now)	-> v6.4 Ke-/P (2 contexts)	other: kel	audit: kept
+  326	v6.3 nomm-/T (1 contexts now)	-> v6.4 magasins/P (2 contexts)	other: nomm	audit: kept
+  466	v6.3 Mr/T (1 contexts now)	-> v6.4 muni-/P (2 contexts)	other: mr	audit: kept
+  1010	v6.3 -cki/T (3 contexts now)	-> v6.4 Potocki/P (9 contexts)	other: cki	audit: kept(out of run, protected)
+  1143	v6.3 répondu/T (1 contexts now)	-> v6.4 répan-/P (2 contexts)	other: repondu	audit: kept
+  1171	v6.3 retour/T (1 contexts now)	-> v6.4 retir-/P (2 contexts)	other: retour	audit: kept
+  1266	v6.3 con-/T (2 contexts now)	-> v6.4 Secrét-/P (3 contexts)	other: con	audit: kept
+  1338	v6.3 trouppes/T (1 contexts now)	-> v6.4 sond-/P (2 contexts)	other: trouppes	audit: kept
+  1473	v6.3 -tes/T (1 contexts now)	-> v6.4 terre/P (2 contexts)	other: ter|terres|tes	audit: kept
+  1564	v6.3 -venus/T (1 contexts now)	-> v6.4 us/P (7 contexts)	other: venus	audit: kept
+  1736	v6.3 -c/T (3 contexts now)	-> v6.4 Wi-/P (4 contexts)	other: c	audit: kept
+  2065	v6.3 aill-/T (1 contexts now)	-> v6.4 alli-/P (2 contexts)	other: agre|aill	audit: kept
+  2114	v6.3 -ge-/T (3 contexts now)	-> v6.4 argent/P (5 contexts)	other: ge	audit: kept
+  2223	v6.3 beau/T (1 contexts now)	-> v6.4 base/P (3 contexts)	other: bas|beau	audit: kept
+  2325	v6.3 celui/P (2 contexts now)	-> v6.4 cent/P (8 contexts)	other: celui	audit: kept
+  2375	v6.3 avoir/T (1 contexts now)	-> v6.4 château/P (3 contexts)	other: avoir	audit: kept
+  2383	v6.3 cher-/T (1 contexts now)	-> v6.4 chez/P (3 contexts)	other: cher	audit: kept
+  2385	v6.3 frère/T (1 contexts now)	-> v6.4 -chiffre-/P (2 contexts)	other: frere	audit: kept
+  3354	v6.3 gouverne-/T (1 contexts now)	-> v6.4 grâce/P (4 contexts)	other: gouverne	audit: kept
+  3413	v6.3 quatorze/T (1 contexts now)	-> v6.4 12/P (3 contexts)	other: quatorze	audit: not_audited
+values changed, T in both keys: 9: 171 o- -> jusque ; 744 promi- -> patriot- ; 765 peu -> peuple ; 803 Pologne -> Polonois ; 1146 répon- -> repos ; 1155 -eu -> résist- ; 1246 sauroit -> savoir ; 2242 -it -> bruits ; 3051 Electo- -> elle
+N in v6.3 with a value in v6.4: 26: 5a=-h-/T ; 35=huit/P ; 47=-ju-/P ; 387=mecredi/T ; 472=Małachowski/T ; 513=néglig-/P ; 625=officier/P ; 855=princip-/T ; 1080=récen-/T ; 1081=recevoir/P ; 1336=somme/P ; 1345=souffr-/P ; 1380=substance/T ; 1432=-ski/T ; 1445=-tra-/T ; 2006=-as-/P ; 2161=autenti-/P ; 2242b=Br-/P ; 2415=commande-/P ; 2486=correspond-/P ; 2787=dépense/P ; 2853a=-do-/T ; 2873=Dannemarc/T ; 3078=-ente/P ; 3140=étoient/P ; 3236=femme/P
+raised to S or P from T or N: 39 (value of one or two letters: 9; longer: 30); new codes that are S or P at once: 102: 37c=hum-/P ; 80=impos-/P ; 85a=inclus-/P ; 138=-ission/P ; 175=juste/P ; 252=-len-/P ; 274=Lithuanie/P ; 326d=Mag-/P ; 376=mardi/P ; 437=modér-/P ; 516=net-/P ; 535=n'ont/P ; 548=numéro/P ; 626b=offr-/P ; 626c=off-/P ; 682=pla-/P ; 721=parce/P ; 754=perm-/P ; 824b=pouv-/P ; 845=prêt/P ; 862=procur-/P ; 882=publi-/P ; 1028=quantité/P ; 1031=quatre/P ; 1073=rappel/P ; 1111=réflexions/P ; 1134=ren-/P ; 1134a=-ré-/P ; 1172=retraite/P ; 1206=risque/P ; 1220=ruine/P ; 1251=sang/P ; 1253=satisf-/P ; 1271=-sel/P ; 1272=selon/P ; 1300=serment/P ; 1315=sistème/P ; 1333e=Sol-/P ; 1334=sollicit-/P ; 1348=Sour-/P ; 1374d=-sta-/P ; 1374e=St-/P ; 1451=-tro-/P ; 1476=-tesse/P ; 1485=tir-/P ; 1580=vœ-/P ; 1581=vu/P ; 1607a=-va-/P ; 1610a=veille/P ; 1616=-vers-/P ; 1617=veuille/P ; 1622=Vice/P ; 1628=vingt/P ; 1635=-vit-/P ; 1712=vous/P ; 1733=w-/P ; 1751=Wurtemberg/P ; 1752=Wurtemberg/P ; 1775=yeux/P ; 2025b=accomp-/P ; 2025c=accom-/P ; 2050=afin/P ; 2074=ami/P ; 2074a=ami/P ; 2084=année/P ; 2215=Bre-/P ; 2225=beau/P ; 2227=-belle/P ; 2243a=Bru-/P ; 2276=-cla-/P ; 2277=-cle-/P ; 2302d=camp/P ; 2328=-cer/P ; 2341=chacun/P ; 2347=Chancellerie/P ; 2378=chemin/P ; 2408=Collège/P ; 2427=compt-/P ; 2446=congé/P ; 2473=contraire/P ; 2484c=cor-/P ; 2717=Chreptowicz/P ; 2753=dat-/P ; 2780=démontr-/P ; 2827=dévoue-/P ; 2831=-dict-/P ; 2853=don/P ; 2860=double/P ; 2880=Dimanche/P ; 3055=éloigne-/P ; 3062=emplo-/P ; 3100=enten-/P ; 3106=entreprise/P ; 3214=facile-/P ; 3216b=facti-/P ; 3223=famille/P ; 3246=fils/P ; 3263=fonction/P ; 3276=frais/P ; 3401=1/P ; 3415=14/P ; 3426=24/P
+  of the raised codes, 38 had one old agreeing context (or none) and owe the second to the new despatches
+codes with more than one value seen: 518 (S/P among them: 401)
+lettered codes 422 (v6.3: 315)
+hand-proposal codes in the key: 643=ordonn-/T (other: -; v6.3 ordonn-/T) ; 2073=ample/T (other: -; v6.3 ample/T) ; 2082=-ance/P (other: an|ances|ce|ence|fiance|rance|rence; v6.3 -ance/P) ; 1023=quo/P (other: que; v6.3 quo/P) ; 1377=subsides/T (other: sive; v6.3 subsides/T) ; 2213=-blo-/P (other: -; v6.3 -blo-/P) ; 3372=./T (other: -; v6.3 ./T)
+INPUT FILES READ: 75 (md5 list in key/key_v6_4_LOO_wo301_inputs.tsv)

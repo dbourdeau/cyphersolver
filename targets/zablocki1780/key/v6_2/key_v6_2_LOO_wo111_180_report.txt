@@ -1,0 +1,263 @@
+key v6.2 build report, tag LOO_wo111_180, order model syll_init, protect 4, P folders asked: 66,83,96,121,131,151,160,188,214,224,236; script scripts/build_v6_2_final.py (changes C1-C6 in its head)
+own part transcription/v62parts/No199_p1.txt: ok
+own part transcription/v62parts/No202_p2.txt: ok
+P folders (FREEZE.txt check = md5 of the align file as listed in FREEZE.txt against the file on disk):
+  P66: FREEZE verifies (md5 d0801ee30cc160a416eba31aae186fa7): ok
+  P71: not in the list given, skipped
+  P83: FREEZE verifies (md5 2a2407a29f73542c652819f974fbd9d6): ok
+  P96: FREEZE verifies (md5 d0eb0440a3201cbcbd77244b938ae34f): ok
+  P111: not in the list given, skipped
+  P121: FREEZE verifies (md5 c226cacf33b33916db97ac4f659d4511): ok
+  P131: FREEZE verifies (md5 60019ed5994e3a5cd3c5e6a562ef0e80): ok
+  P151: FREEZE verifies (md5 1505a97aef236b2405edf08e3d19ed0d): ok
+  P160: FREEZE verifies (md5 993bf05431d2fd9a88b13e3f0f73d3d4): ok
+  P180: not in the list given, skipped
+  P188: FREEZE verifies (md5 38e03c3855ebda2d453f39640c08089b): ok; ADDENDUM.md verifies (md5 af15511574bae97964118acddc864808), 2 tokens applied as X
+  P214: FREEZE verifies (md5 5f324e65c750aef45e5d847095fd076d): ok
+  P224: FREEZE verifies (md5 a78ce3f7a8f72e7c8cae22aed5e5122f): ok
+  P236: FREEZE verifies (md5 d93890d362d7d8387727591cdbfe3642): ok
+token counts by source (lines; tokens; used S/P/T; X left out; N left out; unsure group left out; malformed):
+  v5                     lines  105  tokens  1382  used  1216  X   45  N  110  unsure  11  malformed 0
+  v61                    lines  151  tokens  2167  used  2097  X   19  N   48  unsure   3  malformed 0
+  own62:No199_p1         lines   20  tokens   286  used   274  X   12  N    0  unsure   0  malformed 0
+  own62:No202_p2         lines   39  tokens   506  used   483  X   11  N   12  unsure   0  malformed 0
+  P66                    lines   89  tokens  1009  used   977  X   30  N    2  unsure   0  malformed 0
+  P83                    lines   52  tokens   703  used   686  X   10  N    7  unsure   0  malformed 0
+  P96                    lines   76  tokens  1022  used   998  X   13  N   11  unsure   0  malformed 0
+  P121                   lines   65  tokens   846  used   813  X    9  N   24  unsure   0  malformed 0
+  P131                   lines   38  tokens   472  used   457  X    7  N    8  unsure   0  malformed 0
+  P151                   lines   58  tokens   708  used   678  X   19  N   11  unsure   0  malformed 0
+  P160                   lines   60  tokens   747  used   729  X   12  N    6  unsure   0  malformed 0
+  P188                   lines   20  tokens   249  used   239  X    6  N    4  unsure   0  malformed 0
+  P214                   lines   61  tokens   701  used   685  X   11  N    5  unsure   0  malformed 0
+  P224                   lines   69  tokens  1066  used  1040  X    8  N   18  unsure   0  malformed 0
+  P236                   lines   29  tokens   491  used   479  X    4  N    8  unsure   0  malformed 0
+  TOTAL                  lines  932  tokens 12355  used 11851  X  216  N  274  unsure  14  malformed 0
+not in the token counts above: [del] tokens skipped 2 (P66); P66 unaligned tail dropped 352 tokens (all N or X). Inside the counts: P96 S tokens read as P 723; P188 addendum tokens set to X 2
+conf of the used tokens by source (after C1, C2): v5 S 535 P 289 T 392; v61 S 1178 P 316 T 603; own62:No199_p1 S 134 P 84 T 56; own62:No202_p2 S 245 P 142 T 96; P66 S 611 P 248 T 118; P83 S 465 P 96 T 125; P96 S 0 P 906 T 92; P121 S 493 P 207 T 113; P131 S 254 P 111 T 92; P151 S 398 P 158 T 122; P160 S 465 P 171 T 93; P188 S 192 P 42 T 5; P214 S 525 P 148 T 12; P224 S 693 P 237 T 110; P236 S 318 P 108 T 53
+PRE-AUDIT codes (types) 1525: S 381, P 404, T 654, N 86
+ALPHABETICAL AUDIT: bare S/P codes audited 725; longest run by order model: plain 558, syll 637, syll_ij 645, syll_ij_uv 639, syll_init 638, syll_init_names 611; model used: syll_init; longest run 638; on no longest run: 66; protect threshold 4 (0 = off): kept and flagged 32; dropped to T: 34
+  out of run but kept (8 agreeing contexts of 16 seen) 1818	-ale	P
+  out of run but kept (9 agreeing contexts of 24 seen) 2082	-ence	S
+  out of run but kept (7 agreeing contexts of 7 seen) 2186	Angleterre	S
+  out of run but kept (6 agreeing contexts of 9 seen) 2207	-bou-	P
+  out of run but kept (23 agreeing contexts of 27 seen) 2250	Berlin	S
+  out of run but kept (18 agreeing contexts of 18 seen) 2830	deux	S
+  out of run but kept (6 agreeing contexts of 7 seen) 2887	Duc	S
+  out of run but kept (31 agreeing contexts of 61 seen) 3018	-s	S
+  out of run but kept (6 agreeing contexts of 6 seen) 3303	Finckenstein	P
+  out of run but kept (58 agreeing contexts of 58 seen) 62	il	S
+  out of run but kept (19 agreeing contexts of 21 seen) 116	in-	S
+  out of run but kept (15 agreeing contexts of 17 seen) 134	-ir	S
+  out of run but kept (4 agreeing contexts of 6 seen) 141	-it	P
+  out of run but kept (4 agreeing contexts of 7 seen) 266	-li-	P
+  out of run but kept (10 agreeing contexts of 11 seen) 327	Majesté	S
+  out of run but kept (4 agreeing contexts of 4 seen) 413	ménag-	S
+  out of run but kept (9 agreeing contexts of 9 seen) 433	que	S
+  out of run but kept (9 agreeing contexts of 10 seen) 501	n'est	S
+  out of run but kept (16 agreeing contexts of 21 seen) 546	-nt	S
+  out of run but kept (8 agreeing contexts of 9 seen) 632	-oient	S
+  out of run but kept (5 agreeing contexts of 6 seen) 1033	-r	P
+  out of run but kept (7 agreeing contexts of 7 seen) 1040	qu'elle	S
+  out of run but kept (6 agreeing contexts of 9 seen) 1368	-ss-	P
+  out of run but kept (4 agreeing contexts of 4 seen) 1371	-sse-	P
+  out of run but kept (4 agreeing contexts of 4 seen) 1372	-ssi-	P
+  out of run but kept (5 agreeing contexts of 5 seen) 1385	sujet	S
+  out of run but kept (7 agreeing contexts of 7 seen) 1414	Saxe	S
+  out of run but kept (21 agreeing contexts of 32 seen) 1550	-tz-	P
+  out of run but kept (48 agreeing contexts of 51 seen) 1557	un	S
+  out of run but kept (44 agreeing contexts of 44 seen) 1560	une	S
+  out of run but kept (5 agreeing contexts of 5 seen) 1720	Varsovie	P
+  out of run but kept (12 agreeing contexts of 12 seen) 1727	Vienne	S
+  dropped 1813	à	P -> T	(3 contexts)
+  dropped 2061	ajout-	S -> T	(3 contexts)
+  dropped 2187	Anglois	S -> T	(3 contexts)
+  dropped 2245	but	P -> T	(3 contexts)
+  dropped 2247	Bavière	S -> T	(2 contexts)
+  dropped 2426	com-	P -> T	(2 contexts)
+  dropped 3002	-oel-	P -> T	(3 contexts)
+  dropped 3025	-dez	P -> T	(2 contexts)
+  dropped 3328	est	P -> T	(6 contexts)
+  dropped 3330	-gue	P -> T	(2 contexts)
+  dropped 33	J'ai	S -> T	(3 contexts)
+  dropped 115	-im	P -> T	(2 contexts)
+  dropped 304	Léopol-	P -> T	(4 contexts)
+  dropped 434	mon	S -> T	(2 contexts)
+  dropped 582	-noi-	P -> T	(2 contexts)
+  dropped 586	-som-	P -> T	(2 contexts)
+  dropped 653	os-	P -> T	(3 contexts)
+  dropped 740	par-	S -> T	(5 contexts)
+  dropped 833	Prince	P -> T	(3 contexts)
+  dropped 838	pré-	P -> T	(4 contexts)
+  dropped 852	pri-	P -> T	(4 contexts)
+  dropped 888	pû	S -> T	(3 contexts)
+  dropped 1010	-cki	P -> T	(5 contexts)
+  dropped 1266	con-	P -> T	(2 contexts)
+  dropped 1325	soy-	S -> T	(4 contexts)
+  dropped 1331	très	P -> T	(2 contexts)
+  dropped 1350	Her-	P -> T	(11 contexts)
+  dropped 1413	Sacken	P -> T	(3 contexts)
+  dropped 1420	Silésie	S -> T	(2 contexts)
+  dropped 1537	un	P -> T	(2 contexts)
+  dropped 1558	uns	P -> T	(3 contexts)
+  dropped 1562	usage	P -> T	(2 contexts)
+  dropped 1563	-us	P -> T	(3 contexts)
+  dropped 1582	-vra	P -> T	(3 contexts)
+lettered S/P codes 48; outside the initial letter of their neighbours (report only, not changed): 0: 
+KEY AFTER AUDIT codes (types) 1525: S 372, P 379, T 688, N 86
+codes by where seen (top 12): v61=118, v5=83, P66=58, P121=53, P96=50, P224=48, P151=48, P160=47, P83=36, P214=30, P121+P131+P151+P160+P188+P214+P224+P236+P66+P83+P96+own62+v5+v61=29, P236=28
+against key v6.1 (871 codes): still present 870, no longer present 1 (1010sub3); new codes 655 (S 27, P 157, T 419, N 52; with a letter under the group 194)
+status changed 353 (raised 348, lowered 5); S/P in v6.1 that are T or N now: 434(S->T) 838(P->T) 888(S->T) 1558(P->T) 1813(P->T)
+values changed from v6.1 (normalised value differs): 128, of which S or P in v6.1: 15
+  1	v6.1 Cte/T	-> v6.2 -h-/P	other: cte|ph
+  6	v6.1 -chu-/T	-> v6.2 -hu-/P	other: chu|hum
+  28	v6.1 ho-/T	-> v6.2 honnête/T	other: ho|honne
+  56	v6.1 idé-/T	-> v6.2 idée/T	other: ide
+  63	v6.1 il_a_été/T	-> v6.2 il_est/T	other: il|il a ete
+  64	v6.1 il/T	-> v6.2 il_n'a_pas_été/T	other: il
+  70	v6.1 Il_y/T	-> v6.2 il_y_a/S	other: il y
+  84	v6.1 -li-/T	-> v6.2 incident/T	other: li
+  126	v6.1 inter-/T	-> v6.2 jointes/T	other: inter|join|joint
+  130	v6.1 jouit/T	-> v6.2 jouiss-/T	other: jouit
+  178	v6.1 -lo-/T	-> v6.2 Ka-/T	other: lo
+  245	v6.1 -wi-/T	-> v6.2 -lo-/T	other: wi
+  246	v6.1 les/P	-> v6.2 Lu-/P	other: les
+  260	v6.1 leurs/S	-> v6.2 leur/S	other: leurs
+  266	v6.1 lit-/P	-> v6.2 -li-/P	other: lit
+  304	v6.1 que/T	-> v6.2 Léopol-/T	other: que
+  316	v6.1 -ble-/T	-> v6.2 -m/P	other: ble|u
+  363	v6.1 Maîtres/T	-> v6.2 Maître/P	other: maitres
+  365	v6.1 malheur-/T	-> v6.2 mal/P	other: malheur
+  368	v6.1 mandé/T	-> v6.2 mand-/S	other: man|mande
+  374	v6.1 -obé-/T	-> v6.2 marche/T	other: lo|march|obe
+  383	v6.1 -ni-/T	-> v6.2 mauvaise/T	other: ni
+  426b	v6.1 -mi-/P	-> v6.2 -mie/P	other: mi
+  430	v6.1 -nelle/T	-> v6.2 -miné/T	other: nelle
+  435	v6.1 monde/T	-> v6.2 mis/P	other: monde
+  451	v6.1 moindre/T	-> v6.2 moins/S	other: moin|moindre
+  463	v6.1 moti-/T	-> v6.2 motifs/T	other: moti
+  481	v6.1 -en-/T	-> v6.2 -n/P	other: an|en|te
+  520	v6.1 -ni/T	-> v6.2 -nie/T	other: ni
+  543	v6.1 -velle/T	-> v6.2 nouvelle/S	other: velle|velles
+  588	v6.1 -pera/T	-> v6.2 -opér-/T	other: on|op|pera
+  615	v6.1 observer/T	-> v6.2 observ-/P	other: ob|observe|observer
+  635	v6.1 -o-/T	-> v6.2 -ons/P	other: o|on
+  641	v6.1 opposé/T	-> v6.2 oppos-/S	other: oppose
+  723	v6.1 par_ce/T	-> v6.2 parce_qu'ils/T	other: par ce|parce qu'il
+  724	v6.1 pareil-/T	-> v6.2 pareils/P	other: pareil|pareille
+  728	v6.1 parle/P	-> v6.2 parl-/S	other: parle
+  742	v6.1 pass-/P	-> v6.2 passé/S	other: pass|passee
+  758	v6.1 personnes/T	-> v6.2 personne/S	other: per|personnes
+  774	v6.1 plac-/T	-> v6.2 place/T	other: plac
+  804	v6.1 porter/T	-> v6.2 -port-/P	other: porte|porter|pport
+  811	v6.1 -b-/T	-> v6.2 possible/P	other: b|possibles
+  825	v6.1 pouvoir/T	-> v6.2 pouvoi-/P	other: pouv|pouvoir
+  833	v6.1 Pce/T	-> v6.2 Prince/T	other: pce
+  834	v6.1 premi-/T	-> v6.2 premier/S	other: premi|premiere
+  835	v6.1 prendr-/T	-> v6.2 pren-/P	other: prendr
+  848	v6.1 prévenu/T	-> v6.2 préven-/T	other: prevenu
+  856	v6.1 -pris/T	-> v6.2 prise/P	other: pris
+  880	v6.1 pû/T	-> v6.2 Prussienne/P	other: prussien|pu
+  1051	v6.1 -é/T	-> v6.2 qu'on/S	other: e
+  1066	v6.1 -rai/S	-> v6.2 raison/S	other: rai|raisons
+  1112	v6.1 réformes/T	-> v6.2 réforme/T	other: reformes
+  1114	v6.1 re-/T	-> v6.2 refus/T	other: re
+  1122	v6.1 Rei-/T	-> v6.2 Reine/T	other: rei
+  1125	v6.1 relâ-/T	-> v6.2 relatif/P	other: rela
+  1143	v6.1 répan-/T	-> v6.2 répondu/T	other: repan
+  1147	v6.1 représenté/T	-> v6.2 représent-/P	other: represente
+  1161	v6.1 respec-/T	-> v6.2 respecti-/T	other: respec
+  1200	v6.1 -sons/T	-> v6.2 révol-/P	other: sons
+  1213	v6.1 -ro-/T	-> v6.2 -s/T	other: ro
+  1222	v6.1 Russe/P	-> v6.2 Russ-/S	other: russe|russie
+  1248	v6.1 -nois-/T	-> v6.2 -oissan-/T	other: nois
+  1254c	v6.1 -d/T	-> v6.2 sa-/P	other: 
+  1257	v6.1 saura/T	-> v6.2 saur-/T	other: saura|scaura|si
+  1260c	v6.1 S-/T	-> v6.2 -sc-/P	other: s
+  1302	v6.1 toujours/T	-> v6.2 servi/P	other: toujours
+  1305	v6.1 -fus/T	-> v6.2 seul/P	other: fus|seule
+  1351	v6.1 -du/T	-> v6.2 très/T	other: du|nant
+  1362	v6.1 usage/T	-> v6.2 soutien-/T	other: usage
+  1364	v6.1 Souverains/T	-> v6.2 Souveraine/P	other: souverains
+  1366	v6.1 Span-/T	-> v6.2 spéci-/P	other: span
+  1368	v6.1 -se-/T	-> v6.2 -ss-/P	other: s|se|ssa
+  1378	v6.1 subsistés/T	-> v6.2 subsiste/T	other: subsistes
+  1383	v6.1 succéd-/T	-> v6.2 succède/T	other: succed
+  1386	v6.1 sui-/T	-> v6.2 suis/T	other: sui
+  1444	v6.1 éven-/T	-> v6.2 -tu-/P	other: even
+  1473	v6.1 -ter/T	-> v6.2 -tes/T	other: ter
+  1483	v6.1 -tié/T	-> v6.2 Tiers/T	other: tie
+  1488	v6.1 -tow-/T	-> v6.2 -ton-/T	other: tow
+  1534	v6.1 -t-/T	-> v6.2 trois-/P	other: t
+  1550	v6.1 -t-/P	-> v6.2 -tz-/P	other: her|t
+  1563	v6.1 -s/T	-> v6.2 -us/T	other: s
+  1615a	v6.1 véri-/T	-> v6.2 vérit-/T	other: ver|veri
+  1620	v6.1 -tives/T	-> v6.2 -ves/P	other: tives
+  1623	v6.1 vient/P	-> v6.2 vien-/S	other: vient
+  1701	v6.1 voisins/T	-> v6.2 voisine-/T	other: voisins
+  1703	v6.1 volont-/T	-> v6.2 volonté/P	other: volont
+  1717	v6.1 vues/P	-> v6.2 -vue/P	other: vues
+  1755	v6.1 -ski/T	-> v6.2 -wski/P	other: ski
+  2001	v6.1 A-/T	-> v6.2 -am-/T	other: a
+  2002	v6.1 Poto-/T	-> v6.2 -an-/P	other: dau|poto
+  2003	v6.1 a/T	-> v6.2 ap-/P	other: a
+  2007	v6.1 -sa-/T	-> v6.2 -at-/P	other: sa
+  2015	v6.1 -table/T	-> v6.2 -able/P	other: table
+  2115	v6.1 ar-/T	-> v6.2 arme/T	other: ar
+  2130	v6.1 atten-/S	-> v6.2 attend/S	other: atten|attendant
+  2207	v6.1 -bus/T	-> v6.2 -bou-/P	other: bu|bus
+  2263	v6.1 Ba-/T	-> v6.2 c'/T	other: ba|c
+  2273	v6.1 -ch-/T	-> v6.2 -chi-/T	other: ch
+  2284	v6.1 -scrire/T	-> v6.2 cri-/P	other: crimi|scrire
+  2310	v6.1 caractéri-/T	-> v6.2 caractère/T	other: caracteri
+  2320	v6.1 ce/T	-> v6.2 ceci/P	other: ce
+  2332	v6.1 certaines/T	-> v6.2 cert-/P	other: certaine|certaines
+  2402	v6.1 -cin/T	-> v6.2 cinq/T	other: cin
+  2433	v6.1 concern-/T	-> v6.2 concerne/P	other: concern
+  2436	v6.1 concili-/T	-> v6.2 conclue/T	other: conclu|consen
+  2442	v6.1 -s/T	-> v6.2 confi-/T	other: con|s
+  2456	v6.1 consente-/T	-> v6.2 consent-/P	other: consen|consente|consenti
+  2481	v6.1 conver-/T	-> v6.2 convers-/T	other: conver
+  2485	v6.1 cor-/T	-> v6.2 corps/S	other: cor
+  2706	v6.1 craindre/P	-> v6.2 crain-/P	other: craindre
+  2733	v6.1 ve-/T	-> v6.2 da-/P	other: dai|ve
+  2764	v6.1 d'autant/T	-> v6.2 défen-/T	other: 
+  2786	v6.1 dépen-/T	-> v6.2 dépend-/T	other: depen
+  2833	v6.1 différem-/T	-> v6.2 différ-/P	other: differem
+  3012	v6.1 d'Etat/T	-> v6.2 El-/P	other: d'etat|mel
+  3132	v6.1 est/T	-> v6.2 étant/P	other: est
+  3133	v6.1 de/T	-> v6.2 état/S	other: de|etabli|etats
+  3153	v6.1 -euse/P	-> v6.2 -eux/P	other: eus|euse
+  3164	v6.1 exerc-/T	-> v6.2 exercice/T	other: exerc
+  3171	v6.1 Ce/T	-> v6.2 [¶]/T	other: ce
+  3181	v6.1 fê-/T	-> v6.2 ./P	other: fe|fs
+  3262	v6.1 fond-/S	-> v6.2 fonde-/S	other: fond|fonda
+  3304	v6.1 -berg/T	-> v6.2 -g/P	other: berg
+  3328	v6.1 tom-/T	-> v6.2 est/T	other: gu|tom
+  3355	v6.1 gracieuses/T	-> v6.2 gracieux/T	other: gracieu|gracieuses
+  3382	v6.1 :/T	-> v6.2 "/P	other: :
+  3411	v6.1 dix/T	-> v6.2 10/T	other: dix
+codes with more than one value seen: 429 (S/P among them: 309)
+CODES SPLIT (a group with a small letter under it is its own code): lettered codes 258 (v6.1: 65) on 237 bare numbers; bare numbers that have both the bare code and a lettered form in v6.2: 175; lettered codes new in v6.2 whose bare number was already a code in v6.1: 102
+  new lettered forms beside a v6.1 bare code: 6a=-h-/T (bare 6=-hu-/P) ; 21c=He-/T (bare 21=-eu-/T) ; 45x=-ie/T (bare 45=-ie/S) ; 56a=-d-/T (bare 56=idée/T) ; 64c=il_n'a_pas/T (bare 64=il_n'a_pas_été/T) ; 70a=il_y/P (bare 70=il_y_a/S) ; 71c=il_n'y_a/T (bare 71=il_n'y_a_pas/T) ; 78c=imp-/T (bare 78=import-/S) ; 113b=ins-/T (bare 113=instance/T) ; 114a=instru-/P (bare 114=instrui-/S) ; 116c=-n-/T (bare 116=in-/S) ; 118e=inté-/T (bare 118=intention/S) ; 120b=-int/T (bare 120=intérêt/S) ; 218r=?/N (bare 218=l'/S) ; 240o=?/N (bare 240=la/S) ; 260b=-le-/T (bare 260=leur/S) ; 265a=Liè-/P (bare 265=-fen/T) ; 267a=Liè-/P (bare 267=lieu/S) ; 284a=Lor-/T (bare 284=lors-/P) ; 301a=Lu-/T (bare 301=lui/S) ; 368a=-man/T (bare 368=mand-/S) ; 432a=-ministr-/T (bare 432=ministre/S) ; 436c=-miss-/T (bare 436=mission/P) ; 484a=n'/T (bare 484=-né/S) ; 538b=noti-/T (bare 538=notion/S) ; 546x=-nt/T (bare 546=-nt/S) ; 604x=?/N (bare 604=ou/S) ; 617b=obt-/T (bare 617=obten-/P) ; 630a=-voi-/T (bare 630=-oit/S) ; 630l=?/N (bare 630=-oit/S) ; 681x=?/N (bare 681=pu/S) ; 722a=parce_qu'/T (bare 722=parce_que/P) ; 774b=-prim-/T (bare 774=place/T) ; 838f=priv-/T (bare 838=pré-/T) ; 846a=préten-/T (bare 846=préten-/S) ; 884x=puisque/T (bare 884=puisque/S) ; 1045a=quoiqu'/P (bare 1045=quoique/S) ; 1055a=-r-/T (bare 1055=-ra/S) ; 1122b=Rei-/P (bare 1122=Reine/T) ; 1173a=retour/P (bare 1173=retour/P) ; 1204a=-rie/P (bare 1204=rien/S) ; 1213b=-ro-/T (bare 1213=-s/T) ; 1217b=rou-/T (bare 1217=route/P) ; 1284a=-se-/T (bare 1284=?/N) ; 1317b=?/N (bare 1317=-sion/S) ; 1366c=Sp-/T (bare 1366=spéci-/P) ; 1387a=suit/P (bare 1387=suite/S) ; 1387b=sui-/P (bare 1387=suite/S) ; 1402c=sup-/T (bare 1402=suppos-/P) ; 1407d=sur/T (bare 1407=surtout/S) ; 1412a=suspen-/T (bare 1412=suspendu/T) ; 1414a=Sax-/T (bare 1414=Saxe/S) ; 1473b=-ter/T (bare 1473=-tes/T) ; 1488a=-tô-/T (bare 1488=-ton-/T) ; 1602a=vai-/T (bare 1602=-va-/T) ; 1623a=vie/T (bare 1623=vien-/S) ; 1637a=vo-/T (bare 1637=voir/S) ; 1703c=-vol-/T (bare 1703=volonté/P) ; 1715a=-vra/T (bare 1715=vrai-/S) ; 2035b=à_l'égard/T (bare 2035=agréable/T) ; 2102a=appa-/T (bare 2102=appar-/P) ; 2130a=attent-/T (bare 2130=attend/S) ; 2130b=atte-/T (bare 2130=attend/S) ; 2166x=?/N (bare 2166=Autriche/S) ; 2170b=av-/T (bare 2170=avec/S) ; 2170p=?/N (bare 2170=avec/S) ; 2223a=Ba-/T (bare 2223=beau/T) ; 2231b=Bi-/P (bare 2231=bien/S) ; 2250o=-ber-/T (bare 2250=Berlin/S) ; 2266x=?/N (bare 2266=ce/S) ; 2271a=-ch/T (bare 2271=cha-/P) ; 2272a=-ch/P (bare 2272=-che-/S) ; 2275a=-ch/T (bare 2275=-chu-/P) ; 2335c=c'est/S (bare 2335=c'est/P) ; 2380a=-che-/T (bare 2380=cher-/S) ; 2383a=-che-/T (bare 2383=cher-/T) ; 2411b=com-/P (bare 2411=comme/S) ; 2411n=?/N (bare 2411=comme/S) ; 2413c=-comb-/T (bare 2413=combien/P) ; 2420a=commen-/T (bare 2420=commence-/S) ; 2423a=commun/T (bare 2423=communi-/S) ; 2431a=co-/T (bare 2431=con-/S) ; 2701a=-cou-/T (bare 2701=cour/S) ; 2701c=cou-/T (bare 2701=cour/S) ; 2734c=?/N (bare 2734=de/S) ; 2756c=-dé/T (bare 2756=de-/T) ; 2761a=décla-/T (bare 2761=déclar-/S) ; 2761b=décl-/T (bare 2761=déclar-/S) ; 2768o=?/N (bare 2768=déjà/S) ; 2803z=?/N (bare 2803=des/S) ; 2855a=Do-/T (bare 2855=donn-/S) ; 3104b=entre-/T (bare 3104=entremise/T) ; 3138e=?/N (bare 3138=étoit/S) ; 3163a=exempl-/T (bare 3163=exemple/S) ; 3172a=exp-/T (bare 3172=expli-/P) ; 3220o=?/N (bare 3220=fais-/P) ; 3277a=Franc-/S (bare 3277=France/S) ; 3305a=-g/T (bare 3305=-ga-/S) ; 3323a=-gr-/T (bare 3323=gré/S) ; 3330b=-g/T (bare 3330=-gue/T) ; 3356a=-gran-/T (bare 3356=grande/P) ; 3383x=?/N (bare 3383="/P)
+  new codes by where seen: P66=58, P121=53, P96=49, P224=48, P151=48, P160=47, P83=36, P214=30, P236=28, P131=27, own62=24, P188=7, P121+P224+P66=5, P160+P83=5, P224+own62=5, P151+P83=5, P83+own62=4, P160+P66=4, P224+P83=4, P121+P96=4, P96+own62=3, P151+own62=3, P151+P160=3, P121+own62=3, P214+own62=3, P160+P224=3, P121+P224=3, P131+P96=3, P151+P214=3, P224+P66=3, P236+own62=3, P151+P96=3, P131+P151=2, P160+P66+P83=2, P121+P188+P96=2, P188+P236=2, P151+P214+own62=2, P214+P224=2, P131+P214=2, P121+P131=2, P224+P96=2, P121+P214+own62=2, P224+P236=2, P121+P66=2, P160+P83+own62=2, P151+P66=2, P121+P224+P96=2, P151+P224=2, P66+P96=2, P188+P96=2, P121+P160=2, P66+P83=2, P188+P214+P224+P66+P96=1, P121+P214+P236+P66+P96+own62=1, P188+P224+P66=1, P131+P160+P224=1, P188+P224+P83+own62=1, P131+P151+P160+P224+P83+P96=1, P121+P188+P214=1, P214+P224+P236+own62=1, P151+P160+P83=1, P121+P131+P224+P236+P83+P96=1, P160+P236=1, P160+P96+own62=1, P131+P160+P66+own62=1, P121+P151+P224+P66=1, P214+P224+P236+P66+own62=1, P188+P224+P96=1, P121+P83+own62=1, P131+P160+P83=1, P224+P96+own62=1, P160+P224+P66+P96+own62=1, P131+P160=1, P131+P160+P214+P66+P83=1, P121+P131+P151+P160+P214+P66+P96+own62=1, P188+P236+P96=1, P214+P224+P83=1, P151+P83+P96=1, P121+P151+P83=1, P131+P160+P96=1, P121+P66+P83=1, P214+P66=1, P236+P66=1, P131+P151+P160+P224=1, P214+P224+P83+P96+own62=1, P160+P214+P236=1, P83+P96=1, P160+P224+P96=1, P121+P236+P66+P83+P96+own62=1, P188+P214+P224+P236+P96=1, P160+P224+own62=1, P188+P224+own62=1, P151+P96+own62=1, P151+P160+P66+P96=1, P131+P214+P96=1, P121+P188+P214+P224+own62=1, P160+P188=1, P151+P236=1, P160+P96=1, P214+P236+P66=1, P151+P83+own62=1, P121+P151+P236+own62=1, P151+P214+P224=1, P121+P151+P66+P96=1, P151+P160+own62=1, P214+P224+P96=1, P151+P160+P224+P236+P83+P96+own62=1, P121+P214+P96=1, P160+P66+P96=1, P121+P131+P151=1, P214+P236+own62=1, P131+own62=1, P160+P214+P66=1, P66+own62=1, P160+P224+P236+P66+P96=1, P121+P160+P66=1, P160+P214+P224+P236+P66+P83+P96+own62=1, P151+P224+P96+own62=1, P151+P236+P96+own62=1, P131+P214+P224+P83=1, P151+P214+P83=1, P121+P151=1, P151+P160+P188=1, P121+P160+P188+P96=1, v61=1, P121+P131+P188+P236+P83+P96+own62=1, P121+P236+P96=1, P131+P83+P96=1, P121+P160+P224+P236+P96=1, P121+P151+P66+P83=1, P121+P214=1, P236+P96=1, P121+P151+P224+P66+P96=1, P188+P83=1, P121+P151+P160+P66+P96=1, P121+P83+P96=1, P121+P214+P224+P83+P96=1, P160+own62=1, P121+P151+P160+P66+P83=1, P121+P214+P83=1
+INPUT FILES READ (md5; full list in key/key_v6_2_LOO_wo111_180_inputs.txt):
+  25cc19a8f45a12fdea6cb1d7f37a5700  transcription/align_A_v5.txt  (v5)
+  06749db362cd6a448d47f3b8db2714a2  transcription/align_v6_2_base.txt  (v61)
+  548bfc8995f4e6880200745f1fee03ef  transcription/v62parts/No199_p1.txt  (own62:No199_p1)
+  eab8ce035aace5b7fc0f3692bc61a131  transcription/v62parts/No202_p2.txt  (own62:No202_p2)
+  d0801ee30cc160a416eba31aae186fa7  <workdir>/zablocki_pairs/P66/align_No66.txt  (P66)
+  2a2407a29f73542c652819f974fbd9d6  <workdir>/zablocki_pairs/P83/align_No83.txt  (P83)
+  d0eb0440a3201cbcbd77244b938ae34f  <workdir>/zablocki_pairs/P96/align_No96.txt  (P96)
+  c226cacf33b33916db97ac4f659d4511  <workdir>/zablocki_pairs/P121/align_No121.txt  (P121)
+  60019ed5994e3a5cd3c5e6a562ef0e80  <workdir>/zablocki_pairs/P131/align_No131.txt  (P131)
+  1505a97aef236b2405edf08e3d19ed0d  <workdir>/zablocki_pairs/P151/align_No151.txt  (P151)
+  993bf05431d2fd9a88b13e3f0f73d3d4  <workdir>/zablocki_pairs/P160/align_No160.txt  (P160)
+  af15511574bae97964118acddc864808  <workdir>/zablocki_pairs/P188/ADDENDUM.md  (P188 addendum)
+  38e03c3855ebda2d453f39640c08089b  <workdir>/zablocki_pairs/P188/align_No188.txt  (P188)
+  5f324e65c750aef45e5d847095fd076d  <workdir>/zablocki_pairs/P214/align_No214.txt  (P214)
+  a78ce3f7a8f72e7c8cae22aed5e5122f  <workdir>/zablocki_pairs/P224/align_No224.txt  (P224)
+  d93890d362d7d8387727591cdbfe3642  <workdir>/zablocki_pairs/P236/align_No236.txt  (P236)
+  5a70eb7308589e98dd377d6e19493955  transcription/subscripts_v2.tsv  (subscripts)
+  b1d50e7aab1a492a410ee2074e44c5e6  key/key_v6_1.tsv  (compare)
+  04feddcab6d193db7b68ab8cedf44bc2  scripts/build_v6_2.py  (base script)

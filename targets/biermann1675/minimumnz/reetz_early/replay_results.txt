@@ -1,0 +1,18 @@
+February table 83 entries; March 106 (replacements: [('616', 'qui', 'qua')]); June 124 (replacements: [('616', 'qui', 'qua')])
+June table equals the integrated key: True (124 entries)
+13 Feb: 22 lines decoded with the feb table, 22 in the contributor literal, 0 differ
+20 Feb: 17 lines decoded with the feb table, 17 in the contributor literal, 0 differ
+13 Mar: 44 lines decoded with the mar table, 44 in the contributor literal, 0 differ
+8 May: 80 lines decoded with the jun table, 80 in the contributor literal, 34 differ
+   values in the contributor literal that no supplied table gives (code=value, times): {'502=guerre': 4, 'T_BAR=m': 5, '435=flotte': 4, '205=Suède': 5, 'M_HOOK=d': 6, 'SHORT9=p': 5, '351=ci': 2, 'TOPCAP={?x}': 1, 'HASH4=i': 1, '315=bu': 1, '7=g': 2, '633=ru': 2, '443=ga': 1, '481=jo': 1, 'SHORT9={?p}': 1}
+25 May: 65 lines decoded with the jun table, 65 in the contributor literal, 14 differ
+   values in the contributor literal that no supplied table gives (code=value, times): {'CROSS_LOOP=m': 3, '445=gi': 1, '435=flotte': 1, 'M_HOOK=d': 3, 'HASH4=i': 1, '633=ru': 1, 'TOPCAP=x': 2, 'T_BAR=m': 2, 'SQUARE=g': 1}
+concordance rows agree with the transcriptions: True
+  201: 8 May 1, 25 May 3, 24 June 1 = 5
+  435: 8 May 4, 25 May 1, 24 June 1 = 6
+  547: 13 February 1, 13 March 1, 8 May 3, 25 May 2 = 7
+coverage (groups with a value and no ? / groups), by table:
+  blind 73 (13+20 Feb)13 Feb 170/198=0.859  20 Feb 132/152=0.868  13 Mar 281/360=0.781  8 May 502/648=0.775  25 May 510/615=0.829  24 Jun 561/685=0.819
+  Feb 83              13 Feb 187/198=0.944  20 Feb 144/152=0.947  13 Mar 305/360=0.847  8 May 537/648=0.829  25 May 537/615=0.873  24 Jun 589/685=0.860
+  Mar 106             13 Feb 187/198=0.944  20 Feb 144/152=0.947  13 Mar 340/360=0.944  8 May 562/648=0.867  25 May 560/615=0.911  24 Jun 619/685=0.904
+  Jun 124             13 Feb 187/198=0.944  20 Feb 144/152=0.947  13 Mar 340/360=0.944  8 May 578/648=0.892  25 May 582/615=0.946  24 Jun 667/685=0.974

@@ -1,0 +1,91 @@
+# Document 733 · Florence, 14 May 1522
+
+All 38 cipher-bearing lines on folio 741 have a first-pass sign-by-sign description. The first-pass ledger retains 1,110 foreground positions. Two subsequent joins on recto line 12 give 1,108 working units. A seven-sign group recurs across the leaf. Two longer passages share six consecutive marked signs, diverge for two or three signs, then share another five. These comparisons can test a proposed key. The plaintext remains unknown.
+
+## Manuscript
+
+Archivio di Stato di Firenze, *Mediceo avanti il Principato*, filza CXXXVII, document 733. Andrew Beling and the project maintainers previously read the date on 741 bis recto as 14 May 1522. Morandini's inventory gives 1521 and an unidentified addressee. Galeotto is named on document 734. His identification as the recipient of 733 is conjectural. The date and this recipient distinction were already documented before this transcription. [Prior review and image evidence](https://github.com/dbourdeau/cyphersolver/pull/1577) · [Catalogue entry](https://cyphersolver.com/solve/2395.html) · [Work notice](https://github.com/dbourdeau/cyphersolver/issues/1664)
+
+| Leaf | Archive image | Published IIIF filename | Contents |
+| --- | --- | --- | --- |
+| 741r | [134185](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) | A0001669 | Salutation and 23 cipher-bearing lines |
+| 741v | [134186](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186) | A0001670 | 15 cipher-bearing lines, with alphabetic passages |
+| 741 bis r | [134187](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134187) | A0001671 | Clear continuation, dated close and signature |
+| 741 bis v | [134188](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134188) | A0001672 | Reverse of the closing leaf, with show-through |
+
+## Comparing the seven signs
+
+Read the first two rows of `repeats.tsv` left to right. The signs have, in order, a long horizontal with a shallow loop, a horizontal crossed by two uprights, a top bar with two short downstrokes, an upright with a right arm and rising curl, a left-open square bracket with rising curl, a squared loop with a descending stroke and foot, and a horizontal ending in a right upright with an angular seven above. Those descriptions name drawn shapes. Their letter or code values are unknown.
+
+The preceding signs differ. Recto x898 has a low double cup with two ticks above. Verso x641 has a horizontal ending at a right upright with an angular seven above. A pale ring at verso x671 initially looked like an intervening sign. Reflecting and aligning the opposite scan places a darker recto ring directly on it. The extra rounded bottom at verso x785 and the C-shaped outline and dots at x833 also have darker counterparts on the recto. Those strokes are excluded from the reading of the verso sequence. The recto line ends after the seventh sign, with a low isolated dot of uncertain ownership.
+
+The last three signs recur on verso line 4. On recto line 11 and verso lines 6 and 7, the bracket and squared loop recur with the same following base shape. The mark above that final base is a bar on recto 11 and verso 6, and two dots on verso 7. Treat these endings separately when testing a key.
+
+## Overlapping passages
+
+Recto line 10 and verso line 5 have two matching groups in the same order. The middle contains two signs on the recto and three on the verso. The first group runs through a right-projecting arm with two dots above, a loop with a left foot, two uprights on a baseline, a corner with two dots below, a crossed lower corner and an overbarred seven. The second runs through a crossed cap, a right-open square, a seven with two dots below, a horizontal with a small central loop and two ticks above, and a tall zigzag. The neighbors outside the two passages differ. This makes the pair particularly useful for testing how a proposed key handles the intervening signs. The high dots near v5.6 appear to belong to the previous line.
+
+| Comparison | First occurrence | Second occurrence | What the scans support |
+| --- | --- | --- | --- |
+| Two passages | r10.17–22, 23–24, 25–29 | v5.4–9, 10–12, 13–17 | Six marked signs match, two versus three intervene, then five match. |
+| Elsewhere on the recto | r7.27–31 | r11.24–28 | Five marked signs match. The neighbors on each side differ. |
+| Eight consecutive bases | r1.13–20 | v5.6–13 | The fifth signs have the same base, with a rising curl on the recto and two stacked dots on the verso. One lower dot at r1.14 is faint. |
+| Four-sign group | r1.14–17 | v6.16–19 | Four marked signs match, subject to the faint dot. The following cups have different marks. |
+| Right edge | r19.28–31 | v3.15–18 | Three marked signs match. The fourth is probable at the faded recto edge. The following right-terminal horizontals have different marks. |
+
+The search ranked neighboring sign windows by image similarity. An independent model reading checked candidate groups, detached marks and neighboring signs on the original images and their registered reverses. The table reports the visual comparisons. The search scores do not establish readings or word boundaries. [Position spans](passages.tsv)
+
+## Three occurrences of a longer passage
+
+[The full three-way alignment](three-way.tsv) begins at r9.19, r19.2 and v8.7. All three copies begin with the same three marked signs. The middle differs. A group of four marked signs then recurs on all three lines. Two recto occurrences also share the preceding P-shaped sign. The following overbarred sign may extend the three-way match to five, but the lower stroke is obscured at r19.11. A pair of ticks on the next sign at r19.12 belongs to the recto. Farther along, all three passages have a horizontal crossed by a slant and ending in an upturned hook. Several intervening or following signs differ. As a check, v1.10 and v4.16 also begin with the same arch and share isolated downstream signs, but two intermediate base shapes visibly differ.
+
+The first pass had divided the corner and its short footed stroke at v8.8–9. These occupy one sign width in all three copies. The separately numbered apparent cup and ticks at v8.11 appear darker on the recto after reflection and alignment. The derived sign stream joins the corner and omits the show-through. The original positions remain available for comparison.
+
+## Sign concordance and transliteration
+
+The 83 exemplars in `concordance.tsv` identify 771 of the 1,110 foreground sign units (69.5%). The recto contributes 493 of 692 units and the verso 278 of 418. Each occurrence was examined in the manuscript. Image similarity and the first-pass descriptions nominated additional occurrences. Marks above and below count separately, as do curls, bars and ticks. The exemplars are provisional visual equivalences with no letter values.
+
+An independent scan of the first-pass ledger identified 44 simple rings with confidently assigned marks or confidently bare, 21 plain numeral-three forms and 19 unmarked angular zigzags. Mark variants are tabulated separately. The [shape check](shape-check.tsv) includes the doubtful instances and near misses. On comparison, r9.24 has an attached lower crossing stroke and v2.11 has an angular middle bend. The concordance separates the former from the open-left curl and the latter from the lobed uprights.
+
+`transliteration.tsv` preserves the 38 lines. A reference such as `v2.20` means the sign matches the shape at verso line 2, position 20. Each of the 339 question marks occupies exactly one foreground unit. A family may be undercounted until the remaining signs have been classified. To regenerate the file, run `python sign_stream.py > transliteration.tsv`.
+
+The [first letter-model tests](LETTER-TESTS.md) used this partial stream to try a one-letter-per-form key. The trial produced no verified Italian reading.
+
+## Reproducing the comparison
+
+From this directory, download the four originals and check their SHA-256 hashes. The first Python command renders the seven-sign repeat and its shorter variants from the native scan coordinates. The remaining commands render the six-sign and five-sign groups and the bracket family. In their contact sheets, the upper image is the original and the lower image is the mirrored opposite face, registered to the same area. The scripts use Pillow.
+
+```sh
+sh fetch-scans.sh
+python inspect_repeat.py . /tmp/medici733-repeat.png
+python inspect_signs.py . /tmp/medici733-six.png --passage six_then_five_first
+python inspect_signs.py . /tmp/medici733-five.png --passage six_then_five_second
+python inspect_signs.py . /tmp/medici733-brackets.png --family v2.20
+```
+
+The ruler uses the full 1272 × 1778 image with the origin at upper left. To examine show-through, mirror the opposite scan horizontally and align several nearby ink strokes before comparing darkness. Page curvature makes local alignment more reliable than simply reflecting the x coordinate. Neither optical filtering nor a comparison of the detached marks alone establishes a sign value.
+
+## Transcription and independent checks · 10 December 2026
+
+- `cipher-lines.tsv` locates all 38 cipher-bearing rows. Rows are numbered separately on each face. Clear-only rows are skipped. On verso cipher row 12, the alphabetic passage extends to approximately x760 and the cipher begins near x789.
+- `signs.tsv` preserves 692 numbered positions on the recto and 421 on the verso. Two numbered verso positions (v2.15 and v8.11) are now attributed to the recto. The separate v8.9 position is part of the v8.8 compound sign. All three references remain in the ledger. A further 22 pale left-margin bases on verso lines 1–8 correspond to darker shapes on the recto. Their P identifiers and descriptions are retained. Detached dots may require separate attribution. The y coordinate can be a line guide rather than the center of an individual shape. H, M and L indicate confidence in the mark's description or boundary. Neither confidence nor similar descriptions define a shared symbol ID.
+- For the lower seven verso lines, an independent model pass marked centers on the source image before seeing the corresponding transcription. The two passes give 184 and 185 candidates. An ordered one-to-one comparison matches 172 centers within eight pixels and 180 within twelve. The strokes around v11 x618 and v14 x640 split into two candidates in the independent pass. The lower-right part of v15 has competing joins and splits. Both sets of centers are available in `signs.tsv` and `verso-center-check.tsv`.
+- For recto lines 15–23 the detailed reading identifies 266 positions. A second independent segmentation gives 280. Ordered one-to-one matching pairs 256 centers within eight pixels and 264 within twelve. The separate passes expose uncertainty, especially in the densely overlapped r18 x415–460 and r20 x550–740. At r20 x161, for instance, the apparent second position lies on the terminal of the long foreground bar. Near x721 several apparent outlines belong to clear writing on the opposite face. The final line stays in cipher through the crossed seven at x1115 before the oblique edge of the visible sheet. [Other segmentation](recto-center-check.tsv)
+- A separate check compared the seven-sign reading and its two differing left neighbors on independently aligned images of both faces. The first three signs of the longer run recur without detached marks. The rising curls on the fourth and fifth and the angular seven on the final sign are visible on both faces. The other surface accounts for several apparent extra marks.
+- OpenAI Codex (GPT-6) prepared the transcription and used an independent model pass for the indicated checks. The trial solver can use the partial sign stream. Further reading requires extending the concordance and checking the remaining disputed boundaries. The working count can change when overlapping forms are reassessed. Document 734 has its own project folder and its own cipher.
+
+The [follow-up comparison](BASE-PASSAGES.md) records a five-base run, eight corner-and-loop pairs and four corrected classifications. That edition is available from `python sign_stream.py --extended`. The original 83-family edition remains reproducible without options.
+
+The [cross-face curl and loop check](FOLIO-CHECK.md) adds five assignments. The edition at `0336943c` classified 805 positions.
+
+The [square and bracket review](FOLIO-CHECK.md#squares-crossed-stems-and-underlined-brackets) adds eleven positions and withdraws v8.25. Revision `17ce4e1a` preserves that 815-of-1,110 edition.
+
+The [doublet check](DOUBLETS.md) identified two double-counted clusters on r12, corrected the overbarred arm and resolved v14.4. That edition (`python sign_stream.py --latest`) has 815 classified units in 1,108. The filed duplicate IDs remain usable as image coordinates.
+
+An ordered-homophone test on the 815 classified positions excludes 1,589 of the 4,186 possible pairs from sharing a fixed rotation, with every physical line tested separately. Rechecked two short manuscript passages against the opposite face and repeated the test with uncertain positions removed. A separate model reproduced the counts, and a check on neighboring 734 distinguishes ordinary homophones from strict rotation. [Witnesses, sensitivity checks and replay](DOUBLETS.md#did-the-writer-rotate-through-alternate-signs-for-each-letter)
+
+Restored the last twelve-sign comparison from the previous submission after the first ten commits were integrated. A separate search now excludes all three passages that raised the possibility of a silent loop. Its two immediate neighbors recur together on the other face in 0 of 10 eligible cases, compared with 18 of 456 for other signs. An independent count reproduced the result. Also traced four of Galeotto's dispatches to their contemporary decipherments in the filza 25 inventory and located two candidate key sheets dated 1522, DECODE R5899 and R5900, in volume II of Gabbrielli's cipher alphabets. [Passage and replay](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) · [Archival references](NOTES.md#finding-contemporary-cipher-and-cleartext-pairs)
+
+The [last-line comparison](LAST-LINE.md) identifies a complete sequence at r8.26–28, r16.19–21 and v15.1–3. Removing reverse ink and withdrawing a disputed rectangle pairing gives 820 classified positions in 1,107. The revised coordinate export is produced by `python last_line.py`.
+
+On 11 December 2026, compared the interior of 741v with 741r. A dotted corner followed by a zigzag recurs three times, with a probable fourth example at r13.19. Eleven additional positions can now be assigned to repeated forms. The export covers 831 of 1,107 positions, with 95 shape families. [Image coordinates and replay](LAST-LINE.md#a-dotted-corner-followed-by-a-zigzag)

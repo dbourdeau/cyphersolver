@@ -29,6 +29,11 @@ TREES = {t["n"]: t for t in json.loads(_tg.read_text(encoding="utf-8"))["trees"]
 NO_TABLE = {"1r.2"}
 # companion ciphers written up on pages of their own (tools/build_ljs51_writeups.py EXISTING): page, and where the key
 # came from, for the table's opening sentence
+# signs re-sorted or added after the shapes were grouped across the book: no claim is made about other ciphers
+NOT_COMPARED = {"30v.7": {"S6", "S10", "S15", "S20", "S21"}, "3v.12+49r.1": {"H5", "T1", "D1", "H1", "A2", "S6b", "S12"}}
+# signs of a cipher that have no box in the sign list: said under the key table
+UNBOXED = {"12v.11": " The cipher has 34 signs. Two (S1 at the end of line 12 and S13 on line 13) are not boxed in the list, so those two counts are one short.",
+           "30v.7": " The cipher has 94 signs. Two on f. 4r, line 2 (S11 and S13), are not boxed in the list, so those two counts are one short."}
 COMPANIONS = {
     "106v.6": ("qaysarani1350.html", "the key recovered above (the compiler&rsquo;s solution is lost with the end of the "
                                      "volume; the transcription counts 89 signs, and the snippets place those that have a box in the sign list, checked "
@@ -97,7 +102,7 @@ def key_section(chain, num="03", trees=False, h3=None, source=None):
             cells = "".join(glyph(i["image"], t, px=44) for i in ex if (t := _tile(signs, i["image"], i["line"], i["k"])) is not None)
         sh = _cache["shape"].get(f"{chain}/{lab}")
         shape = (f'<a href="ljs51-signs/shapes.html#shape-{sh[0]}" title="the same shape in {sh[1]} ciphers">{sh[0]}</a> '
-                 f'<span class="kt-s">· {sh[1]} ciphers</span>' if sh else '<span class="kt-s">own</span>')
+                 f'<span class="kt-s">· {sh[1]} ciphers</span>' if sh else '<span class="kt-s">%s</span>' % ("not compared" if lab in NOT_COMPARED.get(chain, ()) else "own"))
         rows.append(f'<tr><td class="kt-l">{escape(lab)}</td><td>{cells}</td><td class="kt-a" lang="ar" translate="no">{escape(letter)}</td>'
                     f'{extra}<td class="kt-n"><a href="{href}">{v["count"]}</a></td>{"" if trees else f"<td class=kt-n>{shape}</td>"}</tr>')
     doubtful = any(i["how"] == "doubtful" for v in labs.values() for i in v["instances"])
@@ -113,11 +118,11 @@ what was counted: the two ṣād trees and the damaged lām (#49) discussed abov
 have lost its dot) and 3/5 under a nūn gloss (#69), which need a second look at the manuscript.
 Where a gloss is lost or faded (#22, #26, #37, #66, #67) the tree is filed by its branches, which there agree with the compiler&rsquo;s plaintext.
 The <a href="ljs51-signs/index.html#63v.trees">master list of all signs</a> shows every tree, and the number links there.</p>""" if trees else
-             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in {source or ('the key rebuilt from ' + ('the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the compiler&rsquo;s plaintext'))}
+             f"""<p>The signs of this cipher&rsquo;s alphabet, with the Arabic letter each stands for in {source or ('the key rebuilt from ' + ('the verse found outside the volume (solve_12v/REPORT.md)' if chain in ('12v.8', '12v.11') else 'the line in clear on f. 30v and the words it fixes (solve_30v/REPORT.md), which the compiler&rsquo;s solution on f. 4r confirms' if chain == '30v.7' else 'the compiler&rsquo;s plaintext'))}
 ({len(labs)} signs, {total} occurrences placed on the page). The key was read by eye and then checked sign by sign in the
 <a href="ljs51-signs/index.html#{escape(chain)}">master list of all signs</a>, where every occurrence can be seen; the number links there.
 The last column gives the sign&rsquo;s shape across the whole book: the same drawn shape in other ciphers, whatever letter it stands for there
-(<a href="ljs51-signs/shapes.html">the signs grouped by shape</a>); &ldquo;own&rdquo; means no other cipher draws it.{note}</p>""")
+(<a href="ljs51-signs/shapes.html">the signs grouped by shape</a>); &ldquo;own&rdquo; means no other cipher draws it{"; &ldquo;not compared&rdquo; means the sign was added or sorted again later and has not been compared" if chain in NOT_COMPARED else ""}.{note}{UNBOXED.get(chain, "")}</p>""")
     return f"""{START}
 {head}
 <style>.kt{{border-collapse:collapse;margin:.6rem 0 1rem}}.kt th,.kt td{{padding:3px 12px 3px 0;border-bottom:1px solid var(--rule,#ddd);text-align:left;vertical-align:middle}}
@@ -167,7 +172,7 @@ def main():
     done = skipped = 0
     for path in sorted(DOCS.glob("ljs51-cipher-*.html")):
         text = path.read_text(encoding="utf-8")
-        m = re.search(r'Penn LJS 51 · Cipher ([^<]+)</p>', text)
+        m = re.search(r'Penn LJS 51 · [Cc]ipher ([^<·]+?)(?: ·[^<]*)?</p>', text)
         if not m:
             skipped += 1; continue
         chain = m.group(1).strip().replace("&#x27;", "'")

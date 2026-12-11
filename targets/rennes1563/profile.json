@@ -228,7 +228,11 @@
   },
   {
    "date": "2026-09-20",
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Calibrated the key on this scribe's shapes against the line-by-line margin decipherment of the sibling letter f. 57 (13 Aug 1563, view 38); its first ciphered line reads 'que les princes', fixing p, r, i, n, c and e.",
    "result": "worked"
   },
@@ -264,7 +268,12 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "solver", "technique": ["beam/DP decoding", "language-model scoring", "contextual inference"],
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring",
+    "contextual inference"
+   ],
    "what": "Wrote lattice.py: beam decoder over per-glyph candidate values under the fr-1530-despatches model (lang/), so homophone choices are made by the language model, not by eye.",
    "result": "worked"
   },
@@ -282,7 +291,11 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Colbert 390 p.138 (same hand as p.139): aligned its contemporary margin decipherment against the cipher; fixed ℌ=r, ƀ=e, ſſ=o, 9=m/n, z=a/p, ⊥⊥=pour, ca=faire for this hand.",
    "result": "worked"
   },
@@ -318,13 +331,21 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Aligned the margin decipherments of fr. 3181 f.57 and f.58 (same hand as f.55) sign by sign (fr3181_glossed.md): ᑲ=e (never s), ʃʃ=le, ‡̲=con, u̲=pour, ∠=vous; f.55 now about 80% secure, 11% probable. The f.57 margin reads 'par France', not 'par Ferrare'.",
    "result": "worked"
   },
   {
    "date": "2026-09-21",
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Harvested glossed passages elsewhere in Colbert 390 (pp.189/199, 221-231, 241; colbert390_glossed.md): N=l, ♯=y, €=f, plain ℊ=u, ‖=plus, pl=bien, h=b; the other signs blocking p.139 and c392 occur in no gloss found. pp.241-305 are in the f.52 hand, not f.55's.",
    "result": "partial"
   },
@@ -342,7 +363,11 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
    "what": "Full decipherments aligned: Colbert 390 p.317/p.313 (ẟ=com, W=ss, π=h, Ꝫ=p) and p.117-118/p.120-121 (ẟ+superscript = code word, ẟa=Allemaigne; 7=nous; ⊥⊥=pour); 1564 glossed pp.339-349 (∂ˡ=Metz). Applied to p.139 (~65%) and Colbert 392 (~85%).",
    "result": "partial"
   },
@@ -405,7 +430,10 @@
    "kind": "verification",
    "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): the aligned readings read through. f. 55, pp. 357-358 and Colbert 392 p. 231 build French sentences with scattered holes (reviewed B; f. 55 against the audit, which had read the annotated working file); Colbert 390 p. 139 reads in its first seven lines only and is relabelled decoded, not read. fraction_read 0.79 -> 0.658 (sense tokens in the letters that read).",
    "result": "partial",
-   "technique": ["language-model scoring", "statistical test"]
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
   },
   {
    "date": "2026-10-23",
@@ -422,42 +450,57 @@
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": ["language-model scoring"],
+   "technique": [
+    "language-model scoring"
+   ],
    "what": "p. 139 partial reading written out from aligned/p139.txt (c390_p139_reading.md): 0.25 clean sentences (b17 fr, plain and explicit holes only); stays decoded, not read.",
    "result": "failed"
   },
   {
    "date": "2026-10-23",
    "kind": "transcription",
-   "technique": ["manual reconstruction"],
+   "technique": [
+    "manual reconstruction"
+   ],
    "what": "Colbert 390 pp. 117-118 (15 Dec 1562 letter, Gallica views 59-60 at full size): cipher paragraphs transcribed sign by sign in p.139's token scheme, 27 lines, 949 signs (c390_1562-12-15_cipher.txt); pp. 125-126 inspected at band level, same sign inventory, not transcribed.",
    "result": "worked"
   },
   {
    "date": "2026-10-23",
    "kind": "crib",
-   "technique": ["EM alignment", "plaintext matching"],
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
    "what": "Hard-EM alignment of pp. 117-118 with La Ferriere I 449-450 (printed from the decipherment joined to the letter): 852 letter emissions, 81 code/multi-letter, 16 nulls; measured th = m 26/31, ds = r 12/13, at = g 7/7, sh = y 13 / et 6 / est 6, plus = f 16 / s 3 / x 2, C = o 44 / h 3, Ls = dict 7/8, yy = (le) roy des Romains 3/3 (c390_1562-12-15_em.txt).",
    "result": "worked"
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": ["beam/DP decoding", "language-model scoring"],
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
    "what": "p. 139 retried with the widened values (r2j_p139_lattice.py): 'fils' carried (plus = s); l. 8 '[?voyaige]' proposed; no other run closes, and none of p. 139's open signs (ẟao, aʓ, ℛ, ℞, ẟ + superscript) occurs in the 15 Dec letter. v2_score 0.25 (hole rate 0.276 -> 0.265); stays decoded, not read.",
    "result": "failed"
   },
   {
    "date": "2026-10-23",
    "kind": "verification",
-   "technique": ["language-model scoring", "contextual inference"],
+   "technique": [
+    "language-model scoring",
+    "contextual inference"
+   ],
    "what": "Verify v8: the translator's partial readings scored with v2_score.py (explicit holes): f. 55 0.50 (f55_reading.md), Colbert 390 pp. 357-358 0.27 (c390_p357_p358_reading.md), Colbert 392 p. 231 0.17 (c392_p231_bourdin_reading.md); holes in most sentences, every key source already tried. All three back to decoded, not read; with p. 139 no letter reads: class not read, method not solved (key applied as a part), fraction_read 0.",
    "result": "failed"
   },
   {
    "date": "2026-10-24",
    "kind": "verification",
-   "technique": ["other"],
+   "technique": [
+    "other"
+   ],
    "what": "Method restored: key obtained by Tomokiyo's published reconstruction of the Bishop of Rennes' cipher (read with known key); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.",
    "result": "partial"
   },
@@ -491,6 +534,52 @@
    "kind": "verification",
    "what": "WAINUT contribution: a second, independent look at lines 2, 4, 8, 9 and 11 and at Tomokiyo's key. Confirmed: the l. 2 null, ee = r, ay tenu, the l. 9 and l. 11 sign counts. Corrected: l. 8 has the ligatured pair (dessain, not desain); Tomokiyo's y column has no r-like sign (the l. 4 final sign is his y sign or the r-like null; the reading stands either way); the l. 9 opening restored to v2 (o n, as in l. 8 monstrer), giving b[?]|one [et?] fructueuse. Left probable: d in 'par delà' (blotted sign); Chrestienté not re-checked; 'pour le bien' and 'oy parler' need sc = le, not re-checked. La Ferrière II (1885) pp. 79-80 re-checked: cipher printed blank ('Partie chiffrée').",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #1708 by Math680 (Mathieu Rannou), checked on Gallica btv1b9059845t views 36, 38, 39 (his PDF and ZIP attachments could not be opened, 403). Accepted: the joined pair of e-hooks in f. 55 ll. 8, 9, 11 is the pair of the glossed f. 57 'passer' (fr3181_glossed.md ƀƀ = s), one witness, so dessain, yssue, sessions become probable with a gloss; εʃ (l. 3) = quoy, probable, from f. 58 cipher l. 10 'sur [ε] je desire' against the margin 'Surquoy je desire avoir responce'. Plausible, not re-counted: l. 6 deliberay. Not confirmed: the 'asseurance' witness on f. 58 (no sign-by-sign alignment made), 'dresser' not checked. Corrected: the f. 57 foot lines after 'point ouy' are the letter's clear text in the secretary's hand, not decipherment. Class unchanged (decoded, not read); not re-measured.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 34, issue #1708 by Math680 (Mathieu Rannou): his files, now in github.com/Math680/rennes1563-evidence (commit 57a25fe; the f. 57 values in his sign-box ZIP and the PDF's alignments were made with Claude, the boxes by hand). His sign-by-sign 'asseurance' figure was checked on the full-size view 39 (openapi.bnf.fr IIIF). Cipher l. 1 reads z aß ᑲ m i | ſ ᑲ ᑲ xη μ h̲ z η m ct = 'avec asseurance', using values from the key and the f. 57 glosses. The single ᑲ is e in 'avec' and the two hooks are s s in the same line. This is the second glossed witness for the pair, and it settles the pair as ss. The margin above 'asseurance' ('Instance ... ce royaulme avec') does not gloss this line, and its cipher on f. 57 was not located. 'dresser' was seen only in his crop. f. 55 l. 7 x = chi (Xpienté) was seen only in his crops. The f. 55 ss words are now workable (re-tokenise the pairs, re-measure); not done here. The class is unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 37: the e-hooks of fr. 3181 f. 55 checked on the full-size image (BnF btv1b9059845t view 36, openapi.bnf.fr IIIF, native crops). l. 6 one hook between d and l (deliberay; f55_v2.txt had two); l. 8 a single hook then a joined pair (d e ss a i n; f55_v2.txt had two hooks); l. 9 a pair then ɗ ᑲ before La (yssue; f55_v2.txt had four hooks); l. 11 ¢ ᑲ ᑲ ᑲ (s e ss ions). f55_v2.txt corrected, each hook of a pair tokenised hs=s; εʃ (l. 3) given the candidate quoy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "language-model scoring"
+   ],
+   "what": "Round 37: aligned/f55.txt and f55_reading.md updated (deliberay, dessain, yssue, sessions read; ~quoy probable) and measure.py re-run: f. 55 sense 0.873 (was 0.798), probable 0.090 (0.132), unread 0.037 (0.070), 400 tokens; all four letters 0.803 over 2,307 tokens (0.790). By words 94 read of 112 cipher words in aligned/f55.txt, each unread run counted as one word (was 89 of 108). v2_score explicit holes 4 of 8 sentences (unchanged), hole rate 0.154 (0.168). f. 55 stays decoded, not read: the runs of ll. 2, 4, 8 (ß), 9 (‡ G̃), 11 and 12 have no glossed value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Round 37: the last cipher rows of f. 57 (view 38, native crops) read with glossed values: '[inst]ance enve[rs]' (third row from the bottom), '... a ce qu'ils ... La h̲ ᑲ ᑲᑲ' = dress (second row), 'ʒ ɕʃ µ ſſ # z ā ᑲ La d ¢ ✗ ꝥ ᑲ ɳ ε z 9 ¢ ā ‡ at m ᑲ h̲ ſſ # z uß ß g d' = '[r] le voyage des [..] enfans [..] par ce royaulme' (last row). The f. 57 cipher continues past the margin's 'point ouy'; its last rows are glossed at the head of the f. 58 margin ('instance envers celle ... par ce royaulme'), resolving the round-33/34 contradiction. Rannou's 'dresser' seen on the page (La h̲ ᑲ ᑲᑲ, a third place for the pair). His looped x of 'Xpienté' (f. 55 l. 7) seen on the page, not settled: the x signs seen in f. 57's last rows are plain crosses.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -506,7 +595,7 @@
    {
     "item": "fr. 3181 f. 55 decoded, not read (0.50 clean sentences on explicit holes, verify v8 23 Oct 2026): l.2 ꝥ, ɼ ᑲ; l.4 '10 ᑲ ɗ xy ee z r'; l.8 'ß La ᑲ ᑲ z 10 9 z'; l.9 '‡ G̃ ꜧ ᑲ ᑲ ɗ ᑲ ᑲ'; l.12 'h Ə'; slips in ayt tenu, deliberay, monstrrer, sessions",
     "blocker": "no-key-material",
-    "detail": "signs occur in no glossed passage in this hand (f.57-58 aligned in full; Colbert 390 glosses are in the other hand)"
+    "detail": "signs occur in no glossed passage in this hand (f.57-58 aligned in full; Colbert 390 glosses are in the other hand); except the pair ᑲ ᑲ (ll. 8, 9, 11), glossed twice as ss (f. 57 passer, f. 58 asseurance; issue #1708, round 34): dessain/yssue/sessions are workable (re-tokenise the pairs in f55_v2.txt and re-measure), the rest of the listed signs stay unglossed"
    },
    {
     "item": "500 Colbert 390 pp. 357-358 decoded, not read (0.27 clean sentences on explicit holes, verify v8 23 Oct 2026): p.357 l.3-4 'lennuieux ce me pleste', l.5, l.8 avoir/l'effect, p.358 s'offrira, esperer, gouvernement, lumiere, remects, de disposer",
@@ -528,26 +617,42 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "22 Oct 2026, reading audit: only letters that build sentences count. Sense tokens from measure.py per letter times measured tokens: f. 55 0.80 x 402, p. 357 0.82 x 475, p. 358 0.76 x 277, Colbert 392 p. 231 0.83 x 719 = 1,520 of 2,311 tokens (p. 139, 438 tokens, decoded, not read) = 0.658. Withdrawn as a reading figure: 0.79 (sense share over all five ciphertexts, measure.py, 5 Oct 2026). 23 Oct 2026, verify v8: f. 55, pp. 357-358 and Colbert 392 p. 231 back to decoded, not read (0.50, 0.27, 0.17 clean sentences on explicit holes, v2_score.py), with p. 139 already so: no letter reads, 0 of 2,311 tokens. Withdrawn as a reading figure: 0.658.",
   "key": "recovered",
-  "fraction_coherent": 0.79,
+  "fraction_coherent": 0.80,
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Four letters in the Bishop of Rennes' cipher, each in its own secretary's hand; values calibrated per hand on contemporary glossed siblings. The earlier 0.87 was an estimate of secure+probable; measured strictly (5 Oct 2026, measure.py) the share of tokens read as sense is 0.79 after a native-resolution re-transcription pass (0.72 before it). Probable readings (15%) need a sign value no gloss or key attests; unread (6%) are code words and runs no value closes.",
+  "notes": "Four letters in the Bishop of Rennes' cipher, each in its own secretary's hand; values calibrated per hand on contemporary glossed siblings. The earlier 0.87 was an estimate of secure+probable; measured strictly (5 Oct 2026, measure.py) the share of tokens read as sense is 0.79 after a native-resolution re-transcription pass (0.72 before it). Re-measured 10 Dec 2026 after the f. 55 hooks were re-tokenised (round 37): 0.80 over 2,307 tokens. Probable readings (15%) need a sign value no gloss or key attests; unread (6%) are code words and runs no value closes.",
   "credits": [
-    {"who": "tomokiyo", "role": "key or decipherment used", "note": "reconstruction of the Bishop of Rennes' cipher (cryptiana henryiii.htm), calibrated per hand", "source": "cryptiana henryiii.htm"},
-    {"who": "contemporary", "role": "key or decipherment used", "note": "glosses on sibling letters (fr. 3181 ff. 57-58, Colbert 390) used to fix each hand's sign values"},
-    {
-     "who": "lccompany",
-     "role": "transcription",
-     "note": "PR: fr. 3181 f. 55 lines 2, 4, 8, 9, 11-13 re-read on the image and a third reading proposed (decoded, not read)",
-     "date": "2026-10-27"
-    }
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "reconstruction of the Bishop of Rennes' cipher (cryptiana henryiii.htm), calibrated per hand",
+    "source": "cryptiana henryiii.htm"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "glosses on sibling letters (fr. 3181 ff. 57-58, Colbert 390) used to fix each hand's sign values"
+   },
+   {
+    "who": "lccompany",
+    "role": "transcription",
+    "note": "PR: fr. 3181 f. 55 lines 2, 4, 8, 9, 11-13 re-read on the image and a third reading proposed (decoded, not read)",
+    "date": "2026-10-27"
+   },
+   {
+    "who": "rannou",
+    "role": "transcription",
+    "note": "issue #1708: fr. 3181 f. 55, the e-hook pair = ss matched to the glossed f. 57 'passer' and, sign by sign, f. 58 'asseurance', εʃ = quoy from f. 58 'Surquoy', l. 6 'deliberay', the f. 57 foot lines (decoded, not read)",
+    "date": "2026-12-10",
+    "source": "issue #1708"
+   }
   ],
   "texts": [
    {
     "doc": "fr3181-f55",
-    "note": "Verify pass v8, 23 Oct 2026 (the translation wave could not translate it): back to decoded, not read. The translator's partial reading f55_reading.md (aligned/f55.txt put into sentences, its '~' probable words counted as holes) scores 0.50 on explicit holes (4/8 sentences), 0.375 plain, hole rate 0.168: the holes in ll. 2, 4, 8-9 and 12 ([?vous] [?par], [?ayt] [?tenu], [?deliberay], [?monstrer] [?bonne], [?sessions]) break half the sentences. Every glossed sibling in this cipher aligned and La Ferriere does not print the passage (Remaining gaps); blocker no-key-material. The partial reading is kept.",
+    "note": "Round 37, 10 Dec 2026: the hooks re-checked on the image and the pairs tokenised as ss; measure.py sense 0.873, 94 read of 112 cipher words (each unread run one word), 4 of 8 clean sentences on explicit holes; still decoded, not read. Verify pass v8, 23 Oct 2026 (the translation wave could not translate it): back to decoded, not read. The translator's partial reading f55_reading.md (aligned/f55.txt put into sentences, its '~' probable words counted as holes) scores 0.50 on explicit holes (4/8 sentences), 0.375 plain, hole rate 0.168: the holes in ll. 2, 4, 8-9 and 12 ([?vous] [?par], [?ayt] [?tenu], [?deliberay], [?monstrer] [?bonne], [?sessions]) break half the sentences. Every glossed sibling in this cipher aligned and La Ferriere does not print the passage (Remaining gaps); blocker no-key-material. The partial reading is kept.",
     "label": "BnF fr. 3181 f. 55, Catherine de Médicis, 31 July 1563",
     "transcription": "f55_v2.txt",
     "decryption": [

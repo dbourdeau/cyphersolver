@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "target": "nliheb2550",
+ "title": "Hebrew–English Bible lexicon with glosses in a private alphabet, Ribeauvillé, 19th century (NLI Ms. Heb. 8° 2550=28)",
+ "documents": [
+  {
+   "id": "leaf4-left",
+   "shelfmark": "National Library of Israel, Ms. Heb. 8° 2550=28, leaf 4, left page (IIIF FL79716125)",
+   "date": "19th century (NLI record)",
+   "year": "unknown",
+   "country": "France",
+   "route": "unknown",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "The Hebrew headword of each line stands in clear in the margin column; the cipher is its English gloss."
+   },
+   "length": {
+    "tokens": 110,
+    "unit": "mixed",
+    "measured": true,
+    "file": "reading_leaf4.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.nli.org.il/IIIFv21/FL79716125/full/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "No sign-level transcription. The page was read word by word from IIIF crops (12% x 8% and 22% x 14% of the opening at 800 px) shown in a browser. Length: Words, not signs: 62 read, 13 doubtful, 35 unread, counted from the reading table (two holes are estimates). No sign count exists."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "leaf37",
+   "shelfmark": "National Library of Israel, Ms. Heb. 8° 2550=28, leaf 37 (IIIF FL79716161)",
+   "date": "19th century (NLI record)",
+   "year": "unknown",
+   "country": "France",
+   "route": "unknown",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Hebrew headwords in clear beside each gloss."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "mixed",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.nli.org.il/IIIFv21/FL79716161/full/full/0/default.jpg",
+    "image_quality": "good",
+    "notes": "9 of about 30 entries read from 9% x 3% crops. An earlier stroke-code transcription merged similar strokes and is not kept."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One invented stroke sign for each English letter, written left to right, with joined forms for -ed, rn, of and the article a.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown",
+  "notes": "22 letters have values; a and i were not told apart in the crops used; u, v, w differ in size only; j, q, x, z not seen. Leaves 1-3 of the volume are a clear index of the headwords, not a cipher."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found. Searched: the NLI record (cites only the 1960 acquisitions list, not opened), known.py over the repository ledgers, the unsolved.htm snapshot. Not searched: DECODE, Cryptiana, Lasry, HistoCrypt, the literature.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "cleartext context",
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "The user chose the manuscript from a Ktiv search, asked for each further attempt and for the write-up; no reading or key was supplied by the user.",
+  "tools": [
+   "python",
+   "browser"
+  ],
+  "models": [
+   "claude-fable-5-2"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-05"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "NLI record read; page ids taken from the viewer; pages 1-5, leaf 14 and the last two openings viewed by IIIF.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Square-letter text of leaves 1-3 transcribed in part (212, then 670, then 313 letters), with dalet/resh and mem/samekh confusions.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "frequency analysis",
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Leaves 1-3 tested as affine shifts, Atbash, Albam, Atbah, Ayak Bakar, progressive shift and one-to-one substitution into Hebrew, German and French, each against a shuffled control.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Leaves 1-3 taken for a code or nomenclator, the glossary for a shorthand built on Hebrew cursive.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Leaf 37 cursive transcribed into stroke codes and annealed against German, French and Hebrew.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Proper names (Chemosh, Damascus, Belial) tried beside their Hebrew headwords on leaf 37.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "King James renderings of rare headwords on leaf 37 (nettle, sprig, to appertain, almug tree, offering) written under the signs: consistent values, English, left to right.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Leaf 4 read with the alphabet (father; perished, destroyed; willing, desired; stone ...); further letters b, m, v, y added from its entries.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Annealer checked on synthetic English (recovered in full); English one-to-one test on the leaf 1 transcription stayed near its shuffled control (-13.7 against -14.4; English -9.7).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Leaves 1-3 explained as the compressed index of headwords: first letter, second letter, remainders; checked against the margin column of leaf 4 and against real roots for the first groups of alef and bet.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Final pass over the left page of leaf 4, 35 lines: 62 of 110 words read, 13 doubtful, 35 unread. a and i not separated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching",
+    "automated search (unspecified)"
+   ],
+   "what": "Internet Archive search for Hebrew-English lexicons 1750-1860; OCR grepped for the leaf 4 glosses. Samuel Pike's Compendious Hebrew Lexicon (1766; 1811 printing) has the alef roots in the same order with close senses; Frey 1839, Parkhurst 1813 and Gibbs 1827 do not match the order.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Sign-by-sign transcription of leaf 4 and leaves 5-6 (172 rows) by parallel LLM agents from enlarged IIIF crops, with Pike as expected order; openings FL79716128-131 gave all-doubtful skeletons and were discarded.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The sign values were fixed from the Hebrew headwords that stand in clear beside each gloss, through their King James renderings.",
+  "contribution": [
+   "key recovered",
+   "catalogue correction"
+  ],
+  "class": "read in part",
+  "key": "partial",
+  "fraction_read": 0.56,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_leaf4.md: 62 of 110 words of the left page of leaf 4, with [...] and [?word] counted as unread; the other 33 leaves of the lexicon are not in the figure",
+  "verification": [
+   "historical consistency"
+  ],
+  "notes": "In progress. The figure covers one page of about seventy. Leaves 5-36 are not transcribed and nothing outside the session blocks them.",
+  "gaps": [
+   {
+    "item": "leaves 5-6 (FL79716126, FL79716127), transcribed in tr/, not decoded or counted",
+    "blocker": "open-codes",
+    "detail": "137 rows, 23 sure, 75 likely, 39 doubtful; a/i and u/v/w not separated."
+   },
+   {
+    "item": "leaves 7-10 (FL79716128-131)",
+    "blocker": "illegible",
+    "detail": "Two first-pass transcriptions had every row doubtful: taped patch, show-through, fast cursive."
+   },
+   {
+    "item": "leaves 11-36 (FL79716132-161)",
+    "blocker": "not-attempted",
+    "detail": "No transcription."
+   },
+   {
+    "item": "leaf 4, left page, 35 unread and 13 doubtful words of 110",
+    "blocker": "open-codes",
+    "detail": "Signs are clear; the a/i, u/v/w and s/t groups leave several words open."
+   },
+   {
+    "item": "leaf 37, about 21 of 30 entries",
+    "blocker": "open-codes",
+    "detail": "Looked at, not read."
+   },
+   {
+    "item": "index, paragraphs gimel to tav and the closing line",
+    "blocker": "not-attempted",
+    "detail": "System established on the first groups of alef and bet only."
+   },
+   {
+    "item": "letters j, q, x, z",
+    "blocker": "open-codes",
+    "detail": "Not met in the words read."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "leaf4-left",
+    "label": "Leaf 4, left page: אב to אוי",
+    "decryption": [
+     "reading_leaf4.md"
+    ],
+    "state": "not prose",
+    "summary": "The first page of the lexicon: 35 lines of English glosses for Hebrew headwords from אב (father) to אוי (ah, woe, alas), in the wording of the King James Bible."
+   },
+   {
+    "doc": "leaf37",
+    "label": "Leaf 37: addenda, entries read",
+    "decryption": [
+     "reading_leaf37.md"
+    ],
+    "state": "not prose",
+    "summary": "Nine confirmed entries of the addenda page, among them חרול nettle, זלזל sprig, יאת to appertain and אלמגים almug tree."
+   }
+  ],
+  "key_file": "key.md"
+ }
+}

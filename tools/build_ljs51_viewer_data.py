@@ -26,9 +26,15 @@ CORPUS = ROOT / "targets" / "ljs51corpus"
 OWN_PAGES = {"48r.8": "ljs51f48r.html", "106v.6": "qaysarani1350.html"}
 
 
+# two chain records that are one cipher (targets/ljs51corpus/build_texts.py MERGE): the page of the joint cipher
+JOINT = {"46v.11": "46v.11+13r.1", "13r.1": "46v.11+13r.1", "20r.8": "20r.8+47r.1", "47r.1": "20r.8+47r.1",
+         "3v.12": "3v.12+49r.1", "49r.1": "3v.12+49r.1"}
+
+
 def slug(chain_id):
     if chain_id in OWN_PAGES:
         return OWN_PAGES[chain_id]
+    chain_id = JOINT.get(chain_id, chain_id)
     return "ljs51-cipher-" + re.sub(r"[^a-z0-9]+", "-", chain_id.lower()).strip("-") + ".html"
 
 

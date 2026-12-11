@@ -150,14 +150,18 @@
     "tools": [
       "align.py (DP alignment of 49 with 51)",
       "apply.py (1798 values applied to 1802)",
-      "built-in browser on QDL IIIF"
+      "built-in browser on QDL IIIF",
+      "entick.py (Entick look-up, 15 Nov 2026)",
+      "final.py (resolutions and read share, 8 Dec 2026)",
+      "Internet Archive page images of Entick 1795_0"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-sonnet-5-5"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-10-29",
-    "last_date": "2026-10-29"
+    "last_date": "2026-12-08"
   },
   "solution": [
     {
@@ -328,6 +332,44 @@
       "kind": "literature search",
       "what": "Earlier identification of Jones's code book: none found in Tomokiyo's Cryptiana (code index; Wellington, Drake-Nelson and book-code pages; blog searched for Entick and Harford Jones) or three web searches. Entick is known as a code book of Jay, Arthur Lee, Dana, Burr and the British army (Cryptiana book-code page), not of Jones.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Entick 1795_0 page images fetched by curl from the Internet Archive zip (image p+35); page 221 also from the 1793, 1796, 1798 and 1800 copies: 1795-1800 the same setting. QDL (/212, /217 manuscript) showed a Cloudflare check in the built-in browser and a human-verification checkbox in Chrome; not passed, so no digit was re-read on the manuscript.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "key from source",
+      "technique": [
+        "key matching",
+        "manual reconstruction"
+      ],
+      "what": "Counted by eye the 14 Entick pages /217 uses that were never counted (column totals checked, 39 lines each; entick_lines_20261208.tsv): 96,75 December; 145,56 February; 337,65 Send; 257,44 Obtain (x2); 320,8 Return; 210,10 Join; 361,65 Station; 226,22 Lost; 219,78 Leg; 165,76 Gilt; 168,42 Golden; 44,38 Bribe; 78,19 Consider; 27,22 Authorize. All give sense in place; 78,19 and 27,22 replace the earlier proposals convey/by, and with 139,13 Expence (as written) the last sentence reads \"whenever I obtain any intelligence I consider authorize[d] the expence\".",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "what": "The no-sense words of /212 and /217 checked on the page images: 188,31 January (the first transcription; the blind re-read 180,31 Heresy is wrong); 433,25 Where reads as written; 160,73 Fun, 387,24 Toad, 249,61 Nameless and 106,71 Difficultly are one line from Function, To, Name and Difficulty (coder slips, as the 8 one-line slips in /49); 138,31 for 138,37 Exile(d), 156,57 for 156,51 Fortnight, 394,33 for 394,37 Troop, 160,30 for 164,30 General, 295,2 for 295,41 Procure(ing): one figure read otherwise, to check on the manuscript; 221,15 / 221,25 for Letter (221,5) unexplained, fixed by the heading formula. 50,66 Can for Khan is a fixed sound spelling (8 uses; the book has \"Cham or Chan\" on p. 57 unused). 237,18 (Mercifully; Messenger is 237,57, column b line 18; Merchant 237,13) left open.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "reading",
+      "what": "final.py: reading_212_final.txt and reading_217_final.txt (cipher words marked; {word} for a word not read as written) and cipher_words_*_final.tsv with the basis of every word. Read share by cipher words, as written (the one-line, one-figure and context words are holes under the one-digit rule until the scan is seen): /212 201 of 210 (0.957), /217 56 of 59 (0.949), together 257 of 269 (0.955); with the proposed values 268 of 269 (0.996). The I, U and second N letter codes (187,63, 398,16, 249,45) sit a few lines above their letter headings (pp. 187, 398, 249 viewed); their values come from the 1798 clear copy /51.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "control",
+      "what": "Manuscript check on the Qatar Digital Library IIIF images (opened in Chrome; the Cloudflare check passed on its own; region crops at full resolution; one reader who knew the proposed values, not blind). /217 ff. 1r-1v compared group by group: every group as transcribed. /212: the nine open groups are written as transcribed; 188,31 confirmed (two looped 8s, January); 106,71 at f. 3v line 23 corrected from the blind 166,71 (middle 0 heavily inked). Column-b counting (line n of column b = page line n+39) tried on the 8 open groups with n <= 39: two exact fits, 237,18 Messenger and 295,2 ing Procure, counted read (final.py basis 'column'). Read share 260 of 269 (0.967): /212 204 of 210 (0.971), /217 56 of 59 (0.949); /217 stays under 95%, its three holes the coder's slips in whole-word groups.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -362,16 +404,16 @@
       "notes": "claimed per-occurrence score -2.664; polyphony 0.005; 1112 unread tokens left out; annealer on the real text from random keys reached -2.003"
     },
     "class": "read in part",
-    "key": "partial",
+    "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
     "first_break": "unknown",
     "fraction_read_method": "measured",
-    "fraction_read_source": "apply.py --retry, 29 Oct 2026: code groups given a 1798 value, a letter fixed by a 1802 name, or a grade-H proposal (645 of 708 in ct_212.txt + ct_217.txt); grade M (32) and L (25) proposals and 6 open groups counted unread",
-    "fraction_read": 0.91,
+    "fraction_read_source": "final.py, 8 Dec 2026 (after the manuscript check): cipher words of /212 and /217 (each code group and each spelled name one word, clear words left out): 260 of 269 read as written (/212 204 of 210, /217 56 of 59), counting two /212 groups read with column b counted from its own top (237,18 Messenger, 295,2 Procure); 269 of 269 with the values proposed from an adjacent line, one figure read otherwise or context, which stay holes: the nine groups are written so on the manuscript (the coder's slips) and a whole-word group is not emended (README one-digit rule); /49 is read from its clear copy /51",
+    "fraction_read": 0.967,
     "codes_open": {
-      "open": 4,
+      "open": 9,
       "total": "unknown",
-      "tokens_open": 6
+      "tokens_open": 9
     },
     "verification": [
       "contemporary decipherment",
@@ -401,23 +443,11 @@
     "provenance": "mixed",
     "gaps": [
       {
-        "item": "groups with only an M or L value (57 tokens) and 6 open tokens (443,48 x3, 48,75,3, 239,69, 53,36)",
-        "blocker": "open-codes"
-      },
-      {
-        "item": "the ,2 function-word groups (homophones or a rule)",
-        "blocker": "open-codes"
-      },
-      {
-        "item": "name groups 442,55 / 442,56 (which Catholicos); the two letters conflict",
-        "blocker": "open-codes"
-      },
-      {
-        "item": "transcription doubts: /49 187,3 and 179,7; /217 213,7; /212 SGUSGEG",
-        "blocker": "open-codes"
+        "item": "/217 221,15, 249,61, 138,31 d and /212 221,25, 160,73, 387,24, 156,57, 394,33, 160,30: each word fixed by the page and the sentence, each group written so on the manuscript (seen 8 Dec 2026), the coder's slip in a whole-word group, not emended (README one-digit rule)",
+        "blocker": "no-key-material"
       }
     ],
-    "notes": "Status in progress; work set aside 29 Oct 2026 to log the QDL sweep. The 1798 key from the 49/51 pair reads the 1802 letters (same code book). With 1802 name letters and graded proposals by alphabet position and context, 91% of groups read at grade H; validation underdetermined (letter model cannot separate spelled foreign names and isolated code words from a fitted key).",
+    "notes": "The code book is Entick's New Spelling Dictionary (1795-1800 setting; identified 15 Nov 2026, see credits): page and printed line. With the 14 pages /217 uses counted on 8 Dec 2026 and every no-sense word checked on the page images, 269 of 269 cipher words of the 1802 letters have a value and 260 read as written (final.py); the manuscript, seen 8 Dec 2026, shows the nine others written as transcribed. Which Catholicos is meant (442,55 Daniel, 442,56 David by the name-page count) still conflicts between the two letters; that is a question of the coder or of the history, not of the reading.",
     "texts": [
       {
         "doc": "49",
@@ -440,36 +470,46 @@
         "doc": "212",
         "label": "IOR/L/PS/9/76/212, 'Translation ad Sensum' of Karapet's letter, Erzeroum, 20 Nov [1801]",
         "transcription": "ct_212.txt",
-        "decryption": "decode_212.txt",
-        "reading": "reading_212.txt",
+        "decryption": "reading_212_entick.txt",
+        "reading": "reading_212_final.txt",
         "language": "en",
-        "state": "read in part",
-        "summary": "The Armenian informant Karapet writes to Jones from Erzeroum: he went in the suite of Abdullah Aga to Merdin, then Dearbekir and Madan, and reached Erzeroum. He reports the disputed succession to the Armenian Patriarchate at Etchmiadzin, a Russian General at Teflis with troops at Pambak, the flight of the Pasha of Akhaltsikhe to Teflis and the Russian threat to Erivan (content proposed, not a reading yet, per NOTES).",
-        "note": "decode_212.txt is ct_212.txt with the 1798 values only (apply.py), groups without a value left as [group:alphabet stretch]. reading_212.txt adds the letters fixed by the 1802 names and proposals.tsv (apply.py --retry): {word} = grade M, {word?} = grade L, [group] = no value. Over both 1802 letters 645 of 708 code groups (91%) read from the 1798 key, the 1802 letters or a grade-H proposal; 32 grade M, 25 grade L, 6 open.",
+        "state": "read",
+        "summary": "Karapet, an Armenian informant, writes to Jones from Erzeroum: his journey in the suite of Abdullah Aga by Merdin, Dearbekir and Madan; the dispute over the Patriarchate at Etchmiadzin, with a Russian imperial order and an Ottoman firman; the Pasha of Akhaltsikhe at Pambak with 12,000 troops; Yusuf (Joseph) Pasha given Madan, Erzeroum and the frontier; and the Russian General at Teflis threatening the Khan of Erivan.",
+        "note": "reading_212_entick.txt is the book applied group by group (entick.py, 15 Nov 2026), nothing corrected. reading_212_final.txt (final.py, 8 Dec 2026) marks the cipher words in ⟦ ⟧ and gives in {braces} the words not read as written (khan by sound, an adjacent line, one figure read otherwise, or context), each with its evidence in cipher_words_212_final.tsv. The digits are the blind re-reading (ct_212_reread.txt), except 188,31 (first transcription). An earlier review (10 Nov 2026, grade B) was of reading_212.txt, the 29 Oct proposals, not of this reading.",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.971,
         "reading_review": {
-          "grade": "B",
-          "by": "Claude Fable 5.2",
-          "date": "2026-11-10",
-          "note": "reading_212.txt read through as sentences: coherent English narrative throughout (Karapet's journey, the Patriarch dispute, troops at Pumbec); raw apply.py output with scattered doubtful words in braces and a few unread groups ([48,75,3], [239,69], [443,48], [53,36]); the sense of each sentence holds."
+          "grade": "A",
+          "by": "Claude Sonnet 5.5",
+          "date": "2026-12-08",
+          "note": "reading_212_final.txt read through as sentences: continuous English (the journey, the Patriarchate dispute, the firman, Pambak, Joseph Pasha, the Khan of Erivan); six holes after the manuscript check of 8 Dec 2026, each filled by a one-line or one-figure value or the heading formula."
         }
       },
       {
         "doc": "217",
         "label": "IOR/L/PS/9/76/217, 'Translation ad Sensum' of Karapet's letter, Erzeroum, 19 Dec [1801]",
         "transcription": "ct_217.txt",
-        "decryption": "decode_217.txt",
-        "reading": "reading_217.txt",
+        "decryption": "reading_217_entick.txt",
+        "reading": "reading_217_final.txt",
         "language": "en",
         "state": "read in part",
-        "summary": "Karapet's second letter from Erzeroum: he sent a messenger fourteen days before and awaits orders; it is said 8000 troops have joined the 12000 at Pumbec, whose commander is called Altoon Iaak from having lost a leg in war and wearing a golden or gilt one in its place (content proposed, not a reading yet, per NOTES).",
-        "note": "decode_217.txt is ct_217.txt with the 1798 values only (apply.py); reading_217.txt adds the 1802 letters and proposals.tsv (apply.py --retry), marked as in reading_212.txt. The 91% share is measured over both 1802 letters together.",
+        "summary": "Karapet's second letter from Erzeroum: 8,000 troops have joined the 12,000 at Pambak under a commander called Altoon Iaak, 'golden leg'; 200 troops have seized a Patriarch at Etchmiadzin; the Russian General asks the Khan of Erivan why he took a bribe of 400 tomans, and the Khan offers to give up his city; the other Patriarch is at Erzeroum, to be escorted to Etchmiadzin.",
+        "note": "reading_217_entick.txt is the book applied group by group (entick.py, 15 Nov 2026), nothing corrected. reading_217_final.txt (final.py, 8 Dec 2026) marks the cipher words in ⟦ ⟧ and gives in {braces} the words not read as written (khan by sound, an adjacent line, one figure read otherwise, or context), each with its evidence in cipher_words_217_final.tsv. The digits are ct_217.txt as transcribed 29 Oct 2026, not re-read. An earlier review (10 Nov 2026, grade B) was of reading_217.txt, the 29 Oct proposals, not of this reading.",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.949,
         "reading_review": {
-          "grade": "B",
-          "by": "Claude Fable 5.2",
-          "date": "2026-11-10",
-          "note": "reading_217.txt read through as sentences: coherent English (20,000 troops at Pumbec, the Patriarch seized, the khan of Erivan's answer); raw apply.py output with doubtful words in braces, most densely in the last sentence."
+          "grade": "A",
+          "by": "Claude Sonnet 5.5",
+          "date": "2026-12-08",
+          "note": "reading_217_final.txt read through as sentences: continuous English from heading to close; three holes (letter, name, exiled), each filled by the sentence."
         }
       }
-    ]
+    ],
+    "method_basis": "The 1798 table rebuilt from Jones's code letter /49 and its clear copy /51 led to the code book, Entick's New Spelling Dictionary (1795-1800 setting; identified 15 Nov 2026), whose printed page and line read the 1802 letters.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key_file": "entick_lines.tsv"
   }
 }

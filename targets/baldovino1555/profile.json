@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "target": "baldovino1555",
+  "title": "Baldovino del Monte to Cosimo I, Rome, 14 March 1555: figure cipher with a two-layer nomenclator, deciphered with the key of his earlier deciphered letters (ASF Mediceo del Principato 443, catalogue 2345)",
+  "documents": [
+    {
+      "id": "2345",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 443, cc. 678r-679v (ASF PAD images 602630-602633); cipher on c. 678v l. 20, c. 679r ll. 1-6 and the postscript (10 lines) (catalogue 2345)",
+      "date": "Rome, 14 March 1555",
+      "year": 1555,
+      "country": "Italy",
+      "route": "Baldovino del Monte (Rome) -> Cosimo I de' Medici",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "it",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "None on the letter: the cipher has no decipherment; the key comes from two other letters of Baldovino deciphered at the time (Mediceo 436 c. 851r, 443 c. 79r).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 776,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two blind AI readers by the contributor (99.55% agreement on 1,116 glyphs by his record), adjudicated after the key was applied (8 digit or dot relabels, 16 regroupings, relabel_checks.md). Spot check here (round 33): c. 679r line 1 and postscript line 1 against the ASF PAD image, groups agree."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Run-on figure cipher: two-digit letters with one-digit vowel homophones (3 e, 5 i, 7 u, 9 o beside 13-19), a few syllable and word codes (4 qua, 37 et, 47 con, 98 per), a tall 6/b null between groups, and a two-layer nomenclator: undotted codes for names and titles, codes with a dot over the first digit for common words and cities.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 54,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "contiguous"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "None known: catalogue vetting of 6 Nov 2026 (known.py and DECODE, Cryptiana, Lasry GL.htm, Desjardins III, ASF inventory, web) found no decipherment of this letter; the ASF key attributed to Baldovino (Cifrari II serie) is not online.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "tools": [
+      "contributor's tokenizer and replay (verify_replay.py)",
+      "tools/holdout freeze/measure/check (two pre-registered runs, RFC 3161)",
+      "docs/_replay.py with replay.py (round 33)"
+    ],
+    "human_role": "Viktor Kvant (contributor) chose the target from the catalogue and directed AI agents that transcribed the siblings and the target, built the key from the siblings' decipherments, ran the held-out tests and wrote the reading; the maintainer review (round 33) replayed the key, spot-checked the transcription on the image and recounted the holes.",
+    "models": [
+      "AI agents run by the contributor (models not named); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 33"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "key from source",
+      "what": "Key of 49 entries built from two letters of Baldovino with decipherments of the time: Mediceo 436 cc. 849r-850r with c. 851r (21 Dec 1554) and 443 c. 78r-v with c. 79r (6 Jan 1555); every entry has its witness in key.tsv (contributor).",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Held-out test H1, frozen with tools/holdout and stamped by RFC 3161 before the measurement: key from 436 and 443 c. 78r scored on c. 78v against its decipherment c. 79r, char 0.7538, best of 200 controls 0.1971, bar 0.70: validated.",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "Catalogue 2345 (c. 678v l. 20, c. 679r ll. 1-6 and P01-P10) transcribed by two blind AI readers before any decoding (contributor's record: 99.55% agreement on 1,116 glyphs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Held-out test H2, frozen and stamped before the measurement: key_v2 (436 and 443 c. 78r-v) scored on the untouched blind transcription of 2345, Italian lexicon share 0.6317, best control 0.2563, bar 0.5063: validated.",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "reading",
+      "what": "Transcription adjudicated after decoding (8 digit or dot relabels and 16 regroupings, each listed in relabel_checks.md), the undotted 42 split from dotted 42. (Sanesi), word table of 138 cipher words read as Italian, with a diplomatic transcription of the clear text and an English translation (contributor: 134 of 138).",
+      "technique": [
+        "contextual inference"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainer review (round 33): verify_replay.py 0 mismatches; docs/_replay.py reproduces with every difference marked; c. 679r lines 1 and P01 compared with the ASF image, groups agree; each of the 8 relabels looked at enlarged on the image: 2 confirmed (29 in poco, 04 39 in star), 1 at the gutter, 5 not settled (et, solamente, ostination, che twice). Recount by the read bar with supplied or corrected letters and unsettled signs as holes: 128 of 138 cipher words (92.8%), read in part; every gap blocked from outside.",
+      "technique": [
+        "key matching",
+        "manual reconstruction"
+      ],
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "The letter has no decipherment; the key was rebuilt by the contributor from the decipherments of the time of two other Baldovino letters (Mediceo 436 c. 851r, 443 c. 79r), with no value taken from this letter, and tested on it blind before the reading (H2).",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.928,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.txt over words_c678v_c679r.tsv: 138 cipher words, 10 holes (codes 42 and 72, cerca[to], d[a], d[e]l, and five words on relabelled signs the scan does not settle: et, solamente, ostination, che twice), 128 read, counted 10 Dec 2026 (round 33).",
+    "codes_open": {
+      "open": 2,
+      "tokens_open": 2
+    },
+    "key_evidence": "Two held-out tests frozen and RFC 3161 stamped before measurement: H1 on c. 78v against its decipherment c. 79r (0.7538 vs 0.1971) and H2 on the blind transcription of this letter (0.6317 vs 0.2563).",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "transcription, key rebuilt from the deciphered siblings Mediceo 436 cc. 849-851 and 443 cc. 78-79, two pre-registered held-out tests, reading and translation of catalogue 2345, with AI agents",
+        "date": "2026-12-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1690"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the decipherments of the time of Baldovino's letters of 21 Dec 1554 (Mediceo 436 c. 851r) and 6 Jan 1555 (443 c. 79r)",
+        "date": "1555"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "code 42 undotted (block 1, l. 4)",
+        "blocker": "no-key-material",
+        "detail": "once, in neither deciphered sibling; the ASF key is not online"
+      },
+      {
+        "item": "code 72 undotted (postscript, l. 2)",
+        "blocker": "no-key-material",
+        "detail": "once, in neither sibling"
+      },
+      {
+        "item": "cerca[to], c. 678v l. 20",
+        "blocker": "illegible",
+        "detail": "the last groups run into the binding on the scan"
+      },
+      {
+        "item": "d[a] written do, d[e]l written dl",
+        "blocker": "illegible",
+        "detail": "the writer's slip and abbreviation, read as written"
+      },
+      {
+        "item": "five words on relabelled signs: et (c. 678v l. 20, 57/37), solamente (c. 679r l. 1, final 03/13), ostination (l. 3, 19/59), che (l. 3 and P01, 12./22.)",
+        "blocker": "illegible",
+        "detail": "the 2000-px ASF PAD scan, the only image, does not decide; both blind readers read the first value; the sense needs the second"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "2345",
+        "label": "Catalogue 2345, Rome, 14 March 1555 (cc. 678r-679v)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption_key_output.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "it",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.928,
+        "cipher_words": 138,
+        "holes": 10,
+        "summary": "Writing nine days before Julius III's death, Baldovino tells Cosimo what the French ambassadors told Ascanio della Corgna of their plans to relieve Siena; in cipher, Ascanio's view that the show of preparations only aims to keep the Sienese obstinate and the [42] tied down in Tuscany away from Piedmont, and, in the postscript, news from Montalcino that the [72] distrusts mastro Ambrosio, to whom he had told a plot in Piombino, whose garrison was reinforced after Ambrosio's return from Florence.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 33",
+          "date": "2026-12-10",
+          "note": "Read reading.txt against decryption_key_output.txt: both cipher blocks are coherent Italian of the period; holes are two single codes, one word at the gutter, two writer's slips and five words on signs relabelled after decoding that the scan does not settle.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "validation": {
+      "date": "2026-12-10",
+      "verdict": "pass",
+      "notes": "Two pre-registered tools/holdout runs (RFC 3161): H1 char 0.7538 vs best control 0.1971 on c. 78v; H2 lex 0.6317 vs 0.2563 on the blind transcription of 2345. python tools/holdout/check.py baldovino1555: valid."
+    },
+    "notes": "PR #1690 and issue #1691 by Viktor Kvant (Precatio). The final key equals the frozen key_v2 except that it splits the dotted and undotted 42 and drops four undotted duplicates: values only removed after the test."
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "target": "baner1627",
+  "title": "Johan Banér to Gustav II Adolf, 6 April 1627: seven number-cipher passages in a Swedish letter, read from Banér's clear letter of 31 March (catalogue 2568, Riksarkivet R0000623)",
+  "documents": [
+    {
+      "id": "R0000623_00357L",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/3 (Banér), image series R0000623, images 356-357 (printed fol. 42-43); the cipher passages on 357 left",
+      "date": "6 Apr 1627 ('den 6 Aprilis 1627')",
+      "year": 1627,
+      "country": "Sweden",
+      "route": "Johan Banér (Riga, per the contributor) -> Gustav II Adolf",
+      "language": "Swedish",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Banér's own clear letter dated 31 March 1627 in the same volume (R0000623 images 353-354), which carries the same reports in clear, nearly word for word",
+        "partial": false
+      },
+      "length": {
+        "tokens": 143,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "notes": "Two AI readers by the contributor (SM 0.993); three groups in the binding gutter doubtful or unread. Compared here with the IIIF image of 357 at overview size (round 29): the passages and their positions agree; not checked group by group."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Groups 1-116 for letters, one to four homophones a letter, in no order found; four-digit and three-digit groups for names (498 Doctor Daling, 1324 Littowerne, 1344 Wäinmelen/Memel, 1559 Windo/Windau). Short runs of cipher set into a clear Swedish letter, each closed by a colon or comma; a ring over 3 for å.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 61,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "separator symbol",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "commas"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Banér's clear letter of 31 March 1627 in the same volume (images 353-354) gives the same passages in clear",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "tools": [
+      "contributor's gustav2adolf_finalize_and_export.py (not run here)",
+      "key replay in round 29 (decryption.txt)"
+    ],
+    "human_role": "Viktor Kvant (contributor) paged the volume, found the clear letter of 31 March that carries the same reports, and directed AI agents that transcribed the cipher passages and aligned them with it; the maintainer review (round 29) replayed the table, compared the parallel on the image and recounted.",
+    "models": [
+      "AI agents run by the contributor (models for this deposit not named)",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "The seven cipher passages of 357 left transcribed by two AI readers (SM 0.993), the top line added from a wider crop; contributor's record, Zenodo 10.5281/zenodo.25003755.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "crib",
+      "what": "Banér's clear letter of 31 March 1627 three leaves earlier (images 353-354) found to carry the same reports: Stadzens borgare ... till Wilda, Saporossky Kasaker, Doctor Daling, skepsfart uppå Windo Libaou och Wäinmelen, så at Littowerne ...; every cipher run aligned with it.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "what": "57 letter groups and 4 name groups valued from the alignment; 'III' is 111 (b) and '1559' is Windau, not a year.",
+      "technique": [
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer check (round 29): images 353 and 357 opened (IIIF); the clear letter on 353 carries the parallel passages as he says; key.tsv on the transcription gives his decryption; recount 23 of 28 cipher words (five words the cipher misspells or the gutter hides are holes).",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Statistical validation (docs/_validate.py, sv-modern): 138 tokens, 57 types (2.4 per type); reading -3.140 per letter, random keys -6.202 (z 8.1), shuffled refit -2.598 (better than the reading). Verdict underdetermined: with so many single-use groups a letter model cannot tell the key from a fitted one; the clear parallel letter is the evidence.",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 138 tokens, 57 types, sv-modern order 4: reading -3.14 per letter; random keys -6.202 (z 8.1); key annealed onto shuffled ciphertext best -2.452 (mean -2.598, z -5.5); annealer on the real text -2.689. Verdict: underdetermined.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up: the gutter groups re-read on the full-size Riksarkivet image of 357 (4930 px): the group after 'skola wara 34,' is lost; in P1 L0, P6 L15 and P7 L18 only the first figure (5, 7, 3) shows; the ring over the 3 of utgår is visible. Nothing changes in the reading or the count.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-09",
+      "model": "sv-modern",
+      "file": "validation.tsv",
+      "tokens": 138,
+      "types": 57,
+      "tokens_per_type": 2.42,
+      "score": -3.14,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.202,
+          "sd": 0.376,
+          "max": -5.32,
+          "z": 8.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.598,
+          "sd": 0.099,
+          "max": -2.452,
+          "z": -5.5,
+          "p": 1.0
+        }
+      },
+      "power": -2.689,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -3.14; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.689"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The values were rebuilt by aligning the cipher runs with Banér's own clear letter of 31 March 1627, filed three leaves earlier in the same volume and carrying the same reports.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.821,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.txt: 28 cipher words, 23 read, 5 holes (Wilde[n], [?upfordrade], stille[s]tandet, wa[r]or, [?ligga]), by research/reading_audit/v10_relabel.py measure_text with the clear text in ⟨⟩ left out",
+    "codes_open": {
+      "open": 0,
+      "total": 61,
+      "tokens_open": 2
+    },
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "found the parallel clear letter of 31 Mar 1627, transcription, key and reading, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1573"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Wilde[n], stille[s]tandet, [?ligga]: the cipher spells wildet, stilletandet, lpggs",
+        "blocker": "illegible",
+        "detail": "the writer's slips or omissions, read as written; the parallel clear letter gives the words; counted as holes"
+      },
+      {
+        "item": "[?upfordrade] and wa[r]or: one group each lost in the binding gutter of 357 left",
+        "blocker": "needs-physical-access",
+        "detail": "the gutter hides the figures on the scan; the parallel clear letter gives the words"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0000623_00357L",
+        "label": "Cipher passages, 357 left",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "sv",
+        "state": "read in part",
+        "read_share": 0.821,
+        "clear_markup": "⟨⟩",
+        "summary": "Banér reports that a burgher was let travel to Vilnius, that Zaporozhian Cossacks are said to be called up, that the enemy corresponds with Doctor Daling, and that shipping to Windau, Libau and Memel provisions the Lithuanians; he asks whether that navigation should stay free when the truce expires, and fears goods lying at Vilnius will be carried out. The same reports stand in clear in his letter of 31 March 1627.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent), maintainer review round 29",
+          "date": "2026-12-09",
+          "note": "Read as Swedish against the parallel clear letter on image 353: the cipher words fit their clear context; five words misspelt by the cipher or hidden in the gutter are marked. The clear text between the runs is the contributor's transcription, not checked letter by letter (e.g. 'daler och dill' where the parallel has 'Salt och Sill').",
+          "reader_kind": "model",
+          "independent": false
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Issue #1573 by Viktor Kvant (Precatio), Zenodo 10.5281/zenodo.25003755 (shared with issues #1572 and #1574)."
+  }
+}

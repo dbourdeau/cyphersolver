@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "target": "likala1789",
+  "title": "Gustav III to Duke Karl, Camp at Likala, 6 July 1789: a field apostille in a three- and four-digit nomenclator, its decipherment and the king's cipher memorandum (Riksarkivet K 368, A0073763)",
+  "documents": [
+    {
+      "id": "K368_apostille",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Hertig Karl d.y., SE/RA/710003/03/010/K 368 (image series A0073763), fols 316-321 (images 00322-00327)",
+      "date": "Camp at Likala, 6 July 1789",
+      "year": 1789,
+      "country": "Sweden",
+      "route": "Gustav III (Likala, Finland) -> Duke Karl of Södermanland, with the fleet",
+      "places": {
+        "from": "Likala",
+        "to": "unknown"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Duke Karl's chancery decipherment of the eight cipher blocks on fol. 318 (image 00324)",
+        "partial": false
+      },
+      "length": {
+        "tokens": 343,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Contributor's transcription of both originals (Ex. 1 fols 316-317, Ex. 2 fols 320-321), 0 differences over 1,080 digits by his record. C1 and three lines of C2 compared with the images of both originals here; the rest not. Fol. 318 (the decipherment) checked here on the IIIF image: the struck-out and replaced words of block 2 are as he gives them."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "code"
+    ],
+    "summary": "Three-digit groups beginning 1, 2, 4, 6, 8 or 9 and four-digit groups 0xxx for words and syllables, written without separators in the field copy; the king's memorandum on fol. 319 declares 3, 7, 37 and 73 blind (nulls), none used here.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 154,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "3-4",
+      "separation": "mixed"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Duke Karl's chancery decipherment on fol. 318 of the same file",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "archive decipherment",
+    "tools": [
+      "none run here"
+    ],
+    "human_role": "Viktor Kvant (contributor) found the file and directed AI agents that transcribed both originals, the decipherment and the memorandum; the maintainer review (round 28) checked the decipherment sheet on the image.",
+    "models": [
+      "AI agents run by the contributor (models not named); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Eight cipher blocks (343 groups) in both originals, the decipherment sheet fol. 318 and the memorandum fol. 319 transcribed (contributor's record, Zenodo 10.5281/zenodo.25002859).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "Text taken from the chancery decipherment; in block C2 the clerk's 'i Simva hamn en' (after a struck 'i lictet hamnar en') replaced by 'i sielfva hamnen' from the code values 125 466 231 614 974 233 (974 hamn as in Fredicshamn in C1).",
+      "technique": [
+        "contextual inference"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer check (round 28): fol. 318 on the IIIF image reads as transcribed, including the struck words and 'i Simva hamn en' in block 2. The proposed reading uses values 231 and 614 that occur nowhere else (125, 466 and 974 are attested elsewhere), so it is marked as supplied.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Maintainer image check (round 28): C1 and three lines of C2 compared on full-resolution crops of Ex. 1 (00322) and Ex. 2 (00326), including 125 466 231 614 974 233; every group agrees with the transcription. C5 checked on Ex. 1 (00323): 165 then 4 at the gutter, the rest of the group in the binding.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Claims review (round 28): count restated as 145 cipher words, 142 read, 3 holes (0.979); the C2 correction described as proposed and kept as supplied; the memorandum's attribution to the king left as the contributor's account.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "none",
+    "method": "read from existing decipherment",
+    "method_basis": "The chancery's decipherment of the time on fol. 318 gives every cipher block; no key is rebuilt.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.979,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.txt, words inside ⟦⟧ by research/reading_audit/v10_relabel.py: 145 cipher words, 142 read; holes: the two supplied words of C2 and debarquera[t], the letter the clerk bracketed",
+    "codes_open": {
+      "open": 0,
+      "total": 154,
+      "tokens_open": 0
+    },
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "found the file; transcription of the two originals, the decipherment and the memorandum; the reading of C2, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1557"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "block C2: 'i sielfva hamnen' against the clerk's 'i Simva hamn en'; the values 231 and 614 are attested only here",
+        "blocker": "no-key-material",
+        "detail": "no key of this nomenclator in the file; the memorandum describes it but does not list it"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "K368_apostille",
+        "label": "Apostille of 6 July 1789, blocks C1-C8",
+        "transcription": "transcription.txt",
+        "contemporary": "contemporary_318.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "language": "sv",
+        "state": "read",
+        "cipher_markup": "⟦⟧",
+        "read_share": 0.979,
+        "summary": "From the camp at Likala, Gustav III warns Duke Karl that the enemy's archipelago fleet may land behind Helsingfors and that the ships at Porkala must be driven off and the transports at Barösund freed, or the army will starve; the fleet is to station itself between Reval and Sveaborg and send detachments into Porkala fjord.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 28",
+          "date": "2026-12-09",
+          "note": "Read the chancery decipherment as Swedish sentences together with the clear text: coherent; one place (C2) where the clerk's words make no sense and the code-based alternative is marked as supplied.",
+          "reader_kind": "model",
+          "independent": false
+        },
+        "decryption": "contemporary_318.txt"
+      }
+    ],
+    "notes": "Issue #1557 by Viktor Kvant (Precatio). His word count is 142; whitespace count of the decipherment blocks here is 152. No key file: the text is the decipherment of the time."
+  }
+}

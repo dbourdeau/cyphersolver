@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "mabeyn1901 (cat. 2647) H1 - Blind Holdout (HPBK 579, 568, 551, 581) vs clerk glosses",
+ "measured_at": "2026-12-07T11:59:49Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "41cbc11205be57200130877af92aee7d8312c05a0857a2751793faa7fc67cfbc",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "9bb5e8c8962ba4e2f59456297daa7d27d0fa83b32089e14bb471f23406577357",
+  "key_v1.tsv": "c6976aad1e2677c650b446152ccac92178d77a36a8bc2ba8476f463d5dbf8ae0",
+  "holdout_v1.txt": "beb8432c61fb00b7a58b05924e9056b94c961da8dd7cb829387a6f06bd6185d4",
+  "reference_v1.txt": "861899b4afc80b6118972581cd617b6751024583c7f735bbed681ed83129b3a1"
+ },
+ "git": {
+  "manifest_commit": "d8b89aecb9ccc8ca6f031ea1dde25b88989a36f4",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-07T11:59:44Z"
+  },
+  "head_at_measure": "d8b89aecb9ccc8ca6f031ea1dde25b88989a36f4"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "group",
+ "groups": 208,
+ "coverage": 0.1635,
+ "score": 0.1317,
+ "controls": {
+  "n": 9999,
+  "seed": 2647,
+  "best": 0.1122,
+  "p95": 0.0439,
+  "mean": 0.012,
+  "sd": 0.0156,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 7.68,
+ "criterion": {
+  "threshold": 0.1,
+  "margin": 0.08,
+  "bar": 0.1922
+ },
+ "verdict": "NOT VALIDATED"
+}

@@ -1,0 +1,43 @@
+# key.tsv: the substitution table frozen 28 Nov 2026 (verification/test1_frozen/freeze/table_v1.json), built from letter 1 only,
+# plus the code numbers. Cipher sign <TAB> plain value <TAB> source. Reciprocal: the pairs a/o b/w c/x d/p e/k f/i g/y h/z l/r m/n s/t u/q ä/ö.
+# The 2-shaped r (ꝛ) is a second form of r; the 5-shaped sign is a second form of h (both give z). Letter 3 has no sign outside this table.
+sign	value	source
+5	z	letter 1 alignment, votes z:3
+a	o	letter 1 alignment, votes o:13
+b	w	letter 1 alignment, votes w:5
+c	x	letter 1 alignment, votes x:1
+d	p	reciprocity rule (declared before the freeze)
+e	k	letter 1 alignment, votes k:1
+f	i	letter 1 alignment, votes i:26
+g	y	reciprocity rule (declared before the freeze)
+h	z	letter 1 alignment, votes z:2
+i	f	letter 1 alignment, votes f:5
+j	f	letter 1 alignment, votes f:1
+k	e	letter 1 alignment, votes e:62
+l	r	letter 1 alignment, votes r:22
+m	n	letter 1 alignment, votes n:42
+n	m	letter 1 alignment, votes m:3
+o	a	letter 1 alignment, votes a:25
+p	d	letter 1 alignment, votes d:19
+q	u	letter 1 alignment, votes u:14, v:2
+q̈	ü	letter 1 alignment, votes ü:1
+r	l	letter 1 alignment, votes l:12
+s	t	letter 1 alignment, votes t:13
+t	s	letter 1 alignment, votes s:30, t:2
+u	q	reciprocity rule (declared before the freeze)
+w	b	letter 1 alignment, votes b:5
+x	c	letter 1 alignment, votes c:13
+y	g	letter 1 alignment, votes g:14
+z	h	letter 1 alignment, votes h:18
+ä	ö	letter 1 alignment, votes ö:2
+ö	ä	reciprocity rule (declared before the freeze)
+ü	q	letter 1 alignment, votes q:2
+ꝛ	l	letter 1 alignment, votes l:8
+code 3	der Kaiser (Rudolf II)	letter 1 decipherment, three times; confirmed in letters 2-3
+code 6	König Matthias / der König (von Ungarn)	letter 1 decipherment; letter 2 decipherment "König v. Vngarn"; letter 3 "König"
+code 7	E. F. D. (Euer Fürstliche Durchlaucht, the addressee)	letter 1 decipherment; letter 2 three times
+code 8	Erzherzog Leopold	letter 1 decipherment
+code 9	Haus Österreich	letter 1 decipherment; letters 2-3
+code 11	Landgraf von Leuchtenberg	letter 3 decipherment, written out at both places (not in the frozen table)
+code 15	a person written by the decipherer as Malart or Malors (not identified)	letter 3 decipherment, once (not in the frozen table)
+code ꝛꝛ	Prag	letter 2 decipherment "zu Prag", once (not in the frozen table)

@@ -1,0 +1,41 @@
+# Gómez Suárez de Figueroa to the Duke of Alba, Genoa, 20 August 1548
+
+## 1. Diplomatic Spanish Transcription
+
+**Editorial conventions:** Line addresses (`1.01–5.03`) match [plaintext_final.txt](plaintext_final.txt) and [tokens_final.tsv](tokens_final.tsv). Original sixteenth-century orthography (`b/v`, `ç/c/z`, `ss/s`, `rr`, `y/i`, `h`, assimilated infinitives such as `metellos`, `hazello`, `tratallo`, `tenello`) is preserved; word division, modern capitalization, and punctuation are supplied for readability. Abbreviations expanded from clear text appear in `[brackets]`; nomenclator codewords are rendered in `[brackets]`; plaintext words and numerals embedded inside the cipher stream appear in `«guillemets»`; verified `AGS D/00203` subscribed double-dot nulls are marked `·`; scribal slips in the manuscript ink are preserved with editorial correction `[=...]`; physical paper tears appear as `⟦GAP⟧`; uncertain or probable glyph readings remain visibly marked `‹...?›` and the unattested codeword as `⟦{am}?⟧`.
+
+### Clear Opening (Image 1, fol. 7r)
+
+> Ill[ustrísi]mo señor.
+>
+> A los .9. del presente escreuí a V[uestra] S[eñoría] Ill[ustrísi]ma con vna fragada que de aquí despaché dando auiso a Su Al[teza] de la llegada del Rey a Turín y de lo demás q[ue] por acá ocurría, como V[uestra] S[eñoría] Ill[ustrísi]ma avrá visto por su carta y más particularmente por la que escreuía [a] Su Al[teza]. / Después he R[ecibi]do dos cartas de V[uestra] S[eñoría] Ill[ustrísi]ma de los cinco del presente en respuesta de las mías de los xij asta los xxiij de juljo, y después avrá V[uestra] S[eñoría] R[ecibi]do / otras de xxv del pasado y .9. del presente por las q[ua]les he dado auiso de todo lo que se ofrecía / después de la p[ar]tida del ser[enísi]mo p[rínci]pe Maximiano, a las q[ua]les me refiero. / Por la de V[uestra] S[eñoría] quedo auisado del R[eci]bo de la mía de los xij, y poco después la de Su M[ajes]t[ad] con la copia de lo que a mí me mandó tocante a las cosas desta ciudad, y
+
+### Deciphered Body (Images 1–5, Cipher Lines 1.01–5.03)
+
+**[1.01–2.06 — Opening the Genoa negotiation through Andrea Doria]**  
+quaanto[=quanto] a la esecucion de lo que se ha de ‹he?›[=ha]zer, como buesa señoria abra bisto, no se puede efetuar asba[=asta] que el [príncipe] nueso [señor] benga y en su presencia se platique con el [príncipe] Andrea Doria [para] que él [sea el] que abra el camino y dé el [ms. del] · ayuda y fabor que para ello es menester; porque quando se giase por o‹tro?›‹ra?›[=otra] mano no solo seria dificultoso de acabar, mas seria ynposible, y giado por su mano seria mas facil de acabar y seria con contentamiento de una parte. Y abiendo él di[=da]do prenda dello a [su majestad] y a [V.S.] quando aqui estubo, no creo que faltara de lo que ha dicho, y tanto mas que cada dia se ofrecen cosas que cada dia se bee que ay mas necesidad de acautelarse de la ciudad, asi para la seguridad de su persona como por la sucecion de su casa; de manera que considerando todas estas cosas no podra faltar que este negocio no sea bien giado por sus manos.
+
+**[2.06–2.26 — Spanish troop escort and Ferrante Gonzaga's shortage in Lombardy]**  
+En lo demas de la gente que ha de benir de España, yo juzgaba que no se podia perder nada en que fuese el numero de los mill y quinientos y un[=aun] mayor, asi para hazer conpañia · a su «al[teza]:» como [por] lo que podria suceder en Lonbardia allandose el rrey en el Piamonte, adonde don Fernando tiene necesidad della, y por falta de tener poca gente hace ytalianos pa[ra] metellos en los lugares y serbirse de los españoles en caso que los aya menester. Y si las cosas biniesen a estos terminos, no solo no podria dar dellos, mas abria menester que le socorriesen con muchas mas. Y para lo que toca a lo de aqui, quanto mas gente fuere se hara con mas seguridad y rreputacion. Todabia yo me rremito a lo que Su Magestad manda y a [V.S.] parece, pues en todo tiene mas espiriencia que de lo que de aca se puede acordar. /
+
+**[2.27–4.05 — Genoa's guard (1,100 vs 1,500), citizen militia (XL × 25 = 1,000), and Henry II's movements]**  
+En lo del ynconbiniente que ay de la gente que aqui ay para la guarda desta ciudad, [V.S.] lo ha considerado muy prudentemente, y si se pudiera escusar yo lo hiciera, ⟦{am}?⟧ ha sido necesario socorrer al lugar que mas necesidad abia, que hera guardarnos del enemigo que tenemos mas cerca. Y yo les he hecho ystancia en ello de parte de Su ⟦GAP⟧ Magestad, porque asi me lo ynbio ⟦GAP: a⟧ mandar que lo haciese, y lo mismo ha hec⟦GAP: ho⟧ don Fernando; y por esta causa han crecido la guardia asta los mill y cien onbres, y Su Magestad mandaba que fuesen mill y quinientos, y ellos se han escusado y quisieran escusar de hacer los que han hecho, lo [cual] ha sido mas por tener rrespecto a Su Magestad que porquellos tenian boluntad de hazello. Y en parte se procuro por escusar que no pusiesen las armas en las manos al pueblo, lo [cual] no se ha podido escusar en todo que no ayan nonbrado «XL» capitanes de la tierra, y a cada uno dellos an dado «25» soldados, que en todos son mill, los [cual]es tengo por cierto que los han hecho con fin de la benida del · principe nueso señor, porque aunque no sepan cosa cierta no dejan de tener sospecha de lo/s que ‹les?› podria benir. / Lo que pieso[=pienso] de la gente que tienen es que si el rrey se buelbe como dicen, que luego comencaran a dar licencia dellos asta quedarse en el numero de los quinientos; y quando el rrey estubiese firme, creo que seria necesario crecer mas; de menera[=manera] que segun sucediere[n] las cosas del rrey asi es menester que nos gobernemos aqui. Y pues el tienpo dara lugar para ber como suceden las cosas antes de la benida de Su Alteca[=Alteza], asi podemos ber a la ‹ge?›ornada[=jornada] lo que se ubiere de hazer. /
+
+**[4.06–4.13 — Secrecy with respect to Ferrante Gonzaga]**  
+Con el señor don Fernando yo no tengo platicado como se ha de poner en esecucion, porque como digo arriba todo se ha de giar por el [príncipe] y despues acudar[=acudirá/acudir] a la esecucion dello; y asta que esto este determinado no me parece que ha abido necesi·dad de tratallo, porque la principal cosa que se rrequiere es de tenello secreto. /
+
+**[4.14–4.23 — Deferral of the "new government" proposal]**  
+En lo del nuebo gobierno no se puede al presente entender no estando aqui el [príncipe], porque él abia de ser · el que lo hiciese proponer; y pues antes de su hida no se hiço, agora no se pude[=puede] hacer asta su benida, y entonces se considara[=considerará] lo que fuere mas al proposito para el bien del negocio, porque tal cosa puede suceder que fuese necesario comencar por aquel cabo y tal que no fuse[=fuese] menester.
+
+**[4.24–5.03 — Andrea Doria's departure instructions and the 25-galley Hyères patrol]**  
+El [príncipe] no comunico comi·go ninguna cosa de las pasadas, sino que me da[=di]jo que hiciese de manera que pudiesen bolber aca, y que como llegase en España enbiaria luego / «25» / · galeras aca, o a lo menes[=menos] asta ysla de [E]ras, por asegurar que estos [franceses] no nos hiciesen alguna burla. Y pues él esta alla, podra [V.S.] «Ill[ustrísi]mo» platicar · con él lo que le parece, para que si fure[=fuere] menester alguna cosa se pueda probeer. /
+
+### Clear Closing, Subscription, Signature, and Docket (Images 5 & 8)
+
+> Las cédulas de cambio de los XLV U v[escud]os [=45,000 escudos] R[eci]bí y luego las hize presentar y las aceptaron, y a su tiempo cobraré los dineros y los guardaré sin q[ue] se toque en ellos; y me parece q[ue] ha sido la mejor p[ro]visión que se podría hazer assí por todos respectos, aun q[ue] fuera muy mayor. / Y N[uest]ro S[eñ]or conserue y prosp[er]e la Ill[ustrísi]ma p[ersona] de V[uestra] S[eñoría] con acrecentam[ient]o de mayor estado. De Gén[ov]a, a 20 de ag[ost]o 1548.
+>
+> Ser[vid]or que las Ill[ustrísi]mas manos besa,  
+> Gómez Suárez de Figueroa
+
+- **Address (Image 8, fol. 8v):** *Al Ill[ustrísi]mo señor el S[eñor] Duque de Alua, mayordomo mayor de [Su] M[ajes]t[ad] y su cap[it]án gen[era]l. Corte d'Españ[a].*
+- **Docket (Image 8, fol. 8v):** *Génoua / Al duq[ue] / 1548 / El Embax[ad]or Figueroa a xx de ag[os]to 1548.* (Archival stamp: *Archivo General de Simancas*; pencil shelfmark: *E 1380 f.º 7 y 8*.)

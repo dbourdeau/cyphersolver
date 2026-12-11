@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "bunkerhill1899 H2: Full-book Bedford McNeill's Code (1895, leaves 23-775) vs 5 untouched contemporary Bunker Hill pairs (bunkerhill14, 15, 76/83, 79, 139)",
+ "measured_at": "2026-12-10T09:14:07Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "ceb812f52d9fca4ded9ff5f83ed95477049cc40b1b12db1c6d7431fac6394f28",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "b30934d9dfd2e6832eff66eaeacf708c7256148f76b77dc99f6fe5e2bf826225",
+  "key_v2.tsv": "dc2bf1279cea79bda40558fc8e152fde0c91353fbd949be24e494665f0c943de",
+  "holdout_v2.txt": "92f2f34f380082bf673e53271582659d9a391c5fc8d73e5e8aea3da88d62290d",
+  "reference_v2.txt": "fd6c128f233f967c747d53241c07b5c4e2e5cca0fa59a44948f7586d7975ae40"
+ },
+ "git": {
+  "manifest_commit": "54dbf3ba97860c12c21a96c42a4c70085cc19a32",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-10T09:14:05Z"
+  },
+  "head_at_measure": "54dbf3ba97860c12c21a96c42a4c70085cc19a32"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 28,
+ "coverage": 0.6071,
+ "score": 0.5877,
+ "controls": {
+  "n": 200,
+  "seed": 18992,
+  "best": 0.461,
+  "p95": 0.3799,
+  "mean": 0.3057,
+  "sd": 0.0571,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 4.94,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.761
+ },
+ "verdict": "NOT VALIDATED"
+}

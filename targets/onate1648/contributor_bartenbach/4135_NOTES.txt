@@ -1,0 +1,73 @@
+# Catalogue 4135 — Count of Oñate to Secretary Pedro Coloma, Naples, 7 July 1648
+
+**Status: read in part.** 595 words; 545 read (91.6%), 50 holes; 3 more words supplied from context alone
+(`[?word]`), 91.1% counting them as holes. Under the 95% bar, so "read in part". `docs/_check_reading.py` on the
+Spanish reading: clean share 0.477 (21 of 44 sentences); for comparison the scribe's own clear text of the
+companion letter 4137 (frames 220–221) scores 0.447 under the same check (abbreviations, period spelling).
+
+## Document
+AHNOB, OSUNA,CT.8,D.5(1–91), old item 12; PARES unit 3939460, frames 35 (cover: *"Copia de carta del Conde de
+Oñate … para el Secretario Pedro Coloma … Nápoles 7 de julio 1648 … para embiar al Cardenal Albornoz"*) and
+36–38 (cipher, opening in clear: *"Al Secretario Leguía vino a decirme"*). Images: PARES (Archivos Estatales,
+https://pares.cultura.gob.es); not redistributed.
+
+## What it says
+Summer 1648, three months after Spanish forces retook Naples from the Neapolitan Republic. Oñate, the new viceroy,
+reports to Madrid what Don Juan José of Austria's side proposed through Leguía: not to nominate the regent Casanate
+to a post Don Juan wants to create; to grant concessions to the towns and communities (*universidades*) of the
+kingdom; to put Don Gaspar de Soto, not Onofrio de Palma, into the post; and to give the Golden Fleece (*Tusón*)
+to the Prince of la Roca. Oñate answers that the Prince has served well and he agrees to the Fleece, but only
+by royal order; that no favours should be granted now because the kingdom's endowment (*dotación*) needs the
+money; that the King has ordered that a regent not be given possession of his post; and that Don Juan's
+advisers persuade him that Oñate wants to diminish his plenipotentiary authority. Oñate expects to be slandered
+and so reports it directly. Companion letter: catalogue 4137 (to Philip IV, 29 Sept 1648) on the same conflict.
+
+## System and key
+A nomenclator: two-letter groups are syllables on a regular grid (vowel + code letter: *et* = de, *eb* = te,
+*ox* = no, *ip* = vi, *em* = es), numbers are letters and syllables in blocks of five (25–29 = ca ce ci co cu),
+barred numbers are numerals, and some numbers and letter groups are whole words. The 4135 copyist favours
+different homophones from the annotated letters (n for a = A, 8 for a = E, looped-l groups for z groups).
+`4135_key.txt` lists every sign with its source.
+
+## How the key was obtained (plaintext beside the ciphertext, same file)
+1. Five other letters in the same unit carry the recipient's marginal decipherment (frames 43–45, 55–60, 67–70,
+   74–77 [a Coloma copy in the 4135 hand], 83–88). Each was transcribed blind by two independent readers.
+2. A many-to-many EM aligner fitted cipher to margin; only values on which both readers' fits agree were kept.
+3. The 4135-hand homophones were inferred from sign frequencies and context, then confirmed on the glossed
+   Coloma copy in the same hand (agreement with the clerk's margin 42% → 58%).
+4. Gaps: values from the syllable-grid rule of our own key, and word codes from CraigVG's independent key for
+   catalogue 4136 (issue #1477, CC BY 4.0), each marked by source; four values from context (190 = señor,
+   17 = i, 15 = u, iz = li), confirmed in 4137.
+5. Round 2 (key v6): values read off the 4137 clear folio after the measurement below (ministro, assi,
+   obligación, sobre, quenta, cho), and word signs whose context value holds at every occurrence in 4135
+   (S. M., S. A., gente, plaza, merced, hacer, qui, pues). Each is listed with its evidence in `4135_key.txt`.
+
+## Tests
+- **Pre-registered held-out test** (key frozen by SHA-256 before the test letter, frames 67–70, was transcribed;
+  recorded in our private repository, not the project's freeze registry #1023): 54.4% and 54.7% letter agreement
+  with the margin for the two readers; best of 1,000 shuffled-key controls 13.1% / 13.8%. Pass.
+- Second held-out check (frames 43–45, 83–88): 54.5–64.0%, controls at most 18.2%.
+- **Independent clear text:** the ciphered part of 4137 has a clear version on frames 220–221 of the same unit
+  (issue #1504). Key v5, built without it, reproduces 82.1% of its letters; best of 300 controls 22.3%.
+  (Key v6 then took values from that folio, so v6's 85.4% on it is not an independent figure.)
+- Comparison with CraigVG's independent key: 87 of 111 shared signs identical, 99 counting truncations.
+
+## Transcription doubts
+- Y (p. 1 l. 1) - read: Y; checked: image, decode, transcription; a Y with a cross-stroke after *decirme*, unvalued (second reader: unclassified sign); possibly a null.
+- ot? (p. 1 l. 2) - read: ot; checked: image, decode, transcription; second reader *oe*; decode gives *do(n)* in *señor don Juan*.
+- 110~? (p. 1 l. 9) - read: 110~; checked: image, transcription; second reader *11 or*; unresolved, unvalued.
+- 41 (p. 1 l. 20) - read: 41; checked: image, decode, transcription; first read AL; *me comformaua*.
+- eb/ob (p. 1 ll. 1, 3, 7, 10) - read: eb; checked: image, decode, transcription; second reader eb.
+- D / al (pp. 2-3, 12 places) - read: D, except *51 al n* and *el 18 28 11*; checked: image, decode, transcription; readers split, settled on the enlarged image.
+- blotted sign (p. 1 l. 19) - read: scribe's deletion, omitted; checked: image, transcription.
+- Remaining single-reader doubts keep their `?` in `4135_transcription.txt`.
+
+## Remaining gaps
+Unvalued signs in the reading: Y, 154, 110~, 2=, len, 198, 79~, ato, 3=, 4^T, Fil, ui, T, 25^4 (the regent
+[25^4]cho, three times), fol, le_, 163, 197, buc, val, Ho, 165, ben, 7=, 68, lu, Z, 150, 87, 193, n^', 2d,
+et^4, 201, 88, 81, 199, 118. *Ono[?f]rio*, *su[?f]ren* and *[?dinero]* are context-only.
+
+## Credits
+Transcription, key and reading: Charles Bartenbach V (GitHub: @cmerchant98; tiebreaks and sign checks on the images), with Claude.
+Key evidence: the contemporary decipherers of the Albornoz office, whose marginal readings supply it.
+Related work: CraigVG's key for catalogue 4136 (#1477), used for marked values.

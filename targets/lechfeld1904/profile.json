@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "lechfeld1904",
+ "title": "Cipher postcard from Munich to Lager Lechfeld, 12 July 1904 (HCP 898, catalogue 5307)",
+ "documents": [
+  {
+   "id": "hcp898",
+   "read": "read in part",
+   "shelfmark": "Tobias Schrödel historical cryptographic postcard collection, HCPortal cryptogram 898 (cpc_1904-07-12_DE_Munchen_DE_Augsburg_); DECODE R3110",
+   "date": "1904-07-12",
+   "year": 1904,
+   "country": "Germany",
+   "language": "German",
+   "route": "Munich to Lager Lechfeld near Augsburg; from Hans (name on the reverse, per the contributor) to Gustel.",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel plaintext of the cipher. The clear heading, salutation and address on the same card name the place and the recipient."
+   },
+   "length": {
+    "tokens": 442,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6) from the HCPortal scans and the HistoCrypt 2021 reproduction (issue #1747). Not checked against the scan by the maintainers: api.hcportal.eu was refused by the review session's network on 10 Dec 2026.",
+    "notes": "Length counted here from transcription.txt: 442 signs (every sign label except spaces, the figure ½ and abbreviation points; the unvalued ending sign ? counted), in 104 space-separated groups (docs/_check_profile.py --measure --drop-first on decryption.txt). The strict count in NOTES.md is 103 cipher words of the reading."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution of German in 25 invented signs, word divisions marked by a separate cross; the curled cross is c inside a word; marked forms for ä, ö, ü; one unvalued ending sign in the signature.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "HCPortal lists the card as not solved (contributor, 10 Dec 2026). JOPPA5/hcsolve notes of 3 Nov 2026 give a sign inventory and a provisional transcription of eight lines, no key or reading; the contributor consulted them. Nothing in this repository before issue #1747."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Youngwoo Yoon selected the card, worked with OpenAI ChatGPT on the transcription, the annealing run and the reading, and checked doubtful signs on enlarged scans.",
+  "models": [
+   "OpenAI ChatGPT (GPT-6), contributor's",
+   "Claude Opus 5.5 (maintainers' review)"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Rough transcription of the right column (16 lines), merging some slants and ladders (contributor).",
+   "result": "partial"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "C++ annealing of letter swaps with German character n-grams (wordfreq 3.1.1) on the right column alone: fragments 'du dist erst um', 'eine nase gekomen wir sind', 'oder donerstao wieder' (contributor).",
+   "result": "partial"
+  },
+  {
+   "kind": "transcription",
+   "what": "Sign classes split on enlarged scans and the HistoCrypt 2021 reproduction (G/H, 8/B, i/!/I/T); all 34 lines transcribed, R, L and the two edge lines (contributor).",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Key completed to 25 signs; pattern words gekomen (twice) and bekomen; clear address and salutation used to check lechfeld (R03) and Gustel (R13). Reading and English translation (contributor).",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-10",
+   "what": "Maintainers' review: key.tsv applied to transcription.txt by decode.py reproduces the issue's decryption at all 34 lines; JOPPA5/hcsolve's independent, keyless transcription of R01-R08 agrees group for group (differences are merged sign classes); strict count 98 of 103 cipher words (95.1%). The scan could not be opened (host refused by the session's network).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Annealing on the cipher gave the first fragments; the contributor classes the key by the clear address and salutation on the card, used to check Lager Lechfeld and Gustel while the sign classes were settled.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "fraction_read": 0.951,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_de.md, cipher words (103), holes marked [x], [?word], [?] (5)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Transcription not checked on the scan by the maintainers; no cipher crop for the page",
+    "blocker": "workable"
+   },
+   {
+    "item": "R11 denekeler",
+    "blocker": "workable"
+   },
+   {
+    "item": "L01-L02 schautn wit (schauen wie)",
+    "blocker": "workable"
+   },
+   {
+    "item": "signature ending (L16, M02)",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hcp898",
+    "label": "Youngwoo Yoon's reading: Munich to Lager Lechfeld, 12 July 1904",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md",
+    "state": "read in part",
+    "cipher_words": 103,
+    "holes": 5,
+    "summary": "Hans writes to Gustel, who reached the camp at Lager Lechfeld only at half past eleven: had he been scolded? Herr Zeiler will call again; it must be hot at the camp; a visit to Lidi; he longs to see Gustel again.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (maintainers' review)",
+     "date": "2026-12-10",
+     "note": "Continuous, idiomatic German with the writer's single consonants; five holes (denekeler, schauen, wie, the signature ending twice). Read from the decryption, not checked on the scan."
+    }
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "yoon",
+    "role": "solution",
+    "note": "Transcription, key and reading, with OpenAI ChatGPT (GPT-6).",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1747"
+   },
+   {
+    "who": "pavuk",
+    "role": "transcription",
+    "note": "JOPPA5/hcsolve notes of 3 Nov 2026: sign inventory and keyless provisional transcription of eight lines, consulted by the contributor and used here as an independent check.",
+    "date": "2026-11-03",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-898/NOTES.md"
+   }
+  ]
+ }
+}

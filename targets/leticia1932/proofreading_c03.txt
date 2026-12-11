@@ -1,0 +1,31 @@
+# Human proofreading of 15 doubtful signs of lot 2 (Brice Dudout, 9 Dec 2026)
+# Brice Dudout looked at each sign on a private review sheet (cropped images of the AGN pages, not published) without being told the expected form,
+# choosing among letter shapes or writing what he saw. His answers were then compared with the transcription and the sense; decodings were
+# redone with the scripts of this folder (dec_words.py + key_garv114_f44.tsv; clave2.py; dec_mixte_num.py).
+# The held-out piece No. 170 (2.3.1 ff. 41r-43r) keeps its frozen transcription (transcription_garv231_f41-43.txt, hashed before the C03 test):
+# its correction (q04) is recorded here only, and validation_c03.txt (S = 0.989, single measure) is not re-run.
+# Other transcriptions corrected: transcription_1931key_garv231-241.txt (q07, q11-q13), transcription_garv314_f178_no359.txt (q14).
+
+q   | piece, cipher word          | before        | proofreading                      | decoding after              | effect on the reading
+q01 | No. 170 f. 42r xug?tojoge   | o (expected)  | o (o and i superposed)            | ...todirigida               | confirmed: 'dirigida' certain
+q02 | No. 170 f. 43r iv?xoumeñi   | o (expected)  | o (e and o superposed)            | esitiolame                  | confirmed: 'sitio' certain
+q03 | No. 170 f. 43r oqougi?rax   | m             | m (over ñ)                        | iniodelput                  | confirmed
+q04 | No. 170 f. 41r q?uniyeqgu   | k             | x (over k)                        | ntollevando (was nhollevando) | corrected: 'encanto llevando' now exact (was a one-letter slip); still certain
+q05 | No. 170 f. 42r qxitfi?xet   | r             | r                                 | nterceptar                  | confirmed
+q06 | No. 170 f. 43r f?ñaqovñu    | u             | u (word copied 'fuñaqovñ')        | comunism(o)                 | u confirmed; his copy has no final u, so the last sign is not confirmed; 'comunismo' certain either way (one letter)
+q07 | No. 468 f. 26r giviñd?get   | ñ             | m (m and i superposed)            | desembldar (was desembmdar) | corrected; {desembodegar} stays probable (letters missing), as in the contemporary clear f. 27r
+q08 | No. 468 f. 26r i?oiqxufoq   | f (expected)  | f                                 | ecientocin                  | confirmed: 'ciento' certain
+q09 | No. 468 f. 26r ifoiqxu?oq   | f (expected)  | two superposed signs              | f kept                      | undecided sign, one letter; the clear f. 27r has 'cincuenta': still certain
+q10 | 2.4.1 f. 29r icnnepsoo?     | s or t        | a struck-out 'l' between s and e  | ...temblón stop...          | the struck 'l' is not a letter: the grid needs 280 = 28 x 10 letters, and dropping one breaks it (tested); reading unchanged
+q11 | 2.3.1 f. 22r ?ihfeg (1st)   | d (read v)    | v                                 | letras (was qetras)         | corrected; certain
+q12 | 2.3.1 f. 22r ?ezubifug      | m (read n)    | n                                 | cañoneros (was bañoneros)   | corrected; certain
+q13 | 2.3.1 f. 22r ?opfeñeg       | m (read n)    | n                                 | cifradas (was bifradas)     | corrected; certain
+q14 | No. 359 f. 178r '8/'        | 81 (read 8)   | 81 with the 1 struck out          | actividad (was actlvidad)   | corrected to 8 (= i); certain
+q15 | No. 359 f. 178r '01'        | 9 expected    | 0                                 | sirigido (01 = s)           | the piece really has 01: 'dirigido' rests on the sense only -> {dirigido} probable (was certain)
+
+Why q15 is probable and not restored: the word is fully enciphered and eight of its numbers give '-irigido'; the context ('si toma empeño su
+preparación y es bien dirigido promete ser magnífico oficial') requires 'dirigido', but the first number is clearly 01 (= s), not 91 (= d):
+an encipherer's slip that cannot be checked, so the word is no longer counted as certain.
+
+Counts (reading_lot2.md): No. 359 33 words, certain 30 -> 29, probable 2 -> 3, unresolved 1. Lot 2: 892 words, certain 879 -> 878 (98.4%),
+probable 11 -> 12, unresolved 2; read 890/892 unchanged. Whole target: 2081 words, 2068 read (99.4%) unchanged.

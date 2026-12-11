@@ -23,23 +23,71 @@ import _methods as methods
 EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
 PARTIAL_KEY = {"88v.10"}
-UNALIGNED_PLAINTEXT = {"3v.12", "98v.10"}
+UNALIGNED_PLAINTEXT = {"98v.10"}
+# A proposed reading that is not adopted: the outcome stays "not solved", and the HTML fragment in
+# targets/ljs51corpus/writeups/<id>.html (reading_<id>.md has the full account) goes in the Reading section.
+PROPOSED = {"98v.10"}
 # Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
-LANDED = {"1r.2": "1 Dec 2026"}             # a reading that landed after the pages of 29 Nov
-CATALOGUE = {"1r.2": 3938, "3v.12": 3941, "98v.10": 3942, "30v.7": 3943}
+LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026"}   # a reading that landed after the pages of 29 Nov
+CATALOGUE = {"1r.2": 3938, "98v.10": 3942}
+# Key rebuilt by the project from a passage in clear beside the cipher, before the compiler's solution was found on a
+# displaced leaf (targets/ljs51corpus/solve_30v/REPORT.md, 2 Dec 2026). Catalogue 3943 was taken out with the page.
+ADJACENT = {
+    "30v.7": "A line in plain Arabic on the same page gives the cipher’s first seven words. That line gave the project the key. "
+             "The end of the cipher and the compiler’s own answer were then found on another leaf, f. 4r, which is bound in the "
+             "wrong place. His answer matches the reading word for word.",
+}
+ADJACENT_CONTEXT = ("The translation follows the reading above. The compiler’s written solution, on f. 4r l.4–7, has the "
+                    "same words (with يرى, حوى and جملة in his spelling).")
+# One cipher written across two leaves that are no longer together, with the compiler's plaintext in the volume
+# (keys_eye/<id>.json; 3v.12 + 49r.1: solve_30v/REPORT.md, 2 Dec 2026, when catalogue 3941 was taken out).
+JOINED = {
+    "3v.12+49r.1": "The compiler wrote the answer, two verses, in plain Arabic on f. 49r. The cipher starts on f. 3v and ends on "
+                   "f. 49r, two leaves that are now far apart. The project found that they belong together.",
+}
 # No plaintext in the volume; the clear text was found outside it (targets/ljs51corpus/solve_12v/REPORT.md, 1 Dec 2026).
 # Catalogue 3939 and 3940 were taken out when they were read.
 EXTERNAL = {
     "12v.8": "The manuscript gives no plaintext: the solver “solved it and wrote nothing on it”. The project found the clear text "
-             "outside the volume: the first verse of a two-verse epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/853), "
+             "outside the volume: the first verse of a two-verse epigram attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal (d. c. 240/854–5), "
              "whose second verse is cipher 12v.11. A pattern search of a corpus of classical Arabic verse found that second verse; "
              "the line before it has the word lengths of this cipher’s nine groups. One key fits 40 of the 41 signs.",
     "12v.11": "The manuscript gives no plaintext. The project found the clear text outside the volume, the second verse of the "
-              "epigram by ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
+              "epigram attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
               "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
 }
+# Extra rows of the At a glance box, per cipher: (row label, text)
+GLANCE = {
+    "30v.7": [("What it says", "A short, bawdy piece of rhymed prose about an old shaykh from Najd."),
+              ("Still open", "One sign may be a second sign for د or just a loose form of it. No Arabist has checked the reading."),
+              ("Credit", "Brice Dudout saw that the cipher ran on to a lost or displaced leaf, and reviewed the page.")],
+    "3v.12+49r.1": [("What it says", "Two verses about doves cooing in a tree."),
+                    ("Still open", "Six signs rest on the verse alone. How f. 3 came just before f. 49 is not explained. No Arabist has checked the text."),
+                    ("Credit", "Brice Dudout rebuilt the key from a separate transcription and corrected one word.")],
+    "12v.8": [("What it says", "The first verse of an epigram: she asks the poet to humble himself for her glory."),
+              ("Still open", "One sign stands for two letters. The verse has not been checked against a printed edition."),
+              ("Credit", "Brice Dudout reviewed the page and checked the disputed signs blind.")],
+    "12v.11": [("What it says", "The second verse: she tells the poet to ask Yaḥyā ibn Aktham for a favour. He answers: ask his Lord."),
+               ("Still open", "The last words of the translation need an Arabist. The verse has not been checked against a printed edition."),
+               ("Credit", "Brice Dudout reviewed the page. His own solver had found five of the nine words before this result.")],
+    "98v.10": [("Proposed reading", "Four lines of short rajaz about an old fur cloak, found by a model-run search and checked by another model session directed by Brice Dudout. Not adopted: no Arabist has checked it."),
+               ("Still open", "Two signs (S15 and S17, the last verb) are unresolved. The result stays not solved.")],
+    "1r.2": [("What it says", "Verse 1: at the gate of the Commander of the Faithful there is a lion."),
+             ("Still open", "All of verse 2, and one word of verse 1 (“fury”)."),
+             ("Credit", "Brice Dudout reviewed the page. His corrections are in the text.")],
+}
+# people credited on one cipher's page (contributors.json ids, _credits.py roles)
+CREDITED = {
+    "30v.7": [{"who": "dudout", "role": "verification"}],
+    "3v.12+49r.1": [{"who": "dudout", "role": "verification"}],
+    "12v.8": [{"who": "dudout", "role": "verification"}],
+    "12v.11": [{"who": "dudout", "role": "verification"}],
+    "1r.2": [{"who": "dudout", "role": "verification"}],
+    "98v.10": [{"who": "dudout", "role": "verification"}],
+}
+CONTEMPORARY = {"who": "contemporary", "role": "key or decipherment used"}
 DATE = "29 Nov 2026"
 MANUSCRIPT_DATE = "text c. 1330–1361; copy 15th c."
 WRITINGS = DOCS / "ljs51-cipher-images"
@@ -79,7 +127,7 @@ def translation_records():
             english += "\n\nVerses 6–8\n\n" + records["47r.1"][0]
         elif identifier == "46v.11+13r.1":
             english = next(p for p in paragraphs if p.startswith("I said to my soul"))
-        elif identifier == "49r.1":
+        elif identifier == "3v.12+49r.1":
             english = next(p for p in paragraphs if p.startswith("At forenoon"))
         elif identifier == "63v.1":
             english = next(p for p in paragraphs if p.startswith("My member"))
@@ -253,6 +301,10 @@ def classification(identifier, open_states):
     state = open_states.get(identifier)
     if identifier in EXTERNAL:
         return methods.EXT_PT, "complete", EXTERNAL[identifier]
+    if identifier in ADJACENT:
+        return methods.ADJ_PT, "complete", ADJACENT[identifier]
+    if state is None and identifier in JOINED:
+        return methods.DECIPH, "complete", JOINED[identifier]
     if state is None:
         return methods.DECIPH, "complete", "The manuscript preserves the full reading. The Arabic below is the corpus transcription, with doubtful text marked in the source."
     if identifier in PARTIAL_READ:
@@ -261,7 +313,7 @@ def classification(identifier, open_states):
     if identifier in PARTIAL_KEY:
         return methods.ADJ_PT, "partial", "A partial manuscript reading supports a consistent key for the surviving signs. One damaged letter group remains open."
     if identifier in UNALIGNED_PLAINTEXT:
-        return methods.NOT, "none", "The manuscript supplies candidate plaintext, but the recorded tests did not establish a consistent alignment with this cipher."
+        return methods.NOT, "none", "The manuscript supplies candidate plaintext, but the recorded tests did not establish a consistent alignment with this cipher. A different four-line verse is proposed, found by a model and checked by another model session, and is not adopted."
     if state == "not read":
         return methods.NOT, "none", "The corpus inventory records the ciphertext, but no reading was established."
     raise ValueError(f"Unreviewed outcome for {identifier}: {state}")
@@ -363,7 +415,11 @@ def aligned_details(identifier, cipher):
     reviewed = json.loads((CORPUS / "sign_catalogue.json").read_text(encoding="utf-8"))["chains"].get(identifier, {})
     rename = {r["label"]: r["to"] for r in fixes
               if r.get("chain") == identifier and r.get("to") and r["label"] not in reviewed}
-    merged = sorted(rename.items())
+    if identifier in ADJACENT.keys() | JOINED.keys():          # labels the reviewed list joined ("merges")
+        relabels = json.loads((CORPUS / "sign_relabels.json").read_text(encoding="utf-8"))
+        rename.update({r["frm"]: r["to"] for r in relabels["merges"] if r.get("chain") == identifier})
+    in_key = {a[2] for a in keys["alignment"]}        # a merge the key record already carries is not news
+    merged = sorted((a, b) for a, b in rename.items() if a in in_key)
     letters = {(row, pos): (rename.get(label, label), letter) for row, pos, label, letter, _ in keys["alignment"]}
     record = {}
     for line in cipher.splitlines():
@@ -396,13 +452,16 @@ def aligned_details(identifier, cipher):
             pos += 1
             label, letter = letters[(row, pos)]
             out.append(letter); labs.append(label)
-        n = row.rsplit(".", 1)[1]
+        n = row.rsplit(".", 1)[-1]
+        if identifier in ADJACENT.keys() | JOINED.keys():      # line keys like 30v07, on two leaves
+            m = re.match(r"^(\d+[rv])(?:_l|\.|)(\d+)$", row)
+            n = f"{m[1]} l.{int(m[2])}"
         rows += (f'<tr><td>{n}</td><td>{pos}</td><td lang="ar" dir="rtl">{escape(" ".join(out))}</td>'
                  f'<td>{escape(" ".join(labs))}</td></tr>')
     blocks += ("<h3>Signs and letters in reading order</h3>"
                "<p>Each sign on the page, right to left, with the letter the key gives it. | is a word divider (one at the "
                "start of a line closes the word on the line before). The sign labels give one label to each distinct shape, "
-               "in order of first occurrence, so a label that recurs is the same sign"
+               + ("" if identifier in ADJACENT.keys() | JOINED.keys() else "in order of first occurrence, ") + "so a label that recurs is the same sign"
                + "".join(f"; there is no {a}, merged into {b}" for a, b in merged) + ".</p>"
                "<table><thead><tr><th>Line</th><th>Signs</th><th>Letters</th><th>Sign labels</th></tr></thead>"
                f"<tbody>{rows}</tbody></table>")
@@ -471,10 +530,12 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                                    "The translation follows the reading above, made from the red letters over the signs."
                                    if identifier in PARTIAL_READ else
                                    "The translation follows the verse as printed in the online collection where it was found "
-                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else None,
+                                   "(aldiwan.net); the Arabic above is the encipherer’s spelling." if external_fragment else
+                                   ADJACENT_CONTEXT if identifier in ADJACENT else None,
                                    notes_shown=not (external_fragment or identifier in PARTIAL_READ))   # the fragment carries them
     fragment = ""
-    if identifier in PARTIAL_READ or external_fragment:
+    if identifier in PARTIAL_READ or external_fragment or (
+            identifier in ADJACENT.keys() | JOINED.keys() | PROPOSED and (CORPUS / "writeups" / f"{identifier}.html").is_file()):
         fragment = (CORPUS / "writeups" / f"{identifier}.html").read_text(encoding="utf-8")
     signs = re.search(r"^- Signs: ([0-9]+)", cipher, re.M)
     measure = f" · {signs[1]} cipher signs" if signs else ""
@@ -495,24 +556,27 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <body id="top" class="nojs">
 <!-- site:nav -->
 <section class="hero">
-<p class="kicker">Penn LJS 51 · Cipher {escape(identifier)}</p>
+<p class="kicker">Penn LJS 51 · cipher {escape(identifier)} · invented alphabet for Arabic · about 1330–1361</p>
 <h1>{label}</h1>
 <p class="sub">{escape(entry['blurb'])}</p>
+<p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">{entry['stt']}{measure}</span></p>
 <dl>
 {correspondent_rows(exchange)}
+<dt>The document</dt><dd>One cipher in a Mamluk book of ciphers and their answers. The texts date from about 1330–1361; this copy is from the 15th century.</dd>
 <dt>Where</dt><dd>University of Pennsylvania, Kislak Center, LJS 51. {escape(location)}</dd>
+<dt>The cipher</dt><dd>{f"{signs[1]} signs. " if signs else ""}Invented signs stand for Arabic letters.</dd>
 <dt>How the text was obtained</dt><dd>{escape(entry['blurb'])}</dd>
-</dl>
+{"".join(f"<dt>{n}</dt><dd>{escape(v)}</dd>" + chr(10) for n, v in GLANCE.get(identifier, ()))}</dl>
 </div>
 <p><a href="ljs51corpus.html#individual-ciphers">{escape(CASEBOOK_TITLE)} and cipher index</a></p>
 <h2><span class="num">01</span> Manuscript and ciphertext</h2>
 {figures}
 <p>Open the full scans: {scan_links}</p>
-{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment else details(identifier, cipher)}
+{partial_details(identifier, cipher) if identifier in PARTIAL_READ else aligned_details(identifier, cipher) if external_fragment or identifier in ADJACENT.keys() | JOINED.keys() else details(identifier, cipher)}
 <h2><span class="num">02</span> Reading</h2>
 {reading}
 {english}
@@ -527,6 +591,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <li><a href="{RAW}texts/{afile}#{selector}">Arabic transcription and textual evidence</a></li>
 {key_link}
 </ul>
+<p class="muted">Transcriptions, keys and notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs51corpus">targets/ljs51corpus</a>.</p>
 </main>
 <!-- site:footer -->
 <script src="site.js" defer></script>
@@ -541,23 +606,31 @@ def replace_block(text, start, end, content):
 
 
 def update_readme(rows):
-    path = ROOT / "README.md"
-    text = path.read_text(encoding="utf-8")
-    text = re.sub(rf"^\| \*\*(?:The cipher casebook in Penn LJS 51|{re.escape(CASEBOOK_TITLE)})\*\*.*\n", "", text, flags=re.M)
-    text = text.replace("the same Arabic couplet in two encipherments, along with its plaintext",
-                        "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
-    text = text.replace("Both encipherments are counted here, outside the casebook tally.",
-                        "This row counts the tree-script encipherment. The letter-sign version has its own result.")
-    # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
-    text = re.sub(r"^\| \*\*.*?\]\([^)\s]*ljs51-cipher-[\w-]+\.html\) \|\n", "", text, flags=re.M)
+    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the README tables
+    from it. rows: {outcome method: [README table rows]}; they go at the head of their method's section."""
+    sys.path.insert(0, str(ROOT / "docs"))
+    import _results
+    data = _results.load()
+    casebook = re.compile(rf"^\*\*(?:The cipher casebook in Penn LJS 51|{re.escape(CASEBOOK_TITLE)})\*\*")
+    for section in data["sections"]:
+        # every generated cipher row, whatever its label (rows labelled by correspondent used to survive and be re-added)
+        section["rows"] = [row for row in section["rows"] if not casebook.match(row["target"])
+                           and not (row["target"].startswith("**") and re.search(r"\]\([^)\s]*ljs51-cipher-[\w-]+\.html\)$", row["where"]))]
+        for row in section["rows"]:
+            for field, value in row.items():
+                value = value.replace("the same Arabic couplet in two encipherments, along with its plaintext",
+                                      "the same Arabic couplet in tree script and in a separate letter-sign cipher, along with its plaintext")
+                row[field] = value.replace("Both encipherments are counted here, outside the casebook tally.",
+                                           "This row counts the tree-script encipherment. The letter-sign version has its own result.")
     for method, items in rows.items():
-        index = text.index(methods.SECTION[method])
-        first_row = re.search(r"^\|[-: |]+\|\n", text[index:], re.M)
-        if not first_row:
-            raise ValueError(f"No results table for {method}")
-        pos = index + first_row.end()
-        text = text[:pos] + "".join(items) + text[pos:]
-    path.write_text(text, encoding="utf-8", newline="\n")
+        section = _results.section(data, methods.KEY[method])
+        names = _results.fields(section["columns"])
+        records = [dict(zip(names, (cell.strip() for cell in item.strip().strip("|").split("|")))) for item in items]
+        if any(len(record) != len(names) for record in records):
+            raise ValueError(f"A generated row for {method} does not fit its table")
+        section["rows"][:0] = records
+    _results.save(data)
+    _results.sync_readme(data)
 
 
 def main():
@@ -601,6 +674,9 @@ def main():
                      blurb=description, rights="Manuscript images: University of Pennsylvania Libraries, LJS 51, via OPenn")
         data.append(entry)
         figures = manuscript_crops(slug, location, args.images)
+        first = re.search(r'data-credit="([^"]+)".*?<img src="([^"]+)".*?<figcaption>(.*?)</figcaption>', figures, re.S)
+        entry["lead"] = [first[2], first[3].rstrip("."), first[1]]
+        entry["page_credits"] = CREDITED.get(identifier, []) + ([CONTEMPORARY] if method == methods.DECIPH else [])
         (DOCS / f"{slug}.html").write_text(render(entry, identifier, cipher, arabic, cfile, afile, images,
                                                  figures, translation.get(identifier), location,
                                                  correspondents.get(identifier)),

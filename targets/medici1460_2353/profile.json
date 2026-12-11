@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "medici1460_2353",
+ "title": "Anonymous diplomatic letter to a son of Cosimo de' Medici (pre-August 1464): full page of homophonic sign cipher, broken ciphertext-only (ASF Mediceo avanti il Principato CXIX 126, catalogue 2353)",
+ "documents": [
+  {
+   "id": "2353",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXIX, doc. 126 (old c. 127), recto (IIIF A0000296.ptif, 1120x827 px; 19 lines, bare) (catalogue 2353)",
+   "date": "pre-August 1464 (c. 1450s-1464; earlier catalogued c. 1478-1492)",
+   "year": 1460,
+   "country": "Italy",
+   "route": "Anonymous correspondent -> Piero or Giovanni di Cosimo de' Medici (Florence)",
+   "places": {
+    "from": "unknown",
+    "to": "Florence"
+   },
+   "language": "it",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None: bare sign cipher leaf with no gloss, no filed clear text, and no matching key sheet in MAP CXIX 115-125/127, MAP LXXII 178-188, or Gabbrielli Vol. 1.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 695,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Transcribed from 5x/6x/9x zoomed strips of ASF IIIF A0000296.ptif; two independent blind AI readers transcribed L12-L19 (91.5% raw agreement, 238/260) with no plaintext or key access. All relabels and preserved manuscript slips documented in relabel_checks.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "15th-century Florentine homophonic sign cipher over the 20-letter Renaissance Italian alphabet (V=U, J=I), 1-3 homophones per letter, digraph signs (ox=et, zo=qu), geminate signs (a9=ss, an/u=tt), nulls (ac, sic, X), and at least one unmapped nomenclator code (Eu: the man the writer wants as \"patre et signore\", not Cosimo, who is spelled out letter by letter in L05; unidentified).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 57,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #2353 (Class A, open). Brice Dudout's 6 Nov 2026 homophonic attempt did not crack it (0.685 vs 0.655 random).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "Tydwerk directed left-vs-right spectral bipartite barrier detector + broken-window unigram-anchored simulated annealing (20-letter Renaissance Italian 4-gram LM)",
+   "standalone replay verifier (verify_replay.py)",
+   "tools/holdout freeze/measure/check (RFC 3161 DigiCert)"
+  ],
+  "human_role": "Viktor Kvant (ORCID 0009-0005-3886-6007, Tydwerk) directed the key-sheet search, visual verification, ciphertext-only attack, blind cross-reader check, and submission.",
+  "models": [
+   "AI agents run by the contributor (Tydwerk)"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "what": "Inspected all 12 neighbouring Laurentian key sheets in MAP CXIX 115-125/127, 11 key sheets in MAP LXXII 178-188, and 51 sheets in Gabbrielli Vol. 1; none matched doc. 126.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "what": "Directed left-vs-right spectral bipartite barrier detection masked high-frequency word/null signs (ox, ac, eq, inf, Eu), and unigram-anchored simulated annealing over a 672,088-char 20-letter Renaissance Italian diplomatic 4-gram model recovered the 47-entry strict key ciphertext-only (0 context-inferred entries; 1,000-shuffle permutation test: 2.9181 vs 6.0870 bpt, z = -21.13, 0/1000).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Two isolated blind AI readers independently transcribed L12-L19 (259-260 tokens) using only neutral shape labels from L02, L04, L05, L07, L08 (no plaintext, no key, no language hint), achieving 91.5% raw inter-reader agreement (238/260).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Pre-registered tools/holdout H1 (frozen in MANIFEST_v1.sha256 and stamped via DigiCert RFC 3161 at 2026-12-10T18:33:29Z): 47-entry strict key (all attested in L01-L11) scored on untouched Blind Reader A (L12-L19, 259 groups): lex = 0.7529 vs best of 200 controls 0.3440 (mean 0.1575, z = 10.59, 0/200, bar 0.594): VALIDATED; tools/holdout/check.py valid.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "Standalone verify_replay.py confirms 0 mismatches across 19 lines, 695 tokens (683 mapped = 98.3%), and 161 whole words (140/161 = 87.0% strict W, 7 preserved manuscript slips W_typo, 14 HOLEs from 10 deliberately unmapped rare/nomenclator symbols). Line 5 names 'Cosmo vostro patre', re-dating the leaf to pre-August 1464.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 683 tokens, 47 types, it-cinquecento order 4: reading -2.008 per letter; random keys -4.554 (z 9.1); key annealed onto shuffled ciphertext best -2.986 (mean -3.017, z 49.7); annealer on the real text -2.008. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Maintainer review (round 34): replay 0 mismatches, holdout check valid; read-bar count 140 of 161 cipher words (87.0%), the 7 emended words counted as holes. H1 scored a blind transcription of lines 12-19 with a key fitted on all 19 lines, so it is a transcription check, not a test of the key on unseen text; no outside evidence for the key yet. Eu is not Cosimo (corrected). Images not opened (ASF host refused by the session proxy). Status: in progress.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-10",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 683,
+   "types": 47,
+   "tokens_per_type": 14.53,
+   "score": -2.008,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.554,
+     "sd": 0.28,
+     "max": -3.895,
+     "z": 9.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.017,
+     "sd": 0.02,
+     "max": -2.986,
+     "z": 49.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.008,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached -2.008"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Bare 19-line sign cipher leaf with no gloss or surviving key sheet; 47 strictly attested key entries (each 2x-59x, 0 context-inferred) recovered ciphertext-only via spectral barrier detection and Renaissance Italian 4-gram simulated annealing, independently verified on untouched blind transcription of L12-L19.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.87,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_words.tsv, read-bar count (round-34 review): 140 of 161 cipher words decode as written; the 7 emended words (W_typo) and 14 words with an unvalued or doubtful sign are holes.",
+  "codes_open": {
+   "open": 10,
+   "tokens_open": 12
+  },
+  "key_evidence": "unknown",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "ciphertext-only break, visual verification, blind cross-reader check, RFC 3161 holdout test, diplomatic reading and historical re-dating (pre-August 1464, Cosimo de' Medici era), with Tydwerk",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1746"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "7 emended words (eosa, conoseco, faeesse, colo, quusta, noo, i)",
+    "blocker": "workable",
+    "detail": "Second reader at the ASF image; the host was refused by the review session's proxy, not an outside block."
+   },
+   {
+    "item": "outside evidence for the key",
+    "blocker": "workable",
+    "detail": "Key fitted on all 19 lines, so H1 on a blind transcription of lines 12-19 does not test it on unseen text; needs a sibling letter in the same cipher or a key refitted from lines 1-11 alone and frozen before measurement."
+   },
+   {
+    "item": "connector rt o read ab (L03)",
+    "blocker": "workable",
+    "detail": "Check at the image."
+   },
+   {
+    "item": "8 single-occurrence hapax signs (G, B, 4, H, pp, F, ao, hbar)",
+    "blocker": "no-key-material",
+    "detail": "Each appears once on the leaf; deliberately excluded from key.tsv to avoid context-inferred entries."
+   },
+   {
+    "item": "2 two-occurrence special/nomenclator signs (Eu at L01/L16; angular E at L11)",
+    "blocker": "no-key-material",
+    "detail": "Eu (L01, L16) is the man the writer wants as father and lord, not Cosimo; angular E appears twice in L11 ([E]pare [E] laltro)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "2353",
+    "label": "MAP CXIX 126 recto, lines 1-19",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 161,
+    "holes": 21,
+    "read_share": 0.87,
+    "summary": "An unnamed writer asks a son of Cosimo de' Medici to get his father to negotiate a reconciliation: the writer wishes to have [Eu] as father and lord and to be his son and servant, and leaves the matter in the recipient's hands. Cosimo is named as living, so the letter is before August 1464.",
+    "reading_review": {
+     "grade": "A",
+     "by": "maintainer review (Claude)",
+     "date": "2026-12-10",
+     "note": "Continuous, idiomatic Italian prose over the whole leaf with scattered holes (eight single signs, the nomenclator signs Eu and E, seven emended words). Signs not checked at the image in review (ASF host refused by the session proxy)."
+    }
+   }
+  ]
+ }
+}

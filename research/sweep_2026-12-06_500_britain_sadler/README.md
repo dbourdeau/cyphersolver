@@ -1,0 +1,7 @@
+# Sadler and Tudor cipher exclusions
+
+BL Add MS 33591 ff. 102r–103v is now explicitly catalogued as partly in cipher, undeciphered, William Cecil to Sadler and Croft, 11 September 1559. This is not new open material. Arthur Clifford’s 1809 Sadler State Papers I p. 437 no. XXXVI prints the full letter and replaces the coded loan amount with 200 crowns. Its footnote says that sum is known from subsequent letter XLVII. The amount and surrounding exchange are therefore understood. Excluded. Public OCR inspected at https://archive.org/download/statepapers01sadl/statepapers01sadl_djvu.txt . The alternate IA sadlerstatepaper01sadl OCR did not reach 1559 in its body. No PDFs or manuscript images downloaded for this check.
+
+The current BL Cotton Vespasian C IV description still calls 12 and 15 February 1529 and the 22 July duplicate unread. Existing closed lead records identify them as DECODE R8589, R8590 and R8613, already read here with the Worcester syllabic key. The modern inventory wording is insufficient to reopen them.
+
+An unreviewed pointer from the earlier printed-edition sweep remains held: Dr Junius to Walsingham, Heidelberg, 22 May 1587, old Germany States V. 51, CSP Foreign Elizabeth XXI/1 pp. 305–306, described there as seven lines of alphabetical cipher. The present check did not obtain the primary calendar page or manuscript, so this is not admitted. The separate Jacob Junius to Erasmus Stöver case is catalogue 1953, a different person, date and archive.
