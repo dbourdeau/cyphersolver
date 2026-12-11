@@ -6587,3 +6587,21 @@ and a weather delay on the same corridor. Its September and
 October intervals do not establish Castillo's route, duration,
 or the weather on his later crossing.
 [Salcedo, doc. XXX, PDF pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=1)
+
+### A named master on the reverse crossing in 1527
+
+A study of Alonso Quintero identifies him as the master
+on a 1527 voyage from Honduras to Hispaniola carrying
+prisoners sent by Salcedo under Pedro Morillo's custody.
+It cites a **28 June 1527** royal order addressed to the
+governor and lieutenant general of Cuba, in **AGI,
+Indiferente 421, book 12**. That is the date of the
+order. The study supplies no departure day or duration.
+Its footnote also cites **Indiferente 1092, no. 192**,
+which PARES dates to **25 February 1537**, for another
+incident involving Quintero. The 1527 reference gives a
+named master and an archival lead for the reverse route.
+The master and passengers differ from those in Castillo's
+account, and no fare or capacity is given for his crossing.
+[Maritime study, printed p. 66 and n. 23](https://dspace.unia.es/bitstream/10334/3367/1/978-84-7993-211-4.pdf#page=67)
+· [PARES, separate 1537 dispatch](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/303522)
