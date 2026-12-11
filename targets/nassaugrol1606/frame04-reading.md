@@ -323,3 +323,13 @@ alongside *kriegsordnung* in the context of what is needed
 to sustain troops.
 
 [Reichstagsakten, 1541, no. 204](https://reichstagsakten.de/text.php?doc=rta1541dok204)
+
+The same line has ten more cells immediately before clear
+*und* (frame 4 x=1815–1916, y=844–862). The lower-grid
+outlines fit *verrichten* (“carry out”). The two adjacent
+open-left cells can give r-r, and a third open-left cell
+follows the lower corners for i-c and can give h. The
+first cell is open on the right and can give v. The replay
+holds its points open, along with those in the r-r pair.
+Clear writing intervenes between this sequence and
+*notturft*, so the exact object of *verrichten* is uncertain.
