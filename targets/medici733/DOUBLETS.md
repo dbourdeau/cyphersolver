@@ -444,3 +444,29 @@ print(sum(adjacent.values()), sum(n for (a, b), n in adjacent.items() if a == b)
 print(Counter(adjacent[pair] for families in variants.values()
               for pair in combinations(sorted(families), 2)))
 ~~~
+
+## Context of the two potential doublets on recto line 22
+
+The signs immediately following the two dotted–curled pairs
+are **r22.17**, a double cup with ticks above, and **r22.24**,
+a looped bar with ticks above. These have different bases, so
+the pair does not extend to an exact three-sign repeat on its
+right under the proposed shared value. The preceding positions
+are **r22.14**, an overbarred right-open bracket, and
+unassigned **r22.21**.
+
+An immediate-neighbor comparison proposes the crossed
+right-terminal bar **r12.9** at r22.21, from **r6.14**.
+The recto shows a horizontal, but the strongest downward
+stroke aligns with a long verso descender. The short
+right-terminal upright visible in both witnesses is unclear
+at the target. Keep r22.21 unresolved. At **r22.19**, the
+proposed bowl with foot **r10.18**, from **r11.2**, also
+lacks a secure foreground match because the dark loop and
+descender align closely with the registered verso.
+
+~~~sh
+python targets/medici733/context_predictions.py
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-r22-flanks.jpg \
+    r22.14 r22.21 r6.14 r12.9 r22.17 r22.24 r22.19 r11.2 r10.18
+~~~

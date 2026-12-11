@@ -189,3 +189,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Tested all 117 same-base pair mergers. Only the curled and dotted right arm yield new length-six to length-eight repeats, all from the same passage pair.
 
 - 2026-12-12 — Checked all 672 classified within-line adjacent pairs and verified the two occurrences of adjacent dotted and curled right arms on recto line 22.
+
+- 2026-12-12 — Checked the line 22 doublet flanks. The right-hand bases differ, and opposing ink leaves the proposed identities at r22.19 and r22.21 open.
