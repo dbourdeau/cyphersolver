@@ -190,8 +190,14 @@ The leading reading is *gelegentheit* (modern *Gelegenheit*,
 “occasion”). *Gelegenkheit* remains possible if the interior
 corner carries the point for k. The point count is unresolved.
 Compare frame 4 x=1800–1935, y=937–977 with the exposed right
-strip of frame 3 x=1800–1935, y=920–965. Both frames show the
-same manuscript.
+strip of frame 3 x=1800–1935, y=920–965. The interior corner,
+between the arch and the bracket, has a heavy top bar in both.
+The final corner has a dark short projection beneath its bar
+and sits below a larger ink mark. Neither position shows two
+separable points. The contextual *t* in the ending *-heit*
+therefore provides a comparison for the earlier corner's
+outline, with its dot count still uncertain. Both frames show
+the same manuscript.
 
 The Deutsches Rechtswörterbuch records *gelegentheit* in an
 early Low German legal quotation. Matthias Kramer's 1719
