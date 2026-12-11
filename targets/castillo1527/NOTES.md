@@ -9368,3 +9368,28 @@ does not supply. The documents provide comparisons
 for the vocabulary and structure, with Castillo's
 precise capacity and payment still open.
 [Galván Alonso II, act 1686, L. 608 f. 602r](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=111)
+
+### Monthly hire versus a voyage total
+
+A 17 August 1527 protocol hires *La Barbolilla* with
+five sailors, one cabin boy and equipment. It states
+43 Castilian gold doblas per month of service across
+outbound voyage, stay and return. The rate combines
+the vessel hire and crew pay. The whole sum is due
+after the return, and a captain's signed statement
+settles the time served. This is a contemporary
+example of the wording needed to distinguish a
+monthly charter from a voyage total.
+[Galván Alonso II, act 1744, L. 608 f. 668v, PDF pp. 130–131](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=130)
+
+For comparison, exclude 137–277 from the letter values
+and score positions 202–231 separately on each face.
+The resulting masks are `sorquin?en?oseueintepesosdeoro`
+and `sorquin?entoseuei?tepesosdeoro`. In the existing
+`distance` test, with spaces removed, *por quinientos
+e ueinte pesos de oro* costs one edit on either face.
+Adding *cada mes* before or after the amount costs
+eight in both cases. The phrase fits a voyage total
+more closely than these explicit monthly-rate forms.
+The comparison does not establish which services or
+later adjustments were included in Castillo's charge.
