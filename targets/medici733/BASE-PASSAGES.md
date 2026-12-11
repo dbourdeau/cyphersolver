@@ -692,3 +692,54 @@ The coordinate export classifies **841 of
 five repeat a base and zero repeat the full
 form. The exact cross-face counts at lengths
 four through eight remain 12, 7, 3, 1 and 0.
+
+### Spacing around the seven-sign repeat
+
+Use native horizontal sign centers from the coordinate
+export, excluding reverse ink as the export does. The
+six successive center distances inside the r6 copy
+are **45, 42, 45, 35, 28, 38 pixels**. Inside v2
+they are **40, 43, 48, 32, 25, 44 pixels**. The
+within-line medians, with unclassified foreground
+positions included, are 40 and 37.5 pixels,
+respectively. The third internal gap is the widest
+in the verso copy and ties for widest in the recto
+copy. The fifth is the narrowest in both. The close
+correspondence can reflect the sizes and pen spacing
+of the repeated forms. The source crop shows no
+distinct delimiter at the third gap.
+
+The gap leading into the recto copy is **47
+pixels**, larger than its internal gaps. The one
+leading into the verso copy is **61 pixels**, its
+line's largest center gap. A ring visible within
+that gap is reverse ink at x671. At the end of the
+verso copy the next foreground center is only
+**38 pixels** away, close to its line median.
+The recto copy ends at the physical line ending.
+Thus both copies have relatively wide spacing
+before the first repeated sign. Only one face
+allows a same-line comparison after the last.
+The distances are between centers, so they include
+part of each adjacent sign's width and cannot
+establish a word division by themselves.
+
+```sh
+python inspect_repeat.py /path/to/scans repeat-spacing.png
+```
+
+Replay the coordinate distances from this directory.
+
+~~~python
+from itertools import groupby, pairwise
+from statistics import median
+from last_line import transcription
+
+lines = {key: list(group) for key, group in groupby(transcription(), lambda row: row[:2])}
+for face, line, start, end in (("r", "6", 945, 1178), ("v", "2", 702, 934)):
+    centers = [int(row[3]) for row in lines[face, line]]
+    spacings = [b - a for a, b in pairwise(centers)]
+    first, last = centers.index(start), centers.index(end)
+    print(face, line, median(spacings), max(spacings), spacings[first:last])
+    print("preceding", spacings[first-1], "following", spacings[last:last+1])
+~~~
