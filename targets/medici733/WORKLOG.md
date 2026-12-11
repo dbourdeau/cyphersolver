@@ -213,3 +213,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 2026-12-12 — Compared the next sign in all five matching-flank windows. The two bars at v14.28 differ from v14.3, and the other four comparisons yield no supported right extension.
 
 - 2026-12-12 — Tested both possible pairwise value equivalences from the shared verso context. The reversed alignment gives one independent four-sign match under the ticked-cup and crossed-seven equivalence alone.
+
+- 2026-12-12 — Compared the cup and crossed-seven merger against all 4,656 family pairs. It is one of 41 mergers producing a four-sign match and supplies no longer repeat or new doublet.

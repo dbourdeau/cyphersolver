@@ -430,3 +430,49 @@ for mapping in ({"r19.27": "v3.13", "r13.11": "r17.5"},
         print(mapping, width, matches)
 PY
 ~~~
+
+### Control against all single-family mergers
+
+Of the 4,656 unordered pairs of classified families,
+41 can produce a new disjoint four-sign repeat if
+treated as equal. Thirteen produce a new five-sign
+repeat, nine a six-sign repeat, and six a seven-sign
+repeat. The ticked cup and crossed seven produce one
+four-sign repeat, with no longer repeat in this test.
+Among the 66 pairs whose two families each occur at
+least 17 times, four produce a four-sign repeat. The
+cup occurs 17 times and the crossed seven 29. This
+frequency cutoff describes the candidate's comparison
+set and supplies no significance level. The two forms
+are never adjacent, including across line breaks on
+the same face, so equating them adds no doublet.
+
+~~~python
+from collections import Counter
+from itertools import combinations, pairwise
+
+from last_line import transcription
+
+rows = list(transcription())
+freq = Counter(row[5] for row in rows if row[5] != "?")
+candidate = ("r17.5", "r19.27")
+common = {tuple(sorted(pair)) for pair in combinations(freq, 2)
+          if min(freq[family] for family in pair) >= 17}
+print("Family pairs", len(tuple(combinations(freq, 2))), "common pairs", len(common))
+for width in range(4, 8):
+    windows = []
+    for i in range(len(rows) - width + 1):
+        window = rows[i:i + width]
+        forms = tuple(row[5] for row in window)
+        if window[0][0] == window[-1][0] and "?" not in forms:
+            windows.append((i, forms))
+    counts = Counter()
+    for (i, a), (j, b) in combinations(windows, 2):
+        if j - i >= width:
+            differences = {tuple(sorted((x, y))) for x, y in zip(a, b) if x != y}
+            if len(differences) == 1:
+                counts[next(iter(differences))] += 1
+    print(width, len(windows), len(counts), len(common & counts.keys()), counts[candidate])
+print("Adjacent", [(a[2], b[2]) for a, b in pairwise(rows)
+                   if a[0] == b[0] and tuple(sorted((a[5], b[5]))) == candidate])
+~~~
