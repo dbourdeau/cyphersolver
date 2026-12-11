@@ -41,3 +41,4 @@
 - 12 December 2026. Compared the terminal 7-u sequence after havremo with the same sequence inside inporta on L05. The frozen key removes u in both places. The clear continuation at the margin remains uncertain.
 - 12 December 2026. Replayed all five line divisions of 24876 under the frozen vowel key. The division ch|e is class-free and bisog|no needs only the s/i choice. The preceding nasal in conforme remains open.
 - 12 December 2026. Replayed the eight marked cipher line divisions in 24874. Three require no S/G choice and only perfeta also avoids digit 5. Distinguished the cipher's minutamente from the handwritten form.
+- 12 December 2026. Replayed every standalone S7 across the two adjudicated frames. Compared the L13 omission formula with Cavalieri's 1634 letter and Guazzo's printed correspondence and retained contextual *io*.
