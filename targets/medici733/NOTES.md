@@ -1166,3 +1166,26 @@ for comparison.
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-foot-controls.png \
     --context r5.18 r4.17 r5.17 r5.19 r7.19 r12.15 r15.9
 ~~~
+
+### Dots below the left-footed upright at r23.19
+
+At r23.19 the upright ends in a leftward foot, and
+two separate dots lie beneath that foot on the recto.
+The right-footed family v8.1 also carries two lower
+dots, but its horizontal extends in the other
+direction.
+
+The left-footed control r16.19 belongs to the family
+with dots to the left, above the level of its foot.
+At r17.21 the candidate side dot lies between the
+neighboring dark forms. The clear low pair farther
+right sits under the separate stem and base at
+r17.22. The apparent low dots in that wider crop
+therefore do not supply a match for r23.19.
+The left-footed form with dots below is clear at
+r23.19, but remains unpaired in the export.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-left-foot.png \
+    --context r23.19 r17.21 r17.22 r16.19 v8.1
+~~~
