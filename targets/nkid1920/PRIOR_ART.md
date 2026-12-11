@@ -1,0 +1,19 @@
+# Earlier readings
+
+No matching publication of these seven dispatches was identified in the searches below. The most important outstanding comparison is the British Government Code and Cypher School’s diplomatic decrypts at The National Archives, series HW 12. The files themselves have not been checked. Unpublished Soviet copies and Polish or British contemporary decipherments may survive.
+
+| Document | Queries and records checked | Result |
+|---|---|---|
+| 6245 · 17 February | DVP II, entries 241–243. Google Books searches included “Гучковская” with “монархическая армия” and “Niessel” with “Bermondt”, “Litvinov” and “1920”. | The 17 February text in DVP II runs from Litvinov to Chicherin. No match for outgoing no. 325. |
+| 6217 · 18 February | DVP II, entries 242–243. Searches included “Клейнмихель” with “антианглийская” and “вербовочный аппарат” with “Германии” and “Чичерин”. | No match for no. 326. Chicherin’s October 1923 letter to Krestinsky associates Kleinmichel, Niessel and Maltzan in a later account. It supports the identifications but leaves the 1920 allegations unverified. |
+| 6284 · 10 March | DVP II, entries 266–269. Google Books and web searches for “экипажа Владимира” and “редиски не надо” with “Середа”. Zenodo search for “Chicherin”, “Litvinov” and “10 March 1920”. | DVP II no. 269 of 12 March and the British note of 11 March concern travel and safe passage for the delegation. Neither gives the text of no. 607. |
+| 6604 · 2 May | DVP II, entries 329–334. Searches included “обменять Рида”, “форме протектората” with “Украину” and “Чичерин”, and “John Reed” with “extradition”, “Chicherin”, “Litvinov” and “1920”. | The dated DVP sequence jumps from 29 April to 4 May. The latter wire concerns Krasin’s Berlin visit. No matching Reed or protectorate dispatch was located. |
+| 6208 · 30 November | DVP III and *Sovetsko-germanskie otnosheniia* II, “гороху” and “магистрат”. Google Books, “Лежаве” with “миллионов” and “гороху”. Zenodo, “SALAMBO” with “58404” and “1920”. | No matching offer located. The Soviet foreign-trade and Berlin municipal records remain open checks. |
+| 6644 · 7 December | DVP III, “франко Данциг” and “дубильные”. Searches included “Дубоск” with “Гавре” and “Данциге”, and “Dubosc” with “Danzig”, “quebracho” and “1920”. | A DVP discussion of tanning materials concerns London imports. No matching Danzig offer was identified. The carbon copy of no. 669 carries the same cipher body. |
+| 6714 · 21 December | DVP III and *Sovetsko-germanskie otnosheniia* II. Google Books and web searches included “Бродовский”, “Бюро Коминтерна” and “один миллион”, and “Oberbürgermeister Haken” with “Brodowski”. | A November 1920 shipping notice names the steamer on another Baltic voyage. No matching text of no. 812 was located. |
+
+The dates, indicators and recovered phrases were also checked against Cyphersolver. Its Stomoniakov, Lejava and Voikov targets reproduce NARA intercepts from 1921. The Soviet diplomatic series and indexing services used here have incomplete coverage. Google Books results often identify a book without exposing its full text.
+
+[Dokumenty vneshnei politiki SSSR II](https://djvu.online/file/vMjw5eyFSx9xb) · [Volume III](https://ru.djvu.online/file/fJQFbdonIJglH) · [Sovetsko-germanskie otnosheniia II](https://djvu.online/file/pnoXnV8OgRe8D) · [Moskva–Berlin, vol. I, doc. 108, pp. 225–226](https://djvu.online/file/U7anxGkeJ4X5I) · [Rigaische Rundschau, 27 November 1920, p. 4](https://dom.lndb.lv/data/obj/file/23429848.pdf#page=4) · [Stomoniakov study](../stomoniakov1921/NOTES.md).
+
+On 11 December 2026 the upstream GitHub pull-request search covered open and closed PR titles, descriptions and comments, once for each of the seven catalogue numbers. The only numeric match was 0.6644 in a score reported for an unrelated seventeenth-century Spanish letter. A search of open PRs for NKID also returned no matching contribution.

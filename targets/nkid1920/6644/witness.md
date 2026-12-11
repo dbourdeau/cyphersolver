@@ -1,0 +1,4 @@
+# Radiogram 669, Kopp, 7 December 1920
+CAW I.301.8.660/5 PDF pp. 120 and 122 (WBH folios 680, 682). Nauen to Moscow, reception 10 December at 09:30, relay L.120. SALAMBO is circled; spoken check 48463 repeats numerically in the closing. The catalogue's 46463 is not what the two scans show. The p.122 blue typescript is a carbon duplicate: same wording, group spacing and apparent typing mistakes, not an independent interception. Both were inspected at 160 dpi. Groups on p.120 line 2 run together as `aeaioksgbt`; split only at five-letter boundary. Final `yyr` is visibly short, with no lost-text mark. No Polish plaintext/worksheet accompanies the message on these two pages; only indicator circles and foliation. Sender Kopp, destination Moscow (recipient unspecified on this particular heading). The final signature and following relay header are excluded.
+
+Blind sample starts at primary group 1 (one-based).
