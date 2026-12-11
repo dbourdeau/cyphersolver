@@ -10,6 +10,35 @@ from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
 
 
+def check_first_line(line, evidence, vocab):
+    literal, support = pattern_at(line, evidence, 1, len(line))
+    print("First 16 signs, excluding positions 1–44, sign 6 =", line[5], literal, support)
+    for phrase in ("la presente es para", "las presentes para"):
+        letters = phrase.replace(" ", "")
+        groups = defaultdict(list)
+        for pos, (sign, letter) in enumerate(zip(line, letters, strict=True), 1):
+            groups[sign].append((pos, letter))
+        conflicts = {s: vals for s, vals in groups.items() if len({v for _, v in vals}) > 1}
+        misses = [i for i, (a, b) in enumerate(zip(literal, letters), 1) if a != "?" and a != b]
+        print(phrase, "outside-key mismatches:", misses, "repeated-sign conflicts:", conflicts)
+
+    # Derive equality constraints from the manuscript, independently of the key values.
+    repeats = [(i, j) for j in range(len(line)) for i in range(j) if line[i] == line[j]]
+    candidates = sorted(w for w in vocab if len(w) == 8)
+    compatible = []
+    distances = defaultdict(list)
+    for word in candidates:
+        phrase = "la" + word + "espara"
+        if all(phrase[i] == phrase[j] for i, j in repeats):
+            compatible.append(word)
+        mismatches = sum(a != "?" and a != b for a, b in zip(literal[2:10], word, strict=True))
+        distances[mismatches].append(word)
+    print("Eight-letter forms:", len(candidates), "consistent with repeats:", compatible)
+    if distances:
+        best = min(distances)
+        print("Closest to the outside-key reading:", best, distances[best])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, help="use the words in this UTF-8 text instead of the project lexicon")
@@ -26,6 +55,13 @@ def main():
     by_start = {int(w["first"]): w for w in words}
 
     outside_opening = sign_evidence(signs, [w for w in words if int(w["first"]) > 44])
+    check_first_line(signs[:16], outside_opening, vocab)
+    alternate = signs[:16]
+    alternate[5] = "18"
+    check_first_line(alternate, outside_opening, vocab)
+    formula = "lapresenteesparahazersabera"
+    pattern, _ = pattern_at(signs, outside_opening, 1, len(formula))
+    print("Longer formula:", formula, "outside-key reading:", pattern)
     for start, end in ((28, 31), (32, 35), (33, 36), (37, 44)):
         print("Opening", start, end, pattern_at(signs, outside_opening, start, end))
 
