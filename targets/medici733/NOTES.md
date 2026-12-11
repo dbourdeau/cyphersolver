@@ -652,3 +652,26 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-mixed-context.jpg \
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-r226.jpg \
     r2.26 r6.6 v13.19
 ~~~
+
+### Right arm and curl at v1.23
+
+The dark upright at **v1.23** extends below the junction
+with its rightward arm. A detached rising curl sits above
+the arm. The same placement occurs at **r7.30**. The
+nearby reverse diagonal does not account for the verso
+horizontal, and the curl is darker and sharper on the
+verso. The arm meets the upright near its midpoint,
+whereas the rightward foot of **r6.6** meets the bottom
+of the upright. Assign **v1.23** to **r7.30**.
+
+At **v15.21**, the apparent curl and much of the body
+appear strongly on the registered recto. At **r16.4**,
+the foot and second upright overlap opposing ink and
+the next sign. These two remain open. The final export
+now has **858 of 1,107** classified positions in 97
+families.
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-v123.jpg \
+    v1.23 r7.30 r15.3 r6.6 r16.4 v15.21
+~~~
