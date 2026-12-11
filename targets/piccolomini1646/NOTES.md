@@ -272,4 +272,32 @@ only. Scans and the thesis are not in git.
 
 ## Direct address and the word for “requires” in 24876, 11 December 2026
 
-In the report about the duke of Bavaria wanting peace, Boccamaggiore asks Piccolomini to consider what advantage that would give them. The clear initials after *puol* in cipher line 8 match the address in the ordinary opening of the same page. In the preceding report about the Bavarian court, the cipher gives *inporta*. The companion letter also uses *n* before *p*, in *inconparabile*. The [new sign table](second-reading/frame-24876.tsv) places the 47 cipher words on all ten physical lines. Nine words require a repair. See the [reading, comparison coordinates and source photograph](second-reading/24876.md#who-is-asked-to-consider-the-advantage-of-peace).
+In the report about the duke of Bavaria wanting peace, Boccamaggiore asks Piccolomini to consider what advantage that would give them. The clear initials after *puol* in cipher line 8 match the address in the ordinary opening of the same page. In the preceding report about the Bavarian court, the cipher gives *inporta*. The companion letter also uses *n* before *p*, in *inconparabile*. The [new sign table](second-reading/frame-24876.tsv) places the 47 cipher words on all ten physical lines. Four words require a repair in the current frame. See the [reading, comparison coordinates and source photograph](second-reading/24876.md#who-is-asked-to-consider-the-advantage-of-peace).
+
+## Current replay totals for the two letters
+
+The latest frame tables and continuous Italian give the
+counts below. The earlier review figures above describe
+earlier copies.
+
+| Frame | Words in the sign copy | Words with a marked repair in the frame table | Exact against the default key | Needs a permitted class alternative | Marked difference in the project replay |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 24874 | 110 | 7 | 62 | 43 | 5 |
+| 24876 | 47 | 4 | 19 | 24 | 4 |
+
+For 24874 the frame table marks two uncertain extra
+strokes, in *la* (L04) and *che* (L05). The project
+comparison can consume these as open signs without
+counting a word-level difference. That accounts for
+the difference between seven frame repairs and five
+marked word differences. The exact column includes
+words whose class sign already takes its default value.
+The stricter frame counts of words with no repair or
+**S**, **G** or doubtful sign are 51 and 14. The separate
+profile counts bracketed uncertainty, including words
+that follow the key but remain doubtful from the
+photograph.
+
+Run `python docs/_replay.py piccolomini1646 --check`
+and `python targets/piccolomini1646/second-reading/check_frame.py 24874`
+(or `24876`) from the repository root.
