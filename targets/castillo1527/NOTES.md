@@ -2045,3 +2045,27 @@ at 62–68, inside the proposed landing date. This shows why
 the unrestricted edit score alone cannot identify a phrase.
 The clause around the capacity supports the existing
 placement and leaves the reading of the noun provisional.
+
+### 2026-12-12 — Shared signs in the vessel noun and capacity
+
+Testing *barco*, *barca*, *batel* and *navío* together with either
+*quinze toneladas* or *veynte toneladas* gives a separate
+check on the combined phrase. The test withholds 177–231 and
+tries each single omission in the seven positions assigned to
+the numeral. It counts a conflict when a cipher sign would
+need two different letters, including assignments in the
+remaining accepted words.
+
+On recto evidence, the fewest conflicts come from *un barco
+de quinze toneladas*, with position 191 omitted. Its one
+conflict is the proposed **c** for `oHash`, which ordinarily
+gives **e**. On verso evidence, *batel* and *navío* tie
+with *barco*. The *batel* conflict is internal to the phrase.
+Its final **l** and the **o** in *toneladas* would both
+require the sign `tDouble` at 183 and 194. That conflict
+remains even if *cavallo*, the sole outside verso witness
+for that **o**, is removed. In all four vessel alternatives
+*veynte* adds a conflict at `doubleStem` on either face.
+The test uses fixed vessel and unit boundaries and leaves
+both the vessel noun and the number conjectural.
+Run `python targets/castillo1527/candidate_check.py`.

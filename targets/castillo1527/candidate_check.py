@@ -59,6 +59,29 @@ def towns(signs, recto):
     fixed_span(signs, recto, (487, 498), {phrase: phrase for phrase in phrases})
 
 
+def sign_conflicts(signs, evidence, spans):
+    values = {}
+    for positions, phrase in spans:
+        for position, letter in zip(positions, normalize(phrase), strict=True):
+            sign = signs[position - 1]
+            values.setdefault(sign, set(evidence[sign])).add(letter)
+    return sorted(sign for sign, letters in values.items() if len(letters) > 1)
+
+
+def vessel_and_capacity(signs, words):
+    evidence = sign_evidence(signs, words)
+    for vessel, number in product(("barco", "barca", "batel", "navio"), ("quinze", "veynte")):
+        phrase = f"un{vessel}de{number}toneladas"
+        results = []
+        for omitted in range(186, 193):
+            positions = [position for position in range(177, 202) if position != omitted]
+            clashes = sign_conflicts(signs, evidence, [(positions, phrase)])
+            results.append((len(clashes), omitted, clashes))
+        best = min(count for count, _, _ in results)
+        print(f"  Joint vessel and capacity, {vessel} {number}: "
+              f"{[result for result in results if result[0] == best]}")
+
+
 def joint_freight(signs, words):
     held_out = ((142, 158), (179, 231))
     outside = [
@@ -79,12 +102,7 @@ def joint_freight(signs, words):
                     ([p for p in range(186, 202) if p != omitted], number + "toneladas"),
                     (range(205, 232), "quinientoseveyntepesosdeoro"),
                 )
-                values = {}
-                for positions, phrase in spans:
-                    for position, letter in zip(positions, normalize(phrase), strict=True):
-                        sign = signs[position - 1]
-                        values.setdefault(sign, set(evidence[sign])).add(letter)
-                clashes = sorted(sign for sign, letters in values.items() if len(letters) > 1)
+                clashes = sign_conflicts(signs, evidence, spans)
                 results.append((len(clashes), omitted, clashes))
             best = min(count for count, _, _ in results)
             print(f"  {face} {freight} {number}: {[r for r in results if r[0] == best]}")
@@ -119,6 +137,7 @@ def main():
                    if int(word["last"]) < 177 or int(word["first"]) > 231]
         print(f"Vessel, {face}")
         fixed_span(signs, outside, (177, 185), vessel_phrases)
+        vessel_and_capacity(signs, outside)
 
         evidence = sign_evidence(signs, outside)
         # Scan both a window around the vessel clause and the complete recto.
