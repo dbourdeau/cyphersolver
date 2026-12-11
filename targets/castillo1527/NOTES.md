@@ -5794,3 +5794,25 @@ alternatives remain chronologically possible.
 
 Replay the preceding date enumeration for 1526 and
 1527, retaining only dates within the inclusive bounds.
+
+### Independent examples of vessel rating and freight allotment
+
+Two May 1510 Sevilla notarial abstracts document the distinction.
+On 8 May, Pedro de Ledesma describes a vessel of fifty toneladas
+using the explicit construction *barco es de porte de*
+(AHPS 9.110, f. 424, act 203). On 25 May, Juan Farfán contracts
+with Juan Ibáñez de Hernani to load fifteen toneladas of
+merchandise aboard the *Santa María* for Santo Domingo
+(AHPS 9.110, ff. 704 and 550v, acts 287 and 294). The latter
+records a freight allotment, expressed with a verb for
+loading and a named cargo.
+[*Comerciantes de Sevilla*, IV, pp. 57–58 and 75–77](https://historia.uv.cl/images/attachments/11/LACUEVA_Comerciantes_vol4.pdf)
+
+Fifteen toneladas can also be a whole-boat rating. Manuel
+Lobo Cabrera's compilation includes a fifteen-tonelada
+fishing boat among the Canary Islands construction examples
+drawn from the 1630–32 La Laguna register. This is a later
+example from another region. It establishes the plausibility
+of the size, while the number in Castillo still depends on
+the cipher signs.
+[Lobo Cabrera, *Construcciones y reparaciones navales en Canarias*, p. 349, n. 20](https://mdc.ulpgc.es/files/original/e03a54d38356ac06d28a0838937a91c13de2c3c4.pdf)
