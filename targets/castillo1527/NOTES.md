@@ -4437,3 +4437,25 @@ letter evidence alone cannot make that choice.
 Replay with `sign_evidence` and `pattern_at` as
 above, using 278–288 as the target span and
 keeping only words entirely outside 249–355.
+
+### A Santo Domingo witness with the shipowner's name
+
+Ida Altman's biographical file records a merchant named Hernán Pérez
+who testified at Santo Domingo in 1534. Her entry cites **AGI,
+SANTO_DOMINGO, 10, N. 5**. Under Diego Caballero she identifies the
+same file as a deposition about Caballero's duties and pay as
+accountant in Hispaniola. The witness is a geographically closer
+lead than the 1525 licence for Cubagua. His testimony could establish
+how long he had been in Hispaniola or give another identifying detail.
+The biographical entry provides neither and gives no vessel.
+[Altman, Caballero, printed p. 21](https://ufdcimages.uflib.ufl.edu/AA/00/07/90/36/00001/BioInfo_SpaniardsGreaterAntilles1493-1550.pdf#page=26)
+· [Altman, Pérez, printed p. 108](https://ufdcimages.uflib.ufl.edu/AA/00/07/90/36/00001/BioInfo_SpaniardsGreaterAntilles1493-1550.pdf#page=113)
+
+Antonia Heredia Herrera's list from the Seville trade registers
+includes both Hernán Pérez Jarada and an entry printed simply
+as Hernán Pérez. Her source is **AGI, INDIFERENTE, 1963**.
+The abbreviated name in Castillo's memorial is insufficient to
+link the shipowner to the Santo Domingo witness or to Jarada.
+The price and capacity readings receive no new support from
+these name matches.
+[Heredia Herrera, printed p. 39 and n. 9](https://www.anabad.org/wp-content/uploads/2024/04/1992_71.pdf#page=6)
