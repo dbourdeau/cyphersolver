@@ -7629,3 +7629,50 @@ for corpus in ("Golden Age", "regional"):
         print(corpus, left, rank[0], round(scores["c"] - scores["t"], 3))
 PY
 ~~~
+
+### Recovering the first cabo without the other cape passage
+
+Withhold the opening arrival, date and hardship
+clauses (37–96) and the later cape passage (307–328).
+The remaining recto gives `aca?o?e` at 45–51.
+The remaining verso gives `aca?ode` there. Both leave
+the **b** open, and the verso independently supplies
+the **d** of *de*. The ten project lexicon forms
+matching `ca?o` include *cabo*, *caro* and *caso*.
+
+The Golden Age model ranks **b** first in both
+`aca_o` and `aca_ode`. In the shorter frame the
+regional model ranks **b** fifth, with **d** first.
+It ranks **b** first when the next word *de* is
+included. Both still rank **b** first on adding
+the proposed start of *Honduras*. The following
+preposition supplies a contextual check independent
+of the other cape passage, the arrival verb and
+the date. It leaves the sign's value dependent on
+context.
+
+~~~sh
+python - "$sample/corrected.txt" <<'PY'
+import sys
+from pathlib import Path
+
+from capacity_check import pattern_at, sign_evidence
+from freight_check import lm, rank_gap
+from replay import rows
+
+signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]
+outside = [w for w in rows("word_alignment.tsv")
+           if all(int(w["last"]) < a or int(w["first"]) > b for a, b in ((37, 96), (307, 328)))]
+for face in ("179r", "179v"):
+    source = [w for w in outside if w["from"].startswith(face) and w["to"].startswith(face)]
+    print(face, pattern_at(signs, sign_evidence(signs, source), 45, 51)[0])
+regional = lm.norm(Path(sys.argv[1]).read_text(encoding="utf-8"), "early", False)
+for corpus in ("Golden Age", "regional"):
+    models = {n: (lm.load("es-golden-age-nospace", order=n) if corpus == "Golden Age"
+                  else lm.DenseLM.build(regional, n, lm.alphabet("early", False)))
+              for n in range(1, 6)}
+    for context in ("aca_o", "aca_ode", "aca_odehon"):
+        rank, _ = rank_gap(context, models)
+        print(corpus, context, rank[0], rank.index("b") + 1)
+PY
+~~~

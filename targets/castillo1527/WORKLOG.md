@@ -254,3 +254,5 @@
 - 2026-12-12 — Scored a shared value for the three crossed signs while varying the other uncertain voyage consonant. Both models select b from voyage and settlement alone, and differ when the literal office context is added.
 
 - 2026-12-12 — Rebuilt ?onharto with the landing and hardship clauses withheld. Both models prefer c with no month supplied, and c beats the old t label with all four tested month endings.
+
+- 2026-12-12 — Recovered the frame of the first cabo after withholding both cape passages and the date. Both models rank b first with the independently recovered following de.
