@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Key replay module for piasecki1771 (#4980 & #4938, AP Łódź Teki Wessla, 1771).
-Conforms to docs/_replay.py: applies key.tsv (20x20 4-pass Cardan grille in chronological
-pass order (3, 0, 2, 1)) to transcription_v16.txt and compares against all 6 continuous
-chronological full-page ⟦...⟧ cipher spans in reading.md.
+"""Key replay module for piasecki1771 (#4980 & #4938, AP Lodz Teki Wessla, 1771).
+Conforms to docs/_replay.py: applies key.tsv (20x20 4-position 90-deg C4 turning grille
+trained strictly on #4980 alone, chronological pass order (3, 0, 2, 1)) to
+transcription_v16.txt and compares against all 6 continuous full-page cipher spans in reading.md.
 """
 from __future__ import annotations
 
 import re
+import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True
 
 HERE = Path(__file__).resolve().parent
 
@@ -22,11 +25,13 @@ CHRON_ORDER = (3, 0, 2, 1)
 
 
 def _load_key() -> list[list[int]]:
-    g = [[0] * 20 for _ in range(20)]
-    for ln in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines()[1:]:
-        if ln.strip() and not ln.startswith("#"):
-            r, c, pid = ln.split("\t")[:3]
-            g[int(r) - 1][int(c) - 1] = int(pid)
+    g: list[list[int]] = []
+    for ln in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines():
+        if not ln.strip() or ln.startswith("#") or ln.startswith("row\t"):
+            continue
+        parts = ln.split("\t")
+        g.append([int(x) for x in parts[1:21]])
+    assert len(g) == 20 and all(len(r) == 20 for r in g)
     return g
 
 

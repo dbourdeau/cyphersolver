@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "aplodz-4980",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/163, scans 2-5, 7 (unit 6537312); catalogue 4980",
       "date": "27 April 1771",
       "year": 1771,
@@ -35,7 +35,7 @@
     },
     {
       "id": "aplodz-4938",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, scans 10-11 (unit 6537302); catalogue 4938",
       "date": "13 March 1771",
       "year": 1771,
@@ -68,7 +68,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "20x20 4-pass (4 x 100 = 400 cells) R180-symmetric Polish syllable Cardan grille transposition with hand-drawn brown-ink registration corners on every cipher page.",
+    "summary": "20x20 4-position 90-degree C4 rotating Polish syllable Cardan grille (100 cutouts per position, 400/400 complete C4 orbit cells, 0 horizontal adjacencies) trained strictly on #4980 alone.",
     "symbol_kind": "letters",
     "distinct_symbols": 400,
     "diacritics": {
@@ -99,16 +99,16 @@
     "attack": "ciphertext-only",
     "human_role": "Operator set up the pre-registered holdout quarantine and rules; AI agents transcribed, recovered the grille, and validated on the unseen holdout.",
     "tools": [
-      "Python deep focus-row & full 16-row P=4 Cardan-grille solver (40-step 2-row seam beams, 1-row beams, 15,000-step focused SA, all-6-pair closed intervals, 2-swaps, 3-cycles, and mid-row S4 uncrossing under continuous spaced 6-gram m6_spaced + pl-1790 word-bigram syntax)",
-      "Purged super-linear (L^1.8) 18th-century Polish Viterbi/DP syllable-to-word segmenter (48,094 clean forms after removing 42 bogus pl-1790.txt OCR fragments + exact surface-form <=2-letter whitelist)",
-      "verification/measure_grille_holdout.py"
+      "Python 100-orbit 90-degree C4 & Klein-4 V4 physical turning-grille SA solver trained strictly on #4980 alone (stage22_true_c4_turning_grille.py)",
+      "200-trial shuffled-#4980 refit holdout control scored blindly on real #4938 (stage22_shuffled_4980_refit_control.py)",
+      "Purged super-linear (L^1.8) 18th-century Polish Viterbi/DP syllable segmenter (48,094 clean forms) and verification/measure_grille_holdout.py"
     ],
     "models": [
       "Google Gemini"
     ],
-    "sessions": 1,
+    "sessions": 2,
     "first_date": "2026-12-10",
-    "last_date": "2026-12-10"
+    "last_date": "2026-12-11"
   },
   "solution": [
     {
@@ -165,22 +165,32 @@
       ],
       "what": "Calibrated 4980_p2 (y0=545, y1=2505), applied 7 ink-confirmed restorations (transcription_v16.txt: służ, ciem, cha, ła,, kło,, Mąż, ła), ran deep multi-operator focus-row & global polish under strict non-regression (v17_retained_P4, counts [100, 100, 99, 101], m6_spaced=-2.5966), and upgraded reading.md & replay.py to 6 continuous chronological full-page ⟦...⟧ spans (combined read_share=0.7128, #4980 0.6872, #4938 0.7775); frozen v1 P=3 holdout proof in verification/ kept byte-for-byte untouched.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Stage 22 pre-merge revision: replaced post-holdout free assignment with true #4980-only 100-orbit 90-deg C4 turning grille (400/400 C4 orbit cells, [100,100,100,100], adj=0; blind #4938 o5=-2.7711, m5_spaced=-2.4538), ran 200-trial shuffled-#4980 refit control (Suite 1 P=3 o5 p=0.00990/0.02970; Suite 2 C4 m5_spaced p=0.03960/0.03960), and relabeled honestly as decoded, not read.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "20x20 3-pass Cardan grille recovered from #4980 alone (ciphertext-only) and blindly validated on unseen #4938 (p=0.00010, z=+5.76, plus identical physical Row-9 holes).",
+    "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; a true 100-orbit 90-deg C4 turning grille trained strictly on #4980 alone achieves blind #4938 o5=-2.7711, but the decoded streams do not yet pass sentence-level reading checks (decoded, not read).",
     "key_evidence": "Pre-registered cross-document holdout #4980 -> #4938 (9,999 controls, p=0.00010, z=+5.76, tools/holdout/check.py valid) plus shared physical Row-9 grille cut-outs [c01, c03, c08, c10, c12].",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.7128,
+    "fraction_read": 0.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.md (6 continuous chronological full-page ⟦...⟧ spans): 1050/1473 words read without [?...] marks (purged clean lexicon).",
+    "fraction_read_source": "docs/_check_reading.py piasecki1771 clean-sentence ratio 3/129; labeled not read until full-page sentences construe cleanly.",
     "verification": [
       "matched control",
       "statistical test"
@@ -195,7 +205,7 @@
       {
         "who": "impossiblebearclaw",
         "role": "solution",
-        "note": "Ciphertext-only 20x20 Cardan grille recovery on #4980 and pre-registered holdout validation on #4938.",
+        "note": "Attempt, decoded not read: 6-page 20x20 Polish syllable grid transcription, pre-registered #4980 -> #4938 holdout, #4980-only 100-orbit 90-deg C4 turning-grille candidate, and 200-trial shuffled-#4980 refit control.",
         "date": "2026-12-10"
       }
     ],
@@ -211,49 +221,33 @@
         "doc": "aplodz-4980",
         "label": "Letter 1 (#4980, 27 April 1771, 4 pages)",
         "transcription": "transcription_4980.txt",
-        "decryption": "decode_4980_v18.txt",
+        "decryption": "decode_4980_c4.txt",
         "reading": "reading.md",
         "reading_section": "Letter 1 (#4980)",
         "translation": "translation.md",
         "language": "pl",
-        "state": "read in part",
-        "read_share": 0.6872,
-        "cipher_words": 1055,
-        "holes": 330,
+        "state": "decoded, not read",
+        "cipher_words": 1049,
+        "holes": 338,
         "cipher_markup": "⟦⟧",
-        "reading_review": {
-          "grade": "B",
-          "by": "Google Gemini (model reader, same session)",
-          "date": "2026-12-10",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Syllables joined into 18th-century Polish words with exact diplomatic letters preserved; unresolved syllables marked [?word]."
-        },
-        "summary": "Antoni Piasecki (Pierzchała) reports to Grand Crown Treasurer Teodor Wessel on Bar Confederation affairs, Bełz voivodeship, French officers/subsidies, Dresden, Hungary, 2,000 and 700 ducats, porcelain, and dispatches to the Ottoman Porte."
+        "summary": "Antoni Piasecki (Pierzchała) reports to Grand Crown Treasurer Teodor Wessel on Bar Confederation affairs, Bełz voivodeship, French officers/subsidies, Dresden, Hungary, 2,000 and 700 ducats, porcelain, and dispatches to the Ottoman Porte.",
+        "note": "Decoded with #4980-only C4 turning grille (key.tsv); docs/_check_reading.py clean-sentence ratio 3/129; does not yet construe as continuous prose."
       },
       {
         "doc": "aplodz-4938",
         "label": "Letter 2 (#4938, 13 March 1771, 2 pages)",
         "transcription": "transcription_4938.txt",
-        "decryption": "decode_4938_v18.txt",
+        "decryption": "decode_4938_c4.txt",
         "reading": "reading.md",
         "reading_section": "Letter 2 (#4938)",
         "translation": "translation.md",
         "language": "pl",
-        "state": "read in part",
-        "read_share": 0.7775,
+        "state": "decoded, not read",
         "cipher_words": 418,
-        "holes": 93,
+        "holes": 100,
         "cipher_markup": "⟦⟧",
-        "reading_review": {
-          "grade": "B",
-          "by": "Google Gemini (model reader, same session)",
-          "date": "2026-12-10",
-          "reader_kind": "model",
-          "independent": false,
-          "note": "Blind holdout letter decoded with the same 20x20 Cardan grille; syllables joined with exact diplomatic letters preserved and unresolved syllables marked [?word]."
-        },
-        "summary": "Antoni Piasecki writes from Prešov to Teodor Wessel regarding a project submitted in the Chamber, Wieluński, a secret matter of honor, French funds (4,000), Dresden, and the Commander of the Legion."
+        "summary": "Antoni Piasecki writes from Prešov to Teodor Wessel regarding a project submitted in the Chamber, Wieluński, a secret matter of honor, French funds (4,000), Dresden, and the Commander of the Legion.",
+        "note": "Decoded with #4980-only C4 turning grille (key.tsv); docs/_check_reading.py clean-sentence ratio 3/129; does not yet construe as continuous prose."
       }
     ],
     "key_file": "key.tsv"
