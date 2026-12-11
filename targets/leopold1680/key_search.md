@@ -927,3 +927,15 @@ but the cited pages still could not be retrieved.
 [Reichsadelsakten, entries 390.6–390.8](https://archivinformationssystem.at/archivplansuche.aspx?ID=2722062)
 · [Kreutz on the name change](https://regionalia.blb-karlsruhe.de/files/25949/BLB_Ladenburger_Jahrbuch_2015.pdf#page=16)
 · [Turba, Google Books catalogue](https://books.google.com/books?id=yInRAAAAMAAJ)
+
+### Leopold correspondence in Brussels
+
+The Belgian State Archives' *Collection des Manuscrits Divers*
+lists **I 677, no. 1152** (catalogue identifier **F711172575**),
+one folder of originals and copies of letters from Leopold I
+dated **9 September 1664 to 14 December 1689**. The catalogue
+lists French and Latin and gives no individual dates or
+addressees. The item has no digital images attached in Agatha.
+The folder is a dated lead for Leopold's correspondence, with
+the presence of a copy or related dispatch still unverified.
+[Belgian State Archives, I 677, no. 1152](https://agatha.arch.be/nl/data/ead/BE-A0510_000766_803289/#I7668032891152)
