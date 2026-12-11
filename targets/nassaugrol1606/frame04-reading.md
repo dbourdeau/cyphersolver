@@ -432,8 +432,14 @@ to sustain troops.
 The same line has ten more cells immediately before clear
 *und* (frame 4 x=1815–1916, y=844–862). The lower-grid
 outlines fit *verrichten* (“carry out”). The two adjacent
-open-left cells can give r-r, and a third open-left cell
-follows the lower corners for i-c and can give h. The
+open-left cells can give r-r. The first has a small
+dark point inside the bracket in both exposures
+(frame 4 x=1806–1925, y=836–870 and frame 3
+x=1800–1926, y=819–854). The point is clearer in
+frame 3, so the sign copy records one point for r.
+The second bracket's interior remains less distinct.
+A third open-left cell follows the lower corners
+for i-c and can give h. The
 first cell is open on the right and can give v. The replay
 holds its points open, along with those in the r-r pair.
 Clear writing intervenes between this sequence and
