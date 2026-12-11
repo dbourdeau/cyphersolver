@@ -461,3 +461,12 @@ detail. On the 1432 × 361 upper detail use
 [BnF, view 40 foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
 · [View 41 detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Slip transcription](slip_fr.txt)
+
+The [position-indexed sign review](sign-review.tsv) gives
+selected image observations alongside their original
+November labels. The line check also verifies that each
+reviewed position points to a unique, matching entry in
+the frozen transcription. The proposed values in that
+table include single-context readings such as *je*, *y*
+and *pour*. The line-2 count still uses the independently
+supported values listed above.

@@ -50,6 +50,18 @@ def main():
     print("With the manuscript o at 30:", len(supported), "/", len(expected))
     print("Outside this count:", sorted(set(range(1, len(expected) + 1)) - supported))
 
+    # These observations are tied to coordinates in the frozen transcription.
+    # The proposed values include single-context hypotheses.
+    reviewed = set()
+    with (TARGET / "sign-review.tsv").open(encoding="utf-8") as source:
+        for row in csv.DictReader(source, delimiter="\t"):
+            line, position = int(row["line"]), int(row["position"])
+            assert (line, position) not in reviewed
+            assert 1 <= position <= len(signs[line])
+            assert signs[line][position - 1] == row["prior_label"]
+            reviewed.add((line, position))
+    print("Position references checked in sign review:", len(reviewed))
+
 
 if __name__ == "__main__":
     main()
