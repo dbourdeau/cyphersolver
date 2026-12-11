@@ -442,6 +442,20 @@
         "date": "2026-12-10",
         "covers": "HPBK 772; System A Edition 1",
         "note": "PR #1773: located the printed 1894 codebook BOA A.}d.. 1074 and checked HPBK 772 against it, with Claude Code."
+      },
+      {
+        "who": "selamet",
+        "role": "key corrected",
+        "date": "2026-12-11",
+        "covers": "HPBK 772, 563, 569; System A Edition 1",
+        "note": "PR #1812: moved the printed-codebook values 77629 مرقوم, 44229 بودفعه into key.tsv and corrected 45664 تاسيس to تامين (BOA A.}d.. 1074), with Claude Code."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1894",
+        "covers": "HPBK 772, 563, 569 (codes 77629, 44229, 45664)",
+        "note": "Printed System A codebook BOA A.}d.. 1074, şems column, read online by gokalpselamet; images not shareable."
       }
     ],
     "key_file": [
@@ -542,11 +556,11 @@
         "summary": "Yildiz Palace cipher telegram of 18 December 1898 ordering the arrest of a notorious rebel who refused submission in Yemen and the restoration of provincial security and order.",
         "reading_review": {
           "grade": "B",
-          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-09",
+          "by": "PR review of #1812 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
           "reader_kind": "model",
           "independent": true,
-          "note": "Read reading.md HPBK 772 against adjacent_plaintext_727.md: follows the fair copy (the rebel refuses obedience, his arrest by force, security in the province), three open groups (the 4-digit 2639 and the two words at the illegible spot in 727). 8 of the 26 groups were fitted on 727 alone, so the agreement is by construction. Scans not viewed. Moved to mabeyn1901 (System A) in the round-31 split; reading unchanged."
+          "note": "Re-read reading.md HPBK 772 after the printed-codebook values (BOA A.}d.. 1074, read by gokalpselamet; not checkable by others): L04-L05 now construe as kuvve-i cebriye istimaliyle merkumun bu defa elde edilmesi, and L06 tamamiyle takrir ve temin kilinmasi, following the fair copy 727 in sense. One hole left (2639, itaatden in 727): 16 of 17 cipher words, read in part. 63336 is read as 63338 (shaki) against the book's entry; a second look at its last digit is still owed. verify_sheets.py and docs/_replay.py --check rerun and pass. Scans not viewed. Earlier review: round 28 (three open groups)."
         }
       }
     ],
@@ -567,7 +581,7 @@
       {
         "item": "5 codes open in key.tsv (3 open_conflict + 2 Edition 2 open)",
         "blocker": "open-codes",
-        "detail": "conflicting glosses or unconfirmed sibling 727/772 cursive groups; codes_open.open = 149 + 7 = 156 (#1521 convention); 11 Dec 2026: E1_77629 and E1_44229 valued from the printed codebook BOA A.}d.. 1074, so codes_open falls by 2 (160 open, 154 open tokens; replay: 154 open-code units)"
+        "detail": "conflicting glosses or unconfirmed sibling 727/772 cursive groups; 149 hole groups + 5 open key codes; codes_open 160 open of 675, 154 open tokens (replay: 154 open-code units), after E1_77629 and E1_44229 were valued from BOA A.}d.. 1074 on 11 Dec 2026"
       },
       {
         "item": "HPBK 660, 563, 569 bare Edition 1 sheets",
