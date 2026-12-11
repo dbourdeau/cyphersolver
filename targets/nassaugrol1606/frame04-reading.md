@@ -732,8 +732,14 @@ x=1530–1630, y=1465–1492. Its outlines fit
 *kranckheit*, modern *Krankheit* (“illness”).
 The sequence in the middle has an arch, a lower-left
 corner, and a top-left corner, consistent with n-c-k.
-The last four cells fit *heit*. The k and r points
-are faint. Clear *und mit* appears earlier on the
+The last four cells fit *heit*. In frame 3
+(x=1505–1650, y=1440–1485) the lower-left corner
+in position five has a clear foot, supporting c
+in the proposed *-nck-*. The final cell in both
+exposures has a short dark projection beneath
+its top bar. The projection and nearby blur
+make the two points expected for t hard to count.
+The k and r points remain faint as well. Clear *und mit* appears earlier on the
 line. The intervening writing and the rest of the
 clause remain open, so the person affected is
 uncertain.
