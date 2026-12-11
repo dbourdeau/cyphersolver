@@ -976,3 +976,44 @@ for size in (6, 7, 8):
                     if a[3] != b[3] and (a[0] != b[0] or abs(a[1] - b[1]) >= size):
                         print(size, first, second, a[2], b[2])
 ~~~
+
+### A nine-sign repeat with one family difference
+
+Compare fully classified disjoint windows of length 7–11,
+allowing exactly one position to differ. Across the same
+three sections there are nine pairs of length seven, four
+of eight, one of nine, and none of ten or eleven. The
+nine-sign pair begins at **r9.19** and **r19.2**. Its
+fourth sign is an overbarred cup (**r9.22**, family
+**r1.18**) in one passage and an overbarred left-open curl
+(**r19.5**, also seen at **v9.2**) in the other. The
+scan shows a low cup with a right rim at r9.22 and a
+left-open curl with a horizontal lower return at r19.5.
+This difference survives comparison with the registered
+reverse. Keep both families in the transcription.
+
+Using the same `sections` of export rows as in the
+base-shape comparison:
+
+~~~python
+for size in range(7, 12):
+    index = defaultdict(list)
+    for section, rows in sections.items():
+        for start in range(len(rows) - size + 1):
+            window = rows[start:start + size]
+            refs = tuple(row[2] for row in window)
+            keys = tuple(row[5] for row in window)
+            if "?" in keys:
+                continue
+            for j in range(size):
+                signature = j, keys[:j] + keys[j + 1:]
+                for other, prior, seen, value in index[signature]:
+                    if (section != other or start - prior >= size) and value != keys[j]:
+                        print(size, seen[0], refs[0], seen[j], refs[j], value, keys[j])
+                index[signature].append((section, start, refs, keys[j]))
+~~~
+
+~~~sh
+python targets/medici733/inspect_signs.py SCANS /tmp/medici-nine-variant.jpg \
+    r9.22 r19.5 r1.18 v9.2
+~~~
