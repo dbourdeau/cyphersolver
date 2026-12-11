@@ -485,3 +485,14 @@ with x=1303–1360, y=1020–1046. This is consistent with
 *mit augenscheinlicher … leibs gefahr*, “with evident
 danger to life or limb”. The intervening handwriting and
 the continuation of the sentence remain partly open.
+
+Before the February phrase, clear *auch* introduces a
+three-cell sequence in frame 4 x=1442–1472, y=1048–1065.
+The first corner has a single interior mark, supporting m,
+and the second is a bare lower-right corner for i. The
+third is a top-left corner with weak internal points.
+The resulting `mi{akt}` fits *mit* (“with”). Immediately
+to the right there is heavier ink across several marks,
+then more writing before probable *im anfang*. Until
+these marks are read, the text leaves open what *mit*
+introduces and how it relates to the February timing.
