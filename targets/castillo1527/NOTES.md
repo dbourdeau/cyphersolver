@@ -1135,3 +1135,32 @@ for witnesses in (recto, [w for w in recto if int(w["first"]) != 159]):
     pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 561, 563)
     print(pattern, counts, [distance(pattern, word) for word in ("mui", "muy", "muj")])
 ~~~
+
+### The two words at the end of the cipher
+
+The recto alone gives `quelo` at 602–606, with support
+counts `[5, 2, 9, 3, 12]`. The verso before those two
+words also gives `quelo`, with `[2, 4, 11, 3, 6]`.
+Both masks give zero edits for *que lo*, one for either
+*que no* or *que le*, and two for *que los*.
+
+In the publisher's images compare the initial sign of
+*la* on the recto, (88,150)–(136,180), with the crossed
+figure before the final group on the verso,
+(323,311)–(421,350). An independent reader saw a shared
+crossed 3 form. The verso rising stroke is steeper and
+its lower bowl rounder. The horizontal bar of the last
+hash continues into the e-like loop of the sign recorded
+as `hashE`. The reader noted a faint fleck above the loop
+with no clear character form. These checks support the
+reading *que lo* and leave the clause incomplete.
+[Recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png) · [Verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+
+Using `groups`, `words` and `recto` as above:
+
+~~~python
+earlier_verso = [w for w in words if int(w["first"]) > 365 and int(w["last"]) < 602]
+for witnesses in (recto, earlier_verso):
+    pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 602, 606)
+    print(pattern, counts, [distance(pattern, word) for word in ("quelo", "queno", "quele", "quelos")])
+~~~
