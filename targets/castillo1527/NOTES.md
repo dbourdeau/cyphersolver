@@ -5831,6 +5831,16 @@ possible, with *un cargo de* two edits away. Replacing
 *fifteen* with *twenty* adds one edit in each of these
 comparisons with the **q** retained.
 
+Training on each face separately gives the same one-edit advantage
+for *quinze* over *veinte*. After omitting 191, the recto gives one
+edit for *un barco de quinze toneladas* and two for *un cargo de
+quinze toneladas*. The verso gives one edit for both. Its two gaps
+in the vessel word leave the consonants that distinguish *barco*
+from *cargo* unconstrained. Keeping 191 adds one edit to each of
+these short phrases on both faces. The two faces support the
+quantity, while the preference for *barco* depends on recto
+evidence and the vessel wording remains conjectural.
+
 ~~~python
 from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
@@ -5839,12 +5849,17 @@ signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].s
 spans = ((137, 158), (177, 231))
 words = [w for w in rows("word_alignment.tsv")
          if all(int(w["last"]) < a or int(w["first"]) > b for a, b in spans)]
-mask, _ = pattern_at(signs, sign_evidence(signs, words), 177, 201)
-for prefix in ("un barco de", "un cargo de", "un barco es de porte de",
-               "un barco de porte de", "para cargar en ella"):
-    for number in ("quinze", "veinte"):
-        phrase = normalize("".join((prefix + " " + number + " toneladas").split()))
-        print(prefix, number, distance(mask, phrase), distance(mask[:14] + mask[15:], phrase))
+for face in ("both", "179r", "179v"):
+    source = [w for w in words if face == "both"
+              or (w["from"].startswith(face) and w["to"].startswith(face))]
+    mask, _ = pattern_at(signs, sign_evidence(signs, source), 177, 201)
+    print(face, mask)
+    for prefix in ("un barco de", "un cargo de", "un barco es de porte de",
+                   "un barco de porte de", "para cargar en ella"):
+        for number in ("quinze", "veinte"):
+            phrase = normalize("".join(f"{prefix} {number} toneladas".split()))
+            print(prefix, number, distance(mask, phrase),
+                  distance(mask[:14] + mask[15:], phrase))
 ~~~
 
 ### Where Castillo opposed Salcedo's march

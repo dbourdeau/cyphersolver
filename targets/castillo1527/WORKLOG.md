@@ -160,3 +160,5 @@
 - 2026-12-12 — Compared the Cambranes descriptions in the Honduras treasury inventory and the printed Nicaragua audit. Recorded the name variants, the salary dispute and its 22 March 1527 opening date.
 
 - 2026-12-12 — Checked published citations to Contaduría 987 and identified the 1539 estate inventory and later tribute assessments within the bundle.
+
+- 2026-12-12 — Ran the full capacity-phrase controls on each face independently with sign 191 kept and omitted. Both faces favor fifteen over twenty. Only the recto separates barco from cargo.
