@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "target": "serristori1538",
+  "title": "Averardo Serristori to Cosimo I, Barcelona, 23 March 1538 (2335)",
+  "documents": [
+    {
+      "id": "2335",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 335, c. 132r-v (cipher passages) and c. 139 (clear postscript)",
+      "date": "23 Mar 1538",
+      "year": 1538,
+      "country": "Italy",
+      "route": "Barcelona → Florence (Averardo Serristori, Florentine envoy at the imperial court, to Cosimo I)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 455,
+        "distinct": 44,
+        "unit": "code groups",
+        "file": "validation.tsv",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=475079&ua=377",
+        "image_quality": "fair",
+        "notes": "Two model transcriptions of both pages from the archive images, adjudicated against the images; 796 legible figures, 6 struck, 17 unread figures and 10 losses of unknown extent. The five verso lines were transcribed again blind (second_verso.txt). Clear words around the cipher are in braces. Length measured on the figure groups (validation.tsv, digits only), damaged groups included."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Figure cipher without word division: 0, 1 and 2 are single figures, every other figure starts a two-figure group; homophones for a and e, 37 = et and 38 = che, and a barred codeword 49.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "contiguous"
+    },
+    "distinct_symbols": 34,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "a": 2,
+        "e": 2
+      }
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 3,
+      "kinds": [
+        "common words",
+        "names"
+      ],
+      "unread_groups": 1
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written once (fato, hauese, dela)",
+    "sibling_key": "Serristori's own key, ASF Cifrari, series II, vol. III, no. 455r (issued 23 July 1537), is not online and was not used. The October 1537 figure strings printed by Caglioti (2012) come from the same mission and key.",
+    "notes": "34 distinct complete groups in the ciphertext: 26 with values (16 from the October 1537 samples, 7 from the recto, 3 tentative), the barred code 49 and 7 groups without value (35, 45, 47, 50, 64, 82, 87)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Canestrini's 1853 edition of Serristori's legations prints the Barcelona dispatches only to 2 March 1538; Caglioti (2012) prints figure strings from the October 1537 dispatch, not from this letter. No reading of this dispatch was found in print, on Cyphersolver, Zenodo, DataCite or GitHub. The copies of the mission's letters in ASF, Mediceo del Principato 4296 were not examined."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (transcription, key, held-out reading, controls)",
+      "Anthropic Claude (independent verso transcription, review, prior-art checks, reading and translation)"
+    ],
+    "tools": [
+      "exhaustive search over 1,024 single-figure sets (verify.py)",
+      "Italian character n-gram models for parse ranking and controls",
+      "recto-only refits over 40 seeds"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Transcribed the figure passages of c. 132r-v twice from the archive images and adjudicated the differences on the images; fixed the transcription before any key was applied.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "technique": [
+        "automated search (unspecified)",
+        "language-model scoring"
+      ],
+      "what": "A first numeric-pair model fitted on the recto beat shuffled fits on the verso but read no grammatical passage.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Found Caglioti (2012), notes 159 and 165: the mission's key sheet (ASF Cifrari II, III, 455r) and seven figure strings with their Italian from the dispatch of 16 October 1537.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Tested all 1,024 sets of single figures against the printed strings: six fit one set, {0, 1, 2}, and one 16-letter table; the fourth string (et la statua) does not align at its end.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "Applied the 1552 Serristori insert table, R4033 and eight other Florentine tables of the period to the recto.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Extended the table from repeated recto contexts (75 = c, 95 = e, 56 = f; editorial 37 = et, 38 = che, 58 = h, 97 = o) and marked three single-context values (36 = z, 73 = q, 96 = i) as tentative; hashed the key before reading the verso.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "prediction",
+      "what": "Read the reserved verso with the sealed key: 67 strict words in all (44 recto, 1 across the page turn, 22 verso), 41 of them on the October table alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Within-line shuffles of the verso groups under the fixed key: 0 of 999 reach the manuscript, with and without the recto values. Refits of shuffled recto signs: 0 of 19 reach the real fit in three model variants.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Independent blind transcription of the verso (agrees sign for sign on four of five lines), recto-only refits over 40 seeds, recount with cautious verso floors of 18, 17 and 11 words, and prior-art searches.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Wrote the Italian reading with its clear context and an English translation; 88 of 124 cipher words read as sense (0.71), the barred 49 and seven groups left open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 422 tokens, 23 types, it-cinquecento order 4: reading -1.954 per letter; random keys -4.208 (z 6.9); key annealed onto shuffled ciphertext best -2.918 (mean -2.963, z 31.1); annealer on the real text -1.954. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 422,
+      "types": 23,
+      "tokens_per_type": 18.35,
+      "score": -1.954,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.208,
+          "sd": 0.328,
+          "max": -3.392,
+          "z": 6.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.963,
+          "sd": 0.032,
+          "max": -2.918,
+          "z": 31.1,
+          "p": 0.1429
+        }
+      },
+      "power": -1.954,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.954; polyphony 0.0; 38 unread tokens left out; annealer on the real text from random keys reached -1.954"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "The 16-letter core of the key was rebuilt from figure strings and their Italian printed by Caglioti (2012) from Serristori's dispatch of 16 October 1537, then extended from the recto of this letter.",
+    "key_evidence": "The core table comes from printed samples of another dispatch of the same mission, with no fitting to this letter; the verso was held out from the key extension and gives 22 strict words.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key_file": "key.tsv",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.71,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_it.md: 88 of 124 cipher words (in bold) read as sense, 36 holes, counted by research/reading_audit/v10_relabel.py; each tear counts as one hole, so the share is a ceiling.",
+    "codes_open": {
+      "open": 1,
+      "total": 3,
+      "tokens_open": 3
+    },
+    "texts": [
+      {
+        "doc": "2335",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_it.md",
+        "translation": "translation_en.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_markup": "**",
+        "read_share": 0.71,
+        "cipher_words": 124,
+        "holes": 36,
+        "summary": "Serristori told Granvelle that Cosimo had heard, through a man of the papal nuncio and from elsewhere, that Charles V had resolved to spare the life of a person written as the barred code 49, probably Filippo Strozzi, captured at Montemurlo in August 1537. Granvelle flew into a rage and said, as the damaged verb probably reads, that the nuncio's man and the others were lying. Serristori will remind the Emperor, in the city's name, of the matters of the wife (probably Margaret of Austria, Duke Alessandro's widow) and of the fortresses.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Anthropic Claude (cross-provider review of the Codex reading; the same model wrote reading_it.md)",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-11",
+          "note": "Read the cipher passages as Italian against decryption.tsv and the translation: connected sentences on both pages with the holes marked in place (barred 49, unvalued groups, tears). The verso was checked against an independent blind transcription. Not an outside review. The repository sentence score is 0.36 clean: tears and unvalued groups leave holes in most of the long sentences."
+        },
+        "note": "Read share over cipher words only (bold in reading_it.md). The strict held-out count (67 words, 22 on the verso) is in NOTES.md and strict_words.tsv."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the transcription, key recovery, reading and review."
+      },
+      {
+        "who": "caglioti",
+        "role": "key or decipherment used",
+        "date": "2012",
+        "note": "Figure strings and their Italian from Serristori's October 1537 dispatch, Prospettiva 145, note 165",
+        "source": "https://www.academia.edu/21882371/_Il_San_Giovannino_mediceo_di_Michelangelo_da_Firenze_a_%C3%9Abeda_in_Prospettiva_145_gennaio_2012_pp_2_81"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Barred code 49 (r01, r06, r08)",
+        "blocker": "needs-physical-access",
+        "detail": "Serristori's key (ASF Cifrari II, vol. III, no. 455r) and the copies in Mediceo del Principato 4296 are held only at the archive; probably Filippo Strozzi, not proven."
+      },
+      {
+        "item": "Groups 45 and 64 (twice each) and 35, 47, 50, 82, 87 (once each)",
+        "blocker": "needs-physical-access",
+        "detail": "One or two occurrences are too few to fix a value from the letter; the key sheet would."
+      },
+      {
+        "item": "Tentative values 36 = z, 73 = q, 96 = i",
+        "blocker": "needs-physical-access",
+        "detail": "One context each; the words that need them stay unread until the key sheet confirms them."
+      },
+      {
+        "item": "Ten tears and losses of unknown extent (r01-v02)",
+        "blocker": "illegible",
+        "detail": "The paper is lost; the archive's 2000 px image is the best available."
+      },
+      {
+        "item": "Damaged, overwritten and smeared figures",
+        "blocker": "illegible",
+        "detail": "Checked at full size by two transcribers; an inspection of the original might settle some."
+      },
+      {
+        "item": "fatio (v05), spelled by the key but not identified",
+        "blocker": "no-key-material",
+        "detail": "No second occurrence; the clear text that follows does not explain it."
+      }
+    ]
+  }
+}
