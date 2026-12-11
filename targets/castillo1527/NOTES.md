@@ -1241,3 +1241,35 @@ appraisal belongs to another vessel and supplies no
 conversion for Castillo's boat. The candidate number and
 unit remain marked conjectural in both editions.
 [Trueba, *Revista de Historia Naval* 20, printed p. 52](https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=328601)
+
+### Which sign would have to be omitted for fifteen?
+
+With both freight and capacity excluded from the evidence, the
+recto and verso each give `q?in?ae` at 186–192. The plain 3
+at **191** has seven supporting *a* readings on the recto
+and eight on the verso. If exactly one position is omitted,
+191 is the only omission that lets *quinze* fit without a
+second edit. The residual distances for omitting 186 through
+192 in order are `[2, 2, 2, 1, 1, 0, 1]` for either face.
+A transcription that drops only the uncertain loop at 190
+still leaves a mismatch. This identifies the exact sign the
+proposed numeral would need to set aside. The sign's value
+in other words does not determine whether Castillo intended
+it as a letter here.
+
+Using the same `groups` and `words` as above:
+
+~~~python
+excluded = ((145, 150), (177, 201))
+outside = [
+    w for w in words
+    if all(int(w["last"]) < a or int(w["first"]) > b for a, b in excluded)
+]
+for witnesses in (
+    [w for w in outside if int(w["last"]) <= 365],
+    [w for w in outside if int(w["first"]) > 365],
+):
+    pattern, counts = pattern_at(groups, sign_evidence(groups, witnesses), 186, 192)
+    print(pattern, counts)
+    print([distance(pattern[:i] + pattern[i + 1:], "quinze") for i in range(len(pattern))])
+~~~
