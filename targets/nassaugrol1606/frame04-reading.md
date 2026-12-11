@@ -113,17 +113,16 @@ letter does not identify him as the traveler.
 
 At x=1420–1860, y=1112–1154 the clear script gives approximately
 *an meinem orth zu*, followed by the six cipher signs
-`∪0 ]? □0 ∩0 □0 ∩?` and clear *daß E. L. L.*. Two readers
+`∪0 ]? □0 ∩0 □0 ∩1` and clear *daß E. L. L.*. Two readers
 obtained *freden*. The first outline is open above and gives f
-without dots. It differs from the open-right V outline. The points
-for r and the last n are weak. The literal word has no i. The clause
-supports the idiom *zu freden*, modern *zufrieden* (“content”).
-The nearby *an meinem orth* is consistent with “for my part”.
-There is no destination established in this passage.
-
-The period-language comparison is the Low German *tho freden sin*
-cited by the Deutsches Rechtswörterbuch in a sense of agreeing or
-being content. It supports the idiom independently of the grid.
+without dots. In the frame 4 crop at x=1610–1685, y=1105–1154,
+the last arch encloses a dark point with lighter pixels
+between it and the top bar. The preceding arch at position
+four has a clear interior. This supports final n and medial d.
+The bracket at position two has a dark projection beneath
+its top bar, similar to the bracket in probable *mitteler* on
+the line above. Its ink joins the bar, so the point for r
+remains uncertain. The literal word has no i. The clause supports the idiom independently of the grid.
 [Dictionary entry, *genügen*, sense I](https://drw.hadw-bw.de/drw-cgi/zeige?index=lemmata&term=gen%C3%BCgen)
 
 ## The interrupted journey and the will
