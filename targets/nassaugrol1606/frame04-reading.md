@@ -535,6 +535,11 @@ lower-left corner. The point is separated from the
 upright and darker basal stroke. Compare the known
 m at the start of *meine* in the opening. This supports
 m and narrows the strict replay to
-`{akt}e{is}{akt}ame{dnx}{akt}`. The t and s points
-remain less distinct, so the complete spelling is
-still provisional.
+`{akt}e{is}{akt}ame{dnx}t`. The last corner,
+visible on frame 3 at x=1896–1908, y=1138–1151,
+shows two vertically spaced dark marks to the right
+of its upright. Frame 4 at x=1898–1909, y=1149–1165
+shows the same pair. Compare the clear terminal T shape
+with the single-point M earlier in the word. The initial
+and medial t and s points remain less distinct, so the
+complete spelling is still provisional.
