@@ -204,3 +204,18 @@ Keep v3.27 open in that export until a second example is found.
 ```sh
 python inspect_signs.py /path/to/scans zigzag.png v3.26 v3.27 r8.16 r2.3 r14.5 v2.11 r7.27
 ```
+
+The wider crop of **r8.16** resolves the lowest bar. It extends
+to the left and crosses the dark recto descender. The shorter
+parallel strokes above it coincide with stronger verso ink.
+The dark upright curves into a rounded right loop, as at
+**v1.2** and **v4.1**, where a single low bar also crosses
+the descender. Assign r8.16 provisionally to their family.
+At **v10.12**, the dark stroke cluster lies directly over
+strong recto ink, so its family remains open. No second
+example of the angular form with two lower bars was found
+among the compared signs.
+
+```sh
+python inspect_signs.py /path/to/scans crossed-loop.png --context r8.16 v3.27 v1.2 v4.1 v10.12
+```
