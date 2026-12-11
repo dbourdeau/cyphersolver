@@ -29,9 +29,9 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs).",
+    "source": "Claude (Opus 5.5) for Brice Dudout, 16 Nov 2026, from the Gallica images (Source gallica.bnf.fr / BnF): f. 158r ll. 1-20 one pass (f158/read1.txt); f. 161r ll. 1-14 and f. 160v ll. 1-15 two passes on different crops, reconciled on the image (f161/, f160/); f. 161v one pass (kept in the contributor's folder, not measured: 287 signs). A fresh reconciled transcription of the 11 cipher lines on f. 161v is in f161v/lines.tsv (minimumnz with OpenAI Codex, 11 Dec 2026). The eighteen cipher lines on f. 160r are in f160r/lines.tsv. The endings at f160v-end/lines.tsv and f161r-end/lines.tsv complete the physical line coverage of the signed dispatch. The two faces of the addressed piece have 26 and 11 cipher lines, transcribed in f158r/lines.tsv and f158v/lines.tsv.",
     "image_quality": "good",
-    "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the rest of ff. 158v-161v is not fully transcribed. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
+    "notes": "Two blind portions measured (f. 161r ll. 1-14, 325 signs; f. 160v ll. 1-15, 330 signs), glossed signs removed; the later transcription of the remaining cipher lines is unmasked and was not part of those tests. Folio corrections: catalogue 2839 is fr. 15567 ff. 158-161 (not fr. 15568); f. 162 is Maygnieulx's Cipher (Tomokiyo); catalogue 2841 runs to f. 209v (corrected 27 Nov 2026), in another hand. Measured length given for f. 161r ll. 1-14; f. 160v ll. 1-15 adds 330 signs (f160/read_final.txt)."
    }
   },
   {
@@ -101,7 +101,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Tomokiyo's partial table only (cryptiana henryiii.htm); no reading printed",
+   "where": "Tomokiyo's partial table (cryptiana henryiii.htm); no reading printed. The manuscript also carries contemporary interlinear letter values over some signs on ff. 158, 160 and 161 (scattered letters, not a running decipherment); the readings of PR #1829 were made with them visible and use one (◊ = y in Moyrenc).",
    "found": "before attempt",
    "used": true
   },
@@ -189,6 +189,16 @@
    ],
    "what": "Issue #1162 checked on the BnF IIIF images (openapi.bnf.fr, full resolution; fr. 15568 views 218-219, fr. 15567 views 165-166) by one AI reader (Claude, AI agent, for Daniel Bourdeau). The f. 210v address (view 219 left) is clear: 'A Monsieur. / Monsieur de Villeroy Con[seill]er du Roy / en son Conseil d'Estat et premier / Secret[ai]re de ses comandements', as the issue reads it; f. 159v of fr. 15567 (view 166 left, the address leaf of ff. 158-159) carries the same address to Villeroy. Decision by Daniel Bourdeau, 3 Dec 2026: recipient corrected to Villeroy for both letters (target, profile routes, catalogue 2839 and 2841). f. 209v: nine cipher lines; checked line by line against the issue's key output with SIGN-MAP values: sign for letter on ll. 1, 4, 5, within a sign or two on ll. 2, 6-9, l. 3 not compared; code 20 seen four times (ll. 1, 2, 8, 9) and 13 at the end of l. 4; the issue's marked emendations ([?mais], ss[t]re, [DEL]) are real on the image; in l. 2 'nous' is the code 20 on the image, not an insertion (correction to our review of 2 Dec); 'eson' read 'à mon' stays an emendation (S as G, ∂ as m). Reading of f. 209v probable, no sure word, read share and class unchanged. f. 160r opens with its own clear salutation, so ff. 158-161 may be two letters (open).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "PR #1829 (minimumnz with OpenAI Codex): sign transcriptions, decodes with the unchanged key_hand1_v3.json, French readings and English translations of the first-hand blocks f. 158r (26 lines, 171/213 words), f. 158v (57/70), f. 160r (105/126), f. 160v ll. 16-23 (42/49), f. 161r ll. 15-26 (65/78) and f. 161v (67/81), made with the contemporary interlinear values visible. PR review: replay of each lines.tsv reproduces its decryption.tsv exactly; recounts agree within three words; fr-1600-letters first on all six; f. 161v ll. 1-3 and the f. 158r opening checked on the BnF scans. All six read in part (80-86%).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -346,6 +356,7 @@
    {
     "doc": "f158-161",
     "label": "fr. 15567 f. 158r ll. 1-20, March 1584 (training material)",
+    "note": "Superseded as the reading of f. 158r by the 26-line f158r entry (PR #1829); kept as the November training decode.",
     "transcription": [
      "f158/read1.txt"
     ],
@@ -360,6 +371,150 @@
      "by": "Claude (Opus 5.5), contributor's own",
      "date": "2026-11-17",
      "note": "Mechanical decode of a single-pass training transcription; only the phrases quoted in NOTES.md are claimed."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 161v, the eleven closing cipher lines, Grenoble, 16 March 1584",
+    "transcription": [
+     "f161v/lines.tsv"
+    ],
+    "decryption": [
+     "f161v/decryption.tsv"
+    ],
+    "reading": "f161v/reading_fr.txt",
+    "translation": "f161v/reading_en.txt",
+    "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
+    "language": "fr",
+    "read_share": 0.827,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; ll. 1–3 checked sign by sign on view 168 left; 67 of 81 words unmarked (0.83); the request to have the Huguenots return their artillery reads as French. B: C2, 15 and the deffendu clause conjectural."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 160r, the eighteen opening cipher lines, Grenoble, 16 March 1584",
+    "transcription": [
+     "f160r/lines.tsv"
+    ],
+    "decryption": [
+     "f160r/decryption.tsv"
+    ],
+    "reading": "f160r/reading_fr.txt",
+    "translation": "f160r/reading_en.txt",
+    "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
+    "language": "fr",
+    "read_share": 0.833,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; French sentences on Espiart's cousin, Servain, Chastillon and Montpellier; 105 of 125 words unmarked (0.84). B: code 14 and Chastillon's role conjectural."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 160v ll. 16–23, Grenoble, 16 March 1584",
+    "transcription": [
+     "f160v-end/lines.tsv"
+    ],
+    "decryption": [
+     "f160v-end/decryption.tsv"
+    ],
+    "reading": "f160v-end/reading_fr.txt",
+    "translation": "f160v-end/reading_en.txt",
+    "summary": "Hautefort will inquire about what Espiart’s cousin delivered to Gouvernet and leans toward Councillor Marquet’s opinion.",
+    "language": "fr",
+    "read_share": 0.857,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; 42 of 49 words unmarked (0.86); joins the measured ll. 1–15. B: the m-shaped value and the star (roi?) are proposals."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 161r ll. 15–26, Grenoble, 16 March 1584",
+    "transcription": [
+     "f161r-end/lines.tsv"
+    ],
+    "decryption": [
+     "f161r-end/decryption.tsv"
+    ],
+    "reading": "f161r-end/reading_fr.txt",
+    "translation": "f161r-end/reading_en.txt",
+    "summary": "Captain Hercule on the coast of Provence, with Marseille and Toulon. Advice on earthworks at Carmagnola, probably addressed to Laficte.",
+    "language": "fr",
+    "read_share": 0.833,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; 65 of 78 words unmarked (0.83); Saluces, the faubourgs and the bastion of Carmagnola build sentences. B: Laficte's surname and Carmaignole need a g where the table gives i."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 158r, 26 cipher lines, addressed letter without a date",
+    "transcription": [
+     "f158r/lines.tsv"
+    ],
+    "decryption": [
+     "f158r/decryption.tsv"
+    ],
+    "reading": "f158r/reading_fr.txt",
+    "translation": "f158r/reading_en.txt",
+    "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
+    "language": "fr",
+    "read_share": 0.803,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay of f158r/lines.tsv with the unchanged key_hand1_v3.json reproduces decryption.tsv exactly; French builds sentences (fr-1600-letters first); about 174 of 216 words unmarked (0.80); first lines checked against view 164 right. B: the keeper of Château-Dauphin, the name at l. 17, the company clause at ll. 24–25 and codes 14/15/17/32/33 are conjectural."
+    }
+   },
+   {
+    "doc": "f158-161",
+    "label": "fr. 15567 f. 158v, 11 cipher lines, end of the addressed letter",
+    "transcription": [
+     "f158v/lines.tsv"
+    ],
+    "decryption": [
+     "f158v/decryption.tsv"
+    ],
+    "reading": "f158v/reading_fr.txt",
+    "translation": "f158v/reading_en.txt",
+    "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
+    "language": "fr",
+    "read_share": 0.814,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay reproduces decryption.tsv; French sentences (Maugiron left yesterday, fell ill at Moyrenc, news from Languedoc enclosed); 58 of 71 words unmarked (0.82). B: ◊ = y rests on interlinear marks, 33 = est is a proposed expansion."
     }
    }
   ],
@@ -396,6 +551,14 @@
     "note": "issue #1162: transcription and reading of f. 209v and the address to Villeroy on f. 210v; the address confirmed on the image 3 Dec 2026 and the recipient corrected on it; the f. 209v reading fits the image line by line (probable); no credit line given, account name used",
     "date": "2026-12-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1162"
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-11",
+    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v ll. 16–23, 161r ll. 15–26, 161v",
+    "source": "f161v/README.md",
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md."
    }
   ]
  }
