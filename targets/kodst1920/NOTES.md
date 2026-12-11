@@ -158,7 +158,8 @@ Departures from the key output, all marked:
   the stem *armj-* is sent without an ending (draft *armii*). Spelling follows the key where it differs from the
   draft (*delegacją*, draft *delegacyą*); the drafted "stop" is the code's full stop.
 - 6841 *[…]*: the group 0374 after *został* has no counterpart in the draft. Its digits are clear on the scan; its
-  only other value (*ał*, grade C, from 6442) does not fit. *Nacz. Dow.* and *W.P.* are one group each.
+  only other value (*ał*, grade C, from 6442) does not fit. *Nacz. Dow.* and *W.P.* are one group each. The register
+  on the sheet is 11794A/II; the number cited in the text is 11794/II, as in the draft.
 
 Counting: words are runs of letters in the reading (W.P. is two words, *o ile* is two, numbers are not counted), and
 each word with a bracket is a hole. This is how the repository's read measure counts. `replay.py` checks the counts
