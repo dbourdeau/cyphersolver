@@ -1107,8 +1107,10 @@ r19.27. The first has one overbar and the second
 has two near-vertical ticks. At r5.23 the marks
 are two horizontal bars of similar length, one
 above the other. Record this as a distinct
-one-occurrence family. Its letter or code value
-remains open.
+one-occurrence shape in the manuscript notes. The
+coordinate export requires two occurrences before
+assigning a family. Its letter or code value remains
+open.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-double-bar-cup.png \
