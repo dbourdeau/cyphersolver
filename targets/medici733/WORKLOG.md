@@ -95,3 +95,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - 12 December 2026. Verified the barred cup and dotted arch sequence at r19.21–22 and v15.24–25. The following signs differ. Added crop coordinates and a replay of the pair count.
 - 12 December 2026. Replayed the base-shape search on the revised coordinate export. The sole ordered eight-sign repeat is part of the known r1.13/v5.6 passage. The twelve-sign inventory comparison still yields one pair among 4,684.
 - 12 December 2026. Reran the fixed-rotation test on the 95-family coordinate export. The six unpartnered families and lower bounds of 19 same-line or 21 joined-line cycles survive.
+- 12 December 2026. Found three families allowed in pairs but incompatible as one fixed cycle. The cross has different immediate successors when the two complete passages are projected onto those three forms.

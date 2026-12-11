@@ -83,3 +83,38 @@ option also runs the four-cycle generated control and the
 comparison with document 734. The default reproduces the
 older result. The bounds apply to a fixed rotation and
 supply no plaintext values.
+
+### A three-sign constraint that the pair test misses
+
+The pair test allows each pair from the three families
+`r1.3`, `r1.10` and `r1.18` to share a cycle. All three
+cannot belong to the same fixed cycle. Delete every other
+sign from the fully classified stretch **r1.3–10** and the
+cross (`r1.3`) is immediately followed by the double cup
+with ticks below (`r1.10`). Do the same on **v4.7–9** and
+the cross is immediately followed by the overbarred cup
+(`r1.18`). A fixed cyclic order would give the cross the
+same successor in both projections, even if the full cycle
+included additional forms.
+
+This adds an exclusion that cannot be expressed as an
+exclusion of any single pair from these three families.
+It depends on the same assumptions about sign values and
+resets as the earlier test and supplies no plaintext.
+From the target directory:
+
+```python
+from cycle_test import find_conflicts, target_rows
+from itertools import combinations
+
+forms = ("r1.3", "r1.10", "r1.18")
+rows = target_rows(coordinate_export=True)
+conflicts, _ = find_conflicts(rows)
+assert all(right not in conflicts[left] for left, right in combinations(forms, 2))
+for start, end in (("r1.3", "r1.10"), ("v4.7", "v4.9")):
+    row = next(row for row in rows if start in dict(row))
+    refs = [ref for ref, _ in row]
+    span = row[refs.index(start):refs.index(end) + 1]
+    assert all(family is not None for _, family in span)
+    print([(ref, family) for ref, family in span if family in forms])
+```
