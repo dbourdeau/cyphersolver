@@ -169,3 +169,20 @@ face. The latest ledger covers **825 of 1,108**
 positions in **94** full-form families.
 
 Run `python inspect_signs.py /path/to/scans rings.png --context v3.25 r2.17 v2.26 v14.2 r12.7`.
+
+### The apparent upper ticks at r9.6
+
+The two short strokes above **r9.6** coincide with
+the upper ticks of the double cup **v9.22**, where
+both ticks and the cup are darker. The two strokes
+farther right belong to the next recto sign, **r9.7**,
+and are darker on the recto. This distinguishes the
+two pairs of ticks. A horizontal remains visible at
+r9.6, but its lower contour overlaps the verso cup
+and the low dot's attachment is unclear. Keep r9.6
+unclassified. This rules out using the apparent
+upper ticks as evidence for the marked loop family.
+The written foreground still differs from the
+descending corner at v2.6.
+
+Run `python inspect_signs.py /path/to/scans loop.png r9.6 v9.22 r9.7 r6.21 v2.6`.
