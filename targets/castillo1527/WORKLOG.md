@@ -162,3 +162,5 @@
 - 2026-12-12 — Checked published citations to Contaduría 987 and identified the 1539 estate inventory and later tribute assessments within the bundle.
 
 - 2026-12-12 — Ran the full capacity-phrase controls on each face independently with sign 191 kept and omitted. Both faces favor fifteen over twenty. Only the recto separates barco from cargo.
+
+- 2026-12-12 — Repeated the recto vessel comparison while holding out each accepted word type. The single sign 2 in cabo supplies the barco advantage.

@@ -5841,6 +5841,18 @@ these short phrases on both faces. The two faces support the
 quantity, while the preference for *barco* depends on recto
 evidence and the vessel wording remains conjectural.
 
+The recto preference depends on one word type, *cabo*. Holding out
+each of the 37 accepted recto word types in turn leaves the one-edit
+margin in 36 trials. Withholding both instances of *cabo* makes
+*barco* and *cargo* tie, with or without sign 191. The *cabo* at
+179r.03.7–10 supplies the single recto example of sign `2` as
+**b** in this training set. The other *cabo*, at 179r.19.8–11,
+uses `22` for **b**.
+
+To reproduce the holdout, take the 179r source below, retain its
+`read` rows, and rerun the two *quinze* comparisons after removing
+all rows with each distinct value of `reading` in turn.
+
 ~~~python
 from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
