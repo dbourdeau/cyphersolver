@@ -332,3 +332,26 @@ for radius in (1, 2, 3):
     check(5, radius)  # Full signs.
     check(6, radius)  # Match only the bases of the flanking signs.
 ~~~
+
+The two unresolved outer signs of v14.23 can be compared
+directly with the two recto candidates. At v14.21
+(x932, y1081), a horizontal with a short descending stem
+is visible above two vertically spaced dots. There is
+another horizontal and upright higher up, near a dark
+reverse-side stroke. The lower foreground strokes do not
+show the two descending sides of the flat arch at r11.7.
+At r3.3 the upright sits at the left end of its arm,
+whereas the short descending stem at v14.21 sits well
+inside its horizontal. At v14.25 (x1088, y1081) the
+foreground staff has a rounded projection and a long
+descending stroke, overlapping dark strokes on the reverse.
+It offers no clear match for the barred cross at r3.6.
+The alternative right edge, r11.10, is itself unresolved.
+These comparisons give no positive four-sign extension
+for the fourth bowl candidate. The two verso sign families
+remain unassigned.
+[Recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+· [Verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+Recreate the paired crops with
+`python inspect_signs.py /path/to/scans bowl-outer.png v14.21 r3.3 r11.7 v14.25 r3.6 r11.10`.
