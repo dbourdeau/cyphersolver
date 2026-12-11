@@ -73,3 +73,5 @@
 - 2026-12-11 — Compared both printed surname spellings in Cereceda XCIV, the dated May letter and the historical forms of the two words used to assign the surname initial. Replayed the alternative f at all five occurrences. The working h and the founder’s identification are retained.
 
 - 2026-12-11 — Searched every possible recto span for the two proposed fares with key evidence drawn from the verso. An independent Codex pass compared all 66,795 spans and repeated the omission of each of the 30 source word types. Only positions 205–231 fit the complete 520 wording exactly. The same span is the closest fit to 530, three edits away.
+
+- 2026-12-11 — Compared the lieutenant’s scribe’s account of the outward ship with Cereceda’s January and March 1529 descriptions of the gold sample. Two readers checked both printed amounts. The route and carrier are documented, while the 100-peso discrepancy and the identity of Castillo’s chartered ship remain open. [Sources and folios](NOTES.md#who-handled-a-cipher-letter-to-the-king)
