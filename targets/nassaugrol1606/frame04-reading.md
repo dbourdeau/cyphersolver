@@ -663,9 +663,17 @@ outline required for z, though its dots are faint. After
 K and a separate five-cell group, nine cells at
 x=1399–1485, y=1425–1444 fit *angelangt* (“arrived”).
 The two repeated right-hand corners favor g in positions
-three and eight. The five-cell group and the expansion of
-K remain open. The passage thus has a probable arrival
-verb but no secure place name.
+three and eight. At native scale (x=1389–1490,
+y=1419–1449), both corners have a top bar and right
+upright with no distinct interior point. The fourth
+cell is visibly boxed, compatible with e. The fifth
+has strokes at the top, left and bottom, supporting
+the bracket that would give l with one point. Its
+point is indistinct, as are the two expected points
+in the final t. The outline sequence supports the
+proposed arrival verb, with several dot counts still
+open. The expansion of K and the place of arrival
+remain provisional.
 
 The five cells between K and *angelangt* (frame 4
 x=1352–1396, y=1424–1438) fit *alhie* (“here”).
