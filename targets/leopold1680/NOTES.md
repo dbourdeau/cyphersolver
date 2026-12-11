@@ -1079,3 +1079,26 @@ for size in range(3, 7):
     if size >= 4:
         print(*matches, sep="\n")
 ~~~
+
+### Single omissions in dated cipher controls
+
+Run `python targets/leopold1680/compare_period_samples.py`.
+Within each 250-group window, compare disjoint stretches of
+six and five certain groups. Drop one interior group from the
+longer stretch and count windows where this creates a
+five-group repeat absent from the original window.
+
+| Cipher | Windows with a new five-group repeat |
+| --- | ---: |
+| Leopold | 1 / 1 |
+| Balbases | 459 / 4,767 |
+| Charles XI | 0 / 68 |
+
+The Balbases hits come from two letters, R990 (26 windows)
+and R995 (433). These windows overlap. In R990, groups
+184–189 match 79–83 after dropping **ic**, which the key
+reads as *mi*. In R995, groups 466–471 match 516–520
+after dropping **46**, keyed as *de*. These examples
+show how the alignment can arise with a group carrying
+plaintext. The Leopold repeat alone cannot determine the
+function of **52**.

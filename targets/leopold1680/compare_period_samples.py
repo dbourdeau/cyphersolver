@@ -2,6 +2,7 @@
 import csv
 import json
 import re
+from bisect import bisect_left
 from collections import Counter, defaultdict
 from itertools import groupby
 from pathlib import Path
@@ -48,6 +49,35 @@ def summarize(name, documents):
     hits = [sum(window[2] >= 6 for window in document) for document in by_document]
     print(f"  Windows with a pair occurring at least six times: {sum(hits)} "
           f"in {sum(count > 0 for count in hits)} documents or passages")
+
+
+def omission_windows(groups):
+    exact = defaultdict(list)
+    for start in range(len(groups) - 4):
+        span = tuple(groups[start:start + 5])
+        if all("?" not in token for token in span):
+            exact[span].append(start)
+
+    windows = set()
+    for start in range(len(groups) - 5):
+        span = tuple(groups[start:start + 6])
+        if any("?" in token for token in span):
+            continue
+        for offset in range(1, 5):
+            shortened = span[:offset] + span[offset + 1:]
+            occurrences = exact.get(shortened, ())
+            for other in occurrences:
+                if start - 4 <= other <= start + 5:
+                    continue
+                first = min(start, other)
+                last = max(start + 5, other + 4)
+                for window in range(max(0, last - SIZE + 1),
+                                    min(first, len(groups) - SIZE) + 1):
+                    existing = (bisect_left(occurrences, window + SIZE - 4)
+                                - bisect_left(occurrences, window))
+                    if existing < 2:
+                        windows.add(window)
+    return len(windows)
 
 
 def balbases_examples(documents):
@@ -134,6 +164,16 @@ def main():
         for row in reader:
             passages[row["segment"]].extend(row["groups"].split("."))
     summarize("Charles XI", list(passages.values()))
+    for label, documents in (
+        ("Leopold", {"Prague": leopold}),
+        ("Balbases", balbases),
+        ("Charles XI", passages),
+    ):
+        hits = [(name, count) for name, groups in documents.items()
+                if (count := omission_windows(groups))]
+        total = sum(max(0, len(groups) - SIZE + 1) for groups in documents.values())
+        print(f"{label}: {sum(count for _, count in hits)}/{total} windows "
+              f"with new five-group repeats after one internal omission: {hits}")
     dorffler_examples()
 
 
