@@ -6719,3 +6719,36 @@ for face in ("179r", "179v"):
             margins[min(distance(mask, normalize(title)) for title in rivals)] += 1
         print(face, size, margins)
 ~~~
+
+### Independent spelling evidence for *mal recaudo*
+
+With the same exclusions as the office test above, score
+positions 564–573 against *mal recaudo*, *mal recabdo*,
+*mal recado*, *gran recaudo*, *poco recaudo*, *buen recaudo*
+and *mal cuidado*. The full reduced masks on both faces
+give *mal recaudo* as the unique exact fit. It stays
+unique in all 40 single-word holdouts. Among two-word
+holdouts, only one pair on each face produces a tie, in
+both cases with *mal recabdo*.
+
+The ties occur when *navío* and *puerto* are removed from
+the recto, or *causa* and *que* from the verso. Each
+removal pair erases the **u** at sign **571** from its
+face's mask. This traces the spelling difference to
+different accepted words on the two faces. The **l** in
+*mal* still depends on the corresponding sign in *los*
+inside the excluded report.
+
+To reproduce, use the word holdout loop above and substitute
+the following scoring step for the office comparison:
+
+~~~python
+mask, _ = pattern_at(signs, sign_evidence(signs, training), 564, 573)
+variants = ("mal recaudo", "mal recabdo", "mal recado", "gran recaudo",
+            "poco recaudo", "buen recaudo", "mal cuidado")
+scores = [distance(mask, normalize("".join(phrase.split()))) for phrase in variants]
+closest = tuple(phrase for phrase, score in zip(variants, scores) if score == min(scores))
+margins[closest] += 1
+if len(closest) > 1:
+    print(face, omitted, mask, closest)
+~~~
