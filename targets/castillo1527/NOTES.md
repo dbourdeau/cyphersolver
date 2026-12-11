@@ -5312,3 +5312,44 @@ on the verso. For the score replay, use
 `f"{initial}{value}in?ae?oneladas"` in the preceding
 capacity test and restrict the unit to *toneladas*.
 [Mena García, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### Varying the two unknown signs in the numeral together
+
+Keep both written positions 191–192 and test all 676
+letter pairs at 187 and 190. With the initial **q** in
+place, fifteen is uniquely closest in 582 trials and
+shares first place in another 92. Five wins outright
+with **c**, **q** at the two sites, and twenty wins
+outright with **e**, **t**. Both winners require two
+edits. The only one-edit results are fifteen with **u**
+at 187 and **c**, **s**, or **z** at 190.
+
+Withhold the initial **q** and fifteen wins uniquely
+in 96 trials, twenty in 45, and five in 24. Most
+of the other trials tie. Twenty reaches one edit
+with **e**, **t**. This describes the behavior of the
+candidate set under artificial letter assignments.
+The trial counts are not probabilities for the readings.
+
+~~~python
+from collections import Counter
+from itertools import product
+from string import ascii_lowercase
+from capacity_check import distance
+from capacity_quantities import cardinals, letters
+
+candidates = {n: {letters(form + "toneladas") for form in forms}
+              for n, forms in cardinals().items()}
+for initial in ("q", "?"):
+    outcomes = Counter()
+    for first, second in product(ascii_lowercase, repeat=2):
+        mask = f"{initial}{first}in{second}ae?oneladas"
+        scores = {n: min(distance(mask, spelling) for spelling in forms)
+                  for n, forms in candidates.items()}
+        best = min(scores.values())
+        winners = tuple(n for n, cost in sorted(scores.items()) if cost == best)
+        outcomes[winners] += 1
+        if len(winners) == 1 and (best <= 1 or initial == "q" and winners != (15,)):
+            print(initial, first, second, best, winners)
+    print(initial, outcomes)
+~~~
