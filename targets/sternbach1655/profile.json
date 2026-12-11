@@ -317,20 +317,14 @@
     "transcription": "transcription_sys2.txt",
     "reading": "reading_C_pages.txt",
     "language": "de",
-    "state": "read in part",
+    "state": "decoded, not read",
     "read_share": 0.545,
     "cipher_words": 11,
     "holes": 5,
     "summary": "Two passages: 'nicht so sehr wieder Pohlen ... als wieder den König in Ungarn' with four signs valued from context.",
     "decryption": "replay/decryption_sys2.txt",
     "translation": "translation_sys2_en.txt",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI model), reading the German as sentences while translating it",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "note": "Read the two system 2 passages of R0003532_00026 as German while translating them (translation_sys2_en.txt): 'nicht so [sehr] [wieder] [Pohlen] ... als [wieder] den König in [Ungarn]'. The sentence frame is read; five of the eleven words carry the unvalued signs 47, 51 and 68 (and 19, 'ia' in the key) and take their sense from context alone (47 r in four places, 51 and 68 h, 19 w), so they are holes. B: one coherent sentence with its key words valued from context; borderline, a further system 2 text would test the values."
-    }
+    "note": "11 Dec 2026: marked decoded, not read (5 of its 11 words valued from context alone, holes in most of the text); the translation file is kept as a working aid."
    }
   ],
   "key_file": "../../research/kvant_zenodo_2026-12-05/sternbach1655/nyckel_sys1.tsv",
