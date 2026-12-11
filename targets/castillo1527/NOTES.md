@@ -1978,3 +1978,20 @@ for position in (55, 67, 72, 324):
     sign = signs[position - 1]
     print(position, sign, evidence[sign])
 ```
+
+### 2026-12-12 — Contemporary spelling of the landing month
+
+The transcription of Cristóbal de la Torre's certificate of
+20 March 1527 prints *março* in its dateline. The later account
+proceedings record Castillo saying that his accounts began on
+22 *março* 1527. This is a clerk's record of his statement. Andrés
+de Cereceda's signed 1530 letter from Trujillo also has *março*
+in its dateline, while the printed docket on the same page uses
+both *março* and *Marzo*. Read the body and datelines separately
+from the headings and dockets when using the editions for
+spelling. The parallels support retaining bracketed *março*
+as a period form. The spelling in Castillo's cipher and the
+proposed landing day are still uncertain.
+[Trujillo certificate, PDF p. 13](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+· [Castillo's statement, f. 22v, PDF p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
+· [Cereceda's dateline and docket, printed p. 440](https://sajurin.enriquebolanos.org/docs/AVB-CS-T2-DOCUMENTO%20142.pdf#page=37)
