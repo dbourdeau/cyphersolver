@@ -9227,3 +9227,26 @@ print `[60 + i for i in range(len(mask)) if
 distance(mask[:i] + mask[i + 1:], normalize("encincodemayo")) == 0]`
 for each face.
 [Mena García, printed p. 251, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### What the other March readings would require
+
+Using the two masks in the preceding section, the
+zero-conflict verso trial for 11 March (*once*) skips
+position 63, r.4.5. The same trial leaves a conflict
+on the recto at position 66. The 15 March trial
+(*quince*) allows a missing **q** or **u** and leaves
+the same recto conflict. In both cases *once* or
+*quince* ends in **e**, while recto *dos* and *puerto*
+independently assign **o** to the triangular form at
+66. The verso mask leaves that form unresolved.
+The preferred *cinco* keeps the visible sign at 63,
+uses the **o** at 66 and fits the written length.
+
+With `mask` set to each of the two preceding masks,
+compare `mask[:3] + mask[4:]` with `enoncedemarco`.
+For fifteen compare the unchanged mask with
+`enuincedemarco` and `enqincedemarco`. Use
+`pattern_at` at 66–66 and list the accepted word types
+giving that value outside the four excluded intervals
+in the joint test. The recto witnesses are *dos* and
+*puerto*.
