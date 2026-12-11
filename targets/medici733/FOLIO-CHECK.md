@@ -1538,3 +1538,31 @@ for width in range(2, 9):
                  if j - i >= width and a != b]
     print(width, len(additions), additions if width >= 3 else "")
 ~~~
+
+### Checking the five-sign cup alignment against both faces
+
+The upper stroke at r1.18 is a short, nearly horizontal
+bar. At v6.20 two short uprights stand above the cup,
+as at r19.27. An extra rising stroke to their right
+coincides with the upright of a dark recto sign. The
+difference between bar and ticks is visible on the
+foreground of each face.
+
+Extending the alignment past the cups would require
+a short-stem right bowl at v6.21 and an obliquely
+crossed cap at v6.22. Both verso sites overlap dark
+recto strokes. The visible outline at v6.21 gives
+no secure bowl with a left foot, and the basal stroke
+at v6.22 cannot establish the two parallel strokes
+of the recto cap. The next classified sign, v6.23,
+has a right upright and detached curl. Its aligned
+recto sign r1.21 is a looped bar with two upper ticks.
+The scan thus supports comparing the two cup marks
+in one repeated context, with no secure continuation
+beyond the cups.
+
+~~~sh
+python inspect_signs.py SCANS cup-marks.png r1.18 v6.20 r19.27
+python inspect_signs.py SCANS cup-flanks.png --context \
+    r1.19 r1.20 r1.21 v6.21 v6.22 v6.23
+~~~

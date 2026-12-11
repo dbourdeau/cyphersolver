@@ -275,3 +275,5 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Followed the bowl at r17.11 to the cup-like shape at r17.12. Reverse writing leaves that sign open, but the comparison establishes a plain single-cup pair at r20.2 and v9.3.
 
 - Tested folding the five single-cup families together. The only longer match is the known r1.14/v6.16 passage extended by a cup with a different upper mark. Neither plain cup adds a match even at length two.
+
+- Checked the bar and upper ticks at the end of the r1.14/v6.16 alignment on both faces. The marks genuinely differ, and reverse ink prevents assigning the next two verso signs from the repeat.
