@@ -555,3 +555,29 @@ both faces still number 12, 7, 3, 1 and 0 at lengths
 four through eight, within physical lines. Among 640
 classified adjacent pairs, zero repeat the full form
 and five repeat the base with a different mark.
+
+### A raised curl on the recto
+
+The two established right-terminal bars with a detached
+rising curl are v5.1 and v6.23. At r14.7 the same curled
+stroke rises above a short right-terminal bar. The
+straight stroke immediately below the curl coincides
+with dark ink on the registered verso. The recto
+therefore supplies a third occurrence of this family.
+At r5.14 the mark above the terminal bar is shaped
+like a short upright on a base. The apparent parallel
+at r8.1 is dark on the registered reverse, so it gives
+no secure second occurrence. The dots around v7.19
+also coincide with ink on the other side. Those
+two doubtful comparisons remain open.
+
+```sh
+python inspect_signs.py /path/to/scans terminal-curls.png r14.7 v5.1 v6.23 r5.14 r8.1 v7.19
+python last_line.py
+```
+
+The transcription now classifies **836 of 1,107**
+positions in 95 full families. The new assignment adds
+one classified within-line adjacent pair, for a total
+of 641. The exact cross-face sequence counts at lengths
+four through eight remain 12, 7, 3, 1 and 0.
