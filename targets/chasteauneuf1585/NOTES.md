@@ -48,3 +48,23 @@ The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the t
 ## Remaining gaps
 
 The full wording survives on the slip. The cipher still leaves parts of *bien asseuré*, the beginning of *jamais*, the exact value of the single queen sign, part of *que l'on dict qu'ilz*, the final three signs and several single signs unresolved. The project previously classified this letter as partly read from an existing decipherment. The two readers worked from the same images and used the published sign inventory for the comparison. This check establishes no independent whole-letter decipherment.
+
+## The final sign of fort
+
+On the six-line detail, the last sign of line 2 has a short
+head and a descending hook at its left. The **s** in
+*encores* on the same line has a more rounded body, like
+the **s** in *protestans* on line 3. The group of three
+slanted strokes that gives **t** in *soit* is distinct
+from the final mark as well. The line ending therefore
+offers a graphic reason to keep position 32 open under
+its own description. The slip supplies *fort*. This
+comparison supplies no second occurrence that would
+establish a value of **t** for the hook.
+
+On the BnF detail as served at 1432 × 361, compare
+(1355, 72)–(1396, 111) for 2.32,
+(875, 89)–(907, 125) for 2.21, and
+(1187, 76)–(1224, 108) for 2.28.
+The line check continues to count 29 of 32.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
