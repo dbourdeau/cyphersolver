@@ -1,7 +1,12 @@
-# Digit substitution of each cipher sheet: cipher digit 0..9 -> frame digit (tau[c]). Found by fit.py
-# from frame_counts.tsv alone; struck = body positions (1-based) cancelled in red on the sheet.
+# Digit substitution of each cipher sheet: cipher digit 0..9 -> frame digit (tau[c]). Refit by fit.py.
+# The 640 sheets have their recorded frame counts subtracted first. struck = body positions (1-based) cancelled in red on the sheet.
 doc	register	sheet	indicator	tau	body_groups	struck
 6731	228/II	CAW-WBH I.301.8.652 part 1, PDF p. 39	1936	2684739150	17	
 6730	222a/II	CAW-WBH I.301.8.652 part 1, PDF p. 37	2176	5376190842	24	
 6806	8563/II	CAW-WBH I.301.8.652 part 2, PDF p. 64	3971	7083295461	57	55
 6841	11794A/II	CAW-WBH I.301.8.652 part 2, PDF p. 138	2074	7025139846	15	
+6655	41748/II	CAW-WBH I.301.8.640 part 7, PDF p. 28	63987	7803145629	55	-
+6756	3842/II	CAW-WBH I.301.8.652 part 1, PDF p. 129	1754	5249681703	26	-
+7020	25400a/II	CAW-WBH I.301.8.640 part 4, PDF p. 32	1360	8312064975	30	-
+7169	7401/III	CAW-WBH I.301.8.640 part 4, PDF p. 129	1380	8192036754	151	-
+6559	38555/II	CAW-WBH I.301.8.640 part 6, PDF p. 50	58739	1690827354	75	-

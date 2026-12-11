@@ -11,7 +11,7 @@ stem, an ending or a syllable), so DIVIDED is False and words are counted over t
 import os, re, sys, json, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DOCS = ('6731', '6730', '6806', '6841')
+DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559')
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv, sheet_keys.tsv', 'transcription': 'texts/<doc>_sheet.txt', 'reading': 'texts/<doc>_reading.md'}
@@ -27,7 +27,7 @@ def _tsv(name):
 
 
 def key():
-    return {r['unit']: r['value'] for r in _tsv('key.tsv')}
+    return {r['unit']: (r['value'] or None) for r in _tsv('key.tsv')}
 
 
 def sheet_keys():
@@ -42,8 +42,21 @@ def body(doc):
         line = re.sub(r'\{[^}]*\}', ' ', line)
         line = re.sub(r'\[struck [^\]]*\]', ' ', line)
         line = line.split('@')[0]
-        groups += re.findall(r'(?<!\d)\d{4}(?!\d)', line)
-    return groups[0], groups[1:]
+        # Preserve the supplied zero on the page. Regroup only after removing the indicator.
+        if doc == '7169':
+            line = line.replace('7[2|3]42', '7242').replace('67021419', '6702 1419')
+        if doc == '6655':
+            line = line.replace('18[0]08', '18008')
+        if doc == '6559':
+            line = line.replace('9077[1|0]', '90771')
+        groups.extend(line.split())
+    width = 5 if doc in ('6655', '6559') else 4
+    if not all(g.isdigit() and len(g) == width for g in groups):
+        raise ValueError(f'{doc}: check the group transcription')
+    stream = ''.join(groups[1:])
+    if len(stream) % 4:
+        raise ValueError(f'{doc}: incomplete four-digit unit')
+    return groups[0], [stream[i:i+4] for i in range(0, len(stream), 4)]
 
 
 def units(doc):
@@ -87,7 +100,7 @@ def count(text):
 def decryption_lines(doc):
     K = key()
     sk = sheet_keys()[doc]
-    struck = {int(x) for x in sk['struck'].split(',') if x}
+    struck = {int(x) for x in sk['struck'].split(',') if x and x != '-'}
     # the struck groups are not in the body of the transcription; rebuild the numbering the decryption file uses
     lines, n = [], 0
     ind, us = units(doc)
@@ -140,7 +153,7 @@ def check():
         if (t['cipher_words'], t['holes']) != (w, h) or abs(t['read_share'] - round((w - h) / w, 3)) > 0.0005:
             bad.append(f'{doc}: counts differ from profile.json')
     fr = round((tw - th) / tw, 3)
-    print(f'all four: {tw} words, {th} holes, read share {fr} (profile fraction_read {prof["outcome"]["fraction_read"]})')
+    print(f'all sheets: {tw} words, {th} holes, read share {fr} (profile fraction_read {prof["outcome"]["fraction_read"]})')
     if abs(prof['outcome']['fraction_read'] - fr) > 0.0005:
         bad.append('fraction_read differs from the counts')
     for b in bad:

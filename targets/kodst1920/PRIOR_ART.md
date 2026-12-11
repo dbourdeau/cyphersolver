@@ -59,3 +59,38 @@ seen during the draft search; the one draft opened only after the table was froz
 in this target. The OCR of the draft pages was in the letter model used to build the first tables; the model was later
 rebuilt without it, but most of the earlier values were kept. The numbers in NOTES.md ("The key") are therefore retrospective checks of values on cipher text the
 table had not been fitted to, not blind tests of wording.
+
+
+## Additional telegrams checked on 11 December 2026
+
+The WBH 640 and 652 catalogue sweeps list 6655, 6756 and 7020 as open cipher sheets. The 6756 entry
+identifies p. 130 as another witness to the Bucharest message. The 41748/II and 25400a/II drafts are
+contemporary sources. The order on 647/2 p. 8 is related to 3842/II but has different wording.
+
+| Search | Result |
+|---|---|
+| Cyphersolver PRs in all states, 6655, 6756, 7020, Kod St, I.301.8.640 and I.301.8.652 | This contribution and an unrelated result on Alessandrino. The earlier issue search for rzymdwa, Militpologne and the shelfmarks found no relevant issue. |
+| Zenodo records, exact phrases I.301.8.640, I.301.8.652, Kod St I, 41748/II with Rewal, 3842/II with Bukareszt, 25400a/II, rzymdwa, Militpologne | No records returned. The earlier depositor checks for Shobrook and Prizmic found no matching deposit. |
+| GitHub code, first six Zenodo queries | Only research scripts for the shelfmarks. No reading located. |
+| Web search, “W depeszach Witka” “szyfrowany” 41748 Rewal, “Wyszkolić” “z Dow. Armji” “Suryna” 25400 1920, “3842/II” “Szyfr” Bukareszt 1920 kurjerem, “Kod St I” “I.301.8.640” 1920 cyphersolver | No matching reading located. |
+
+The searches of DECODE, Cryptiana, Lasry and the literature above apply to the system. The printed-source
+limits still apply. The 7020 draft and related correspondence had entered the earlier OCR corpus. All three
+readings use information seen during reconstruction. None is offered as a blind test.
+
+
+## The printed texts for Lida and Helsinki
+
+The catalogue entries 7169 and 6559 list the sheets as open. Two earlier publications give the contents,
+in whole or in part. Neither publication inspected here shows a numerical decryption of the WBH sheet.
+
+* **7169.** The searches “7401/III” Wilna Szeptycki, “29285/II” “7401/III” and “Sprawa Wilna w lipcu 1920 roku”
+  locate Wacław Jędrzejewicz, [Zeszyty Historyczne 17 (1970), pp. 140–141](https://kulturaparyska.com/pl/publication/download/2226#page=142).
+  The dispatch number, date, recipient and quoted wording match. The opening is also cited in Nowik (2004).
+* **6559.** Google Books fragments for Andrzej Pepłoński, *Wywiad w wojnie polsko-bolszewickiej 1919–1920*,
+  text at note 58, quote the question and summarize the telegram of 26 August to Col. Pożerski. Searches for
+  “czy w związku z obecną naszą sytuacją” Finlandia and “38106a” “38555” located no second decipherment.
+  The AAN document behind the quotation has not been inspected.
+* **Repository and deposits, 11 December 2026.** Cyphersolver PR numbers searched as text, 6559 and 7169.
+  Issue terms 38106a and 7401/III. GitHub code and Zenodo searches paired 38106a with Helsinki and 7401/III
+  with Lida. No earlier unit alignment appeared. The wider searches and limits above still apply.

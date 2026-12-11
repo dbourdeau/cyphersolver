@@ -1,4 +1,5 @@
 """Recover the digit substitution of each cipher sheet from the code's vocabulary alone (no plaintext).
+For frame members this is a retrospective refit after subtracting their recorded contributions.
 
     python3 targets/kodst1920/fit.py          # writes fit.json, checks the result against sheet_keys.tsv
 
@@ -21,19 +22,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def body(doc):
-    """Indicator and body groups of texts/<doc>_sheet.txt: clear text {..}, struck groups [struck ..], @ and # lines
-    are not cipher."""
-    groups = []
-    for line in open(os.path.join(HERE, 'texts', f'{doc}_sheet.txt'), encoding='utf-8'):
-        line = line.rstrip('\r\n')
-        if line.startswith(('#', '@')):
-            continue
-        line = re.sub(r'\{[^}]*\}', ' ', line)
-        line = re.sub(r'\[struck [^\]]*\]', ' ', line)
-        line = line.split('@')[0]
-        groups += re.findall(r'(?<!\d)\d{4}(?!\d)', line)
-    return groups[0], groups[1:]
+from replay import body
 
 
 def sheet_keys():
@@ -85,12 +74,24 @@ def search(groups, lp):
 
 
 def main():
-    lp, c = frame_logp()
+    full_lp, full_c = frame_logp()
     K = sheet_keys()
     out = {}
     ok = True
     for doc, k in K.items():
         ind, gs = body(doc)
+        lp, c = full_lp, full_c
+        if doc in ('6655', '7020', '7169', '6559'):
+            # Remove a member's recorded counts for the retrospective refit. The
+            # old frame omitted damaged groups and the joined pair on the Lida copy.
+            c = full_c.copy()
+            for i, g in enumerate(gs, 1):
+                if i in {'6655': (12, 13), '7169': (23, 27, 28), '6559': (37, 38)}.get(doc, ()):
+                    continue
+                c[int(''.join(k['tau'][int(x)] for x in g))] -= 1
+            if c.min() < 0:
+                raise ValueError(f'{doc}: frame counts inconsistent with recorded map')
+            lp = np.log((c + 0.05) / (c.sum() + 500) * 1e4)
         tau, score, margin = search(gs, lp)
         rng = random.Random(1920)
         nulls = []
