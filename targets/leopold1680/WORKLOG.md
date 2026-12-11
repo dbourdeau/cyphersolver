@@ -26,3 +26,4 @@
 - 2026-12-12 key comparison: directly applied five more numerical tables. Dörffler covers 237 certain groups and still yields no coherent run. No reading accepted.
 - 2026-12-12 transcription: aligned stroke observations for 73 groups with the numeric transcription. Five gaps and two uncertain marks are recorded. The full folio could not be retrieved in this session.
 - 2026-12-12 pair comparison: checked all seven published Dörffler transcriptions for 62 39. Each number occurs three times separately. The 1683 sample contains six instances of a different pair.
+- 2026-12-12 key comparison: printed the local contexts of all six 62 39 pairs under the available tables that map both values. None produced a continuous reading across the pair and its neighbors.

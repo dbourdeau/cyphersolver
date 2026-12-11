@@ -265,3 +265,18 @@ the literal output and the positions of the longest runs.
 · [Constable](../condestable1675/NOTES.md)
 · [Dörffler](../dorffler1682/NOTES.md)
 · [Charles XI](../charles1677/NOTES.md)
+
+### Literal context at all six occurrences of 62 39
+
+The candidate script now prints up to two adjacent groups on
+either side of each occurrence on the same line, with unassigned
+numbers in brackets. The first occurrence, at L2:5, is the only one
+in the published opening crop. Monterrey gives *b la g yo hazer un*
+there and *artilleria b g yo do cinquenta* at L18:5. Ronquillo
+gives *mi en li un [145] sa* and *[104] mi li un cu l* at those
+two sites. These yield isolated recognizable fragments without a
+continuous reading. For the Grana excerpt the opening gives
+*[52] ca le co [145] [30]*, and each of the other five contexts
+has at most one assigned neighboring group. The partial Grana
+table thus offers little evidence on how to divide *le co* into
+words. No value for the pair is accepted.

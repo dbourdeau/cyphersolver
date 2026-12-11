@@ -53,6 +53,7 @@ def check_other_period_keys(groups):
             output = " ".join(balbases[str(number)] or "·" for _, _, number, _ in block)
             print(f"  L{block[0][0]}:{block[0][1]} {len(block)} groups: {output}")
     print("Balbases pair:", [balbases.get(str(n)) for n in (62, 39)])
+    pair_contexts(groups, balbases)
     print("Wesselényi: certain groups in reversed alphabet:",
           sum(1 <= n <= 24 for n in certain), "of", len(certain))
 
@@ -63,6 +64,18 @@ def check_other_period_keys(groups):
           len(covered), "of", len(certain), "groups;", len(set(covered)), "values")
     for number in (30, 36, 39, 44, 50, 62, 108, 224):
         print(f"  {number}: plain {carpio.get(str(number))}, struck {carpio.get(f'{number} (struck)')}")
+
+
+def pair_contexts(groups, key):
+    if not all(str(number) in key for number in (62, 39)):
+        return
+    for i, (first, second) in enumerate(zip(groups, groups[1:])):
+        if first[0] != second[0] or first[2:] != (62, False) or second[2:] != (39, False):
+            continue
+        context = groups[max(0, i - 2):i + 4]
+        literal = [("?" if doubtful else (key.get(str(number), f"[{number}]") or "·"))
+                   for line, _, number, doubtful in context if line == first[0]]
+        print(f"  L{first[0]}:{first[1]} pair context: {' '.join(literal)}")
 
 
 def check_numeric_tables(groups):
@@ -86,6 +99,7 @@ def check_numeric_tables(groups):
         line, column = longest[0][:2]
         literal = " ".join(key[str(number)] or "·" for _, _, number, _ in longest)
         print(f"  Longest run (L{line}:{column}, {len(longest)} groups): {literal}")
+        pair_contexts(groups, key)
 
 
 def main():
@@ -107,6 +121,7 @@ def main():
             runs.append(run)
     pairs = [groups[i][:2] for i in range(len(numbers) - 1) if numbers[i:i + 2] == [62, 39]]
     print("Grana le-co:", pairs)
+    pair_contexts(groups, {str(number): value for number, value in key.items()})
     low = [g for g in groups if g[2] < 100]
     print(f"Cg.52 below both series: {len(low)}, including {sum(not g[3] for g in low)} certain")
     print("Cg.51 above 188:", [(l, c, n) for l, c, n, _ in groups if n > 188])
