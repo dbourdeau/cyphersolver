@@ -232,3 +232,34 @@ and (4, 278)–(112, 350) for the first occurrence,
 (1002, 145)–(1140, 212) for the earlier *que*.
 [BnF detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+
+## The signs between que and qu’ilz
+
+The crop resolves the order after *secours*. Positions
+4.26–33 give the following comparison:
+
+| Positions | Visible forms | Reading supported elsewhere |
+| --- | --- | --- |
+| 26 | Looped 6-like form | *que* |
+| 27–29 | Short curl, three dots, looped form with a heavy descender | **l o l** in the published letter comparisons |
+| 30 | Tall double curl with a short hooked foot | Proposed *qu’il* at 2.22 |
+| 31 | Closed backward loop with a small low dot | Unresolved |
+| 32–33 | Crossed loop and 9 | **ve**, the start of *veullent* |
+
+The tall curl at position 30 has the two opposite
+turns of 2.22 and differs from the broad loop at 29.
+The latter resembles the position-30 **l** in line 5.
+Using those comparisons, the three intervening signs
+give `lol`, where the slip gives *l’on dict*. A reading
+of *dict* would require additional values or missing
+signs. The six-line block spells *edict* at 6.21–25
+with separate signs for **d i c t**, none in the
+intervening span. Keep *dict* from the slip and
+the proposed plural continuation at 4.31 open.
+
+Use (1010, 177)–(1400, 246) for line 4 and
+(900, 70)–(980, 128) for the line 2 curl, on the
+1432 × 361 detail. The comparison treats the earlier
+*qu’il* value as provisional.
+[BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+· [Slip transcription](slip_fr.txt)
