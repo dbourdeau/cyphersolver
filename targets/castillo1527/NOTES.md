@@ -1560,6 +1560,8 @@ type removed:
 ~~~python
 from collections import Counter
 
+from capacity_check import pattern_at
+
 for face in ("179r", "179v"):
     words = [
         w for w in outside if w["status"] == "read"
