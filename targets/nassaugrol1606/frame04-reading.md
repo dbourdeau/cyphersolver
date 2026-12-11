@@ -556,6 +556,15 @@ file. This records marriage-related business beyond the
 contract itself. The catalogue supplies no Hague date or
 connection to the cipher passage. [Wiesbaden file inventory](https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=1794319)
 
+The wider crop of *Sachen halben zu* (frame 4
+x=1370–1620, y=880–920) shows a longer handwritten
+word between *zu* and *hat*. Its middle has a thick
+horizontal stroke, and the final strokes are low.
+The word likely supplies the infinitive in a
+construction of obligation, *zu … hat*. Its internal
+letters remain too crowded to decide whether the
+obligation was to stay or to do something else.
+
 The end of the *Sachen halben* line supplies further clear
 context (frame 4 x=1570–1940, y=880–914). The words after
 *hat* appear to read *wie E. L. L. auß* [three cipher
