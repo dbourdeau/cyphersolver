@@ -5431,3 +5431,26 @@ for spelling, occurrences in words.items():
             print(spelling, len(spelling), shared)
 print(counts)
 ~~~
+
+### Two usage controls from Santo Domingo, April 1538
+
+The report to Charles V of 10 April 1538 (AGI,
+**SANTO_DOMINGO,49,R.9,N.59**) gives the total burden of a
+galleon and two caravels as about 100 and 50 *toneles*,
+respectively. It later gives 150 *toneles* for a French
+*nao*. Alongside the Deba charter, where *toneles* counts a
+portion of the cargo, this confirms that the unit alone
+cannot distinguish freight space from total burden. It
+keeps *toneles* historically admissible as a unit when
+testing the cipher, although it fares worse than
+*toneladas* in the capacity comparison above.
+
+In the same report the writers tell the men at the sugar
+mills to put themselves *a rrecabdo* after a raid and
+describe securing the city and its port with the same
+phrase. This independently supports the defensive sense
+of the conjectural phrase in Castillo's town passage.
+The Santo Domingo spelling is evidence for the phrase's
+usage. The missing **l** in Castillo's *mal* still depends
+on the cipher reading.
+[Santo Domingo report, ff. 1v–2r, diplomatic transcription](https://firstblacks.org/es/manuscripts/fb-primary-070-manuscript/)
