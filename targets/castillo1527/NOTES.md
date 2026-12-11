@@ -4370,3 +4370,37 @@ remains conjectural. Replay the earlier freight-price
 comparison with the two exclusions above, span 202–214
 and the candidates in this table.
 [Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+### 12 December 2026 — Testing the original phi label in trabajo
+
+The preliminary transcription grouped r.5.10 with
+`phi`. The native recto shows why the revised
+`rightLegLoop` label is preferable. In r.5.10 the
+lower oval returns up at its right edge and a second
+stroke descends on the right. In the nearby `phi`
+examples r.4.6, r.4.18 and r.6.9, the principal stem
+continues down through the lower oval. Compare these
+upright half-open crops in that order, starting with
+r.5.10: (654, 683, 692, 714),
+(520, 652, 553, 684), (927, 651, 963, 685) and
+(611, 724, 651, 762).
+[Native recto, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+
+Withhold the opening through the first *causa* (1–98)
+and the town narrative (417–573). The remaining recto
+gives `tra?a?o` at 82–88. The remaining verso gives
+`tra?a??`. The accepted examples of `phi` outside
+those ranges give three **n** witnesses on the recto
+and one on the verso. Merging r.5.10 back into that
+family would therefore yield `tra?ano` on the
+combined evidence. It would introduce an extra
+disagreement with all the attested travel spellings
+tested above. The separate label preserves the visible
+difference while leaving **j**, **x** and **i** open.
+Under these exclusions the **b** witness has also been
+held out. The word stays conjectural.
+
+Replay the accepted-word comparison above at 82–88 with
+the two exclusions here. To test the merger, substitute
+`phi` for sign 87 in the sign array before calling
+`pattern_at` with the same evidence.
