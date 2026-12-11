@@ -95,3 +95,20 @@ unresolved.
 Run `python inspect_signs.py /path/to/scans arches.png --context r10.10 r11.17 r13.11 r5.11 v5.18 v6.21`.
 After these checks the latest ledger covers **820 of
 1,108** positions in **93** full-form families.
+
+### The downward cup at r5.11
+
+The mark at **r5.11** has its own foreground strokes:
+a horizontal crossed by a short rising upright, with
+an angular bowl below. The pointed outline rising on
+the opposite face at v5.18 is a separate trace. The
+rounded, smaller loop at r6.21 has no such upright.
+R10.28 has a small rounded loop and two detached upper
+ticks. R2.19 has a similar downward outline, but its two
+uprights and dark overlap remain hard to separate across
+the two scans. Record r5.11 as a singleton and leave
+r2.19 unclassified. This raises the classified count to
+**821 of 1,108**, in **94** full-form families.
+
+Run `python inspect_signs.py /path/to/scans cups.png r5.11 r2.19 r6.21 r10.28 v5.18`
+for the underlying comparison.
