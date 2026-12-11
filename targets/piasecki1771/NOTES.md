@@ -58,6 +58,8 @@ Each suite ran the identical #4980-only SA fitter (`2000` steps, zero Row-9 hint
 
 Interpretation: Under identical 2,000-step single-restart SA with zero Row-9 hints, Suite 1 (`P=3`) beats shuffled `#4980` on `o5` (`p=0.00990` Regime A, `p=0.02970` Regime B), while Suite 2 (`C_4`) beats shuffled `#4980` on `m5_spaced` (`p=0.03960` in both regimes) and shows elevated `#4938_p2` Row-9 cutout concentration (`4/5` vs control mean `2.47`/`2.60`), though single-restart `o5` is modest (`p=0.099`/`0.119`). Together with the multi-restart `#4980`-only C4 blind `#4938` score (`o5=-2.7711`, `m5_spaced=-2.4538`), this confirms shared grille geometry while showing that full-page continuous reading remains open.
 
+Not in the repository: the C4 and V4 fitters and the 200-trial control script (1,021 s run) are not shipped; `verification/` holds only the frozen v1 measurement (`measure_grille_holdout.py`). The control results above cannot be rerun from this folder. The C4 row of the Stage 22 comparison was fitted with the Row-9 hint (`pin_r09=True`); the shuffled controls used zero Row-9 hints, so they test a different fit from `key.tsv`.
+
 ## Transcription doubts
 - 18th-century Polish cursive lookalikes across `#4980` and `#4938` (`dz` ligatures, `4938_p2_R06 c07 sluz`, `4938_p1_R03 c15 ciem`, `4980_p2_R03 c09,c13 cha/la,`, `4980_p2_R02 c14 klo,`, `4980_p2_R08 c09 Maz`, `4980_p3_R03 c08 la`) - read: verified on calibrated 12x/120x audit crops in `transcription_v16.txt`; checked: image, decode, transcription
 - Unlined freehand row/column drift on 5 rows (`4980_p1_R01`, `4980_p2_R13`, `4980_p2_R18`, `4980_p2_R19`, `4980_p4_R14`) and 7 staggered `(c <-> c+1)` pairs - read: aligned to 20-column grid coordinates; checked: image, decode, transcription
