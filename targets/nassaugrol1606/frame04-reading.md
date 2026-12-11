@@ -134,7 +134,13 @@ its final arch has a compact interior point below
 the top bar. The replay now reads that sign as n,
 completing *begeben* under the lower grid. The following outlines support *entschleisen* (modern
 *entschließen*), with **ei** and a single internal **s** in the
-proposed spelling. The transition between the words stays open.
+proposed spelling. In the native crop x=1372–1506,
+y=1089–1127, the final arch has a distinct mark
+between its uprights. The arch near the start has
+darker ink attached to its top bar and no similarly
+clear point. The replay records final n and leaves
+the earlier n provisional. The transition between
+the words stays open.
 Farther right in the same line the shapes support *mitteler Zeit*.
 On the next line *gelegen bin* precedes the words leading into
 *an meinem orth zu freden*. These are partial clauses.
