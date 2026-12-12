@@ -630,3 +630,11 @@ as tentative.
 June court readings, the October reference to Adorno's plan and
 all seven May instances of lif. The second March occurrence still
 fails. The March reading marks *proveer* and *tratamento* tentative.
+
+### Piero and the reply about Cremona
+
+[May f. 65v.3–7 and the provisions question](r9610/cremona.md).
+Piero fits the five transcribed letters. Reports of his departure
+and the size of his company suggest Piero Longena. The surname
+remains open in the separate trial. Check the fourth sign of
+*cinquenta*, the division of req and the punctuation after *suya*.

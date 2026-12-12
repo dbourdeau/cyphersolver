@@ -11,3 +11,4 @@
 - Compared the March veneciano with both June passes. Checked Sanuto XXXIII cols. 14 and 247 for tem and recorded the conflicting June transcription at nog. Marked the numerical range provisional. No key or benchmark change.
 - Matched Ada in the March transcript to Sanuto XXXIII cols. 9 and 12. Checked both xig groups in the warning to Adorno and the separated letter pairs. Left Rivolta out of the reading and retained two tentative words.
 - Aligned pil twice to the June court text and compared the October line break with CSP Spain II no. 491. Tested lif at seven May positions and both March sites. Kept the March 27r.28 verb open. Compared all five full trials with the prior supplement.
+- Checked R9607 65v against Sanuto XXXIII cols. 186, 235–236, 269 and 395. Compared Piero and cinquenta across the five primary transcriptions by lot. Kept the surname and two May uses of dug unresolved. Saved the 146-line May trial separately.
