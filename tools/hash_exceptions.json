@@ -376,6 +376,54 @@
    "kind": "filed-elsewhere",
    "matches_commit": null,
    "reason": "the stamped STAMP_LOG.txt (log of an earlier attempt at 12:38:50 UTC that got no token) is filed as covered/STAMP_LOG.txt beside it, which matches the recorded hash; the STAMP_LOG.txt at this path is the log of the 12:39:48 stamp itself (timestamps/README.md, PR #1779)"
+  },
+  {
+   "manifest": "targets/castillo1527/verification/MANIFEST_v1.sha256",
+   "file": "lang/models.json",
+   "sha256": "af9a8408dda5d416d3518901e74adb731d57d9b7a871a876a33e731303b36db7",
+   "kind": "edited-after",
+   "matches_commit": "df35e0bb8ba",
+   "reason": "deliberate later edit: the Abbasid Arabic model ar-jahiz was added to the shared registry for PERF 844 (30c278684d6, #2003); the recorded hash matches the file at df35e0bb8ba (2026-12-08)"
+  },
+  {
+   "manifest": "targets/castillo1527/verification/MANIFEST_v1.sha256",
+   "file": "lang/sources.json",
+   "sha256": "52f2c891c690de476ed568aad0c38585ecf4ce1dbb48471d596d67a6cbd06de2",
+   "kind": "edited-after",
+   "matches_commit": "df35e0bb8ba",
+   "reason": "deliberate later edit: the corpus for the ar-jahiz model was added to the shared registry for PERF 844 (30c278684d6, #2003); the recorded hash matches the file at df35e0bb8ba (2026-12-08)"
+  },
+  {
+   "manifest": "targets/macdonald1891_tupper/SHA256SUMS",
+   "file": "targets/macdonald1891_tupper/profile.json",
+   "sha256": "2650c58e55ca1850266c0dab8a6c87263b27ca85abdab4b48fe8375eb6c780f5",
+   "kind": "edited-after",
+   "matches_commit": "932c698d404",
+   "reason": "deliberate later edit: the maintainer review of #1995 added the reading_review block (fb96cd8cc66); the recorded hash matches the file at 932c698d404 (2026-12-11)"
+  },
+  {
+   "manifest": "targets/macdonald1890_caron/SHA256SUMS",
+   "file": "targets/macdonald1890_caron/profile.json",
+   "sha256": "c693a9c9282f93bfce45d99de622395c183d4c2a990b3b723617d58235f19d56",
+   "kind": "edited-after",
+   "matches_commit": "22b523c983f",
+   "reason": "deliberate later edit: the maintainer review of #1984 added the reading_review block (8875a38e08c). The recorded hash matches the file at 22b523c983f (2026-12-11)."
+  },
+  {
+   "manifest": "targets/macdonald1891_scarth/SHA256SUMS",
+   "file": "targets/macdonald1891_scarth/profile.json",
+   "sha256": "cba6e389575a7ab3ce78247d4c1e58ecedd0f5f7b2feac8abd069cf7a53b1193",
+   "kind": "edited-after",
+   "matches_commit": "104d95c524d",
+   "reason": "deliberate later edit: the maintainer review of #1996 added the reading_review block (7a47ac89392). The recorded hash matches the file at 104d95c524d (2026-12-11)."
+  },
+  {
+   "manifest": "targets/macdonald1891_vanhorne/SHA256SUMS",
+   "file": "targets/macdonald1891_vanhorne/profile.json",
+   "sha256": "fd575cd87dc7c9468303322dcfa9cdf8e8db8ef4c1d73bc7092f97b0fa041480",
+   "kind": "edited-after",
+   "matches_commit": "99b65dd9039",
+   "reason": "deliberate later edit: the maintainer review of #1997 added the reading_review block (739132b58e1). The recorded hash matches the file at 99b65dd9039 (2026-12-11)."
   }
  ]
 }
