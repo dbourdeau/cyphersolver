@@ -4,4 +4,4 @@ Translation of 6309_reading.md (catalogue 6309, disp. 53355, 16 Nov 1920). Squar
 
 ## Translation
 
-In [your] telegram no. […] of 14 November the end is [missing]. Repeat from the [words?] "I answered [that?] […]" [to] the [end?]
+In [your] telegram no. 26[…] of 14 November the end is [missing]. Repeat from the [words?] "I answered [that?] […]" [to] the [end?]

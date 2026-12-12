@@ -4,4 +4,4 @@ Translation of 6806_reading.md (catalogue 6806, Sz. No. 8563/II, 27/28 February 
 
 ## Translation
 
-Make efforts at once so that a senior [authoritative] officer comes to [Warsaw] with the [Latvian] [delegation], [if] [possible] the [chief] [of staff] of the [Latvian] [army] himself. If the [Latvian] government agrees to this, Captain [Myszkowski] is to [accompany] him to [Warsaw].
+Make efforts at once so that a senior [authoritative] officer comes to [Warsaw] with the [Latvian] [delegation], [if] [possible] the chief of staff of the [Latvian] [army] himself. If the [Latvian] government agrees to this, Captain [Myszkowski] is to [accompany] him to [Warsaw].

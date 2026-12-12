@@ -4,4 +4,4 @@ Translation of 6658_reading.md (catalogue 6658, disp. 40905, 18 Sep 1920). Squar
 
 ## Translation
 
-[As of] […] [September] you, [General], will […] [return] home for the […] of […] important […]ji. The duties are to be assign[ed] to the new […] […]owi […]n[…] and […] is to be lef[t] for inform[ation]. [Pogorski].
+[As of] […] [September] you, [General], will […] [return] home for the […] of […] important […]ji. The duties are to be assign[ed] to the new […] […]owi […]n[…] and […] is to be lef[t] for inform[ation]. Pogorski.

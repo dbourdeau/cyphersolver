@@ -4,4 +4,4 @@ Translation of 6378_reading.md (catalogue 6378, disp. 48444, 25 Oct 1920). Squar
 
 ## Translation
 
-A Bolshevik press radio bulletin gives news of a [ra…] of [Red] cavalry by way of […]sk – Bolsh[oi] Takma[k] – [Gulyaipole] [and] of [great] […] [achieved] in it, and of the killing of […] […]abo[…] […]. Give the details [exactly] and [report] the matter of Wrangel's [latest] defeats […]
+A Bolshevik press radio bulletin gives news of a [ra]id of [Red] cavalry by way of […]sk – Bolsh[oi] Takma[k] – [Gulyaipole] [and] of [great] […] [achieved] in it, and of the killing of […] […]abo[…] […]. Give the details [exactly] and [report] the matter of Wrangel's [latest] defeats […]

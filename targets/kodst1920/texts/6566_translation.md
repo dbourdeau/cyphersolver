@@ -4,4 +4,4 @@ Translation of 6566_reading.md (catalogue 6566, disp. 38259a, 29 Aug 1920). Squa
 
 ## Translation
 
-In reply to [your] no. [16…]. Colonel […] […]wicz [left] on the [22]nd […] for the Lithuanian [legation] in [Kaunas]. Consult him about the [internees]. From the […] [cipher] […]. The colonel has […] possesses only a [special] cipher. Communicat[ion] with him will be […] by courier or by […] telegram […].
+In reply to [your] no. [16]44. Colonel […] […]wicz [left] on the [22]nd […] for the Lithuanian [legation] in [Kaunas]. Consult him about the [internees]. From the […] [cipher] […]. The colonel has […] possesses only a [special] cipher. Communicat[ion] with him will be […] by courier or by […] telegram […].

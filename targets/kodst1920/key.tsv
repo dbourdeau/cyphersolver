@@ -34,6 +34,7 @@
 # Opus additions 16 (6476, 6649, 6656, 6657, 6683, 7008, 7010, 7025, 6323, 6360): GPT-6.3 Astra readings (test A) vetted by the cross-provider re-review of Claude Opus 5.5 after the phase-6 application or, for 6323 and 6360, its spot-check of the follow-up fixes; new rows take the value of the lab table of record those reviews used (sha256 2b2cd8dc4bd1a4aa...) at the lower grade where the current table (eeea0636bdd4ccb2...) gives the same value, values first given later at C; existing rows keep their grade.
 # Opus additions 17 (6264, 6307, 6357, 6368, 6411, 6426, 6447, 6500, 6555, 6557, 6652, 6658, 6668, 6687): GPT-6.3 Astra readings of its fifth pass vetted by the cross-provider re-review of Claude Opus 5.5 (work/astra_t5/REREVIEW_OPUS.md); new rows take the value and grade of the lab table of record that review used (sha256 eeea0636bdd4ccb2..., phase 7b); existing rows keep their grade.
 # Opus additions 18 (7163): GPT-6.3 Astra reading (test A) vetted by the cross-provider re-review of Claude Opus 5.5 after the phase-6 application; new rows take the value of the lab table of record that review used (sha256 2b2cd8dc4bd1a4aa...) at the lower grade where the current table (eeea0636bdd4ccb2...) gives the same value, values first given later at C; existing rows keep their grade.
+# Phases 6, 6b, 7 and 7b of 12 Dec 2026 (VALUE_CONFLICTS.md sections 11-12): decided values used here take the decided value and grade of the table of record (eeea0636…), except where a text here does not bear the raise (listed in NOTES.md).
 unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0001		C	-	-	-	6323:105	1	0	6323: open code, no value; left unread.
 0011		C	-	-	-	6391:4 6725:120	3	0	6391: open code, no value; left unread.
@@ -49,7 +50,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0049	je	B	6413 and 6442 zda-je się, 6662 i je-go, 7026 ze swo-je-j. Generic join.	-	je	6850:19 6405:12 6662:13 6662:52 6375:12 6381:31 6480:2 6505:14 6579:51 6750:19 6511:17 6800:75 7022:9 6753:44 6432:41 6267:38 6429:47 6465:78 6683:60 6557:29	38	10	-
 0051		C	-	-	-	6426:20 6426:55	2	0	6426: open code, no value; left unread.
 0052	^6	B	wysłan-y in draft 3831A/II, compare 6756	-	zaznacz	6756:19 6444:17 6579:72 6659:87 6420:81 6306:32 6500:8	22	1	Proposed length sign following the head.
-0061	gor	C	table of record: F=gor~C B=gor~C V=gor~C W=gor~C	-	gor	6844:81 6426:22 6658:50	5	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+0061	gor	B	table of record: F=gor~C B=gor~C V=gor~C W=gor~C	-	gor	6844:81 6426:22 6658:50	5	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): gor, grade B (was gor, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 0065		C	-	-	-	6378:21	1	0	6378: open code, no value; left unread.
 0066	miaro	C	draft of 8563/II (647/2 p. 50)	-	-	6806:20 6420:50 6411:66	3	1	-
 0067	lu	C	main t19: Pe-t-lu-ry (3 telegrams), Lu-e-t-wi-t-z (6435), s-ty-lu, part-end words P-lu-v-ia, Be-l-lu-m, Co-e-lu-m	-	-	6435:13 6588:10 7008:3	14	2	Grade C: the tables give l or lu.
@@ -67,9 +68,9 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0118	i	B	6442.0.458=i, 3831A.0.48=i	7169 print	i	7169:129 6435:44 7057:38 6510:82 6733:53 6745:18 6449:46 6449:69 6560:89 6796:31 6800:65 6420:79 6491:58 6267:33 6323:124 6323:131 6357:77 6426:52 6557:33 6668:78 6668:107	68	7	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 0124	wiadomości	B	table of record: F=wiadomości~B B=wiadomości~B V=wiadomości~B W=wiadomości~B	-	wiadomości	6305:23 7021:74 6807:7 6808:8 7166:60	11	0	Table of record of 12 Dec 2026 (agree).
 0125	st	B	table of record: F=st~B B=st~B V=st~C W=st~B	-	-	6449:38 6449:67	5	1	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
-0127		C	-	-	-	6478:44 6443:17	4	0	6478: open code, no value; left unread.
+0127	powrot	B	-	-	-	6478:44 6443:17	4	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): powrot, grade B (was no value, C). 6478: open code, no value; left unread.
 0132	u	A	main t19: 6442 | confirmed by draft 269, 3831A | confirmed by draft 269, 3831A, 3897A	-	u	6311:7 6311:14 6435:50 6478:48 6488:37 6742:14 6579:57 6739:9 6752:20 6449:71 6725:58 6799:12 6432:91 6578:26 6363:55 6420:75 6420:95 6429:65 6443:18 6656:99 6360:22 6368:19 6411:18 6658:14 6668:120 7163:43	64	13	-
-0137		C	-	-	-	6478:5 7010:38	2	0	6478: open code, no value; left unread.
+0137	lotnictwo	C	-	-	-	6478:5 7010:38	2	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): lotnictwo, grade C (was no value, C). 6478: open code, no value; left unread.
 0143		C	-	-	-	6367:30 6736:24	2	0	6367: open code, no value; left unread.
 0146	ni	B	table of record: F=ni~B B=ni~B V=ni~B W=ni~B	-	-	6391:3 6510:31	7	0	Table of record of 12 Dec 2026 (agree).
 0147	jednak	B	table of record: F=jednak~B S=jednak~B W=jednak~B	-	-	6733:31 6750:55 6659:77	8	2	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
@@ -273,7 +274,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0926	nazwisk	B	draft of 222a/II (630/1 p. 51)	-	-	6730:3 6678:16 7170:35 6557:9	3	2	-
 0927	red	C	table of record: 	-	-	6402:24 7022:11	6	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Given after the review of these texts (the reviewed table has no row); grade C here. Only the first 3 letters of the entry redakc are used before the sign.
 0929	termin	B	table of record: F=termin~B B=termin~B V=termin~B W=termin~B	-	-	7160:76 6420:92 6420:112	10	0	Table of record of 12 Dec 2026 (agree).
-0931	syberja	C	table of record: 	-	-	6835:54 6846:20	3	0	Value from the table of record rebuilt after phase 5 (41961479…; VALUE_CONFLICTS section 10), given after the review of these texts: grade C here (the table before phase 5, 0bcbb6f7…, has no value).
+0931	syberja	B	table of record: 	-	-	6835:54 6846:20	3	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): syberja, grade B (was syberja, C). Value from the table of record rebuilt after phase 5 (41961479…; VALUE_CONFLICTS section 10), given after the review of these texts: grade C here (the table before phase 5, 0bcbb6f7…, has no value).
 0938	aż	B	table of record: F=należy~C B=należy~C V=należy~C W=należy~C	-	należy	6831:52 6360:81	8	0	Phase-4 decision (VALUE_CONFLICTS.md section 9, held-out test pre-registered; table of record 0bcbb6f7…): aż (was należy, C).
 0941	dyspozycj	B	Astra table: southern Baltic do [..]-i Oddziału II Nacz. Dow. (3 texts), do [..]-i pana (6311), z funduszu [..]-.. (6315)	-	-	6367:17 6311:23 6375:16 6511:8	8	0	-
 0942		C	-	-	-	6478:70 6750:37	2	2	6478: open code, no value; left unread.
@@ -290,7 +291,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0978	się	C	cofa-ją się, tocz-ą się and wycofuj-e się	-	,	6559:14 6678:5 6405:71 6370:10 6579:9 6551:19 6560:47 6560:99 6573:32 6566:27 6308:64 6443:13 6656:14 6555:19 6652:48	29	0	Grade C (was B): lanes differ: main t19 gives się; Baltic tb3 gives się; southern v18 gives ,.
 0983		C	-	-	-	6399:29	2	0	6399: open code, no value; left unread.
 0988	zupełn	C	table of record: F=zupełn~C B=zupełn~C V=zupełn~C W=zupełn~C	-	-	6357:62	2	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, C).
-0989	ują	C	table of record: 	-	-	6476:72	4	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided). Given after the review of these texts (the reviewed table has no row); grade C here.
+0989	ują	B	table of record: 	-	-	6476:72	4	0	Phase 7b (decisions_phase7b.tsv; table of record eeea0636…): ują, grade B (was ują, C). Table of record of 12 Dec 2026 (sha256 eeea0636…, decided). Given after the review of these texts (the reviewed table has no row); grade C here.
 0992	5	C	table of record: V=5~C W=5~C	-	-	6500:12	8	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, C).
 0996	nowo	C	With pla in 6290 and 640/4 p. 35. In 7034 the cut needed for Finów is uncertain	-	-	7034:29 7013:29 6652:50	9	0	Grade C: only t19 and tb3 of the three lane tables carry the unit, and the rule of this key lets a grade C unit rise to B only when all three give at least B (Codex review of 12 Dec 2026).
 0998	akcj	B	table of record: F=akcj~B B=akcj~B V=akcj~B W=akcj~B	-	akcj	6659:71 7013:42 6403:36 6308:72 6411:11	17	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
@@ -369,7 +370,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1250	ych	A	6442.0.246=ych 269.0.9=ych 269.0.65=ych	-	ych	6843:38 6481:18 6378:39 6553:33 6493:23 6799:32 7013:45 6314:8 6683:87 7025:58 6323:23 6360:43 6360:87 6307:4 6307:94 6652:24 6658:21	40	13	-
 1253		C	-	-	-	6796:4 7163:23	3	0	6796: open code, no value; left unread.
 1254		C	-	-	-	6851:49	2	0	6851: open code, no value; left unread.
-1255		C	-	-	-	6478:73 6368:6	6	0	6478: open code, no value; left unread.
+1255	poczyni	B	-	-	-	6478:73 6368:6	6	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): poczyni, grade B (was no value, C). 6478: open code, no value; left unread.
 1270	ja	B	table of record: F=ja~B W=ja~B	-	-	6742:12	3	2	Table of record of 12 Dec 2026 (agree).
 1282	rzecz	B	table of record: F=rzecz~C B=rzecz~C V=rzecz~B W=rzecz~B	-	rzecz	6579:40 6323:50	3	0	Table of record of 12 Dec 2026 (agree).
 1285	poselstwo	B	main t19: draft 269 | grade restored after review T5 (was promoted by a repeated merge)	-	-	6410:27 6739:54 6551:5	5	2	-
@@ -402,7 +403,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1414		C	-	-	-	6505:12	1	0	6505: open code, no value; left unread.
 1418	kor	C	the name Kor-ost-eń (here; one place), with the raid and its date in the 6442 print; length sign 4062 follows	-	-	6405:41	1	0	Grade C (was B): no lane table has this unit; set only from this telegram (Korosteń).
 1419	wówczas	B	7169 print, position 54	-	-	7169:54	1	0	-
-1424	le	C	table of record: F=le~C B=le~C V=le~C W=le~C	-	-	6789:5 6360:14	3	2	Table of record of 12 Dec 2026 (C).
+1424	le	B	table of record: F=le~C B=le~C V=le~C W=le~C	-	-	6789:5 6360:14	3	2	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): le, grade B (was le, C). Table of record of 12 Dec 2026 (C).
 1440	bre	B	table of record: F=bre~B B=bre~B V=bre~B W=bre~B	-	-	6488:8	12	0	Table of record of 12 Dec 2026 (agree).
 1443		C	-	-	-	6323:66 6360:98	5	0	6323: open code, no value; left unread.
 1444	tych	B	table of record: F=tych~B B=tych~B V=tych~B W=tych~B	-	-	6381:39 6846:54 6426:36	8	3	Table of record of 12 Dec 2026 (agree).
@@ -440,7 +441,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1595		C	-	-	-	6800:72 6465:66 6658:35	2	2	6800: open code, no value; left unread.
 1597	amunicji	B	table of record: 	-	-	6849:37 7022:65	4	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): amunicji (grade B in the lab; B here).
 1605	-go	B	table of record: W=-go~B	-	-	6742:24	4	2	Table of record of 12 Dec 2026 (single).
-1606	komisja	C	table of record: 	-	-	6750:29 6846:1	0	6	Value from the table of record rebuilt after phase 5 (41961479…; VALUE_CONFLICTS section 10), given after the review of these texts: grade C here (the table before phase 5, 0bcbb6f7…, has no value).
+1606	komisja	B	table of record: 	-	-	6750:29 6846:1	0	6	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): komisja, grade B (was komisja, C). Value from the table of record rebuilt after phase 5 (41961479…; VALUE_CONFLICTS section 10), given after the review of these texts: grade C here (the table before phase 5, 0bcbb6f7…, has no value).
 1610	ów	B	table of record: F=ów~B B=ów~B V=ów~B W=ów~B	-	ów	7021:39 6744:50 6493:25 6493:45 6668:70	24	7	Table of record of 12 Dec 2026 (agree).
 1613		C	-	-	-	6725:128	0	0	6725: open code, no value; left unread.
 1615		C	-	-	-	7057:52 6465:48	8	0	7057: open code, no value; left unread.
@@ -477,7 +478,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1758	z	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50); draft of 3897A/II (647/2 p. 19)	z	6806:6 7020:22 6435:18 6444:21 6497:14 7021:81 7057:26 7160:22 6742:122 6830:5 6809:42 7032:1 6733:81 6739:39 6752:38 6835:38 6851:48 6402:46 6402:66 6560:102 6573:24 7058:58 7166:51 6376:5 6312:3 7019:8 7019:24 6467:42 6467:63 6691:44 6267:24 6308:50 6308:85 6359:56 6390:24 6399:59 6401:12 6429:25 6656:7 7025:56 6357:5 6652:6	88	16	-
 1759	zdoby	B	table of record: F=zdoby~B B=zdoby~B V=zdoby~B W=zdoby~B	-	-	7021:65 6480:57	6	9	Table of record of 12 Dec 2026 (agree).
 1769	ów	B	main t19: 6442	-	ów	6481:12 6733:17 6799:34 6303:35 6426:47 6447:27	20	3	-
-1770	czyta	C	table of record: F=czyta~C B=czyta~C V=czyta~C W=czyta~C	-	-	6432:9	1	1	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+1770	czyta	B	table of record: F=czyta~C B=czyta~C V=czyta~C W=czyta~C	-	-	6432:9	1	1	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): czyta, grade B (was czyta, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 1772		C	-	-	-	6305:21 6467:46	2	0	6305: open code, no value; left unread.
 1773		C	-	-	-	6370:17 7032:31	3	0	6370: open code, no value; left unread.
 1776	o	B	Astra table: crib 6442.0.60=o	-	o	6388:44 7160:67 6480:61 6809:69 6725:98 6799:16 7166:48 6420:32 6686:26 6390:39 6412:29 6360:90 6307:92 6357:30 6555:33	46	11	-
@@ -508,7 +509,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1884	be	A	table of record: F=be~A W=be~A	-	-	6725:73 7058:27 6401:2 6360:12 6555:25	8	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 1893		C	-	-	-	6410:5 6309:8	5	0	6410: open code, no value; left unread.
 1902	sta	B	table of record: F=sta~B B=sta~B W=sta~B	-	-	6587:23 7025:43	5	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
-1904		C	-	-	-	6725:68	2	0	6725: open code, no value; left unread.
+1904	zu	C	-	-	-	6725:68	2	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): zu, grade C (was no value, C). 6725: open code, no value; left unread.
 1912	protest	B	7169 print, position 53	-	-	7169:53	6	0	-
 1914	kin	B	table of record: W=kin~B	-	-	6809:92 6844:64	0	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (single).
 1916		C	-	-	-	6432:86	3	0	6432: open code, no value; left unread.
@@ -563,14 +564,14 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2105	dal	B	table of record: F=dal~B B=dal~B V=bliż~C W=dal~B	-	-	6789:13 6789:20 6753:30 6683:54	5	0	Table of record of 12 Dec 2026 (agree).
 2108		C	-	-	-	6579:32	2	0	6579: open code, no value; left unread.
 2110		C	-	-	-	6588:29	0	1	6588: open code, no value; left unread.
-2113	prac	C	table of record: F=prac~C B=prac~C V=prac~C W=prac~C	-	prac	6808:11	6	1	Table of record of 12 Dec 2026 (C).
+2113	prac	B	table of record: F=prac~C B=prac~C V=prac~C W=prac~C	-	prac	6808:11	6	1	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): prac, grade B (was prac, C). Table of record of 12 Dec 2026 (C).
 2116		C	-	-	-	6360:28	2	0	6360: open code, no value; left unread.
 2122		C	-	-	-	6307:46	2	1	6307: open code, no value; left unread.
 2127		C	-	-	-	6736:18	0	0	6736: open code, no value; left unread.
 2139	warszaw	B	draft of 8563/II (647/2 p. 50)	-	msz	6806:15 6559:19 6843:25 6588:21 6830:33 6510:74 6754:18 7022:42 6393:5 6429:50 6360:149	21	1	-
 2142	inform	B	table of record: F=inform~B B=inform~B W=inform~B	-	-	6488:30 7161:4 6370:25 6579:71 6739:67 6306:31 6307:55 6658:47	13	1	Table of record of 12 Dec 2026 (agree).
 2144		C	-	-	-	6668:26	0	0	6668: open code, no value; left unread.
-2147	79	C	draft of 11794A/II (647/2 p. 59)	-	-	6841:12 6742:1	1	2	-
+2147	17	B	draft of 11794A/II (647/2 p. 59)	-	-	6841:12 6742:1	1	2	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): 17, grade B (was 79, C).
 2149	stry	B	table of record: F=stry~B B=stry~C V=stry~C W=stry~B	-	-	6510:63	1	0	Table of record of 12 Dec 2026 (agree).
 2161	pośredni	B	Compare bez-pośredni-o do Wrangla	-	pośredni	6559:34 6388:43 6691:62 6465:3	5	2	-
 2165		C	-	-	-	6658:10	1	0	6658: open code, no value; left unread.
@@ -655,7 +656,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2436		C	-	-	-	6739:1 7022:71 6264:8 6307:2	5	0	6739: open code, no value; left unread.
 2437	wszystkie	B	7169 print, position 126	-	-	7169:126 6405:64 6808:5 6369:48 6480:11 6851:17 6844:17 7025:20	9	1	-
 2457	komunikat	B	table of record: V=komunikat~B W=komunikat~B	-	-	6378:2 7058:45 6437:12	6	0	Table of record of 12 Dec 2026 (agree).
-2459	ir	C	table of record: F=ir~C B=ir~C V=ir~C W=ir~C	-	-	6390:3	2	2	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided). Grade C in the earlier table.
+2459	ir	B	table of record: F=ir~C B=ir~C V=ir~C W=ir~C	-	-	6390:3	2	2	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): ir, grade B (was ir, C). Table of record of 12 Dec 2026 (sha256 eeea0636…, decided). Grade C in the earlier table.
 2466	/	B	6399, 6407, 6424 before 2 in dispatch refs. 6794 p.18 Ew/4.	-	-	6850:27 6399:57	5	3	-
 2467		C	-	-	-	6360:83	1	0	6360: open code, no value; left unread.
 2472	powod	B	table of record: F=po~C B=po~C V=po~C W=po~C	-	po	7160:23 6668:74	3	1	Prefix of the head before the 5-letter sign (table of record prefixes, pair).
@@ -685,7 +686,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2582		C	-	-	-	6402:10	1	0	6402: open code, no value; left unread.
 2589	gi	C	table of record: F=gi~C B=gi~C V=gi~C W=gi~C	-	-	6744:8 6844:87 6267:30	4	2	Table of record of 12 Dec 2026 (C).
 2596	rew	B	table of record: F=rewe~B B=rewe~B W=rewe~B	-	-	6305:18	11	0	Table of record of 12 Dec 2026 (agree). Only the first 3 letters of the entry rewe are used before the sign.
-2599		C	-	-	-	6510:40	6	0	6510: open code, no value; left unread.
+2599	li	B	-	-	-	6510:40	6	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): li, grade B (was no value, C). 6510: open code, no value; left unread.
 2603		C	-	-	-	7013:32	3	0	7013: open code, no value; left unread.
 2604	ta	B	table of record: F=ta~C B=ta~C V=ta~B W=ta~B	-	za	6725:88	3	3	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 2605	ją	B	main t19: zmusza-ja nas do opuszczenia Mozyrza (6476); [..]-ja w [..] (6435)	-	-	6435:38 6802:55 6308:47 6476:46	10	0	-
@@ -719,7 +720,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2702		C	-	-	-	6317:23	1	0	6317: open code, no value; left unread.
 2710		C	-	-	-	6307:27	2	0	6307: open code, no value; left unread.
 2715		C	-	-	-	6555:6	2	0	6555: open code, no value; left unread.
-2717	tew	C	draft of 8563/II (647/2 p. 50)	-	-	6806:37 6744:14	0	1	-
+2717	ot	B	draft of 8563/II (647/2 p. 50)	-	-	6806:37 6744:14	0	1	Phase 7b (decisions_phase7b.tsv; table of record eeea0636…): ot, grade B (was tew, C).
 2718	da	B	table of record: F=da~B S=da~B	-	-	6588:11 7021:57 6807:30 6587:17 6683:88 7025:51 6307:72 6668:10 6668:122	17	1	Table of record of 12 Dec 2026 (agree).
 2722		C	-	-	-	6659:68	1	0	6659: open code, no value; left unread.
 2725	powod	B	table of record: W=powod~B	-	-	6742:98 6659:83 6317:2 6401:42	3	2	Table of record of 12 Dec 2026 (single).
@@ -743,7 +744,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2817		C	-	-	-	6478:14	1	0	6478: open code, no value; left unread.
 2819		C	-	-	-	6557:24	3	0	6557: open code, no value; left unread.
 2822		C	-	-	-	6370:59	3	0	6370: open code, no value; left unread.
-2826		C	-	-	-	6739:22	3	0	6739: open code, no value; left unread.
+2826	dowód	B	-	-	-	6739:22	3	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): dowód, grade B (was no value, C). 6739: open code, no value; left unread.
 2829	ę	C	table of record: V=ę~C W=ę~C	-	-	6659:53	1	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 2836	to	A	draft of 8563/II (647/2 p. 50); draft of 269/II (630/1 p. 32)	-	-	6806:41 6405:47 6401:50	6	2	-
 2838	należ	B	269.1.1=należy (before the proposed cut)	-	proszę	6258:55 6835:56 6449:48 6449:76 6796:1 7025:1 6357:8 6368:50 6411:56	20	2	-
@@ -759,7 +760,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2882		C	-	-	-	6357:27	1	0	6357: open code, no value; left unread.
 2883		-	Unknown qualifier before oficerów	-	-	6678:19	1	0	-
 2890	^5	B	Proposed five-letter sign following rozwi	-	ce	6559:24 6420:102 7025:26 7025:33	17	8	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
-2892		C	-	-	-	6378:13 6687:32	3	0	6378: open code, no value; left unread.
+2892	idzie	B	-	-	-	6378:13 6687:32	3	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): idzie, grade B (was no value, C). 6378: open code, no value; left unread.
 2894	dniepr	B	Dniepr-em in 6431 between the two rivers	-	-	6258:15 6258:50	5	0	-
 2895		C	-	-	-	7161:33	1	0	7161: open code, no value; left unread.
 2906		-	No known parallel. Final unit of 6559	-	-	6559:75	1	0	-
@@ -786,7 +787,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2987	kontratak	B	Astra table: southern 6442 kontratak-owany, 6405 kontratak-ują and other forms of the same noun in the local press digest.	-	kontratak	6405:58 6588:30	6	0	-
 2999		C	-	-	-	7163:14	2	0	7163: open code, no value; left unread.
 3011		C	-	-	-	6390:21	5	0	6390: open code, no value; left unread.
-3014		C	-	-	-	7019:12	1	0	7019: open code, no value; left unread.
+3014	dat	B	-	-	-	7019:12	1	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): dat, grade B (was no value, C). 7019: open code, no value; left unread.
 3016		C	-	-	-	6488:25 7032:40 6733:42	3	0	6488: open code, no value; left unread.
 3021	7	C	Tentative 7 in 6442.0.273. Not enough to reconstruct the reference	-	7	7039:3 7034:5 6481:6 7160:13 6736:9 6402:16 6573:17 6659:2 6432:58 7010:34 6357:4 6368:3	25	0	-
 3022		C	-	-	-	7025:40	2	0	7025: open code, no value; left unread.
@@ -805,7 +806,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3074		C	-	-	-	6744:23	0	0	6744: open code, no value; left unread.
 3085	ha	B	table of record: W=ha~B	-	-	6835:25 6361:21 7010:19 6557:1	6	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (single).
 3099		C	-	-	-	6505:21	1	0	6505: open code, no value; left unread.
-3102		C	-	-	#	6449:4 7166:16 6426:2 6668:51	25	0	6449: open code, no value; left unread.
+3102	6	C	-	-	#	6449:4 7166:16 6426:2 6668:51	25	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): 6, grade C (was no value, C). 6449: open code, no value; left unread.
 3107		C	-	-	-	7160:9	0	0	7160: open code, no value; left unread.
 3108	si	B	table of record: F=si~B B=si~C V=si~C W=si~B	-	-	6725:112 6443:19 7010:15	5	4	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 3109	im	C	6442, ending of warszawskim	-	im	6756:22 7039:16 6796:27 7010:42	7	6	Would require ym in the proposed reading of 6756.
@@ -852,7 +853,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3266		C	-	-	-	6370:27	2	0	6370: open code, no value; left unread.
 3273		C	-	-	-	6358:20	1	0	6358: open code, no value; left unread.
 3282	ję	A	table of record: F=ję~A B=rzeki~C V=rzeki~C W=ję~A	-	-	6510:46 6390:80	7	0	Table of record of 12 Dec 2026 (decided).
-3283		C	-	-	-	6800:80 7010:54	1	0	6800: open code, no value; left unread.
+3283	zdro	C	-	-	-	6800:80 7010:54	1	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): zdro, grade C (was no value, C). 6800: open code, no value; left unread.
 3286		C	-	-	-	6802:32	2	0	6802: open code, no value; left unread.
 3288		C	-	-	-	6307:61	2	3	6307: open code, no value; left unread.
 3293	iego	A	table of record: F=iego~A B=iego~A V=iego~A W=iego~A	-	iego	6378:58 6394:10 6434:4 6358:28 6402:13 6798:22 6411:21	20	9	Table of record of 12 Dec 2026 (agree).
@@ -879,7 +880,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3390	możemy	B	7169 print, position 105	-	-	7169:105	3	0	-
 3391	dywizja	B	Astra table: southern 6415 ... jazdy and 640/6 pp.30–31, 6431 ... rozbita, 6681 ... bolszewicka, 6405 4 dywizja-mi supported by enumeration in printed 6442. Variable ending.	-	-	6405:61	13	0	-
 3395		C	-	-	-	6491:17	1	0	6491: open code, no value; left unread.
-3401	sk	C	table of record: F=sk~C B=sk~C V=sk~C W=sk~C	-	sk	6659:48 6465:71	5	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+3401	sk	B	table of record: F=sk~C B=sk~C V=sk~C W=sk~C	-	sk	6659:48 6465:71	5	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): sk, grade B (was sk, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 3403	.	B	main t19: draft 269 (was u~C) | grade restored after review T5 (was promoted by a repeated merge)	-	u	7035:34 7021:84 7172:12 6480:10 6510:76 6745:3 6851:52 7013:4 6753:65 6432:3 6432:76 6578:8 6393:38 7016:15 6359:48 6429:66 6476:8 6657:35 7025:28 6668:5 6668:117	69	5	-
 3405	sław	B	table of record: F=sław~B V=sław~C S=sław~B W=sław~B	-	-	6795:15 6465:70	1	2	Table of record of 12 Dec 2026 (agree).
 3406	10	C	No secure parallel in the reference	-	-	6678:13 6357:37 6652:7	6	0	Value 10 (was open): table of record of 12 Dec 2026 (agree; VALUE_CONFLICTS.md sections 7-8); given after the cross-provider review, so graded C here until that change is reviewed.
@@ -908,7 +909,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3507	kwater	B	table of record: F=kwater~C B=kwater~C V=kwater~C W=kwater~C	-	kwater	6317:16	2	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
 3510	reprezent	B	table of record: F=reprezent~B B=reprezent~B V=reprezent~B W=reprezent~B	-	-	6497:11	1	0	Table of record of 12 Dec 2026 (agree).
 3515		C	-	-	-	6744:26	1	0	6744: open code, no value; left unread.
-3517		C	-	-	-	6488:24	2	0	6488: open code, no value; left unread.
+3517	iu	B	-	-	-	6488:24	2	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): iu, grade B (was no value, C). 6488: open code, no value; left unread.
 3522		C	-	-	-	6844:47	0	0	6844: open code, no value; left unread.
 3527		C	-	-	-	6420:37	4	0	6420: open code, no value; left unread.
 3528	aljan	B	table of record: F=aljan~B W=aljan~B	-	-	6846:28	1	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
@@ -946,7 +947,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3643	mi	C	table of record: 	-	-	6476:71	2	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
 3649		C	-	-	-	6363:79	4	0	6363: open code, no value; left unread.
 3655		C	-	-	-	6429:28	1	0	6429: open code, no value; left unread.
-3656		C	-	-	-	6370:26 6426:59	6	0	6370: open code, no value; left unread.
+3656	yjne	B	-	-	-	6370:26 6426:59	6	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): yjne, grade B (was no value, C). 6370: open code, no value; left unread.
 3659		C	-	-	-	6357:32 6652:10	4	0	6357: open code, no value; left unread.
 3662	prasa	B	table of record: 	-	-	6500:1	2	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
 3668	główn	B	table of record: 	-	-	6739:20	4	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): główn (grade B in the lab; B here).
@@ -1010,10 +1011,10 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3927		C	-	-	-	6733:23	1	0	6733: open code, no value; left unread.
 3928		C	-	-	-	6736:27	0	4	6736: open code, no value; left unread.
 3929		C	-	-	-	6360:108	5	0	6360: open code, no value; left unread.
-3934	ła	C	table of record: F=ła~C B=ła~C V=ła~C W=ła~C	-	-	7033:6 7025:4	2	0	Table of record of 12 Dec 2026 (C).
+3934	ła	B	table of record: F=ła~C B=ła~C V=ła~C W=ła~C	-	-	7033:6 7025:4	2	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): ła, grade B (was ła, C). Table of record of 12 Dec 2026 (C).
 3938		C	-	-	-	6752:12	0	0	6752: open code, no value; left unread.
 3940	y	A	6442.0.432=y, 269.1.28=y, 3831A.0.45=y	7169 print	y	7169:56 6559:13 7034:13 6405:23 6396:8 6311:30 6481:15 7160:49 6742:54 6747:25 6358:32 6375:24 6493:5 6505:32 6802:47 6733:15 6560:95 6798:11 6844:69 7058:26 6403:41 7016:14 6399:38 6683:24 6360:5 6426:35 6652:34	68	16	-
-3945	s	C	table of record: F=s~C B=s~C V=s~C W=s~C	-	s	6736:30 6725:79	2	1	Table of record of 12 Dec 2026 (C).
+3945	ste	C	table of record: F=s~C B=s~C V=s~C W=s~C	-	s	6736:30 6725:79	2	1	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): ste, grade C (was s, C). Table of record of 12 Dec 2026 (C).
 3946	en	B	7169 print, position 68	-	en	7169:68 6258:43 6405:15 6405:31 6494:19 6553:48 7037:19 7160:29 6736:14 6807:10 6809:17 6733:57 6659:32 6725:36 6725:91 6725:119 6798:27 7013:13 7022:47 7058:51 6432:79 7170:25 6393:18 6390:33 6429:45 6307:109 6368:34 6555:3	56	8	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 3947		C	-	-	-	6835:49	0	0	6835: open code, no value; left unread.
 3957		C	-	-	-	6750:34	1	2	6750: open code, no value; left unread.
@@ -1027,7 +1028,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3982	oj	B	-	-	-	6378:27 7032:52 6429:130	4	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): oj (grade B in the lab; B here).
 3988	i	A	6442.0.34=i, 6442.0.261=i, 6442.0.405=i, 269.0.38=i	7169 print	i	7169:46 6678:26 6367:18 7035:30 6435:36 6481:13 6305:34 6378:6 6378:36 6588:3 7057:51 6742:121 6807:15 6370:45 6579:69 6802:45 6835:34 6851:80 6402:8 6560:35 6725:22 6796:9 6799:26 7166:34 6432:18 6363:14 6420:28 6467:35 6308:92 6317:8 6361:24 6390:53 6399:28 6323:58 6307:42 6668:22	89	8	-
 3991	się	B	Repeated urguje się, wysyła się and cofa-ją się	-	-	6559:26 6394:2 6370:14 6363:87 6411:34	8	0	-
-4002	ga	C	table of record: F=ga~C B=ga~C V=ga~C W=ga~C	-	-	6789:9	1	2	Table of record of 12 Dec 2026 (C).
+4002	ga	B	table of record: F=ga~C B=ga~C V=ga~C W=ga~C	-	-	6789:9	1	2	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): ga, grade B (was ga, C). Table of record of 12 Dec 2026 (C).
 4003	w	B	table of record: F=w~B B=w~B W=w~B	-	-	6662:66 6835:28 6749:40 7022:39 6360:31	17	0	Table of record of 12 Dec 2026 (agree).
 4006		C	-	-	-	6560:27	1	0	6560: open code, no value; left unread.
 4009	dnie	C	decided between the solving lanes on 11 Dec 2026 from plaintext anchors and contexts	-	-	6367:2 6399:2 6658:2	7	0	Grade C (was B): lanes differ: main t19 gives dnie; Baltic tb3 gives dnie; southern v18 gives dn.
@@ -1052,7 +1053,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4093		C	-	-	-	6312:21	1	0	6312: open code, no value; left unread.
 4097	traktat	C	table of record: W=traktat~C	-	-	6742:79	0	2	Table of record of 12 Dec 2026 (C).
 4102	ataki	B	table of record: F=ataki~B B=ataki~B V=ataki~B W=ataki~B	-	-	6480:15 6809:31 6844:18 6476:41	3	5	Table of record of 12 Dec 2026 (agree).
-4105	niemieckie	C	table of record: F=niemieckie~C B=niemieckie~C V=niemieckie~C W=niemieckie~C	-	niemieckie	6742:15	4	1	Table of record of 12 Dec 2026 (C).
+4105	niemieckie	B	table of record: F=niemieckie~C B=niemieckie~C V=niemieckie~C W=niemieckie~C	-	niemieckie	6742:15	4	1	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): niemieckie, grade B (was niemieckie, C). Table of record of 12 Dec 2026 (C).
 4108		C	-	-	-	6403:43	1	0	6403: open code, no value; left unread.
 4113	eg	B	table of record: 	-	-	6401:64	6	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
 4120	przejazd	B	table of record: F=przejazd~B B=przejazd~B V=przejazd~B W=przejazd~B	-	-	6588:17 7160:35 6491:8	10	0	Table of record of 12 Dec 2026 (agree).
@@ -1069,7 +1070,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4168		C	-	-	-	6683:29	1	0	6683: open code, no value; left unread.
 4177	brak	C	table of record: F=brak~C B=brak~C V=brak~C W=brak~C	-	-	6744:48 6309:12 6691:1	3	0	Table of record of 12 Dec 2026 (C).
 4190	ę	B	Compare ofensyw-ę na całym froncie and dywizj-ę armji konnej	-	-	6678:8 6800:43 6844:29 6578:30 6317:35 6411:68 6557:37 6687:34	19	0	-
-4207		C	-	-	-	6830:17 6750:22	5	2	6830: open code, no value; left unread.
+4207	iego	B	-	-	-	6830:17 6750:22	5	2	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): iego, grade B (was no value, C). 6830: open code, no value; left unread.
 4208		C	-	-	-	6750:71	1	2	6750: open code, no value; left unread.
 4216		C	-	-	-	6789:16	1	0	6789: open code, no value; left unread.
 4218	lin	C	table of record: F=lin~C B=lin~C W=lin~C	-	-	7013:18	2	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
@@ -1087,7 +1088,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4270		C	-	-	-	6449:10 7016:40	3	0	6449: open code, no value; left unread.
 4279	cyfr	C	6655.0.40=cyfr	-	cyfr	6655:40	1	0	-
 4282		C	-	-	-	6742:140 6314:10 6426:10	2	2	6742: open code, no value; left unread.
-4292	25	C	table of record: F=25~C B=25~C V=25~C W=25~C	-	25	6750:6	4	2	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
+4292	25	B	table of record: F=25~C B=25~C V=25~C W=25~C	-	25	6750:6	4	2	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): 25, grade B (was 25, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
 4297	zaj	B	table of record: F=zaj~B W=zaj~B	-	-	6809:28	2	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
 4298		C	-	-	-	6745:38 6308:21 6307:12 6307:43	5	0	6745: open code, no value; left unread.
 4300	odmawia	B	table of record: V=odmawia~B W=odmawia~B	-	-	6736:12	0	0	Table of record of 12 Dec 2026 (agree).
@@ -1160,7 +1161,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4561		C	-	-	-	6368:4	4	0	6368: open code, no value; left unread.
 4563		C	-	-	-	6578:22	1	0	6578: open code, no value; left unread.
 4566	pla	B	table of record: F=plan~B B=plan~B W=plan~B	-	-	6312:30	3	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree). Only the first 3 letters of the entry plan are used before the sign.
-4567	pi	C	table of record: F=pi~C B=pi~C V=pi~C W=pi~C	-	-	6844:78	2	5	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+4567	pi	B	table of record: F=pi~C B=pi~C V=pi~C W=pi~C	-	-	6844:78	2	5	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): pi, grade B (was pi, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 4580	akcja	C	table of record: F=akcja~C W=akcja~C	-	-	6809:9	0	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
 4585	gniew	B	table of record: W=gniew~B	-	-	6742:88 6750:63	0	6	Table of record of 12 Dec 2026 (single).
 4588	może	B	table of record: F=może~B B=może~B V=może~B W=może~B	-	może	6381:36 6551:7 7022:53 6306:35 6359:52 6323:77 6360:51 6411:45	19	0	Table of record of 12 Dec 2026 (agree).
@@ -1245,7 +1246,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4920	enie	B	7169 print, position 109	-	-	7169:109 6357:17	5	2	-
 4922		C	-	-	-	6745:19 7058:35	1	0	6745: open code, no value; left unread.
 4926	przeprowadz	B	Compare przeprowadz-en-ie on 640/2 p. 69	-	-	6258:42 6733:56 6800:24	4	1	-
-4929	szefsztabu	C	draft of 8563/II (647/2 p. 50)	-	-	6806:28	1	1	-
+4929	szefsztabu	B	draft of 8563/II (647/2 p. 50)	-	-	6806:28	1	1	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): szefsztabu, grade B (was szefsztabu, C).
 4931	now	B	table of record: F=nowy~B B=nowy~B V=nowy~B W=nowy~B	-	-	6493:16 6403:42 6467:31	5	2	Table of record of 12 Dec 2026 (agree). Only the first 3 letters of the entry nowy are used before the sign.
 4935	,	B	table of record: F=,~B B=,~B V=,~C W=,~B	-	,	6754:34 6749:50 6657:58 6357:44 6411:54	19	4	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
 4937	d	B	table of record: F=d~B V=d~B W=d~B	-	-	6579:18 6725:92 6443:8 6465:39	7	3	Table of record of 12 Dec 2026 (agree).
@@ -1315,7 +1316,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5226	delegat	B	table of record: W=delegat~B	-	-	6830:11 6725:65	4	0	Table of record of 12 Dec 2026 (single).
 5227	finans	B	table of record: F=finans~B B=finans~B W=finans~B	-	-	7013:8	4	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 5234		C	-	-	-	6311:18	1	0	6311: open code, no value; left unread.
-5237	potrzebn	C	6843 qualified days before dla, 6321 termin ...-y do. Alternative niezbędn-.	-	-	6843:37 6360:60	3	0	6843: tentative; left unread.
+5237	potrzebn	B	6843 qualified days before dla, 6321 termin ...-y do. Alternative niezbędn-.	-	-	6843:37 6360:60	3	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): potrzebn, grade B (was potrzebn, C). 6843: tentative; left unread.
 5239		C	-	-	-	7025:57	3	1	7025: open code, no value; left unread.
 5245	uprzedz	C	7169 print, position 67	-	-	7169:67 7169:108 6444:16	5	1	Grade C (was B): lanes differ: main t19 gives uprzedz; Baltic tb3 gives uprzedz; southern v18 gives uprzed.
 5247		C	-	-	-	6510:10	1	0	6510: open code, no value; left unread.
@@ -1358,11 +1359,11 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5410		C	-	-	-	6369:5	3	0	6369: open code, no value; left unread.
 5411	ataman	B	-	-	-	6378:53	1	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): ataman (grade B in the lab; B here).
 5414		C	-	-	-	6687:39	0	0	6687: open code, no value; left unread.
-5417	:	C	table of record: F=:~C B=:~C V=:~C W=:~C	-	-	6402:19 6578:21 6361:5 6656:20 6360:7	13	5	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+5417	:	B	table of record: F=:~C B=:~C V=:~C W=:~C	-	-	6402:19 6578:21 6361:5 6656:20 6360:7	13	5	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): :, grade B (was :, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 5418	·	B	table of record: F=·~B B=·~B V={?}~C W=·~B	-	-	6796:43 7014:14 6306:26 6360:150	12	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 5419		C	-	-	-	6363:21	2	0	6363: open code, no value; left unread.
 5421	polesiu	B	table of record: F=polesiu~B B=polesiu~B V=polesiu~B W=polesiu~B	-	-	6476:44	1	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, agree).
-5423	yć	C	draft of 8563/II (647/2 p. 50)	-	-	6806:56	0	1	-
+5423	yć	B	draft of 8563/II (647/2 p. 50)	-	-	6806:56	0	1	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): yć, grade B (was yć, C).
 5428	pe	A	table of record: F=pe~A B=lo~C V=lo~C S=pe~B W=pe~A	-	-	6579:11 6683:20 6323:82	8	2	Table of record of 12 Dec 2026 (agree).
 5431		C	-	-	-	6555:34	1	0	6555: open code, no value; left unread.
 5433	obecnie	B	table of record: F=obecnie~C B=obecnie~C V=obecnie~B W=obecnie~B	-	obecnie	7021:49 6753:46 6314:13 6403:48 6691:25	15	0	Table of record of 12 Dec 2026 (agree).
@@ -1391,7 +1392,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5533		C	-	-	-	6656:5	1	0	6656: open code, no value; left unread.
 5534		C	-	-	-	7033:4	2	0	7033: open code, no value; left unread.
 5538	16	C	7020.0.12=16	-	16	7020:12 6434:17 7160:7 6849:11 6566:5 6649:18	12	0	-
-5545	zbro	C	table of record: F=zbro~C B=zbro~C V=zbro~C W=zbro~C	-	zbro	7057:16 6742:82 6359:25 6323:28	6	2	Table of record of 12 Dec 2026 (C).
+5545	zbro	B	table of record: F=zbro~C B=zbro~C V=zbro~C W=zbro~C	-	zbro	7057:16 6742:82 6359:25 6323:28	6	2	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): zbro, grade B (was zbro, C). Table of record of 12 Dec 2026 (C).
 5558	dniestr	B	main t19: między Dnieprem a [..]em walki z konną armją Budiennego (4 June; press 1 and 5 June); na linji [..]u, rząd rumuński (to Bucharest); od Prus? do [..]u (Aug-Sept)	-	-	7035:16 6659:57	7	0	-
 5559	ć	B	269.1.13=ć (wysy-ła-ć depesz)	6559 quotation (Pepłoński, note 58), position 65	-	6559:65 6478:74 6747:2 6749:49 6403:3 6359:30	15	3	-
 5565	f	B	main t19: Astra2 (279fit+check): 279/44.21 279/44.58 / Kerckhoff, 6435 H-o-f-f, 6416 Jo-f-f-	-	-	6435:32	2	4	-
@@ -1487,7 +1488,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5881	łatw	C	6843 dla za-...-ie-nia misji. Other contexts 6513 prze-... and 6691 do not fully agree.	-	-	6843:41 6691:37	2	0	6843: tentative; left unread.
 5891	ran	B	6442.0.120=ran	-	ran	6408:41 6388:47 6378:72 6381:20 7058:75 7166:31 6270:17 6323:62	18	0	-
 5895		C	-	-	-	6662:8	2	0	6662: open code, no value; left unread.
-5897	pa	C	table of record: F=pa~C B=pat~C V=pat~C W=pa~C	-	.	6511:13	8	2	Table of record of 12 Dec 2026, as rebuilt when the text was added (C). The table gives pa / pat.
+5897	pa	B	table of record: F=pa~C B=pat~C V=pat~C W=pa~C	-	.	6511:13	8	2	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): pa, grade B (was pa, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C). The table gives pa / pat.
 5898	"	C	269.0.21="	-	-	7168:11 6504:7 7010:44 6447:18	4	1	7168: tentative; left unread.
 5909	niemieck	B	draft of 222a/II (630/1 p. 51)	-	-	6730:6 6678:24 6742:109 6802:29 7170:20	8	5	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 5911	akcja	B	Repeated kontr-akcja w toku, compare staff communiqués	-	-	6559:21 6480:49 6511:38	14	3	-
@@ -1504,7 +1505,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5943		C	-	-	-	6369:49 7163:45	6	0	6369: open code, no value; left unread.
 5944		C	-	-	-	6754:14 6449:8	2	0	6754: open code, no value; left unread.
 5945		C	-	-	-	6802:9	0	0	6802: open code, no value; left unread.
-5949		C	-	-	-	6807:41 6683:86	2	0	6807: open code, no value; left unread.
+5949	tn	B	-	-	-	6807:41 6683:86	2	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): tn, grade B (was no value, C). 6807: open code, no value; left unread.
 5952	.	B	Astra table: inference 6442 after reference and 42 after książkę. 5952 alternates with sentence boundaries, Paris 95 uncertain	-	.	6405:40 6410:3 6588:25 6480:19 7013:36 6363:82 6403:21 6308:80 6429:85 6465:96 6657:33 6264:30 6307:75 6368:38	62	8	-
 5953		C	-	-	-	6844:13	0	0	6844: open code, no value; left unread.
 5956		C	-	-	-	6796:24	0	0	6796: open code, no value; left unread.
@@ -1582,7 +1583,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 6250		C	-	-	-	6745:11	2	0	6745: open code, no value; left unread.
 6263	/	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51); sheet 3842/II follow-up (652/1 p. 129)	/	6730:21 6756:8 7020:8 7169:5 6850:7 6408:9 6388:16 6394:19 7024:16 6370:7 6496:20 6573:18 7166:17 6753:9 6397:7 6399:26 6429:10 6656:10 6668:52	30	7	-
 6265	/	B	6655.0.34=/	-	/	6655:34	1	0	-
-6267	44	C	table of record: F=44~C B=44~C V=44~C W=44~C	-	44	6566:6	5	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Grade C in the earlier table.
+6267	44	B	table of record: F=44~C B=44~C V=44~C W=44~C	-	44	6566:6	5	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): 44, grade B (was 44, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Grade C in the earlier table.
 6270		C	-	-	-	6843:10	0	0	6843: open code, no value; left unread.
 6274	ia	B	context in other telegrams (book-breaking)	draft of 8563/II (647/2 p. 50)	ia	6806:4 7169:143 6510:88 6809:18 6733:58 6846:52 7022:64 7022:73 6359:12 6476:52 6683:49 6307:110	19	2	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 6277	co	C	table of record: F=co~C B=co~C V=co~C W=co~C	-	-	6357:86 6368:41	8	2	Table of record of 12 Dec 2026 (sha256 eeea0636…, C).
@@ -1706,7 +1707,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 6761	y	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51); draft of 269/II (630/1 p. 32); sheet 3842/II follow-up (652/1 p. 129)	y	6730:13 6655:6 6655:29 6756:20 7169:15 6850:13 6843:8 6408:17 7039:19 6388:24 6305:7 6378:17 6434:15 6494:9 7057:56 6736:17 6742:7 6808:12 6309:5 6381:43 6510:16 6802:10 6733:47 6560:13 6397:55 6363:19 6393:10 6467:24 6587:35 6691:5 7016:2 6491:22 6412:44 6437:18 6264:16 6307:19 6426:6 6668:38	74	9	-
 6771		C	-	-	-	6749:52	1	0	6749: open code, no value; left unread.
 6772	,	B	table of record: F=,~B B=,~B V=,~B W=,~B	-	,	6478:72 7021:18 6511:31 6657:50	23	5	Table of record of 12 Dec 2026 (agree).
-6774	owany	C	table of record: F=owany~C B=owany~C V=owany~C W=owany~C	-	owany	6739:38	1	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
+6774	owany	B	table of record: F=owany~C B=owany~C V=owany~C W=owany~C	-	owany	6739:38	1	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): owany, grade B (was owany, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
 6775		C	-	-	-	6388:29	1	0	6388: open code, no value; left unread.
 6776	zach	B	table of record: W=zach~B	-	-	6742:142	1	2	Table of record of 12 Dec 2026 (single).
 6777	stron	B	Compare na naszą stron-ę in reports of 31 May and 15 June	-	-	7039:11 7034:9 7057:20 6851:24 6363:72 6668:67	15	1	-
@@ -1719,14 +1720,14 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 6821	wstąpi	C	table of record: 	-	-	7170:24	2	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Given after the review of these texts (the reviewed table has no row); grade C here.
 6824	pocz	B	table of record: F=pocz~B B=pocz~B V=pocz~B W=pocz~B	-	-	6553:53 6844:12 6753:39	7	0	Table of record of 12 Dec 2026 (agree).
 6826		C	-	-	-	6394:16 6393:41	3	0	6394: open code, no value; left unread.
-6828	enia	C	table of record: F=enia~C B=enia~C V=enia~C W=enia~C	-	-	6754:10 6426:19	5	1	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
+6828	ienie	C	table of record: F=enia~C B=enia~C V=enia~C W=enia~C	-	-	6754:10 6426:19	5	1	Phase 7b (decisions_phase7b.tsv; table of record eeea0636…): ienie, grade C (was enia, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
 6829		C	-	-	-	6491:10	2	0	6491: open code, no value; left unread.
 6831	is	B	main t19: Astra2 (279fit+check): 279/44.49 279/44.113 / V-ia-r-is and Par-is	-	-	6435:28 6725:62 7010:26 6360:25	4	4	-
 6834	będą	B	-	-	-	6588:34 6753:41 6314:21 6314:34 6691:55 7025:24	16	1	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): będą (grade B in the lab; B here).
 6840	de	B	Astra2 (279fit+check): 279/44.45 279/44.55 279/44.56 / de Viaris, de dé..., German der, 7018 po de-szyfrowan-ia	-	-	6732:17 6408:20 6742:114 6742:136 6725:7 6725:56 7022:27 6587:25 6656:92 6656:110 6360:8	16	13	-
 6841	owe	B	Astra table: southern 6405 kolej-owe-go, 6427 rezerw-owe-go, 6422 rezerw-ow[ych], 640/6 p.8 most-owe-go. Variable ending.	-	-	6405:38 6744:38 6809:53 6739:57 6357:47	4	0	-
 6852	bydgoszcz	C	table of record: W=bydgoszcz~C	-	-	6742:53	0	2	Table of record of 12 Dec 2026 (C).
-6860		C	-	-	-	6744:21 6846:37	2	0	6744: open code, no value; left unread.
+6860	krzyż	B	-	-	-	6744:21 6846:37	2	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): krzyż, grade B (was no value, C). 6744: open code, no value; left unread.
 6868	mar	B	table of record: F=mar~C B=mar~C V=mar~B W=mar~B	-	mar	6851:11 6851:37 6851:60	5	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
 6869		C	-	-	-	6317:32	3	0	6317: open code, no value; left unread.
 6882		C	-	-	-	6668:40	1	0	6668: open code, no value; left unread.
@@ -1861,7 +1862,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 7449		C	-	-	-	6323:51	1	0	6323: open code, no value; left unread.
 7450		C	-	-	-	6742:96	0	2	6742: open code, no value; left unread.
 7454	an	B	table of record: F=an~B B=ani~C V=ani~C W=an~B	-	ani	6412:85 6683:52 6683:77	16	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
-7456	ski	C	draft of 8563/II (647/2 p. 50)	-	-	6806:51 6800:87 7022:88 6504:53	7	2	-
+7456	ski	B	draft of 8563/II (647/2 p. 50)	-	-	6806:51 6800:87 7022:88 6504:53	7	2	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): ski, grade B (was ski, C).
 7457	te	A	table of record: F=te~A B=te~A V=te~B W=te~A	-	te	6305:17 7161:19 6742:9 6480:14 6733:38 6511:22 6551:11 6560:63 6725:28 6725:78 6753:35 6432:87 6691:9 6401:40 6465:43 7008:10 6323:36 6264:3 6307:8 6411:26	40	9	Table of record of 12 Dec 2026 (agree).
 7459		C	-	-	-	6560:62	3	0	6560: open code, no value; left unread.
 7464		C	-	-	-	6323:108	3	0	6323: open code, no value; left unread.
@@ -1943,7 +1944,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 7752		C	-	-	-	6447:33	2	4	6447: open code, no value; left unread.
 7756		C	-	-	-	6749:54	0	0	6749: open code, no value; left unread.
 7773	miesiąc	C	table of record: 	-	-	6749:4	0	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Given after the review of these texts (the reviewed table has no row); grade C here.
-7783	4	C	draft of 11794A/II (647/2 p. 59)	-	-	6841:13	1	0	-
+7783	94	C	draft of 11794A/II (647/2 p. 59)	-	-	6841:13	1	0	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): 94, grade C (was 4, C).
 7784		C	-	-	-	6809:80	0	0	6809: open code, no value; left unread.
 7785	w	B	6655.0.27=w, 6442.0.20=w	-	w	6655:27 7169:26 6850:20 6408:40 6435:39 6378:71 6478:8 7160:10 6742:87 6381:19 6480:20 6510:36 6579:78 6753:13 6312:1 6432:42 7170:9 6361:20 6399:42 6412:72 6465:44 6657:16 6683:1 7008:11 6323:91 6411:8 6555:13	78	5	-
 7786		C	-	-	-	6378:44	2	0	6378: open code, no value; left unread.
@@ -1981,7 +1982,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 7896		C	-	-	-	6432:71	1	0	6432: open code, no value; left unread.
 7898	wojsk	B	table of record: F=wojsk~C B=wojsk~C V=wojsk~C W=wojsk~C	-	wojsk	6846:55 6420:107 6359:36	5	2	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): wojsk (grade B in the lab; B here).
 7902	że	B	Astra table: inference 6438 zwrócić uwagę że, 6448 ... się że, 6358	-	że	6405:9 7035:6 6497:2 6733:40 7170:15 6420:16 6308:29 6401:48 6683:12 6307:26 6357:78	29	0	-
-7903	ze	C	table of record: F=e~C B=e~C V=e~C W=e~C	-	e	6363:71 6683:40	6	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Given after the review of these texts (the reviewed table has e); grade C here.
+7903	ze	B	table of record: F=e~C B=e~C V=e~C W=e~C	-	e	6363:71 6683:40	6	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): ze, grade B (was ze, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (decided). Given after the review of these texts (the reviewed table has e); grade C here.
 7905	sztab	B	main t19: 6442	-	sztab	6311:13 6410:19 6739:46 6307:58	10	0	-
 7907		C	-	-	-	6851:16 6800:48	1	2	6851: open code, no value; left unread.
 7909	win	B	7169 print, second occurrence at position 112	-	-	7169:23 7169:112 6405:80 6659:66 6303:34 6308:60 6307:53 6652:26	8	1	7169: The first occurrence depends on the overtype. The second is clear. Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
@@ -2050,7 +2051,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8157	przybył	C	table of record: 	-	-	6835:20	3	2	Value from the table of record rebuilt after phase 5 (41961479…; VALUE_CONFLICTS section 10), given after the review of these texts: grade C here (the table before phase 5, 0bcbb6f7…, has no value).
 8169		C	-	-	-	6850:30	1	0	6850: open code, no value; left unread.
 8170	yjny	B	table of record: V=sk~B W=sk~B	-	-	6511:56 7058:23 6359:38	5	8	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided).
-8176		C	-	-	-	6375:27	2	0	6375: open code, no value; left unread.
+8176	wypłac	C	-	-	-	6375:27	2	0	Phase 7b (decisions_phase7b.tsv; table of record eeea0636…): wypłac, grade C (was no value, C). 6375: open code, no value; left unread.
 8178		C	-	-	-	6504:1	3	0	6504: open code, no value; left unread.
 8182		C	-	-	-	6733:20	1	0	6733: open code, no value; left unread.
 8185	toku	B	table of record: F=toku~B B=toku~B V=toku~B W=toku~B	-	-	6480:51	3	3	Table of record of 12 Dec 2026 (agree).
@@ -2094,7 +2095,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8341	spraw	B	7009 w spraw-ie, 6377, 6416	-	spraw	6850:10 6378:65 6478:40 6744:27 6795:21 6739:63 6750:31 6851:77 6798:10 6800:42 6691:26 6317:34 6412:2 6412:64 6411:9 6411:28	32	2	-
 8342		C	-	-	-	6656:6	1	0	6656: open code, no value; left unread.
 8343		C	-	-	-	6467:36	6	0	6467: open code, no value; left unread.
-8349	58	C	table of record: F=58~C B=58~C V=58~C W=58~C	-	58	7024:14 7163:6	6	0	Table of record of 12 Dec 2026 (C).
+8349	58	B	table of record: F=58~C B=58~C V=58~C W=58~C	-	58	7024:14 7163:6	6	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): 58, grade B (was 58, C). Table of record of 12 Dec 2026 (C).
 8358		C	-	-	-	6750:12	2	2	6750: open code, no value; left unread.
 8361		C	-	-	-	6587:7	1	0	6587: open code, no value; left unread.
 8364	niemiec	B	table of record: F=niemiec~C B=niemiec~C V=niemiec~C W=niemiec~C	-	-	6808:13 6802:48 6725:5	3	1	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): niemiec (grade B in the lab; B here).
@@ -2182,7 +2183,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8675		C	-	-	-	6370:12	4	5	6370: open code, no value; left unread.
 8676		C	-	-	-	6378:50 6505:6 6363:43	5	0	6378: open code, no value; left unread.
 8680	opie	B	draft 41748/II, Opieszałość	-	opieszałość	6655:43 6368:36	3	0	Only the first four letters are needed before 8573. Full entry unknown. Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
-8692	26	C	table of record: V=26~C W=26~C	-	-	6309:7 7166:14 6306:27 6476:17	6	1	Table of record of 12 Dec 2026 (C).
+8692	26	B	table of record: V=26~C W=26~C	-	-	6309:7 7166:14 6306:27 6476:17	6	1	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): 26, grade B (was 26, C). Table of record of 12 Dec 2026 (C).
 8698		C	-	-	-	6426:34	1	0	6426: open code, no value; left unread.
 8700		C	-	-	-	7161:2	1	0	7161: open code, no value; left unread.
 8710	opuszcz	B	7169 print, position 78	-	prze	7169:78 6494:17 6510:49 6476:49	5	0	7169: First seven letters under 1876, full entry uncertain. Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
@@ -2207,7 +2208,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8770	ną	B	table of record: V=ną~B W=ną~B	-	-	6307:130	7	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, agree).
 8771	sa	C	table of record: F=sa~C B=sa~C V=sa~C W=sa~C	-	-	6750:50 6687:36	3	2	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (C).
 8772		C	-	-	-	6551:8	2	0	6551: open code, no value; left unread.
-8773	warszawy	C	draft of 8563/II (647/2 p. 50)	-	-	6806:54 6588:39 6830:3 6754:50 6267:42	7	3	in 6806 the group 2003 is typed twice across a line break; the second is struck in red and not read
+8773	warszaw	C	draft of 8563/II (647/2 p. 50)	-	-	6806:54 6588:39 6830:3 6754:50 6267:42	7	3	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): warszaw, grade C (was warszawy, C). in 6806 the group 2003 is typed twice across a line break; the second is struck in red and not read
 8777		C	-	-	-	6390:19	1	1	6390: open code, no value; left unread.
 8779	depesz	A	draft of 6655 (647/1 p. 35)	draft of 228/II (630/1 p. 50); draft of 269/II (630/1 p. 32)	depesz	6731:1 6655:11 7168:1 6750:1 6432:54 6476:23 6476:38	9	6	a stem; in 6731 the ending is not sent: the reading supplies [a]
 8781		C	-	-	-	6307:82	2	0	6307: open code, no value; left unread.
@@ -2217,7 +2218,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8800	ką	B	table of record: F=ką~B W=ką~B	-	-	6725:6	1	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 8801	broni	B	table of record: F=broni~B S=broni~B	-	-	6403:46	10	2	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
 8802	miejsc	B	table of record: V=miejsc~B W=miejsc~B	-	-	6800:59 6578:25 6504:23 6491:26 6429:64	8	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
-8808	jo	C	table of record: F=jo~C B=jo~C V=jo~C W=jo~C	-	-	6449:60 6449:72	9	3	Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
+8808	jo	B	table of record: F=jo~C B=jo~C V=jo~C W=jo~C	-	-	6449:60 6449:72	9	3	Phase 7 (decisions_phase7.tsv; table of record eeea0636…): jo, grade B (was jo, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (C).
 8814	kolej	B	Astra table: crib 6442.0.244=kolej	-	kolej	6405:37 6851:33 6659:61 6796:16 7013:19 6504:38 6429:103	14	4	-
 8818	należy	A	6442.0.8=należy 6442.0.379=należy 269.0.24=należy	-	należy	6408:36 6388:39 6807:6 6835:36 6560:26 6659:89 7022:13 6432:85 6467:7 6267:9 6412:68 6465:36 6657:1 6307:76 6658:28 7163:21	47	6	-
 8819		C	-	-	#	7168:6 6258:6 7024:15 6831:6 6496:19 6449:19 6551:1 6420:39 6267:5	22	0	7168: open code, no value; left unread.
@@ -2283,7 +2284,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 9081		C	-	-	-	6742:92	0	2	6742: open code, no value; left unread.
 9083	porucznik	B	table of record: 	-	-	6560:54 6800:84 7170:2 6390:1 7008:1 7010:60	11	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): porucznik (grade B in the lab; B here).
 9088	litewsk	B	table of record: F=litewsk~B W=litewsk~B	-	-	6566:10 6307:23	8	5	Table of record of 12 Dec 2026, as rebuilt when the text was added (agree).
-9092	nięci	C	table of record: F=nięci~C B=nięci~C V=nięci~C W=nięci~C	-	-	6369:42	4	2	Table of record of 12 Dec 2026 (C).
+9092	ęcia	C	table of record: F=nięci~C B=nięci~C V=nięci~C W=nięci~C	-	-	6369:42	4	2	Phase 7b (decisions_phase7b.tsv; table of record eeea0636…): ęcia, grade C (was nięci, C). Table of record of 12 Dec 2026 (C).
 9096	wszelk	A	table of record: F=wszelk~A W=wszelk~A	-	-	6849:3 6683:47 6307:105	6	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (0bcbb6f7…) and 5 (41961479…) (agree).
 9098	n	C	table of record: V=n~C W=n~C	-	-	7161:17 6369:41 6835:39 6649:28 6656:28 6555:11 6668:29	17	0	Table of record of 12 Dec 2026 (C).
 9100		C	-	-	-	6370:60	2	0	6370: open code, no value; left unread.
@@ -2336,7 +2337,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 9268		C	-	-	-	6809:29	0	0	6809: open code, no value; left unread.
 9272	delegacja	B	table of record: F=delegacja~B W=delegacja~B	-	-	6744:12	4	1	Table of record of 12 Dec 2026 (agree).
 9273		C	-	-	-	6846:11 6360:129	3	0	6846: open code, no value; left unread.
-9282	września	C	table of record: F=bm~C B=września~C V=bm~C W=bm~C	-	-	6659:3 6649:42 6658:6 6668:45	9	0	Table of record of 12 Dec 2026, as rebuilt when the text was added (decided).
+9282	września	B	table of record: F=bm~C B=września~C V=bm~C W=bm~C	-	-	6659:3 6649:42 6658:6 6668:45	9	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): września, grade B (was września, C). Table of record of 12 Dec 2026, as rebuilt when the text was added (decided).
 9283		C	-	-	-	6405:66	1	0	6405: open code, no value; left unread.
 9288	organizac	B	table of record: F=organiza~C B=organiza~C V=organiza~C W=organiza~C	-	organiza	6662:4	4	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): organizac (grade A in the lab; B here).
 9290	me	B	table of record: F=me~B B=.~C V=.~C W=me~B	-	.	6579:27 6851:39 6429:77 6683:14	6	1	Table of record of 12 Dec 2026 (agree).
@@ -2431,7 +2432,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 9642	grodno	B	table of record: 	-	-	6687:18	1	2	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
 9646	mu	B	draft of 8563/II (647/2 p. 50)	-	-	6806:52	0	1	-
 9647	łan	B	table of record: 	-	-	6411:74	6	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).
-9650		C	-	-	-	7032:13 6432:21 6652:58	14	0	7032: open code, no value; left unread.
+9650	)	B	-	-	-	7032:13 6432:21 6652:58	14	0	Phase 6 (decisions_phase6.tsv; table of record eeea0636…): ), grade B (was no value, C). 7032: open code, no value; left unread.
 9652	naczdow	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 11794A/II (647/2 p. 59); draft of 269/II (630/1 p. 32); draft of 3831A/II (647/1 p. 121)	naczdow	6841:7 7020:29 6843:1 6408:4 6405:17 6388:11 6367:22 6444:22 6588:1 7024:30 6736:11 6807:35 6808:4 6831:13 6358:6 6369:51 6375:21 6802:1 6739:70 6745:31 6749:45 6397:9 6432:83 6578:9 6363:25 6420:10 6412:30 6429:5 6437:11 6656:18 6357:92 7163:7	59	9	-
 9655		C	-	-	-	6359:21 6359:49	4	0	6359: open code, no value; left unread.
 9656	przejeżdż	C	table of record: 	-	-	6426:7	1	0	Table of record of 12 Dec 2026 (sha256 eeea0636…, decided).

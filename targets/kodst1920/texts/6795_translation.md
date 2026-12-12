@@ -4,4 +4,4 @@ Translation of 6795_reading.md (catalogue 6795, Ew/3 6241/II, 10 Feb 1920). Squa
 
 ## Translation
 
-According to the radio from […], [negotiations] are in progress between [the Czechs] and [Yugoslavia] about the conclusion of a [military] convention. Verify and try to […] […] details
+According to the radio from […], [negotiations] are in progress between [the Czechs] and [Yugoslavia] about the conclusion of a military convention. Verify and try to […] […] details

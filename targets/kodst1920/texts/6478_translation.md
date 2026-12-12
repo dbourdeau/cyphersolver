@@ -4,4 +4,4 @@ Translation of 6478_reading.md (catalogue 6478, disp. 30866, 24 Jul 1920). Squar
 
 ## Translation
 
-A colonel of the reserve […] at [Sevastopol], […]manski, […] has [applied], [in view of] the difficulties [made] by the [local] [command], to the Ministry of [Military] [Affairs] for […] […] to the home country. Examine the […] of the [above-named], [as] a [Pole] and an officer, and in the [event] of a […] […], [take] […].
+A colonel of the reserve […] at [Sevastopol], […]manski, […] has [applied], [in view of] the difficulties [made] by the [local] [command], to the Ministry of [Military] [Affairs] for […] […] to the home country. Examine the […] of the [above-named], [as] a [Pole] and an officer, and in the [event] of a […] […], take […].
