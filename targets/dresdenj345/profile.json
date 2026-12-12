@@ -74,6 +74,30 @@
     "by": "mixed",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/787"
    }
+  },
+  {
+   "id": "250r-251v-continuation",
+   "shelfmark": "SLUB Dresden, Mscr.Dresd.J.345, ff. 250r–251v",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "German",
+   "read": "read in part",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 1806,
+    "unit": "symbols",
+    "measured": true,
+    "file": "continuation/positions.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://iiif.slub-dresden.de/iiif/2/479379637/manifest.json"
+   }
   }
  ],
  "system": {
@@ -106,9 +130,10 @@
    "transcription"
   ],
   "attack": "key from archive",
-  "human_role": "The contributors supplied their transcription, key and reading.",
+  "human_role": "Larry Beck and Sonny Panesar supplied the original reading. Andrew Beling directed the continuation. Sol agents transcribed and checked the new material.",
   "models": [
-   "ChatGPT"
+   "ChatGPT",
+   "OpenAI Sol"
   ]
  },
  "solution": [
@@ -128,6 +153,12 @@
    "kind": "verification",
    "what": "Page review: the page now gives the key with a worked example, the recipes in English and the extent measured on signs (1,463 of 1,470 valued) apart from the word share (305 of 310 sure words in the two recipes). The cipher-reveal passage was given its word divisions.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Applied the manuscript alphabet on f. 248v to 62 continuation lines beginning below the drawings on f. 250r. The first 20 were frozen as visual sign rows before applying the key. The remaining 42 were transcribed with the key known.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -140,7 +171,7 @@
   ],
   "fraction_read": 0.9952,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Transcription files 249r, 249v and 250r: 1,463 of 1,470 signs carry a value; 7 are unread ('?' x6 and the quantity mark on 249r line 18). Clear numerals are not counted. Word share is separate and counts the two recipes only: 150 of 154 sure words on f. 249r and 155 of 156 on f. 249v (305 of 310, 98%); the f. 250r fragment is outside both counts.",
+  "fraction_read_source": "In the earlier transcription, 1,463 of 1,470 signs carry values, including 710 on f. 249r, 664 on f. 249v and 89 in the opening on f. 250r. Seven signs remain unread. Clear numerals are excluded. The earlier word count covers the two recipes only, 150/154 on f. 249r and 155/156 on f. 249v, or 305/310. The continuation has 1,799 unambiguous sign positions out of 1,806. Its sign count is separate from both earlier measures.",
   "verification": [
    "key confirms"
   ],
@@ -160,6 +191,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "source": "SLUB Dresden, f. 248v"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-12",
+    "note": "With AI agents, transcribed and read 62 additional lines on ff. 250r–251v using the facing manuscript alphabet. The credit covers the continuation below the drawings on f. 250r.",
+    "covers": "the 62 lines from f. 250r.05 through f. 251v.12"
    }
   ],
   "texts": [
@@ -205,6 +243,26 @@
     "summary": "The first four cipher lines of a third text, announcing the characters of the seven planets, Saturn first; a fragment, not part of either recipe.",
     "language": "de",
     "label": "Folio 250r, the opening of a third text"
+   },
+   {
+    "doc": "250r-251v-continuation",
+    "label": "Ff. 250r–251v, twelve angels, the herb solis, and writing in the moon’s circle",
+    "transcription": [
+     "continuation/transcription_frozen.tsv",
+     "continuation/post_key_transcription.tsv",
+     "continuation/verso.tsv"
+    ],
+    "decryption": [
+     "continuation/literal.tsv",
+     "continuation/literal_supplement.tsv",
+     "continuation/verso_literal.tsv"
+    ],
+    "reading": "continuation/reading.md",
+    "translation": "continuation/translation.md",
+    "state": "read in part",
+    "language": "de",
+    "summary": "After the planetary drawings the writer names twelve zodiacal angels and explains how to derive their seals from their names. A description of the herb solis precedes a recipe for writing in the moon’s circle.",
+    "note": "62 rows, 1,806 alphabetic positions and seven doubtful signs. The labelled figure on the verso completes the lunar instruction. The herb note ends at a ruled blank. See continuation/SOURCES.md."
    }
   ],
   "key_file": "key.tsv",
@@ -217,6 +275,16 @@
     "item": "beginning of the third text on f. 250r",
     "blocker": "illegible",
     "detail": "The first cipher sign is doubtful. The later leaves are outside the scope of these two recipes."
+   },
+   {
+    "item": "Doubtful signs in the continuation on ff. 250r–251v",
+    "blocker": "illegible",
+    "detail": "The obscured or alternate signs include the eighth angel name and the reading zei?h. The word divisions and botanical identifications are recorded as open in the continuation notes."
+   },
+   {
+    "item": "Initials on f. 251v, lines 2 and 4",
+    "blocker": "illegible",
+    "detail": "Heavy strokes obscure the initials in [t|?]elern and [h|k]eiter."
    }
   ]
  }
