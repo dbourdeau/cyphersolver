@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> [June comparison of Klis and Rhodes, and the missing date for the jewel valuation](klis.md)
+
 > [Latest May trial](R9607_ast.txt) · [The petition and Asti](asti.md) · [The reported letters from camp](fingi.md) · [Prospero’s postscript](postdata.md) · [The French debt, proposed Swiss creditors and four Gayangos records](swiss.md)
 
 > [May trial and archival lead](ispruc.md) — the RAH inventory locates a contemporary decipherment of R9607 in the Gayangos papers.

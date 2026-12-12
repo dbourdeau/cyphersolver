@@ -735,3 +735,7 @@ The June court text supports no rod as mucha importa- at 209r.9.
 The second no is in the May report of arrivals at Ast. The number
 conflicts with Sanuto under the proposed extrapolation. Keep ca open.
 The petition and the later report about Lautrec share the stem atorg-.
+
+## Klis or Rhodes, by minimumnz with OpenAI Codex GPT-6
+
+[June comparison](r9610/klis.md) proposes Clisa at 210r.01 with two sign exceptions. The parallel reads Rodas in transcription and omits the date that could constrain the jewel valuation. Both need image checks.

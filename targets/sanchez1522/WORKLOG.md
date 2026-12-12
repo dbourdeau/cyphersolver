@@ -25,3 +25,4 @@
 - Combined Crema and Swiss readings without conflicting rows. Checked May f. 66 against the October postscript, the June court text and Sanuto XXXIII cols. 226–227 and 234.
 - Compared the two P ai (& or t4) oo ai runs across line breaks, checked all five havisa- contexts and tested the May arrival, wheat and biscuit passages. Preserved the alternative reading and the unresolved verb on 65r.25.
 - Compared the paired atorg- sequences, tested no and rod against the June court copy and checked the Asti report against Sanuto XXXIII cols. 226 and 236. Recorded the conflicting infantry count.
+- Tested Clisa against Rodas and citta, checked Sanuto XXXIII cols. 287 and 293 and aligned the missing date with the court text. Left cu open.
