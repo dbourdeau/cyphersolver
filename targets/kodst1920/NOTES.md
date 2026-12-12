@@ -89,14 +89,14 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 
 - **6731, Helsinki, 7 January 1920.** "Telegram No. 402 of 3 January cannot be deciphered. Repeat." A red note on the
   draft, dated 13 January 1920, records that it was repeated.
-- **6730, Copenhagen, 6 January 1920.** "Repeat at once the names of the German officers mentioned in telegram No. 129
+- **6730, Copenhagen, 6 January 1920.** The draft reads: "Repeat at once the names of the German officers mentioned in telegram No. 129
   of 2 January 1920." The draft's subject calls telegram 129 confidential ("pouf.").
 - **6806, Riga, 27/28 February 1920.** To Captain Myszkowski, Polish military plenipotentiary with the Latvian army,
   via Dvinsk: make efforts at once so that a senior officer with authority, if possible the chief of staff of the
   Latvian army himself, comes to Warsaw with the Latvian delegation; if the Latvian government agrees, Myszkowski is
   to accompany him to Warsaw. The draft is stamped "Szyfrowano 27.II.1920" and "Wysłano 21'35"; the typed sheet and
   the catalogue give 28 February, and a note on the sheet reads "do Wilna 28/II 2³⁰". Both dates are kept.
-- **6841, Constantinople, 8 February 1920.** "Why was our No. 11794/II returned to the Supreme Command?" The draft's
+- **6841, Constantinople, 8 February 1920.** The draft reads: "Why was our No. 11794/II returned to the Supreme Command?" The draft's
   subject explains the case: the return, unopened, of a new distribution list ("rozdzielnik") for the cipher "St I".
 
 - **6655, Reval, 16 September.** A warning to Captain Bogusławski about signatures and a one-digit final group.
@@ -112,13 +112,13 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 - **6559, Helsinki, 26 August.** Dispatch 38106a asks whether Finland might act against the Bolsheviks.
   The assessment preceding the question is less certain. The office register gives 38555/II.
 
-- **7168, Bucharest, 12 July.** A repeat request: telegram No. 15.. of .. July from Bucharest could not be read from the word "Sevastopol" on. No draft; read with the key alone.
+- **7168, Bucharest, 12 July.** A repeat request: telegram No. 15.. of .. July from Bucharest could not be read from the word [Sevastopol] on. No draft; read with the key alone.
 
 - **6850, Belgrade, 30 March.** In reply to Belgrade: on the military agreement with [..], the earlier order Ew/4 No. ..2 stays in force. No draft; read with the key alone. A Hughes tape on the page repeats the groups.
 
 - **6843, Bucharest, 21 March.** The Supreme Command agrees to a visa for Colonel [..], provided his stay in Warsaw lasts only the few days his mission needs. No draft; read with the key alone. A Hughes tape on the page (dated 22/3) repeats the groups.
 
-- **6732, Vienna, 21 January (Vienna sheet of 279/II).** "Buy the books: Fleissner, Handbuch der Kryptographie, Vienna 1881." The draft's item 3 asks for "the work on ciphers" by that title. The same number carries orders for other cipher books to Paris, Rome and Washington; those sheets are not in this target.
+- **6732, Vienna, 21 January (Vienna sheet of 279/II).** "Buy the [books]: [Fleissner], [Handbuch] der Kryptographie, [Vienna] 1881." The draft's item 3 asks for "the work on ciphers" by that title. The same number carries orders for other cipher books to Paris, Rome and Washington; those sheets are not in this target.
 
 - **6258 · 55458 · Warsaw → Budapest, 26 Nov 1920.** Warsaw says a transfer of Ukrainians to an unnamed destination is impracticable and suggests a route through Romania.
 - **6408 · 48778 · Warsaw → Paris for Dowbor, 29 Oct 1920.** A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send an unspecified group to Wrangel follows.
@@ -127,7 +127,7 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 - **7039 and 7034, Helsinki, 1 and 2 July.** Warsaw denies that a detachment, possibly Finnish, is fighting on its side. The second telegram adds a clause on applying to join. Its final judgment is unknown.
 - **6678, Helsinki, 21 September.** Warsaw asks about the names of German officers and possibly the source of the information.
 
-- **6405, Bucharest and Sevastopol, 13 October.** For General Wrangel: at his wish the Supreme Command ordered a cavalry raid on Korosteń, taken on the 10th; the Bolsheviks are counterattacking with four divisions; the Russian units in Poland, with [Savinkov's] division, will be sent to the Crimea through Ukraine. No draft; read with the key alone.
+- **6405, Bucharest and Sevastopol, 13 October.** For General Wrangel: at [his] wish the Supreme Command ordered a cavalry [raid] on [Korosteń], taken on the [10th]; the Bolsheviks are [counterattacking] with [four] divisions; the Russian units in Poland, with [Savinkov's] division, will be [sent] to the Crimea through Ukraine. No draft; read with the key alone.
 
 - **6388, Belgrade, 15 October.** In reply to Belgrade: by an order of the Supreme Command, an entry [visa] to Poland for […] officers is [impossible]; they are to be sent directly to Wrangel. The same directive as 6408. No draft; read with the key alone.
 
