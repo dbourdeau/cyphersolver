@@ -17,9 +17,9 @@ Brice Dudout's November alignment left the entire second line of the top block u
 | 23–28 | *en soit* | Six consecutive literal matches. |
 | 29–32 | *fort* | The grid-shaped sign at 29 admits *f* in the published table, and 31 is *r*. A comparison of the original with other occurrences now identifies 30 as *o*. At 32 the November label gives *s*, where the slip calls for *t*. |
 
-**26 of 32** positions agree literally with the November value row. Two further signs (5 and 29) already have the required values in its key. Thus 28/32 agree using previously available values. This measures one line against a decipherment now in hand. It includes the barred-5 value *n* previously inferred by Dudout. The four other positions are excluded from the count, including the promising *qu'il*. The manuscript comparison below raises the line result to **29/32**. Positions 7, 22 and 32 remain outside that count.
+**26 of 32** positions agree literally with the November value row. Two further signs (5 and 29) already have the required values in its key. Thus 28/32 agree using previously available values. This measures one line against a decipherment now in hand. It includes the barred-5 value *n* previously inferred by Dudout. The hooked o at 30 raises the result to 29/32 and the repeated curl at 22 to **30/32**. Positions 7 and 32 remain open.
 
-## A proposed word sign
+## The repeated word sign
 
 On view 40, bottom left, line 3, locate the three horizontal strokes spelling *&*. The next sign is a long descending loop, followed by another sign before *resolu*. The slip has *& qu'il est resolu*. On view 41, top right, line 2, position 22, the same long loop falls between *encores* and *en soit*. Here the slip has *qu'il* alone. A third occurrence falls at line 4 position 30 in the group corresponding to *qu’ilz veullent*. A separate sign follows the loop before the beginning of *veullent*. It could supply the plural ending. The intervening signs before the loop still do not account securely for all of *l’on dict*. These different continuations support a word sign for *qu'il*. The first occurrence also suggests *est* for the sign immediately after the loop. That assignment has only one witness here. Both readings use the same slip. Other loop-like signs grouped under the November label Ꞩ have different outlines, so the reading applies to the long descending form. [View 40, foot-block detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg) · [View 41, first two cipher lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4761,873,2821,273/max/0/default.jpg)
 
@@ -43,11 +43,11 @@ The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the t
 
 - [Cipher labels](ciphertext.tsv) and [values by line](november_values.tsv) transcribe the November comparison into rows of one entry per manuscript sign. Double-letter marks stay attached to their sign. The labels approximate glyphs, and the values include Dudout's context-sensitive assignments. They reproduce that comparison rather than constituting a new key.
 - [Full contemporary decipherment](slip_fr.txt), [French text of the six-line block as given by the slip](reading_fr.txt) and [its English translation](reading_en.txt). The separate [French cipher comparison](cipher_comparison_fr.txt) and [corresponding English rendering](cipher_comparison_en.txt) mark words that still depend on the slip. The word after *s'en* has been corrected by the slip's writer. The upper block begins at *Chose*. Three signs at the end have no counterpart on the slip.
-- Run `python3 compare_line2.py` in this folder. It checks the six line lengths, reports the 28/32 baseline, and applies the separately recorded manuscript comparison for position 30. It does not use the new *qu'il* assignment as an input key value.
+- Run `python3 compare_line2.py` in this folder. It checks the six line lengths, reports the 28/32 baseline, and applies the separately recorded manuscript comparison for position 30. It then checks the *qu’il* assignment against the review table.
 
-## Whole upper block, 12 December 2026
+## Whole upper block, 13 December 2026
 
-**168 of 189 positions** align with the contemporary decipherment.
+**170 of 189 positions** align with the contemporary decipherment.
 Run `python compare_block.py --show` here. Columns give the position,
 November label, November value, comparison value, slip segment and
 decision. The script checks the normalized slip text from *Chose*
@@ -56,9 +56,9 @@ through *du Roy* and the number of entries on each line.
 | Line | Aligned | Open positions |
 | --- | ---: | --- |
 | 1 | 25/32 | 7, 14, 20, 27–28, 31–32 |
-| 2 | 29/32 | 7, 22, 32 |
+| 2 | 30/32 | 7, 32 |
 | 3 | 31/32 | 13 |
-| 4 | 30/33 | 29–31 |
+| 4 | 31/33 | 29, 31 |
 | 5 | 29/30 | 29 |
 | 6 | 24/30 | 3, 26–30 |
 
@@ -96,7 +96,7 @@ where the slip reads *ceux*.
 - 1.27–28, poinct et - blocker: open-codes; Two signs span both words. The second normally gives r.
 - 1.31–32, middle of jamais - blocker: too-short; No secure second context for the small open curve or dotted stem.
 - 2.7 and 2.32, y and final t - blocker: too-short; The crossed angle and final hook lack a second secure reading in these blocks.
-- 2.22 and 4.30–31, qu’il and qu’ilz - blocker: open-codes; The long curl recurs, but the following plural mark remains unexplained.
+- 4.31, end of qu’ilz - blocker: open-codes; The repeated curl gives qu’il. The following proposed plural mark has no second witness.
 - 3.13, Royne d’Angleterre - blocker: open-codes; Only the slip identifies the title at this fork.
 - 4.29, end of l’on and dict - blocker: open-codes; The loop normally gives l. There is no separate sequence spelling dict.
 - 5.29, pour - blocker: open-codes; The three-upright grid occurs only here.
@@ -127,7 +127,7 @@ where the slip reads *ceux*.
 - looped descender (2.5) - read: l; checked: image, decode, November transcription; published l1.
 - angular form with long crossing (2.7) - read: [?y]; checked: image, decode, November transcription; slip and adjacent letters.
 - angular step (2.17) - read: c; checked: image, decode, November transcription; alphabet and 3.3 and 5.12.
-- tall double curl (2.22) - read: [?quil]; checked: image, decode, November transcription; slip and comparison with 4.30 and view 40.
+- tall double curl (2.22) - read: quil; checked: image, decode, November transcription; slip and comparison with 4.30 and view 40.
 - two uprights and two crossbars (2.29) - read: f; checked: image, decode, November transcription; published alphabet.
 - hooked return (2.30) - read: o; checked: image, decode, November transcription; alphabet and 4.9 and 5.27.
 - short head with left hook (2.32) - read: ?; checked: image, decode, November transcription; slip suggests t.
@@ -140,7 +140,7 @@ where the slip reads *ceux*.
 - nine with leftward tail (4.3) - read: d; checked: image, decode, November transcription; matches 5.6.
 - short curl (4.27) - read: l; checked: image, decode, November transcription; matches 3.15.
 - heavy descender (4.29) - read: ?; checked: image, decode, November transcription; ordinary l leaves n dict unexplained.
-- tall double curl (4.30) - read: [?quil]; checked: image, decode, November transcription; comparison with 2.22 and view 40.
+- tall double curl (4.30) - read: quil; checked: image, decode, November transcription; comparison with 2.22 and view 40.
 - loop with marked lower return (4.31) - read: ?; checked: image, decode, November transcription; slip suggests plural ending.
 - crossed loop (4.32) - read: v; checked: image, decode, November transcription; compare 1.18 with u/v folded.
 - descending nine (5.1) - read: u; checked: image, decode, November transcription; distinct from 4.3 and 5.6.
@@ -176,7 +176,7 @@ On the BnF detail as served at 1432 × 361, compare
 (1355, 72)–(1396, 111) for 2.32,
 (875, 89)–(907, 125) for 2.21, and
 (1187, 76)–(1224, 108) for 2.28.
-The line check continues to count 29 of 32.
+The hook remains outside the revised count of 30/32.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 
 ## The sign after n in il n’y entrera
@@ -199,7 +199,7 @@ for 2.7, (1311, 122)–(1356, 161) for 3.32,
 and (1231, 75)–(1271, 114) for 2.29. The pronoun
 is supported by the slip and the known adjacent
 letters. The shape comparison leaves its sign
-value provisional and outside the 29/32 count.
+value provisional and outside the 30/32 count.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Tomokiyo’s alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
 
@@ -368,8 +368,8 @@ the proposed plural continuation at 4.31 open.
 
 Use (1010, 177)–(1400, 246) for line 4 and
 (900, 70)–(980, 128) for the line 2 curl, on the
-1432 × 361 detail. The comparison treats the earlier
-*qu’il* value as provisional.
+1432 × 361 detail. The [three-curl comparison](#three-curls-on-two-leaves) now supports
+*qu’il* at both sites.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 · [Slip transcription](slip_fr.txt)
 
@@ -755,7 +755,7 @@ and distinguish forms previously given the same label. Each row has
 a sequence of shapes, the proposed values and the corresponding text
 on the slip. A question mark withholds a value. A dash in the final
 column has no matching letter on the slip. The script checks the slip
-through *le Roy d’Espaigne*, then compares four groups of forms with
+through *le Roy d’Espaigne*, then compares five groups of forms with
 the six-line block. These are manual shape assignments. The script
 checks their consistency without testing the images itself.
 
@@ -763,14 +763,14 @@ checks their consistency without testing the images itself.
 | --- | ---: | --- |
 | F1 | 26/30 | 1–3 before *les*, 17 at the end of *principaux* |
 | F2 | 30/31 | 7 at *le Roy* |
-| F3 | 29/31 | 8–9 at *qu’il est* |
+| F3 | 30/31 | 9 at *est* |
 
-The total **85/92** happens to equal the November count. Two decisions
-change. The short **p** at F1.7 matches F2.11 and 3.18. F2.7 is now
+The total **86/92** includes *qu’il* at F3.8. Two other decisions
+differ from November. The short **p** at F1.7 matches F2.11 and 3.18. F2.7 is now
 excluded because 6.27 gives a second royal context but leaves the
 article uncertain. F3.31 has a distinct published value for *le Roy
 d’Espaigne*. The preceding block is a comparison source. The catalogue
-block on view 41 still has 168 of 189 positions aligned.
+block on view 41 has 170 of 189 positions aligned.
 
 ### The o and u of resolu
 
@@ -813,3 +813,59 @@ Alasdair Roberts dates Hay and John Durie’s arrival in Scotland to July
 1585 in the [Oxford Dictionary of National Biography, James Gordon](https://doi.org/10.1093/ref:odnb/11048).
 That supports the identification. Durie’s name is absent from this
 excerpt. The paragraph supplies no wording for the three terminal marks.
+
+## Three curls on two leaves
+
+On 13 December I counted the tall double curl as *qu’il* at 2.22
+and 4.30 on view 41 and at F3.8 on view 40. The comparison uses
+the contemporary decipherment. It adds two positions to the catalogue
+block and one to the preceding block. The November labels remain in
+place. Other signs sharing one of those labels do not inherit this value.
+
+### Image comparison
+
+I searched the two BnF details together for each of the three forms.
+The centers are (365,187) on view 40 and (941,105) and (1244,206)
+on view 41. The table shows the ranks of the other occurrences
+after removing the template's own match. Each row covers nine trials
+with three crop sizes and three smoothing settings. Each search
+allows four scales and uses normalized correlation. The sites were
+already proposed from the slip before the image test.
+
+| Template | Closest in all nine | Rank of the third occurrence |
+|---|---|---|
+| F3.8 | 4.30 | 2.22 ranks second six times, third twice, sixth once |
+| 2.22 | 4.30 | F3.8 ranks third once, fourth six times, fifth twice |
+| 4.30 | 2.22 | F3.8 ranks second eight times and third once |
+
+For example, the unsmoothed 32 × 44 crop of 2.22 finds 4.30
+at 0.7393. Two other shapes at (1007,260) and (122,218) outrank
+F3.8 on the return search. The two upper-block occurrences
+are the strongest pair.
+
+### What the slip constrains
+
+Remove spaces, punctuation and accents. Take the text between
+the read anchors and try every division giving at least one
+letter per sign. No word breaks are imposed.
+
+| Site | Between | Text | Signs | Divisions |
+|---|---|---|---:|---:|
+| F3.8 | *catholique &* and *resolu* | quilest | 2 | 6 |
+| 2.22 | *encores* and *en soit* | quil | 1 | 1 |
+| 4.30 | *secours que l’o* and *veullent* | ndictquilz | 3 | 36 |
+
+Without 2.22 the first and third windows allow **q, qu, qui, quil**
+for their common curl. With 2.22 only **quil** remains. The other
+two windows locate the same string next to different continuations.
+These are three contexts in one decipherment. The inference assumes
+the adjacent anchors and ordinary sequential reading. The residual
+*ndict* is especially problematic because 4.29 resembles an l.
+The extra sign before *veullent* may be a plural ending. I keep 4.29,
+4.31 and the proposed *est* at F3.9 open.
+
+Run `python curl_check.py` for the divisions. For the image search
+use the [foot detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+and the [upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+at 1384 × 286 and 1432 × 361. With OpenCV 5.1.0 and NumPy 2.5.5 run
+`python curl_check.py foot.jpg upper.jpg`.

@@ -9,6 +9,7 @@ from compare_line2 import read_rows
 # Proposed matches by shape, chosen from the two scans. The check below
 # compares the resulting letters, not the November Unicode approximations.
 CONTROLS = {
+    "tall-curl": ["2.22", "4.30"],
     "short-p": ["3.18"],
     "short-curl": ["3.15", "3.30", "5.15", "5.23"],
     "hooked-o": ["2.30", "4.9", "5.27"],

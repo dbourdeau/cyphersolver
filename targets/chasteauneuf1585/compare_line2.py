@@ -48,11 +48,10 @@ def main():
     assert old[4][8] == "o" and expected[29] == "o"
     supported = set(exact + compatible) | {30}
     print("With the manuscript o at 30:", len(supported), "/", len(expected))
-    print("Outside this count:", sorted(set(range(1, len(expected) + 1)) - supported))
-
     # These observations are tied to coordinates in the frozen transcription.
     # The proposed values include single-context hypotheses.
     reviewed = set()
+    curls = {}
     with (TARGET / "sign-review.tsv").open(encoding="utf-8") as source:
         for row in csv.DictReader(source, delimiter="\t"):
             line, position = int(row["line"]), int(row["position"])
@@ -60,6 +59,12 @@ def main():
             assert 1 <= position <= len(signs[line])
             assert signs[line][position - 1] == row["prior_label"]
             reviewed.add((line, position))
+            if row["proposed_value"] == "quil":
+                curls[line, position] = row["proposed_value"]
+    assert curls == {(2, 22): expected[21], (4, 30): expected[21]}
+    supported.add(22)
+    print("With the repeated curl at 22:", len(supported), "/", len(expected))
+    print("Outside this count:", sorted(set(range(1, len(expected) + 1)) - supported))
     print("Position references checked in sign review:", len(reviewed))
 
 
