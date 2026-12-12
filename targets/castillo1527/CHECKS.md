@@ -891,3 +891,64 @@ The reading count stays at 116 of 142.
 pdfimages -png -f 33 -l 34 mena.pdf /tmp/bars
 python double_bar.py /tmp/bars-000.png /tmp/bars-001.png
 ~~~
+
+## 13 December 2026 · Can the capacity and freight words predict one another?
+
+I took the 82 numbered records in the Academy's *Documentos legislativos*,
+volume I, including their headings, from [Gutenberg 56452](https://www.gutenberg.org/ebooks/56452).
+The text between the first numbered heading and the errata gives 7,380
+distinct alphabetic forms after removing accents, folding v into u and
+y into i, and lowercasing. I kept the words in the edition, including
+abbreviations and transcription errors. The search can combine words from
+different documents. It does not require an attested phrase.
+
+Withhold 142–204 inclusive, covering the freight, the hiring of the boat
+and the capacity. Using only accepted words on one face at a time, the
+recto gives `?oneladas` at 193–201 and the verso gives `?o?eladas`.
+Each admits just *toneladas* as one word and no division into two.
+This assigns t to `smallM` at 193. The [image comparison](NOTES.md#comparing-the-units-initial-with-the-ordinary-t-forms)
+supports grouping that sign with 149. The two sites have no other
+occurrences in the reviewed transcription.
+
+Now enumerate **every** division into two words at 145–155. Each face
+gives the same mask. Compare the letters at 149 and 193 before accepting
+a pair. No freight term or breakpoint was supplied.
+
+| Treatment of 148 | Mask | Two-word fits | Fits sharing the letter at 193 | First words left |
+|---|---|---:|---:|---|
+| Retain | `?le??e?asta` | 8 | 4 | *fleyte*, *fleytes* |
+| Omit | `?le?e?asta` | 9 | 4 | *flete*, *fletes* |
+
+For example, *llegue hasta* fits with 148 retained but puts u at 149.
+The singular freight forms allow *basta*, *fasta* or *hasta* as the
+next word. The plurals allow *asta*. Immediately before *que*, the
+volume has 23 instances of *hasta* and six of *fasta* with only whitespace
+intervening, and none of *asta* or *basta*. The earlier evidence for
+Castillo's own use of *asta* still matters.
+
+Three checks limit this result.
+
+- No single word covers 145–155. Allowing three words leaves 40 of
+  364 combinations with 148 retained and 24 of 88 with it omitted.
+  The two-word assumption does real work.
+- [Record 27, p. 103](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_103)
+  supplies the only *toneladas*. It concerns oversized casks and the
+  tonnage merchants chartered. Excluding this record removes every
+  joint match. Its use supports the maritime sense only.
+- [Record 53, p. 235](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_235)
+  supplies both longer spellings. It was already known when choosing
+  the volume. Removing it eliminates the retained-mark matches while
+  the shorter forms survive. No other single record besides 27 or 53
+  eliminates either entire set.
+
+The joint search supports the freight noun under either treatment of
+the blot. It leaves the number of letters, the word division at 151 and
+the tonnage figure unresolved. The word count stays at 116 of 142.
+
+~~~sh
+curl -fsSL https://www.gutenberg.org/cache/epub/56452/pg56452.txt -o /tmp/pg56452.txt
+python freight_pairs.py /tmp/pg56452.txt
+~~~
+
+The normalized-newline text between the two headings has SHA-256
+`5f46ef46c060549afd59b87847e381000d15cc477fc45f8f9ee22ef4cbd984f2`.
