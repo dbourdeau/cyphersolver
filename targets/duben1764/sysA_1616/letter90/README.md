@@ -615,3 +615,52 @@ the Swedish example assumes the shared code. Kvant gives 145 = *au*,
 and the middle digit of 107R13 g14 is obscured by
 ink. I leave *pour les combattre* probable and retain both transcriptions.
 No key or score change.
+
+### 12 December 2026 · 91R16–17, que le ministère se règle
+
+I propose *ministère* for the gap in [rows 445–446](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv)
+where the edition suggests *public*. Both earlier passes and the
+merged transcription have 439 at 91R16 g17. I agree with them.
+On [image 91](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg)
+(x=5460–6185, y=3423–3507), the middle figure opens to the left
+like the 3 ending 583 beside it. The last has a curved head and a
+long descending stroke like the 9 of 396 earlier on the line.
+The words *ministère* and *public* give different accounts of whose
+conduct depends on the Empress's reception of the writer.
+
+Run `python ministry91.py` here. It checks the group sequence across
+the line break and derives the local value from June before applying
+it to the merged numbers.
+
+| Reading of 540 402 … 583 555 302 402 | Literal output |
+|---|---|
+| D, 407 under r31 | queleloseregle |
+| Merged, 439 under r31 | quelenisteseregle |
+| Merged, 439 from June | queleministereseregle |
+
+The [27 November evidence for 105L05](../letter104/clear_values_2711.tsv)
+already proposes 439 = *ministère* elsewhere in this system. I checked
+the following windows on the scans. Coordinates are x range / y range.
+
+- [108R.03](https://lbiiif.riksarkivet.se/arkis!A0073297_00108/full/max/0/default.jpg)
+  3400–4840 / 1465–1635 reads 221 439 | 586 552. In
+  [109R.01–02](https://lbiiif.riksarkivet.se/arkis!A0073297_00109/full/max/0/default.jpg)
+  the phrase runs across the line as *du Mi= / nistere sur*. Removing
+  221 = *du* and 586 552 = *sur* leaves the whole word for 439.
+- [101R.13](https://lbiiif.riksarkivet.se/arkis!A0073297_00101/full/max/0/default.jpg)
+  4960–6400 / 2965–3135 has 401 439 217 for
+  [102R.12](https://lbiiif.riksarkivet.se/arkis!A0073297_00102/full/max/0/default.jpg)
+  *le Ministere Danois*. In the same March letter,
+  [105L05](https://lbiiif.riksarkivet.se/arkis!A0073297_00105/full/max/0/default.jpg)
+  2380–3330 / 1225–1410 has 439 213 7 350 215 for
+  [103R.06](https://lbiiif.riksarkivet.se/arkis!A0073297_00103/full/max/0/default.jpg)
+  *Ministere d'ici dans*. The preceding article looks like *la* in
+  the copy, while 401 gives *le*. These are two passages in one letter.
+- [96 L10](https://lbiiif.riksarkivet.se/arkis!A0073297_00096/full/max/0/default.jpg)
+  170–1610 / 2405–2575 remains a counterexample. The transcription
+  gives 213 439 242 555 553 452 for *d'operer ne*, requiring C02's
+  *op*. The middle figure of g3 is heavily inked. Reading 489 here
+  would give *op* under r31, but I cannot establish the 8 visually.
+
+Keep *ministère* probable. The replay changes only the local expansion
+at 91R16. It preserves the sources, keys and counts.

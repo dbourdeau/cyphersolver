@@ -50,3 +50,4 @@
 - 2026-12-12 — Compared 90R03 with 101R.01 and inspected Ledermüller 1766 p. 62. Tested 368 and 578 against 91 comparison figures. G13 depends on contrast and placement. Replayed all four readings and reran the 1/7 test without g11.
 - 2026-12-12 — Compared 90R02 with 93L01. The first group of chagrin remains unclear. Verified the 112L13/116.09 number passage and 125R.11C/10G on the images. Replayed the day hypothesis and checked the conflicting May correction on 105R/106R.
 - 2026-12-12 — Checked the election chronology against earlier work. No additional date witness found. Traced both 91L braces and replayed the additions. Compared 182 and 145 on images 112, 115, 88 and 86. The first group of combattre and the cancellation at 415 remain uncertain.
+- 2026-12-12 — Read 91R16 g17 as 439. Replayed the June and March alignments for ministère and checked the contrary occurrence on 96 L10. The possible alternative 489 there is unconfirmed.

@@ -889,3 +889,10 @@ The braces point after 91L03 g19 and 91L13 g17. The
 places *et tout ce que je* after *idées*. Reading 415 as replaced
 gives *on les crut*. Two French words and Swedish *bandet* support
 Vander Galien's *combattre*, conditional on 182 at 91L14 g5.
+
+### 12 December 2026 · 91R16 g17, ministry or public?
+
+[Replay of 439](sysA_1616/letter90/ministry91.py) gives *que le
+ministère se règle* for the merged sequence across lines 16–17.
+Checked the March and June cipher and clear windows. The conflicting
+*op* in letter 96 remains unresolved. No general key change.
