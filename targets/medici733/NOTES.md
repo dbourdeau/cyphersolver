@@ -1721,3 +1721,48 @@ combined export from the preceding section.
 python mark_context.py
 python mark_context.py --trial /tmp/733-four.tsv
 ~~~
+
+### Distinguishing two correspondents using cipher in May 1522
+
+The [dispatch index](dispatch_pairs.tsv) adds four earlier May comparisons
+from Rome to the six already listed. In *Otto di Pratica, Responsive*,
+filza 25, Galeotto's dispatches of **7, 8, 10 and 12 May** have filed
+decipherments at cc. **48, 42, 60 and 63**, respectively. The 8 May
+dispatch comes before 7 May in this file. See the
+[2025 inventory, pp. 397–398, notes 6, 7, 9 and 10](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=455).
+
+A second correspondent used cipher during the same period. The following
+three partly enciphered dispatches from Zürich have filed decipherments.
+In the first entry the inventory gives the name as Bernardino Castellario
+(Castellari). The later entries use Castellari.
+
+| Date | Filza and item | Dispatch | Decipherment | Inventory |
+| --- | --- | --- | --- | --- |
+| 15 April | 22, 182 | 413–414 | 415 | [p. 373, n. 63](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=431) |
+| 15 May | 25, 57 | 137–138 | 139–140 | [p. 400, n. 25](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=458) |
+| 31 May | 25, 83 | 199–200 | 201–202 | [p. 401, n. 35](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=459) |
+
+In particular, **15 May** supplies three comparisons. The two Roman
+dispatches have their decipherments at 102 and 94, while the Zürich
+dispatch has its own at 139–140. Test each of the two key sheets dated
+1522 against both correspondents before attributing it. A useful test
+would reconstruct values from item 46, check item 45 independently,
+and compare the result with item 57. A match to both correspondents
+could indicate reuse. The inventory supplies no sign values and these
+pairings do not establish that either key belongs to 733.
+
+The three index views on [Ilardi reel 58](https://doi.org/10.60600/YU/XKVOWE)
+show a title and early alphabetical entries. They do not give a heading
+for Galeotto's key. The [public preview of R5899](https://de-crypt.org/decrypt-web/RecordsView/5899)
+and [that of R5900](https://de-crypt.org/decrypt-web/RecordsView/5900)
+remain insufficient for a reliable transcription.
+
+The script checks the PDF hash and joins entries to their own footnotes
+on six selected pages using Poppler's raw text order. It covers these
+13 comparisons only. The April Roman additions and less certain
+associations described earlier have different wording.
+
+~~~sh
+curl -fsSL https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf -o /tmp/responsive-iii.pdf
+python dispatch_index.py /tmp/responsive-iii.pdf | diff -u dispatch_pairs.tsv -
+~~~

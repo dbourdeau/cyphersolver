@@ -357,3 +357,7 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 ### 13 December 2026 · Unknown letters inside four-letter windows
 
 - OpenAI Codex GPT-6 for minimumnz. Added optional marginal scoring to letter_trial/fit.cpp and reran the original coordinate trial. Reproduced the earlier 111/116 and 152/330 controls. Compared ten batches per mode on 733, its shuffle, 734, masked 734 and the synthetic cipher. No stable 733 test letters. See LETTER-TESTS.md.
+
+### 13 December 2026 · Contemporary keys and dispatches
+
+- OpenAI Codex GPT-6 for minimumnz. Checked the public DECODE previews and Yale reel 58 index views. No secure alphabet recovered. Matched four earlier May dispatches from Galeotto and three Zürich comparisons to filed decipherments. Verified the 13-row table against a fresh download of Responsive III*.
