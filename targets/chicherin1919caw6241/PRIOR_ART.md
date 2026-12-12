@@ -1,0 +1,26 @@
+# Catalogue 6241 · searches through 12 December 2026
+
+Prior solution unknown. No earlier edition of Copenhagen series 82 or publication of its D27 order was identified in the material checked. The searches cannot establish priority.
+
+## The next cable
+
+[Formación del comunismo mexicano, 1919–1921, document 20, printed pp. 106–107](https://inehrm.gob.mx/recursos/Libros/Formacion_del_comunismo_mexicano_1919-1921_03112022.pdf#page=126) translates RGASPI, f. 2, op. 2, d. 220, fol. 1. This is series **83** to Litvinov in Copenhagen, sent in cipher on **18 December**, referring to 533. It gives the Dutch bureau responsibility for funds and reports half a million in jewels and fifty thousand in foreign currency for Gruzenberg on Balabanova’s information. The adjacent wire supports the context. Its financial details differ from those of series 82. It supplied no letters to this reading.
+
+The search “Borodin Gruzenberg Mikhail comintern Mexico 1919 entrusted funds diamonds Bolsheviks” led to that volume and to [Embajadas y barricadas](https://www.scielo.org.mx/scielo.php?pid=S0185-26202021000200093&script=sci_arttext), which discusses the name Gruzenberg and the mission to the Americas. The [Wolberg report of 15 April 1920, p. 54](https://sahistory.org.za/sites/default/files/archive_files/Document%201%20Report%20of%20M.%20Wolberg%20to%20Comintern%20on%2015%20April%201920.pdf#page=11) mentions Rotkegel and Reich. [Политбюро ЦК РКП(б) – ВКП(б) и Коминтерн, document 12](https://djvu.online/file/iI56mwR2Vdtkj) records a decision on the German reply on 20 January 1920. Neither establishes the December sums.
+
+## Editions and lists
+
+- Searched *Документы внешней политики СССР*, [II](https://dvp.sssr.su/II.pdf) and [III](https://dvp.sssr.su/III.pdf), using normalized text and the surnames and phrases below. OCR, spelling and omitted pages limit the check.
+- The Google Books feed returned no identifiable copy of the wire for searches including “Осиповым два миллиона”, “Грузенберг” with “австрокронами”, “Роткегелем” with “Осиповым”, “шведы должны значительные суммы”, “правого каутскианского крыла” and “независимцам дадим”. The feed can ignore quotation marks. A single retry of the Books v1 search for “Осиповым два миллиона” Литвинов Чичерин Рейху 1919 returned HTTP 429. The remaining queries were stopped.
+- The [DECODE public listing](https://de-crypt.org/decrypt-web/api/list/records?recperpage=13000), [HCPortal](https://ai.hcportal.eu/register/?format=json) and [JOPPA5/hcsolve paths](https://github.com/JOPPA5/hcsolve) were searched for the shelfmark, Chicherin and Litvinov variants, including Russian, and 41675. No matching record surfaced.
+- Checked the [WWI Cipher Repository Soviet family](https://www.ww1ciphers.com/family/non-german-soviet-russia) for the correspondents, shelfmark, 41675, NCIVI and MAPAS. No match. The [Cryptiana list](https://cryptiana.web.fc2.com/code/unsolved.htm) and [Lasry list](https://cryptiana.web.fc2.com/code/GL.htm) both returned HTTP 503. Targeted web searches combining Chicherin, Litvinov, 41675, December 1919 and Lasry or HistoCrypt gave no identifiable reading. The earlier catalogue vetting records negative route searches of Cryptiana and Lasry. Direct list coverage remains incomplete.
+- Zenodo records and depositor metadata were searched for “CAW” with “I.301.8.653” and telegram or radiogram, “Gruzenberg” with “Litvinov” and “Osipov”, and “Rotkegel” with “Reich” and “Comintern”. No deposit was identified.
+- On GitHub the Cyphersolver catalogue and December WBH 653/2 research sweep describe the same item. Checked target profiles, notes and keys, issue and pull request titles, bodies and issue comments updated since 28 November, and all open pull requests. Searches included 6241, 41675, the openings, I.301.8.653, Chicherin, Litvinov, Copenhagen and D27. The number 6241 in [#1926](https://github.com/dbourdeau/cyphersolver/pull/1926) is part of a Belgrade reference for catalogue 6795. The related targets 1499 and 1586 and submissions [#1976](https://github.com/dbourdeau/cyphersolver/pull/1976), [#2012](https://github.com/dbourdeau/cyphersolver/pull/2012), [#2013](https://github.com/dbourdeau/cyphersolver/pull/2013), [#2068](https://github.com/dbourdeau/cyphersolver/pull/2068), [#2069](https://github.com/dbourdeau/cyphersolver/pull/2069), [#2071](https://github.com/dbourdeau/cyphersolver/pull/2071) and [#2072](https://github.com/dbourdeau/cyphersolver/pull/2072) concern other telegrams. No duplicate reading or identical permutation was found.
+
+## Unread sources
+
+1. Kheyfets & Kheyfets, “Michael Borodin: The First Comintern-emissary to Latin America”, INCS II (1994/95), no. 5/6. A bot check prevented access. No bypass attempted.
+2. [Коминтерн и идея мировой революции. Документы](https://books.google.com/books?id=M7vkAAAAMAAJ) (1998). A lead from “голландскому бюро” 1919 Литвинов. The text was unavailable for comparison.
+3. [Секреты Коммунистического Интернационала. Шифропереписка](https://books.google.com/books?id=sUJJDwAAQBAJ) ([second record](https://books.google.com/books?id=fe6Ngb75XukC)). A lead from “Осиповым два миллиона”. No full-text comparison.
+
+The Nowik annex, *Bitwa o Ukrainę* volumes, British HW 12 decrypts and a Soviet outgoing copy of series 82 were also unavailable for comparison.
