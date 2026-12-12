@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "tangmi1916",
+ "title": "The Chinese cabinet to Lu Hsing Chi on mourning for Yuan Shikai, June 1916",
+ "documents": [
+  {
+   "id": "cabinet",
+   "read": "read",
+   "shelfmark": "National Archives of India, Foreign and Political, Confidential B External B, 1916 no. 24, PR_000004171514 and PR_000006095844, scan 4",
+   "year": 1916,
+   "date": "6 June 1916 circular, copy dated 8 June",
+   "country": "China",
+   "language": "Chinese",
+   "route": "Peking to Lu Hsing Chi, Calcutta",
+   "places": {
+    "from": "Beijing",
+    "to": "Calcutta"
+   },
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ],
+    "source": "Captain Jeffery, English translation on scan 5. Shen Bao, 8 June 1916, p. 3, second State Council circular in the group for 6 June."
+   },
+   "length": {
+    "tokens": 59,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "alignment.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent readings of the two archive records, with archive OCR as a check.",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "A Chinese telegraph code with renumbered pages and shifted positions. The archive writes the stream in fives.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "Four-digit code boundaries cross five-digit transmission groups. One residual zero."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Scan 5, English by Captain Jeffery. The contemporary Chinese circular was located through its content."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the archive search. No human reading claimed.",
+  "models": [
+   "OpenAI Codex",
+   "GPT-6.2 Sol"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Two readings agree on 265 digits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Aligned the printed circular and reconstructed the observed values. No unseen test.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The 59 positions were fitted to the State Council circular in Shen Bao, found using the contemporary English rendering.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "59 of 59 enciphered characters aligned in alignment.tsv. Excludes six standard groups, the standard seal and trailing zero. The three flag words have secure meaning. Their historical glyph is inferred.",
+  "first_break": false,
+  "verification": [
+   "independent clear copy",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "cabinet",
+    "label": "The cabinet circular of 6 June 1916",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 59,
+    "holes": 0,
+    "language": "zh",
+    "read_share": 1.0,
+    "summary": "The State Council instructs officials to lower flags for President Yuan, raise them as Li assumes office and lower them again."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Captain Jeffery translated the intercepted telegram in June 1916. Shen Bao printed the State Council circular.",
+    "date": "1916-06"
+   },
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Located the intercept and matched it to the printed Chinese circular. Reconstructed 49 code values from that text with AI agents.",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Two independent readings of the five-digit groups with AI agents.",
+    "date": "2026-12-12"
+   }
+  ],
+  "class": "read"
+ }
+}
