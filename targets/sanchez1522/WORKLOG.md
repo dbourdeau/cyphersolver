@@ -27,3 +27,4 @@
 - Compared the paired atorg- sequences, tested no and rod against the June court copy and checked the Asti report against Sanuto XXXIII cols. 226 and 236. Recorded the conflicting infantry count.
 - Tested Clisa against Rodas and citta, checked Sanuto XXXIII cols. 287 and 293 and aligned the missing date with the court text. Left cu open.
 - Compared both June office passages with November vo Q and court line 85. Checked the minimum loan, ballot, shipwreck report and the currency of the later Rizo claim.
+- Aligned 60 October spans, compared the two passes and tested the proposed v on the next leaf. Checked the Genoa reading against the November signs, Sanuto XXXIII col. 510 and CSP Spain II nos. 491 and 493.

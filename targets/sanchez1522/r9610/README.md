@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> [The English ambassador, the new expenses and Genoa](pace.md) · October sign comparison and two November place names.
+
 > [Why young men became procurators](molin.md) · Two June uses of *por dineros*, the ballot record and the report of a shipwreck.
 
 > [June comparison of Klis and Rhodes, and the missing date for the jewel valuation](klis.md)

@@ -743,3 +743,7 @@ The petition and the later report about Lautrec share the stem atorg-.
 ## Office payments, by minimumnz with OpenAI Codex GPT-6
 
 [Two June passages](r9610/molin.md) suggest por dineros for lu vog Q. Check vog against vo on the manuscripts. The ballot lists 15,000 ducats for Marco da Molin. The Rizo claim in Sanuto XXXIV is in aspri. Both cu readings stay unresolved.
+
+## The English ambassador and Genoa, by minimumnz with OpenAI Codex GPT-6
+
+[October comparison](r9610/pace.md) tests v for all five Utt? and e for all three cf? in the second transcription of f. 139. Check the six Q? # pairs in the first pass. Proposed sob as Genova also fits the two open groups in R9653 lines 11a and 12a.
