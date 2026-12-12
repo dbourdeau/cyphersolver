@@ -771,3 +771,36 @@ and the same OpenCV and NumPy setup as for the stem scan.
 pdfimages -png -f 33 -l 34 mena.pdf /tmp/castillo-stem
 python loop_tail.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png
 ~~~
+
+## 12 December 2026 · Finding the repeated cape passage without a place list
+
+Run `python targets/castillo1527/cape_pairs.py` from the repository root.
+The earlier cape test supplied two locations. Can we locate the repetition
+without either location, a word boundary, a length or a place name?
+
+Use only the 47 accepted verso words to assign values to the 365 recto
+positions. Compare every pair of non-overlapping stretches of equal length.
+Count matching known letters. Skip a pair containing an unknown and break
+at any known disagreement. The script prints the shift and the first and
+last contributing positions of the earlier stretch, excluding unknown
+padding. The unrestricted search gives these unique maxima.
+
+| Sign column | Earlier | Later | Agreements |
+| --- | --- | --- | ---: |
+| cipher_groups | 46–56 | 315–325 | 6 |
+| reviewed_groups | 46–58 | 315–327 | 8 |
+
+The only winning shift is 269 even when the maximum allowed length is
+10, 12, 14, 16 or 18. Some shorter limits give several tied endpoints.
+Repeating the unrestricted search after removing each training word
+and then each pair keeps 269 as the sole winning shift in all 47 and
+1,081 trials respectively for each column. These exclusions measure
+sensitivity to word choices. The two sign columns share an editorial
+history and the accepted readings were developed using both faces.
+
+On extending the reviewed spans to the proposed boundaries, the two masks
+are `ca?ode?on?usa?` and `cabo?ehondu?as`. Together they still leave the
+r of *Honduras* unresolved. Assignments from other accepted recto words
+expose a conflict at 57 and 326, where the first gives s and the second r.
+The scan supports the alignment across the two mentions of the cape.
+Keep the first name conjectural.
