@@ -33,10 +33,9 @@ def responses(template, page):
         yield cv.matchTemplate(page, t, cv.TM_CCOEFF_NORMED), w // 2, h // 2
 
 
-def whole(images, source):
-    n, l, t, r, b = BOXES[source]
+def peaks_for(template, image, count=4):
     peaks = []
-    for scores, dx, dy in responses(images[n][t:b, l:r], images[1-n]):
+    for scores, dx, dy in responses(template, image):
         maxima = cv.dilate(scores, np.ones((15, 15), np.uint8))
         for y, x in zip(*np.where((scores >= maxima) & (scores > .4))):
             peaks.append((round(float(scores[y, x]), 4), int(x+dx), int(y+dy)))
@@ -44,9 +43,14 @@ def whole(images, source):
     for value, x, y in sorted(peaks, reverse=True):
         if not any(abs(x-i) < 18 and abs(y-j) < 18 for _, i, j in kept):
             kept.append((value, x, y))
-            if len(kept) == 4:
+            if len(kept) == count:
                 break
-    print("opposite page", source, kept)
+    return kept
+
+
+def whole(images, source):
+    n, l, t, r, b = BOXES[source]
+    print("opposite page", source, peaks_for(images[n][t:b, l:r], images[1-n]))
 
 
 def local(images, src, dst):

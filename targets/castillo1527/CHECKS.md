@@ -543,3 +543,56 @@ python stem_scan.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png
 The script rotates both bitmaps counterclockwise to 1100 × 1700.
 Input PDF SHA-256 was `9d4c29aad1bd569c237652e3e8e17fa8591b36dc4aa1f7c4b7d148dd012c6807`.
 These results use OpenCV 5.1.0 and NumPy 2.5.5.
+
+## 12 December 2026 · Can the loops at 187 and 190 identify the capacity?
+
+187 resembles the u in *Truxillo* at 299. The place check against
+Alcedo gives *truxillo* even with that letter missing. The comparison
+is imperfect. At 187 the loop is wider and the stroke below the bar
+is shorter. The nearest candidate for 190 under smoothing is 65,
+the second c of the **conjectural** *cinco*. That letter cannot serve
+as independent confirmation of *quince*.
+
+Search the entire recto in each direction using the preceding scan's
+three scales and peak selection. Drop the self-match and record the
+rank of the first remaining peak centered inside the comparison box.
+A dash means no hit among ten retained peaks. These are the unshifted
+crops. The pairs were selected after looking at the search results.
+
+| Recto | Gaussian sigma in pixels | 187 → 299 | 299 → 187 | 190 → 65 | 65 → 190 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Print | 0 | 7 | – | 1 | – |
+| Print | .65 | 4 | – | 1 | – |
+| Print | 1.1 | 1 | 7 | 1 | 7 |
+| Print | 1.6 | 1 | 2 | 1 | 8 |
+| Colour | 0 | 8 | – | 3 | 4 |
+| Colour | .4 | 7 | 8 | 3 | 4 |
+| Colour | .8 | 1 | 3 | 1 | 2 |
+| Colour | 1.2 | 1 | 1 | 1 | 3 |
+
+At maximum smoothing, 187 finds 299 first even with the source box
+shifted one pixel in each cardinal direction. The reverse ranks range
+from 2 to 4 in print and 1 to 3 in colour. Without smoothing the
+reverse search misses 187 in every trial. Both reproductions show the
+same manuscript page. Some peaks capture parts of larger signs.
+
+In the unblurred print, counting eight-connected light regions away
+from the crop boundary gives areas of 33 pixels at 187 and 11 at 299.
+At 190 the areas are 2 and 7 pixels against 9 and 18 at 65. The tiny
+second space at 190 is fragile. At grey thresholds 100, 140 and 180
+the colour crop gives zero, one and two spaces respectively, while 65
+has one at each threshold. The loop counts cannot settle the letter.
+
+With the first and fifth signs withheld, the existing cardinal list
+gives fifteen for `?uin?ae` and twenty for `?ein?ae`. Even `?u?n?ae`
+gives only *quince*, *quinse* and *quinze*, all requiring omission of
+191. The resemblance lends some support to u but leaves the extra
+sign and the spelling unexplained. No change to the key or count.
+
+Use the print extraction above and the [colour catalogue, PDF page 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60).
+
+~~~sh
+pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/plate
+python numeral_loops.py /tmp/castillo-stem-000.png /tmp/plate-006.jpg
+python -c 'from plume_scan import capacities; print([capacities(s) for s in ("?uin?ae","?ein?ae","?u?n?ae")])'
+~~~
