@@ -47,7 +47,7 @@ The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the t
 
 ## Whole upper block, 13 December 2026
 
-**171 of 189 positions** align with the contemporary decipherment.
+**172 of 189 positions** align with the contemporary decipherment.
 Run `python compare_block.py --show` here. Columns give the position,
 November label, November value, comparison value, slip segment and
 decision. The script checks the normalized slip text from *Chose*
@@ -55,7 +55,7 @@ through *du Roy* and the number of entries on each line.
 
 | Line | Aligned | Open positions |
 | --- | ---: | --- |
-| 1 | 26/32 | 7, 14, 20, 27–28, 32 |
+| 1 | 27/32 | 7, 14, 27–28, 32 |
 | 2 | 30/32 | 7, 32 |
 | 3 | 31/32 | 13 |
 | 4 | 31/33 | 29, 31 |
@@ -69,7 +69,7 @@ It includes the shape comparisons documented below. A doubled letter
 counts once. The spellings *iamais*, *recerche*, *ceulx* and *edict*
 account for the differences at 1.30, 3.3, 5.15 and 6.25. No cipher sign
 is assigned the missing **h** or **z**. The additional **e** at 1.20
-is unresolved because the doubling mark itself is disputed in meaning.
+counts as a spelling variant after the two-leaf test below.
 A slip segment such as `ndict` at 4.29 records the text left over between
 anchors. It does not assign that value to the loop. Conjectural word
 signs and the three marks after the slip ends stay outside the count.
@@ -92,7 +92,6 @@ where the slip reads *ceux*.
 ## Remaining gaps
 
 - 1.7 and 1.14, je and bien - blocker: open-codes; Neither word sign has a second secure occurrence.
-- 1.20, end of asseuré - blocker: too-short; Only one ticked vowel here. The five consonant controls do not settle the extra e.
 - 1.27–28, poinct et - blocker: open-codes; Two signs span both words. The second normally gives r.
 - 1.32, m of jamais - blocker: too-short; No secure second context for the dotted stem.
 - 2.7 and 2.32, y and final t - blocker: too-short; The crossed angle and final hook lack a second secure reading in these blocks.
@@ -118,7 +117,7 @@ where the slip reads *ceux*.
 - closed a-like form (1.7) - read: [?je]; checked: image, decode, November transcription; slip and distinct shape.
 - crossed upright (1.14) - read: [?bien]; checked: image, decode, November transcription; unlike the glossed b in Cabrian.
 - crossed upright with right loop (1.18) - read: u; checked: image, decode, November transcription; comparison with 4.32 in veullent.
-- barred loops with paired ticks (1.20) - read: ee [?]; checked: image, decode, November transcription; doubling comparison.
+- barred loops with paired ticks (1.20) - read: ee; checked: image, decode, November transcription; doubling comparison.
 - large loop (1.27) - read: ?; checked: image, decode, November transcription; two signs for poinct et.
 - crossed diagonal (1.28) - read: ?; checked: image, decode, November transcription; ordinary r fails between nestre and que.
 - upright over loops (1.30) - read: i; checked: image, decode, November transcription; published i3, initial of iamais.
@@ -769,7 +768,7 @@ differ from November. The short **p** at F1.7 matches F2.11 and 3.18. F2.7 is no
 excluded because 6.27 gives a second royal context but leaves the
 article uncertain. F3.31 has a distinct published value for *le Roy
 d’Espaigne*. The preceding block is a comparison source. The catalogue
-block on view 41 has 171 of 189 positions aligned.
+block on view 41 has 172 of 189 positions aligned.
 
 ### The o and u of resolu
 
@@ -993,3 +992,45 @@ done
 python letter_context.py /tmp/chletters
 python stem_control.py upper.jpg henryiii_Chasteauneuf.png
 ~~~
+
+## Paired ticks across both leaves, 13 December 2026
+
+Dudout already transcribed **ee** at 1.20. I now count that reading
+as a spelling variant. The letters in the comparison give *asseurée*.
+The contemporary decipherment on view 40 still reads *asseuré*.
+
+Run `python doubling.py` here. Pool the 92 foot and 189 upper positions.
+For each label ending in paired ticks, remove the ticks and take the
+majority slip segment at the unmarked label. Withhold 1.20 when testing
+the doubling rule. The six other marked positions all give twice the
+predicted letter. There are no two-letter slip segments consisting of
+the same letter twice assigned to an unmarked sign in these ledgers.
+
+| Positions | Unmarked label | Majority among unmarked | Marked slip segment |
+| --- | --- | --- | --- |
+| F2.2, 4.5 | 5̶ | n 10/10 | nn |
+| 1.16 | c | s 10/11 | ss |
+| 4.10 | φ | c 6/7 | cc |
+| 5.2 | ꝩ | l 12/14 | ll |
+| 5.8 | ƅ | n 1/1 | nn |
+| 1.20 | ϖ | e 12/12 | e |
+
+The base of 1.20 has no competing readings here. Applying the same
+rule predicts **ee**, also consistent with the double-letter mark in
+[Tomokiyo’s table](https://cryptiana.web.fc2.com/code/henryiii.htm#Chasteauneuf).
+The [upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+shows the two ticks above the bar. This extends a consonant rule to the
+only marked vowel. The fixed divisions on the slip and the reuse of
+the same n label limit the test. Without this extension the count
+returns to 171/189.
+
+A possible explanation is agreement with the preceding *chose*.
+Compare *chose que j’ay prévue* in the letter to Matignon dated
+15 June 1585 ([Xivrey II, p. 76](https://archive.org/download/recueildeslettr02henr/page/76/mode/1up))
+and *chose que j’ay dissimulée* in the letter to Brèves dated
+5 October 1597 ([IV, p. 860](https://archive.org/download/recueildeslettre04henr/page/860/mode/1up)).
+I checked both printed pages. Neither has the same verb or the following
+infinitive. Run `python doubling.py /tmp/chletters` on the five text
+layers above. With outer word boundaries the search finds four
+*ay asseuré* strings and no instance of the spelling
+*ay asseuree*. The reason for the difference remains conjectural.

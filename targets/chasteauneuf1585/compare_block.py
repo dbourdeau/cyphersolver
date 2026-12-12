@@ -22,7 +22,7 @@ e s m a i n t e n i r c o n t r e l e s e d i c tz du roy - - -
 """
 # These are differences in spelling between the cipher and slip, not
 # extra letters claimed for an individual sign.
-SPELLING = {"1.30": "i", "3.3": "c", "5.15": "l", "6.25": "t"}
+SPELLING = {"1.20": "ee", "1.30": "i", "3.3": "c", "5.15": "l", "6.25": "t"}
 # Shape comparisons in NOTES.md. Retain Dudout's local values otherwise.
 REVISED = {
     "2.22": "quil", "4.30": "quil",
