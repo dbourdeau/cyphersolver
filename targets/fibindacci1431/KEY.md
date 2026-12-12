@@ -61,3 +61,5 @@ A 19th-century reconstruction, not a key of the time. Read twice from the photog
 Not in the key but in the letter: an open S (33 times, two doubtful), which gives d wherever it stands (the key's D sign is 8; the hand often opens its 8); it is left unread in the test and counted as a hole.
 
 A value of the key that this letter does not follow: `lambda`, Gabbrielli's second L, stands for per in all 16 places where the letter has it (cold check, 11 Dec 2026; examples in NOTES.md). `key.tsv` keeps Gabbrielli's value; the reading writes {+per} and counts those words as holes. Signs of the key never seen in the letter: hash, 10, 11, 12, tau, xdot, plus, g, 2o, alpha, eq, 9dot, 2phi, SS, phi3.
+
+Keys 6 and 7 of the same volume (DECODE R5692, R5693) are the same table (verification/fieschi/key/KEY_COMPARE.txt); letters R3767 and R3768 were tested with key 6 (verification/fieschi/freeze/key6_settled.tsv). In R3767 the clerk writes the A sign as a small circle under a stroke, which falls on the key's third S sign (otail). In R3768 lambda reads per in both its places, as in R3764 (seen after the run; holes).

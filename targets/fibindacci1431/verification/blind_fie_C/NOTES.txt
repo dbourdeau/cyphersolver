@@ -1,0 +1,51 @@
+NOTES - blind reader C, 11 Dec 2026, about 19:04-19:25 EST by the machine clock
+
+Files read: the four images named in the brief and fibindacci/GLYPHS5.md only. Nothing else opened. No decoding done; the key page was used for sign shapes only.
+
+METHOD AND CROPS
+- My own enlarging script: crop2.py (in this folder; pixel crop, resize up or down, optional autocontrast).
+- R3767 p1: each line cut into 7 overlapping windows of 540 x 185 px (overlap 50 px), enlarged to 1500 px wide (about 2.8x), autocontrast. Lines 8-9 slope upward to the right; re-cut following the slope (window 540 x 220-230 px).
+- R3767 p2: 7 windows 540 x 230 px for line 1, 2 windows for line 2, same enlargement.
+- R3768: 7 windows 540 x 180 px per line, following the downward slope (line centres measured at x=90 and x=3030: L01 233->275, L02 329->375, L03 442->490, L04 550->617, L05 662->737).
+- Doubtful spots re-cut at 3-6x in natural colour (about 45 extra crops, 140-460 px source windows). Overlaps between windows were reconciled by pixel position so no sign is counted twice.
+
+SIGN COUNTS (dividers not counted; clear words not counted)
+- R3767 p1: L01 45, L02 42, L03 46, L04 43, L05 47, L06 44, L07 48, L08 50, L09 53 = 418
+- R3767 p2: L01 47, L02 8 = 55
+- R3767 total 473 signs (17 marked doubtful or NEW), 132 divider tokens
+- R3768: L01 10, L02 52, L03 54, L04 45, L05 52 = 213 signs (4 doubtful or NEW); no dividers in this letter
+- Commonest R3767: 4 (65), otail (50), 8cross (44), oodots (32), phi (29), tau (25), 2 (25), 6 (22)
+- Commonest R3768: 4 (24), ocrosso (24), 8cross (23), phook (19), oodots (18), 6 (12)
+
+NAMING DECISIONS (please check these before comparing with other readers)
+1. 5 vs oT. The hooked sign (a curve open to the right with a stem running down from it, like a G or a reversed 9) is written `5` when it has no dot and `Sdot` when a dot sits below it, following the fixed convention. On R3767 p1 its stem is long and vertical; the two Sdot on p2 have a shorter, slanting stem. I first had them as oT; renamed. `oT` is used only once, on R3768 L05, for a genuine small circle joined to a T (bar with a stem down).
+2. otail vs phook. R3767: the circle hangs under a shallow stroke that runs across its top, starting from the left (often from the foot of the sign before). Named `otail` by the convention. R3768: a steep slash (about 50-60 degrees) runs above and below a small bowl on its right. Named `phook`. I saw no true phook on R3767 and almost no otail on R3768. One R3767 case (L09 "6 otail" near x=2700) has the stroke starting a little below the circle, so the boundary is a judgement call.
+3. 6. An upright 6 whose ascender rises to the upper right from the left of the bowl and does not run below it. In both letters the ascender is often long and leans right.
+4. 8cross = a cross standing on a cluster of three small rings (trefoil). Very common. ocrosso = the heavy cross with a knob or blob at the top end (often blobs at all ends, bar often slanting). In R3767 a `2` is often joined to a following ocrosso by its base stroke ("2 ocrosso", e.g. L01, L02, L04, L06).
+5. Hbars = a bar beginning with a blob or dot at the left, crossing a first vertical, and ending at a second vertical (like "-+H" / "-H"). I used Hbars, not hash, because there is no p-loop. `hash?` used once on R3768 L02 for an H whose right stem carries a p-bowl at the top.
+6. 2phi? = a wide two-lobed sign with a stem down from the middle (like a phi drawn as two loops, or a 4 with a loop). R3767 L01, L02, L03, L05. Distinct from the round phi (circle crossed by a vertical), which is common.
+7. 8 vs NEW:S. Closed lower loop = 8; both loops open (a clear S) = NEW:S. Several 8s have an open top; marked 8? where unsure (L03, L08).
+8. 7p = a 7 whose stem carries a bowl on its right (R3767 L06 twice, L07 once). Not named phook because the stem does not run above the bowl; there is a top bar to the left instead.
+9. HHH = a bar with three verticals (bar often runs out on the left).
+10. alpha = "cc" (R3767 L05). lambda = Greek lambda (R3768 L01, L03). xdot = x with a small loop at the lower right foot (R3768 L02).
+
+HARD SIGNS AND DOUBTS
+- R3767 L01 margin: "piu" (?) and a long s-like stroke, lighter ink, before the ruled margin line. Put in braces.
+- R3767 L01 x~760: the sign after "9" is a heavy bar over a 2/Z-shaped stroke; read tau?.
+- R3767 L01 x~3150: NEW:tau-crossed-by-vertical = a Z/tau whose heavy top bar is crossed by a vertical stroke. Thin pale strokes over it and over the following 11 are show-through from p2, ignored.
+- R3767 L02: "7 phi 11? / 8": the second stroke of 11 is crossed by a thin rising diagonal. Read as 11 with a slash divider drawn through it; it could instead be 1 + a slashed 1. Same at "ocrossdot 7 / .": a thin long diagonal crosses the 7. These thin diagonals look like the other thin slashes (see below).
+- R3767 L02 "ocrossdot" = a large circle with a cross inside and a curl on top.
+- R3767 L05 "6 otail 6? 2": a heavy dark stroke runs from the foot of the 6 over the next two rings; the second ring may be a 6 whose ascender is that stroke (compare L08 "6 otail 6 2", where it is clear).
+- R3767 L08 "7 otail 8? otail": the 8? is blotted (heavy ink blot shaped like an 8 or B).
+- R3767 L07: one sign (otail) written above the line with a caret below between "6" and "oodots": recorded "6 ^otail oodots".
+- R3767 L09: a 4 written above the line with a caret below between "6loop" and "2": recorded "6loop ^4 2". A small curved tick above the 4 at x~1630 on L09 (no caret) ignored.
+- R3767 L08 under the oodots near x~3170 there is a curved stroke below the line; not a caret I could pair with anything; ignored.
+- R3768 L02 "dots2?": a dot followed by a short dash, then the eqo.
+- R3768 L01 clear words: "nsin." at the start is unclear (perhaps the end of a word from the previous sheet); "Croe."/"Cioe." uncertain.
+
+DIVIDERS ON R3767
+- Lines 1-2 use mostly dots and colons. From line 3 on, slashes dominate. The slashes are thin and paler than the cipher ink, often drawn through a dot (written as one "/"). Where the dot is clearly separate I wrote "/ ." (L02 twice, L03 once). Some slashes are very faint; marked "/?" (L04 end, L05 x~2240, P2L01 start). The slashes may be a later addition (another pen or hand); I only note this from their look.
+
+SHOW-THROUGH
+- R3767 p1 above line 1: faint mirror rows from p2, not transcribed.
+- R3767 p2 below line 2: faint rows of p1, not transcribed.
