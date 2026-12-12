@@ -3655,7 +3655,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 5,368 complete units. 674 are open or unresolved. The remaining 4,694 tokens give -2.516 per letter. Refitting shuffled text reaches -2.410. Verdict underdetermined.",
+   "what": "The whole key was tested on all 5,368 complete units. 674 are open or unresolved. The remaining 4,694 tokens give -2.515 per letter. Refitting shuffled text reaches -2.413. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -3667,28 +3667,28 @@
    "tokens": 4694,
    "types": 1259,
    "tokens_per_type": 3.73,
-   "score": -2.516,
+   "score": -2.515,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.981,
-     "sd": 0.033,
-     "max": -2.894,
-     "z": 13.9,
+     "mean": -2.979,
+     "sd": 0.035,
+     "max": -2.89,
+     "z": 13.4,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.424,
-     "sd": 0.009,
-     "max": -2.41,
-     "z": -10.2,
+     "mean": -2.426,
+     "sd": 0.01,
+     "max": -2.413,
+     "z": -9.2,
      "p": 1.0
     }
    },
-   "power": -2.384,
+   "power": -2.389,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.516. Polyphony 0.0. The test left out 674 unread units. Refitting from random keys on the actual text reached -2.384."
+   "notes": "Claimed per-occurrence score -2.515. Polyphony 0.0. The test left out 674 unread units. Refitting from random keys on the actual text reached -2.389."
   },
   "class": "read in part",
   "key": "partial",
@@ -3780,7 +3780,7 @@
     "cipher_words": 14,
     "holes": 3,
     "read_share": 0.786,
-    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). 11 of 14 cipher words read; 3 holes: the ending unit of niemieck[ich] and the number units of [129] and [920] are grade C in the table of record (the number splits rest on this draft alone). Counted by replay.py as the repository measure counts (runs of letters; numbers not counted unless bracketed)."
+    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). 11 of 14 cipher words read; 3 holes: the ending unit of niemieck[ich] and the number units of [129] and [19]20 are grade C in the table of record (the number splits rest on this draft alone). Counted by replay.py as the repository measure counts (runs of letters; numbers not counted unless bracketed)."
    },
    {
     "doc": "6806",
@@ -5108,7 +5108,7 @@
     "decryption": "texts/6752_decryption.txt",
     "reading": "texts/6752_reading.md",
     "translation": "texts/6752_translation.md",
-    "summary": "Send no. […] of […] \"… …\" […] against the attaché [in] [Vienna], [which] […] [your] telegram no. [10] of 15 January [1920]. No draft; read with the recovered key alone.",
+    "summary": "Send no. […] of […] \"… …\" […] against the attaché [in] [Vienna], [which] […] [your] telegram no. [10] of 15 January [19]20. No draft; read with the recovered key alone.",
     "cipher_words": 24,
     "holes": 15,
     "read_share": 0.375,
@@ -5522,9 +5522,9 @@
     "detail": "the ending unit 7827 is ych in two lane tables and ch in the third (grade C); the draft has -ich; whether one unit stands for both endings needs the code book, which is not known to survive"
    },
    {
-    "item": "6730 [129] and [920]",
+    "item": "6730 [129] and [19]20",
     "blocker": "no-key-material",
-    "detail": "the number units 9715 (29), 4531 (9) and 2099 (20) are set from this draft alone (grade C); no second plaintext fixes how the digits are split into units"
+    "detail": "the number units 9715 (29) and 4531 are set from this draft alone or decided later (4531 = 19, grade B by the Codex check of phase 5b, so the year reads 19 20 against the draft's 920; the 19 stays bracketed as the draft does not have it); no second plaintext fixes how the digits of 129 are split into units"
    },
    {
     "item": "6806 Łotew[sk]ą, Warszaw[y], możnoś[ci], arm[ii]",
@@ -5732,9 +5732,9 @@
     "detail": "The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables before the decisions; 5763 is disputed between the lanes; the units after the name have no value."
    },
    {
-    "item": "6396 [9…]",
+    "item": "6396 [19…]",
     "blocker": "no-key-material",
-    "detail": "The number answered: 4531 (9) is grade C and 6221 has no value. No draft of 46977/II was found."
+    "detail": "The number answered: 4531 is 19 (grade B since the Codex check of phase 5b; kept in the bracket with the open unit after it) and 6221 has no value. No draft of 46977/II was found."
    },
    {
     "item": "6396 [Tekst?] [umowy?] o [rozejmie?] … [kurjerem?]",
@@ -5972,11 +5972,6 @@
     "detail": "Units with no value: 0074, 0218, 0915, 1820, 4298, 4922, 5284, 6250, 6306, 7025, 7994, 8731; grade C here: 0240 (jako), 0634 (tam), 3566 (ka), 6918 (4). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [4…], [Jakobsohn…], [jako]."
    },
    {
-    "item": "6752 Przesła[ć], […], […j], […]jący, […]ut, [w], [Wie]dniu, [którym], [tamtejszy], [10], [9][20]",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0902, 3938, 4142, 4617, 5497, 7017, 8505, 9179, 9657; grade C here: 2099 (20), 2265 (szy), 3779 (j), 4531 (9), 6642 (10), 7045 (tamt), 9659 (j), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […j], [w], [którym], [tamtejszy], [10]."
-   },
-   {
     "item": "6754 Res[paldi]za, [?], [Donieść], […], […]ia, [wyjazd]u, Warszaw[y], naj[krót]s[zą], [czy], [spo][tka]nie, [generałem], […]nkowsk[im], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0224, 2953, 3253, 5944, 6698, 7081, 7147, 7592, 8566, 8579; grade C here: 4497 (generał), 4604 (donieść), 6828 (enia), 7373 (wyjazd), 8773 (warszawy), 9115 (paldi). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [generałem]."
@@ -6145,6 +6140,11 @@
     "item": "7013 [Uzupełnienie], […], pomoc[y], [warunkiem?], [linij?], [kolejowych], [gubernji?], […]skie[j], [now…iej], [raport], akcj[i], […]ych",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0711, 0902, 2603, 4968, 6360; grade C here: 0996 (nowo), 2215 (ch), 4218 (lin), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kolejowych], [now…iej], [Uzupełnienie]."
+   },
+   {
+    "item": "6752 Przesła[ć], […], […j], […]jący, […]ut, [w], [Wie]dniu, [którym], [tamtejszy], [10], [19]20",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0902, 3938, 4142, 4617, 5497, 7017, 9179, 9657; grade C here: 2265 (szy), 3779 (j), 6642 (10), 7045 (tamt), 9659 (j), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […j], [w], [którym], [tamtejszy], [10]."
    }
   ]
  }

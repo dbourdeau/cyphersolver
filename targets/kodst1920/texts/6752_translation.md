@@ -4,4 +4,4 @@ Translation of 6752_reading.md (catalogue 6752, Ew/4 3179/II, 21 Jan 1920). Squa
 
 ## Translation
 
-Send no. […] of […] "… …" […] against the attaché [in] [Vienna], [which] […] [your] telegram no. [10] of 15 January [1920].
+Send no. […] of […] "… …" […] against the attaché [in] [Vienna], [which] […] [your] telegram no. [10] of 15 January [19]20.

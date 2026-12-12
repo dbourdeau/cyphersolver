@@ -4,4 +4,4 @@ Translation of 6394_reading.md (catalogue 6394, disp. 43967, 2 Oct 1920). Square
 
 ## Translation
 
-A reminder to deal with [...] of this office's B.W. No. [...]/2 of the [..] inst. [...].
+A reminder to deal with [...] of this office's B.W. No. [...]/2 of [..] September [...].

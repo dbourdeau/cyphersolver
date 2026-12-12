@@ -2,4 +2,4 @@
 
 ## Reading
 
-Na Nr [9…]. [Tekst?] [umowy?] o [rozejmie?] będzie przysłany [kurjerem?].
+Na Nr [19…]. [Tekst?] [umowy?] o [rozejmie?] będzie przysłany [kurjerem?].

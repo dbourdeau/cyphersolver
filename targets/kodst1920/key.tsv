@@ -18,6 +18,7 @@
 # Codex review of 12 Dec 2026: 0996, 1671, 4355, 5100, 7573, 9121 and 9786 back at C (raised to B on fewer than three lane votes); 9758 = ewakuacj (C).
 # Phase-4 decisions of 12 Dec 2026 (VALUE_CONFLICTS.md section 9): 0166, 0749, 0938, 1056, 1513, 6488 and 9990 take the decided values at grade B; 0518, 7814, 9732 changed or emptied at C.
 # Phase-5 decisions of 12 Dec 2026 (VALUE_CONFLICTS.md section 10): the accepted values used here at grade B; 4531, 3198, 8574, 8236 not taken (pending a Codex check).
+# Phase 5b of 12 Dec 2026 (Codex check of four phase-5 entries): 3198 września, 4531 19, 8236 licz at B (8574 owi is not used here).
 # Opus additions 5 (6435, 6481, 6410): Fable-lane readings with cross-provider reviews (GPT-6.3 Astra, Gemini 4 Carbon); new rows take the table of record value, graded as in the Gemini-review fix.
 # Opus additions 6 (6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024, 7033): lab readings vetted by a cross-provider review (GPT-6.2 Sol, or Claude Opus 5.5 for GPT-6.3 Astra readings); new rows take the lab table of record as NOTES.md (Grades and brackets) describes.
 # Opus additions 7 (7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830, 6831): lab readings vetted by a cross-provider review (GPT-6.2 Sol, or Claude Opus 5.5 for GPT-6.3 Astra readings); new rows take the lab table of record as NOTES.md (Grades and brackets) describes.
@@ -621,7 +622,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3194	c	B	Astra table: 279fit+check 279/44.70 / C-R-IT and C-RY-P, SE-C-R-E-TE-S. 6289 Gre-c-ji and 6432 koresponden-c-ji	-	-	6367:35	9	2	-
 3195	rokow	B	table of record: F=rokow~B B=rokow~B V=rokow~B W=rokow~B	-	-	7057:43 6795:17	5	0	Table of record of 12 Dec 2026 (agree).
 3197	em	C	table of record: F=em~C B=em~C V=em~C W=em~C	-	em	6493:35 6402:68	15	0	Table of record of 12 Dec 2026 (C).
-3198	bm	B	After day numbers in 6576, 6581 and 6394	-	bm	6678:11 6394:24	7	0	-
+3198	września	B	After day numbers in 6576, 6581 and 6394	-	bm	6678:11 6394:24	7	0	Phase 5b (decisions_phase5b.tsv; Fable proposal confirmed at B by the Codex check, work/dec5/CODEX_CHECK.md): września, the date form of wrzesień (was bm, B).
 3205	i	A	6442.0.314=i 6442.0.434=i 3831A.0.49=i	-	i	6258:36 6311:24 6378:63 6478:60 6553:29 6662:12 7021:67 7037:15 7037:20 7057:40 7161:29 6742:108 6807:19 6381:44 6505:16 6579:37 6579:88 6849:27 7032:21 6739:65 6750:68 6402:51 6449:7 6511:35 6796:12 6799:24 6800:61 6844:80 7013:28 7022:30	119	15	-
 3207	ski	B	7169 print, position 147	-	-	7169:147	10	0	-
 3208	ca	B	Unresolved in this context	-	-	6419:30	4	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): ca (grade B in the lab; B here).
@@ -850,7 +851,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4518		C	-	-	-	6493:26	1	0	6493: open code, no value; left unread.
 4519		C	-	-	-	6369:37	1	0	6369: open code, no value; left unread.
 4522	poparci	B	table of record: F=po~C B=po~C V=po~C W=po~C	-	po	6849:5	1	0	Phase-5 decision (VALUE_CONFLICTS.md section 10, decisions_phase5.tsv; held-out test pre-registered): poparci (grade B in the lab; B here).
-4531	9	C	draft of 222a/II (630/1 p. 51)	-	99	6730:23 6396:3 6752:43	13	2	-
+4531	19	B	draft of 222a/II (630/1 p. 51)	-	99	6730:23 6396:3 6752:43	13	2	Phase 5b (decisions_phase5b.tsv; Fable proposal confirmed at B by the Codex check): 19 (was 9, C); the year after "/1" is 19 + 20.
 4539	wystąpi	C	6559 quotation (Pepłoński, note 58), position 64	-	-	6559:64	2	0	Grade C (was B): lanes differ: main t19 gives wystąpi; Baltic tb3 gives wystąpi; southern v18 gives ja.
 4541	dalsz	B	table of record: F=dalsz~B B=dalsz~B V=dalsz~B W=dalsz~B	-	dalsz	6493:22 6659:91 6799:31	6	0	Table of record of 12 Dec 2026 (agree).
 4550	ę	C	main t19: wzi^3-e-to (r2-640_5-p013), rozpocz-e-la odwrot, depesz-e zniszcz-, ofensyw-e bolszewikow, obron-e Warszawy	-	y	6311:38 6488:35 6830:31 6510:73 6739:64 6851:25 6800:55 6844:73	24	5	Grade C: the tables give y or ę.
@@ -1518,7 +1519,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 8232	iem	B	Compare pod nazwisk-iem and między pułkownik-iem	-	-	6559:42 6678:4	13	1	-
 8234	attaché	B	table of record: F=attaché~B B=attaché~B W=attaché~B	-	-	6752:23	4	1	Table of record of 12 Dec 2026, rebuilt after phase 4 (0bcbb6f7…) and 5 (41961479…) (agree).
 8235	odpowiedni	B	main t19: Baltic lane TB3: [..]-ą sumę pieniędzy (6311), proszę [..]-o przeciwdziałać (640/3 p.103), i [..]-o ..yć Naczdow (6439), nie byłaby [..]-a do (6320), zawiadomi .. [..] władze koalicyjne (652/1 p.29), 	-	-	6311:34	7	0	-
-8236	liczb	B	table of record: F=liczb~C B=liczb~C V=liczb~B W=liczb~B	-	liczb	6488:14 6553:15	8	3	Table of record of 12 Dec 2026 (agree).
+8236	licz	B	table of record: F=liczb~C B=liczb~C V=liczb~B W=liczb~B	-	liczb	6488:14 6553:15	8	3	Phase 5b (decisions_phase5b.tsv; confirmed at B by the Codex check): licz (was liczb, B); licz-ące, licz-ący split as liczb-y elsewhere.
 8237	k	B	table of record: W=k~B	-	-	6378:30 6742:57 6844:83	4	2	Table of record of 12 Dec 2026 (single).
 8242	bm	B	3831A.0.4=bm	-	-	6756:26 6807:5 6802:7 6809:84	0	8	-
 8270	fl	C	draft of 279/II (630/1 PDF p. 79, item 3): Fleissner „Handbuch der Kryptographie" Wien 1881	-	-	6732:6	2	2	Grade C (was B): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 C).

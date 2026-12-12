@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-With [reference] to telegram of the 14th of this month No. […], [report?] the names, […] [German] officers, and the [source?] of the [above] information.
+With [reference] to telegram of 14 September No. […], [report?] the names, […] [German] officers, and the [source?] of the [above] information.

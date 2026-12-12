@@ -2,4 +2,4 @@
 
 ## Reading
 
-Urguje się załatwienie […] tutejsz[ego] B.W. Nr […]/2 z dnia […] bm. […].
+Urguje się załatwienie […] tutejsz[ego] B.W. Nr […]/2 z dnia […] września […].
