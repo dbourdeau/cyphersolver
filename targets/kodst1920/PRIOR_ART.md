@@ -150,3 +150,15 @@ The catalogue lists all three sheets as open ("No exact reading was located in t
   names Savinkov; it is a different telegram, used here as a parallel, not as the plaintext of 6405.
 
 No earlier reading of these three sheets was found; `prior_solution.exists` stays "unknown" for the reasons above.
+
+## 6396 and 6311 (searches of 11 December 2026)
+
+The catalogue lists both sheets as open.
+
+* **Cyphersolver issues and PRs (all states).** 46977, 47528, 51260, 45838, "6396" and "6311": no hits.
+* **Zenodo.** "46977/II" and "51260/II": no records.
+* **Google Books full text.** "tekst umowy o rozejmie" finds the printed armistice texts of October 1920 (for example
+  *Dokumenty i materiały do historii stosunków polsko-radzieckich*, 1964), not this telegram; "46977/II" and
+  "51260/II" find only unrelated catalogue numbers; "odpowiednią sumę pieniędzy" with Ryga and 1920 finds no telegram.
+
+No earlier reading of either sheet was found; the limits on the searches above still apply.

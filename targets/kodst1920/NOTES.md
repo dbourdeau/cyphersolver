@@ -1,6 +1,6 @@
-# Kod St I, the Polish General Staff code of 1919-1920: twenty-two outgoing telegrams, January to December 1920
+# Kod St I, the Polish General Staff code of 1919-1920: twenty-four outgoing telegrams, January to December 1920
 
-Status: read in part. The twenty-two messages yield 340 of 543 cipher words (62.6%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The twenty-four messages yield 363 of 578 cipher words (62.8%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -28,6 +28,8 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6405](texts/6405_reading.md) | 46925/II | 13 Oct 1920 | Bucharest (Hughes) and Sevastopol (radio) | 52 | 22 | 57.7% | read in part | [English](texts/6405_translation.md) |
 | [6388](texts/6388_reading.md) | 46929/II | 15 Oct 1920 | Belgrade | 30 | 15 | 50.0% | read in part | [English](texts/6388_translation.md) |
 | [6367](texts/6367_reading.md) | 58935 | 22 Dec 1920 | Belgrade | 19 | 9 | 52.6% | read in part | [English](texts/6367_translation.md) |
+| [6396](texts/6396_reading.md) | 46977/II | 19 Oct 1920 | military plenipotentiary, Washington | 10 | 5 | 50.0% | read in part | [English](texts/6396_translation.md) |
+| [6311](texts/6311_reading.md) | 51260/II | 4 Nov 1920 | military attaché, Riga | 25 | 7 | 72.0% | read in part | [English](texts/6311_translation.md) |
 
 Method: key recovered based on plaintext from external sources, in two parts. (1) Digit layer, ciphertext-only: the
 digit substitution of each sheet was recovered from code-vocabulary counts in other telegrams, with no plaintext
@@ -37,9 +39,8 @@ Bureau's outgoing drafts (of 6730, 6731, 6806, 6841, 6655, 7020 and the order 27
 other telegrams. No historical key or code book was found.
 
 Basis of each reading. Nine texts have plaintext of their own from an external source: drafts for 6730, 6731, 6806,
-6841, 6655, 7020 and the Vienna sheet of 6732; printed texts for 7169 (the order) and 6559 (one question). Thirteen
-have none and are read with the recovered key alone: 6756 (a related January order only), 7168, 6850, 6843, 6258,
-6408, 6419, 6678, 7034, 7039, 6405, 6388 and 6367. Their values come from other documents; where a value rests on the telegram itself it is
+6841, 6655, 7020 and the Vienna sheet of 6732; printed texts for 7169 (the order) and 6559 (one question). Fifteen have none and are read with the recovered key alone: 6756 (a related January order only), 7168, 6850, 6843, 6258,
+6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396 and 6311. Their values come from other documents; where a value rests on the telegram itself it is
 marked or bracketed (Remaining gaps).
 
 Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
@@ -49,7 +50,7 @@ Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4
 The messages are typed office sheets in CAW-WBH (Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne), Warsaw,
 Naczelne Dowództwo WP, Oddział II, I.301.8.640 and 652, with surviving drafts in the Cipher Bureau files I.301.8.630 and 647.
 Each sheet has a clear preamble (address, register number, date), an indicator group, the body in groups of four digits
-(five on 6258, 6408, 6419, 6559, 6655 and 6678), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
+(five on 6258, 6311, 6367, 6388, 6396, 6405, 6408, 6419, 6559, 6655 and 6678), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
 Each draft is the Supreme Command's printed form with the subject, addressee, register number, the "Szyfrowano"
 stamp and the text of the telegram as drafted.
 
@@ -77,6 +78,8 @@ stamp and the text of the telegram as drafted.
 | 6850 | [652 part 2, PDF p. 159](https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=159) | No draft found; Hughes tape on the page | 5487 | 33 |
 | 6843 | [652 part 2, PDF p. 140](https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=140) | No draft found; Hughes tape on the page | 1764 | 46 |
 | 6732 | [652 part 1, PDF p. 42](https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf#page=42) | 630 part 1, PDF p. 79 (folio 78), item 3 | 2854 | 31 |
+| 6311 | [640 part 1, PDF p. 107](https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=107) | No draft found | 61388 | 40 |
+| 6396 | [640 part 3, PDF p. 32](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=32) | No draft found | 51422 | 15 |
 
 Scans: WBH published the PDFs of these files in 2020; the links here go to the Internet Archive copies
 ([652 part 1](https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf),
@@ -130,6 +133,10 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 
 - **6367, Belgrade, 22 December.** An officer is recalled and placed at the disposal of Division II of the Supreme Command, and is to hand over his duties to Pęd[…]c[…]. No draft; read with the key alone.
 
+- **6396, Washington, 19 October.** [The text of the armistice agreement] will be sent by [courier]. No draft; read with the key alone.
+
+- **6311, Riga, 4 November.** For lack of […], Division 2 of the Staff of the Ministry of Military Affairs is to […] a suitable sum of money to [Riga] at the attaché's disposal, for [buying] […] and […]. No draft; read with the key alone.
+
 ## The system: Kod St I
 
 A four-digit code whose digits are enciphered by a substitution of the ten digits.
@@ -154,7 +161,7 @@ A four-digit code whose digits are enciphered by a substitution of the ten digit
 - **Key-change groups.** A group of one repeated digit inside a telegram (55555, 4444, 6666) switches to another key:
   before it the text fits the telegram's key, after it the fit falls to chance, and in 19 segments of the 1920 frame
   the new key is that of another day of the same list. In I.301.8.652 the sheet of 269/II (21 January 1920) changes
-  key at the group 6666. None of the twenty-two telegrams here has a key change.
+  key at the group 6666. None of the twenty-four telegrams here has a key change.
 - **One code all year.** The 1920 sheets of I.301.8.640 (June-December) were brought into one common digit frame:
   299 telegrams, 22,954 units, 3,801 distinct. The January-March sheets of I.301.8.652 map onto that vocabulary with
   no plaintext (43 of 48 sheets pass; The key), so the code book did not change during 1920; only the key lists did.
@@ -193,8 +200,10 @@ digit, and a score 15 above the best of 10 searches on the same groups with thei
 | 6405 | 1583029764 | 173.92 | 199.02 | -108.75 | 93 of 100 | pass |
 | 6388 | 0439175286 | 95.74 | 78.11 | -26.60 | 46 of 50 | pass |
 | 6367 | 8690231475 | 66.48 | 38.80 | -1.91 | 35 of 36 | pass |
+| 6396 | 6520487193 | 30.72 | 18.65 | 12.05 | 15 of 15 | pass |
+| 6311 | 0123456789 | 64.52 | 54.67 | -15.85 | 38 of 40 | pass |
 
-For 6258, 6408, 6419, 6559, 6655, 6678, 7020, 7034, 7039, 7168, 7169, 6367, 6388 and 6405 the published frame includes the sheets themselves. The refit subtracts their own recorded
+For 6258, 6408, 6419, 6559, 6655, 6678, 7020, 7034, 7039, 7168, 7169, 6367, 6388, 6405, 6396 and 6311 the published frame includes the sheets themselves. The refit subtracts their own recorded
 counts before each search, omitting positions absent from the original counts
 (6405 positions 13–14 and 93–94, 6419 positions 9–10, 6559 positions 37–38, 6655 positions 12–13 and 7169 positions 23 and 27–28).
 This is a retrospective check of the recorded substitutions. It does not validate the pencil insertion.
@@ -269,6 +278,8 @@ and 1 a number; the group 0374 is left unread. The single-occurrence draft cuts 
 | 7039 | [Polish reading](texts/7039_reading.md) | [English translation](texts/7039_translation.md) |
 | 7034 | [Polish reading](texts/7034_reading.md) | [English translation](texts/7034_translation.md) |
 | 6678 | [Polish reading](texts/6678_reading.md) | [English translation](texts/6678_translation.md) |
+| 6311 | [Polish reading](texts/6311_reading.md) | [English translation](texts/6311_translation.md) |
+| 6396 | [Polish reading](texts/6396_reading.md) | [English translation](texts/6396_translation.md) |
 
 Departures from the key output, all marked:
 
@@ -357,6 +368,11 @@ as complete groups.
   grade C (*udziel[enie] wizy*). 6367: the recall formula of 7040 and 6375; *zosta[je]* because the ending unit is
   grade C.
 
+- 6396 and 6311 (no drafts). 6396 (Washington, 19 October): the subject and the means rest on contexts only and are
+  bracketed, as the cross-provider review asked; the date fits the armistice signed at Riga on 12 October. 6311 (Riga,
+  4 November): *kup-* is joined to the unread unit after it, since the bare stem is not a word; *ryga* and the ending *ę*
+  are valued differently by the lane tables.
+
 Counting: words are runs of letters in the reading (*o ile* is two words, numbers are not counted unless bracketed),
 and each word with a bracket is a hole. This is how the repository's read measure counts. `replay.py` checks the counts
 against profile.json.
@@ -366,7 +382,7 @@ against profile.json.
 - `texts/<doc>_sheet.txt`: the complete cipher body with clear text in place; clear text in braces, cipher groups bare, handwriting
   and stamps after @; `[struck x]` marks a group cancelled on the sheet. `texts/<doc>_tape.txt`: the Hughes tape of 6730, 6756 or 7020,
   with doubtful signs as `[x|y]`.
-- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6258, 6408, 6419, 6559, 6678, 6756, 6843, 6850, 7034, 7039, 7168 or 7169.
+- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6258, 6408, 6419, 6559, 6678, 6756, 6843, 6850, 7034, 7039, 7168 7169, 6396 or 6311.
 - `texts/<doc>_decryption.txt`: each body group, its frame unit and the key's value, unedited.
 - `texts/<doc>_reading.md` and `_translation.md`: the Polish reading with marks, and the English.
 - `key.tsv`, `sheet_keys.tsv`: the key. `frame_counts.tsv`: the vocabulary used by fit.py. `validation.tsv`: the
@@ -374,10 +390,10 @@ against profile.json.
 
 ## Statistical validation
 
-The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 993 complete groups, 60
-remain open or unresolved. The key scores -2.553 per letter against a random-key mean of -2.944
-(z 10.0). Refitting keys to shuffled text reaches -2.272.
-With 558 types among 933 scored tokens the test cannot rule out overfitting.
+The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,048 complete groups, 66
+remain open or unresolved. The key scores -2.559 per letter against a random-key mean of -2.951
+(z 10.4). Refitting keys to shuffled text reaches -2.269.
+With 576 types among 982 scored tokens the test cannot rule out overfitting.
 The evidence for these readings comes from the documents and parallels.
 
 ## Remaining gaps
@@ -428,6 +444,10 @@ The evidence for these readings comes from the documents and parallels.
 - 6388 […], [12] [bm.], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […] - blocker: no-key-material; The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and one lane table gives 10 for 9474 (bm); the month unit 1016 is disputed between the lanes.
 - 6388 [Według], udziel[enie], [wjazd?], oficer[om], nie[możliw?]e - blocker: no-key-material; 6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables (one place each for 1343 and 1866).
 - 6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[…]c[…] - blocker: no-key-material; The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables; 5763 is disputed between the lanes; the units after the name have no value.
+- 6396 [9…] - blocker: no-key-material; The number answered: 4531 (9) is grade C and 6221 has no value. No draft of 46977/II was found.
+- 6396 [Tekst?] [umowy?] o [rozejmie?] … [kurjerem?] - blocker: no-key-material; tekst (4597), umow- (5318), rozejm- (9042) and kurjerem (2000) are known from contexts only, one of them this telegram; no plaintext fixes them.
+- 6311 […]51, […]owania, ma […], kup[…]y, […]ów - blocker: no-key-material; Units 4714, 3686, 5234 (one occurrence), 7093 and 9712 have no value; whether 7093 completes kup- is open. No draft of 51260/II was found.
+- 6311 [Rygi] and sum[ę] - blocker: no-key-material; The lane tables give ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę.
 
 ## Escalation
 
@@ -500,7 +520,7 @@ The quoted passages support the alignments and cannot independently verify value
 ```sh
 python3 targets/kodst1920/replay.py              # hashes, decryptions = key output, counts against profile.json
 python3 docs/_replay.py kodst1920 --check         # every difference between key output and reading is marked
-python3 targets/kodst1920/fit.py                 # refit the twenty-two digit substitutions (NumPy)
+python3 targets/kodst1920/fit.py                 # refit the twenty-four digit substitutions (NumPy)
 python3 docs/_validate.py kodst1920
 ```
 
@@ -517,6 +537,6 @@ edition of telegram 6442.
 The work was done with AI tools under Craig Vander Galien's direction. Anthropic's Claude Fable 5.2 found the code's
 syllabic structure, built the table, aligned the drafts and made the readings; Anthropic's Claude Opus 5.5
 characterised the digit layer of the 1920 telegrams, prepared the original four whole-page transcriptions and checked those scans. OpenAI's GPT-6.3 Astra (Codex) and an earlier Codex
-worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts; Claude Opus 5.5 rechecked 6678, 7034 and 7039 before they were added. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Claude Opus 5.5 also reviewed 6405, 6388 and 6367 (first read by GPT-6.3 Astra) and prepared their files. Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
+worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts; Claude Opus 5.5 rechecked 6678, 7034 and 7039 before they were added. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Claude Opus 5.5 also reviewed 6405, 6388 and 6367 (first read by GPT-6.3 Astra) and prepared their files. Claude Opus 5.5 also prepared 6396 and 6311 (read by Claude Fable 5.2, reviewed by GPT-6.3 Astra and Gemini 4 Carbon). Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
 two independent transcriptions the work started from. No person outside this workflow has checked the readings; the
 maintainers' review is pending. Responsibility for the readings rests with Craig Vander Galien.
