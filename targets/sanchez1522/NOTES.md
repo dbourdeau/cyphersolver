@@ -669,3 +669,10 @@ second addressee after Juan Manuel matches the October Sesa sequence.
 Two spellings of potestad, a trumpeter and the passage about travel
 through Venetian territory. The new translation treats the French
 doing no harm as a requested condition. Check oo at 66r.23–24.
+
+## A guarantee for the carriers, 13 December 2026
+
+[June transit comparison](r9610/banisio.md) by minimumnz with OpenAI Codex GPT-6.
+Both passes support fia/dores on 132r.21–22. The trial also proposes
+el Mantuano and a mi opinion, with a counterexample to muc = opinion
+in the June court alignment. The possible courier name remains open.
