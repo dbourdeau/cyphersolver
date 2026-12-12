@@ -54,6 +54,20 @@ At 2.19–20 Portales calls the hostility **rencorosa** (rancorous). The 2007 ed
 
 At 2.30 the 2001 book drops the prefix in **ex-presi[d]ente**. The distinction matters because Portales fears that aid offered to Ecuador’s present leader would be used against the former president. At 2.14 the two manuscript abbreviations **gabin. ecuatori.** identify the Ecuadorian cabinet. At 1.9 the manuscript *dmas* supports **d[e]más**, where the 2001 text gives “dos.” The corrected text has candidate status pending comparison with full printed pages. If a full page already gives an apparent correction, that particular difference should be withdrawn.
 
+## Transcription doubts
+
+Seven signs carry a doubt mark (an apostrophe) in the [settled transcription](transcription.tsv). Each sits in a word that still reads exactly under the key (the `(?)` words in the [word list](words.tsv)). Pages 1 and 3 have no independent transcription, so for them the check is the image reread and the decode only. A sign marked below stays marked.
+
+- e' (1.9, first sign of *las*, line end) - read: e = l; checked: image (settled reading), decode; no independent transcription of page 1; unresolved, mark kept
+- c' (2.14, last sign of *noble*) - read: c = e; checked: image, decode, independent transcription (its doubts list an e/c choice in the same stretch, `pcenyc`, third sign filled in); unresolved, mark kept
+- e' (2.24, second sign of *el*) - read: e = l; checked: image, decode, independent transcription (it reads c c here, which would give *ee*; the settled pass reads c e); unresolved, mark kept
+- e' (3.9, in *auxilios*) - read: e = l; checked: image, decode; no independent transcription of page 3; unresolved, mark kept
+- m' (3.17, last sign of *guerra*) - read: m = a; checked: image, decode; no independent transcription of page 3; unresolved, mark kept
+- x' (3.23, fourth sign of *podrá*) - read: x = r; checked: image, decode; no independent transcription of page 3; unresolved, mark kept. The unmarked decode gives *podca* (word list, `pre_books`)
+- o' (3.32, last sign of *Las*) - read: o = s; checked: image, decode; no independent transcription of page 3; unresolved, mark kept
+
+The fourteen holes in Remaining gaps below are also doubtful signs or missing signs; each is listed there with what was tried. The independent transcription's own doubts (all pages it covers) are in [independent_doubts.tsv](independent_doubts.tsv). (Section added for the write-up, 11 Dec 2026, from the files named; the signs were not looked at again on the image.)
+
 ## Remaining gaps
 
 In each row the key was applied without a repair, then the disputed place was reread on the image. The proposed Spanish supplies the intended sense. The count leaves all fourteen open.
