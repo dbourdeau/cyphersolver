@@ -141,3 +141,9 @@ an inference from spelling because the points are indistinct.
 might include *er*. The first trace coincides with a sloping line,
 and the image comparison fails both h controls. The person who fell
 ill remains unidentified.
+
+## 12 December 2026 · Boundary at the start of P08
+
+[Two possible lengths for sample 77](frame04-reading.md#p08--does-the-cup-end-sample-77)
+give different dictionary matches. The point checks in `postscript_boundary.py`
+leave both unresolved. No changes to the replay or totals.

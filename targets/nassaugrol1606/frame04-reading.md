@@ -1987,3 +1987,53 @@ at position 4 in all eight comparisons, and the box of e at position
 **Position 9 also favors the bracket in five**, though the proposed
 final e needs a box. This loss of discrimination at the cramped
 right edge and the uncertain point count at 8 prevent a firm reading.
+
+### P08 · Does the cup end sample 77?
+
+At the start of P08 I left the five cells and the cup separate.
+Neither of the following word trials warrants a translation.
+
+* The five cells alone admit *knien* (kneel). It is the only exact
+  match among 14,327 five-letter forms, with 20 tokens in the period
+  corpus. Ignoring all dots adds *Anson* from the lexicon. The first
+  corner would need a point for k. The interior looks more like the
+  bare corner of the proposed a in sample 68.
+* Appending a cup with unknown point count gives *Adienz* (audience)
+  as the only match among 22,082 six-letter forms. The period text
+  has three instances, including *Adienz ertheilt* and *Adienz gehabt*
+  (de-dta-1470-1610.txt, lines 19671, 20375 and 24893).
+  The final z requires two points. Neither photograph resolves them.
+  A bare cup would give f, leaving no match. A trial *anietz* already
+  conflicts at cell 5, which would need a corner for t instead of the
+  provisionally transcribed arch.
+
+These are isolated words from the combined German lexicon and
+de-1500s corpus, merging j/i and u/v. The boundary may cut a word
+and a [filler](winter.md#testing-the-intervening-sign) is possible.
+The corpus has no spacing information about this particular passage.
+
+#### Interior ink
+
+Inspect [S 995 frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+x=1248–1326, y=1472–1491 and [frame 3](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00003.jpg)
+about six pixels left and fourteen up. The table gives the darkest
+grey (0 black, 255 white) in each 3 × 4 interior patch. Coordinates
+are its upper left on frame 4.
+
+| Patch | x, y | Frame 4 | Frame 3 |
+|---|---|---:|---:|
+| First corner of 77 | 1257, 1480 | 170 | 132–155 |
+| Dotted corner of 68, cell 1 | 1537, 1470 | 109 | 104 |
+| Bare corner of 68, cell 3 | 1554, 1471 | 172 | 147 |
+| Cup after 77 | 1305, 1481 | 170 | 151–154 |
+| Cup with interior trace in 71, cell 3 | 1756, 1495 | 140 | 130 |
+
+For each patch independently, register the surrounding 14 × 13 area
+by minimum mean absolute grey difference over shifts of 2–9 pixels
+left and 8–17 up. Include shifts within one grey level of the best
+mean. The two images show the same ink. These small patches cannot
+exclude points touching a stroke or erased by reproduction. The
+comparison cup itself has an uncertain dot count.
+
+Run `python postscript_boundary.py` for the word trials. Add
+`--images /path/to/s995` for the checked native JPEGs 00003 and 00004.

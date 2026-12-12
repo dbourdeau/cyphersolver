@@ -35,3 +35,4 @@
 - 2026-12-12 — Compared B07–09 with the 1604 and 1617 letters and a 1607 Landdag reference. Ran assembly_words.py with and without dots. Three groups gave unique matches within the collections. Sample 35 gave none.
 - 2026-12-12 — Checked the first-series letter MCLII and ran nassau_words.py against second series II. Verified the B08 spelling and B10 and P05 pairs in print. Kept the uncertain points and the P05 subject open.
 - 2026-12-12 — Tested the start of P07 on both photographs with illness_margin.py. The trace lies on a line visible between rows. Checked all 36 pairs of r examples against both h examples. No secure pronoun.
+- 2026-12-12 — Tested sample 77 alone and with the following cup against both German collections. Registered the interior patches on frames 3 and 4. Neither knien nor Adienz has adequate point evidence. Kept both out of the translation.
