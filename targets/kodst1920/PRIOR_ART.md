@@ -174,3 +174,16 @@ The catalogue lists the sheet as open.
   finds nothing.
 
 No earlier reading of the sheet was found; the limits on the searches above still apply.
+
+## 6435, 6481 and 6410 (searches of 11 December 2026)
+
+The catalogue lists the three sheets as open.
+
+* **Cyphersolver issues and PRs (all states).** 23525, 23919, 31148, 31739, 46932, 47000, "6435", "6481" and "6410": no hits.
+* **Zenodo.** "23919/II", "31739/II" and "47000/II": no records.
+* **Google Books full text.** The three register numbers find only unrelated tables. "Gazeta Warszawska" with Lüttwitz,
+  Bauer, Bischoff, Budapeszt and 1920 finds nothing; "belgijskich oficerów" with 1920 and wojska polskiego finds general
+  histories of the war; "sztab generała Nolleta" finds printed documents on the Inter-Allied commission in Berlin
+  (for example *Bitwa warszawska 13-28 VIII 1920*), not this telegram.
+
+No earlier reading of these sheets was found; the limits on the searches above still apply.
