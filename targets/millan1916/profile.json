@@ -11,6 +11,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Agustín Millán → Álvaro Obregón",
+   "places": {"from": "Mexico City", "to": "Ciudad Juárez"},
    "language": "Spanish",
    "pages": 7,
    "cleartext_in_document": "interspersed",
@@ -41,6 +42,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Álvaro Obregón → Agustín Millán",
+   "places": {"from": "Ciudad Juárez", "to": "Mexico City"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -71,6 +73,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Francisco R. Serrano → Jesús M. Garza",
+   "places": {"from": "Ciudad Juárez", "to": "Mexico City"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -189,7 +192,8 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 454 tokens, 75 types, es-modern order 4: reading -2.828 per letter; random keys -7.307 (z 11.5); key annealed onto shuffled ciphertext best -3.603 (mean -3.707, z 14.5); annealer on the real text -3.078. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 454 tokens, 75 types, es-modern order 4: reading -2.828 per letter; random keys -7.307 (z 11.5); key annealed onto shuffled ciphertext best -3.603 (mean -3.707, z 14.5); annealer on the real text -3.078. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["other"], "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the held-out runs of 5758 ff.21-23 (155 signs) with key.tsv; noted that 5762 and 5763 say in clear that they are in the Serrano-Saenz key and decode with ZFLH, and that the catalogue lists a further related wire (UNM item 506 ff.45, 47-48) not read here.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 454, "types": 75, "tokens_per_type": 6.05, "score": -2.828, "nulls": {"random keys": {"n": 200, "mean": -7.307, "sd": 0.389, "max": -5.984, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.707, "sd": 0.061, "max": -3.603, "z": 14.5, "p": 0.1429}}, "power": -3.078, "verdict": "pass", "notes": "claimed per-occurrence score -2.828; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.078"}, 
   "class": "read in part",

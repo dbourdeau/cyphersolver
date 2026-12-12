@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brochado to Luís da Cunha from Paris, the Fonte Arcada cipher (1701–1702)</title>
+<meta name="description" content="Four cipher passages in letters from José da Cunha Brochado in Paris to Luís da Cunha, 1701 and 1702, in a numerical alphabet that runs in steps of five, with larger codes for names or powers. The alphabet was fitted on two letters of 1701 and held up on two of 1702; 61 of 75 word slots are deciphered (81.3%). On the Spanish succession: a league signed, bombs and fleets, neutrality.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>1 101 46 66 96 71 56 16 26 106 71 21 16 51 56 6 36</span><br><span>hum proiecto de liga</span></div>
+<p class="kicker">Paris &rarr; Luís da Cunha &middot; numerical alphabet in steps of five, with name codes &middot; 1701&ndash;1702 &middot; key recovered from the ciphertext, partly deciphered</p>
+<h1>Brochado to Luís da Cunha from Paris, 1701&ndash;1702 (the Fonte Arcada cipher)</h1>
+<p class="sub">Four short cipher passages in letters from Paris, in a numerical alphabet fitted on two letters of 1701 and tested on two of 1702: 61 of 75 word slots are deciphered.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partly deciphered &middot; 61 of 75 word slots (81.3%)</span></p>
+<dl>
+  <dt>The letters</dt><dd>Four letters from Jos&eacute; da Cunha Brochado in Paris to Lu&iacute;s da Cunha: 30 March and 6 April 1701, 26 April and 31 July 1702. Each mixes clear writing and cipher; only the cipher is counted.</dd>
+  <dt>Where</dt><dd>Academia das Ci&ecirc;ncias de Lisboa, Biblioteca, Manuscritos, S&eacute;rie Azul 554 (ff. 42&ndash;43, 46&ndash;47, 225&ndash;226, 272&ndash;273), public PDFs linked below. No DECODE record exists for them.</dd>
+  <dt>The cipher</dt><dd>One number for each letter, mostly in steps of five (1 is h, 6 is g, 11 is f &hellip;), and larger codes for names or powers (24 distinct signs). A letter of 13 April 1701 names the cipher as the one the Viscount of Fonte Arcada had used.</dd>
+  <dt>How it was deciphered</dt><dd>The alphabet was fitted on the letters of March and April 1701 and frozen. It then mapped 46 of 50 and 49 of 49 groups of the two 1702 passages, against none of 1,000 shuffled keys. A second transcription from the images agreed on 59 of 59 groups.</dd>
+  <dt>What it says</dt><dd>An alliance expected to be signed, and then signed; how little there is at home to defend against fleets and bombs; a wish to leave an alignment honourably; and a neutrality agreed with the consent of the court.</dd>
+  <dt>Still open</dt><dd>Eight word slots are name or power codes with no value (139, 166, 169, 170 and others); two letters (q and z) occur once each; four words read only with values settled after the test. A clear copy or the Fonte Arcada key would settle them.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien (pull request #1867), with Codex, Claude and Gemini under his direction: transcription, alphabet, controls and reading. He takes responsibility for the readings.</dd>
+</dl>
+</div>
+
+<h2 id="the-letters"><span class="num">01</span> The four letters</h2>
+<p>These four witnesses belong to the correspondence of Luís da Cunha in the S&eacute;rie Azul of the Academia das Ci&ecirc;ncias de Lisboa. The correspondence is written up by key, one page each: <a href="foyos1697.html">Foyos Pereira and Almeida, 1697&ndash;1706</a>; this page; <a href="brochado1701b.html">Brochado&rsquo;s second table from Paris</a>; <a href="pacheco1702.html">Sousa Pacheco, 1702</a>; and <a href="infantemanuel1723.html">the Infante, 1723</a>. They are different keys, so each has its own page.</p>
+<table>
+<thead><tr><th>Manuscript</th><th>Date</th><th>Code groups</th><th>Word slots read</th></tr></thead>
+<tbody>
+<tr><td><a href="https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=45">Azul 554, ff. 42&ndash;43</a></td><td>30 Mar 1701</td><td>85</td><td>17 of 23</td></tr>
+<tr><td><a href="https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=49">Azul 554, ff. 46&ndash;47</a></td><td>6 Apr 1701</td><td>125</td><td>25 of 28</td></tr>
+<tr><td><a href="https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=228">Azul 554, ff. 225&ndash;226</a></td><td>26 Apr 1702</td><td>50</td><td>9 of 13</td></tr>
+<tr><td><a href="https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf#page=275">Azul 554, ff. 272&ndash;273</a></td><td>31 Jul 1702</td><td>49</td><td>10 of 11</td></tr>
+</tbody>
+</table>
+<p>A word slot is one word of the cipher stream, as the word table of each letter divides it. It counts as read only when its signs, under the alphabet frozen before the test, spell a word in an accepted historical form; the clear writing of the letters is excluded. The total, 61 of 75, is 81.3%. It is a lower bound: a word that reads only with a value settled after the test counts as a hole. The count is made by <code translate="no">replay.py</code> in the repository and agrees with the profile. It is under the 95% that a complete reading needs, so the deciphering is partial.</p>
+
+<h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>The text is Portuguese written in numbers. Each letter has one number, and the numbers run mostly in steps of five: 1, 6, 11, 16, 21, 26, 31 and 36 give h, g, f, e, d, c, b and a, and 41, 46 and 51 give n, m and l. Other numbers fall in the same steps but their letters are not in alphabetical order (56 is i, 66 is p, 71 is o, 81 is s, 96 is r, 101 is u and 106 is t). Larger numbers (139, 166, 169, 170) stand for names or powers that the alphabet does not explain. The word division on this page is editorial.</p>
+<table>
+<thead><tr><th>Number</th><th>1</th><th>6</th><th>11</th><th>16</th><th>21</th><th>26</th><th>31</th><th>36</th><th>41</th><th>46</th><th>51</th><th>56</th><th>66</th><th>71</th><th>81</th><th>96</th><th>101</th><th>106</th></tr></thead>
+<tbody>
+<tr><td>Letter</td><td>h</td><td>g</td><td>f</td><td>e</td><td>d</td><td>c</td><td>b</td><td>a</td><td>n</td><td>m</td><td>l</td><td>i</td><td>p</td><td>o</td><td>s</td><td>r</td><td>u</td><td>t</td></tr>
+</tbody>
+</table>
+<p>61 and 91 (q and z) were seen once each, in <em>que</em> and <em>dezeia</em> of 26 April 1702, and stay tentative. The alphabet was fitted on the passages of 30 March and 6 April 1701, which supplied the training signs, and then frozen. Later checks of image and words gave 51 as l and 31 as b, so the frozen version had them as v and c; those two values rest on the same words they spell. The letter of 13 April 1701 names the cipher previously used as that of the Viscount of Fonte Arcada. No Fonte Arcada key was found: the BNP catalogue and digital library list none, and the volumes that hold other embassies&rsquo; cipher material (A.T. 229//1&ndash;3, COD. 4419 with its twin COD. 6441, COD. 4417) are not digitised, so whether a Fonte Arcada table is bound in them stays unknown. Brochado&rsquo;s second table from Paris, <a href="brochado1701b.html">brochado1701b</a>, is a different key.</p>
+
+<h2 id="the-tests"><span class="num">03</span> How the key was tested</h2>
+<p>The planted-alphabet control, a test with a known alphabet, gave 202 of 204 letters correct. The frozen alphabet then mapped 46 of 50 groups on 26 April 1702 and 49 of 49 on 31 July 1702, and none of 1,000 fixed-key controls matched either held-out score. An independent transcription from the images agreed on 59 of 59 groups. The blind transcriptions, their comparison and the original scores are in <code translate="no">evidence/</code>.</p>
+<p>The repository&rsquo;s separate validation, which runs a Portuguese letter model on the signs in <code translate="no">validation.tsv</code> (301 tokens, 20 types, pooled from the two training letters and the two reserved passages), scores &minus;2.247 per letter against &minus;7.114 on average for random keys (z 6.3), and at best &minus;3.722 for a key annealed onto shuffled ciphertext. The verdict is a pass. The two reserved passages alone are too short for that last test, so the separate controls above use only the reserved letters. The key freezes were local and no external timestamp is claimed. The key replay finds all 67 words of the reading in the cipher passages to be the key&rsquo;s output.</p>
+
+<h2 id="what-they-say"><span class="num">04</span> What the passages say</h2>
+<ul>
+<li><strong>30 March 1701.</strong> [170] and [169] expect an alliance with [166] to be signed shortly, and the powers of attorney have already gone; the writer knows it through Torcy (written <em>torci</em>), and expects to see Cunha very soon. &ldquo;But our court drowns in shallow water.&rdquo; (Translation; the codes are unresolved.)</li>
+<li><strong>6 April 1701.</strong> A courier brought a proposed alliance on Saturday night, immediately signed. The writer does not know how it will be received at that court and in Europe; &ldquo;we shall have the vindictive [139] against us&rdquo;. What troubles him most is how little means and preparation there is in our country to defend itself against large fleets and many bombs.</li>
+<li><strong>26 April 1702.</strong> Cunha is to let it be known that [166] desires nothing more than union with the queen, but that it is necessary to leave honourably the alignment in which it presently stands with [170].</li>
+<li><strong>31 July 1702.</strong> The news is not good for us, since the writer has agreed that we remain neutral with the consent of this court, given the difficulty of obtaining the aid asked for.</li>
+</ul>
+<p>Who [166], [169] and [170] are is not settled by the alphabet, and the page does not guess. (That the April 1701 alliance is a particular treaty, or that the two 1702 passages concern the same crisis, is background not taken from the sources and not checked here.)</p>
+
+<h2 id="the-reading"><span class="num">05</span> The letter of 6 April 1701</h2>
+<p>This letter has the best-formed sentences of the four. Its clear writing and its cipher alternate, and the cipher reads as follows (seven runs, brackets for codes with no value and for an uncertain word, <em>muntas</em>):</p>
+<blockquote><p lang="pt"><em>&hellip; hum proiecto de liga</em> &hellip; se asignou &hellip; nesa corte &hellip; europa &hellip; ouuir &hellip; contra nos o uingatiuo [139]. [&hellip;] na nosa terra pera nos defendermos de grandes frotas e de [?muntas] bombas.</p></blockquote>
+<p>The reviewing agent graded the reading B: the sentences are Portuguese and sensible and fit the clear writing around them, but the sample is very small and the spellings are raw. 25 of 28 word slots read; the one that does not is <em>liga</em>, which reads only with 51 as l.</p>
+<p class="muted">Below, the whole letter is deciphered group by group.</p>
+
+<h2 id="open"><span class="num">06</span> What is still open</h2>
+<p>Of the 75 word slots, 14 do not read:</p>
+<ul>
+<li><strong>Codes with no value: 8 slots</strong>, the larger codes for names or powers (such as 139, 166, 169 and 170). The Fonte Arcada key has not been found. A value guessed from context would still count as a hole.</li>
+<li><strong>61 and 91, in <em>que</em> and <em>dezeia</em> of 26 April 1702</strong>, unseen in the training letters and tentatively q and z. There are two occurrences only; a clear copy or the key would confirm them.</li>
+<li><strong>Spelling under the frozen table: 4 slots</strong> (<em>liga</em> twice, <em>bombas</em> and one word on 31 July 1702). The first three read only with 51 as l and 31 as b, which were found after the fit and rest on these same letters. A clear copy would let them count.</li>
+</ul>
+<p>Three checks are still to do. The 67 letters of Brochado copied in nineteenth-century copies in BnF Portugais 18 (ff. 60&ndash;101, 1698&ndash;1702) were not compared: the BnF record offers only the original and links no Gallica copy, and Gallica blocked our search. BNP COD. 9595&ndash;9599, five volumes of copies of Brochado&rsquo;s Paris letters of 1695&ndash;1704, are the likeliest clear copies of the 1701 letters, but only on microfilm in the Lisbon reading room. Brochado&rsquo;s own register BNP COD. 253 (Paris, February 1702 to 1704, online) has no letter of 26 April 1702 and a different letter of 31 July 1702; the letter of 30 July gives the neutrality context. The 1944 edition of Brochado&rsquo;s <em>Cartas</em> by Dória (pp. 1&ndash;158) was checked by date and passage, and none of these witnesses appeared there. Brasão (1932) describes another exchange, in which Brochado opposed a French proposal for neutrality, and gives no excerpt of the 31 July wording. DECODE, George Lasry&rsquo;s lists and Cryptiana have no record of Brochado, Fonte Arcada or Cunha. Details are in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/brochado1701a/PRIOR_ART.md">PRIOR_ART.md</a>.</p>
+<p>Doubtful signs: the last cipher run of 30 March 1701 (46L) has an apparent overwriting of 16, kept as 16; the mark does not establish a replacement numeral. The notes do not give it a letter grade of the README conventions, so none is graded here. The reading grade of each letter in the full texts (B for all four) was given by an AI agent reviewing the pull request for the maintainers, not by a person.</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Academia das Ci&ecirc;ncias de Lisboa, Biblioteca, Manuscritos, S&eacute;rie Azul 554, public PDFs (linked in the table). This page reproduces no scan: the Academia&rsquo;s rules for images (<em>Regulamento de obten&ccedil;&atilde;o e utiliza&ccedil;&atilde;o de imagens</em>, 2 November 2023) require prior authorisation for any use and forbid altering the original image, so no crop of the cipher is shown. Some tools refuse the Academia&rsquo;s TLS certificate (reported as revoked; on 11 December 2026 curl reported an incomplete chain), so a scripted download can fail where a browser opens the PDFs.</li>
+<li>Craig Vander Galien, with Codex, Claude and Gemini under his direction: transcription, alphabet, controls, reading and translation, <a href="https://github.com/dbourdeau/cyphersolver/pull/1867">pull request #1867</a>, December 2026. Responsibility for the readings rests with him.</li>
+<li>Prior literature searched: A. &Aacute;lvaro D&oacute;ria, edition of Brochado&rsquo;s <em>Cartas</em> (1944); Eduardo Bras&atilde;o, <em>Hist&oacute;ria diplom&aacute;tica de Portugal</em> (1932); Morel-Fatio, catalogue of the Portuguese manuscripts of the BnF (1892).</li>
+<li>Sibling pages in the same correspondence: <a href="foyos1697.html">foyos1697</a>, <a href="brochado1701b.html">brochado1701b</a>, <a href="pacheco1702.html">pacheco1702</a>, <a href="infantemanuel1723.html">infantemanuel1723</a>.</li>
+</ul>
+<p class="muted">Keys, transcriptions, readings, translations, controls and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/brochado1701a">targets/brochado1701a/</a> in the repository. To check the counts, run <code translate="no">python3 targets/brochado1701a/replay.py</code> from the repository root.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

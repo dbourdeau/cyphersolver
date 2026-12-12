@@ -136,6 +136,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 672 tokens, 24 types, it-cinquecento order 4: reading -1.939 per letter; random keys -5.082 (z 6.3); key annealed onto shuffled ciphertext best -3.211 (mean -3.246, z 66.1); annealer on the real text -1.939. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Write-up pass: the archive's image server could not be reached from the write-up session, and its reproduction rules (notice to the Direction and the Ministry's credit line) were not met, so no crop of c. 71r is published; the page links the reproductions. In editorial_collation.tsv the note on line 1 credited the check of the line's end to a person; it was the maintainers' review of PR #1874, drafted by an AI agent, and the note now says so. No transcription or reading was changed.",
+      "result": "worked"
     }
   ],
   "outcome": {

@@ -11,6 +11,10 @@
       "year": 1916,
       "country": "Mexico",
       "route": "Venustiano Carranza (Mexico City) -> Alvaro Obregon (Ciudad Juarez, Chihuahua)",
+      "places": {
+        "from": "Mexico City",
+        "to": "Ciudad Juárez"
+      },
       "language": "Spanish",
       "pages": 3,
       "cleartext_in_document": "separate passages",
@@ -41,6 +45,10 @@
       "year": 1916,
       "country": "Mexico",
       "route": "Alvaro Obregon (Ciudad Juarez, Chihuahua) -> Venustiano Carranza (Mexico City)",
+      "places": {
+        "from": "Ciudad Juárez",
+        "to": "Mexico City"
+      },
       "language": "Spanish",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -143,6 +151,12 @@
       ],
       "what": "Post-review 20x re-check corrected f42 L1 (36->35, han) and f43 L7 (46->45, preciso) in transcription.txt (frozen transcription_5527.txt untouched), marked marginal overtype 99 (e), and re-verified docs/_replay.py (966/980 = 98.6% exact units, 0 unmarked/dropped/unread), docs/_validate.py (verdict: pass, score -2.229), and 1,000 matched 4-cycle controls (z=+16.82 to +30.81).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Write-up check (11 Dec 2026): a web search for a clear text or published reading of Carranza's telegram of 2 May 1916 (the 15-day withdrawal period, the acta, Amador and Belden) found only general accounts of the Scott-Obregon conferences, no text; the El Colegio de Mexico file is the same received copy, so it gives no second encipherment. The UNM item pages state the rights as CC BY-NC-ND 4.0, so no crop of the scans is published on the write-up.",
+      "result": "failed"
     }
   ],
   "outcome": {

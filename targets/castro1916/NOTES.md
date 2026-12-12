@@ -85,3 +85,10 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Write-up notes (11 Dec 2026)
+
+- Images: the University of New Mexico rights record (item 504) gives the scans as CC BY-NC-ND 4.0, rights held by FAPECFT. That licence does not allow adapted copies, so the page publishes no crop and links the scans (decision of the write-up, 11 Dec 2026; the coordinator may decide otherwise).
+- Places for the atlas come from the catalogue entries (5651: Oaxaca → Ciudad Juárez; 5768: Ciudad Juárez → Oaxaca), not from the telegram texts.
+- Name: the notes and catalogue say José Agustín Castro. The signature is J. A. Castro and the sender is at Oaxaca; Spanish Wikipedia has the Oaxaca governor of 1916 as Jesús Agustín Castro Rivera. Not checked further; the page uses the initials. Fix the forename in the notes, profile and catalogue once it is settled.
+- The decipher-reveal shows the whole cipher run of 5768 (62 signs).

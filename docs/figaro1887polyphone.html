@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two personal notices in Le Figaro (August&ndash;September 1887)</title>
+<meta name="description" content="Two personal notices in Le Figaro, 21 August and 12 September 1887, written in digits that each stand for two or three letters, with every group read backwards. Read with Didier M&uuml;ller&rsquo;s published polyphonic table: 70 of 75 cipher signs. The writer sends a thousand kisses and asks when the beloved will return; a closing group of five signs stays unread.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>77014 2631763 11 08 67263 61 23!68 67 6377263161.</span><br><span>quand rentres tu ma reine je meurs de tetreindre</span></div>
+<p class="kicker">Paris &middot; personal notices in a newspaper &middot; polyphonic digits, groups reversed &middot; 21 August and 12 September 1887 &middot; deciphered with an external key, in part</p>
+<h1>Two personal notices in Le Figaro, August&ndash;September 1887</h1>
+<p class="sub">Two notices of digits, with each digit standing for two or three letters and each group read backwards, give love messages in French; five signs closing one notice stay unread.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Deciphered with an external key &middot; partial &middot; 70 of 75 cipher signs (93.3%)</span></p>
+<dl>
+  <dt>The notices</dt><dd>Two advertisements in Le Figaro, Paris, in the personal column, 21 August 1887 (catalogue number 5953) and 12 September 1887 (5955). Neither names a writer or a recipient.</dd>
+  <dt>Where</dt><dd>Bibliothèque nationale de France, Gallica, Le Figaro of those dates. The crops used here were made and indexed by Didier M&uuml;ller.</dd>
+  <dt>The cipher</dt><dd>Digits stand for letters in pairs and triples: 1 is j, t or u; 2 is i, s or v; 3 is h or r; 4 is g or q; 5 is f or p; 6 is e or o; 7 is d or n; 8 is c or m; 9 is b or l; 0 is a or k. Each group is taken backwards. The context picks the letter.</dd>
+  <dt>How it was deciphered</dt><dd>With the reversed polyphonic table published by Didier M&uuml;ller. A printed g is taken as 9 and a printed ! as u. Every proposed word re-encodes under the table.</dd>
+  <dt>What it says</dt><dd>21 August: <em>ma bien-aim&eacute;e, t&rsquo;envoie mille baisers</em> and a closing group. 12 September: <em>quand rentres-tu, ma reine ? Je meurs de t&rsquo;&eacute;treindre.</em></dd>
+  <dt>Still open</dt><dd>The closing group 62761 of the 21 August notice (five signs). The same five signs close two other notices of August and September, so it is probably a signature; the text cannot tell which name.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien directed the AI-assisted reading (pull request #1869). Didier M&uuml;ller published the table and the related notice of 27 September, whose reading his archive credits to Noah Ohrner. Daniel Navarro Leiva published comparison transcriptions.</dd>
+</dl>
+</div>
+
+<h2 id="the-notices"><span class="num">01</span> The notices</h2>
+<figure data-credit="Le Figaro, 21 August 1887, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)"><img src="figaro1887polyphone_5953.jpg" alt="One printed line of digits ending in a g: 08 66820762g 6262761 69928 236220g 62761." loading="lazy"><figcaption>The notice of 21 August 1887 (5953). The printed g appears at the end of two groups; the closing group is 62761.</figcaption></figure>
+<figure data-credit="Le Figaro, 12 September 1887, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)"><img src="figaro1887polyphone_5955.jpg" alt="One printed line of digits: 77014 2631763 11 08 67263 61 23!68 67 6377263161." loading="lazy"><figcaption>The notice of 12 September 1887 (5955). The fourth sign of the seventh group is printed as an exclamation mark.</figcaption></figure>
+<p>The two notices use one system, so they share a page. Searches of Didier M&uuml;ller&rsquo;s archive, Daniel Navarro Leiva&rsquo;s solution index and the repository found no earlier reading of either (see <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1887polyphone/PRIOR_ART.md">PRIOR_ART.md</a>). A third notice in the same system, of 27 September 1887, is in M&uuml;ller&rsquo;s archive with a reading credited to Noah Ohrner; it is not part of this target.</p>
+
+<h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>M&uuml;ller&rsquo;s reversed polyphonic table gives each digit two or three letters (listed above). To decipher a group, reverse it, then choose among the letters of each digit so that French words come out. The table is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1887polyphone/key.tsv">key.tsv</a>; two printed signs are not in it and are interpreted here: the g at the end of two groups of 5953 is taken as 9 (b or l), and the ! in 5955 as u.</p>
+<p>The ambiguity is real. The replay (<code translate="no">python docs/_replay.py figaro1887polyphone --check</code>) takes the first letter of each digit as the key&rsquo;s value and the others as declared polyphony, so 12 of 15 cipher groups agree only through the declared alternatives, two agree directly, none differs without a mark, and the closing group of 5953 is unread. The repository&rsquo;s statistical test calls the notices &ldquo;too short&rdquo;. The shared digits allow other words, including several pronouns; the English follows the French words selected.</p>
+
+<h2 id="reading-5955"><span class="num">03</span> The notice of 12 September</h2>
+<p>Every group of this notice reads under the table, with ! as u:</p>
+<table>
+<thead><tr><th>Printed</th><th>Backwards</th><th>French</th></tr></thead>
+<tbody>
+<tr><td>77014</td><td>41077</td><td>quand</td></tr>
+<tr><td>2631763</td><td>3671362</td><td>rentres</td></tr>
+<tr><td>11</td><td>11</td><td>tu</td></tr>
+<tr><td>08</td><td>80</td><td>ma</td></tr>
+<tr><td>67263</td><td>36276</td><td>reine</td></tr>
+<tr><td>61</td><td>16</td><td>je</td></tr>
+<tr><td>23!68</td><td>86!32</td><td>meurs</td></tr>
+<tr><td>67</td><td>76</td><td>de</td></tr>
+<tr><td>6377263161</td><td>1613627736</td><td>tetreindre</td></tr>
+</tbody>
+</table>
+<p><em>Quand rentres-tu, ma reine ? Je meurs de t&rsquo;&eacute;treindre.</em> &ldquo;When are you coming back, my queen? I am dying to embrace you.&rdquo; The ! takes u in <em>meurs</em>; the other four values give <em>me_rs</em>. The last word is printed as one group; it is split here into the two words t&rsquo; and &eacute;treindre.</p>
+
+<h2 id="reading"><span class="num">04</span> The notice of 21 August</h2>
+<p>This notice is partly deciphered: <em>Ma bien-aim&eacute;e, t&rsquo;envoie mille baisers.</em> &ldquo;My beloved, I send you a thousand kisses.&rdquo; The printed g at the end of two groups is taken as 9, which puts b at the start of <em>bien-aim&eacute;e</em> and <em>baisers</em>. Without that interpretation the first letters of those two words stay open. The closing group <code translate="no">62761</code> reads backwards as 16726, which the table allows as 72 letter strings; none is a French word in the repository lexicon.</p>
+
+<h2 id="uncertain"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li><strong>The closing group 62761.</strong> Blocker: too short. Five signs with two or three letters each cannot fix a name. The notices of 14 August (5952) and 4 September (5954) end with the same group, and neither names its writer or recipient, so identical signs add no constraint. The 14 August notice, read under the same table, gives <em>merci l[e]ttres, t&rsquo;aime comme jamais</em> before the same signs; that was a check for the closing group only and is not a reading of that notice. Müller&rsquo;s display, credits page and Navarro Leiva&rsquo;s index have no reading of 62761 in any of the three notices. A name is likely; which one is not known.</li>
+<li><strong>The printed g</strong> (5953, end of two groups), taken as 9, and <strong>the printed !</strong> (5955, 23!68), taken as u. Both were checked on the image; the mark in 5955 is visible where Navarro Leiva prints an uncertain sign.</li>
+<li><strong>Share read:</strong> 70 of 75 cipher signs (93.3%), below the 95% a complete reading needs, so the reading is partial. The five missing signs are the closing group.</li>
+<li>No person has compared the readings with the images without AI help; the reading grades in the full text are by an AI agent reviewing the pull request (B for 21 August, A for 12 September).</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Le Figaro, 21 August 1887, <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date18870821">Gallica issue</a>, crop <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870821.jpg">18870821.jpg</a>; 12 September 1887, <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date18870912">Gallica issue</a>, crop <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870912.jpg">18870912.jpg</a>. Crops by Didier M&uuml;ller; the newspaper is from 1887; the terms of use of M&uuml;ller&rsquo;s crops themselves were not checked.</li>
+<li>Didier M&uuml;ller, <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php">published cipher tables</a>, and <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/casseurs.php">archive credits</a> (the 27 September 1887 notice, credited to Noah Ohrner); <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870927.jpg">the 27 September crop</a>.</li>
+<li>Daniel Navarro Leiva, <a href="https://github.com/Dani-Navarr0/Ciphers/">transcriptions and a dated solution index</a>.</li>
+<li>Craig Vander Galien, <a href="https://github.com/dbourdeau/cyphersolver/pull/1869">pull request #1869</a>, December 2026: the AI-assisted notice readings. He takes responsibility for them.</li>
+<li>Other Le Figaro notices of this submission, each with its own key and page: <a href="figaro1881jeannette.html">Jeannette, 1881</a> and <a href="figaro1882linette.html">Linette, 1882</a>.</li>
+</ul>
+<p class="muted">Key, transcriptions, decryptions, readings, escalation and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1887polyphone">targets/figaro1887polyphone/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
