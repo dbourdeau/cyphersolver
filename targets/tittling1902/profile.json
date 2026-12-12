@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "target": "tittling1902",
+  "title": "Tittling to Fräulein Cenzi in Passau, 1 October 1902 (7263)",
+  "documents": [
+    {
+      "id": "7263",
+      "read": "read in part",
+      "shelfmark": "Dreiburgenland-Tittling local-history collection, Verschiedene Ansichten von Tittling, public reproduction 1902-Ortsansicht-mit-Detailbildern.jpg (picture side only)",
+      "date": "1 October 1902 (written on the card: 1. 10. 02.)",
+      "year": 1902,
+      "country": "Germany",
+      "route": "Unidentified sender in Tittling → Fräulein Cenzi in Passau (addressee and destination from the collection's caption)",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 162,
+        "distinct": 22,
+        "unit": "letters",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.dreiburgenland-tittling.de/images/karten/tittling-ortsansichten/1902-Ortsansicht-mit-Detailbildern.jpg",
+        "notes": "Read sign by sign from the full-size image (1600 x 1032 px) by Anthropic Claude Fable 5.2, knowing the key; doubtful signs listed as [x|y]. Two blind model transcriptions (Gemini 4 Neon, GPT-6.2 Sol) and a first-sweep inventory are in heldout/. Only the date is in clear. Pencil, Latin cursive with some Kurrent forms. Length: 162 cipher signs (salutation, message and closing; first listed reading of each doubtful sign; case folded), 22 distinct."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Five reciprocal swaps, each vowel with one consonant (a↔m, e↔l, i↔f, o↔s, u↔h); every other letter stands for itself; spaces kept; ü written as h with two dots.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": true,
+      "note": "two dots over h stand for ü (the umlaut of the plain letter u, which is written h)"
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "where": "The local-history caption gives one changed letter (b for i) and no key or reading. No reading found on Cyphersolver, GitHub, Zenodo, Google Books, DECODE, Lasry's lists or Cryptiana (11-12 Dec 2026). Printed local history of Tittling not searched."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "crib"
+    ],
+    "attack": "crib",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission. No person has checked the signs on the image.",
+    "models": [
+      "Google Gemini 4 Neon (blind transcription A)",
+      "OpenAI GPT-6.2 Sol (blind transcription B; second-model review)",
+      "OpenAI Codex, GPT Astra (first sweep: inventory, place-name crib, first key)",
+      "Anthropic Claude Fable 5.2 (image re-reading, corrected key, held-out fits, reading)",
+      "Anthropic Claude Opus 5.5 (prior-art check, this folder)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Two models transcribed the picture side blind (witness A Gemini 4 Neon, witness B GPT-6.2 Sol); a first sweep made a third inventory. No key was known.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "crib",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "The collector's example (b written for i) tried as a crib.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis",
+        "contextual inference"
+      ],
+      "what": "The word Tfttefng fits Tittling, the place printed on the card (f = i, e = l); the words around it fit 'um ein Uhr in ... angekommen'. Hypothesis: each vowel swapped with one consonant. First key a↔m e↔l i↔f o↔r u↔h; its closing lines needed editorial changes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Re-read the card sign by sign on the full-size image; o↔r corrected to o↔s (ocusn schon, lo es, Gstt Gott, Grh\"ool Grüsse). The whole message read under the key, with doubtful signs listed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "Without the crib: all 2,441,880 keys of the family (each of a, e, i, o, u swapped with a different consonant) scored with German letter 4-grams on each half of the two blind transcriptions and the first-sweep inventory. On the lower half both blind witnesses return a↔m e↔l i↔f o↔s u↔h (rank 1); the upper halves fix e↔l, i↔f, u↔h only.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out test: the key fitted on the lower half, frozen, reads 8 of 19 (A) and 6 of 20 (B) words of the upper half; random keys reaching it 0 and 4 of 1,000, shuffled-training refits 0 and 1 of 20. Planted German text with 8% letter errors: all five pairs recovered in 10 of 10 fits. heldout/heldout_result.json.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Second-model review by OpenAI GPT-6.2 Sol (same toolchain, not independent): own trigram refit on the blind transcriptions gives the same key from both lower halves; word audit 29 of 34 on first listed signs, 32 of 34 with listed alternatives; [Uhr] contextual, the word before the inserted mein unresolved, dfcu and Gstt less clear, initials kept as initials.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Prior-art and claim check: Cyphersolver issues, PRs (35 open), code and targets; GitHub code and repository search; Zenodo and DataCite; Google Books feed; the local-history gallery. No earlier reading; printed local history not searched.",
+      "result": "worked"
+    },
+    {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 142 tokens, 20 types, de-modern order 4: reading -2.042 per letter; random keys -7.035 (z 9.2); key annealed onto shuffled ciphertext best -3.584 (mean -3.897, z 10.5); annealer on the real text -2.786. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-11", "model": "de-modern", "file": "validation.tsv", "tokens": 142, "types": 20, "tokens_per_type": 7.1, "score": -2.042, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.541, "max": -5.734, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.897, "sd": 0.177, "max": -3.584, "z": 10.5, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.042; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.786"}, 
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A crib on the place name gave the first key: Tfttefng has the length and repeated letters of Tittling, printed on the card, and the words around it suggested reciprocal vowel-consonant swaps. A re-reading of the image corrected one pair (o↔s for o↔r). Without the crib, an exhaustive fit of all 2,441,880 keys of the family on the lower half of each of two blind transcriptions returns the corrected key. No text from outside the card was used.",
+    "key_evidence": "Exhaustive fits on the lower half of each of two blind model transcriptions (made without a key) both return a↔m e↔l i↔f o↔s u↔h, rank 1 of 2,441,880; frozen, the key reads 8 of 19 and 6 of 20 words of the held-out upper half (0 and 4 of 1,000 random keys, 0 and 1 of 20 shuffled-training refits reach those counts). Upper-half fits recover three of the five pairs.",
+    "verification": ["key confirms", "matched control", "statistical test"],
+    "provenance": "contributed",
+    "fraction_read": 0.8529,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "29 of the 34 cipher words of the message come out of the key with nothing supplied (decryption.tsv). Holes: [Uhr] from context, one unread word, and three words whose a-shaped sign is read as o (32 of 34 if those are accepted). The date is clear; the four salutation and six closing initials are outside the count.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "7263",
+        "state": "read in part",
+        "language": "de",
+        "summary": "The writer tells Cenzi of a safe arrival in Tittling at one in the afternoon, sends greetings to 'mein Liebchen', asks whether she is missing the writer, and promises to come back: 'I kimm schon wieder. Behüt dich Gott.'",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_de.md",
+        "translation": "translation_en.md",
+        "clear_markup": "{}",
+        "cipher_words": 34,
+        "holes": 5,
+        "read_share": 0.8529,
+        "note": "Measured over the 34 cipher words of the message by the bracket rule: [Uhr] (context), […] (not read), and Nachmittag[s], be[s]ten, Ha[s]t (second listed reading of a doubtful a/o sign) are holes. Initials not counted."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Word 6, U[h|f]r, given as [Uhr]",
+        "blocker": "needs-physical-access",
+        "detail": "Under the key the signs give Hur or Hir; the middle sign is ambiguous in the only public image (1600 px)."
+      },
+      {
+        "item": "Word 14, before the raised and underlined alfn (mein)",
+        "blocker": "needs-physical-access",
+        "detail": "Pencil minims at this resolution; perhaps a first attempt at mein. Needs the original card or a better scan."
+      },
+      {
+        "item": "Three a-shaped signs read as o (Nachmittag[s], be[s]ten, Ha[s]t)",
+        "blocker": "illegible",
+        "detail": "The hand writes a and o alike; context gives o."
+      },
+      {
+        "item": "Salutation initials A. e. g. C. (M. l. g. C.)",
+        "blocker": "too-short",
+        "detail": "Initials only; 'Meine liebe gute Cenzi' is editorial. Outside the count."
+      },
+      {
+        "item": "Closing initials F. G. [&|h] [N|M]. [H|X|K]. A.",
+        "blocker": "too-short",
+        "detail": "Initials only, three doubtful; sender not identified. Outside the count."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Craig Vander Galien directed the transcription, key recovery and reading (with AI tools; see NOTES.md)."
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ]
+  }
+}
