@@ -1889,3 +1889,90 @@ d=$(mktemp -d)
 python -B footed_cross.py "$SCANS" --trial "$d/trial.tsv"
 python -B inspect_signs.py "$SCANS" "$d/cross.jpg" --context r15.24 r21.20 v2.12 v10.20 v10.21 r17.4 v4.13
 ~~~
+
+### Two dotted terminals to reconsider on folio 741
+
+I now favor **r17.6** as a trial reading of the shape at **v7.19**
+(previously open) and **r12.32** (previously plain r18.14). These
+changes are separable. The first rests on a nearby example and
+front/back contrast. The second depends more on which line owns
+two high spots. Both remain outside the main transcription.
+
+#### Three spots on the verso
+
+On [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+the [earlier comparison](#two-dots-over-the-terminal-at-v719)
+left the two spots in doubt because they also show on the recto.
+There are three nearby spots. At grayscale cutoff 106, compare
+the two vertical pairs and the extra spot at left. Positive values
+mean higher local contrast on the verso. Measurements use the
+original grayscale pixels on both sides without resampling.
+
+| Site | Pixel centres | Difference, top then bottom |
+| --- | --- | --- |
+| v7.19 | (785,556) (782,567) | +37.56, +20.39 |
+| v7.23 | (919,557) (917,568) | +58.42, +21.49 |
+| Extra | (770,566) | −26.71 |
+
+Both pairs descend eleven pixels and move slightly left. Both
+follow a squared loop with a slant, the form that [predicts a
+right-terminal bar](successor_bases.py). The next signs v7.20
+and v7.24 differ. The dark extension below the upright at v7.19
+overlaps the recto loop at r7.12. The dot evidence does not settle
+the length of that upright or warrant deleting r7.13.
+
+#### The plain bar at the end of line 12
+
+On [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+the spots at (1179,862) and (1176,872) give **+32.60 and +25.99**
+on the recto. Their midpoint is 27 pixels above r12.32 and 36
+below r11.32. The latter sign is currently classified without dots.
+Compare the [earlier plain assignment](BASE-PASSAGES.md) and
+[original uncertainty](LAST-LINE.md).
+
+All four examples of r17.6 with classified predecessors on the
+recto follow the crossed seven r17.5. The fifth has an unknown
+predecessor. Among the twelve recto plain terminals, only r12.32
+follows that seven. This makes the dots worth retaining in a trial.
+The match is retrospective and the preceding seven can also occur
+before other families. The shorter vertical distance to the lower
+line is suggestive but its centre is estimated.
+
+#### Controls and replay
+
+Search 47 columns centred on each x from y−40 through y−3.
+Take eight-connected components below the cutoff that avoid the
+box edges and span 3–7 pixels on each axis with area 8–32 pixels.
+Require centres within 15 pixels horizontally of x, differing by
+at most 5 horizontally and 8–17 vertically. For each spot compare
+the mean of the 18 brightest pixels minus that of the 8 darkest
+in an 11 by 11 box with the same measure at the rounded reverse
+position from inspect_signs.py. Require both differences positive
+with 4, 8 and 12 dark pixels and every reverse shift within two
+pixels on both axes. All three terminal pairs pass at cutoffs 96,
+106 and 116. The extra spot favors the recto throughout the shift
+and dark-pixel checks.
+
+At 106 the detector finds pairs at 15 of 31 upper-dot positions
+and retains 13. It also retains four pairs at classified positions
+with other marks. Three have competing claims in the preceding
+line, r13.17 under r12.21, r16.11 under r15.11 and r23.12 under
+r22.12. Each upper sign already carries lower dots. The fourth
+is r12.32. There is also a preceding lower-dot label over r20.20,
+itself classified with upper dots. Vertical alignment alone cannot
+decide which line a pair belongs to. The four retained open sites
+are r18.30, r21.12, v2.12 and v7.19. These settings were chosen
+after viewing v7.19. Contrast can identify the more likely face
+even when it cannot identify the sign.
+
+Run here with the checked scans, Python, NumPy, Pillow and OpenCV.
+The optional headerless export changes two labels for a net gain
+of one, giving 887 classified positions in 98 families. It starts
+from the main export independently of the footed-cross trial.
+
+~~~sh
+d=$(mktemp -d)
+python -B upper_dots.py "$SCANS" --trial "$d/trial.tsv"
+python -B inspect_signs.py "$SCANS" "$d/dots.png" --context v7.19 v7.23 r12.32 r22.26 r18.12 r11.32
+python -B inspect_signs.py "$SCANS" "$d/controls.png" --context r13.17 r16.11 r23.12 r20.20
+~~~
