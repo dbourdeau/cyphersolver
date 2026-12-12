@@ -1139,3 +1139,62 @@ python phrase_join.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt
 
 The output is unchanged when *con* at 74 is counted. The unit test
 gains one recto witness for the n at 189 with no change in its matches.
+
+## 13 December 2026 · The words before the second Hernández
+
+A second Castillo text supplies the July letter's wording. The
+[memorial, PDF p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6)
+uses *causa de la muerte de* before Benito Hurtado. The
+[1 July letter, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2054.pdf#page=1)
+has *cavsa de la muerte de* before a reference to many Christians.
+These are parallels for the construction. The name in the cipher
+comes from the signs following it.
+
+I searched the text layers of these two documents and the letters of
+20 and 26 May for runs of two or more whole words separated only by
+whitespace on one page. The first-page headings are excluded. This
+matters because the [26 May heading](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+mentions the death of Francisco Hernández. Including it would introduce
+*la muerte de* even after the July letter and memorial were removed.
+The script uses the extracted spellings with the usual accent, v/u
+and y/i normalization. It retains 59,648 distinct strings up to the
+length of the four lines tested.
+
+Train on the 33 read words wholly within lines 1–10 of the
+[independent transcription](verso_collation/reader.tsv).
+At every start in lines 11–14, try each phrase that fits in the
+remaining space. Leave absent and conflicting sign assignments free.
+Only known letters count toward the mismatch total.
+
+| Allowed mismatches | Longest match | Positions | Letters from the independent labels |
+|---|---|---|---|
+| Zero | *de la muerte de* | 580–591 | `de??muertede` |
+| Exactly one | *causa de la muerte de* | 575–591 | `aa?sade??muertede` |
+
+Each result survives removal of either document alone. Removing both
+drops the longest exact fit to seven letters, *qual syn* at 543–549,
+a poor reading in context. Thus length alone can mislead.
+
+The mismatch at 575 is the reader's ordinary 8, giving a in training.
+Extending training through 573 assigns i to the reader's `loopbar`
+at 577, so the longer phrase now needs two changes. The shorter match
+survives. At 582 the reader's `smallhook` has no training example.
+At 583 the first ten lines give five a and two l for `cupm`.
+
+As a separate check, train on the recto using the reviewed labels.
+The longest exact fit is now 575–591, with `?ausade?amuertede`.
+The editorial sign at 582 also occurs in the unresolved address at
+28. Keep *[?la]* as a strong contextual proposal. The two documents
+supply no independent cipher value for that sign.
+
+Run in this directory with Poppler 24.02.0. The script uses the
+first words of the extracted bodies to skip the headings.
+
+~~~sh
+for n in 46 47 54 68
+do
+    curl -fsSL "https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%20${n}.pdf" -o "/tmp/cc${n}.pdf" || exit 1
+    pdftotext -layout "/tmp/cc${n}.pdf" "/tmp/cc${n}.txt"
+done
+python closing_phrases.py /tmp/cc46.txt /tmp/cc47.txt /tmp/cc54.txt /tmp/cc68.txt
+~~~
