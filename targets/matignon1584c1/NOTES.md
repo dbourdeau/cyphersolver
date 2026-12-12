@@ -244,3 +244,182 @@ Files in `contributor_tydverk/` only (key, transcription, readings, word tables,
 Key: Satoshi Tomokiyo (cryptiana, "French ciphers during the Reigns of Charles IX and Henry III", Matignon's
 Cipher-1 table). Images: Source gallica.bnf.fr / BnF. Transcription, extension and test: Brice Dudout with
 Claude Opus 5.5 (Claude Code), 16 Nov 2026.
+
+## 13 December 2026 · Who is said to want the transfer? (f. 24r, catalogue 2838)
+
+I read **que le Roy veult faire bailler le regiment** in the second
+line of the period decipherment. The report attributes the intention
+to the king. It reports a rumour and gives no confirmation of an order.
+The corresponding English passage would read “that the king wishes to
+have the regiment of Oraizon given to La Marque.”
+
+This agrees with [Dudout’s cipher reading, L02](f24/reading.md).
+It differs from [Kvant’s clear L02](contributor_tydverk/f24_clear.txt)
+and [alignment item 19](contributor_tydverk/f24_word_alignment.tsv).
+I first encountered the discrepancy while comparing royal titles for
+Chasteauneuf (#1789). This is a check with both readings in hand.
+The evidence below comes from Matignon’s page and key alone.
+
+[Source gallica.bnf.fr / BnF, Français 15567, view 29, right leaf](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f29.item).
+Count each transcription separately from one. In the last column the
+numbers refer to the clear lines below the cipher.
+
+| Cipher line | Dudout, start and labels | Kvant, start and labels as filed | Clear text as I read it |
+| --- | --- | --- | --- |
+| 2 | 25 · Dp th | 23 · Q9 HSH C3 DOT3 | 2 · que le Roy |
+| 6 | 30 · D z th | 29 · DIA WAV2 OVB | 5 · du Roy |
+| 10 | 16 · D z th Dp tt 3h n | 15 · DIA WAV2 OVB Q9 HSH C3 DOT3 | 8 · du Roy que l’on |
+
+The third pair supplies both comparisons. In clear line 8 the loop
+above the R and the low right turn ending *Roy* match the same
+features before *veult* on line 2 and after *service du* on line 5.
+In *que l’on* later on line 8, the ascending stroke of the l crosses
+the long horizontal coming from *que*. There is no descending y.
+
+On cipher line 10 the barred oval follows the diamond and wavy sign.
+A separate group follows it, with a curled sign, a hash, a hooked
+stroke and three dots. On line 2 between the curl and the waves of
+*veult* I see the barred oval, with no space occupied by the hook and
+three dots seen on line 10. The vertical hairline crosses its edge.
+Compare the barred oval at line 6 just after the waves.
+
+I propose **Q9 OVB** for item 19, giving literal **que leroy** with
+[Kvant’s existing key](contributor_tydverk/key.tsv). Retain the four
+signs of item 92, *que l’on*. This changes the person named in the
+rumour. It leaves the key, the eight gaps and the 106/114 tally on
+the original span boundaries alone. The review copy has 497 signs
+instead of 499. No earlier transcription or test file has been edited.
+
+### Reproduce the comparison
+
+Run `python f24/check_roy.py` in this directory. It checks that the
+114 filed spans give the filed sign stream and literal values before
+making the one proposed change in memory. To see all twelve lines of
+the proposal and the three pairs above, use Pillow and a new output
+directory. Each strip of cipher in `pairs.png` has its clear text below
+it. The two text files use one field per sign, with `[null]` for an
+empty output. They preserve Kvant’s other readings without assessing
+them. The image files stay local.
+
+~~~sh
+work=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29
+curl -fsSL "$base/4490,0,4200,2800/max/0/default.jpg" -o "$work/mat.jpg"
+curl -fsSL "$base/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
+python f24/check_roy.py "$work/review"
+~~~
+
+## 13 December 2026 · Where the blank ends on f. 24r
+
+The box after *bonne* in clear line 6 cannot account for all thirteen
+signs of [item 74](contributor_tydverk/f24_word_alignment.tsv). The
+next clear line starts *Vo[us] en userez*. The long descending stroke
+from *fault* above cuts through the beginning. Farther right I read
+*prudence acoustumee* after a cancellation and abbreviated words.
+This also puts a readable word inside item 75.
+
+[Source gallica.bnf.fr / BnF, cipher](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4490,0,4200,2800/max/0/default.jpg)
+and [period decipherment](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4990,2510,3430,1810/max/0/default.jpg).
+I used [Dudout's line 8](f24/decryption.txt), which already gives
+these letters, to check the later alignment. The two transcriptions
+differ in their division of the cluster before *prudence*.
+
+| Dudout L08 | Literal | Kvant L08 | Literal | Proposed reading |
+| --- | --- | --- | --- | --- |
+| 1–4 | nrmo | 1–4 | nomo | open |
+| 5–12 | enuserez | 5–12 | enuserec | en userez |
+| 13–15 | ??? | 13–16 | olci | open |
+| 16–23 | prudence | 17–24 | drudence | prudence |
+| 24–33 | acoustumee | 25–34 | acoustumee | acoustumee |
+
+Both readings agree on the first seven letters at 5–11. Dudout’s
+`g3` gives z at 12. Kvant’s `CG` gives c, as at the end of
+*scandalisez* (item 16) and *bruictz* (86). I retain that literal c
+in the comparison. At Kvant 17 the open 6 with a hooked head resembles
+the p of *surprendre* in cipher line 5. There is another p at the
+start of *pasant* later on line 8. I propose **D6** in place of
+**SIG6** here only. This gives *prudence* using Kvant's existing key.
+
+Run `python f24/check_prudence.py`. The scan uses each of the two
+keys with its own transcription, one letter per position, without
+crossing lines. Across twelve lines the first replay has just one match each
+for `enuserez` and `prudenceacoustumee`. The second has one each for
+`enuserec` and `drudenceacoustumee`.
+The last scan changes only the initial of *prudence*. To inspect the
+evidence run `python f24/check_prudence.py "$work"` after fetching
+the same two JPEGs as for the royal sign. The bottom of `prudence.png`
+compares the candidate p with those in *pasant* and *surprendre*.
+
+The sense is “You will act in this matter … [with] your customary
+prudence.” I tentatively expand the middle of clear line 7 as
+*p[ar] v[ost]re*. I cannot assign those words to individual signs.
+Compare Henri IV’s *user de votre prudence accoustumée* on 9 February
+1591 ([Xivrey III, p. 337](https://archive.org/download/recueildeslettre03henr/page/337/mode/1up)).
+The second half of clear line 7 also appears to include *passant*
+before *ceste*, consistent with cipher *pasant*. I leave item 77 open.
+
+The start of line 8 in Kvant’s transcription invites *nom*, as in
+*bon nom et réputation* ([Xivrey I, p. 47](https://archive.org/download/recueildeslettre01henr/page/47/mode/1up)).
+I checked both printed pages. The phrase is possible French, but
+the other transcription gives r at the second sign, the n at the end
+of cipher line 7 is disputed, and the clear text reads *bonne* before
+the box. Neither transcript establishes *vous* at position 4. Leave
+the box unresolved. These are partial recoveries inside two composite
+spans. I have kept the published span count unchanged.
+
+## 13 December 2026 · A possible word sign before en on f. 24r
+
+I propose **[?vous]** at cipher 5.32 and 8.4. The first site has a
+clear counterpart in item 52. The second would put the start of the
+next clause at the fourth sign of item 74. The evidence is local.
+
+1. The [first pass](f24/test_D/f24_pass1.txt) distinguished a large
+   looped form `Sz` at 5.31 and 8.4. Its comment on line 5 also allows
+   `3h`. The [arbitration](f24/test_D/f24_portion_final.txt) normalizes
+   `Sz` to `3h`. In the filed transcription both forms give o. The
+   change from 5.31 to 5.32 follows the extra n earlier in line 5.
+2. In Kvant's transcription the corresponding signs have **different**
+   labels, `CG` and `C3`. Each is followed by an epsilon and three
+   dots. The clear lines 5 and 7 both begin with an abbreviated
+   *Vo[us] en*. Compare the long downward return after the o in both
+   places. In line 7 it meets the descender from *fault* above.
+3. With the same proposed expansion at these two sites alone,
+   Kvant's key gives `ie [uous] en ai` (5.30–36) and
+   `nom [uous] en userec` (8.1–12). See the preceding check for the
+   final c/z. Dudout’s transcription lacks the three dots after the
+   epsilon at 5.33, so that version cannot give the entire first
+   phrase without restoring n.
+
+This leaves **8.1–3** between the line break and the proposed pronoun.
+It strengthens the case for considering *nom* separately, but the
+alternative *nrm*, the crossed last sign of line 7 and the clerk's
+*bonne* all remain problems for *bon nom*. No spelling has been
+supplied inside the box.
+
+### Shape check and counterexample
+
+Run `python f24/check_vous.py` for the context lists. To compare
+[the signs](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4490,0,4200,2800/max/0/default.jpg)
+with [the clear lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4990,2510,3430,1810/max/0/default.jpg)
+use the JPEGs from the royal check and run
+`uv run --no-project --with opencv-python-headless python f24/check_vous.py "$work"`.
+The top row of `vous.png` shows the two proposed signs, the first
+pass's 3.30, then the o in *voulu*, *acoustumee*, *contre* and *importe*.
+
+Take the nearest connected component over 125 pixels by centroid.
+For each of five ink thresholds, measure the mean horizontal pixel
+position in its bottom fifth, relative to the component’s left edge
+and divided by its width. The two candidates have a low return to
+the left (0.176–0.192) and widths of 41–46 pixels. The four ordinary
+o controls give 0.346–0.407 and widths of 22–27 pixels. These are
+selected examples from the same image. The measure was chosen after
+inspection. An exploratory whole-page comparison of resized components
+at threshold 95 placed 8.4 at rank 29 from 5.32 and 5.32 at rank 3
+from 8.4 among 453 other components.
+
+The low return alone would also admit 3.30 (0.134–0.137), which has
+a tall straight shaft beside the loops. The first pass also labels
+8.34 and 9.1 as `Sz`. Even the pair `Sz e` occurs again at 8.34–35.
+None of those three contexts independently supplies *vous*. I would
+keep the two proposed expansions marked, without changing the key
+for `Sz`, `3h`, `CG` or `C3` generally.
