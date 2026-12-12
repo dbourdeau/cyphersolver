@@ -57,8 +57,8 @@ def main():
         for w in rows("word_alignment.tsv")
         if w["status"] == "read"
         and (int(w["last"]) < 60 or int(w["first"]) > 73)
-        # Preserve the 12 December sample before con and toneladas were counted.
-        and int(w["first"]) not in (74, 193, 575)
+        # Preserve the 12 December sample before con, toneladas and pobló were counted.
+        and int(w["first"]) not in (74, 193, 460, 575)
     ]
     starts = [int(w["first"]) for w in training]
     rivals = {}

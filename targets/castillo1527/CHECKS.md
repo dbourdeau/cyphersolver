@@ -1322,3 +1322,59 @@ Use the four Poppler extracts prepared for `closing_phrases.py`.
 python founder_words.py /tmp/cc46.txt /tmp/cc47.txt /tmp/cc54.txt /tmp/cc68.txt
 python replay.py --check
 ~~~
+
+## 13 December 2026 · Two other witnesses to the r in the proposed month
+
+The [calendar subsets](#12-december-2026--how-few-words-locate-the-landing-date)
+all depend on the value of sign 71. I looked for its closest shapes
+on the [print recto, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+and the [colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60).
+Both show the same manuscript. In each, the strongest matches outside
+the source crop are at 15 (*para*) and 79 (*harto*). Both are written
+**13**. The longer curved stroke at the left of 71 still looks like
+a 6 to me. I keep the transcription **63**. Both labels give r.
+
+Use the normalized correlation search in `stem_scan.py` on the recto
+body. At each of three crop sizes and three smoothing settings, try the
+center and four one-pixel shifts. Each trial takes the best peaks across
+three scales, suppresses nearby duplicates and drops the source region.
+The locations for scoring were identified after looking at the peaks.
+
+| Reproduction | First at 15 | First at 79 | Both in first two |
+|---|---:|---:|---:|
+| Print | 32 | 13 | 38/45 |
+| Colour | 23 | 22 | 44/45 |
+
+As a sensitivity check repeat with the left or right half of each
+template. The left alone never gives either position first. The right
+alone gives 79 first in 10 print and 40 colour trials. Neither half
+recovers the pair in the first two. The comparisons are correlated
+and the shapes share a right-hand 3. These counts cannot decide the
+first digit.
+
+For the calendar comparison exclude positions 1–96, including both
+image matches, and words starting at 193, 245, 297, 321, 460 and 575.
+The 98 remaining read words include no example of **63**. Six supply
+r for **13** in *factor*, *oro*, *peligro*, *nras*, *aribados* and
+*hera*. Scan all starts with the 1,280 phrases from `date_scan.py`.
+Leave each unassigned position free.
+
+| Treatment of 71 | Positions 60–73 | All fits |
+|---|---|---|
+| Leave 63 unknown | ?n?in?odema??o | 5 March at 60–73 and 5 May at 60–72 |
+| Test 13 locally | ?n?in?odemar?o | 5 March at 60–73 |
+
+The shorter May fit leaves 73 outside the phrase. Both March spellings
+fit. Neither this comparison nor a calendar list establishes that a
+date was intended. Keep *[?cinco]* and *[?março]*. I also excluded
+the newly read *pobló* from the original subset test to preserve its
+113 training occurrences. It again returns 398 sufficient quartets.
+
+Use OpenCV 5.1.0 and NumPy 2.5.5 with the files above.
+
+~~~sh
+pdfimages -f 33 -l 33 -png mena.pdf /tmp/month
+pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/plate
+python month_shape.py /tmp/month-000.png /tmp/plate-006.jpg
+python date_scan.py
+~~~
