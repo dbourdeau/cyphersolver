@@ -1,0 +1,116 @@
+{
+ "lex_sha": "2f4b4152b3683b88f33fb81f354b5c6c3c5f6681429b0b2199ab71d7d592c424",
+ "locked_key": {
+  "A": "e",
+  "B": "r",
+  "C": "s",
+  "D": "t",
+  "a": "e",
+  "E": "a",
+  "J": "n",
+  "H": "d",
+  "G": "g",
+  "I": "h",
+  "K": "w",
+  "L": "i",
+  "N": "o",
+  "O": "b",
+  "P": "e",
+  "0": "k",
+  "Q": "mm",
+  "M": "l",
+  "F": "d",
+  "R": "f"
+ },
+ "training": [
+  "erste",
+  "anders",
+  "geht",
+  "werde",
+  "i?h",
+  "antwort",
+  "bekommen",
+  "sie",
+  "harten",
+  "klara",
+  "allein",
+  "sie",
+  "beleidigt",
+  "brief"
+ ],
+ "diplomatic": [
+  "Ich bin sehr? [erste] wenn nicht",
+  "[aededrs geht]; Hoffentlich [werde]",
+  "[ilh] bald [antwort bekommen].",
+  "War mir unbekannt daß [sie] auch so'n",
+  "[harten] Kopf haben. Dachte mir [klara]",
+  "[allein].",
+  "Hatte ich [sie] wieder [beleidigt]",
+  "im letzten [brief]?",
+  "[bitte] nicht [b?seseie wegen]",
+  "[dieser] Karte. [ihr?e?i]"
+ ],
+ "held": [
+  "OLDDA",
+  "OÑCACALA",
+  "KAGAJ",
+  "FLACAB",
+  "LIBSASL"
+ ],
+ "predicted": [
+  "bitte",
+  "b?seseie",
+  "wegen",
+  "dieser",
+  "ihr?e?i"
+ ],
+ "lexicon_words": [
+  "bitte",
+  "wegen",
+  "dieser"
+ ],
+ "word_hits": 3,
+ "total_tokens": 5,
+ "positions": 31,
+ "mapped": 28,
+ "shuffles": 10000,
+ "key_hist": {
+  "0": 9856,
+  "1": 143,
+  "2": 1
+ },
+ "order_hist": {
+  "0": 9710,
+  "1": 288,
+  "2": 2
+ },
+ "plants": [
+  {
+   "training": "wir sind gestern mit der bahn bis berlin gefahren dort haben wir die kinder im garten gesehen",
+   "truth": "bitte bring den kleinen brief morgen mit",
+   "predicted": "bitte bring den kleinen brief morgen mit",
+   "known_positions": 34,
+   "opportunities": 34,
+   "exact_words": 7,
+   "total": 7
+  },
+  {
+   "training": "am sonntag wird der brief bei dir sein ich werde ihn heute abend in den kasten werfen",
+   "truth": "deine antwort erwarte ich bald",
+   "predicted": "deine antwort erwarte ich ba?d",
+   "known_positions": 25,
+   "opportunities": 26,
+   "exact_words": 4,
+   "total": 5
+  },
+  {
+   "training": "viele liebe gruesse aus der alten stadt wir machen jeden morgen einen langen spaziergang",
+   "truth": "heute gehen wir an den see",
+   "predicted": "heute gehen wir an den see",
+   "known_positions": 21,
+   "opportunities": 21,
+   "exact_words": 6,
+   "total": 6
+  }
+ ]
+}

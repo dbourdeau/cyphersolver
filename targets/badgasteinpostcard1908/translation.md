@@ -1,0 +1,1 @@
+I am [here?] first […] if nothing [else] works. Hopefully I will get an answer soon. I did not know you were also so stubborn. I thought only Klara was. Did I offend you again in my last letter? Please do not be cross about this card. Yours, […]
