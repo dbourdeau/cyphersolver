@@ -423,7 +423,7 @@ Closed items (moved out of Remaining gaps):
 - R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, and [Sanuto supports tres millas](r9610/enclosure.md) here. The preceding ci remains open.
 
 - R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
-- R9653 cipher, second paragraph (f. 299v ll. 7-12) and single groups of the first, decoded, not read - blocker: no-key-material; xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table, single contexts, no decipherment bound or imaged
+- R9653 f. 299v, [November trial](r9610/genoa.md) - blocker: open-codes. Check xug, zi, nu and bravsa against the deciphered paragraph catalogued at A-26 f. 306 (RAH no. 3385). The second paragraph still has qef, a stain and disputed signs on lines 8–10.
 - R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
 - R9635 four uncertain words of the decipherment ([?bastar], [?tenido], [?Menorami], [?Lucerna]) - blocker: illegible; cramped court hand at DECODE's resolution
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
@@ -747,3 +747,17 @@ The petition and the later report about Lautrec share the stem atorg-.
 ## The English ambassador and Genoa, by minimumnz with OpenAI Codex GPT-6
 
 [October comparison](r9610/pace.md) tests v for all five Utt? and e for all three cf? in the second transcription of f. 139. Check the six Q? # pairs in the first pass. Proposed sob as Genova also fits the two open groups in R9653 lines 11a and 12a.
+
+## Genoa, by minimumnz with OpenAI Codex GPT-6
+
+[November comparison](r9610/genoa.md) and [full sign alignment](r9610/genoa.tsv).
+Marín's letters 104 and 105 place Juan Manuel in Genoa on 10 November,
+supporting pe as llegó and ca as ten. The result favours the regular
+number series but does not settle cu. Check f. 306 alongside the
+existing Madrid request ar-088. No claim to have seen that leaf.
+
+## Transcription doubts
+
+- çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
+- qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
+- nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.
