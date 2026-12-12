@@ -69,3 +69,4 @@
 - 12 December 2026. Compared all seven complete 642 … 55 sequences and checked both occurrences followed by elle on f.150v. Kept [?la].
 - 13 December 2026, minimumnz with OpenAI Codex. Verified Dudout’s April Québec reading on ff.60v–61r and incorporated seven of his key values across four letters. Updated the three April decodes, French and English for Québec and the word measure.
 - 13 December 2026. Compared son zèle at f.70r with f.147v and enumerated the exact spellings using tools/zele.py. Retained the August gaps.
+- 13 December 2026. Tested two-sided group matches across letters with tools/cross_letters.py. Four existing supplements have five matching neighbors. Fourteen intact controls give a wrong unique answer at that width. Kept the readings and counts unchanged.

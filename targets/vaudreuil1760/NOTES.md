@@ -664,3 +664,48 @@ a word boundary and its repetition at f.148r.22 (*dépas-se le se le
 lac*). Keep *son [?zèle]* and the two unresolved groups. Run
 `python tools/zele.py` for the complete matches and the seven cells
 in context.
+
+### How often does another letter predict the missing group? 13 December 2026
+
+Run `python tools/cross_letters.py` from this directory. For each
+position the program searches only the other three letters. It matches
+contiguous, intact numeric groups on both sides, taking at least one on
+each side and trying every split of the stated total. It pools the
+answers across splits and counts each position once per row. No key,
+French text or restoration file enters the prediction. For a cut group
+the program also reports which candidates fit the surviving prefix.
+
+| Neighbors | Correct unique | Wrong unique | Several candidates | No match |
+|---:|---:|---:|---:|---:|
+| 3 | 493 | 277 | 114 | 6587 |
+| 4 | 254 | 63 | 6 | 7148 |
+| 5 | 139 | 14 | 0 | 7318 |
+| 6 | 52 | 6 | 0 | 7413 |
+| 7 | 12 | 4 | 0 | 7455 |
+
+The denominator is 7,471 unmarked numeric positions, including those
+near document ends. The controls measure agreement with the current
+transcriptions. The same pair can contribute in both directions.
+These are retrospective checks on known readings. The rows overlap.
+
+Five neighbors yield just four predictions at cut or lost groups.
+All agree with existing supplements. Six or seven yield none.
+
+| Gap | Proposed group | Complete witness for the middle group | Reading |
+|---|---:|---|---|
+| f.75v.9.8, 33… | 337 | f.66r.1.4 and f.70r.19.1 | de vou[loi]r bien |
+| f.147v.11.10 | 163 | f.55v.11.6 | opini[â]treté |
+| f.149v.10.10 | 608 | f.56v.21.3 | Canadi[en]s |
+| f.150v.19.10 | 306 | f.55r.2.4 | n’en [ont] point du |
+
+The first row has a third witness with four neighbors at f.151v.20.6.
+The next two reproduce Chen-Yu Chu’s proposals in issue #1031.
+The last match stops at *du*, leaving the next written **284** open.
+
+Even seven neighbors produce two pairs of false friends. In
+**65 478 544 … 341 230 642 683**, f.58r.10 needs **674** in *va en
+reprendre le commandement* while f.72r.10 needs **653** in *il prendra
+le commandement*. At f.65v.8 and f.76r.12, *supplément aux* precedes
+**474** (*vivres*) and **436** (*envois*) respectively, both followed
+by **235** for the plural. The surrounding digits alone cannot settle
+either choice. All four supplied readings keep their brackets.
