@@ -3027,3 +3027,57 @@ Dudout's [reading of 36](https://github.com/dbourdeau/cyphersolver/pull/1671#iss
 would give a label with no other occurrence here. The earlier digit
 test found only two matches in six two-digit pairs, so the difference
 of five in the tens digit cannot establish t.
+
+### Is there room for a separate e in the second title?
+
+The first title, *governador* at 356–365, has `hash 15` for **er**.
+The second, at 550–558, gives `bar4low 15` for **br**. The
+[separate verso copy](verso_collation/reader.tsv) also has only two
+groups here, `4bar 15`. I checked for a third sign in the space
+between them and for an unusually wide group on either side.
+
+Extract [Mena García's plates, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+and use the [OpenEdition verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png).
+Run here with Pillow and Poppler.
+
+~~~sh
+work=$(mktemp -d)
+pdfimages -png -f 33 -l 34 mena.pdf "$work/scan"
+python office_gap.py "$work/scan-000.png" "$work/scan-001.png" img-2.png
+~~~
+
+On the upright one-bit verso the last ink of the b is at x783.
+The next mark begins at x793. **All nine columns 784–792 are blank**
+from y626 through 659 before removing any specks. On the publisher's
+verso at y251–269 the darkest pixel in columns 347–352 is 238 on
+a 0–255 grayscale. The two flanking columns reach 188 and 162.
+Both reproductions show a break.
+
+For the width check use every reviewed 15 and its predecessor. Measure
+each group in a manual box from its first through its last ink column,
+retaining eight-connected components of at least ten pixels. These are
+the accepted **er** examples ending in 15 and the proposed **br**,
+in native pixels. A position names the second group.
+
+| Position | Word | First width | Blank columns | Width of 15 | Total |
+|---|---|---:|---:|---:|---:|
+| 141 | traer | 40 | 5 | 20 | 65 |
+| 272 | personas | 27 | 7 | 21 | 55 |
+| 360 | governador | 37 | 13 | 18 | 68 |
+| 513 | ciertas | 30 | 15 | 17 | 62 |
+| 553 | gobernador? | 29 | 9 | 19 | 57 |
+| 595 | Hernandes | 27 | 11 | 21 | 59 |
+
+The b at 552 has the same width as the b of *poblados* at 448.
+The proposed b at 85 is 27 pixels wide. The 19-pixel group at
+553 falls within the other thirteen readings of 15 (11–21 pixels).
+The independent reader calls 595 a 45. Removing it leaves the narrowest
+accepted **er** at 55 pixels. Even putting the shorter 27-pixel b
+directly against that pair would take 82 pixels without overlap.
+The observed span is 57. Repeating at minimum component areas 1,
+5, 15 and 20 leaves that span and its internal gap unchanged.
+
+This comparison disfavors a third ordinary, separately written group.
+It cannot exclude a compressed ligature, lost ink or a scribal omission.
+The two scans reproduce the same manuscript. Keep *gobrnador* as the
+mechanical result and *[?gobernador]* as the proposed reading.
