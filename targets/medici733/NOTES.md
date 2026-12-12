@@ -1592,3 +1592,65 @@ OPENBLAS_NUM_THREADS=1 python family_controls.py SCANS --trial /tmp/733-bars.tsv
 python inspect_signs.py SCANS /tmp/733-caps.png r23.2 r13.25 r10.13 r17.7 v5.13 v3.20
 python inspect_signs.py SCANS /tmp/733-bars.png r4.13 v4.15 r6.22 v7.11 v9.9
 ~~~
+
+### A third occurrence of the sequence at r6.22–24 and v2.17–19
+
+The provisional assignment at **r4.13** completes the same three marked
+signs at r4.13–15. The two existing copies continue with a curled bracket
+open on the left. At r4.16 the rising curl sits over an upper-left corner.
+Stop the match at three. The scan comparison originally used r6.22 as
+a close example. Removing both r6.22 and v2.17 from the available examples
+still gives the proposed baseline with two uprights in 23 of 24 comparisons.
+
+To check other opportunities for such a match, start from the 886-position
+classification. Allow line breaks but stop at the page turn and the clear
+passage before v12. The 333 three-sign windows with one gap cover 173
+different gaps. There are 18 completions at 15 positions that would
+reproduce an already classified sequence seen at least twice. For each,
+exclude the corresponding signs in all the complete copies and repeat
+the nearest-image test on each face, at three heights and four reverse
+weights. Only four completions receive any support.
+
+| Gap | Proposed family | Recto / 12 | Verso / 12 |
+| --- | --- | ---: | ---: |
+| r4.13 | r10.19 | 12 | 11 |
+| r7.23 | r10.18 | 3 | 9 |
+| r19.11 | r10.22 | 0 | 5 |
+| v7.19 | r16.21 | 0 | 2 |
+
+The bowl at r7.23 resembles r10.18 and v5.5, but the foot intersects
+a reverse stroke. Keep it open. Another opportunity is **v13.12** in the
+loan continuation. The following two signs match r4.14–15, but no
+comparison picks r10.19 at v13.12. A slant descends below its bar where
+the proposed family has two rising strokes. Do not extend the sequence
+there. These comparisons reuse the same scans and are exploratory.
+
+The combined trial counts pairs of disjoint occurrences, including
+shorter windows within longer ones. It adds eight pairs of length two,
+four of length three and one of length four. Removing each proposal
+in turn gives the following losses. The final column excludes the
+corresponding signs in all new exact matches involving that position.
+
+| Removed | Pairs lost | Longest lost | Image votes from remaining examples / 24 |
+| --- | ---: | ---: | ---: |
+| r4.13 | 4 | 3 | 23 |
+| r6.7 | 2 | 2 | 17 |
+| r13.18 | 5 | 4 | 17 |
+| r23.2 | 2 | 2 | 24 |
+
+The four-sign pair is the one that suggested r13.18. At r23.2–4 the
+three **bases** match r9.31–33 and r19.15–17. The detached seven above
+the right arm at r23.4 limits the full match to two signs. At r6.6–8
+the bases match r2.26–28, but the final terminal bar has dots below
+instead of a seven above.
+
+Generate the two trial files as described above. The command below checks
+their disjoint changes and writes a new headerless file with all four
+proposals (890 of 1,104). Omit the scans option to run just the repeat
+audit and export with standard Python. The main export remains unchanged.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python combined_trial.py /tmp/733-bars.tsv /tmp/733-two-crossings.tsv --scans SCANS --output /tmp/733-four.tsv
+python inspect_signs.py SCANS /tmp/733-three.png r4.13 r4.14 r4.15 r4.16 r6.22 r6.23 r6.24 r6.25 v2.17 v2.18 v2.19 v2.20
+python inspect_signs.py SCANS /tmp/733-other.png r7.23 r10.18 v5.5 v13.12 v13.13 v13.14
+~~~
