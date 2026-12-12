@@ -2685,3 +2685,57 @@ They test completion conditional on grouping, and show the risk of
 using that completion to choose the grouping itself. Keep g probable.
 The vowel at 37 and the e at 419 remain separate issues. No word
 status changes.
+
+### The finding at Honduras without the revised sign at 331
+
+Run `python finding.py "$sample"/??.txt` on the seventeen Somoza volumes
+01–17 from `pdftotext -layout`, then separately on the eight Gutenberg
+files with `python finding.py "$books"/*.txt` using the downloads checked
+against [historical.sha256](historical.sha256). The regional run skips
+I, PDF pp. 232–235 to remove the passage in Castillo's own 26 May account.
+It retains other accounts and related material. Gutenberg headers and
+footers are removed. Wraps at hyphens are joined within each PDF page.
+The comparison folds accents, v/u and y/i, keeping b and h distinct.
+
+Train on accepted words of one face at a time outside 321–345. Both
+original masks give *que* after the seven signs, even before changing
+circM to circThree on r.20.11. Search for words matching those signs
+exactly and then allow one additional letter anywhere in the word.
+No exact word occurs. The one-letter results are token counts.
+
+| Labels and face | 329–335 | Somoza | Gutenberg |
+| --- | --- | --- | --- |
+| Original recto | ha?lmos | hallamos 28, hablamos 1 | hallamos 53, hablamos 28 |
+| Original verso | h??lmos | same | same |
+| Reviewed, either | hallmos | hallamos 28 | hallamos 53 |
+
+Requiring whitespace followed by the word *que* leaves **hallamos**
+alone for all three masks, once in Somoza and six times in Gutenberg.
+The competing word is real. Check *nos hablamos el dicho* in
+[X, p. 207](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo10.pdf#page=209).
+In [XVII, p. 285](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=287)
+the last line begins *Hallamos que en Cartagena* just after entering
+the port. Four of the six other hits are in
+[Las Casas V](https://www.gutenberg.org/ebooks/53131), including *hallamos
+que habia* and *hallamos que habian* in one speech at file lines 4012
+and 4014. Two are in [Acosta I](https://www.gutenberg.org/ebooks/70219).
+The Las Casas examples require spelling changes beyond *que* to compare
+with the reviewed *auia*. These are parallels for the construction.
+
+As a check, use every adjacent pair of accepted words with at least four
+letters in the first. Delete one letter in each distinct way in that
+word. Repeat with the third remaining letter hidden, as in the original
+recto. Each of the 266 deletions still counts once if hiding the third
+letter collapses two trials. Count unique restorations of the normalized
+word, including spelling differences as errors.
+
+| Source | Third visible, alone correct / wrong | Visible before next word | Hidden alone | Hidden before next word |
+| --- | --- | --- | --- | --- |
+| Somoza | 95 / 0 | 161 / 1 | 27 / 0 | 106 / 4 |
+| Gutenberg | 121 / 10 | 92 / 5 | 64 / 16 | 64 / 10 |
+
+Other trials lack a match or have multiple answers. For instance,
+Somoza gives *cargados al* for two deletions yielding `ar?ados al`
+from *aribados al*. The next word reduces ambiguity but can produce a
+false unique restoration. The search assumes the word boundaries and
+cannot establish why the vowel is missing. Keep *hallamos* probable.
