@@ -793,6 +793,57 @@ the bracket and does not substitute the top-left
 corner required by the candidate. The word division
 across the line break remains provisional.
 
+### Testing the two halves of the Hague word
+
+I now suggest “possibly wedding affairs” in the translation. The
+argument depends on an exception at position 8. The transcription
+still gives **hoch{fpz}{eoy}{is}{blv} | liche{dnx}**.
+
+Run `python hague_word.py /path/to/s995` with the [reference images,
+dependencies and 1609 alignments](postscript-65.md#reading-the-images-against-a-second-letter).
+The script joins samples 52 and 53 and compares each letter with
+the lower grid. The project German lexicon supplies 2,946 distinct
+14-letter forms and de-1500s supplies 4,289. In the union of 5,809
+forms there is no exact match. The complete list within two cells
+is the same when all point counts are ignored.
+
+| Form | Disagreeing positions |
+| --- | --- |
+| hochzeitlichen | 8 |
+| hochloeblichen | 5, 7 |
+| hochzeitlichem | 8, 14 |
+| hochzeitliches | 8, 14 |
+
+A line break could fall between words. Among 144,657 distinct
+adjacent pairs totaling 14 letters in normalized de-1500s, none
+matches within one cell at any split. That test covers only pairs
+present in this corpus.
+
+I also ranked the 5,809 forms by similarity to 72 labeled cells in
+the 1609 letter. The last six cells come from frame 4 throughout.
+The first eight use either frame 4 or the visible margin of frame 3.
+Each exposure gets four ink thresholds. At each threshold the script
+tests the original crop and moves the first eight cells one pixel
+left, right, up and down in turn.
+
+| First eight cells | Sole wins for *hochzeitlichen* | Cell 8 favors bracket over corner |
+| --- | ---: | ---: |
+| Frame 4 | 20/20 | 20/20 |
+| Frame 3 | 17/20 | 18/20 |
+
+All three losses come from shifting the frame 3 crop right.
+*Hochloeblichen* wins twice and *schroecklichen* once. In all eight
+unshifted comparisons the **word** favors *hochzeitlichen* while
+**cell 8** favors the bracket. Testing each reference cell against
+other numbered groups only, the corner beats the bracket for 21 of
+24 tests of t, and the bracket wins 30 of 36 tests of b, l or v.
+These are repeated measurements on six t and nine bracket examples.
+The repeated crops give a sensitivity check, not independent witnesses.
+There is no basis here to change the sign or establish what business
+Ernst Casimir had in The Hague.
+
+### Marriage records and the remainder of B06
+
 The marriage contract of Ernst Casimir and Sophia Hedwig
 of Braunschweig-Wolfenbüttel is dated 7 August 1606,
 before this letter. The contract catalogue names both

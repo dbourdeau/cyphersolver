@@ -18,7 +18,7 @@ As for my journey, […] my affairs […] [possible] […]
 [advisable] […] [that we four brothers be together] and [may attend
 to everything necessary] […] [concerning the common lands] and
 [put it in order], and Ernst Casimir […] for some time yet at The Hague
-[…] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
+[…] on account of [possibly wedding] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
 […] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]

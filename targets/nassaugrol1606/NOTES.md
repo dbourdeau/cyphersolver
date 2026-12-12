@@ -113,3 +113,10 @@ The calendar and the subject of the arrival at Grol remain open.
 favor “we four brothers”. If so, the writer includes himself among
 the four. Two weak peripheral marks and the disputed letter in
 *gebrvdere* keep the phrase conjectural.
+
+## 12 December 2026 · What kept Ernst Casimir in The Hague?
+
+[The word before Sachen](frame04-reading.md#testing-the-two-halves-of-the-hague-word)
+may refer to wedding affairs. *Hochzeitlichen* is the only candidate
+within one sign of the joined transcription in the two collections.
+The eighth sign still looks like a bracket where t requires a corner.
