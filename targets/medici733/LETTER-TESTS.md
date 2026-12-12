@@ -1520,3 +1520,75 @@ the last batch's tentative output and the unanimous positions.
 ~~~sh
 python letter_trial/bridge.py /tmp/medici733-pg56498.txt
 ~~~
+
+### 13 December 2026 · Do the image trials predict the opposite face?
+
+[face_test.py](letter_trial/face_test.py) changes **only the training
+face**. The other face always keeps the main transcription, even where
+an image trial suggests filling a gap. For each comparison use the
+intersection of the training vocabularies to score exactly the same
+windows with the preceding bridge model. Twenty batches use the same
+seed schedule extended through 19, each retaining the best training key
+from 60 restarts of 60,000 proposals. The spreads below are population
+standard deviations across searches on one letter. They do not measure
+uncertainty across documents.
+
+First apply the two gap patterns to the known 734 stream. In the six
+training lines the only change restores sign U at position 93, counting
+from one after removing nulls and unresolved signs. The masked training
+text already has three U signs. As deliberate errors try all other signs
+within one occurrence of that frequency, A (four) and M (two). Both
+read *n* in the [published key](../medici1521/KEY.tsv), where U reads
+*u*. No letter values from that key enter the fit.
+
+| Sign at 93 | Mean log score, 62 windows | Mean correct of 85 | Positions unanimous across batches |
+| --- | ---: | ---: | ---: |
+| Gap | −2.8610 | 47.50 | 8 |
+| U | −2.6131 | 49.50 | 43 |
+| A | −3.0904 | 38.20 | 15 |
+| M | −2.6281 | 54.85 | 20 |
+
+All unanimous positions in these four runs are correct. The accuracy
+denominator includes seven positions whose signs never appear in
+training. The wrong M improves both the score and accuracy over the
+gap and even exceeds U in mean correct letters elsewhere. The optimizer
+is sensitive to one edit. A gain on the other face alone cannot establish
+the identity of the edited sign.
+
+For 733 the recto trials add seven positions and reclassify r12.32.
+The additions-only run retains the plain bar at r12.32. A separate
+run keeps the reclassification but drops the two new footed crosses
+at r15.24 and r21.20. That keeps the original family list and hence
+the same indexing of seeded proposals. The family introduced by the
+crosses has no occurrence in the test text. On the verso the only two
+changes are v7.19 and v10.25. Exchanging their labels preserves the
+frequency of every sign. These are exploratory checks chosen after the
+first comparison.
+
+| Training face and trial | Test windows | Mean log score | Spread | Most votes for one letter out of 20 |
+| --- | ---: | ---: | ---: | ---: |
+| Recto, main | 302 | −3.1400 | .1099 | 11 |
+| Recto, additions only | 302 | −3.1703 | .1439 | 10 |
+| Recto, omit new family | 302 | −3.1325 | .1408 | 11 |
+| Recto, all | 302 | −3.0869 | .1194 | 14 |
+| Verso, main | 429 | −3.4643 | .1510 | 10 |
+| Verso, both | 429 | −3.3528 | .1257 | 9 |
+| Verso, v7.19 only | 429 | −3.4454 | .1716 | 9 |
+| Verso, v10.25 only | 429 | −3.4245 | .0972 | 9 |
+| Verso, exchanged | 429 | −3.4667 | .1507 | 8 |
+
+The vote maximum ranges over the 82 families present on both faces.
+These cover 318 of 330 visible verso positions and 514 of 556 visible
+recto positions. A scored window also requires support for its visible
+history. Neither face yields a unanimous letter assignment. The two
+verso labels together improve the mean by .1114 over the main reading
+and by .1139 over the exchange. On the recto, removing the new family
+leaves a gain of only .0075 over the main reading. These comparisons
+leave all trial assignments provisional.
+
+Run with the [six-trial export](NOTES.md#a-faint-arm-at-the-end-of-recto-line-18)
+and the same book, compiler and Python environment as above.
+
+~~~sh
+python -B letter_trial/face_test.py /tmp/medici733-pg56498.txt "$d/six.tsv"
+~~~
