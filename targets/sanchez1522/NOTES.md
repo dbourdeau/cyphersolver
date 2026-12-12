@@ -683,3 +683,10 @@ in the June court alignment. The possible courier name remains open.
 Compare gid at 133v.13 with the envoy's remarks in Sanuto XXXIII
 col. 267. The next line gives a different figure. The trial joins
 the two door-watch lines and proposes Montmorenci on 134r.3.
+
+## Lautrec and the journey through Bergamo, 13 December 2026
+
+[Report and sign comparisons](r9610/bergamo.md) by minimumnz with OpenAI Codex GPT-6.
+The recurrent cavall- stem links May and June. The new division puts
+cient with the preceding sentence. Sanuto XXXIII cols. 272–273
+disagree with the cipher's reported departure date. Keep fol open.

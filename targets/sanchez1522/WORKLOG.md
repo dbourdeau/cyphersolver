@@ -18,3 +18,4 @@
 - Compared Crema and Cremona with Sanuto XXXIII cols. 227 and 236. Checked both spellings of potestad, the June safe-conduct passages and court parallels to hiziesen. Saved a 146-line trial with 180 angle groups and retained lam as a gap.
 - Checked the Banisio passage in both R9610 passes and tested muc at all four sites. Compared the route with Sanuto XXXIII cols. 291–292 and geographical index. Saved the 127-row June trial with 103 open groups.
 - Checked both June transcripts for the door passage and the two fleet reports. Verified Sanuto XXXIII cols. 266–268, 275 and 314. Tested P at San Marco and Montmorenci. The 127-row trial retains 70 gaps and both cu values.
+- Checked the horse terms across May and June, the split querian and the two passes of Bergamo against Vituri in Sanuto XXXIII cols. 272–273. Preserved the date discrepancy. The June trial retains 47 unresolved groups.
