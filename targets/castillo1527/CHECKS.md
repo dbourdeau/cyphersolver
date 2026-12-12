@@ -2,6 +2,35 @@
 
 **Counting correction, 13 December 2026.** The current edition has 116/142 words read. The four contextual proposals below each lack independent evidence for one letter. Commit `b061b0fb5` preserves the exploratory 120-word run, including its training sets. Earlier totals in this log describe interim runs. The working key keeps the hypotheses so that the literal decode is reproducible.
 
+## Reproduce the source comparisons in PR #1986
+
+From `targets/castillo1527`, run the following in an environment with Bash,
+curl, GNU sha256sum, Poppler and Python. The reference run used Poppler
+24.02.0, Python 3.13, numpy 2.5.5, opencv-python-headless 5.1.0.95 and
+Pillow 12.3.0.
+
+~~~sh
+work=$(mktemp -d)
+bash review_sources.sh "$work"
+~~~
+
+The script downloads 40 source files and invokes the project's corpus
+loader for Quijote and Vasto. It saves one log per comparison and checks
+the downloaded files and all twelve logs against the two SHA-256 lists.
+After an interrupted download, repeat the second command with the same
+directory. Completed downloads are reused. If a checksum changes, inspect
+the corresponding source or log before interpreting the comparison.
+Different OCR layers, text extraction or floating-point output can change
+the hashes. The three text hashes in `plume_scan.log` include the two
+corpora managed by the project.
+
+For the date and capacity see `phrase_join.log` and `unit_boundary.log`.
+For the founder, towns and the sign at 438 see `founder_words.log`,
+`naming_scan.log` and `plume_scan.log`. The other seven logs compare
+manuscript shapes. The image `threes.png` shows the numeral crops.
+Matching the logs confirms the computations. The choice of comparison
+texts and segmentation of the manuscript still need independent review.
+
 Run `python targets/castillo1527/context_check.py` to rebuild the sign values
 from the 451 positions in accepted words, ignoring all proposed letters in
 the working key. The sign segmentation still comes from the reviewed
