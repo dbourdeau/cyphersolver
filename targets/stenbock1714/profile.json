@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "stenbock1714",
+ "title": "Magnus Stenbock (prisoner in Copenhagen) to Princess Ulrika Eleonora, 1714: a Swedish chancery nomenclator with period interlinear decipherment (Riksarkivet K 255, A0073659)",
+ "documents": [
+  {
+   "id": "K255_168-209",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Skrivelser till Ulrika Eleonora d.y. i kvart, SE/RA/710003/02/007/d/2/K 255 (IIIF A0073659), images 168-183, 189-194, 196-209",
+   "date": "1714 (e.g. 8 February, 17 April)",
+   "year": 1714,
+   "country": "Denmark",
+   "route": "Magnus Stenbock (prisoner, Copenhagen) -> Princess Ulrika Eleonora",
+   "places": {
+    "from": "Copenhagen",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Period decipherment written between the lines over almost all the groups",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14627,
+    "distinct": 820,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869566",
+    "image_quality": "fair",
+    "notes": "Measured with --digits --drop-first: 14,627 numeric groups (corpus D has 14,709 cipher rows; the rest are letter codes such as ggg, LL, pp). distinct counts forms with ? as written. French enclosures included. Page 192 row ends and starts checked on the image (11 Dec 2026)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Numbers about 2-1090: letters with homophones (31-98), a syllable block (99-182, a consonant-vowel grid in the sibling K1710, mostly single letters in the contributor's key), endings, and word and name codes from about 300 up in alphabetical order (319 af, 618 jag, 653 konung, 764 och, 997 til, 1087 Görtz); repeated-letter codes for powers (ggg Sverige, LL); clear words mixed in. The code of Stenbock's petition to Charles XII of [1 May] 1714.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 820,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols as measured (forms with ? counted apart); the contributor's key has 338 values.",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period interlinear decipherment on the letters themselves",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan with two held-out pages and filed the result with a Zenodo deposit; AI agents transcribed and built the key. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran gate B, measured the word fit and compared the key with two sibling keys.",
+  "tools": [
+   "contributor's stenbock_sidjustering_v3.py (not run)",
+   "replay/replay_stenbock1714.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "K 255 images 168-209 transcribed by two AI readers with the period decipherment laid over the groups, adjudicated to corpus D (contributor's record).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "solver",
+   "what": "Plan v2: IBM Model 1 over whole pages recovered word codes but EM stopped at 79 values (empty-string cost too low) (contributor's record).",
+   "technique": [
+    "EM alignment"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "key from source",
+   "what": "Plan v3: 129 IBM Model 1 word anchors and two-layer monotone Viterbi EM over 99 training pairs: 338 values; gate A 178 left 0.6896 (null max 0.1675), gate B 192 right 0.7132 (null max 0.2484); his hand readings 13 of 161 words exact (contributor's figures; freeze not in this repository).",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "what": "42 final-line blocks without decipherment decoded and matched against the end of the same page's decipherment: 28 at similarity 0.55 or more, the rest also running text (contributor's record).",
+   "technique": [
+    "plaintext matching",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Own replay of gate B: his key on 192 right against the period decipherment, similarity 0.7119 (his 0.7132), 20 shuffled keys at most 0.2675.",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Word fit over all Swedish pages (training included): 3,322 of 5,904 decipherment words matched in every letter (0.563), 4,125 near (0.699); 837 decipherment words (0.142) marked ? by his transcriber. No strict count: the decipherment is not aligned with the groups.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "Key compared with Brice Dudout's sure one-word values for Stenbock's petition of [1 May] 1714 (stenbock1713): 34 of 45 shared codes agree, the rest spellings or EM values: same code. With K1710 (stade1710): 149 of 216 agree, 45 of 62 word codes; the syllable block 99-182 differs (grid in K1710, single letters from EM here). The contributor's kodfamilj.json (1 code in common) not reproduced.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Image A0073659_00192 opened: left page row ends 1-4 and right page row starts 1-7 agree with corpus D; date 17 April 1714 and Stenbock's signature on the left page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository, leads.json, catalogue.json: K 255 not a target or lead; Tomokiyo's cryptiana index: no Swedish 1714 entry; Malmström 1901, DECODE (login), Lasry not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt by the contributor from the period interlinear decipherment on the same pages and tested on two held-out pages; the text itself is the period decipherment.",
+  "key_evidence": "Held-out pages 178 left and 192 right (gate B replayed: 0.7119 against null max 0.2675); 34 of 45 shared codes agree with Brice Dudout's independent petition values.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "independent verification"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "transcription of the groups and the period decipherment, key, held-out gates and final-line audit, with AI agents; Zenodo 10.5281/zenodo.24869566",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the period interlinear decipherment on the letters in K 255",
+    "date": "1714",
+    "source": "https://lbiiif.riksarkivet.se/arkis!A0073659/manifest"
+   }
+  ],
+  "notes": "Issue #1314 (deposit 5 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress."
+ }
+}

@@ -1,4 +1,4 @@
-"""Decrypt a transcription of catalogue 2355 (inv. 24854, Italian number cipher to Piccolomini) with key_frozen.tsv.
+"""Decrypt a transcription of catalogue 2355 (inv. 24854, Italian number cipher to Piccolomini) with key.tsv.
 Standard library only.
 
     python decrypt.py <transcription.txt> [key.tsv]   -> prints 'Lnn: decryption' per line
@@ -81,5 +81,5 @@ def decrypt_file(tpath, kpath):
 
 if __name__ == '__main__':
     t = sys.argv[1]
-    k = sys.argv[2] if len(sys.argv) > 2 else str(ROOT / 'key_frozen.tsv')
+    k = sys.argv[2] if len(sys.argv) > 2 else str(ROOT / 'key.tsv')
     print('\n'.join(decrypt_file(t, k)))

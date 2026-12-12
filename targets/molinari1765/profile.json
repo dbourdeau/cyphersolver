@@ -130,6 +130,18 @@
    "kind": "verification",
    "what": "Round 31: 00364R last row opened at full resolution (IIIF region): '...275,0142,673,123,331,155,517,384,594,557,617,665,364,275' as he transcribed it; with his values 'et que le Bey a toute l'autorité' against the gloss 'manque d'autorité'. 00366R not opened.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N12): 00366R (the chancery duplicate of 7 July 1770) last row opened at full resolution (IIIF region 2800,2140,1800,140): '3141372765572750142673123331155517384594557617665364902757860.', so ...142 673 123 331 155 517 384 594 557 617 665 364 [9 0] 275 [7860] as Kvant transcribed it. The three rebuilt groups of the correction (384, 594, 557) are on the duplicate too.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round 37 (N13, part): the interlinear gloss of 00011 left foot, 00011 right and 00012 left transcribed from the images (reading/glosses_00011_00012.txt, 28 gloss lines, 317 words, none unread; two doubtful words on 00012L line 5). reading/count_glosses.py counts the glosses as the reading by words: with Kvant's 15 glossed pages (his klartext column) 2,009 gloss words, all read. The other glossed pages (64, 70-71, 107, 109-110, 116-119, 132, 139-141; 111-114 are the glossed duplicate of 107-110) not transcribed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -157,12 +169,8 @@
   ],
   "gaps": [
    {
-    "item": "glosses of the glossed pages not in his files (11-12, 64, 70-71, 107, 109-114, 116-119, 132, 139-141) not transcribed; no gloss filed as a counted reading",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "00366R row 10 (the duplicate of the corrected row) not checked on the image",
-    "blocker": "not-attempted"
+    "item": "glosses of the glossed pages 64, 70-71, 107, 109-110, 116-119, 132, 139-141 not transcribed (11-12 done 10 Dec 2026; 111-114 are the glossed duplicate of 107-110); the reading is counted by page for 18 glossed pages (2,009 words), not yet by letter",
+    "blocker": "workable"
    }
   ],
   "texts": [

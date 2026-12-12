@@ -1,14 +1,15 @@
 # Nils Lillieroot (The Hague) to Charles XI, December 1694: a bilingual syllabary-and-nomenclator on Queen Christina's pawned jewels (Riksarkivet K 99, A0073503)
 
-Status: in progress
+Status: read (10 Dec 2026): 415 of 420 words (98.8%, measured), key recovered by Viktor Kvant from the writer's interlinear syllables; written up 10 Dec 2026.
 
-Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/004/g/K 99 (image series A0073503; manifest
+Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar (the IIIF manifest labels it Kungliga arkiv, Testaments- och
+kvarlåtenskapshandlingar), SE/RA/710003/02/004/g/K 99 (image series A0073503; manifest
 `https://lbiiif.riksarkivet.se/arkis!A0073503/manifest`, which answers without a login), images 00322L, 00322R, 00323L, 00323R
 and 00324 (context: a clear receipt of 10/20 Sept 1695 at image 00347, signed Ridderhielm, Fleming and Horn). Envoy Nils Lillieroot
 at The Hague to Charles XI: an inventory of 21 jewels (Dutch, items 1-21) on 322-324 and a Swedish dispatch on 323R about the
 redemption of the jewels pawned in 1676 and the sealing of the packages. Not in the repository's catalogue, leads, targets or
-sweep notes (grep for A0073503 and the shelfmark, 7 Dec 2026): a new find; a lead or catalogue entry is owed (see below). No
-images are published here; link the Riksarkivet viewer.
+sweep notes (grep for A0073503 and the shelfmark, 7 Dec 2026): a new find; no lead or catalogue entry was made, since the
+target was read before one was due (Write-up, below). The page carries crops of 00322 and 00323 (Riksarkivet, Public Domain Mark).
 
 **Contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1376, 6 Dec 2026**, with a Zenodo deposit
 (10.5281/zenodo.24899813, CC BY 4.0) holding his key table, adjudicated transcription, decode of 323R, locked plan, figures and
@@ -17,7 +18,7 @@ also names the PDF report and the solver script, neither kept here; the solver w
 
 ## What the contributor reports (his figures, not re-run)
 
-Two readers, five pages, 1,252 tokens (A-B 0.9954, 7 adjudicated differences). Table of 208 rows (10 nulls 1-9, 15, 25; 38 letters, 122 syllables or short words, 38 Swedish word codes): 160 active
+Two readers, five pages, 1,252 tokens (A-B 0.9954, 7 adjudicated differences). Table of 208 rows (10 nulls: 1-3, 5-9, 15, 25, with 4 = a, read once a? by the writer (322R L21) and once a null (323L L15); no code 10; the highest letter or syllable code is 548; 38 letters, 122 syllables or short words, 38 Swedish word codes): 160 active
 letter, syllable and short word values below 560 built from the Dutch items alone, nearly alphabetical (95.7% monotone under
 400, 20 homophone groups); 38 Swedish word codes 596-2016 on 323R, alphabetical (98.2%). Held-out leaf 324: ratio 0.9463 against a
 null maximum 0.3752; 183 of 196 groups seen in training, 178 exact. Dutch-to-Swedish transfer on 323R: 138 of 187 small groups
@@ -135,20 +136,62 @@ File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
 - Still open before a write-up: the rest of K 99 has not been paged for other passages in the same table (one key, one
   entry). That is work that can still be done online (K 99 is digitized, A0073503). The target stays **in progress**.
 
+## Round 37 (10 Dec 2026): the rest of K 99, the clear lists item by item, 00323R against the image
+
+- **K 99 paged (N22).** All 355 images of A0073503 were looked at on contact sheets from the Riksarkivet IIIF service.
+  Cipher in this table occurs only on 00322-00324. The doubtful leaves were opened larger: 00339 is a clear Swedish
+  receipt dated 10/20 Sept 1695 citing the King's letter of 8 May (Lillieroot, Grill, Carlsteen, Jacob Nunes Henriquez,
+  items 1-21); 00347 a clear receipt of the same date signed J. Ridderhielm, Magnus Fleming (name not sure) and Arved Horn,
+  listing the original documents 1-6; 00331 and 00354 faint clear notes, not cipher. No other passage in the table is in
+  K 99. Other volumes of the collection are a separate sibling search, not part of this ciphertext.
+- **Items 1-21 against the clear lists, redone here (N23).** The clear Dutch notarial list (00315R items 1-16, 00316L
+  items 17-21) and the German memorial (00320R items 1-19; items 20-21 on 00321L, round 26) were read here. All 21 items
+  are found and every number in the cipher agrees with the Dutch list. Items 9-21 follow the Dutch list nearly word for
+  word, with spelling differences only (item 10 *sluytband* / *slot*; item 13 cipher *nat beyckt*, clear *nae t blyckt*;
+  item 20 *derthig* / *dartigh*; item 21 *tsestig* / *sestigh*, 60). Items 1-8 have the same numbers but other wording,
+  closer to the German memorial (item 1 the grapes, German *in form eines trauben*, Dutch *met tacken*; item 6 *gleich an
+  grösse aber nicht an güte*; item 7 *länglichten birn*). In item 3 of the Dutch list *acht en* stands interlinear above
+  *t ander* before *seventigh*, so the contributor's note that the Dutch list drops it is corrected: it is there, added
+  above the line. The German memorial agrees on every number except item 2 (67 carats for 65), as he says. The two
+  Swedish lists were not redone item by item (his comparison stands for them).
+- **Names.** One comment on issue #1376 names the appraiser "Abraham Grill" (and Carelsteen as "Carlström"); his other files have Antoni Grill and Israel Carelsteen. Not checked against the signatures here; the page gives the names as his reading.
+- **00323R against the image (N24).** The right page of image 00323 (IIIF region at 2400 px, enlarged here) was compared
+  with his transcription line by line: 23 lines and 241 groups agree. The doubts are listed under Transcription doubts.
+- **Count for the whole target** (from `texts/reading_dutch_items.txt` and `texts/reading_00323R.txt`): items 1-16 249
+  words (his running Dutch text, README v2), items 17-21 65 words (word division made here; his count 63), 00323R 106
+  words with 2 holes and 3 probables counted as holes (round 28, `replay/count_323R.py`): **415 of 420 words, 98.8%**. The Dutch words are read from the writer's own interlinear syllables and now
+  also stand in an independent clear list in the same volume; the Swedish dispatch is read from table and gloss.
+
+## Transcription doubts
+
+- 33 (00323R L17) - read: 33 = c, in *olyckelig*; checked: image, decode, transcription; the second figure could be read 7, but 37 has no value in the table and 33 gives the word
+- 5? (00323R L04, L08, L09) - read: null 5; checked: image, decode, transcription; tiny signs at word ends, the shape of 5 where legible, no value needed by the words around them
+- small mark before 1618 (00323R L04) - read: not transcribed, taken as a struck or corrected group; checked: image, decode, transcription; 1618 + 498 give *quittera* without it
+- struck group before 209 (00323R L07) - read: 209, the correction written above; checked: image, decode, transcription; the blotted group under it is not legible, 209 fits the word
+- faded gloss over 1151, 1152/493, 1286 (00323R L12, L15, L18) - read: *han*, *händelse*, *kunde*, probable, counted as holes; checked: image, decode, transcription; values from the code's alphabetical slot, gloss partly legible
+- 1203, 1903 (00323R L12, L15) - read: unread, holes; checked: image, decode, transcription; gloss over 1203 illegible, over 1903 the contributor reads 'tör' with a query, not adopted
+
+## Write-up (10 Dec 2026)
+
+The read bar is met: 415 of 420 words (98.8%), every document read, the open pieces illegible (five words of 00323R)
+or blocked from outside (the opening leaf, in undigitized volumes). Files added for the write-up: `texts/` (key output
+from `replay/make_texts.py`, readings, translations; items 17-21 word-divided and all of 00323R translated here) and
+`validation.tsv` (the writer's syllables against the Dutch groups; `docs/_validate.py`: pass, z 11.3 over random keys,
+5.8 over a key refitted to shuffled text, model nl-modern since the nl-1600 corpus has no local copy).
+Page `docs/lillieroot1694.html`. The lead / catalogue entry is not made: the target is read, and the catalogue holds
+open targets only.
+
 ## Remaining gaps
 
 - The opening leaf of the dispatch whose cipher part is 00323R: not in K 99 images 00305-00340 (his search); Lillieroot's 1695 volumes in Diplomatica Hollandica (SE/RA/2109/I/24/166, 180, 181, 196, 225) are not digitized (his check; IIIF collections empty, checked here 9 Dec 2026) - blocker: needs-physical-access
 - Two unread words on 00323R (1203 under an illegible gloss, 1903) and three read from alphabetical slots under faded gloss (1151, 1152/493, 1286) - blocker: illegible
-- The other pages of K 99 and of the collection that may use the same table - blocker: not-attempted
-- Items 1-21 against the clear lists: his comparison filed, not redone item by item here - blocker: not-attempted
-- Transcription compared with the image on one line only - blocker: needs-physical-access
 
 ## Escalation
 
-- [x] siblings: `bonde1676` (Lillieroot co-signed the 1676 Paris despatches) is a different table; no comparison attempted here.
+- [x] siblings: K 99 paged in full (round 37), no other passage in the table; `bonde1676` (Lillieroot co-signed the 1676 Paris despatches) is a different table; Lillieroot's 1695 volumes are not digitized (round 32).
 - [x] clear pages: the writer's syllable-by-syllable reading of the Dutch items is the plaintext used; the receipt at 00347 is clear text, not read for the key.
-- [ ] known keys: none found in the repository.
-- [x] print: DECODE harvest, known.py, GL.htm, Cryptiana and web searched (round 30): no edition or reading found. Clear lists in the volume compared item by item by the contributor (PR #1610): 21 of 21 items found.
+- [x] known keys: none found in the repository; the table occurs nowhere else in K 99 (all 355 images paged, round 37); `bonde1676` is a different table.
+- [x] print: DECODE harvest, known.py, GL.htm, Cryptiana and web searched (round 30): no edition or reading found. Clear lists in the volume compared item by item by the contributor (PR #1610) and here for the Dutch and German lists (round 37): 21 of 21 items, every number agrees with the Dutch list.
 - [x] retry: word division of 323R by the contributor, counted here (101 of 106, round 28); a held-out test on a later K 99 leaf not made.
 
 ## Credits
