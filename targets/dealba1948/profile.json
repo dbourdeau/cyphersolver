@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "target": "dealba1948",
+  "title": "Pedro de Alba to the Mexican embassy in Buenos Aires, telegram 126 quoting Relaciones 50161, 22 January 1948 (catalogue 5019)",
+  "documents": [
+    {
+      "id": "126",
+      "read": "read in part",
+      "shelfmark": "SRE, Acervo Histórico Diplomático Genaro Estrada, AEMCHI-1-3, ff. 271–272 (PDF pp. 428, 430). Worksheets ff. 273–274 (pp. 432–433).",
+      "date": "22 January 1948",
+      "year": 1948,
+      "country": "Mexico",
+      "language": "Spanish",
+      "route": "Santiago, Chile → Buenos Aires, Argentina",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "The upper part of p. 432 gives groups 1–3 and a pointer to 50161. Page 433 resumes at group 105 and leaves MOKER untranslated."
+      },
+      "length": {
+        "tokens": 119,
+        "distinct": 86,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing (PDF pp. 428 and 430)",
+        "image_quality": "fair",
+        "notes": "Two typewritten sheets. Retains PAHUY at 87. The corrected rank is marked in the reading. See NOTES.md for the comparisons of damaged letters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Five-letter groups stand for Spanish words, phrases, punctuation, single letters or parts of words, with alphabetical runs inside sections.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 86,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "names",
+        "word parts",
+        "places",
+        "titles",
+        "phrases"
+      ],
+      "unread_groups": 4
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "No null identified. The function of MOKER is uncertain. The direct gloss of PEDUS TAFUR is indivisible."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "before attempt",
+      "used": true,
+      "where": "Contemporary worksheets, pp. 432–433, give only the frame of 126. The pointer indicates that the embassy had 50161 in clear. No copy of that period text or earlier modern reading of the quotation was located."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Craig Vander Galien directed the work. AI tools performed the transcription and comparisons.",
+    "models": [
+      "OpenAI Codex (transcription, reconstruction, edition and replay)",
+      "Anthropic Claude Opus 5.5 (image and code-order review)"
+    ],
+    "tools": [
+      "OCR for finding parallel passages",
+      "Python, NumPy and Pillow for same-page letter comparisons and worksheet alignment",
+      "Cyphersolver Spanish character model"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Located the AEMCHI catalogue comparison and the partial period worksheets. No earlier modern reading of the quotation surfaced.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Separated the worksheets for 126 and 127. Transcribed all ten transmitted rows of 126 and marked damaged type.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Transferred the clerk glosses to 126. The early table left 24 groups in the quotation without values.",
+      "result": "partial",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "hypothesis",
+      "what": "Sorted the expanded glossary within sections. CREA, HACERSE, RESUMIENDO and DECIDA illustrate how the literal order can miss the inflection.",
+      "result": "partial",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Rechecked the type at 73, 87, 97 and 102. The reading corrects PAHUY from three repetitions of the rank and name. The transcription preserves the slip.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Compared section initials and syllable spellings. Read R at MALEG and NUESTRA EMBAJADA at LALIG. Restored CANCELAR between CAMINO and CANCILLER. The requesting title, travel capacity and request verb remain open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Searched for the incoming dispatch and the recipient copy. Neither was accessible.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 110 tokens, 80 types, es-modern order 4: reading -2.073 per letter; random keys -2.149 (z 2.4); key annealed onto shuffled ciphertext best -1.899 (mean -1.912, z -22.5); annealer on the real text -1.907. Verdict: underdetermined.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 110,
+      "types": 80,
+      "tokens_per_type": 1.38,
+      "score": -2.073,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -2.149,
+          "sd": 0.032,
+          "max": -2.058,
+          "z": 2.4,
+          "p": 0.0199
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -1.912,
+          "sd": 0.007,
+          "max": -1.899,
+          "z": -22.5,
+          "p": 1.0
+        }
+      },
+      "power": -1.907,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.073; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -1.907"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The key was reconstructed from the embassy’s decoding worksheets and parallel clear copies in AEMCHI-1-3.",
+    "key_evidence": "Other messages give DOZAY = CESA (427), FAZUY = COMISIÓN and SAKUZ = OFICIAL (232), FIJAD = CONFERIDO (691/695) and KATAX = PASAPORTES DIPLOMÁTICOS (371).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_es.md, quoted cipher only. All restorations, conjectures, corrections and gaps count as holes. Attached pronouns stay with their verbs.",
+    "fraction_read": 0.785047,
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Partial reconstruction with OpenAI Codex and Anthropic Claude Opus 5.5."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1948",
+        "source": "SRE AEMCHI-1-3, especially pp. 232, 371, 427 and 432–433.",
+        "note": "Mexican embassy staff in Santiago. Worksheet glosses and partial decipherment of 126."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "source": "research/sweep_2026-12-08_next500_aemchi",
+        "note": "Identified the missing quotation with Codex."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "LIZEL (4)",
+        "blocker": "open-codes",
+        "detail": "No gloss selects the office or official."
+      },
+      {
+        "item": "KILUP (8)",
+        "blocker": "open-codes",
+        "detail": "Two possessives fit the bounds."
+      },
+      {
+        "item": "DOFOP (55)",
+        "blocker": "open-codes",
+        "detail": "No gloss gives the qualifier."
+      },
+      {
+        "item": "MACET (69)",
+        "blocker": "open-codes",
+        "detail": "*Sugiero*, *suplica* and *suplicamos* all fit."
+      },
+      {
+        "item": "KITEX–RAYAK (82–83)",
+        "blocker": "open-codes",
+        "detail": "The two parts of *preinserto* lack a parallel in code."
+      },
+      {
+        "item": "MOKER (119)",
+        "blocker": "open-codes",
+        "detail": "The worksheet repeats it without a gloss."
+      },
+      {
+        "item": "Incoming 50161",
+        "blocker": "needs-physical-access",
+        "detail": "The pointer on p. 432 shows the embassy had a period text. Its wording is missing here."
+      },
+      {
+        "item": "Buenos Aires copy of 126",
+        "blocker": "needs-physical-access",
+        "detail": "No accessible register or recipient copy was located."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "126",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_es.md",
+        "translation": "translation_en.md",
+        "state": "read in part",
+        "language": "es",
+        "cipher_markup": ">",
+        "cipher_words": 107,
+        "holes": 23,
+        "read_share": 0.785047,
+        "summary": "Relaciones announces the end of General Guevara’s commission. It permits further travel and gives passport and forwarding instructions. De Alba expects him in Buenos Aires on 29 January.",
+        "note": "The word count covers the telegram. The separate four-grade count in NOTES.md covers the quoted groups, including punctuation. No. 123 on p. 419 supplies the given name Gabriel."
+      }
+    ]
+  }
+}
