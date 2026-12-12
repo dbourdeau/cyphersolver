@@ -53,12 +53,28 @@ def page_groups(folder):
 
 def apply_edits(groups, path):
     groups = list(groups)
+    insertions = []
     if path.exists():
         for row in rows(path):
             i = int(row['group']) - 1
-            assert groups[i] == row['source'], (path, row)
-            groups[i] = '' if row['used'] == '<omit>' else row['used']
+            if row['source'] == '<missing>':
+                assert 0 <= i <= len(groups) and set(row['used']) == {'?'}, (path, row)
+                insertions.append((i, row['used']))
+            else:
+                assert groups[i] == row['source'], (path, row)
+                groups[i] = '' if row['used'] == '<omit>' else row['used']
+    for i, missing in sorted(insertions, reverse=True):
+        groups.insert(i, missing)
     return ''.join(groups)
+
+
+def check_manifest(folder):
+    manifest = folder / 'SHA256SUMS.txt'
+    if manifest.exists():
+        for line in manifest.read_text(encoding='utf-8').splitlines():
+            expected, file = line.split('  ', 1)
+            normalized = (folder / file).read_bytes().replace(b'\r', b'')
+            assert hashlib.sha256(normalized).hexdigest() == expected, (folder.name, file)
 
 
 def streams(folder):
@@ -206,6 +222,7 @@ def run(here, docs, extra=None, sub='', others=()):
         folder, saved, key = here / sub / ident, controls[ident], keys[ident]
         order = key['readout_order_zero_based']
         assert sorted(order) == list(range(key['width']))
+        check_manifest(folder)
         first, pages, fitted, edition = streams(folder)
         assert len(fitted) == len(edition) and set(fitted + edition) <= set('abcdefghijklmnopqrstuvwxyz?')
         initial_order = key.get('initial_order_zero_based', order)
@@ -387,7 +404,7 @@ def reading():
     return out
 
 
-TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246']
+TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246', '6607', '6606']
 SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608')]
 POLYPHONY.update(_poly())
 

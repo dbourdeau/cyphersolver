@@ -363,13 +363,73 @@
         "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=26",
         "notes": "Read from the scan by the lane (fable-caw); six malformed groups masked. See 6246/witness.md."
       }
+    },
+    {
+      "id": "6607",
+      "read": "read in part",
+      "date": "1920-04-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/6, PDF p. 102, Copenhagen series 483.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The intercept preserves clear service headings. Printed sources corroborate its subject and a second plaintext witness remains unknown."
+      },
+      "length": {
+        "tokens": 986,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "6607/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=102",
+        "notes": "Whole body collated against the scan. See 6607/witness.md."
+      }
+    },
+    {
+      "id": "6606",
+      "read": "read in part",
+      "date": "1920-04-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/6, PDF p. 101, Copenhagen series 484.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The intercept preserves clear service headings. Printed sources corroborate its subject and a second plaintext witness remains unknown."
+      },
+      "length": {
+        "tokens": 840,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "6606/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=101",
+        "notes": "Whole body collated against the scan. See 6606/witness.md."
+      }
     }
   ],
   "system": {
     "types": [
       "transposition"
     ],
-    "summary": "Single columnar transposition of Latin-script Russian under the ROSSIA indicators of the Moscow–Copenhagen link. Five-letter transmission groups cross word boundaries; the final row can be incomplete; the last three digits of the indicator give the number of letters. Nine readout orders of widths 23 to 29 read the twelve telegrams; four orders each read two telegrams (6245 and 6604; 6276 and 6603; 6283 and 6219; 6246 and 6608). The Kopp telegrams from Berlin are in kopp1920 (SALAMBO) and violet1920 (VIOLET).",
+    "summary": "Single columnar transposition of Latin-script Russian under the ROSSIA indicators of the Moscow–Copenhagen link. Five-letter transmission groups cross word boundaries; the final row can be incomplete; the last three digits of the indicator give the number of letters. Eleven readout orders of widths 23 to 29 read the fourteen telegrams; four orders each read two telegrams (6245 and 6604; 6276 and 6603; 6283 and 6219; 6246 and 6608). The Kopp telegrams from Berlin are in kopp1920 (SALAMBO) and violet1920 (VIOLET).",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
     "diacritics": {
@@ -392,7 +452,7 @@
       "exists": "unknown",
       "found": "after reading",
       "used": false,
-      "where": "No earlier reading of eleven of the twelve telegrams was located in the recorded searches (PRIOR_ART.md). For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open."
+      "where": "No earlier reading of eleven of the twelve telegrams was located in the recorded searches (PRIOR_ART.md). For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open. Printed diplomatic notes and Karjalan Aamulehti (30 March 1920, p. 2) corroborate the April installments. Searches found no earlier reading of either intercept."
     },
     "inputs": [
       "images",
@@ -514,22 +574,38 @@
       "kind": "literature search",
       "what": "Searched Cyphersolver issues and pull requests, GitHub code and repositories, Zenodo, HCPortal and the Google Books full-text feed for the indicators, names and decoded phrases of the seven telegrams. Only the first paragraph of 6244 is in print (Dokumenty vneshnei politiki SSSR II, 1958).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Searched the full April ciphertexts with no crib and fitted separate column orders and gap placements.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Collated and read 6607 and 6606 in part. Compared the Finnish editorial and the printed diplomatic notes after decipherment.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading.",
+    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards.",
     "key_file": "keys.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.485195,
+    "fraction_read": 0.478482,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "721 of 1486 cipher words read, counted by replay.py over the twelve editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283 and 6603, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words.",
+    "fraction_read_source": "845 of 1766 cipher words read, counted by replay.py over the fourteen editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283 and 6603, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes.",
     "verification": [
       "key confirms",
       "matched control",
@@ -539,7 +615,7 @@
     "validation": {
       "date": "2026-12-11",
       "verdict": "not applicable",
-      "notes": "The stock pairs test measures substitution values. These keys permute positions in transliterated Russian. replay.py replays all five grids, re-encrypts every slot and checks the 4-gram, plant and shuffle controls."
+      "notes": "The stock pairs test measures substitution values. These keys permute positions in transliterated Russian. replay.py replays all fourteen grids, re-enciphers every slot, and checks the full-text control scores."
     },
     "provenance": "contributed",
     "credits": [
@@ -547,7 +623,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-12",
-        "note": "AI-assisted readings of the twelve CAW telegrams, the collation against the scans, and the identification of the 1920 press passage in 6243 and of the printed first paragraph of 6244."
+        "note": "AI-assisted readings of the fourteen CAW telegrams, the collation against the scans, and the identification of the 1920 press passage in 6243 and of the printed first paragraph of 6244."
       },
       {
         "who": "bourdeau",
@@ -836,6 +912,42 @@
         "cipher_words": 93,
         "holes": 61,
         "read_share": 0.344
+      },
+      {
+        "doc": "6607",
+        "label": "Catalogue 6607 · 1920-04-06 · Copenhagen 483 · ROSSIA 44986",
+        "state": "read in part",
+        "language": "ru",
+        "summary": "Chicherin relays allegations about the Finnish Civil Guards and German officers, then describes the Finnish request concerning Repola and Porajärvi.",
+        "transcription": [
+          "6607/page102.txt",
+          "6607/ciphertext.txt"
+        ],
+        "decryption": "6607/decryption.txt",
+        "reading": "6607/reading_ru.md",
+        "translation": "6607/translation_en.md",
+        "note": "64 of 147 cipher words exact under the folder rule. Of 145 tentatively segmented words 64 are exact. The final eight unassigned cells add two estimated holes.",
+        "cipher_words": 147,
+        "holes": 83,
+        "read_share": 0.435
+      },
+      {
+        "doc": "6606",
+        "label": "Catalogue 6606 · 1920-04-06 · Copenhagen 484 · ROSSIA 45840",
+        "state": "read in part",
+        "language": "ru",
+        "summary": "Chicherin recounts Moscow’s reply about the Karelian parishes and Pechenga, and asks Litvinov to stress Finland’s support for Polish policy.",
+        "transcription": [
+          "6606/page101.txt",
+          "6606/ciphertext.txt"
+        ],
+        "decryption": "6606/decryption.txt",
+        "reading": "6606/reading_ru.md",
+        "translation": "6606/translation_en.md",
+        "note": "60 of 133 cipher words exact under the folder rule. Brackets mark repairs, context-based readings and the incomplete continuation.",
+        "cipher_words": 133,
+        "holes": 73,
+        "read_share": 0.451
       }
     ],
     "gaps": [
@@ -883,9 +995,19 @@
         "item": "6276, 6283, 6219, 6603 doubtful words (the negative [не] before сможем, the eight commissars and the date 15 April in 6276; apris in 6283; the name luckii in 6219; мы before не желаем in 6603)",
         "blocker": "needs-physical-access",
         "detail": "the cells give these letters, but the sense or the name is not certain; a second witness or the Soviet file copy would settle them."
+      },
+      {
+        "item": "6606: two missing groups, uncertain opening and truncated continuation",
+        "blocker": "needs-physical-access",
+        "detail": "Only the typed reception is known. The Soviet file text or another reception could resolve these."
+      },
+      {
+        "item": "6607: missing groups, open continuation and February date conflict",
+        "blocker": "needs-physical-access",
+        "detail": "The typed reception leaves the gap placement and last eight cells open. The published note is dated 29 February. A second transmission copy or the Soviet file text is needed."
       }
     ],
-    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle.",
+    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial.",
     "parts": [
       {
         "label": "Russian text of the twelve telegrams",
@@ -910,6 +1032,12 @@
         "method": "read from existing decipherment",
         "extent": "partial",
         "basis": "The edition prints the Russian from the Soviet archive and marks an omission where the Radek paragraph follows. Found after the key was fixed; used as a check. The Radek paragraph is not in it."
+      },
+      {
+        "label": "6607 and 6606: successive April installments on Finland",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "Separate full-grid 29- and 24-column orders found with a Russian language model and tested on earlier transcriptions."
       }
     ]
   }
