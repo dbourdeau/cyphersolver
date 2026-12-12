@@ -151,6 +151,30 @@
    "kind": "verification",
    "what": "Two readers checked the plain Latin around the cryptogram. Expanded fallitur in line 11 and confert in lines 6 and 16. Enumerated and forward-checked both vowel-shift hypotheses for r/x/t at position seven with fixed initial m. The 256 distinct strings give no exact word in the project Latin or Italian lexicon.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared heading position seven with r, x and t on canvas 319 using letter_samples.py. Tentatively favor r.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Read postquam in line 12 by comparison with line 8 and ad prelia in line 13 from the bar above p. Plain verse only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "suffix_check.py recovers the imperator control but no heading match with the first sign ignored, any prefix and one more edit.",
+   "result": "failed"
   }
  ],
  "outcome": {
