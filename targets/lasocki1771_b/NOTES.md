@@ -2,17 +2,19 @@
 
 Allen Matheson (GitHub akmathes)
 
-Status: in progress
+Status: decoded, not read
 
-Nos. 19 and 23 are proposed as read in part. Both contain connected Polish alongside unresolved passages. The sentence checker flags both editions. The reading replay reports zero unmarked word or cipher-group differences, and all 357 lines in the four mechanical decryptions reproduce from the frozen table. A formal A/B reading review is pending.
+Nos. 19 and 23 are both **decoded, not read**. The key produces Polish words, but the sentence check found 0 of 20 clean sentences in No. 19 and 6 of 57 in No. 23. The Polish texts and English translations are provisional. A Polish reader could help judge whether the passages form coherent sentences.
 
-| Dispatch | cipher_words | holes | Read words | read_share |
-| --- | ---: | ---: | ---: | ---: |
-| No. 19 (4690) | 230 | 75 | 155 | 67.39% |
-| No. 23 (4691) | 672 | 252 | 420 | 62.50% |
-| Combined | 902 | 327 | 575 | 63.75% |
+| Dispatch | Grade | Cipher words | Holes | Words read | Word share |
+| --- | --- | ---: | ---: | ---: | ---: |
+| No. 19 (4690) | decoded, not read | 230 | 75 | 155 | 67.39% |
+| No. 23 (4691) | decoded, not read | 672 | 252 | 420 | 62.50% |
+| Combined | | 902 | 327 | 575 | 63.75% |
 
-The strict count covers the cipher insertions. It counts probable, supplied and unresolved words as holes. Sized gaps use their marked minimum word estimate and unsized gaps count as one word. The combined share is below the ledger's 80% threshold for a finished partial write-up with workable gaps.
+I recounted the cipher passages in [No. 19](reading_19.md) and [No. 23](reading_23.md), excluding headings and editorial comments. After applying [the ledger’s `holes()` rules](../../research/reading_audit/v2_score.py), I counted each run of letters as one word and each `[?]` as one hole. Sized gaps count at their stated minimum and unsized gaps count as one. The routine counts some capitalized words supplied by the editor, such as `[Turka]`, as words read. The brackets still mark them as uncertain.
+
+The combined `fraction_read` is 575/902 = 63.7472% or **63.75%** rounded, matching the maintainers’ 63.75%. The frozen key maps 2,176 of 2,507 groups (86.80%). All 357 mechanical lines reproduce, and the reading replay finds zero unmarked differences. Those checks establish what the key gives, independently of sentence quality.
 
 Anthropic Claude and OpenAI ChatGPT/Codex assisted with manuscript transcription, alignment, cryptanalysis, controls, skeptical and blind checks, editorial reading and translation under Allen Matheson's direction. The image checks were model-assisted. The record contains no human audit of the complete cipher transcription or reading.
 
@@ -41,6 +43,31 @@ No. 19 gives Vienna's reply, Kaunitz, the Muscovite envoy and the attitude of th
 Brice Dudout's PR #1536 distinguished Systems A and B and inventoried their frames. The System A work was cherry-picked through #1540 and is already in `targets/lasocki1771/`, whose own scope expressly sets aside 4690 and 4691. This folder gives the two Polish System B catalogue entries their own profile, text editions and key, following the ledger's one-folder-per-target convention. The ledger's Wessel follow-up sweep located and catalogued both targets, identified their boundaries and pointed to the October comparators. [System A PR](https://github.com/dbourdeau/cyphersolver/pull/1536) · [System A target](https://github.com/dbourdeau/cyphersolver/tree/main/targets/lasocki1771) · [Wessel follow-up sweep](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-07_500_wessel_followup) · [4690](https://cyphersolver.com/solve/4690.html) · [4691](https://cyphersolver.com/solve/4691.html)
 
 ## Prior work
+
+**Prior solution unknown.** I found no earlier reading of the cipher passages in Lasocki’s letters to Teodor Wessel from Pera on 3 October 1771 (No. 19) and 18 November 1771 (No. 23). I have not seen the full 1936–38 edition of Konopczyński’s *Konfederacja barska*. The contemporary clear copies in this unit cover Nos. 20 and 21.
+
+### Cipher sources checked on 12 December 2026
+
+#### [DECODE](https://de-crypt.org/decrypt-web/RecordsList)
+
+I ran separate basic searches against the public metadata.
+
+- `Lasocki`, `Lasock`, `Lasocki Wessel`, `Wessla`, `Teodor`, `Bartoszewicz`, `Łódź`, `Lodz`, `39/592`, `39/592/0/1.4/138`, `6537284`, `1771-10-03` and `1771-11-18` returned no records.
+- [Wessel](https://de-crypt.org/decrypt-web/RecordsList?cmd=search&search=Wessel&searchtype=) returned only Ferenc Wesselényi’s Hungarian records R674 and R675 (1664–70).
+- [1771](https://de-crypt.org/decrypt-web/RecordsList?cmd=search&search=1771&searchtype=) returned six records. They were four British Library keys (R7673–75 and R7825), an 1804 Fagel letter (R2238) and a Viennese key ([R1771](https://de-crypt.org/decrypt-web/RecordsView/1771)). `Pera 1771` returned only that key.
+- Of the 113 [Pera](https://de-crypt.org/decrypt-web/RecordsList?cmd=search&search=Pera&searchtype=&recperpage=ALL) result rows, the only one showing Pera as a separate word was [R1490](https://de-crypt.org/decrypt-web/RecordsView/1490), a key dated 1545–46.
+
+#### Satoshi Tomokiyo
+
+I searched the text of the [Cryptiana article index](https://cryptiana.web.fc2.com/code/crypto.htm) and [Unsolved Historical Ciphers](https://cryptiana.web.fc2.com/code/unsolved.htm) for `Lasock`, `Lasocky`, `Lasotzki`, `Wessel`, `Wessla`, `Bartoszewicz`, `Łódź`, `Lodz`, `39/592`, `6537284`, `1771`, `Pera` and `Constantinople`. Only `Constantinople` matched as a whole word. Both pages refer to Louis XIV’s instructions of 1690.
+
+Site searches for `"Lasocki" OR "Wessla" OR "Wessel"` on both `cryptiana.web.fc2.com` and `cryptiana.blogspot.com` returned no results.
+
+#### [George Lasry’s list on Cryptiana](https://cryptiana.web.fc2.com/code/GL.htm)
+
+I searched the list’s text, excluding embedded images, for the same terms as the article index plus `Poland` and `Polish`. Only the last two matched as whole words. The hits concern Brienne’s letter to the Queen of Poland (19 May 1646), Batory and the Polish royal election. Neither 1771 dispatch appears in the text.
+
+### Printed sources
 
 I looked for printed text of No. 19 (Pera, 3 October 1771) and No. 23 (Pera, 18 November 1771), including excerpts of the cipher passages. For both scanned books I extracted the embedded OCR with `pdftotext -enc UTF-8 -layout` and searched names and variants (`Lasocki`, `Wessel`, `Wessla`, `Wesslowi`), place names (`Pera`, `Pery`, `Stambuł`, `Konstantynopol`), Polish, Roman and old-style date forms (including `3 X`, `18 XI`, `8bris`, `9bris`) and the cipher openings (`odpowiedź dworu wiedeńsk-`, `nie podchlebować`). I checked date and name matches in context and used page images to check the entries below.
 

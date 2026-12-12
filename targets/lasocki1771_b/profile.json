@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "lasocki1771_b",
-  "title": "Roch Lasocki to Teodor Wessel, Pera 1771, System B: October key evidence and partial readings of Nos. 19 and 23",
+  "title": "Roch Lasocki to Teodor Wessel, Pera 1771, System B, Nos. 19 and 23 (decoded, not read)",
   "documents": [
     {
       "id": "4690",
@@ -12,7 +12,7 @@
       "route": "Pera (Constantinople) → Teodor Wessel",
       "language": "Polish",
       "pages": 5,
-      "read": "read in part",
+      "read": "not read",
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -44,7 +44,7 @@
       "route": "Pera (Constantinople) → Teodor Wessel",
       "language": "Polish",
       "pages": 8,
-      "read": "read in part",
+      "read": "not read",
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
@@ -103,8 +103,8 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "No prior reading of either target was located in the sources searched in NOTES.md. Period decipherments of Nos. 20 and 21 are crib witnesses.",
+      "exists": "unknown",
+      "where": "The searches in NOTES.md found no prior reading of either dispatch. I have not seen Konopczyński’s full 1936–38 monograph. The period decipherments are for Nos. 20 and 21.",
       "found": "not found",
       "used": false
     },
@@ -123,7 +123,7 @@
       "Python for alignment and frozen replay, period Polish character models, matched shuffles and randomized controls."
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-12"
   },
   "solution": [
     {
@@ -162,10 +162,16 @@
       "kind": "reading",
       "what": "Prepared conservative Polish editions and English translations over all cipher frames of the targets, retaining gaps and marking editorial changes.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Checked DECODE, Tomokiyo’s Cryptiana and Lasry’s list for Nos. 19 and 23. Neither dispatch was identified. NOTES.md records the queries, other matches and limits.",
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Method — key recovered from adjacent plaintext. The period decipherments of Nos. 20 and 21 supplied the crib for the shared table. The proposed readings are Nos. 19 and 23.",
@@ -183,10 +189,10 @@
       "contemporary decipherment",
       "matched control"
     ],
-    "fraction_read": 0.86797,
+    "fraction_read": 0.6375,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "Frozen replay on both target transcriptions: 552/612 + 1,624/1,895, a total of 2,176/2,507 numeric body groups mapped. This is group coverage; the cipher-word read bar is separate.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "The strict word count gives 155 of 230 in reading_19.md and 420 of 672 in reading_23.md. Together that is 575 of 902 cipher words (63.75% rounded). See NOTES.md for the count and the separate sentence test.",
     "texts": [
       {
         "doc": "4690",
@@ -196,9 +202,9 @@
         "reading": "reading_19.md",
         "translation": "translation_19.md",
         "language": "pl",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Lasocki reports on the Viennese court’s response and discussions involving Prince Kaunitz, the Muscovite envoy and the French envoy. Several clauses about their actions and proposals remain open.",
-        "note": "Proposed editorial grade for the cipher insertions. Strict count with sized gaps at their minimum estimate and unsized gaps counted as one word. Sentence checker flagged this reading. Formal A/B ledger review is pending.",
+        "note": "The key gives Polish words, but 0 of 20 sentences passed the sentence check. The Polish text and translation are provisional.",
         "read_share": 0.674,
         "cipher_words": 230,
         "holes": 75
@@ -211,15 +217,27 @@
         "reading": "reading_23.md",
         "translation": "translation_23.md",
         "language": "pl",
-        "state": "read in part",
+        "state": "decoded, not read",
         "summary": "Lasocki reports on Prussia, mediation and Russian peace proposals. He asks Wessel to lay matters before the Generalność and complains that Poland is absent from the negotiations.",
-        "note": "Proposed editorial grade for the cipher insertions. Strict count with sized gaps at their minimum estimate and unsized gaps counted as one word. Sentence checker flagged this reading. Formal A/B ledger review is pending.",
+        "note": "The key gives Polish words, but only 6 of 57 sentences passed the sentence check. The Polish text and translation are provisional.",
         "read_share": 0.625,
         "cipher_words": 672,
         "holes": 252
       }
     ],
     "credits": [
+      {
+        "who": "akmathes",
+        "role": "solution",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1934",
+        "note": "System B key recovery from Nos. 20 and 21 and provisional Polish readings of Nos. 19 and 23."
+      },
+      {
+        "who": "akmathes",
+        "role": "transcription",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1934",
+        "note": "Transcription of Nos. 19, 20, 21 and 23 and the clear copies of Nos. 20 and 21."
+      },
       {
         "who": "bourdeau",
         "role": "new cipher",
