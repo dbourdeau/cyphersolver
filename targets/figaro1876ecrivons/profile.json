@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "figaro1876ecrivons",
+ "title": "The 436 notice in Le Figaro, 2 September 1876",
+ "documents": [
+  {
+   "id": "5614",
+   "shelfmark": "Le Figaro, Paris, 1876-09-02, classified notices, 436; Müller crop 18760902-436.jpg",
+   "year": 1876,
+   "date": "1876-09-02",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the notice is known."
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5614/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-436.jpg",
+    "image_quality": "good",
+    "notes": "BnF Gallica, crop by Didier Müller. The large 4 at the left is a display figure spanning two lines; with the 36 that follows it gives the rubric 436 under which the notice is catalogued, and it is the first sign of the text (e). The printed spaces do not mark letters or words: 8703 0149 runs 8, 70, 30, 1, 4, 9. The 3 printed alone before 76 is marked as a clear numeral (the price, 3 francs); under the table it would be c. Line ends after 90 and 14 are joined."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each figure 1-9 and each multiple of ten 10-90 stands for a letter of Didier Müller's published table 420 (merged cells i/j/y, c/q, s/x/z, u/v); the figures run on and the printed spaces do not mark letters or words.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading of the notice was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "Google Gemini 4 Neon (proposed the keys and readings)",
+   "OpenAI Codex GPT Astra (second-model review: blind transcription of the crops, replay of each word against Müller's tables, novelty check against earlier readings)",
+   "Anthropic Claude Opus 5.5 (packaging; transcription checked against the crops; prior-art recheck on 11 Dec 2026)"
+  ],
+  "tools": [
+   "replay.py (this folder)",
+   "docs/_replay.py, docs/_validate.py, docs/_check_profile.py, docs/_check_reading.py"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed every printed sign from Didier Müller's crop and rechecked the doubtful signs on the crop (NOTES.md, Transcription doubts).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Applied Müller's published table 420 [2306] to the run of figures, a figure followed by 0 taken as one sign: ecrivons par fiharo seul moyen il faut ...",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Marked three one-figure slips (20 for 50, 36 for 30, 9 for 90), took the lone 3 as a clear numeral (the price), and left 50 and 5 unread.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Second-model review (OpenAI Codex, GPT Astra; same toolchain, not independent): blind transcription of the crop before opening the proposal, replay of every word against the key, and novelty check against earlier readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.517 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 62, "types": 16, "tokens_per_type": 3.88, "score": -3.517, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.843; polyphony 0.065; 2 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Didier Müller's published table 420 [2306], recovered by Julien Cavillon and Müller from the 420 and 204 notices of 1877-1878, applied to this notice of 1876: each figure 1-9 and each multiple of ten 10-90 is a sign, read across the printed spaces.",
+  "parts": [
+   {
+    "label": "5614 · 436",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The 3 printed alone before francs is taken as a clear numeral, the price. Two signs stay unread: 50 (g) before mots and 5 (b) before aime."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "verification": ["key confirms"],
+  "fraction_read": 0.666667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 15 cipher words read with no bracket or hole (a word with an emended, supplied or unread letter counts as a hole); counted from notices/*/reading.txt by finish.py, cross-checked by docs/_replay.py.",
+  "key_file": "key.tsv",
+  "key_evidence": "The published table reads the notice from its first sign (ecrivons par fi-aro seul moyen il faut ...) with three one-figure slips marked; the merged cells are declared as polyphony.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcription, reading and translation."
+   },
+   {
+    "who": "didier-muller",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
+    "note": "Cropped and indexed the facsimile and published table 420 [2306]."
+   },
+   {
+    "who": "julien-cavillon",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/casseurs.php",
+    "note": "Credited in Didier Müller's archive with most readings of the 420 and 204 notices of 1877-1878, the series from which table 420 comes."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5614",
+    "label": "5614 · 1876-09-02 · 436",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/5614/transcription.txt",
+    "decryption": "notices/5614/decryption.tsv",
+    "reading": "notices/5614/reading.txt",
+    "translation": "notices/5614/english.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Proposes to correspond through the newspaper, the only way left, gives the price of a notice and closes with a farewell.",
+    "cipher_words": 15,
+    "holes": 5,
+    "read_share": 0.666667,
+    "note": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The 3 printed alone before francs is taken as a clear numeral, the price. Two signs stay unread: 50 (g) before mots and 5 (b) before aime. Measured: 15 cipher words, 5 with a bracket or hole (Fi[g]aro, env[o]yer, [#], Adie[u], [#]); 64 signs, 2 unread."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The sign 50 before mots (line 2)",
+    "blocker": "too-short",
+    "detail": "The table gives g, which makes no word; a number of words for the price (5 or 50) fits the sense; no second instance, and the 1876 rate for these notices was not found."
+   },
+   {
+    "item": "The sign 5 before aime (line 3)",
+    "blocker": "too-short",
+    "detail": "The table gives b; t'aime would need 40; no parallel in the notice or the 420 and 204 series."
+   }
+  ]
+ }
+}
