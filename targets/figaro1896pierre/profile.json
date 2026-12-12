@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "figaro1896pierre",
+ "title": "The Pierre notice in Le Figaro, 19 December 1896",
+ "documents": [
+  {
+   "id": "7224",
+   "shelfmark": "Le Figaro, Paris, 19 December 1896, Correspondances personnelles, PIERRE. Gallica bpt6k283865k, Müller crop 18961219-Pierre.jpg",
+   "year": 1896,
+   "date": "1896-12-19",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Modern online readings by aureleindicia and Daniel Navarro Leiva (links in NOTES.md). The newspaper prints only the heading in clear."
+   },
+   "length": {
+    "tokens": 89,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961219-Pierre.jpg",
+    "image_quality": "good",
+    "notes": "Three printed lines, preserving word spaces. The heading PIERRE. is excluded from the counts. Compared with both published transcriptions."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "The writer substitutes b, f, k, p, x for a, e, i, o, u and leaves consonants unchanged. Each substitute can also stand for itself.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "aureleindicia/figaro-cryptogrammes, Pierre, and Daniel Navarro Leiva, 18961219-Pierre. Both publish this key and reading. The crop was seen before locating the readings. The verification used them."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the search and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), image transcription, source comparison, code, verification, translation and write-up"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "candidates.py",
+   "Cyphersolver fr-gutenberg corpus and repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Located complete readings under 18961219-Pierre in both collections cited in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Checked the three printed lines against both transcriptions. All 89 letters agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Listed all permitted values for each occurrence and re-enciphered all 18 groups under the published rule.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Encoded the words in fr-gutenberg and compared them with each printed group. Only fpks has a second match in this corpus. La troisième fois resolves it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 89 tokens, 14 types, fr-modern order 4: reading -2.995 per letter; polyphonic: 11% of read tokens differ from their type's commonest value. Verdict: not applicable.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 89,
+   "types": 14,
+   "tokens_per_type": 6.36,
+   "score": -2.995,
+   "nulls": {},
+   "verdict": "not applicable",
+   "notes": "polyphonic: 11% of read tokens differ from their type's commonest value"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied the vowel key already published for this notice and checked each choice against the existing readings.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "18 of 18 printed cipher groups in decryption.tsv, counting d'bntkn once and rfndfz vpxs twice. No letters supplied.",
+  "key_file": "key.tsv",
+  "key_evidence": "Both published readings give the same five replacements. The consonants retain their values.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+    "note": "Published the Pierre reading, transcription and key."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "key or decipherment used",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1877-1900%20simple%20keys/Samedi%2019.12.1896%20-%2018961219-Pierre.md",
+    "note": "Published the same key and literal reading, with a note on d’Antin."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961219-Pierre.jpg",
+    "note": "Indexed and cropped the Gallica facsimile."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted comparison with the print, key replay, French corpus check and translation."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "7224",
+    "label": "7224 · Pierre · 19 December 1896",
+    "state": "read",
+    "language": "fr",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.txt",
+    "translation": "english.txt",
+    "summary": "The writer asks for a meeting in person for the third time.",
+    "cipher_words": 18,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "The heading is clear. The body has 18 space-delimited groups. The French supplies punctuation, accents and the hyphen of rendez-vous. The reference of d’Antin is uncertain."
+   }
+  ],
+  "gaps": []
+ }
+}
