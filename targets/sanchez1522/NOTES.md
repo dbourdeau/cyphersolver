@@ -761,3 +761,10 @@ existing Madrid request ar-088. No claim to have seen that leaf.
 - çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
 - qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
 - nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.
+
+### The Venetian galleys, by minimumnz with OpenAI Codex GPT-6
+
+[September and November compared](r9610/restitution.md). Four fragments
+support hag as restituy. Three November endings fit the Venetian demand
+for the return of the galleys. The negative at 257v.18–19 changes the
+location of the detention in the earlier summary to England.

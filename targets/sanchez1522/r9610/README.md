@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> [The return of the Venetian galleys](restitution.md) · September court evidence for three November verb forms and the 50,000 ducat loss claim.
+
 > [Juan Manuel’s arrival in Genoa](genoa.md) · November dates, the Brittany report and a deciphered paragraph catalogued on f. 306.
 
 > [The English ambassador, the new expenses and Genoa](pace.md) · October sign comparison and two November place names.

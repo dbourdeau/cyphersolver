@@ -29,3 +29,4 @@
 - Compared both June office passages with November vo Q and court line 85. Checked the minimum loan, ballot, shipwreck report and the currency of the later Rizo claim.
 - Aligned 60 October spans, compared the two passes and tested the proposed v on the next leaf. Checked the Genoa reading against the November signs, Sanuto XXXIII col. 510 and CSP Spain II nos. 491 and 493.
 - Tested R9653 across 14 deposited rows. Compared Marín 104–105 with the June pe and the predicted ca, checked Sanuto on Brittany and the 13 May reports, and located RAH 3385 in the inventory.
+- Aligned four R9635 fragments with the court text and checked every hag in the five primary transcripts against the proposed stem. Compared the location and losses with CSP Spain II no. 500.
