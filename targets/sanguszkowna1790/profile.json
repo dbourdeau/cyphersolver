@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "sanguszkowna1790",
+ "title": "A Sanguszko princess to \"chère Annette\", letter with passages in an invented sign alphabet (catalogue 446; DECODE R7516): decoded by a post-test key after the registered tests missed; the Polish reads in part",
+ "documents": [
+  {
+   "id": "R7516",
+   "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 414/14 (DECODE R7516, images I33969, I33970, I33971)",
+   "year": 1790,
+   "date": "undated (\"Jeudi 5 heures du soir Dubno\"); late 18th century, estimate (the catalogue gives 1760 and says late 18th c.; DECODE 1600-1799)",
+   "country": "Polish-Lithuanian Commonwealth",
+   "language": "Polish, with French words",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the pages and none in DECODE; no edition found (catalogue vetting of 2 Nov 2026)."
+   },
+   "length": {
+    "tokens": 727,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/transcription_settled_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE full-resolution images of R7516 (not shipped)",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents (Claude Opus 5.5): A by the main agent, B by a blind helper; 683 of 768 sign positions agree (88.9%, the helper's K read as L); differences settled on the image (transcription/SETTLEMENT.md, v1). v2 splits the tall sign into three by the helper's blind shape classes and writes two two-stroke signs as one (W, H) after the registered tests (scripts/make_v2.py). Count by scripts/common446.py load_words_v2 (727 signs, 141 cipher words), not by docs/_check_profile.py --measure, which does not read this notation. Show-through from the verso is heavy."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A simple substitution of Polish letters by about 25 invented signs (Greek-looking triangles, boxes, lambda, hash, a figure 3 and 8, cursive s/u-like strokes), written word by word with spaces in the same hand as the clear Polish and French around it. Diacritics mostly not marked (one sign for l and ł; a hook below the line for ą twice; a caret in tête). A few signs occur once or twice and have no value.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "notes": "Two signs (P and V) may both be k; the s alone, T, X, C, [n6] and [n9] are unread."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling chose the target; the work was done by AI agents for him. No person has checked the transcription, the key or the reading.",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11",
+  "tools": [
+   "scripts/compare_AB.py, make_v2.py, reading446.py",
+   "scripts/solve446.py and solve446b.py (simulated annealing on joint Polish 4-grams from Wolne Lektury Baroque and Enlightenment texts, fetched by scripts/fetch_corpus.py)",
+   "test/keytest446.py, run446.py, run446b.py, score_tall_prediction.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "DECODE R7516 images (3 images, 4 pages) fetched with the project's reader account.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Sign plate of 26 signs; two blind transcriptions (main agent A, helper B; image check by the pencil note and the clear word twoiey); 88.9% of sign positions agree; differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "Stamped plan (DigiCert 22:09:15 GMT): the Sanguszko alphabet key R7460/R7461 applied unchanged by sign shape: 5 shapes shared, 3 of 143 words fully keyed (bar 50%). Numerical keys R7515, Potocka and Mniszech not applicable to a sign text.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Stamped plan (22:10:12 GMT): ciphertext-only annealing on Polish 4-grams. Plants first failed (conditional table), then 99.9% after the change to joint 4-grams. Real text: dictionary share 0.331 against shuffled controls 0.288-0.367 (bar 0.60); held-out page 1 -> double page 0.286 against 0.333.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Stamped amendment (22:15:22 GMT): chi-square term and strict measure D3. Plants 99.9-100%. Real text D3 0.257 against controls at most 0.071 (bar 0.60); held-out 0.206 against 0.147 (bar 0.50). The decode is Polish (przyiecharam dzisiay ... nie miaram czasu) but the measure misses: three tall signs had been merged in the transcription.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "prediction",
+   "what": "Stamped prediction (22:24:10 GMT) before the blind helper's shape classes of the 64 tall signs arrived: 40 of 43 classed signs fall in the shape class the reading requires (r, ł, b); bar 80%.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "Post-test key from the round-2 decode, the three tall signs split and two two-stroke signs merged (v2); reading with labels: 106 of 141 cipher words sure, 15 probable, 20 holes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Sibling search: DECODE's Kraków-archive block R7460-R7536 (77 records) read record by record; sign-cipher records opened: R7462, R7463, R7465 (R7460/R7461 key alphabet), R7513, R7520 (1662 syllabic system), R7514 (different), R7523 (different sign alphabet with a decipherment of the time). No letter in the 446 alphabet found; szukajwarchiwach.gov.pl search unavailable.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Stamped plan (22:49:02 GMT): frozen post-test key applied to a blind transcription of R7523 and compared with its decipherment of the time: S 0.019 against permuted-key maximum 0.114 (bar 0.60). R7523 uses a different alphabet (95 of 484 signs on the 446 plate), so the miss does not test the 446 reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Second look at the merged two-stroke signs W and H on the image and by distribution (U after s 27/27, [n4] after s 9/9): both merges hold.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": "key/key_posttest.json",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was recovered from the ciphertext by annealing (registered rounds, both missed their bars) and completed by reading after them; no key sheet, decipherment or clear copy was used. Its only independent check is the stamped tall-sign prediction (40 of 43). No validation run (docs/_validate.py not applied).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.752,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/reading446.py: 106 sure of 141 cipher words; 15 probable and 20 holes not counted (cold check of 11 Dec 2026 moved księżnę, which decodes ksiene, to the holes).",
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "two blind transcriptions settled on the image, three registered tests (all missed), a post-test key and reading, and a stamped shape prediction (40 of 43), with AI agents (Claude Opus 5.5)",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "images and metadata of R7516 and the key records R7460 and R7461"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7516",
+    "transcription": "transcription/transcription_settled_v2.txt",
+    "decryption": "reading/DECRYPTION.txt",
+    "reading": "reading/READING.pl.md",
+    "translation": "reading/READING.en.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.752,
+    "cipher_words": 141,
+    "holes": 35,
+    "note": "Holes = 20 unread or changed words + 15 probable words (one sign doubtful on the image or seen once), counted as not read. Post-test key; no registered test passed. A held-out test on R7523 (a different alphabet) missed and does not bear on this reading.",
+    "summary": "A woman of the Sanguszko circle, writing from Dubno to \"chère Annette\", keeps her promise to write and begins to describe a journey from Sławuta: at Ostróg they found an old princess(?) and the Bracław voivode's wife(?) reading the newspapers. Undated, late 18th century; writer and recipient not settled."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Seven signs without a sure value: T, s alone, X, C, [n6], [n9] (h?), V (k?).",
+    "blocker": "workable"
+   },
+   {
+    "item": "20 hole words, among them księżnę? (decodes ksiene), pisania?, okazji?, omijać?, the French word after en, two words in P1 L05, się, Sławuty?, naszego?, mnie?, iało, nowcskie, bracławską?, Józefem?, Sierakowskim?.",
+    "blocker": "workable"
+   },
+   {
+    "item": "E/J (m/n) possibly confused in two words.",
+    "blocker": "workable"
+   },
+   {
+    "item": "Writer, recipient and date not settled; proper names not checked against an outside source.",
+    "blocker": "workable"
+   },
+   {
+    "item": "No held-out test of the post-test key: needs another letter in the same alphabet; none in DECODE's Kraków block (R7460-R7536); the archive's own inventory not searched.",
+    "blocker": "workable"
+   }
+  ]
+ }
+}
