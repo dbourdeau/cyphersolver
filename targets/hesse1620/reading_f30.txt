@@ -1,0 +1,28 @@
+# Reading of the number lines of HStAM 4 d Nr. 1219, image 0030, with the key on the same sheet (key_nr1219_f30.tsv).
+# Decode as frozen: decryption_f30_frozen.txt. Markers: {..} = name sign of the key; [?word] = hole (not counted as read);
+# ~word = read under the README one-digit rule (a single digit off the key's value, the rest of the word read from the key), see NOTES "Strict count".
+# Spelling as the cipher gives it (Francfurt, zihen, B?usel), not normalised.
+# Nulls (10-90) are dropped; the pale '#'-like mark in C1 is left out (both readers: possibly a struck group).
+
+T1-T2 (top right):
+  groups:  12 42 86 [sign] 76 77 27 ?? ?? | 17 83 71 43
+  decode:  d e r {der Keiser} r u s # # | s i c h
+  reading: der {Keiser} [?rüs(tet)] sich
+  words: 4 cipher words; read 3 (der, {der Keiser}, sich); hole 1 (rüs.., the end runs onto the torn, folded edge)
+
+C1-C2 (the address written in clear just above, "Daniel Brier jubilirer zu Francfurt", enciphered; a crib on the leaf):
+  groups:  12 20 31 65 20 73 [#] 62 74 | 51 76 73 92 86 | 20 17 87 51 30 73 90 77 82 / 76 52 76 | 39 20 87 | 72 50 76 22 45 71 92 97 76 57 80
+  decode:  d . a n . i e l | b r i f r | . s u b . i . u f r e r | z . u | f . r d n c f u r t .
+  reading: Daniel ~Brier [?jubilirer] zu ~Francfurt
+  words: 5; read as settled 2 (Daniel, zu); strict with the one-digit rule 4 (+ Brier: 92 settled as 9, one digit off 42 = e, the reader L2 read 4?2; + Francfurt: 22 written clearly, one digit off 21 = a); hole 1: jubilirer (three groups would change: 17->14, 77->74, 82->83)
+
+C3-C4:
+  groups:  [crescent sign] | 18 42 76 12 62 95 | 51 31 ?? 12 | 77 72 | 19 73 43 52 65 | 77 65 22 | [B-sign] | 51 42 78 | 51 ?? / 97 27 42 74 | 11 55 13 76 52 73 82 92 42 55
+  decode:  {die her Staden?} | w e r d e o | b a # d | u f | z i h e n | u n d | {die Infantin} | b e y | b # u s e l | a n g r e i f f e n
+  reading: [?{die Herren Staden}] ~werden ~bald uf zihen und {die Infantin} bey [?B(r)usel] angreiffen
+  words: 10; read as settled 6 (uf, zihen, und, {die Infantin}, bey, angreiffen); strict with the one-digit rule 8 (+ werden: 95 settled as 9, one digit off 45 = n, the reader L2 read 4?5; + bald: group 9 left open between 77 and 74, 74 = l); holes 2: the crescent sign (key entry 'die her Staden?' / 'der her S...z?', probable only) and B(r)usel (group on the torn edge)
+
+Totals: 19 cipher words (16 spelled, 3 name signs).
+  As settled and decoded under the frozen test: 11 read, 8 holes (57.9%).
+  Strict count with the README one-digit rule (Brier, Francfurt, werden, bald): 15 read, 4 holes (78.9%).
+  The rule is applied after the test; the frozen decode is unchanged.

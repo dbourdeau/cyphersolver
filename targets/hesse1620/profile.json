@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "hesse1620",
+ "title": "A key 'with Herr Philipps' and its worked example, chancery of Landgrave Moritz of Hesse-Kassel, about 1620-1622 (HStAM 4 d Nr. 1219, image 0030; HCPortal 519)",
+ "documents": [
+  {
+   "id": "nr1219-f30",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1219, image 0030 (HCPortal cryptogram 519)",
+   "date": "about 1620-1622 (inferred from the names in the key and the news; HCPortal gives about 1607)",
+   "year": 1621,
+   "country": "Germany",
+   "route": "chancery of Hesse-Kassel (worked example on a key sheet; address: Daniel Brier, jeweller at Frankfurt)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The key is on the same sheet; the clear address above C1 is enciphered in C1-C2 (partial letter gloss 'D a a i e l' over C1).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 94,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_f30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal original image of record 519 (2722 x 4130); Arcinsys copy hstam_4_d_nr_1219_0030.jpg",
+    "image_quality": "good",
+    "notes": "Number lines read by two blind AI helpers one after the other; differences at seven groups settled by shape on crops by the building agent before decoding (one left open). Key read twice (building agent and a blind helper); alphabet, syllables and nulls agree exactly."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit homophonic cipher: three groups per letter (a 11 21 31, b 51 61 71, c 71 81 91, d 12 22 32 ... z 19 29 39; units digit = row, tens digit = homophone), ch 49 59 69, ph 79 89 99, nulls 10-90; 41 planet, zodiac and drawn signs for names (the Emperor, the Infanta, Tilly, Spinola, the States...). Groups separated by dots.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 90,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "on the same sheet",
+  "notes": "As written, 71 stands under both b and c; decoded as c."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "HCPortal record 519 'Not solved'; a partial gloss of the first name ('D a a i e l') on the leaf; no edition found.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "None for this target.",
+  "tools": [
+   "Pillow (crops)",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "claude-opus-5.5",
+   "two blind AI helpers (letter readers; the second also read the key)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Number lines transcribed blind by two AI helpers in turn; differences settled on crops; key read twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen test, time-stamped by DigiCert 04:09:30 GMT before decoding: German word coverage 0.538 against 1,000 shuffled keys (max 0.267), pass mark 0.40 and above every shuffled key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Read as German: 11 of 19 cipher words as transcribed; 15 of 19 with the README one-digit rule (Brier, werden, Francfurt, bald), applied after the test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "other"
+   ],
+   "what": "Independent check by an AI agent that did not build the target, with one blind helper: number lines and key read afresh from the Arcinsys image, scripts rerun twice with the same results, DigiCert stamp and manifest hashes verified, words recounted by the README rules (15 of 19); part coverage measured afterwards (verification/check_parts.py, not registered).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read with known key",
+  "method_basis": "The key written on the same sheet (Nr. 1219, image 0030) was applied as transcribed; the only period help on the leaf is the clear address above C1 and the partial gloss 'D a a i e l'.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.789,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_f30.txt: 19 cipher words; 11 read as transcribed and frozen; 15 with the README one-digit rule (Brier 92/42, werden 95/45, Francfurt 22/21, bald 77 or 74), applied after the test; holes: rüs[tet], the crescent sign, jubilirer, B[r]usel.",
+  "key": "partial",
+  "key_evidence": "key table on the same sheet",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "notes": "Frozen test passed (0.538 vs shuffled max 0.267, pass mark 0.40), recorded in verification/freeze. Under 80% with workable gaps: in progress.",
+  "gaps": [
+   {
+    "item": "end of T1 after 27 (fold and folded flap)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "last group of C3, in Br?ssel (torn edge)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "key entry of the crescent sign ('die her Staden?')",
+    "blocker": "illegible"
+   },
+   {
+    "item": "'jubilirer': C1 groups 17, 77, 82 against 14, 74, 83",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key and worked example of the Hesse-Kassel chancery under Landgrave Moritz, HStAM 4 d Nr. 1219, image 0030"
+   },
+   {
+    "who": "antal_eugen",
+    "role": "new cipher",
+    "note": "published the sheet with its image as Historic Ciphers Portal record 519 ('Not solved'); images also from the Hessisches Staatsarchiv Marburg's Arcinsys digital copy"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "transcriptions, frozen test and reading with AI agents (Claude Opus 5.5), 12 Dec 2026"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "nr1219-f30",
+    "label": "Number lines of HStAM 4 d Nr. 1219, image 0030 (two news items and an enciphered address)",
+    "transcription": "transcription_f30.txt",
+    "decryption": [
+     "decryption_f30_frozen.txt"
+    ],
+    "summary": "The Emperor is arming; the States [General] will soon march out and attack the Infanta near Brussels; the address Daniel Brier, jeweller at Frankfurt (the clear line above, enciphered).",
+    "language": "de",
+    "state": "read in part",
+    "cipher_words": 19,
+    "holes": 4,
+    "reading": "reading_f30.txt",
+    "translation": "f30_en.md"
+   }
+  ]
+ }
+}
