@@ -226,3 +226,58 @@ This comparison prompted the second look at the image, so it is not
 an independent confirmation of the new dot counts. The printed volume
 is a limited vocabulary sample and the marks separating the runs
 remain unassigned.
+
+## Testing the two verbs together
+
+I now favor *begeben … entschlossen* for samples 19 and 22, conditional
+on the intervening cup adding no letter. A parallel for the whole
+construction comes from Abelin, *Theatrum Europaeum* I (1635),
+[p. 334, DTA image 385](https://www.deutschestextarchiv.de/abelinus_theatrum_1635/385).
+The project’s cached DTA transcription has *sich zu begeben entschlossen*
+in a passage about going to a place in the Empire. See line 4137 of
+`de-dta-1630-1670.txt`, after marker `[334/0385]`. I used the transcription
+for this passage. I could not verify the DTA image directly.
+
+The word order also occurs with different meaning in a
+[report on the Bohemian coronation, printed p. 71](https://upload.wikimedia.org/wikipedia/commons/f/f7/Beitr%C3%A4ge_zur_Geschichte_der_Rebellion%2C_Reformation_des_Dreissigj%C3%A4hrigen_Krieges_und_der_..._%28IA_beitrgezurgesch00elvegoog%29.pdf#page=107).
+There *zu begeben, entschlossen were* concerns entering an alliance.
+The earlier mention of Prague in that sentence belongs to a different
+verb. The two words alone cannot supply the destination or even the
+kind of decision.
+
+### How restrictive are the outlines?
+
+From the repository root populate the two text caches with
+`python3 -m lang.corpora de-dta-1470-1610 de-dta-1630-1670`.
+From this folder run `python3 journey_pair.py`. It prints the input
+digests, lowercases the text, folds long s to s and u to v, and takes
+runs of letters. Punctuation and line breaks do not block a match.
+For every window of one to three tokens it tests the seven outlines
+of 19 followed by the twelve of 22. Word boundaries can fall anywhere.
+It also allows a single extra letter a–z in between, including all
+three readings of the cup (f, p, z). No preceding words are required.
+
+| Collection | Tokens | 19 with recorded points | 22 with recorded points | Combined |
+| --- | ---: | --- | --- | --- |
+| DTA 1470–1610 | 5,088,870 | begeben 561 | entschlossen 77 | none |
+| DTA 1630–1670 | 1,472,441 | begeben 595 | entschlossen 152 | begeben entschlossen once |
+
+With all dot counts withheld, 19 also admits *vogelen* in both
+collections and *vogeben* in the later one. Neither 22 nor the combined
+result changes. The single hit starts at zero-based token 258137.
+Neither collection supplies a hit with the extra letter. These results
+depend on the vocabulary and do not establish that the cup is a null.
+
+### What the handwriting leaves open
+
+Compare the tall opening and smaller second rise at x=1770–1802,
+y=1083–1109 on frame 4 with *hab* on C02 at x=1815–1846,
+y=603–624. The heights differ and the first stroke is faint in C02.
+I cannot securely attach a form of *haben* to the participle. At
+x=1848–1898 before *zu* there is a tall final stroke with another
+rise just to its left. Compare the simpler ending in *nit* before
+*allein* on B09 (x=1784–1809, y=962–980) and before *haben* on
+P06 (x=1371–1395, y=1440–1459). I cannot read a separate *nit*
+there, or securely read *mich*. The comparison supplies no basis
+to insert a negative. I leave the intervening handwriting open
+and translate the decision and the journey as separate fragments.

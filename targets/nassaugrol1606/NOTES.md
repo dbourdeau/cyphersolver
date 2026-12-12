@@ -76,6 +76,7 @@ if the trace in the fourth corner is a point. This is a conjecture.
 See [the manuscript comparisons](winter.md) for the measurements,
 the 1609 pronoun control, and the postscript ending *Sachen … ich*.
 Two [reopened point counts](winter.md#a-decision-about-the-journey) admit *entschlossen* on B15.
+The [phrase search](winter.md#testing-the-two-verbs-together) finds *begeben entschlossen* once, with no intervening letter. The cup stays open.
 The 78 samples now contain 312 fixed positions, 229 with unknown
 dot counts and six with open shapes.
 

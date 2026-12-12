@@ -25,7 +25,7 @@ to everything necessary] […] [concerning the common lands] and
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
-[probably or] middle of February […] [possibly frost, which could easily prevent it] […] [possibly resolved to set out] […] [meanwhile] […]
+[probably or] middle of February […] [possibly frost, which could easily prevent it] […] [to set out] […] [probably resolved] […] [meanwhile] […]
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
@@ -57,8 +57,10 @@ and the writer’s plans remains uncertain.
 
 > […] [?mich] zu **begeben** […] **[?entschlossen / entschleisen]** […] **[?mittelerzeit]** […]
 
-The [two possible verb forms](winter.md#a-decision-about-the-journey)
-leave open whether he has made the decision or is considering it.
+The [combined search](winter.md#testing-the-two-verbs-together) favors
+*entschlossen* if the mark between the two groups adds no letter. The
+handwriting leaves open whether he decided to travel. The [earlier
+infinitive reading](winter.md#a-decision-about-the-journey) still fits the grid.
 The [dot and letter checks](winter.md) distinguish the article from the
 guessed noun. The translation supplies “could” for sense.
 
