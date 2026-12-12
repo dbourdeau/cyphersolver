@@ -376,6 +376,30 @@
    "kind": "filed-elsewhere",
    "matches_commit": null,
    "reason": "the stamped STAMP_LOG.txt (log of an earlier attempt at 12:38:50 UTC that got no token) is filed as covered/STAMP_LOG.txt beside it, which matches the recorded hash; the STAMP_LOG.txt at this path is the log of the 12:39:48 stamp itself (timestamps/README.md, PR #1779)"
+  },
+  {
+   "manifest": "targets/castillo1527/verification/MANIFEST_v1.sha256",
+   "file": "lang/models.json",
+   "sha256": "af9a8408dda5d416d3518901e74adb731d57d9b7a871a876a33e731303b36db7",
+   "kind": "edited-after",
+   "matches_commit": "df35e0bb8ba",
+   "reason": "deliberate later edit: the Abbasid Arabic model ar-jahiz was added to the shared registry for PERF 844 (30c278684d6, #2003); the recorded hash matches the file at df35e0bb8ba (2026-12-08)"
+  },
+  {
+   "manifest": "targets/castillo1527/verification/MANIFEST_v1.sha256",
+   "file": "lang/sources.json",
+   "sha256": "52f2c891c690de476ed568aad0c38585ecf4ce1dbb48471d596d67a6cbd06de2",
+   "kind": "edited-after",
+   "matches_commit": "df35e0bb8ba",
+   "reason": "deliberate later edit: the corpus for the ar-jahiz model was added to the shared registry for PERF 844 (30c278684d6, #2003); the recorded hash matches the file at df35e0bb8ba (2026-12-08)"
+  },
+  {
+   "manifest": "targets/macdonald1891_tupper/SHA256SUMS",
+   "file": "targets/macdonald1891_tupper/profile.json",
+   "sha256": "2650c58e55ca1850266c0dab8a6c87263b27ca85abdab4b48fe8375eb6c780f5",
+   "kind": "edited-after",
+   "matches_commit": "932c698d404",
+   "reason": "deliberate later edit: the maintainer review of #1995 added the reading_review block (fb96cd8cc66); the recorded hash matches the file at 932c698d404 (2026-12-11)"
   }
  ]
 }
