@@ -1,0 +1,1 @@
+*[To] 8nq, 3ga, 8da from OVU, no. 91, 69 groups, 30 June, 22.30.* By order of the army commander, report by *12* o'clock on 1 [J]uly the returns of tro[ph]ies from 1 to 30 June inclusive. *No. 1914/mob.* Chief of staff of the 12th Army Sedachev; deputy commissar of the army staff Krauklis.
