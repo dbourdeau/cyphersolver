@@ -25,6 +25,8 @@ import random
 import re
 import statistics
 import sys
+from functools import lru_cache
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -203,6 +205,14 @@ def second_copy(folder, order):
     return plain
 
 
+@lru_cache(maxsize=1)
+def score_model():
+    wiki = load_frozen_wikipedia()
+    heldout = translit_1921(wiki[int(len(wiki) * 0.6):], 2026, False)
+    _, prob = build_kn_probs(heldout, 4)
+    return heldout, np.log(np.maximum(prob[4], 1e-12)).ravel()
+
+
 def run(here, docs, extra=None, sub='', others=()):
     """Replay the listed telegrams of a folder (in here/sub/<id>); others are documents of the folder replayed by
     its own code. Returns (words read, cipher words) over the counted texts."""
@@ -210,12 +220,9 @@ def run(here, docs, extra=None, sub='', others=()):
     controls = json.loads((here / 'controls.json').read_text(encoding='utf-8'))
     profile = json.loads((here / 'profile.json').read_text(encoding='utf-8'))
     texts = {t['doc']: t for t in profile['outcome']['texts']}
-    assert set(keys) == set(docs) == set(controls)
+    assert set(keys) - set(others) == set(docs) == set(controls)
     assert {r['catalogue'] for r in rows(here / 'sources.tsv')} == {d['id'] for d in profile['documents']} == set(texts) == set(docs) | set(others)
-    wiki = load_frozen_wikipedia()
-    heldout = translit_1921(wiki[int(len(wiki) * 0.6):], 2026, False)
-    _, prob = build_kn_probs(heldout, 4)
-    log_prob = np.log(np.maximum(prob[4], 1e-12)).ravel()
+    heldout, log_prob = score_model()
     total_words = total_read = 0
     print('telegram  slots  z2000  z200  edition z200  shuffle z200  blind (first)  blind (collated)  edition words read')
     for ident in docs:
@@ -321,6 +328,129 @@ def check_reception(ident, folder, plain):
     print('    6243: the three clauses of the 1920 press release lie in order in the edition')
 
 
+def transcription_fields(path):
+    return [field.replace('G', 'q') for line in path.read_text(encoding='utf-8').splitlines()
+            if not line.startswith('#') for field in line.split()]
+
+
+def check_pair_table(folder, edition, typed, manuscript):
+    """Account for each raw field and each placed cell in all three full grids."""
+    raw = {
+        'T': transcription_fields(folder / 'typed_reception.txt'),
+        'S': transcription_fields(folder / 'manuscript_reception.txt'),
+    }
+    used = {'T': [], 'S': []}
+    table, left = (folder / 'pairs.tsv').read_text(encoding='utf-8').split('\n\n# fields left out\n')
+    groups = list(csv.reader(table.splitlines()[1:], delimiter='\t'))
+    placements = {(r['group'], r['copy']): r for r in rows(folder / 'placements.tsv')}
+    end = 0
+    for number, bounds, ti, t, si, m, text, rule, _ in groups:
+        start, stop = map(int, bounds.split('-'))
+        stop += 1
+        assert start == end and int(number) == (start // 5) + 1, (folder, number)
+        end = stop
+        n = stop - start
+        c = edition[start:stop]
+        adjustment = placements.pop((number, 'collated'), None)
+        if adjustment:
+            assert text == adjustment['before']
+            text = adjustment['after']
+        assert c == text and 0 < n <= 5, (folder, number)
+        for copy, index, field, aligned, label in (
+            ('T', ti, t, typed[start:stop], 'typed'),
+            ('S', si, m, manuscript[start:stop], 'st3' if folder.name == '6282' else 'st13'),
+        ):
+            indices = list(map(int, index.split(','))) if index else []
+            used[copy].extend(indices)
+            assert ' '.join(raw[copy][i - 1] for i in indices) == field, (folder, number, copy)
+            if (number, label) in placements:
+                assert placements.pop((number, label))['after'] == aligned, (folder, number, copy)
+            expected_field = adjustment['after'] if adjustment and field == adjustment['field'] else field
+            if len(field) == n:
+                assert aligned == expected_field, (folder, number, copy)
+            # Irregular fields can lose surplus letters or receive blank padding.
+            # They cannot supply an alphabetic character absent from the raw field.
+            letters = iter(field.replace(' ', ''))
+            assert all(any(letter == x for letter in letters) for x in aligned if x != '?'), (
+                folder, number, copy, field, aligned)
+        if rule == 'R1':
+            assert t == c
+        elif rule == 'R2':
+            assert m == c
+        else:
+            assert rule == 'R3'
+            assert all(x in pair for x, pair in zip(c, zip(typed[start:stop], manuscript[start:stop])))
+    assert end == len(edition) and not placements
+    for row in csv.DictReader(left.splitlines(), delimiter='\t'):
+        i, copy = int(row['index']), row['copy']
+        assert row['reason'] and raw[copy][i - 1] == row['token']
+        used[copy].append(i)
+    for copy, fields in raw.items():
+        assert sorted(used[copy]) == list(range(1, len(fields) + 1)), (folder, copy)
+
+
+def run_two_receptions():
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    profile = json.loads((HERE / 'profile.json').read_text(encoding='utf-8'))
+    texts = {t['doc']: t for t in profile['outcome']['texts']}
+    _, log_prob = score_model()
+    total_read, total_words = 0, 0
+    for ident in TWO_RECEPTIONS:
+        folder, key = HERE / ident, keys[ident]
+        order = key['readout_order_zero_based']
+        assert sorted(order) == list(range(key['width']))
+        assert key['same_order_as'] in TELEGRAMS
+        assert order == keys[key['same_order_as']]['readout_order_zero_based']
+        check_manifest(folder)
+        streams = [stream(folder / f'ciphertext{suffix}.txt') for suffix in ('', '_typed', '_manuscript')]
+        assert len(set(map(len, streams))) == 1 and set(''.join(streams)) <= set('abcdefghijklmnopqrstuvwxyz?')
+        check_pair_table(folder, *streams)
+        plaintexts = []
+        for n, (suffix, cipher) in enumerate(zip(('', '_typed', '_manuscript'), streams, strict=True)):
+            plain = dec_col(cipher, order)
+            assert plain == stream(folder / f'decryption{suffix}.txt') and enc(plain, order) == cipher
+            plaintexts.append(plain)
+            score = lp4(plain, log_prob)
+            mean, sd, limit = random_baseline(cipher, order, int(ident) + n, 2000, log_prob)
+            swaps = []
+            for a, b in combinations(range(len(order)), 2):
+                altered = order.copy()
+                altered[a], altered[b] = altered[b], altered[a]
+                swaps.append(lp4(dec_col(cipher, altered), log_prob))
+            assert score > max(limit, max(swaps)), (ident, suffix)
+            print(f'{ident}{suffix or "_collated"}: {len(cipher)} cells, z={(score - mean) / sd:.2f}, beats 2,000 random orders and {len(swaps)} single swaps')
+
+        plain, typed, hand = plaintexts
+        exact, assigned, end = 0, 0, 0
+        gaps = []
+        for row in rows(folder / 'alignment.tsv'):
+            start, stop = int(row['start']), int(row['end'])
+            assert start == end < stop
+            end = stop
+            assert (row['raw'], row['raw_t'], row['raw_b']) == (plain[start:stop], typed[start:stop], hand[start:stop])
+            if row['strict'] == 'separator':
+                assert row['latin'] == 'x' and stop == start + 1
+                continue
+            if not row['latin']:
+                assert row['reading'] == '[…]' and row['strict'] == '0'
+                gaps.append(stop - start)
+                continue
+            assigned += 1
+            supported = all(letter in (a, b) for letter, a, b in
+                            zip(row['latin'], typed[start:stop], hand[start:stop], strict=True))
+            certain = supported and '[' not in row['reading'] and row['latin'] != 'tavronskih'
+            assert str(int(certain)) == row['strict'], (ident, row)
+            exact += int(certain)
+        assert end == len(plain)
+        words = assigned + len(gaps)
+        assert (texts[ident]['cipher_words'], texts[ident]['holes'], texts[ident]['read_share']) == (
+            words, words - exact, round(exact / words, 6))
+        total_read += exact
+        total_words += words
+        print(f'{ident}: {exact}/{assigned} assigned words, {len(gaps)} unknown-extent gaps {gaps}; read bar {exact}/{words}')
+    return total_read, total_words
+
+
 # Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (the seven
 # added in December 2026): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
@@ -333,7 +463,7 @@ SOURCES = {'key': 'keys.json', 'transcription': '<telegram>/ciphertext.txt (and 
 
 def _latin_folders():
     out = []
-    for ident in TELEGRAMS:
+    for ident in TELEGRAMS + TWO_RECEPTIONS:
         al = HERE / ident / 'alignment.tsv'
         if al.exists() and 'latin' in al.read_text(encoding='utf-8').split('\n', 1)[0].split('\t'):
             out.append(ident)
@@ -341,6 +471,8 @@ def _latin_folders():
 
 
 def _cells(ident):
+    if ident in TWO_RECEPTIONS:
+        return tuple(stream(HERE / ident / f'decryption_{which}.txt') for which in ('typed', 'manuscript'))
     plain = stream(HERE / ident / 'decryption.txt')
     second = stream(HERE / ident / 'copy_b' / 'decryption.txt') if (HERE / ident / 'copy_b').is_dir() else None
     return plain, second
@@ -420,6 +552,8 @@ def reading():
                 words.append('x' if 'x' in (cells + alt) else '[x]')
             elif not row['latin']:
                 words.append('#' * (b - a))     # an unread stretch: one hole per cell
+            elif ident in TWO_RECEPTIONS and row['latin'] == 'tavronskih':
+                words.append('[tavronskih]')
             else:
                 words.append(_bracket(row['latin'], cells, alt))
         out[ident] = ' '.join(words)
@@ -427,13 +561,15 @@ def reading():
 
 
 TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246', '6607', '6606', '6277']
-SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608'), ('6277', '6607')]
+TWO_RECEPTIONS = ['6282', '6611']
+SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608'), ('6277', '6607'), ('6282', '6244'), ('6611', '6217')]
 POLYPHONY.update(_poly())
 
 
 def main():
-    read, words = run(HERE, TELEGRAMS, check_reception)
-    check_share(HERE, read, words)
+    read, words = run(HERE, TELEGRAMS, check_reception, others=TWO_RECEPTIONS)
+    new_read, new_words = run_two_receptions()
+    check_share(HERE, read + new_read, words + new_words)
     keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
     for a, b in SAME_ORDER:
         assert keys[a]['readout_order_zero_based'] == keys[b]['readout_order_zero_based'], (a, b)

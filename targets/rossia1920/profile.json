@@ -1,7 +1,7 @@
 {
   "target": "rossia1920",
   "schema_version": 1,
-  "title": "Twelve ROSSIA telegrams from Chicherin to Litvinov (Moscow to Copenhagen), February–May 1920, in Polish intercepts",
+  "title": "Seventeen ROSSIA telegrams to Litvinov (Moscow to Copenhagen), February–May 1920, in Polish intercepts",
   "documents": [
     {
       "id": "6245",
@@ -453,6 +453,66 @@
         "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=6",
         "notes": "Full body and witness transcriptions are linked in outcome.texts."
       }
+    },
+    {
+      "id": "6282",
+      "read": "read in part",
+      "date": "1920-03-01",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 67, 69–71, dispatch 465 (series 290).",
+      "country": "Soviet Russia",
+      "route": "Lev Karakhan → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and service text. No parallel plaintext located."
+      },
+      "length": {
+        "tokens": 783,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "6282/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=67",
+        "notes": "Full bodies of the typed and handwritten receptions. Second witness: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=69."
+      }
+    },
+    {
+      "id": "6611",
+      "read": "read in part",
+      "date": "1920-04-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/6, PDF pp. 109–110, series 480.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and service text. No parallel plaintext located."
+      },
+      "length": {
+        "tokens": 810,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "6611/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=110",
+        "notes": "Full bodies of the typed and handwritten receptions. Second witness: https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=109. The handwritten close has 7 April, with its middle number digit uncertain (9[2?]3)."
+      }
     }
   ],
   "system": {
@@ -482,7 +542,7 @@
       "exists": "unknown",
       "found": "after reading",
       "used": false,
-      "where": "No earlier reading of eleven of the twelve telegrams was located in the recorded searches (PRIOR_ART.md). For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open. Printed diplomatic notes and Karjalan Aamulehti (30 March 1920, p. 2) corroborate the April installments. Searches found no earlier reading of either intercept. The first paragraph condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages. The printed appeal was found after decryption."
+      "where": "No earlier reading of eleven of the twelve telegrams was located in the recorded searches (PRIOR_ART.md). For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open. Printed diplomatic notes and Karjalan Aamulehti (30 March 1920, p. 2) corroborate the April installments. Searches found no earlier reading of either intercept. The first paragraph condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages. The printed appeal was found after decryption. No earlier reading of 6282 or 6611 was located in the documented searches. Complete Izvestia issues, the Nowik annex and the relevant British decrypts remain open."
     },
     "inputs": [
       "images",
@@ -626,22 +686,32 @@
       "kind": "reading",
       "what": "Read with the 29-column order first recovered on 6607. A separate ciphertext-only search of one full collation returned the same order. The first paragraph condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Collated both receptions of 6282 and 6611 and applied the unchanged keys from 6244 and 6217. Replayed the full grids and tested the constrained readings against the second reception and a separately transcribed text.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib.",
+    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib. 6282 and 6611 were read with the known orders from 6244 and 6217, respectively.",
     "key_file": "keys.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.487869,
+    "fraction_read": 0.523496,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "925 of 1896 cipher words read, counted by replay.py over the fifteen editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283, 6603 and 6277, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes.",
+    "fraction_read_source": "1114 of 2128 cipher words read across the seventeen editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283, 6603, 6277, 6282 and 6611, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes. The unread stretches of 6282 and 6611 each count as one hole of unknown word extent.",
     "verification": [
       "key confirms",
       "matched control",
@@ -658,7 +728,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-12",
-        "note": "AI-assisted readings of the fourteen CAW telegrams, the collation against the scans, and the identification of the 1920 press passage in 6243 and of the printed first paragraph of 6244."
+        "note": "AI-assisted readings of the CAW telegrams, the collation against the scans, and the identification of the 1920 press passage in 6243 and of the printed first paragraph of 6244."
       },
       {
         "who": "bourdeau",
@@ -1005,6 +1075,46 @@
         "holes": 50,
         "read_share": 0.615385,
         "note": "80 of 130 cipher words exact. An aligned word counts if all its letters stand in the received text. Corrected and uncertain words are holes. Name markers and clear service text are excluded. A letter may stand in either reception."
+      },
+      {
+        "doc": "6282",
+        "label": "6282 · 1920-03-01 · Lev Karakhan → Maxim Litvinov (Copenhagen)",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "6282/typed_reception.txt",
+          "6282/manuscript_reception.txt",
+          "6282/ciphertext.txt"
+        ],
+        "decryption": "6282/decryption.txt",
+        "reading": "6282/reading_ru.md",
+        "translation": "6282/translation_en.md",
+        "summary": "Karakhan discusses the release of neutral nationals, prisoner repatriation, and the foreign offices of the cooperatives. He says release will not [begin] until the agreement reaches Moscow. The letters of тавронских are attested, but its meaning remains open.",
+        "cipher_words": 114,
+        "holes": 20,
+        "read_share": 0.824561,
+        "note": "94 of 113 assigned cipher words stand letter for letter across the two receptions. The 1 unread stretch (10 cells) has unknown word extent. The read bar counts one hole per bare unread mark."
+      },
+      {
+        "doc": "6611",
+        "label": "6611 · 1920-04-06 (typed preamble) · Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "6611/typed_reception.txt",
+          "6611/manuscript_reception.txt",
+          "6611/ciphertext.txt"
+        ],
+        "decryption": "6611/decryption.txt",
+        "reading": "6611/reading_ru.md",
+        "translation": "6611/translation_en.md",
+        "summary": "Chicherin reports that Denmark bars Krasin from entering Copenhagen and that Harrison has been released. The relation of the German Communists to the Danish strike is uncertain. The Japanese hegemony and Siberian insurgents fragments are separated by an unread stretch. The request for materials from [Martens] is a candidate. The typed preamble gives 6 April and the handwritten close gives 7 April.",
+        "cipher_words": 118,
+        "holes": 23,
+        "read_share": 0.805085,
+        "note": "95 of 115 assigned cipher words stand letter for letter across the two receptions. The 3 unread stretches (11, 5, 16 cells) have unknown word extent. The read bar counts one hole per bare unread mark."
       }
     ],
     "gaps": [
@@ -1067,12 +1177,22 @@
         "item": "6277: wrong letters in the two receptions, remaining uncertain strokes and the spoken indicator",
         "blocker": "needs-physical-access",
         "detail": "The original sender’s copy or a historical decipherment would resolve the unread or ambiguous letters and the service figures."
+      },
+      {
+        "item": "6282: ten unread cells after Berkenheim; meaning of тавронских; editorial repairs",
+        "blocker": "needs-physical-access",
+        "detail": "Both receptions were compared. A sender's copy or another contemporary witness could resolve the wording."
+      },
+      {
+        "item": "6611: three unread stretches; candidate grammar and restorations; handwritten close",
+        "blocker": "needs-physical-access",
+        "detail": "The 6 April preamble and 7 April close disagree. A Soviet outgoing register or fuller intercept could resolve the date and passages."
       }
     ],
-    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence.",
+    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps.",
     "parts": [
       {
-        "label": "Russian text of the twelve telegrams",
+        "label": "Original Russian ciphertext-only readings",
         "method": "key recovered from ciphertext-only",
         "extent": "partial",
         "basis": "Columnar orders fitted on the intercepts (6243, 6245, 6217, 6284, 6604, 6244, 6276, 6283, 6246); 6243, 6245 and 6217 collated against the scans."
@@ -1106,6 +1226,12 @@
         "method": "read with known key",
         "extent": "partial",
         "basis": "Read with the 29-column order first recovered on 6607. A separate ciphertext-only search of one full collation returned the same order. The first paragraph condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages."
+      },
+      {
+        "label": "6282 and 6611: two receptions each",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Frozen column orders of 6244 and 6217 read each reception and its collated body independently. Both bodies were transcribed, aligned and checked against their archival witnesses."
       }
     ]
   }
