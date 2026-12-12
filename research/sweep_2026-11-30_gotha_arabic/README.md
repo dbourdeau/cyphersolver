@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [The missing middle row on Paris view 76](middle.md) · A likely line break and a revised count of the looped stems in D.
+
 > [The triangle before the third writing](triangle.md) · Completing Paris E and comparing the short row below with Gotha 106v.
 
 > [The Raven Well and seven measures of dinars](raven_well.md) · Two separate entries and another copy of the last three panels on Paris view 63.
