@@ -97,3 +97,69 @@ each file's header.
 - [n/a] print: not needed for the reading; printed sources for Seure's embassy not searched
 - [x] key-rebuild: done by the contributor (annealing from cribs, manual correction)
 - [n/a] retry: the contributor's held-out section and the three witnesses of one text already cross-check the key; the remaining unread signs are damaged
+
+## Collation of clipped rows, 12 December 2026
+
+Run `python collate.py` in this directory (Python 3.10+). The script checks 397 rows
+against Robinson's transcription, key and published output choices, regenerates
+[parallel.tsv](parallel.tsv) and tests the comparison on known positions.
+The table gives the row and one-based sign index of each gap and where the matching
+text starts in both other copies. These are proposed **textual supplements**.
+All 27 damaged positions remain open at the symbol level.
+
+| View and row | Local reading with proposed supplement | Minimum emitting signs for supplement |
+|---|---|---|
+| 78L 4 | ius[?ques] a Seuille | 2 |
+| 78L 5 | du ro[?y] Philipe | 1 |
+| 78L 15 | ne uou[?la]nt poinct | 2 |
+| 78L 24 | puis[?que ce] nest pas | 2 |
+| 82L 25 | aporte [?a] Seuille | 1 |
+| 82L 38 | les ans pase[?z] mais | 1 |
+| 83L 17 | deux m[?es]chans nauires | 2 |
+| 83L 23 | de grande ualle[?u]r | 1 |
+
+The clearest warning about counting gaps is no. 41 row 24. In no. 43 view
+82R row 18 positions 17–18 and no. 44 A row 40 positions 8–9 the sequence is
+`P|s`, giving `que|ce`. No single known sign gives `quece`. The clear copy
+on [86R](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f086.jpg)
+also has *puisque ce* near the foot of the first paragraph. A single placeholder in
+no. 41 could cover multiple signs or a different spelling. The table's minimum
+assumes the exact supplied letters and only known key values.
+
+Conversely, the only assigned sign for *z* is `n`. Both parallel rows have it
+after *pase*, and the clear copy on 86R has *passez*. At the end of 82L row 38
+there is a short stroke beyond `q`, insufficient to identify `n`. The next row
+begins `P|tri` (cancelled), followed by `ff_curl` (*mais*). On
+[87L](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f087.jpg)
+the opening lines support *meschans* and *valleur*. These checks use the clear
+copy of the same letter and do not constitute independent testimony to events.
+
+### Method and controls
+
+I inspected the gutter of [78L](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f078.jpg),
+[82L](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f082.jpg)
+and [83L](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f083.jpg)
+(BnF fr. 3151, Gallica btv1b9059865k). Mirroring and enhancing show-through
+on the reverse views 77R, 81R and 82R reproduced nearby strokes but did not
+recover whole missing shapes. The paired text can still constrain the readings.
+
+Compare exact deciphered letters across rows. Ignore nulls and cancellations,
+block matches through bracketed outputs and require a unique span of 1–6 letters
+in each other copy with identical text between matching flanks. Try 10 down to
+7 letters per side. Six admitted a misleading parallel for 82L 6 (*ilz pensoient*
+in the Oran passage instead of the earlier naval report), so the cutoff is exploratory.
+For each known emitting position, hide its entire output and apply the same test.
+
+| Copy | Exact | Different | No proposal |
+|---|---:|---:|---:|
+| 41 | 748 | 38 | 1,006 |
+| 43 | 753 | 36 | 2,651 |
+| 44 | 750 | 3 | 1,089 |
+
+Variants and omissions remain possible. These counts describe overlapping passages
+and cannot estimate the probability that a clipped row has a particular spelling.
+The input has 9,405 positions, 8,857 signifying, 8,819 assigned without brackets
+(99.57% before and after), 28 unread including N10_4 and ten contextual.
+The replay retains Robinson's zero output for `P` at 39 row 4 position 19.
+The sign is visible in view 72 and there is no following `tri`. The printed key
+would give *que* there. I left this editorial exception and all source files intact.
