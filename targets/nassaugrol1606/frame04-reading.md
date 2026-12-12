@@ -1730,9 +1730,64 @@ final e. The account concerns an earlier generation. In the present
 family, [Cuno's account of the division in 1607](https://www.licht-und-recht.de/sonstige/Cuno__Gedaechtnisbuch_3.4.pdf#page=39)
 lists five sons including Wilhelm Ludwig. That leaves four brothers
 besides the writer. The other possibility, a group of four including
-the writer, cannot be excluded. The marks before the numeral remain
-unresolved. Neither the number of heirs nor the plural address to two
-brothers supplies a pronoun.
+the writer, cannot be excluded. The dot group now favors including the writer, subject to
+the uncertainties below.
+
+### The pronoun before four
+
+A possible continuous reading across the right margin of B03 and
+the left margin of B04 is
+
+> **[?dieweil]** aber **[?rhatsam]** […] [?daß] **[?wir] [?4] [?gebrvdere]**
+> zu samen [?seyn], und alle **[?nottvrft]** […] [?gemeinliche] Lande
+> [?angehende] **[?verrichten]** und [?in] **[?ordnvng bringen megen]**.
+
+Check the return to x=1300–1490, y=819–850 on
+[frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg).
+The tall initial at left and low following strokes suggest *zu samen*.
+The next short word has a descending stroke and a following pause.
+Its ending is difficult. For the second half compare
+[the two infinitives and modal](#necessities-in-the-opening).
+A plural subject fits this construction. The grammar alone allows
+either *wir* or *Sie*.
+
+On [C 667 frame 55](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00055.jpg)
+crop x=550–710, y=797–1072. The entry beside *wir* has eight peripheral
+points and a central dot. Compare the hollow forms for *Sie*, the
+smaller hollow ring for *Er* and five points for *ich*. Between the
+handwriting and the four bars on B03, a clear mark at (1841,825)
+falls inside a possible ring. The western side is much darker than
+the eastern side. A central point favors *wir* over the hollow forms.
+The upper and right traces matter because the five most conspicuous
+marks alone do not establish the full pattern.
+
+Run `python brother_dots.py /path/to/s995` with the native frame 4
+JPEG and [frame 3](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00003.jpg).
+The script measures the darkest pixel in each 3 × 3 patch against
+the median of the surrounding 16 pixels. Higher values mean darker
+ink relative to the immediate background. Sites were picked visually
+with both photographs available. The last column tests moving the
+frame 3 coordinates one pixel right.
+
+| Site clockwise | Frame 4 | Frame 3 (−1,−11) | Frame 3 (0,−11) |
+| --- | ---: | ---: | ---: |
+| NW | 62 | 58.5 | 63 |
+| N | 19 | 11.5 | 9.5 |
+| NE | 13 | 20 | 14.5 |
+| E | 12 | 6 | 7 |
+| SE | 11.5 | 9.5 | 9 |
+| S | 23 | 32.5 | 35 |
+| SW | 18.5 | 40 | 40 |
+| W | 145 | 108 | 106 |
+| Center | 42.5 | 42.5 | 46 |
+
+In the gap toward the numeral (x=1852–1857, y=819–830 on frame 4)
+the maxima are 8, 12 and 21. Widening the strip to x=1851–1859
+raises them to 37, 26.5 and 33. The center survives both comparisons.
+E and SE fall within the local variation on frame 3. Both images
+record the same ink and blemishes. This leaves the outer count
+uncertain and *wir* conjectural. The identities of the other brothers
+cannot be recovered from the numeral.
 
 ### Checking the ninth and eighth cells separately
 

@@ -30,3 +30,4 @@
 - 2026-12-12 — Compared 1606 samples 1, 2, 65 and 67 with 72 crops from the numbered 1609 letter. The proposed siege term wins the prefix search across both images, but cell 3 still favors the copied corner. No consistent verb. See sibling_shapes.py and postscript-65.md.
 - 2026-12-12 — Compared sample 74 with 30,377 nine-letter forms, withheld 1609 group 33 and shifted both crops. Checked earlier Nassau usage. Added “possibly brothers” without changing the box at 8 or assigning the preceding dots.
 - 2026-12-12 — Transcribed C01–08 into B01 and translated the opening. Checked letter CCCXLVI, pp. 383–384, for the address, date and travel verbs. Retained the five cells of alhie and the written date.
+- 2026-12-12 — Measured B03 against the neighboring gap on frames 4 and 3 with brother_dots.py. Indexed tentative wir and joined the clause over the B03–05 line breaks. Left sample 74 unchanged.

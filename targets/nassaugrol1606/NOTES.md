@@ -106,3 +106,10 @@ the writer’s wish to see his father again from the plans for his own
 journey. [A 1607 letter](dateline-replay.md#a-single-date-in-1607) to
 his brothers supplies a single Old Style date and two arrival phrases.
 The calendar and the subject of the arrival at Grol remain open.
+
+## 12 December 2026 · Who would meet?
+
+[The dots before four](frame04-reading.md#the-pronoun-before-four)
+favor “we four brothers”. If so, the writer includes himself among
+the four. Two weak peripheral marks and the disputed letter in
+*gebrvdere* keep the phrase conjectural.

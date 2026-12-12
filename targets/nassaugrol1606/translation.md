@@ -14,7 +14,10 @@ will, we must […] submit to it with filial patience.
 
 [Opening, lines C01–08](frame04-reading.md#the-opening-in-ordinary-script)
 
-As for my journey, […] my affairs […] [possible] […] [advisable] […] [four] [possibly brothers] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
+As for my journey, […] my affairs […] [possible] […]
+[advisable] […] [that we four brothers be together] and [may attend
+to everything necessary] […] [concerning the common lands] and
+[put it in order], and Ernst Casimir […] for some time yet at The Hague
 […] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
 […] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
