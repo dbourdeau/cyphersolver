@@ -353,3 +353,7 @@ The five listed items are other manuscripts. The PARES check timed out.
   supply complementary consonant and vowel evidence. The
   vowel of the second instance remains context-dependent
   in the language models.
+
+- 2026-12-12 — Compared r.16.10–11 with r.12.4 on the recto plate. The adjacent 24 and 64 support keeping 24 in the transcription.
+- 2026-12-12 — Withheld both personas, the first por and later pueblos. Either face and either list allow only personas for ?ersonas.
+- 2026-12-12 — Tried one-digit neighbors of 24 at 3, 202 and 431. Only 202 gives a regional word. The project list admits alternatives. See CHECKS.md.

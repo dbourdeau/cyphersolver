@@ -339,6 +339,24 @@
       ],
       "what": "Checked collisions across the date, freight, capacity, price and town spans together. The first proposed pueblos adds two exceptions. See joint_check.py and CHECKS.md.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared 24 and 64 side by side at 269–270 with the written 24 at 202 on the Mena García recto plate.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Withheld both personas and the accepted por and pueblos. Each face gives ?ersonas and personas. Both lists support the singleton 64 as p.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Enumerated known one-digit neighbors of 24 in digit_control.py. Only por matches the regional list at 202. Neither 3 nor 431 gives a word by that change alone.",
+      "result": "partial"
     }
   ],
   "outcome": {
