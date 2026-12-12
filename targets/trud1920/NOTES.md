@@ -1,0 +1,66 @@
+# Two Soviet TRUD field radiograms, 30 June and 3 July 1920
+
+Status: read in part.
+
+Pairs of digits stand for Russian letters. TRUD was a Red Army field cipher of the South-Western Front in the summer of 1920; two of the sheets name it in clear ("kawycki trud kawycki" on 6964, "trud" on 6965). The table comes from the Polish cipher office's pencil decipherment of another TRUD radiogram, catalogue 6986 (relay 324 of 12 July 1920). The two telegrams here, ten to twelve days older, write every number one higher than 6986 does: a written pair p is read as the table letter at p + 99 (mod 100), "shift 99". The pairs restart after every figure or word sent in clear and after zero padding. A third telegram of the same days, 6964, reads the same way but is not included (its directive number and surnames are not settled). The NATISK table of [natisk1920](../natisk1920/NOTES.md) is a different table, so TRUD has its own folder.
+
+| Catalogue | Date | Correspondents | Cipher words read | State | Contents |
+|---|---|---|---:|---|---|
+| [6957](https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=122) | 30 Jun 1920 | staff of the 12th Army (OVU) → 8 NQ, 3 GA, 8 DA | 21 of 25 | read in part | By order of the army commander, report by 12 o'clock on 1 July the returns of trophies for 1–30 June; signed Sedachev, chief of staff of the 12th Army, and Krauklis. |
+| [6965](https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=33) | 3 Jul 1920 | field staff of the 1st Cavalry Army (PRIMA) → KWINTA, no. 90, part 1 | 13 of 24 | read in part | From Novograd-Volynsk: a unit reached and occupied the district of Gorodishche, Andruseev and Sinev; after a gap in reception, Goshcha and Simonovo, and contact with the 44th Rifle Division. |
+
+In all, 34 of 49 cipher words are read (69.4%). Each exact word of the cipher segments (`strict_words.tsv`) is one read word; the other letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the rule of natisk1920). For 6957, which survives in two copies, a letter counts as received when it stands in either copy. `replay.py` measures these figures and checks them against profile.json. [6957 Russian](telegrams/6957/reading.md) · [English](telegrams/6957/translation.md) · [6965 Russian](telegrams/6965/reading.md) · [English](telegrams/6965/translation.md).
+
+Grzegorz Nowik (2004) quotes the trophy-return order in 6957 and passages of the 3 July operational report matching 6965 in Polish. He also records the Cipher Bureau's distribution of the TRUD key on 7 July. *Bitwa o Ukrainę*, part 3/2 (Nowik and Tym, eds., 2020), prints the Bureau's Polish translation of the 10 July report used here as source 6986. This edition contributes the digit transcriptions (with two copies collated for 6957), the partial Russian readings, and the pair-table reconstruction, corrections and shift evidence from the archive. The printed excerpts were found after the readings. [Publication evidence](PRIOR_ART.md#polish-editions).
+
+## The table
+
+`frozen/key.json` holds three layers:
+- **gloss**: the 37 pairs that carry one letter each in the Polish pencil gloss on 6986 p. 45 (`frozen/gloss_p45.tsv`, as transcribed by an earlier lane; uncertain letters and overwritten digits left out).
+- **corrected**: 85 is л, not т. The gloss has т for 85 once, in пять; 44 places need л (июля, полк, Малынская, Новоград-Волынск, занял…).
+- **added**: nine values found from contexts: 37 с, 29 к, 59 ш, 67 м, 73 ю, 43 у, 65 щ, 27 и, 23 е. `evidence/table_values.txt` lists every occurrence in 6986 and in the three telegrams of 30 June–3 July. Most of them occur in 6986 many times (с 33, к 25, м 13, ю 8, ш 7). The weakest are 27 и and 23 е (three and four occurrences, one of them in 6965) and 65 щ (two in 6986).
+
+The counts use the full table. The values added from contexts that include these telegrams make some of their exact words partly self-supporting (for example сообщите, which needs 65 щ). The shift test below uses the gloss layer alone, which owes nothing to 6957 or 6965.
+
+## Verification
+
+Run `python3 targets/trud1920/replay.py` from the repository root. It checks the frozen files against `frozen/SHA256SUMS`, rebuilds the gloss layer from p. 45 and tests it on the separate gloss of p. 47 (27 of the 29 letters whose pair it has). It then checks every tape's segments against its transcription, decodes them and the exact words, measures the counts, and scores the text with a Russian letter-trigram model (the Wikipedia corpus of stomoniakov1921, reduced to 30 letters as in natisk1920/check_blind.py):
+
+| Catalogue | Gloss table alone: gain at shift 99 | Best other shift | Full table: gain | Best of 1,000 pair shuffles |
+|---|---:|---:|---:|---:|
+| 6957 | 39.2 bits | 5.4 | 99.2 | −26.2 |
+| 6965 | 32.1 bits | 3.2 | 27.6 | −29.7 |
+
+Two more checks come from outside the reading:
+- **The primary copy of 6957.** The reading was made on the second copy of 6957 (.667/2 pp. 72–73, read by the reading lane). It emended nine pairs from the sense. The catalogue's primary copy (.667/1 pp. 122–123, station no. 7, operator Fabia) was not reachable for that lane; it was read for this edition and collated (`telegrams/6957/primary_copy`). It has the emended number itself in seven of the nine pairs: 68 (часа[м]), 22 (сведени[я]), 26 ([о]), 56 (т[р]офеях, two digits not received in the second copy), 76 (о[т]), 34 (о[д]ин), 48 (краукл[и]с). In the other two (п[р]иказанию, и[ю]ля) it agrees with the second copy or has another wrong number. It writes 80216 where the second copy has 30266, so the first group of командарма stands only in the second copy.
+- **The names.** Sedachev was chief of staff of the 12th Army; he also signs natisk1920's 6980. Krauklis signs as military commissar beside Sedachev in a 1920 document printed in *Гражданская война на Украине* (1967), as a Google Books snippet shows; the deputy title in 6957 is not checked. The places of 6965 are neighbouring villages on the Goryn (none was given to the decoder).
+
+## Transcription doubts
+
+- 6957, primary copy p. 122, row 3 group 3 - read: 87786; checked: image, decode; the second copy has 84486; neither gives the 74 (ю) that июля needs.
+- 6957, second copy p. 72, the damaged line - read: 62680 26000 76564 85026 86424; checked: image (review), decode; the review favours [1/8]6424, and the primary copy has 86424.
+- 6957, primary copy p. 123, rows 1–2 - read: a repeat of 45882 38143 48240 14580 zapataa, put in brackets and struck through by the operator; checked: image, decode, transcription; left out (segment D), the pairs run on.
+- 6965, p. 34 - read: 6568? with the last figure written over; checked: image, decode, transcription; the pair stays unread (котор[а]я).
+- 6965, p. 33 - read: three groups marked not received ("- - - 46"); checked: image, decode, transcription; the cipher restarts after them and its first word lacks its opening ([…]оща).
+
+## Remaining gaps
+
+- Pairs with no value in the table (ф and х in трофеях, 6957; the pairs of the unread stretches of 6965) - blocker: too-short; these numbers occur in no gloss and in too few places in four short telegrams to fix a value; the letters the sense needs are bracketed and counted as holes.
+- 6965, three groups not received, one figure written over, and the unit named before the cipher - blocker: illegible; the operator marked the groups as not received; no second copy of radiogram 90 is known in the volume.
+- 6965, part 2 of radiogram 90 - blocker: needs-physical-access; it is not on these sheets or the neighbouring pages of .667/2.
+- 6957, приказанию and июля, where neither copy gives the needed number - blocker: needs-physical-access; both copies were read from the scans; only another reception could give the transmitted pair.
+
+## Escalation
+
+- [x] siblings — The table is read off the gloss on 6986 and reads 6957, 6964 and 6965 at shift 99 (6964 is not included; its directive number and surnames are open).
+- [x] clear-pages — The clear words of each tape (stations, numbers, hour, the cipher name TRUD) are kept in the readings and agree with them (6957: 12 before часам, zpt between the signatures; 6965: Novograd-Volynsk in the heading and in the cipher).
+- [x] known-keys — The NATISK table of natisk1920 does not read these tapes at any shift: its best trigram gain over all 100 shifts is 4.4 bits on 6957 and 2.9 on 6965, against 39.2 and 32.1 for the TRUD gloss table at shift 99.
+- [x] print — Searched the Google Books feed in Russian and Polish, Zenodo, GitHub and Cyphersolver. Nowik (2004) and *Bitwa o Ukrainę*, part 3/2, yielded the excerpts in PRIOR_ART.md. Full pages of those volumes and *Bitwa o Ukrainę*, part 3/1, Nowik's 2010 annex, *Krasnyi arkhiv* (1941) and the 12th Army document collections remain unchecked.
+- [x] key-rebuild — The gloss layer is rebuilt by replay.py and tested on p. 47; the changes are listed with every context.
+- [x] retry — The catalogue's primary copy of 6957 was read and collated (12 December 2026). 6986 itself is not edited here: with the full table it decodes much further than the nine exact words of its earlier reading, but that edition has not been made.
+
+## Sources and credit
+
+The intercepts are held by the Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, records of Division II of the Polish Supreme Command, I.301.8.667 and I.301.8.671. The links lead to public archived WBH PDFs; [sources.tsv](sources.tsv) gives the pages and PDF digests. The Polish radio-intelligence staff took the intercepts and the Polish cipher office pencilled the decipherment on 6986 that gives the table. Daniel Bourdeau catalogued and vetted the intercepts; Marek Grajek described the collection ([Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57)).
+
+AI tools were used under Craig Vander Galien's direction. Codex (GPT-6.2 Sol) read the 6986 gloss into the first table. Claude Fable 5.2 found the shift, corrected and extended the table, and read 6957 and 6965 from the scans. An OpenAI GPT-6.2 Sol review replayed every segment, re-read the disputed groups and recounted (our own toolchain, not independent verification). Claude Opus 5.5 read and collated the primary copy of 6957, wrote the replay and packaged the folder. Responsibility rests with Craig Vander Galien.
