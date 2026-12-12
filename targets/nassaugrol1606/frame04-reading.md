@@ -1829,6 +1829,55 @@ tip and no continuous upper arm in either image. It is an additional
 possible K beyond the three previously compared, and might belong
 with the cup. Neither its identity nor a word value is established.
 
+### Is there a pronoun before the illness?
+
+The last two signs of sample 76 admit *er* (“he”). There are two
+separate problems with making this the subject of *mit … kranckheit
+vberfallen worden*. A trace before the pair could belong to the same
+word, and the point needed for r is uncertain. Keep `[?]e{hr}` in
+the replay and leave the English subject unspecified.
+
+Run `python illness_margin.py /path/to/s995` with the [same photographs
+and 1609 comparison groups](postscript-65.md#reading-the-images-against-a-second-letter).
+On frame 4 inspect x=1240–1285, y=1400–1525. The thin sloping line
+passes along the left of P06, P07 and P08, continuing through the
+spaces between them. On frame 3 move five pixels left and thirteen up.
+
+For each band the script measures five successive rows, taking the
+median grey value in each column. It reports the darkest of three
+columns along the line and the median of the three columns to their
+left. Lower values are darker. The table gives **line / left**.
+
+| Band | Frame 4 start (x,y) | Frame 4 | Frame 3 |
+| --- | --- | --- | --- |
+| P06 initial stroke | 1256,1440 | 52 / 177 | 25 / 160 |
+| Gap | 1256,1450 | 167 / 176 | 147 / 161 |
+| P07 trace | 1255,1460 | 129 / 179 | 97 / 167 |
+| Gap | 1254,1470 | 169 / 185 | 146 / 166 |
+| P08 initial stroke | 1254,1475 | 47 / 179 | 9 / 170 |
+
+There is local darkening at P07 in both exposures. It is weaker than
+the neighboring initial strokes. No horizontal arm can be traced
+securely. The measurements cannot tell whether the extra ink belongs
+to a grid cell, to punctuation or to the line itself.
+
+For the next two cells the frame 4 crop boundaries are x=1258, 1267
+and 1277, centered at y=1460 and 1462 respectively. The following
+letters label the closest reference images at each ink threshold.
+
+| Frame | 40 | 60 | 80 | 100 |
+| --- | --- | --- | --- | --- |
+| 4 | nr | er | er | ew |
+| 3 | rr | er | er | gw |
+
+The last bracket has nine r and only two h references. Restricting
+the comparison to the two h cells and each of the 36 possible pairs
+of r cells, r wins 30, 30, 15 and 36 times on frame 4 and 35, 33, 33
+and 36 on frame 3. This preference is unreliable. With each reference
+group withheld in turn, comparing only r and h gives r for eight of
+nine r cells **and both h cells** at every threshold. The apparent
+agreement on *er* at 60 and 80 cannot resolve the point count.
+
 ### B13 and B15, marks between the alphabetic runs
 
 B13 now reads **[?mit]** … **{is}[?]l** **[?im anfang]**.

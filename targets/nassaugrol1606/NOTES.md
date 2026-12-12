@@ -134,3 +134,10 @@ manuscript leaves the location and exact connection uncertain.
 Wilhelm Ludwig used *gelegentheit* in letters of 1584 and 1602 as
 printed. Both match the twelve cells. The t at position 8 remains
 an inference from spelling because the points are indistinct.
+
+## 12 December 2026 · The subject of the illness clause
+
+[Sample 76](frame04-reading.md#is-there-a-pronoun-before-the-illness)
+might include *er*. The first trace coincides with a sloping line,
+and the image comparison fails both h controls. The person who fell
+ill remains unidentified.

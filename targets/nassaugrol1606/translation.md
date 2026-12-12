@@ -92,10 +92,14 @@ give the image coordinates for individual groups and the
 >
 > […] **[?gelegen]** [?nit haben] **[9 cipher signs]** [?können] […]
 >
-> […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
+> **[trace] [?er]** […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
 >
 > […] **[cup and K-like mark]** [?ich] **[?consvmiren]** [?wil], [?und ich]
 > **[?derhalben]** […] **K gie [?vfzvbrechen]**
+
+The [possible *er*](frame04-reading.md#is-there-a-pronoun-before-the-illness)
+may be the end of a longer word. Even a separate “he” would need an
+antecedent in the preceding text.
 
 The [proposed siege term](postscript-65.md) disagrees with four cells.
 These excerpts follow the lines on frame 4, from y≈1345 to y≈1508.
