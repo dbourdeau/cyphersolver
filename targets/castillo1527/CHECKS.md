@@ -1378,3 +1378,55 @@ pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/plate
 python month_shape.py /tmp/month-000.png /tmp/plate-006.jpg
 python date_scan.py
 ~~~
+
+## 13 December 2026 · Testing the proposed gaps across the whole draft
+
+Run `python draft_fit.py` here. The input is the proposed spelling of
+each of the 119 accepted and 22 tentative cipher words with alphabetic
+readings. Leave out the four signs assigned to the proposed honorific
+at 28–31, clear insertions and marks. Use the normalization and
+minimum exceptions rule of [joint_check.py](joint_check.py) above.
+Each sign label gets one value across both faces. Count the uses of
+each label that would have to be exceptions, allowing ties for its
+most frequent value. No key values are fixed. The gaps needed to fit
+the proposed lengths are **additional** to these exceptions.
+
+Four words have unequal lengths. Trying all 5 × 7 × 8 × 10 placements
+gives 2,800 alignments. The original groups (ignoring leading question
+marks) require 43 exceptions at best, the reviewed groups 13 across
+ten labels. For the accepted words alone the counts are 21 and zero.
+The reviewed labels reflect earlier reading decisions, so these counts
+measure internal agreement and cannot independently validate the key.
+
+| Proposed word | Best with original groups | Best after review |
+| --- | --- | --- |
+| cómo | skip 35 or 36 | skip 35 or 36 |
+| quinze | skip 191 | skip 191 |
+| hallamos | omit fifth letter a | omit fifth letter a |
+| gobernador | omit b or first e | omit first e |
+
+There are four original and two reviewed optima. For each row,
+forcing a placement outside the listed optima costs just one more
+exception after optimizing the other three. In particular, both
+transcriptions isolate 191, while the apparent precision about
+*gobernador* depends on the review.
+
+Change only one word at a time, reoptimizing all placements. The
+table gives the change from 13 exceptions with reviewed labels.
+
+| Alternative | Change | What the comparison allows |
+| --- | ---: | --- |
+| llegamos | +1 | Same length as *alegamos* |
+| mayo | 0 | Skip 71 or 72, one more gap than *março* |
+| flete | 0 | Skip 147, 148 or 149, one more gap than *fleyte* |
+| veinte for capacity | +1 | Skip 191, as for *quinze* |
+| treinta for the tens | +2 | Omit initial t or following r, one more gap than *veinte* |
+| hallemos | 0 | Omit fifth letter e |
+| Hernandos at 467 | −1 | Preserve the literal o at 474 despite *Hernandes* at 593 |
+
+Even separating the two `dark4` signs at 55 and 72 hypothetically
+leaves *março* and *mayo* tied at 12. In that experiment May must
+skip 71, placing its y at the newly isolated sign. The month therefore
+depends on whether an extra sign is plausible and on the chronology.
+Likewise, the capacity comparison locates a gap more consistently than
+it identifies a number. No transcription or word status changes here.
