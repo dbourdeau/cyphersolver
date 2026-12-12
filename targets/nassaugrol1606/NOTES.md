@@ -22,7 +22,7 @@ For image locations
 and prior work see [letter extent](letter-extent.md).
 
 Run `python replay_frame04.py` from this directory. The sample
-transcription and mechanical output cover 77 selected runs (7 reviewed, 70 provisional). The total
+transcription and mechanical output cover 78 selected runs (7 reviewed, 71 provisional). The total
 number of cipher words on the leaf is still unmeasured. Faint points,
 some code groups, most of the opening and the remainder of the
 postscript still require transcription. The K in the dateline and
@@ -33,7 +33,7 @@ some of the clause boundaries remain open.
 ## Remaining gaps
 
 - Unindexed signs on frame 4 and the connecting script between the sampled passages - blocker: not-attempted; whole-letter transcription and a measured word share are the next step.
-- Faint dot counts in the 70 provisional runs (alternatives in braces in frame04-replay.txt) - blocker: not-attempted; to be retried at native resolution before any is called illegible.
+- Faint dot counts in the 71 provisional runs (alternatives in braces in frame04-replay.txt) - blocker: not-attempted; to be retried at native resolution before any is called illegible.
 - The capital K before *am Grol* in the dateline and in the postscript, and the nomenclator signs not yet matched - blocker: open-codes; C 667 frames 42-55 checked for K, full sign inventory pending.
 - Most of the postscript (arrival, illness, departure, neutrality at Cleve) - blocker: not-attempted beyond the sampled runs.
 
@@ -65,7 +65,7 @@ The earlier review applies to the original 72 runs only.
 
 The [key and 1609 control](vocabulary-signs.md#the-states-general-at-the-start-of-the-postscript)
 identify the first postscript sign as *General Staten*. The preceding
-word remains a guess. Run `python3 line_order.py` to locate all 77
+word remains a guess. Run `python3 line_order.py` to locate all 78
 samples in writing order. The [index](line-order.tsv) also flags
 unassigned marks, including another possible K in P08.
 
@@ -75,8 +75,8 @@ B14 begins with the *der* pattern. The next five signs admit *Frost*
 if the trace in the fourth corner is a point. This is a conjecture.
 See [the manuscript comparisons](winter.md) for the measurements,
 the 1609 pronoun control, and the postscript ending *Sachen … ich*.
-The 77 samples now contain 313 fixed positions, 226 with unknown
-dot counts and five with open shapes.
+The 78 samples now contain 314 fixed positions, 227 with unknown
+dot counts and six with open shapes.
 
 ## 12 December 2026 · The long group after Moritz
 
@@ -85,3 +85,9 @@ dot counts and five with open shapes.
 texts. It conflicts with two outlines and two further point counts
 and remains a hole. Run `python3 postscript_check.py` for the corpus
 search, permutations and damaged control. No transcription change.
+
+## 12 December 2026 · Possible fillers
+
+[Sample 78 and the 1609 comparison](winter.md#b13-before-the-february-date)
+give a possible second use of abbreviated titles. The open middle mark
+could also be a null. No 1606 symbol has been discarded.

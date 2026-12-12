@@ -104,3 +104,66 @@ In the normalised training texts *frost* occurs 22 times as a word.
 All 27 tokens starting with *freit* are forms of *Freitag*. Neither
 *der freit* nor *der frost* occurs as an exact word pair. The contextual
 rank alone cannot establish a reading.
+
+## B13 before the February date
+
+Sample 78 gives **`{is}[?]l`** between the dense ink after probable
+*mit* and the start of *im anfang*. I suggest initials, possibly
+*S. L.* or *S. F. L.* The choice depends on whether the middle mark
+is a filler or a letter. Neither identifies a person. In particular
+the reading is too uncertain to put another traveler in the translation.
+
+Compare these two strips of [S 995 frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+at the same scale. The inserted sheet obscures both areas on frame 3.
+
+| Sample | Native crop | Corner | Middle | Bracket |
+| --- | --- | --- | --- | --- |
+| B06, 54, before *andtwort* | x=1690–1740, y=884–906 | clear point | cup with a thick turn | diffuse interior |
+| B13, 78, before *im* | x=1498–1548, y=1050–1072 | faint point | low W-like stroke with a separate dark right tip | one dark mark |
+
+The two new rows in `python winter_check.py --frame 00004.jpg`
+are labeled 54.1 and 78.1. The corner contrast is 98 (96–102 with a
+one-pixel shift) for 54 and 54 (30–55) for 78. The second range overlaps
+the *i* in the first *reise*. Keep both i and s. In 78's last bracket
+the interior mark at (1537,1059) has grey level 6, with 115 and 128
+immediately left and right and 139 two pixels below. Its upper end
+approaches the cap. I count one point for l provisionally. The mark
+before the bracket is wider than the middle of 54.
+
+### Testing the intervening sign
+
+[C 667 frame 54](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00054.jpg)
+lists *Nullen*, signs to skip. In the first symbol column under that
+heading (x=1590–1650), row 1 looks like a small omega, row 4 like
+its inversion, row 6 like 3, and row 14 like a shallow cup. There
+is evidence of this practice in the related letter.
+
+* On [S 995 frame 7](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00007.jpg)
+  at x=1650–1940, y=911–951, the signs between the last upright cup
+  and corner of group 25 and the opening bracket of 26 are **3 and
+  omega**. The 13 preceding outlines `┐□∩□]┌[┘└]┌∪┌` fit
+  *generalschaft*, including the final f and t. The ten following
+  outlines `[□]┐□∪□┐□∩` fit *vorgezogen*. This checks shapes only.
+  [Frame 8](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00008.jpg)
+  (x=1440–1780, y=1100–1260) glosses 25 and 26 separately. Neither
+  intervening sign needs a letter in those words.
+* On frame 7 at x=1350–1600, y=1052–1084 another small omega follows
+  the five cells for *rathe* in group 33. Compare the end of gloss 33
+  on frame 8 at x=1440–1780, y=1380–1490. This second omega also
+  falls at a word boundary.
+
+In B13 the middle mark at x=1514–1528 has a short central rise
+like the omega. If skipped, the two readings are *il* and *sl*.
+If treated as a grid cup, the [lower alphabet](lower-grid.tsv) gives
+*ifl, ipl, izl, sfl, spl, szl*. Intersecting the six strings with the B06 replay
+leaves *sfl, spl, szl*. The earlier title conjecture favors *sfl*
+among those three. The signs alone do not select it. The adjacent ink at x=1474–1501 remains unresolved.
+
+There is a further possible pair of fillers on B15. In frame 4
+x=1498–1535, y=1103–1119, a shallow curve and a double arch separate
+probable *entschleisen* and *mitteler Zeit*. Compare rows 14 and 4
+of *Nullen*. The arch has two lobes within about one ordinary cell
+width. The earlier cup between *begeben* and *entschleisen* at
+x=1377–1387 also resembles row 14, but a cup can encode f, p or z.
+The index retains all three marks. The null table alone cannot
+justify removing cups from the 1606 text.

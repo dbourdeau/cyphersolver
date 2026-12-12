@@ -1661,7 +1661,7 @@ shape as a locator. A leading ? marks a feature needing identification
 or even a decision whether it is cipher. A dash means no sample indexed.
 Ordinary handwriting is omitted. These are selected anchors, not an
 exhaustive sign census. For example 38 and 39 are two pieces of one
-possible word across a line break. The 544 positions in 77 sample runs
+possible word across a line break. The 547 positions in 78 sample runs
 cannot serve as a word denominator or as a count of all cipher symbols.
 
 [P01](vocabulary-signs.md#the-states-general-at-the-start-of-the-postscript)
@@ -1680,3 +1680,10 @@ precede probable cursive *ich*. The K-like form has a detached upper
 tip and no continuous upper arm in either image. It is an additional
 possible K beyond the three previously compared, and might belong
 with the cup. Neither its identity nor a word value is established.
+
+### B13 and B15, marks between the alphabetic runs
+
+B13 now reads **[?mit]** … **{is}[?]l** **[?im anfang]**.
+See [sample 78](winter.md#b13-before-the-february-date) for the alternatives
+and the 1609 comparison. B15 has a cup after sample 19 and a curve and
+double arch after sample 22. These are separately indexed in line-order.tsv.

@@ -26,3 +26,4 @@
 - 2026-12-12 — Located the prefix in Dilich 1607 and checked Wagenaar's account of Grol. Searched the continuous early and later corpora. The later collection gave no second witness. Sample 67 still lacks an exact word.
 - 2026-12-12 — Compared 1,000 permutations and the combined opening control with two changed shapes and two changed point counts. The control survived. The proposed noun remains conjectural.
 - 2026-12-12 — Compared the 31/21 December date on frame 11 with frame 7 and the printed 20/10 in letter CCCLVI. Checked P02–04 against the numeral table. No reliable sequence or calendar conversion.
+- 2026-12-12 — Compared B13 with sample 54 and the null table. Added sample 78 and indexed three B15 marks. Checked the 1609 signs between 25 and 26 and after rathe. Kept S.L. and S.F.L. conjectural.
