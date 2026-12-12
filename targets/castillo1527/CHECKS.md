@@ -1246,3 +1246,79 @@ Use the Poppler extracts and Academy text prepared above.
 ~~~sh
 python vessel_span.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt /tmp/accounts.txt
 ~~~
+
+## 13 December 2026 · The verb before the founder’s name
+
+I now read *que pobló* at 457–464. The b at 462 is contextual.
+[Castillo on 26 May, p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
+uses this verb for the same towns, placing Francisco Hernández
+between *que* and *pobló*. This text informed the hypothesis.
+The tests below measure its specificity within four texts by Castillo.
+
+### With neither surname used
+
+Withhold 417–498 and everything from 592 onward, including the
+second surname. Derive a key from read words on one face. Keep
+positions with no unique value open. Take the eight positions after
+the first cursive entry and before the apparent cancellation on v.6.
+Search the bodies of documents 46, 47, 54 and 68 using the same
+starting words as in the preceding closing comparison. Retain whole
+words totaling eight letters. Allow one internal run of up to three
+words to drop out. Try all splits including no split. Require whitespace
+between words and stay on the same page.
+
+| Sign labels | Training face | Pattern | Matches in the extracted text |
+|---|---|---|---|
+| Reviewed | Recto | q?epo?lo | que poblo |
+| Reviewed | Verso | ??epo?lo | que poblo |
+| Original | Recto | q?epo??o | que poblo, que podro |
+| Independent reader | Verso | ??epo??o | que poblo, que podro |
+
+I checked both passages on the printed pages. The competing
+[20 May passage, p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=2)
+reads *que nunca podra*. The extraction changed the final a to o.
+After correcting that one token all four searches give *que poblo*
+alone among 4,191 strings. All four use the same May 26 passage.
+Without it there is no match. Neither *que por lo* nor *que pollo*
+matches a source under these rules. The result cannot exclude wording
+absent from these texts.
+
+### Bringing the name back
+
+Independently take every four consecutive words and try all 24
+orders. Let two words fill the eight positions, one word occupy
+the cursive slot at 466 without scoring its letters, and one fill
+467–475. This allows 468 distinct pairs of scored strings. Count
+one error for each disagreement with a known letter. Then require
+that same last word also at 593–601. The following pairs of numbers
+give the minimum cost and the next distinct cost.
+
+| Labels and training | First surname | Both |
+|---|---:|---:|
+| Reviewed recto | 2 / 7 | 3 / 8 |
+| Reviewed verso | 2 / 6 | 3 / 7 |
+| Original recto | 2 / 6 | 3 / 7 |
+| Independent verso | 2 / 5 | 4 / 7 |
+
+Every minimum uses *que pobló Francisco Hernandez* in that order.
+With reviewed labels the differences are 474 (o for e), 475 and
+601 (s for z). The independent reader also gives t for r at 595.
+Keep the first surname and the cursive expansions conjectural.
+
+I rechecked the [native plate](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+at the coordinates in NOTES.md under “Native image extraction for the
+two barred stems”. At 462 the stem curls back up on the left. At 488
+it stops just below the crossbar. The independent reader grouped
+them together. A merged sign would require the same letter in
+*po?lo* and *L?ón*. The contextual b depends on the distinction.
+No other occurrence independently supplies it. The revised reading
+counts 119/142 cipher words. For the earlier 33-word closing training
+set use commit `3cc67c988`. Adding *pobló* gives 34 training words
+and leaves the longest closing matches unchanged.
+
+Use the four Poppler extracts prepared for `closing_phrases.py`.
+
+~~~sh
+python founder_words.py /tmp/cc46.txt /tmp/cc47.txt /tmp/cc54.txt /tmp/cc68.txt
+python replay.py --check
+~~~
