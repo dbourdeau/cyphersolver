@@ -1113,7 +1113,9 @@ The first supports the sense “presence” and the second shows the
 adjective applied to difficult times. The collections overlap and
 these matches depend on the copied outlines. In particular, treating
 the eighth sign of sample 55 as a box would lose *gegenwert*.
-Sample 35 retains the regional spelling conjecture discussed above.
+[Two letters by the same writer](nassau-words.md) supply the missing
+spelling *gelegentheit*. The edition also supports *platte landt*
+on B10 and the five-letter adverb in *alhie angelangt* on P05.
 
 ## The danger of the winter crossing
 

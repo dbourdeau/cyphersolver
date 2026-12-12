@@ -45,8 +45,8 @@ Wilhelm Ludwig, Count of Nassau.
 
 
 The [assembly passage](frame04-reading.md#assemblies-and-the-governorship)
-has a cancellation before “my presence”. “Circumstances” depends on a
-proposed regional spelling. The link between the assemblies
+has a cancellation before “my presence”. “Circumstances” follows
+[*gelegentheit*, also printed in two letters by Wilhelm Ludwig](nassau-words.md). The link between the assemblies
 and the writer’s plans remains uncertain.
 
 ## The possible obstacle to travel

@@ -127,3 +127,10 @@ The eighth sign still looks like a bracket where t requires a corner.
 may refer to the territory Wilhelm Ludwig governed. His own 1604
 letter describes two concurrent winter assemblies. The 1606
 manuscript leaves the location and exact connection uncertain.
+
+## 12 December 2026 · A spelling from the writer’s own letters
+
+[Printed parallels](nassau-words.md) fill the vocabulary gap in B08.
+Wilhelm Ludwig used *gelegentheit* in letters of 1584 and 1602 as
+printed. Both match the twelve cells. The t at position 8 remains
+an inference from spelling because the points are indistinct.
