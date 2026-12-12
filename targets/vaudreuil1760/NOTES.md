@@ -1,6 +1,6 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
-The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.931. Across the four letters 7,534 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
+The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.930 after the 12 December word recount. Across the four letters 7,534 of 7,631 numerical groups give sense as written. The group counts follow the review of 11 December 2026.
 
 ## The merge (24 Nov 2026)
 
@@ -17,9 +17,9 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 | B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2057 | 7 | 0.997 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1358 (body) | 101 | 0.931 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1359 (body) | 102 | 0.930 | read in part |
 
-The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 11 Dec 2026
+The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 12 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
@@ -279,7 +279,7 @@ The place reported on line 20 reads **445 257 412 322 159**, literally *ca-gre-r
 
 A line-by-line check also found five earlier manuscript corrections missing from the August numbers-only export. At f.147r.15, f.148r.19 and f.152r.10 the accepted figure is 104, at f.151v.6 it is 19, and at f.152r.13 it is 194. These are the readings adopted in December’s digit comparison. The 252 export lines now reproduce all 2,397 visible or partly visible groups, with the edge marks retained. [Earlier manuscript checks](REREAD_dudout_20261205.md) · [Numerical export](ct.txt)
 
-The same campaign account makes a geographical discrepancy visible. At f.148r.22 Vaudreuil’s clerk wrote **St François** in clear. The next line gives **453 665 123** (*des allié-es*) before *qui sont à la sortie de ce lac*. Both key sheets assign **665** to *allié* and **95** to *isle*. On printed p. 250 the account places the attempted obstruction of Murray’s fleet among the **islands at the head of Lake Saint-Pierre**. It says the defenders fell back to the Sorel River on 8 August. This is a close parallel for the episode. Transferring its place name and its word for islands into the decipherment would require changing both the cleartext and the cipher groups. The French preserves *St François* and marks the uncertain sense of *alliées*. The source gives no explanation for the discrepancy. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Campaign account, printed p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
+The same campaign account makes a geographical discrepancy visible. At f.148r.22 Vaudreuil’s clerk wrote **St François** in clear. The next line gives **453 665 123** (*des allié-es*) before *qui sont à la sortie de ce lac*. Both key sheets assign **665** to *allié* and **95** to *isle*. On printed p. 250 the account places the attempted obstruction of Murray’s fleet among the **islands at the head of Lake Saint-Pierre**. It says the defenders fell back to the Sorel River on 8 August. This is a close parallel for the episode. Transferring its place name and its word for islands into the decipherment would require changing both the cleartext and the cipher groups. The earlier reading preserved *St François* and marked the uncertain sense of *alliées*. See the 12 December comparison below for a syllabic alternative. The source gives no explanation for the discrepancy. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Campaign account, printed p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
 
 
 ## The appeal to the minister and the bills of exchange, 11 December 2026
@@ -337,6 +337,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 - f.147v.4 has 661 (*i*) before *navires*. The December 12 comparison suggests 561 (*ces*) as an emendation. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. The December 12 comparison suggests inversion in *pourra-t-[?il être]*. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
 - f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
+- f.148r.23 group 3 is 665. Reading *[?îles]* requires 565 before 123. See the 12 December comparison below - blocker: open-codes; the intended noun remains uncertain.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
 - f.149v.17–18 has three intact groups, 79, 494 and 152, separated by a fold loss. The comparison still requires an emendation and a supplied word. Blocker: open-codes.
@@ -449,7 +450,7 @@ inside words. Parenthetical comments are excluded. A code followed
 by a damage or correction mark is excluded from the exact counts.
 The common key and overrides are applied without editorial repairs.
 `python tools/stats.py` here still gives 2,360/2,424 August groups
-with 18 legible groups open and 46 gutter losses.
+including 24 restorations (2,336 as written), with 18 legible groups open and 46 gutter losses.
 
 ## 12 December 2026 · A possible repeated phrase at f.147v.4
 
@@ -532,3 +533,41 @@ over *on*. The test assumes the digit is 5 and exact spelling.
 The sequence 565 69 has no complete parallel in these four letters.
 The fold prevents counting the missing groups, so the supplied
 words remain conjectural and the score is unchanged.
+
+## 12 December 2026 · A second way to write îles
+
+At f.148r.22–23 I propose *le passage des [?îles] qui sont à la
+sortie de ce lac*. The earlier comparison considered the whole-word
+code 95 (*Isle*). The syllables **565 123** give *il-es* with only
+one change to **665 123**. The first two digits in the photograph
+both have loops. Keep **665** in the transcription and *allié* in the
+key. The proposed change from 6 to 5 in the hundreds place is like
+the conjecture before *navires* at f.147v.4. Neither proves the other.
+[August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Numerical key, fifth column](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf)
+
+The [next opening, right page](https://central.bac-lac.gc.ca/.item?id=e000875755&op=img&app=nf)
+shows 565 used inside *bataille* (**21 / 686 565 341**, f.149r.2–3).
+On f.148r.10–11, **355 / 123** gives *premier-es*. Neither syllable
+requires a new key value. Run `python tools/iles.py` here to compare
+all two-group spellings, enumerate single-digit alternatives for 665
+and list occurrences of 95, 565, 665 and 123. The other two-group
+spelling of *îles*, **661 430**, changes four digits. The spelling
+*isles* gives **95 235**. There is no intact *565 123* elsewhere in
+these four transcriptions.
+
+Four days later Vaudreuil told Lévis how difficult it was to defend
+the islands and discussed evacuating those above Berthier. The
+campaign account uses *au passage des îles qui sont* when describing
+the attempt to stop the fleet. It names Lake Saint-Pierre. The
+August 13 manuscript has *St François* in clear. Neither source
+settles this discrepancy or supplies the missing certainty about
+the number. The French and English keep the lake name and mark
+the new noun conjectural.
+[Vaudreuil to Lévis, Montréal, 17 August 1760, CXXIV, p. 207](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=206)
+· [Relations et journaux, p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
+
+The August group count is unchanged. The word counter now gives
+1,359 words and 102 holes after the expanded question at f.147v.9.
+The tool counts the hyphenated *t* and the bracketed words differently
+from the earlier *t[...]*. No cipher group was promoted.

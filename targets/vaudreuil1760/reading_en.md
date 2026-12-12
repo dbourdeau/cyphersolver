@@ -17,7 +17,7 @@ The duplicates of these same despatches will reach you, Monseigneur, by the scho
 Chaleurs since last autumn. M. de Villemont, to whom I had granted the favour of carrying the first set of despatches to you, has been detached by
 M. d'Angeac to give me an account of the situation. This officer, who is full of zeal, will finish [?his] campaign here, and I am well persuaded that he will
 seize every occasion to distinguish himself. We are without a navy, or anything like one. The English are masters of our waters; they
-can go wherever they please on the river; their fleet has now passed Lake Saint-François; the passage of the [allies?] at the outlet of
+can go wherever they please on the river; their fleet has now passed Lake Saint-François; the passage through the [?islands] at the outlet of
 that lake cannot be obstructed. We have absolutely nothing in the Colony for that: the King's flûte la Marie and our feluccas have more
 to fear than to undertake.
 

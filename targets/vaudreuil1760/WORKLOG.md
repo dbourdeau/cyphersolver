@@ -62,3 +62,6 @@
 - 12 December 2026. Compared August f.147v.9 with the April photographs for restera-t-il, à l'épreuve and pourra tenir.
 - 12 December 2026. Enumerated spellings after 51 with tools/pourra.py. Proposed an inverted question, retaining all gap markers in gaps.json.
 - 12 December 2026. Checked the modal construction in the printed May 5 letter to Lévis, p. 171.
+- 12 December 2026. Compared 665 and 565 in the photographs. Checked the two-group spellings and listed the contexts with tools/iles.py.
+- 12 December 2026. Compared Vaudreuil to Lévis, 17 August, p. 207 and Relations et journaux, p. 250. Proposed [?îles], retaining the manuscript lake name.
+- 12 December 2026. Separated totals with and without restorations in tools/stats.py and reran the word measure.
