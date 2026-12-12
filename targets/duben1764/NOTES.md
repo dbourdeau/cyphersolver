@@ -841,3 +841,12 @@ marked reading, README, SHA256SUMS).
   next step before either count can be firm.
 
 State: unchanged (read in part, open-codes).
+
+## 12 December 2026 · Three disputed final or middle figures on 90R
+
+The [comparison of 1 and 7](sysA_1616/letter90/README.md#12-december-2026--distinguishing-1-and-7-on-90r)
+favors 367 at 90R17 g10, supporting Kvant's reading of *s'intéresser*.
+Neither 90R05 g2 nor 90R13 g5 is stable across contrast settings.
+The test uses the earlier transcriptions for control labels and the
+public Riksarkivet photograph. The proposed French was known before
+the test. Counts and keys are unchanged.

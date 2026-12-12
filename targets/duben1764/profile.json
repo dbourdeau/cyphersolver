@@ -1080,6 +1080,12 @@
    ],
    "what": "PR #1851 (minimumnz, Codex): a further reading of disputed groups of 90R-93L on the full Riksarkivet IIIF images, page by page (90r/91l/91r/92l/92r/93l-third-reading.tsv), with values under key_c02 and Kvant's key; replay_third_reading.py changes 69 groups in 46 lines of Kvant's D and, with --words, checks the 1,665-group alignment and reports 63 reading rows; 14 rows formerly supplied or alphabetical-only now replay exactly with witnessed values. Reproduced at review. On 90R it differs from the round 37 third reading at 3 of 13 places, all chosen where the French needs them. Also: a second date-position 732 on f. 100r and the January 1765 Diet chronology for the year. Word count not re-run.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared the three disputed 1/7 positions of 90R against 74 agreement digits using figure_test.py. Only 90R17 g10 favors 7 across all contrast and crop settings. No key or count change.",
+   "result": "partial"
   }
  ],
  "outcome": {

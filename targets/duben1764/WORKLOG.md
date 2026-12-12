@@ -41,3 +41,7 @@
 - 2026-11-14 Verification: 15 Nov 1765 gloss compared with the images (124R-126): agrees except 126.06G "en honneur" -> "en homme" (corrected in tx/g1765-11-15.txt only).
 - 2026-11-14 Reading: strict counts with v10_relabel.share: 6 Mar 622 words, 1 doubtful, 0.998; 15 Nov 610 words (gloss 367), 0 holes, 1.000. English translations written (sysA_1616/reading_*.md).
 - 2026-11-14 English translation of the 5 Oct 1764 clear (tx/p1764-10-05_en.md), linked in profile outcome.texts; it was missing and failed the PR reading check.
+
+- 2026-12-12 — Checked the round 37 disagreements with #1851 and searched for a further edition of 90R–93L. No additional clear copy located.
+- 2026-12-12 — Located 74 comparison digits and the three disputed figures on A0073297_00090. Continuous dark runs missed faint strokes. Whole-crop comparisons changed with placement.
+- 2026-12-12 — Ran figure_test.py with each line withheld from its own comparison. Only the last digit of 90R17 g10 favors 7 across all six contrasts and five placements. Compared 361 and 367 in Kvant's table against row 154.

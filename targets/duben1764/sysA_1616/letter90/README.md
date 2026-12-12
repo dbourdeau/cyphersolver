@@ -277,3 +277,65 @@ The comparison also exposes losses. Among changed rows formerly marked sure whos
 ## Comparison with the maintainers' third reading of 90R (maintainer note, review of PR #1851, 11 Dec 2026)
 
 The maintainers read the 37 differing places of 90R a third time on 10 Dec 2026 (`../../kvant_90R-93L/third_reading_2026-12-10.tsv`, NOTES.md, round 37). Of the 13 places in `90r-third-reading.tsv`, four agree with that reading (90R11 g15 533, 90R12 g5 302, 90R14 g15 649, 90R16 g14 403). Six were left undecided there and are decided here: 90R04 g19 218 (218 or 219), 90R06 g16 283 (282 or 283), 90R12 g18 373 (370 or 373), 90R15 g20 449 (447 or 449), 90R16 g6 431 (401 or 431), 90R16 g10 278 (274 or 278). Three disagree: 90R05 g2 675 (there 615), 90R13 g5 667 (there 661) and 90R17 g10 367 (there 361?). In all three the digit is a short-headed 1 or 7 in this hand, and the value chosen here is the one that gives the expected French (*voir*, *vo* in *voilà*, *intere* in *s'intéresser*). Treat these three as open until a reading made without the keys settles them; the replay applies them, so its 69 changed groups include them. The places on 91L-93L had no third reading before this PR.
+
+### 12 December 2026 · Distinguishing 1 and 7 on 90R
+
+Of the three disagreements highlighted in the review above, **90R17
+group 10 favors 367**. Its last digit has a horizontal stroke that
+persists as the contrast requirement rises. The tests leave **615/675**
+at 90R05 g2 and **661/667** at 90R13 g5 unresolved.
+
+Run from this directory with Pillow and the public [K 259 image 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg)
+at 6600 × 4296.
+
+    python figure_test.py /path/to/90.jpg
+
+[Figure centers](figure_boxes.tsv) use native pixels from the upper
+left. Line, group and digit numbers start at one and omit vertical
+rules. I marked the centers manually on line strips. For the 74
+comparison figures the script requires agreement on the **entire group**
+between D and the merged transcription. The three test labels are
+masked. The comparison uses no key file or French text. I had already
+seen the proposed readings and inspected the crops while developing
+the test. This is an exploratory comparison, not a blind transcription.
+
+For each center the program measures how far a fine stroke extends
+across the upper part of the figure. On each row from y−24 to y+4 it
+counts columns in a 32-pixel strip where the pixel is darker than
+both pixels seven rows above and below it. It takes the largest count
+on any one row. The minimum difference is a fraction of local contrast
+(median minus 71st darkest grey value in the 32 × 60 crop). A broken
+or faint head can thus register even when it has gaps. An ordinary
+diagonal without a horizontal head tends to score lower.
+
+For each figure, omit all controls on its line. Call 7 above the
+midpoint of the two remaining class medians and 1 otherwise.
+The first two columns of counts below use the original centers.
+The other columns count calls of 7 at the center and with the test
+crop displaced three pixels left, right, up and down.
+
+| Fraction | Correct 1 of 41 | Correct 7 of 33 | 05 g2 of 5 | 13 g5 of 5 | 17 g10 of 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| .05 | 40 | 29 | 5 | 5 | 5 |
+| .10 | 39 | 32 | 5 | 4 | 5 |
+| .15 | 38 | 28 | 5 | 0 | 5 |
+| .20 | 37 | 28 | 2 | 0 | 5 |
+| .25 | 38 | 25 | 0 | 0 | 5 |
+| .30 | 36 | 25 | 0 | 0 | 5 |
+
+Of the controls, 17 of 33 sevens and none of 41 ones receive 30
+calls of 7. The highest count for a one is 21 at 90R05 g10, digit 3.
+The disputed figures receive 17, 9 and 30 respectively. These are
+repeated tests of the same pixels. The controls are selected agreement
+cases and may be easier than the disputed figures. Thin writing and
+strokes of neighboring digits can affect the score. Earlier exploratory
+checks using uninterrupted dark runs and whole-crop similarity were
+sensitive to gaps and crop placement.
+
+In [Kvant's table](../../kvant_90R-93L/r31_2026-12-09/key_490_plus_30_provenance.tsv),
+361 gives *in* and 367 gives *intere*. With 17 null, the latter gives
+literal *sintereser* for 579 17 367 583 552, supporting the editorial
+*s'intéresser* in [row 154](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+This comparison tests the digit only. It leaves the difference between
+Kvant's value and C02's *rets* open. No earlier transcription, key or
+word count has been changed.
