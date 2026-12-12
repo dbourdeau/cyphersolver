@@ -155,3 +155,43 @@ are the fifth of a month, January through August or October. Neither
 stream determines March by this test. The revised mask at 186–204 is
 `???n?ae????l??ass?r`. Neither the initial q nor the initial t of the
 unit survives the two-word requirement. No word status changes.
+
+## 12 December 2026 · Two graphic doubts in the town report
+
+The independent [verso transcription](verso_collation/reader.tsv)
+gives `24 3o cupT target U? doubleb 24` across v.4–5. Both ends are
+24 even before mapping its labels to the edition. The [reader's
+notes](verso_collation/reader-notes.txt) explicitly allow V for U?
+at v.5.1. Keep that doubt separate from the repeated 24.
+
+Using just the independent labels and withholding both proposed
+*pueblos* and *poblados*, the accepted verso words give `sueb?os`
+for this group. The question mark becomes *i* if U? is merged with V.
+The opening *s* has witnesses in *sabiendo*, *ciertas*, *personas*
+and *sin*. Even treating the fifth sign as unknown cannot fix the first.
+The [cross-face comparison of the second surname](verso_collation/README.md#cross-face-test-of-15-and-45-in-the-founders-surname-12-december-2026)
+favors the existing *r* at v.14.4. No word changes status.
+
+To reproduce the early noun masks from the target folder, run
+
+```python
+from collections import defaultdict
+from capacity_check import normalize
+from replay import HERE, rows
+
+raw = (HERE / "verso_collation/reader.tsv").read_text().splitlines()
+for merge in (False, True):
+    labels = [""] * 365 + [
+        "V" if merge and s == "U?" else s
+        for row in raw for s in row.split()[1:] if s not in {"/", ":"}
+    ]
+    evidence = defaultdict(set)
+    for word in rows("word_alignment.tsv"):
+        a, b = int(word["first"]), int(word["last"])
+        if a <= 365 or word["status"] != "read" or a in (431, 446, 533):
+            continue
+        for s, c in zip(labels[a-1:b], normalize(word["reading"]), strict=True):
+            evidence[s].add(c)
+    print("".join(next(iter(evidence[s])) if len(evidence[s]) == 1 else "?"
+                  for s in labels[430:437]))
+```
