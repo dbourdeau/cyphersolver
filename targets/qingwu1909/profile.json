@@ -275,6 +275,16 @@
    ],
    "what": "Maintainer review (round 31, PR #1616): figures checked against data/fractions.json and NOTES; no RFC 3161 token or issue comment, so the test order rests on local file times; 7142 reading graded B; status set to in progress (four telegrams decoded, not read).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Andrew Beling, with AI agents (item10_k4/): pre-registration stamped by DigiCert RFC 3161 (19:26:58 GMT) before item 10 was transcribed; item 10 transcribed twice (one reader key-blind; 226/239 agree as written, 5 open) and its quotation aligned with the 7142 body (upstream nwalign2.py, seed K1 A/B): 170 of 247 groups face the Ministry's text, 58 of 58 K1-decoded groups there give its character, 77 groups lie in passages the Ministry omitted (given by item 8). K4 = 41 values frozen and stamped (19:33:05 GMT); held-out test on 7146+7147+7152: 13 of 42 K4 pairs are reference bigrams (0.310) against permuted K4 max 0.214 and random-code mean 0.008: pass by the registered rule, mainly on 7152 (7146, 7147 undecided alone). A check after the run: all 13 hits involve 7 values already in K2 (inferred from the same telegrams); without them 11 pairs, no hit; the 34 other values are untested. The alignment gives those 7 K2 values independently. K4 not merged into key.tsv.",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -341,13 +351,19 @@
     "detail": "faint and struck scans; a better image would settle them"
    },
    {
-    "item": "character-by-character collation of 7142 with the Ministry's text in item 10",
+    "item": "whether item 10 (the Ministry's quotation of the decrypted 7142) counts as its decipherment for the read bar: 165 of 247 groups face a settled character of it (item10_k4/, 11 Dec 2026)",
+    "blocker": "workable",
+    "detail": "maintainers' decision; counts unchanged"
+   },
+   {
+    "item": "K4, 41 values from the item-10 alignment (item10_k4/freeze/K4.tsv), not merged into key.tsv",
     "blocker": "open-codes",
-    "detail": "compared only on p. 11 of 7142, through item 8"
+    "detail": "stamped held-out test passed by its rule (0.310 vs permuted max 0.214), but every hit involves one of 7 values already in K2; the 34 others are untested"
    },
    {
     "item": "item 128, the clear letter of the same day as 7146, not collated with the 7146 decode",
-    "blocker": "open-codes"
+    "blocker": "open-codes",
+    "detail": "one blind transcription since 11 Dec 2026 (item10_k4/transcription/B_item128.txt), no second reading, not collated"
    }
   ],
   "texts": [
