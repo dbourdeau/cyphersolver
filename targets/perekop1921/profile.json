@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "perekop1921",
+  "title": "Joffe to Chicherin, Riga, 4 February 1921: the PEREKOP telegram on the peace delegation's doctor, in a Polish intercept",
+  "documents": [
+    {
+      "id": "6784",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.663/1, PDF p. 21, dispatch 761 (Riga M.D. no. 267).",
+      "date": "1921-02-04",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Adolf Joffe, Riga → Georgy Chicherin, Moscow, for the People's Commissariat of Health (Semashko)",
+      "language": "Russian (Cyrillic letters)",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The clear service header (Riga M.D. 267, 5 February, 10.15, to Chicherin, \"Perekop 1058\") and closing (50558, Joffe, 4 February 1921, no. 761) survive. No parallel plaintext was located."
+      },
+      "length": {
+        "tokens": 558,
+        "distinct": 29,
+        "unit": "letters",
+        "measured": true,
+        "file": "frozen/ciphertext_6784.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=21",
+        "notes": "Typed Cyrillic groups. Three transcriptions of the sheet are collated in telegrams/6784/collation.tsv; the edition is the working copy with six cells corrected on the scan (telegrams/6784/corrections.tsv). The catalogue's opening groups (иодво … усьхи) read нодве … усьхд on the scan."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single incomplete columnar transposition of Russian written in Cyrillic letters, under the clear indicator PEREKOP 1058 of the Riga–Moscow link: 558 letters in rows of 26, read off down the columns in a key order (12 columns of 22 letters, 14 of 21). х separates words; тчк and зпт spell stop and comma. The other Riga–Moscow telegrams of February 1921 in file 663 (catalogue 6778–6783) are POBIEDA figure groups, a different system. The Latin-script ROSSIA and SALAMBO columnar telegrams of 1920 are in rossia1920 and kopp1920.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 29,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-12",
+    "human_role": "Craig Vander Galien directed the work.",
+    "models": [
+      "OpenAI Codex",
+      "Claude"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading was located in the searches of PRIOR_ART.md (Cyphersolver catalogue, issues and pull requests, GitHub code and repositories, Zenodo, Google Books). Dokumenty vneshnei politiki SSSR vol. III could not be opened here (the catalogue vetting compared it without a match); the Soviet file copy and British or Polish decrypts are unchecked, so the question stays open."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images"
+    ],
+    "tools": [
+      "Column-move simulated annealing building on Cyphersolver's Stomoniakov columnar solver, with its frozen Russian Wikipedia corpus (tttzqw with Gemini 4 Carbon)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "First transcription of the 112 cipher groups and the clear header and closing from the WBH scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Ran the Stomoniakov columnar solver with seven Cyrillic letters merged into its 26-letter alphabet over widths 5 to 40. Width 26 scored best, but no Russian text came out.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Second transcription from the full-size scan; 38 cells differ from the first.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Annealed column orders over widths 12 to 36 with the full Cyrillic alphabet (ё folded into е), moving blocks of columns within the two length classes and scoring adjacent letters with the frozen Russian Wikipedia corpus. No crib, plaintext or outside key. Width 26 gave continuous Russian.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "what": "Width 26 scored 239.79 against a best of −112.45 for 8 matched letter shuffles; planted random keys on reserved corpus text were recovered exactly at widths 25 and 31, and at 26 with the width supplied; with the width supplied, the first transcription and a copy with 84 cells hidden gave the same order.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "A second model (Claude Opus 5.5, inside the project) transcribed the scan from enhanced crops, built its own Russian quadgram model and annealed from random starts: 2 of 8 runs reached the identical order, which beat every other optimum found.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Re-examined every repaired and every disputed cell on the scan at 2x to 4x. Six cells of the working copy were misread and are corrected; four stay ambiguous and are kept as typed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Aligned the reading word by word with every differing letter bracketed, translated it and measured cipher words and holes with replay.py.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Searched Cyphersolver, GitHub, Zenodo, Google Books and the web for the telegram, the doctor and the system (PRIOR_ART.md).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The order was fitted on the transcribed ciphertext alone, with no crib, plaintext or outside key. The clear 50558 only confirms the length.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "key": "recovered",
+    "key_file": [
+      "frozen/key.json"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "AI-assisted key recovery, transcription, reading and translation of the PEREKOP telegram."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Found and catalogued the intercept (6784) in the WBH 663/1 sweep of 8 December 2026."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "verification",
+        "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver and the Russian Wikipedia corpus reused here. The order for this telegram was fitted separately."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6784",
+        "label": "Catalogue 6784 · 1921-02-04 · Adolf Joffe, Riga → Georgy Chicherin, Moscow",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": [
+          "telegrams/6784/transcription.txt",
+          "frozen/ciphertext_6784.txt"
+        ],
+        "decryption": "telegrams/6784/decryption.txt",
+        "reading": "telegrams/6784/reading_ru.md",
+        "translation": "telegrams/6784/translation_en.md",
+        "summary": "Joffe asks, for the Health Commissariat (Semashko), whether it will employ the peace delegation's doctor, Georgy Vladimirovich Frid, formerly medical inspector of Kamchatka region and wartime head of the Trebizond evacuation point, who wants to move to Russia; he would need a relocation allowance.",
+        "note": "62 of 88 cipher words read (measured in replay.py; holes include every word with a bracketed letter and the doubtful а; the 26 transmitted signs х, тчк and зпт are not counted).",
+        "cipher_words": 88,
+        "holes": 26,
+        "read_share": 0.705
+      }
+    ],
+    "gaps": [
+      {
+        "item": "6784, the 25 words with a letter that differs from the key output (29 letters, for example оеиашко for Семашко, делегащии, двадуать, нарксмздрав)",
+        "blocker": "needs-physical-access",
+        "detail": "every one of these cells was compared with the scan and is typed as transcribed; the transmitted letters can come only from another witness (the Soviet copy of no. 761, or another intercept of the transmission)."
+      },
+      {
+        "item": "6784, the four cells the scan leaves ambiguous (groups 15, 16, 36 and 77: войны, сочувствующего, постоянную, согласны)",
+        "blocker": "illegible",
+        "detail": "the strikes admit two letters on the only copy; the letter is kept as transcribed and the words count as holes."
+      },
+      {
+        "item": "6784, the doubtful а after the second stop",
+        "blocker": "needs-physical-access",
+        "detail": "the letter is clear; whether it is the conjunction or part of the stop sign can be settled only by the clear copy."
+      }
+    ],
+    "class": "read in part",
+    "fraction_read": 0.70455,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "62 of 88 cipher words read, counted by replay.py. A word is read only when the key output gives it with no letter supplied or corrected; the doubtful а is a hole; the transmitted signs х, тчк and зпт are not counted.",
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "not applicable",
+      "notes": "transposition: the test fits a substitution key over cipher tokens, which a columnar transposition does not have, and lang/ has no Russian model; replay.py scores the decryption with a letter-trigram model of the stomoniakov1921 Russian corpus against 2,000 random orders of width 26 (z 20.9) and 200 letter shuffles"
+    },
+    "key_evidence": "The clear 50558 before the signature gives the 558 letters, which the 26-column grid fills exactly with every cell read. The order turns the whole wire into continuous Russian; 12 of the 29 letters that differ are the Morse confusions и/н, и/м and о/с. A second transcription, a second Russian model and a second solver (another provider's model inside the project) reached the same order from random starts."
+  }
+}
