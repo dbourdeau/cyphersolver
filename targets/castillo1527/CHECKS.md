@@ -2936,3 +2936,30 @@ difference five. Using the original groups and requiring unanimity
 leaves 3/7. The original 3, 8 and 9 all have conflicting readings.
 This dependence on the shape review and isolated examples precludes
 using the pairing alone to promote a reading.
+
+### Replay with the common checker
+
+From the repository root run both commands.
+
+~~~sh
+python targets/castillo1527/replay.py --check
+python docs/_replay.py castillo1527 --check
+~~~
+
+The first checks the complete spans against the stored text and counts
+the brackets. The second reads the same 142 editorial words, with 599
+cipher positions. Each comparison starts at the coordinate of the
+word's first sign, even for words crossing a manuscript line. The
+generic report counts 122 exact matches, one i/y pair (*io* for *yo*)
+and 19 marked differences. Seven exact matches still depend on
+conjectures in the working key or reading (*alegamos, cinco, con,
+toneladas, e, pobló, lo*). This leaves 116 accepted words including
+*yo*. Exact matching alone cannot validate a key assignment.
+
+The generic replay.tsv shows only signs aligned to letters within
+each word. For example the marked row for *quinze* omits the internal
+3 from its display. The comparison takes all seven signs as input,
+including that 3. Consult decipherment.tsv and positions 186–192 in
+word_alignment.tsv for the full span. As a negative control, removing
+the brackets in memory from either *quinze* or the following freight
+preposition *por* yields one silent difference for that word.
