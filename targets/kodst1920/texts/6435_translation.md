@@ -4,4 +4,4 @@ Translation of 6435_reading.md (catalogue 6435, 23919/II, 8 Jun 1920). Square br
 
 ## Translation
 
-The [Gazeta?] Warszawska reports a dispatch from [Berlin?]: [General] [Lüttwitz], Colonel Bauer, [Major] [Bischoff] and […] and […] in [Budapest]. Verify and report the [result] [at once?].
+The [Gazeta?] Warszawska reports a dispatch from [Berlin?]: [General] [Lüttwitz], Colonel Bauer, [Major] [Bischoff] and […] and […] in [Budapest]. Verify and report the [result] [by telegraph?].

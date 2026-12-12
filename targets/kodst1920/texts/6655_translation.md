@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-Attention is drawn to the enciphering rules! In the [telegrams] of [Witek] the signature at the end is sometimes enciphered, and moreover in telegram No. [64] of [12 September] the last group [has one digit]. [Carelessness] [exposing] the [ciphers] to compromise.
+Attention is drawn to the enciphering rules! In the [telegrams] of [Witek] the signature at the end is sometimes enciphered, and moreover in telegram No. [64] of [12 September] the last group [has one digit]. [Carelessness] [exposing] the [ciphers] to [compromise].

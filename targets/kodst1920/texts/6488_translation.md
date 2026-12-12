@@ -4,4 +4,4 @@ Translation of 6488_reading.md (catalogue 6488, disp. 32313, 26 Jul 1920). Squar
 
 ## Translation
 
-The Ministry of Military Affairs is sending 2 transports of Bredov's men, [numbering] […] in all. Further ones [after] the [receipt] of [clear] information about the [removal] of the [obstacles]
+The Ministry of Military Affairs is sending 2 transports of Bredov's men, [numbering] […] in all. Further ones after the [receipt] of [clear] information about the [removal] of the [obstacles]

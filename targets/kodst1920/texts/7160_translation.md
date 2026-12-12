@@ -4,4 +4,4 @@ Translation of 7160_reading.md (catalogue 7160, disp. 28773, 9 Jul 1920). Square
 
 ## Translation
 
-The transport of corps B. no. [16] […] […] was [stopped] in the [night] from [7] to 8 July at […] for lack of permission of the Romanian authorities for the passage. [Intervene] without delay with the help of the representatives of the [Entente], […] […] transport is let [through]. Further […] in the [notice] of the [arrival] of the ships at the [port]. Give the dates
+The transport of corps B. no. [16] […] […] was stopped in the [night] from [7] to 8 July at […] for lack of permission of the Romanian authorities for the passage. [Intervene] without delay with the help of the representatives of the [Entente], […] […] transport is let [through]. Further […] in the [notice] of the [arrival] of the ships at the [port]. Give the dates
