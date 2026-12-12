@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "claveenrique1927",
+  "title": "Álvaro Obregón to Fernando Torreblanca for Francisco A. Salido, Nogales, 30 April 1927, no. 30 (Clave Enrique)",
+  "documents": [
+    {
+      "id": "unm6761-30",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 827 (2), ff. 72–77. UNM 6761, PDF pp. 26–31",
+      "date": "30 April 1927",
+      "year": 1927,
+      "country": "Mexico",
+      "route": "Álvaro Obregón to Fernando Torreblanca for Ing. Francisco A. Salido",
+      "places": {
+        "from": "Nogales, Sonora",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 6,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The office acknowledged decipherment on p. 32 without quoting it. The office text on p. 20 belongs to no. 4."
+      },
+      "length": {
+        "tokens": 578,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "TRANSCRIPTION.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=26",
+        "image_quality": "good",
+        "notes": "Two AI transcriptions agree on all 36 runs. The copy includes 28 outside the 27-row key. Clear text is on comment lines."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Clave Enrique. Subtract each two-digit group from the repeating offsets 15, 17, 14, 2 modulo 27. A is 1, Ñ follows N, Z is residue zero. Start again after clear text or guion.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 27,
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "A contemporary decipherment is attested. No earlier modern reading found. Méndez Reyes (2017) and the full 1993 Boletín remain unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "published key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Craig Vander Galien directed the search. AI tools transcribed the sheets, made the reading and compared the other telegrams.",
+    "tools": [
+      "Poppler",
+      "Python 3",
+      "Daniel Bourdeau’s Clave Enrique replay of 8 December 2026",
+      "docs/_validate.py",
+      "docs/_replay.py"
+    ],
+    "models": [
+      "OpenAI Codex 6.3 Astra",
+      "Claude Opus 5.5"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed the complete cipher and intervening clear text on six sheets. A second AI transcription agreed on every figure. Rechecked the six anomalous groups at higher magnification.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Used NOMA from the pencilled opening of UNM 6782 p. 8. The same address opens UNM 6758 nos. 20 and 22. Continuing through line wraps and internal spaces preserves the phase.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "The initial catalogue search missed the published key. Bourdeau’s research replay already gives the same offsets from Colmex SP.B.786 and decrypts other messages, including no. 22. No earlier modern reading of no. 30 located.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Kept all literal errors. Marked six single-figure repairs in Spanish and English. No. 4 explains Indiqué. The clerk’s gloss on no. 20 resolves Salido.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 577 tokens, 85 types, es-modern order 4: reading -2.029 per letter; random keys -7.264 (z 12.3); key annealed onto shuffled ciphertext best -3.272 (mean -3.473, z 10.8); annealer on the real text -2.862. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 577,
+      "types": 85,
+      "tokens_per_type": 6.79,
+      "score": -2.029,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.264,
+          "sd": 0.425,
+          "max": -6.208,
+          "z": 12.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.473,
+          "sd": 0.133,
+          "max": -3.272,
+          "z": 10.8,
+          "p": 0.1429
+        }
+      },
+      "power": -2.862,
+      "verdict": "pass",
+      "notes": "All 36 runs. Of the 36 gap markers, 35 are separators and one is the out-of-range 28. No contextual repairs enter the pairs."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "NOMA from the pencilled greeting in UNM 6782 p. 8 is the key Daniel Bourdeau published on 8 December 2026 from Colmex SP.B.786.",
+    "key_evidence": "Colmex SP.B.786 via the project replay, the pencil glosses on UNM 6758 pp. 1–2, the office text of no. 4 on UNM 6761 p. 20 against pp. 16–19 and the pencilled opening in UNM 6782 p. 8. See witnesses.tsv for literal checks.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.9454545454545454,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py compares each bold span in reading.md to KEY.tsv applied to TRANSCRIPTION.txt, retaining Ñ. 104 exact out of 110 full cipher words, 6 bracketed repairs as holes, 0 unread. Excludes Ing., Fco., A. and Sr.",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "date": "2026-12-08",
+        "note": "Clave Enrique offsets from El Colegio de México SP.B.786, published with Codex in research/sweep_2026-12-08_clave_enrique_replay."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Transcription, reading and translation of the cipher passages of no. 30 with the known key, using Codex and Claude."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Salido (1), para (7), situación (18), interesados (35), el and Banco (36)",
+        "blocker": "needs-physical-access",
+        "detail": "The figures on this copy are legible. A parallel of no. 30 such as the office text mentioned on p. 32 or the sender’s draft would be needed to collate the repairs. Neither was located in the digitised files."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm6761-30",
+        "label": "Nogales no. 30, 30 April 1927",
+        "transcription": "TRANSCRIPTION.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "cipher_markup": "**",
+        "cipher_words": 110,
+        "holes": 6,
+        "read_share": 0.9454545454545454,
+        "summary": "Obregón asks Salido to seek a decision from the president and finance secretary. He says delay threatens the Hammond and Whitney commitments and the bank still has to make a firm offer."
+      }
+    ],
+    "key_file": "KEY.tsv"
+  }
+}
