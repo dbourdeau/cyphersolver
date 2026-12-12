@@ -4,4 +4,4 @@ Translation of 6730_reading.md (catalogue 6730, Szyfr. No. 222a/II, 6 January 19
 
 ## Translation
 
-Repeat at once the names of the [German] officers mentioned in telegram No. [129] of 2 January [19]20.
+Repeat at once the names of the [German] officers mentioned in telegram No. [129] of 2 January 1920.
