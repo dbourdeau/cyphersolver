@@ -872,3 +872,12 @@ gives *je viens de recevoir ces jours passés. En effet…* at 90R03.
 The 101R.01 cipher and 102R.01 clear support *jours*. The first digit
 of g13 is uncertain. See letter90 README for the 1766 usage parallel
 and image comparisons.
+
+### 12 December 2026 · Correction to the date notes
+
+The earlier claim that 732 is absent from a clear overlooked the
+112L13/116.09 alignment cited by Kvant and Vander Galien. The
+[replay](sysA_1616/letter90/date732.py) isolates *cent vingt un* for
+740 732 720. This supports 732 = 20 conditional on the number-word
+boundaries. The May letter complicates the month series. See the
+letter90 README for image coordinates and assumptions.

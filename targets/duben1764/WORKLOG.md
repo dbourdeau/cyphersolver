@@ -48,3 +48,4 @@
 - 2026-12-12 — Checked 367 on K 259 images 97, 102, 108 and 114. Replayed the four alignments with check_367.py. June's residual gives sinteresser at 90R17. A single expansion fails across 90R03 and 92R15. Left keys and counts unchanged.
 - 2026-12-12 — Compared 92R15 g10 with 56 final figures on image 92. A neighboring 6 inflated some heights. Recentered and varied contrast and placement. The long stroke favors 369. Checked C02 provenance and kept g11 uncertain.
 - 2026-12-12 — Compared 90R03 with 101R.01 and inspected Ledermüller 1766 p. 62. Tested 368 and 578 against 91 comparison figures. G13 depends on contrast and placement. Replayed all four readings and reran the 1/7 test without g11.
+- 2026-12-12 — Compared 90R02 with 93L01. The first group of chagrin remains unclear. Verified the 112L13/116.09 number passage and 125R.11C/10G on the images. Replayed the day hypothesis and checked the conflicting May correction on 105R/106R.

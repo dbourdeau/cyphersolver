@@ -504,3 +504,50 @@ x=5005 center for g11. The script also repeats the central test with
 The repeated settings reuse the same pixels. Treat *ces jours passés*
 as a conjectural restoration, especially the second 578. Neither
 edition, key nor published count has been changed.
+
+### 12 December 2026 · The August witness for 732
+
+The round 29 and 31 notes understate the evidence for *vingt*.
+Kvant's [r31 table](../../kvant_90R-93L/r31_2026-12-09/key_490_plus_30_provenance.tsv)
+already cites 1721 at 112L for the date hypothesis, and [Vander Galien's
+attestations](../../cvg_87-89/counts/key_attestations.tsv) cite it for
+720. I checked the cipher and clear images and replayed the alignment
+without using either r31 value of 732. Run `python date732.py` here.
+
+On [112L13](https://lbiiif.riksarkivet.se/arkis!A0073297_00112/full/max/0/default.jpg)
+(x=1240–3300, y=3210–3490), there are small crosses before 740 and
+732, and a struck group between 732 and 720. Both transcription passes
+agree on the surviving numbers. On [116.09](https://lbiiif.riksarkivet.se/arkis!A0073297_00116/full/max/0/default.jpg)
+(x=900–3520, y=2010–2350), the decipherer spells out the year.
+
+| Groups | Period French |
+|---|---|
+| 218 435 397 401 583 497 607 | de mille sept |
+| 740 732 [struck] 720 | cent vingt un |
+| 6 265 538 254 | ∅ et qu'Elle |
+
+The ordinary r31 values reproduce both flanks exactly. One number
+word per surviving group yields 740 = *cent*, **732 = vingt** and
+720 = *un*. This fits 401 720 at 107R09 (*Le premier*, 107L.08),
+and the independent day slot 170 732 709 on 100R.11. In November,
+[125R.11C and 125R.10G](../../tx/g1765-11-15.txt) give another
+check on the tens. Removing the readings of 401 6 and 218 170 436 373
+from *le 30 de ce mois* leaves 733 for 30. See [image 125](https://lbiiif.riksarkivet.se/arkis!A0073297_00125/full/max/0/default.jpg)
+(x=4600–6520, y=2460–2910). The automatic *ce* + *nt* for 740 732
+accounts only for *cent*, leaving *vingt* unexplained.
+
+Both copies of 90R have 732 727 twice. Interpolating 727 = 8 between
+726 = 7 (101R.02) and 729 = 10 (105R02) gives **28** in both places.
+This depends on consecutive units, additive composition and the same
+use of 732 with and without the cross. I leave the function of the
+cross open.
+
+The month evidence is mixed. February at 709 and June at 713 suggest
+710 for March. But [105R03](https://lbiiif.riksarkivet.se/arkis!A0073297_00105/full/max/0/default.jpg)
+(x=3400–5320, y=957–1147) reads 213 711 218 710, while
+[106R.02](https://lbiiif.riksarkivet.se/arkis!A0073297_00106/full/max/0/default.jpg)
+(x=3550–5550, y=785–1023) strikes *d'Avril* and gives *de May*.
+The next date has 731 against an inked-over 22. Keep these conflicts
+visible. The day has stronger support than the full date. The second
+month group on 90R02 remains 703 or 709, and these numbers do not
+establish the year of 90R.
