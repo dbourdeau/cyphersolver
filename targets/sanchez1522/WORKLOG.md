@@ -22,3 +22,4 @@
 - Compared both passes at Lodi, oy es partido and Tnina. Checked Sanuto XXXIII cols. 227, 268, 275, 281 and 323 and tested the cag/ceg interpolation against R9635. Preserved both endpoints in the 127-row draft with 35 unresolved groups.
 - Matched R9607 to RAH addenda B 28. Tested the three bolv- spellings, Ispruc and the Gorizia warning against the deposited signs and Sanuto. No access to the detached decipherment.
 - Checked the debt paragraph against Sanuto and compared gim across six letters. Preserved both court transcriptions. Linked three additional Gayangos entries for future verification.
+- Combined Crema and Swiss readings without conflicting rows. Checked May f. 66 against the October postscript, the June court text and Sanuto XXXIII cols. 226–227 and 234.

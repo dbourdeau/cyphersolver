@@ -713,3 +713,10 @@ The French obligation at 67r.18–22 fits the report of the Swiss
 leaving with money still due in Sanuto XXXIII, cols. 236–237.
 Check gim as suyços against the two uncertain or conflicting court
 parallels. RAH Addenda B 19, 20, 27 and 28 share reference 18690-128.
+
+## Prospero's postscript, 13 December 2026
+
+[Combined May trial and comparisons](r9610/postdata.md) by minimumnz with OpenAI Codex GPT-6.
+R9607 f. 66 uses both posdata and postdata. The June court text
+supports en este medio and the reading of xog g. Keep the proposal
+of amigos and the inference about the Venetian answer provisional.

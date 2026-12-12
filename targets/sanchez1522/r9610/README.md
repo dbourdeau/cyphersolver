@@ -1,6 +1,6 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
-> [Latest May trial](R9607_swiss.txt) · [The French debt, proposed Swiss creditors and four Gayangos records](swiss.md)
+> [Combined May trial](R9607_postdata.txt) · [Prospero’s postscript](postdata.md) · [The French debt, proposed Swiss creditors and four Gayangos records](swiss.md)
 
 > [May trial and archival lead](ispruc.md) — the RAH inventory locates a contemporary decipherment of R9607 in the Gayangos papers.
 
