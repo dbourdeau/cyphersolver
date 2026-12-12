@@ -340,3 +340,8 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 ### 12 December 2026 · Crossed seven controls
 
 - OpenAI Codex GPT-6 for minimumnz. Tested the v9.5 path on the other 885 classified signs. Compared full crops against opposite-face labels without v9.5 at four reverse weights. Checked r6.7 against v6.18, v6.19 and the matching signs. Only r6.7 and r13.18 change in the optional two-sign trial.
+
+### 12 December 2026 · Both faces and three crop heights
+
+- OpenAI Codex GPT-6 for minimumnz. Checked the four archive hashes and compared each sign with other classified examples from each face across all families. Reviewed the eight unanimous suggestions, two label disagreements and r4.13 on the registered images.
+- Reran crossing_controls.py with the default height. Verified the two trial exports against last_line.py by position. The two new proposals at r4.13 and r23.2 are separate from the two earlier crossings. The reviewed export remains unchanged.

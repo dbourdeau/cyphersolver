@@ -31,7 +31,7 @@ def trace_test(row, pages):
                for i, j in product(range(-2, 3), repeat=2))
 
 
-def compare(rows, pages, weight):
+def compare(rows, pages, weight, height=52):
     def dark(image):
         return cv.GaussianBlur(image, (0, 0), 7) - image
 
@@ -39,7 +39,7 @@ def compare(rows, pages, weight):
               for f, (a, b) in pages.items()}
 
     def patches(dx, dy):
-        crops = [cv.getRectSubPix(images[r[0]], (32, 52), (int(r[3])+dx, int(r[4])+dy))
+        crops = [cv.getRectSubPix(images[r[0]], (32, height), (int(r[3])+dx, int(r[4])+dy))
                  for r in rows]
         mat = np.stack(crops)[:, ::2, ::2].reshape(len(rows), -1)
         mat -= mat.mean(axis=1, keepdims=True)

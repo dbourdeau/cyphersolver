@@ -1527,3 +1527,68 @@ The main export stays at 886. No letter values are implied.
 python inspect_signs.py SCANS /tmp/medici-six.png r6.7 v6.18 v6.19 v14.26 v7.8
 OPENBLAS_NUM_THREADS=1 python crossing_controls.py SCANS --trial /tmp/733-two-crossings.tsv
 ~~~
+
+### Matching across sign families on both faces, 12 December 2026
+
+For each position, find the closest classified example on each face,
+excluding the position itself. Use the normalized correlation above
+with all 98 families available and v9.5 restored. Compare 32-pixel-wide
+patches at three heights and the same four levels of reverse subtraction.
+Require one family across both faces and all settings under consideration.
+The comparison uses no adjacent sign labels. The marks may extend beyond
+the shortest window and the tallest can include ink from adjacent rows.
+
+| Height | Agrees with ledger | Disagrees | Unassigned with a suggestion |
+| --- | ---: | ---: | ---: |
+| 52 | 174 | 10 | 15 |
+| 64 | 174 | 10 | 15 |
+| 76 | 174 | 9 | 13 |
+| All three | 126 | 2 | 8 |
+
+Only 128 of the 886 classified positions meet the combined rule.
+The two disagreements are r14.10 (single or double cup) and v3.25
+(plain ring or dot above). Retain the recorded judgements. This test
+cannot suggest a family absent from either face. The repeated windows
+reuse the same images and labels, so agreement measures stability
+under these choices.
+
+**r23.2** is the clearest new proposal. Each of 24 comparisons selects
+the cap with a second leg crossing it, r10.25. The left leg starts at
+the horizontal. The other extends above it and leans to the right at
+the top. Compare r13.25 and r10.13 with the straight legs at r17.7.
+The second stroke is faint on the reflected reverse. The ledger
+described the crossing before this search.
+
+Keep the other seven unanimous suggestions open. At r7.16 and r20.19
+a horizontal or loop on the reverse coincides with the middle dip.
+At r18.16 the putative dots overlap the reverse. The predicted plain
+arm at v7.13 misses a second horizontal. The bars at v14.28 lack the
+clear angular mark of v1.12. At v15.19 a curled bracket is plausible,
+but the reverse cup still hides the left edge. The nearby curl at
+v15.20 cannot securely be separated from adjoining strokes.
+
+**r4.13** is a separate, less stable proposal. All twelve recto matches
+and eleven verso matches give r10.19. One 76-pixel comparison selects
+v9.9 instead. At the bottom horizontal the left upright extends a little
+below the line and the second upright rises slightly higher, as at
+r6.22 and v7.11. The higher horizontal, third upright and dot below
+coincide with the stronger inverted T and low marks at v4.15 on the
+opposite surface. The optional export tries r10.19 here.
+
+The earlier r13.18 proposal also depends on the crop. Its neighbour
+r13.19 matches zigzags on the verso but switches families on the recto.
+Keep the ledger's dotted corner there. The lower point is visible
+even where the upper point overlaps the reverse.
+
+Run with the same dependencies as crossing_controls.py. The optional
+headerless output starts from the reviewed export and changes only
+r4.13 and r23.2. Its 888 classified positions include two different
+additions from the earlier 888-position crossing trial. Taking all four
+suggestions together would give 890 of 1,104. Neither trial changes the
+main export or establishes a plaintext value.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python family_controls.py SCANS --trial /tmp/733-bars.tsv
+python inspect_signs.py SCANS /tmp/733-caps.png r23.2 r13.25 r10.13 r17.7 v5.13 v3.20
+python inspect_signs.py SCANS /tmp/733-bars.png r4.13 v4.15 r6.22 v7.11 v9.9
+~~~
