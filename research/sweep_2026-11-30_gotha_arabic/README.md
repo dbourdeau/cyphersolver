@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Paris incense passages, views 67 and 69](incense.md). A tentative reading of the repeated frankincense group with a local sign comparison.
+
 > [Follow-up on the Arabic at 36r and 106r–v and the third writing in Paris](sherds.md). The original readings below are preserved for comparison.
 
 ## Status at a glance (end of 30 Nov; the sections below are the working log, in the order things happened)

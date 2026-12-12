@@ -89,3 +89,18 @@ echo "$d/sheet.png"
 
 The script checks scan dimensions and places the crops at native size
 with Gotha on the left. No scans are included in the repository.
+
+## A control for the direction of reading on 34v
+
+The [Gotha circle, canvas 74](https://dhb.thulb.uni-jena.de/api/iiif/image/v2/ufb_derivate_00004297%2FMs-orient-A-01299_074.tif/full/full/0/default.jpg)
+resolves the two similar letters in the [Paris circle, view 70](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b110024829/f70/3120,1300,1100,1080/1100,/0/default.jpg).
+On the 1836 × 2580 Gotha image inspect x 490–760, y 1500–1580.
+Counting from the right in the top band, the sixth letter has a dark dot
+inside its bowl (jim). The ninth lacks it (ḥāʾ). This supports the
+earlier reading of the Paris line on graphic grounds. The order of the
+last two values in question had previously been chosen to fit the sum.
+
+Reading by threes gives 294, 753, 618. Each row, column and diagonal
+sums to 15. Swapping 3 and 8 gives row sums 15, 20 and 10. The
+manuscript writes a single line. The grid is a reconstruction, and its
+success gives no letter values for the next band.
