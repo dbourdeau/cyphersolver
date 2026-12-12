@@ -881,3 +881,11 @@ The earlier claim that 732 is absent from a clear overlooked the
 740 732 720. This supports 732 = 20 conditional on the number-word
 boundaries. The May letter complicates the month series. See the
 letter90 README for image coordinates and assumptions.
+
+### 12 December 2026 · Reading order of the additions on 91L
+
+The braces point after 91L03 g19 and 91L13 g17. The
+[replay](sysA_1616/letter90/insertions91.py) restores *laquelle* and
+places *et tout ce que je* after *idées*. Reading 415 as replaced
+gives *on les crut*. Two French words and Swedish *bandet* support
+Vander Galien's *combattre*, conditional on 182 at 91L14 g5.

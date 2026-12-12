@@ -551,3 +551,67 @@ The next date has 731 against an inked-over 22. Keep these conflicts
 visible. The day has stronger support than the full date. The second
 month group on 90R02 remains 703 or 709, and these numbers do not
 establish the year of 90R.
+
+### 12 December 2026 · Where the two additions on 91L belong
+
+The small writing on [K 259 image 91](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg)
+has a brace beneath it in each case. Its point leads down into the
+line below. Run `python insertions91.py` here to compare the positions
+with [D](../../kvant_90R-93L/r31_2026-12-09/transcription_90R_93L_D.tsv)
+and the [r31 word assignments](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+Coordinates below refer to full-size images.
+
+| Addition in D | Point of brace | Groups | r31 output |
+|---|---|---|---|
+| R02b_INS | 91L03 after g19, between 107 and 415 | 474 449 409 | on les |
+| R12b_INS | 91L13 after g17, between 262 and 17 | 264 620 660 170 540 351 | et tout ce que je |
+
+**First addition, x=2650–3340, y=930–1260.** The middle group looks
+like 449, with a pale second 4 matching the first. The merged 91L03G
+has 459. In row 175 the addition interrupts *laquelle*. Joining
+399 545 at the end of line 2 to 401 at the start of line 3 gives
+*laquelle* exactly. The addition instead falls at the end of line 3.
+A fine stroke runs through 415. I tentatively read this as a
+replacement of *l'on* by *on les*. Keeping both gives *on les l'on
+crut*. Replacing 415 gives *on les crut*, with Kvant's conjectural
+206 = *cru*. The preceding 26 107 still gives *la* and is unresolved.
+
+D then gives *ou fit semblant* twice, the second time ending in
+*semblanou*. Keep both runs in a diplomatic transcription. Reading
+the second as an accidental repetition gives the tentative sentence
+*On les crut ou fit semblant de les croire* (“They believed those
+assurances or pretended to believe them”). The first run relies on
+D's 472 at g10, disputed in the earlier image comparison.
+
+**Second addition, x=2440–3300, y=2715–2960.** A struck group after
+351 is excluded in both copies. Row 255 attaches the six surviving
+groups to *de* between *Maréchal* and *la Diète*. Row 266 supplies
+*tout ce que je* later without those groups. Moving them once to the
+brace and taking 17 as in the earlier image check gives
+`ideesettoutcequejedi` across 344 218 262 / 264 620 660 170 540 351 /
+17 219. This accounts for *idées, et tout ce que je di-*.
+D's 117 would add *ai*. The rest of *disois* still needs editorial help.
+
+### A check on combattre in the next line
+
+[Vander Galien's entry for 145](../../cvg_87-89/counts/key_attestations.tsv)
+proposes *combattre*. To test it without using the sense of 91L14,
+remove r31 readings of the trailing groups in three other words.
+The script checks the cipher and clear text files. I checked the
+following cipher windows on the scans.
+
+| Cipher and window | Groups | Clear | Residual |
+|---|---|---|---|
+| [112L08](https://lbiiif.riksarkivet.se/arkis!A0073297_00112/full/max/0/default.jpg) x=1400–2920 y=2360–2520 | 182 430 170 | 116.05 | [com]mence |
+| [115.07](https://lbiiif.riksarkivet.se/arkis!A0073297_00115/full/max/0/default.jpg) x=2020–3540 y=2170–2330 | 182 431 | 117.04 | [com]ment |
+| [88R11](https://lbiiif.riksarkivet.se/arkis!A0073297_00088/full/max/0/default.jpg) x=4680–6200 y=2770–2930 | 145 448 218 609 | [86R.18](https://lbiiif.riksarkivet.se/arkis!A0073297_00086/full/max/0/default.jpg) | [ba]ndet |
+
+With these local values the merged 182 145 609 628 gives *com-ba-t-tre*
+exactly. D's 142 145 607 628 leaves *[142]battre*. On image 91
+(x=390–1910, y=2940–3125) the middle figure of g5 is ambiguous
+between 4 and 8. My earlier visual preference was 142?. The verbal
+fit favors 182. These residuals depend on syllable boundaries, and
+the Swedish example assumes the shared code. Kvant gives 145 = *au*,
+and the middle digit of 107R13 g14 is obscured by
+ink. I leave *pour les combattre* probable and retain both transcriptions.
+No key or score change.
