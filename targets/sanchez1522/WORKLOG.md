@@ -15,3 +15,4 @@
 - Checked the May title at 65v.9, 65v.12 and 66v.21 against both June passes. Verified Sanuto XXXIII cols. 231, 237, 239, 241, 253 and the index. Compared all 21 May m o pairs and seven dud positions. Saved a separate trial with 240 open groups.
 - Compared the Corfu report with Sanuto XXXIII col. 238 and the June court copy. Tested three sud, seven fud and five tac sites and both passes of the June treasure phrase. Saved a separate May trial with 212 open groups.
 - Compared seven him sites, the Ferara spellings and both occurrences of the Duke of Sessa sequence. Checked Sanuto XXXIII col. 219 and CSP Spain II nos. 483, 489 and 496. Retained Roma as a trial reading.
+- Compared Crema and Cremona with Sanuto XXXIII cols. 227 and 236. Checked both spellings of potestad, the June safe-conduct passages and court parallels to hiziesen. Saved a 146-line trial with 180 angle groups and retained lam as a gap.

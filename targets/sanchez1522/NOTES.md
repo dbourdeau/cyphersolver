@@ -662,3 +662,10 @@ two readings of transcribed fud. Both R9610 passes support Dudout's
 Sanuto XXXIII col. 219 supports the earlier suggestion of Roma.
 The May trial identifies Ferara and leaves tog open. November's
 second addressee after Juan Manuel matches the October Sesa sequence.
+
+## The podestà of Crema and safe passage, 13 December 2026
+
+[Comparison and trial](r9610/crema.md) by minimumnz with OpenAI Codex GPT-6.
+Two spellings of potestad, a trumpeter and the passage about travel
+through Venetian territory. The new translation treats the French
+doing no harm as a requested condition. Check oo at 66r.23–24.
