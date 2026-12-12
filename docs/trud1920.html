@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Soviet TRUD radiograms (30 June and 3 July 1920)</title>
+<meta name="description" content="Two Soviet field radiograms of June and July 1920, copied by Polish radio intelligence and written in digit pairs for Russian letters (the TRUD cipher). A Polish pencil gloss on another TRUD message gave the table; with it 34 of 49 cipher words are deciphered: an order to report captured trophies, and the report of a cavalry staff.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">34 26 38 76 48 46 48 64 82 50 22 86<br>д о с т и г и з а н я л<br>each written pair minus 1 = the table number: 33 = д &middot; 25 = о &middot; 37 = с &middot; 75 = т</div>
+<p class="kicker">Soviet field staffs, as copied by Polish intercept stations &middot; digit pairs for Russian letters (TRUD) &middot; 30 June and 3 July 1920 &middot; deciphered with an external key, partial</p>
+<h1>Two Soviet TRUD radiograms, 30 June and 3 July 1920</h1>
+<p class="sub">A Polish pencil gloss on one Soviet radiogram gave a table of digit pairs; with every number lowered by one it reads parts of two older messages: an order to report trophies and a cavalry report.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Deciphered with an external key &middot; partial &middot; 34 of 49 cipher words</span></p>
+<dl>
+  <dt>The documents</dt><dd>Two Soviet radiograms, copied by Polish radio stations: no. 91 of the staff of the 12th Army (30 June 1920) and part 1 of no. 90 of the staff of the 1st Cavalry Army (3 July 1920). Both are catalogued here (6957 and 6965).</dd>
+  <dt>Where</dt><dd>Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, I.301.8.667, parts 1 and 2. The scans are public PDFs, linked in Sources.</dd>
+  <dt>The cipher</dt><dd>Pairs of digits stand for Russian letters. The pairs restart after every figure or word sent in clear. One of these sheets (6965) and a third sheet, 6964, which is not included, name the system in clear: &ldquo;trud&rdquo;.</dd>
+  <dt>How it was deciphered</dt><dd>The table was taken from the Polish pencil decipherment of a different TRUD message (6986, 12 July 1920). These two messages are nine to twelve days older and write every number one higher: each written pair is decoded with the table number one lower (&ldquo;shift 99&rdquo;).</dd>
+  <dt>What it says</dt><dd>6957: by order of the army commander, report by 12 o&rsquo;clock on 1 July the returns of trophies for 1&ndash;30 June. 6965: a unit has reached and occupied the district of Gorodishche, Andruseev and Sinev.</dd>
+  <dt>Still open</dt><dd>Pairs with no value in the table, three groups the operator marked as not received, and part 2 of radiogram 90, which is not on these sheets.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien directed the AI-assisted work. The table comes from the Polish cipher office&rsquo;s pencil decipherment. Grzegorz Nowik (2004) quotes in Polish the 12th Army order that 6957 carries and passages of the 3 July operational report that match 6965; this was found after the readings.</dd>
+</dl>
+</div>
+
+<h2 id="the-radiograms"><span class="num">01</span> The two radiograms</h2>
+<p>TRUD was a Red Army field cipher of the South-Western Front in the summer of 1920. Two of the sheets name it in clear: &ldquo;trud&rdquo; on 6965, and &ldquo;kawycki trud kawycki&rdquo; on a third sheet, 6964, which reads the same way but is not included here, because its directive number and surnames are not settled.</p>
+<table>
+<thead><tr><th>No.</th><th>Date (1920)</th><th>From &rarr; to</th><th>Cipher words read</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>6957</td><td>30 Jun</td><td>staff of the 12th Army (OVU) &rarr; 8 NQ, 3 GA, 8 DA</td><td>21 of 25</td><td>partial</td></tr>
+<tr><td>6965</td><td>3 Jul</td><td>field staff of the 1st Cavalry Army (PRIMA) &rarr; KWINTA, no. 90, part 1</td><td>13 of 24</td><td>partial</td></tr>
+</tbody>
+</table>
+<p>In all, 34 of 49 cipher words are deciphered exactly (69.4%). A word counts only when the table gives it exactly. The other letters of each run count as one hole per L letters, rounded, where L is the mean length of that telegram&rsquo;s exact words. For 6957, which survives in two copies, a letter counts as received if it stands in either copy. The script <code translate="no">replay.py</code> measures these figures and checks them against the profile.</p>
+
+<h2 id="the-table"><span class="num">02</span> The cipher and its key</h2>
+<figure class="creveal" data-src="reveal/trud1920.json"></figure>
+<p>The table has three layers (<code translate="no">frozen/key.json</code>):</p>
+<ul>
+<li><b>The gloss.</b> 37 pairs carry one letter each in the Polish pencil gloss on 6986, page 45 of CAW I.301.8.671/1. Uncertain letters and overwritten digits were left out. The Polish cipher office wrote this gloss in 1920; it is a decipherment of a different message, not of these two.</li>
+<li><b>One correction.</b> 85 is <i>л</i>, not <i>т</i>. The gloss has <i>т</i> for 85 once (in <i>пять</i>); 44 places in the telegrams need <i>л</i> (<i>июля</i>, <i>полк</i>, <i>Малынская</i>, <i>Новоград-Волынск</i>, <i>занял</i> ...).</li>
+<li><b>Nine added values</b>, found from contexts: 37 с, 29 к, 59 ш, 67 м, 73 ю, 43 у, 65 щ, 27 и, 23 е. <code translate="no">evidence/table_values.txt</code> lists every occurrence. Most occur many times in 6986 (<i>с</i> 33, <i>к</i> 25, <i>м</i> 13, <i>ю</i> 8, <i>ш</i> 7). The weakest are 27 <i>и</i> and 23 <i>е</i> (three and four occurrences, one of them in 6965) and 65 <i>щ</i> (two in 6986).</li>
+</ul>
+<p>The pairs restart after every figure or word sent in clear and after zero padding, so each tape was cut into cipher segments, pads and clear words first. The counts use the full table. The nine added values make a few exact words partly self-supporting (for example <i>сообщите</i>, which needs 65 <i>щ</i>). The shift test below uses the gloss layer alone, which owes nothing to 6957 or 6965.</p>
+<p>The NATISK table of <a href="natisk1920.html">natisk1920</a> is a different table: it does not read these tapes at any shift, so TRUD has its own page.</p>
+
+<h2 id="tests"><span class="num">03</span> Tests</h2>
+<p><code translate="no">python3 targets/trud1920/replay.py</code> checks the frozen files against <code translate="no">frozen/SHA256SUMS</code>, rebuilds the gloss layer from page 45 and tests it on the separate gloss of page 47 (27 of the 29 letters whose pair it has). It then decodes each tape and scores the text with a Russian letter-trigram model (the Russian Wikipedia corpus of the stomoniakov1921 folder).</p>
+<table>
+<thead><tr><th>No.</th><th>Gloss table alone: gain at shift 99</th><th>Best other shift</th><th>Full table: gain</th><th>Best of 1,000 pair shuffles</th></tr></thead>
+<tbody>
+<tr><td>6957</td><td>39.2 bits</td><td>5.4</td><td>99.2</td><td>&minus;26.2</td></tr>
+<tr><td>6965</td><td>32.1 bits</td><td>3.2</td><td>27.6</td><td>&minus;29.7</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b>The primary copy of 6957.</b> The reading was made on the second copy (.667/2 pp. 72&ndash;73). It emended nine pairs from the sense. The catalogue&rsquo;s primary copy (.667/1 pp. 122&ndash;123, station no. 7, operator Fabia) was transcribed afterwards and collated (<code translate="no">telegrams/6957/primary_copy</code>). In seven of the nine pairs it has the number the emendation needed: 68 (<i>часа[м]</i>), 22 (<i>сведени[я]</i>), 26 (<i>[о]</i>), 56 (<i>т[р]офеях</i>), 76 (<i>о[т]</i>), 34 (<i>о[д]ин</i>), 48 (<i>краукл[и]с</i>). In the other two (<i>п[р]иказанию</i>, <i>и[ю]ля</i>) it agrees with the second copy or has another wrong number. It writes 80216 where the second copy has 30266, so the first group of <i>командарма</i> stands only in the second copy.</li>
+<li><b>The names.</b> Sedachev was chief of staff of the 12th Army; he also signs 6980 in <a href="natisk1920.html">natisk1920</a>. Krauklis signs as military commissar beside Sedachev in a 1920 document printed in <i>Grazhdanskaya voina na Ukraine</i> (1967), as a Google Books snippet shows. The deputy title in 6957 is not checked. The places in 6965 are neighbouring villages on the Goryn; none was given to the decoder.</li>
+<li><b>Limits.</b> The table owes its first 37 values to the Polish gloss, so this is a reading with an external key, not a break from the ciphertext. The shuffle control shows that the shift 99 reading is not chance; it does not test the nine added values, which rest on their contexts. The reading was checked by the same project that made it (a second AI replay of every segment is the project&rsquo;s own toolchain, not independent verification), and no reader of Russian outside the project has graded it. A held-out test was not made.</li>
+</ul>
+
+<h2 id="reading"><span class="num">04</span> What the radiograms say</h2>
+<p>Brackets mark a letter or word the table does not give or that was corrected; <i>[&hellip;]</i> marks unread pairs. Words in italics are sent in clear. The full Russian readings and the translations are in Full texts below.</p>
+<p><b>6957, 30 June 1920, no. 91, 22.30.</b> From the staff of the 12th Army to three stations. The message is an order:</p>
+<blockquote><p>По п[р]иказанию командарма сообщите к 12 часам первого и[ю]ля сведения о тро[ф]ея[х] от первого по три ноль июня включительно &hellip; наштарма один два Седачев, замкомштарма Крауклис.</p>
+<p><i>By order of the army commander, report by 12 o&rsquo;clock on 1 July the returns of trophies from 1 to 30 June inclusive. No. 1914/mob. Chief of staff of the 12th Army Sedachev; deputy chief of staff (title as abbreviated, замкомштарма; not checked) Krauklis.</i></p></blockquote>
+<p><b>6965, 3 July 1920, no. 90, part 1.</b> From the field staff of the 1st Cavalry Army, dated at Novograd-Volynsk:</p>
+<blockquote><p>Нов[о]гра[д] Волынск &hellip; достиг и занял раион Городище Андрусеев Синев […] […]оща С[им]оново &hellip; […] связи с 44 стрелк. див., которая […]</p>
+<p><i>Novograd-Volynsk &hellip; reached and occupied the district of Gorodishche, Andruseev, Sinev [&hellip;] [&hellip;]oshcha, Simonovo &hellip; contact with the 44th Rifle Division, which [&hellip;]</i></p></blockquote>
+<p>Between Sinev and <i>-оща</i> three groups were marked by the operator as not received. The unit named before the cipher is not read either.</p>
+
+<h2 id="print"><span class="num">05</span> Polish versions in print</h2>
+<p>Grzegorz Nowik, <i>Zanim złamano &bdquo;Enigmę&rdquo;</i>, part 1 (Rytm, 2004), quotes both messages in Polish, as Google Books excerpts without page numbers show. He quotes 12th Army order 1914 of 30 June 1920 with the noon deadline on 1 July and the request for trophy returns for 1&ndash;30 June (note 440); this agrees with the reading of 6957. He also quotes operational report 1891/op of 3 July from Novograd-Volynsk, naming Gorodishche, Andruseev and Sinev, advanced elements at Goshcha and Simonovo, and efforts to reach the 44th Rifle Division; the order of places and the contact clause agree with 6965. Nowik also records that on 7 July 1920 the Polish Cipher Bureau sent the army staffs the TRUD key in all its versions.</p>
+<p>These excerpts were found after the readings were made. They are Polish versions with no radio header and no Russian wording, so they confirm the sense but do not give the cipher text. Nowik&rsquo;s book is credited on this page; whether printed tables of the key appear in it is open. Not checked: full pages of that book and of <i>Bitwa o Ukrainę</i> (part 3/1, and part 3/2, which prints the Polish translation of 6986), Nowik&rsquo;s 2010 annex, <i>Krasnyi arkhiv</i> (1941) and the 12th Army document collections.</p>
+
+<h2 id="open"><span class="num">06</span> Still open</h2>
+<ul>
+<li><b>Pairs with no value in the table</b> (<i>ф</i> and <i>х</i> in <i>трофеях</i>, 6957; the pairs of the unread stretches of 6965). They occur in no gloss and too rarely in four short telegrams to fix a value; the letters the sense needs are bracketed and counted as holes. Blocker: too short.</li>
+<li><b>6965: three groups not received, one figure written over, and the unit named before the cipher.</b> The operator marked the groups as not received; no second copy of radiogram 90 is known in the volume. Blocker: illegible.</li>
+<li><b>6965, part 2 of radiogram 90.</b> It is not on these sheets or the neighbouring pages of .667/2; other July 1920 reception files were not searched. Blocker: needs physical access.</li>
+<li><b>6957, <i>приказанию</i> and <i>июля</i>,</b> where neither copy gives the needed number. Only another reception could give the transmitted pair. Blocker: needs physical access.</li>
+<li><b>6986 itself</b> is not edited here: with the full table it decodes much further than the nine exact words of its earlier reading, but that edition has not been made. <b>6964</b> reads the same way and is left out until its directive number and surnames are settled.</li>
+<li>The 69.4% is below the 80% needed for the open-avenues route, so the target is written up as partly deciphered, with gaps that need outside material.</li>
+</ul>
+<p>Transcription doubts, each checked on the scan and in the decode: 6957, primary copy, row 3 group 3 (87786; the second copy has 84486; neither gives the 74 for <i>ю</i>); 6957, second copy, the damaged line (the primary copy has 86424); 6957, primary copy p. 123, a repeated block struck through by the operator, left out; 6965, p. 34, a figure written over (<i>котор[а]я</i>, pair left unread); 6965, p. 33, three groups not received.</p>
+
+<h2 id="sources"><span class="num">07</span> Sources and credit</h2>
+<ul>
+<li>CAW-WBH scans, public archived PDFs: <a href="https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=122">6957, I.301.8.667/1, pp. 122&ndash;123</a> (primary copy); <a href="https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=72">6957, I.301.8.667/2, pp. 72&ndash;73</a> (second copy); <a href="https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=33">6965, I.301.8.667/2, pp. 33&ndash;34</a>; the table: <a href="https://web.archive.org/web/20200705123018id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_1.pdf#page=45">6986, I.301.8.671/1, pp. 45 and 47</a>. PDF digests are in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/trud1920/sources.tsv">sources.tsv</a>. No scan is reproduced here: the Bureau&rsquo;s terms for reuse are not stated.</li>
+<li>Grzegorz Nowik, <i>Zanim złamano &bdquo;Enigmę&rdquo;. Polski radiowywiad podczas wojny z bolszewicką Rosją 1918&ndash;1920</i>, part 1 (Rytm, 2004), <a href="https://books.google.com/books?id=3yhBAQAAIAAJ">Google Books</a>. <i>Bitwa o Ukrainę 1 I &ndash; 24 VII 1920. Dokumenty operacyjne</i>, part 3/2 (Nowik and Tym, eds., 2020), <a href="https://books.google.com/books?id=YgX8vn_r6h4C">Google Books</a>.</li>
+<li>Marek Grajek on the Polish collection: <a href="https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57">Documents of Polish-Soviet War of 1919-1920 Codebreaking</a>.</li>
+<li>Credit: Craig Vander Galien directed the AI-assisted work and takes responsibility for it: Codex (GPT-6.2 Sol) read the 6986 gloss into the first table; Claude Fable 5.2 found the shift, corrected and extended the table and read 6957 and 6965 from the scans; an OpenAI GPT-6.2 Sol review replayed every segment (the project&rsquo;s own toolchain); Claude Opus 5.5 read and collated the primary copy of 6957 and wrote the replay. Daniel Bourdeau catalogued and vetted the intercepts. The Polish cipher office&rsquo;s pencil decipherment on 6986 gives the table.</li>
+<li>Different ciphers of the same Soviet traffic, each with its own page: <a href="natisk1920.html">natisk1920</a> (the NATISK digit-pair table), <a href="rossia1920.html">rossia1920</a> and <a href="kopp1920.html">kopp1920</a> (columnar transpositions).</li>
+</ul>
+<p class="muted">Transcriptions, replay script, evidence and notes: <code translate="no">targets/trud1920/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
