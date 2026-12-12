@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-In [your] telegram No. […]/[…] of […] December, check and repeat from […] “[…sz…]ż […] to the [end].
+In [your] telegram No. […]/[…] of […] December, check and repeat from […] “[…]ż […] to the [end].

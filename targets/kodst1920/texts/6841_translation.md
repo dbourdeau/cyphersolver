@@ -4,4 +4,4 @@ Translation of 6841_reading.md (catalogue 6841, Sz. No. 11794A/II, 8 February 19
 
 ## Translation
 
-Why was our No. [11794/II] returned to the Supreme Command [of the Polish Army?]?
+Why was our No. [11794/II] returned to the Supreme Command?

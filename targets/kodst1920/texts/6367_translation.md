@@ -4,4 +4,4 @@ Translation of 6367_reading.md (catalogue 6367, 58935, 22 Dec 1920). Square brac
 
 ## Translation
 
-[As of] […] December […] you [are] recalled and [placed] at the disposal of Division II of the Supreme [Command …]. [Hand over] the duties […] Pęd[…]c[…].
+[As of] […] December […] you [are] recalled and [placed] at the disposal of Division II of the Supreme [Command …]. [Hand over] the duties […] Pęd[ra]c[…].

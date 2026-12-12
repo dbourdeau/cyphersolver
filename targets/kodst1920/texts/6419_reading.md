@@ -2,4 +2,4 @@
 
 ## Reading
 
-W [tamt.] depeszy Nr […]/[…] z dnia […] grudnia od […] „[…sz…]ż […] do koń[ca] – sprawdzić i powtórzyć.
+W [tam.] depeszy Nr […]/[…] z dnia […] grudnia od […] „[…szy…łączność]ż […] do koń[ca] – sprawdzić i powtórzyć.

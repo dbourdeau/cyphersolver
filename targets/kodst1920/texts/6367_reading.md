@@ -2,4 +2,4 @@
 
 ## Reading
 
-Z [dniem] […] grudnia […] zosta[je] Pan odwołany i przeznacz[ony] do dyspozycji Oddziału 2 Nacz. Dow.[…]. Agendy [zdać] […] Pęd[…]c[…].
+Z [dniem] […] grudnia […] zosta[je] Pan odwołany i przeznacz[ony] do dyspozycji Oddziału 2 Nacz. Dow.[…]. Agendy [zdać] […] Pęd[ra]c[…].

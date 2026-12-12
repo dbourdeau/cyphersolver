@@ -2,4 +2,4 @@
 
 ## Reading
 
-[Według] rozkazu Naczdow nr […]2/2 z […] [października]. Udziel[enie] wizy pułkownikowi [de…taanna] jest [wskutek] zawarcia rozejmu niemoż[liwem]. Należy [ich] wysłać do Wrangla.
+[Według] rozkazu Naczdow nr [4679]2/2 z […] [października]. Udziel[enie] wizy pułkownikowi de [Santa] [Anna] jest [wskutek] zawarcia rozejmu niemoż[liwem]. Należy [go] wysłać do Wrangla.

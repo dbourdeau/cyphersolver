@@ -1,26 +1,28 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
 6731	8779	depesz	Depesz[a]	marked
-6730	5909 7827	niemieckych	niemieck[ich],	i/y
+6730	5909 7827	niemieckch	niemieck[ich],	marked
 6806	8590 4812 6488 0349	łotewą	Łotew[sk]ą	marked
-6806	2139 8906	warszawji	Warszaw[y]	i/y
+6806	2139	warszaw	Warszaw[y]	marked
 6806	0066 5282 3971	miarodany	[miarodajny]	marked
 6806	7547	możność	możnoś[ci]	marked
 6806	7069	armj	arm[ii]	marked
+6806	2736 2658 9010	łotskiej	Ło[tew]skiej.	marked
 6806	0820 9515 6401 7456	myszkwski	[Myszkowski]	marked
-6655	8779 7827	depeszych	depesz[ach]	marked
+6655	8779 7827	depeszch	depesz[ach]	marked
 6655	7178	szyfr	[szyfry]	marked
-6756	9901 3109	najbliższim	[najbliższym?]	i/y
-7020	2267	ji	#	unread
-7020	8906	ji	#	unread
+7020			#	added
 7169	3916	wiln	Wiln[a]	marked
 7169	1958	przeciw	przeciw[ko]	marked
 7169	2936	atak	atak[u]	marked
 7169	5819	-go	[1-ej?]	marked
-7169	0957 3122	lidwp	Lid[ę].	marked
+7169	0957	lid	Lid[ę].	marked
+7169	6742 0684	ewentualnm	ewentualn[ym]	marked
 7169	3916	wiln	Wiln[a]	marked
 7169	4999 1048	odpowiedzić	odpowiedzi[e]ć,	marked
-7169	1289 3693	gwarantyć	gwarant[ować]	marked
+7169	5737 5064 5169 3779	planowj	planow[ej]	marked
+7169	9758 2010	ewakuaci	ewakuac[j]i.	marked
+6559	9061	finland	Finland[ji]	marked
 6559	2139	warszaw	Warszaw[ą].	marked
 6559			[do]	added
 6559	3978 2161 5716	bezpośrednie	bezpośredni[ej]	marked
@@ -33,74 +35,65 @@ line	cipher	key_output	reading	class
 7168	1235	słowa	#	unread
 7168	1235	słowa	#	unread
 7168	9786	zrozumiał	#	unread
-6850	2265	sz	#	unread
+6850	7045 3779 2265	tamtjszy	[tamtejsz]	marked
+6850	2265	szy	#	unread
 6850	5019	{5019}	#	no-value
 6850	0215	{0215}	#	no-value
-6850	9659	ych	#	unread
+6850	9659	j	#	unread
 6850	1038	jugosławji	#	unread
-6850	5447	{5447}	#	no-value
-6843	2246	{2246}	#	no-value
+6850	8169	{8169}	#	no-value
+6843	6270	{6270}	#	no-value
 6843	0097	{0097}	#	no-value
-6843	2139 3122	warszawwp	Warszaw[ie]	marked
+6843	2139	warszaw	Warszaw[ie]	marked
 6843	4362 5716	więce	więce[j]	marked
 6843	3836	misj	mis[ji]	marked
-6843	0336	{0336}	#	no-value
-6258	0634	tam	[tamt.]	marked
 6258	8819	{8819}	#	no-value
 6258	1016	październik	[października].	marked
 6258	6481	{6481}	#	no-value
 6258	7730 8472	sytuacę	sytuac[j]ę	marked
-6258	8522 2894 4433 0504 2692 5652	naddnieprzanskych	[nad]dnieprza[ńskich]	i/y
+6258	8522 2894 4433 0504 2692 5652	naddnieprzanskch	[nad]dnieprza[ńskich]	marked
 6258	1237 6820	rumunę	Rumun[j]ę.	marked
-6408	7243	{7243}	#	no-value
 6408	4421	{4421}	#	no-value
 6408	1016	październik	[października].	marked
-6419	0634	tam	[tamt.]	marked
 6419	8862	{8862}	#	no-value
 6419	7003	{7003}	#	no-value
 6419	4421	{4421}	#	no-value
 6419	5979	{5979}	#	no-value
-6419	5210	{5210}	#	no-value
-6419	4315 3208	koń{3208}	koń[ca]	marked
+6419			#	added
 7039	9383	{9383}	#	no-value
 7039	1636	n	n[a]	marked
 7039	8542	front	fron[cie]	marked
-7034	0634	tam	[tamt.]	marked
 7034	9383	{9383}	#	no-value
 7034	4800	{4800}	#	no-value
-6678	9139	{9139}	#	no-value
-6678	5909 5652	niemieckych	niemieck[ich]	i/y
+6678			#	added
+6678	1537 7827	{1537}ch	[…ych]	marked
+6678	5909 5652	niemieckch	niemieck[ich]	marked
 6678	2353 5716	powyższe	powyższ[ej]	marked
-6405	0049 9869	jeich	je[go?]	marked
-6405	6123 3946 9868	życzen{9868}	życz[eniem]	marked
-6405	5016 6736 8500	koosten	[Korosteń?]	marked
 6405	1234 5716	obecne	obecne[j]	marked
-6405	6432	{6432}	#	no-value
+6405	0902	{0902}	#	no-value
 6405	6506	polsc	Polsc[e]	marked
-6405	0544 5750	dywizjów	dywizj[ą]	marked
-6405	5825 1013 9667	najbliższm	najbliż[szym]	marked
 6405	5572 6790	skierowan{6790}	[skierowane]	marked
-6405	7635	{7635}	#	no-value
 6388	6202	{6202}	#	no-value
 6388	8980	{8980}	#	no-value
-6388	7243	{7243}	#	no-value
+6388			#	added
 6388	4421	{4421}	#	no-value
 6388	1016	październik	[października]	marked
 6388	1481	polsk	Polsk[i]	marked
 6388	6775	{6775}	#	no-value
 6388	1470	{1470}	#	no-value
-6367	3491	{3491}	#	no-value
-6367	8509	{8509}	#	no-value
-6367	8906	ji	#	unread
+6367			#	added
+6367			#	added
+6367	4958 7212	przeznaczny	przeznacz[ony]	marked
+6367			#	added
 6367	0143	{0143}	#	no-value
-6367	9243	{9243}	#	no-value
 6367	5856	{5856}	#	no-value
 6311	4714	{4714}	#	no-value
 6311	3686	{3686}	#	no-value
 6311	5234	{5234}	#	no-value
-6311	6640 3122	rygawp	[Rygi]	marked
+6311	6640	ryga	[Rygi]	marked
 6311	7093	{7093}	#	no-value
 6311	9712	{9712}	#	no-value
 7035	0526	{0526}	#	no-value
 7035	1092	{1092}	#	no-value
 7035	4046	{4046}	#	no-value
+7035	7872	besarab	[Besarabji?].	marked

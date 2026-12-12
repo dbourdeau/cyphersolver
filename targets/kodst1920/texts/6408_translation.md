@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-[Under] Supreme Command order no. […]2/II of […] [October], [granting] a visa to Colonel [de…taanna] is [impossible] [as a result] of the armistice concluded. [They] are to be sent to Wrangel.
+[Under] Supreme Command order no. [4679]2/II of […] [October], [granting] a visa to Colonel de [Santa] [Anna] is [impossible] [as a result] of the armistice concluded. [He] is to be sent to Wrangel.

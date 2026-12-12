@@ -1080,7 +1080,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 1,084 complete units. 69 are open or unresolved. The remaining 1,015 tokens give -2.562 per letter. Refitting shuffled text reaches -2.259. Verdict underdetermined.",
+   "what": "The whole key was tested on all 1,084 complete units. 46 are open or unresolved. The remaining 1,038 tokens give -2.528 per letter. Refitting shuffled text reaches -2.275. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -1089,31 +1089,31 @@
    "date": "2026-12-11",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 1015,
-   "types": 588,
-   "tokens_per_type": 1.73,
-   "score": -2.562,
+   "tokens": 1038,
+   "types": 608,
+   "tokens_per_type": 1.71,
+   "score": -2.528,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.966,
-     "sd": 0.039,
-     "max": -2.873,
-     "z": 10.3,
+     "mean": -2.958,
+     "sd": 0.041,
+     "max": -2.823,
+     "z": 10.6,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.296,
-     "sd": 0.024,
-     "max": -2.259,
-     "z": -10.9,
+     "mean": -2.298,
+     "sd": 0.013,
+     "max": -2.275,
+     "z": -17.2,
      "p": 1.0
     }
    },
-   "power": -2.292,
+   "power": -2.285,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.562. Polyphony 0.0. The test left out 69 unread units. Refitting from random keys on the actual text reached -2.292."
+   "notes": "Claimed per-occurrence score -2.528. Polyphony 0.0. The test left out 46 unread units. Refitting from random keys on the actual text reached -2.285."
   },
   "class": "read in part",
   "key": "partial",
@@ -1124,10 +1124,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.63,
+  "fraction_read": 0.631,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 378 of 600 cipher words read, 222 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 379 of 601 cipher words read, 222 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -1238,10 +1238,10 @@
     "reading": "texts/6841_reading.md",
     "translation": "texts/6841_translation.md",
     "summary": "The General Staff asks the Polish military plenipotentiary in Constantinople why its No. 11794/II was returned to the Supreme Command (the draft's wording; in the cipher the number units are uncertain). The draft's subject: the return, unopened, of a new distribution list (rozdzielnik) for the cipher \"St I\".",
-    "cipher_words": 10,
-    "holes": 2,
-    "read_share": 0.8,
-    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). 8 of 10 cipher words read; 2 holes: [W.P.?] (unit 3122 has no value the lane tables share) and [11794/2] (number units set from this draft alone). The group 0374 (unit 7581, ł) completes zosta-ł, as all three lane tables give. The digit substitution of this sheet is provisional (margin 8.6, under the acceptance threshold of 12): a documentary match with the draft, not a clean full solution. The short-text floor is not claimed."
+    "cipher_words": 9,
+    "holes": 1,
+    "read_share": 0.889,
+    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). 8 of 9 cipher words read; 1 hole: [11794/2] (number units set from this draft alone; the table of record of 12 December gives 1 for 3149). The unit after Nacz. Dow. (3122) is the generic ending by the decision of 11 December, so the draft's W.P. has no unit of its own. The group 0374 (unit 7581, ł) completes zosta-ł, as all three lane tables give. The digit substitution of this sheet is provisional (margin 8.6, under the acceptance threshold of 12): a documentary match with the draft, not a clean full solution. The short-text floor is not claimed."
    },
    {
     "doc": "6655",
@@ -1295,7 +1295,7 @@
     "cipher_words": 19,
     "holes": 6,
     "read_share": 0.684,
-    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). The tape on p. 33 resolves the overtyped indicator as 1360. All body groups agree. The reference 1215/2, the date and powrócić rest on grade C units, and the lane tables differ on 0634 (tam or tamt); those words are bracketed.",
+    "note": "Basis: the outgoing draft of this telegram (plaintext from an external source). The tape on p. 33 resolves the overtyped indicator as 1360. All body groups agree. The reference 1215/2, the date and powrócić rest on grade C units, and the lane tables differed on 0634 (tam or tamt); those words are bracketed.",
     "contemporary": "texts/7020_draft.txt"
    },
    {
@@ -1330,7 +1330,7 @@
     "cipher_words": 45,
     "holes": 19,
     "read_share": 0.578,
-    "note": "Basis: one printed question (plaintext from an external source, units 45-69); the rest is read with the recovered key. The final code has unknown extent and counts as one word. The paraphrase does not fix exact wording. się (0978) and wystąpić (4539) rest on units the lane tables value differently; bracketed."
+    "note": "Basis: one printed question (plaintext from an external source, units 45-69); the rest is read with the recovered key. The final code has unknown extent and counts as one word. The paraphrase does not fix exact wording. się (0978) and wystąpić (4539) rest on units the lane tables valued differently before the decisions; bracketed."
    },
    {
     "doc": "7168",
@@ -1415,7 +1415,7 @@
     "cipher_words": 31,
     "holes": 13,
     "read_share": 0.581,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. nad-dniepr-zań rests on this telegram alone (2315, 1388, 8522, grade C), the month unit 1016 is disputed between the lanes, and the lane tables differ on 0634 (tam or tamt); those words are bracketed."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. nad-dniepr-zań rests on this telegram alone (2315, 1388, 8522, grade C), the month unit 1016 is disputed between the lanes, and the lane tables differed on 0634 (tam or tamt); those words are bracketed."
    },
    {
     "doc": "6408",
@@ -1428,11 +1428,11 @@
     "decryption": "texts/6408_decryption.txt",
     "reading": "texts/6408_reading.md",
     "translation": "texts/6408_translation.md",
-    "summary": "A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send an unspecified group to Wrangel follows.",
-    "cipher_words": 22,
-    "holes": 9,
-    "read_share": 0.591,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. Według, wskutek, ich, the ending of niemożliwem and the ending enie rest on grade C units, and the month unit 1016 is disputed; those words are bracketed."
+    "summary": "A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send [him] to Wrangel follows.",
+    "cipher_words": 24,
+    "holes": 10,
+    "read_share": 0.583,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The terminal digits stay on the sheet and in the decryption and are not counted. Według, wskutek, go, the ending of niemożliwem and the ending enie rest on grade C units, and the month unit 1016 is disputed; those words are bracketed."
    },
    {
     "doc": "6419",
@@ -1449,7 +1449,7 @@
     "cipher_words": 18,
     "holes": 7,
     "read_share": 0.611,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The nine units of the quotation have unknown word division and count as one hole. Unit 2011 (ż, grade B in all three lane tables) is shown after the first part of the quotation; the end of the quotation is not known. The lane tables differ on 0634 (tam or tamt)."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The nine units of the quotation have unknown word division and count as one hole. Unit 2011 (ż, grade B in all three lane tables) is shown after the first part of the quotation; the end of the quotation is not known. The lane tables differed on 0634 (tam or tamt)."
    },
    {
     "doc": "7039",
@@ -1483,7 +1483,7 @@
     "cipher_words": 19,
     "holes": 5,
     "read_share": 0.737,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The related July message is not treated as an independent source. The lane tables differ on 0634 (tam or tamt). The comma unit after oddział (0287) is kept."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The related July message is not treated as an independent source. The lane tables differed on 0634 (tam or tamt). The comma unit after oddział (0287) is kept."
    },
    {
     "doc": "6678",
@@ -1500,7 +1500,7 @@
     "cipher_words": 18,
     "holes": 7,
     "read_share": 0.611,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The reference number and the qualifier each count as one word of unknown extent. się (0978) and the ending ych (7827) rest on units the lane tables value differently; the comma unit after nazwiska (9704) is kept."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Unresolved spans count at minimum extent. The reference number and the qualifier each count as one word of unknown extent. się (0978) and the ending ych (7827) rest on units the lane tables valued differently before the decisions; the comma unit after nazwiska (9704) is kept."
    },
    {
     "doc": "6405",
@@ -1547,7 +1547,7 @@
     "decryption": "texts/6367_decryption.txt",
     "reading": "texts/6367_reading.md",
     "translation": "texts/6367_translation.md",
-    "summary": "An officer in Belgrade is recalled and placed at the disposal of Division II, and is to hand over his duties to Pęd[…]c[…]. The same formula is read in 7040 and 6375. No draft; read with the recovered key alone.",
+    "summary": "An officer in Belgrade is recalled and placed at the disposal of Division II, and is to hand over his duties to Pęd[ra]c[…]. The same formula is read in 7040 and 6375. No draft; read with the recovered key alone.",
     "cipher_words": 19,
     "holes": 9,
     "read_share": 0.526,
@@ -1585,7 +1585,7 @@
     "cipher_words": 25,
     "holes": 7,
     "read_share": 0.72,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. What is lacking (unit 3686), the verb after ma (5234, one occurrence) and the things to be bought (7093, 9712) are not read; kup- may be completed by the unread unit after it. ryga (6640) and the ending ę (4550) are valued differently by the lane tables and are bracketed."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. What is lacking (unit 3686), the verb after ma (5234, one occurrence) and the things to be bought (7093, 9712) are not read; kup- may be completed by the unread unit after it. ryga (6640) and the ending ę (4550) are valued differently by the lane tables before the decisions and are bracketed."
    },
    {
     "doc": "7035",
@@ -1602,7 +1602,7 @@
     "cipher_words": 22,
     "holes": 7,
     "read_share": 0.682,
-    "note": "Basis: no plaintext of its own; read with the recovered key alone. tutejsz- (9217) and besarab- (7872) are grade C; ogłosi- (5040) is in one lane table only and the ending unit after it is ł or ił in the lane tables, so the verb is bracketed; donoszą stays marked as in the reading of the lane that read it."
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. tutejsz- (9217) and besarab- (7872) are grade C; ogłosi- (5040) is in one lane table only and the ending unit after it is ł or ił in the lane tables before the decisions, so the verb is bracketed; donoszą stays marked as in the reading of the lane that read it."
    }
   ],
   "key_file": [
@@ -1636,14 +1636,9 @@
     "detail": "units graded C: set from this draft alone (0066, 4929, 2717, 1983, 5423, 7456, 8773) or given different values or grades by the lane tables (2317, 0778, 2658, 0820, 9515); the draft gives the words and the code book is not known to survive"
    },
    {
-    "item": "6841 [W.P.?]",
-    "blocker": "no-key-material",
-    "detail": "unit 3122 was wp in the earlier key; two lane tables give a generic ending and the third no value; the draft has W.P. after Nacz. Dow."
-   },
-   {
     "item": "6841 [11794/2]",
     "blocker": "no-key-material",
-    "detail": "the number units 3149 (11), 2147 (79), 7783 (4) and 7812 (/) are set from this draft alone or graded C by a lane table; the sheet's substitution is provisional (15 groups, under the acceptance rule)"
+    "detail": "the number units 3149 (11), 2147 (79), 7783 (4) and 7812 (/) are set from this draft alone or graded C by a lane table; the table of record of 12 December gives 1 for 3149, so the units give 1794 against the draft's 11794; the sheet's substitution is provisional (15 groups, under the acceptance rule)"
    },
    {
     "item": "6655 depesz[ach] and [Witka]",
@@ -1661,14 +1656,14 @@
     "detail": "the number units 0870 (64) and 8739 (12) are grade C; the draft gives the numbers"
    },
    {
-    "item": "6756 [naszego?], [najbliższym?], [kurjerem?]",
+    "item": "6756 [naszego?], [oficerskim?], [kurjerem?]",
     "blocker": "no-key-material",
     "detail": "No February draft. The January order and parallels suggest the courier. The ending im does not give ym and contexts for 9901 disagree."
    },
    {
     "item": "7020 [tamt.], [1215/2], [16.6?], [powrócić] and the two […] marks",
     "blocker": "no-key-material",
-    "detail": "The lane tables differ on 0634 (tam or tamt); 8739 (12), 5538 (16) and 1159 (powrócić) are grade C; the outgoing draft types 5 and the incoming telegram has VI; units 2267 and 8906 have no value the lane tables share. Each […] counts as one word of unknown extent."
+    "detail": "The lane tables differed on 0634 (tam or tamt); 8739 (12), 5538 (16) and 1159 (powrócić) are grade C; the outgoing draft types 5 and the incoming telegram has VI; units 2267 and 8906 have no value the lane tables share. Each […] counts as one word of unknown extent."
    },
    {
     "item": "7169 Lit[win]om",
@@ -1693,12 +1688,12 @@
    {
     "item": "7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie]",
     "blocker": "no-key-material",
-    "detail": "ending and stem units that the lane tables value differently (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words"
+    "detail": "ending and stem units that the lane tables valued differently before the decisions (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words"
    },
    {
     "item": "6559 Opening through Warszaw[ą], with [się]",
     "blocker": "no-key-material",
-    "detail": "Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 is się in two lane tables and a comma in the third."
+    "detail": "Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 was się in two lane tables and a comma in the third before the decisions."
    },
    {
     "item": "6559 From [dąży?] through [bałtyckiemi?]",
@@ -1713,12 +1708,12 @@
    {
     "item": "6559 fron[cie], Finland[ja], [wystąpić], Zbad[ać] and […]",
     "blocker": "no-key-material",
-    "detail": "The quotation supplies the endings after front and Finland. 4539 is wystąpi in two lane tables and ja in the third; draft 269/II supports 5559 as ć. The final unit has no value."
+    "detail": "The quotation supplies the endings after front and Finland. 4539 was wystąpi in two lane tables and ja in the third before the decisions; draft 269/II supports 5559 as ć. The final unit has no value."
    },
    {
     "item": "7168 15[…], […] (day), […] […] before [Sewastopol], nie[…]a",
     "blocker": "no-key-material",
-    "detail": "Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found."
+    "detail": "Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables before the decisions; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found."
    },
    {
     "item": "7168 Depesz[a], treś[ć]",
@@ -1728,7 +1723,7 @@
    {
     "item": "6850 [tamtejsz][…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2",
     "blocker": "no-key-material",
-    "detail": "The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found."
+    "detail": "The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables before the decisions; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found."
    },
    {
     "item": "6850 w [moc]y",
@@ -1736,14 +1731,14 @@
     "detail": "Unit 9121 occurs in no other stripped text; the idiom pozostaje w mocy forces moc, but this telegram is its only witness."
    },
    {
-    "item": "6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, mis[ji] […]a",
+    "item": "6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, mis[ji] [kurjer]a",
     "blocker": "no-key-material",
     "detail": "The noun before wizy (5795), the destination (6270, 2246), the colonel and his origin (9641 berl-, 0097 with two length signs), the adjective (5237) and the verb stem (5881) have no plaintext; 0336 before the final a has no value. No draft of 11970/II was found."
    },
    {
     "item": "6843 Warszaw[ie], więce[j], zastrzeż[eniem], [iż], trwa[ć], [jak], [parę]",
     "blocker": "no-key-material",
-    "detail": "Unit 3122 after Warszaw- has no value the lane tables share; więc-e needs the final j; 7910 and 9667 are valued differently by the lane tables; 8370, 1750 and 5283 are grade C; 5763 is disputed between the lanes."
+    "detail": "Unit 3122 after Warszaw- has no value the lane tables share; więc-e needs the final j; 7910 and 9667 are valued differently by the lane tables before the decisions; 8370, 1750 and 5283 are grade C; 5763 is disputed between the lanes."
    },
    {
     "item": "6732 książ[ki], Hand[buch], [Fleissner], [Wien]",
@@ -1751,9 +1746,9 @@
     "detail": "The stem książk- is followed by the ending unit ki, giving a doubled k; Hand- is sent as an entry cut to four letters, then bu (grade C) and the ending unit ych; the units of Fleissner and Wien are set from this draft alone (grade C). The draft (item 3) has dzieła, not książki."
    },
    {
-    "item": "6258 [tamt.], reference and destination, [października]",
+    "item": "6258 [tam.], reference and destination, [października]",
     "blocker": "no-key-material",
-    "detail": "The lane tables differ on 0634 (tam or tamt); 9948 and 8819 leave the number open and 3149 (11) is grade C; the month unit 1016 is disputed between the lanes (październik or bm). No draft identifies the destination before the final y at unit 23."
+    "detail": "The lane tables differed on 0634 (tam or tamt); 9948 and 8819 leave the number open and 3149 (1 in the table of record of 12 December) is grade C; the month unit 1016 is disputed between the lanes (październik or bm). No draft identifies the destination before the final y at unit 23."
    },
    {
     "item": "6258 [nad]dniepr[zańskich] and [nad]dnieprza[ńskich]",
@@ -1763,22 +1758,22 @@
    {
     "item": "6258 sytuac[j]ę, polit[yczn?]ą, przeprowadzen[ia], należał[oby], [też?] and Rumun[j]ę",
     "blocker": "no-key-material",
-    "detail": "There is no separate j in either noun. Only the proposed political adjective supports 5626. 0267 is ia or ie in the lane tables and 5752 (oby) is grade C. The comparison for 1513 in 6564 does not settle the adverb."
+    "detail": "There is no separate j in either noun. Only the proposed political adjective supports 5626. 0267 is ia or ie in the lane tables before the decisions and 5752 (oby) is grade C. The comparison for 1513 in 6564 does not settle the adverb."
    },
    {
     "item": "6408 Order reference, [października], visa ending and name",
     "blocker": "no-key-material",
-    "detail": "The number and day are incomplete; the month unit 1016 is disputed between the lanes. udziel- and wiz- are grade B; the ending 7910 is enie or nie in the lane tables. The unknown 6045 prevents identifying the colonel. The order in 6388 is related, not independent proof."
+    "detail": "The number and day are incomplete; the month unit 1016 is disputed between the lanes. udziel- and wiz- are grade B; the ending 7910 is enie or nie in the lane tables before the decisions. 6045 is san in the table of record of 12 December (grade C here), which gives the name de Santa Anna; the colonel is not otherwise identified. The order in 6388 is related, not independent proof."
    },
    {
-    "item": "6408 [Według], [wskutek], niemoż[liwem], [ich]",
+    "item": "6408 [Według], [wskutek], niemoż[liwem], [go]",
     "blocker": "no-key-material",
-    "detail": "6337, 9788, 3118 and 9667 are grade C or valued differently by the lane tables; 9869 is ich or go."
+    "detail": "6337, 9788, 3118 and 9667 are grade C or valued differently by the lane tables before the decisions; 9869 is go by the decision of 11 December (was ich; grade C here)."
    },
    {
-    "item": "6419 [tamt.] and the earlier telegram",
+    "item": "6419 [tam.] and the earlier telegram",
     "blocker": "no-key-material",
-    "detail": "The lane tables differ on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage, which occupies nine code units with unknown word division; unit 2011 (ż) is read. No matching earlier copy was located."
+    "detail": "The lane tables differed on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage, which occupies nine code units with unknown word division; unit 2011 (ż) is read. No matching earlier copy was located."
    },
    {
     "item": "6419 koń[ca]",
@@ -1796,49 +1791,49 @@
     "detail": "1636 supplies only n. The ending for front is missing and the proposed case of the adjective depends on that repair."
    },
    {
-    "item": "7034 [tamt.], [Finów?] and the final predicate",
+    "item": "7034 [tam.], [Finów?] and the final predicate",
     "blocker": "no-key-material",
-    "detail": "The lane tables differ on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate."
+    "detail": "The lane tables differed on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate."
    },
    {
     "item": "6678 Telegram number, verb and description of officers",
     "blocker": "no-key-material",
-    "detail": "No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables."
+    "detail": "No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables before the decisions."
    },
    {
     "item": "6678 [się], [źródło?] powyższ[ej]",
     "blocker": "no-key-material",
-    "detail": "0978 is się in two lane tables and a comma in the third. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej."
+    "detail": "0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej."
    },
    {
     "item": "6405 je[go?] życz[eniem], [Korosteń?], [jako?]",
     "blocker": "no-key-material",
-    "detail": "The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative."
+    "detail": "The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables before the decisions (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative."
    },
    {
-    "item": "6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [terminie], [skierowane]",
+    "item": "6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [czasie], [skierowane]",
     "blocker": "no-key-material",
-    "detail": "Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date."
+    "detail": "Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables before the decisions; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date."
    },
    {
-    "item": "6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ą], [Sawinkowa?], najbliż[szym], […], Ukrai[nę]",
+    "item": "6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ami], [Sawinkowa?], najbliż[szym], [prze…], Ukrai[nę]",
     "blocker": "no-key-material",
-    "detail": "9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę."
+    "detail": "9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables before the decisions, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę."
    },
    {
-    "item": "6388 […], [12] [bm.], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […]",
+    "item": "6388 […], [12] [10], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […]",
     "blocker": "no-key-material",
-    "detail": "The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and one lane table gives 10 for 9474 (bm); the month unit 1016 is disputed between the lanes."
+    "detail": "The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and 9474 is 10 by the decision of 12 December (was bm; grade C here); the month unit 1016 is disputed between the lanes."
    },
    {
     "item": "6388 [Według], udziel[enie], [wjazd?], oficer[om], nie[możliw?]e",
     "blocker": "no-key-material",
-    "detail": "6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables (one place each for 1343 and 1866)."
+    "detail": "6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables before the decisions (one place each for 1343 and 1866)."
    },
    {
-    "item": "6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[…]c[…]",
+    "item": "6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[ra]c[…]",
     "blocker": "no-key-material",
-    "detail": "The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables; 5763 is disputed between the lanes; the units after the name have no value."
+    "detail": "The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables before the decisions; 5763 is disputed between the lanes; the units after the name have no value."
    },
    {
     "item": "6396 [9…]",
@@ -1858,12 +1853,12 @@
    {
     "item": "6311 [Rygi] and sum[ę]",
     "blocker": "no-key-material",
-    "detail": "The lane tables give ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę."
+    "detail": "The lane tables gave ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę."
    },
    {
     "item": "7035 [tutejsze?], [donoszą?], ataków […], [ogłosił?], stan […]ia, na […]ie, [Besarabji?]",
     "blocker": "no-key-material",
-    "detail": "Units 0526, 1092 and 4046 have no value; 9217 (tutejsz) and 7872 (besarab) are grade C; 5040 (ogłosi) is in one lane table only and 9173 is ł or ił in the lane tables; 1872 (donoszą) is kept marked. No draft of 27740/II was found."
+    "detail": "Units 0526, 1092 and 4046 have no value; 9217 (tutejsz) and 7872 (besarab) are grade C; 5040 (ogłosi) is in one lane table only and 9173 is ł or ił in the lane tables before the decisions; 1872 (donoszą) is kept marked. No draft of 27740/II was found."
    }
   ]
  }

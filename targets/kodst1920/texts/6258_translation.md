@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-In reply to [your] no. […] of [11?] [October]. The dispatch of [Dnieper] Ukrainians to […] cannot, given the present [political?] and military [situation], be [carried out]. The [Dnieper] Ukrainians [should] be sent [also?] by way of [Romania].
+In reply to [your] no. […] of [1?] [October]. The dispatch of [Dnieper] Ukrainians to […] cannot, given the present [political?] and military [situation], be [carried out]. The [Dnieper] Ukrainians [should] be sent [also?] by way of [Romania].

@@ -4,4 +4,4 @@ Square brackets mark the English for the bracketed Polish words (holes); a brack
 
 ## Translation
 
-The enclosure to [our?] No. 3842/II (cipher “St III”) will be sent by the [next?] [courier?] on the 14th of this month.
+The enclosure to [our?] No. 3842/II (cipher “St III”) will be sent by [officer?] [courier?] on the 14th of this month.

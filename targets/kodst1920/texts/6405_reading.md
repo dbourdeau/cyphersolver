@@ -2,4 +2,4 @@
 
 ## Reading
 
-[Zawiadomić] generała Wrangla, że zgodnie z je[go?] życz[eniem] Nacz. Dow. zarządziło [wypad] jazdy na [Korosteń?] i zniszczenie go [jako?] węzła kolejowego. [Korosteń] zajęto [10] [października]. W chwili obecne[j] bolszewicy kontratak[ują] [4] dywizjami, wszystkie oddziały […]e [się] w Polsc[e] wraz z dywizj[ą] [Sawinkowa?] zostaną w najbliż[szym] [terminie] [skierowane] na Krym […] przez Ukrai[nę].
+[Zawiadomić] generała Wrangla, że zgodnie z je[go?] życz[eniem] Nacz. Dow. zarządziło [wypad] jazdy na [Korosteń?] i zniszczenie go [jako?] węzła kolejowego. [Korosteń] zajęto [10] [października]. W chwili obecne[j] bolszewicy kontratak[ują] [4] dywizjami, wszystkie oddziały […]e [się] w Polsc[e] wraz z dywizj[ami] [Sawinkowa?] zostaną w najbliż[szym] [czasie] [skierowane] na Krym [prze…] przez Ukrai[nę].

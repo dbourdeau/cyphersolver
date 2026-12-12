@@ -4,4 +4,4 @@ Translation of 6843_reading.md (catalogue 6843, Ew/5 No. 11970/II, 21 March 1920
 
 ## Translation
 
-The Supreme Command agrees to [issue?] a visa for […] to Colonel […], on [condition] [that] the stay in [Warsaw] is [to last] no [more] [than] [a few] days [needed?] to [complete?] the [mission] […].
+The Supreme Command agrees to [issue?] a visa for […] to Colonel […], on [condition] [that] the stay in [Warsaw] is [to last] no [more] [than] [a few] days [needed?] to [complete?] the [mission] [of the courier?].

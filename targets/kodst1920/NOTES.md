@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: twenty-five outgoing telegrams, January to December 1920
 
-Status: read in part. The twenty-five messages yield 378 of 600 cipher words (63.0%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The twenty-five messages yield 379 of 601 cipher words (63.1%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -9,14 +9,14 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6731](texts/6731_reading.md) | 228/II | 7 Jan 1920 | military attaché, Helsinki | 9 | 1 | 88.9% | read (floor) | [English](texts/6731_translation.md) |
 | [6730](texts/6730_reading.md) | 222a/II | 6 Jan 1920 | military attaché, Copenhagen | 14 | 3 | 78.6% | read in part | [English](texts/6730_translation.md) |
 | [6806](texts/6806_reading.md) | 8563/II | 27/28 Feb 1920 | Capt. Myszkowski, Riga | 35 | 15 | 57.1% | read in part | [English](texts/6806_translation.md) |
-| [6841](texts/6841_reading.md) | 11794A/II | 8 Feb 1920 | military plenipotentiary, Constantinople | 10 | 2 | 80.0% | read in part | [English](texts/6841_translation.md) |
+| [6841](texts/6841_reading.md) | 11794A/II | 8 Feb 1920 | military plenipotentiary, Constantinople | 9 | 1 | 88.9% | read in part | [English](texts/6841_translation.md) |
 | [6655](texts/6655_reading.md) | 41748/II | 16 Sep 1920 | Reval (Tallinn) | 30 | 8 | 73.3% | read in part | [English](texts/6655_translation.md) |
 | [6756](texts/6756_reading.md) | 3842/II | 9 Feb 1920 | Bucharest | 13 | 3 | 76.9% | read in part | [English](texts/6756_translation.md) |
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 19 | 6 | 68.4% | read in part | [English](texts/7020_translation.md) |
 | [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 19 | 57.8% | read in part | [English](texts/6559_translation.md) |
 | [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 21 | 72.4% | read in part | [English](texts/7169_translation.md) |
 | [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 31 | 13 | 58.1% | read in part | [English](texts/6258_translation.md) |
-| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 22 | 9 | 59.1% | read in part | [English](texts/6408_translation.md) |
+| [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 24 | 10 | 58.3% | read in part | [English](texts/6408_translation.md) |
 | [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 18 | 7 | 61.1% | read in part | [English](texts/6419_translation.md) |
 | [7039](texts/7039_reading.md) | 28161/II | 1 Jul 1920 | Helsinki | 17 | 5 | 70.6% | read in part | [English](texts/7039_translation.md) |
 | [7034](texts/7034_reading.md) | 27717/II | 2 Jul 1920 | Helsinki | 19 | 5 | 73.7% | read in part | [English](texts/7034_translation.md) |
@@ -45,6 +45,8 @@ Basis of each reading. Nine texts have plaintext of their own from an external s
 marked or bracketed (Remaining gaps).
 
 Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
+
+Value decisions of 11-12 December. The lanes then settled most of the remaining differences (VALUE_CONFLICTS.md sections 7-8; the lab's table of record rebuilt from them). `key.tsv` takes the decided values, and every value decided or first given after the cross-provider review is graded C here until a cross-provider review of the change, so the words that rest on such values stay bracketed; where a decided value changes what a bracket stands for, the bracket's content follows the decision (for example 6756 *[oficerskim?]*, 6388 *[10]*, 6405 *[czasie]* and *dywizj[ami]*, 6408 *[go]* and *de [Santa] [Anna]*). The gap notes name the values the lane tables gave before the decisions. The units 9588, 1016, 5763 and 4683 stay bracketed as disputed.
 
 ## The documents
 
@@ -123,7 +125,7 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 - **6732, Vienna, 21 January (Vienna sheet of 279/II).** "Buy the [books]: [Fleissner], [Handbuch] der Kryptographie, [Vienna] 1881." The draft's item 3 asks for "the work on ciphers" by that title. The same number carries orders for other cipher books to Paris, Rome and Washington; those sheets are not in this target.
 
 - **6258 · 55458 · Warsaw → Budapest, 26 Nov 1920.** Warsaw says a transfer of Ukrainians to an unnamed destination is impracticable and suggests a route through Romania.
-- **6408 · 48778 · Warsaw → Paris for Dowbor, 29 Oct 1920.** A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send an unspecified group to Wrangel follows.
+- **6408 · 48778 · Warsaw → Paris for Dowbor, 29 Oct 1920.** A request concerning a colonel, possibly a visa, is refused following the armistice. An order to send [him] to Wrangel follows.
 - **6419 · 57352 · Warsaw → Riga for Matuszewski, 14 Dec 1920.** Warsaw asks the mission to check and repeat the end of an earlier telegram. The quotation identifying where to begin remains unread.
 
 - **7039 and 7034, Helsinki, 1 and 2 July.** Warsaw denies that a detachment, possibly Finnish, is fighting on its side. The second telegram adds a clause on applying to join. Its final judgment is unknown.
@@ -133,7 +135,7 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 
 - **6388, Belgrade, 15 October.** In reply to Belgrade: by an order of the Supreme Command, an entry [visa] to Poland for […] officers is [impossible]; they are to be sent directly to Wrangel. The same directive as 6408. No draft; read with the key alone.
 
-- **6367, Belgrade, 22 December.** An officer is recalled and placed at the disposal of Division II of the Supreme Command, and is to hand over his duties to Pęd[…]c[…]. No draft; read with the key alone.
+- **6367, Belgrade, 22 December.** An officer is recalled and placed at the disposal of Division II of the Supreme Command, and is to hand over his duties to Pęd[ra]c[…]. No draft; read with the key alone.
 
 - **6396, Washington, 19 October.** [The text of the armistice agreement] will be sent by [courier]. No draft; read with the key alone.
 
@@ -264,9 +266,9 @@ and 1 a number; the group 0374 is left unread. The single-occurrence draft cuts 
 | 6731 | Depesz[a] Nr 402 z dnia 3 stycznia niemożliwa do odszyfrowania. Powtórzyć. | [Telegram] No. 402 of 3 January cannot be deciphered. Repeat. |
 | 6730 | Powtórzyć natychmiast nazwiska oficerów niemieck[ich], wymienione w depeszy Nr [129] z dnia 2-go/1 [920]. | Repeat at once the names of the [German] officers mentioned in telegram No. [129] of 2 January [1920]. |
 | 6806 | Natychmiast robić starania, by z [delegacją] Łotew[sk]ą do Warszaw[y] przyjechał starszy [miarodajny] oficer, [o] [ile] możnoś[ci] sam [szef] [sztabu] arm[ii] Ło[tew]skiej. Jeżeli rząd Ło[tew]ski się na to zgodzi, ma Kapitan [Myszkowski] mu do [Warszawy] [towarzyszyć]. | Make efforts at once so that a senior [authoritative] officer comes to [Warsaw] with the [Latvian] [delegation], [if] [possible] the [chief] [of staff] of the [Latvian] [army] himself. If the [Latvian] government agrees to this, Captain [Myszkowski] is to [accompany] him to [Warsaw]. |
-| 6841 | Dlaczego został zwrócony do Nacz. Dow. [W.P.?] nasz Nr [11794/2]. | Why was our No. [11794/II] returned to the Supreme Command [of the Polish Army?]? |
+| 6841 | Dlaczego został zwrócony do Nacz. Dow. nasz Nr [11794/2]. | Why was our No. [11794/II] returned to the Supreme Command? |
 | 6655 | Zwraca się uwagę na przepisy szyfrowania! W depesz[ach] [Witka] bywa szyfrowany na końcu podpis, a nadto w depeszy Nr [64] z [12/9] ostatnia grupa [jednocyfrowa]. Opiesza[łość] [narażająca] [szyfry] na kompromitację. | Attention is drawn to the enciphering rules! In the [telegrams] of [Witek] the signature at the end is sometimes enciphered, and moreover in telegram No. [64] of [12 September] the last group [has one digit]. [Carelessness] [exposing] the [ciphers] to compromise. |
-| 6756 | Załącznik do [naszego?] Nr-u 3842/2 (szyfr „St 3”) będzie wysłany [najbliższym?] [kurjerem?] dnia 14 bm. | The enclosure to [our?] No. 3842/II (cipher “St III”) will be sent by the [next?] [courier?] on the 14th of this month. |
+| 6756 | Załącznik do [naszego?] Nr-u 3842/2 (szyfr „St 3”) będzie wysłany [oficerskim?] [kurjerem?] dnia 14 bm. | The enclosure to [our?] No. 3842/II (cipher “St III”) will be sent by [officer?] [courier?] on the 14th of this month. |
 | 7020 | Na [tamt.] Nr [1215/2] z dnia [16.6?] […]. Wyszkolić 3 oficerów z Dow. Armji i [powrócić] do Nacz. Dow. […] | In reply to [your] No. [1215/II] of [16 June?] […]. Train three officers from Army Command and [return] to Supreme Command. […] |
 | 6559 | [Polish reading](texts/6559_reading.md) | [English translation](texts/6559_translation.md) |
 | 6367 | [Polish reading](texts/6367_reading.md) | [English translation](texts/6367_translation.md) |
@@ -302,7 +304,7 @@ Departures from the key output, all marked:
   Spelling follows the key where it differs from the draft (*delegacją*, draft *delegacyą*); the drafted "stop" is
   the code's full stop.
 - 6841: the group 0374 after *zosta-* is unit 7581 *ł* in all three lane tables, so the draft's *został* is the key
-  output. *[W.P.?]*: unit 3122 was *wp* in the earlier key; the lane tables give a generic ending or no value.
+  output. The draft's *W.P.* has no unit: 3122, read *wp* in the earlier key, is the generic ending by the decision of 11 December.
   *[11794/2]*: the number units rest on this draft alone. *Nacz. Dow.* is one group. The register on the sheet is
   11794A/II; the number cited in the text is 11794/II, as in the draft.
 
@@ -343,7 +345,7 @@ Departures from the key output, all marked:
   With 7581 *ł* (all three lane tables) *Wysyłka* is the key output; *nad-* and *zań* rest on this telegram alone and are bracketed. The route has parallels in 6582 and 7007.
 - 6408. *Udziel-enie* fits the same ending as *u-spokoj-enie* in 7169. The stem takes *ić* in requests for
   assistance and *ony* in 6502. A visa is possible from 6323 and 6444. The related directive in 6388 repeats
-  much of this passage. Neither the identity of the colonel nor the referent of *ich* is established.
+  much of this passage. The colonel's name reads de [Santa] [Anna] with values first given after the review (grade C here); the pronoun is *[go]* (9869, decided go).
 - 6419. The slash occurs in a reference in the draft of 3897A/II. The date formula has December parallels
   in 6420, 6423 and 6424. The last instruction combines *sprawdz-ić*, also in 6435, with *powtórzyć* in
   the drafts of 222a/II and 228/II. The end of the quotation is not known; unit 2011 (*ż*, grade B in all three lane tables) is shown after the first bracket. The words inside are unknown.
@@ -377,10 +379,10 @@ as complete groups.
 - 6396 and 6311 (no drafts). 6396 (Washington, 19 October): the subject and the means rest on contexts only and are
   bracketed, as the cross-provider review asked; the date fits the armistice signed at Riga on 12 October. 6311 (Riga,
   4 November): *kup-* is joined to the unread unit after it, since the bare stem is not a word; *ryga* and the ending *ę*
-  are valued differently by the lane tables.
+  are valued differently by the lane tables before the decisions.
 
 - 7035 (no draft). The verb after *rząd rumuński* is shown as *[ogłosił?]*: *ogłosi-* is in one lane table only and
-  the ending unit is *ł* or *ił* in the lane tables. The kind of emergency and the first place are not read.
+  the ending unit is *ł* or *ił* in the lane tables before the decisions. The kind of emergency and the first place are not read.
 
 Counting: words are runs of letters in the reading (*o ile* is two words, numbers are not counted unless bracketed),
 and each word with a bracket is a hole. This is how the repository's read measure counts. `replay.py` checks the counts
@@ -399,10 +401,10 @@ against profile.json.
 
 ## Statistical validation
 
-The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,084 complete groups, 69
-remain open or unresolved. The key scores -2.562 per letter against a random-key mean of -2.966
-(z 10.3). Refitting keys to shuffled text reaches -2.259.
-With 588 types among 1,015 scored tokens the test cannot rule out overfitting.
+The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,084 complete groups, 46
+remain open or unresolved. The key scores -2.528 per letter against a random-key mean of -2.958
+(z 10.6). Refitting keys to shuffled text reaches -2.275.
+With 608 types among 1,038 scored tokens the test cannot rule out overfitting.
 The evidence for these readings comes from the documents and parallels.
 
 ## Remaining gaps
@@ -412,52 +414,51 @@ The evidence for these readings comes from the documents and parallels.
 - 6730 [129] and [920] - blocker: no-key-material; the number units 9715 (29), 4531 (9) and 2099 (20) are set from this draft alone (grade C); no second plaintext fixes how the digits are split into units
 - 6806 Łotew[sk]ą, Warszaw[y], możnoś[ci], arm[ii] - blocker: no-key-material; letters the key does not give: after ło-te-w the length sign 6028 leaves sk unexplained; 8906 has no value the lane tables share (ji, generic ending, unknown); 7547 is możność; the stem armj- has no ending unit; the draft has the words
 - 6806 [delegacją], [miarodajny], [o] [ile], [szef] [sztabu], Ło[tew]skiej, Ło[tew]ski, [Myszkowski], [Warszawy], [towarzyszyć] - blocker: no-key-material; units graded C: set from this draft alone (0066, 4929, 2717, 1983, 5423, 7456, 8773) or given different values or grades by the lane tables (2317, 0778, 2658, 0820, 9515); the draft gives the words and the code book is not known to survive
-- 6841 [W.P.?] - blocker: no-key-material; unit 3122 was wp in the earlier key; two lane tables give a generic ending and the third no value; the draft has W.P. after Nacz. Dow.
-- 6841 [11794/2] - blocker: no-key-material; the number units 3149 (11), 2147 (79), 7783 (4) and 7812 (/) are set from this draft alone or graded C by a lane table; the sheet's substitution is provisional (15 groups, under the acceptance rule)
+- 6841 [11794/2] - blocker: no-key-material; the number units 3149 (11), 2147 (79), 7783 (4) and 7812 (/) are set from this draft alone or graded C by a lane table; the table of record of 12 December gives 1 for 3149, so the units give 1794 against the draft's 11794; the sheet's substitution is provisional (15 groups, under the acceptance rule)
 - 6655 depesz[ach] and [Witka] - blocker: illegible; A loop above typed 1808 may insert 0. The two affected units depend on that reading. The draft gives both words.
 - 6655 Opiesza[łość], [jednocyfrowa], [narażająca], [szyfry] - blocker: no-key-material; No second example fixes 8548 after opie-sza; 8390, 4279, 6442 and 7178 are set from this draft alone (grade C). The draft gives the words.
 - 6655 [64] and [12/9] - blocker: no-key-material; the number units 0870 (64) and 8739 (12) are grade C; the draft gives the numbers
-- 6756 [naszego?], [najbliższym?], [kurjerem?] - blocker: no-key-material; No February draft. The January order and parallels suggest the courier. The ending im does not give ym and contexts for 9901 disagree.
-- 7020 [tamt.], [1215/2], [16.6?], [powrócić] and the two […] marks - blocker: no-key-material; The lane tables differ on 0634 (tam or tamt); 8739 (12), 5538 (16) and 1159 (powrócić) are grade C; the outgoing draft types 5 and the incoming telegram has VI; units 2267 and 8906 have no value the lane tables share. Each […] counts as one word of unknown extent.
+- 6756 [naszego?], [oficerskim?], [kurjerem?] - blocker: no-key-material; No February draft. The January order and parallels suggest the courier. The ending im does not give ym and contexts for 9901 disagree.
+- 7020 [tamt.], [1215/2], [16.6?], [powrócić] and the two […] marks - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt); 8739 (12), 5538 (16) and 1159 (powrócić) are grade C; the outgoing draft types 5 and the incoming telegram has VI; units 2267 and 8906 have no value the lane tables share. Each […] counts as one word of unknown extent.
 - 7169 Lit[win]om - blocker: illegible; The second digit is overtyped. A later 7242 and the printed word favor 2.
 - 7169 Wiln[a] twice, przeciw[ko], atak[u], Lid[ę] - blocker: no-key-material; The edition gives these inflections. The two Wilno endings vary, the two stems lack their final letters, and the unit after Lid- has no value the lane tables share.
 - 7169 [1-ej?] and [planowym?] - blocker: no-key-material; The print lacks the ordinal and has planowanym. The key gives 1-go and pla-nowy-m (0555 grade C). No second copy of the cipher or code book settles these readings.
 - 7169 odpowiedzi[e]ć, gwarant[ować], zagroż[onym] - blocker: no-key-material; The key gives odpowiedzi-ć, gwarant-yć and za-groż-ony-ym. Only the printed parallel supplies the correct forms.
-- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the lane tables value differently (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
-- 6559 Opening through Warszaw[ą], with [się] - blocker: no-key-material; Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 is się in two lane tables and a comma in the third.
+- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the lane tables valued differently before the decisions (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
+- 6559 Opening through Warszaw[ą], with [się] - blocker: no-key-material; Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 was się in two lane tables and a comma in the third before the decisions.
 - 6559 From [dąży?] through [bałtyckiemi?] - blocker: no-key-material; No exact source for dąży, nawiązania, styczności and bałtyckiemi. The preposition do is absent and the ending of bezpośredniej needs a repair.
 - 6559 [z] before państwami - blocker: illegible; An overtyped 1 or 0 gives z or an unknown code. No duplicate settles the digit.
-- 6559 fron[cie], Finland[ja], [wystąpić], Zbad[ać] and […] - blocker: no-key-material; The quotation supplies the endings after front and Finland. 4539 is wystąpi in two lane tables and ja in the third; draft 269/II supports 5559 as ć. The final unit has no value.
-- 7168 15[…], […] (day), […] […] before [Sewastopol], nie[…]a - blocker: no-key-material; Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found.
+- 6559 fron[cie], Finland[ja], [wystąpić], Zbad[ać] and […] - blocker: no-key-material; The quotation supplies the endings after front and Finland. 4539 was wystąpi in two lane tables and ja in the third before the decisions; draft 269/II supports 5559 as ć. The final unit has no value.
+- 7168 15[…], […] (day), […] […] before [Sewastopol], nie[…]a - blocker: no-key-material; Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables before the decisions; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found.
 - 7168 Depesz[a], treś[ć] - blocker: no-key-material; The stems depesz- and treśc- (draft 269/II treśc-i) are sent without endings; the reader supplies them.
-- 6850 [tamtejsz][…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2 - blocker: no-key-material; The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found.
+- 6850 [tamtejsz][…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2 - blocker: no-key-material; The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables before the decisions; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found.
 - 6850 w [moc]y - blocker: no-key-material; Unit 9121 occurs in no other stripped text; the idiom pozostaje w mocy forces moc, but this telegram is its only witness.
-- 6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, mis[ji] […]a - blocker: no-key-material; The noun before wizy (5795), the destination (6270, 2246), the colonel and his origin (9641 berl-, 0097 with two length signs), the adjective (5237) and the verb stem (5881) have no plaintext; 0336 before the final a has no value. No draft of 11970/II was found.
-- 6843 Warszaw[ie], więce[j], zastrzeż[eniem], [iż], trwa[ć], [jak], [parę] - blocker: no-key-material; Unit 3122 after Warszaw- has no value the lane tables share; więc-e needs the final j; 7910 and 9667 are valued differently by the lane tables; 8370, 1750 and 5283 are grade C; 5763 is disputed between the lanes.
+- 6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, mis[ji] [kurjer]a - blocker: no-key-material; The noun before wizy (5795), the destination (6270, 2246), the colonel and his origin (9641 berl-, 0097 with two length signs), the adjective (5237) and the verb stem (5881) have no plaintext; 0336 before the final a has no value. No draft of 11970/II was found.
+- 6843 Warszaw[ie], więce[j], zastrzeż[eniem], [iż], trwa[ć], [jak], [parę] - blocker: no-key-material; Unit 3122 after Warszaw- has no value the lane tables share; więc-e needs the final j; 7910 and 9667 are valued differently by the lane tables before the decisions; 8370, 1750 and 5283 are grade C; 5763 is disputed between the lanes.
 - 6732 książ[ki], Hand[buch], [Fleissner], [Wien] - blocker: no-key-material; The stem książk- is followed by the ending unit ki, giving a doubled k; Hand- is sent as an entry cut to four letters, then bu (grade C) and the ending unit ych; the units of Fleissner and Wien are set from this draft alone (grade C). The draft (item 3) has dzieła, not książki.
-- 6258 [tamt.], reference and destination, [października] - blocker: no-key-material; The lane tables differ on 0634 (tam or tamt); 9948 and 8819 leave the number open and 3149 (11) is grade C; the month unit 1016 is disputed between the lanes (październik or bm). No draft identifies the destination before the final y at unit 23.
+- 6258 [tam.], reference and destination, [października] - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt); 9948 and 8819 leave the number open and 3149 (1 in the table of record of 12 December) is grade C; the month unit 1016 is disputed between the lanes (październik or bm). No draft identifies the destination before the final y at unit 23.
 - 6258 [nad]dniepr[zańskich] and [nad]dnieprza[ńskich] - blocker: no-key-material; nad- and zań (2315, 1388, 8522) rest on this telegram alone (grade C); the ending ych has no value the lane tables share; the second spelling has n where the word needs ń.
-- 6258 sytuac[j]ę, polit[yczn?]ą, przeprowadzen[ia], należał[oby], [też?] and Rumun[j]ę - blocker: no-key-material; There is no separate j in either noun. Only the proposed political adjective supports 5626. 0267 is ia or ie in the lane tables and 5752 (oby) is grade C. The comparison for 1513 in 6564 does not settle the adverb.
-- 6408 Order reference, [października], visa ending and name - blocker: no-key-material; The number and day are incomplete; the month unit 1016 is disputed between the lanes. udziel- and wiz- are grade B; the ending 7910 is enie or nie in the lane tables. The unknown 6045 prevents identifying the colonel. The order in 6388 is related, not independent proof.
-- 6408 [Według], [wskutek], niemoż[liwem], [ich] - blocker: no-key-material; 6337, 9788, 3118 and 9667 are grade C or valued differently by the lane tables; 9869 is ich or go.
-- 6419 [tamt.] and the earlier telegram - blocker: no-key-material; The lane tables differ on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage, which occupies nine code units with unknown word division; unit 2011 (ż) is read. No matching earlier copy was located.
+- 6258 sytuac[j]ę, polit[yczn?]ą, przeprowadzen[ia], należał[oby], [też?] and Rumun[j]ę - blocker: no-key-material; There is no separate j in either noun. Only the proposed political adjective supports 5626. 0267 is ia or ie in the lane tables before the decisions and 5752 (oby) is grade C. The comparison for 1513 in 6564 does not settle the adverb.
+- 6408 Order reference, [października], visa ending and name - blocker: no-key-material; The number and day are incomplete; the month unit 1016 is disputed between the lanes. udziel- and wiz- are grade B; the ending 7910 is enie or nie in the lane tables before the decisions. 6045 is san in the table of record of 12 December (grade C here), which gives the name de Santa Anna; the colonel is not otherwise identified. The order in 6388 is related, not independent proof.
+- 6408 [Według], [wskutek], niemoż[liwem], [go] - blocker: no-key-material; 6337, 9788, 3118 and 9667 are grade C or valued differently by the lane tables before the decisions; 9869 is go by the decision of 11 December (was ich; grade C here).
+- 6419 [tam.] and the earlier telegram - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage, which occupies nine code units with unknown word division; unit 2011 (ż) is read. No matching earlier copy was located.
 - 6419 koń[ca] - blocker: no-key-material; 4315 gives the stem in other texts. No parallel establishes ca for 3208.
 - 7039 and 7034 Reference and nationality - blocker: no-key-material; The repeated 3021 9383 may start with 7 (grade C). The rest of the number is unknown. The nationality fits two spellings but the two messages are related and no separate plaintext identifies the detachment.
 - 7039 n[a] fron[cie] bolszewick[im] - blocker: no-key-material; 1636 supplies only n. The ending for front is missing and the proposed case of the adjective depends on that repair.
-- 7034 [tamt.], [Finów?] and the final predicate - blocker: no-key-material; The lane tables differ on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate.
-- 6678 Telegram number, verb and description of officers - blocker: no-key-material; No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables.
-- 6678 [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 is się in two lane tables and a comma in the third. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
-- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
-- 6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [terminie], [skierowane] - blocker: no-key-material; Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date.
-- 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ą], [Sawinkowa?], najbliż[szym], […], Ukrai[nę] - blocker: no-key-material; 9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę.
-- 6388 […], [12] [bm.], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […] - blocker: no-key-material; The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and one lane table gives 10 for 9474 (bm); the month unit 1016 is disputed between the lanes.
-- 6388 [Według], udziel[enie], [wjazd?], oficer[om], nie[możliw?]e - blocker: no-key-material; 6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables (one place each for 1343 and 1866).
-- 6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[…]c[…] - blocker: no-key-material; The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables; 5763 is disputed between the lanes; the units after the name have no value.
+- 7034 [tam.], [Finów?] and the final predicate - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate.
+- 6678 Telegram number, verb and description of officers - blocker: no-key-material; No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables before the decisions.
+- 6678 [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
+- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables before the decisions (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
+- 6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [czasie], [skierowane] - blocker: no-key-material; Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables before the decisions; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date.
+- 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ami], [Sawinkowa?], najbliż[szym], [prze…], Ukrai[nę] - blocker: no-key-material; 9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables before the decisions, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę.
+- 6388 […], [12] [10], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […] - blocker: no-key-material; The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and 9474 is 10 by the decision of 12 December (was bm; grade C here); the month unit 1016 is disputed between the lanes.
+- 6388 [Według], udziel[enie], [wjazd?], oficer[om], nie[możliw?]e - blocker: no-key-material; 6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables before the decisions (one place each for 1343 and 1866).
+- 6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[ra]c[…] - blocker: no-key-material; The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables before the decisions; 5763 is disputed between the lanes; the units after the name have no value.
 - 6396 [9…] - blocker: no-key-material; The number answered: 4531 (9) is grade C and 6221 has no value. No draft of 46977/II was found.
 - 6396 [Tekst?] [umowy?] o [rozejmie?] … [kurjerem?] - blocker: no-key-material; tekst (4597), umow- (5318), rozejm- (9042) and kurjerem (2000) are known from contexts only, one of them this telegram; no plaintext fixes them.
 - 6311 […]51, […]owania, ma […], kup[…]y, […]ów - blocker: no-key-material; Units 4714, 3686, 5234 (one occurrence), 7093 and 9712 have no value; whether 7093 completes kup- is open. No draft of 51260/II was found.
-- 6311 [Rygi] and sum[ę] - blocker: no-key-material; The lane tables give ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę.
-- 7035 [tutejsze?], [donoszą?], ataków […], [ogłosił?], stan […]ia, na […]ie, [Besarabji?] - blocker: no-key-material; Units 0526, 1092 and 4046 have no value; 9217 (tutejsz) and 7872 (besarab) are grade C; 5040 (ogłosi) is in one lane table only and 9173 is ł or ił in the lane tables; 1872 (donoszą) is kept marked. No draft of 27740/II was found.
+- 6311 [Rygi] and sum[ę] - blocker: no-key-material; The lane tables gave ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę.
+- 7035 [tutejsze?], [donoszą?], ataków […], [ogłosił?], stan […]ia, na […]ie, [Besarabji?] - blocker: no-key-material; Units 0526, 1092 and 4046 have no value; 9217 (tutejsz) and 7872 (besarab) are grade C; 5040 (ogłosi) is in one lane table only and 9173 is ł or ił in the lane tables before the decisions; 1872 (donoszą) is kept marked. No draft of 27740/II was found.
 
 ## Escalation
 
