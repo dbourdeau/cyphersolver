@@ -596,3 +596,49 @@ pdfimages -f 60 -l 60 -j catalogue.pdf /tmp/plate
 python numeral_loops.py /tmp/castillo-stem-000.png /tmp/plate-006.jpg
 python -c 'from plume_scan import capacities; print([capacities(s) for s in ("?uin?ae","?ein?ae","?u?n?ae")])'
 ~~~
+
+## 12 December 2026 · Testing the only accepted f from the opposite face
+
+The f used as a control for the initial of *cinco* is in **factor**
+at 168–173 (r.10.5–10). An earlier description called the word
+*falta* in error. The alignment and replay already had *factor*.
+The [separate memorial](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+mentions the factor in connection with taking the ship.
+
+Withhold the entire recto. Take sign values only where the 47 read
+verso words agree. Scan all 365 recto positions for normalized
+`el` + 3–12 letters + `eio` (*el … e yo*). Allow each unknown position
+to vary freely. Keep windows whose middle matches a normalized
+LibreOffice headword. Rank by the fewest unknown positions across
+the whole window. This favors short completions. The phrase was
+chosen after reading the passage, so this tests its location and
+dependence on the key, without independently discovering the wording.
+
+* The reviewed labels give nine possible windows before dictionary
+  lookup. Five survive. Only 166–176 has one unknown, `el?actoreio`.
+  The other four start at 23 and need five to seven unknowns.
+  Of 55,333 normalized headwords only *factor* fits `?actor`.
+  Neither the smaller project list nor the regional I–XXV sample
+  contains any completion. No affix expansion is used.
+* The original transcription gives `elb?ctoreio`. It joins 168 to
+  the b in *poblados* under `qBar`. No dictionary match survives at
+  166. The conclusion depends on separating those signs.
+* Repeating the reviewed scan after dropping each one or two verso
+  word occurrences gives the same unique winner in all 47 and 1,081
+  trials. Of 16,215 triples, 16,213 retain it. The exceptions show
+  where the apparent precision comes from.
+
+| Dropped words by start | Effect |
+| --- | --- |
+| 396 *cavallo*, 406 *provincia*, 567 *recaudo* | No c for sign 6. The winning middle `?a?tor` admits *cantor, captor, castor, factor, fautor, pastor, raptor*. |
+| 396 *cavallo*, 481 *llaman*, 533 *pueblos* | No l for slash3. Starting at 167 with *el actor e yo* ties 166 with *el factor e yo*. Both need two unknowns. |
+
+The f remains a lexical inference at a singleton. This test supplies
+no sign match for the initial of *fleyte* at 145 or *hasta* at 151.
+
+Use [the pinned dictionary](https://github.com/LibreOffice/dictionaries/blob/762abe74008b94b2ff06db6f4024b59a8254c467/es/es_ES.dic)
+and [regional text preparation](regional_trial.md#reproduce). Run here.
+
+~~~sh
+python factor_scan.py es_ES.dic corrected.txt
+~~~

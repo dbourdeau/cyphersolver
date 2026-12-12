@@ -10086,11 +10086,11 @@ for face in ("179r", "179v"):
         print(face, a, pattern_at(signs, evidence, a, b))
 ~~~
 
-### The proposed day against the f of falta
+### The proposed day against the f of factor
 
 The highest-scoring unconstrained trial described
 above produced *finco*. On the colour recto, the
-`loopFcross` sign for **f** in *falta* at r.10.5
+`loopFcross` sign for **f** in *factor* at r.10.5
 has a broad lower oval, an upper loop, and two
 rightward strokes. The day initial at r.4.4 has
 a compact lower eye and a single long rightward
