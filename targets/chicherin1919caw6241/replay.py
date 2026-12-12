@@ -44,7 +44,9 @@ def streams(first=False):
             i = int(row['source_field_1']) - 1
             assert seq[i] == row['first'] != row['scan']
             seq[i] = row['scan']
-        assert data == groups('transcription.txt')
+        revised = groups('transcription.txt')
+        assert data == {k: v for k, v in revised.items() if not k.endswith('F')}
+        data = revised
     n = data['initialN']
     assert n[21] == 'eltlyd'
     del n[21]
@@ -64,10 +66,30 @@ def streams(first=False):
     joint = ''.join(b if a == '?' or (a, b) in [('c', 'e'), ('u', 'n')]
                     or (not first and 645 <= i < 665) else a
                     for i, (a, b) in enumerate(zip(body['M'], body['K'], strict=True)))
-    z = data['lastK']
-    final = pack(['?'] * 12 + z[:18] + ['?'] * 4 + z[18:])
+    if first:
+        return {'body': (joint, body)}
+    opening['F'] = pack(['?'] * 108 + data['openingF'])
+    body['F'] = pack(data['mainF'])
+    fields = {20: 'umnts', 117: 'lkdsu', 131: 'csxtp', 133: 'ronkn'}
+    for field, expected in fields.items():
+        a = (field - 1) * 5
+        assert body['F'][a:a+5] == expected
+        joint = joint[:a] + body['F'][a:a+5] + joint[a+5:]
+
+    def place(seq):
+        assert len(seq) == 119 and seq[7] == 'sifxa' and seq[48] == 'ennkt'
+        # 12 before the first group, one either side of sifxa, three at the turn.
+        # Keep only letters common to both placements. Neither field 20 nor 21 is used.
+        return pack(['?'] * 12 + seq[:7] + ['?', '?'] + seq[8:18] + ['?'] * 3 + seq[18:])
+
+    final = {k: place(data['last'+k]) for k in 'FK'}
+    for field, expected in {37: 'kghmg', 45: 'miior', 50: 'lnaid', 52: 'rsdre',
+                            54: 'tdoty', 57: 'erdms', 69: 'tdell', 87: 'aftui',
+                            105: 'egkte', 135: 'dknda'}.items():
+        assert final['F'][5*field-5:5*field] == expected
+    last = ''.join(k if f == '?' else f for f, k in zip(final['F'], final['K'], strict=True))
     return {'opening': (opening['M'][:350] + opening['K'][350:], opening),
-            'body': (joint, body), 'final': (final, {'K': final})}
+            'body': (joint, body), 'final': (last, final)}
 
 
 def decrypt(ct, order):
@@ -104,7 +126,7 @@ def verify():
         cipher.append(ct)
         plain.append(grid)
         for i in range(0, len(ct), 5):
-            stations.append([part, str(i//5+1), ct[i:i+5], *[copies.get(k, '')[i:i+5] or '-' for k in 'MKN']])
+            stations.append([part, str(i//5+1), ct[i:i+5], *[copies.get(k, '')[i:i+5] or '-' for k in 'MKNF']])
         words, marked = [], []
         end = 0
         counts[part] = Counter()
@@ -112,7 +134,7 @@ def verify():
             a, b = int(r['start'])-1, int(r['end'])
             assert a == end < b and grid[a:b] == r['raw']
             end = b
-            for k in 'MKN':
+            for k in 'MKNF':
                 assert r[k] == (dec[k][a:b] if k in dec else '-')
             latin, label, state = (r[k] for k in ('latin', 'reading', 'status'))
             assert latin == '-' or len(latin) == b-a
@@ -149,6 +171,11 @@ def verify():
         assert end == len(ct)
         mechanical.append((part, words))
         readings[part] = ' '.join(marked)
+    assert counts['body'] == Counter(exact=75, corrected=13, unread=8)
+    assert counts['final'] == Counter(exact=34, corrected=47, unread=28)
+    lost = sum(int(r['end'])-int(r['start'])+1 for r in audit
+               if r['part'] == 'final' and r['status'] == 'unread')
+    assert lost == 194
     assert stations == [list(r.values()) for r in rows('stations.tsv')]
     for filename, parts in [('ciphertext.txt', cipher), ('decryption.txt', plain)]:
         assert [''.join(z.split()) for z in text(filename).strip().split('\n\n')] == parts
