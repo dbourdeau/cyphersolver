@@ -24,7 +24,7 @@ def lexicon(docs):
     for n, text in docs.items():
         for w in re.findall(r"[^\W\d_]+", text):
             origins[normalize(w)].add(n)
-    return origins
+    return dict(origins)
 
 
 def partitions(mask, n, matches):
@@ -38,7 +38,7 @@ def main(path):
     origins = lexicon(docs)
     print("forms", len(origins))
     for w in ("toneladas", "flete", "fletes", "fleyte", "fleytes"):
-        print(w, sorted(origins[normalize(w)]))
+        print(w, sorted(origins.get(normalize(w), ())))
     counts = Counter(m.lower() for text in docs.values()
                      for m in re.findall(r"\b([a-z]?asta)\s+que\b", text, re.I))
     print("before que", counts)

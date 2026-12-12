@@ -952,3 +952,67 @@ python freight_pairs.py /tmp/pg56452.txt
 
 The normalized-newline text between the two headings has SHA-256
 `5f46ef46c060549afd59b87847e381000d15cc477fc45f8f9ee22ef4cbd984f2`.
+
+## 13 December 2026 · Does the freight result depend on Academy record 27?
+
+The two volumes of Delfina Galván Alonso's *Extractos de los protocolos
+del escribano Bernardino Justiniano* give a second test. The acts cover
+different transactions from the Academy records. Both volumes share
+an editor who modernized spelling, and earlier comparisons had used
+individual acts from both. This is a vocabulary check on the same
+cipher masks, with no Academy records in either search.
+
+Use the two volumes separately. Withhold 142–204 and derive the letters
+from each face in turn as in the preceding test. For this comparison
+require **one word at 193–201** and allow every division of 145–155
+into two words. Rejoin alphabetic words split with a hyphen at a line
+end within each page. Results agree between faces.
+
+| Numbered extracts | Only one-word unit | Occurrences | Pairs before and after requiring the shared letter, keep 148 | Same test, omit 148 |
+|---|---|---:|---:|---:|
+| I, 1–1468 | toneladas | 7 | 3 → 0 | 7 → 3 |
+| II, 1469–2526 | toneladas | 3 | 1 → 0 | 3 → 1 |
+
+The seven occurrences in volume I include four in [act 45](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=79).
+Volume II gives a vessel's capacity in [act 1519](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=22).
+The other two hits concern cargo. [Act 2433](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=379)
+has a marginal note that the charter was never executed, and
+[act 2503](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6274/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-II.pdf#page=394)
+is incomplete. The three are separate written examples of the unit.
+
+Omitting the mark gives *flete* followed by *basta*, *casta* or *hasta*
+in I and only *flete hasta* in II. Only *hasta* occurs immediately
+before *que* among those three in either volume. This combines individual
+words from the extracts and does not establish an occurrence of the
+entire phrase. The two-word unit check also admits *tonelada s* and,
+with verso letters in I, *morel adas*. The single-word condition matters.
+
+Two controls explain why this result cannot settle the blot.
+
+1. Without rejoining line breaks, the first volume supplies a spurious
+   *llete* from David Ma-llete on [PDF p. 307](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=307)
+   and p. 333. Likewise *to-neladas* on p. 80 creates *neladas*.
+   Either fragment introduces extra matches.
+2. Neither modernized volume supplies *fleyte*. Add only to the freight
+   vocabulary the [1519 accounts, printed p. 140](https://www.mercaba.es/renacimiento/pacifico_I_de_carlos_I_de_espana.pdf#page=155).
+   Their single *fleyte* (normalized *fleite*) restores the retained-mark
+   reading with both volumes. The same edition also prints *por flete*
+   in a charge for a spar on [p. 176](https://www.mercaba.es/renacimiento/pacifico_I_de_carlos_I_de_espana.pdf#page=191).
+   The short and long forms coexist in one set of accounts.
+
+The unit now has support outside record 27. Keep both the capacity
+figure and the exact freight spelling conjectural. During the comparison
+I corrected the diagnostic lookups in `freight_pairs.py` so asking about a
+missing word cannot insert it into the vocabulary. All five lookup
+words were present in the Academy data. The complete Academy output
+was identical before and after the fix.
+
+Use the two linked Galván volumes and the 390-page accounts PDF in
+that order. Poppler 24.02.0 gave the results above.
+
+~~~sh
+pdftotext -layout -f 64 -l 515 tomo-I.pdf /tmp/acts1.txt
+pdftotext -layout -f 6 -l 398 tomo-II.pdf /tmp/acts2.txt
+pdftotext -layout accounts.pdf /tmp/accounts.txt
+python freight_protocols.py /tmp/acts1.txt /tmp/acts2.txt /tmp/accounts.txt
+~~~
