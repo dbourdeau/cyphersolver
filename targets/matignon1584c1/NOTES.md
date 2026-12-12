@@ -308,3 +308,61 @@ curl -fsSL "$base/4490,0,4200,2800/max/0/default.jpg" -o "$work/mat.jpg"
 curl -fsSL "$base/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
 python f24/check_roy.py "$work/review"
 ~~~
+
+## 13 December 2026 · Where the blank ends on f. 24r
+
+The box after *bonne* in clear line 6 cannot account for all thirteen
+signs of [item 74](contributor_tydverk/f24_word_alignment.tsv). The
+next clear line starts *Vo[us] en userez*. The long descending stroke
+from *fault* above cuts through the beginning. Farther right I read
+*prudence acoustumee* after a cancellation and abbreviated words.
+This also puts a readable word inside item 75.
+
+[Source gallica.bnf.fr / BnF, cipher](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4490,0,4200,2800/max/0/default.jpg)
+and [period decipherment](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4990,2510,3430,1810/max/0/default.jpg).
+I used [Dudout's line 8](f24/decryption.txt), which already gives
+these letters, to check the later alignment. The two transcriptions
+differ in their division of the cluster before *prudence*.
+
+| Dudout L08 | Literal | Kvant L08 | Literal | Proposed reading |
+| --- | --- | --- | --- | --- |
+| 1–4 | nrmo | 1–4 | nomo | open |
+| 5–12 | enuserez | 5–12 | enuserec | en userez |
+| 13–15 | ??? | 13–16 | olci | open |
+| 16–23 | prudence | 17–24 | drudence | prudence |
+| 24–33 | acoustumee | 25–34 | acoustumee | acoustumee |
+
+Both readings agree on the first seven letters at 5–11. Dudout’s
+`g3` gives z at 12. Kvant’s `CG` gives c, as at the end of
+*scandalisez* (item 16) and *bruictz* (86). I retain that literal c
+in the comparison. At Kvant 17 the open 6 with a hooked head resembles
+the p of *surprendre* in cipher line 5. There is another p at the
+start of *pasant* later on line 8. I propose **D6** in place of
+**SIG6** here only. This gives *prudence* using Kvant's existing key.
+
+Run `python f24/check_prudence.py`. The scan uses each of the two
+keys with its own transcription, one letter per position, without
+crossing lines. Across twelve lines the first replay has just one match each
+for `enuserez` and `prudenceacoustumee`. The second has one each for
+`enuserec` and `drudenceacoustumee`.
+The last scan changes only the initial of *prudence*. To inspect the
+evidence run `python f24/check_prudence.py "$work"` after fetching
+the same two JPEGs as for the royal sign. The bottom of `prudence.png`
+compares the candidate p with those in *pasant* and *surprendre*.
+
+The sense is “You will act in this matter … [with] your customary
+prudence.” I tentatively expand the middle of clear line 7 as
+*p[ar] v[ost]re*. I cannot assign those words to individual signs.
+Compare Henri IV’s *user de votre prudence accoustumée* on 9 February
+1591 ([Xivrey III, p. 337](https://archive.org/download/recueildeslettre03henr/page/337/mode/1up)).
+The second half of clear line 7 also appears to include *passant*
+before *ceste*, consistent with cipher *pasant*. I leave item 77 open.
+
+The start of line 8 in Kvant’s transcription invites *nom*, as in
+*bon nom et réputation* ([Xivrey I, p. 47](https://archive.org/download/recueildeslettre01henr/page/47/mode/1up)).
+I checked both printed pages. The phrase is possible French, but
+the other transcription gives r at the second sign, the n at the end
+of cipher line 7 is disputed, and the clear text reads *bonne* before
+the box. Neither transcript establishes *vous* at position 4. Leave
+the box unresolved. These are partial recoveries inside two composite
+spans. I have kept the published span count unchanged.
