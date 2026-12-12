@@ -1,0 +1,47 @@
+{
+  "592A_307R_train": {
+    "blind_file": "blind_592_A_307R.tsv",
+    "codex_file": "first-A.first.tsv",
+    "blind_sha256": "2b414019563811c133637a6258c2b7a995b9276c190771be3a6027d9ff87505d",
+    "compared": 56,
+    "agree": 55,
+    "rate": 0.9821,
+    "diffs": [
+      [
+        "307R.b14",
+        "130",
+        "150"
+      ]
+    ]
+  },
+  "592B_309R": {
+    "blind_file": "blind_592_B_309R.tsv",
+    "codex_file": "first-B.first.tsv",
+    "blind_sha256": "063780cbe1270f4b142a67bf5187df59668938eb5c5048c0f86d540014a327dc",
+    "compared": 57,
+    "agree": 53,
+    "rate": 0.9298,
+    "diffs": [
+      [
+        "309R.bA",
+        "x",
+        "r"
+      ],
+      [
+        "309R.bA",
+        "358",
+        "353"
+      ],
+      [
+        "309R.bB",
+        "360",
+        "350"
+      ],
+      [
+        "309R.bC",
+        "31",
+        "35"
+      ]
+    ]
+  }
+}

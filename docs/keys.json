@@ -6750,6 +6750,30 @@
    "note": "Recovered from the pencil letters of a later reader over five lines of the letter of 15 Jan 1737 (Nationaal Archief 1.02.20 inv. 33, scan 114), cribs in the clear words and a homophonic solver (issue #1723); 91 numbers, 61 of 62 in rows 1-27, 28-54, 82-108 and 109-135 fit their column."
   },
   {
+   "id": "k-cobe1644",
+   "label": "The Pronota letter key, Hesse-Darmstadt 1644: 55 sign classes, 19 of them nulls (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1644,
+   "note": "Recovered from the ciphertext alone (simulated annealing on image 12 of HStAD D 4 Nr. 115/5 with a German letter model, extended over the text; issue #1792). The same letter alphabet as the 1643 glosses of D 4 113/9 (227 of 243 signs agree). The 19 code signs are not in it; their wording comes from the clear copy, E 8 A Nr. 212/2."
+  },
+  {
+   "id": "k-tocht1676",
+   "label": "Van der Tocht's cipher to Fagel, 1676: numbers for letters, three-digit word codes (vandergalien/key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1676,
+   "note": "Aligned on the interlinear gloss of Van der Tocht's sibling letter of August 1676 (NL-HaNA 3.01.18 inv. 270, scan 0087: 125 values), with six values from the gloss over the cipher of scan 0108 (17 x, 87 p, 0 i, 31 u, 417 souden, 419 syne). Alone it reads 20 of the 26 words of the 21/31 August letter; the gloss of the time gives the rest."
+  },
+  {
+   "id": "k-tomokiyo-letellier-colbert1650",
+   "label": "Le Tellier-Colbert Cipher 1, 1650 (Tomokiyo's table)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1650,
+   "note": "Rebuilt by Tomokiyo from Colbert to Le Tellier, Amboise, 2 November 1650 (BnF fr. 6885 ff. 6-11), deciphered between the lines; he notes the same cipher in Colbert's letter from Bourg of 17 September 1650 (fr. 6884 f. 109). Cryptiana louisxiv_LeTellier1.png."
+  },
+  {
    "id": "k-lillieroot1694",
    "label": "Lillieroot's syllabary and Swedish word list of 1694-1695 (Kvant's table)",
    "kind": "scholar's key",
@@ -6757,6 +6781,79 @@
    "year": 1694,
    "found": 2026,
    "note": "208 rows: nulls 1-3, 5-9, 15 and 25, letters and syllables 11-548 (and 4 = a) nearly in alphabetical order, Swedish word codes 596-2016 in alphabetical order. Rebuilt by Viktor Kvant (issue #1376, Zenodo 10.5281/zenodo.24899813) from the writer's own syllables over the Dutch jewel inventory, Riksarkivet K 99, and tested on the held-out leaf 324 (178 of 183 exact)."
+  },
+  {
+   "id": "k-kurtz1623",
+   "label": "Kurtz's homophonic main cipher, 1623-24: 74 sign forms (key_system1.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andreas Jäger with Claude",
+   "year": 1623,
+   "note": "Rebuilt from the interlinear decipherment of the time on Kurtz's letter to Ferdinand II of 12 Dec 1623 (QhoD o:kuse.l.hbg.16231212; 54 sign forms: 42 letter signs, 8 nulls, 4 word signs); 20 forms first seen in 1624 added (13 by hill climbing against the edition's clear text). Tested on 33 held-out deciphered passages and on the 29 Aug 1624 cipher against its chancery copy. Not the cipher of the Althan letter (k-kurtzalthan1624). targets/kurtz1623/contributor_jaeger/key_system1.tsv."
+  },
+  {
+   "id": "k-briggs1905",
+   "label": "Briggs postcard, 1905: digits 1-9 for a e i o u t n s r (key.json)",
+   "kind": "rebuilt here",
+   "by": "Youngwoo Yoon with ChatGPT",
+   "year": 1905,
+   "note": "Partial substitution recovered from the card alone by word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists; every other letter is in clear. targets/briggs1905/key.json."
+  },
+  {
+   "id": "k-obregon1923",
+   "label": "Obregón-Serrano telegram S.P. K.601, 1923: 20-letter substitution (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with Gemini agents",
+   "year": 1923,
+   "note": "Fitted by annealing to 105 letters, with x = b added from the 34-letter holdout; replaces cipher letters one for one (j e, k r, v a, c o ...). Which key the clerk's note means (repeat in Sáenz's key) is not stated. targets/obregon1923/key.tsv."
+  },
+  {
+   "id": "k-portales1836",
+   "label": "Portales to Lavalle, 1836: 26-sign substitution (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": 1836,
+   "note": "Fitted by annealing to pages 1-3 of the letter alone, frozen before pages 4-6; joined ll = h, g = ll. The key is a plain permutation of the alphabet; the printed editions of 2001 and 2007 give deciphered text, not a key. targets/portales1836/key.tsv."
+  },
+  {
+   "id": "k-ito1894",
+   "label": "Itō Miyoji telegrams, 1894-95: reciprocal kana table of 45 entries (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1894,
+   "note": "Rebuilt from the clear and cipher copies of Sameshima Takenosuke's telegram of 23 Aug 1896 (NDL Itō Hirobumi Papers 344-14 clear, 344-15 cipher): 39 cipher kana give 43 entries by reciprocity; フ and ミ were fixed from the Miyoji telegrams (exchanging them gives 民政費用 and 副官); ヲ maps to itself. Not compared with Sasaki (1995) or Tomokiyo's Table 13. targets/ito1894/key.tsv."
+  },
+  {
+   "id": "k-landmann1913",
+   "label": "Landmann postcard, 1913: digits 0-9 for consonants (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1913,
+   "note": "Polyphonic digit key recovered from the card itself: 0 l z tz, 1 d t, 2 n, 3 m w, 4 r, 5 s ß sch, 6 b p, 7 f v, 8 h ch, 9 g k; vowels and j in clear. Fitted to repeated groups and German vocabulary; 99 of 100 groups re-encode, 20 positions have documented alternative words. targets/landmann1913/key.tsv."
+  },
+  {
+   "id": "k-antal-ticha",
+   "label": "Anna Tichá correspondence key: 21 ordinary sign values and CH for marked r (HCPortal card 460 report, Eugen Antal)",
+   "kind": "scholar's key",
+   "by": "Eugen Antal",
+   "year": null,
+   "found": 2026,
+   "note": "Published 19 October 2026 in the HCPortal card 460 report, p. 3: 21 ordinary values (digits 1-9 and the letters b c d f g h m n p r s t for Czech letters) and CH for a marked r. It reads card pc_hcp_245 (targets/ticha1903/key.tsv) with no value changed. The year the key was in use is not given in the sources."
+  },
+  {
+   "id": "k-turel7269",
+   "label": "Clément to Aimée Turel postcard: ten signs among clear letters (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": null,
+   "note": "0 s, 1 n, 2 i, 3 t, 4 u, 5 p, 6 e, 8 c, 9 a, R r; every other letter in clear. First fitted from a guessed opening alone, then recovered again by a letter-model search on the last lines of the first transcription (200 of 200 random starts). targets/turel7269/key.json. The year of the card is not given (about 1904 or later)."
+  },
+  {
+   "id": "k-bethlen1667",
+   "label": "Bethlen's number substitution of 13 Aug 1667: 20 numbers, one letter each (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with Claude and OpenAI Codex",
+   "year": 1667,
+   "note": "Fitted to rows 1-4 of the printed enclosure (89 numbers) against a five-gram letter model of 384 other letters of the edition, then tested on rows 5-7 (-1.899 per letter; 0 of 2,000 permuted keys as good). 19 assignments from the fit, 41 = h chosen on the sense. The key of the 27 Jul 1666 letters (edition nos. 26-27) and the Bethlen family key of transylvania1645 were not tested. targets/bethlen1667/key.json."
   }
  ],
  "links": [
@@ -11135,10 +11232,82 @@
    "note": "369 of 369 valued groups replayed; 76 of 77 cipher words read, one lost in a hole"
   },
   {
+   "key": "k-cobe1644",
+   "target": "cobe1644",
+   "how": "rebuilt from",
+   "note": "letter key from the ciphertext alone; 223 of 231 words in letter signs, 217 of them confirmed by the clear copy; codes from the clear copy"
+  },
+  {
+   "key": "k-tocht1676",
+   "target": "tocht1676",
+   "how": "rebuilt from",
+   "note": "aligned on the glossed sibling 0087 and completed from the gloss over the passage; the reading itself is the gloss of the time"
+  },
+  {
+   "key": "k-tomokiyo-letellier-colbert1650",
+   "target": "colbert1650",
+   "how": "adapted",
+   "note": "applied by Craig Vander Galien and checked against the November 1650 decipherment; six September sign shapes not on the table valued from repeated words in the two relations (h o, gs n, sx s, oo q, L r, ph n); 96 = re is not counted (the November glosses give ra)"
+  },
+  {
    "key": "k-lillieroot1694",
    "target": "lillieroot1694",
    "how": "rebuilt from",
    "note": "Dutch items 1-21 read from the writer's syllables; the Swedish dispatch 00323R from the table and the writer's gloss, 101 of 106 words"
+  },
+  {
+   "key": "k-kurtz1623",
+   "target": "kurtz1623",
+   "how": "rebuilt from",
+   "note": "1,244 of 1,298 cipher words (0.958) in the letters of 23 Dec 1623 and 27 Apr 1624; held-out test 89.4% of 682 letters"
+  },
+  {
+   "key": "k-briggs1905",
+   "target": "briggs1905",
+   "how": "rebuilt from",
+   "note": "34 of 34 cipher words; replay exact (83 digits)"
+  },
+  {
+   "key": "k-obregon1923",
+   "target": "obregon1923",
+   "how": "rebuilt from",
+   "note": "26 of 26 cipher words; replay exact (139 letters)"
+  },
+  {
+   "key": "k-portales1836",
+   "target": "portales1836",
+   "how": "rebuilt from",
+   "note": "527 of 541 cipher words; 147 of 173 held-out words exact with the frozen key"
+  },
+  {
+   "key": "k-ito1894",
+   "target": "ito1894",
+   "how": "rebuilt from",
+   "note": "both telegrams read: 151 and 97 kana; 43 of 51 segments admitted unqualified"
+  },
+  {
+   "key": "k-landmann1913",
+   "target": "landmann1913",
+   "how": "rebuilt from",
+   "note": "99 of 100 cipher groups re-encode; ambiguous key, words chosen in context; Eugen Antal's parallel reading (HCPortal register 2057) was found afterwards and not used"
+  },
+  {
+   "key": "k-antal-ticha",
+   "target": "ticha1903",
+   "how": "read unchanged",
+   "note": "78 of 79 cipher words of the card of 28 Feb 1903; only the ninth word of block 2 does not come out"
+  },
+  {
+   "key": "k-turel7269",
+   "target": "turel7269",
+   "how": "rebuilt from",
+   "note": "66 of 68 cipher words; reserve search reproduces all ten values in 200 of 200 starts"
+  },
+  {
+   "key": "k-bethlen1667",
+   "target": "bethlen1667",
+   "how": "rebuilt from",
+   "note": "21 of 22 words; held-out rows 5-7 at -1.899 per letter; 41 = h chosen on the sense"
   }
  ],
  "sources": [
@@ -12933,6 +13102,14 @@
    "key": "k-kurtzalthan1624"
   },
   {
+   "source": "s-cyphersolver",
+   "key": "k-kurtz1623"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-briggs1905"
+  },
+  {
    "source": "s-tomokiyo",
    "key": "k-danzay-1557"
   },
@@ -13046,7 +13223,43 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-cobe1644"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-hopken-3digit1739"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tocht1676"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-tomokiyo-letellier-colbert1650"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-obregon1923"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-portales1836"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ito1894"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-landmann1913"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-turel7269"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-bethlen1667"
   }
  ],
  "unlinked": {
@@ -13158,7 +13371,8 @@
   "sirtori1604": "No key involved: no key is published or held; Valle's 'papel' with the same cipher (shown to Philip II) is not found; only ciphertext-only substitution runs were made (no key rebuilt).",
   "wilkinson1789": "No key read the text: neither dictionary is identified, and the decoder only interpolates between the known values published by Chu, Valenti and Knight (2020); no key was rebuilt here.",
   "likala1789": "No key: read from the chancery decipherment of the time on fol. 318; no key of this nomenclator is in the file and none was rebuilt.",
-  "charles1543": "No key: read from the decipherment of the time on ff. 13-14 bis; the cipher (the Charles V-Prince Philip cipher, after Tomokiyo) is not in the repository and no values were rebuilt."
+  "charles1543": "No key: read from the decipherment of the time on ff. 13-14 bis; the cipher (the Charles V-Prince Philip cipher, after Tomokiyo) is not in the repository and no values were rebuilt.",
+  "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
   {
@@ -14760,6 +14974,11 @@
    "key": "k-ctc-standard",
    "target": "qing1909t331",
    "note": "public code direct, with constant additives, digit substitutions, and as a book with pages, columns and rows renumbered (the 1916 Mingmi form): none fits the Hong values"
+  },
+  {
+   "key": "k-bourdeaux1808",
+   "target": "bourdeaux1806",
+   "note": "applied unchanged to dispatches 57 and 94: 106 of 542 and 62 of 326 clear-copy words, scores 0.8302 and 0.8065 against controls up to 0.41 and 0.47, below the 0.85 threshold; isolated groups and short runs agree"
   }
  ]
 }

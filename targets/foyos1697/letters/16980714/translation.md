@@ -1,0 +1,1 @@
+From the summary of Dom João [Methuen?]'s letter and of my reply you will understand what you should say on this matter when Dom João himself speaks to you, or another minister acting by the king's order; neither add nor diminish anything, because in so grave a matter one should always proceed cautiously, and I do not trust the same Dom João very much. […]

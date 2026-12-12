@@ -17320,7 +17320,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera B, Bonsi, Pietro, sfasc. V, cc. 64-65 and cc. 149-150",
    "folio_note": "2 ff. each; catalogue: 'In cifra'",
    "cls": "C",
-   "status": "Estense catalogue: 'In cifra', no decipherment noted. Not in repo (known.py (your repo + DECODE + Cryptoole list) 'Bonsi': to run). Bonzi was Louis XIV's agent for Italian and Roman affairs (conclave of 1689-91, the régale quarrel).",
+   "status": "Estense catalogue: 'In cifra', no decipherment noted. Not in repo (known.py (your repo + DECODE + Cryptoole list) 'Bonsi': to run). Bonzi was Louis XIV's agent for Italian and Roman affairs (conclave of 1689-91, the régale quarrel). Update 11 Dec 2026 (Brice Dudout, issue #1884): the interlinear decipherment of the time is nearly complete, word by word over letter-level groups; text known from the period decipherment (existing). Verdict changed from partly_read to read.",
    "why": "French-Roman diplomacy during the 1689-91 conclaves and the Nine Years' War, from a Florentine-born French cardinal. Possible link (not verified) with the French code to the ambassador in Rome of 1690 (duc de Chaulnes, Tomokiyo's unsolved list; our own Chaulnes 1690 file; link not verified): same court, same year, same Roman affair.",
    "importance": 4,
    "solvability": 3,
@@ -17352,7 +17352,7 @@
      "kind": "scan",
      "where": "Lodovico records b6cca713-0153-4fd1-8629-da81cd22445d (cc. 64-65, canvas 0064r) and 935fde98-9f4c-4599-a4e2-4f73508e2b5a (cc. 149-150, canvas 0149r); 2 Nov 2026 in Chrome",
      "extent": "c. 64r (Versailles 30 Aug 1690): 15 lines of dot-separated numbers (about 20 groups per line, many with a p prefix); c. 149r: 15 lines of the same. Both pages carry interlinear Italian words between most lines.",
-     "cipher": "Numeric nomenclator-style cipher, 2-3 digit groups separated by dots. Both letters have an interlinear decipherment in a second ink, about 1-3 words per cipher line (e.g. 'Vorrei sapere se... Imperatore... in Germania... gli Ongari'), clearly sparser than the number of groups, so partial."
+     "cipher": "Numeric cipher, two-digit groups separated by dots, letter level (most with a p-like prefix); each gloss word spans several groups ('ultimamente' over about eight). Interlinear decipherment in a second ink, nearly complete, word by word over the groups (c. 64r checked 11 Dec 2026; c. 149r per B. Dudout, issue #1884). The vetting of 29 Oct / 2 Nov 2026 counted the groups as words and called the decipherment sparse ('about 1-3 words per cipher line'); corrected 11 Dec 2026."
     },
     "prior_art": {
      "decode": "known.py 'Bonsi', 'Bonzi': no DECODE record or repo entry.",
@@ -17361,10 +17361,10 @@
      "edition": "No edition of these two Bonzi letters found (search for the Campori Bonsi letters, lettres chiffrees Bonzi 1690).",
      "literature": "Web search found only Estense cipher literature in general; nothing on Bonzi's cipher."
     },
-    "key_check": "No Bonzi key is held; the Chaulnes 1690 French code named in the lead was not tested (link unverified). The interlinear words are the crib for a key rebuild; not done here.",
+    "key_check": "No Bonzi key is held; the Chaulnes 1690 French code named in the lead was not tested (link unverified). A key rebuild from the glosses is possible but not needed for the text, which the period decipherment gives (11 Dec 2026, issue #1884).",
     "duplicates": "known.py 'Bonsi', 'Bonzi': only this lead; no catalogue entry.",
-    "verdict": "partly_read",
-    "closed": "Both letters carry a contemporary interlinear decipherment (partial: a few words per line); the catalogue's 'In cifra' omits it. What remains is the unglossed number groups, workable only by a key rebuild from the glosses."
+    "verdict": "read",
+    "closed": "Both letters carry a contemporary interlinear decipherment, nearly complete over the letter-level groups (c. 64r checked 11 Dec 2026; c. 149r per B. Dudout, issue #1884); the catalogue's 'In cifra' omits it. Text known from the period decipherment (existing)."
    }
   },
   {
@@ -17381,7 +17381,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera D, De Boni, Filippo, cc. 24-25",
    "folio_note": "2 ff.; 'Con elementi in cifra'",
    "cls": "C",
-   "status": "Estense catalogue: 'con elementi in cifra'; no decipherment noted. Not in repo.",
+   "status": "Estense catalogue: 'con elementi in cifra'; no decipherment noted. Not in repo. Re-checked 11 Dec 2026 by B. Dudout (issue #1884): no cipher on any view; agrees with the vetting.",
    "why": "A Mazzinian/democratic Risorgimento letter with cipher words; short.",
    "importance": 2,
    "solvability": 2,
@@ -35150,8 +35150,8 @@
       "result": "Other cipher studies only; no Capilupi edition and nothing on either shelfmark."
      }
     ],
-    "key_check": "No key tested. targets/capilupi1545/key.tsv (cc. 15-16, 8 May 1545) treats digit marks under signs as nulls, which fits the marks on 17r, but the leaves were not compared and the key was not applied. The digits of cc. 44-46 were not run against the unread digits of c. 48 and c. 49r or the digit material in Ercole fonds cc. 88-92.",
-    "key_held": "targets/capilupi1545/key.tsv (signs, 8 May 1545), not shown to be the same key. If it is, c. 18r gives that target a clear text written two days later.",
+    "key_check": "Update 11 Dec 2026 (B. Dudout, issue #1884): targets/capilupi1545/key.tsv decodes c. 17r into Italian matching the clear on c. 18r (one pre-registered measure 0.763 against the best of 200 controls 0.469, two blind transcriptions; files not filed, not rerun here). Same key, with a few values that c. 18r corrects. Earlier (4 Nov 2026): No key tested. targets/capilupi1545/key.tsv (cc. 15-16, 8 May 1545) treats digit marks under signs as nulls, which fits the marks on 17r, but the leaves were not compared and the key was not applied. The digits of cc. 44-46 were not run against the unread digits of c. 48 and c. 49r or the digit material in Ercole fonds cc. 88-92.",
+    "key_held": "targets/capilupi1545/key.tsv (signs, 8 May 1545); decodes c. 17r into Italian matching c. 18r (B. Dudout, issue #1884, 11 Dec 2026; not rerun here), so c. 18r gives that target a clear text written two days later.",
     "duplicates": "known.py on Capilupi terms; catalogue 1565 holds cc. 15-16, c. 48, cc. 49-50. These shelfmarks are new, so no duplicate.",
     "verdict": "read",
     "closed": "The postscript c. 17r is written out in clear on c. 18r, dated 'x di maggio 1545'. The Bolduch letter (cc. 44-46), which has no decipherment on any leaf, was split off on 4 Nov 2026 as its own lead; the seen block still describes both."
@@ -72243,7 +72243,7 @@
    "period": "1560-1589",
    "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423)",
    "folio_note": "Images 41 and 47-55 ('N° 5', a full page of signs).",
-   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress.",
+   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added.",
    "verify": "Compare the signs with the seure1558 key; if it fits, freeze and test it once on a passage not used; check Falgairolle (1897) letter by letter for clear text of the same despatches.",
    "links": [
     {
@@ -72387,7 +72387,7 @@
    "counted": true,
    "year": 1807,
    "date": "July-October 1806 and June-December 1807",
-   "title": "Bourdeaux, chargé d'affaires at Berlin: 78 pages of despatches in a dotted three-digit code, no clear copy found",
+   "title": "Bourdeaux, chargé d'affaires at Berlin: 78 pages of despatches in a dotted three-digit code; clear copies found for two",
    "correspondents": "Bourdeaux → the Dutch foreign ministry",
    "place": "Berlin → The Hague",
    "language": "Dutch/French",
@@ -72395,7 +72395,7 @@
    "period": "1801-1900",
    "shelfmark": "Nationaal Archief, 2.01.08 inv. 260",
    "folio_note": "For example scans 0041 (received 28 Jul 1806) and 0540 (Berlin, 7 Nov 1807).",
-   "status": "Seen 8 Dec 2026. Not read. The Berlin table of 1796-1800 (bourdeaux1799) gives nothing readable here. Not found in catalogue.json, leads.json or targets/.",
+   "status": "Seen 8 Dec 2026. Not read. The Berlin table of 1796-1800 (bourdeaux1799) gives nothing readable here. Not found in catalogue.json, leads.json or targets/. Update 11 Dec 2026 (PR #1882, Craig Vander Galien, with Brice Dudout's scores): two period clear copies found in the same inventory, scans 0038R-0039R and 0541R-0542L, for dispatches 57 and 94, filed as targets/bourdeaux1806 (read from existing decipherment). The other ~74 pages are open; with the two cipher/clear pairs (about 1,250 groups) the Berlin table of 1806-07 can be rebuilt and tried on them.",
    "seen": "image",
    "needs_archive_scan": "no",
    "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",

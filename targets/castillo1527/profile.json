@@ -283,6 +283,32 @@
       ],
       "what": "Located Castillo's memorial in Álvarez Rubiano 1944 as appendix 141, p. 661 (HathiTrust EF counts, Michigan and Texas); the page's four veinte and one treinta fit Somoza's 530, with a maize/fare swap left undistinguished. Compared Cereceda's F/H spellings of Hernández and tested f for the rPlus sign at all five sites; h retained (PR #1823).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search",
+        "statistical test"
+      ],
+      "what": "PR #1847: face-by-face and withheld-witness checks of the probable words with calendar_check.py and candidate_check.py: the landing date (only en cinco de março fits with no edit; day and month closest sets kept in 32/32 single-word omissions), the vessel (recto favours barco; verso ties barco/batel/galeon/navio; batel conflicts with toneladas at tDouble), the capacity (15 toneladas best in 31 of 32 omissions), the freight tens and price boundary, the towns (leonegranada at 487-498 in 43/43 omissions) and the closing que lo. No count change (116/142). Both scripts rerun at review.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "PR #1847: sign comparisons on the colour recto plate and the native 200 ppi verso image: crossed s sign in the first Cape Honduras, the two dark4 marks, the three bar4low signs (b in trabajo, final consonant of traba?o left open), the singleton at r.5.10 against dottedX, the fifth signs of the two town nouns, the barred stems and the disputed 15/45 in the second Hernandes (still open; PARES image 366 not checked). Reading change: cómo -> como (word 525-528), translation 'a boat with a capacity of fifteen toneladas'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "PR #1847: contemporary parallels and archival leads for the probable words: Lezcano's charter and Enciso (freight constructions, fasta), Albítez 1527 (trabaxo), Ramírez 1528 (supieron como), Gil González 1524 (unos pueblos), Trueba on toneles and toneladas, the 1522 eighty-ton rule, Salcedo's proceedings (a Trujillo bergantín), the 1550 treasury certificate, Hernán Pérez Jarada's 1525 licence and 1563 estate file, Castillo's 20 and 31 May 1527 letters and the Somoza foliation. None supplies the cipher's text; the probable words stay probable.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -354,7 +380,7 @@
       {
         "item": "Ending after que [?lo]",
         "blocker": "illegible",
-        "detail": "No further cipher body visible on the published verso. Further text or its whereabouts unknown."
+        "detail": "Both faces support the five letters quelo. The published verso has no further cipher body to show whether lo is a complete word. The archive inventories the following leaves as a separate letter and testimony."
       }
     ]
   }
