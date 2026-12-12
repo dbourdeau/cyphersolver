@@ -28,7 +28,7 @@ place them. No period decipherment of these letters is known.
 | f75v.4 | moment-ci; et au [369] Sa Majesté vous re- | moment; and at the ... His Majesty |
 | f75v.5 | commande expressément de [?] port[191] [?] s | expressly charges you to ... |
 | f75v.6 | vos négociations et [?] condu[it]e [?] M. dans le | your negotiations and ... conduct ... in the |
-| f75v.7 | cas [?] su[r] me de ce [?] [?] | case ... of this ... |
+| f75v.7 | cas [?] u (?) me de ce [?] [?] | case ... of this ... |
 | f75v.8 | [499] [?] [?] [?] [?] [?] [372] [?] [?]er | (faded) |
 | f75v.9 | plus lo[?] et vous faire [?] mérite | more ... and to make a merit for you |
 | f75v.10 | d'une con[?][?] dans ce [?] laquelle | of a con[cession?] in this ..., which |

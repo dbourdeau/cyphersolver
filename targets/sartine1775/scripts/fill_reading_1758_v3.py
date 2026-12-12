@@ -17,6 +17,8 @@ SUBS = [  # (old, new, why)
      "| f75v.12 | n[?] it [?] et [?] [?] [?] crainte [?] | (faded) ... fear ... |", "119 = crainte"),
     ("| f75v.17 | [?]t trop (p) embarrassant et risqueux |", "| f75v.17 | [?]t trop embarrassant et risqueux |",
      "599 = trop, now sure (1762 trop gro-ssière)"),
+    ("| f75v.7 | cas [?] su[r] me de ce [?] [?] |", "| f75v.7 | cas [?] u (?) me de ce [?] [?] |",
+     "567 = u, not su: the group gives u alone; the v2 su[r] goes; still doubtful"),
     ("| f76r.4 | [635] au Dey pour en [543]ire avec lui; | ... to the Dey, to ... it with him; |",
      "| f76r.4 | [635] au Dey pour en convenir avec lui; | ... to the Dey, to agree on it with him; |", "543 = conven"),
     ("| f76r.10 | [?] [?] [?] ne [345]se pas que | ... does not think (?) that |",
