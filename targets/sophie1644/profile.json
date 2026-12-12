@@ -26,7 +26,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 141,
+    "tokens": 140,
     "distinct": 50,
     "unit": "mixed",
     "measured": true,
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Arcinsys Hessen HStAD D 4, 245/1 native scans 015-027 (frames.tsv)",
     "image_quality": "fair",
-    "notes": "Diplomatic transcription of all five cipher-bearing 1649 letters in spreads 015-027 (transcription.txt, cipher_tokens.txt, SIGN-MAP.tsv) on upright contrast-enhanced native crops; no independent second reader yet."
+    "notes": "Diplomatic transcription of all five cipher-bearing 1649 letters in spreads 015-027 (transcription.txt, cipher_tokens.txt, SIGN-MAP.tsv) on upright native crops, with Stage 05 12x zoom re-audit of all 35 inline letter-cipher tokens; no independent second reader yet."
    }
   }
  ],
@@ -45,7 +45,7 @@
    "code",
    "monoalphabetic"
   ],
-  "summary": "Standalone graphic, monogram, and numeral person/word code symbols (16 canonical types SYM_01..SYM_16, 105 tokens) combined with short inline letter-cipher words (36 tokens) embedded inside clear Early New High German Kurrent prose.",
+  "summary": "Standalone graphic, monogram, and numeral person/word code symbols (16 canonical types SYM_01..SYM_16, 105 tokens) combined with short inline letter-cipher words (35 12x-audited tokens, 151 multi-char letters, 25 distinct symbols) embedded inside clear Early New High German Kurrent prose.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 50,
   "diacritics": {
@@ -70,7 +70,7 @@
   },
   "key_order": "not applicable",
   "word_division": "kept",
-  "sibling_key": "HStAD D 4, 141/2 (6/6 frames: 1652 Cardinal Friedrich graphic alphabet and 1658 DUX nomenclator) and HStAD D 4, 239/1 (257/257 frames exhaustively screened: 010-011 is a 1640-1641 French diplomatic nomenclator) both checked and ruled out.",
+  "sibling_key": "HStAD D 4, 141/2 (6/6 frames), HStAD D 4, 239/1 (257/257 frames), and targets/cobe1644 (1644 Hesse-Darmstadt chancery key) all checked and ruled out.",
   "notes": "Two-layer private family cipher: 16 standalone graphic/monogram code signs for people and courts plus scattered inline letter-cipher words."
  },
  "conditions": {
@@ -89,14 +89,15 @@
   "tools": [
    "Arcinsys Hessen digital archive",
    "PIL upright page slicer and glyph/Kurrent audit plates",
-   "prosopography_analyzer.py"
+   "prosopography_analyzer.py",
+   "verify_letter_cipher_controls.py"
   ],
   "models": [
    "Google Gemini"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-12"
  },
  "solution": [
   {
@@ -132,13 +133,41 @@
    "kind": "access",
    "what": "Stage 05 exhaustive archival screening: downloaded and visually inspected all 257/257 frames of HStAD D 4, 239/1 across 11 5x5 contact-sheet grids (010-011 hold a 1640-1641 French diplomatic nomenclator for Torstenson and Cardinal-Infante Ferdinand, no match to Sophie Eleonore's 1649 family cipher) plus 59 additional frames of HStAD D 4, 245/1 (006-014 and 031-080, ordinary folded Kurrent letters, no key sheet or dense Layer-2 blocks).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "access",
+   "what": "Completed exhaustive screening of remaining 153 frames (081-233) of HStAD D 4, 245/1 across 7 5x5 contact-sheet grids (233/233 frames now 100% screened): 0 key sheets and 0 additional cipher blocks outside spreads 015-027.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Re-audited all 6 Layer-2 inline letter-cipher regions in spreads 015-027 on 12x native zoom crops (stage05_letter_cipher_zoom_plate.png), unifying curved 2/z as 2 and joining L05's line-broken cggutig (34 multi-char words + I, 151 chars, 25 distinct symbols, IC=0.07647).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Bundled standalone verify_letter_cipher_controls.py: 1,000 permutations confirm strong word-final k concentration (12/34 words, z=+4.62, p=0.0000) and SA beats 8 shuffled controls (z=+5.79); 4 length-matched synthetic 1-to-1 German controls recover 96.0%-100.0% (34/34 hits, tot=22.81-23.88) vs real failure (tot=9.497, 22/34 short-word hits, 0 coherent 6+ letter words), ruling out pure 1-to-1 monoalphabetic German; 4 matched 6-homophone controls recover 23.2%-54.3% (tot=6.14-9.27 vs real 9.932), showing homophonic/null-injected German is underdetermined at N=151 chars.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Not solved (outcome.class: not read); 105 standalone person/word graphic code symbols and 36 short inline letter-cipher words have no recovered key."}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "verdict": "not applicable",
+   "notes": "Not solved (outcome.class: not read); 105 standalone person/word graphic code symbols and 35 short inline letter-cipher tokens (151 chars) have no recovered key."
+  },
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "No archival key or decipherment found; full diplomatic transcription of the 5 cipher-bearing 1649 letters in spreads 015-027 and canonical 16-symbol inventory filed.",
+  "method_basis": "No archival key found across 233/233 frames of D 4, 245/1, 257/257 of D 4, 239/1, 6/6 of D 4, 141/2, or cobe1644; pure 1-to-1 monoalphabetic, case-sensitive, reversed, Vigenere/Trithemius, and simple digraph/null models ruled out by matched synthetic controls (96%-100% 1-to-1 power), while asymmetric Otiosa/homophonic models with fair-scan Kurrent stroke ambiguity remain underdetermined at N=151 chars (verify_letter_cipher_controls.py).",
   "contribution": [
    "transcription",
    "catalogue correction"
@@ -168,8 +197,8 @@
     "blocker": "no-key-material"
    },
    {
-    "item": "Remaining 153 frames (081-233) of HStAD D 4, 245/1 (001-080 and 257/257 frames of D 4, 239/1 already screened)",
-    "blocker": "workable"
+    "item": "Layer-2 inline letter cipher (34 multi-char words, 151 chars, 25 distinct symbols): pure 1-to-1 monoalphabetic German ruled out, homophonic/null-injected German underdetermined at N=151 chars, 0 further cipher passages in D 4, 245/1 (233/233 frames screened)",
+    "blocker": "too-short"
    },
    {
     "item": "HStA Dresden Loc. 08285/18 and Ludwig VI outgoing replies / court diaries",
