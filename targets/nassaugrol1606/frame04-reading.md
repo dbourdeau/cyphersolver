@@ -10,12 +10,41 @@ imply that every word in those areas has been transcribed.
 
 | Area | Approximate native y range | Anchors and open text |
 | --- | --- | --- |
-| Salutation and opening | 555–750 | Plural address to the brothers. Clear text largely unread in this draft. |
+| Salutation and opening | 555–750 | [News of the father’s death and the transition to the journey](#the-opening-in-ordinary-script). |
 | First cipher passages | 750–970 | **meine reise**. The next line gives **meine Sachen**, followed later by **mir**. **[?mvglich]** and **[?bedacht bin]** follow. **Ernst Casimir** and **Hage** occur in the following lines. Intervening code groups and most adjacent script remain open. |
 | Middle | 970–1207 | ⟨die⟩ **reise** ⟨zu⟩ **[?wasser]** ⟨[?beym]⟩ **Winter**. The key also gives **Februarius** near another occurrence of *reise*. Other groups and adjoining script are open. |
 | Closing body | 1207–1345 | ⟨meine⟩ **[?meinunge zu]** ⟨Schreiben möge⟩. Most preceding cipher and parts of the clear closing still require transcription. |
 | Dateline and signature | 1335–1390 | ⟨Datum⟩ [K] ⟨am⟩ **Grol den 30 October** ⟨1606⟩. **Wilhelm Ludwig, Count of Nassau**. A separate docket names November. |
 | Postscript | 1350–1575 | Two mentions of **Moritz** in smaller writing. The rest of the postscript is open. |
+
+## The opening in ordinary script
+
+On [S 995 frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+crop x=1280–1958, y=550–788. Count eight handwritten lines above
+the first grid signs. C08 ends at the right margin with *Was*.
+B01 begins at the left with *aber*. The line labels C01–08 are
+local to this extract. Spacing, punctuation and capitals are editorial.
+Ellipses leave words unread and [?] flags doubtful readings.
+
+| Line | Working reading |
+| --- | --- |
+| C01 | Wolgeborne freundtliche liebe Brüder. Den […] abgang weilandt des auch |
+| C02 | Wolgebornen meines geliebten Herrn Vatters […] Gedächtnus hab Ich mit hertz- |
+| C03 | [?betrübtem] und bekummertem gemüth, wie gebürlich und billich, auß E. L. L. schreiben |
+| C04 | vernommen, und wolte Gott dem Allmechtigen […] daß […] S. L. absterben |
+| C05 | noch lange were [?auffgezogen] worden, umb so viel desto mehr weil alzeit mein höchstes verlangen |
+| C06 | gewesen […] daß ich S. L. […] in Ihrem […] und [?wolbetagten] alter noch einmal hett |
+| C07 | sehen und sprechen mögen. Nachdem aber Gottes Vatterlicher will also gewesen, müssen |
+| C08 | wir uns demselb[en] [?ergeben] […] und mit kindtlicher gedult unterwerffen. Was |
+| B01 | aber **meine reise** anlangen thut, […] |
+
+The first-person *hab Ich* takes *vernommen* on C04. The brothers'
+letter is the source of the news. The wish to see and speak to his
+father once more belongs to the preceding account of his death.
+The change of topic *Was aber … anlangen thut* frames samples 1–2.
+It confirms whose journey is at issue and leaves the destination and
+companions unstated. For the salutation and the distinct arrival verbs
+in a later letter see [the 1607 comparison](dateline-replay.md#a-single-date-in-1607).
 
 ## Two more occurrences of the journey word
 
@@ -131,20 +160,18 @@ Two readers found *begeben* in the continuous run at x≈1305,
 y≈1100. In the native crop (x=1298–1390, y=1083–1124),
 its final arch has a compact interior point below
 the top bar. The replay now reads that sign as n,
-completing *begeben* under the lower grid. The following outlines support *entschleisen* (modern
-*entschließen*), with **ei** and a single internal **s** in the
-proposed spelling. All twelve positions admit `entschleisen`
-under the lower grid. Reading `entschliesen` with modern
-letter order and one s would conflict at positions eight
-and nine. Both outlines are clear in frame 4. The first
-is a bare box for e, and the second is a lower-right
-corner for i. In the native crop x=1372–1506,
+completing *begeben* under the lower grid. The next twelve outlines admit *entschlossen*
+(“resolved”) or *entschleisen* (possibly modern *entschließen*).
+The [B15 comparison](winter.md#a-decision-about-the-journey)
+reopens the point counts of the box and corner at 8–9. The order
+of outlines still excludes *entschliesen* with **ie**.
+In the native crop x=1372–1506,
 y=1089–1127, the final arch has a distinct mark
 between its uprights. The arch near the start has
 darker ink attached to its top bar and no similarly
 clear point. The replay records final n and leaves
 the earlier n provisional. Between the final arch
-of *begeben* and the opening box of *entschleisen*,
+of *begeben* and the opening box of sample 22,
 the close crop (x=1363–1395, y=1094–1120) shows two
 short strokes with a faint curve between their feet.
 They could form a single open-top cell, but the
@@ -155,7 +182,7 @@ mark remains unassigned.
 Farther right in the same line, the twelve signs at x=1542–1662,
 y=1107–1119 in frame 4 give `mi{akt}{akt}eler{fpz}ei{akt}`.
 The bar and corners preserve the full outline sequence for
-*mitteler Zeit* (“in the meantime”), with the inferred word break
+*mitteler Zeit* (“in the meantime”), with a possible word break
 after r. The three upper-left corners and the open-top cell
 would each need two points for that reading. The crop does
 not resolve those counts, so the phrase remains provisional.
@@ -764,6 +791,57 @@ the bracket and does not substitute the top-left
 corner required by the candidate. The word division
 across the line break remains provisional.
 
+### Testing the two halves of the Hague word
+
+I now suggest “possibly wedding affairs” in the translation. The
+argument depends on an exception at position 8. The transcription
+still gives **hoch{fpz}{eoy}{is}{blv} | liche{dnx}**.
+
+Run `python hague_word.py /path/to/s995` with the [reference images,
+dependencies and 1609 alignments](postscript-65.md#reading-the-images-against-a-second-letter).
+The script joins samples 52 and 53 and compares each letter with
+the lower grid. The project German lexicon supplies 2,946 distinct
+14-letter forms and de-1500s supplies 4,289. In the union of 5,809
+forms there is no exact match. The complete list within two cells
+is the same when all point counts are ignored.
+
+| Form | Disagreeing positions |
+| --- | --- |
+| hochzeitlichen | 8 |
+| hochloeblichen | 5, 7 |
+| hochzeitlichem | 8, 14 |
+| hochzeitliches | 8, 14 |
+
+A line break could fall between words. Among 144,657 distinct
+adjacent pairs totaling 14 letters in normalized de-1500s, none
+matches within one cell at any split. That test covers only pairs
+present in this corpus.
+
+I also ranked the 5,809 forms by similarity to 72 labeled cells in
+the 1609 letter. The last six cells come from frame 4 throughout.
+The first eight use either frame 4 or the visible margin of frame 3.
+Each exposure gets four ink thresholds. At each threshold the script
+tests the original crop and moves the first eight cells one pixel
+left, right, up and down in turn.
+
+| First eight cells | Sole wins for *hochzeitlichen* | Cell 8 favors bracket over corner |
+| --- | ---: | ---: |
+| Frame 4 | 20/20 | 20/20 |
+| Frame 3 | 17/20 | 18/20 |
+
+All three losses come from shifting the frame 3 crop right.
+*Hochloeblichen* wins twice and *schroecklichen* once. In all eight
+unshifted comparisons the **word** favors *hochzeitlichen* while
+**cell 8** favors the bracket. Testing each reference cell against
+other numbered groups only, the corner beats the bracket for 21 of
+24 tests of t, and the bracket wins 30 of 36 tests of b, l or v.
+These are repeated measurements on six t and nine bracket examples.
+The repeated crops give a sensitivity check, not independent witnesses.
+There is no basis here to change the sign or establish what business
+Ernst Casimir had in The Hague.
+
+### Marriage records and the remainder of B06
+
 The marriage contract of Ernst Casimir and Sophia Hedwig
 of Braunschweig-Wolfenbüttel is dated 7 August 1606,
 before this letter. The contract catalogue names both
@@ -827,7 +905,7 @@ tall loop and ends in a tall upright. Frame 3 is
 covered in the corresponding area (x=1503–1757,
 y=884–923). The later proposed *testament* is entirely
 in cipher, so it offers no handwriting comparison
-for this noun. The reference remains open. The line join supports
+for this noun. See [the proposed Gubernament reading below](#assemblies-and-the-governorship). The line join supports
 “as Your Dilections may see further from […] reply”.
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
@@ -969,6 +1047,74 @@ giving “my presence in these difficult circumstances was
 deemed necessary”. The writing between *landtagen* and
 *meine* is still uncertain.
 
+### Assemblies and the governorship
+
+The passage can now be followed across two line breaks. In B07
+the ordinary script suggests a reference to the writer's jurisdiction.
+
+| Line | Reading in manuscript order |
+| --- | --- |
+| B07 | können, [?vornemlich aber] in meinem [?Gubernament] […] |
+| B08 | **[?landtagen]** [partly cancelled] meine **[?gegenwert]** bey dieser **[?betrangten] [?gelegentheit]** |
+| B09 | [?vor noth angesehen worden] und […] |
+
+On [frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+inspect x=1596–1705, y=900–932. The initial has a high loop and a
+low turn to the left. Compare the initial of *Gottes* in C07 at
+x=1617–1675, y=708–734. A raised stroke follows low ink near the
+start of the B07 noun. The ending looks like *-ament* with a tall
+final t. The intervening low strokes do not determine every vowel.
+
+Two letters by Wilhelm Ludwig supply separate checks in Groen van
+Prinsterer, second series II.
+
+- [Letter CCCCXIX, pp. 505–506](https://archive.org/details/archivesoucorres02groe/page/505/mode/2up)
+  to Ernst Casimir, 14/24 April 1617. In the postscript on
+  [PDF page 676](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=676)
+  he writes *beide meine gubernamenten*. The proposed singular in
+  B07 uses this spelling and takes *meinem* as its determiner.
+- [Extract at the foot of p. 278](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=448)
+  continuing onto p. 279, 10 January 1604. Writing from Groningen
+  to his father, he must stay for a *landtag* there while hoping
+  to leave soon for the *landag* already begun in Leeuwarden.
+  The extract begins below the address of Brederode's preceding
+  December 1603 letter. It documents overlapping winter assemblies
+  affecting this writer's travel.
+
+For the following winter, [G. van Essen, *Het stadsfabrieksambt*,
+p. 123, notes 167–168](https://research-portal.uu.nl/ws/files/811244/essen.pdf#page=124)
+cites Groningen GA 2/1291, including a Landdag extract of 27 February
+1607, art. 7. The discussion concerns the Ommelanden and provincial
+public works. That date alone cannot identify the assemblies intended
+at Grol or establish the writer's attendance. The gap after the noun
+in B07 and the cancellation on B08 leave the connection uncertain.
+
+### Checking the four B08 groups
+
+Run `python assembly_words.py` with NumPy and the project de-1500s
+corpus. It compares each recorded group with the union of the project
+German lexicon and normalized period words, using v for u and i for j.
+Each row gives the entire exact match list. Ignoring even the known
+point counts gives the same lists.
+
+| Sample | Forms tested | Match | Period occurrences | In lexicon |
+| --- | ---: | --- | ---: | --- |
+| 56 | 30,377 | landtagen | 9 | yes |
+| 55 | 30,377 | gegenwert | 1 | no |
+| 34 | 27,275 | betrangten | 2 | yes |
+| 35 | 15,396 | none | — | — |
+
+The context of the rare forms matters. Search
+`lang/corpora/de-dta-1470-1610.txt` at lines 24254 and 41613 for
+*in gegenwert des Sultans* and *in solchen betrangten zeiten*.
+The first supports the sense “presence” and the second shows the
+adjective applied to difficult times. The collections overlap and
+these matches depend on the copied outlines. In particular, treating
+the eighth sign of sample 55 as a box would lose *gegenwert*.
+[Two letters by the same writer](nassau-words.md) supply the missing
+spelling *gelegentheit*. The edition also supports *platte landt*
+on B10 and the five-letter adverb in *alhie angelangt* on P05.
+
 ## The danger of the winter crossing
 
 After the probable invasion clause, clear *auch in allen
@@ -1044,22 +1190,16 @@ words remain unclear. The proposed *ich* may
 introduce a new clause, so it does not securely
 identify the subject of *verhinderen*.
 
-The line with *verhinderen* also has a five-cell group
-near its left edge (frame 4 x=1318–1395, y=1066–1098).
-The first cell is open above, the second open to the left,
-and the third closed. The fourth is a bare lower-right
-corner, and the fifth has the top-left outline. This gives
-`{fpz}{hr}{eoy}i{akt}`, still without a secure word.
-Handwriting intervenes between this group and *verhinderen*.
-In frame 4 x=1310–1620, y=1065–1115, the first two
-handwritten words resemble *der es*. Closer to the
-verb, the clear writing ends in a word with a tall
-medial stroke and a descending finish compatible with
-*-lich*. A possible reading is *leichtlich*
-(“easily”). The interpretation *der es … leichtlich
-verhinderen* would refer to someone who could hinder
-it. The antecedent of *der*, the object of *es*, and
-the intervening words remain uncertain.
+The line with *verhinderen* also has a five-cell group at the
+left edge (B14, sample 59). The preceding three dots give *der*.
+The [winter check](winter.md) reopens the fourth letter and proposes
+*Frost* with a question mark. In frame 4 x=1310–1620, y=1065–1115
+the handwritten words following this group resemble *der es*.
+Closer to the verb, the clear writing ends in a word with a tall
+medial stroke and a descending finish compatible with *-lich*.
+One possibility is *leichtlich* (“easily”). The proposed antecedent
+would be frost, which could prevent the journey. The clause is
+incomplete and the object of *verhinderen* remains uncertain.
 The script immediately after *verhinderen* may begin
 *die ich habe*, but its antecedent and the function of
 *verhinderen* in the sentence remain unresolved.
@@ -1068,7 +1208,7 @@ At the right end of the *verhinderen* line, clear *zu*
 stands immediately before the line break (frame 4
 x≈1910, y≈1104). It leads into the run beginning
 *begeben*, followed without an obvious break by the
-candidate *entschleisen*. The nearby clear word may be
+candidate *entschlossen* or *entschleisen*. The nearby clear word may be
 *mich* (x≈1876, y≈1101). Together these fragments support
 a construction with *sich begeben* (“set out”) and
 *entschließen* (“resolve”). The manuscript still leaves
@@ -1327,7 +1467,7 @@ m. Its point is clearer than the traces in the
 first and fourth cells of the same outline. The
 last three cells give `ie{dnx}`. The middle has
 several marks that touch the strokes, so the
-full run remains unresolved.
+full run remains unresolved. See [the trial reading](postscript-65.md) for the four conflicts with *Circumvallation*.
 
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline
@@ -1512,7 +1652,7 @@ retaining the bar and upright. The faint mark below
 the left end is diffuse. The replay therefore uses the
 bare corner for g. The spacing leaves these three
 cells separate from K. The resulting `gie` still
-has no secure reading as an independent word.
+has no secure reading as an independent word. See the [test of *hie*](names-and-dateline-k.md#could-the-group-after-k-mean-here).
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
@@ -1603,3 +1743,295 @@ the Elder comes from the separate four-part rectangle
 before the verb.
 
 [Griesbach protocols, 1604–1606](https://genwiki39.genealogy.net/Bad_Griesbach_im_Rottal/Landgericht_Griesbach_Briefprotokolle_1604-1606)
+
+## 12 December 2026 · Advice and a number in the opening
+
+In [S 995 frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+the line with *bedacht bin* continues as follows. The ellipsis covers
+the intervening handwriting and faint marks.
+
+    [heart] <aber> ]1 ]0 ┌? ┌? ┘? ┌? └1 … [four bars] ┐0 □0 [? ]1 [? ∩? □? □? □?
+    [?dieweil] aber [?rhatsam]          … [?4]        ge{blv}r{blv}{dnx}{eoy}{eoy}{eoy}
+
+The seven cells at x=1678–1748, y=811–829 start with two right
+brackets. A point inside the first and the bare second give *rh*.
+The lower-left corner at the end has one point, giving *m*.
+The three upper-left corners admit a, t, a and the lower-right
+corner admits s. This gives *rhatsam* (“advisable”) without changing
+an outline. The placement of h matters. *Rathsam* would put the
+second bracket fourth, where a corner stands. The loose sheet in
+frame 3 obscures this word. Compare the spelling in
+[the sixteenth-century church ordinances, vol. 18](https://digi.hadw-bw.de/view/eko18/0648?ui_lang=ger)
+and [the Weingarten record of 1630](https://enzkreis-geschichte.de/berichte/rentamtsprotokoll1-fuer-die-kellerei-weingarten-1630/).
+These attest the spelling only. The clause remains incomplete.
+
+The upright at x≈1865 has lateral strokes at y≈822, 825, 828 and 832.
+On [frame 3](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783101)
+they appear near y=811, 815, 818 and 821. These are two exposures
+of the same writing. Compare the first column of the right leaf on
+[C 667 frame 52](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860805).
+Four strokes give **4**. The entry above has three and the 30 of
+the dateline has a curved cap. I see no cap here.
+
+The nine cells at x=1880–1965, y=823–845 could then concern brothers.
+The conjecture *gebrvdere* requires one **change of outline**.
+Cell 8, immediately before the final box, looks closed in both
+exposures. It would have to open on the left and carry a point for r
+like cell 4. I retain the box and leave the word unresolved. Neither
+the number nor the address establishes which brothers were meant.
+
+Run `python3 opening_check.py` for a check against the project's
+German lexicon. It treats u as v and tests every word of matching
+length, first with the recorded dots and then ignoring all dots.
+The known *reise* and a deliberate first-letter mismatch check the
+comparison. No entry fits the seven cells exactly. *Rhatsam* is absent
+from this list. For the nine cells the only entry within one change
+is *gebrudere*, failing at cell 8 in both tests. The lexicon cannot
+resolve whether this is a scribal slip, ink closing a bracket or a
+different word missing from the list.
+
+## 12 December 2026 · Line order and the left edge of the postscript
+
+Run `python3 line_order.py` from this directory. The [index](line-order.tsv)
+follows the sloping lines of S 995 frame 4, starting at *meine reise*
+(B01), through the date (B24), signature and smaller postscript (P01–12).
+The salutation, preceding cursive lines, marginal docket and address
+are outside this index. The y ranges are overlapping search bands at
+native resolution. Read them from left to right using the neighbouring
+groups to follow the slope.
+
+Numbers refer to one-based data rows in frame04-samples.tsv. The script
+checks that every row occurs once and shows the lower-grid alternatives.
+An @ marks a separate sign, sometimes provisional, with its name or
+shape as a locator. A leading ? marks a feature needing identification
+or even a decision whether it is cipher. A dash means no sample indexed.
+Ordinary handwriting is omitted. These are selected anchors, not an
+exhaustive sign census. For example 38 and 39 are two pieces of one
+possible word across a line break. The 547 positions in 78 sample runs
+cannot serve as a word denominator or as a count of all cipher symbols.
+
+[P01](vocabulary-signs.md#the-states-general-at-the-start-of-the-postscript)
+now has a key match confirmed by the 1609 decipherment. Three additional
+runs near the left edge remain unread. The bounds below refer to frame 4.
+Check the same area about 5–6 pixels left and 13–14 higher on frame 3.
+
+| Line and sample | Native area | Evidence |
+| --- | --- | --- |
+| P06, 75 | x=1252–1299, y=1434–1451 | Before *gelegen* a vertical stroke and a lower-right corner might join as a cup. The first position stands for the whole uncertain cluster. An arch, box and arch follow. |
+| P07, 76 | x=1251–1278, y=1453–1469 | A trace before an empty box might be part of a sign. The last bracket has ink on the left but no certain detached point. The preceding line ends close to the margin. No word division inferred. |
+| P08, 77 | x=1251–1299, y=1473–1495 | The second cap has a short right leg, much weaker than the left one. The replay tries an arch. The third cell is a bare lower-right corner. A gap follows the fifth cell. |
+
+Beyond 77, x=1301–1324, y=1474–1490, a cup and a K-like form
+precede probable cursive *ich*. The K-like form has a detached upper
+tip and no continuous upper arm in either image. It is an additional
+possible K beyond the three previously compared, and might belong
+with the cup. Neither its identity nor a word value is established.
+
+### Is there a pronoun before the illness?
+
+The last two signs of sample 76 admit *er* (“he”). There are two
+separate problems with making this the subject of *mit … kranckheit
+vberfallen worden*. A trace before the pair could belong to the same
+word, and the point needed for r is uncertain. Keep `[?]e{hr}` in
+the replay and leave the English subject unspecified.
+
+Run `python illness_margin.py /path/to/s995` with the [same photographs
+and 1609 comparison groups](postscript-65.md#reading-the-images-against-a-second-letter).
+On frame 4 inspect x=1240–1285, y=1400–1525. The thin sloping line
+passes along the left of P06, P07 and P08, continuing through the
+spaces between them. On frame 3 move five pixels left and thirteen up.
+
+For each band the script measures five successive rows, taking the
+median grey value in each column. It reports the darkest of three
+columns along the line and the median of the three columns to their
+left. Lower values are darker. The table gives **line / left**.
+
+| Band | Frame 4 start (x,y) | Frame 4 | Frame 3 |
+| --- | --- | --- | --- |
+| P06 initial stroke | 1256,1440 | 52 / 177 | 25 / 160 |
+| Gap | 1256,1450 | 167 / 176 | 147 / 161 |
+| P07 trace | 1255,1460 | 129 / 179 | 97 / 167 |
+| Gap | 1254,1470 | 169 / 185 | 146 / 166 |
+| P08 initial stroke | 1254,1475 | 47 / 179 | 9 / 170 |
+
+There is local darkening at P07 in both exposures. It is weaker than
+the neighboring initial strokes. No horizontal arm can be traced
+securely. The measurements cannot tell whether the extra ink belongs
+to a grid cell, to punctuation or to the line itself.
+
+For the next two cells the frame 4 crop boundaries are x=1258, 1267
+and 1277, centered at y=1460 and 1462 respectively. The following
+letters label the closest reference images at each ink threshold.
+
+| Frame | 40 | 60 | 80 | 100 |
+| --- | --- | --- | --- | --- |
+| 4 | nr | er | er | ew |
+| 3 | rr | er | er | gw |
+
+The last bracket has nine r and only two h references. Restricting
+the comparison to the two h cells and each of the 36 possible pairs
+of r cells, r wins 30, 30, 15 and 36 times on frame 4 and 35, 33, 33
+and 36 on frame 3. This preference is unreliable. With each reference
+group withheld in turn, comparing only r and h gives r for eight of
+nine r cells **and both h cells** at every threshold. The apparent
+agreement on *er* at 60 and 80 cannot resolve the point count.
+
+### B13 and B15, marks between the alphabetic runs
+
+B13 now reads **[?mit]** … **{is}[?]l** **[?im anfang]**.
+See [sample 78](winter.md#b13-before-the-february-date) for the alternatives
+and the 1609 comparison. B15 has a cup after sample 19 and a curve and
+double arch after sample 22. These are separately indexed in line-order.tsv.
+
+## Sample 74 after the four bars
+
+I suggest **[?4] [?gebrvdere]** (“four brothers”) as a reading to
+test. One outline conflicts. I retain the box at cell 8 and count
+this word as unresolved.
+
+An earlier [Nassau account, sections IV and VII, pp. 487 and 489](https://www.dbnl.org/tekst/groe009arch08_01/groe009arch08_01_0162.php)
+has both *uns 4 Gebrüderen* and *wir Gebrüdere*. The first parallels
+the number in the text, the second the proposed nine letters including
+final e. The account concerns an earlier generation. In the present
+family, [Cuno's account of the division in 1607](https://www.licht-und-recht.de/sonstige/Cuno__Gedaechtnisbuch_3.4.pdf#page=39)
+lists five sons including Wilhelm Ludwig. That leaves four brothers
+besides the writer. The other possibility, a group of four including
+the writer, cannot be excluded. The dot group now favors including the writer, subject to
+the uncertainties below.
+
+### The pronoun before four
+
+A possible continuous reading across the right margin of B03 and
+the left margin of B04 is
+
+> **[?dieweil]** aber **[?rhatsam]** […] [?daß] **[?wir] [?4] [?gebrvdere]**
+> zu samen [?seyn], und alle **[?nottvrft]** […] [?gemeinliche] Lande
+> [?angehende] **[?verrichten]** und [?in] **[?ordnvng bringen megen]**.
+
+Check the return to x=1300–1490, y=819–850 on
+[frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg).
+The tall initial at left and low following strokes suggest *zu samen*.
+The next short word has a descending stroke and a following pause.
+Its ending is difficult. For the second half compare
+[the two infinitives and modal](#necessities-in-the-opening).
+A plural subject fits this construction. The grammar alone allows
+either *wir* or *Sie*.
+
+On [C 667 frame 55](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00055.jpg)
+crop x=550–710, y=797–1072. The entry beside *wir* has eight peripheral
+points and a central dot. Compare the hollow forms for *Sie*, the
+smaller hollow ring for *Er* and five points for *ich*. Between the
+handwriting and the four bars on B03, a clear mark at (1841,825)
+falls inside a possible ring. The western side is much darker than
+the eastern side. A central point favors *wir* over the hollow forms.
+The upper and right traces matter because the five most conspicuous
+marks alone do not establish the full pattern.
+
+Run `python brother_dots.py /path/to/s995` with the native frame 4
+JPEG and [frame 3](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00003.jpg).
+The script measures the darkest pixel in each 3 × 3 patch against
+the median of the surrounding 16 pixels. Higher values mean darker
+ink relative to the immediate background. Sites were picked visually
+with both photographs available. The last column tests moving the
+frame 3 coordinates one pixel right.
+
+| Site clockwise | Frame 4 | Frame 3 (−1,−11) | Frame 3 (0,−11) |
+| --- | ---: | ---: | ---: |
+| NW | 62 | 58.5 | 63 |
+| N | 19 | 11.5 | 9.5 |
+| NE | 13 | 20 | 14.5 |
+| E | 12 | 6 | 7 |
+| SE | 11.5 | 9.5 | 9 |
+| S | 23 | 32.5 | 35 |
+| SW | 18.5 | 40 | 40 |
+| W | 145 | 108 | 106 |
+| Center | 42.5 | 42.5 | 46 |
+
+In the gap toward the numeral (x=1852–1857, y=819–830 on frame 4)
+the maxima are 8, 12 and 21. Widening the strip to x=1851–1859
+raises them to 37, 26.5 and 33. The center survives both comparisons.
+E and SE fall within the local variation on frame 3. Both images
+record the same ink and blemishes. This leaves the outer count
+uncertain and *wir* conjectural. The identities of the other brothers
+cannot be recovered from the numeral.
+
+### Checking the ninth and eighth cells separately
+
+Run `python sibling_shapes.py /path/to/s995` with the [same reference
+images and method as the postscript test](postscript-65.md#reading-the-images-against-a-second-letter).
+Rows beginning with 74 compare the full nine-cell image with words of
+that length. I located the cells on frame 4 and shifted the crop one
+pixel left and eleven up for frame 3, using the nearby four-bar sign.
+The method scores the best example of each outline irrespective of
+its point count. These are repeated checks on two exposures of the
+same writing.
+
+| Candidate set | Forms | Sole wins for *gebrvdere* on frame 4 | On frame 3 |
+| --- | ---: | ---: | ---: |
+| Project German lexicon | 17,319 | 4/4 | 3/4 |
+| de-1500s corpus | 23,416 | 4/4 | 2/4 |
+| Combined | 30,377 | 4/4 | 2/4 |
+| Combined without 1609 group 33 in the reference images | 30,377 | 3/4 | 2/4 |
+
+Group 33 contains the very sequence *brvder* proposed for positions
+3–8. Removing that group still leaves five wins. In the full combined
+test the other winners on frame 3 are *gebrvehet* and *gemildert*.
+Shifting the crops one pixel in each cardinal direction gives 13/16
+wins on frame 4 and 6/16 on frame 3.
+
+The direct bracket versus box check favors the right bracket of r
+at position 4 in all eight comparisons, and the box of e at position
+7 in all eight. The contested position 8 favors the bracket in six.
+**Position 9 also favors the bracket in five**, though the proposed
+final e needs a box. This loss of discrimination at the cramped
+right edge and the uncertain point count at 8 prevent a firm reading.
+
+### P08 · Does the cup end sample 77?
+
+At the start of P08 I left the five cells and the cup separate.
+Neither of the following word trials warrants a translation.
+
+* The five cells alone admit *knien* (kneel). It is the only exact
+  match among 14,327 five-letter forms, with 20 tokens in the period
+  corpus. Ignoring all dots adds *Anson* from the lexicon. The first
+  corner would need a point for k. The interior looks more like the
+  bare corner of the proposed a in sample 68.
+* Appending a cup with unknown point count gives *Adienz* (audience)
+  as the only match among 22,082 six-letter forms. The period text
+  has three instances, including *Adienz ertheilt* and *Adienz gehabt*
+  (de-dta-1470-1610.txt, lines 19671, 20375 and 24893).
+  The final z requires two points. Neither photograph resolves them.
+  A bare cup would give f, leaving no match. A trial *anietz* already
+  conflicts at cell 5, which would need a corner for t instead of the
+  provisionally transcribed arch.
+
+These are isolated words from the combined German lexicon and
+de-1500s corpus, merging j/i and u/v. The boundary may cut a word
+and a [filler](winter.md#testing-the-intervening-sign) is possible.
+The corpus has no spacing information about this particular passage.
+
+#### Interior ink
+
+Inspect [S 995 frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+x=1248–1326, y=1472–1491 and [frame 3](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00003.jpg)
+about six pixels left and fourteen up. The table gives the darkest
+grey (0 black, 255 white) in each 3 × 4 interior patch. Coordinates
+are its upper left on frame 4.
+
+| Patch | x, y | Frame 4 | Frame 3 |
+|---|---|---:|---:|
+| First corner of 77 | 1257, 1480 | 170 | 132–155 |
+| Dotted corner of 68, cell 1 | 1537, 1470 | 109 | 104 |
+| Bare corner of 68, cell 3 | 1554, 1471 | 172 | 147 |
+| Cup after 77 | 1305, 1481 | 170 | 151–154 |
+| Cup with interior trace in 71, cell 3 | 1756, 1495 | 140 | 130 |
+
+For each patch independently, register the surrounding 14 × 13 area
+by minimum mean absolute grey difference over shifts of 2–9 pixels
+left and 8–17 up. Include shifts within one grey level of the best
+mean. The two images show the same ink. These small patches cannot
+exclude points touching a stroke or erased by reproduction. The
+comparison cup itself has an uncertain dot count.
+
+Run `python postscript_boundary.py` for the word trials. Add
+`--images /path/to/s995` for the checked native JPEGs 00003 and 00004.

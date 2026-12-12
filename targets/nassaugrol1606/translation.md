@@ -5,16 +5,27 @@
 Brackets retain uncertainty in the German evidence. Ellipses mark
 untranslated stretches.
 
-Noble and dear brothers, […] the sad death of my beloved father […]
+Noble and dear brothers, I learned from your letter […] of the death
+of my beloved father […] with a [grieving] and troubled heart. […]
+Would to Almighty God that his death had been [long delayed], all the
+more because my greatest wish had always been […] to see and speak to
+him once more in his […] old age. But since such was God’s fatherly
+will, we must […] submit to it with filial patience.
 
-[…] my journey […] my affairs […] [possible] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
-[…] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
-[…] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
+[Opening, lines C01–08](frame04-reading.md#the-opening-in-ordinary-script)
+
+As for my journey, […] my affairs […] [possible] […]
+[advisable] […] [that we four brothers be together] and [may attend
+to everything necessary] […] [concerning the common lands] and
+[put it in order], and Ernst Casimir […] for some time yet at The Hague
+[…] on account of [possibly wedding] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
+[…] [but especially in the territory I govern] […] [provincial assemblies]
+[…] [my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
-[probably or] middle of February […] [possibly resolve to set out] […]
+[probably or] middle of February […] [possibly frost, which could easily prevent it] […] [to set out] […] [probably resolved] […] [meanwhile] […]
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
@@ -27,11 +38,31 @@ and write Your Dilections my [probable opinion] […]
 [to whom I entrust all this as a brother] […]
 [I commend you and yours to the Almighty] […]
 
-Dated [unread K] at Grol, 30 October 1606.
+Dated [probably in camp, [K](names-and-dateline-k.md)] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
+[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
 
+
+The [assembly passage](frame04-reading.md#assemblies-and-the-governorship)
+has a cancellation before “my presence”. “Circumstances” follows
+[*gelegentheit*, also printed in two letters by Wilhelm Ludwig](nassau-words.md). The link between the assemblies
+and the writer’s plans remains uncertain.
+
+## The possible obstacle to travel
+
+> […] **Februarius** […] **[?reise]** […]
+>
+> **der [?Frost]** [?der es] […] [?leichtlich] **[?verhinderen]** […]
+
+> […] [?mich] zu **begeben** […] **[?entschlossen / entschleisen]** […] **[?mittelerzeit]** […]
+
+The [combined search](winter.md#testing-the-two-verbs-together) favors
+*entschlossen* if the mark between the two groups adds no letter. The
+handwriting leaves open whether he decided to travel. The [earlier
+infinitive reading](winter.md#a-decision-about-the-journey) still fits the grid.
+The [dot and letter checks](winter.md) distinguish the article from the
+guessed noun. The translation supplies “could” for sense.
 
 ## German reading of the will and administration passage
 
@@ -56,22 +87,29 @@ give the image coordinates for individual groups and the
 
 ## German reading of the postscript through the departure passage
 
+> [?Deputirten] der **General Staten** [?sind] […]
+>
 > […] [?an] **[?kommen]** […]
 >
 > […] zu **[?marchiren]** […]
 >
 > **[?gantzen] K [?alhie angelangt]** [?gewest, daß] **Moritz** [?die]
-> **[15 cipher signs]** […]
+> **[?Circumvallation]** […]
 >
 > […] **[?gelegen]** [?nit haben] **[9 cipher signs]** [?können] […]
 >
-> […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
+> **[trace] [?er]** […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
 >
-> […] **K** […] [?ich] **[?consvmiren]** [?wil], [?und ich]
+> […] **[cup and K-like mark]** [?ich] **[?consvmiren]** [?wil], [?und ich]
 > **[?derhalben]** […] **K gie [?vfzvbrechen]**
 
-Each block follows a line of frame 4, from y≈1384 to y≈1508.
-The three instances of **K** are copied as written. **gie** is the
+The [possible *er*](frame04-reading.md#is-there-a-pronoun-before-the-illness)
+may be the end of a longer word. Even a separate “he” would need an
+antecedent in the preceding text.
+
+The [proposed siege term](postscript-65.md) disagrees with four cells.
+These excerpts follow the lines on frame 4, from y≈1345 to y≈1508.
+Only the two clear postscript instances of **K** are copied as written. **gie** is the
 letter-by-letter decoding of three signs and has no secure reading
 as a word. The manuscript sequence leaves open who arrived, who
 fell ill, and whether the writer is the subject of the departure
@@ -89,6 +127,8 @@ clause. See the [reading notes](frame04-reading.md) and the
 > bewilliget [?ist] […]
 >
 > und **[unresolved title] [?Johann the Elder]** [?eingehendiget] […]
+>
+> […] [?andern] **Sachen** […] **ich** […]
 
 The groups follow the final lines of frame 4. The comma after
 *wirt* is editorial. The reading suggests assent conditional

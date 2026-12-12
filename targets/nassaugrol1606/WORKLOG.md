@@ -11,3 +11,33 @@
 - Linked the winter crossing to evident danger and the will to continued administration. The timing and subject of the possible February journey remain open.
 - Found two likely instances of *neutraliteit*. Matched the oval after *bey* to the towns-table form for Cleve and read an archduke title later in that line. The terms of any arrangement remain uncertain.
 - Added probable postscript references to arriving, marching, illness and departure. The repeated K has a plausible artillery value in one postscript context. Its value in the dateline remains unresolved.
+- 2026-12-12 — Checked the three K forms against C 667 frames 42–55. No keyed support found for Läger.
+- 2026-12-12 — Transcribed the seven cells after aber. The lower grid admits rhatsam. Checked the spelling in two German sources.
+- 2026-12-12 — Compared the four bars on S 995 frames 3 and 4 with C 667 frame 52. Transcribed nine adjacent cells. The eighth conflicts with gebrvdere.
+- 2026-12-12 — Checked the two groups against the German lexicon with and without dots and replayed 74 runs. The new groups remain provisional.
+- 2026-12-12 — Matched the open divided box on the first postscript line to General Staten on C 667 frame 43. Checked S 995 group 5 against the gloss on frame 8 and distinguished group 30. The title before der is conjectural.
+- 2026-12-12 — Registered runs 75–77 across S 995 frames 3 and 4. Kept the cup and possible fourth K outside the alphabetic replay.
+- 2026-12-12 — Indexed all 77 samples once in writing order. The replay counts 312 fixed positions, 227 unresolved dot counts and five unknown shapes. No full word share yet.
+- 2026-12-12 — Read the triangle at B14 as der. Checked the first and last cells of 59. Compared the fourth with i and s in meine and reise. The one-pixel ranges overlap, so both letters remain possible.
+- 2026-12-12 — Tested 54 previous, 12 revised and 108 shape-only strings against the German lexicon. The revised set admits freit and frost. The weather reading is provisional.
+- 2026-12-12 — Compared seven dot groups with S 995 frames 7–8 item 39. Matched Sachen and ich at P12 on both exposures. The right group at B13 remains unresolved.
+- 2026-12-12 — Ranked the B14 alternatives with de-1500s. The contextual model preferred freit but missed both known opening controls in isolation. All 27 freit prefixes in the normalised training corpus belong to Freitag forms. No promotion from this test.
+- 2026-12-12 — Tested the long group after Moritz. No exact period word. Compared Circumvallation with both photographs. Positions 3, 5, 10 and 14 conflict. Kept all four as transcribed.
+- 2026-12-12 — Located the prefix in Dilich 1607 and checked Wagenaar's account of Grol. Searched the continuous early and later corpora. The later collection gave no second witness. Sample 67 still lacks an exact word.
+- 2026-12-12 — Compared 1,000 permutations and the combined opening control with two changed shapes and two changed point counts. The control survived. The proposed noun remains conjectural.
+- 2026-12-12 — Compared the 31/21 December date on frame 11 with frame 7 and the printed 20/10 in letter CCCLVI. Checked P02–04 against the numeral table. No reliable sequence or calendar conversion.
+- 2026-12-12 — Compared B13 with sample 54 and the null table. Added sample 78 and indexed three B15 marks. Checked the 1609 signs between 25 and 26 and after rathe. Kept S.L. and S.F.L. conjectural.
+- 2026-12-12 — Compared 1606 samples 1, 2, 65 and 67 with 72 crops from the numbered 1609 letter. The proposed siege term wins the prefix search across both images, but cell 3 still favors the copied corner. No consistent verb. See sibling_shapes.py and postscript-65.md.
+- 2026-12-12 — Compared sample 74 with 30,377 nine-letter forms, withheld 1609 group 33 and shifted both crops. Checked earlier Nassau usage. Added “possibly brothers” without changing the box at 8 or assigning the preceding dots.
+- 2026-12-12 — Transcribed C01–08 into B01 and translated the opening. Checked letter CCCXLVI, pp. 383–384, for the address, date and travel verbs. Retained the five cells of alhie and the written date.
+- 2026-12-12 — Measured B03 against the neighboring gap on frames 4 and 3 with brother_dots.py. Indexed tentative wir and joined the clause over the B03–05 line breaks. Left sample 74 unchanged.
+- 2026-12-12 — Tested B05–06 with hague_word.py. Compared 5,809 forms and 144,657 adjacent pairs. Checked the disputed eighth sign against 1609 controls and retained the bracket. Added a conjecture to the translation.
+- 2026-12-12 — Compared B07–09 with the 1604 and 1617 letters and a 1607 Landdag reference. Ran assembly_words.py with and without dots. Three groups gave unique matches within the collections. Sample 35 gave none.
+- 2026-12-12 — Checked the first-series letter MCLII and ran nassau_words.py against second series II. Verified the B08 spelling and B10 and P05 pairs in print. Kept the uncertain points and the P05 subject open.
+- 2026-12-12 — Tested the start of P07 on both photographs with illness_margin.py. The trace lies on a line visible between rows. Checked all 36 pairs of r examples against both h examples. No secure pronoun.
+- 2026-12-12 — Tested sample 77 alone and with the following cup against both German collections. Registered the interior patches on frames 3 and 4. Neither knien nor Adienz has adequate point evidence. Kept both out of the translation.
+- 2026-12-12 — Verified CCCIV on printed pp. 217, 220 and 221. Compared both departure windows in the volume and two DTA collections using camp_words.py. Proposed camp in the dateline and retained K and gie.
+- 2026-12-12 — Tested hie after K against CCCXXII p. 320 and five neighboring signs. The faint trace stays weaker than both h controls across nine patch placements on each exposure. Kept gie unresolved.
+- 2026-12-12 — Checked B14–15 against printed pp. 14 and 278–280. Compared single tokens and adjacent pairs with and without dots and line joins. Reopened 22.8–9 and recorded both verb readings. Updated translation and replay.
+- 2026-12-12 — Scanned up to three adjacent tokens for B15 with journey_pair.py. The 1635 transcription has sich zu begeben entschlossen. Checked C02, B09 and P06 against B14. Retained the cup and separated the English fragments.
+- 2026-12-12 — Compared the cup before sample 22 with the 1609 group 33 boundary and all ten sampled bare cups at four thresholds. Its size matches the f in anfang at three thresholds. Its base is weaker. No sign change.

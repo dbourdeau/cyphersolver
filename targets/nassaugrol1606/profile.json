@@ -53,7 +53,7 @@
     "tools": ["Arcinsys scans and pixel crops", "Python replay_frame04.py"],
     "models": ["OpenAI Codex"],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-12"
   },
   "solution": [
     {"date": "2026-12-11", "kind": "key from source", "what": "Applied the lower alphabet on C 667 frame 55 and checked it against the upper grid.", "result": "worked"},
@@ -61,7 +61,31 @@
     {"date": "2026-12-11", "kind": "verification", "what": "A second Codex reader independently checked selected body and closing runs, key signs, the dateline and the address.", "result": "partial"},
     {"date": "2026-12-11", "kind": "literature search", "what": "The October 1606 pages of Groen van Prinsterer contained different correspondence.", "result": "ruled out"},
     {"date": "2026-12-11", "kind": "reading", "what": "Recovered passages on travel, opening the will, deliberation and administration, with uncertain dots and remaining gaps recorded.", "result": "partial"},
-    {"date": "2026-12-11", "kind": "verification", "what": "PR review of #1843: lower grid checked on C 667 frame 55, opening and dateline checked on S 995 frame 4, replay reproduced (72 runs, 7 reviewed, 65 provisional); target marked in progress, Remaining gaps and Escalation added to NOTES; reading review graded B for the selected passages.", "result": "worked"}
+    {"date": "2026-12-11", "kind": "verification", "what": "PR review of #1843: lower grid checked on C 667 frame 55, opening and dateline checked on S 995 frame 4, replay reproduced (72 runs, 7 reviewed, 65 provisional); target marked in progress, Remaining gaps and Escalation added to NOTES; reading review graded B for the selected passages.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Added two opening runs. The grid admits rhatsam. Four bars match 4 on C 667 frame 52.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Checked both runs against the German lexicon with and without dots. Cell 8 contradicts gebrvdere. No key evidence for K as Läger.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "key from source", "what": "Matched General Staten to C 667 frame 43 and S 995 frames 7 and 8, group 5. Distinguished group 30.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Added three postscript fragments. Indexed 77 runs and checked 544 sampled positions. Full word share open.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Compared lower-right corners and pronouns on S 995 frame 4 with same-hand controls and 1609 group 39 for ich. B14 der and P12 Sachen … ich. Frost depends on a faint trace.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "control", "technique": ["language-model scoring"], "what": "German de-1500s ranked meine 18 of 162 and reise 7 of 72 without dots. The top contextual candidate freit at B14 has no standalone occurrence in the training corpus.", "result": "failed"},
+    {"date": "2026-12-12", "kind": "hypothesis", "technique": ["exhaustive search"], "what": "P05 sample 65 compared with 26,213,633 windows. The prefix Circumvallation in Dilich is closest but conflicts at four positions. No new secure word.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "control", "what": "A length-matched opening control won intact and damaged. None of 1,000 shuffles matched the observed prefix costs. The later DTA collection did not confirm the term.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "verification", "what": "S 995 frame 11 gives 31 over 21 December 1609. Compared the neighboring cipher and edition and checked three possible numerals in P02–04. The calendar style of 30 October 1606 remains open.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Sample 78 gives {is}[?]l before probable im anfang. Compared with B06, the Nullen on C 667 frame 54 and S 995 groups 25–26 and 33. S.L. and S.F.L. remain possible. Three B15 marks separately indexed.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "sibling_shapes.py compares the postscript images with 72 labeled 1609 crops. Circumvallation leads 4,271 prefixes in eight settings but cell 3 disagrees in all eight. The next verb has no stable match.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Sample 74 after probable 4. Gebrüdere leads 6/8 combined image searches, 5/8 withholding the later Bruder group, 19/32 shifted. Earlier Nassau wording supports the conjecture. Cell 8 remains a box.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Read eight lines before meine reise and compared the salutation, arrival verbs and date with letter CCCXLVI of 1607.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Compared the B03 dots with the wir and Sie signs on C 667 frame 55. A center survives both photographs but the outer count is tentative. Joined B03 to B05 in translation.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Tested samples 52 and 53 together against German words, adjacent pairs and 1609 images. Hochzeitlichen leads but cell 8 favors a bracket.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Compared B07 with Wilhelm Ludwig’s gubernamenten and his report of overlapping assemblies. Checked all B08 groups with and without point counts. Sample 35 lacks a corpus match.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Found the exact spelling gelegentheit in Wilhelm Ludwig’s 1584 and 1602 letters. Checked platte landt and alhie angelangt against the printed correspondence.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "transcription", "what": "Checked the P07 margin trace on both frames and tested possible er against 1609 r and h controls. Both h controls failed. Kept the subject open.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Checked five and six positions at sample 77 with postscript_boundary.py. The first corner and cup lack convincing points for knien or Adienz.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Checked CCCIV pp. 217, 220 and 221 against B24, P05 and P08. Tested word spacing with camp_words.py. Camp is probable in the date. K remains unassigned.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Compared P08 gie with P05 alhie and four other local signs using departure_corner.py. CCCXXII attests hie but the lower stroke remains doubtful.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Reopened 22.8 and 22.9 after checking native ink and letters CCI and CCCXV. Added possible entschlossen and mittelerzeit to the travel passage.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Searched B15 samples 19 and 22 across token boundaries in two DTA collections. One joint match without the cup. The intervening mark and the scope of the decision remain open.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Measured the B15 gap against all ten bare cups in the sample file, C 667 row 14 and 1609 groups 25, 26 and 33. The faint base leaves the mark open.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
