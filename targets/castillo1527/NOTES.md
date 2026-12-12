@@ -10159,3 +10159,5 @@ for face in ("179r", "179v"):
         print(face, pos, [(v, len(t)) for (s, v), t in types.items()
                           if s == signs[pos-1]])
 ~~~
+
+The [minimum word sets for the landing date](CHECKS.md#12-december-2026--how-few-words-locate-the-landing-date) isolate the dependence on sign 63 at position 71.

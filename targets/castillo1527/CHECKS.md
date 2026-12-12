@@ -195,3 +195,37 @@ for merge in (False, True):
     print("".join(next(iter(evidence[s])) if len(evidence[s]) == 1 else "?"
                   for s in labels[430:437]))
 ```
+
+## 12 December 2026 · How few words locate the landing date?
+
+Four accepted word occurrences suffice to locate **5 March** at sign 60
+within the tested date expressions. There are 398 such sets of four.
+No set of three or fewer suffices. These examples share no words.
+
+| Word occurrences by starting sign | Letters recovered at 60–73 |
+|---|---|
+| cabo 46, harto 245, provincia 406, sabiendo 500 | `?n?in?o???ar??` |
+| saber 22, Española 115, Truxillo 297, unos 427 | `?n??n?o????r?o` |
+| para 13, pesos 222, personas 270, Honduras 321 | `?n??n?o???ar??` |
+
+All three depend on **63 at position 71**. Its value *r* comes from
+*harto* at 247, *Truxillo* at 298 or *Honduras* at 326. With those
+three occurrences withheld, `encincodemaio` also fits from 60, ending
+at 72 and leaving 73 outside the phrase. Thus three is the maximum
+number of disjoint sufficient sets. A fresh reading of sign 71 would
+test a premise shared by every set.
+
+Run `python targets/castillo1527/date_scan.py`. Withhold 60–73 and
+the second *causa* at 575. From the 113 remaining read occurrences,
+record which ones contradict each candidate at each possible start on
+the two faces taken as one stream. The 1,280 normalized phrases use
+*en … de [month]* with the numbered days and spellings in
+[calendar_check.py](calendar_check.py) plus *fin*, *fines*, *principio*,
+*mediados* and *postrero*. Each unknown matches any single letter.
+A sufficient set contradicts every competing date or start at least
+once. The proposed date must also match with all 113 words in use.
+
+This measures dependence on the accepted words under one transcription
+and one grammatical construction. The examples were selected after
+seeing the draft. They cannot establish that the passage is a date,
+choose between *março* and *marzo*, or rule out an error in the signs.
