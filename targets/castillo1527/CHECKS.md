@@ -2587,3 +2587,44 @@ at 186. All 20 matches to `unbar?od?` give c. This last adjustment
 was made after inspecting the results. It explains why the legal
 formula wins in the centred search. Neither search resolves the
 graphic conflict with e. Retain all three probable readings.
+
+### Can the town report supply a letter for the opening address?
+
+Run `python caret_frames.py path/to/??.txt` on the seventeen Somoza
+volumes prepared above. Withhold positions 1–44 and 575 onward.
+Accepted words give `sa?era?????omo` at 22–35 and `de?amuertede` at
+580–591. The sign called `caret` occurs only at 28 and 582.
+
+All 59 occurrences of the second pattern give *de la muerte de*.
+They count printed occurrences including repeated language. The
+search removes nonletters within each PDF page. Applying the same
+procedure to *sa?er a* followed by two, three or four letters and
+*?omo* yields no hits at any length, even allowing the unknowns
+to vary independently.
+
+Drop *sa?er* and require separate tokens for *a* and *?omo*. Count
+letters between them, ignoring punctuation and spaces. With one
+through four letters there are respectively 2, 34, 34 and 26 hits.
+None begins the intervening text with l. If the slash at 31 is a
+separator, three groups remain at 28–30. If it stands for a letter,
+four remain. None of the 26 four-letter strings ends in l either,
+as required if 31 repeats the proposed initial l of *llegamos* at 36.
+This last constraint depends on treating both slashes as letters
+of equal value.
+
+Five two-letter hits are *a V.M. como*. Checked against the printed
+pages, these follow *relación* twice in [V, 206–207](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=206),
+*dezir* in [V, 519](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo05.pdf#page=519)
+and [XIV, 328](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=328),
+and *escripto* in [XIV, 353](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=353).
+The tempting three-letter *a S. Md. como* in
+[XVII, 271](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=271)
+follows *tenía deseo* in a report about Marchena.
+
+On [Mena García, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+inspect x 659–792, y 571–610 on the upright 1100 × 1700 plate. A
+short rising stroke and dot lie between the caret and descending
+stroke. There is no secure way to align the two printed initials
+to all the marks. An abbreviation can have a different length in
+print and cipher. This comparison supports the article in context
+but supplies no second l for the key. Keep both proposals bracketed.
