@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "target": "salmen1901",
+  "title": "Cipher postcard to Fritz Salmen, Dortmund, 8 February 1901 (catalogue 7176)",
+  "documents": [
+    {
+      "id": "1901-02-08",
+      "shelfmark": "Tobias Schrödel collection, HCPortal 1085, cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16",
+      "date": "1901-02-08",
+      "year": 1901,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "source": "https://crackciphers.com/problem/134/solution/1",
+        "partial": true
+      },
+      "length": {
+        "tokens": 271,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation.tsv",
+        "distinct": 23
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3315/cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16_pic.jpg",
+        "image_quality": "fair"
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "The Salmen alphabet numbers A to Z from 1 to 25, with one value for I and J and variable digit boundaries.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": true,
+      "note": "An upper mark gives ä or ü on 1 or 20."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "contiguous"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "before attempt",
+      "used": true,
+      "where": "offgramercy published the alphabet and Eugen Antal read much of the card in HCPortal 1085. Both were consulted before transcription. A fuller prior reading remains unknown. See PRIOR_ART.md for coverage and limits."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "published reading"
+    ],
+    "attack": "published key",
+    "human_role": "OpenAI GPT-6.3 Astra transcribed the numbers and chose the word divisions with offgramercy’s alphabet and Eugen Antal’s partial reading in hand. Anthropic Claude Opus 5.5 saw that proposal before checking the lower column and margins on the image and reapplying the key. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied the entire right column, foot and two margins from the picture side, retaining uncertain strokes.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Read with known key. Applied the published Salmen alphabet to cuts within each number group. The endings 745 and 38 support würde mich in R11. The note runs up the left edge and across the top.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared Antal’s wording with the endings visible through the watermark. Checked the divisions of 591821813 against EISBAHN and EISENBAHN. R16 and T2 remain uncertain.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 271 tokens, 23 types, de-modern order 4: reading -1.913 per letter; random keys -7.182 (z 10.5); key annealed onto shuffled ciphertext best -4.229 (mean -4.383, z 24.1); annealer on the real text -3.426. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 271,
+      "types": 23,
+      "tokens_per_type": 11.78,
+      "score": -1.913,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.182,
+          "sd": 0.501,
+          "max": -6.137,
+          "z": 10.5,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.383,
+          "sd": 0.103,
+          "max": -4.229,
+          "z": 24.1,
+          "p": 0.1429
+        }
+      },
+      "power": -3.426,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.913; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.426"
+    },
+    "class": "read in part",
+    "method": "read with known key",
+    "method_basis": "Read with known key. Applied the published Salmen alphabet to cuts within each number group. The endings 745 and 38 support würde mich in R11. The note runs up the left edge and across the top.",
+    "key": "recovered",
+    "verification": [
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Extended the reading through R11–17, the foot and the skating note with AI assistance."
+      },
+      {
+        "who": "offgramercy",
+        "role": "key or decipherment used",
+        "note": "Published the Salmen number alphabet and fragments of this card.",
+        "source": "https://crackciphers.com/problem/134/solution/1"
+      },
+      {
+        "who": "antal_eugen",
+        "role": "key or decipherment used",
+        "note": "Read the opening through R10 and parts of R11–17 in the report on HCPortal 1085, 3 November 2026.",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_16_report.pdf"
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "R4 and R10–16",
+        "blocker": "illegible",
+        "detail": "Overwriting and the portal watermark obscure digits. Seeing the original would test the uncertain portions of würde mich and especially sagt mir."
+      },
+      {
+        "item": "LIEBSTE and SOEBE",
+        "blocker": "too-short",
+        "detail": "No visible r or n respectively. The endings are grammatical supplements. No parallel copy resolves either isolated ending."
+      },
+      {
+        "item": "F1 and the end of R17",
+        "blocker": "too-short",
+        "detail": "The separate KOMMS has no secure link to the unfinished clause ob er."
+      },
+      {
+        "item": "L1 and T2",
+        "blocker": "illegible",
+        "detail": "A smudge and the printed background prevent a secure reading of the marked digits, especially the question above the street."
+      }
+    ],
+    "fraction_read": 0.6612903225806451,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md, counted by replay.py after joining line breaks within words. Every word with a bracket is a hole.",
+    "texts": [
+      {
+        "doc": "1901-02-08",
+        "label": "Cipher postcard to Fritz Salmen, Dortmund, 8 February 1901 (catalogue 7176)",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "The writer asks whether Fritz is coming over and adds that there is skating again. The card shows Dortmund’s Betenstraße. It gives no secure skating venue or time.",
+        "read_share": 0.6612903225806451,
+        "cipher_words": 62,
+        "holes": 21
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ]
+  }
+}
