@@ -65,7 +65,9 @@
     {"date": "2026-12-12", "kind": "transcription", "what": "Added two opening runs. The grid admits rhatsam. Four bars match 4 on C 667 frame 52.", "result": "partial"},
     {"date": "2026-12-12", "kind": "verification", "what": "Checked both runs against the German lexicon with and without dots. Cell 8 contradicts gebrvdere. No key evidence for K as Läger.", "result": "partial"},
     {"date": "2026-12-12", "kind": "key from source", "what": "Matched General Staten to C 667 frame 43 and S 995 frames 7 and 8, group 5. Distinguished group 30.", "result": "worked"},
-    {"date": "2026-12-12", "kind": "transcription", "what": "Added three postscript fragments. Indexed 77 runs and checked 544 sampled positions. Full word share open.", "result": "partial"}
+    {"date": "2026-12-12", "kind": "transcription", "what": "Added three postscript fragments. Indexed 77 runs and checked 544 sampled positions. Full word share open.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Compared lower-right corners and pronouns on S 995 frame 4 with same-hand controls and 1609 group 39 for ich. B14 der and P12 Sachen … ich. Frost depends on a faint trace.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "control", "technique": ["language-model scoring"], "what": "German de-1500s ranked meine 18 of 162 and reise 7 of 72 without dots. The top contextual candidate freit at B14 has no standalone occurrence in the training corpus.", "result": "failed"}
   ],
   "outcome": {
     "class": "read in part",

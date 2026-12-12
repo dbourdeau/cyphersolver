@@ -14,7 +14,7 @@ Noble and dear brothers, […] the sad death of my beloved father […]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
-[probably or] middle of February […] [possibly resolve to set out] […]
+[probably or] middle of February […] [possibly frost, which could easily prevent it] […] [possibly resolve to set out] […]
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
@@ -30,8 +30,17 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
+[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
 
+
+## The possible obstacle to travel
+
+> […] **Februarius** […] **[?reise]** […]
+>
+> **der [?Frost]** [?der es] […] [?leichtlich] **[?verhinderen]** […]
+
+The [dot and letter checks](winter.md) distinguish the article from the
+guessed noun. The translation supplies “could” for sense.
 
 ## German reading of the will and administration passage
 
@@ -91,6 +100,8 @@ clause. See the [reading notes](frame04-reading.md) and the
 > bewilliget [?ist] […]
 >
 > und **[unresolved title] [?Johann the Elder]** [?eingehendiget] […]
+>
+> […] [?andern] **Sachen** […] **ich** […]
 
 The groups follow the final lines of frame 4. The comma after
 *wirt* is editorial. The reading suggests assent conditional

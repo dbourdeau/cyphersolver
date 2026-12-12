@@ -58,6 +58,7 @@ The earlier review applies to the original 72 runs only.
 
 - Opening after *aber*, cells 3–6. The shape sequence admits *atsa*. Points remain uncertain in frame 4 and the loose sheet covers the area on frame 3.
 - Opening after probable 4, cell 8. Read as a box in both frames. The conjecture *gebrvdere* requires a bracket. All unresolved point counts retain question marks in the TSV.
+- B14 sample 59. Visible empty cup and two vertically arranged points in the last corner. The fourth corner previously read as i may have a point. Retained both i and s. The loose sheet hides the comparison on frame 3.
 - P06–08, new samples 75–77. Both photographs leave uncertain boundaries before *gelegen* and at the next line opening. The second arch of 77 has a weak right side. See the [line notes](frame04-reading.md#12-december-2026--line-order-and-the-left-edge-of-the-postscript).
 
 ## 12 December 2026 · States General
@@ -67,3 +68,12 @@ identify the first postscript sign as *General Staten*. The preceding
 word remains a guess. Run `python3 line_order.py` to locate all 77
 samples in writing order. The [index](line-order.tsv) also flags
 unassigned marks, including another possible K in P08.
+
+## 12 December 2026 · The winter passage
+
+B14 begins with the *der* pattern. The next five signs admit *Frost*
+if the trace in the fourth corner is a point. This is a conjecture.
+See [the manuscript comparisons](winter.md) for the measurements,
+the 1609 pronoun control, and the postscript ending *Sachen … ich*.
+The 77 samples now contain 313 fixed positions, 226 with unknown
+dot counts and five with open shapes.

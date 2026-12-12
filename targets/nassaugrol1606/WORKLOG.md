@@ -18,3 +18,7 @@
 - 2026-12-12 — Matched the open divided box on the first postscript line to General Staten on C 667 frame 43. Checked S 995 group 5 against the gloss on frame 8 and distinguished group 30. The title before der is conjectural.
 - 2026-12-12 — Registered runs 75–77 across S 995 frames 3 and 4. Kept the cup and possible fourth K outside the alphabetic replay.
 - 2026-12-12 — Indexed all 77 samples once in writing order. The replay counts 312 fixed positions, 227 unresolved dot counts and five unknown shapes. No full word share yet.
+- 2026-12-12 — Read the triangle at B14 as der. Checked the first and last cells of 59. Compared the fourth with i and s in meine and reise. The one-pixel ranges overlap, so both letters remain possible.
+- 2026-12-12 — Tested 54 previous, 12 revised and 108 shape-only strings against the German lexicon. The revised set admits freit and frost. The weather reading is provisional.
+- 2026-12-12 — Compared seven dot groups with S 995 frames 7–8 item 39. Matched Sachen and ich at P12 on both exposures. The right group at B13 remains unresolved.
+- 2026-12-12 — Ranked the B14 alternatives with de-1500s. The contextual model preferred freit but missed both known opening controls in isolation. All 27 freit prefixes in the normalised training corpus belong to Freitag forms. No promotion from this test.

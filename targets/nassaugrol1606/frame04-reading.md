@@ -1044,22 +1044,16 @@ words remain unclear. The proposed *ich* may
 introduce a new clause, so it does not securely
 identify the subject of *verhinderen*.
 
-The line with *verhinderen* also has a five-cell group
-near its left edge (frame 4 x=1318–1395, y=1066–1098).
-The first cell is open above, the second open to the left,
-and the third closed. The fourth is a bare lower-right
-corner, and the fifth has the top-left outline. This gives
-`{fpz}{hr}{eoy}i{akt}`, still without a secure word.
-Handwriting intervenes between this group and *verhinderen*.
-In frame 4 x=1310–1620, y=1065–1115, the first two
-handwritten words resemble *der es*. Closer to the
-verb, the clear writing ends in a word with a tall
-medial stroke and a descending finish compatible with
-*-lich*. A possible reading is *leichtlich*
-(“easily”). The interpretation *der es … leichtlich
-verhinderen* would refer to someone who could hinder
-it. The antecedent of *der*, the object of *es*, and
-the intervening words remain uncertain.
+The line with *verhinderen* also has a five-cell group at the
+left edge (B14, sample 59). The preceding three dots give *der*.
+The [winter check](winter.md) reopens the fourth letter and proposes
+*Frost* with a question mark. In frame 4 x=1310–1620, y=1065–1115
+the handwritten words following this group resemble *der es*.
+Closer to the verb, the clear writing ends in a word with a tall
+medial stroke and a descending finish compatible with *-lich*.
+One possibility is *leichtlich* (“easily”). The proposed antecedent
+would be frost, which could prevent the journey. The clause is
+incomplete and the object of *verhinderen* remains uncertain.
 The script immediately after *verhinderen* may begin
 *die ich habe*, but its antecedent and the function of
 *verhinderen* in the sentence remain unresolved.
