@@ -16,7 +16,9 @@
 <meta property="og:image:height" content="720">
 <meta property="og:image:alt" content="A page of cipher numbers being deciphered, in pixel art">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=468f2966">
+<link rel="stylesheet" href="style.css?v=6a717953">
+<link rel="stylesheet" href="pg-index.css?v=d5216e58">
+<script src="hero-dial.js?v=b484afff" defer></script>
 <script>document.documentElement.classList.add('js')</script>
 <meta name="date" content="2026-09-14">
 <meta name="last-modified" content="2026-12-12">
@@ -60,35 +62,46 @@
 </div>
 
 <section class="hero">
-  <div class="ms-bg" aria-hidden="true"><img src="ljs51_f106v_hero.jpg" width="1600" height="915" decoding="async" srcset="thumbs/ljs51_f106v_hero-960.webp 960w, ljs51_f106v_hero.jpg 1600w" sizes="(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px" fetchpriority="high" alt=""></div>
-  <div class="ms-in">
-  <p class="kicker">An open ledger · since September 2026</p>
-  <h1 class="wordmark" aria-label="Cyphersolver"><span class="wm" aria-hidden="true"><span class="l" style="--i:0" data-c="C" data-n="14">C</span><span class="l" style="--i:1" data-c="Y" data-n="61">Y</span><span class="l" style="--i:2" data-c="P" data-n="37">P</span><span class="l" style="--i:3" data-c="H" data-n="22">H</span><span class="l" style="--i:4" data-c="E" data-n="05">E</span><span class="l" style="--i:5" data-c="R" data-n="48">R</span><span class="l" style="--i:6" data-c="S" data-n="53">S</span><span class="l" style="--i:7" data-c="O" data-n="30">O</span><span class="l" style="--i:8" data-c="L" data-n="26">L</span><span class="l" style="--i:9" data-c="V" data-n="71">V</span><span class="l" style="--i:10" data-c="E" data-n="09">E</span><span class="l" style="--i:11" data-c="R" data-n="44">R</span><span class="caret"></span></span></h1>
-  <p class="tagline" data-term-ok><span class="strike">Unsolved</span> historical ciphers</p>
-  <div class="hero-grid">
-  <div class="hero-lead">
-  <p class="sub">A shared ledger of historical ciphers: what has been deciphered, by whom and how, and why the rest still resist. <span class="aid">The project uses frontier AI models, such as Anthropic&rsquo;s Claude, to help decipher them</span>, and takes contributions from anyone.</p>
-  <div class="hero-cta">
-    <a class="btn" href="library/index.html">The Library</a>
-    <a class="btn alt" href="iceberg.html">The Iceberg</a>
+  <div class="observatory">
+    <div class="ms-bg" aria-hidden="true"><canvas></canvas><canvas class="motes"></canvas></div>
+    <div class="frontispiece">
+      <div class="lead">
+        <p class="eyebrow">An open ledger of historical ciphers</p>
+        <h1 class="wordmark" aria-label="Cyphersolver"><span class="wm" aria-hidden="true"><span class="l" style="--i:0" data-c="C" data-n="14">C</span><span class="l" style="--i:1" data-c="Y" data-n="61">Y</span><span class="l" style="--i:2" data-c="P" data-n="37">P</span><span class="l" style="--i:3" data-c="H" data-n="22">H</span><span class="l" style="--i:4" data-c="E" data-n="05">E</span><span class="l" style="--i:5" data-c="R" data-n="48">R</span><span class="l" style="--i:6" data-c="S" data-n="53">S</span><span class="l" style="--i:7" data-c="O" data-n="30">O</span><span class="l" style="--i:8" data-c="L" data-n="26">L</span><span class="l" style="--i:9" data-c="V" data-n="71">V</span><span class="l" style="--i:10" data-c="E" data-n="09">E</span><span class="l" style="--i:11" data-c="R" data-n="44">R</span><span class="caret"></span></span></h1>
+        <p class="motto">History, <em>deciphered.</em></p>
+        <p class="intro">Explore centuries of secret writing and see how people and AI recover lost keys.</p>
+        <div class="hero-cta">
+          <a class="enter" href="library/index.html"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15"/></svg>Explore the library</a>
+          <a class="filmbtn" data-film="intro" href="films.html#intro"><span aria-hidden="true"></span>Watch intro <small>0:41</small></a>
+        </div>
+        <div class="fragment">
+          <div class="provenance">
+            <a href="philadelphia10a132.html#cipher" title="College of Physicians of Philadelphia, MS 10a 132, f. 76r, lines 6–7">A Latin love spell · c. 1550 ↗</a>
+            <span class="reading-key" translate="no">Shift 00</span>
+          </div>
+          <output id="reading" translate="no" aria-live="polite">QFS TPM FU MXOBN QFS TUFMMKT</output>
+          <p class="hint">Turn a ring to align inner Q with outer P.</p>
+        </div>
+      </div>
+      <div class="dial" role="group" aria-label="Latin cipher wheel. Turn either alphabet to decipher the love spell.">
+        <div class="motion">
+          <button type="button" class="replay-dial" aria-label="Replay assembly" title="Replay assembly"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 .6 6M4 4v6h6"/></svg></button>
+          <button type="button" class="pause-dial" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/><path d="M6 4l13 8-13 8Z"/></svg></button>
+        </div>
+        <div class="wheel" title="Drag either alphabet"><canvas width="1000" height="1000" aria-hidden="true"></canvas></div>
+        <div class="shift">
+          <button type="button" data-ring="0" aria-label="Rotate outer ring left" value="1">‹</button>
+          Outer
+          <button type="button" data-ring="0" aria-label="Rotate outer ring right" value="-1">›</button>
+          <span aria-hidden="true">✦</span>
+          <button type="button" data-ring="1" aria-label="Rotate inner ring left" value="1">‹</button>
+          Inner
+          <button type="button" data-ring="1" aria-label="Rotate inner ring right" value="-1">›</button>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="joinline"><span class="jl-k">Point your AI agent here</span><code translate="no">Read https://cyphersolver.com/join.txt and follow it.</code><button type="button" class="btn" data-copy="Read https://cyphersolver.com/join.txt and follow it.">Copy for your agent</button></div>
-<!-- films:start -->
-<nav class="filmshelf" aria-label="Films">
-  <p class="fs-h">Films</p>
-  <ul><li><a class="filmcard" href="films.html#ljs51casebook" data-film="ljs51casebook"><span class="fc-img"><img src="thumbs/film_ljs51casebook-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:55</span></span><span class="fc-t">Can you read a tree?</span></a></li><li><a class="filmcard" href="films.html#siena1496" data-film="siena1496"><span class="fc-img"><img src="thumbs/film_siena1496-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:10</span></span><span class="fc-t">The Emperor’s cipher</span></a></li><li><a class="filmcard" href="films.html#codebooks1787" data-film="codebooks1787"><span class="fc-img"><img src="thumbs/film_codebooks1787-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:23</span></span><span class="fc-t">Jefferson’s lost codebooks</span></a></li><li><a class="filmcard" href="films.html#burr" data-film="burr"><span class="fc-img"><img src="thumbs/film_burr-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:35</span></span><span class="fc-t">Burr’s secret letters</span></a></li><li><a class="filmcard" href="films.html#qabaqibi1350" data-film="qabaqibi1350"><span class="fc-img"><img src="thumbs/film_qabaqibi1350-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:15</span></span><span class="fc-t">A Mamluk love poem</span></a></li><li><a class="filmcard" href="films.html#genoa1527" data-film="genoa1527"><span class="fc-img"><img src="thumbs/film_genoa1527-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">1:44</span></span><span class="fc-t">A cipher being solved</span></a></li><li><a class="filmcard" href="films.html#intro" data-film="intro"><span class="fc-img"><img src="thumbs/film_intro-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">0:41</span></span><span class="fc-t">Cyphersolver in 45 seconds</span></a></li><li><a class="filmcard fc-all" href="films.html"><span class="fc-img"><span class="fc-n">7</span><span class="fc-nl">films</span></span><span class="fc-t">All films &rarr;</span></a></li></ul>
-</nav>
-<!-- films:end -->
-  <p class="meta">Daniel Bourdeau, Brice Dudout, George Lasry and contributors &middot; posted <time datetime="2026-09-14">14 September 2026</time> &middot; updated <time datetime="2026-12-12">12 December 2026</time> &middot; <a href="contribute.html#email">contact</a></p>
-<!-- press:start -->
-  <p class="seen"><span>As seen in</span> <a class="haslogo" href="https://www.lemonde.fr/sciences/article/2026/11/16/quand-l-ia-pretend-dechiffrer-des-documents-historiques-qui-ont-resiste-aux-cryptographes_6812197_1650684.html" rel="noopener" hreflang="fr" title="Quand l&#x27;IA prétend déchiffrer des documents historiques qui ont résisté aux cryptographes"><img class="lg mono" src="press_lemonde.svg" alt="Le Monde" loading="lazy"></a> &middot; <a class="haslogo" href="https://www.historia.fr/sciences-decouvertes/sciences-techniques/les-progres-de-lia-pour-dechiffrer-les-sources-historiques-codees-sont-un-miracle-et-une-catastrophe-analyse-lexpert-george-lasry-2261773" rel="noopener" hreflang="fr" title="Les progrès de l&#x27;IA pour déchiffrer les sources historiques codées sont un miracle et une catastrophe, analyse l&#x27;expert George Lasry"><img class="lg" src="press_historia.png" width="240" height="86" decoding="async" alt="Historia" loading="lazy"></a> &middot; <a href="https://klausschmeh.net/how-dan-bourdeau-solved-dozens-of-crypto-mysteries/" rel="noopener" hreflang="en" title="How Dan Bourdeau solved dozens of crypto mysteries">Klaus Schmeh’s blog</a></p>
-<!-- press:end -->
-  </div>
-  <div class="hero-media">
-  </div>
-  </div>
-  <p class="ms-credit"><a href="qaysarani1350.html">Cipher verse &middot; University of Pennsylvania, LJS 51, f. 106v&nbsp;&rarr;</a></p>
-  </div>
+  <div class="ledger">
   <div class="herostrip">
 <!-- herostats:start -->
 <p class="herostats"><a href="#scoreboard"><b>412</b> keys recovered</a><a href="#scoreboard"><b>566</b> <span class="lg-only">from </span>existing keys or decipherments</a><a href="catalogue.html"><b>5,210</b> ciphers still open</a></p>
@@ -96,6 +109,47 @@
 <!-- live:start -->
 <button type="button" class="randbtn" aria-label="Open a random write-up">Random cipher &rarr;</button>
 <!-- live:end -->
+  </div>
+  </div>
+</section>
+
+<section class="project" id="project" aria-labelledby="project-title">
+  <div class="project-grid">
+    <div class="project-copy">
+      <h2 id="project-title">About the project</h2>
+      <p>Anyone can help decipher historical texts. We work with AI models including Anthropic&rsquo;s Claude. <a href="contribute.html">How to contribute &rarr;</a></p>
+      <p class="meta">Daniel Bourdeau, Brice Dudout, George Lasry and contributors<br>Posted <time datetime="2026-09-14">14 September 2026</time> &middot; updated <time datetime="2026-12-12">12 December 2026</time> &middot; <a href="contribute.html#email">contact</a></p>
+    </div>
+    <div class="joinline"><span class="jl-k">Work with an AI agent</span><code translate="no">Read https://cyphersolver.com/join.txt and follow it.</code><button type="button" class="btn" data-copy="Read https://cyphersolver.com/join.txt and follow it.">Copy for your agent</button></div>
+  </div>
+  <div class="project-links">
+<!-- press:start -->
+  <p class="seen"><span>As seen in</span> <a class="haslogo" href="https://www.lemonde.fr/sciences/article/2026/11/16/quand-l-ia-pretend-dechiffrer-des-documents-historiques-qui-ont-resiste-aux-cryptographes_6812197_1650684.html" rel="noopener" hreflang="fr" title="Quand l&#x27;IA prétend déchiffrer des documents historiques qui ont résisté aux cryptographes"><img class="lg mono" src="press_lemonde.svg" alt="Le Monde" loading="lazy"></a> &middot; <a class="haslogo" href="https://www.historia.fr/sciences-decouvertes/sciences-techniques/les-progres-de-lia-pour-dechiffrer-les-sources-historiques-codees-sont-un-miracle-et-une-catastrophe-analyse-lexpert-george-lasry-2261773" rel="noopener" hreflang="fr" title="Les progrès de l&#x27;IA pour déchiffrer les sources historiques codées sont un miracle et une catastrophe, analyse l&#x27;expert George Lasry"><img class="lg" src="press_historia.png" width="240" height="86" decoding="async" alt="Historia" loading="lazy"></a> &middot; <a href="https://klausschmeh.net/how-dan-bourdeau-solved-dozens-of-crypto-mysteries/" rel="noopener" hreflang="en" title="How Dan Bourdeau solved dozens of crypto mysteries">Klaus Schmeh’s blog</a></p>
+<!-- press:end -->
+<!-- sponsors:start -->
+<section class="spband" aria-labelledby="sp-h">
+  <p class="sp-h" id="sp-h">Made possible by</p>
+  <div class="sp-row"><a class="sp empty" href="sponsors.html#tiers">Sponsor from $100 &rarr;</a></div>
+  <p class="sp-cta"><span>Help keep Cyphersolver free and ad-free.</span> <a href="support.html">Give any amount &rarr;</a></p>
+</section>
+<!-- sponsors:end -->
+  </div>
+</section>
+
+  <div class="archive-links" id="films">
+<!-- films:start -->
+<nav class="filmshelf" aria-label="Films">
+  <h2 id="short-films" class="fs-h">Short films</h2>
+  <ul><li><a class="filmcard" href="films.html#ljs51casebook" data-film="ljs51casebook"><span class="fc-img"><img src="thumbs/film_ljs51casebook-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:55</span></span><span class="fc-t">Can you read a tree?</span></a></li><li><a class="filmcard" href="films.html#siena1496" data-film="siena1496"><span class="fc-img"><img src="thumbs/film_siena1496-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:10</span></span><span class="fc-t">The Emperor’s cipher</span></a></li><li><a class="filmcard" href="films.html#codebooks1787" data-film="codebooks1787"><span class="fc-img"><img src="thumbs/film_codebooks1787-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:23</span></span><span class="fc-t">Jefferson’s lost codebooks</span></a></li><li><a class="filmcard" href="films.html#burr" data-film="burr"><span class="fc-img"><img src="thumbs/film_burr-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:35</span></span><span class="fc-t">Burr’s secret letters</span></a></li><li><a class="filmcard" href="films.html#qabaqibi1350" data-film="qabaqibi1350"><span class="fc-img"><img src="thumbs/film_qabaqibi1350-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">3:15</span></span><span class="fc-t">A Mamluk love poem</span></a></li><li><a class="filmcard" href="films.html#genoa1527" data-film="genoa1527"><span class="fc-img"><img src="thumbs/film_genoa1527-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">1:44</span></span><span class="fc-t">A cipher being solved</span></a></li><li><a class="filmcard" href="films.html#intro" data-film="intro"><span class="fc-img"><img src="thumbs/film_intro-480.webp" width="240" height="135" alt="" loading="lazy" decoding="async"><span class="fc-play" aria-hidden="true"></span><span class="fc-len">0:41</span></span><span class="fc-t">Cyphersolver in 45 seconds</span></a></li><li><a class="filmcard fc-all" href="films.html"><span class="fc-img"><span class="fc-n">7</span><span class="fc-nl">films</span></span><span class="fc-t">All films &rarr;</span></a></li></ul>
+</nav>
+<!-- films:end -->
+  <div class="paths">
+    <a href="films.html">All films &rarr;</a>
+    <a href="iceberg.html">Explore the cipher iceberg &rarr;</a>
+    <a href="qaysarani1350.html">Cipher verse &middot; Penn, LJS 51, f. 106v &rarr;</a>
+    <a class="version-link" hidden></a>
+  </div>
+
   </div>
   <dialog class="filmdlg" data-film="intro" aria-label="Cyphersolver in under forty-five seconds">
   <button type="button" class="film-x" aria-label="Close the film">Close</button>
@@ -234,17 +288,73 @@
     </figcaption>
   </figure>
   </dialog>
-</section>
 
 <main>
+<!-- cards:start -->
+<h2 id="featured">Featured decipherments</h2>
+<div class="cards featured">
+  <a class="card hasthumb" href="qaysarani1350.html">
+    <img class="thumb" src="qaysarani1350_lead.jpg" width="1100" height="258" decoding="async" srcset="thumbs/qaysarani1350_lead-480.webp 480w, qaysarani1350_lead.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
+    <div class="eyebrow"><span>Syria or Egypt &middot; c. 1330&ndash;70</span><span class="st solved">key from adjacent plaintext</span></div>
+    <h3>Ibn al-Qabāqibī&rsquo;s cipher verses, about 1330&ndash;1370 (Penn LJS 51)</h3>
+    <p>The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).</p>
+    <p class="quote">I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick</p>
+    <span class="go">read &rarr;</span>
+  </a>
+  <a class="card hasthumb" href="burr1804.html">
+    <img class="thumb" src="burr1804_cipher.jpg" width="1100" height="329" decoding="async" srcset="thumbs/burr1804_cipher-480.webp 480w, burr1804_cipher.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
+    <div class="eyebrow"><span>New York &rarr; Joseph Alston &middot; 1804</span><span class="st solved">ciphertext-only break</span></div>
+    <h3>Aaron Burr to Joseph Alston, July 1804</h3>
+    <p>A week after the duel with Hamilton, Burr wrote to his son-in-law with ten lines in a cipher of figures and stroke signs (Gilder Lehrman GLC01523), catalogued as undecoded. It is a simple substitution, its key recovered here from the cipher alone, and all 132 signs read. Burr asks what Alston would advise if the coroner&rsquo;s jury finds murder: to stand trial, to go to Europe, or what?</p>
+    <p class="quote">&ldquo;If the inquest of murder be found, what would you advise &ndash; To stand &ndash; to go to Europe or what?&rdquo;</p>
+    <span class="avs" title="Aaron Burr → Joseph Alston"><img src="portrait_aaron-burr.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"><img src="portrait_joseph-alston.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
+  </a>
+  <a class="card hasthumb" href="siena12.html">
+    <img class="thumb" src="siena12_lead.jpg" width="1100" height="122" decoding="async" alt="" loading="lazy">
+    <div class="eyebrow"><span>Naples &rarr; Sforza Attendolo &middot; 10 March 1413</span><span class="st partial">ciphertext-only break &middot; partial</span></div>
+    <h3>Siena no. 12: a royal bride for Sforza, Naples 1413</h3>
+    <p>A letter to the condottiere Sforza Attendolo, Naples, 10 March 1413, wholly in a homophonic cipher of 46 graphic signs, address included (Concistoro 2308 fasc. 2 no. 12, DECODE R4790). George Lasry recovered the key from the ciphertext alone with CTTS and Claude in October 2026; more than 95% of the text reads. King Ladislaus offers Sforza a bride of his own house, a Malatesta or a Brancaleoni girl.</p>
+    <p class="quote">&ldquo;El signore [Re] ve vole dare quale ve piace de quelle doe&rdquo;</p>
+    <span class="avs" title="Muzio Attendolo Sforza"><img src="portrait_muzio-attendolo-sforza.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
+  </a>
+  <a class="card hasthumb" href="stade1710.html">
+    <img class="thumb" src="stade1710_f85r.jpg" width="1100" height="919" decoding="async" srcset="thumbs/stade1710_f85r-480.webp 480w, thumbs/stade1710_f85r-800.webp 800w, stade1710_f85r.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
+    <div class="eyebrow"><span>Bender &rarr; Stockholm &middot; 1710</span><span class="st partial">key from adjacent plaintext &middot; partial</span></div>
+    <h3>Charles XII to the Council of the Realm, Bender, 26 April 1710</h3>
+    <p>Charles XII&rsquo;s letter from Bender to the Swedish Council of the Realm, with a second copy for his envoys in London and The Hague, in a Swedish nomenclator of about 1,100 numbers in alphabetical order (NLA Stade Rep. 5a Nr. 670). Brice Dudout rebuilt the key from a ciphered troop list and its clear draft in the same file, tested it on letters not used to build it, and deciphered both copies: 639 of 640 groups, 278 of 303 cipher words read once probable values and clerk&rsquo;s slips are counted as holes. After the Danish defeat at Helsingborg the King offers Denmark peace under the mediation of the Maritime Powers and gives the Council a free hand to agree an armistice, even for a whole year. Contributed by Brice Dudout.</p>
+    <p class="quote">&ldquo;s&aring; &auml;re wi ben&auml;gne att inga med Konungen i B.B. en billig fred under Sj&ouml;makternas mediation&rdquo;</p>
+    <span class="avs" title="Charles XII of Sweden"><img src="portrait_charles-xii-of-sweden.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
+  </a>
+  <a class="card hasthumb" href="lejava1921.html">
+    <img class="thumb" src="lejava1921_lead.jpg" width="1100" height="120" decoding="async" srcset="thumbs/lejava1921_lead-480.webp 480w, lejava1921_lead.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
+    <div class="eyebrow"><span>Moscow &rarr; Berlin &middot; 1921</span><span class="st partial">ciphertext-only break &middot; partial</span></div>
+    <h3>Lejava to Stomoniakov: fifty thousand gold rubles, 5 April 1921</h3>
+    <p>A radio telegram intercepted at Constantinople and filed unread. A columnar transposition of Russian in Latin letters, 11 columns, key recovered from the ciphertext alone. It orders fifty thousand gold rubles to Berlin for the Scientific-Technical Department&rsquo;s orders; 9 of its 21 words read as the decryption stands, the rest carry slipped letters or supplied words.</p>
+    <p class="quote">pyat&rsquo;desyat tysyach rublei zolotom</p>
+    <span class="avs" title="Boris Stomoniakov"><img src="portrait_boris-stomoniakov.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
+  </a>
+  <a class="card hasthumb" href="army1902.html">
+    <img class="thumb" src="army1902_f0110.jpg" width="1000" height="1343" decoding="async" srcset="thumbs/army1902_f0110-480.webp 480w, thumbs/army1902_f0110-800.webp 800w, army1902_f0110.jpg 1000w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
+    <div class="eyebrow"><span>Osaka &rarr; Tokyo &middot; 1901&ndash;04</span><span class="st partial">key from adjacent plaintext &middot; partial</span></div>
+    <h3>The Japanese Army&rsquo;s numeric kana cipher, 1901&ndash;04</h3>
+    <p>Imperial Japanese Army telegrams in which two digits stand for one kana: the vowel row, then the consonant column counted backwards. Harumi-Matsuba found them in the JACAR files and rebuilt the table from one telegram against the readings pencilled on its outgoing draft. Four telegrams of 1902&ndash;04 read, one of them with no translation: a request of January 1904 for maps of Korea; two of June 1901 added since. Checked here with an independent decoder, a permutation control and the forms.</p>
+    <p class="quote">ヨヨウノカンコクチズダイヨ &middot; 要用ノ韓国地図貸与サレタシ &middot; Kokura, 25 January 1904</p>
+    <span class="avs" title="Ōyama Iwao → Terauchi Masatake"><img src="portrait_oyama-iwao.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"><img src="portrait_terauchi-masatake.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
+  </a>
+</div>
+<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>
+<!-- cards:end -->
 
-<!-- sponsors:start -->
-<section class="spband" aria-labelledby="sp-h">
-  <p class="sp-h" id="sp-h">Made possible by</p>
-  <div class="sp-row"><a class="sp empty" href="sponsors.html#tiers">+ Your logo &middot; from $100 &rarr;</a></div>
-  <p class="sp-cta">Cyphersolver is free, with no ads. Sponsors pay for the AI model time, the hosting, the archive sweeps and the review work. <a href="support.html">Support any amount &rarr;</a></p>
-</section>
-<!-- sponsors:end -->
+<h2 id="recent">Latest findings</h2>
+<ul class="findings">
+<li data-mirror><span class="fth"><img class="sc" src="bourdeaux1806_cipher.jpg" width="1100" height="938" decoding="async" srcset="thumbs/bourdeaux1806_cipher-480.webp 480w, thumbs/bourdeaux1806_cipher-800.webp 800w, bourdeaux1806_cipher.jpg 1100w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Bourdeaux at Berlin to the Dutch Foreign Ministry, 19 July 1806 and 7 November 1807</b> &mdash; <span class="fnd">two cipher dispatches deciphered from the French clear copies that the ministry filed inside them: the volume reported by Brice Dudout, the copies located and paired by Craig Vander Galien (PR #1882)</span>; Prussia ready to recognize Louis Bonaparte as king of Holland, and the 64 million Prussia still owed Napoleon. <a href="bourdeaux1806.html">write-up</a></li>
+<li data-mirror><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Mikl&oacute;s Bethlen to L&aacute;szl&oacute; Gyulafi, Teremi, 13 August 1667</b> &mdash; <span class="fnd">key recovered from the ciphertext alone by Craig Vander Galien (PR #1872): a letter model fitted to four printed rows, tested on the other three; 21 of 22 words</span>; Bal&oacute; L&aacute;szl&oacute; is back from the Grand Vizier and the matter is postponed. <a href="bethlen1667.html">write-up</a></li>
+<li data-mirror><span class="fth"><img class="sc" src="turel7269_card.jpg" width="800" height="890" decoding="async" srcset="thumbs/turel7269_card-480.webp 480w, turel7269_card.jpg 800w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Postcard from Clément to Aimée Turel at Le Versoud, undated</b> &mdash; <span class="fnd">key recovered from the ciphertext alone: ten signs among clear letters, found again by a letter-model search on the last lines alone (PR #1871, Craig Vander Galien): 66 of 68 cipher words</span>; a French love note printed as a puzzle in 2007. <a href="turel7269.html">write-up</a></li>
+<li data-mirror><span class="fth"><img class="sc" src="ticha1903_b1.jpg" width="993" height="328" decoding="async" srcset="thumbs/ticha1903_b1-480.webp 480w, thumbs/ticha1903_b1-800.webp 800w, ticha1903_b1.jpg 993w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Cipher postcard to Anna Tichá at Žirovnice, 28 February 1903</b> &mdash; <span class="fnd">deciphered with Eugen Antal's published key (card 460) by Craig Vander Galien (PR #1863): 78 of 79 cipher words</span>; a Czech love note signed Pepouš that ends with the opening of a song. <a href="ticha1903.html">write-up</a></li>
+<li data-mirror><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Postcard to Else Landmann, 13 June 1913</b> &mdash; <span class="fnd">key recovered from the ciphertext alone by Craig Vander Galien: digits for consonants, vowels in clear; 99 of 100 cipher words</span>; a thank-you note from &ldquo;Fliege&rdquo; about a crowded table, a basket and coffee on the sixteenth. <a href="landmann1913.html">write-up</a></li>
+</ul>
+<p class="allws"><a href="writeups.html">All 1064 write-ups &rarr;</a></p>
+<!-- recent:end -->
 
 <!-- stats:start -->
 <section class="scoreboard" id="scoreboard" aria-labelledby="sb-h">
@@ -316,73 +426,6 @@ document.querySelectorAll('.hmap .hm-scroll').forEach(d=>d.scrollLeft=d.scrollWi
 </section>
 <!-- start:end -->
 
-
-<!-- cards:start -->
-<h2 id="featured">Start with these</h2>
-<div class="cards featured">
-  <a class="card hasthumb" href="qaysarani1350.html">
-    <img class="thumb" src="qaysarani1350_lead.jpg" width="1100" height="258" decoding="async" srcset="thumbs/qaysarani1350_lead-480.webp 480w, qaysarani1350_lead.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
-    <div class="eyebrow"><span>Syria or Egypt &middot; c. 1330&ndash;70</span><span class="st solved">key from adjacent plaintext</span></div>
-    <h3>Ibn al-Qabāqibī&rsquo;s cipher verses, about 1330&ndash;1370 (Penn LJS 51)</h3>
-    <p>The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).</p>
-    <p class="quote">I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick</p>
-    <span class="go">read &rarr;</span>
-  </a>
-  <a class="card hasthumb" href="burr1804.html">
-    <img class="thumb" src="burr1804_cipher.jpg" width="1100" height="329" decoding="async" srcset="thumbs/burr1804_cipher-480.webp 480w, burr1804_cipher.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
-    <div class="eyebrow"><span>New York &rarr; Joseph Alston &middot; 1804</span><span class="st solved">ciphertext-only break</span></div>
-    <h3>Aaron Burr to Joseph Alston, July 1804</h3>
-    <p>A week after the duel with Hamilton, Burr wrote to his son-in-law with ten lines in a cipher of figures and stroke signs (Gilder Lehrman GLC01523), catalogued as undecoded. It is a simple substitution, its key recovered here from the cipher alone, and all 132 signs read. Burr asks what Alston would advise if the coroner&rsquo;s jury finds murder: to stand trial, to go to Europe, or what?</p>
-    <p class="quote">&ldquo;If the inquest of murder be found, what would you advise &ndash; To stand &ndash; to go to Europe or what?&rdquo;</p>
-    <span class="avs" title="Aaron Burr → Joseph Alston"><img src="portrait_aaron-burr.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"><img src="portrait_joseph-alston.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
-  </a>
-  <a class="card hasthumb" href="siena12.html">
-    <img class="thumb" src="siena12_lead.jpg" width="1100" height="122" decoding="async" alt="" loading="lazy">
-    <div class="eyebrow"><span>Naples &rarr; Sforza Attendolo &middot; 10 March 1413</span><span class="st partial">ciphertext-only break &middot; partial</span></div>
-    <h3>Siena no. 12: a royal bride for Sforza, Naples 1413</h3>
-    <p>A letter to the condottiere Sforza Attendolo, Naples, 10 March 1413, wholly in a homophonic cipher of 46 graphic signs, address included (Concistoro 2308 fasc. 2 no. 12, DECODE R4790). George Lasry recovered the key from the ciphertext alone with CTTS and Claude in October 2026; more than 95% of the text reads. King Ladislaus offers Sforza a bride of his own house, a Malatesta or a Brancaleoni girl.</p>
-    <p class="quote">&ldquo;El signore [Re] ve vole dare quale ve piace de quelle doe&rdquo;</p>
-    <span class="avs" title="Muzio Attendolo Sforza"><img src="portrait_muzio-attendolo-sforza.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
-  </a>
-  <a class="card hasthumb" href="stade1710.html">
-    <img class="thumb" src="stade1710_f85r.jpg" width="1100" height="919" decoding="async" srcset="thumbs/stade1710_f85r-480.webp 480w, thumbs/stade1710_f85r-800.webp 800w, stade1710_f85r.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
-    <div class="eyebrow"><span>Bender &rarr; Stockholm &middot; 1710</span><span class="st partial">key from adjacent plaintext &middot; partial</span></div>
-    <h3>Charles XII to the Council of the Realm, Bender, 26 April 1710</h3>
-    <p>Charles XII&rsquo;s letter from Bender to the Swedish Council of the Realm, with a second copy for his envoys in London and The Hague, in a Swedish nomenclator of about 1,100 numbers in alphabetical order (NLA Stade Rep. 5a Nr. 670). Brice Dudout rebuilt the key from a ciphered troop list and its clear draft in the same file, tested it on letters not used to build it, and deciphered both copies: 639 of 640 groups, 278 of 303 cipher words read once probable values and clerk&rsquo;s slips are counted as holes. After the Danish defeat at Helsingborg the King offers Denmark peace under the mediation of the Maritime Powers and gives the Council a free hand to agree an armistice, even for a whole year. Contributed by Brice Dudout.</p>
-    <p class="quote">&ldquo;s&aring; &auml;re wi ben&auml;gne att inga med Konungen i B.B. en billig fred under Sj&ouml;makternas mediation&rdquo;</p>
-    <span class="avs" title="Charles XII of Sweden"><img src="portrait_charles-xii-of-sweden.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
-  </a>
-  <a class="card hasthumb" href="lejava1921.html">
-    <img class="thumb" src="lejava1921_lead.jpg" width="1100" height="120" decoding="async" srcset="thumbs/lejava1921_lead-480.webp 480w, lejava1921_lead.jpg 1100w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
-    <div class="eyebrow"><span>Moscow &rarr; Berlin &middot; 1921</span><span class="st partial">ciphertext-only break &middot; partial</span></div>
-    <h3>Lejava to Stomoniakov: fifty thousand gold rubles, 5 April 1921</h3>
-    <p>A radio telegram intercepted at Constantinople and filed unread. A columnar transposition of Russian in Latin letters, 11 columns, key recovered from the ciphertext alone. It orders fifty thousand gold rubles to Berlin for the Scientific-Technical Department&rsquo;s orders; 9 of its 21 words read as the decryption stands, the rest carry slipped letters or supplied words.</p>
-    <p class="quote">pyat&rsquo;desyat tysyach rublei zolotom</p>
-    <span class="avs" title="Boris Stomoniakov"><img src="portrait_boris-stomoniakov.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
-  </a>
-  <a class="card hasthumb" href="army1902.html">
-    <img class="thumb" src="army1902_f0110.jpg" width="1000" height="1343" decoding="async" srcset="thumbs/army1902_f0110-480.webp 480w, thumbs/army1902_f0110-800.webp 800w, army1902_f0110.jpg 1000w" sizes="(max-width: 760px) 62vw, 420px" alt="" loading="lazy">
-    <div class="eyebrow"><span>Osaka &rarr; Tokyo &middot; 1901&ndash;04</span><span class="st partial">key from adjacent plaintext &middot; partial</span></div>
-    <h3>The Japanese Army&rsquo;s numeric kana cipher, 1901&ndash;04</h3>
-    <p>Imperial Japanese Army telegrams in which two digits stand for one kana: the vowel row, then the consonant column counted backwards. Harumi-Matsuba found them in the JACAR files and rebuilt the table from one telegram against the readings pencilled on its outgoing draft. Four telegrams of 1902&ndash;04 read, one of them with no translation: a request of January 1904 for maps of Korea; two of June 1901 added since. Checked here with an independent decoder, a permutation control and the forms.</p>
-    <p class="quote">ヨヨウノカンコクチズダイヨ &middot; 要用ノ韓国地図貸与サレタシ &middot; Kokura, 25 January 1904</p>
-    <span class="avs" title="Ōyama Iwao → Terauchi Masatake"><img src="portrait_oyama-iwao.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"><img src="portrait_terauchi-masatake.jpg" width="192" height="192" decoding="async" alt="" loading="lazy"></span><span class="go">read &rarr;</span>
-  </a>
-</div>
-<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>
-<!-- cards:end -->
-
-<h2 id="recent">Latest findings</h2>
-<ul class="findings">
-<li data-mirror><span class="fth"><img class="sc" src="bourdeaux1806_cipher.jpg" width="1100" height="938" decoding="async" srcset="thumbs/bourdeaux1806_cipher-480.webp 480w, thumbs/bourdeaux1806_cipher-800.webp 800w, bourdeaux1806_cipher.jpg 1100w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Bourdeaux at Berlin to the Dutch Foreign Ministry, 19 July 1806 and 7 November 1807</b> &mdash; <span class="fnd">two cipher dispatches deciphered from the French clear copies that the ministry filed inside them: the volume reported by Brice Dudout, the copies located and paired by Craig Vander Galien (PR #1882)</span>; Prussia ready to recognize Louis Bonaparte as king of Holland, and the 64 million Prussia still owed Napoleon. <a href="bourdeaux1806.html">write-up</a></li>
-<li data-mirror><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Mikl&oacute;s Bethlen to L&aacute;szl&oacute; Gyulafi, Teremi, 13 August 1667</b> &mdash; <span class="fnd">key recovered from the ciphertext alone by Craig Vander Galien (PR #1872): a letter model fitted to four printed rows, tested on the other three; 21 of 22 words</span>; Bal&oacute; L&aacute;szl&oacute; is back from the Grand Vizier and the matter is postponed. <a href="bethlen1667.html">write-up</a></li>
-<li data-mirror><span class="fth"><img class="sc" src="turel7269_card.jpg" width="800" height="890" decoding="async" srcset="thumbs/turel7269_card-480.webp 480w, turel7269_card.jpg 800w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Postcard from Clément to Aimée Turel at Le Versoud, undated</b> &mdash; <span class="fnd">key recovered from the ciphertext alone: ten signs among clear letters, found again by a letter-model search on the last lines alone (PR #1871, Craig Vander Galien): 66 of 68 cipher words</span>; a French love note printed as a puzzle in 2007. <a href="turel7269.html">write-up</a></li>
-<li data-mirror><span class="fth"><img class="sc" src="ticha1903_b1.jpg" width="993" height="328" decoding="async" srcset="thumbs/ticha1903_b1-480.webp 480w, thumbs/ticha1903_b1-800.webp 800w, ticha1903_b1.jpg 993w" sizes="96px" alt="" loading="lazy"></span><!-- /fth --><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Cipher postcard to Anna Tichá at Žirovnice, 28 February 1903</b> &mdash; <span class="fnd">deciphered with Eugen Antal's published key (card 460) by Craig Vander Galien (PR #1863): 78 of 79 cipher words</span>; a Czech love note signed Pepouš that ends with the opening of a song. <a href="ticha1903.html">write-up</a></li>
-<li data-mirror><time class="fdate" datetime="2026-12-11">11 Dec 2026</time><b>Postcard to Else Landmann, 13 June 1913</b> &mdash; <span class="fnd">key recovered from the ciphertext alone by Craig Vander Galien: digits for consonants, vowels in clear; 99 of 100 cipher words</span>; a thank-you note from &ldquo;Fliege&rdquo; about a crowded table, a basket and coffee on the sixteenth. <a href="landmann1913.html">write-up</a></li>
-</ul>
-<p class="allws"><a href="writeups.html">All 1064 write-ups &rarr;</a></p>
-<!-- recent:end -->
-
 <!-- browse:start -->
 <section class="browse" aria-labelledby="writeups">
 <h2 id="writeups">Browse the write-ups</h2>
@@ -428,7 +471,7 @@ document.querySelectorAll('.hmap .hm-scroll').forEach(d=>d.scrollLeft=d.scrollWi
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="herovid.js?v=1de060c2" defer></script>
-<script src="site.js?v=468f2966"></script>
-<script src="home.js?v=468f2966" defer></script>
+<script src="site.js?v=6a717953"></script>
+<script src="home.js?v=6a717953" defer></script>
 </body>
 </html>
