@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "target": "serristori1554",
+  "title": "Averardo Serristori to Cosimo I, Rome, 9 April 1554 (2341)",
+  "documents": [
+    {
+      "id": "2341",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 425, cc. 192v–195r",
+      "date": "9 April 1554",
+      "year": 1554,
+      "country": "Italy",
+      "route": "Rome → Florence",
+      "language": "Italian",
+      "read": "read in part",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 2225,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://cyphersolver.com/solve/2341.html",
+        "notes": "All figure passages, variable-length groups assigned by table B, uncertain digits marked."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "polyphonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Unspaced figure cipher with one-, two- and three-figure units, word signs, nulls and apparent dot variants.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "contiguous"
+    },
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": true,
+      "note": "Marks may distinguish values; many dot readings remain open."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": true,
+      "count": 2
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No previous modern reading of this cipher identified. Cantagalli and private DECODE holdings could not be searched in full. Simoncelli describes the plan using parallel correspondence."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien.",
+    "models": [
+      "Anthropic Claude Fable",
+      "OpenAI Codex, including GPT-6.3 Astra",
+      "Google Gemini Carbon"
+    ],
+    "tools": [
+      "variable-length beam segmentation",
+      "Italian letter four-gram model"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed all cipher rows with three model readers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Aligned the interlinear 1552 gloss at MdP 410 c. 1006r with its figures and extended the resulting table from c. 193r.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Compared table A with permutations on c. 193v. The claimed pre-decode freeze timing cannot be proven from Git.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "A separately transcribed four-line sample reads under A. Cosimo's reply independently corroborates the names and subject.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Regenerated the five folios and edited and translated c. 193v, with open units and doubtful words marked.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 2151 tokens, 107 types, it-cinquecento order 4: reading -2.016 per letter; random keys -3.286 (z 10.3); key annealed onto shuffled ciphertext best -2.574 (mean -2.588, z 44.5); annealer on the real text -2.436. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Collated selected marks with the 1552 gloss and three transcriptions. Read dotted 9 as su from the 1552 gloss and used the reconstructed dotted 4 = pu in the documented cuts. Tested fixed 96 = lo across the verso. Left 81 open and counted all doubtful capitalized words as holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "One swap tied the dotted values on isolated words. Only the proposed values matched all three selected phrase tests. These comparisons are retrospective. The whole-text validation record above refers to B.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 2151,
+      "types": 107,
+      "tokens_per_type": 20.1,
+      "score": -2.016,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.286,
+          "sd": 0.123,
+          "max": -2.985,
+          "z": 10.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.588,
+          "sd": 0.013,
+          "max": -2.574,
+          "z": 44.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.436,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.016; polyphony 0.0; 74 unread tokens left out; annealer on the real text from random keys reached -2.436"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Recovered seed values from the interlinear gloss in a separate 1552 insert (MdP 410 c. 1006r); extended them from the 1554 figures.",
+    "key_evidence": "The 1552 gloss supplies an external starting table. Cosimo's reply from 12 April corroborates people and places named in the insert.",
+    "contribution": [
+      "key recovered",
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read": 0.804408,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_193v.md, all 22 lines of c. 193v, 292 of at least 363 cipher words. Other folios have literal decodes only.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The interlinear gloss supplied the seed values.",
+        "source": "ASF Mediceo del Principato 410 c. 1006r"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Unsettled digits and dots on cc. 193r and 193v, including in the proposed Marta",
+        "blocker": "illegible",
+        "detail": "The available images and transcriptions leave the disputed strokes unresolved."
+      },
+      {
+        "item": "Unresolved words and group boundaries on cc. 192v through 194r",
+        "blocker": "no-key-material",
+        "detail": "The 1552 gloss and checked parallels leave these cuts or values unconfirmed."
+      },
+      {
+        "item": "Fort official and headcounts",
+        "blocker": "no-key-material",
+        "detail": "The replies do not identify the person or confirm the figures."
+      },
+      {
+        "item": "Figure groups before de Serragli",
+        "blocker": "no-key-material",
+        "detail": "511 and dotted 501 are unexplained."
+      },
+      {
+        "item": "Venetian title or name",
+        "blocker": "too-short",
+        "detail": "One short group has no independent counterpart."
+      },
+      {
+        "item": "Chancery decipherment in the original",
+        "blocker": "needs-physical-access",
+        "detail": "MdP 3273 is outside the digitized series."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "2341",
+        "label": "Full cipher transcription and literal output; edited c. 193v",
+        "transcription": "transcription.txt",
+        "decryption": [
+          "decryption.txt",
+          "marked_193v.txt"
+        ],
+        "reading": "reading_193v.md",
+        "translation": "translation_193v.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_words": 363,
+        "holes": 71,
+        "read_share": 0.804408,
+        "summary": "Serristori relays reports of preparations in Castro and passes on news from Captain Franciosino of Perugia.",
+        "note": "Counted only the verso. The full B replay and the revised verso units are supplied separately. Capitalized doubts are explicit holes. Each V.E. counts as two words and each bare gap as one, making 363 a minimum denominator."
+      }
+    ],
+    "key_file": [
+      "key_B.txt",
+      "key_A.txt",
+      "key_from_gloss.txt",
+      "dot_pass.py"
+    ]
+  }
+}
