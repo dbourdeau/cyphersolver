@@ -23,6 +23,12 @@ Both letters use a 20x20 syllable-level rotating Cardan grille (4 positions, 100
 
 Elapsed: 1021.4s.
 
+Row-9 constraint disclosure (`pin_r09=True` vs. `pin_r09=False`): The `True C4 90-deg (C4_CW, pin_r09=True)` row above (`key.tsv`: `#4980 o5=-2.8552`, blind `#4938 o5=-2.7711`, `m5_sp=-2.4538`, `sup=3.1135`) used the `#4980_p3` Row-9 final-pass constraint (`pin_r09=True`) with multi-restart converged SA (12 restarts x 12,000 steps + 1-orbit polish). By contrast, the 200-trial shuffled-`#4980` refit control in Section 4 used **zero Row-9 hints (`pin_r09=False`)** and identical 2,000-step single-restart SA across real and shuffled `#4980`, so it tests an unpinned fit rather than the pinned `key.tsv`. For direct comparison from the same Stage 22 multi-restart run without Row-9 hints (`pin_r09=False`): `C4_CW, pin_r09=False` scored `#4980 o5=-2.9784, m5_sp=-2.7869, adj=2 | blind #4938 o5=-3.0311, m5_sp=-2.6873, sup=2.3857`, and `C4_CCW, pin_r09=False` scored `#4980 o5=-2.8641, m5_sp=-2.6834, adj=0 | blind #4938 o5=-2.7977, m5_sp=-2.4524, sup=3.0118`.
+
+Reproduce from a repository checkout (add `--quick` for a fast smoke test):
+- `python targets/piasecki1771/verification/stage22_true_c4_turning_grille.py`
+- `python targets/piasecki1771/verification/stage22_shuffled_4980_refit_control.py`
+
 Note: The earlier `v18` post-holdout free assignment (`132/400` C4 orbit cells) is NOT a physical turning grille and is NOT used in `key.tsv`; it is listed above solely for transparent comparison.
 
 ## 3. Verbatim `docs/_check_reading.py` Output
@@ -58,7 +64,7 @@ Each suite ran the identical #4980-only SA fitter (`2000` steps, zero Row-9 hint
 
 Interpretation: Under identical 2,000-step single-restart SA with zero Row-9 hints, Suite 1 (`P=3`) beats shuffled `#4980` on `o5` (`p=0.00990` Regime A, `p=0.02970` Regime B), while Suite 2 (`C_4`) beats shuffled `#4980` on `m5_spaced` (`p=0.03960` in both regimes) and shows elevated `#4938_p2` Row-9 cutout concentration (`4/5` vs control mean `2.47`/`2.60`), though single-restart `o5` is modest (`p=0.099`/`0.119`). Together with the multi-restart `#4980`-only C4 blind `#4938` score (`o5=-2.7711`, `m5_spaced=-2.4538`), this confirms shared grille geometry while showing that full-page continuous reading remains open.
 
-Not in the repository: the C4 and V4 fitters and the 200-trial control script (1,021 s run) are not shipped; `verification/` holds only the frozen v1 measurement (`measure_grille_holdout.py`). The control results above cannot be rerun from this folder. The C4 row of the Stage 22 comparison was fitted with the Row-9 hint (`pin_r09=True`); the shuffled controls used zero Row-9 hints, so they test a different fit from `key.tsv`.
+Bundled scripts: self-contained relative-path copies of the C4/V4 turning-grille fitter, the 200-trial shuffled-`#4980` refit control, and their shared Polish DP helper are shipped in `verification/stage22_true_c4_turning_grille.py`, `verification/stage22_shuffled_4980_refit_control.py`, and `verification/stage22_polish_dp.py` (each supports `--quick` for a fast smoke test and writes zero files unless `--out` is passed). As disclosed above, the C4 row of the Stage 22 comparison (`key.tsv`) was fitted with the `#4980_p3` Row-9 hint (`pin_r09=True`), whereas the 200-trial shuffled controls used zero Row-9 hints (`pin_r09=False`), so they test a different fit from `key.tsv`.
 
 ## Transcription doubts
 - 18th-century Polish cursive lookalikes across `#4980` and `#4938` (`dz` ligatures, `4938_p2_R06 c07 sluz`, `4938_p1_R03 c15 ciem`, `4980_p2_R03 c09,c13 cha/la,`, `4980_p2_R02 c14 klo,`, `4980_p2_R08 c09 Maz`, `4980_p3_R03 c08 la`) - read: verified on calibrated 12x/120x audit crops in `transcription_v16.txt`; checked: image, decode, transcription
