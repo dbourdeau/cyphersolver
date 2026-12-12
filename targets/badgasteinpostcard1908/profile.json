@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "badgasteinpostcard1908",
+  "title": "Mixed-script postcard to Anny Kurz, Bad Gastein, 8 October 1908 (catalogue 7265)",
+  "documents": [
+    {
+      "id": "1908-10-08",
+      "shelfmark": "Private collection, Willhaben listing 1255220151, P. Ledermann Wien I 20059",
+      "date": "1908-10-08",
+      "year": 1908,
+      "country": "Austria",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 106,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://cache.willhaben.at/mmo/1/125/522/0151_-1597887780.jpg",
+        "image_quality": "fair"
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "Hand-drawn German sign alphabet with ambiguous or irregular forms.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "PRIOR_ART.md. DECODE requires login."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "crib"
+    ],
+    "attack": "crib",
+    "human_role": "OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.5 made a separate image transcription and challenged the reading. OpenAI Codex packaged and checked the files. No person has collated the signs against the original.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied the whole cipher body and its clear context from the scan.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Clear Kurrent adjacent to cipher runs supplied cribs. A later search using only the ciphertext recovered substantially the same key.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 104 tokens, 21 types, de-modern order 4: reading -2.31 per letter; random keys -6.25 (z 6.1); key annealed onto shuffled ciphertext best -3.094 (mean -3.339, z 3.5); annealer on the real text -2.802. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 104,
+      "types": 21,
+      "tokens_per_type": 4.95,
+      "score": -2.31,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.25,
+          "sd": 0.641,
+          "max": -4.453,
+          "z": 6.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.339,
+          "sd": 0.291,
+          "max": -3.094,
+          "z": 3.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.802,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.31; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.802"
+    },
+    "class": "read in part",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Clear Kurrent adjacent to cipher runs supplied cribs. A later search using only the ciphertext recovered substantially the same key.",
+    "key": "partial",
+    "verification": [
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Recovered and read in part with AI tools."
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "Clear opening and anders",
+        "blocker": "needs-physical-access",
+        "detail": "The available photograph leaves the Kurrent opening ambiguous and the first cipher run has an overwritten sign and an extra stroke."
+      },
+      {
+        "item": "ich and sein",
+        "blocker": "illegible",
+        "detail": "The loop in ich yields l and the last check in sein yields e under the recovered key. The photograph and blind copies do not establish the intended signs."
+      },
+      {
+        "item": "Sender's name",
+        "blocker": "too-short",
+        "detail": "The twice repeated angular sign is confined to the signature. Ihr Pepi is a conjecture and the name is excluded from the count."
+      }
+    ],
+    "fraction_read": 0.8095238095238095,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: every cipher word with a bracketed repair or gap counts as a hole.",
+    "texts": [
+      {
+        "doc": "1908-10-08",
+        "label": "Mixed-script postcard to Anny Kurz, Bad Gastein, 8 October 1908 (catalogue 7265)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "The writer hopes for a reply, asks whether the last letter offended Anny and asks her not to be cross about this card.",
+        "read_share": 0.8095238095238095,
+        "cipher_words": 21,
+        "holes": 4
+      }
+    ]
+  }
+}
