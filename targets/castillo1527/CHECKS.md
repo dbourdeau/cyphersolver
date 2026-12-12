@@ -216,7 +216,8 @@ number of disjoint sufficient sets. A fresh reading of sign 71 would
 test a premise shared by every set.
 
 Run `python targets/castillo1527/date_scan.py`. Withhold 60–73 and
-the second *causa* at 575. From the 113 remaining read occurrences,
+the second *causa* at 575. Exclude the later readings at 74 and 193
+to reproduce the original 113 read occurrences. From these,
 record which ones contradict each candidate at each possible start on
 the two faces taken as one stream. The 1,280 normalized phrases use
 *en … de [month]* with the numbered days and spellings in
@@ -1079,3 +1080,62 @@ python replay.py --check
 The search results were identical before and after changing the status
 of the unit. Replay also compares the Spanish words and their brackets
 with the alignment, excluding the heading and clear abbreviations.
+
+## 13 December 2026 · Adjacent phrases on the recto
+
+I read *con* at 74–76 in *con harto [?trabajo]*. Position 74 is
+a singleton. The c comes from the phrase, with the final two letters
+supplied by either face. Castillo's [26 May letter](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
+uses the plural construction *con hartos trabajos*. The earlier
+[image review](NOTES.md) distinguished the first sign from the barred
+t in *puerto* and *setenta*. This adds one contextual word to the draft,
+bringing it to 118/142. The spelling at 87 remains open between such
+forms as *trabajo* and *trabaxo*.
+
+Withhold 37–96, including the cape, date and hardship clause. Train
+separately on accepted recto and verso words. The reviewed signs at
+62–66 give `?in?o` from the recto and `?inco` from the verso. Even
+without the disputed fourth letter, *cinco* is the only completion
+common to all three vocabularies used for the capacity test. Justiniano I
+also gives *cinto* and *pinto*, and II gives *cinto*. This step uses
+neither a month nor a list of days.
+
+For a check on the boundaries, index all sequences of three alphabetic
+words separated by whitespace on the same Justiniano page or in the
+same Academy record. Use the same normalization as for the capacity,
+including ç → c. Match every sequence at every start on the recto.
+Each question mark allows any one letter. Find pairs of matching spans
+where one ends immediately before the other begins. Their lengths,
+offsets, sources and vocabulary are unrestricted within this index.
+
+| Reviewed letters from | Spans with at least nine known positions | Adjacent pair |
+|---|---:|---|
+| Recto | 9 | 62–73, 74–88 |
+| Verso | 12 | 62–73, 74–88 |
+| Both | 9 | 62–73, 74–88 |
+
+The two phrases are *cinco de março* in [Academy record 21, p. 78](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_78)
+and *con harto trabajo* in [Justiniano I, act 1411, p. 490](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=489).
+The first dates a royal letter at Toro in 1505. The second describes
+land acquired through hard work in the abstract of Jaime Joven's will.
+Neither is an account of Castillo's landing.
+
+The nine-letter cutoff was chosen after exploring the matches. At
+eight known positions per phrase the verso also permits 77–89 followed
+by 90–98. At seven the recto and combined evidence add 74–88 followed
+by 89–96. Removing the closed-eight value from the verso evidence leaves
+eight known letters in the first phrase. The pair still fits at eight.
+With the original broad sign labels there is no adjacent pair at nine.
+In particular those labels give t at 74 and n at 87. These comparisons
+depend on the reviewed grouping, and the two printed parallels were
+found during the search. Keep the date bracketed, especially given
+the uncertain day signs and the unresolved month sign at 72.
+
+Run after preparing the same three texts used for the unit boundary test.
+
+~~~sh
+python phrase_join.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt
+~~~
+
+The output is unchanged when *con* at 74 is counted. The unit test
+gains one recto witness for the n at 189 with no change in its matches.
