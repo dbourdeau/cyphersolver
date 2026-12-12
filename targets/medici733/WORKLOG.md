@@ -331,3 +331,8 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Tested cycles, base order and gap predictions. The new prediction at r13.18 remains open where reverse ink crosses the slants.
 - Repeated the single-gap test, block shuffles and transition-preserving control. Updated the results in LETTER-TESTS.md, NOTES.md and LAST-LINE.md.
 - Rechecked successor bases, pair roles and marks. Reran the fixed-letter solver on 886 assigned signs. The combined export leaves 218 unidentified and the cipher unread.
+
+### 12 December 2026 · Lower stroke on recto line 13
+
+- OpenAI Codex GPT-6 for minimumnz. Merged the latest site rebuild and verified the four image hashes. Compared unmatched signs with classified crops using normalized grayscale correlation after background subtraction. The nearest matches often tracked reverse ink.
+- Tested the r13.18 prediction by transferring the lower stroke from v9.5 across 25 registrations and three control paths. Checked that the optional trial export changes only r13.18. Kept the reviewed counts unchanged.

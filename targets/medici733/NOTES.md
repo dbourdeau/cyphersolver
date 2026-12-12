@@ -1435,3 +1435,45 @@ unassigned.
 python targets/medici733/inspect_signs.py SCANS /tmp/med-dot-squares.png \
     --context v9.13 v10.25 v13.18 r15.1
 ~~~
+
+### A second slant at r13.18, 12 December 2026
+
+The proposed match between r13.17–20 and v9.4–7 predicts a crossed
+seven at r13.18. The lower part of its apparent right stroke crosses a
+loop visible on the other face. The two scans let us test whether this
+part of the stroke is darker on the recto, even if the loop also contributes.
+
+I selected the lower segment after looking at both images. For each row
+12 through 19 pixels below the ledger centre of **v9.5**, take the darkest
+pixel from x offsets −4 through +12, choosing the leftmost in a tie.
+The resulting offsets are 4, 3, 3, 2, 1, 1, 0, 0. Apply them unchanged
+at **r13.18**. An independent search there gives 4, 4, 3, 2, 2, 1, 0, 0.
+The measurements below use the coordinates from v9.5 throughout.
+
+For each path, compare the eight recto intensities with the reflected
+verso under the registration in inspect_signs.py. Shift the registered
+verso by every integer offset up to two pixels in each direction. Positive
+mean differences indicate darker recto ink.
+
+| Path | Mean recto gray | Range of mean verso minus recto | Fewest darker recto points across 25 shifts |
+| --- | ---: | ---: | ---: |
+| Transferred | 49.75 | 24.25 to 43.125 | 7/8 |
+| Same offsets in reverse order | 73.625 | −11.5 to 27.375 | 3/8 |
+| Five pixels right | 121.75 | −39.375 to 22 | 0/8 |
+| Five pixels left | 88.875 | −27.875 to −3.875 | 0/8 |
+
+This supports a foreground slant despite the reverse loop. It does not
+decide exactly where the slant joins the bar. The comparison was chosen
+from the proposed repeat, so counting the resulting four-sign match as
+independent confirmation would be circular. The trial assigns r17.5 to
+r13.18, giving **887 of 1,104** positions. The main export retains 886.
+Neither version supplies plaintext.
+
+From this directory, with the checked archive images in SCANS and Pillow
+installed, the final command writes the trial rows without a header.
+Diagnostics go to standard error.
+
+~~~sh
+python inspect_signs.py SCANS /tmp/crossing.png r13.18 v9.5 r21.24 r17.5
+python crossing_trace.py SCANS --trial > /tmp/733-crossing.tsv
+~~~
