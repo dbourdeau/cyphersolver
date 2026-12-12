@@ -1687,3 +1687,51 @@ B13 now reads **[?mit]** … **{is}[?]l** **[?im anfang]**.
 See [sample 78](winter.md#b13-before-the-february-date) for the alternatives
 and the 1609 comparison. B15 has a cup after sample 19 and a curve and
 double arch after sample 22. These are separately indexed in line-order.tsv.
+
+## Sample 74 after the four bars
+
+I suggest **[?4] [?gebrvdere]** (“four brothers”) as a reading to
+test. One outline conflicts. I retain the box at cell 8 and count
+this word as unresolved.
+
+An earlier [Nassau account, sections IV and VII, pp. 487 and 489](https://www.dbnl.org/tekst/groe009arch08_01/groe009arch08_01_0162.php)
+has both *uns 4 Gebrüderen* and *wir Gebrüdere*. The first parallels
+the number in the text, the second the proposed nine letters including
+final e. The account concerns an earlier generation. In the present
+family, [Cuno's account of the division in 1607](https://www.licht-und-recht.de/sonstige/Cuno__Gedaechtnisbuch_3.4.pdf#page=39)
+lists five sons including Wilhelm Ludwig. That leaves four brothers
+besides the writer. The other possibility, a group of four including
+the writer, cannot be excluded. The marks before the numeral remain
+unresolved. Neither the number of heirs nor the plural address to two
+brothers supplies a pronoun.
+
+### Checking the ninth and eighth cells separately
+
+Run `python sibling_shapes.py /path/to/s995` with the [same reference
+images and method as the postscript test](postscript-65.md#reading-the-images-against-a-second-letter).
+Rows beginning with 74 compare the full nine-cell image with words of
+that length. I located the cells on frame 4 and shifted the crop one
+pixel left and eleven up for frame 3, using the nearby four-bar sign.
+The method scores the best example of each outline irrespective of
+its point count. These are repeated checks on two exposures of the
+same writing.
+
+| Candidate set | Forms | Sole wins for *gebrvdere* on frame 4 | On frame 3 |
+| --- | ---: | ---: | ---: |
+| Project German lexicon | 17,319 | 4/4 | 3/4 |
+| de-1500s corpus | 23,416 | 4/4 | 2/4 |
+| Combined | 30,377 | 4/4 | 2/4 |
+| Combined without 1609 group 33 in the reference images | 30,377 | 3/4 | 2/4 |
+
+Group 33 contains the very sequence *brvder* proposed for positions
+3–8. Removing that group still leaves five wins. In the full combined
+test the other winners on frame 3 are *gebrvehet* and *gemildert*.
+Shifting the crops one pixel in each cardinal direction gives 13/16
+wins on frame 4 and 6/16 on frame 3.
+
+The direct bracket versus box check favors the right bracket of r
+at position 4 in all eight comparisons, and the box of e at position
+7 in all eight. The contested position 8 favors the bracket in six.
+**Position 9 also favors the bracket in five**, though the proposed
+final e needs a box. This loss of discrimination at the cramped
+right edge and the uncertain point count at 8 prevent a firm reading.

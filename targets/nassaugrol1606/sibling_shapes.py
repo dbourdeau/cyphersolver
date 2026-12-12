@@ -1,10 +1,11 @@
-"""Rank postscript readings from 1609 glyph images. Pass the S 995 JPEG folder."""
+"""Rank selected readings from 1609 glyph images. Pass the S 995 JPEG folder."""
 
 import sys
 from pathlib import Path
 from hashlib import sha256
 import numpy as np
 from PIL import Image
+from opening_check import words
 from replay_frame04 import DIRECTORY, read_tsv
 
 sys.path.insert(0, str(DIRECTORY.parent.parent))
@@ -134,6 +135,37 @@ def rank(sim, letters, pool):
     )
 
 
+def opening(images, train, letters, groups, th, pools):
+    # The right margin moves less than the postscript between the two exposures.
+    band = (829, 832, [1880, 1889, 1899, 1909, 1917, 1927, 1937, 1946, 1953, 1964])
+    keep = groups != 33
+    reduced = "".join(c for c, ok in zip(letters, keep) if ok)
+    for fr, dx, dy in [(4, 0, 0), (3, -1, -11)]:
+        sims = features(images[fr], band, th, dx, dy) @ train.T
+        print(
+            "74",
+            th,
+            fr,
+            "lexicon, period, union",
+            *[rank(sims, letters, p) for p in pools],
+        )
+        print("74 without 33", rank(sims[:, keep], reduced, pools[-1]))
+
+        # Compare the right bracket needed for r with a closed box.
+        def best(c):
+            return sims[:, [key[l] == key[c] for l in letters]].max(axis=1)
+
+        print(
+            "74 bracket minus box at 4,7,8,9",
+            (best("r") - best("e"))[[3, 6, 7, 8]].round(4).tolist(),
+        )
+        shifted = 0
+        for i, j in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+            alt = features(images[fr], band, th, dx + i, dy + j)
+            shifted += rank(alt @ train.T, letters, pools[-1])[0] == ["gebrvdere"]
+        print("74 shifted", shifted, "of 4")
+
+
 def main(folder):
     images = {}
     for n, h in HASHES.items():
@@ -145,6 +177,10 @@ def main(folder):
         corpora.text(lm.registry()[0]["de-1500s"]["sources"]), "early"
     ).replace("u", "v")
     vocab = set(text.split())
+    lex = {w.replace("u", "v").replace("j", "i") for w in words if len(w) == 9}
+    period = {w for w in vocab if len(w) == 9}
+    nine = [sorted(p) for p in (lex, period, lex | period)]
+    print("nine-letter pools", [len(p) for p in nine])
     pools = {
         65: sorted({w[:15] for w in vocab if len(w) >= 15}),
         67: sorted(w for w in vocab if len(w) == 9 and w.endswith("en")),
@@ -169,6 +205,7 @@ def main(folder):
             "letter",
             sum(c == d for c, d in zip(letters, predicted)),
         )
+        opening(images, train, letters, groups, th, nine)
         for n, band in targets.items():
             for fr, dx, dy in [(4, 0, 0), (3, -4, -13)] if n >= 65 else [(4, 0, 0)]:
                 test = features(images[fr], band, th, dx, dy)

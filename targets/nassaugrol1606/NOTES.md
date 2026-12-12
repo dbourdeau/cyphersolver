@@ -91,3 +91,10 @@ search, permutations and damaged control. No transcription change.
 [Sample 78 and the 1609 comparison](winter.md#b13-before-the-february-date)
 give a possible second use of abbreviated titles. The open middle mark
 could also be a null. No 1606 symbol has been discarded.
+
+## 12 December 2026 · The word after four
+
+[Sample 74](frame04-reading.md#sample-74-after-the-four-bars) now has
+a contextual translation. The comparison with the 1609 images favors
+*Gebrüdere* in six of eight combined searches. Two final outlines
+remain hard to separate. The strict transcription is unchanged.

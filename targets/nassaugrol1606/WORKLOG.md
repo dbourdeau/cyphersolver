@@ -28,3 +28,4 @@
 - 2026-12-12 — Compared the 31/21 December date on frame 11 with frame 7 and the printed 20/10 in letter CCCLVI. Checked P02–04 against the numeral table. No reliable sequence or calendar conversion.
 - 2026-12-12 — Compared B13 with sample 54 and the null table. Added sample 78 and indexed three B15 marks. Checked the 1609 signs between 25 and 26 and after rathe. Kept S.L. and S.F.L. conjectural.
 - 2026-12-12 — Compared 1606 samples 1, 2, 65 and 67 with 72 crops from the numbered 1609 letter. The proposed siege term wins the prefix search across both images, but cell 3 still favors the copied corner. No consistent verb. See sibling_shapes.py and postscript-65.md.
+- 2026-12-12 — Compared sample 74 with 30,377 nine-letter forms, withheld 1609 group 33 and shifted both crops. Checked earlier Nassau usage. Added “possibly brothers” without changing the box at 8 or assigning the preceding dots.
