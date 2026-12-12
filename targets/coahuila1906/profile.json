@@ -154,6 +154,15 @@
       ],
       "what": "Senate exhibits cited in issue #1146 checked by one AI reader (Claude, AI agent, for Daniel Bourdeau): HathiTrust full-text search answered with a Cloudflare bot check (HTTP 403, not used); archive.org affairsmexicank01affagoog read through its OCR text (page images refused by the proxy). Vol. 2 p. 1004 exhibits 23 (21 June 1906, 'Roman Galan is making him trouble') and 25 (23 June, 'take Indians from camp by Galan and Bentley'); p. 1024 exhibit 193 (26 June, Ludlow to 'Roman Galan, Musquiz'); p. 1006 prints T35 with the same groups and 'brought suit'. Supports the identification; reading stays probable, counts and class unchanged; NARA 'bought suit' not checked (image host did not answer).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Issue #1921 (ajbeling): AI agents compared T35 and T36 in full (179 of 411 coded groups; frames 0505-0506) with the transcription, read blind first; agree on every group, the two doubtful groups (10? and 70?) and the clear text. The 70 in T35 documento looks erased on the frame (reading.md note added: then d-o-c-u-m, no doubled o). No digit, key or count change; read in part, K1 partial unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -199,6 +208,13 @@
         "note": "T35 'aomang' (to) 'any' identified as Román Galán (issue #1146), applied as 'a Román Galán y'; \"OpenAI Codex (GPT-6.2 Astra, Ultra), archival comparison and proposed reading. Willy Nilsson (@WillyNilsson), project initiator and submission coordinator\"",
         "date": "2026-12-01",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1146"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "AI agents compared the passage with the images; no person checked the images. T35 and T36 in full (179 of 411 coded groups; NARA M862 roll 342 frames 0505-0506), transcribed blind before opening the repository text and deciphered with key.tsv; agrees on every group and the clear text; the 70 in T35 documento looks erased",
+        "date": "2026-12-11",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1921"
       }
     ],
     "key_file": "key.tsv",

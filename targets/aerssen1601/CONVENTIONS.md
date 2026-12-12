@@ -50,7 +50,8 @@ e^=nu 23=a 48=ri? 33=do?
 ## Final 1601 labels and repository grades (4 October 2026)
 Historical updates above record the research sequence; the old instruction to withhold list A no longer applies.
 Use qF for the foot-barred po-sign in 25 May and 30 April A10/A16; qT for the through-stroked qui-sign in 11 May.
-Keep q^ (po) distinct: no general merger of q glyphs. The corrected 25 May Queen code is plain 42, not 42'.
+Keep q^ (po) distinct: no general merger of q glyphs. The corrected 25 May Queen code is plain 42, not 42' (two AI readings of issue #1908 see a tick on the scan; undecided, see NOTES Transcription doubts).
+The 25 May po-sign has both the bar above and the foot bar (read by issue #1908); labelled qF.
 The supplied visual corrections are accepted from recount_listA.md; no fresh image inspection is claimed here.
 Repository H = primary key, C = known-plaintext letter, M = uncertain, I = inferred.
 There is no primary key sheet here: attested values are C; theta and minority alternatives remain M.

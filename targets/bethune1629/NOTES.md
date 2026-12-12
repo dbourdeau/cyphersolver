@@ -86,7 +86,7 @@ letter partly deciphered (59 mapped symbols, 11 unidentified; f53v transcribed i
 
 ## Remaining gaps
 
-- f53r-f53v: about 11 unidentified sign types and the [?] groups in his readable text - blocker: no-key-material; the interlinear decipherment covers only part of f53r and his key gives these signs no value.
+- f53r-f53v: about 11 unidentified sign types and the bracketed letters (s, d, b, esta, non, ma, x) and [?] groups on f53r in his readable text - blocker: no-key-material; the interlinear decipherment covers only part of f53r and his key gives these signs no value.
 
 ## Escalation
 
@@ -104,3 +104,7 @@ The full-texts check (`docs/_texts.py`) reported "no decryption file" for George
 only as the reading. It is now also listed as the entry's decryption. No text was changed and nothing was re-deciphered here.
 His report status: 1/2 pages transcribed; 1 more in part; Partly deciphered. Still open: the transcription of the cipher itself, which is not in the
 PDF or in this folder; it has been requested from George Lasry (`research/reading_audit/TRANSCRIPTIONS_WANTED.md`).
+
+## Verification of 11 Dec 2026 (issue #1899, ajbeling)
+
+One AI reader, blind, no person checked the images. Compared rows 4-8 of the lower cipher block of f. 53r (the rows without interlinear, about 110 of the 177 elements of f. 53r; the interlined rows looked at, not re-deciphered; f. 53v not checked): every sign with a key value gives Lasry's letter and no key value is contradicted. Brackets: in Lasry's readable text the bracketed letters on f. 53r (s, d, b, esta, non, ma, x) stand on signs his key leaves unidentified, each occurring once on the page. They are probable guesses from the sense, not read values and not restored gaps in the cipher. "encor[e]s": the sign between "encor" and "s" is the key's c (the same sign as in "encor" and "touchent"), so the [e] is not a missing letter; either the writer slipped or that sign also stands for e (read as encores). Lasry's files are untouched. Open for the maintainers: whether fraction_read (0.954, measured with the bracketed letters counted as read) should be remeasured counting them as holes; the class is already read in part, so it would not change. The 0.954 is left as it is.

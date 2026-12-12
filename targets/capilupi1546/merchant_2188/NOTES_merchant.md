@@ -1,6 +1,6 @@
 # capilupi2188: Camillo Capilupi to Ferrante Gonzaga, 'Bolduch', 11 Dec 1545, system Y (catalogue 2188)
 
-Status: read in part. 195 of 211 cipher words sure (92.4%) on Pass-2 digits, 191 (90.5%) on Pass-1. Below the 95% bar. Key not ours: the frozen system Y key of `../capilupi1546/` (`dudout/KEY-1555.json`), used unchanged. Folder name is a proposal; the maintainer may prefer to file this under `capilupi1545` (sister letters) or `capilupi1546` (one key, one entry).
+Status: read in part. 198 of 211 cipher words sure (93.8%) on Pass-2 digits, 194 (91.9%) on Pass-1 (11 Dec 2026: `comunichi` and `gran male` moved to sure, issue #1650; was 195 / 92.4% and 191 / 90.5%). Below the 95% bar. Key not ours: the frozen system Y key of `../capilupi1546/` (`dudout/KEY-1555.json`), used unchanged. Folder name is a proposal; the maintainer may prefer to file this under `capilupi1545` (sister letters) or `capilupi1546` (one key, one entry).
 
 Worked 10 Dec 2026 by Jason Alan Merchant (Houston, TX) with AI agents: Gemini (Google) made the digit transcription and the image re-check; Claude Opus 5.5 (Anthropic) did the decoding, the measures, the reading and the counts. No human palaeographer has checked it.
 
@@ -28,7 +28,7 @@ Script and lexicon: `../capilupi1546/dudout/measure_1555.py`, `lexicon_1555.txt`
 
 ## Reading and counts
 
-`reading.md`. Totals: 211 cipher words, 195 sure, 1 probable, 14 restored, 1 unresolved. The held-out 46r-46v have 49 words: 45 sure, 4 restored, each a single digit.
+`reading.md`. Totals: 211 cipher words, 198 sure, 1 probable, 12 restored, 0 unresolved (11 Dec 2026; before: 195, 1, 14, 1). On the unchanged Pass-1 digits 194 sure (91.9%); the three words `comunichi` and `gran male` (2) read on the key's codes by a split other than longest-first (see `reading.md` Notes). The held-out 46r-46v have 49 words: 45 sure, 4 restored, each a single digit.
 
 Short sense, for orientation only: 44r-44v report a talk with the papal nuncio about Ferrante's hold on the priory of Barletta, the Pope, "la cosa di Parma", the Spaniards and "la disuasione di Milano". 46r: the nuncio hinted that "il titolo" might stay with Ferrante (*a la Signoria Vostra*) while the prior gets a pension until the Pope gives him other compensation. 46v: someone has spoken of Ferrante to the Emperor and finds a person well disposed toward him. The clear text before it suggests Mons.r de Ry is the one well disposed; the cipher does not say which person is meant.
 
@@ -49,7 +49,7 @@ Gemini reports web searches (10 Dec 2026) on Capilupi with Bolduch, Dandino, Bar
 ## Remaining gaps
 
 - A blind second transcription of 46r-46v by someone who has not seen the key or the decode.
-- 44v `‹cotzichi›` (44v_03 d20-39, re-checked as written) and the reading *[s]et* at 44v_01.
+- The reading *[s]et* at 44v_01. (44v_03 `cotzichi` is now `comunichi` and 44v_06 `gra[n] [m]ale` is `gran male`, 11 Dec 2026: 79 2 1 51 3 0 79 8 39 0 and 49 7 6 3 1 6 17 4 with the frozen key, a split other than longest-first.)
 - Clear passages (`clear_text_gemini.md`) not checked against the image by a second reader.
 - Prior art: a check of the published Capilupi and Gonzaga correspondence (e.g. Chiesi) by someone with library access.
 

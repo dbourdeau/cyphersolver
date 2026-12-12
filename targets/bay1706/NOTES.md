@@ -12,7 +12,7 @@ MNL OL G15 Caps. D. Fasc. 81. 5, 2 pp., DECODE R478 ("Non-decrypted", homophonic
 Hungarian two-digit syllabary with a place/person nomenclator 149–293 and nulls 15–19, 200, 300, Ψ, +). DECODE never
 linked the key to the letter. Found by decrypting R478 with each of the 94 G15 key transcriptions
 (`score_keys.py`, Hungarian 4-gram score): R609 came first at once (R561, an earlier issue of the same table, second).
-The key reads the letter unchanged. 414 cipher groups; 413 have a key value; one group (50, once) is
+The key reads the letter unchanged. 415 cipher groups; 414 have a key value; one group (50, once) is
 absent from R609 and reads *ba* from context (*barát*). Measured with `decode.py`: every group gives Hungarian in
 context except about ten in the passage *tolmácsot ha az ha az tizéntee s. asséraltadé ö* (p. 2, l. 5–6), whose
 letters are all read but whose sense is uncertain (2.4 %). Reading rate ≈ 97.6 % of groups.
@@ -73,6 +73,8 @@ heading, so the gist is not scored with it) and the gist `texts/R478_en.md`; lan
 - Retry: all images re-read line by line against DECODE's transcription.
 
 ## Corrections
+
+- **11 Dec 2026 (verification report, issue #1917, ajbeling with AI agents).** Two transcription errors inherited from DECODE's 2020 transcription (AJ) in `R478_transcription.txt`, found by reading cipher lines 1-5 of p. 1 from the image before the repository text: cipher line 3, second group `24` -> `28` (with 24 the line decrypted "vannymint"; with 28 it reads *van az mint*, "itt vagyon. Az mint expiscálhattam"), and cipher line 4 lacked an `86` after `60 23 7` (o-ly-a, now o-ly-a-t, *olyat mondottak*). The two corrections are made from the report's reading and from the key (both fit the sense and the normalised reading above); the image was not re-opened here, and no person checked the images. `R478_read.txt` regenerated with `decode.py`; the count is now 415 cipher groups (414 with a key value), about 405 read as sense (97.6%). The normalised Hungarian and the English reading are unchanged. The DECODE record R478 still carries the 2020 transcription; the corrected groups are queued for DECODE.
 
 - **30 Sept 2026 (reported while quotations were pulled for Lasry's list).** The normalised Hungarian above and on
   the page had drifted from `R478_read.txt` in five places. Each was checked group by group against the R609 values

@@ -396,8 +396,9 @@ value, glossed word-signs counted) is unchanged. Remaining gaps gains a line for
 slipped figures, which the count now treats as holes; they were already flagged in `reading.md` and under "Not done / open".
 
 ## Remaining gaps
+- f. 239 line 2, the word-sign labelled gne (one AI reader of issue #1909 read gm) - blocker: no-key-material; an open word-sign, label not changed
 - word-signs X, gla, gna, pe, pu, e, H, L, Ne, qua and the numbers 180, 215?, 900 (16 of 482 non-null tokens) - blocker: no-key-material; the whole volume was swept and holds no other letter in this key; the key sheet and 500 Colbert 402 are not available, and the LM ranking only narrows classes
-- words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself
+- words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces (f. 239, line 3: the sign read 8? is a closed inverted triangle, unlike this hand's 8, nearest 7; 7 and 8 are both b in key_v4, so the letters are the same; issue #1909) and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself
 - f. 366, lines 1-2 (probably this key; 24 tokens in all, line 3 reads escri) - blocker: too-short; the decoded strings are not French, probably names in the king's spelling, with no context to fix them
 
 ## Escalation

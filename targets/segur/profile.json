@@ -285,7 +285,8 @@
    ],
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), each letter separately from the bold runs of its own section of reading.md (clear French, the English translation and f. 366 left out). Holes: unidentified word-signs in braces, words marked [?], letters supplied in [ ], and the unread stretches marked with an ellipsis inside a cipher run. f. 233 68 words 9 unread; f. 239 24 words 7 unread (pieces, with its slipped 66, among them: the one-digit-slip rule needs the surviving period key); f. 288v 74 words 17 unread. The recorded 0.984 for each letter was one whole-file figure. Result: read share 0.984 -> f233 0.868, f239 0.708, f288v 0.770 (133/166 over the three); all three letters and the target move from read to read in part; fraction_read by tokens (466/482, glossed word-signs counted) unchanged.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-11", "kind": "verification", "what": "Issue #1909 (ajbeling, AI agents): f. 239 compared with the Gallica image; 77 tokens agree token for token apart from one or two; the sign read 8? on line 3 is a closed inverted triangle (7 and 8 are both b in key_v4, so the reading pie[c]es is unaffected); gne vs gm noted as an open word-sign label. A comment line added to ct_239.txt, NOTES gaps extended; no reading, key or count change.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -346,7 +347,8 @@
     "date": "2024-10-15",
     "source": "private communications, 25 Sept and Oct 2026",
     "published": false
-   }
+   },
+   {"who": "ajbeling", "role": "verification", "note": "AI agents compared the passage with the images; no person checked the images. Covers the cipher of f. 239 only (77 tokens, ark btv1b10035574w canvas 263; ff. 233 and 288v not checked): f. 239 transcribed from the Gallica image before opening the repository, line 3 read blind by a second AI agent; agrees with ct_239.txt except one sign shape (8?) and one word-sign label (gne/gm).", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1909"}
   ],
   "fraction_read_method": "measured",
   "fraction_read_source": "validation.tsv (mk_validation.py, ff. 233/239/288v with key_v4.json): 482 non-null tokens, 466 with a value, 16 unread word-signs and numbers (X, gla, gna, pe, pu, e, H, L, Ne, qua, 180, 215?, 900); glossed word-signs counted with their gloss.",

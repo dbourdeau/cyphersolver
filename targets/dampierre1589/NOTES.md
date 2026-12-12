@@ -17,7 +17,7 @@ This result is George Lasry's, obtained with ChatGPT Astra 6 and Anthropic Opus 
 - Date: 5 November 1589
 - Key: 39 symbols: 33 letter signs, 6 in nomenclature.
 - Ciphertext: 67 elements, 67 identified (100.0%).
-- Contents: Dampierre reports news of the King of Navarre’s army and says the legates will arrive too late; the cipher ends with advice and instructions.
+- Contents: Dampierre reports news of the King of Navarre’s army and says the legates will arrive too late; he will not move without the Duke’s advice and command.
 - Method category (our classification): key recovered based on adjacent plaintext; extent: complete
 
 ## His entry, as sent (excerpts and translations)
@@ -27,7 +27,7 @@ Quoted from the report; line breaks as extracted from the PDF.
 ```text
 Français 3414 — Dampierre, ff125r–125v
 Contents: Dampierre reports news of the King of Navarre’s army and says the legates will arrive too late; the
-cipher ends with advice and instructions.
+he will not move without the Duke’s advice and command.
 2/2 pages transcribed; Deciphered
 Ciphertext-only: No
 Sender: Dampierre
@@ -43,8 +43,8 @@ f125r, complete first paragraph: three cipher rows with surrounding cleartext
 f125r, complete closing, date and signature (cleartext)
 Vous verrez, Monseigneur, par les nouvelles que vous envoye monsieur de Launay l'estat de l'armée du
 Roy de Navarre. Les legats viendront trop tart je sera icy d'ou je n'y bougeray sans vostre aduis et
-commandement. Si tost que nous aurons plus de nouvelles nous ne fauldrons de vous en mander, sur
-ce je prie Dieu. Monseigneur, qu'il vous donne en santé heureuse et longue vie. Ce 5 de Novembre
+commandement. Si tost que nous aurons plus de nouvelles nous ne faudrons de vous en mander, sur
+ce je prie Dieu. Monseigneur, qu'il vous doint en santé heureuse et longue vie. Ce 5 de Novembre
 1589. Vostre bien humble et affectionné serviteur Dampierre
 Translation
 You will see, Monseigneur, from the news Monsieur de Launay sends you, the state of the King of Navarre’s
@@ -75,6 +75,8 @@ and devoted servant, Dampierre.
 ## Notes and corrections
 
 Fr. 3414 is Gallica ark btv1b525187326; the letter is image 261.
+
+Verification of 11 Dec 2026 (issue #1895, ajbeling; AI agent, no person checked the images): the whole cipher of f. 125r (67 elements) was transcribed blind and deciphered with Lasry's key; every element agrees, no key change; f. 125v (address) not compared. Corrections to our project text: (1) the contents line copied from Lasry's metadata ("the cipher ends with advice and instructions") now reads "he will not move without the Duke’s advice and command"; (2) the clear-text closing is corrected from the image (openapi.bnf.fr, canvas 261) from "ne fauldrons" to "ne faudrons" and from "qu'il vous donne en santé" to "qu'il vous doint en santé". Lasry's verbatim files (lasry/report/, lasry_entry.md, lasry_excerpt_reading.md) keep his spellings as filed. The interlinear "dau" versus "d'ou" question was declined: "d'ou" stands (the same sign is o elsewhere).
 
 ## George Lasry's report PDF (24 Oct 2026)
 

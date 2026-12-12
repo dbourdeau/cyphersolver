@@ -90,7 +90,8 @@
     },
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
     {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3234): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.982 (whole), 0.99 (deciphered passages); state read.", "result": "worked"}
+    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.982 (whole), 0.99 (deciphered passages); state read.", "result": "worked"},
+    {"date": "2026-12-11", "kind": "verification", "what": "Verification by ajbeling (issue #1897, AI agent, blind, no person checked the images): the first three cipher rows of the postscript on f. 103r (about 170 of 422 elements) compared with Lasry's key; all agree; four doubts (sign 3 before io, o under a blot, a cut sign in habb[i?]) none changing the sense. Notes added; no text change.", "result": "worked"}
   ],
   "outcome": {
     "class": "read",
@@ -122,6 +123,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "checked the first three cipher rows of the postscript on f. 103r (about 170 of 422 elements) against the Gallica image: an AI agent transcribed them blind to the repository text and deciphered them with Lasry's key; all agree; noted the unaccounted sign before 'io' and the blot over the o; no person checked the images",
+        "date": "2026-12-11",
+        "source": "issue #1897 (dbourdeau/cyphersolver): https://github.com/dbourdeau/cyphersolver/issues/1897"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Letter dated Paris 20 Oct 1568, addressed \"Serenma Madama\" (a duchess) - recipient could be named from the heading (likely Duchess of Mantua/Savoy etc.); dorsal note on facing page.",

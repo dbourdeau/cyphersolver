@@ -38,7 +38,7 @@ decipher it). The copies are numbered as filed (T35 ... T124 here):
 | T124 | 0513 | 27 Jul | Guajardo (Sabinas) → Ignacio E. Rivas | 11 |
 
 411 coded groups without the second copy T82. **No images here**: the frames are on the NARA catalogue (links in
-catalogue entry 758); by our own rule this folder carries text and key only.
+catalogue entry 758); by our own rule this folder carries text and key only. An outside AI reader (ajbeling, issue #1921) compared T35 and T36 in full with frames 0505-0506, read blind before opening the files, and agrees on every group and on the clear text (179 of 411 coded groups, including T36, on which K1 was fixed); one place: the 70 in T35 "documento" looks erased on the frame, no count changes. No person has checked the images. The reader did not check T53-T124, T54, the unknown 86 or the names read by sense.
 
 ## System and key (`key.tsv`)
 

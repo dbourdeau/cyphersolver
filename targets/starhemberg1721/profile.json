@@ -281,6 +281,15 @@
       "kind": "verification",
       "what": "Maintainer review (round 5) of the declared second pass (PR #1222): count_words.py re-run reproduces COUNTS_WORDS_v1.0_4Dec2026.txt; rules R1 (doubling mark), R2 (20 = q, gloss 'qui'), R3 (gloss code values applied unglossed) and R4 (24 = z, gloss 'nazione') accepted as values from the period glosses; R5 (+ = h, sense only) not accepted. Recount without R5 (pass2_units_accepted_2026-12-03.tsv): 21 Dec 6/6 and 31 May 20/21 read, 14 Jun 70/80 read in part; target stays read in part. Glosses and full-scale readings not compared with the images here (host refused from the sandbox).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Issue #1923 (ajbeling): AI agents compared c. 1r lines 14-21 of the 14 June 1721 letter (78 of 426 groups) with the Estense image, read blind; agree on all 78 groups, the glosses and the decryption; the second 21 of permissione (1r.L16) is clear, as the second pass already settled (first-pass 21? left as is). No figure, key or count change; no person checked the images.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -377,6 +386,13 @@
         "note": "diplomatic transcription of the period glosses of the three letters, full record ids, and the count in cipher words with key rules R1-R4 accepted at the 3 Dec 2026 review, with Claude (Anthropic)",
         "date": "2026-12-03",
         "source": "PR #1222"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "AI agents compared the passage with the images; no person checked the images. c. 1r lines 14-21 of the 14 June 1721 letter (78 of 426 groups) on the Estense IIIF image, transcribed blind before opening the repository text and deciphered with key.tsv, a second AI reader on the two doubtful places; agrees on all 78 groups; the second 21 of permissione confirmed clear",
+        "date": "2026-12-11",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1923"
       }
     ],
     "gaps": [

@@ -148,7 +148,8 @@
    "kind": "literature search",
    "what": "Brice Dudout's corrections (PR #1118 comment, 2 Dec 2026): TWo's comment 2 reads 'Free French section of SOE' (RF Section), not F Section; p. 11 of the Vercors bulletin no. 94 has A. Darier's note 'Lombard : celui-ci est inconnu'. Both sources were to be read first; scienceblogs.de, www.vercors-resistance.fr and web.archive.org were refused by the session's network on 3 Dec 2026, so both rest on his quotation. Applied with credit to him (decision by Daniel Bourdeau, 3 Dec 2026): TWo's credit note, the decrypt.py docstring (now 'FF Section', as the typed sheet says), the route and the NOTES Context give Cendral as the sources' identification with Darier's note beside it; prereg/PREREG.md is frozen and not edited. No key, reading or count change.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-11", "kind": "verification", "what": "Issue #1906 (ajbeling, AI agents): two blind AI readings of the cipher sheet and an independent re-implementation of K2/K1 from key.md (320 of 320 letters reproduced). One doubt recorded, RUORH position 3 O (ours) against D (both AI readings); transcription.txt not changed; with D the count would be 53/63 = 0.841. No key, reading or count change.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
@@ -244,7 +245,8 @@
     "note": "a transposition, perhaps double (via Facebook, comment 10)",
     "date": "2022-01-15",
     "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/01/14/eine-verschluesselte-nachricht-der-resistance-aus-dem-zweiten-weltkrieg/"
-   }
+   },
+   {"who": "ajbeling", "role": "verification", "note": "AI agents compared the passage with the images; no person checked the images. Covers the received message and the 1944 typed sheet: two AI readers transcribed the cipher sheet blind from the 500 x 655 px image (album_photo 4081), one re-implemented K2/K1 from key.md and reproduced decryption.txt 320 of 320; RUORH 3 read as D (doubt recorded in NOTES).", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1906"}
   ],
   "gaps": [
    {
