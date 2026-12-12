@@ -498,6 +498,20 @@
  "outcome": {
   "method": "key recovered from ciphertext-only",
   "provenance": "contributed",
+  "parts": [
+   {
+    "label": "Code 4401 and 12900 telegrams (w749, w746, w512, w513, w752)",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "codebooks reconstructed by George Lasry by cryptanalysis (page tables from TNA ADM 223/764-765); his decryptions on ww1ciphers.com applied here"
+   },
+   {
+    "label": "Code 97 telegrams (w763, w765)",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "additive 04960823457091720 recovered by Lasry on 8 Dec 2026 against the Foreign Office plaintext drafts (PAAA RZ 201/6138) of Nr. 1010 and 1012"
+   }
+  ],
   "method_basis": "The codebooks were reconstructed by George Lasry by cryptanalysis: code 4401 and code 12900 (13040 and 18470 families, page tables from TNA ADM 223/764-765); his decryptions on ww1ciphers.com are applied here. He recovered the code 97 additive 04960823457091720 on 8 Dec 2026 against the Foreign Office plaintext drafts (PAAA RZ 201/6138) of Nr. 1010 and 1012.",
   "contribution": [
    "transcription",
@@ -586,7 +600,13 @@
     "language": "de",
     "read_share": 0.821,
     "summary": "Berlin explains that Germany wants to feed the quarrel between Finland and England over the Murman coast, while sparing Sweden: the Swedes are to be told to deal with the Finns directly or through Germany, not with the help of the Entente.",
-    "note": "read_share = share of code groups the key gives a meaning (groups, not words: an estimate). The reading is the Foreign Office plaintext draft (PAAA RZ 201/6138) against which the decryption was matched; the words of the groups marked [...] in the decryption are supplied by that draft, not by the key. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1256-97 ; codebook: https://www.ww1ciphers.com/code/hat-97"
+    "note": "read_share = share of code groups the key gives a meaning (groups, not words: an estimate). The reading is the Foreign Office plaintext draft (PAAA RZ 201/6138) against which the decryption was matched; the words of the groups marked [...] in the decryption are supplied by that draft, not by the key. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1256-97 ; codebook: https://www.ww1ciphers.com/code/hat-97",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: coherent sentences. The text is the PAAA draft and the key confirms 82% of groups; the grade covers the sentence quality, not the key. Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w765",
@@ -599,7 +619,13 @@
     "language": "de",
     "read_share": 0.782,
     "summary": "Telegram No. 1010 of 26 July 1918: Berlin passes to Stockholm, for information, General von der Goltz’s report that the Finnish Government hopes for a secret military alliance with Germany and a son of the Kaiser as king, the Supreme Army Command’s answer, and Hintze’s reply that only a military convention can be concluded now and that Goltz should negotiate through the Minister.",
-    "note": "read_share = share of code groups given a meaning by the key (estimate by groups). The reading is the Foreign Office draft and clean copy (PAAA RZ 201/6138); words under the [...] groups of the decryption are supplied by it. One whole group is missing (Helsingfors). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1265-97 ; codebook: https://www.ww1ciphers.com/code/hat-97"
+    "note": "read_share = share of code groups given a meaning by the key (estimate by groups). The reading is the Foreign Office draft and clean copy (PAAA RZ 201/6138); words under the [...] groups of the decryption are supplied by it. One whole group is missing (Helsingfors). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1265-97 ; codebook: https://www.ww1ciphers.com/code/hat-97",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: coherent sentences. The text is the PAAA draft and the key confirms 79% of groups; the grade covers the sentence quality, not the key. Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w749",
@@ -612,7 +638,13 @@
     "language": "de",
     "read_share": 0.951,
     "summary": "The War Office asks the Stockholm legation to find out whether a Swedish export permit can be expected for the delivery of more coats to Finland.",
-    "note": "read_share by code groups (estimate). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1261-4401 ; codebook: https://www.ww1ciphers.com/code/4401"
+    "note": "read_share by code groups (estimate). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1261-4401 ; codebook: https://www.ww1ciphers.com/code/4401",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: the sentence is complete and coherent; one noun hole in the header. Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w746",
@@ -625,7 +657,13 @@
     "language": "de",
     "read_share": 0.971,
     "summary": "The War Office tells Steinbach that Director Bredow, delayed over his visa, is to come to Stockholm, and asks that Swedish inquiries get the same explanation.",
-    "note": "read_share by code groups (estimate). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1263-4401 ; codebook: https://www.ww1ciphers.com/code/4401"
+    "note": "read_share by code groups (estimate). Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1263-4401 ; codebook: https://www.ww1ciphers.com/code/4401",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: coherent short telegram; one doubtful word ('alten?'). Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w512",
@@ -638,7 +676,13 @@
     "language": "de",
     "read_share": 0.964,
     "summary": "The War Office asks the information office at the legation in Stockholm to report on a joint-stock company at Stymansgatan 30.",
-    "note": "read_share by code groups (estimate); the hole is in the firm name Var[...]. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r114-0417-4401 ; codebook: https://www.ww1ciphers.com/code/4401"
+    "note": "read_share by code groups (estimate); the hole is in the firm name Var[...]. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r114-0417-4401 ; codebook: https://www.ww1ciphers.com/code/4401",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: 28 groups, the sentence is coherent; the firm name Var[...] is missing. Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w513",
@@ -664,7 +708,13 @@
     "language": "de",
     "read_share": 0.974,
     "summary": "Berlin passes on a wish from the highest level that comment on the Tsar's murder stress how England and the Entente abandoned him.",
-    "note": "read_share by words of the reading over the 73 surviving groups (2 holes); the last 47 groups are lost in both copies. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1259-12900 ; codebook: https://www.ww1ciphers.com/code/12900"
+    "note": "read_share by words of the reading over the 73 surviving groups (2 holes); the last 47 groups are lost in both copies. Message: https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1259-12900 ; codebook: https://www.ww1ciphers.com/code/12900",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1886 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "note": "Read the German and English reading files against the decryption: 73 of 120 groups survive; coherent, but the last sentence is cut at a hole. Grade holds only if the maintainers accept the three open transcription points of the review (8993/8995, 4483/4485, 5582/5552)."
+    }
    },
    {
     "doc": "w735",
