@@ -1,0 +1,11 @@
+Kain 1915 frozen test: tool qualification (planted control), 12 Dec 2026, after the plan was time-stamped (DigiCert 04:12:56 GMT).
+Plant: 170-letter German sentence, 32-cell two-digit homophonic key (scripts/kain_plant.py, kain_plant_par.py, seed 7).
+Solver: scripts/kain_solve.py (simulated annealing, symbol->letter reassignment; score = 4-gram log10 probability from pg22367+pg2229+pg6498, minus W x chi-square on letter counts).
+Results (letters right of 170, best of 32 restarts unless noted):
+  hill climb, no penalty, 60 restarts: 70
+  annealing 6k iterations, W 0.3 / 1 / 3 (8 restarts): 75 / 36 / 31
+  annealing 30k, W 0.3, 6 restarts: 68
+  annealing 80k, W 0.3, 32 restarts: 98
+  annealing 200k, W 0.1 / 0.03 / 0, 32 restarts: 71 / 81 / 71
+Score check: true plaintext 4-gram score -674.7 (170 letters); first 90 letters true -352.6 vs solver output -310.5: the score prefers wrong text, so the model is not selective at this length.
+Verdict: the tool failed its plants; per the plan it was not run on the Kain ciphertext. Plan deviation to note: the plan named hill climbing with swap and reassign moves; the qualification runs used reassignment moves (annealing added). The target run remains unspent.
