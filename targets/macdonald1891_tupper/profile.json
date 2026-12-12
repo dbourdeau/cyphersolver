@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1891_tupper",
+ "title": "Sir John A. Macdonald to Sir Charles Tupper, 22 January 1891",
+ "documents": [
+  {
+   "id": "tupper-1891-01-22",
+   "read": "read",
+   "date": "22 January 1891",
+   "year": 1891,
+   "country": "Canada",
+   "route": "Sir John A. Macdonald → Sir Charles Tupper, London",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), letterbook press copy, image e008466328",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_tupper.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466328",
+    "image_quality": "poor",
+    "notes": "Whole press-copy message transcribed. See NOTES.md for the collation and doubtful words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "word_division": "kept",
+  "key_order": "alphabetical",
+  "homophones": {
+   "used": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "summary": "Robert Slater’s Telegraphic Code (1888). The sender adds +1256 to the printed plain row modulo 25,000."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment of this telegram was found in the sources listed in PRIOR_ART.md. The recipient’s copy was unavailable."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Craig Vander Galien directed the work. The named models transcribed, compared and checked the image.",
+  "models": [
+   "OpenAI GPT-6.3 Astra",
+   "Claude Opus 5.5",
+   "OpenAI GPT-6.2 Sol"
+  ],
+  "tools": [
+   "Slater 1888 page images and OCR rank index",
+   "offset sweep",
+   "replay.py"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the entire interleaved clear and coded message from the press copy.",
+   "result": "worked"
+  },
+  {
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Matthew Brown’s published Tupper telegrams fit 1234 + day. On 22 January the rule gives 1256.",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "what": "Compared the manuscript readings, checked the arithmetic against the printed codebook and kept doubtful readings marked.",
+   "result": "worked"
+  },
+  {
+   "kind": "literature search",
+   "what": "Rechecked prior readings in Cyphersolver, Undeciphered.ca, Brown’s sheet and other sources listed in PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 16 tokens, 15 types, en-modern order 4: reading -1.922 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 16,
+   "types": 15,
+   "tokens_per_type": 1.07,
+   "score": -1.922,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.922; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Matthew Brown’s published Tupper telegrams fit 1234 + day. On 22 January the rule gives 1256.",
+  "key_evidence": "Matthew Brown’s published Tupper telegrams fit 1234 + day. On 22 January the rule gives 1256.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_tupper.md: words inside ⟦⟧, with bracketed words counted as holes by replay.py.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "note": "Press-copy transcription and proposed reading under his direction."
+   },
+   {
+    "who": "brown",
+    "role": "key or decipherment used",
+    "date": "2021",
+    "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0",
+    "note": "Identified Slater’s codebook and published the correspondent’s day rule and parallel telegrams."
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "source": "https://undeciphered.ca/slater-codebook/",
+    "note": "Undeciphered.ca documents Brown’s findings and indexes related published readings."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "tupper-1891-01-22",
+    "label": "Sir John A. Macdonald to Sir Charles Tupper, 22 January 1891",
+    "transcription": "transcription_tupper.txt",
+    "decryption": "decryption_tupper.txt",
+    "reading": "reading_tupper.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 16,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": false,
+    "summary": "Macdonald tells Tupper about Blaine’s unofficial statement and an offer to negotiate through the Imperial Government."
+   }
+  ],
+  "notes": "OpenAI GPT-6.3 Astra made the initial transcriptions, offset searches and readings. Claude Opus 5.5 collated the press copies and printed codebook rows and tested the offsets. OpenAI GPT-6.2 Sol re-read the disputed Tupper and Van Horne groups and all nine Pope groups, then checked sources and packaged the readings. The second reader had six proposed spellings in view. Craig Vander Galien directed the work. The image checks were performed by the named models."
+ }
+}
