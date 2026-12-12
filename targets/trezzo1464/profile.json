@@ -209,6 +209,12 @@
    ],
    "what": "Sign plate trezzo1464-2511 (dudout/sign_check_2511/, PR #994): Brice Dudout chose blind, for ten boxed signs of f. 392 (Gallica view 393), the closest of the shapes cut elsewhere in the same hand (view 393 and f. 283r, view 284), no value or reading shown; rule REGLE-SELECTION.md with scripts/items.json hashed before the vignettes and the answers (sha256 5e54bd8f..., items e14ddd83...); controls 3 of 3 (392.11 #1 t, 392.11 #7 oto, 392.13 #19 qa). c392.txt confirmed at 7 places (p7 at 392.06 #26 and 392.07 #15, hr at 392.10 #27 and 392.13 #21, 4e at 392.04 #3 and 392.06 #20, long r at 392.10 #20); delta-u, not delta-tilde, at 392.07 #10 and 392.09 #14; 392.10 #14 answered 'none / other shape' with no remark, so c392's L^a there is doubtful (the description 'an L with a caret above' is the model's, not the reader's). Proposed recoding in dudout/c392-planche-2511.patch, not applied to c392.txt (arya1515's transcription). With h = qu where the next signs spell quest-/quell-, five new fragments, all probable as they rest on sense: electione, questo, (c)ontent-, quelle, quella; fragments 8 -> 13 of roughly 120 words, no sentence. f. 392 stays decoded, not read; class and method unchanged. Integration review of PR #994 matched the 9 hashes, read every answer through the key and checked the places in c392.txt; Gallica views and the contributor's own transcription not checked. Model roles not stated by the contributor; recorded from the files.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Found the period key sheet for this system in Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981, 26 Aug 1460, 'Zifra novissima cum Antonio de Trezo'); all 24 values first compared with key_full_v1.json agree; of the signs whose labels can be matched, 59 agree, 15 are compatible and 3 differ (ar = en, delta = id, 4^ = us; cremona_key_f101v.md). Three AI readings of a small image; f. 392 not yet decoded with it.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -255,6 +261,11 @@
     "role": "solution",
     "date": "2026-11-14",
     "note": "f. 392 and the sibling letter ff. 283r-284r transcribed; key rebuilt from the sibling and its contemporary translation; f. 392 decoded in fragments; targets/trezzo1464/"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "note": "period key sheet Albertoni 97 f. 101v matched to the rebuilt key, with AI agents (Claude Opus 5.5), 12 Dec 2026"
    }
   ],
   "texts": [
@@ -271,6 +282,7 @@
     "note": "Italian fragments only ('restitutione', 'quali hanno effecto', 'desiderio essere', 'alcuno che', 'amici'); no sentence holds."
    }
   ],
-  "key_file": "key_full_v1.json"
+  "key_file": "key_full_v1.json",
+  "key_evidence": "Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981), the chancery's key for Antonio da Trezzo of 26 Aug 1460: of the key's signs that can be matched to the sheet, 59 agree with the key rebuilt from the 16 July 1464 letter and its translation, 15 are compatible and 3 differ (cremona_key_f101v.md)."
  }
 }

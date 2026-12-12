@@ -133,3 +133,16 @@ Corrections to the contributor's files (made here, not in his files):
    seen as δ^u, so 3 others.
 
 Not checked by the project: the boxed signs against the Gallica views, and the contributor's own transcription.
+
+## 12 Dec 2026: a period key sheet (Andrew Beling, with AI agents; read by three AI readers, two of them blind; no person has checked it)
+- Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981): "Zifra novissima cum Antonio de Trezo, sibi missa
+  ex castro Neapolim die xxvi augusti 1460". All 24 of its values compared with `key_full_v1.json` agree (syllables 2 ac,
+  7 af, 8 al, 1 am, 4o ar, 4l at, 4ll ep, 4π er, 4e es, 4a et, xδ ic, δπ in; words t che, E como, L qu(a), Lu per(che),
+  L^a sua, L^u la S.V.; letters o a, oto o, -o c). Table and caveats in `cremona_key_f101v.md`. The key rebuilt from the
+  16 July 1464 letter now has evidence from outside the texts it was built from.
+- A wider comparison (cold check, 12 Dec 2026) of the signs whose labels can be matched to the sheet: 59 agree, 15 are
+  compatible within the image's resolution or the label's range, 3 differ: `ar` = en (43) in the key, where the sheet has
+  `ar` = ug and writes en as a 4-form; `δ` = id (8), where the plain delta on the sheet is ib; `4^` = us (weight 1). Letter
+  labels that lump shapes (`p`, `o-`, `o~`) are not comparable. Table in `cremona_key_f101v.md`.
+- Not done: the sheet settled on a better image; f. 392 decoded with the full sheet under a test written down first.
+  Class and method unchanged.
