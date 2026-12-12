@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> The [latest June trial](R9610_lodi.txt) includes [Lodi and Knin](lodi.md), [Bergamo](bergamo.md), [the Ottoman envoy](envoy.md) and [the transit guarantee](banisio.md). It keeps both jewel and election amounts open. The original comparison below documents the earlier stage.
+
 RAH Salazar 9/24, f. 133v, [DECODE R9610](https://de-crypt.org/decrypt-web/RecordsView/9610),
 image P2 left. The public thumbnail does not resolve individual signs.
 DECODE returned an insufficient-permissions notice for the full image.

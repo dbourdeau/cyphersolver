@@ -690,3 +690,10 @@ the two door-watch lines and proposes Montmorenci on 134r.3.
 The recurrent cavall- stem links May and June. The new division puts
 cient with the preceding sentence. Sanuto XXXIII cols. 272–273
 disagree with the cipher's reported departure date. Keep fol open.
+
+## Lodi and the news from Knin, 13 December 2026
+
+[Sign checks and competing reports](r9610/lodi.md) by minimumnz with OpenAI Codex GPT-6.
+At 132v.15 reading Z as d twice yields de la perdida de Lodi.
+The 134r.4 departure and the 2 June report in Sanuto support the
+chronology. The 133v.20 range remains open because of R9635.
