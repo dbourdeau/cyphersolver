@@ -161,9 +161,68 @@ among those three. The signs alone do not select it. The adjacent ink at x=1474�
 
 There is a further possible pair of fillers on B15. In frame 4
 x=1498–1535, y=1103–1119, a shallow curve and a double arch separate
-probable *entschleisen* and *mitteler Zeit*. Compare rows 14 and 4
+sample 22 and probable *mitteler Zeit*. Compare rows 14 and 4
 of *Nullen*. The arch has two lobes within about one ordinary cell
-width. The earlier cup between *begeben* and *entschleisen* at
+width. The earlier cup between *begeben* and sample 22 at
 x=1377–1387 also resembles row 14, but a cup can encode f, p or z.
 The index retains all three marks. The null table alone cannot
 justify removing cups from the 1606 text.
+
+## A decision about the journey?
+
+B15 sample 22 admits **entschlossen** (“resolved”) as well as the earlier
+*entschleisen* (possibly “to resolve”). The distinction matters for the
+timing of the decision. The auxiliary and the punctuation are uncertain.
+I would leave open whether the writer has already made up his mind.
+
+### What changed on the page
+
+On [frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+inspect x=1438–1497, y=1099–1120 at native resolution. Frame 3 is covered
+here. The earlier copy treated cells 8 and 9 as bare. Run
+`python3 winter_check.py --frame /path/to/s995/00004.jpg` to compare
+their interiors.
+
+- Cell 8 is a box. Read across the middle three rows and average each
+  column, taking the integer part. At x=1451–1457, y=1107–1109 the
+  values are 23, 92, 168, **69**, 53, 12, 150. Ink extends two pixels
+  left of the darkest part of the right wall. The corresponding middle
+  values in the two e boxes of this run are 182 and 169. The o of
+  *Grol* gives 144. The trace at 8 could be a point joined to the
+  right wall or simply a thick wall.
+- Cell 9 is a lower-right corner. Using the same comparison as for
+  *Frost* above, the contrast at (1463,1112) is **113** (32–122).
+  This falls between the central readings for the two s signs in
+  *reise*. The projection touches the foot. Moving the anchor left
+  can bring the window near the previous box. Cell 10, already open,
+  gives −4 (−4–39) at (1471,1112). It too would need a point for
+  *entschlossen*. The light trace beside its upright is closer to
+  the stroke than the central measurement window.
+
+I reopen the two point counts, retaining both outlines. Cells 8–10
+would have counts 1,1,1 for *oss* or 0,0,1 for *eis*. The sequence
+*ies* still conflicts with both outlines at 8 and 9. The handwriting
+near the end of B14 could include *habe*, but too much of the syntax
+is uncertain to use that as a deciding vote.
+
+### Comparison with the writer's other letters
+
+Run `python3 nassau_words.py /path/to/archivesoucorres02groe_djvu.txt`
+with the [volume OCR](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe_djvu.txt).
+The search considers single tokens and concatenated adjacent pairs,
+folds u to v and repeats with all point counts withheld. The counts
+below join words hyphenated across lines. Leaving breaks intact splits
+one *verhinderen* and one *begeben*. I checked the cited printed pages.
+
+| Sample | Matches retaining recorded points | Comparison |
+| --- | --- | --- |
+| B14 58 | verhinderen × 5 | Letter CCCXV, [p. 279](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=449), has *leichtlich zu verhinderen*. [P. 280](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=450) has *leichtlich hette verhindern können*. Neither identifies the obstacle here. |
+| B15 19 | begeben × 43 | The Groningen extract of 10 January on [p. 278](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=448) has *mich zu begeben* in a journey to an assembly. Outlines alone also admit *begeven* × 4. |
+| B15 22 | entschlossen × 1 | Letter CCI of 19 June 1600, [p. 14](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=184), prints *ist entschlossen* about another person. The word also wins with all points withheld. Neither spelling of the proposed infinitive occurs as a match. |
+| B15 23 | mittelerzeit × 4 | A separate March extract **above** CCCXV on [p. 279](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=449) has *verhinderen und mittelerzeit*. The two words are further apart at Grol. |
+
+The printed compound makes a word division after *mitteler* optional.
+This comparison prompted the second look at the image, so it is not
+an independent confirmation of the new dot counts. The printed volume
+is a limited vocabulary sample and the marks separating the runs
+remain unassigned.

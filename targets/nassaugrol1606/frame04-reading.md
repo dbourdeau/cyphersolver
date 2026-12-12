@@ -160,20 +160,18 @@ Two readers found *begeben* in the continuous run at x≈1305,
 y≈1100. In the native crop (x=1298–1390, y=1083–1124),
 its final arch has a compact interior point below
 the top bar. The replay now reads that sign as n,
-completing *begeben* under the lower grid. The following outlines support *entschleisen* (modern
-*entschließen*), with **ei** and a single internal **s** in the
-proposed spelling. All twelve positions admit `entschleisen`
-under the lower grid. Reading `entschliesen` with modern
-letter order and one s would conflict at positions eight
-and nine. Both outlines are clear in frame 4. The first
-is a bare box for e, and the second is a lower-right
-corner for i. In the native crop x=1372–1506,
+completing *begeben* under the lower grid. The next twelve outlines admit *entschlossen*
+(“resolved”) or *entschleisen* (possibly modern *entschließen*).
+The [B15 comparison](winter.md#a-decision-about-the-journey)
+reopens the point counts of the box and corner at 8–9. The order
+of outlines still excludes *entschliesen* with **ie**.
+In the native crop x=1372–1506,
 y=1089–1127, the final arch has a distinct mark
 between its uprights. The arch near the start has
 darker ink attached to its top bar and no similarly
 clear point. The replay records final n and leaves
 the earlier n provisional. Between the final arch
-of *begeben* and the opening box of *entschleisen*,
+of *begeben* and the opening box of sample 22,
 the close crop (x=1363–1395, y=1094–1120) shows two
 short strokes with a faint curve between their feet.
 They could form a single open-top cell, but the
@@ -184,7 +182,7 @@ mark remains unassigned.
 Farther right in the same line, the twelve signs at x=1542–1662,
 y=1107–1119 in frame 4 give `mi{akt}{akt}eler{fpz}ei{akt}`.
 The bar and corners preserve the full outline sequence for
-*mitteler Zeit* (“in the meantime”), with the inferred word break
+*mitteler Zeit* (“in the meantime”), with a possible word break
 after r. The three upper-left corners and the open-top cell
 would each need two points for that reading. The crop does
 not resolve those counts, so the phrase remains provisional.
@@ -1210,7 +1208,7 @@ At the right end of the *verhinderen* line, clear *zu*
 stands immediately before the line break (frame 4
 x≈1910, y≈1104). It leads into the run beginning
 *begeben*, followed without an obvious break by the
-candidate *entschleisen*. The nearby clear word may be
+candidate *entschlossen* or *entschleisen*. The nearby clear word may be
 *mich* (x≈1876, y≈1101). Together these fragments support
 a construction with *sich begeben* (“set out”) and
 *entschließen* (“resolve”). The manuscript still leaves

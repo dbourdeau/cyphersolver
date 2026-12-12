@@ -38,3 +38,4 @@
 - 2026-12-12 — Tested sample 77 alone and with the following cup against both German collections. Registered the interior patches on frames 3 and 4. Neither knien nor Adienz has adequate point evidence. Kept both out of the translation.
 - 2026-12-12 — Verified CCCIV on printed pp. 217, 220 and 221. Compared both departure windows in the volume and two DTA collections using camp_words.py. Proposed camp in the dateline and retained K and gie.
 - 2026-12-12 — Tested hie after K against CCCXXII p. 320 and five neighboring signs. The faint trace stays weaker than both h controls across nine patch placements on each exposure. Kept gie unresolved.
+- 2026-12-12 — Checked B14–15 against printed pp. 14 and 278–280. Compared single tokens and adjacent pairs with and without dots and line joins. Reopened 22.8–9 and recorded both verb readings. Updated translation and replay.

@@ -75,7 +75,8 @@ B14 begins with the *der* pattern. The next five signs admit *Frost*
 if the trace in the fourth corner is a point. This is a conjecture.
 See [the manuscript comparisons](winter.md) for the measurements,
 the 1609 pronoun control, and the postscript ending *Sachen … ich*.
-The 78 samples now contain 314 fixed positions, 227 with unknown
+Two [reopened point counts](winter.md#a-decision-about-the-journey) admit *entschlossen* on B15.
+The 78 samples now contain 312 fixed positions, 229 with unknown
 dot counts and six with open shapes.
 
 ## 12 December 2026 · The long group after Moritz

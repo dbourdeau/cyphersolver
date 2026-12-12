@@ -22,6 +22,8 @@ anchors = [
     ("B20 vorwissen 5", 1489, 1239),
     ("B20 vorwissen 6", 1498, 1239),
     ("B20 vorwissen 7", 1506, 1240),
+    ("B15 22.9", 1463, 1112),
+    ("B15 22.10", 1471, 1112),
     ("B14 59.4", 1367, 1081),
     ("B06 54.1", 1709, 901),
     ("B13 78.1", 1511, 1062),
@@ -35,6 +37,14 @@ def measure(path):
     if digest != "6ef037af3d003981a157683fe481597ea16c60876179e9089f96dba2395b3b04":
         raise ValueError(f"Different frame or image encoding: {digest}")
     im = Image.open(path).convert("L")
+
+    # Middle three rows of each box, across the walls and interior.
+    for label, x, y in [
+        ("22.1", 1392, 1105), ("22.8", 1454, 1108), ("22.11", 1478, 1109),
+        ("Grol o", 1676, 1345), ("kommen o", 1281, 1390),
+    ]:
+        print(label, [sum(im.getpixel((i, j)) for j in range(y - 1, y + 2)) // 3
+                      for i in range(x - 3, x + 4)])
 
     def darkness(x, y):
         bg = median(
