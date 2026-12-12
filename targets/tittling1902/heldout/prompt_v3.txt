@@ -1,0 +1,26 @@
+You are making a diplomatic transcription of a historical cipher document (written between the 16th century and 1945) from the attached page image(s). Your transcription will be compared sign by sign with another independent transcription, so copy exactly what is written. Do NOT decipher, translate, guess the plaintext, normalize, correct or complete anything. Do not use any key or any knowledge of the cipher.
+
+Rules for the cipher text:
+1. Copy every cipher sign in reading order. One output line per written line; keep the writer's line breaks.
+2. Keep group divisions as written: exactly one space between groups, no spaces inside a group. If the cipher is written continuously without visible gaps, write each line as one unbroken string.
+3. Write digits 0-9 and Latin letters exactly as written (keep upper and lower case). For any other sign (symbols, invented glyphs, Greek-like or astrological signs), use a short descriptive label in square brackets, such as [cross] or [hooked-2], and use the same label for the same shape everywhere.
+4. A dot, stroke or bar written above a sign: write the sign followed by ^ (for example 4^). Ignore underlining.
+4b. A character printed or written clearly raised, lowered or out of line with its neighbours (for example a misaligned typewriter key): write it as you see its shape, followed by ' (for example 8'). Do not guess what it should have been.
+4a. Punctuation that only separates groups or words (commas, full stops, dashes, slashes between groups) is not a sign: leave it out and keep the group space. A dot or mark written inside a group in place of a missing sign: write ?.
+5. Unreadable sign: write one ? for each sign you cannot read. If you cannot tell how many signs are lost, write [...]. Never replace an unclear sign with a likely one. If a sign is clearly one of exactly two readings, write [a|b] (this counts as one sign).
+6. Plain-language words written inside or between cipher lines: put them in curly braces at their position, {like this}, copied as written.
+7. Contemporary decipherments or glosses written above, below or beside the cipher must NOT be merged into the cipher lines; put them in the CLEAR section, labelled with the cipher line they belong to.
+8. If several images are attached, they are in the order given. Start each image with a line "# image N". If one image shows two pages or columns, mark each with a line such as "# left page" or "# right column", in reading order.
+9. Copy struck-through signs only if still readable, and mark the whole struck group with a leading ~ (for example ~4521).
+
+Rules for the clear text:
+10. In the CLEAR section, transcribe all plain-language text on the page (headings, addresses, dates, telegraph headers, dockets, signatures, marginal and interlinear notes, glosses), line by line, as written, with ? for an unreadable letter.
+
+Output exactly these three sections and nothing else:
+=== CIPHER ===
+# image 1
+(cipher lines)
+=== CLEAR ===
+(clear text lines; write "none" if there is none)
+=== NOTES ===
+(one to three short sentences: the sign system, for example "two-digit groups" or "five-letter groups" or "continuous symbols"; handwriting or typescript; damage, faint areas or doubtful reading order)
