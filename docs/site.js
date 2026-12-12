@@ -106,8 +106,14 @@ function renderTiles(el, items){
     if(folds.length>=3){ const t=document.createElement('div'); t.className='sectools'; t.appendChild(makeToggle()); list.appendChild(t); }
     box.append(list,btn); document.body.appendChild(box); document.body.classList.add('has-secnav');
     // a page with a table or a figure wider than the text column keeps the rail off it until the window has room for both
-    const mainEl=toc.closest('main'), mw=mainEl.getBoundingClientRect().width;
-    if([...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.getBoundingClientRect().width>mw+60)) document.body.classList.add('has-wide');
+    const mainEl=toc.closest('main');
+    const railSpace=()=>{
+      const wide=mainEl.offsetWidth>980 || document.querySelector('.khero') ||
+        [...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.offsetWidth>1040);
+      document.body.classList.toggle('has-wide',!!wide);
+    };
+    railSpace();
+    new ResizeObserver(railSpace).observe(document.documentElement);
     // the button gets out of the way while the reader scrolls down, and returns on the way up or at rest
     let lastY=scrollY, rest=0;
     addEventListener('scroll',()=>{ const y=scrollY; if(Math.abs(y-lastY)<8) return; box.classList.toggle('away',y>lastY&&!box.classList.contains('open')); lastY=y;
