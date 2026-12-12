@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "target": "trud1920",
+  "title": "Two Soviet TRUD field radiograms of 30 June and 3 July 1920 (12th Army; 1st Cavalry Army), in Polish intercepts",
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Pairs of digits represent Russian letters (TRUD, a Red Army field cipher of the South-Western Front in 1920). The table is read off the Polish pencil glosses on another TRUD radiogram, catalogue 6986 (12 July 1920). The two telegrams here write every number one higher than 6986 does, so a written pair p reads as the table letter at p + 99 (mod 100). The pairs restart after each figure or word sent in clear and after zero padding.",
+    "symbol_kind": "digits",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-12",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for it.",
+    "models": [
+      "Anthropic Claude",
+      "OpenAI Codex"
+    ],
+    "prior_solution": {
+      "exists": "partial",
+      "found": "before attempt",
+      "used": true,
+      "where": "The Polish Cipher Bureau pencilled a decipherment on 6986 (CAW I.301.8.671/1 pp. 45 and 47); its letters give the table. Found after the Russian readings: Nowik (2004) quotes order 1914 (6957) and passages of operational report 1891/op matching 6965 in Polish. Bitwa o Ukrainę, part 3/2 (2020), prints the Bureau's Polish translation of the report behind 6986. See PRIOR_ART.md for snippet evidence and unchecked volumes."
+    },
+    "attack": "known plaintext",
+    "inputs": [
+      "images",
+      "sibling key",
+      "known plaintext"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "key from source",
+      "what": "Read the pair table off the Polish pencil gloss on 6986 p. 45 (37 pairs with one letter each) and tested it on the separate gloss of p. 47: 27 of the 29 letters whose pair it has.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "sibling key",
+      "what": "Found that 6957, 6964 and 6965 read with the table when every number is taken one lower (shift 99); cut each tape into cipher segments, pads and clear words, since the pairs restart after each clear item.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Corrected one gloss value (85 is л: 44 contexts) and added nine values from contexts in 6986 and the three telegrams (evidence/table_values.txt).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "With the gloss table alone, before any change, shift 99 gives a Russian letter-trigram gain of 39.2 bits on 6957 and 32.1 on 6965, against 5.4 and 3.2 at the best other shift; the read text beats 1,000 shuffles of its own pairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "An OpenAI GPT-6.2 Sol review replayed every segment, re-read disputed groups on the scans and recounted the words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed the catalogue's primary copy of 6957 (.667/1 pp. 122–123) and collated it with the second copy the reading was made on: it has the value the reading had supplied in 7 of the 9 emended pairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Searched Cyphersolver, GitHub, Zenodo and the Google Books full-text feed for the decoded phrases and names; no text of either telegram was found.",
+      "result": "worked"
+    }
+  ],
+  "documents": [
+    {
+      "id": "6957",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.667, part 1, PDF pp. 122–123 (primary copy, station no. 7), and part 2, PDF pp. 72–73 (second copy)",
+      "date": "30 Jun 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Staff of the 12th Army (OVU) → 8 NQ, 3 GA, 8 DA",
+      "language": "Russian",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear figures and service words stand in the tape; no parallel plaintext."
+      },
+      "length": {
+        "tokens": 60,
+        "distinct": 60,
+        "unit": "code groups",
+        "file": "telegrams/6957/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=122",
+        "notes": "Second copy (.667/2 pp. 72–73) read by the reading lane; primary copy (.667/1 pp. 122–123) read for this edition and collated (telegrams/6957/primary_copy)."
+      }
+    },
+    {
+      "id": "6965",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.667, part 2, PDF pp. 33–34, PRIMA → KWINTA radiogram 90 (part 1)",
+      "date": "3 Jul 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Field staff of the 1st Cavalry Army (PRIMA) → KWINTA",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear heading, date, hour and map scale stand in the tape; no parallel plaintext."
+      },
+      "length": {
+        "tokens": 52,
+        "distinct": 52,
+        "unit": "code groups",
+        "file": "telegrams/6965/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=33",
+        "notes": "Read from the scan by the reading lane; one figure illegible, three groups marked not received by the operator."
+      }
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "frozen/key.json",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The pair table comes from the Polish pencil decipherment of another TRUD radiogram (6986, 12 July 1920). It reads 6957 and 6965 when every number is taken one lower; the shift is fixed by the gloss table alone, before any value was added. One gloss value is corrected and nine are added from contexts (evidence/table_values.txt); the counts use this table.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "docs/_validate.py has no Russian letter model in lang/. replay.py scores the texts with the Russian Wikipedia trigram model of targets/stomoniakov1921 instead: shift scan with the gloss table and 1,000 pair shuffles."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Directed the AI-assisted reading of the two telegrams, the table corrections and the collation of the primary copy of 6957."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued and vetted the CAW intercepts."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The Polish cipher office's pencil decipherment on 6986 (CAW I.301.8.671/1 pp. 45 and 47) gives the table."
+      }
+    ],
+    "fraction_read": 0.693878,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "34 of 49 cipher words read, counted by replay.py over the cipher segments. Each exact word (strict_words.tsv) is one read word; for 6957 a letter counts when it stands in either copy. The other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words.",
+    "parts": [
+      {
+        "label": "6957 and 6965: Russian text of the cipher segments",
+        "method": "read after matching with key from external sources",
+        "extent": "partial",
+        "basis": "Table from the Polish gloss on 6986 at shift 99, with one value corrected and nine added."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6957",
+        "label": "6957 · 30 Jun 1920 · staff of the 12th Army → 8 NQ, 3 GA, 8 DA",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "telegrams/6957/transcription.txt",
+        "decryption": "telegrams/6957/decryption.tsv",
+        "reading": "telegrams/6957/reading.md",
+        "translation": "telegrams/6957/translation.md",
+        "summary": "By order of the army commander the addressees are to report by 12 o'clock on 1 July the returns of trophies for 1–30 June; signed by the chief of staff of the 12th Army Sedachev and by Krauklis.",
+        "note": "Two copies; a letter counts when it stands in either. ф and х of трофеях have no table value.",
+        "cipher_words": 25,
+        "holes": 4,
+        "read_share": 0.84
+      },
+      {
+        "doc": "6965",
+        "label": "6965 · 3 Jul 1920 · field staff of the 1st Cavalry Army → KWINTA",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "telegrams/6965/transcription.txt",
+        "decryption": "telegrams/6965/decryption.tsv",
+        "reading": "telegrams/6965/reading.md",
+        "translation": "telegrams/6965/translation.md",
+        "summary": "Operational report from Novograd-Volynsk, 3 July 1920: a unit reached and occupied the district of Gorodishche, Andruseev and Sinev; after a gap, Goshcha and Simonovo and contact with the 44th Rifle Division.",
+        "note": "Part 1 only. Goshcha and Simonovo stay marked as restorations.",
+        "cipher_words": 24,
+        "holes": 11,
+        "read_share": 0.542
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Pairs with no value in the table (ф and х in трофеях, 6957; the pairs of the unread stretches of 6965)",
+        "blocker": "too-short",
+        "detail": "these numbers occur in no gloss and in too few places in four short telegrams to fix a value; the letters the sense needs are bracketed and counted as holes."
+      },
+      {
+        "item": "6965, three groups not received, one figure illegible, and the unit before the cipher",
+        "blocker": "illegible",
+        "detail": "the operator marked the groups as not received; no second copy of radiogram 90 is known in the volume."
+      },
+      {
+        "item": "6965, part 2 of radiogram 90",
+        "blocker": "needs-physical-access",
+        "detail": "not on these sheets or in the neighbouring pages of .667/2; other reception files of July 1920 were not searched."
+      },
+      {
+        "item": "6957, приказанию and июля, where neither copy gives the needed number",
+        "blocker": "needs-physical-access",
+        "detail": "both copies were read from the scans; only another reception could give the transmitted pair."
+      }
+    ]
+  }
+}
