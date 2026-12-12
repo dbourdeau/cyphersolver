@@ -2739,3 +2739,55 @@ Somoza gives *cargados al* for two deletions yielding `ar?ados al`
 from *aribados al*. The next word reduces ambiguity but can produce a
 false unique restoration. The search assumes the word boundaries and
 cannot establish why the vowel is missing. Keep *hallamos* probable.
+
+### Is the 3 at 191 the last digit of a two-digit group?
+
+The earlier [spacing comparison](capacity_spacing.py) uses seven
+consecutive lines. Here the controls are **all fifteen recto groups
+labelled 13, 33 or 63**, plus every other isolated numeral 3 with a
+preceding sign on the same line. The latter rule leaves nine controls
+and excludes the line-initial 3 at r.5.1.
+
+Run here with Python 3.10+, Pillow and Poppler. The last argument
+requests a local panel with ticks at the measured edges at cutoff 160.
+
+~~~sh
+work=$(mktemp -d)
+curl -fsSL 'https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf' -o "$work/catalogue.pdf"
+pdfimages -f 60 -l 60 -j "$work/catalogue.pdf" "$work/embedded"
+python final_three.py "$work/embedded-006.jpg" "$work/threes.png"
+~~~
+
+On the [colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
+take ink strictly below each grayscale cutoff. Width includes both
+outer ink columns. Gap is the longest run of blank columns inside
+that width. Neither measure requires a split. The boxes are manual
+and the same image underlies all four rows.
+
+| Cutoff | Maximum two-digit width / disputed width | Maximum two-digit gap / disputed gap |
+| --- | --- | --- |
+| 130 | 34 / 35 | 3 / 5 |
+| 150 | 35 / 36 | 1 / 4 |
+| 160 | 36 / 36 | 1 / 4 |
+| 175 | 36 / 36 | 1 / 3 |
+
+The **33 at r.16.3** shows why width alone is insufficient.
+At 160 it spans 36 pixels, as much as 190–191, yet has no empty
+column. The two heads run together. The 63 at the beginning of
+the disputed line spans 18 pixels with no empty column.
+
+Next mark an approximate vertical division between bodies.
+Subtract the rightmost ink coordinate on the left from that on
+the right. At 160 this gives **23 pixels** for the target (359
+minus 336), **7–13** for final digits (median 11), and **12–35**
+for separate signs (median 19). Four separate signs reach or
+exceed 23. Overhanging strokes complicate the division in 63.
+Moving each division one pixel either way over all four cutoffs
+gives a maximum of 14 for the final digits against 22–23 for the
+target. One left shift empties the left box at r.17.6 at 130.
+The script reports that case and keeps the original division there.
+
+The gaps and right edges favor a separate 3. There is no secure 83
+control and a unique composite remains possible. Keeping 191 gives
+a written **a** on the current key. Reading *quinze* still requires
+an emendation. No word status changes.
