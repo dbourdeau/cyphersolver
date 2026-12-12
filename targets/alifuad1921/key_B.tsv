@@ -1,0 +1,47 @@
+# Key B of the Ankara embassy letter cipher (Moscow, March 1921), recovered from the ciphertext alone.
+# One three-digit group per letter of the Ottoman (Arabic-script) alphabet; four groups for the word divider; homophones for the commonest letters; one group for the lam-alif ligature and one for hamza.
+# count = occurrences in the five key-B transcriptions of this folder (both receptions of counts 2750-3500 included); grade from the recovery (sure / probable); review = the separate cross-provider recovery (checks/review_keys.tsv).
+# translit = the ASCII letters replay.py uses for the letter (one value per letter, digraphs start with x).
+group	letter	name	translit	count	grade	review	example_words
+127	_	word divider		303	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	
+591	_	word divider		109	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	
+625	_	word divider		29	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	
+452	_	word divider		20	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	
+345	ا	alif	a	213	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اتفا، اولان، الی، اراضیسی
+897	ا	alif	a	49	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اراضیسی، یاپامای، اعا، المق
+887	ا	alif	a	5	probable	not placed by the cross-provider fit; provisional (five places)	ایتد، اوت، اذربای
+935	ی	ye	y	218	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	علیهنده، الی، اراضیسی، اید
+684	ی	ye	y	67	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اراضیسی، یازدیغی، ایسرایی، برشییو
+835	ی	ye	y	33	probable	same value in the cross-provider cold fit (checks/review_keys.tsv)	ارمنیلری، ییوب، بیتیدیكز، ییك
+729	و	vav	w	170	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اولان، جواب، كورو، حدو
+572	و	vav	w	19	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	بوب، كورو، بیو، قونوشلمش
+463	ن	nun	n	145	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اولان، علیهنده، اوون، بناء
+321	ن	nun	n	59	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	ممییانندهبیوك، نبول، بوندن، دون
+327	ه	he	h	169	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	علیهنده، بورایه، سویله، استشهاد
+326	ر	re	r	164	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	كورو، اراضیسی، بونلر، ایدر
+425	د	dal	d	130	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	علیهنده، حدو، اید، ایدر
+265	ك	kef	k	127	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	كورو، كبی، كلدیكم، كاظم
+723	م	mim	m	129	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	قومی، كلدیكم، كاظم، یاپمق
+359	ل	lam	l	131	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	علیهنده، الی، بونلر، كلدیكم
+176	ت	te	t	114	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اتفا، استشهاد، ضرورتنده، رقاببتنی
+216	ب	be	b	97	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	جواب، بوب، بونلر، كبی
+421	ق	kaf	q	73	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	فقط، قومی، قرهبكر، اسفاق
+654	س	sin	s	58	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اراضیسی، سویله، استشهاد، اسفاق
+329	ج	cim	g	56	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	جواب، ویرهجك، جوابءایرمش، نتیجهد
+175	ع	ayn	e	44	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	علیهنده، بعض، ممعا، نءع
+689	ز	ze	z	42	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	یازدیغی، اكلیز، سوزل، بزمحتاج
+834	ف	fe	f	39	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	فقط، اتفا، اسفاق، طرفف
+683	ش	şin	xs	24	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	استشهاد، شور، شدید، برشییو
+124	ص	sad	xc	21	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	خصوصات، صوءدی، صورتی، صفتیل
+652	ط	ta (ṭ)	xf	18	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	فقط، طرفف، قطعیه، طرفدار
+538	ح	ha (ḥ)	xh	17	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	حدو، بزمحتاج، حكوم، حقندهكی
+263	چ	çim	c	17	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اءچیق، چیچرین، اوچ، ایچون
+249	پ	pe	p	14	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	یاپمق، پرنسیپلء، یاپامای، پاءه
+573	غ	gayn	xb	13	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	یازدیغی، بدیغ، اولدیغز، اولمدیغن
+569	ض	dad	xe	12	sure	same value in the cross-provider cold fit (checks/review_keys.tsv)	اراضیسی، ضرورتنده، بعض، ضرورت
+829	خ	hı (kh)	xk	9	sure	the cross-provider fit gave ع; the review prefers خ (خصوصات, تخلیه)	تتخلیه، خصوصات، مخاصمت
+756	ظ	za (ẓ)	xg	5	probable	not placed by the cross-provider fit; good support (كاظم, ظرفنده)	كاظم، ظنندهیم، ظنن
+173	ث	se (tha)	xt	5	probable	not placed by the cross-provider fit; good support (تثبیت, میثاق)	میثاق
+842	ذ	zel	xd	1	probable	not placed by the cross-provider fit; provisional (one place, آذربایجان)	اذربای
+126	ء	hamza	o	42	sure	the cross-provider fit gave م; the review prefers ء (بناء علیه, تعاطیء افكار, تماماء)	بناء، پرنسیپلء، نءع، پاءه
+739	لا	lam-alif	la	23	sure	the cross-provider fit gave ل (its alphabet had no ligature); the review prefers لا (اولان, پارچالامق)	اولان، اولالان، پارجالارسهق، الاس
