@@ -229,6 +229,26 @@
     },
     {
       "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "Tested the opening formula 'La presente es para hazer saber a' against a key built from words after position 44, against repeated signs on line 1, and against two lexicons. 22 of 27 letters agree, 4 disagree, 1 has no witness; sign 24 would need both p and s. With r.1.6 read as 18 the 13 conflict goes and presente is the only closest lexicon form (2 mismatches). Parallels: Castillo 26 May 1527, Polanco 26 Oct 1554 (PR #1818).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "With sign values from 64 accepted recto words (cabo, Española, Truxillo and Honduras set aside), searched both faces at every offset for the five settlements in Pedrarias's report of 10 Feb 1527 and the 1528 variants. On the verso León fits only at 487 and Granada only at 492, giving l?one?ranada; no other name fits. Recto-only values give amuima?recaudo at 560-573 (PR #1806).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
       "kind": "control",
       "technique": [
         "language-model scoring"
