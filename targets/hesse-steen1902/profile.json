@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "hesse-steen1902",
+  "title": "Cipher postcard from Ida Hesse to Franz Steen, 26 January 1902",
+  "documents": [
+    {
+      "id": "1902-01-26",
+      "shelfmark": "Museum für Kommunikation Nürnberg, cryptography exhibition, picture face with two doves, printed series LXVI no. 1062 (accession unknown)",
+      "date": "1902-01-26",
+      "year": 1902,
+      "country": "Germany",
+      "route": "Altona -> Hamburg",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 82,
+        "distinct": 18,
+        "unit": "symbols",
+        "measured": false,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.mfk-nuernberg.de/wp-content/uploads/0.1_verschluesselt-Postkarte-Ida-und-Franz_Musem-fuer-Kommunikation-Nuernberg.jpg",
+        "image_quality": "good",
+        "notes": "The available picture face has a printed verse outside the cipher. The museum caption supplies the date, correspondents and route."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Consecutive numeric substitution over 25 alphabet positions with a shared I/J place, dot-separated numerals and dash-delimited words.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "doubled_letters": "written twice"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "PRIOR_ART.md. The museum offers a decipherment activity. The separately published Antal reading concerns the 1903 witness."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the research. Sol agents transcribed the photograph, applied the alphabet and checked the replay. A separate Sol reader recorded the numerals before seeing the first transcript or reading. No human collation is claimed.",
+    "models": [
+      "OpenAI Sol"
+    ],
+    "tools": [
+      "replay.py"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied 82 numerals from five lines on the museum's picture face.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Applied the familiar consecutive I/J-merged alphabet to the 16 cipher words. Antal's 1903 report documents the same alphabet on a different postcard.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Replayed the complete cipher transcription against the literal reading and the presentation reading.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "none",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Applied the familiar 25-letter number alphabet, separately attested in Eugen Antal's report on the December 1903 postcard.",
+    "key_evidence": "Eugen Antal's Historic Ciphers Portal item 1199 report, pp. 4–5, documents the same 25-value alphabet on the separate 1903 postcard.",
+    "key_file": "key.json",
+    "verification": [
+      "key confirms"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "note": "With AI agents, identified and read the 1902 museum witness using the established number alphabet. The museum offered visitors a decipherment activity. No new key or first break is claimed.",
+        "date": "2026-12-12"
+      },
+      {
+        "who": "antal_eugen",
+        "role": "key or decipherment used",
+        "date": "2026-11-03",
+        "note": "Published the same number alphabet and a substantial reading of the separate December 1903 postcard. The report supplies a published source for the alphabet used here.",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_1199_report.pdf"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Two independent AI readings of the picture face agree on all 82 numeral positions in 16 words."
+      }
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py and transcription.tsv: 16 exact enciphered words, 0 holes, 82 numeral tokens.",
+    "texts": [
+      {
+        "doc": "1902-01-26",
+        "label": "Cipher message on the picture face",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Ida sends Franz a thousand warm greetings and kisses and asks him to behave.",
+        "read_share": 1.0,
+        "cipher_words": 16,
+        "holes": 0
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Museum accession, address face and exhibition reading",
+        "blocker": "needs-physical-access",
+        "detail": "The museum supplies the date and route in its caption. The accession, postmarks and any exact reading used in its activity remain unverified."
+      },
+      {
+        "item": "Surname of the December 1903 writer",
+        "blocker": "too-short",
+        "detail": "Only the given name Franz appears in the 1903 closing. The 1902 caption and shared alphabet suggest a link but cannot supply the missing surname on the 1903 witness."
+      }
+    ]
+  }
+}
