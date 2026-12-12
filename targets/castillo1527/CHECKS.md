@@ -2628,3 +2628,60 @@ stroke. There is no secure way to align the two printed initials
 to all the marks. An abbreviation can have a different length in
 print and cipher. This comparison supports the article in context
 but supplies no second l for the key. Keep both proposals bracketed.
+
+### The arrival verb and province share one possible letter
+
+Run `python -B loop_bridge.py "$sample"/??.txt` on Somoza I–XVII
+using the PDF loop for `freight_local.py` above with
+`for i in $(seq -w 1 17); do`. Compare [the earlier five-letter
+model](loop_check.py). This test counts exact strings across spaces
+and punctuation, within each extracted page, using the same letter
+normalization as the capacity check.
+
+Withhold every word containing either uprightTwoEyes or loopSlash.
+Use only accepted words to assign the remaining signs. Positions
+40, 423 and 510 have three known letters before and five after.
+The other three sites (90, 315, 383) have adjacent gaps in these
+windows. Keep the three left letters and vary the right length.
+The offsets were chosen after exploring lengths one to six.
+
+| Site | Three after | Four after | Five after |
+| --- | --- | --- | --- |
+| 40, ale?amosa | d 4, g 2, s/z/l 1 each | d 4, g 2, z 1 | g 1 |
+| 423, ara?uaaun | g 775, j/i 1 each | g 96 | g 6 |
+| 510, ode?ierta | c 186, seven others | c 184, s 6, u 3 | c 86, s 6, u 3 |
+
+At every width the tall signs at 40 and 423 share only g. Including
+the slashed form at 510 leaves no common letter. Even the shortest
+pair gives g despite d being more frequent at 40 on its own.
+
+The strongest apparent verb match is misleading. In [VIII, PDF
+p. 66](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo08.pdf#page=66)
+*lo alegamos a vuestra alteza* introduces a submission. The other
+*alegamos* at [p. 4](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo08.pdf#page=4)
+also concerns an assertion. Neither attests arrival. The d matches
+at the intermediate width include *carta le damos* across spaces.
+
+Of the six long matches at 423, [XIV, p. 231](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=231)
+and [p. 234](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo14.pdf#page=234)
+have *Nicaragua a vn* and name Francisco Fernandes. They belong to
+related testimony. II, p. 419 has Diego Méndez instead. VII, p. 59
+has *tomar agua a un*, XII, p. 464 has *Nicaragua aunque*, and
+[XV, p. 197](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo15.pdf#page=197)
+joins the running title to *a un pueblo*. None supplies *a unos*.
+
+For controls use contiguous accepted letters directly, hiding only
+the centre. Pair nonoverlapping windows with different surrounding
+strings. Count an answer only if exactly one letter fits both.
+
+| Right length | Same centre, correct / wrong / all | Different centres, spurious single answer / all |
+| --- | --- | --- |
+| 3 | 2170 / 22 / 3486 | 9284 / 39567 |
+| 4 | 2135 / 0 / 3107 | 3562 / 35179 |
+| 5 | 1544 / 2 / 2737 | 1457 / 31333 |
+
+These controls assume known flanks and reuse positions across pairs.
+They test completion conditional on grouping, and show the risk of
+using that completion to choose the grouping itself. Keep g probable.
+The vowel at 37 and the e at 419 remain separate issues. No word
+status changes.
