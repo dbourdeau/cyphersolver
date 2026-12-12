@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "ogakirice",
+ "title": "Ōgaki rice prices in the Army's 1877 kana table no. 1, Ōkuma papers, undated (read in part)",
+ "documents": [
+  {
+   "id": "waseda-i14_a4670",
+   "read": "read in part",
+   "shelfmark": "Waseda University Library, Ōkuma Shigenobu Papers (大隈文書) i14_a4670, catalogued as 暗号電報訳文 (repository record 34425, handle 2065/27248), image 1",
+   "date": "undated (the 1877 tables were in force from 15 Jan 1877; inferred)",
+   "year": 1877,
+   "country": "Japan",
+   "route": "a prefectural office (Gifu, inferred) -> Tokyo",
+   "places": {
+    "from": "Gifu prefecture (inferred)",
+    "to": "Tokyo"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decode on the sheet; the catalogue title 暗号電報訳文 does not match its content."
+   },
+   "length": {
+    "tokens": 49,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/settled.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Waseda University repository PDF (open)",
+    "image_quality": "good",
+    "notes": "Blind reader B (AI helper) and reader A (main agent, not blind) agree on 47 of 49 signs; the two open signs settled on crops after the registered test. Both readers Claude Opus 5.5, 11 Dec 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Army kana substitution table no. 1 of 1877 (reversed iroha rotated, 44 signs); ン and voicing marks carried over",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No reading known; the item was noted in the vetting of DB lead 2879 (16 Nov 2026) as not a translation of the Motono telegram. The table system is published (Tomokiyo, Cryptiana meijiarmy.htm; this repository, kagoshima1879)."
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling chose the lane; the work was done by AI agents for him. No person has checked the transcription or the reading.",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11",
+  "tools": [
+   "scripts/decode.py",
+   "../motono1874/test/v1/scripts/layer_test.py (shared frozen test)",
+   "../motono1874/test/rerun_v1.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "PDF of i14_a4670 from the Waseda University repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Blind reader B and reader A: 47 of 49 signs agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Stamped plan v1 (DigiCert 00:14:24 GMT 12 Dec): 293 keyed decodes (1877 Army tables, iroha shifts, maps from the 1874 grid); plants 12/20. Best = Army table no. 1, S -6.402 against null p99 -6.579 (max -6.382); lexicon coverage 0.120 against a bar of 0.50: missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 2 (stamped 00:21:36 GMT): two doubtful signs settled on crops; reading checked by an independent AI reader who reached the same text.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Army kana table no. 1 of 1877 (published system; rebuilt in kagoshima1879) found to fit by a frozen search over known tables; not previously tied to this item. The registered test missed its lexicon bar; the reading is a round-2 result.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.714,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/decode.py: 10 certain of 14 words; 2 probable and 2 holes not counted (12/14 = 0.857 with probable words).",
+  "provenance": "project",
+  "verification": [
+   "none"
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "transcriptions, a registered test (missed its lexicon bar), the reading and translation, with AI agents (Claude Opus 5.5)",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "listed the item as a sibling in DB lead 2879 and noted it as a possible target in the vetting of 16 Nov 2026"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "described the Army's 1877 kana tables (Cryptiana, meijiarmy.htm)"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "rebuilt the 1877 tables' shift rule from the table images (kagoshima1879)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "waseda-i14_a4670",
+    "transcription": "transcription/settled.txt",
+    "decryption": "reading/DECRYPTION.txt",
+    "reading": "reading/READING.md",
+    "translation": "reading/READING.en.md",
+    "language": "ja",
+    "state": "read in part",
+    "read_share": 0.714,
+    "cipher_words": 14,
+    "holes": 4,
+    "note": "Holes = 2 unread words (ガウ) + 2 probable words (one doubtful sign each), counted as not read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The two ガウ are not understood; ジウ (十) fits the prices.",
+    "blocker": "workable"
+   },
+   {
+    "item": "C1 sign 9 is faint; キ (大垣) rests on it.",
+    "blocker": "workable"
+   },
+   {
+    "item": "Sender, date and the use of an Army table for a rice report are not known.",
+    "blocker": "workable"
+   }
+  ]
+ }
+}
