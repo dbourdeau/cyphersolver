@@ -17432,6 +17432,38 @@
   },
   "serristori1538": {
    "skip": "Not a DECODE record: catalogue item 2335 (ASF Mediceo del Principato 335 cc. 132, 139) has no decode_ids and was not found on DECODE at vetting (6 Nov 2026); nothing is sent to DECODE. The reading and key are in targets/serristori1538."
+  },
+  "tranchedini1446": {
+   "writeup": "https://cyphersolver.com/tranchedini1446.html",
+   "key": {
+    "decode": "R5318 (key sheet headed 'Nicodemus', Milan State Archives, Carteggio Sforzesco cart. 1597; pencil note 'Chiave della cifra di Nicodemo del gennaio ... 1451'; identified as this key by Brice Dudout, PR #630; its image needs a DECODE login and was not seen by the maintainers)"
+   },
+   "cite": "Brice Dudout (with Claude agents), issue #616, PRs #625 (1448 table and held-out test on f. 30) and #630 (key sheet R5318 compared with the 1448 labels), and the lead-1317 tests (K2/K3 keys; ital. 1584 f. 353 0.650, ital. 1585 f. 71 0.709, f. 35 0.550); checked in targets/tranchedini1446/NOTES.md (14 Nov 2026). Checked on Gallica (openapi.bnf.fr) 12 Dec 2026: BnF italien 1585 f. 28 (19 Feb 1448, cipher) with f. 27 (later clear copy), f. 30 (22 Feb 1448) with f. 29.",
+   "fields": {},
+   "records": {
+    "R7905": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "BnF italien 1583 f. 134 (Nicodemo Tranchedini to Francesco Sforza, Florence, 27 Nov 1446): a short clear letter with six or seven runs of cipher signs; over most runs a small contemporary hand wrote the plain words between the lines, so a contemporary decipherment exists on the image. Not a new reading: the runs are transcribed sign by sign (targets/tranchedini1446/texts/f134_signs.md) and the glossed word signs (stantie, duca, gente d'arme, Toscana, Fiorentini) are entries of the key sheet DECODE R5318 'Nicodemus' by the contributor's record. Same key as R7908 and, in a later state with at least one nomenclator sign reassigned (bar-o-bar-o: Duca in 1446, Venetiani in 1448), as the Feb 1448 letters BnF ital. 1585 ff. 28 and 30 (lead 1317, which have later clear copies ff. 27 and 29). Proposed status to be confirmed by the maintainers: the gloss does not cover every run.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/tranchedini1446/texts/f134_signs.md"
+     ]
+    },
+    "R7908": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "BnF italien 1583 f. 139 (Boccaccino Alamanni and Nicodemo Tranchedini to Francesco Sforza, Florence, 29 Nov 1446): clear Latin/Italian words alternating with long runs of cipher signs, about 800 signs. Attempted, not read: 778 signs transcribed once, 62.1% valued through the key sheet R5318 and the 1448 table, 301 shapes unmatched; decoded in part (partial decode in targets/tranchedini1446/texts/f139_partial_decode.txt), no word share claimed. The key is the sheet DECODE R5318 'Nicodemus' (by Brice Dudout's record, PR #630); the unmatched shapes have to be matched against that sheet on its image. Sibling records of the same lead: R7906 (f. 135, 28 Nov 1446, clear, no cipher), R7909 (f. 145, 1 Dec 1446, Duke Filippo Maria Visconti to Sforza, a different key: see visconti1446), R7910 (f. 147, clear minute).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/tranchedini1446/texts/f139_signs.txt"
+     ]
+    }
+   }
   }
  },
  "rauchhaupt1580": {
