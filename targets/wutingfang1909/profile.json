@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "wutingfang1909",
+ "title": "Wu Tingfang’s Washington telegram on the Philippine Islands Medical Association meeting, received 24 January 1909 (catalogue 7149)",
+ "documents": [
+  {
+   "id": "manila-medical-congress",
+   "read": "read",
+   "shelfmark": "First Historical Archives of China, Late Qing International Conference Archives (晚清國際會議檔案), vol. 7, part 8, Manila medical meeting correspondence, item 19, pp. 3927–3928, control 31, receipt 壹字七十",
+   "date": "24 January 1909 (received); probably sent 23 January 1909",
+   "year": 1909,
+   "country": "China",
+   "route": "Wu Tingfang, Qing minister in Washington → Qing Ministry of Foreign Affairs (Waiwupu, Peking)",
+   "places": {
+    "from": "Washington",
+    "to": "Peking"
+   },
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The preceding ministry receiving docket repeats the 14-character instruction and records an attached historical translation, absent from the published sequence.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 16,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_08.pdf#page=44",
+    "image_quality": "fair",
+    "notes": "An independent Sol high reader checked the two disputed groups blind. A separate Sol high cold reader transcribed the complete form before comparing it and agreed with all 16 settled groups and both disputed values, 19318 and 73255. Variants and stroke evidence are in variants.tsv and NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Public four-digit Chinese telegraph code printed on the wire as 16 five-digit groups. Read by rows and regroup into 19 character codes and four padding zeroes.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces",
+   "width": "5"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "not applicable",
+  "notes": "Oblique marks after digits 4, 3, 2 and 1 within successive five-digit groups agree with the four-digit breaks."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Qing Foreign Affairs Ministry docket, item 19, printed p. 3927 (PDF p. 43). It copies the instruction and notes 附譯文.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling commissioned the blind visual check and requested the package.",
+  "models": [
+   "Sol high (first transcription, lookup and contextual comparison)",
+   "OpenAI GPT-6.2 Sol high (independent blind visual reading of the two disputed groups)",
+   "Sol high (independent complete-form cold transcription and lookup; separate contextual review)"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed 16 five-digit groups in physical row order. A blind check of the two disputed groups favored the settled values. An independent complete-form cold check agreed on all 16 written groups and all 20 reconstructed blocks.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Regrouped the stream into four-digit character codes at the visible oblique marks. The Unihan Taiwan field yields all 19 counted characters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "The receiving docket duplicates positions 4–17 as Han characters. The Rockhill invitation, Ministry instruction and follow-up identify the Philippine Islands Medical Association meeting in Manila. The independent cold replay agrees on all 19 characters. Printed table checks corroborate 5002 and 6230.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "Unchanged public Chinese telegraph assignments from Unihan kTaiwanTelegraph, with corrected transcription and regrouping aligned to visible oblique marks. The period receiving docket independently confirms the fourteen-character instruction.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "19 of 19 four-digit character groups read; the clear address and four padding zeroes are outside the count.",
+  "first_break": false,
+  "verification": [
+   "historical consistency",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "With AI agents. Transcribed the Washington form, checked both disputed groups blind, and independently reproduced the whole transcription and regrouping.",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Full public-code reading with AI agents, using the period docket for the assignment clause. Identified the Philippine Islands Medical Association context from the accompanying correspondence.",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "Vetted catalogue 7149, locating the original and docket.",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-08_scans1000_qing_wu1909"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "An unnamed Qing official recorded the fourteen-character assignment and noted the attached period translation.",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SSID-12447211_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_7_part_08.pdf#page=43"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Separate period translation",
+    "blocker": "needs-physical-access",
+    "detail": "The Qing docket notes 附譯文; the edition reproduces the docket and the cipher form. Locate the translation in the archival file."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "manila-medical-congress",
+    "label": "Washington cable for the Manila medical meeting (item 19)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "zh",
+    "state": "read",
+    "read_share": 1,
+    "cipher_words": 19,
+    "holes": 0,
+    "summary": "Wu Tingfang acknowledges the Ministry’s telegram of the 29th and assigns Tang Yunian, an interpreter at China’s consular office in the Philippines, to attend the medical association’s meeting in Manila. The closing sign gives day 2, probably 23 January 1909."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "The documents supply the exact receipt date and a likely lunar dispatch date. A period docket reproduces the main clause. The character-code replay and numerical variants are included.",
+  "fraction_read_unit": "tokens"
+ }
+}
