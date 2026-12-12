@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "target": "fibindacci1431",
+ "title": "Bindaccio Fibindacci da Ricasoli, Florentine commissioner at Pontremoli, to the Dieci di Balìa, 4 March 1431 (1430 Florentine style), and two cipher letters of the same filza (1431, inferred): three letters read with Gabbrielli's key 5 and the same table as key 6 (DECODE R3764, R3767, R3768; keys R5691, R5692)",
+ "documents": [
+  {
+   "id": "R3764",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 82 (old no. 75) (DECODE record 3764, \"Dieci_di_Balia_Responsive_8_082\")",
+   "date": "4 Mar 1430 Florentine style (1431), Pontremoli",
+   "year": 1431,
+   "country": "Republic of Florence",
+   "route": "Pontremoli -> Florence",
+   "places": {
+    "from": "Pontremoli",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter is known: none on its two pages, and none among DECODE's photographs of filza 8 (selected items only; the rest of the filza was not seen).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2564,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3764.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 3764 (reader account)",
+    "image_quality": "good",
+    "notes": "Two complete blind AI readings (B and C), neither seeing the other: 2,528 of 2,600 aligned signs identical; differences settled on crops before the test plan."
+   }
+  }
+,
+  {
+   "id": "R3767",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 128 (old no. 116) (DECODE record 3767)",
+   "date": "undated; 1431 inferred from its place in the filza after no. 82 (4 March 1431)",
+   "year": 1431,
+   "country": "Republic of Florence",
+   "route": "Lunigiana (Pontremoli?) -> Florence",
+   "places": {
+    "from": "Lunigiana",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter is known (none on the page as photographed in DECODE).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 473,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3767.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 3767 (reader account)",
+    "image_quality": "good",
+    "notes": "Two fresh blind AI readers (B, C): 457 of 475 aligned signs identical; settled on crops before the test (verification/fieschi/settle/SETTLEMENT.txt). The verso has two lines; the rest of it is show-through of the recto."
+   }
+  },
+  {
+   "id": "R3768",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 129 (old no. 117) (DECODE record 3768)",
+   "date": "21 April (\"xxj d'aprile\", no year); 1431 inferred from its place in the filza after no. 82 (4 March 1431)",
+   "year": 1431,
+   "country": "Republic of Florence",
+   "route": "Lunigiana (Pontremoli?) -> Florence",
+   "places": {
+    "from": "Lunigiana",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter is known (none on the page as photographed in DECODE).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 213,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3768.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photographs of record 3768 (reader account)",
+    "image_quality": "good",
+    "notes": "Two fresh blind AI readers (B, C): 211 of 215 aligned signs identical; settled on crops before the test. Clear words 'vtile ritenire' corrected on the image by the cold check (reader C: 'volle ritornare')."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet of figures and signs (one to three a letter; none for X), six nulls and six word signs (del, et, che, come, per, tra); letters run on without word division. The hand also writes an open S that the key lacks (read d), and uses the sign the key gives as its second L (lambda) for per.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 36,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Signs named by shape in GLYPHS5.md. The key is P. D. Gabbrielli's 19th-century reconstruction (ASF, Chiavi delle cifre vol. 1, key 5), not a key of the time; keys 6 and 7 of the volume (Giovanni Luigi Fieschi and Zenobia Fieschi, 1430, filza 8; DECODE R5692, R5693) have the same alphabet, key 6 without the second R sign and key 7 without that and the third S sign."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The Dieci di Balìa's office presumably read the letter in 1431 with its own key (no decipherment among DECODE's photographs of filza 8, which cover selected items only). Gabbrielli's key (1863-64), headed with this writer and filza 8, was probably built at least in part from this letter, so he read some of it; no reading of his is known. No reading of this letter found (DECODE marks it not deciphered; no target, catalogue entry, pull request or issue here; web search 11 Dec 2026).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and the rules (pairing DECODE's Florence keys with letters, two blind transcriptions, test written and stamped before decoding). AI agents transcribed the key and letter, ran the test, read and wrote. No person has checked the transcriptions, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "tools": [
+   "Python (PIL crops)",
+   "verification/test/freeze/decode.py and measure.py (frozen test)",
+   "decrypt_lines.py (decryption, validation.tsv)",
+   "count_words.py (strict count)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "DECODE's Dieci di Balìa letters of filza 8 (R3764-R3770) paired with the keys of Gabbrielli's vol. 1 by the filza and name in each heading; key 5 'Fibindaccius (de) Bindaccius de Ricasolis, filza 8' (R5691) matched R3764, signed by Bindaccio Fibindacci and bare. Photographs through Andrew Beling's DECODE reader account; key also on Yale's Ilardi reel 58 (frame 58-7, CC0).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Key 5 transcribed twice from the photograph by shape names fixed before decoding (GLYPHS5.md), the second reader blind: 51 of 51 signs and values agree (KEY.md).",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "The letter transcribed twice by two fresh blind AI readers, neither seeing the other: 2,528 of 2,600 aligned signs identical (0.972); differences settled on crops before the plan (verification/test/settle/SETTLEMENT.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Frozen test stamped by DigiCert (RFC 3161, 23:37:44 GMT) before any decoding: Italian word coverage (words of 4+ letters, 7,207-word list, h and doubled letters normalised) against 1,000 keys with values shuffled among the signs; pass mark 0.35 and above all 1,000; calibration shuffled max 0.092, positive control 0.637. Registered result 0.593 over 2,377 letters against a shuffled maximum of 0.105 (z 29.2): pass.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Decryption divided into words and read as Italian with an English translation; strict count, after the cold check of 11 Dec 2026, 566 of 632 cipher words; holes are 33 words on an open S the key lacks (read d), the 16 places where the sign lambda (l in the key) stands for per, and a few unread runs.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "This repository's targets, catalogue, pull requests and issues (Fibindacci, R3764): only the record listed in targets/medici1425; web search for an edition: none found.",
+   "result": "partial"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "First run of docs/_validate.py on validation.tsv as first packaged (doubtful signs such as '4?' written as separate cipher types, 44 types; lambda as l): reading -2.077 per letter; random keys -4.613 (z 4.7); key annealed onto shuffled ciphertext best -2.848 (z 78.2); annealer on the real text -2.061. Verdict: underdetermined. The annealed keys agreed with the reading on about 97.5% of tokens; they gained on the split singleton types, on lambda and on the 9 sign (b).", "result": "partial"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["contextual inference", "statistical test"], "what": "Cold check by an AI agent that did not build the package (Claude Opus 5.5), with one blind helper: key and ten cipher lines of page 1 read blind (key agrees sign for sign; the lines decode as the reading), helper read page 2 lines 5-8 blind; frozen test, decryption and count rerun from the files. Found: the open S occurs 33 times, not 20; lambda reads per in all 16 places; one word wrongly a hole (veduto), Fosdinuovo counted as three words, ne dropped twice, fusseno changed silently. Reading corrected (lambda as {+per}, holes); validation.tsv rewritten with doubtful signs pooled and lambda unread.", "result": "worked"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2512 tokens, 34 types, it-cinquecento order 4: reading -2.055 per letter; random keys -4.833 (z 5.4); key annealed onto shuffled ciphertext best -2.97 (mean -2.983, z 57.5); annealer on the real text -2.054. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "Two letters of the same filza (DECODE R3767, R3768) tested with Gabbrielli's key 6 (R5692; the same table as key 5 bar one R and one S homophone): key read twice (B blind), letters by two fresh blind readers (0.962, 0.981), settled before the plan. Held-out test of two readings frozen from R3764 (stamped by DigiCert, 00:23:31 GMT): open S = d ranked 14 of 26 (9 occurrences), not supported; lambda = per tied for first with six other values (2 occurrences), no decision. After the run: the clerk of R3767 writes A with a sign that falls on the key's third S sign, so the run read a as s; even with a for it (post-run diagnostic, not frozen) d ranks 7 of 26, the score being too weak for so few signs. Primary test, key 6 unchanged: coverage 0.399 against a shuffled maximum of 0.125 (pass mark 0.35 and above all 1,000): pass.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "R3767 and R3768 decrypted with key 6 and read as Italian with English; the clerk's A sign, the open S (d) and lambda (per) read after the run and counted as holes: R3767 69 of 121 cipher words, R3768 47 of 53.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Cold check of the addition by an AI agent that did not build it (Claude Opus 5.5), with one blind helper: keys 5-7, nine lines of R3767, its verso and all of R3768 read on the images before the addition's files were opened (one table; the 'otail' sign reads a; the helper, blind, found a in 15 of 15 places on R3767 lines 1-4); stamp verified against DigiCert's root; frozen test, held-out test and count rerun twice (same figures). Found: R3768 lambda written as l and as 'a' (now {+per}, holes), 'condurre' for the signs' 'conducere', clear 'volle ritornare' for 'vtile ritenire', one d marked supplied where the key's 8 stands, the year given as Florentine style for an April date; the held-out miss is not explained by the A sign alone (post-run diagnostic).",
+   "technique": [
+    "contextual inference",
+    "statistical test"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 2512, "types": 34, "tokens_per_type": 73.88, "score": -2.055, "nulls": {"random keys": {"n": 200, "mean": -4.833, "sd": 0.513, "max": -3.657, "z": 5.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.983, "sd": 0.016, "max": -2.97, "z": 57.5, "p": 0.1429}}, "power": -2.054, "verdict": "pass", "notes": "claimed per-occurrence score -2.055; polyphony 0.0; 63 unread tokens left out; annealer on the real text from random keys reached -2.054"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "first_break": "unpublished prior",
+  "method_basis": "Gabbrielli's 19th-century key 5 (ASF, DECODE R5691), transcribed twice and applied unchanged; a frozen test stamped before decoding passed. R3767-R3768: key 6 of the same volume (the same table) applied unchanged, frozen test passed; the frozen held-out test of the two proposed values missed. Two values the key lacks are proposed from context (an open S = d, lambda = per) and counted as holes. The Dieci's office presumably read the letter at the time; no decipherment of it is among DECODE's photographs, and this reading uses none.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.846,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "682 read of 806 cipher words of reading_R3764.md (566 of 632), reading_R3767.md (69 of 121) and reading_R3768.md (47 of 53) by count_words.py (COUNTS.json); clear words not counted; words with a supplied or changed letter, a doubtful sign or a reader's guess are holes.",
+  "verification": ["historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "66 holes in 632 cipher words: 33 words on an open S the key lacks (read d); 16 places where lambda, l in the key, stands for per (proposed, counted as holes); runs not read in P1L01, P1L20, P1L24-25, P1L30, P2L02, P2L06, and single unread signs",
+    "blocker": "workable"
+   },
+   {
+    "item": "Clear text of page 1 (lines 3-19) not transcribed",
+    "blocker": "workable"
+   },
+   {
+    "item": "Persons named (messer Antonio, Giovanni Berto, Lupo of Villafranca, Orlando) not identified",
+    "blocker": "workable"
+   },
+   {
+    "item": "R3767: 52 of 121 cipher words rest on two signs read only after the test (the clerk's A sign drawn as a circle under a stroke, which falls on the key's S sign; the open S, d) or are doubtful, and are holes; R3768: 6 of 53 are holes (lambda read per twice, the open S twice, two doubtful words)",
+    "blocker": "workable"
+   },
+   {
+    "item": "R3767-R3768: writer not identified (not signed in cipher; no signature on the photographed leaves); year 1431 inferred from the filza order",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: DECODE key paired with the letter, key and letter transcribed twice (blind readers), frozen test passed, letter read in part",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key records R5691, R5692, R5693 (photographs of Gabbrielli's keys 5-7) and letter records R3764, R3767, R3768 (Florence State Archives, Dieci di Balìa Responsive 8); contributors not named on the records",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5691"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "key 5 'Fibindaccius (de) Bindaccius de Ricasolis' in his Chiavi delle cifre delle lettere ai Dieci di Balìa, vol. 1 (1863-64, ASF); also on the Ilardi microfilm, Yale reel 58 (CC0)",
+    "date": "1863"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "inventory of the key headings of Gabbrielli vol. 1 on Ilardi reel 58 (targets/florence1429/gabbrielli_vol1_headings.tsv)",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/610"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R3764",
+    "label": "R3764, ASF Dieci di Balìa Responsive 8 no. 82, Pontremoli, 4 March 1431",
+    "transcription": "transcription_R3764.txt",
+    "decryption": "decryption_R3764.txt",
+    "reading": "reading_R3764.md",
+    "translation": "translation_R3764.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.896,
+    "cipher_words": 632,
+    "holes": 66,
+    "summary": "Pontremoli under siege: Florence has sent too little; Giovanni Berto (word division uncertain) came on 1 March with 25 foot, badly equipped after a month at an inn in Florence; the garrison is 55 foot; the enemy's bombards multiply and the walls are old; Fibindacci sends back Lupo of Villafranca with two guides to bring foot safely and asks for money and foot without loss of time.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R3767",
+    "label": "R3767, ASF Dieci di Balìa Responsive 8 no. 128, undated (1431?), cipher slip",
+    "transcription": "transcription_R3767.txt",
+    "decryption": "decryption_R3767.txt",
+    "reading": "reading_R3767.md",
+    "translation": "translation_R3767.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.57,
+    "cipher_words": 121,
+    "holes": 52,
+    "summary": "Foot soldiers and money are needed; with two hundred foot (doubtful) the enemy would leave the enterprise for now; the ways to send men and money: by Fosdinovo, a castle (doubtful), Sarzana through the Fregosi, or Lerici through the Catalans; without provision things will go badly. 52 of 121 words rest on signs read after the test (the clerk's A, which falls on the key's S sign; the open S) and are holes.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R3768",
+    "label": "R3768, ASF Dieci di Balìa Responsive 8 no. 129, 21 April (1431?)",
+    "transcription": "transcription_R3768.txt",
+    "decryption": "decryption_R3768.txt",
+    "reading": "reading_R3768.md",
+    "translation": "translation_R3768.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.887,
+    "cipher_words": 53,
+    "holes": 6,
+    "summary": "The messenger kept until today is Lupo, a useful man; he is sent to Fosdinovo to bring the foot the Dieci's letters mention, has been assured of the pay he asks, and is commended.",
+    "clear_markup": "{}"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Images: DECODE records 3764, 3767, 3768, 5691, 5692 (reader account); not included. R3767-R3768 were tested with key 6 (verification/fieschi/freeze/key6_settled.tsv), the same table as key.tsv except key 5's second R sign. Key transcription contributed with DECODE's permission (Beata Megyesi, 10 Dec 2026). Signs are given by shape names (GLYPHS5.md).",
+  "key_evidence": "Gabbrielli's key 5 (DECODE R5691), transcribed twice and applied unchanged in a frozen test stamped (RFC 3161, DigiCert) before any decoding: Italian word coverage 0.593 against a maximum of 0.105 over 1,000 shuffled keys (pass mark 0.35 and above all). R3767-R3768 with key 6 (the same table), stamped 12 Dec 2026 00:23:31 GMT: 0.399 against a maximum of 0.125 (pass); the held-out test of the open S = d and lambda = per in the same run did not support them (rank 14 of 26; a tie)."
+ }
+}

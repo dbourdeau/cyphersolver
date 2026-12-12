@@ -1,0 +1,12 @@
+# Post-run diagnostic (cold check by an AI agent, Claude Opus 5.5, 12 Dec 2026), after RESULT.txt; not a frozen test and not part of any pass mark.
+# The frozen scripts, rerun from this target folder with key6_otailA.tsv (key 6 settled with otail given A instead of S):
+$ python -I verification/fieschi/freeze/measure.py verification/fieschi/postrun/key6_otailA.tsv verification/fieschi/freeze/lex_italian.txt 1000 verification/fieschi/texts/R3767_S.txt verification/fieschi/texts/R3768_S.txt
+null n=1000 mean=0.027 sd=0.021 p99=0.095 max=0.115
+REAL coverage=0.550 over 651 decoded letters; z=25.5; nulls at or above real: 0
+$ python -I verification/fieschi/freeze/hyptest.py verification/fieschi/postrun/key6_otailA.tsv verification/fieschi/freeze/lex_italian.txt NEW:S d none verification/fieschi/texts/R3767_S.txt verification/fieschi/texts/R3768_S.txt
+sign NEW:S: hypothesis 'd' rank 7 of 26; score 0.5561; best 'm' 0.5636; second 'n' 0.5623
+all: m:0.5636 n:0.5623 s:0.5621 p:0.5606 v:0.5599 h:0.5578 d:0.5561 b:0.5561 t:0.5545 r:0.5545 c:0.5545 e:0.5544 f:0.5500 tra:0.5499 per:0.5499 et:0.5499 del:0.5499 come:0.5499 che:0.5499 l:0.5485 o:0.5449 a:0.5449 i:0.5441 z:0.5424 q:0.5424 g:0.5424
+$ python -I verification/fieschi/freeze/hyptest.py verification/fieschi/postrun/key6_otailA.tsv verification/fieschi/freeze/lex_italian.txt lambda per NEW:S=d verification/fieschi/texts/R3767_S.txt verification/fieschi/texts/R3768_S.txt
+sign lambda: hypothesis 'per' rank 2 of 26; score 0.5578; best 'tra' 0.5578; second 'per' 0.5578
+all: tra:0.5578 per:0.5578 h:0.5578 et:0.5578 del:0.5578 come:0.5578 che:0.5578 o:0.5569 c:0.5569 a:0.5569 z:0.5561 v:0.5561 t:0.5561 s:0.5561 r:0.5561 q:0.5561 p:0.5561 n:0.5561 m:0.5561 l:0.5561 i:0.5561 g:0.5561 f:0.5561 e:0.5561 d:0.5561 b:0.5561
+# Reading: with otail = a the coverage rises from 0.399 to the figure above, but the frozen score still does not single out d for the open S (rank 7 of 26; m, n, s, p, v and h score higher) and cannot separate the word values for lambda (per ties with tra, h, et, del, come and che). The score counts 4+-letter dictionary words in runs that end at every unread sign, so 9 and 2 occurrences move it by a few thousandths. The values d and per rest on reading the words, not on this score.

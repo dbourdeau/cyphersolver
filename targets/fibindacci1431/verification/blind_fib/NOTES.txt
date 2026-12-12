@@ -1,0 +1,53 @@
+NOTES: blind sign reading of R3764 against Gabbrielli key 5 (Fibindaccius), 11 Dec 2026
+
+Time
+- Started 17:42 EST, files written 18:08 EST by the machine clock.
+
+Files read
+- Only the three images named in the brief and (working folder)/5.md.
+
+Method
+- Line positions found with a row-darkness profile, taken separately on the left and right of each page (the lines slope down to the right by up to 0.015 of the page height). Line centres were then interpolated for each piece.
+- Each cipher line was read in 5 overlapping pieces of 0.18 page width (last piece on page 2: 0.23), two lines per crop, enlarged to 1400 px wide (about 1.9x). Overlap between pieces is 0.015 page width; signs in the overlap were matched by position so that none is counted twice.
+- About 50 further zooms (3-6x) were made on doubtful signs. Crops and zooms are in blind_fib/crops/; scripts in blind_fib/work/.
+- Page 1: clear lines 1-19, cipher from line 20 (plus cipher inside lines 1 and 2). Page 1 lines 3-19 are given as {clear, best effort}. Page 2: 26 cipher lines (line 26 ends in the clear closing), line 27 is the clear salutation and signature.
+
+Naming decisions (important)
+- phook. In the letter this is the most frequent slanted sign: a long straight slash with a small bowl on its right at mid or lower height, the slash also running below and to the left of the bowl. On the key page the A sign is drawn exactly so (zoomed). So the letter's "slashed 6" is written phook. It is kept apart from:
+- 6. An upright 6 whose ascender (often long and curved to the right) starts at the bowl and does NOT run below it. Decided sign by sign on that one feature: stroke continuing below-left of the bowl means phook, no stroke below means 6. This is the hardest and most frequent split (phook 258, 6 106 in total); a share of single cases could go either way, especially faint ones.
+- 7p. A p-like sign: vertical stem with a hook or short bar at the top left and a bowl at the top right. Matches the key's Z sign (bar + stem + bowl). Rare (8 cases). P1L25 first sign is a plainer variant (stem with a loop at top right, curl at foot), written 7p?.
+- ocrosso. The very common heavy cross with a small loop at the top of the stem, a blob at the foot and a knob at the right end of the bar. Matches key I third sign (ring top, ring foot). No plain cross (key H "plus") was seen.
+- alphax. The two looped-x signs (P1L27, P2L07) match the key's "Come" sign, not key I "xdot".
+- Sdot. A hooked c/G-like sign with a long descender and a dot below left; the dot was looked for each time. The same shape without a dot is written 5 (it looks like an open-bowl 4 without crossbar, or a reversed-hook s on a stem).
+- 4 against 9. 4 = bowl, stem and a bar crossing the stem to the right. 9 = q-like bowl and stem with no bar, or a 9 whose tail sweeps down left. Where a faint hairline might be a bar: 9? or 4?.
+- ostem = circle on a stem under its centre. Rarely the stem sits under the right edge (q-like): ostem? or 9?.
+- 8 against NEW:S. This hand's 8 often has an open hook at the top; it is written 8 when the lower loop is closed. NEW:S = an upright S with both loops open (16 + 1 doubtful). NEW:S may well be only a variant of 8; treat it with caution.
+- odot. Any circle with a dot, dots, short bar or curl inside. A plain empty circle (o) was seen only once (P1L43 first sign, at the edge of the stain). Several "o" first seen at low zoom proved on zooming to have a dot inside.
+- eqo. Every "=" seen is followed by a small circle level with the right end of its strokes; all are written eqo (no bare eq). In 2-3 cases the gap is wider, so "eq o" is possible.
+- dumbbell. A small circle at lower left joined by a thin rising line to a small circle at upper right (a slanted o-o). Often follows a 7 ("7 dumbbell ocrosso" recurs).
+- rodo. Stroke rising right into a small circle (P1L01, P1L43).
+- 8c?. An uncial d (closed bowl at lower left, tall ascender bent back) without the key's bar and c. It occurs twice, as the first sign of P1L20 and of P2L26 (and a lambda-like sign opens the cipher in P1L01).
+- oodots. All infinity-like double circles have dots below. Some look more like a small "a" with dots, but none without dots was seen, so alpha (key M) was never used.
+- Hbars and otail occur once each (P1L20, P1L22).
+
+NEW signs (defined)
+- NEW:S = upright S, both loops open (see above).
+- NEW:comma = a comma or short tick below the baseline between signs. Seen only in P1L31-P1L32 (22 plus 1 doubtful), probably word dividers, perhaps in a later hand. Kept in the line so that their positions are preserved; not counted as signs below.
+- NEW:dot = a single dot at mid-height between signs (P2L01, P2L23, doubtful in P2L24). Not counted as signs below. Similar dots touching the left end of an ocrosso bar were taken as part of the ocrosso and not written.
+- NEW:2-above-line-with-caret-below (P2L08) = a 2 written above the line between a 4 and a phi, with a small inverted v (insertion mark) below the line at the same point: an interlinear insertion.
+- NEW:7loop (P2L26) = a 7 whose stem runs down into a large loop under the line.
+- NEW:zbar (P2L26) = a z or 2 with a crossbar and a long tail looping back under the line. These two are the last cipher signs on page 2, just before the clear "/ alla S. V. ...". They may be one flourish or may correspond to the key's Z sign; doubtful.
+
+Damage and gaps
+- P1L40: a small abraded white patch: one sign lost ([?], left part looks like the left side of a circle), with the next sign read as 4?.
+- P1L43: the line starts at about 0.21 of the page width, right after a round stain (0.07-0.20). No ink is visible inside the stain, but signs may have been lost there.
+- P1L34: one 4 has extra slanting strokes through it (a correction?): 4?.
+- P2L20: a hairline curve and a small tick between two 4s (not written as a sign).
+
+Sign counts (cipher signs only; braces, NEW:comma and NEW:dot excluded; doubtful signs and [?] counted)
+- Page 1: 1263 signs (lines 1, 2 and 20-43), plus 23 commas.
+- Page 2: 1299 signs (lines 1-26), plus 3 dots.
+- Total: 2562.
+- Most frequent (both pages): 4 314, ocrosso 286, phook 258, 8cross 245, oodots 182, phi 155, odot 149+3?, 2 150, ostem 140, 6 106.
+- Seen once only: hbar (first cipher sign of P1L20), Hbars, otail, o, caret (once per page), alphax (once per page).
+- Never seen: hash, 10, 11, 12, tau, xdot, plus, g, 2o, alpha, bare eq, 9dot, 2phi, SS, phi3. ocrossdot seen twice (P2L01, P2L07) as a full-size circle with a cross inside.

@@ -1,0 +1,67 @@
+NOTES, blind reader blind_fie_B, 11 Dec 2026
+=============================================
+
+Time: started 18:47 EST, files written about 19:05 EST (machine clock). Read only the five images named in the brief and GLYPHS5.md.
+No decoding was attempted and no plaintext was looked for.
+
+Crops: about 250 JPEG crops in crops/. Most are line quarters or fifths enlarged to 1800 px wide (about 1.5x to 2x the
+original pixels). Hard signs were cut to 900-1600 px wide from 300-600 px source regions (3x to 5x). Some page 2 crops
+are contrast-stretched (greyscale). Scripts: crop2.py (crops and enlarges), seg.sh (cuts a line into segments),
+flip.py (mirrors page 2), write_out.py and write_keys.py (write the output files and the counts).
+
+SIGN COUNTS (dividers not counted; counts.txt has the per-line numbers and frequencies)
+  R3767 page 1: 418 signs in 9 lines, plus 23 dots '.', 69 slashes '/', 6 colons ':'.
+  R3767 page 2: 56 signs in 2 lines (10 '/', 2 '.').
+  R3768: 215 signs in 5 lines (cipher part only). No dividers: the signs run on with spaces only.
+  Key 6: 51 rows. Key 7: 50 rows (S has two signs on key 7, three on key 6).
+
+MAIN FINDINGS AND DOUBTS
+1. R3767 page 2: only the two dark lines at the top are writing of page 2. The faded "rest" is not faded writing.
+   It is page 1 showing through the thin slip, mirror-reversed. Check: when the image is mirrored (flip.py), the faint
+   rows read as page 1 lines 3, 4, 7, 8 and 9, sign for sign, in the same order (crops p2flip_mid.jpg, p2flip_low.jpg).
+   Without mirroring, an S appears reversed and the sign order runs right to left. So I transcribed no faded lines.
+   The faint line above page 1 line 1 is likewise page 2's dark lines showing through, so it is not counted.
+2. The 'σ' sign of R3767 (a small circle hanging under a stroke that runs across its top and out to the right;
+   42 on page 1) is read as otail. In R3768 a similar sign is written as a long slash rising to the right with
+   a bowl at its lower right, and the slash runs below the bowl, so by the fixed convention it is phook (20 in R3768).
+   The two may be the same cipher sign written by two hands. Compare the crops before merging or splitting them:
+   R3767 crops q1.jpg, q2.jpg, q3.jpg; R3768 crops s1.jpg, s2.jpg.
+   The upright 'p'-shaped sign (stem with bowl at top right, as in key A) is also phook (R3767 L06, L07; R3768 L02).
+3. 8 against NEW:S: the writer's 8 is small and sometimes looks open. I wrote 8 when both loops look closed, NEW:S when
+   both are open (clear cases: R3767 L01, L03 twice, L08, L09 three times; R3768 L02, L04), and 8? when unsure.
+   Key F is an open S, so I named it NEW:S. It is not the hooked sign of the letters.
+4. Hooked sign: this is shaped like 'Ϥ' (top curls left, stem down). With a dot below it is Sdot (R3767 page 2 twice, R3768 L01).
+   With no dot it is 5 (R3767 page 1 six times: L01, L02, L04, L07, L08 twice; page 2 L02; R3768 four times).
+   R3767 L08, second 5: there is a short curved stroke under its foot, not a dot.
+5. ocrosso: I used this name for every heavy cross with a knob or ring on top and a bowl or blob at the foot.
+   It matches key I's third sign (loop on top, bar, bowl at the foot). I saw no thin plain '+' (plus) in the letters.
+   R3767 L01 '2 ocrosso?' is a lightly written cross with a small hook on top.
+6. 8cross: in the letters the rings under the cross are often a trefoil of three small circles. The key shows two stacked rings.
+   I read them as the same sign.
+7. Colon ':' in R3767 (L01 twice, L02 twice, L04, L05): two dots, one above the other. I kept it as a divider-like
+   token ':'. It is not the null dots2, which is two dots side by side; R3768 L02 has one dots2.
+8. Insertions (R3767 page 1): in L07 an otail is written above the line with a caret, between '6' and 'oodots'.
+   In L09 a '4' is written above the line with a caret, between '6loop' and '2'. I placed both where the caret points.
+9. Unlisted shapes:
+   - R3767 L02, NEW:7-crossed-by-long-diagonal (after the ocrossdot): a 7 struck through by a long stroke from lower left
+     to upper right. Crop q23.jpg.
+   - R3767 page 2 L01, NEW:r-hook: a short r-like hooked stroke between oodots and tau. It may be part of one of them. Crop r1.jpg.
+10. Single doubts:
+   - R3767 L01 'hash?': a Z-like sign with a vertical through it, and faint verticals from the verso behind (zz_b.jpg).
+   - R3767 L02 '11? 8?': a 1, then a second 1 crossed by a thin diagonal, then a small 8 (q22.jpg).
+   - R3767 L02 'odot?': a circle with a short dash inside, not a clear dot (q25.jpg). ocrossdot: a large circle with a
+     cross inside and a flourish on top.
+   - R3767 L08 '[?]': a heavily blotted sign between '6' and 'otail' (q14.jpg).
+   - R3767 L05 '6?': a small 6 next to a heavily inked otail (q7.jpg).
+   - R3768 L01 'rodo?': a short stroke into a filled dot, then ostem. The ostem's stem runs down into line 2.
+   - R3768 L03 'phook?': after the eqo, a 6 whose slanted ascender may or may not run below the bowl.
+   - R3768 L04: a small pale paper spot between 'ocrosso' and '8cross' (s9.jpg). I saw no sign lost in it.
+   - R3768 L05 '6?': a small 6 or otail between two 4s.
+   - The dumbbell (circle, then a rising stroke to a second small circle) is clear in R3767 L03, L04, L09 and R3768 L04 and L05 twice.
+11. Clear text, best effort and uncertain in places:
+   - R3768 L01: "nfin. hogi aveno scripto ala V. S. parve a noi utile ritenere lo messo i[n] fino a ogi. Croc. lo".
+   - R3768 L04 begins "E p(er)ch(e) il detto."
+   - Interlinear gloss above the end of R3768 L01: "xxj. d. l. p'te" (?). It is not counted as a line.
+   - R3767 L01 has a faint marginal note at its left: "piu" or "pri", with a long-s-like stroke.
+12. Ruled lines: R3767 page 1 has faint vertical ruled lines. I did not read them as slashes. The slanted thin strokes are
+   read as '/'. One slash in L02 ': / .' is doubtful (ruling or divider).
