@@ -413,3 +413,28 @@ A control for repeated reports is the Azores sum. The exact string
 écus. Keep it separate from the description in no. 40, where the estimate
 of nearly a million in gold is in clear and *tercera* (40O.7.6) occurs in
 cipher in the discussion of recovery.
+
+### 13 December 2026 — Cross-letter check on N10_4
+
+Run `uv run --no-project --with opencv-python-headless python amy.py /tmp/seu`
+after saving the edition's [decryption.html](https://angusrobinson.github.io/historical-decipherment/seure/decryption.html)
+in that directory. The script fetches missing JPEGs for all 20 rows of 39
+and the seven other rows containing D. It scales each image to the displayed
+SVG dimensions and subtracts its own vertical offset before cropping.
+For instance 43open row 16 displays a 1416 × 126 image at 2520 × 223.
+
+There are 576 labelled crops and the unknown. Across the ten settings of
+`gutter_n.vector`, the nearest D to the unknown ranks 33–121 among all
+labelled crops and 10–34 when excluding letter 39. The crucial control is
+to ask the same question of known D signs. Excluding only the query crop
+recovers 2/7 by nearest neighbour at each setting. Excluding the whole
+query letter recovers 0/7, with 6–21 false D calls per setting. The test
+cannot reliably recognize D across letters. Its failure at N10_4 carries
+little weight either way. Keep *[vostre]* as a contextual suggestion.
+
+For the Azores parallel above, distinguish the separate unregistered sum
+hidden amongst sugar and other goods in [40, clear opening](https://angusrobinson.github.io/historical-decipherment/seure/readings.html#text-40.open).
+The encrypted continuation reports a confiscation of 200,000 écus from
+a churchman before turning to Terceira. [44](https://angusrobinson.github.io/historical-decipherment/seure/readings.html#letter-44)
+gives the reason for unloading the larger sum in the islands, fear of
+seizure at Seville. The sugar passage supplies no hiding place for that sum.
