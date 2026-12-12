@@ -80,6 +80,13 @@ if __name__ == '__main__':
         reading = (HERE / entry['reading']).read_text()
         body = '\n'.join(line for line in reading.splitlines() if not line.startswith('#'))
         assert re.findall(r'⟨([^⟩]+)⟩', body) == clear_words
+        # Check brackets as well as the spelling in the published Spanish text.
+        cipher_body = re.sub(r'⟨[^⟩]*⟩', '', body)
+        tokens = re.findall(r'\[\?[^]]+\]|\w+', cipher_body.casefold())
+        expected = [r['reading'] if r['status'] == 'read' else '[?' + r['reading'] + ']'
+                    for r in rows('word_alignment.tsv')
+                    if r['status'] in ('read', 'probable', 'unread')]
+        assert tokens == [word.casefold() for word in expected]
         reviewed_lines = {row[0]: list(zip(row[3].split(), row[-1])) for row in data}
         heading = []
         for i, sign in enumerate(rows('heading.tsv'), 1):

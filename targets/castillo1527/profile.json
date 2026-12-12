@@ -309,6 +309,192 @@
       "kind": "literature search",
       "what": "PR #1847: contemporary parallels and archival leads for the probable words: Lezcano's charter and Enciso (freight constructions, fasta), Albítez 1527 (trabaxo), Ramírez 1528 (supieron como), Gil González 1524 (unos pueblos), Trueba on toneles and toneladas, the 1522 eighty-ton rule, Salcedo's proceedings (a Trujillo bergantín), the 1550 treasury certificate, Hernán Pérez Jarada's 1525 licence and 1563 estate file, Castillo's 20 and 31 May 1527 letters and the Somoza foliation. None supplies the cipher's text; the probable words stay probable.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Compared the internal repetitions of the price at 205–221 without the key. The 520 wording fits. Three 530 constructions each need at least two exceptional positions.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Tested every single-sign gap in the capacity numeral against individual witnesses. The final a of Granada alone singles out position 191 for both quinze and veinte.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Checked collisions across the date, freight, capacity, price and town spans together. The first proposed pueblos adds two exceptions. See joint_check.py and CHECKS.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared 24 and 64 side by side at 269–270 with the written 24 at 202 on the Mena García recto plate.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Withheld both personas and the accepted por and pueblos. Each face gives ?ersonas and personas. Both lists support the singleton 64 as p.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Enumerated known one-digit neighbors of 24 in digit_control.py. Only por matches the regional list at 202. Neither 3 nor 431 gives a word by that change alone.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Using one-to-one verso label pairs with two accepted word types, scanned all recto offsets. Of 900 amounts with pesos de oro, only 520 at 205 fits both streams. The revised scan retains nine possible dates.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Independent verso labels give sueb?os or suebios. Cross-face crop comparison favors 15 at v.14.4 in five settings, with 19 or 21 of 22 other labels reproduced. The full-line reader gave 45.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "date_scan.py finds 398 sets of four read occurrences locating 5 March and none smaller. Three disjoint examples all require 63 at position 71 to exclude 5 May. Date still conjectural.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared the freight blot with every accepted recto i/y and scanned the page for dense ink. The opening resembles two curls in area at threshold 140, but the dark core is exceptional. Position 148 remains open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "office_scan.py uses the independent verso labels in lines 1–10 to locate gobernador at 550 in the withheld last four lines. Only removing poblados among 33 single exclusions makes the deletion site ambiguous. Status unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "naming_scan.py searches the independent verso stream with 417–539 withheld. Both TopUrbi pools recover León and Granada without supplying their lengths or the value of 3. The conjunction is ambiguous. See CHECKS.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "With 417–539 and every que withheld, plume_scan.py finds only q at 438 across three collections. Transferring q to 186 favors fifteen with revised labels. The extra sign remains unexplained.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Scanned both native plates with stem_scan.py. The town sign at 438 ranks the capacity initial second on the recto. The reverse search alternates between 438 and 569. Averaging local comparisons favors 438. Retained the provisional reading.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared 187 with 299 and 190 with 65 in both recto reproductions using numeral_loops.py. The u comparison depends on smoothing and the c comparison depends on a conjectural word. Kept fifteen provisional.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Corrected a prose reference to factor at 168. Scanned the recto with only verso values in factor_scan.py. The reviewed labels retain a unique el factor e yo under every one- and two-word exclusion. Two triples lose uniqueness. No key or reading changes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared the original qBar signs and 552 using crossed_scan.py. Two three-group partitions fit the lexical test. The observed loop counts favor b at 85 and separate f at 168 from i at 209. Kept trabajo provisional.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared 87 with all 13 reviewed phi signs and six controls. The full shape is close to phi but the lower stroke distinguishes 87 from all 13, including 189 in the proposed capacity. Kept 87 unresolved.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Located the repeated cape passage with verso values alone in cape_pairs.py. Both sign columns select shift 269 even after any two training words are withheld. The disagreement at 57 and 326 remains.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared the contours of all 27 chi, triangle and x forms in cape_shapes.py. At 57 the upper opening differs from the nearest image match at 356. The first Honduras still needs an editorial change from s to r.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Tested the vowel at 384 against all sixteen tDouble forms and seven control areas in double_bar.py. With both con tokens held out, each face gives con at 383 if 384 is a variant. Retained the separate label.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Joined 145–155 to 193–201 at smallM in freight_pairs.py. With two words in the first span, all four surviving pairs per blot treatment use a freight noun. The result depends on record 27 for toneladas. Three-word divisions remain open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Repeated the shared-letter test separately on each Justiniano volume. Both yield toneladas as the only single-word unit. Adding the 1519 account vocabulary restores the longer freight spelling. Kept both readings provisional.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Tested two-word endings before the price with 137–277 withheld. All three vocabularies and both faces select toneladas at 193–201 when the first word covers 193 and one substitution is allowed. Counted the unit as read. The numeral and por remain conjectural.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Withheld 37–96 and searched both recto sign streams for adjacent three-word phrases in the Academy and Justiniano volumes. The reviewed stream gives cinco de março and con harto trabajo together at 62–88. Counted con as contextual, leaving the date and trabajo open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Located de la muerte de at 580–591 on the independent verso labels with the last four lines withheld. Verified the wording in documents 54 and 68 and removed editorial headings from the comparison. Retained the conjectural article.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Compared positions 177–185 with 28,959 strings without fixing internal breaks. Checked Justiniano act 1147 and two 1519 entries. The single match un barco de requires a correction at 182 and loses uniqueness without cabo.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Withheld the towns and both surnames. Checked the competing podro against the printed podra on 20 May and the verb on 26 May. Counted pobló on contextual evidence. The single b assignment depends on separating 462 from 488.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Compared position 71 across two recto reproductions. Both leading neighbors read r under label 13. With all read occurrences of 63 withheld, supplying r drops May from the candidate list. The month remains conjectural.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -329,7 +515,7 @@
     "provenance": "contributed",
     "key_file": "key.tsv",
     "fraction_read_unit": "words",
-    "fraction_read": 0.816901,
+    "fraction_read": 0.838028,
     "fraction_read_method": "measured",
     "fraction_read_source": "word_alignment.tsv. Each probable cipher word counts as a hole. The five clear abbreviations and two editing marks are outside the cipher count.",
     "texts": [
@@ -343,10 +529,10 @@
         "reading": "reading_es.txt",
         "translation": "translation_en.txt",
         "summary": "The voyage from Hispaniola, cost and risks of passage to Honduras, and the governor’s departure on horseback.",
-        "read_share": 0.816901,
+        "read_share": 0.838028,
         "cipher_words": 142,
-        "holes": 26,
-        "note": "Partial reading under review. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
+        "holes": 23,
+        "note": "Partial reading under review. The 13 December revision counts toneladas, con before harto and the contextual pobló as read and leaves the quantity and date conjectural. Of 147 body words, five are in ordinary script, two read and three conjectural. Human reading review pending.",
         "clear_markup": "⟨⟩",
         "reading_review": {
           "grade": "B",

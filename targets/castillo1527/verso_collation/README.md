@@ -76,3 +76,52 @@ These coordinates refer to the PDF image, not the HTML plate.
 | Panel | A | B | C | D | E | F | G | H | I |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Center | 612,581 | 612,445 | 406,766 | 327,667 | 577,584 | 787,644 | 441,343 | 491,312 | 491,377 |
+
+## Cross-face test of 15 and 45 in the founder's surname, 12 December 2026
+
+The two readings at **v.14.4** predict *Hernandes* (15) and *Hentandes*
+(45) with the other assignments held constant. The image-only reader
+chose 45. A pixel comparison against the **recto alone** favors 15.
+This supports retaining the editorial *r*. The first surname's different
+vowel at 474 is a separate question.
+
+Use the publisher's [recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
+and [verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png).
+Run `python3 verso_collation/fifteen.py img-1.png img-2.png` from the target
+folder with NumPy and Pillow installed. The script checks the PNG hashes
+and lists the pixel centres in reading order. It takes every 15 and 45
+in the reviewed groups, including the 15 at v.12.10 in *recaudo* outside
+the earlier nine panels. There are 13 recto and 10 verso groups. The
+disputed sign never serves as a reference.
+
+For each crop, subtract the grayscale pixels from 235 and set negative
+results to zero. Compare the central square to each opposite-face crop,
+taking the highest cosine similarity over whole-pixel shifts in both
+directions. Average within each reference class. A positive difference
+(mean for 15 minus mean for 45) favors 15. This uses labels and centres
+chosen with the edition available. It measures graphic agreement and
+cannot independently establish the letter values.
+
+| Square width in pixels | Maximum shift per axis | Other groups matching editorial class | Difference at v.14.4 | Lowest difference dropping one recto example |
+|---:|---:|---:|---:|---:|
+| 17 | 2 | 21/22 | +0.129 | +0.115 |
+| 15 | 2 | 21/22 | +0.105 | +0.091 |
+| 19 | 2 | 21/22 | +0.132 | +0.114 |
+| 17 | 1 | 19/22 | +0.146 | +0.108 |
+| 17 | 3 | 21/22 | +0.125 | +0.111 |
+
+With width 17 and shift 2, moving the target centre by up to one pixel
+per axis gives +0.114 to +0.149. The 15 at r.2.4 in conjectural *hazer*
+falls on the 45 side in every setting. At shift 1 the 15s at r.5.6 and
+r.14.11 also fall there. The comparisons overlap and are exploratory.
+
+A second measurement checks the horizontal bar directly. In the central
+17 by 9 pixels take the longest continuous horizontal run strictly below
+each grayscale cutoff from 100 to 220 in steps of ten. The reference
+classes separate completely at 150 and at 170 through 220. At six of
+those seven cutoffs v.14.4 falls within the upper bound for 15. At 190
+it falls between the two classes (maximum 15 length 8, disputed length
+9, minimum 45 length 10). The other six cutoffs do not separate the
+controls. At 160, for instance, the longest 15 and shortest 45 both
+measure 7. The short bar agrees with the crop comparison, with the
+original disagreement retained for checking against a clearer scan.

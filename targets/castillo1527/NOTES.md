@@ -1,8 +1,10 @@
 # Rodrigo del Castillo to Charles V, León, 12 May 1527
 
-Status: in progress. The round 33 review counted 115 of 142 cipher words. The revised reading gives 116 of 142 (81.7%). The original partial key was recovered from the ciphertext across both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
+Status: in progress. The round 33 review counted 115 of 142 cipher words. The 13 December revision gives 119 of 142 (83.8%). The original partial key was recovered from the ciphertext across both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
 
 **Catalogue 4375. Work in progress.** The royal treasurer describes the passage from Hispaniola to Cape Honduras. He and the factor took a vessel for *quinientos e veinte pesos de oro*. He recalls the danger of the voyage, names the port of Trujillo, and says the governor had left two months earlier with seventy men on horseback. The later passage names León and Granada. A subsequent clause mentions the death of Hernández. Several words in that passage still depend on reconstruction.
+
+The [joint comparison](CHECKS.md) tests repeated signs without importing key values. The price alone favors 520 over the tested forms of 530. The final letter of Granada locates the extra capacity sign under either numeral. A [search on the independent verso labels](CHECKS.md#12-december-2026--finding-the-towns-without-their-boundaries) recovers the two names without supplying their lengths or the value of 3. The [town clue at 438](CHECKS.md#12-december-2026--can-the-town-passage-distinguish-fifteen-from-twenty) favors fifteen if the capacity initial belongs to the [same sign family](CHECKS.md#12-december-2026--does-186-actually-resemble-the-plume-at-438).
 
 A separate memorial by Castillo describes the factor and treasurer taking a ship to Honduras and reports **530 pesos**. The deciphered letter has **520**. On f. 179r.12–14 the signs read *quinientos e veinte*, with the word division spanning two manuscript lines. Both numbers should remain attached to their respective documents. The memorial names the shipowner Hernán Pérez and says Castillo paid the sum for which the judges on Hispaniola had required sureties. The edition supplies 1527 for this undated document. Its narrative extends through Castillo’s handover of the treasury books to his successor. The accounts date his own resumption of office after an interim treasurer to July 1528. The memorial also gives over a hundred horsemen where the cipher gives seventy. The difference alone does not establish which sum changed hands. [Colección Somoza I, document LXVIII, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Handover to Tovilla, p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6) · [Treasury accounts, p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
 
@@ -28,12 +30,16 @@ Dudout reports 288/353 matching recto letters (81.6%) on a separate transcriptio
 
 ## Checking the reading
 
+The [13 December boundary test](CHECKS.md#13-december-2026--the-unit-before-the-price) supports reading *toneladas* at 193–201. The first letter is inferred from the word. The other eight are recoverable without the disputed passage. The number of tons, the following *[?por]* and the freight spelling remain open. The [adjacent phrase search](CHECKS.md#13-december-2026--adjacent-phrases-on-the-recto) also supports reading *con* at 74–76. Its initial c is a contextual inference. The date remains bracketed. Earlier counts and training results below refer to their dated revisions. Use commit `31fbf5e06` to reproduce the 116-word alignment before these two changes.
+
 - [Spanish reading](reading_es.txt) and [English translation](translation_en.txt) cover all 36 lines. Bracketed words are proposals. The Spanish retains several manuscript spellings. The abbreviation *nras* means *nuestras*. Ellipsis at the end marks the unfinished syntax.
 - [Line-by-line decipherment](decipherment.tsv) places the original sign labels beside the initial computer output and the current mechanical output. The latter uses [the working key](key.tsv) and only the position changes listed in [the visual review](shape_review.tsv). The [word alignment](word_alignment.tsv) gives each proposed reading, its first and last manuscript position, and its status. It carries the disagreements that remain between the key and editorial Spanish.
 - [Transcription](transcription.tsv) preserves the broad initial labels, in reading order. Numbers are visual group names. For example, `30` denotes one group. `?` on a label marks a local doubt. Names such as `hash` describe pen shapes. `∅` in the reviewed decode denotes a probable cancellation.
 - From this directory, `python replay.py --check` verifies each token and word span against the key, including both page totals. It checks the spelling of every word marked read after accent and u/v, i/y normalization.
 
-Of **142 cipher words, 116 (81.7%)** match the working key and 26 remain conjectural. The earlier 115/147 included five ordinary handwritten abbreviations among the holes. The Spanish and English editions enclose those words in ⟨ ⟩ and retain [?word] for doubtful readings. The 606 aligned body positions comprise 599 cipher positions, five cursive entries and two editing marks. Of the cipher positions, 451/599 (75.3%) belong to words counted as read. The freight span after *traer por* counts as one doubtful word. An alternative divides it into *el* and an unread word. This partial reading clears the project's numerical 80% threshold on the present segmentation. The automatic Spanish reading check finds three clean segments out of twelve and labels the marked edition “not a reading”. Human reading review remains pending. [Project counting convention](../../README.md#conventions)
+Of **142 cipher words, 119 (83.8%)** are counted as read and 23 remain conjectural. The earlier 115/147 included five ordinary handwritten abbreviations among the holes. The Spanish and English editions enclose those words in ⟨ ⟩ and retain [?word] for doubtful readings. The 606 aligned body positions comprise 599 cipher positions, five cursive entries and two editing marks. Of the cipher positions, 468/599 (78.1%) belong to words counted as read. The freight span after *traer por* counts as one doubtful word. An alternative divides it into *el* and an unread word. This partial reading clears the project's numerical 80% threshold on the present segmentation. The automatic Spanish reading check finds three clean segments out of twelve and labels the marked edition “not a reading”. Human reading review remains pending. [Project counting convention](../../README.md#conventions)
+
+The latest [check of the founding verb](CHECKS.md#13-december-2026--the-verb-before-the-founders-name) counts *pobló* from the 26 May parallel and the longer return on the stem at 462. This is a contextual b. The earlier trials below used an unassigned value and can be reproduced at commit `3cc67c988`. The first surname and the handwritten abbreviation remain provisional.
 
 ## How the key was recovered
 
@@ -10084,11 +10090,11 @@ for face in ("179r", "179v"):
         print(face, a, pattern_at(signs, evidence, a, b))
 ~~~
 
-### The proposed day against the f of falta
+### The proposed day against the f of factor
 
 The highest-scoring unconstrained trial described
 above produced *finco*. On the colour recto, the
-`loopFcross` sign for **f** in *falta* at r.10.5
+`loopFcross` sign for **f** in *factor* at r.10.5
 has a broad lower oval, an upper loop, and two
 rightward strokes. The day initial at r.4.4 has
 a compact lower eye and a single long rightward
@@ -10157,3 +10163,5 @@ for face in ("179r", "179v"):
         print(face, pos, [(v, len(t)) for (s, v), t in types.items()
                           if s == signs[pos-1]])
 ~~~
+
+The [minimum word sets for the landing date](CHECKS.md#12-december-2026--how-few-words-locate-the-landing-date) isolate the dependence on sign 63 at position 71.
