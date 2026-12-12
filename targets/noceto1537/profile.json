@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "target": "noceto1537",
+  "title": "Unsigned enclosure forwarded by Giovanni Noceto, 2 May 1537 (2332)",
+  "documents": [
+    {
+      "id": "2332",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 331, cc. 70-71",
+      "date": "[May 1537] (annexed to Noceto's letter of 2 May 1537)",
+      "year": 1537,
+      "country": "Italy",
+      "route": "Unnamed informant → Giovanni Noceto (forwarded by Noceto to Francesco Campana)",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 680,
+        "distinct": 29,
+        "unit": "symbols",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=472019&ua=373",
+        "notes": "Unsigned enclosure c. 71r, forwarded with c. 70r. transcription.txt is the corrected copy: lines 1, 6 and 12 re-read on the image after the fit, and nine groups of lines 2, 3, 7, 13, 15 and 18 corrected on the archive's full-size image (2000 px) and, for lines 13-20, the second independent transcription (editorial_collation.tsv). The first copy, on which the key was fitted and tested, is transcription_first.txt. The 29 distinct symbols include one blotted group."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Two-figure groups without word division: one group for each letter (u and v share 95), four groups for common words (14 che, 16 non, 18 in, 91 et) and three name codes (21, 22, 35). One further group, 96, occurs once and has no secure value.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 7,
+      "kinds": [
+        "common words",
+        "names"
+      ],
+      "unread_groups": 3
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "1982 inventory lists the enclosure. No decipherment was located in the prior-art sources checked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (initial fit and text)",
+      "Anthropic Claude (second reserve transcription, fit checks, image re-check and reading key of 11 Dec 2026; same toolchain)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Copied the numerical groups and reserved the last eight physical lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "what": "Fitted a single-letter mapping on the first twelve lines alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Independently transcribed the reserve, refitted the training signs and compared 200 shuffled-training fits.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Offered marked editorial corrections separately from the exact reserve count.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "After review (PR #1874): made the image-checked lines 1, 6 and 12 the transcription and kept the first copy as transcription_first.txt. Re-read on the archive's full-size image (2000 px, enlarged) every place where the first copy and the key disagreed with the sense: nine groups corrected (lines 2, 3, 7: a faint 6 after 8 read as 0 four times, 20 read as 30, 46 read as 40; lines 13, 15, 18: 70, 21 and 50, as the second independent transcription already had them). Five other places are on the page as written and stay marked: mancher[ò], sia[t]ene, piglie[r]à, in[t]endere and [b]uono.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "what": "Built one reading key (key.json) from the fitted letters and the word groups: 14 che, 16 non, 18 in and 91 et tested at all 22 places they occur, each fits; 40 q at all 8 places; 50 z at both (importanza, in questo mezo); 21, 22 and 35 kept as name codes; 96 left without a value. Regenerated decryption.tsv and validation.tsv from it; docs/_replay.py reproduces the reading with every difference marked.",
+      "result": "worked",
+      "technique": [
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Rewrote the reading on the corrected transcription and key; measured by the README word rule: 158 of 171 words read, 13 holes (0.924). Under 95%, so the text stays read in part; without the six name codes the holes are seven.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 672 tokens, 24 types, it-cinquecento order 4: reading -1.939 per letter; random keys -5.082 (z 6.3); key annealed onto shuffled ciphertext best -3.211 (mean -3.246, z 66.1); annealer on the real text -1.939. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 672,
+      "types": 24,
+      "tokens_per_type": 28.0,
+      "score": -1.939,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.082,
+          "sd": 0.499,
+          "max": -3.985,
+          "z": 6.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.246,
+          "sd": 0.02,
+          "max": -3.211,
+          "z": 66.1,
+          "p": 0.1429
+        }
+      },
+      "power": -1.939,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.939; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -1.939"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.924,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "158 of 171 words of reading_it.md read, 13 holes, by the README word rule (research/reading_audit/v10_relabel.py, run by verify.py): six name codes, four letters the writer wrote wrong or left out, one blotted group, one group with no secure value and one doubtful sign. The blind test's 35 reserve words (frozen fit, first copy) are kept as the test result, not as the read share.",
+    "fraction_read_unit": "words",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "2332",
+        "state": "read in part",
+        "language": "it",
+        "summary": "The informant expects any help for the Florentine exiles to be half-hearted. The parties will not spend before they see the Turk in action. The persons behind the name codes 21, 22 and 35 are not identified.",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_it.md",
+        "translation": "translation_en.md",
+        "read_share": 0.924,
+        "cipher_words": 171,
+        "holes": 13,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1874 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reads as Italian of the 1530s almost throughout (che, non, in, et as nomenclator signs; name codes 21, 22, 35 open); 158 of 171 words read; the line-1 end checked on the ASF image matches the corrected copy; nine further corrections not re-checked on the image by the reviewer."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the reading and review."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Name codes 21 (two places), 22 (three places) and 35 (one place)",
+        "blocker": "no-key-material",
+        "detail": "No key of this cipher is known, and the enclosure and Noceto's covering letter name no one who fits; the 22 is underlined on the page."
+      },
+      {
+        "item": "Four letters the writer wrote wrong or left out: mancher[ò], sia[t]ene, piglie[r]à, in[t]endere",
+        "blocker": "too-short",
+        "detail": "Each sign is clear on the archive's full-size image and gives another letter (r, i, i) or no sign is written; the sense is sure, but no second copy of the enclosure exists to show the writer's intent."
+      },
+      {
+        "item": "[b]uono (13.11): the group reads 70 (g) on the image and in the second transcription; buono needs 90",
+        "blocker": "too-short",
+        "detail": "One place; the sign may be a misformed 9 or a slip, and nothing else in the text decides it."
+      },
+      {
+        "item": "im[b?]archarli (9.5): group 96 occurs once",
+        "blocker": "too-short",
+        "detail": "b by sense only; the figure may be a misformed 90."
+      },
+      {
+        "item": "sta[…]to (10.30): one group under an ink blot",
+        "blocker": "illegible",
+        "detail": "The blot covers the group on the archive's full-size image, the largest available."
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key_evidence": "key.json lists every group with its count, and each word group, name code and rare letter with every place it stands. The letter table was fitted blind on lines 1-12 and tested on lines 13-20; the word groups 14 che, 16 non, 18 in and 91 et fit every one of their 22 places, and 50 z gives importanza and mezo. docs/_validate.py on the whole corrected text: pass."
+  }
+}

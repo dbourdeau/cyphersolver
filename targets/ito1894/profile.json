@@ -11,7 +11,7 @@
       "year": 1894,
       "country": "Japan",
       "language": "Japanese",
-      "route": "Itō Miyoji (伊東巳代治), Privy Council secretary-general → Itō Hirobumi (伊藤博文), Prime Minister",
+      "route": "Itō Miyoji (伊東巳代治), secretary-general (書記官長; the NDL labels him Privy Council secretary-general on 344-5 and Cabinet secretary-general on 344-7) → Itō Hirobumi (伊藤博文), Prime Minister",
       "pages": 2,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -40,7 +40,7 @@
       "year": 1895,
       "country": "Japan",
       "language": "Japanese",
-      "route": "Itō Miyoji (伊東巳代治), Chief Cabinet Secretary → Itō Hirobumi (伊藤博文), Prime Minister",
+      "route": "Itō Miyoji (伊東巳代治), secretary-general (書記官長; the NDL labels him Privy Council secretary-general on 344-5 and Cabinet secretary-general on 344-7) → Itō Hirobumi (伊藤博文), Prime Minister",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
@@ -115,11 +115,16 @@
       "kind": "verification",
       "what": "A second reader transcribed 344-5 and the calibration ciphertext independently, reconstructed the table and checked both readings against the photographs.",
       "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Write-up pass 11 Dec 2026: compared the first column of 344-7 (NDL frame R0000001, enlarged) with transcription.tsv (クウヨリンタケリミ゙ウ) and found them the same; re-ran verify.py (151 and 97 kana, every column replays; 26 of 30 and 17 of 21 segments admitted (segment 13 of 4651, テイシツ for 提出, withheld on the recount)). Checked NDL's IIIF record: both items carry the public domain mark (PDM), so a crop of 344-7 is shown on the page. Statistical validation recorded as not applicable (table lookup, no kana model).",
+      "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Key taken from a clear/cipher pair of another telegram (not annealed on this text) and applied by table lookup; Japanese kana, no kana language model in lang/ for the letter n-gram test; verify.py replays every column and the segment audit tests the sense."}, 
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The kana substitution was rebuilt from the clear and cipher copies of Sameshima's telegram of 23 August 1896 in the same folder (344) of the Ito Hirobumi Papers, then applied to both Miyoji telegrams. No printed table was used; whether it equals Sasaki's Table 13 is not checked.",
+    "method_basis": "The kana substitution was rebuilt from the clear and cipher copies of Sameshima's telegram of 23 August 1896 in the same folder (344) of the Ito Hirobumi Papers, then applied to both Miyoji telegrams. The two entries フ and ミ are not in that pair and were fixed from the target text: exchanging them gives 民政費用 and 副官. No printed table was used; whether it equals Sasaki's Table 13 is not checked.",
     "key": "recovered",
     "key_file": "key.tsv",
     "first_break": false,
@@ -170,7 +175,7 @@
         "doc": "4637",
         "language": "ja",
         "state": "read",
-        "summary": "Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami.",
+        "summary": "Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and asks for an answer, because Lieutenant General Kawakami has asked for the prime minister's view.",
         "transcription": "4637/transcription.tsv",
         "decryption": "4637/decryption.tsv",
         "reading": "4637/reading.md",
@@ -182,7 +187,7 @@
           "reader_kind": "model",
           "independent": true,
           "date": "2026-12-11",
-          "note": "Reviewer reran verify.py (97 kana, 10 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message; holes limited to supplied voicing in honorifics and the word division giving 御手元. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and requests an answer for Lieutenant General Kawakami."
+          "note": "Reviewer reran verify.py (97 kana, 10 columns, every column replays) and read the literal kana against the Japanese and English: one continuous message; holes limited to supplied voicing in honorifics and the word division giving 御手元. Earlier self-review by OpenAI Codex (submission text reviewer) replaced. Miyoji asks whether his opinion on the occupied-territory ordinance is acceptable and asks for an answer, because Lieutenant General Kawakami has asked for the prime minister's view."
         }
       }
     ],

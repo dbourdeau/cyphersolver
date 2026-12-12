@@ -1,0 +1,1 @@
+*Do resumo da carta de* dom Ioão [m...etuem] e da [mi...ha] [reposta], *será V.M. entendido que deve* [responder ... responder também] nesta materia e nella lhe falar o mesmo dom Ioão ov outro ministro de ordem de el [101], sem *V.M.* acrescentar nem [deminuir] porque em materia tam grave sempre se há de ir com [cautla] e do [...esmo] dom Ioão me não fio muito. […]
