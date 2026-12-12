@@ -739,3 +739,7 @@ The petition and the later report about Lautrec share the stem atorg-.
 ## Klis or Rhodes, by minimumnz with OpenAI Codex GPT-6
 
 [June comparison](r9610/klis.md) proposes Clisa at 210r.01 with two sign exceptions. The parallel reads Rodas in transcription and omits the date that could constrain the jewel valuation. Both need image checks.
+
+## Office payments, by minimumnz with OpenAI Codex GPT-6
+
+[Two June passages](r9610/molin.md) suggest por dineros for lu vog Q. Check vog against vo on the manuscripts. The ballot lists 15,000 ducats for Marco da Molin. The Rizo claim in Sanuto XXXIV is in aspri. Both cu readings stay unresolved.

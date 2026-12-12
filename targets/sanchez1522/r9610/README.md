@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> [Why young men became procurators](molin.md) · Two June uses of *por dineros*, the ballot record and the report of a shipwreck.
+
 > [June comparison of Klis and Rhodes, and the missing date for the jewel valuation](klis.md)
 
 > [Latest May trial](R9607_ast.txt) · [The petition and Asti](asti.md) · [The reported letters from camp](fingi.md) · [Prospero’s postscript](postdata.md) · [The French debt, proposed Swiss creditors and four Gayangos records](swiss.md)
