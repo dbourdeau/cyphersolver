@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "target": "berlinpostcard1902",
+  "title": "Cipher postcard to H. Johannessohn, Berlin, 29 November 1902 (catalogue 5308)",
+  "documents": [
+    {
+      "id": "1902-11-29",
+      "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 903",
+      "date": "1902-11-29",
+      "year": 1902,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 188,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2769/cpc_1902-11-29_DE_Berlin_DE_Berlin__pic.jpg",
+        "image_quality": "fair"
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "Hand-drawn German sign alphabet with ambiguous or irregular forms.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "PRIOR_ART.md. DECODE requires login."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.5 made a separate image transcription and challenged the reading. OpenAI Codex packaged and checked the files. No person has collated the signs against the original.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied the whole cipher body and its clear context from the scan.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 181 tokens, 21 types, de-modern order 4: reading -2.362 per letter; random keys -6.184 (z 7.3); key annealed onto shuffled ciphertext best -3.5 (mean -3.647, z 13.6); annealer on the real text -2.315. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 181,
+      "types": 21,
+      "tokens_per_type": 8.62,
+      "score": -2.362,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.184,
+          "sd": 0.527,
+          "max": -4.985,
+          "z": 7.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.647,
+          "sd": 0.095,
+          "max": -3.5,
+          "z": 13.6,
+          "p": 0.1429
+        }
+      },
+      "power": -2.315,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.362; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.315"
+    },
+    "class": "read in part",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "An initial German sign key was inferred from the cipher rows and compared with a ciphertext-only annealing search.",
+    "key": "partial",
+    "verification": [
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Recovered and read in part with AI tools."
+      },
+      {
+        "who": "pavuk",
+        "role": "transcription",
+        "note": "Earlier transcription and solver attempt, with the gegen guess.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-903/NOTES.md"
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "Opening epithet, time and last two groups",
+        "blocker": "too-short",
+        "detail": "Unvalued forms occur only in these short groups. The closing is also crowded and watermarked."
+      },
+      {
+        "item": "b/t curve and d/u loop",
+        "blocker": "needs-physical-access",
+        "detail": "Two blind copies and a comparison of the available full-resolution crops give no consistent shape distinction. A better view of the original or a parallel card could settle it."
+      },
+      {
+        "item": "[sch]on, [z]usammen and Wannseeka[r]te",
+        "blocker": "illegible",
+        "detail": "The written forms do not produce the expected words. The sign in Karte is explicitly the ch sign. The intended signs have no parallel witness."
+      }
+    ],
+    "fraction_read": 0.6341463414634146,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: every cipher word with a bracketed repair or gap counts as a hole.",
+    "texts": [
+      {
+        "doc": "1902-11-29",
+        "label": "Cipher postcard to H. Johannessohn, Berlin, 29 November 1902 (catalogue 5308)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "The writer asks about a Wannsee card, says he will meet his sweetheart that evening, and asks after the recipient's wife.",
+        "read_share": 0.6341463414634146,
+        "cipher_words": 41,
+        "holes": 15
+      }
+    ]
+  }
+}
