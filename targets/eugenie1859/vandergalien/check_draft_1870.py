@@ -45,7 +45,7 @@ ADDITIONS = HERE / "key_1870_additions.tsv"
 DECRYPTION = HERE / "draft_1870-08-02_decryption.txt"
 SUMS = HERE / "SHA256SUMS.txt"
 HASHED = ["draft_1870-08-02_transcription.txt", "draft_1870-08-02_ciphertext.txt", "draft_1870-08-02_decryption.txt", "key_1870_additions.tsv",
-          "check_draft_1870.py", "check_expected.txt", "replay.py", "README.md", "PRIOR_ART.md",
+          "check_draft_1870.py", "check_expected.txt", "replay.py", "validation.tsv", "README.md", "PRIOR_ART.md",
           "../texts/napoleon1870_0802_reading.md", "../texts/napoleon1870_0802_en.md"]
 
 

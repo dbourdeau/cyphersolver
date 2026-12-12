@@ -26,6 +26,7 @@ the alphabetical place their syllable needs (1255 ten, 658 ir, 1352 vi, 181 ca, 
 | `check_draft_1870.py` | the checks: each group against the key; every cut of the printed words into eleven pieces (one passes); the decryption file; the hashes |
 | `check_expected.txt` | what `check_draft_1870.py` prints |
 | `replay.py`, `replay.json`, `replay.tsv` | `python docs/_replay.py eugenie1859/vandergalien --check` |
+| `validation.tsv` | the eleven groups with their values, for `python docs/_validate.py eugenie1859/vandergalien` (verdict "too short": 11 tokens, under its 40-token floor) |
 | `PRIOR_ART.md` | the searches for an earlier identification |
 | `SHA256SUMS.txt` | hashes of the files above (carriage returns removed before hashing) |
 | `../texts/napoleon1870_0802_reading.md`, `../texts/napoleon1870_0802_en.md` | the reading and its English translation |
