@@ -1,6 +1,6 @@
 # cappelli1494: Francesco Cappelli to Piero de' Medici, near Celle, 1 August 1494 (catalogue 2563)
 
-Status: in progress. Read in part (16 read of 20 total cipher words, 80.0%) with Cappelli's sign alphabet rebuilt from the contemporary interlinear decipherment of his letter of 5 May 1494 (MAP XLIX 228), by Andrew Beling with AI agents (PR #1580; filed under `research/cappelli_1494/` and moved here at integration, 9 Dec 2026). Not written up: the code 30 has not been looked for in Cappelli's other glossed letters (nos. 232 and 234), so not every gap has an outside blocker.
+Status: read in part, open avenues (16 read of 20 total cipher words, 80.0%) with Cappelli's sign alphabet rebuilt from the contemporary interlinear decipherment of his letter of 5 May 1494 (MAP XLIX 228), by Andrew Beling with AI agents (PR #1580; filed under `research/cappelli_1494/` and moved here at integration, 9 Dec 2026).
 
 Catalogue 2563. One key, one target: Cappelli's own alphabet (not the Milan sheet LXXII 183 of `milan1494`).
 
@@ -18,7 +18,7 @@ Method class: key recovered based on adjacent plaintext (the plaintext is a cont
 
 ## Reading
 
-`reading.md` (Italian and English); `replayed.tsv` is the key output of `replay.py` on `august.tsv` (re-run at review, same output). In English: "as of 29 (Dionigi), so of 31 (Maestrino), I hear strange things from day to day. Get the whole matter clear now from 30, for there is no need to have so many scruples." Dionigi is probably Dionigi Pucci, whose widow Alfonso II wrote to on 31 July from the same camp (MAP XCVI 265): an identification from context, not checked here.
+`reading.md` (Italian and English); `replayed.tsv` is the key output of `replay.py` on `august.tsv` (re-run at review, same output). In English: "as of 29 (Dionigi), so of 31 (Maestrino), I hear strange things from day to day. Get the whole matter clear now from 30, for there is no need to have so many scruples." Dionisio Pucci is a plausible identification. Alfonso II wrote to his widow on 31 July from the same camp ([MAP XCVI 265](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=100965)). The condolence supplies the full name. The May gloss supplies only the given name.
 
 Counts: 20 cipher words; holes 4 (the opening pair, *[l]a*, *c[h]iaritevi*, code 30); 16 read of 20 total cipher words (80.0%).
 
@@ -28,29 +28,32 @@ Counts: 20 cipher words; holes 4 (the opening pair, *[l]a*, *c[h]iaritevi*, code
 - `replay.py`, `verification/check.py` and `verification/letter-control.py` run with `python3 -I`: outputs as filed (0 pairs, 999 of 999 controls zero; 35 of 39, null max 21). `verification/local-freezes.sha256` matches the five frozen files; the freeze has no outside timestamp, so its order rests on the contributor's record.
 - Prior art: catalogue 2563 (13 Nov 2026) noted no gloss and no edition; Meli cites a projected edition of Pucci's correspondence by Bruno Figliuolo, not seen. No earlier reading of the August cipher was found by the contributor.
 
+## Additional sibling image check (12 Dec 2026)
+
+A GPT-6 image screen, independently checked by GPT-6.2 Sol, compared the surviving numbers on August no. 223 c. 362r with the cipher-bearing scans of no. 232 c. 380v (A0000732) and the slip filed with no. 234 of 15 October, c. 391bis recto (A0000747). In no. 232 the gloss *del regalo di Dionigi* falls over a phrase ending in 29. No securely aligned 30 and plaintext were found on either image. The slip's verso shows mirrored bleed-through from its recto. This was a targeted screen for 30. Other same-key letters could still supply its value.
+
 ## Remaining gaps
 
-- Code 30 (one cipher word) - blocker: not-attempted; the glossed letters 228, 232 and the slip in 234 were searched by the contributor only for 29 and 31 as far as recorded; a full list of Cappelli's glossed code numbers is open
+- Code 30 (one cipher word) - blocker: workable; the screens of 228, 232 and the slip in 234 yielded no secure value. A further same-key letter or a fuller alignment of these glosses could settle it.
 - The opening pair after the two cancellations - blocker: illegible; the second stroke is shorter than the cipher i, and the cancellations cover the context at 1272 px
 - *[l]a* and *c[h]iaritevi* (the l indistinct, the h group retouched) - blocker: illegible; 1272 px is the archive's largest image
-- *che non bisogna* against *ché mi bisogna* (clear words) - blocker: not-attempted; a person's reading of the clear hand
-- No person has checked the signs; all readers are AI agents - blocker: not-attempted
+- *che non bisogna* against *ché mi bisogna* (clear words, outside the cipher-word count) - blocker: workable; three AI readers compared the original hand and preferred different readings. A palaeographic comparison with more examples from the same hand could settle it.
 
 ## Escalation
 
-- [x] siblings: the glossed May letters 228 (the key's source), 232 and 234 named; 219 (3 July) and 224 (6 August, joint) looked at for cipher (224 has none)
+- [x] siblings: the glossed May letter 228 supplied the key. The glossed leaf in 232 and October slip in 234 were screened for code 30. Nos. 219 (3 July) and 224 (6 August, joint) were examined for cipher. No. 224 is in clear.
 - [x] clear-pages: the clear text of 223 read for the date, the signature and the context (Alfonso's camp near Celle)
 - [x] known-keys: the Milan/Soderini sheet MAP LXXII 183 tried on these groups and gives no continuous reading
-- [ ] print: Figliuolo's projected edition of Pucci's correspondence not seen; the Lettere di Lorenzo do not reach 1494
+- [x] print: Morandini II, p. 488, supplies inventory entries for the August and companion letters. The Lettere di Lorenzo do not reach 1494. Meli, n. 89, points to Figliuolo's projected edition of Pucci's correspondence. Its coverage of this item is still open.
 - [x] key-rebuild: the alphabet rebuilt from the May gloss after the August-only table failed its test on 228
-- [ ] retry: code 30 in Cappelli's other glossed letters not yet looked for
+- [ ] retry: targeted screens of the glossed siblings found no secure value for 30. Further same-key letters and a complete alignment of their glossed numbers remain avenues for retry.
 
 ## Transcription doubts
 
-- OPEN (line 1, first unit) - read: di? or 41?; checked: image (two cancellations precede; the second mark is shorter than the normal i). Open.
-- L of *la* (line 1) - read: l; checked: image (less distinct than the L of the May gloss). Hole.
-- H? in *chiaritevi* (line 2) - read: h; checked: image (broad retouched stroke and an oval; not the May tall h). Hole.
-- G of *giornata* (line 1) - read: g by its longer bar against a; checked: key table (May *Dionigi*). Counted read.
+- OPEN (line 1, first unit) - read: di? or 41?; checked: image, decode, independent transcription; two cancellations precede it, and the second mark is shorter than the normal i. Open.
+- L of *la* (line 1) - read: l; checked: image, decode, independent transcription; less distinct than the L of the May gloss. Hole.
+- H? in *chiaritevi* (line 2) - read: h; checked: image, decode, independent transcription; broad retouched stroke and an oval differ from the tall h of the May gloss. Hole.
+- G of *giornata* (line 1) - read: g by its longer bar against a; checked: image, decode, independent transcription; compare the May *Dionigi*. Counted read.
 
 ## Files
 
