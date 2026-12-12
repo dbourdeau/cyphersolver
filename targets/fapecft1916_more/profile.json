@@ -292,7 +292,7 @@
       },
       "length": {
         "tokens": 45,
-        "distinct": 31,
+        "distinct": 30,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_5783.txt"
@@ -300,7 +300,7 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=95",
-        "notes": "Additional transcriptions in witnesses/5783.md."
+        "notes": "The p. 95 reread gives 53, 68 and 28 at positions 8, 15 and 39. Earlier passes are preserved in witnesses/5783.md."
       }
     },
     {
@@ -360,8 +360,8 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "No matching reading of these eleven located in the five checked GitHub submissions. The search was bounded. See NOTES.md.",
+      "exists": "unknown",
+      "where": "No matching reading of these eleven appeared in the five GitHub submissions checked. Fabela and Narváez (2019) have yet to be checked.",
       "found": "not found",
       "used": false
     },
@@ -370,7 +370,8 @@
       "cleartext context",
       "key from archive",
       "sibling key",
-      "crib"
+      "crib",
+      "published key"
     ],
     "attack": "crib",
     "human_role": "Allen Matheson directed the project and filed #1885. Claude and ChatGPT/Codex produced and checked the work. No human image-to-text audit is recorded for this edition.",
@@ -379,7 +380,7 @@
       "OpenAI ChatGPT/Codex"
     ],
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-12"
   },
   "solution": [
     {
@@ -441,13 +442,19 @@
       "kind": "reading",
       "what": "Edited the v2 readings and English translations against literal outputs. The manuscript 5782 has discontinuous extracts and no connected edition.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Corrected three groups in 5783 from the p. 95 reread and replayed the published UTLH key from #1861. The 5652 parallel supports the five marked repairs.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "key": "partial",
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The interim combined folder uses Cabrera–Amador as the primary method. The parts field gives the method for each table and the intended UTLH and BZBK assignments.",
+    "method_basis": "The combined folder uses Cabrera–Amador as the primary method. The parts field describes each table, including UTLH for 5783 and the proposed BZBK assignment for 5785.",
     "contribution": [
       "transcription",
       "key recovered",
@@ -615,10 +622,10 @@
         "translation": "translation_5783.md",
         "cipher_markup": "⟦⟧",
         "summary": "Forwards the same reported Ayutla sighting as 5652 under a different key.",
-        "note": "The opening and both later segments were aligned to the independently enciphered parallel in 5652. The preferred image pass and reading table give the words except the initial F of Félix. The later witness leaves several words in doubt, so parallel-dependent readings remain marked and the short-text floor is not claimed.",
+        "note": "Uses the p. 95 reread and published UTLH table. The 5652 parallel supports the marked repairs. No alternate values have been entered in the key.",
         "cipher_words": 9,
-        "holes": 4,
-        "read_share": 0.5555555555555556
+        "holes": 5,
+        "read_share": 0.4444444444444444
       },
       {
         "doc": "5785",
@@ -638,7 +645,7 @@
       }
     ],
     "notes": "Formal reading reviews are pending. Local retrospective tests have no external preregistration.",
-    "fraction_read": 0.5359877488514548,
+    "fraction_read": 0.5344563552833078,
     "fraction_read_unit": "words",
     "fraction_read_method": "estimated",
     "fraction_read_source": "Cipher passages in reading_<id>.md, with gap estimates explained in NOTES.md.",
@@ -683,7 +690,7 @@
         "records": "5783",
         "method": "read after matching with key from external sources",
         "extent": "partial",
-        "basis": "Integration: The locally reconstructed values were an independent partial check. The edition applies the UTLH key published in #1861 to the scan reread, with repairs marked."
+        "basis": "The locally reconstructed values were an independent partial check. The edition applies the UTLH key published in #1861 to the scan reread, with repairs marked."
       },
       {
         "label": "General Obregón (BZBK)",
