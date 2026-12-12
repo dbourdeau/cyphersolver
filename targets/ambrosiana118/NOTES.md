@@ -69,3 +69,44 @@ The surrounding poem now gives a clearer quotation to search in other witnesses.
 Two sources pin down what can be checked independently. MacGregor identifies A 118 inf. as a Senecan manuscript in his discussion of the Milan copies (p. 328 n. 4). This establishes the contents of the host codex. He gives no attribution for the flyleaf poem there. The IRHT inventory lists 15 pages and 12 prints for this shelfmark (box 70, no. 166d, inventory p. 62). It gives no folio numbers for the prints, so coverage of the cryptogram remains unknown. [MacGregor, “The MS Tradition of Seneca's Tragedies”](https://electronicsandbooks.com/edt/manual/Magazine/T/Transactions%20of%20the%20American%20Philological%20Society/1971/MacGregor-1971-The%20MS%20Tradition%20of%20Seneca%27s.pdf#page=2) · [IRHT inventory](https://www.irht.cnrs.fr/sites/default/files/image_site/pieces_jointes/2-dossiers-mss-latine-a-o21ag19.pdf#page=62)
 
 A search of 247,612 verse entries in the POSTDATA copy of *Poeti d’Italia* found no line with *altisono similis*, *credit regnare*, *fallitur in sociis*, or *confert depellere talem*. The single word *altisono* occurs on eight lines and *vellera tincta* on three. The search uses complete words within one verse entry and folds common spelling variants. Mirabile's public full-text search for *Altisono similis* also returned no result in the displayed sections. An author outside these collections, a spelling variant or a different division into lines could escape these checks. [Poeti d’Italia corpus revision](https://github.com/linhd-postdata/poetiditalia/tree/cf44c1814a28d2d57b50c61f4802698b87ac8c68) · [Mirabile search](https://www.mirabileweb.it/search/results;fulltext=Altisono%20similis)
+
+## 12 December 2026 · Letter forms and a test without the initial
+
+The seventh sign after *per* has a short left stem bending to the
+right at the foot and a small shoulder. Compare the *r* in *Carmina*
+on the very same line and in *formidine* on line 3. The final *x*
+of *felix* on line 2 has a descending diagonal that is hard to see
+in the disputed sign. The *t* in *credit* on line 1 extends farther
+right at its head. I favor the catalogue's *r*, provisionally. The
+loop and descending tail of the first sign remain unexplained.
+
+The *p* immediately before the cryptogram has a stroke across the
+bottom of the stem for *per*. Neither apparent *p* inside the group
+shows this. A third form occurs on line 13. A short stroke above
+*p* precedes the letters *lia*, giving *ad p[re]lia* (“to battle”).
+Compare [Thompson on the overbar for pre](https://upload.wikimedia.org/wikipedia/commons/8/82/Handbook_of_Greek_and_Latin_palaeography_%28IA_apl0171.0001.001.umich.edu%29.pdf#page=126)
+and [Isidore, Etymologiae XVIII.1.10](https://www.thelatinlibrary.com/isidore/18.shtml)
+for the spelling *prelia*. Lines 8 and 12 also begin alike. Both
+have *Et* and a *pos* group ending in a descending q-shaped form
+with a wavy stroke above it. The expansion *postquam* in line 8
+also fits line 12. These changes concern the plain verse alone.
+
+To compare the letter forms, run the following in this folder using
+Pillow and [canvas 319](https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/14/a1/a6/0b02da828014a1a6.json)
+at 1513 × 2000. The second command needs only standard Python.
+
+~~~sh
+python letter_samples.py /path/to/folio.jpg /tmp/letter-samples.png
+python suffix_check.py
+~~~
+
+For the dictionary test, discard the first glyph completely. Allow
+any prefix, including none, before the remaining eight symbols. Try
+*r*, *x* and *t* at position seven and both earlier shift keys. Allow
+one more substitution, insertion or deletion anywhere in the suffix.
+Even this relaxed test finds no single word among the 37,769 Latin
+or 89,239 Italian entries. The control hides the first sign of the
+nine-letter *imperator* and replaces the fifth by *z*. Both keys
+recover *imperator* as the only Latin match and one of seven Italian
+matches. This checks the search mechanics. Neither word list can
+exclude an unlisted personal name or a phrase.
