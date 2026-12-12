@@ -804,3 +804,42 @@ r of *Honduras* unresolved. Assignments from other accepted recto words
 expose a conflict at 57 and 326, where the first gives s and the second r.
 The scan supports the alignment across the two mentions of the cape.
 Keep the first name conjectural.
+
+## 12 December 2026 · Does the crossing at 57 belong with the other s signs?
+
+A search of the whole recto with the crop at 57 finds its closest other
+match at 356, the single `x` in *governador* (normalized correlation
+0.5834). Three `chi` examples follow at 224, 93 and 350 (0.5786, 0.5564,
+0.5499). The first two scores are close. A specific difference is visible
+in the upper arms. At 356 they open well above the crossing. At 57 they
+almost form a level cap.
+
+I measured the upper and lower edges of the largest connected ink component
+in a 35 by 34 pixel window. For the lower edge, find the bottom pixel in
+each column. Measure how far the contour climbs above the lower ink on
+**both** sides, taking the smaller of those two heights. The greatest such
+climb is the depth of the opening. Flip the crop vertically to repeat for
+the top. These are pixel measurements on the native printed plates.
+
+| Reviewed label | Positions | Bottom depth | Top depth |
+| --- | ---: | ---: | ---: |
+| triangle | 15 | 0–1 | 4–8 |
+| chi except 57 | 10 | 3–10 | 2–5 |
+| 57 | 1 | 6 | 2 |
+| x at 356 | 1 | 6 | 9 |
+
+All measurements stayed fixed when each window moved one pixel in any
+of eight directions. The lower opening separates the two repeated types.
+The upper opening distinguishes the closest match at 356 from 57. The
+measurement was chosen after inspecting the forms. It checks these
+editorial groupings on one reproduction and cannot supply a value for a
+new sign. In particular it gives no reason to replace `chi` with an r
+sign. Keep the literal s at 57 and the conjectural *Honduras*.
+
+Extract [Mena García, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+with Poppler. Run from this directory with OpenCV and NumPy.
+
+~~~sh
+pdfimages -png -f 33 -l 34 mena.pdf /tmp/cape
+python cape_shapes.py /tmp/cape-000.png /tmp/cape-001.png
+~~~
