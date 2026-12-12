@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "figaro1880ga",
+ "title": "The G. A. notice in Le Figaro, 16 October 1880",
+ "documents": [
+  {
+   "id": "5575",
+   "shelfmark": "Le Figaro, Paris, 1880-10-16, classified notices, G. A.; Müller crop 18801016-GA.jpg",
+   "year": 1880,
+   "date": "1880-10-16",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the notice is known."
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5575/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801016-GA.jpg",
+    "image_quality": "good",
+    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark the cipher words; the rubric G. A. and the house number 67 are in clear. Arabic figures written together (45, 39, 53) are read figure by figure. The two lines are joined after VIII."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Arabic figures 1-10 stand for a-j and Roman numerals I-XVI for k-z; a full stop ends each word; the house number is in clear.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "separator symbol"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading of the notice was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "Google Gemini 4 Neon (proposed the keys and readings)",
+   "OpenAI Codex GPT Astra (second-model review: blind transcription of the crops, replay of each word against Müller's tables, novelty check against earlier readings)",
+   "Anthropic Claude Opus 5.5 (packaging; transcription checked against the crops; prior-art recheck on 11 Dec 2026)"
+  ],
+  "tools": [
+   "replay.py (this folder)",
+   "docs/_replay.py, docs/_validate.py, docs/_check_profile.py, docs/_check_reading.py"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed every printed sign from Didier Müller's crop and rechecked the doubtful signs on the crop (NOTES.md, Transcription doubts).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Two numeral kinds taken as two halves of the alphabet: Arabic 1-10 = a-j, Roman I-XVI = k-z.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "All 2,704 combinations of starting letter and direction for the two alphabets were decoded; no other gives an output near Rue de Monceau ... Merci ... Ou ecrire.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Second-model review (OpenAI Codex, GPT Astra; same toolchain, not independent): blind transcription of the crop before opening the proposal, replay of every word against the key, and novelty check against earlier readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 25 tokens, 10 types, fr-modern order 4: reading -2.375 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 25, "types": 10, "tokens_per_type": 2.5, "score": -2.375, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.375; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key-structure hypothesis on the notice alone: Arabic figures 1-10 = a-j and Roman numerals I-XVI = k-z; every one of the 25 signs gives French with no emendation.",
+  "parts": [
+   {
+    "label": "5575 · G. A.",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Arabic figures stand for a to j and Roman numerals for k to z; a full stop ends each word. Every sign reads under that rule with no emendation. The house number 67 is in clear (under the rule it would give fg)."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["key confirms"],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "6 of 6 cipher words read with no bracket or hole (a word with an emended, supplied or unread letter counts as a hole); counted from notices/*/reading.txt by finish.py, cross-checked by docs/_replay.py.",
+  "key_file": "key.tsv",
+  "key_evidence": "Every sign reads under the rule; the review tested all 2,704 combinations of starting letter and direction for the two alphabets and no other gives an output near this one.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcription, reading and translation."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801016-GA.jpg",
+    "note": "Cropped and indexed the facsimile and listed it as not deciphered."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5575",
+    "label": "5575 · 1880-10-16 · G. A.",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5575/transcription.txt",
+    "decryption": "notices/5575/decryption.tsv",
+    "reading": "notices/5575/reading.txt",
+    "translation": "notices/5575/english.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Gives an address, 67 rue de Monceau in Paris, thanks the correspondent and asks where to write.",
+    "cipher_words": 6,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "Arabic figures stand for a to j and Roman numerals for k to z; a full stop ends each word. Every sign reads under that rule with no emendation. The house number 67 is in clear (under the rule it would give fg). Measured: 6 cipher words, 0 with a bracket or hole; 25 signs, 0 unread."
+   }
+  ],
+  "gaps": []
+ }
+}
