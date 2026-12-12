@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Two incomplete phrases on views 67 and 69](kernels.md) · A possible tree name and tests of two hook shapes.
+
 > [Combined table for 342 signs on twelve views](concordance.md) · Revised readings on views 69 and 72, including sandarac at E4.
 
 > [A five-sign word and a partial reading](nushadir.md) · Paris views 47 and 73, with a check on the nun and qaf ambiguity.
