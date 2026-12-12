@@ -857,3 +857,10 @@ the test. Counts and keys are unchanged.
 leave *interets*, *interet*, *interes*, *interets* under fixed r31
 neighbors. The June stem accounts for both s's in the proposed
 *s'intéresser* at 90R17. The other two D occurrences remain unresolved.
+
+### 12 December 2026 · Proposed 369 at 92R15 g10
+
+The [image test](sysA_1616/letter90/height92.py) favors 369 at a
+position both editions give as 367. C02 now yields *conioncture*
+with merged g11. The value of g11 rests on sense, so *conjoncture*
+remains probable. See the 92R15 comparison at the end of the letter90 README.

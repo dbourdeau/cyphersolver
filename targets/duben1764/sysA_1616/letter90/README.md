@@ -378,3 +378,58 @@ for the middle of 184 367 169 621 555. A comparison for 90R03 is
 101R.01, where 368 649 578 corresponds to *jours* in 102R.01.
 The similar sequence alone cannot justify changing 367 to 368.
 No global key replacement, new clear for 90R–93L or score change.
+
+### 12 December 2026 · A shared 7/9 error at 92R15?
+
+I propose **369** at 92R15 g10. Both the merged text and D have
+367, so the previous comparison of disagreements skipped this group.
+On [image 92](https://lbiiif.riksarkivet.se/arkis!A0073297_00092/full/max/0/default.jpg)
+inspect x=5180–5460, y=3350–3480. The final figure has a curved head,
+a faint return on the left and a long descending stroke below the
+base of the 6. Compare the end of 169 at the start of line 16.
+
+The payoff is a reading of *conjoncture* that accounts for the
+middle of [row 713](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+Holding the merged reading of g11 fixed, C02 gives
+
+| 92R15 g9–13 | Literal output |
+|---|---|
+| 184 367 167 621 555 | conretscture |
+| 184 369 167 621 555 | conioncture |
+
+Interpreting the i of *ion* as consonantal j is an editorial step.
+C02 learned 369 from training alignments. Compare 364 369 in
+[100R.10](../c100R_letter96_end.txt) with *instruction* in the
+[L096 clear](../../dudout/system_a/clears/L096_clear_contemporary.txt)
+and 175 132 369 with the end of *negociation* in
+[125R.01–02](../../tx/g1765-11-15.txt). Kvant's table has *on* for 369.
+C02's 167 = *c* was inferred by sense from this very letter.
+G11 is short and dark. Both 167 and 168 yield *c* under C02.
+D's 169 would yield *ca*. The spelling therefore remains **probable**.
+
+#### Measuring the final figures
+
+Run `python height92.py /path/to/92.jpg` with Pillow using the full
+6728 × 4424 image above. The script prints the image comparison before
+opening the key. I selected the figures in [figures92.tsv](figures92.tsv)
+by hand after seeing the disputed readings. The 56 comparison labels
+use agreement on the final digit only. Group numbers follow the merged
+text, accounting for D's missing 1 on line 3.
+
+For each 34 × 82 pixel window centered horizontally at x and starting
+at y−36, measure the tallest run of rows with at least three dark
+pixels, bridging gaps of up to three rows. Darkness is measured from
+the 90th toward the 2nd percentile of local brightness. At 30% and
+the listed centers, the 31 sevens have median height 43 pixels and
+maximum 49. The 25 nines have median 55 and maximum 68. Sixteen
+nines exceed the tallest seven. G10 measures **60**, g11 **38**,
+and 92R16 g1 **65**.
+
+At five contrast levels from 20% to 60% and horizontal offsets of
+−3, 0 and +3 pixels, g10 exceeds the tallest comparison seven in all
+15 settings. Some left shifts catch the previous 6 and inflate the
+height. I moved the center from x=5260 to 5264 after seeing that
+overlap. Strong thresholds break faint strokes, even reversing the
+order of the control medians at 60%. A short span cannot settle g11.
+These are sensitivity checks on the same scan. The earlier editions,
+scores and the unresolved 90R03 reading stand.
