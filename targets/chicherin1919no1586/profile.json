@@ -1,0 +1,178 @@
+{
+  "target": "chicherin1919no1586",
+  "schema_version": 1,
+  "title": "Chicherin to Litvinov, Moscow to Copenhagen, dispatch 1586 (1919-12-16)",
+  "documents": [
+    {
+      "id": "6240",
+      "read": "read in part",
+      "date": "1919-12-16",
+      "year": 1919,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 77 (handwritten), p. 74 (typed relay), dispatch 1586.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and closing survive. No matching plaintext was located for the cipher body."
+      },
+      "length": {
+        "tokens": 300,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=77",
+        "notes": "The page files give the whole body. ciphertext.txt gives the fixed-length grid input with alignments in key.json."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of Latin-script Russian. Indicator 42300 gives the cell count in its final three digits.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "unknown",
+      "used": false,
+      "where": "No match in the sources searched in PRIOR_ART.md. The British decrypts and the Moscow archival copy remain unchecked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "Anthropic Claude Fable 5.2",
+      "OpenAI GPT-6.3 Astra",
+      "OpenAI GPT-6.2 Sol"
+    ],
+    "tools": [
+      "Gap-aware columnar search derived from the Stomoniakov solver by tttzqw with Gemini 4 Carbon"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed and collated the complete cipher body from the Polish intercept sheets.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Searched column widths and readout orders using ciphertext-only gap-aware simulated annealing of the handwritten groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Replayed and re-enciphered the complete grid and made a Russian reading and English translation with uncertain and supplied words marked.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Searched column widths and readout orders using ciphertext-only gap-aware simulated annealing of the handwritten groups.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.76,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "38 of 50 cipher words as received, measured with replay.py. Each corrected, conjectured or unread word counts as one hole. Name markers, fillers and routing text are outside the count.",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition permutes positions. The substitution-pairs test cannot score it. check_order.py tests the whole key on the complete ciphertext, and replay.py checks every cell."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "The 12 marked words, including the four involving VATAS, and the interpretation of the near-repeat groups",
+        "blocker": "needs-physical-access",
+        "detail": "The typed relay has separate letter differences and derives from the same reception. A fresh reception or the sending copy could decide the original spellings and the repeat history."
+      },
+      {
+        "item": "The signatory’s identity",
+        "blocker": "needs-physical-access",
+        "detail": "The cells give IOEHEL. Other Moscow–Copenhagen traffic includes a similarly spelled signature. The identification remains unresolved."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "AI-assisted recovery of the column order and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6240",
+        "label": "Catalogue 6240 · 1919-12-16 · Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "page077.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "The note for Milanova asks her to press for a prisoner exchange and asks about a letter to Fainberg’s wife. It requests size 38 boots, stationery and sealing wax. The signature reads Ioehel.",
+        "cipher_words": 50,
+        "holes": 12,
+        "read_share": 0.76,
+        "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
+      }
+    ]
+  }
+}
