@@ -2066,3 +2066,49 @@ python -B joint_shapes.py "$d" --output "$d/all.tsv"
 python -B inspect_signs.py "$SCANS" "$d/arms.png" --context v10.25 v9.13 r8.7 r7.33 r4.20 v4.6
 python -B inspect_signs.py "$SCANS" "$d/repeats.png" --context r12.32 r13.1 v9.21 v9.22 r7.10 r7.11
 ~~~
+
+### A faint arm at the end of recto line 18
+
+The ledger describes r18.30 as a rightward arm under two dots. I tested
+the r10.17 family in a [separate trial](right_arm.py). At cutoff 106
+the spots centre on (1213,1248) and (1213,1260). Both have higher local
+contrast on the recto throughout the [upper-dot test](upper_dots.py).
+They sit 15 pixels right of the measured upright. Compare the offsets
+of the lower spot at r7.22, r8.2 and v4.8, respectively 13, 13 and 9.
+The faint r17.33 in the preceding line remains a competing attachment.
+
+I counted pixels below 125 grayscale and more than five levels darker
+than the aligned reverse. Within 14 columns either side of the ledger
+centre, choose the three-column strip covering the most rows out of
+23. From its centre count consecutive occupied columns to each side,
+up to 20, in the best three-row band within seven rows of the ledger
+height. Choose the band separately for each direction. This measures
+reach even when a stroke is faint. Nearby ink can also extend the count.
+
+At r18.30 the strip at x1198 covers all 23 rows. The reach is six
+columns left and at least twenty right. Require sixteen rows, at most
+six left and at least eighteen right. These thresholds followed
+inspection. At dot cutoff 106, three of the four r10.17 examples with
+clear dot pairs pass, as do zero of thirteen other classified examples
+with pairs. Eleven other r10.17 signs have no qualifying pair. Only
+r18.30 passes among the four open positions with pairs. It also passes
+at dot cutoffs 96 and 116. At 116 another candidate passes, v4.14,
+where the [reverse interferes with both legs of a possible arch](FOLIO-CHECK.md).
+I left v4.14 open.
+
+Shifting the reverse by up to two pixels each way gives 18, 16, 11 and
+3 passes out of 25 at margins 0, 5, 10 and 15. The dependence on contrast
+and lack of a new exact repeated pair keep r18.30 tentative. Ignoring
+marks gives four new matches of length two, two across the line end.
+
+Run after the five trials above in the same temporary directory.
+
+~~~sh
+python -B right_arm.py "$SCANS" --trial "$d/right_arm.tsv"
+python -B joint_shapes.py "$d" --right-arm --output "$d/six.tsv"
+python -B inspect_signs.py "$SCANS" "$d/arm-check.png" --context r18.30 r7.22 r8.2 v4.8 v4.14
+~~~
+
+The optional sixth trial brings the combined alternative to **895 of
+1,104 positions in 99 families**. Only row 542 changes from the
+five-trial export. The main transcription remains at 886.

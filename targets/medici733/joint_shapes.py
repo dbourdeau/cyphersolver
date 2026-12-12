@@ -1,4 +1,4 @@
-"""Combine five independent image trials without changing the reviewed export."""
+"""Combine separate image trials without changing the reviewed export."""
 
 import argparse
 import csv
@@ -21,12 +21,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--right-arm", action="store_true", help="include the r18.30 trial")
     args = parser.parse_args()
+    trials = TRIALS.copy()
+    if args.right_arm:
+        trials["right_arm"] = {"r18.30": "r10.17"}
     rows = list(transcription())
     combined = rows.copy()
     parts = {r[5]: r[6:8] for r in rows}
     parts["r21.20"] = ("cross_with_lower_bar", "curl")
-    for trial, expected in TRIALS.items():
+    for trial, expected in trials.items():
         changes = {}
         with (args.folder / (trial + ".tsv")).open(encoding="utf8") as f:
             for i, (a, line) in enumerate(
@@ -59,7 +63,7 @@ def main():
         for a, b in sorted(new - old):
             if len(a) >= 4:
                 print("gain", a, b)
-        for trial, changes in TRIALS.items():
+        for trial, changes in trials.items():
             alone = repeats(
                 [b if a[2] in changes else a for a, b in zip(rows, combined)], col
             )
