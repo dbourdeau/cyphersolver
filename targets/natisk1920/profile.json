@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "natisk1920",
-  "title": "Seven Soviet NATISK field radiograms, July–August 1920, in Polish intercepts",
+  "title": "Nine Soviet NATISK field radiograms, July–August 1920, in Polish intercepts",
   "documents": [
     {
       "id": "6978",
@@ -206,13 +206,71 @@
         "source": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf#page=6",
         "notes": "Entire surviving body, including transmitted stops. The header says 45 groups. The sheet has 37 five-digit body groups. Four conjectural pair values are excluded."
       }
+    },
+    {
+      "id": "6999",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.672, part 3, PDF p. 3, Polish Radio Station no. 2 relay 136/N, folio 280",
+      "date": "10–11 Aug 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "1 TK → 6 UR",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Pencil decipherment of rows 3–5 by the Polish cipher office (1920)."
+      },
+      "length": {
+        "tokens": 92,
+        "distinct": 87,
+        "unit": "code groups",
+        "file": "telegrams/6999/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200705133358id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_672_3.pdf#page=3",
+        "notes": "Read from the scan (fable-caw); the beginning was not received (\"Początku brak\"); three digits of row 9 not received, row 10 damaged."
+      }
+    },
+    {
+      "id": "7077",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.648, part 1, PDF p. 3, Mińsk station, 15th Division relay no. 62, folio 1",
+      "date": "3 Jul 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "chief of staff of the 6th Division Keppen and commissar Chernov → chief of staff of the 3rd Army",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear figures (date, order number, sender number) stand in the tape; no parallel plaintext."
+      },
+      "length": {
+        "tokens": 64,
+        "distinct": 62,
+        "unit": "code groups",
+        "file": "telegrams/7077/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf#page=3",
+        "notes": "Hughes tape, seven strips read from the scan (fable-caw), including the signature strip; \"Natisk\" pencilled on the form."
+      }
     }
   ],
   "system": {
     "types": [
       "homophonic"
     ],
-    "summary": "Pairs of digits represent Russian letters. The operator regrouped the stream into five-digit fields. Contemporary Polish interlinear glosses on catalogue 6978 and the opening of 6980 supply the table. The latter adds 64 = щ. Pair boundaries may restart after a transmitted stop or zero padding.",
+    "summary": "Pairs of digits represent Russian letters. The operator regrouped the stream into five-digit fields. Contemporary Polish interlinear glosses on catalogue 6978 and the opening of 6980 supply the table. The latter adds 64 = щ. Pair boundaries may restart after a transmitted stop or zero padding. Two telegrams of 3 July and 10–11 August (7077, 6999) use the same table with every number one lower (the letter of written pair p is the table letter at p + 1).",
     "symbol_kind": "digits",
     "distinct_symbols": "unknown",
     "diacritics": {
@@ -232,7 +290,7 @@
   },
   "conditions": {
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11",
+    "last_date": "2026-12-12",
     "human_role": "Craig Vander Galien directed the work.",
     "models": [
       "OpenAI Codex",
@@ -243,7 +301,7 @@
       "exists": "partial",
       "found": "before attempt",
       "used": true,
-      "where": "Contemporary Polish interlinear glosses on 6978 and the opening of 6980 were used to rebuild the table. Gai (1928) printed a shorter version of 6978, found after the reading of its middle passage. No earlier reading of the unglossed passages of the seven telegrams was located; Nowik (2010) and Bitwa o Ukrainę were not checked."
+      "where": "Contemporary Polish interlinear glosses on 6978 and the opening of 6980 were used to rebuild the table. Gai (1928) printed a shorter version of 6978, found after the reading of its middle passage. On 6999 the Polish Cipher Bureau pencilled the decipherment of rows 3–5; that passage is read from the contemporary decipherment and not counted. Nowik (2004), note 113, also quotes the 6999 request in Polish, including unglossed content; it was found after the Russian reading. No matching printing of 7077 was found in the Polish searches documented in PRIOR_ART.md."
     },
     "attack": "known plaintext",
     "inputs": [
@@ -289,7 +347,7 @@
   ],
   "outcome": {
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The pair table is rebuilt from the Polish glosses on the 6978 sheet (pp. 72–74) and the opening of 6980; the 6978 middle passage and the other telegrams are read with it. Gai's shorter 1928 text of 6978 was found afterwards and helped check the table.",
+    "method_basis": "The pair table is rebuilt from the Polish glosses on the 6978 sheet (pp. 72–74) and the opening of 6980; the 6978 middle passage and the other telegrams are read with it. Gai's shorter 1928 text of 6978 was found afterwards and helped check the table. 6999 and 7077 are read with the same frozen table at shift 1 (every number one lower); the shift is the only setting changed, and it is fixed by a scan of all 100 values and, on 6999, by the Polish pencil gloss of its own sheet.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -462,6 +520,36 @@
         "cipher_words": 18,
         "holes": 11,
         "read_share": 0.389
+      },
+      {
+        "doc": "6999",
+        "label": "6999 · 10–11 Aug 1920 · 1 TK → 6 UR",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "telegrams/6999/transcription.txt",
+        "decryption": "telegrams/6999/decryption.tsv",
+        "reading": "telegrams/6999/reading.md",
+        "translation": "telegrams/6999/translation.md",
+        "summary": "The sender has still not received the new cipher \"Revolution\", asks for it urgently, and will send off the cipher \"Natisk\" as soon as it comes.",
+        "note": "Table at shift 1 (every number one lower). Rows 3–5 carry the Polish pencil decipherment and are not counted; 19 exact words in the unglossed pair streams. Letters the frozen table does not give at shift 1 (ф, у, в 48, г 54) are holes.",
+        "cipher_words": 31,
+        "holes": 12,
+        "read_share": 0.613
+      },
+      {
+        "doc": "7077",
+        "label": "7077 · 3 Jul 1920 · 6th Division (Keppen, Chernov) → chief of staff, 3rd Army",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "telegrams/7077/transcription.txt",
+        "decryption": "telegrams/7077/decryption.tsv",
+        "reading": "telegrams/7077/reading.md",
+        "translation": "telegrams/7077/translation.md",
+        "summary": "The staff of the 6th Division reports to the chief of staff of the 3rd Army that the army order reached it at four o'clock on 3 July 1920.",
+        "note": "Table at shift 1. 16 exact words in the cipher runs; figures in clear and the clear op are not counted.",
+        "cipher_words": 23,
+        "holes": 7,
+        "read_share": 0.696
       }
     ],
     "gaps": [
@@ -484,12 +572,22 @@
         "item": "6978, the damaged serial and minute",
         "blocker": "illegible",
         "detail": "the tape is damaged there; Gai prints the serial 1033, which is not counted as read."
+      },
+      {
+        "item": "6999 and 7077, pairs with no value in the table at shift 1 (ф in шифр and шифром, у in получении, в in ваша and военком, г in десятаго)",
+        "blocker": "too-short",
+        "detail": "these numbers occur in no gloss but that of 6999 itself and in too few places to fix a value for the shared table; the letters the sense needs are in brackets and counted as holes. The 6999 gloss gives four of them (ф, в, е, н at shifted numbers); they are reported in NOTES.md and not added to the table."
+      },
+      {
+        "item": "6999, the lost beginning, three digits of row 9 not received and the damaged end of row 10",
+        "blocker": "illegible",
+        "detail": "the operator typed \"Początku brak\" (beginning missing) and dots for the digits not received; no other copy of the radiogram is known."
       }
     ],
     "class": "read in part",
-    "fraction_read": 0.354701,
+    "fraction_read": 0.409722,
     "fraction_read_unit": "words",
-    "fraction_read_source": "83 of 234 cipher words read in the four counted telegrams (6978, 6980, 6991, 7078), counted by replay.py over the unglossed pair streams. Each exact word (strict_words.tsv, word_spans.tsv) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. Glossed openings are left out. 6993, 7000 and 7001 are decoded, not read, and not counted.",
+    "fraction_read_source": "118 of 288 cipher words read in the six counted telegrams (6978, 6980, 6991, 7078, 6999, 7077), counted by replay.py over the unglossed pair streams. Each exact word (strict_words.tsv, word_spans.tsv) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. Glossed openings (6980) and glossed rows (6999) are left out. 6993, 7000 and 7001 are decoded, not read, and not counted.",
     "fraction_read_method": "measured",
     "parts": [
       {
@@ -497,6 +595,18 @@
         "method": "read from existing decipherment",
         "extent": "partial",
         "basis": "Polish radio-intelligence interlinear glosses on pp. 72 and 74."
+      },
+      {
+        "label": "6999 and 7077: Russian text of the unglossed pairs, read with the folder's table at shift 1",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Frozen table (frozen/key.json, after_gloss) with every number one lower. At shift 1 the table gives a value to 205 of 223 pairs of 6999 (best other shift 129) and 127 of 132 of 7077 (best other 73)."
+      },
+      {
+        "label": "6999: rows 3–5, the Polish pencil decipherment",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "Pencil gloss of the Polish cipher office above rows 3–5 (1920). The frozen table at shift 1 gives 56 of the 57 gloss letters whose pair has a value (best other shift 4); the gloss was not used to read the rest."
       }
     ]
   }

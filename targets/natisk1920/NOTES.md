@@ -1,8 +1,8 @@
-# Seven Soviet NATISK field radiograms, July–August 1920
+# Nine Soviet NATISK field radiograms, July–August 1920
 
 Status: read in part.
 
-Pairs of digits represent Russian letters. The operator regrouped the stream into five-digit fields. Contemporary Polish interlinear glosses on 6978 (pp. 72–74) and the opening of 6980 supply the table; the latter adds 64 = щ. Pair boundaries may restart after a transmitted stop or zero padding. All seven telegrams use the one table, so they share one folder.
+Pairs of digits represent Russian letters. The operator regrouped the stream into five-digit fields. Contemporary Polish interlinear glosses on 6978 (pp. 72–74) and the opening of 6980 supply the table; the latter adds 64 = щ. Pair boundaries may restart after a transmitted stop or zero padding. All nine telegrams use the one table, so they share one folder. Two of them, 7077 (3 July) and 6999 (10–11 August), use it with every number one lower: the letter of a written pair p is the table letter at p + 1 (shift 1). 6999 names the cipher in its text ("вышлю шифр натиск"), and "Natisk" is pencilled on the 7077 form.
 
 | Catalogue | Date | Correspondents | Cipher words read | State | Contents |
 |---|---|---|---:|---|---|
@@ -13,14 +13,26 @@ Pairs of digits represent Russian letters. The operator regrouped the stream int
 | 6993 | 17–18 Jul 1920 | 8 NQ → 7 OV, relayed from Lwów | 6 of 25 | decoded, not read | A river crossing by the 19th Brigade of the 7th Division under machine-gun fire; most of the text is supplied. |
 | 7000 | 2–3 Aug 1920 | 1 OZ → 3 RU, political chief of the Western Front | 6 of 68 | decoded, not read | A request for political staff for the corps tribunal and special department; most of the text is supplied. |
 | 7001 | 11–12 Aug 1920 | 3rd Cavalry Corps, commissar Paverman, 1 TK → 3 LN | 27 of 83 | decoded, not read | Paverman's report on the 15th Division on 11 August; the exact words are mostly numbers and do not build sentences on their own. |
+| 7077 | 3 Jul 1920 | 6th Division, Keppen and Chernov → chief of staff, 3rd Army | 16 of 23 | read in part | The army order reached the division staff at four o'clock on 3 July (shift 1). |
+| 6999 | 10–11 Aug 1920 | 1 TK → 6 UR | 19 of 31 | read in part | The new cipher "Revolution" has not arrived; the sender asks for it and will then send off the cipher "Natisk" (shift 1; rows 3–5 glossed in 1920). |
 
-In the four counted telegrams, 83 of 234 cipher words are read (35.5%). Each exact word of the unglossed pair streams (`strict_words.tsv`, and `word_spans.tsv` for 6978) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. The glossed opening of 6980 and the glossed frame of 6978 are read from the contemporary decipherment and left out. 6993, 7000 and 7001 are decoded, not read, and are not counted. `replay.py` measures these figures and checks them against profile.json.
+In the six counted telegrams, 118 of 288 cipher words are read (41.0%); the four of the first submission are unchanged (83 of 234). Each exact word of the unglossed pair streams (`strict_words.tsv`, and `word_spans.tsv` for 6978) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. The glossed opening of 6980, the glossed frame of 6978 and the glossed rows 3–5 of 6999 are read from the contemporary decipherment and left out. 6993, 7000 and 7001 are decoded, not read, and are not counted. `replay.py` measures these figures and checks them against profile.json.
 
 The annotated pair correspondences are transcribed from pp. 72–74 of CAW I.301.8.670/2. The replay derives the table from these annotations before testing it on 6980. [WBH source](https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=72).
 
 ## 6978, Vilumson to Fourth Army command, 2 August 1920
 
 Polish personnel wrote Russian glosses over the beginning and end of the intercept. The opening gloss alone supplies 24 pairs; it predicts 36 of the 45 letters of the closing gloss (the best of 1,000 within-line shuffles reaches 12). With the closing gloss added, the table reads 196 of the 214 slots of the unglossed middle passage, from the end of *положении* to the start of the signature, which gives 17 exact words. The middle passage is therefore read with a key recovered from the adjacent plaintext; the glossed frame is read from the contemporary decipherment. G. D. Gai printed a shorter version of the radiogram (no. 1033) in *На Варшаву!* (1928), appendix 7; it was found after the middle passage had been read, and it helped check the table and the sense. The sentence about the mobile artillery supply column is in the CAW strips and not in Gai. [Russian](telegrams/6978/reading.md) · [English](telegrams/6978/translation.md) · [pair output](telegrams/6978/decoded_pairs.tsv) · [transcription](telegrams/6978/transcription.tsv) · [second transcription](telegrams/6978/second_transcription.txt).
+
+## 6999 and 7077, the table at shift 1
+
+Claude Fable 5.2 found that two telegrams the table did not read at its own numbers read with every number taken one lower. 6999 (CAW I.301.8.672/3 p. 3, 10–11 August 1920, 1 TK → 6 UR) carries a pencil decipherment by the Polish cipher office above rows 3–5; set against the row below it, two digits per letter, it fits without contradiction, and its values are the table's values minus one (о 74 for 75, а 52 for 53, н 83 for 84, р 33 for 34, т 31 for 32). The unglossed rows say that the sender has still not received the new cipher "Revolution", asks for it urgently, and will send off the cipher "Natisk" as soon as it comes. 7077 (I.301.8.648/1 p. 3, a Hughes tape of the Mińsk station, 3 July 1920) is the 6th Division's receipt of the 3rd Army's order at four o'clock on 3 July, signed by the divisional chief of staff Keppen and the commissar Chernov. [6999 Russian](telegrams/6999/reading.md) · [English](telegrams/6999/translation.md) · [7077 Russian](telegrams/7077/reading.md) · [English](telegrams/7077/translation.md).
+
+The frozen table is used unchanged; only the shift differs. `replay.py` checks the shift two ways. Over all 100 shifts, shift 1 gives a table value to 205 of the 223 pairs of 6999 (best other shift 129) and to 127 of the 132 pairs of 7077 (best other 73). On the 6999 gloss, the table at shift 1 gives 56 of the 57 gloss letters whose pair has a value (62 letters in all; best other shift 4); the one disagreement is the в of революция, where the table gives ц. The reading lane added further values (ф 13, в 28, в 48, е 07, н 85, г 54, у 68 at table numbers); four of them stand under the 6999 gloss (ф, в 28, е 07, н 85). They are not added to the shared table, which would change the other telegrams' output: the letters that need them are bracketed and counted as holes. With the lane's values the counts would be 22 of 32 (6999) and 18 of 23 (7077), as an OpenAI GPT-6.2 Sol review recounted them.
+
+Each tape is cut into segments (`segments.txt`): cipher pairs, zero pads, figures sent in clear, digits not received, and in 7077 one group sent wrongly and repeated (68370, then 69370), which is left out. The replay checks that the segments hold exactly the digits of `transcription.txt`, in order. The pair phase restarts after each clear figure or pad.
+
+Grzegorz Nowik (2004) quotes the 6999 request and the promised return of NATISK in Polish, extending beyond the pencil gloss on the tape. The edition contributes the digits and partial Russian wording of the surviving cipher runs, including the distinction between the gloss and the reading made with the frozen table at shift 1. No matching print excerpt was found for 7077 in Nowik or in the indexed parts of *Bitwa o Ukrainę*. [Publication evidence](PRIOR_ART.md#polish-editions-for-6999-and-7077).
 
 ## Verification
 
@@ -41,6 +53,10 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 - 7000, p. 10 - read: ? where crossed out; checked: image, decode, transcription; pencil, a red reading and the coloured service stroke obscure the lower groups.
 - 7001, pp. 23–24 - read: overlong field kept; checked: image, decode, transcription; pairs restart at each manuscript row.
 - 7078, p. 6 - read: zero pads kept; checked: image, decode, transcription; the independent copy agrees on all 37 number groups and both stops.
+- 6999, p. 3, row 3 group 1 and row 4 groups 2 and 4 - read: 525?5, 77261, 23333 (last digit typed over); checked: image, decode (review); the gloss confirms й and р there; the earlier copy had 77281 and 2333?.
+- 6999, p. 3, row 9 group 3 and row 10 group 5 - read: 79??? and 21?? 33; checked: image, decode, transcription; three digits not received, two struck out; the decode leaves these pairs unread.
+- 7077, p. 3, strip 5 - read: 02435, then "..1.1. op" in clear, then 83526; checked: image, decode (review); the clear op is not cipher.
+- 7077, p. 3, strip 4 - read: 68370 69370; checked: image, decode (review); the first group is a wrong sending repeated correctly and is left out.
 
 ## Remaining gaps
 
@@ -48,13 +64,15 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 - Clipped groups, short fields and digits under pencil, red ink or the service stroke (6980, 6991, 6993, 7000) - blocker: illegible; checked on the scans; no other copy of these strips exists except the independent transcriptions already compared.
 - 6993, 7000 and 7001, the passages beyond the exact words - blocker: too-short; with the unvalued pairs and the uncertain pair phase after restarts, the exact words do not build sentences; these three are marked decoded, not read.
 - 6978, the damaged serial and minute - blocker: illegible; the tape is damaged there; Gai prints the serial 1033, which is not counted as read.
+- 6999 and 7077, pairs with no value in the table at shift 1 (ф in шифр and шифром, у in получении, в in ваша and военком, г in десятаго) - blocker: too-short; they occur in no gloss but that of 6999 itself and in too few places to fix a value for the shared table; the letters the sense needs are bracketed and counted as holes.
+- 6999, the lost beginning, three digits of row 9 not received and the damaged end of row 10 - blocker: illegible; the operator typed "Początku brak" and dots for the digits not received; no other copy of the radiogram is known.
 
 ## Escalation
 
-- [x] siblings — The same pair table reads seven intercepts; the 6978 sheet and the opening of 6980 supply its values.
+- [x] siblings — The same pair table reads nine intercepts; the 6978 sheet and the opening of 6980 supply its values; 6999 and 7077 read with it at shift 1, and the 6999 gloss confirms the shift.
 - [x] clear-pages — Compared the printed and pencilled interlinear text with the unglossed strips and with the adjacent dispatches.
 - [x] known-keys — Applied the historical table rebuilt from 6978 and the first strips of 6980.
-- [x] print — Compared Gai (1928) and the July directives with the messages listed in PRIOR_ART.md; Nowik (2010) and *Bitwa o Ukrainę* were not checked.
+- [x] print — Compared Gai (1928) and the July directives as recorded in PRIOR_ART.md. For 6999 and 7077, the Google Books feed was searched in Russian and Polish, with Zenodo, GitHub and Cyphersolver also checked on 12 December 2026. Nowik (2004) quotes 6999 in Polish. Part 3/1 of *Bitwa o Ukrainę* could not be consulted in full. Nowik's 2010 annex and the *Bitwa Warszawska* volumes remain unchecked.
 - [x] key-rebuild — On 6980 the earlier table predicts every covered letter before one entry is added from the gloss; values suggested only by context are not added to the table.
 - [x] retry — Replayed the independent and primary copies; alternate phases and inferred values are left out of the exact count.
 
@@ -62,4 +80,4 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 
 The archive, shelfmarks, scan links, page ranges and PDF digests are listed in [sources.tsv](sources.tsv). The Russian editions and English translations are under [telegrams](telegrams/). Brackets mark conjectural letters, words and expansions. A bare ellipsis marks damage of unknown extent.
 
-Polish radio-intelligence personnel supplied the intercepts and the glosses. G. D. Gai's 1928 text of 6978 is credited as a key or decipherment used. Daniel Bourdeau catalogued and vetted the targets; Marek Grajek described the collection. AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction; responsibility rests with him. [Gai, appendix 7](https://djvu.online/file/rDKfaM4WzDMnW) · [Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57).
+Polish radio-intelligence personnel supplied the intercepts and the glosses. G. D. Gai's 1928 text of 6978 is credited as a key or decipherment used. Daniel Bourdeau catalogued and vetted the targets; Marek Grajek described the collection. AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction; responsibility rests with him. For 6999 and 7077, Claude Fable 5.2 found the shift and read both from the scans; an OpenAI GPT-6.2 Sol review re-read the disputed groups and replayed every segment (our own toolchain, not independent verification); Claude Opus 5.5 packaged them with the frozen table. [Gai, appendix 7](https://djvu.online/file/rDKfaM4WzDMnW) · [Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57).
