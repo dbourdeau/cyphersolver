@@ -2820,3 +2820,68 @@ The gaps and right edges favor a separate 3. There is no secure 83
 control and a unique composite remains possible. Keeping 191 gives
 a written **a** on the current key. Reading *quinze* still requires
 an emendation. No word status changes.
+
+### Does the port clause imply a second landfall?
+
+Positions 279–313 resume the voyage after the price and the risk to
+the passengers. A [certified extract addressed to Pedrarias, Somoza I,
+p. 54](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=61)
+has *sereys aribados a castilla del oro*. This supports the single
+**r** in a plural arrival at a destination. It gives no conjunction
+for 278. In [Benito Dávila's questionnaire, III, p. 182, question IV](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo03.pdf#page=184)
+the eight-letter port is *Caballos* in the frame *puerto de … que es
+en el*. This gives a comparison of exactly the written length at 289–313.
+
+Use the Somoza I–XVII PDF text layers in numerical order, retaining
+headings, index entries and OCR errors. Join words hyphenated across
+lines within a page. Take every eight- or nine-letter alphabetic token
+immediately after *puerto de*. This gives 158 occurrences and 25 forms
+after folding accents, v/u and y/i. The sample includes words that are
+not names. Try each with *que es* or *ques*, whichever fills the 25
+positions. This fixes the outer limits and the rest of the frame.
+Count a conflict at each position whose unique value from accepted
+words differs. A gap costs nothing.
+
+Withhold every word touching 37–88 or 249–355, including both cape
+names, the date, the port and the report of the governor's absence
+through *el*. For separate faces exclude words spanning the leaf turn.
+
+| Training signs | Truxillo | Trujillo | Caballos |
+| --- | ---: | ---: | ---: |
+| Original recto | 2 | 3 | 6 |
+| Original verso | 1 | 1 | 3 |
+| Original both | 0 | 1 | 3 |
+| Reviewed recto | 0 | 1 | 4 |
+| Reviewed verso | 0 | 0 | 4 |
+| Reviewed both | 0 | 1 | 5 |
+
+Together the reviewed signs give `aribadosalpuertodet??xilloqueesenel`.
+The two unknowns in the name are 298 and 299. The **x** at 300 comes
+only from *traxo* at 241. Withhold that word too and the two spellings
+tie at zero, with every other form at least three conflicts away on the
+combined reviewed evidence. Position 299 is a singleton. Its proposed
+**u** depends on the name and cannot independently verify the similar
+loop at 187 in the proposed tonnage.
+
+The only *puerto de Truxillo* with **x** in this search comes from a
+voyage from Callao in [XVII, p. 243](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=245).
+It is Peruvian. The text following the port name matters for identifying
+the place. [Diego de Herrera, 10 July 1545, XI, p. 459, f. 4v](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo11.pdf#page=461)
+explicitly places Truxillo in the province of Cabo de Honduras.
+[Castillo's own power to Ruano, XVII, p. 498, f. 125](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo17.pdf#page=500)
+also links the town, port and cape. The English reading keeps the place
+name *Cabo de Honduras* to allow this broader usage. The dated opening
+and the later reference to the port can describe one arrival. The letter
+gives no separate day for going ashore. The proposed 5 March remains
+conjectural, with reception into office attested on 20 March.
+
+From this directory with Python and Poppler, or reuse the numbered texts.
+
+~~~sh
+sample=$(mktemp -d)
+for i in $(seq -w 1 17); do
+  curl -fsSL "https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo$i.pdf" -o "$sample/$i.pdf" || exit 1
+  pdftotext -layout "$sample/$i.pdf" "$sample/$i.txt" || exit 1
+done
+python port_clause.py "$sample"/??.txt
+~~~
