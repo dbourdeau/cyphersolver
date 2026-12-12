@@ -4,6 +4,11 @@ Status: in progress. Read in part: 201 of 218 cipher words by the strict count (
 92.0%). Three of the nine cipher letters that DECODE photographed in the volume are read here; six are not
 transcribed yet (open avenues below).
 Key state: key sheet of the time (DECODE R8371), transcribed twice and applied unchanged; nothing added or corrected.
+Status stays "in progress": six of the nine cipher letters photographed in the volume are not transcribed yet.
+DECODE permission: Beáta Megyesi (DECODE, Stockholm University) wrote to Andrew Beling by email on 10 Dec 2026, in
+answer to his question whether he might put his transcription of a DECODE key (R5075) in this repository: "You can
+upload your transcription of the key. Actually all transcriptions are open access in the database." The key
+transcription here (R8371) is ours, made from the DECODE photograph; the photographs themselves are not included.
 
 ## What did not go to plan (read first)
 - **The frozen decoder had a bug.** `verification/test/freeze/decode.py` treated every transcription line that begins
@@ -103,10 +108,10 @@ carries no doubt mark, no supplied letter and no value graded probable.
 
 | letter | cipher words | read | holes | share |
 |---|---|---|---|---|
-| R8374 | 60 | 57 | 3 | 0.950 |
-| R8376 | 60 | 50 | 10 | 0.833 |
-| R8380 | 100 | 93 | 7 | 0.930 |
-| all | 220 | 200 | 20 | 0.909 |
+| R8374 | 60 | 58 | 2 | 0.967 |
+| R8376 | 58 | 51 | 7 | 0.879 |
+| R8380 | 100 | 92 | 8 | 0.920 |
+| all | 218 | 201 | 17 | 0.922 |
 
 Holes include the words that rest on a code whose last digit is in the key sheet's fold (Nunziatura, occasione,
 Napoli) and the clerk's slips (pas{+s}ati with three s groups, Camer{+i}no, cond{+o}tta, mi{+o}, ritirar{+si};
