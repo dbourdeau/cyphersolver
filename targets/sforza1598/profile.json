@@ -1577,6 +1577,16 @@
    "kind": "verification",
    "what": "Review of pull request 825 for the maintainers (an AI agent; no person re-checked it). Each key table applied to its rows with our own decoder: all 36 decodes of this folder equal his line for line (46 of 46 counting the 10 pages of cart. 1597 in targets/sforza1597). The 'Agree' figures of his check.md recount exactly: 24,483 of 27,152 letters shown in his frozen reads (5,925 of 6,590 for cart. 1597). Family C cross-check: 62% of the 392 letters of our decode of R5504 p. 1, lines 1 to 16, fall in blocks common with his decode, against 16% for the one shuffled control of the first review (100 shuffles of his key values: at most 45%, median 19% against his rows 1 to 16 and 27% against the whole page). Solver control of the first review (a plain hill-climbing solver on each page and on a shuffled copy of it; reported in the pull request, not run again for the fold): on R5516 p. 1, R5564 p. 1 and R5583 p. 1, and on R5445 p. 1 of cart. 1597, his key scores below what the solver reaches on the shuffled signs, so nothing in the folder confirms those four keys; he marked them 'key not confirmed'. The rows were not compared with the DECODE images.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Probably found the period key sheet for family G (catalogue 2634): Cremona, Biblioteca Statale, ms. Albertoni 97, f. 47 (DECODE R2853), 'Cum Johanne bono de Mortario', Milan 6 Feb (year unclear on the small image: 1452 or 1453 by its place in the register, 1462/63 as three blind readers lean). The letters are signed Johannes Bonus and carry the sheet's null groups and bracket signs; Prabal Gupta's ciphertext-only key agrees on 243 of 357 paired signs of R5522 (cremona_key_f47.md). Two frozen tests of the sheet as a decoding key missed (R5516 0.086, bar 0.15; R5522 0.174 and 0.041, bar 0.20).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1689,6 +1699,13 @@
     "note": "keys from the ciphertext alone for 32 pages, the match of the archive's key sheet R5347 to family A (4 pages), the decodes and the frozen reads; every page decoded, not read (pull request 825)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/825",
     "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "date": "2026-12-12",
+    "note": "period key sheet Albertoni 97 f. 47 identified as probably the key of family G and compared with Prabal Gupta's ciphertext-only key, with AI agents; two frozen decoding tests missed",
+    "covers": "family G (catalogue 2634)"
    }
   ],
   "texts": [
