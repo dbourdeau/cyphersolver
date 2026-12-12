@@ -17,3 +17,7 @@
 - Compared 5.16 with the published x and the r forms on line 2. Corrected the previous description of x and read ceulx.
 - Replayed the normalized slip and counted all 189 positions. Kept 21 out, including the final three marks and the proposed word signs.
 - Updated the credits, gaps and doubtful signs. Removed the author-side review from the profile.
+- 12 December 2026. Compared the view 40 foot block with the exposed part of the same leaf on view 41. Both show the diagonal o and the right return of u in resolu.
+- 12 December 2026. Verified principauls on printed p. 40 of Barnekow. The foot-block ending differs from both ordinary s and the x in ceulx. Left F1.17 open.
+- 12 December 2026. Replayed the 92 foot positions against the start of the slip. Accepted the initial p of principaux and withheld the article at F2.7. Checked four shape groups across the page turn.
+- 12 December 2026. Read part of the ordinary paragraph following the cipher. Checked the proposed identification of Edmund Hay in the Oxford Dictionary of National Biography.

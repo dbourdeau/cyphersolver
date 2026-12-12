@@ -249,7 +249,7 @@ and *ceulx*. The C-shaped sign and the trailing
 stroke are visibly different, and the published **x** has a rising entry and an upturned end.
 The [comparison of entry strokes](#the-last-sign-of-ceulx) supports **x** at 5.16. The C-shaped sign
 in the foot block remains uncertain. The slip gives the two words.
-The foot-block spelling need not match the upper one.
+The earlier block may use a different plural ending. See the comparison with *principauls* below.
 
 For the first pair use the middle of line 1 of the
 foot-block detail, immediately after the plus form
@@ -709,8 +709,7 @@ This resolves the particular objection in the
 November foot-block comparison, which described
 the initial as an **r**-like form. It gives
 *principau-* before the two signs discussed in
-the plural-ending comparison. Their exact values
-remain open.
+the plural-ending comparison. The final mark remains open. The preceding curl matches the **l** in *ligue*.
 
 Compare (270, 28)–(625, 107) and
 (475, 101)–(529, 151) on the 1384 × 286
@@ -741,3 +740,76 @@ On the 1432 × 361 detail compare (365, 284)–(416, 348)
 for 6.9 with (565, 275)–(615, 348) for 6.14.
 Use (12, 278)–(497, 356) to read the entire word.
 [BnF, six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+
+## The preceding three lines, 12 December 2026
+
+The [foot of view 40](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg)
+is partly visible again [under the turned slip on view 41](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/1280,4860,2310,650/max/0/default.jpg).
+These are two photographs of one inscription. References beginning
+with F count the signs on this earlier page. The second view shows
+the same letter shapes through *resolu* but covers the right edge.
+
+Run `python compare_foot.py` in this directory. The [three rows](foot.tsv)
+follow [Dudout’s segmentation](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
+and distinguish forms previously given the same label. Each row has
+a sequence of shapes, the proposed values and the corresponding text
+on the slip. A question mark withholds a value. A dash in the final
+column has no matching letter on the slip. The script checks the slip
+through *le Roy d’Espaigne*, then compares four groups of forms with
+the six-line block. These are manual shape assignments. The script
+checks their consistency without testing the images itself.
+
+| Line | Aligned | Positions left open |
+| --- | ---: | --- |
+| F1 | 26/30 | 1–3 before *les*, 17 at the end of *principaux* |
+| F2 | 30/31 | 7 at *le Roy* |
+| F3 | 29/31 | 8–9 at *qu’il est* |
+
+The total **85/92** happens to equal the November count. Two decisions
+change. The short **p** at F1.7 matches F2.11 and 3.18. F2.7 is now
+excluded because 6.27 gives a second royal context but leaves the
+article uncertain. F3.31 has a distinct published value for *le Roy
+d’Espaigne*. The preceding block is a comparison source. The catalogue
+block on view 41 still has 168 of 189 positions aligned.
+
+### The o and u of resolu
+
+Both photographs show the same six signs at F3.10–15. At F3.13 a
+straight diagonal turns sharply into a lower hook pointing left.
+Compare 5.27 in *religion* and the rounded upper curve of **e**
+at F1.21 in *ce*. The November description suggested the **e** form.
+The diagonal matches the published third **o** instead. F3.15 has a
+short right return above a straight lower stem, as at F2.28 in *ligue*
+and 4.32 in *veullent*. The loop at 1.14, tentatively *bien*, curls
+far below the crossing. Transferring that label to F3.15 would conceal
+the match to the **u/v** forms. The resulting six letters give *resolu*
+without relying on either proposed word sign before it.
+
+Compare x400–710, y153–224 on the 1384 × 286 foot detail with
+x410–714, y192–263 on the 1155 × 325 second view. For 5.27 and 4.32
+use the [six-line detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg).
+[Tomokiyo’s table](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+also gives the Spanish royal title.
+
+### An alternative ending for principaul-
+
+The short curl at F1.16 matches the **l** of *ligue* and *ceulx*.
+The next sign could suggest *principauls*. This spelling occurs in
+James VI’s letter to Barnekow of 22 December 1594, printed in
+[A. Barnekow, Anteckningar om släkten Barnekow, p. 40](https://slaegtsbibliotek.dk/929043.pdf#page=50).
+The printed page confirms the final **ls**. At F1.17 both photographs
+show a long lower curve and a small angular head. This differs from
+the small **s** in *conseil* at F1.25 and the rising **x** at 5.16.
+The spelling parallel leaves the letter value unresolved.
+
+### The change to ordinary handwriting on view 41
+
+The slip stops at *du Roy*. The [following paragraph](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4699,1561,2857,1367/max/0/default.jpg)
+changes subject. In the first three lines I read in part, with spelling
+normalized, *… sont arrivés deux Jésuites et entre autres un Écossais de
+bonne maison nommé Edmondus Hayus …* The writer reports the arrival of
+two Jesuits, including a Scot of good family, apparently Edmund Hay.
+Alasdair Roberts dates Hay and John Durie’s arrival in Scotland to July
+1585 in the [Oxford Dictionary of National Biography, James Gordon](https://doi.org/10.1093/ref:odnb/11048).
+That supports the identification. Durie’s name is absent from this
+excerpt. The paragraph supplies no wording for the three terminal marks.
