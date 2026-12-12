@@ -137,6 +137,12 @@
    "kind": "control",
    "what": "PR #1904 (minimumnz with OpenAI Codex): tests recorded in NOTES, none changes the reading. grediamo against the clear crediamo (L03): they differ only in the first sign (hooked phi), seven signs identical; no point separates chon and grediamo, so no evidence for one word or two; TH is not PHI (circle with a bar and a hook against an oval crossed by a vertical), no value assigned, si/se expansions neither supported nor excluded; the title and Saturday-itinerary comparisons (Herre, Kovacs) stay inconclusive; cancelled quelo, blotted vowel in Chasole, presa against spesa, supplied n in magnificie[n]za. Sign strings checked at review against transcripts/no25.txt; crops checked on the 1100x346 photograph; Cavicchi (academia.edu) not checked.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Issue #1820 (minimumnz): lines 6-8 re-read from the photograph with the published key and compared with transcripts/no25.txt (rev. 2): 39 + 49 + 46 = 134 signs, 132 agree; the two left open are the two the edition marks doubtful (the blotted F? in L06, PHI? at the hole in L08); word grouping differs in places, no sign. Rechecked in the review round of 11 Dec 2026. Occasion: 12 July 1432 (Julian) was a Saturday, and Kovacs (real.mtak.hu 21223) pp. 26-27 gives Sigismund's road Cecina - Radicondoli - Torri - Rosia and his entry into Siena by Porta Camollia on Saturday 12 July (Consiglio generale, Deliberazioni 217 f. 25r). Kept as a possible occasion, not an identification.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 471, "types": 20, "tokens_per_type": 23.55, "score": -2.184, "nulls": {"random keys": {"n": 200, "mean": -5.093, "sd": 0.444, "max": -3.879, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.289, "sd": 0.039, "max": -3.224, "z": 28.7, "p": 0.1429}}, "power": -2.417, "verdict": "pass", "notes": "claimed per-occurrence score -2.184; polyphony 0.0; 25 unread tokens left out; annealer on the real text from random keys reached -2.417"}, 
@@ -177,6 +183,13 @@
     "date": "2026-12-11",
     "note": "Possible occasion (Sigismund, July 1432) and closing words (schadrà, the g in o chon grediamo) and the English of the closing, with OpenAI Codex; PR #1821, issue #1820. Further tests of grediamo, TH and the closing lines (PR #1904): no change to the reading.",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1821"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Lines 6-8 checked against the photograph: 132 of 134 signs agree, the two open are the edition's doubtful ones (issue #1820).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1820"
    }
   ],
   "texts": [

@@ -1,0 +1,4 @@
+MANIFEST.sha256 sha256 493defea3a336aff84b9e2bd6cd02be67d9d80bc06cafbbd0c360f46722cdde6
+RFC 3161 query manifest.tsq (sha256 of MANIFEST.sha256 only, -cert) sent to http://timestamp.digicert.com (DigiCert public TSA)
+Reply manifest.digicert.tsr: Status Granted; Time stamp: Dec 11 18:49:00 2026 GMT; message imprint matches the manifest hash.
+Check: openssl ts -reply -in manifest.digicert.tsr -text ; openssl ts -verify -data MANIFEST.sha256 -in manifest.digicert.tsr -CAfile <DigiCert chain>

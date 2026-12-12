@@ -1,0 +1,59 @@
+{"n": 10,
+ "row": {
+  "year": 1139,
+  "date": "after 1 Nisan 1139 (inferred, PGP / India Book IV)",
+  "title": "Yishaq b. Avraham Ibn Ezra → Halfon b. Netanel ha-Levi, Judaeo-Arabic letter with three words in a Coptic-numeral code",
+  "correspondents": "Yishaq b. Avraham Ibn Ezra (Spain) → Halfon b. Netanel ha-Levi",
+  "place": "Spain (al-Andalus)",
+  "language": "Judaeo-Arabic (Hebrew script); code in Greek/Coptic numerals",
+  "region": "Other",
+  "period": "unknown",
+  "shelfmark": "Cambridge University Library, T-S 13J18.19 (India Book IV, 41 = H55; PGPID 9097)",
+  "folio_note": "recto l.11 five numeral signs after 'wa-l-'; recto l.12 three signs at line start; verso l.5 about 11 signs, readings doubtful",
+  "cls": "B",
+  "status": "PGP says the substitution mechanism of the numeral code is not determined; India Book 4 prints the coded passages untranslated. Not on DECODE; no hit in Tomokiyo.",
+  "why": "A Geniza merchant-scholar letter with a Coptic-numeral code, a rare numeral system among Geniza ciphers, and a key specimen is catalogued on PGP 34004.",
+  "importance": 2, "solvability": 2, "difficulty": 4,
+  "score_note": "Scored in the harness run of 2026-11-30 (research/harness/gold/run_2026-11-30/) from the PGP record and the recto scan",
+  "verify": "Open verso l.5 on the CUDL scan; compare the numeral signs with the key specimen PGP 34004 (CUL Or.1080 J277)",
+  "links": [
+   {"label": "PGP 9097", "href": "https://geniza.princeton.edu/en/documents/9097/"},
+   {"label": "CUDL image, recto (IIIF)", "href": "https://images.lib.cam.ac.uk/iiif/MS-TS-00013-J-00018-00019-000-00001.jp2/full/full/0/default.jpg"},
+   {"label": "Key specimen: PGP 34004 (CUL Or.1080 J277)", "href": "https://geniza.princeton.edu/en/documents/34004/"}
+  ],
+  "seen": "image",
+  "source": "Arabic sweep 15 Nov 2026 (part A)",
+  "prior_art": "open (checked 30 Nov 2026: PGP record, India Book 4 edition opened at this item, Tomokiyo, DECODE, Lasry/HistoCrypt, Geniza cipher literature; no decipherment found)",
+  "needs_archive_scan": "no",
+  "access_note": "Recto online as CUDL IIIF full image (1387 x 2000 px); verso scan not fetched"
+ },
+ "vetting": {
+  "date": "2026-11-30",
+  "by": "Daniel Bourdeau with Claude (lead harness, blind gold test), harness stages 4-6",
+  "seen": {
+   "kind": "scan",
+   "where": "https://images.lib.cam.ac.uk/iiif/MS-TS-00013-J-00018-00019-000-00001.jp2/full/full/0/default.jpg",
+   "extent": "recto: five numeral signs on line 11 and three at the start of line 12; verso line 5 not opened",
+   "cipher": "Judaeo-Arabic letter in Hebrew script; recto l.11 has five isolated Coptic/Greek numeral-like signs after clear words and l.12 begins with three; no decipherment is written over the signs, in the margin or filed with the leaf."
+  },
+  "prior_art": {
+   "decode": "DECODE search for 'Ibn Ezra' and 'Halfon' returned 0 pages and 0 rows; not on DECODE.",
+   "tomokiyo": "unsolved.htm grep for ibn ezra, halfon, yishaq, ishaq: no hit.",
+   "lasry": "Web search on Lasry/Cryptologia/HistoCrypt with the correspondents and Geniza terms: no work on this letter; HistoCrypt 2025 has no Geniza paper.",
+   "edition": "India Book 4 (Goitein, Friedman, Ashur, Ben Zvi 2013, vol. 4B) opened at this item via the PGP record: coded passages recto l.11-12 and verso l.5 printed untranslated; PGP states the substitution is not determined.",
+   "literature": "PGP bibliography for T-S 13J18.19 lists only India Book 4; Geniza cipher work found (Bohak, Zinger, Elbaum on T-S NS 70.1 and T-S AS 205.186) concerns other shelfmarks."
+  },
+  "key_check": "No solved key for this Coptic-numeral system found in print or held here; Hebrew-script Geniza ciphers (Elbaum, Bohak) use other systems. The linked key specimen PGP 34004 (CUL Or.1080 J277) was not tested in this harness pass.",
+  "key_in_volume": "Key specimen PGP 34004 (CUL Or.1080 J277) is linked from the PGP record; not tested against these signs here, and it does not block a lead with no known decipherment.",
+  "duplicates": "blind_known.py for 'Ibn Ezra', 'Halfon', 'T-S 13J18.19', 'PGP 9097', '9097', 'Netanel', 'Yishaq', '13J18': no record of this letter; only a sibling-list mention of T-S 13J18.19 in targets/tsnsj479/NOTES.md.",
+  "searches": [
+   {"query": "PGP 9097 record page and its Select Bibliography", "result": "Code in r11-12 and v5, substitution mechanism not determined; India Book 4 prints coded passages untranslated."},
+   {"query": "site:cryptiana.web.fc2.com Ibn Ezra", "result": "No Cryptiana entry; only general biography of Abraham ibn Ezra."},
+   {"query": "Geniza Judaeo-Arabic letter Yishaq ibn Ezra Halfon ha-Levi cipher numerals Lasry Cryptologia", "result": "No hit for this letter; hits were other Geniza cipher letters (T-S NS 70.1, T-S AS 205.186)."},
+   {"query": "Cambridge T-S 13J18.19 Geniza cipher letter decipherment Goitein Judaeo-Arabic", "result": "No result for T-S 13J18.19 in a cipher context."},
+   {"query": "Cryptiana Geniza cipher Judaeo-Arabic letter undeciphered", "result": "No Cryptiana entry; hits were other shelfmarks (T-S NS 70.1, AS 205.186, NS 297.33, NS J479)."},
+   {"query": "Bohak Zinger Elbaum Geniza cipher letters decipherment Lasry HistoCrypt", "result": "No Lasry or HistoCrypt paper on the Geniza; forthcoming decipherment papers concern T-S NS 70.1 only."}
+  ],
+  "verdict": "open"
+ }
+}

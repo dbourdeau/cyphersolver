@@ -578,6 +578,15 @@
    ],
    "what": "Dispatch No. 55 (22 June 1811), PR #1348 by Andrew Beling with AI agents, integrated after maintainer review (round 17). Frame 0103 blocks re-labelled No. 55 (they were headed 'No. 53?'); the clerk's partial decipherment on frames 0101-0102 identified as the source of the sixth group of the half line Ford left blank (854 do). The M97 sheet scored 119/135 and 216/234 against the clerk's copy on two blind transcriptions (largest of 1,000 shuffled controls 0.133 and 0.150), with the seven half-line groups excluded; verify.py reruns this. The wording 'governed by hospodars' needs the first digit of 1229 supplied and is a conjecture; the verb is not established. The film frames were not looked at in this review.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Dispatch No. 51 (26 May 1811), PR #1860 by minimumnz with OpenAI Codex (issue #1859), reviewed in round of 11 Dec 2026: the Department's period decipherment on frames 0082-0083 confirms Dutchy of Oldenburg at marked 1270.584 (0084; the M97 sheet gives punctuation and hy, an exception) and lightly (1199.360.881.897, Ford prints likely); the closing cipher on 0085 that Ford left undeciphered looked up with the M97 sheet: I hope and trust these proceed[?ings] will be known to the [?President] [?before] the final dissolution of all negotiation with [?England]; 73/78 and 1318/1310 disputed, the right edge dark. Not counted in fraction_read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -687,6 +696,10 @@
    {
     "item": "No. 74 (frame 0168 left l.1): 'is-sue into P-russia' for the clerk's three 'error' groups rests, for 'issue', on the clerk's own figures 387 and his 'is'; on the film the first figure of 387 was read 8 by two of three blind readers",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "No. 51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the words after 221 proceed- on line 1 and the end of 12.. (England 1290?) on line 2 are lost in the dark right edge; 73 (Bermuda) / 78 (president) and 1318 (before) / 1310 (be) are disputed readings of the figures (PR #1860)",
+    "blocker": "illegible"
    }
   ],
   "notes": "14 Nov 2026, image check: the seven one-digit groups Brice Dudout proposed to correct were looked at on frames 0206-0207; by the one-digit rule (owner's decision of 14 Nov 2026, README Conventions) five count as read, 669 (a whole word) and 1585 (digit overwritten, word incomplete) stay holes. Remainder 0.927, nine lines 0.970: read in part kept, the remainder is under 95%. 22 Sept 2026, third pass: the code table grew from 962 to 1,070 numbers with the clerk decodes on 0047, 0048, 0210-0211, 0247 and eight 1811-1812 despatches aligned with Ford (No. 95 against the Department's clear copy); No. 88 re-read against the image a third time (792, 1061, 588, 1384 corrected). 0.910 -> 0.974: meets the read bar; both parts of the letter (Ford's nine lines 0.970, the remainder 0.957) read. Grades counted over the 375 sense groups by measure.py. 22 Sept 2026: code rebuilt from eight more clerk-decoded frames and 39 Ford-aligned 1811 blocks; No. 88 re-read and measured for sense. Below the 95% read bar overall (0.910), so read in part; Ford's nine lines alone reach 0.955 counting grade-I values (0.895 without). More interlinear pages remain on reel 3 (0047, 0056-57, 0211, 0228-29, 0233, 0247) and Ford prints the 1812 decipherments; these are the route to the open groups. Model ids: claude-opus-5 (18 Sept), claude-opus-5-5 (22 Sept). outcome.grades counts the 355 No. 88 groups read as sense (gap 101 H 7 C 11 M 8 I; remainder 184 H 17 C 16 M 11 I).",
@@ -738,6 +751,13 @@
     "role": "verification",
     "date": "2026-12-05",
     "note": "No. 55 (22 June 1811): the clerk's partial decipherment of the half-line Ford omitted identified (frames 0101-0102); the M97 sheet checked against the clerk's copy with the seven disputed groups excluded (119/135 and 216/234); conjectured 'governed by hospodars' recorded as unproven, with the 1998 published sense credited to Paul Cernovodeanu (Revue roumaine d'histoire XXXVII, p. 22 n. 17). PR #1348, with AI agents; no person has checked it."
+   },
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "date": "2026-12-11",
+    "note": "With OpenAI Codex: No. 51 (26 May 1811), the closing cipher on frame 0085 transcribed and looked up with the M97 sheet, and the period decipherment on 0082-0083 compared with the cipher (Dutchy of Oldenburg at marked 1270, lightly, North America)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1860"
    }
   ],
   "texts": [

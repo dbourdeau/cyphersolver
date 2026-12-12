@@ -643,10 +643,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unpublished",
-      "where": "A key by Julius Kohn (1889) is written into the volume (pp.260-261), so the cipher was known to be solvable and its key was recorded; the Wellcome catalogue says 'Kohn's key inserted'. No published reading found by the contributor (10-11 Nov 2026); German specialist literature, Kohn's papers and the Wellcome files not checked.",
-      "found": "before attempt",
-      "used": true
+      "exists": "online",
+      "where": "Gilles Maranda's Zenodo deposit of 4 Nov 2026 (doi:10.5281/zenodo.23949770) is a full working transcription and decipherment of MS pp.7-207, made with Claude, with the signs checked by him on the images; it also cites George Lasry's independent decryption of pp.7-10 and 13-30. It predates issue #439 (10-11 Nov 2026) and was found here only on 11 Dec 2026 (review of PR #1832); our reading was made without it and has not yet been compared with it. Before that: a key by Julius Kohn (1889) is written into the volume (pp.260-261), so the cipher was known to be solvable and its key was recorded; the Wellcome catalogue says 'Kohn's key inserted'. No published reading found by the contributor (10-11 Nov 2026); German specialist literature, Kohn's papers and the Wellcome files not checked.",
+      "found": "after reading",
+      "used": false
     },
     "inputs": [
       "images",
@@ -1422,13 +1422,19 @@
       "kind": "reading",
       "what": "Batch O (pp.171-178) set to read by the owner's ruling of 6 Dec 2026 (a result above 95% is read): 801 of 832 words = 96.27% (need 791) after the blind k recheck of 4 Dec 2026 and the joint blind k test of 6 Dec 2026 (PR #1326); the text entry now points at the second-pass files (BLIND_O_pass3.tsv, O_pass3_v31.tsv, reading_O_pass3.md, translation_O_pass3.md). P4 (844 of 846 needed) and G (811 of 815) still fail; every other batch stays decoded, not read; the target class stays read in part.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "what": "Source of pp.40-106 (PR #1832, Malcolm McBratney with Claude; source_2026-12-11/): the Practica (pp.40-98) and multiplicatio (pp.99-106) are an earlier German redaction of the pseudo-Lullian Tractatus de benedicti lapidis philosophici praeparatione and the Arcanum de multiplicatione printed by Figulus (Thesaurinella Olympica, 1608, pp.112-143). The identification is Gilles Maranda's (Zenodo deposit of 4 Nov 2026, doi 10.5281/zenodo.23949770, TRANSCRIPTION_v13.md, 'Printed parallels'), found by the contributor after his PR (PRIOR_ART_CORRECTION.md). The PR adds a word-level alignment with controls (words in common: pp.40-68 22/1,664, pp.69-98 584/3,276, pp.99-106 173/768, pp.107-178 0/3,240; control tracts at most score 13 against a threshold of 14) and a 4-word-run count against Aureum vellus (Rorschach 1598). Both reproduced in review of 11 Dec 2026 (align4 log and json identical; Aureum vellus recount equal). The decoded German of pp.69-106 agrees with a printed text it could not have been made from, an outside check on the key_v2 decode of those pages; the reading class is not changed.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "partial",
-    "method": "read with known key",
-    "method_basis": "Kohn's key of 1889, filed in the volume itself (pp.260-261), applied to the sign transcription by the contributor: the key is not recovered here. The sheet carries signs in groups without letters, so the table is the contributor's alignment of its order to the alphabet, with three groups re-aligned and three figure-4 shapes assigned by context.",
+    "method": "read from existing decipherment",
+    "method_basis": "Set 11 Dec 2026 by the maintainers (review of PR #1832): Gilles Maranda's full decipherment of pp.7-207 was online on Zenodo (4 Nov 2026) before this project's reading began (issue #439, 10-11 Nov 2026). Our reading did not use it; it was made with Kohn's key of 1889, filed in the volume itself (pp.260-261), applied to the sign transcription by the contributor: the key is not recovered here. The sheet carries signs in groups without letters, so the table is the contributor's alignment of its order to the alphabet, with three groups re-aligned and three figure-4 shapes assigned by context.",
     "contribution": [
       "transcription",
       "catalogue correction"
@@ -1538,6 +1544,27 @@
         "note": "blind shape recheck (SIGNCHECK) of eight disputed sign calls: y, q, p, s confirmed; z, k, x, u not confirmed; word-level section counts after the outcome (summary file only), with Claude; PR #1282 (integrated in round 11)",
         "date": "2026-12-05",
         "published": false
+      },
+      {
+        "who": "maranda",
+        "role": "prior solution",
+        "note": "full working transcription and decipherment of MS pp.7-207 (Zenodo, 4 Nov 2026), made with Claude, signs checked by him on the images; it predates this project's reading (issue #439, 10-11 Nov 2026) and was found here on 11 Dec 2026",
+        "date": "2026-11-04",
+        "source": "https://doi.org/10.5281/zenodo.23949770"
+      },
+      {
+        "who": "maranda",
+        "role": "identification",
+        "note": "source of MS pp.40-106: the pseudo-Lullian Tractatus and Arcanum printed by Figulus 1608, and the parallel of pp.49-86 with Tancke 1610 (Zenodo, 4 Nov 2026)",
+        "date": "2026-11-04",
+        "source": "https://doi.org/10.5281/zenodo.23949770"
+      },
+      {
+        "who": "mcbratney",
+        "role": "verification",
+        "note": "word-level alignment of pp.20-178 against Figulus 1608 with control tracts, and a 4-word-run count against Aureum vellus (Rorschach 1598), with Claude; PR #1832",
+        "date": "2026-12-11",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1832"
       }
     ],
     "gaps": [
