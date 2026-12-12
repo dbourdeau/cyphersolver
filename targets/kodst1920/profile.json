@@ -1025,10 +1025,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.628,
+  "fraction_read": 0.626,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 341 of 543 cipher words read, 202 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 340 of 543 cipher words read, 203 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -1212,9 +1212,9 @@
     "translation": "texts/7169_translation.md",
     "summary": "Piłsudski confirms the order to defend Wilno and discusses when to notify the Lithuanians of a withdrawal. Jędrzejewicz printed the order in 1970. The Army ordinal remains uncertain.",
     "cipher_words": 76,
-    "holes": 20,
-    "read_share": 0.737,
-    "note": "Basis: the printed order (plaintext from an external source). The printed order supplies words and endings. The text is known. The new comparison is with the cipher sheet. Endings and stems on units that the three lane tables value differently (bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, planow[ej], zniszcz[en]ia, [uprzedzenia], [uprzedzenie], [uspokojenie]) are bracketed; możność is the key output."
+    "holes": 21,
+    "read_share": 0.724,
+    "note": "Basis: the printed order (plaintext from an external source). The printed order supplies words and endings. The text is known. The new comparison is with the cipher sheet. Endings and stems on units that the three lane tables value differently (bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, planow[ej], ewakuac[j]i, zniszcz[en]ia, [uprzedzenia], [uprzedzenie], [uspokojenie]) are bracketed; możność is the key output."
    },
    {
     "doc": "6559",
@@ -1541,9 +1541,9 @@
     "detail": "The key gives odpowiedzi-ć, gwarant-yć and za-groż-ony-ym. Only the printed parallel supplies the correct forms."
    },
    {
-    "item": "7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], [uprzedzenia], [uprzedzenie], [uspokojenie]",
+    "item": "7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie]",
     "blocker": "no-key-material",
-    "detail": "ending and stem units that the three lane tables value differently (6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words"
+    "detail": "ending and stem units that the lane tables value differently (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words"
    },
    {
     "item": "6559 Opening through Warszaw[ą], with [się]",
@@ -1576,9 +1576,9 @@
     "detail": "The stems depesz- and treśc- (draft 269/II treśc-i) are sent without endings; the reader supplies them."
    },
    {
-    "item": "6850 tamtejsz[…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2",
+    "item": "6850 [tamtejsz][…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2",
     "blocker": "no-key-material",
-    "detail": "The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found."
+    "detail": "The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found."
    },
    {
     "item": "6850 w [moc]y",

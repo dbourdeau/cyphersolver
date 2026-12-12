@@ -2,4 +2,4 @@
 
 ## Reading
 
-Na tamtejsz[…] Nr […]/[…] w sprawie umowy wojskow[…] z […] pozostaje w [moc]y tutejszy Ew/[4] Nr […]2.
+Na [tamtejsz][…] Nr […]/[…] w sprawie umowy wojskow[…] z […] pozostaje w [moc]y tutejszy Ew/[4] Nr […]2.

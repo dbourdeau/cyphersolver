@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: twenty-two outgoing telegrams, January to December 1920
 
-Status: read in part. The twenty-two messages yield 341 of 543 cipher words (62.8%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The twenty-two messages yield 340 of 543 cipher words (62.6%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -14,7 +14,7 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6756](texts/6756_reading.md) | 3842/II | 9 Feb 1920 | Bucharest | 13 | 3 | 76.9% | read in part | [English](texts/6756_translation.md) |
 | [7020](texts/7020_reading.md) | 25400a/II | 18 Jun 1920 | First Army Command | 19 | 6 | 68.4% | read in part | [English](texts/7020_translation.md) |
 | [6559](texts/6559_reading.md) | 38555/II | 26 Aug 1920 | Helsinki | 45 | 19 | 57.8% | read in part | [English](texts/6559_translation.md) |
-| [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 20 | 73.7% | read in part | [English](texts/7169_translation.md) |
+| [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 21 | 72.4% | read in part | [English](texts/7169_translation.md) |
 | [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 31 | 13 | 58.1% | read in part | [English](texts/6258_translation.md) |
 | [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 22 | 9 | 59.1% | read in part | [English](texts/6408_translation.md) |
 | [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 18 | 7 | 61.1% | read in part | [English](texts/6419_translation.md) |
@@ -398,14 +398,14 @@ The evidence for these readings comes from the documents and parallels.
 - 7169 Wiln[a] twice, przeciw[ko], atak[u], Lid[ę] - blocker: no-key-material; The edition gives these inflections. The two Wilno endings vary, the two stems lack their final letters, and the unit after Lid- has no value the lane tables share.
 - 7169 [1-ej?] and [planowym?] - blocker: no-key-material; The print lacks the ordinal and has planowanym. The key gives 1-go and pla-nowy-m (0555 grade C). No second copy of the cipher or code book settles these readings.
 - 7169 odpowiedzi[e]ć, gwarant[ować], zagroż[onym] - blocker: no-key-material; The key gives odpowiedzi-ć, gwarant-yć and za-groż-ony-ym. Only the printed parallel supplies the correct forms.
-- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the three lane tables value differently (6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
+- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the lane tables value differently (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
 - 6559 Opening through Warszaw[ą], with [się] - blocker: no-key-material; Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 is się in two lane tables and a comma in the third.
 - 6559 From [dąży?] through [bałtyckiemi?] - blocker: no-key-material; No exact source for dąży, nawiązania, styczności and bałtyckiemi. The preposition do is absent and the ending of bezpośredniej needs a repair.
 - 6559 [z] before państwami - blocker: illegible; An overtyped 1 or 0 gives z or an unknown code. No duplicate settles the digit.
 - 6559 fron[cie], Finland[ja], [wystąpić], Zbad[ać] and […] - blocker: no-key-material; The quotation supplies the endings after front and Finland. 4539 is wystąpi in two lane tables and ja in the third; draft 269/II supports 5559 as ć. The final unit has no value.
 - 7168 15[…], […] (day), […] […] before [Sewastopol], nie[…]a - blocker: no-key-material; Units 7821 and 8819 (a number and the day) have no value; 1235 with the five-letter sign and the quotation mark 5898 are unsure cuts; 0766 se is grade C in the lane tables; 9786 is probably zrozumiał (depesz nie 9786 a, należy ją powtórzyć in 640/3 pp. 88-89) but has no plaintext. No draft of 29198/II was found.
 - 7168 Depesz[a], treś[ć] - blocker: no-key-material; The stems depesz- and treśc- (draft 269/II treśc-i) are sent without endings; the reader supplies them.
-- 6850 tamtejsz[…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2 - blocker: no-key-material; The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found.
+- 6850 [tamtejsz][…], Nr […]/[…], wojskow[…], z […], Ew/[4], Nr […]2 - blocker: no-key-material; The numbers (units 5019, 0215, 8169, 9948, 5447) have no value and 6918 (4) is grade C; 7045 is tamtejsz or tamt in the tables; the ending after wojskow- has no value the lane tables share; 1038 (jugosławji, C) has one other context (6838). No draft of 12480/II was found.
 - 6850 w [moc]y - blocker: no-key-material; Unit 9121 occurs in no other stripped text; the idiom pozostaje w mocy forces moc, but this telegram is its only witness.
 - 6843 [wydanie?], na […], pułkownikowi […], [potrzebn?]ych, za[łatw?]ienia, mis[ji] […]a - blocker: no-key-material; The noun before wizy (5795), the destination (6270, 2246), the colonel and his origin (9641 berl-, 0097 with two length signs), the adjective (5237) and the verb stem (5881) have no plaintext; 0336 before the final a has no value. No draft of 11970/II was found.
 - 6843 Warszaw[ie], więce[j], zastrzeż[eniem], [iż], trwa[ć], [jak], [parę] - blocker: no-key-material; Unit 3122 after Warszaw- has no value the lane tables share; więc-e needs the final j; 7910 and 9667 are valued differently by the lane tables; 8370, 1750 and 5283 are grade C; 5763 is disputed between the lanes.
