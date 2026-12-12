@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (96.7%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Ségur","item":"https://cyphersolver.com/further/segur.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=468f2966">
+<link rel="stylesheet" href="style.css?v=50df6e45">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
     <dt>Read now</dt><dd>96.7% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="segur.html">segur.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/segur" rel="noopener">targets/segur</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">no key known ×2</span><span class="gap">too short to break</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">no key known ×3</span><span class="gap">too short to break</span></dd>
   </dl>
 </section>
 
@@ -83,9 +83,10 @@ THE READING
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/segur (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
-  1. [no-key-material: needs a new source] word-signs X, gla, gna, pe, pu, e, H, L, Ne, qua and the numbers 180, 215?, 900 (16 of 482 non-null tokens) - blocker: no-key-material; the whole volume was swept and holds no other letter in this key; the key sheet and 500 Colbert 402 are not available, and the LM ranking only narrows classes
-  2. [no-key-material: needs a new source] words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself
-  3. [too-short: needs a new source] f. 366, lines 1-2 (probably this key; 24 tokens in all, line 3 reads escri) - blocker: too-short; the decoded strings are not French, probably names in the king's spelling, with no context to fix them
+  1. [no-key-material: needs a new source] f. 239 line 2, the word-sign labelled gne (one AI reader of issue #1909 read gm) - blocker: no-key-material; an open word-sign, label not changed
+  2. [no-key-material: needs a new source] word-signs X, gla, gna, pe, pu, e, H, L, Ne, qua and the numbers 180, 215?, 900 (16 of 482 non-null tokens) - blocker: no-key-material; the whole volume was swept and holds no other letter in this key; the key sheet and 500 Colbert 402 are not available, and the LM ranking only narrows classes
+  3. [no-key-material: needs a new source] words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces (f. 239, line 3: the sign read 8? is a closed inverted triangle, unlike this hand's 8, nearest 7; 7 and 8 are both b in key_v4, so the letters are the same; issue #1909) and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself
+  4. [too-short: needs a new source] f. 366, lines 1-2 (probably this key; 24 tokens in all, line 3 reads escri) - blocker: too-short; the decoded strings are not French, probably names in the king's spelling, with no context to fix them
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] siblings: all 440 canvases of 500 Colbert 401 swept; Dupuy 407 to canvas 46 and fr. 17820 opened; 500 Colbert 402 not digitised
@@ -133,7 +134,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">no key known</span> word-signs X, gla, gna, pe, pu, e, H, L, Ne, qua and the numbers 180, 215?, 900 (16 of 482 non-null tokens) - blocker: no-key-material; the whole volume was swept and holds no other letter in this key; the key sheet and 500 Colbert 402 are not available, and the LM ranking only narrows classes</li><li><span class="gap">no key known</span> words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself</li><li><span class="gap">too short to break</span> f. 366, lines 1-2 (probably this key; 24 tokens in all, line 3 reads escri) - blocker: too-short; the decoded strings are not French, probably names in the king's spelling, with no context to fix them</li></ul>
+<ul class="gaplist"><li><span class="gap">no key known</span> f. 239 line 2, the word-sign labelled gne (one AI reader of issue #1909 read gm) - blocker: no-key-material; an open word-sign, label not changed</li><li><span class="gap">no key known</span> word-signs X, gla, gna, pe, pu, e, H, L, Ne, qua and the numbers 180, 215?, 900 (16 of 482 non-null tokens) - blocker: no-key-material; the whole volume was swept and holds no other letter in this key; the key sheet and 500 Colbert 402 are not available, and the LM ranking only narrows classes</li><li><span class="gap">no key known</span> words resting on doubtful or slipped figures (avec, contracte, Eglises, 1579 and the pair 87 52 in f. 233; pieces (f. 239, line 3: the sign read 8? is a closed inverted triangle, unlike this hand's 8, nearest 7; 7 and 8 are both b in key_v4, so the letters are the same; issue #1909) and vou[s] in f. 239; peine, escrire, son[t] and the closing Valen[ce?] in f. 288v) - blocker: no-key-material; the digits were re-read at 2x and 3x and stand; whether 20 and the adjacent-value figures are the encipherer's slips or values of the key needs the key sheet, not in the volume; vou[s] and son[t] lack a letter in the cipher itself</li><li><span class="gap">too short to break</span> f. 366, lines 1-2 (probably this key; 24 tokens in all, line 3 reads escri) - blocker: too-short; the decoded strings are not French, probably names in the king's spelling, with no context to fix them</li></ul>
 <h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> all 440 canvases of 500 Colbert 401 swept; Dupuy 407 to canvas 46 and fr. 17820 opened; 500 Colbert 402 not digitised</li><li>&#9745; <b>clear-pages</b> none for this key; f. 321's interlinear is another key (navarre1586)</li><li>&#9745; <b>known-keys</b> Tomokiyo's f. 321 key tried: same design, different values</li><li>&#9745; <b>print</b> Tomokiyo's cryptiana pages (listed as unsolved); no edition of the négociation found</li><li>&#9745; <b>key-rebuild</b> structured and design-constrained annealers; word-signs ranked by the LM (gloss_check.txt)</li><li>&#9745; <b>retry</b> disputed digits re-read at 2x and 3x; f. 366 tried with both keys</li></ul>
 
 
@@ -147,6 +148,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/segur.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=468f2966"></script>
+<script src="site.js?v=50df6e45"></script>
 </body>
 </html>

@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "target": "danckelmann1688",
+ "title": "Danckelmann to Bentinck, Cologne, 1/11 October 1688 (nine omitted groups)",
+ "documents": [
+  {
+   "id": "n2",
+   "shelfmark": "University of Nottingham, Portland (Welbeck) Pw A 351/1-2, as printed in Japikse KS 24 p. 141 n. 2",
+   "date": "1/11 October 1688",
+   "year": 1688,
+   "country": "Germany",
+   "route": "Cologne to William Bentinck",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Residual groups only. The surrounding text survives in a deciphered copy."
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "figures.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Japikse no. 133 p. 141 note 2 checked against Huygens scan",
+    "image_quality": "good",
+    "notes": "Commas replaced with spaces. Manuscript unseen."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Nine distinct three-digit groups in print. No assignments.",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "unknown",
+  "notes": "Original separators and key sharing unknown.",
+  "digit_groups": {
+   "width": "3",
+   "separation": "commas"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Japikse KS 24 no. 133 follows a deciphered copy which omits these nine groups.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "crib",
+  "human_role": "Requested the investigation and publication.",
+  "tools": [
+   "check.py (Python 3)"
+  ],
+  "models": [
+   "OpenAI Codex (GPT-6)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Located the edition and nearby letters. No reading of the residue found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Checked the nine printed groups against the catalogue digest.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Established relative delivery dates from nos. 122 and 126. No key or manuscript alignment obtained.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "Recovered synthetic cuts in both orders on each side. Enumerated all compatible orders for the word boundary test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "hypothesis",
+   "what": "Tested immediate repetition in both directions. Even random rankings admit a cut in 50022 of 362880 cases with ties.",
+   "result": "failed",
+   "technique": [
+    "repeat/pattern analysis",
+    "exhaustive search"
+   ]
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "No independent key values or verified plaintext for the residue.",
+  "contribution": [
+   "none"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "notes": "0/9 groups. The omission does not identify nulls.",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "note": "Checked printed figures and traced the cipher exchange.",
+    "date": "2026-12-12"
+   }
+  ]
+ }
+}

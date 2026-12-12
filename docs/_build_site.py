@@ -148,7 +148,10 @@ def meta_html(p, rec, old, slug=None):
         if flat and not DATEISH.match(flat): keep.append(part.strip())
     verb = verb_of(p) if p else 'posted'
     if p and p['slug'] in SURVEYS: verb = 'posted'
-    bits = [author, f'{verb} <time datetime="{rec["first"]}">{fmt_date(rec["first"])}</time>']
+    if slug == 'index':
+        verb = verb.capitalize()
+    first = f'{verb} <time datetime="{rec["first"]}">{fmt_date(rec["first"])}</time>'
+    bits = [author + '<br>' + first] if slug == 'index' else [author, first]
     if rec['updated'] != rec['first']:
         bits.append(f'updated <time datetime="{rec["updated"]}">{fmt_date(rec["updated"])}</time>')
     return '<p class="meta">' + ' &middot; '.join(bits + keep) + '</p>'
@@ -1100,12 +1103,12 @@ def sponsors_band():
     rest = [x for x in act if x.get('tier') != 'patron']
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
-    row = ''.join(_sponsor_item(x, False) for x in rest) + '<a class="sp empty" href="sponsors.html#tiers">+ Your logo &middot; from $100 &rarr;</a>'
+    row = ''.join(_sponsor_item(x, False) for x in rest) + '<a class="sp empty" href="sponsors.html#tiers">Sponsor from $100 &rarr;</a>'
     return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top +
             '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
             f'  <div class="sp-row">{row}</div>\n'
-            '  <p class="sp-cta">Cyphersolver is free, with no ads. Sponsors pay for the AI model time, the hosting, the archive sweeps and the review work. '
-            '<a href="support.html">Support any amount &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
+            '  <p class="sp-cta"><span>Help keep Cyphersolver free and ad-free.</span> '
+            '<a href="support.html">Give any amount &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
 
 def sponsors_wall():
     act = sponsor_list()
@@ -1820,7 +1823,7 @@ def process(path):
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '</head>', 1)
     # page scripts carry a hash of their own content, so an edit reaches browsers without a VERSION bump
-    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data|iceberg-try|iceberg)\.js(?:\?[^"]*)?"',
+    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|hero-dial|catalogue-data|iceberg-try|iceberg)\.js(?:\?[^"]*)?"',
                lambda m: f'<script src="{m.group(1)}.js?v={hashlib.sha1((HERE / (m.group(1) + ".js")).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}"', s)
     s = re.sub(r'<script src="site.js[^"]*"></script>\s*', '', s)
     s = s.replace('</body>', f'<script src="site.js?v={VERSION}"></script>\n</body>', 1)
@@ -1853,7 +1856,7 @@ def process(path):
         s = re.sub(r'(<div class="%s">.*?)(\s*</div>)' % live_at, lambda m: m.group(1) + '\n' + live_html() + m.group(2), s, count=1, flags=re.S)
         s = s.replace('</body>', f'<script src="home.js?v={VERSION}" defer></script>\n</body>', 1)
         feat = [next(p for p in PAGES if p['slug'] == f) for f in FEATURED]
-        cards = ('<!-- cards:start -->\n<h2 id="featured">Start with these</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
+        cards = ('<!-- cards:start -->\n<h2 id="featured">Featured decipherments</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
                  '<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>\n<!-- cards:end -->')
         s = re.sub(r'<!-- catintro:start -->.*?<!-- catintro:end -->', lambda m: catintro_html(), s, flags=re.S)
         # the hero's open count follows the catalogue on every build; the rest of the hero's counts come from _build_stats.py

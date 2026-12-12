@@ -11,6 +11,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Plutarco Elías Calles (Agua Prieta, Sonora) → Álvaro Obregón (Ciudad Juárez)",
+   "places": {"from": "Agua Prieta", "to": "Ciudad Juárez"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -136,7 +137,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 131 tokens, 49 types, es-modern order 4: reading -2.908 per letter; random keys -6.246 (z 8.3); key annealed onto shuffled ciphertext best -2.615 (mean -2.742, z -2.1); annealer on the real text -2.619. Verdict: underdetermined.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scan was published; reread the repairs table against decryption.tsv and key.tsv (eight faulty groups, one missing letter) and the replay counts (18 of 25 words exact, 123 of 131 groups); built the page's decoding figure from key.tsv and the word audit.", "result": "worked"}
  ],
  "outcome": {
   "validation": {
