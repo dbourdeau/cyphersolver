@@ -4,4 +4,4 @@ Translation of 6807_reading.md (catalogue 6807, Ew/4 8564/II, 3 Mar 1920). Squar
 
 ## Translation
 
-To your no. […] of […] this month: the reports about the forming of a Russian army in […] and [Yugoslavia] are to be examined closely, and the [result] of the inquiry reported to the High Command, [concrete] […]
+To your no. […] of […] February: the reports about the forming of a Russian army in […] and [Yugoslavia] are to be examined closely, and the [result] of the inquiry reported to the High Command, [concrete] […]

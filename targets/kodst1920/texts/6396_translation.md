@@ -4,4 +4,4 @@ Translation of 6396_reading.md (catalogue 6396, 46977/II, 19 Oct 1920). Square b
 
 ## Translation
 
-In reply to No. [19…]. The [text?] of the [agreement?] on the [armistice?] will be sent by [courier?].
+In reply to No. 19[…]. The [text?] of the [agreement?] on the [armistice?] will be sent by [courier?].
