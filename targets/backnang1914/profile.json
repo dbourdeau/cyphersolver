@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "backnang1914",
+ "title": "Cipher postcard to Pauline Dieterich, Backnang, 22 October 1914 (catalogue 5463, Museumsstiftung Post und Telekommunikation 4.2019.869): digits for ten letters",
+ "documents": [
+  {
+   "id": "5463",
+   "read": "read",
+   "shelfmark": "Museumsstiftung Post und Telekommunikation, Frankfurt am Main, inv. 4.2019.869 (picture postcard; message side)",
+   "date": "22 October 1914",
+   "year": 1914,
+   "country": "Germany",
+   "route": "Backnang -> Hausen (post office Fornsbach)",
+   "places": {
+    "from": "Backnang",
+    "to": "Hausen, post office Fornsbach"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the card; the museum record gives no plaintext."
+   },
+   "length": {
+    "tokens": 116,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f",
+    "image_quality": "good",
+    "notes": "Read from the museum's IIIF image by the reading lane; the review re-read the disputed signs on the full IIIF image (komme, neun, the last line). Two overwritten signs after Ku are not legible; the last sign of und is cut off at the edge of the image."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Partial monoalphabetic substitution: the digits 1-5 stand for the vowels a e i o u and 6 7 8 9 0 for l n m r s; every other letter is written in clear in German Kurrent; every sign is followed by a dot, words are not divided.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "116 sign positions: 72 digits (one of them struck out), 41 clear letters, 3 not legible. A museum card of the same kind (inv. 4.2019.873) uses a key with the values of 7 and 8 the other way round, so it is a different key."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The museum record gives no plaintext; HCPortal has no record of the card and its AI Decipherment Register (2,060 entries, 12 Dec 2026) none; Cyphersolver issues, pull requests and research sweeps, GitHub, Zenodo and the Google Books feed show no reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for it.",
+  "tools": [
+   "replay.py"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI Codex"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed the 112 signs from the museum's IIIF image before decoding, keeping the Kurrent letters g, ch, t and k apart (earlier attempts had merged them).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "k 4 8 8 2 occurs twice with the pattern of komme (k in clear); w 3 g s b 5 9 g after 6 5 d is wigsburg after Lud-; the vowels are 1-5 in order. The key was complete after two lines and reads the other seven unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "Decoded letters inside words of a German word list (Fontane and Nietzsche texts, words of 3+ letters): 87 of 114 with the key; with the ten digit values permuted among the same ten letters 2,000 times, mean 26.1, best 59.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "An OpenAI GPT-6.2 Sol review reran the decode and the control, read the disputed signs on the full IIIF image (k 4 8 8 2; d 2 8 7 2 5 7 5 h 9 z 5 g; the last line) and recounted: 25 words, 23 read.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "verdict": "not applicable",
+   "notes": "the cipher replaces only ten letters and leaves the others in clear (41 clear signs): the test refits one value per cipher sign over an all-cipher text and cannot hold the clear letters fixed; replay.py checks the key on every sign, and the word-list control is reported in NOTES.md."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.92,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py over reading.md: 25 words (the struck-out ob not counted), 23 read with nothing supplied; un[d] and Ku[ß] have a supplied letter.",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-12",
+    "note": "AI-assisted transcription, key and reading of the card."
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "Catalogued the card (catalogue 5463) from the museum's online collection."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5463",
+    "label": "5463 · 22 Oct 1914 · Adolf → Pauline Dieterich",
+    "state": "read",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "Adolf is going to Ludwigsburg and will come on the nine o'clock train that evening; Pauline is to come, and be sure to; everything else by word of mouth.",
+    "note": "25 words, 23 read; un[d] and Ku[ß] have a supplied letter.",
+    "cipher_words": 25,
+    "holes": 2,
+    "read_share": 0.92
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Ku[ß]: the sign or signs after Ku",
+    "blocker": "illegible",
+    "detail": "written over on the card; the word is Kuß from the formula Gruß und Kuß."
+   },
+   {
+    "item": "un[d]: the last sign",
+    "blocker": "needs-physical-access",
+    "detail": "cut off at the edge of the museum's image; the card itself may show it."
+   }
+  ],
+  "parts": [
+   {
+    "label": "The message of the card",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Ten digit values found from the repeated komme and from Ludwigsburg; they read the whole card."
+   }
+  ]
+ }
+}
