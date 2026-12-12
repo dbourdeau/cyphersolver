@@ -20,3 +20,4 @@
 - Checked both June transcripts for the door passage and the two fleet reports. Verified Sanuto XXXIII cols. 266–268, 275 and 314. Tested P at San Marco and Montmorenci. The 127-row trial retains 70 gaps and both cu values.
 - Checked the horse terms across May and June, the split querian and the two passes of Bergamo against Vituri in Sanuto XXXIII cols. 272–273. Preserved the date discrepancy. The June trial retains 47 unresolved groups.
 - Compared both passes at Lodi, oy es partido and Tnina. Checked Sanuto XXXIII cols. 227, 268, 275, 281 and 323 and tested the cag/ceg interpolation against R9635. Preserved both endpoints in the 127-row draft with 35 unresolved groups.
+- Matched R9607 to RAH addenda B 28. Tested the three bolv- spellings, Ispruc and the Gorizia warning against the deposited signs and Sanuto. No access to the detached decipherment.

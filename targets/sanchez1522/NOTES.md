@@ -697,3 +697,11 @@ disagree with the cipher's reported departure date. Keep fol open.
 At 132v.15 reading Z as d twice yields de la perdida de Lodi.
 The 134r.4 departure and the 2 June report in Sanuto support the
 chronology. The 133v.20 range remains open because of R9635.
+
+## The May decipherment and Innsbruck, 13 December 2026
+
+[Inventory cross-reference and trial](r9610/ispruc.md) by minimumnz with OpenAI Codex GPT-6.
+RAH inventory 3090 and Addenda al apéndice B no. 28 locate a separate
+contemporary decipherment of R9607 in the Gayangos papers, 18690-128.
+Catalogue only. At 66r.5–6 the signs give Ispruc directly. The title
+and the proposed destinations Triest and Goricia remain conjectural.
