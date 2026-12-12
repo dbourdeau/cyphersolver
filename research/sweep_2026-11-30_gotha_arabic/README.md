@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Liquid storax on Paris view 50](storax.md) · Comparing two repeated signs with the gloss and ordinary Arabic on view 96.
+
 > [Sandarac gloss on Paris view 50](sandarac.md) · Eight Arabic letters compared with view 62 and a plain occurrence on view 96.
 
 > [The missing middle row on Paris view 76](middle.md) · A likely line break and a revised count of the looped stems in D.
