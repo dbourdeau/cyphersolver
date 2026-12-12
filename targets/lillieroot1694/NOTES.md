@@ -170,7 +170,7 @@ File: `contributor_kvant/r31_2026-12-09/hollandica_1695_digitization_check.md`.
 - struck group before 209 (00323R L07) - read: 209, the correction written above; checked: image, decode, transcription; the blotted group under it is not legible, 209 fits the word
 - faded gloss over 1151, 1152/493, 1286 (00323R L12, L15, L18) - read: *han*, *händelse*, *kunde*, probable, counted as holes; checked: image, decode, transcription; values from the code's alphabetical slot, gloss partly legible
 - 1203, 1903 (00323R L12, L15) - read: unread, holes; checked: image, decode, transcription; gloss over 1203 illegible, over 1903 the contributor reads 'tör' with a query, not adopted
-- glosses over 201 (00322 item 6, L02) and 111 (L04) - read: ma and ee from the key; checked: image (AI check of issue #1913, 11 Dec 2026), transcription; both glosses are blotted and one group of the item has no gloss, so the key supplies the value
+- glosses over 201 (00322 item 6, L02) and 111 (L04) - read: ma and ee from the key; checked: image, decode, transcription (AI check of issue #1913, 11 Dec 2026); both glosses are blotted and one group of the item has no gloss, so the key supplies the value
 
 ## Write-up (10 Dec 2026)
 
