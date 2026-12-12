@@ -417,6 +417,23 @@
    ],
    "what": "26 June 1775 and 1758 re-decoded with key_v3 (decryption/decode_by_line_v3.txt, decode_1758_by_line_v3.txt) and re-read (reading_fr_v3.md, reading_en_lines_v3.md, reading_1758_v3.md; substitutions listed in scripts/fill_reading*_v3.py). Strict counts (probable-value words as holes): 26 June 1,683 of 1,858 (90.6%) -> 1,708 of 1,854 (92.1%); 1758 357 of 528 (67.6%) -> 365 of 526 (69.4%), the faded f. 75r lines counted as holes. scripts/run_1762.sh rebuilds and checks every file.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": ["manual reconstruction"],
+   "what": "Collated the 26 June 1775 reading against key v3. Restored code spellings, marked editorial supply, and listed prior forms and contextual readings. The strict count is 1,693 of 1,845 words (91.8%), with 152 holes. The replay has no unmarked differences.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2972 tokens, 352 types, fr-1750-nospace order 4: reading -1.975 per letter; random keys -3.092 (z 12.5); key annealed onto shuffled ciphertext best -2.214 (mean -2.234, z 16.4); annealer on the real text -2.158. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -462,9 +479,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_fr_v3.md",
+  "fraction_read_source": "reading_fr_diplomatic.md",
   "fraction_read_unit": "words",
-  "fraction_read": 0.921,
+  "fraction_read": 0.918,
   "codes_open": {
    "open": 75,
    "total": 478,
@@ -518,20 +535,12 @@
     "state": "read in part",
     "language": "fr",
     "summary": "Madrid has told Ossun nothing of the Carthagena armament (400 transports, 40 warships, 20,000 infantry, 2,000 cavalry, 4,000 mules; O'Reilly commanding the landing troops); Spain is probably aiming at Morocco or a foothold near Algiers; two armed tartanes are put at La Vallée's orders, and he is to keep wholly clear of the Spaniards.",
-    "read_share": 0.921,
-    "note": "Key v3 (12 Dec 2026, key/key_v3.tsv with the 1762 values): 2,972 of 3,078 groups (96.6%) have a value; 106 groups (75 distinct) unread. Words, reading_fr_v3.md, counted by scripts/count_words.py with the words resting on the 11 groups graded probable as holes: 1,708 of 1,854 read (92.1%). Before (key v2, reading_fr_v2.md, 10 Dec 2026): Groups with a value: 2,734 (88.8%) witnessed by both period decipherments; 2,913 (94.6%) with the 42 values inferred on 9 Dec; 2,936 (95.4%) with key/key_v2.tsv (16 values added after the 1758 test). 142 groups (95 distinct) unread. Words, reading_fr_v2.md (10 Dec 2026), counted by scripts/count_words.py: 1,683 of 1,858 read (90.6%), holes = unread groups, shortened values, restored letters, doubt-marked words and the 14 words resting on a value graded probable (marked (p)). The review count of 9 Dec (1,694 of 1,871, 90.5%) is reproduced by the same script on reading_fr.md; with the probable-value words as holes it is 1,676 of 1,871 (89.6%). The reading review below was made on reading_fr.md of 9 Dec.",
-    "reading": "reading_fr_v3.md",
-    "translation": "reading_en_lines_v3.md",
-    "cipher_words": 1854,
-    "holes": 146,
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-09",
-     "note": "Read reading_fr.md paragraph by paragraph against decryption/decode_by_line.txt and reading_en.md: the cipher runs construe as continuous French that joins the clear opening ('en un mot') and the clear close; Madrid's silence to Ossun, the Carthagena armament and its numbers, the Moroccan quarrel, the two tartanes and the order to keep clear of the Spaniards read as sentences. Grade B, not A: holes ([n] unread groups) fall in most sentences (about one word in ten), several restorations are marked (?), and reading_en.md is a close paraphrase, not a line translation. Images not seen."
-    }
+    "read_share": 0.918,
+    "note": "Strict diplomatic count with key v3: 1,693 of 1,845 cipher words read (91.8%), with 152 holes for unread groups, editorial supply, doubt or probable values. The earlier normalised v3 edition counted 1,708 of 1,854 (92.1%). The key gives values for 2,972 of 3,078 groups. The 9 December review covered reading_fr.md.",
+    "reading": "reading_fr_diplomatic.md",
+    "translation": "reading_en_diplomatic.md",
+    "cipher_words": 1845,
+    "holes": 152
    }
   ],
   "gaps": [
@@ -547,8 +556,8 @@
    },
    {
     "item": "The small figures under some groups",
-    "blocker": "not-attempted",
-    "detail": "In several clear cases they shorten a value; no rule fits every case."
+    "blocker": "no-key-material",
+    "detail": "Five shortenings are documented in the June dispatch. No enciphering instructions have been found to explain the other marks."
    },
    {
     "item": "A second reader for the 42 inferred values and the 34 corrections made after the check",
@@ -557,7 +566,7 @@
    },
    {
     "item": "A pre-registered held-out test of the values added after the 1758 test and after the 1762 pair",
-    "blocker": "workable",
+    "blocker": "needs-physical-access",
     "detail": "The 1762 pair confirms 232, 308, 424, 599 and 627 and changes 530, but it was read before it was used as a test, and the 1762 values themselves have no held-out text; 22PO/A/7 (1776-78) has no images online."
    },
    {
@@ -567,7 +576,7 @@
    },
    {
     "item": "Groups whose 1762 or 1775 places disagree with their key value: 125 (vent; veng in the 1774 venger, ven in three places), 507 (poi; oi in éloigné twice), 509 (born; the 1762 place has contenoit), 264 (fro; ci inside officier), 385 (tres; tre in sinistre), 345 (pen with a figure 4; unmarked in 1775), 567 (u; su in the 14 Aug insultes), 591 (ons, probable; précédens wanted in 1758 f. 77r.5)",
-    "blocker": "workable",
+    "blocker": "no-key-material",
     "detail": "Each is recorded in key/values_after_1762.tsv or NOTES; the readings are not affected except as stated there."
    }
   ],
