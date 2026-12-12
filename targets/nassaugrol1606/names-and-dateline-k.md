@@ -102,3 +102,52 @@ uses distinct triangles for *Quartier* and *Logiren*. The
 also supplies no plain K that would justify dropping the sign.
 I retain K in all three places. An explicit parallel date or a gloss
 using that sign would carry more weight than the setting alone.
+
+## 12 December 2026 · A parallel in Wilhelm Ludwig's own correspondence
+
+I now favor **camp** for the dateline. Letter CCCIV from Wilhelm Ludwig
+to Johann of Nassau, 21 August 1603, supplies all three contexts in
+one letter. I checked the following readings on the printed pages of
+Groen van Prinsterer, *Archives ou correspondance*, second series II.
+
+| Grol, 1606 | CCCIV, 1603 | Limits |
+| --- | --- | --- |
+| B24 Datum im K am Grol | [p. 220](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=390) *Datum, im lager vor ’s Hertogenbosch* | Different town and preposition. |
+| P05 [?gantzen] K [?alhie angelangt] | [p. 217](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=387) *mit seinem gantzen lager in Hochstraten angelangt* | The camp can mean the people traveling together. The subject at Grol remains open. |
+| P08 K gie [?vfzvbrechen] | [p. 221](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=391) *mit seinen lager aufzubrechen* | The verb immediately follows *lager* here. No equivalent of *gie*. |
+
+The date gives the strongest evidence. The other two comparisons depend
+on provisional grid readings. All three parallels share a source and
+the review had already suggested the word. They give no new sign assignment
+in C 667. I leave K in the transcription and the vowel spelling open.
+
+### Reproduce the comparison
+
+Download the [volume OCR](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe_djvu.txt)
+and run `python3 camp_words.py /path/to/archivesoucorres02groe_djvu.txt`
+here. The script checks the file digest, lowercases, strips combining
+marks (so *Läger* and *lager* merge) and takes runs of a–z. It includes
+editorial matter and other languages. Hyphenated line breaks split words.
+
+Of 235,801 tokens, 73 distinct words follow *im*, 19 follow *gantzen*
+and four occur in both lists (*hause, lager, leger, regiment*).
+All six *datum im* contexts have *lager*. The only *gantzen X* with
+*angelangt* zero to three tokens after X also has *lager*.
+
+For departure I interpret the proposed verb as *aufzubrechen* and
+allow initial *au/u* and *f/ff*. The table intersects the two lists
+above with words at each distance before that verb.
+
+| Text | Verb hits | Immediately before | One intervening token |
+| --- | ---: | --- | --- |
+| Nassau II | 2 | lager | none |
+| DTA 1470–1610 | 5 | none | der |
+| DTA 1630–1670 | 2 | none | lager |
+
+Both Nassau hits are in CCCIV. Requiring the gap in P08 removes
+the Nassau match. The later [DTA transcription of Abelin, 1635, p. 939](https://www.deutschestextarchiv.de/abelinus_theatrum_1635/1052)
+has *Läger wider auffzubrechen* (repository file
+`lang/corpora/de-dta-1630-1670.txt`, line 11407). This illustrates
+possible word order only. It gives no basis to read *gie* as *wider*.
+The small verb counts and the inconclusive earlier control limit what
+this comparison can tell us about P08.

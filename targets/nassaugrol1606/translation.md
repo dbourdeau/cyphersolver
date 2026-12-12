@@ -38,7 +38,7 @@ and write Your Dilections my [probable opinion] […]
 [to whom I entrust all this as a brother] […]
 [I commend you and yours to the Almighty] […]
 
-Dated [unread K] at Grol, 30 October 1606.
+Dated [probably in camp, [K](names-and-dateline-k.md)] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
 [Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]

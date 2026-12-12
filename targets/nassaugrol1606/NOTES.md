@@ -51,7 +51,7 @@ some of the clause boundaries remain open.
 Two additional runs in [the reading](frame04-reading.md#12-december-2026--advice-and-a-number-in-the-opening)
 support provisional *rhatsam* and a number 4 before an unresolved
 nine-cell word. Run `python3 opening_check.py` for the spelling test.
-The [K comparison](names-and-dateline-k.md) leaves *Läger* conjectural.
+Wilhelm Ludwig’s 1603 letter CCCIV supports [*Lager* for K](names-and-dateline-k.md) in the date. The key value remains conjectural.
 The earlier review applies to the original 72 runs only.
 
 ## Transcription doubts
