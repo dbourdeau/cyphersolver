@@ -1,0 +1,9 @@
+# Verification files
+
+- `test/`: the frozen test, unchanged since it was stamped: `PROTOCOL.md`, `key12_settled.tsv` (= `../key.tsv` with a header line), `decode.py`, `measure.py`, `calibrate.py` and its output `calibration.txt`, the word list `lex_italian.txt` (7,207 words, the list of alderotti1431 and fibindacci1431), `MANIFEST.txt` (SHA-256 of these and of the reader files), `MANIFEST.tsq` (the RFC 3161 query), `MANIFEST_digicert.tsr` (DigiCert's reply, 12 Dec 2026 01:17:27 GMT) and `RESULT.txt` (the registered run with its UTC time).
+  - Check the stamp: `openssl ts -reply -in MANIFEST_digicert.tsr -text` shows the time and the SHA-256 of `MANIFEST.txt`.
+  - The manifest names files by the paths of the work folder where it was written: `../../k12/GLYPHS12.md` = `../GLYPHS.md`; `../../k12/KEY12_A.tsv` = `key/KEY12_A.tsv`; `../../blind_B12/*` and `../../blind_C12/*` = `readers/*` (the copies here have local file paths taken out of their headers and notes, so their hashes differ; the transcription lines are unchanged); `../texts/R3788_S.txt` = `R3788_S_as_measured.txt`; `../../settle12/SETTLEMENT.txt` = `SETTLEMENT.md`. The positive control in `calibrate.py` enciphers clear Italian from another letter's transcription (R3764, reader B), not in this folder.
+  - Rerun from this folder: `python -I test/measure.py test/key12_settled.tsv test/lex_italian.txt 1000 R3788_S_as_measured.txt`.
+- `key/KEY12_A.tsv`: reader A's reading of the key.
+- `readers/`: blind reader B (`KEY12_B.tsv`, `R3788_B.txt`, `NOTES_B.md`, `PROOF_B.md`) and blind reader C (`R3788_C.txt`, `NOTES_C.md`, `PROOF_C.md`), two fresh Claude Opus 5.5 agents working one after the other; each opened only the images and `GLYPHS.md`, and neither saw the other's file. Their working crops stay local, as the images do.
+- `SETTLEMENT.md`: every difference between B and C and how it was settled on the image.

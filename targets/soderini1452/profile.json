@@ -1,0 +1,212 @@
+{
+ "schema_version": 1,
+ "target": "soderini1452",
+ "title": "Cipher slip of Niccolò Soderini's Florentine embassy, 1451-53, Dieci di Balìa, Responsive 22, no. 243 (DECODE R3788), decoded with Gabbrielli's key 12",
+ "documents": [
+  {
+   "id": "R3788",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 22, no. 243 (DECODE record 3788, \"Dieci_di_Balia_Responsive_22_243\")",
+   "date": "undated; 1451-53 by the heading of Gabbrielli's key 12; the neighbouring letter of Niccolò Soderini (no. 244) is dated Pisa, 14 May 1452",
+   "year": 1452,
+   "country": "Republic of Florence",
+   "route": "unknown -> Florence",
+   "places": {
+    "from": "unknown",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment known: none on the slip or in the filza as photographed in DECODE.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 390,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3788.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photograph of record 3788 (reader account), turned 180 degrees",
+    "image_quality": "fair",
+    "notes": "Two blind AI readers (B, C), one after the other: 343 of 390 aligned signs identical (0.879); differences settled on enhanced crops (verification/SETTLEMENT.md); lines 1-5 faint."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet of graphic signs (one to four signs a letter; two dots side by side for E; U and V share two signs), seven nulls, 19 word signs (guerra, duca di Milano, danari, Genova, Genovesi, Doge di Genova and others) and five clear cover words; letters run on without word division, nulls inside words; words in ordinary letters (cur, solet, et, ne, a) stand between the signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Signs are named by shape in GLYPHS.md. The key is P. D. Gabbrielli's 19th-century table (ASF, Chiavi delle cifre vol. 1, key 12); the slip uses several signs it lacks (KEY.md)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment in the filza as photographed in DECODE; Gabbrielli built key 12 from letters of filza 22 (which ones not stated); DECODE marks the slip not deciphered; no target, catalogue entry, pull request or issue here (checked 12 Dec 2026).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and the rules (pairing DECODE's Florence keys with letters, two transcriptions with a blind second, test written and stamped before decoding). AI agents indexed the records, transcribed the key and letters, ran the test, read and wrote. No person has checked the transcriptions, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "tools": [
+   "Python (PIL crops)",
+   "verification/test/decode.py and measure.py (frozen test)",
+   "decrypt_lines.py (decryption, validation.tsv)",
+   "count_words.py (strict count)"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "access",
+   "what": "DECODE images of R3788 (slip), R3789 (Soderini's letter) and R5699 (Gabbrielli's key 12) through Andrew Beling's DECODE reader account.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Key 12 'Soderini Niccolò, filza 22' matched to the slip by filza; read twice by shape names fixed before decoding (reader A and a blind reader B): all values agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Two blind transcriptions (B, C), one after the other: 343 of 390 aligned signs identical; 33 differences settled on enhanced crops.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen test stamped before decoding (DigiCert 12 Dec 2026 01:17:27 GMT): Italian word coverage 0.569 against 1,000 shuffled keys (mean 0.040, max 0.133); pass mark 0.35 and above all. Pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Decryption divided into words and read: 38 of 85 cipher words sure (44.7%); unlisted signs and faint lines leave the rest as holes.",
+   "result": "partial"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 340 tokens, 69 types, it-cinquecento order 4: reading -2.457 per letter; random keys -4.062 (z 6.9); key annealed onto shuffled ciphertext best -2.486 (mean -2.506, z 2.9); annealer on the real text -2.475. Verdict: weak.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 340, "types": 69, "tokens_per_type": 4.93, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -4.062, "sd": 0.234, "max": -3.474, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.506, "sd": 0.017, "max": -2.486, "z": 2.9, "p": 0.1429}}, "power": -2.475, "verdict": "weak", "notes": "claimed per-occurrence score -2.457; polyphony 0.0; 13 unread tokens left out; annealer on the real text from random keys reached -2.475"}, 
+  "class": "not read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Gabbrielli's 19th-century table of key 12 (ASF, DECODE R5699), transcribed twice and applied unchanged; a frozen test stamped before decoding passed; the decryption reads as Italian in stretches but 47 of 85 cipher words are holes, so the slip is decoded, not read.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.447,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "38 read of 85 cipher words of reading_R3788.md by count_words.py (COUNTS.json); words in ordinary letters not counted; words with a supplied or changed letter, a doubtful sign, an unlisted sign or a reader's guess are holes.",
+  "verification": ["historical consistency"],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "47 holes in 85 cipher words: signs not in Gabbrielli's table (open S five times, a circle on a stem, a q with a slash, a reversed e, a 3 with a tail) and the faint start of lines 2-5; more of Soderini's cipher in filza 22 (only nos. 243-244 are in DECODE) could value the unlisted signs",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Role of the words in ordinary letters (cur, solet, et, ne, a) not shown; read as clear nulls",
+    "blocker": "workable"
+   },
+   {
+    "item": "Date and sender inferred from the neighbouring letter (no. 244, Pisa, 14 May 1452) and the key's heading",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R3788",
+    "label": "R3788, ASF Dieci di Balìa Responsive 22 no. 243, cipher slip (undated; 1451-53 by the key)",
+    "transcription": "transcription_R3788.txt",
+    "decryption": "decryption_R3788.txt",
+    "reading": "reading_R3788.md",
+    "translation": "translation_R3788.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "read_share": 0.447,
+    "cipher_words": 85,
+    "holes": 47,
+    "summary": "War, the writer holds it certain, must come to these Rivieras (of Genoa); [...] go a fuoco (up in flames, or to Fuoco, the key's cover name for Spinetta da Campofregoso); to keep up the enterprise; foreigners; great expense; a heavy burden of taxes; they are all desperate. Decoded, not read: 38 of 85 cipher words.",
+    "clear_markup": "{}"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: DECODE key paired with the slip, key and slip transcribed (two blind readers), frozen test passed, slip decoded (not read)",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key record R5699 (photograph of Gabbrielli's key 12) and records R3788, R3789 (Florence State Archives, Dieci di Balìa Responsive 22); contributors not named on the records",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5699"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "key 12 'Soderini Niccolò' in his Chiavi delle cifre delle lettere ai Dieci di Balìa, vol. 1 (1863-64, ASF); also on the Ilardi microfilm, Yale reel 58 (CC0)",
+    "date": "1863"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "inventory of the key headings of Gabbrielli vol. 1 on Ilardi reel 58 (targets/florence1429/gabbrielli_vol1_headings.tsv)",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/610"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "targets/medici1425 (session of 24 Sept 2026) listed R3788 as a cipher slip and R3789 as Niccolò Soderini's clear letter in its table of DECODE's Dieci records",
+    "date": "2026-09-24"
+   }
+  ]
+ }
+}
