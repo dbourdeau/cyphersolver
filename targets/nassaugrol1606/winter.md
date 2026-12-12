@@ -281,3 +281,60 @@ P06 (x=1371–1395, y=1440–1459). I cannot read a separate *nit*
 there, or securely read *mich*. The comparison supplies no basis
 to insert a negative. I leave the intervening handwriting open
 and translate the decision and the journey as separate fragments.
+
+## How much does the cup resemble a filler?
+
+A second example of a possible filler occurs inside numbered group 33
+of the deciphered 1609 letter. It is a poor shape match for the Grol
+gap. The comparison leaves the B15 reading conditional.
+
+### Locating the 1609 boundary
+
+On [S 995 frame 7](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00007.jpg)
+inspect x=1350–1590, y=1055–1085. The six cells following number 33
+could give *trewer*, followed by a small loop touching a wide cup and
+then the eleven cells for *brvder rathe*. The latter cells are indexed
+in `sibling_shapes.py`. Compare the three words of gloss 33 on
+[frame 8](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00008.jpg)
+at x=1450–1700, y=1385–1448. I read the first word tentatively as
+*treuer*. The w spelling in the cipher would require a lower-left
+corner at 4, as seen. The first cell could be a corner with two merged
+points for t or an arch. The second has a weak foot. Neither the
+initial word nor the division of the loop from the cup is certain.
+If the six-letter reading is right, no extra letter is needed before
+*Bruder*. I use the cup as a candidate filler, not a labeled example.
+
+### Size and continuity
+
+Run `python3 cup_check.py /path/to/folder` with Pillow. The folder
+should contain `s995/00004.jpg`, `s995/00007.jpg` and `c667/00054.jpg`
+from the source links above. The script checks the digests and gives
+the width and height of the ink bounding box in pixels for four
+grayscale cutoffs. Each crop was chosen by hand. All ten occurrences
+of `∪0` in the Grol sample file are included. They are provisional
+comparisons, including two adjacent cups in sample 25.
+
+| Crop | Below 155 | Below 135 | Below 115 | Below 95 | Weakest column |
+| --- | --- | --- | --- | --- | ---: |
+| B15 between 19 and 22 | 8×8 | 8×7 | 8×6 | 8×6 | 156 |
+| Grol 17, f in anfang | 8×7 | 8×7 | 8×6 | 8×6 | 83 |
+| Grol 15, f in gefahr | 8×9 | 8×7 | 7×7 | 6×6 | 141 |
+| 1609 group 25, f | 9×10 | 8×9 | 8×8 | 7×8 | 128 |
+| 1609 group 26, z | 8×10 | 8×8 | 8×8 | 8×7 | 143 |
+| 1609 group 33 gap | 13×10 | 13×10 | 12×8 | 12×8 | 83 |
+| C 667 Nullen row 14 | 27×16 | 26×16 | 26×15 | 26×15 | 12 |
+
+The last column takes the darkest pixel in each interior column
+between the two outermost columns containing ink below 95, then
+reports the lightest of those minima. At x=1383 in B15 even the
+darkest pixel is 156. A continuous crossing below 155 is impossible
+in the crop. The ten Grol comparison values range from 33 to 141.
+Lower values alone do not prove a connected stroke.
+
+The key is drawn at a different scale. Its wide, shallow form has
+a width to height ratio of 1.73 at cutoff 95. The 1609 candidate
+gives 1.50, and B15 gives 1.33, just like sample 17. The last two
+Grol crops agree in size at three cutoffs. The faint base thus
+distinguishes B15 more than its proportions do. I cannot tell if
+the pen lifted, the ink faded, or the mark consists of two strokes.
+I keep the mark in the index and leave the gap in the translation.
