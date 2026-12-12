@@ -11,7 +11,7 @@ stem, an ending or a syllable), so DIVIDED is False and words are counted over t
 import os, re, sys, json, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732', '6258', '6408', '6419', '7039', '7034', '6678', '6405', '6388', '6367', '6396', '6311')
+DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732', '6258', '6408', '6419', '7039', '7034', '6678', '6405', '6388', '6367', '6396', '6311', '7035')
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv, sheet_keys.tsv', 'transcription': 'texts/<doc>_sheet.txt', 'reading': 'texts/<doc>_reading.md'}

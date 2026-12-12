@@ -13,6 +13,7 @@
 # Opus additions (7168, 6850, 6843, 6732 Vienna sheet): Astra-lane readings reviewed cross-provider by Claude Opus 5.5; empty value = open code.
 # Opus additions 2 (6405, 6388, 6367): Astra-lane readings reviewed by Claude Opus 5.5; values after the lane decisions of 11 Dec 2026.
 # Opus additions 3 (6396, 6311): Fable-lane readings with cross-provider reviews (GPT-6.3 Astra, Gemini 4 Carbon); new rows graded as in the Gemini-review fix (lowest grade any table gives, C where they differ).
+# Opus additions 4 (7035): GPT-6.3 Astra reading with cross-provider reviews (Claude Opus 5.5, Gemini 4 Carbon); new rows graded as in the Gemini-review fix.
 unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0013	polit	B	polit-…-o-militarna in 6474	-	-	6258:33	3	0	-
 0039	w	B	6559 quotation (Pepłoński, note 58), position 46	-	w	6559:46 6405:72 6405:86	69	4	-
@@ -30,7 +31,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0215		C	-	-	-	6850:8	0	0	6850: open code, no value; left unread.
 0240	jako	C	Astra table: southern 6405 go ... węzła, 6397 ... oficer ukraiński, 6377 qualification. Other contexts unstable.	-	-	6405:34	16	3	-
 0267	ia	C	Repeated zawiadam-ia się and u-nie-moż-liw-ia-jąc	-	ie	6559:32 6258:44	20	0	Grade C (was B): lanes differ: main t19 gives ia; Baltic tb3 gives ia; southern v18 gives ie.
-0287	,	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51); draft of 8563/II (647/2 p. 50); draft of 269/II (630/1 p. 32)	,	6730:8 6806:24 6655:24 7034:18	84	13	-
+0287	,	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51); draft of 8563/II (647/2 p. 50); draft of 269/II (630/1 p. 32)	,	6730:8 6806:24 6655:24 7034:18 7035:18	84	13	-
 0297	(	B	6442.0.467=(, 269.0.42=(	-	(	6756:10	18	6	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 0298	ostatni	A	6655.0.36=ostatni, 269.0.2=ostatni	-	ostatni	6655:36	10	4	-
 0336		C	-	-	-	6843:45	8	0	6843: open code, no value; left unread.
@@ -41,9 +42,10 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0396	wymienion	B	draft of 222a/II (630/1 p. 51)	-	bolszewik	6730:9	10	2	-
 0426	"	B	Astra2 (inference): opening before La and The, before L'art and Handbuch, and before quoted answer in 6309	-	-	6732:12	0	3	-
 0439	a	B	Astra table: crib+check 6442.0.56=a 6442.0.130=a 6442.0.298=a / Wrangla, August extract and cribs	-	a	6405:36	73	9	-
-0457	sprawdz	B	sprawdz-ić i in 6435 and wiadomości sprawdz-ić in 6681	-	sprawdz	6419:32	23	0	-
+0457	sprawdz	B	sprawdz-ić i in 6435 and wiadomości sprawdz-ić in 6681	-	sprawdz	6419:32 7035:35	23	0	-
 0494	o	B	Compare stanowisk-o and szczegół-ow-o	-	o	6559:74	54	9	-
 0504	n	B	Compare Wra-n-gl-a and the 279/II letter sequences	-	wran	6258:52	22	0	-
+0526		C	-	-	-	7035:10	3	0	7035: open code, no value; left unread.
 0532	zawsze	B	269.0.62=zawsze	7169 print	-	7169:39	1	1	-
 0544	dywizj	A	Astra table: crib 6442.0.274=dywizj 3831A.0.47=dywizj	-	dywizj	6405:77	28	8	-
 0555	m	C	7169 print (pla-nowy-m, position 77) and the context jedn-y-m (7167)	-	ym	7169:77 6367:3	29	7	Decided between the solving lanes on 11 Dec 2026 (was ym). After a consonant stem a y is supplied. Grade C (was A): lanes differ: main t19 gives m; Baltic tb3 gives ym; southern v18 gives ym.
@@ -53,7 +55,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0644	^7	B	Proposed cut to seven letters, compare wycofuj-e się	-	-	6258:38	11	5	-
 0665	ą	B	6559 quotation (Pepłoński, note 58), position 52	-	ą	6559:52 6258:30 6258:40	41	2	-
 0675	14	B	6442 after Zwia-h-la, 6649 and 6756 after dnia	-	go	6756:25 6678:10	24	2	Dispatch note on 647/2 p. 8 gives 14/II.
-0680	u	B	6442.0.375=u, 269.0.20=u	7169 print	u	7169:88 6408:3	81	15	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
+0680	u	B	6442.0.375=u, 269.0.20=u	7169 print	u	7169:88 6408:3 7035:17	81	15	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 0683	jeżeli	B	draft of 8563/II (647/2 p. 50)	-	-	6806:34	4	1	-
 0684	ym	C	7169 print, position 73	-	im	7169:73 7169:138	55	6	Grade C (was B): lanes differ: main t19 gives m; Baltic tb3 gives ym; southern v18 gives im.
 0703	nia	B	main t19: 6442; z-grup-owa-nia, prze-transport-owa-nia, od-transport-owa-nia (4 contexts)	-	nia	6311:10	18	4	-
@@ -78,20 +80,22 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 0926	nazwisk	B	draft of 222a/II (630/1 p. 51)	-	-	6730:3 6678:16	3	2	-
 0941	dyspozycj	B	Astra table: southern Baltic do [..]-i Oddziału II Nacz. Dow. (3 texts), do [..]-i pana (6311), z funduszu [..]-.. (6315)	-	-	6367:17 6311:23	8	0	-
 0944	oficerów	A	draft of 7020 (647/1 p. 98)	draft of 222a/II (630/1 p. 51)	oficerów	6730:5 7020:21 6678:23	21	3	-
-0952	ić	A	7020.0.19=ić, 6442.0.53=ić, 6442.0.412=ić	-	ić	7020:19 6732:2	42	5	-
+0952	ić	A	7020.0.19=ić, 6442.0.53=ić, 6442.0.412=ić	-	ić	7020:19 6732:2 7035:36	42	5	-
 0957	lid	B	7169 print, position 50	-	-	7169:50	2	0	-
 0973	9	B	6655.0.35=9	-	9	6655:35	2	0	-
 0978	się	C	cofa-ją się, tocz-ą się and wycofuj-e się	-	,	6559:14 6678:5 6405:71	29	0	Grade C (was B): lanes differ: main t19 gives się; Baltic tb3 gives się; southern v18 gives ,.
 0996	nowo	B	With pla in 6290 and 640/4 p. 35. In 7034 the cut needed for Finów is uncertain	-	-	7034:29	9	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B).
 1013	sz	C	Astra table: southern 6382 w najbliż-sz-ch dniach, 6405 w najbliż-sz-iem terminie.	-	-	6405:88	2	1	Grade C: the main lane's newer table (t20) gives szy, the southern table sz (lint table of record: conflict).
-1014	ie	B	6442.0.13=ie, 6442.0.321=ie, 269.1.67=ie	-	ie	7169:28 6850:11 6843:42 7034:10 6405:91	58	9	7169: In the joined pair after 7708. Compare 6442 and 269/II. Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
+1014	ie	B	6442.0.13=ie, 6442.0.321=ie, 269.1.67=ie	-	ie	7169:28 6850:11 6843:42 7034:10 6405:91 7035:29	58	9	7169: In the joined pair after 7708. Compare 6442 and 269/II. Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
 1016	październik	C	context in other telegrams (book-breaking): "z dniem 15 [1016]-a b.r." (6399), "depesz[a] z dnia 12 [1016]-a" in a telegram of 4 November (6268), 14 of 19 texts of October 1920 and none of June-September; the 6442 print has "14-go bm." at its one aligned place, the same day	-	bm	6258:9 6408:13 6405:49 6388:20	15	0	Decided between the solving lanes on 11 Dec 2026 (was bm): 6258 and 6408 read październik[a]. Grade C (was B): lanes differ: main t19 gives październik; Baltic tb3 gives październik; southern v18 gives bm.
 1038	jugosławji	C	Repeated after z and do in 6850 and 6838, jointly with another location in 6807. Directed to Belgrade. No distinctive internal spelling.	-	-	6850:17	1	0	6850: tentative; left unread.
 1047	trwa	B	Printed 6442 dalsze trwa-nie, 6431 trwa-ły, 6476 trwa-ją. 6843 ma trwa-ć.	-	trwa	6843:28	3	0	-
 1048	ć	B	269.1.4=ć	7169 print	-	7169:103	4	2	-
 1077	nasze	B	7169 print, position 35	-	-	7169:35	13	4	-
+1092		C	-	-	-	7035:25	1	0	7035: open code, no value; left unread.
 1108	porażk	C	Single occurrence, paraphrase only. Klęsk- is also possible	-	-	6559:16	1	0	-
 1131	i	A	7020.0.25=i, 6442.0.348=i, 269.0.12=i, 3897A.0.22=i	-	i	7020:25 7169:21 6419:34 6405:29 6367:13	117	15	-
+1139	stan	B	main t19: 6442 print (co do stanu bolszewikow); o stan-ie wewnatrz Rosji (6581); w [..]ym stan-ie x3	-	stan	7035:24	16	0	-
 1159	powrócić	C	7020.0.27=powrócić, 6442.0.301=powrócić	-	powrócić	7020:27	2	0	-
 1211	ms	B	main t19: Baltic lane: [..] Wojsk. (3 texts)	-	-	6311:15	5	1	-
 1229	ukraiń	B	6442.0.62=ukraińsk 6442.0.143=ukraińsk (before the proposed cut)	-	ukraińsk	6258:46	28	0	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
@@ -114,7 +118,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1514	ma	B	7169 print, position 97	-	-	7169:97	7	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
 1519	len	B	7169 print, position 99	-	-	7169:99	14	3	-
 1528	z	B	6559 quotation (Pepłoński, note 58), position 50	-	z	6559:50	30	1	-
-1529	ich	B	6442.0.43=ich, 6442.0.212=ich, 6442.0.435=ich	7169 print	ich	7169:70 6559:15 6388:40	43	6	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
+1529	ich	B	6442.0.43=ich, 6442.0.212=ich, 6442.0.435=ich	7169 print	ich	7169:70 6559:15 6388:40 7035:12	43	6	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 1534	pobyt	B	6256 jego w Wilnie, 652/2 pp.126–127 ... generała, p.61 ...-u na miejscu and 6843 ... w Warszawie ma trwać.	-	-	6843:23	2	0	-
 1537		-	Unknown qualifier before oficerów	-	-	6678:21	6	0	-
 1565	^6	B	Proposed six-letter cut. Compare repeated uses before ów	-	lepsz	6258:47 6388:30	46	13	-
@@ -132,6 +136,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 1776	o	B	Astra table: crib 6442.0.60=o	-	o	6388:44	46	11	-
 1828	z	B	6559 quotation (Pepłoński, note 58), position 47	-	z	6559:47 6405:11 6367:1	40	2	-
 1866	możliw	C	Astra table: southern 6388 end of clause. Compare full nie-moż-liw-iem in 6408, placement only.	-	-	6388:36	1	0	-
+1872	donoszą	B	southern v18: southern 6514 after dzienniki niemieckie, 7035 before że wobec, 7057 before o. Piszą or podają still possible.	-	-	7035:5	4	0	-
 1876	^7	B	prowadz-ić in 6442, wyszkol-ić in draft 25400a/II	-	prowadz	7020:18 7169:79	37	5	Proposed length sign following the head.
 1878	nawiąz	B	Paraphrase, exact stem uncertain	-	-	6559:30	1	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 1912	protest	B	7169 print, position 53	-	-	7169:53	6	0	-
@@ -161,7 +166,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2242	.	B	3897A.0.41=.	7169 print	.	7169:57 7034:3	56	11	-
 2246		C	-	-	-	6843:11	10	0	6843: open code, no value; left unread.
 2265	sz	C	3897A.0.12=sz / 3897A niż-sz and 3831A sz-fr	-	poselstwa	6850:4 6419:21	17	6	6850: tentative; left unread. In 6419 the word in the quote is also unknown.
-2267	ji	C	tentative ending in other telegrams including 7033	-	ji	7020:15 6559:11	34	6	Does not fit the date in 7020. Left unread. 6559: Ending not securely known after Finland.
+2267	ji	C	tentative ending in other telegrams including 7033	-	ji	7020:15 6559:11 7035:33	34	6	Does not fit the date in 7020. Left unread. 6559: Ending not securely known after Finland.
 2278	ie	B	6442.0.180=ie, 6442.0.284=ie	7169 print	ie	7169:134 6732:26 6405:32	64	3	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 2315	nad	C	6442.0.29=nad	-	nad	6258:14	6	1	Grade C (was B): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 C).
 2317	delegac	C	draft of 8563/II (647/2 p. 50)	-	-	6806:7	10	1	-
@@ -169,7 +174,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 2336	będzie	B	3831A.0.5=będzie	-	-	6756:17 6396:12	22	4	-
 2353	powyższ	B	Compare powyższ-e wiadomości in other reports. Here the ending needs repair	-	powyższ	6678:28	11	0	-
 2355	brak	B	main t19: Baltic lane TB3: wobec [..]-u ..owania (6311), z powodu [..] ..-en-ia władz (7160)	-	-	6311:6	2	0	-
-2356	ia	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 228/II (630/1 p. 50)	ia	6731:15 6655:8 7169:42 6408:29	43	7	-
+2356	ia	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 228/II (630/1 p. 50)	ia	6731:15 6655:8 7169:42 6408:29 7035:26	43	7	-
 2362	rozwi	B	First five letters in repeated rozwi-ja się pomyślnie	-	-	6559:23	2	0	-
 2373	starsz	B	draft of 8563/II (647/2 p. 50)	-	-	6806:18	0	1	-
 2374	6	B	incoming 1215/II, 647/1 p. 99, and June references in 7008 and 7009	-	6	7020:14	12	0	Draft has 5. Month marked. Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
@@ -218,13 +223,14 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3207	ski	B	7169 print, position 147	-	-	7169:147	10	0	-
 3208		-	Unresolved in this context	-	-	6419:30	4	0	-
 3243	kapitan	B	draft of 8563/II (647/2 p. 50)	-	-	6806:46	11	1	-
-3304	rząd	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	rząd	6806:35	15	5	-
+3304	rząd	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	rząd	6806:35 7035:19	15	5	-
 3337	ść	B	Compare donie-ść in 6682	-	-	6559:9	4	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 3351	ski	B	7169 print, position 96	-	sk	7169:96 6258:17 7039:23	25	1	-
 3370	kup	B	Astra2 (279fit+check): 279/44.1 279/46.1 / 279 all four initial positions then ić, cf. 7162 należy natychmiast ..	-	-	6732:1 6311:28	9	5	-
 3388	"	C	closing quotation mark after Kryptographie (order 279/II: the draft (WBH I.301.8.630/1, PDF p. 79, read by the parallel lane) names Fleissner, Handbuch der Kryptographie, Wien 1881); draft 3831A	-	-	6732:27	3	6	Grade C (was B): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 C).
 3390	możemy	B	7169 print, position 105	-	-	7169:105	3	0	-
 3391	dywizja	B	Astra table: southern 6415 ... jazdy and 640/6 pp.30–31, 6431 ... rozbita, 6681 ... bolszewicka, 6405 4 dywizja-mi supported by enumeration in printed 6442. Variable ending.	-	-	6405:61	13	0	-
+3403	.	B	main t19: draft 269 (was u~C) | grade restored after review T5 (was promoted by a repeated merge)	-	u	7035:34	69	5	-
 3406		-	No secure parallel in the reference	-	-	6678:13	6	0	-
 3427	zawiadam	B	Before ia się in the notices in 7039 and other messages, compare Nacz. Dow. zawiadam-ia	-	-	7039:5	5	0	-
 3453	ając	B	6655.0.48=ając	-	ając	6655:48	10	1	-
@@ -235,7 +241,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3575	dla	B	6442.0.177=dla 3831A.0.14=dla	-	dla	6843:39	32	4	-
 3579	^5	B	Proposed five-letter cut, compare draft 269/II for należy. Older 6442 alignment proposed wodz	-	wodz	6258:56	36	6	-
 3583	zwraca	B	6655.0.1=zwraca	-	zwraca	6655:1	2	0	-
-3588	bolszewick	B	6442.0.211=bolszewick	-	bolszewick	7039:15	54	3	-
+3588	bolszewick	B	6442.0.211=bolszewick	-	bolszewick	7039:15 7035:11	54	3	-
 3594	do	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	do	6806:14 6258:41 6311:22	75	6	-
 3603	p	B	Astra2 (inference): Gioppi, C-ry-p-to-gra-p-h-ie and K-ry-p-to-gra-p-h-ie	-	-	6732:21	2	2	-
 3625	.	C	7020.0.13=.	-	.	7020:13	10	0	-
@@ -248,6 +254,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3747	wycofan	B	7169 print, position 41	-	-	7169:41	7	0	-
 3750	dnia	A	context in other telegrams (book-breaking)	draft of 228/II (630/1 p. 50); draft of 222a/II (630/1 p. 51); draft of 3831A/II (647/1 p. 121); sheet 3842/II follow-up (652/1 p. 129)	dnia	6731:6 6730:18 6756:24 7020:11 6419:12	43	7	-
 3779	ej	C	7169 print, position 121	-	go	7169:121 6850:3	54	3	-
+3782	rumuńsk	B	main t19: rząd rumuńsk-i, władze rumuńsk-ie; 17 of 19 uses in Bucharest traffic	-	rumuńsk	7035:20	20	3	-
 3783	.	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 228/II (630/1 p. 50)	.	6731:16 7020:16 7169:52 6258:10 6405:51	99	8	-
 3796	.	A	6655.0.42=., 7020.0.4=., 6442.0.151=., 6442.0.427=., 3831A.0.34=.	-	.	6655:42 7020:4 7169:25 7168:20 6258:3 6419:3 6388:7 6396:5	158	10	-
 3797	czy	B	6559 quotation (Pepłoński, note 58), position 45	-	-	6559:45	25	0	-
@@ -261,12 +268,13 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 3965	gła	B	Compare z-gła-sza-ją się in 640/4 p. 111 and z-gła-sza-jąc się in 6583	-	-	7034:20	2	0	-
 3971	ny	B	draft of 8563/II (647/2 p. 50)	-	-	6806:22	11	1	Value ny (was y): all three lanes give ny.
 3978	bez	B	Compare bez-warunkowo and bez zmian	-	bez	6559:33 6388:42	21	3	-
-3988	i	A	6442.0.34=i, 6442.0.261=i, 6442.0.405=i, 269.0.38=i	7169 print	i	7169:46 6678:26 6367:18	89	8	-
+3988	i	A	6442.0.34=i, 6442.0.261=i, 6442.0.405=i, 269.0.38=i	7169 print	i	7169:46 6678:26 6367:18 7035:30	89	8	-
 3991	się	B	Repeated urguje się, wysyła się and cofa-ją się	-	-	6559:26	8	0	-
 4009	dnie	C	decided between the solving lanes on 11 Dec 2026 from plaintext anchors and contexts	-	-	6367:2	7	0	Grade C (was B): lanes differ: main t19 gives dnie; Baltic tb3 gives dnie; southern v18 gives dn.
 4027	wojskow	A	6442.0.27=wojskow 269.1.42=wojskow / 269, 6442. Ending frequently implicit	-	wojskow	6850:14	17	2	-
 4036	.	B	269.0.34=.	-	już	6559:20	33	11	-
 4037	iu	B	7169 print, position 81	-	ia	7169:81	19	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
+4046		C	-	-	-	7035:28	1	0	7035: open code, no value; left unread.
 4062	^3	B	three-letter cuts in 6376 and 7024, tested on 7169	-	a	7169:75 6843:17 7034:21 6405:42 6311:37	115	18	7169: Three-letter cut suggested by repeated name fragments. The adjective remains open. Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 4071	kow	B	Astra table: crib 6442.0.106=kow 6442.0.316=kow	-	kow	6405:81	34	2	-
 4164	nowy	B	3831A.0.12=nowy	-	-	7169:76	3	5	7169: The key gives pla-nowy-ym. The suggested planowym is uncertain. Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
@@ -279,7 +287,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4279	cyfr	C	6655.0.40=cyfr	-	cyfr	6655:40	1	0	-
 4315	koń	A	6655.0.21=koń, 269.0.50=koń	-	koń	6655:21 6419:29	6	1	-
 4330	załącznik	B	draft 3897A/II (647/2 p. 19), załącznik-a	-	-	6756:1	0	4	-
-4331	w	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51)	w	6730:11 6655:10 6850:9 6843:24 6408:26	93	8	-
+4331	w	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51)	w	6730:11 6655:10 6850:9 6843:24 6408:26 7035:31	93	8	-
 4333	stycznia	B	draft of 228/II (630/1 p. 50)	-	-	6731:8	0	9	-
 4339	ją	B	6559 quotation (Pepłoński, note 58), position 56	-	cją	6559:56	33	2	-
 4342	oddziały	B	Astra table: southern 6442 printed oddziały generała, 6383 ukraińskie, 6404 rosyjskie and 6424 army number.	-	oddziały	6405:65	12	0	-
@@ -289,7 +297,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 4373	rozejmu	B	6442.0.22=rozejmu	-	rozejmu	6408:30	6	0	-
 4381	st	A	269.0.22=st, 3831A.0.38=st	-	-	6756:13	9	5	-
 4384	ia	B	7169 print, position 69	-	ia	7169:69 7039:6	31	5	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
-4401	na	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	na	6806:40 6655:51 7169:85 7169:132 6311:27	79	18	-
+4401	na	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	na	6806:40 6655:51 7169:85 7169:132 6311:27 7035:27	79	18	-
 4421		-	Unresolved in this context	-	#	6408:12 6419:13 6388:19	11	2	-
 4424	2	A	draft of 228/II (630/1 p. 50); draft of 222a/II (630/1 p. 51)	-	#	6731:4 6730:19 6408:8 6388:15	24	7	-
 4426	-	B	print 6442, hyphen	7169 print	-	7169:148	34	24	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
@@ -333,6 +341,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5016	ko	C	Astra table: crib 6442.0.229=ko	-	ko	6405:25	4	3	-
 5019		C	-	-	-	6850:6	0	0	6850: open code, no value; left unread.
 5035	s	B	draft of 279/II (630/1 PDF p. 79, item 3): Fleissner „Handbuch der Kryptographie" Wien 1881	-	-	6732:9	9	13	-
+5040	ogłosi	B	main t19: rzad rumunski oglosi-l stan .. (7035), Sowiety oglosi-l-y mobilizacje .. od 18 do 50 lat (6574)	-	-	7035:22	3	0	-
 5054	uwagę	B	6655.0.3=uwagę	-	uwagę	6655:3	5	0	-
 5064	la	B	7169 print, position 119	-	14	7169:119	20	3	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 5100	^7	B	In the same place as a seven-letter cut after powołanie in 6653	-	-	6678:3	6	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B).
@@ -361,6 +370,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5450	obron	B	7169 print, position 14	-	-	7169:14	6	0	-
 5466	a	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 228/II (630/1 p. 50); draft of 222a/II (630/1 p. 51); draft of 269/II (630/1 p. 32); draft of 3897A/II (647/2 p. 19)	a	6731:11 6730:4 6655:25 7169:62 7168:19 6843:3 6408:43 6405:82 6388:49	125	22	-
 5538	16	C	7020.0.12=16	-	16	7020:12	12	0	-
+5558	dniestr	B	main t19: między Dnieprem a [..]em walki z konną armją Budiennego (4 June; press 1 and 5 June); na linji [..]u, rząd rumuński (to Bucharest); od Prus? do [..]u (Aug-Sept)	-	-	7035:16	7	0	-
 5559	ć	B	269.1.13=ć (wysy-ła-ć depesz)	6559 quotation (Pepłoński, note 58), position 65	-	6559:65	15	3	-
 5572	skierowan	C	context: skierowan-e na Brześć (6556), na Krym (here)	-	-	6405:92	4	0	Grade C (was B): lowest of the committed grade and the lane grades (main t19 B, southern v18 C).
 5578	om	B	6559 quotation (Pepłoński, note 58), position 69	-	-	6559:69	1	0	-
@@ -369,7 +379,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5619	nic	B	7169 print, position 61	-	-	7169:61	3	0	-
 5626	yczn	C	Conjecture from polit-…-ą in 6258 alone	-	-	6258:34	2	0	-
 5652	ych	C	6442.0.466=ych 3897A.0.17=ych	-	ych	6258:54 6678:25	63	7	Grade C (was A): lanes differ: main t19 gives ch; Baltic tb3 gives ych; southern v18 gives ych.
-5682	i	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50); draft of 269/II (630/1 p. 32)	i	6806:43 7020:26	94	10	-
+5682	i	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50); draft of 269/II (630/1 p. 32)	i	6806:43 7020:26 7035:2 7035:21	94	10	-
 5684	l	B	7169 print, position 95	-	sji	7169:95	30	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 5686	81	B	Astra2 (279fit+check): 279/44.115 / both 1881 imprints	-	-	6732:31	0	2	-
 5687	pod	B	pod naporem and pod naciskiem in parallel reports	-	-	6559:18	17	0	-
@@ -394,7 +404,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 5898	"	C	269.0.21="	-	-	7168:11	4	1	7168: tentative; left unread.
 5909	niemieck	B	draft of 222a/II (630/1 p. 51)	-	-	6730:6 6678:24	8	5	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 5911	akcja	B	Repeated kontr-akcja w toku, compare staff communiqués	-	-	6559:21	14	3	-
-5923	wobec	B	main t19: stanowiska [..] Sowietów (2x); stanowisko [..] Ukraińców (6442 print)	-	wobec	6311:5	18	1	-
+5923	wobec	B	main t19: stanowiska [..] Sowietów (2x); stanowisko [..] Ukraińców (6442 print)	-	wobec	6311:5 7035:7	18	1	-
 5952	.	B	Astra table: inference 6442 after reference and 42 after książkę. 5952 alternates with sentence boundaries, Paris 95 uncertain	-	.	6405:40	62	8	-
 5962	^4	B	prefix sign: keep the first 4 letters of the preceding entry (found independently by slot classes here and by Astra2 lengths.tsv); earlier value ~	-	-	6732:14	34	7	-
 5963	p	B	Astra2 (inference): Gioppi, C-ry-p-to-gra-p-h-ie and K-ry-p-to-gra-p-h-ie	-	-	6732:24	4	2	-
@@ -454,7 +464,7 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 6783	om	C	7169 print, position 20	-	ów	7169:20 6388:34	11	0	-
 6789	raz	B	6442.0.320=raz	-	raz	7169:27 7169:116	18	1	7169: In the joined pair after 7708. Compare the second w razie and 6442. Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 6791	ło	B	draft of 8563/II (647/2 p. 50)	-	-	6806:36	9	3	-
-6820	ę	B	Compare linj-ę in 7035	-	-	6258:63	3	0	-
+6820	ę	B	Compare linj-ę in 7035	-	-	6258:63 7035:15	3	0	-
 6840	de	B	Astra2 (279fit+check): 279/44.45 279/44.55 279/44.56 / de Viaris, de dé..., German der, 7018 po de-szyfrowan-ia	-	-	6732:17 6408:20	16	13	-
 6841	owe	B	Astra table: southern 6405 kolej-owe-go, 6427 rezerw-owe-go, 6422 rezerw-ow[ych], 640/6 p.8 most-owe-go. Variable ending.	-	-	6405:38	4	0	-
 6910	y	B	6442.0.227=y	7169 print	y	7169:151 6850:24	78	16	-
@@ -512,14 +522,16 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 7793	51	B	7169 print, position 3	-	-	7169:3 6311:4	5	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 7804	by	A	6655.0.16=by, 269.1.9=by, 3831A.0.51=by	-	by	6655:16	26	3	-
 7805	^3	B	Astra table: sign Proposed prefix length. See lengths.tsv and pairs.tsv. Class alone does not prove this length.	-	a	6405:27 6405:44	47	16	-
+7808	e	B	main t19: subst 1629 f4=3 | confirmed by draft 3897A	-	e	7035:4	59	11	-
 7812	/	C	draft of 11794A/II (647/2 p. 59)	-	-	6841:14	6	0	-
 7821		C	-	-	-	7168:4	6	0	7168: open code, no value; left unread.
 7826	y	A	print of 6442 (Dokumenty i materiały III, 1964)	draft of 8563/II (647/2 p. 50)	y	6806:19 7169:131 6559:29 6850:22 6258:23 6419:5 6367:12 6367:27 6396:14 6311:40	85	10	-
 7827	ych	C	print of 6442 (Dokumenty i materiały III, 1964)	draft of 222a/II (630/1 p. 51); draft of 269/II (630/1 p. 32); draft of 3897A/II (647/2 p. 19)	ych	6730:7 6655:12 6732:16 6678:22	79	12	in 6730 the draft has niemieckich where the key gives niemieck|ych: the reading marks [i] In 6655 the draft gives ach. The proposed pencil reading affects this unit. Grade C (was A): lanes differ: main t19 gives ch; Baltic tb3 gives ych; southern v18 gives ych.
-7835	ów	B	7169 print, position 113	-	ów	7169:113	52	2	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
+7835	ów	B	7169 print, position 113	-	ów	7169:113 7035:9	52	2	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).
 7842	wysłan	B	draft 3831A/II (647/1 p. 121), wysłany before dla dywizyj	-	naj	6756:18	7	4	Six letters taken before 0052.
 7847	szyfr	A	6655.0.18=szyfr, 269.1.30=szyfr, 269.1.71=szyfr, 3831A.0.13=szyfr, 3831A.0.26=szyfr, 3897A.0.23=szyfr	-	szyfr	6655:18 6756:11	21	13	-
-7902	że	B	Astra table: inference 6438 zwrócić uwagę że, 6448 ... się że, 6358	-	że	6405:9	29	0	-
+7872	besarab	C	southern v18: southern 652/2 p.16 do ... , 7035 w ... , 640/2 p.69 grupa [7]... . Likely Bessarabia.	-	-	7035:32	1	2	-
+7902	że	B	Astra table: inference 6438 zwrócić uwagę że, 6448 ... się że, 6358	-	że	6405:9 7035:6	29	0	-
 7905	sztab	B	main t19: 6442	-	sztab	6311:13	10	0	-
 7909	win	B	7169 print, second occurrence at position 112	-	-	7169:23 7169:112 6405:80	8	1	7169: The first occurrence depends on the overtype. The second is clear. Grade B (was C): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 A).
 7910	enie	C	7169 print, position 90	-	nie	7169:90 6843:20 6408:15 6388:22	19	4	Grade C (was B): lanes differ: main t19 gives enie; Baltic tb3 gives nie; southern v18 gives enie.
@@ -598,11 +610,15 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 9121	moc	B	6850 pozostaje w ...-y, 640/3 p.104 and 640/1 p.121 ... w ...-y rozkaz.	-	-	6850:21	0	0	6850: only witness; the idiom pozostaje w mocy; left bracketed. Grade B (was C): lowest of the committed grade and the lane grades (southern v18 B).
 9139		-	No secure parallel in the reference	-	-	6678:14	4	0	-
 9150	pułkownik	B	7169 print, position 93	-	pułkownik	7169:93 6843:12 6408:18	21	0	-
+9173	ł	C	main t19: nie dosz-l-y (4 Aug), opusci-l-y (r3-640_1-p065), doprowadzi-l-a do (26 July); was il (C)	-	-	7035:23	7	0	Grade C: the tables give ił or ł.
 9181	z	B	6272/6410/6408/6309 number + z + day and 6394 z dnia	-	z	6850:16 6419:11 7034:19 6678:1 6405:76 6388:18	59	7	-
 9186	go	B	Repeated -kie-go and nie-go endings	-	go	7034:27 6405:39	31	0	-
+9193	linj	B	main t19: sit. reports: na [..]ę Bugu, na [..]ę Kod-en, [..]e Niemna i ..; cofają się na [..]ę	-	-	7035:14	12	5	-
+9217	tutejsz	C	southern v18: southern 7035 and 7057 before -e, no identifying feature of the newspapers.	-	-	7035:3	2	0	-
 9234	nie	B	Repeated before może być, before pożądany and in nie-go	-	nie	7034:11	55	1	-
 9243		C	-	-	-	6367:34	15	0	6367: open code, no value; left unread.
 9249	ał	B	Compare odpowiedzi-ał in 6309	-	-	6258:57	5	1	-
+9266	dziennik	B	southern v18: southern 6514 ...-i niemieckie, 7035 and 7057 ...-i ...-e, 6800 przez ...-i warszawskie. Radio does not fit the plural and three possible adjectives.	-	-	7035:1	3	0	-
 9283		C	-	-	-	6405:66	1	0	6405: open code, no value; left unread.
 9329		-	No secure value in the quoted passage	-	-	6419:24	7	0	-
 9347	sza	B	Ło-ty-sza-mi in 7164 and 652/1 p. 8, draft 41748/II	-	ary	6655:45 7034:22	15	6	-
@@ -615,7 +631,8 @@ unit	value	grade	set_from	confirmed_by	before_652	here	frame_n	s652_n	note
 9474	bm	C	Astra table: crib+check 6442.0.258=bm / days, 6442, 3831A, 6756 and 6272. Month can be previous, see 6376	-	bm	6388:3	20	0	Grade C: the 652 lane table gives 10 where the other tables give bm (lint table of record: conflict).
 9510	możliw	B	draft of 228/II (630/1 p. 50)	-	-	6731:10	1	1	-
 9515	szk	C	draft of 8563/II (647/2 p. 50)	-	-	6806:48	4	1	-
-9523	na	A	6655.0.4=na, 6442.0.70=na, 6442.0.355=na	-	na	6655:4 7169:1 6559:7 6850:1 6843:5 6258:1 6408:24 7039:1 7034:1 6678:6 6405:24 6396:1	150	18	-
+9523	na	A	6655.0.4=na, 6442.0.70=na, 6442.0.355=na	-	na	6655:4 7169:1 6559:7 6850:1 6843:5 6258:1 6408:24 7039:1 7034:1 6678:6 6405:24 6396:1 7035:13	150	18	-
+9532	atak	B	main t19: atak bolszewicki na odcinku miedzy Dzwina (7062), wobec atak-ow .. bolszewickich na linje Dniestru (7035), nieprzyjaciel za-atak-owal nas znacznemi (r3-652_2-p107), za-atak-owal oddzialy nasze cofajac	-	-	7035:8	2	2	-
 9564	depesz	B	context in other telegrams (book-breaking)	draft of 222a/II (630/1 p. 51); draft of 269/II (630/1 p. 32)	depesz	6730:12 6655:28 6419:4 6678:7	40	11	Grade B (was A): lowest of the committed grade and the lane grades (main t19 A, Baltic tb3 A, southern v18 B).
 9565	^4	B	context in other telegrams (book-breaking)	-	ro	6806:49	32	13	in 6806 the draft has Myszkowski where the key gives my|szk|ro|w|ski: the reading marks [o] Value ^4 (was ro): all three lanes give ^4.
 9607	no	B	7169 print, position 65	-	-	7169:65	8	0	Grade B (was C): lowest of the committed grade and the lane grades (main t19 B, Baltic tb3 B, southern v18 B).

@@ -1,7 +1,7 @@
 {
  "target": "kodst1920",
  "schema_version": 1,
- "title": "Kod St I, the Polish General Staff code of 1919-1920: twenty-four outgoing telegrams, January to December 1920",
+ "title": "Kod St I, the Polish General Staff code of 1919-1920: twenty-five outgoing telegrams, January to December 1920",
  "documents": [
   {
    "id": "6731",
@@ -787,6 +787,39 @@
     "corrections": 0,
     "notes": "Two independent model transcriptions (consensus); every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
    }
+  },
+  {
+   "id": "7035",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 4, PDF p. 72 (dispatch 27376, 27740/II), catalogue 7035",
+   "date": "3 Jul 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Bucharest",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 36,
+    "distinct": 35,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/7035_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=72",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent model transcriptions (consensus); every group was then checked on the scan by Claude Opus 5.5. Lower-case o typed for zero is written 0."
+   }
   }
  ],
  "system": {
@@ -1047,7 +1080,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 1,048 complete units. 66 are open or unresolved. The remaining 982 tokens give -2.559 per letter. Refitting shuffled text reaches -2.269. Verdict underdetermined.",
+   "what": "The whole key was tested on all 1,084 complete units. 69 are open or unresolved. The remaining 1,015 tokens give -2.561 per letter. Refitting shuffled text reaches -2.274. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -1056,45 +1089,45 @@
    "date": "2026-12-11",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 982,
-   "types": 576,
-   "tokens_per_type": 1.7,
-   "score": -2.559,
+   "tokens": 1015,
+   "types": 589,
+   "tokens_per_type": 1.72,
+   "score": -2.561,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.951,
-     "sd": 0.037,
-     "max": -2.852,
-     "z": 10.4,
+     "mean": -2.966,
+     "sd": 0.046,
+     "max": -2.821,
+     "z": 8.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.279,
-     "sd": 0.007,
-     "max": -2.269,
-     "z": -43.0,
+     "mean": -2.313,
+     "sd": 0.02,
+     "max": -2.274,
+     "z": -12.3,
      "p": 1.0
     }
    },
-   "power": -2.283,
+   "power": -2.28,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.559. Polyphony 0.0. The test left out 66 unread units. Refitting from random keys on the actual text reached -2.283."
+   "notes": "Claimed per-occurrence score -2.561. Polyphony 0.0. The test left out 69 unread units. Refitting from random keys on the actual text reached -2.280."
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Fifteen have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values.",
-  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Twenty-three of twenty-four substitutions pass the fit rule. 6841 remains provisional. The fourteen frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
+  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Sixteen have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values.",
+  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). Twenty-four of twenty-five substitutions pass the fit rule. 6841 remains provisional. The fourteen frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.628,
+  "fraction_read": 0.63,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 363 of 578 cipher words read, 215 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 378 of 600 cipher words read, 222 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -1553,6 +1586,23 @@
     "holes": 7,
     "read_share": 0.72,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. What is lacking (unit 3686), the verb after ma (5234, one occurrence) and the things to be bought (7093, 9712) are not read; kup- may be completed by the unread unit after it. ryga (6640) and the ending ę (4550) are valued differently by the lane tables and are bracketed."
+   },
+   {
+    "doc": "7035",
+    "label": "7035 · 27376 (27740/II) · Warsaw → Bucharest, 3 Jul 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/7035_sheet.txt"
+    ],
+    "decryption": "texts/7035_decryption.txt",
+    "reading": "texts/7035_reading.md",
+    "translation": "texts/7035_translation.md",
+    "summary": "Warsaw asks Bucharest to verify a newspaper report that, in view of Bolshevik attacks on the Dniester line, the Romanian government [has declared] a state of […] in […] and in [Bessarabia]. No draft; read with the recovered key alone.",
+    "cipher_words": 22,
+    "holes": 7,
+    "read_share": 0.682,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. tutejsz- (9217) and besarab- (7872) are grade C; ogłosi- (5040) is in one lane table only and the ending unit after it is ł or ił in the lane tables, so the verb is bracketed; donoszą stays marked as in the reading of the lane that read it."
    }
   ],
   "key_file": [
@@ -1809,6 +1859,11 @@
     "item": "6311 [Rygi] and sum[ę]",
     "blocker": "no-key-material",
     "detail": "The lane tables give ryga or rosj for 6640 and ę or y for 4550 (grade C); the address (Riga) and the accusative after odpowiednią fit ryga and ę."
+   },
+   {
+    "item": "7035 [tutejsze?], [donoszą?], ataków […], [ogłosił?], stan […]ia, na […]ie, [Besarabji?]",
+    "blocker": "no-key-material",
+    "detail": "Units 0526, 1092 and 4046 have no value; 9217 (tutejsz) and 7872 (besarab) are grade C; 5040 (ogłosi) is in one lane table only and 9173 is ł or ił in the lane tables; 1872 (donoszą) is kept marked. No draft of 27740/II was found."
    }
   ]
  }

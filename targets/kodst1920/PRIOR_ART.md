@@ -162,3 +162,15 @@ The catalogue lists both sheets as open.
   "51260/II" find only unrelated catalogue numbers; "odpowiednią sumę pieniędzy" with Ryga and 1920 finds no telegram.
 
 No earlier reading of either sheet was found; the limits on the searches above still apply.
+
+## 7035 (searches of 11 December 2026)
+
+The catalogue lists the sheet as open.
+
+* **Cyphersolver issues and PRs (all states).** 27376, 27740 and "7035": no hits.
+* **Zenodo.** "27740/II": no records.
+* **Google Books full text.** "27740/II" finds only unrelated tables; "wobec ataków bolszewickich na linję Dniestru"
+  finds general histories of the 1920 war, not this telegram; "stan oblężenia" with Besarabji, 1920 and rząd rumuński
+  finds nothing.
+
+No earlier reading of the sheet was found; the limits on the searches above still apply.
