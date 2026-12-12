@@ -1034,3 +1034,63 @@ infinitive. Run `python doubling.py /tmp/chletters` on the five text
 layers above. With outer word boundaries the search finds four
 *ay asseuré* strings and no instance of the spelling
 *ay asseuree*. The reason for the difference remains conjectural.
+
+## How a royal word sign can follow du, 13 December 2026
+
+The two small crossed forms at F2.7 and 6.27 match each other. A separate
+French diplomatic cipher offers a way to interpret their different
+surroundings. In Matignon’s 1584 memorandum, the word sign transcribed
+as `th` has the key entry *le roy*. It follows *que* once and the two
+letters **d u** twice. The clear text below the cipher supplies a check
+on all three places. [BnF, Français 15567, f. 24r](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f29.item)
+
+| Cipher line and positions | Recorded labels | Literal values | Clear line and reading |
+| --- | --- | --- | --- |
+| 2.25–26 | Dp th | que / le roy | 2, que le Roy |
+| 6.30–32 | D z th | d / u / le roy | 5, du Roy |
+| 10.16–22 | D z th Dp tt 3h n | d / u / le roy / que / l / o / n | 8, du Roy que l’on |
+
+The first row needs special care. [The earlier reading](../matignon1584c1/f24/reading.md)
+gives *que le roy*. [Kvant’s alignment](../matignon1584c1/contributor_tydverk/f24_word_alignment.tsv)
+has *que l’on* at item 19, with the same four labels as item 92.
+I favor the earlier reading. In the clear text the capital with a high
+loop and the low return on the final y match the two examples of *Roy*.
+Compare *l’on* just after the third example. Its upright rises through
+the long horizontal from *que* and its ending stays high. In cipher the
+barred oval before *veult* recurs after both diamond and wavy-line
+pairs. The four-sign sequence for *que l’on* is visible immediately
+after the third oval. Items 63 and 91 already record the loss of
+the article in these two contexts.
+
+Run `python royal.py` with the sibling target checked out to replay
+the [transcription](../matignon1584c1/f24/transcription.txt) and
+[key](../matignon1584c1/f24/test_D/key_D.tsv). With Pillow installed,
+make a comparison sheet in the same order, cipher above clear in each pair.
+
+~~~sh
+work=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29
+curl -fsSL "$base/4490,0,4200,2800/max/0/default.jpg" -o "$work/mat.jpg"
+curl -fsSL "$base/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
+python royal.py "$work"
+~~~
+
+For Chasteauneuf the script also takes *le Roy* at F2.7 and tries
+every nonempty division of *du Roy* at 6.26–27. None yields literal
+*le Roy* for the second sign. Allowing the article to drop after *du*
+admits **du | Roy** alone. This explains how both forms could have the
+published value. Matignon spells out *du*, while Chasteauneuf would
+need one sign for it. That capital-like sign has no second secure use.
+Keep the split provisional and the counts unchanged.
+
+A further safeguard against combining keys comes from Chasteauneuf
+himself. On 4 November 1585 he told Castelnau that his predecessor had
+forgotten to leave him the royal cipher for earlier business. He also
+requested the cipher used with the queen of Scots. See the
+[letter, right leaf](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10033936z/f170/3850,3060,3260,1000/max/0/default.jpg)
+and [Manuscrit & Esperluette’s transcription](https://manuscrit-esperluette.jimdofree.com/chateauneuf-1585/).
+The [table in the same volume](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10033936z/f180/3520,1160,3320,1040/max/0/default.jpg)
+has **T** for *Roy* and separate dotted signs for *du*, *de* and *le*.
+[The editor](https://manuscrit-esperluette.jimdofree.com/chiffre-ambassade/)
+leaves its connection with the request uncertain. Its T cannot supply
+the value of the October crossed loop.
