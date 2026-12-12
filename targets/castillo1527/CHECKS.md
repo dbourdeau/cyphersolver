@@ -714,3 +714,60 @@ in the preceding section, run from this directory with NumPy and OpenCV.
 ~~~sh
 python crossed_scan.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png /tmp/plate-006.jpg es_ES.dic
 ~~~
+
+## 12 December 2026 · Does the loop at 87 belong with the n in the capacity?
+
+The sixth sign of *[?trabajo]* originally had the label `phi`.
+The review separated it as `rightLegLoop`. That decision matters
+for the reading `traba?o` and for identifying which strokes to look
+for in the fourth sign of the capacity numeral at 189.
+
+Searching each full upright bitmap with the crop (654,683)–(692,714)
+at 87 retrieves a `phi` first on both faces after excluding the source.
+On the recto the best match is 64 at Gaussian sigma 0, .65 and 1.1,
+then 275 at 1.6. On the verso it is 428 throughout. The broad
+resemblance explains the original grouping.
+
+Compare the 13 reviewed `phi` signs with both x signs, 241 and 300,
+and one example of each reviewed d label, 184, 199, 227 and 319.
+Using the earlier bidirectional crop comparison with uniform 38 × 31
+templates gives the following mean correlation extremes against 87.
+
+| Sigma | Lowest among the 13 | Highest x | Highest d |
+| ---: | ---: | ---: | ---: |
+| 0 | .346 | .316 | .330 |
+| .65 | .442 | .400 | .404 |
+| 1.1 | .542 | .493 | .487 |
+| 1.6 | .652 | .619 | .582 |
+
+A local feature separates 87 from every one of the 13. Inspect the
+stroke **below the lower left loop**. On each unblurred 45 × 45 crop
+take the largest eight-connected ink component. Find its leftmost
+enclosed white region of at least three pixels. Extend that region's
+bounding box three pixels to each side. In that width count pixels
+of the same ink component in three-row strips starting 3, 5 and 7
+rows after the first row below the region. Repeat with both four-
+and eight-connected white regions, then shift each crop one pixel
+left, right, up and down.
+
+* At 87 all 30 counts are zero. The loop closes without a continuing
+  stem beneath it.
+* All 13 `phi` crops have ink in every strip. Counts range from 6 to
+  20. At 189 in the capacity the centered counts are 10, 11 and 9.
+  The distinction survives even though 189 and 87 both have just
+  two large enclosed spaces.
+
+The feature was chosen after visual inspection. These tests reuse the
+same strokes and the windows can include parts of neighboring signs.
+They support keeping 189 with the n signs and 87 separate. They do
+not identify 87 as j, i, x or d, exclude a shortened n, or choose
+between fifteen and twenty. The d at 199 is itself in the proposed
+unit *toneladas*. No change to the key.
+
+Use the two native [Mena García plates, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+and the same OpenCV and NumPy setup as for the stem scan.
+
+~~~sh
+pdfimages -png -f 33 -l 34 mena.pdf /tmp/castillo-stem
+python loop_tail.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png
+~~~
