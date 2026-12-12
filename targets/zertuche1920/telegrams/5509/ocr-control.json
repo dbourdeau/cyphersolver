@@ -1,0 +1,158 @@
+{
+ "name": "5509",
+ "method": "OCR screen",
+ "item": 3336,
+ "pages": "11-12",
+ "source_pdf_sha256": "6c270afe7abdf525ff02ff573fef6771e873d0827103f126a2ceb97e28f5ece0",
+ "signs": 426,
+ "train": 254,
+ "reserve": 172,
+ "choice_models": [
+  [
+   "UTLH",
+   true
+  ],
+  [
+   "DTOV",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -3.908204840276185,
+   -3.913537420505701
+  ],
+  "BZBK": [
+   -4.218150909491412,
+   -4.1204201728105545
+  ],
+  "UTLH": [
+   -3.77177643423944,
+   -3.5135098713081936
+  ],
+  "ZFLH": [
+   -4.03921987597398,
+   -4.016148676705915
+  ],
+  "JKGM": [
+   -4.076216492127246,
+   -4.197612277297086
+  ],
+  "CEED": [
+   -4.245266155347111,
+   -4.193417662884607
+  ],
+  "RBHD": [
+   -4.311968753657003,
+   -4.378326501957206
+  ]
+ },
+ "native_heads": "DTOV",
+ "native_zero": false,
+ "runner_margin_nats": 7.151126146316528,
+ "target": {
+  "observed": [
+   -3.5135098713081936,
+   -2.291771798286327
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.0999629168316374,
+  "null_mean": -3.4086536125351685,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "YZTU",
+  "zero": false,
+  "margin": 112.31053099036211,
+  "correct": 171,
+  "legible": 172,
+  "null": {
+   "observed": [
+    -2.1382351540608595
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.2110345806726324,
+   "null_mean": -3.441634781057136,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "UTLH+": [
+   "vjkadfso",
+   "emzsge",
+   "pqsvrzopdisolibz",
+   "opvecyz",
+   "vcnf",
+   "stventyzhlaytrt",
+   "vmbetevlmiciisdoe",
+   "opixcrpityl",
+   "zkqianhuilzcipxa",
+   "pdejcf",
+   "rldenka",
+   "diaytf",
+   "oestlsbdvbvapxzlperiozxuelxoyiereo",
+   "frbentaczonwzjmtmclej",
+   "ecpazsezaondcevlbaer",
+   "ztoefs",
+   "lnfzntqnkmfrvvvn",
+   "ocifeesszeokuz",
+   "wovftapmir",
+   "rilxs",
+   "vosrxvnto",
+   "ftfesvtkr",
+   "rzsmo",
+   "iraizxizsjo",
+   "zdeekeivtapotelbx",
+   "qdozontrzizovltoseyundioq",
+   "mzeevldinmedzrkameeke",
+   "cfnsup",
+   "sbet",
+   "xviewcuen",
+   "ixgerponxlcxaaryr",
+   "zvdvtxlcesycatodplxtencix",
+   "mpostlcztauvcprvpzdvotb"
+  ],
+  "DTOV-": [
+   "estamoso",
+   "nvispe",
+   "dtseriosdisxurbi",
+   "osenchi",
+   "elno",
+   "steenchihuahcat",
+   "ementeelvillismoe",
+   "opiacapithl",
+   "intranquililidad",
+   "ydesco",
+   "aumenta",
+   "diayto",
+   "oestosedebeapailpeririadelgobierno",
+   "orkentacionfijpcplles",
+   "elpaisnijonmceelejer",
+   "itonos",
+   "onointtntpireven",
+   "rcionessinotuc",
+   "zovocapara",
+   "arlas",
+   "eobraento",
+   "oconsecta",
+   "rismo",
+   "radicalismo",
+   "identerecapowelex",
+   "tmocontrcrioeotosehundire",
+   "vieneudinmediatamente",
+   "consup",
+   "senc",
+   "aeinfluen",
+   "iapersonalladarba",
+   "iedecallesylacomplacencia",
+   "ppostolicadelpresideote"
+  ]
+ }
+}

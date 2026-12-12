@@ -1,0 +1,5 @@
+# 5654 · Álvaro Obregón → Venustiano Carranza · 1916-05-04
+
+By way of explanation, and so that you may take it into account when studying the memorandum we have been discussing, allow me to inform you that [the] conference held with General Scott the day before yesterday was of a private character, and private was the agreement [reached] to submit to both governments the draft of declarations that the same governments are to make, but without its taking the formalities of an official agreement; for I have always believed that we must not [accept] [conditions] for the withdrawal of the American forces, because that would amount to sanctioning the [invasion] they carried out. Those declarations, in the part relating to the considerations that were kept in view, may be made by both [governments], or by [General] Scott and by me as their representatives and the men charged with conducting the conferences. Respectfully, the Secretary of War and Navy, General Álvaro Obregón.
+
+Words in square brackets are holes in the cipher (slips of the encoder, or faded digits); their sense is clear.

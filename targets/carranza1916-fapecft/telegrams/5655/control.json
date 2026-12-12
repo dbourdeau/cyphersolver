@@ -1,0 +1,104 @@
+{
+ "name": "5655",
+ "method": "visual",
+ "item": 501,
+ "pages": "57",
+ "source_pdf_sha256": "7b6e986cf7bea79e59335fbb67c84b1b4a45325d7217874663dcd96c80824e54",
+ "signs": 141,
+ "train": 95,
+ "reserve": 46,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.287953893761886,
+   -4.349742057530777
+  ],
+  "BZBK": [
+   -2.499698710127881,
+   -2.445405640679857
+  ],
+  "UTLH": [
+   -4.160360673226808,
+   -4.491899775422138
+  ],
+  "ZFLH": [
+   -4.223905890866329,
+   -4.242369910945063
+  ],
+  "JKGM": [
+   -4.161871106373637,
+   -4.382510693176933
+  ],
+  "CEED": [
+   -4.420646388907182,
+   -4.388767348683399
+  ],
+  "RBHD": [
+   -4.218164464047081,
+   -4.137395461940247
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 14.573800891637802,
+ "target": {
+  "observed": [
+   -2.445405640679857,
+   -2.445405640679857
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.020883829697319,
+  "null_mean": -3.451864032880992,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "OXDB",
+  "zero": false,
+  "margin": 53.193948566913605,
+  "correct": 46,
+  "legible": 46,
+  "null": {
+   "observed": [
+    -1.9308433276803598
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -2.873761730349582,
+   "null_mean": -3.384390098702668,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "hoymsndeagralserrano",
+   "baldomesoaalmadz",
+   "acercarseagralscottypedirleuninforme",
+   "opeacionesllevadasacabo",
+   "efpedicionmaericana",
+   "loformariayloremitiriaaesta"
+  ],
+  "BZBK-": [
+   "hoymsndeagralserrano",
+   "baldomesoaalmadz",
+   "acercarseagralscottypedirleuninforme",
+   "opeacionesllevadasacabo",
+   "efpedicionmaericana",
+   "loformariayloremitiriaaesta"
+  ]
+ }
+}

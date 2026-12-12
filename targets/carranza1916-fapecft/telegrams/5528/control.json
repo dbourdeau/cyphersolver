@@ -1,0 +1,104 @@
+{
+ "name": "5528",
+ "method": "visual",
+ "item": 499,
+ "pages": "49",
+ "source_pdf_sha256": "c8e9f35ad8088885e2c0e1f147b03f9d22a8dcc0e1c4885ed771a00dd7b14610",
+ "signs": 213,
+ "train": 137,
+ "reserve": 76,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.19670507855659,
+   -4.31455833268793
+  ],
+  "BZBK": [
+   -2.094996464513514,
+   -2.1201763517762484
+  ],
+  "UTLH": [
+   -4.301570874496098,
+   -4.315880590363553
+  ],
+  "ZFLH": [
+   -4.391239492997636,
+   -4.181315255008246
+  ],
+  "JKGM": [
+   -4.324151263402326,
+   -4.520119827044637
+  ],
+  "CEED": [
+   -4.321426851906046,
+   -4.457515598911988
+  ],
+  "RBHD": [
+   -4.308305028798807,
+   -4.1802491747627135
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 82.98310093581682,
+ "target": {
+  "observed": [
+   -2.1201763517762484,
+   -2.1201763517762484
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.271314694693214,
+  "null_mean": -3.570068582218496,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "BYMC",
+  "zero": false,
+  "margin": 104.7289676964283,
+  "correct": 76,
+  "legible": 76,
+  "null": {
+   "observed": [
+    -2.087097130715847
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.1008027564538154,
+   "null_mean": -3.498707733723229,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "enestosmomentoslleguedelpaso",
+   "doporgralobregonparacomunicaraudensunombre",
+   "celebradounaconferenciacongralscott",
+   "haduradoseishorasyqueseguramente",
+   "raunahoramasalcabodecuyotiempoelgralobregon",
+   "conferenciartelegraficamenteconud"
+  ],
+  "BZBK-": [
+   "enestosmomentoslleguedelpaso",
+   "doporgralobregonparacomunicaraudensunombre",
+   "celebradounaconferenciacongralscott",
+   "haduradoseishorasyqueseguramente",
+   "raunahoramasalcabodecuyotiempoelgralobregon",
+   "conferenciartelegraficamenteconud"
+  ]
+ }
+}

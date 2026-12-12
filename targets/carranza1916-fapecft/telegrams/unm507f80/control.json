@@ -1,0 +1,94 @@
+{
+ "name": "unm507f80",
+ "method": "visual",
+ "item": 507,
+ "pages": "80",
+ "source_pdf_sha256": "e8a5baee79318c9c0b8c084ffaa5e9fb922c784bdbc58e8f6e25163dd76772f6",
+ "signs": 18,
+ "train": 11,
+ "reserve": 7,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "SZWK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.627160527489402,
+   -3.9495733635766164
+  ],
+  "BZBK": [
+   -2.4997402863069014,
+   -1.6563871502876282
+  ],
+  "UTLH": [
+   -4.490387754006819,
+   -3.9050514698028564
+  ],
+  "ZFLH": [
+   -4.779283306815407,
+   -4.431970800672259
+  ],
+  "JKGM": [
+   -3.5184393470937554,
+   -4.0739874839782715
+  ],
+  "CEED": [
+   -4.572113904086026,
+   -3.6989902598517284
+  ],
+  "RBHD": [
+   -3.9414850039915605,
+   -4.558727162224906
+  ]
+ },
+ "native_heads": "SZWK",
+ "native_zero": false,
+ "runner_margin_nats": 0.34219637513159995,
+ "target": {
+  "observed": [
+   -1.6563871502876282,
+   -3.9876363958631242
+  ],
+  "exceedances": [
+   0,
+   142
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -2.140565663576126,
+  "null_mean": -3.189502807011813,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "JMXU",
+  "zero": false,
+  "margin": 0.28953951597213035,
+  "correct": 7,
+  "legible": 7,
+  "null": {
+   "observed": [
+    -1.7163071547235762
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -1.9543506162507194,
+   "null_mean": -2.9717460368189634,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "abstendremedehacer"
+  ],
+  "SZWK-": [
+   "asjoveyredeuzyrcem"
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "name": "5646",
+ "method": "OCR screen",
+ "item": 498,
+ "pages": "1-2",
+ "source_pdf_sha256": "3c9812254b0b33be49d48889e2390371c9d38c9cebb021ea64460de6421c791d",
+ "signs": 128,
+ "train": 71,
+ "reserve": 57,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.279200289450901,
+   -4.212937244197779
+  ],
+  "BZBK": [
+   -2.2579894168695933,
+   -2.2758430556247107
+  ],
+  "UTLH": [
+   -4.143499747128554,
+   -4.305359102132027
+  ],
+  "ZFLH": [
+   -3.983344617863776,
+   -4.220820659085324
+  ],
+  "JKGM": [
+   -4.255730111834029,
+   -4.368071196372049
+  ],
+  "CEED": [
+   -4.444133093659307,
+   -4.728684693052058
+  ],
+  "RBHD": [
+   -4.184738116365083,
+   -4.22676067812401
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 40.12896130979061,
+ "target": {
+  "observed": [
+   -2.2758430556247107,
+   -2.2758430556247107
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.038864911125417,
+  "null_mean": -3.4765268694305616,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "BBOT",
+  "zero": true,
+  "margin": 42.127070128917694,
+  "correct": 57,
+  "legible": 57,
+  "null": {
+   "observed": [
+    -2.1733938188929307
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.104648790861431,
+   "null_mean": -3.48021213275346,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "entrasnoque",
+   "esolucionadacuestioli",
+   "ernacionab",
+   "perqsisge",
+   "ieneunatreglosyt",
+   "sfac",
+   "riodegerasersubstituo",
+   "aestacapitrlaconfer",
+   "ncfr",
+   "enciarconmigo"
+  ],
+  "BZBK-": [
+   "entrasnoque",
+   "esolucionadacuestioli",
+   "ernacionab",
+   "perqsisge",
+   "ieneunatreglosyt",
+   "sfac",
+   "riodegerasersubstituo",
+   "aestacapitrlaconfer",
+   "ncfr",
+   "enciarconmigo"
+  ]
+ }
+}

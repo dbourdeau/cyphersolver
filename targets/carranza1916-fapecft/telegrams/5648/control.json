@@ -1,0 +1,94 @@
+{
+ "name": "5648",
+ "method": "OCR screen",
+ "item": 498,
+ "pages": "41",
+ "source_pdf_sha256": "3c9812254b0b33be49d48889e2390371c9d38c9cebb021ea64460de6421c791d",
+ "signs": 238,
+ "train": 130,
+ "reserve": 108,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.331942911958346,
+   -4.39995593936355
+  ],
+  "BZBK": [
+   -2.203232896442597,
+   -1.898465113369403
+  ],
+  "UTLH": [
+   -4.237319401594308,
+   -4.3247839079962835
+  ],
+  "ZFLH": [
+   -4.1561104746965265,
+   -4.096704214811325
+  ],
+  "JKGM": [
+   -4.150022677099356,
+   -4.337933138012886
+  ],
+  "CEED": [
+   -4.389213939064851,
+   -4.455061306556066
+  ],
+  "RBHD": [
+   -4.2733834162892,
+   -4.20766685295988
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": true,
+ "runner_margin_nats": 67.47129943175554,
+ "target": {
+  "observed": [
+   -1.898465113369403
+  ],
+  "exceedances": [
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.258889489427761,
+  "null_mean": -3.574249542923046,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "LWSG",
+  "zero": false,
+  "margin": 75.1300679147244,
+  "correct": 108,
+  "legible": 108,
+  "null": {
+   "observed": [
+    -1.9229917410347197
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.291710662069144,
+   "null_mean": -3.58491685315093,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "hastaestosmomentosdocemedioei",
+   "elgr",
+   "lscottnadameh",
+   "acomunicado",
+   "teanudaciondelasco",
+   "erencias",
+   "informzraui",
+   "fuerzasamericanashanseguidopenetrand",
+   "nuestroterritorioporcolumbus",
+   "entradocomodosmilhombresmasdurantelosdiasdelasconferenciascelebradasenessaciudad"
+  ]
+ }
+}
