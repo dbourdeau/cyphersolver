@@ -1,6 +1,6 @@
 # An undated letter about money and Ibn Saud · Exeter EUL MS 215/12/11, no. 75
 
-Cyphersolver 4507 (Exeter EUL MS 215/12/11, no. 75, pp. 136–137; undated letter, writer and addressee unidentified). The nine enciphered runs follow a fixed rule: odd two-digit numbers from 23 = ا, rising by two in abjad order, with 12 as the word divider. 106 of 107 pairs are read. One sign (81) is unread. The runs name Ṣiyāḥ Bey, "the troublemaker ʿAql[…]", "His Highness", "Barjas and his relatives" and "a French spy". They also give the aim "to sow discord between us and Ibn Saud". Method: key recovered from ciphertext only, using the surrounding clear prose as context. No earlier reading was found. The 1991 Qasimiyah edition of the Al-Azmah papers was not seen.
+Cyphersolver 4507 (Exeter EUL MS 215/12/11, no. 75, pp. 136–137; undated letter, writer and addressee unidentified). The nine enciphered runs follow a fixed rule: odd two-digit numbers from 23 = ا, rising by two in abjad order, with 12 as the word divider. 106 of 107 pairs are read. One sign (81) is unread. The runs name Ṣiyāḥ Bey, "the troublemaker ʿAql[…]", "His Highness", "Barjas and his relatives" and "a French spy". They also give the aim "to sow discord between us and Ibn Saud". Method: key recovered from ciphertext only, using the surrounding clear prose as context.
 
 **Status: read in part.** The writer makes allegations. The letter does not establish that anyone acted as a spy. Ṣiyāḥ Bey, ʿAql[…], Barjas and “His Highness” remain unidentified. The [opening leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=136) bears no. 75. The [next leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=137) contains the nine runs. Its close may read ١٤ ذي الحجة, 14 Dhū al-Ḥijja, with no certain year. The catalogue uses 1939 only to sort the record.
 
@@ -55,9 +55,15 @@ pdftoppm -singlefile -f 137 -scale-to 4650 -x 600 -y 1275 -W 1010 -H 190 -png na
 - [x] siblings. Checked the two leaves, nearby material and both catalogue suggestions. [Box 12 (viii), no. 522](https://humanities-collections.exeter.ac.uk/dame/files/original/207723fb730f3f522b43a4c1b0f0e4bd88a80730.pdf#page=2) is a donation list from Córdoba, Mexico. [Box 12 (xiii), index](https://humanities-collections.exeter.ac.uk/dame/files/original/e3c5d42a88e1bcada89b953a6df1b41140f09a7e.pdf#page=4) gives its no. 75 a different subject, an exhibition and Iraqi politics.
 - [x] clear-pages. Compared the names on p. 136 and the connecting prose on p. 137. The following clipping supplies no decipherment.
 - [x] known-keys. No key listed in [Box 12 (xi)](https://humanities-collections.exeter.ac.uk/dame/s/en/item/2633) or located in DECODE. The Latakia table has a different order and lacks 12 and 23.
-- [x] print. [Search record](PRIOR_ART.md). The 1991 documentary selection was inaccessible.
+- [x] print. See [Prior art](#prior-art) and the [search record](PRIOR_ART.md#editions).
 - [x] key-rebuild. Tested both orders and directions. No extension for 81 follows from the 28-letter rule.
 - [x] retry. Rechecked the flagged figures on the enlarged copy and applied the same rule to the full page.
+
+## Prior art
+
+Khayriyah Qasimiyah’s *Al-Raʾīl al-ʿarabī al-awwal, ḥayāt wa-awrāq Nabīh wa-ʿĀdil al-ʿAẓmah* (London, 1991), pp. 189–190, is a printed source for the ciphertext. The transcription here follows the Exeter scans.
+
+On 12 December 2026, Craig Vander Galien checked the edition on Google Books with access limited to snippets. On p. 189 the Ibn Saud letter retains the numerical cipher groups within the Arabic prose. Page 190 reproduces part of the handwritten original. Craig found no decipherment of the groups in the available excerpts. Whether anyone deciphered them earlier remains unknown.
 
 ## Files and reproduction
 

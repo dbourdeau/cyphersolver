@@ -1,6 +1,6 @@
 # Prior readings of Exeter EUL MS 215/12/11, no. 75
 
-**12 December 2026. Prior solution unknown.** No earlier decipherment surfaced in the searches below. The printed selection remains unchecked, so no priority is claimed.
+**12 December 2026. Prior solution unknown.** No earlier decipherment surfaced in the searches below. No priority is claimed.
 
 ## The letter
 
@@ -10,9 +10,11 @@ Web searches included `"EUL MS 215/12/11" cipher "Ibn Saud" OR "French spy" OR "
 
 ## Editions
 
-Khayriyah Qasimiyah, *Al-Raʾīl al-ʿarabī al-awwal, ḥayāt wa-awrāq Nabīh wa-ʿĀdil al-ʿAẓmah* (London, 1991), الرعيل العربي الأول: حياة وأوراق نبيه وعادل العظمة. The [bibliography](https://arabica.dohainstitute.org/Pages/hussni-alzaem.aspx) and [book description](https://www.noor-book.com/book/review/596101) identify the book. Neither establishes whether it prints this text.
+Khayriyah Qasimiyah, *Al-Raʾīl al-ʿarabī al-awwal, ḥayāt wa-awrāq Nabīh wa-ʿĀdil al-ʿAẓmah* (London, 1991), الرعيل العربي الأول: حياة وأوراق نبيه وعادل العظمة. The [bibliography](https://arabica.dohainstitute.org/Pages/hussni-alzaem.aspx) and [book description](https://www.noor-book.com/book/review/596101) identify the book.
 
-A further search for `الرعيل العربي الأول نبيه وعادل العظمة` returned a daily quota error from the Google Books API (429) and access denials at HathiTrust and WorldCat (403). No further request was made to those services. Internet Archive's text search for titles `الرعيل العربي الأول`, `الرعيل العربي الاول` or `al-Rail al-Arabi al-awwal` returned no items. Domain searches with the Arabic and romanised title and 1991 located no accessible copy. Earlier Google Books snippet searches for `"الفساد بيننا وبين ابن سعود"` gave no matching snippet on the first results page. Neither snippets nor failures of access exclude a printed reading.
+On 12 December 2026, Craig Vander Galien checked the edition on Google Books with access limited to snippets. The Ibn Saud letter appears on p. 189 with the numerical cipher groups embedded in the Arabic prose. Part of the handwritten original appears on p. 190. Craig found no decipherment of the groups in the visible excerpts.
+
+An earlier search for `الرعيل العربي الأول نبيه وعادل العظمة` returned a daily quota error from the Google Books API (429) and access denials at HathiTrust and WorldCat (403). That search stopped at those errors. Internet Archive's text search for titles `الرعيل العربي الأول`, `الرعيل العربي الاول` or `al-Rail al-Arabi al-awwal` returned no items. Domain searches with the Arabic and romanised title and 1991 located no accessible copy. Earlier Google Books snippet searches for `"الفساد بيننا وبين ابن سعود"` gave no matching snippet on the first results page. Neither snippets nor failures of access exclude a printed reading.
 
 ## Registers and project searches
 
