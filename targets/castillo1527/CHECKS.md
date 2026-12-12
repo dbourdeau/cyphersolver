@@ -642,3 +642,75 @@ and [regional text preparation](regional_trial.md#reproduce). Run here.
 ~~~sh
 python factor_scan.py es_ES.dic corrected.txt
 ~~~
+
+## 12 December 2026 · Can the factor, price and town signs share a value?
+
+The original transcription grouped 85, 168, 209 and 448 as `qBar`.
+Include 552, originally `?double4`, because the review joins it to 85
+and 448. The question is whether the lower return loop at 168 in
+*factor* warrants distinguishing that sign from the b of *poblados*
+and the second i of *quinientos*.
+
+### Evidence from the images
+
+In the unblurred Mena bitmaps count enclosed light areas as in
+the [capacity comparison](#12-december-2026--can-the-loops-at-187-and-190-identify-the-capacity).
+The final column gives the closest of the other four signs at
+Gaussian sigma 0, .65, 1.1 and 1.6, using the stem comparison's
+bidirectional mean over five crop placements.
+
+| Position | Line and sign | Enclosed areas in pixels | Nearest by setting |
+| --- | --- | --- | --- |
+| 85 | r.5.8 | 10 | 552 throughout |
+| 168 | r.10.5 | 18, 70 | 552, 209, 209, 209 |
+| 209 | r.12.11 | none | 168 throughout |
+| 448 | v.5.14 | 21 | 552 throughout |
+| 552 | v.11.12 | 19 | 85 throughout |
+
+85, 448 and 552 have a head above a crossed stem. A large loop
+returns beneath the crossing at 168. At 209 the lower return is
+open. Counting enclosed regions on these five print crops reproduces
+the reviewed grouping. The colour recto gives the same counts for
+85, 168 and 209 at thresholds 180 and 200. At 140 the counts fall to
+0, 1 and 0. The reproductions show the same ink, the crops were
+chosen with the proposed readings visible, and the nearest matches
+alone do not separate 168 and 209.
+
+### Evidence from the other words
+
+Withhold all five words together. Use only agreed values in the
+remaining read words and retain the reviewed labels elsewhere.
+Pool the project lexicon and the pinned dictionary above. Fix the
+word boundaries, permit each unknown to vary, and allow one missing
+letter in the office title. No syntax or frequency filter is applied.
+
+| Position | Pattern | Possible values here |
+| --- | --- | --- |
+| 85 | `tra?a?o` | b, f, g, j, t, z |
+| 168 | `?actor` | f from *factor* |
+| 209 | `quin?entos` | i from *quinientos* |
+| 448 | `po?lados` | b from *poblados* |
+| 552 | `go?rnador` | e or b from *gobernador*, dropping b or e respectively |
+
+There are 16 combinations before imposing shared values. Give each
+group one letter. The single group and all 15 two-group partitions
+fail. Two of the 25 three-group partitions work.
+
+* Grouping 85 with 168 gives *trafago*. Here 448 and 552 share b
+  and 209 stands alone. This requires treating the two distinct
+  lower strokes at 85 and 168 as variants.
+* Grouping 85 with 448 and 552 gives *trabado*, *trabaio* or
+  *trabajo*. Here 168 and 209 stand apart. This matches the print
+  grouping and favors b at 85. Both partitions require omission of
+  the fourth letter e in *gobernador*.
+
+A larger inventory or a word outside these lists could change the
+result. The comparison leaves 87 unresolved and provides no direct
+value for the freight initial at 145. No status changes.
+
+With the print and colour extractions above and the dictionary used
+in the preceding section, run from this directory with NumPy and OpenCV.
+
+~~~sh
+python crossed_scan.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png /tmp/plate-006.jpg es_ES.dic
+~~~

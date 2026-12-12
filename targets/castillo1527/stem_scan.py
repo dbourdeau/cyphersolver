@@ -53,9 +53,9 @@ def whole(images, source):
     print("opposite page", source, peaks_for(images[n][t:b, l:r], images[1-n]))
 
 
-def local(images, src, dst):
-    n, l, t, r, b = BOXES[src]
-    m, x, y, u, v = BOXES[dst]
+def local(images, src, dst, boxes=BOXES):
+    n, l, t, r, b = boxes[src]
+    m, x, y, u, v = boxes[dst]
     a, c = (x+u)//2, (y+v)//2
     patch = images[m][c-32:c+32, a-32:a+32]
     scores = []
