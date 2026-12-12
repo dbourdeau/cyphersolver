@@ -1,0 +1,201 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1891_pope_ferguson",
+ "title": "Joseph Pope to Donald Ferguson, 6 February 1891",
+ "documents": [
+  {
+   "id": "pope_ferguson-1891-02-06",
+   "read": "read",
+   "date": "6 February 1891",
+   "year": 1891,
+   "country": "Canada",
+   "route": "Joseph Pope → Donald Ferguson, Charlottetown, Prince Edward Island",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), letterbook press copy, image e008466361",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 9,
+    "distinct": 9,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_pope_ferguson.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466361",
+    "image_quality": "poor",
+    "notes": "Whole press-copy message transcribed. See NOTES.md for the collation and doubtful words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 9,
+  "word_division": "kept",
+  "key_order": "alphabetical",
+  "homophones": {
+   "used": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "summary": "Robert Slater’s Telegraphic Code (1888). The sender adds -970 to the printed plain row modulo 25,000."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment of this telegram was found in the sources listed in PRIOR_ART.md. The recipient’s copy was unavailable."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work. The named models transcribed, compared and checked the image.",
+  "models": [
+   "OpenAI GPT-6.3 Astra",
+   "Claude Opus 5.5",
+   "OpenAI GPT-6.2 Sol"
+  ],
+  "tools": [
+   "Slater 1888 page images and OCR rank index",
+   "offset sweep",
+   "replay.py"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the entire interleaved clear and coded message from the press copy.",
+   "result": "worked"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "An offset sweep on seven legible code words put −970 first under the review’s frequency score. The grammar and election context support the reading. Brown’s Ferguson offsets differ, and there is no second −970 telegram.",
+   "result": "partial"
+  },
+  {
+   "kind": "reading",
+   "what": "Compared the manuscript readings, checked the arithmetic against the printed codebook and kept doubtful readings marked.",
+   "result": "partial"
+  },
+  {
+   "kind": "literature search",
+   "what": "Rechecked prior readings in Cyphersolver, Undeciphered.ca, Brown’s sheet and other sources listed in PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 7 tokens, 7 types, en-modern order 4: reading -2.182 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 7,
+   "types": 7,
+   "tokens_per_type": 1.0,
+   "score": -2.182,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.182; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "An offset sweep on seven legible code words put −970 first under the review’s frequency score. The grammar and election context support the reading. Brown’s Ferguson offsets differ, and there is no second −970 telegram.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.778,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_pope_ferguson.md: words inside ⟦⟧, with bracketed words counted as holes by replay.py.",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "note": "Press-copy transcription and proposed reading under his direction."
+   },
+   {
+    "who": "brown",
+    "role": "key or decipherment used",
+    "date": "2021",
+    "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0",
+    "note": "Identified Slater’s codebook and published parallel Pope–Ferguson telegrams at other offsets."
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "source": "https://undeciphered.ca/slater-codebook/",
+    "note": "Undeciphered.ca documents Brown’s findings and indexes related published readings."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?more] and [?Fearing]",
+    "blocker": "illegible",
+    "detail": "The ink of the code words madder and Encamp cannot be settled from the press copy."
+   },
+   {
+    "item": "The offset −970",
+    "blocker": "no-key-material",
+    "detail": "No other February 1891 Pope–Ferguson telegram at this offset or contemporary key slip was located."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "pope_ferguson-1891-02-06",
+    "label": "Joseph Pope to Donald Ferguson, 6 February 1891",
+    "transcription": "transcription_pope_ferguson.txt",
+    "decryption": "decryption_pope_ferguson.txt",
+    "reading": "reading_pope_ferguson.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 9,
+    "holes": 2,
+    "read_share": 0.778,
+    "floor_used": true,
+    "summary": "Pope relays Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election."
+   }
+  ],
+  "notes": "The repository’s short-text floor applies. OpenAI GPT-6.3 Astra made the initial transcriptions, offset searches and readings. Claude Opus 5.5 collated the press copies and printed codebook rows and tested the offsets. OpenAI GPT-6.2 Sol re-read the disputed Tupper and Van Horne groups and all nine Pope groups, then checked sources and packaged the readings. The second reader had six proposed spellings in view. Craig Vander Galien directed the work. The image checks were performed by the named models."
+ }
+}
