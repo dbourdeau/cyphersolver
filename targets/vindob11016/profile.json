@@ -68,7 +68,8 @@
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "published reading"
   ],
   "attack": "ciphertext-only",
   "human_role": "Requested the investigation and publication.",
@@ -79,11 +80,12 @@
   ],
   "models": [
    "Claude Opus 5.5",
-   "Claude Fable 5.2"
+   "Claude Fable 5.2",
+   "OpenAI Codex (GPT-6)"
   ],
-  "sessions": 2,
+  "sessions": 3,
   "first_date": "2026-11-15",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-12"
  },
  "solution": [
   {
@@ -168,6 +170,24 @@
    ],
    "what": "Names from the verso iqrār (شنوده, اهناس) and letter formulas tested by pattern against every word-aligned window. حالك (line 9) and والله (line 4) fit if the short-upright sign is a second lām and the tailed sign is ه, but the rest of the text stays non-words; judged overfit.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Szemethy (ÖNB, 30 Nov 2026) identifies A.P. 24215 above A.P. 11016 and publishes Karabacek’s notes and drawing in figs. 6–7.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Encoded the 19 rows of the drawing through the two cipher signs on the first mixed line. Line 3 is a gap.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "check_join.py locates the printed groups on lines 5, 8 and 11. The line 5 cup value conflicts with the line 1 and 7 pencil trials if treated as one sign.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -181,6 +201,14 @@
   "verification": [
    "none"
   ],
-  "notes": "The group on line 1 matches Karabacek’s printed example. The interpretation of the raised ring on line 4 remains uncertain."
+  "notes": "The 1894 groups map to lines 5, 8 and 11 of the reunited drawing. No confirmed plaintext. The measured document above covers the earlier lower section only. See NOTES.md for the expanded witness.",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "note": "Karabacek’s drawing of A.P. 24215 and 11016",
+    "date": "2026-12-12"
+   }
+  ]
  }
 }
