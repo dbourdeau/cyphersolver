@@ -22,9 +22,9 @@ Seven telegrams were added on 12 December 2026: 6244 (14 February; Poland, the G
 | [6246](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=26) | 05-02 | 1275 · ROSSIA 16695 | Georgy Chicherin → Maxim Litvinov | 32 of 93 |
 | [6607](https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=102) | 04-06 | 999, Copenhagen 483 · ROSSIA 44986 | Georgy Chicherin → Maxim Litvinov | 64 of 147 |
 | [6606](https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=101) | 04-06 | 1000, Copenhagen 484 · ROSSIA 45840 | Georgy Chicherin → Maxim Litvinov | 60 of 133 |
-| [6277](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=6) | 02-20 | 351 · ROSSIA 6486 | Georgy Chicherin → Maxim Litvinov | 67 of 130 |
+| [6277](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=6) | 02-20 | 351 · ROSSIA 6486 | Georgy Chicherin → Maxim Litvinov | 80 of 130 |
 
-In all, 912 of 1,896 cipher words are read (48.1%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603 and 6277, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected letters and words in both languages; an ellipsis marks unread text.
+In all, 925 of 1,896 cipher words are read (48.8%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603 and 6277, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected letters and words in both languages; an ellipsis marks unread text.
 
 ## Documents
 
@@ -109,7 +109,7 @@ For the December telegrams: 6276 and 6219 were read again from enlarged crops of
 - 6606, group 2 and malformed group 160 (p. 101) - read: zaiel and iejrie; checked: image, decode, transcription; the former admits zaiol and the latter drops j only for the fitted grid.
 - 6607, groups 24, 86, 87, 127, 146, 148, 149, 156 and 187 (p. 102) - read: as in the collation table; checked: image, decode, transcription; the last four e/c changes are less secure.
 
-- 6277, RVRAV, SKONV, SWOSL, UKIRJ AECEM, ANOOI and the group after SVNL (pp. 6–7, 21) - read: rvrav, skonv, svosl, ukirj aecem, anooi and ipiec for the working grid; checked: image, decode, transcription; the witness table preserves the overstrikes and the I/Y alternative.
+- 6277, RVRAV, SKONV, SWOSL, UKIRJ AECEM, ANOOI and the group after SVNL (pp. 6–7, 21) - read: rvrav, skonv, svosl, ukirj aecem, an?oi and ipiec for the working grid; checked: image, decode, transcription; the witness table preserves the overstrikes and the ANOOI/ANEOI alternative.
 
 ## Prior readings
 

@@ -292,28 +292,26 @@ def check_share(here, total_read, total_words):
 
 def check_reception(ident, folder, plain):
     if ident == '6277':
-        collated = rows(folder / 'witness_groups.tsv')
-        typed = [r['typed'] for r in collated if r['typed'] != '-']
-        manuscript = [r['manuscript'] for r in collated if r['manuscript'] != '-']
-        def originals(name):
-            return [token for line in (folder / name).read_text(encoding='utf-8').splitlines()
-                    for token in line.partition('#')[0].split()]
-        t = originals('typed_reception.txt')
-        t.remove('taifi')
-        t.remove('dchoms')
-        t.remove('na---')
-        t.remove('[przeszkody]')
-        t.remove('laaos')
-        assert t == typed
-        m = originals('manuscript_reception.txt')
-        assert m[:m.index('isches') + 1] == manuscript
-        assert ''.join(r['collated'] for r in collated) == stream(folder / 'ciphertext.txt')
-        assert ''.join(r['manuscript_slots'] for r in collated) == stream(folder / 'copy_b/ciphertext.txt')
-        shared = [(r['typed'], r['manuscript']) for r in collated[:-1] if '-' not in (r['typed'], r['manuscript'])]
+        blind = rows(folder / 'blind_witness_groups.tsv')
+        shared = [(r['typed'], r['manuscript']) for r in blind[:-1] if '-' not in (r['typed'], r['manuscript'])]
         comparable = [(a, b) for t, m in shared if len(t) == len(m) == 5 and '.' not in m
                       for a, b in zip(t, m) if a.isalpha() and b.isalpha()]
         assert (sum(a == b for a, b in comparable), len(comparable), len(shared)) == (454, 490, 104)
-        print('    6277: 454 of 490 comparable letters agree across 104 shared groups')
+        collated = rows(folder / 'witness_groups.tsv')
+        typed = ''.join(r['typed'] for r in collated)
+        manuscript = ''.join(r['manuscript'] for r in collated)
+        edition = ''.join(r['collated'] for r in collated)
+        assert len(collated) == 178 and len(typed) == len(manuscript) == len(edition) == 886
+        assert typed == stream(folder / 'ciphertext_typed.txt')
+        assert manuscript == stream(folder / 'copy_b/ciphertext.txt')
+        assert edition == stream(folder / 'ciphertext.txt')
+        overlaps = [(a, b) for a, b in zip(typed, manuscript) if '?' not in (a, b)]
+        assert (sum(a == b for a, b in overlaps), len(overlaps)) == (466, 511)
+        order = json.loads((folder.parent / 'keys.json').read_text(encoding='utf-8'))[ident]['readout_order_zero_based']
+        restored = ''.join(r['latin'] for r in rows(folder / 'alignment.tsv'))
+        assert sum(c not in (a, b) for c, a, b in zip(restored, dec_col(typed, order),
+                                                     dec_col(manuscript, order), strict=True)) == 67
+        print('    6277: blind review 454/490, later collation 466/511, edition repairs 67 cells')
         return
     if ident != '6243':
         return
