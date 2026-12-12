@@ -14,6 +14,78 @@
    ],
    "rows": [
     {
+     "target": "**Unnamed German (signs himself Fischer), Kain (Qaen) → the German consulate at Isfahan**, one cipher telegram in a 3 × 9 grid cipher (68 five-figure groups), National Archives of India, Cypher Confidential 1915, File 101/134 (Abhilekh Patal PR_000004052138), p. 68; lead 2470; contributed by Andrew Beling",
+     "date": "about 27 Jul 1915",
+     "landed": "12 Dec 2026",
+     "extent": "partial (18 of 27 words sure, 66.7%; 24 of 27 with the probable ones, 88.9%)",
+     "result": "**Key recovered from ciphertext-only**: a solver frozen in writing and time-stamped before the run found the 3 × 9 grid key from the 167 cells alone, after a first plan failed its own planted control; 12 of 12 plants recovered (98.8-100%); the target scored 11.0 sd above the best of 20 shuffles. Two cells (15, 18) were changed by reading after the run, so the words resting on them count as probable; the British copyist's two red-ink corrections, kept from the solver, turn ACHTZIF and VORGENUCKT into ACHTZIG and VORGERUCKT. Reportedly eighty Cossacks and two guns have advanced to Turbat; the writer is making enquiries; signed Fischer, Kain (the sender, the destination and the 80 Cossacks are in British telegrams of 1915, seen after the reading). Open: the opening words EDE and HAHHAH, ZWISCHAL, the name DJEFALSADEH, six probable words; the Russian partial decipherment of 1915 (gist only) was not used. No person has checked the reading against the image.",
+     "where": "[`targets/kain1915/`](targets/kain1915/) · [write-up](https://cyphersolver.com/kain1915.html)"
+    },
+    {
+     "target": "**Ali Fuad Pasha (Ali Fuat Cebesoy), Moscow → Ankara**, report on the talks with Chicherin and Stalin of 22–24 Feb 1921, five sheets of key B in Polish intercepts, CAW-WBH I.301.8.658 part 1 PDF pp. 29–38, 51–53, 66–74 and part 3 PDF pp. 63–69 (catalogue 7003, class C, kept open; four sheets not in the catalogue; contributed by Craig Vander Galien, PR #1978)",
+     "date": "25–31 Mar 1921 (Polish dockets); report of 22–24 Feb 1921",
+     "landed": "11 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: a homophonic letter cipher over the Ottoman alphabet in three-digit groups (42 groups for 33 letters and signs, four word dividers, no code words), found by annealing a letter-and-space model of Ottoman Turkish on the intercepts alone, then corrected by hand. Held-out sheet B-0327: 96.1% of its groups get the same letter as under the full key, score −2.88 per character against −4.12 (best −3.52) for 200 permutations; a second solver of another AI provider, inside the project and not independent, fitted without B-0330 and 7003 agrees at 426 of 434 shared positions of B-0330; the second reception 7003 of the same text matches B-0327 at 496 of 637 shared groups. `_validate.py` underdetermined (no Ottoman model in lang/). **Decoded, not read**: 154 of 463 cipher words decode with nothing supplied (33.3%), holes in most sentences, mostly one-digit reception errors in a single Polish copy; no reader of Ottoman Turkish has graded the texts. The report is printed in modernised Turkish in Cebesoy's *Moskova Hâtıraları* (1955), found after the key (five passages were compared with snippets; the first and third agree most closely); catalogue 7003 is Ottoman Turkish, not Russian. Open: reception errors, 94 groups lost to interference on B-0330, counts 1–1150, 1550–2400 and 4000–4300 not found.",
+     "where": "[`targets/alifuad1921/`](targets/alifuad1921/) · [write-up](https://cyphersolver.com/alifuad1921.html)"
+    },
+    {
+     "target": "**Adolf Joffe (Riga) → Georgy Chicherin (Moscow), for the People's Commissariat of Health (Semashko), no. 761, PEREKOP 1058**, CAW-WBH I.301.8.663 part 1, PDF p. 21 (catalogue item 6784, class C); transcription, column order and reading by Craig Vander Galien with AI tools, PR #1981",
+     "date": "4 Feb 1921",
+     "landed": "12 Dec 2026",
+     "extent": "partial (62 of 88 cipher words, 70.5%; every letter placed)",
+     "result": "**Key recovered from ciphertext-only**: a single columnar transposition of 26 columns (558 letters, 12 columns of 22 and 14 of 21), the order fitted with column-move annealing and a Russian letter model, no crib or outside key; z = 20.9 against 2,000 random orders, a second model's solver reached the same order from random starts (inside the project, not independent). Joffe asks whether the Health Commissariat will take on the peace delegation's doctor, Georgy Vladimirovich Frid (23 years of practice, once medical inspector of Kamchatka region, in the war head of the Trebizond evacuation point), and pay his relocation allowance. The 25 words that are not exact carry a letter garbled on the wire (29 letters; 12 are Morse pairs и/н, и/м, о/с; the wire has no ц, э, ъ, ё). Open: those words (another witness needed), four cells the scan leaves ambiguous, one doubtful а. No earlier reading found; DVP vol. III and the Soviet file copy unchecked.",
+     "where": "[`targets/perekop1921/`](targets/perekop1921/) · [write-up](https://cyphersolver.com/perekop1921.html)"
+    },
+    {
+     "target": "**Georgy Chicherin (Moscow) → Maxim Litvinov (Copenhagen)**, radio dispatch no. 1586, indicator 42300, CAW-WBH I.301.8.653/2, PDF p. 77 (typed relay p. 74) (catalogue 6240, removed; contributed by Craig Vander Galien, PR #2005)",
+     "date": "16 Dec 1919",
+     "landed": "12 Dec 2026",
+     "extent": "partial (38 of 50 cipher words as received, 76%; 12 corrected, none unread)",
+     "result": "**Key recovered from the ciphertext alone**: single columnar transposition of Russian in Latin letters, indicator 42300, width 20 (300 cells), searched without any plaintext with a Russian language model; z 13.75 against 2,000 random orders, above the best of 190 single swaps; groups of page 77 compared with the scan. A note for Milanova asking her to press for the exchange of prisoners, Fainberg's letter to his wife and his boots (size 38), stationery and sealing wax, signed Ioehel. Open: 12 words corrected by one letter each (the handwritten group VATAS involves four) and the signatory; both need a second reception or the sending copy.",
+     "where": "[`targets/chicherin1919no1586/`](targets/chicherin1919no1586/) · [write-up](https://cyphersolver.com/chicherin1919no1586.html)"
+    },
+    {
+     "target": "**Georgy Chicherin (Moscow) → Maxim Litvinov (Copenhagen)**, radio dispatch no. 1499, indicator 22550, CAW-WBH I.301.8.653/2, PDF p. 63–64 (catalogue 6238, removed; contributed by Craig Vander Galien, PR #2006)",
+     "date": "7 Dec 1919",
+     "landed": "12 Dec 2026",
+     "extent": "partial (53 of 89 cipher words as received, 59.6%; 28 corrected, 8 unread)",
+     "result": "**Key recovered from the ciphertext alone**: single columnar transposition of Russian in Latin letters, indicator 22550, width 22 (550 cells), searched without any plaintext with a Russian language model; z 16.45 against 2,000 random orders, above the best of 231 single swaps; page 63 compared with the scan. A decree restricting the export of art and antiquities, Glazenap at Narva, a proposal to move the talks, the British consul at Reval forwarding radio messages. Open: 8 unread words and 28 corrected words, all needing a second copy of the message (another reception, the Soviet file copy, or TNA HW 12, unchecked).",
+     "where": "[`targets/chicherin1919no1499/`](targets/chicherin1919no1499/) · [write-up](https://cyphersolver.com/chicherin1919no1499.html)"
+    },
+    {
+     "target": "**Unidentified sender (Berlin) → H. Johannessohn (Berlin)**, picture postcard with eleven lines of cipher, Tobias Schrödel collection, HCPortal cryptogram 903 (catalogue 5308, class C, removed; contributed by Craig Vander Galien, PR #2025; not checked on DECODE, which needs a login)",
+     "date": "29 Nov 1902",
+     "landed": "12 Dec 2026",
+     "extent": "partial (26 of 41 cipher words with nothing supplied, 63.4%; 163 of 181 symbols)",
+     "result": "**Key recovered from the ciphertext alone, partial**: a hand-drawn German symbol alphabet, a first key inferred from the cipher rows and compared with a ciphertext-only annealing search; frozen, it predicted 7 of 12 words on the reserved last three lines (a local test, freeze not registered). The b/t and d/u symbols are not separated (t read b in 6 of 16 places, d read u in 3 of 9). Letter-model test z 7.3 against random keys (shuffled refits only 6). \"Tell me, are you still alive? … no word about my Wannsee card … I meet my sweetheart this evening … how is your wife?\" Earlier: Tomáš Pavuk (JOPPA5), draft transcription only, no key. Open: the opening nickname, the time, the last two groups, the b/t and d/u symbols, three words; no person has collated the symbols against the card.",
+     "where": "[`targets/berlinpostcard1902/`](targets/berlinpostcard1902/) · [write-up](https://cyphersolver.com/berlinpostcard1902.html)"
+    },
+    {
+     "target": "**Unidentified sender (Tittling) → Fräulein Cenzi (Passau)**, picture postcard \"Gruss aus Tittling\" (Josef Machhaus) with a pencil message, Dreiburgenland-Tittling local-history collection (catalogue 7263, class C, removed; contributed by Craig Vander Galien, PR #1975; not on DECODE)",
+     "date": "1 Oct 1902",
+     "landed": "12 Dec 2026",
+     "extent": "partial (29 of 34 cipher words with nothing supplied, 85.3%; 32 of 34 on the second listed reading of three a/o signs)",
+     "result": "**Key recovered from the ciphertext alone**: five reciprocal swaps, a-m, e-l, i-f, o-s, u-h, every other letter as itself. The first key came from a crib on the printed place name (*Tittling*); an exhaustive fit of all 2,441,880 keys of the family on the lower half of each of two blind transcriptions, without the crib, returns the same key (rank 1); frozen, it reads 8 of 19 and 6 of 20 words of the upper half (0 and 4 of 1,000 random keys reach that), though the second is weak on its own. Letter-model test z 9.2. If the printed place name counts as adjacent plaintext the label would be \"adjacent plaintext\". \"Arrived safely in Tittling at one in the afternoon … the best greetings … I'll be back. God keep you.\" No earlier reading found; printed local history not searched. Open: [Uhr] supplied from context, one unread word, three a/o signs, initials; no person has checked the signs against the image.",
+     "where": "[`targets/tittling1902/`](targets/tittling1902/) · [write-up](https://cyphersolver.com/tittling1902.html)"
+    },
+    {
+     "target": "**Unidentified writer \"Adolf\" (Backnang) → Fräulein Pauline Dieterich (Hausen, post office Fornsbach)**, picture postcard with a cipher message, Museumsstiftung Post und Telekommunikation, Frankfurt am Main, inv. 4.2019.869 (catalogue 5463, class C, removed; contributed by Craig Vander Galien, PR #1980; not on DECODE)",
+     "date": "22 Oct 1914",
+     "landed": "12 Dec 2026",
+     "extent": "complete (23 of 25 cipher words with nothing supplied; 2 with a supplied letter)",
+     "result": "**Key recovered from the ciphertext alone**: a partial substitution, the digits 1-5 for a e i o u and 6 7 8 9 0 for l n m r s, every other letter in Kurrent in clear; found from the repeated *komme* and from *Ludwigsburg*, complete after two lines and unchanged on the other seven. Replay: 25 of 25 words and 72 of 72 digits. Word-list control: 87 of 114 letters inside German words against a mean of 26.1 for 2,000 permuted keys (best 59). \"I am going to Ludwigsburg today and am coming this evening on the nine o'clock train. You come here, and be sure to.\" No earlier reading of this card found; the museum has solved a sibling card (inv. 4.2019.873) with a different key. Open: the overwritten Ku[ß] and the cut-off last sign of un[d]; no person has checked the signs against the image (an AI review of the PR did).",
+     "where": "[`targets/backnang1914/`](targets/backnang1914/) · [write-up](https://cyphersolver.com/backnang1914.html)"
+    },
+    {
+     "target": "**Sir John A. Macdonald → Sir Adolphe Caron (Quebec)**, press copy of a Slater-coded telegram, probably 21 July 1890, LAC MG 26 A vol. 530, letterbook 27, e008465999 (new lead near catalogue 5299; not a catalogue entry); contributed by Craig Vander Galien, PR #1984",
+     "date": "21(?) July 1890",
+     "landed": "11 Dec 2026",
+     "extent": "partial (9 of 11 cipher words, 81.8%; short-text floor)",
+     "result": "**Key recovered from ciphertext-only**: Slater's Telegraphic Code (London, 1888) with the private number 1021, found by trying all 25,000 additives on the seven code words read before any key (1021 first among 18,303 scorable offsets, 21.51 against 16.14; 300 random draws reach 19.79 at most), then recognised as 1000 plus the day, the rule of Macdonald's Caron wires of 2 Jan and 13 Feb 1891 (Brown's list, sheet rows not rechecked here) and Colville wires of July 1889. Read: subject will be submitted to Parliament next session; you can [say] election of [opponent] will not improve chance of success. Open: two doubtful code words, the subject and the election, the day (21 probable).",
+     "where": "[`targets/macdonald1890_caron/`](targets/macdonald1890_caron/) · [write-up](https://cyphersolver.com/macdonald1890_caron.html)"
+    },
+    {
      "target": "**Anonymous advertiser → Linette**, personal notice in Le Figaro, Paris, 10 Oct 1882, Gallica cb34355551z/date18821010, Müller crop 18821010-LINETTE.jpg (catalogue item 5746; contributed by Craig Vander Galien, PR #1869)",
      "date": "10 Oct 1882",
      "landed": "11 Dec 2026",
@@ -1884,6 +1956,14 @@
    ],
    "rows": [
     {
+     "target": "**Unidentified writer → Anny Kurz (Bad Gastein)**, Vienna picture postcard with a mixed clear and cipher message, private collection, Willhaben listing 1255220151 (P. Ledermann, Wien I, 20059; catalogue 7265, removed; contributed by Craig Vander Galien, PR #2026; not checked on DECODE, which needs a login)",
+     "date": "8 Oct 1908",
+     "landed": "12 Dec 2026",
+     "extent": "partial (17 of 21 cipher words with nothing supplied, 81.0%; 98 of 104 symbols)",
+     "result": "**Key recovered based on adjacent plaintext**: clear Kurrent words beside the cipher runs gave cribs (14 words trained); a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept). Frozen, it gave 3 of 5 words on the reserved last groups (local test, freeze not registered); letter-model test z 6.1 (shuffled-refit z 3.5, 6 refits; a search from random keys reached only -2.80 against the reading's -2.31). \"Hopefully I will get an answer soon. I did not know you were also so stubborn. I thought only Klara was. Did I offend you again in my last letter? Please do not be cross about this card.\" Doubt: the clear word of the first sentence is transcribed *sehr?* and read *[hier?]*; anders, ich and sein carry marked repairs. Open: the opening, the repairs, the signature; no person has collated the symbols against the card.",
+     "where": "[`targets/badgasteinpostcard1908/`](targets/badgasteinpostcard1908/) · [write-up](https://cyphersolver.com/badgasteinpostcard1908.html)"
+    },
+    {
      "target": "**Four Series G radiograms, Ukraine 1922** (Shklyar → Degtyarev 4 Feb; Kyiv loss report UKR → RAK 27 Jan; Red Cossack corps order via Lwów, Feb; RAT station fragment), CAW-WBH NDWP Division II, I.301.8.654 part 6, PDF pp. 71–74, 81–82, 106–110, 120 (catalogue 6959, 6960, 6962, 6963); contributed by Craig Vander Galien, PRs #1868 and #1891",
      "date": "27 Jan – Feb 1922",
      "landed": "10 Dec 2026",
@@ -3563,6 +3643,38 @@
    ],
    "rows": [
     {
+     "target": "**Two Soviet TRUD field radiograms, 12th Army staff (OVU) → 8 NQ, 3 GA, 8 DA, no. 91, and 1st Cavalry Army staff (PRIMA) → KWINTA, no. 90 part 1**, CAW-WBH I.301.8.667 parts 1 and 2 (catalogue items 6957 and 6965); transcriptions, table and readings by Craig Vander Galien with AI tools, PR #1979",
+     "date": "30 Jun 1920; 3 Jul 1920",
+     "landed": "12 Dec 2026",
+     "extent": "partial (34 of 49 cipher words, 69.4%: 21 of 25 and 13 of 24)",
+     "result": "**Deciphered with a key matched from external sources**: a digit-pair table (37 pairs from the Polish cipher office's pencil gloss on another TRUD message, no. 6986; one value corrected, nine added from contexts), applied with every written number lowered by one (shift 99, fixed with the gloss table alone: gain 39.2 and 32.1 bits against 5.4 and 3.2 at the best other shift; 1,000 pair shuffles all negative). 6957: report the returns of trophies for 1-30 June by 12 o'clock on 1 July, signed Sedachev and Krauklis; 6965: a unit has occupied Gorodishche, Andruseev and Sinev, with Goshcha, Simonovo and contact with the 44th Rifle Division. Nowik (2004) quotes in Polish the 12th Army order that 6957 carries and passages of the 3 July operational report that match 6965 (found after the readings). Open: pairs with no table value, three groups not received, part 2 of radiogram 90.",
+     "where": "[`targets/trud1920/`](targets/trud1920/) · [write-up](https://cyphersolver.com/trud1920.html)"
+    },
+    {
+     "target": "**Sir John A. Macdonald → W. B. Scarth (Winnipeg)**, press copy of a Slater-coded telegram, 7 Feb 1891, LAC MG 26 A letterbook, e008466370 (not a catalogue entry); contributed by Craig Vander Galien, PR #1996",
+     "date": "7 Feb 1891",
+     "landed": "11 Dec 2026",
+     "extent": "partial (4 of 6 cipher words, 66.7%; short-text floor)",
+     "result": "**Read after matching with key from external sources**: Slater's Telegraphic Code (London, 1888) with the private number -3449, Matthew Brown's rule for Scarth (his wires of 4 Feb 1888, 25 Jun 1890 and 13 Dec 1890 at -3452, -3431, -3443, each -3456 + day). Your letter [third] received only today. Sir Donald has consented to run for West Montreal. Can't [advise] you to risk present [position]. Open: two doubtful code words (syncope, looseness) and one overmarked clear word.",
+     "where": "[`targets/macdonald1891_scarth/`](targets/macdonald1891_scarth/) · [write-up](https://cyphersolver.com/macdonald1891_scarth.html)"
+    },
+    {
+     "target": "**Sir John A. Macdonald → W. C. Van Horne (Montreal)**, press copy of a Slater-coded telegram, 2 Feb 1891, LAC MG 26 A letterbook, e008466347 (not a catalogue entry); contributed by Craig Vander Galien, PR #1997",
+     "date": "2 Feb 1891",
+     "landed": "11 Dec 2026",
+     "extent": "partial (9 of 10 cipher words, 90.0%; short-text floor)",
+     "result": "**Read after matching with key from external sources**: Slater's Telegraphic Code (London, 1888) with the private number -1002, Matthew Brown's published rule for Van Horne (-1000 minus the day; his wires of 4 and 12 Feb give -1004 and -1012). Private. Parliament dissolved. Nominations twenty sixth February, polling fifth March. Wire Free Press not to commit [paper] against Government. Sir Donald may be candidate. Open: one faint code word (nape = [paper]).",
+     "where": "[`targets/macdonald1891_vanhorne/`](targets/macdonald1891_vanhorne/) · [write-up](https://cyphersolver.com/macdonald1891_vanhorne.html)"
+    },
+    {
+     "target": "**Sir John A. Macdonald → Sir Charles Tupper (London)**, press copy of a Slater-coded cable, 22 Jan 1891, LAC MG 26 A letterbook, e008466328 (not a catalogue entry); contributed by Craig Vander Galien, PR #1995",
+     "date": "22 Jan 1891",
+     "landed": "11 Dec 2026",
+     "extent": "complete (16 of 16 cipher words)",
+     "result": "**Read after matching with key from external sources**: Slater's Telegraphic Code (London, 1888) with the private number 1256, Matthew Brown's published rule for Tupper (1234 + day) applied to 22 January; the output is continuous English. Statement untrue. Blaine made verbal unofficial statement of his desire to encourage trade with Canada; this made basis of offer to negotiate through Imperial Government; Governor now applying for permission to publish. Brown's sheet has no Tupper wire of this date. Open: nothing in the cipher words; first word (Wax = This) rests on the dated key and sense.",
+     "where": "[`targets/macdonald1891_tupper/`](targets/macdonald1891_tupper/) · [write-up](https://cyphersolver.com/macdonald1891_tupper.html)"
+    },
+    {
      "target": "**Anonymous advertiser → an unnamed beloved**, two personal notices in Le Figaro, Paris, 21 Aug 1887 and 12 Sep 1887, Gallica cb34355551z/date18870821 and date18870912, Müller crops 18870821.jpg and 18870912.jpg (catalogue items 5953, 5955; contributed by Craig Vander Galien, PR #1869)",
      "date": "21 Aug 1887; 12 Sep 1887",
      "landed": "11 Dec 2026",
@@ -4145,6 +4257,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Adriaan Paets (Madrid) → Gaspar Fagel**, three unglossed numeric cipher letters, Nationaal Archief 3.01.18 inv. 385 scans 0073R–0076R, 0081R–0087L and 0143R–0147R (catalogue 4334, 4335, 4338, class B; contributed by Craig Vander Galien, PR #1972)",
+     "date": "21 Jun 1673; 17 Jan 1674; 5 Dec 1674",
+     "landed": "11 Dec 2026",
+     "extent": "complete (1,569 of 1,622 cipher words, 0.967: 398 of 408, 885 of 920 and 286 of 294)",
+     "result": "**Deciphered with Paets's published key; 1,569 of 1,622 cipher words read (0.967).** minimumnz's five letter tables and 29 code values applied unchanged, and nine code values added from clerks' glosses on other letters of the volume; three letters, each above 0.95 (408 words, 10 holes; 920, 35; 294, 8). The 21 June 1673 decryption was frozen and tested against the clerk's decipherment on a second copy of the same letter (261 and 263 of 284 words found; shifted, swapped or shuffled tables at most 18); controls with the published tables score 175 of 236, 325 of 512 and 131 of 173 words against none with shifted or swapped tables. Paets cannot see Spain entering the war alone unless France attacks it directly, the ratifications and the secret convention, the Messina rebellion and the great offices of the King's household. Open: nine codes without a gloss (14 words), 35 slips of the encipherer and 4 lost digits. Transcription and reading by Craig Vander Galien with AI sessions (pull request #1972); no person has checked the digits against the images; the held-out and control scripts are not in the folder.",
+     "where": "[`targets/paets1673_1674/`](targets/paets1673_1674/) · [write-up](https://cyphersolver.com/paets1673-1674.html)"
+    },
+    {
+     "target": "**Luis Cabrera (Mexico City) → Juan N. Amador, Under-Secretary of Foreign Relations (Ciudad Juárez)**, telegram no. 623, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 79, fols. 82–89 (UNM item 505, PDF pp. 82–89; catalogue 5782); reciprocal letter substitution; contributed by Craig Vander Galien, PR #1959, with the key of akmathes, PR #1893",
+     "date": "8 May 1916",
+     "landed": "11 Dec 2026",
+     "extent": "partial (168 of 229 cipher words, 73.4%)",
+     "result": "**Read with known key**: the 24-letter reciprocal key that akmathes (Allen Matheson) recovered from the typed telegram 5765 in PR #1893, plus the pair j/k added here by reciprocal closure (jefe, mensaje); tested on image-only transcriptions that played no part in the key's recovery (z 18.7 and 18.1 against random reciprocal keys). Cabrera tells Amador to keep the new incident apart from the earlier negotiations, to cut the memorandum to its concrete points, to put all responsibility on the First Chief, and says that the clause on the American withdrawal, made live by Boquillas, is why Carranza rejected the memorandum. Open: 61 cipher words with a replaced, supplied or left-out letter (44 signs illegible, 30 slips, 4 missing letters); no person has compared the transcription with the scans.",
+     "where": "[`targets/cabrera1916/`](targets/cabrera1916/) · [write-up](https://cyphersolver.com/cabrera1916.html)"
+    },
     {
      "target": "**\"Pepouš\" (sender not otherwise identified) → Anna Tichá, teacher at Žirovnice near Počátky**, picture postcard pc_hcp_245, HCPortal cryptographic postcard collection, record 1564 (catalogue 5462, class B, removed; contributed by Craig Vander Galien, PR #1863; not on DECODE)",
      "date": "28 Feb 1903",
@@ -5464,6 +5592,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Jean-Guillaume Hyde de Neuville (Washington) → Guillemin, consul (New Orleans)**, dispatch with one coded passage of 169 code groups, France, Archives diplomatiques, 340PO/A/144, ff. 81v and 85r, with the contemporary working decipherment on f. 86r (catalogue 6155, removed; contributed by Craig Vander Galien, PR #2011)",
+     "date": "26 Jan 1820",
+     "landed": "12 Dec 2026",
+     "extent": "partial (90 of 114 cipher words, 78.9%)",
+     "result": "**Read from the existing decipherment**: the undated working decipherment on f. 86r (unidentified hand) matched to the numbers; a working key (153 of the 169 numbers valued) recovered from the adjacent plaintext (the clear words of f. 81v, *tiendra* on f. 85r and the pencil glosses of 22 Dec 1817, 23 Mar 1818 and 9 Sep 1819). Hyde asks whether the consul's lawyer could suggest, as his own idea, that Spain give a territory between Louisiana and Mexico to a European power, and whether France would still refuse advantages that could offend the United States if denied a right she thought beyond dispute. Key replay 93 of 104 words, 150 of 153 units, every difference marked; the project's statistical test is underdetermined (a key refitted to shuffled groups scores as well) and the reading verdict is not established; the transcription is by AI models and no person has checked the signs. No earlier printed reading found (memoirs II and III not checked). Open: the opening 126, the place names, the turn at the page change, endings on f. 85r, and the last five groups (24 of 114 cipher words).",
+     "where": "[`targets/hyde1818/`](targets/hyde1818/) · [write-up](https://cyphersolver.com/hyde1818.html)"
+    },
     {
      "target": "**Thirteen telegrams to the Department of State, Havana, Madrid, Kingston, St Thomas → Washington**, Red Code of 1876, NARA RG 59 despatches (T20 rolls 127, 131, 132; M31 roll 124; T31 roll 35; M76 roll 21), codebook NARA T1171 roll 1; not in the catalogue or leads; found and contributed by Andrew Beling (ajbeling), PR #1930",
      "date": "13 Nov 1896 – 24 Apr 1898",
