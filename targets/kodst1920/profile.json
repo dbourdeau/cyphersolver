@@ -3394,6 +3394,72 @@
     "corrections": 0,
     "notes": "Two independent model transcriptions (consensus), with the lab's re-readings of single groups noted in the sheet file; the groups were compared with the scan in the cross-provider review by OpenAI GPT-6.2 Sol (Codex). Lower-case o typed for zero is written 0."
    }
+  },
+  {
+   "id": "6376",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 1 (disp. 44823), catalogue 6376",
+   "date": "2 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Constantinople",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 31,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6376_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=1",
+    "image_quality": "good",
+    "corrections": 2,
+    "notes": "Two independent model transcriptions (consensus), with the lab's re-readings of single groups noted in the sheet file; the groups were compared with the scan in the cross-provider review by OpenAI GPT-6.2 Sol (Codex). Lower-case o typed for zero is written 0."
+   }
+  },
+  {
+   "id": "6753",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.652 part 1, PDF p. 118 (Ew/4 3240/II), catalogue 6753",
+   "date": "23 Jan 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Bucharest",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No draft or decipherment found: the drafts of I.301.8.629, 630 and 647 were searched by register number, and the sheet carries no gloss. Read with the recovered key alone."
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6753_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf#page=118",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two independent model transcriptions (consensus), with the lab's re-readings of single groups noted in the sheet file; the groups were compared with the scan in the cross-provider review by OpenAI GPT-6.2 Sol (Codex). Lower-case o typed for zero is written 0."
+   }
   }
  ],
  "system": {
@@ -3408,7 +3474,7 @@
    "width": "4-5",
    "separation": "spaces"
   },
-  "distinct_symbols": 1832,
+  "distinct_symbols": 1849,
   "diacritics": {
    "used": false
   },
@@ -3417,14 +3483,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 1259,
+   "entries": 1268,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "titles"
    ],
-   "unread_groups": 674
+   "unread_groups": 685
   },
   "nulls": {
    "present": true
@@ -3432,7 +3498,7 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "No copy of the code book Kod St I or of the cipher tables St I-XL is known; the values here come from plaintexts (see NOTES.md). The same code is used in the 299 stripped telegrams of CAW I.301.8.640 (June-December 1920).",
-  "notes": "1832 distinct frame units, including 573 without a value (5368 numbered code units in the decryption files, 674 of them on a unit without a value). Sheets 6258, 6305, 6309, 6311, 6358, 6367, 6369, 6370, 6375, 6378, 6381, 6388, 6391, 6394, 6396, 6402, 6405, 6408, 6410, 6419, 6444, 6559, 6579, 6655, 6659, 6662, 6678 transmit five-digit groups. Remove the indicator and regroup into fours. Terminal digits short of a unit are retained as unresolved tails: 6258 (three digits, 614); 6408 (three digits, 294); 6367 (one digit, 4); 6410 (one digit, 5); 6444 (three digits, 274); 6369 (two digits, 96); 6375 (two digits, 10); 6579 (one digit, 5); 6402 (two digits, 60); 6659 (two digits, 38). The other sheets use fours. The frame is an unknown relabelling of the code book digits."
+  "notes": "1849 distinct frame units, including 581 without a value (5473 numbered code units in the decryption files, 685 of them on a unit without a value). Sheets 6258, 6305, 6309, 6311, 6358, 6367, 6369, 6370, 6375, 6376, 6378, 6381, 6388, 6391, 6394, 6396, 6402, 6405, 6408, 6410, 6419, 6444, 6559, 6579, 6655, 6659, 6662, 6678 transmit five-digit groups. Remove the indicator and regroup into fours. Terminal digits short of a unit are retained as unresolved tails: 6258 (three digits, 614); 6408 (three digits, 294); 6367 (one digit, 4); 6410 (one digit, 5); 6444 (three digits, 274); 6369 (two digits, 96); 6375 (two digits, 10); 6579 (one digit, 5); 6402 (two digits, 60); 6659 (two digits, 38); 6376 (two digits, 62). The other sheets use fours. The frame is an unknown relabelling of the code book digits."
  },
  "conditions": {
   "prior_solution": {
@@ -3655,7 +3721,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 5,368 complete units. 674 are open or unresolved. The remaining 4,694 tokens give -2.515 per letter. Refitting shuffled text reaches -2.413. Verdict underdetermined.",
+   "what": "The whole key was tested on all 5,473 complete units. 685 are open or unresolved. The remaining 4,788 tokens give -2.514 per letter. Refitting shuffled text reaches -2.418. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -3664,45 +3730,45 @@
    "date": "2026-12-11",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 4694,
-   "types": 1259,
-   "tokens_per_type": 3.73,
-   "score": -2.515,
+   "tokens": 4788,
+   "types": 1268,
+   "tokens_per_type": 3.78,
+   "score": -2.514,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.979,
-     "sd": 0.035,
-     "max": -2.89,
-     "z": 13.4,
+     "mean": -2.976,
+     "sd": 0.033,
+     "max": -2.88,
+     "z": 13.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
      "mean": -2.426,
-     "sd": 0.01,
-     "max": -2.413,
-     "z": -9.2,
+     "sd": 0.007,
+     "max": -2.418,
+     "z": -11.9,
      "p": 1.0
     }
    },
-   "power": -2.389,
+   "power": -2.394,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.515. Polyphony 0.0. The test left out 674 unread units. Refitting from random keys on the actual text reached -2.389."
+   "notes": "Claimed per-occurrence score -2.514. Polyphony 0.0. The test left out 685 unread units. Refitting from random keys on the actual text reached -2.394."
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Ninety-four have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024, 7033, 7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830, 6831, 6309, 6358, 6369, 6370, 6375, 6381, 6391, 6480, 6493, 6496, 6505, 6510, 6579, 6789, 6802, 6809, 6849, 7032, 6733, 6739, 6745, 6750, 6752, 6754, 6835, 6846, 6851, 6402, 6449, 6511, 6551, 6560, 6573, 6659, 6725, 6749, 6796, 6798, 6799, 6800, 6844, 7005, 7013, 7022, 7058 and 7166); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values. Rows added with the telegrams of 11-12 December take the value of the lab's table of record, as NOTES.md (Grades and brackets) describes; values given after the review of those texts are grade C, except the phase-4 decisions (grade B). Phase-5 decisions (VALUE_CONFLICTS section 10) are taken at grade B where every use in these texts passes the strict check; 4531, 3198, 8574 and 8236 are not taken.",
-  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). One hundred and two of one hundred and three substitutions pass the fit rule. 6841 remains provisional. The sixty-five frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
+  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). Ninety-six have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024, 7033, 7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830, 6831, 6309, 6358, 6369, 6370, 6375, 6381, 6391, 6480, 6493, 6496, 6505, 6510, 6579, 6789, 6802, 6809, 6849, 7032, 6733, 6739, 6745, 6750, 6752, 6754, 6835, 6846, 6851, 6402, 6449, 6511, 6551, 6560, 6573, 6659, 6725, 6749, 6796, 6798, 6799, 6800, 6844, 7005, 7013, 7022, 7058, 7166, 6376 and 6753); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values. Rows added with the telegrams of 11-12 December take the value of the lab's table of record, as NOTES.md (Grades and brackets) describes; values given after the review of those texts are grade C, except the phase-4 decisions (grade B). Phase-5 decisions (VALUE_CONFLICTS section 10) are taken at grade B where every use in these texts passes the strict check; 4531, 3198, 8574 and 8236 are not taken.",
+  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). One hundred and four of one hundred and five substitutions pass the fit rule. 6841 remains provisional. The sixty-six frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.532,
+  "fraction_read": 0.534,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 1578 of 2965 cipher words read, 1387 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 1612 of 3020 cipher words read, 1408 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -3720,7 +3786,7 @@
     "who": "bourdeau",
     "role": "new cipher",
     "date": "2026-12-08",
-    "note": "Catalogue 6258, 6305, 6309, 6311, 6358, 6367, 6369, 6370, 6375, 6378, 6381, 6388, 6391, 6394, 6396, 6402, 6405, 6408, 6410, 6419, 6434, 6435, 6444, 6449, 6478, 6480, 6481, 6488, 6493, 6494, 6496, 6497, 6505, 6510, 6511, 6551, 6553, 6559, 6560, 6573, 6579, 6588, 6655, 6659, 6662, 6678, 6725, 6730, 6731, 6732, 6733, 6736, 6739, 6742, 6744, 6745, 6747, 6749, 6750, 6752, 6754, 6756, 6789, 6795, 6796, 6798, 6799, 6800, 6802, 6806, 6807, 6808, 6809, 6830, 6831, 6835, 6841, 6843, 6844, 6846, 6849, 6850, 6851, 7005, 7013, 7020, 7021, 7022, 7024, 7032, 7033, 7034, 7035, 7037, 7039, 7057, 7058, 7160, 7161, 7166, 7168, 7169 and 7172 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
+    "note": "Catalogue 6258, 6305, 6309, 6311, 6358, 6367, 6369, 6370, 6375, 6376, 6378, 6381, 6388, 6391, 6394, 6396, 6402, 6405, 6408, 6410, 6419, 6434, 6435, 6444, 6449, 6478, 6480, 6481, 6488, 6493, 6494, 6496, 6497, 6505, 6510, 6511, 6551, 6553, 6559, 6560, 6573, 6579, 6588, 6655, 6659, 6662, 6678, 6725, 6730, 6731, 6732, 6733, 6736, 6739, 6742, 6744, 6745, 6747, 6749, 6750, 6752, 6753, 6754, 6756, 6789, 6795, 6796, 6798, 6799, 6800, 6802, 6806, 6807, 6808, 6809, 6830, 6831, 6835, 6841, 6843, 6844, 6846, 6849, 6850, 6851, 7005, 7013, 7020, 7021, 7022, 7024, 7032, 7033, 7034, 7035, 7037, 7039, 7057, 7058, 7160, 7161, 7166, 7168, 7169 and 7172 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
    },
    {
     "who": "caw-wbh",
@@ -5504,6 +5570,40 @@
     "holes": 13,
     "read_share": 0.717,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The wording now distinguishes radio transmission of the main news from details by report.\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6376",
+    "label": "6376 · disp. 44823 · Warsaw → Constantinople, 2 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6376_sheet.txt"
+    ],
+    "decryption": "texts/6376_decryption.txt",
+    "reading": "texts/6376_reading.md",
+    "translation": "texts/6376_translation.md",
+    "summary": "In reply to no. […]3 of 20 September. The arrival in Poland of General [Shk…] and of the officers [brought?] by him from [Constantinople?] is not desired No draft; read with the recovered key alone.",
+    "cipher_words": 19,
+    "holes": 5,
+    "read_share": 0.737,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (main lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The reply now reads 20 September, with the Constantinople conjecture and its table grades distinguished.\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6753",
+    "label": "6753 · Ew/4 3240/II · Warsaw → Bucharest, 23 Jan 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6753_sheet.txt"
+    ],
+    "decryption": "texts/6753_decryption.txt",
+    "reading": "texts/6753_reading.md",
+    "translation": "texts/6753_translation.md",
+    "summary": "In reply to [your] report of 14/1 1920 in […] of the [departure] of a Romanian liaison officer to […], to […] [further] and the character of [the same], after which instructions will be sent; at present the [liaison] officer [at] […] is [Major] Cont[…]ine[sc]u. O jego wy[…] […] […] wiadomości (information about his wy[…], with the object incomplete). No draft; read with the recovered key alone.",
+    "cipher_words": 36,
+    "holes": 16,
+    "read_share": 0.556,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: Both liaison-officer references replay, and the received strip now anchors the January transmission date.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    }
   ],
   "key_file": [
@@ -6145,6 +6245,16 @@
     "item": "6752 Przesła[ć], […], […j], […]jący, […]ut, [w], [Wie]dniu, [którym], [tamtejszy], [10], [19]20",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0902, 3938, 4142, 4617, 5497, 7017, 9179, 9657; grade C here: 2265 (szy), 3779 (j), 6642 (10), 7045 (tamt), 9659 (j), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […j], [w], [którym], [tamtejszy], [10]."
+   },
+   {
+    "item": "6376 […]3, Polsk[i], [Szk…], […]n[ch], [Konstantynopol?]a",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 1330, 5514, 9390; grade C here: 2215 (ch), 9515 (szk). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Szk…], […ch], […]n[ch]."
+   },
+   {
+    "item": "6753 [tamtejszy], […], [wyjazd]u, […]ić, dale[cel], [tegoż], wysłan[e], [łącznikowym], [w], [major], Cont[…]ine[sc]u, wy[…]",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0528, 0768, 1681, 2251, 7193, 7703, 8191; grade C here: 0555 (m), 1190 (major), 2265 (szy), 7045 (tamt), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamtejszy], [dale…], [tegoż], [łącznikowym], [major], dale[cel]."
    }
   ]
  }
