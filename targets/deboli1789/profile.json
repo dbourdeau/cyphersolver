@@ -630,6 +630,15 @@
    "kind": "verification",
    "what": "Marked the unmarked departures of the 25 March worded reading (reading/c024_1789-03-25.txt): 18 words with [ ] round letters the key's main value does not give (WKMc[i] x7, Rossy[i] x2, list[u], ie[st], sie[bie], [od]prawi[e], pow[ie]dzieć, przys[zł]o, [na], woyn[y], życ[z]y); 'Hetman' and 'że się' (letters left out) named in the header, not marked; no letter changed. The twelve clear/*.txt files got a header line saying they are the archive's clear copies and not the output of the key. Audit script for c024: 11 of 157 words depart. v2_score hole rate 0.063 before, 0.159 after; read_share not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1925 (ajbeling): AI agents compared k. 77r lines 1-5 of c024 (66 of 288 groups) with the image, read blind; agree after 90b (line 1) and 413 (line 3) were settled on enlargement, both already as in the transcription header and lines; the marked doubts (2407?, 1908?, small c over 1559) seen the same. No text, key or count change; credit only; no person checked the images.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -853,6 +862,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "clear texts of 103 despatches in AGAD ZbPop 419 and 417 (fair copies or the cabinet's decipherments, 1789-90)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. First five lines of the cipher addition of 25 March 1789 (k. 77r, AGAD album 17 image 0094; 66 of 288 groups): one AI agent transcribed blind and deciphered with key_pass.tsv, a second looked again at two places; agrees after two places (90b, 413) settled on enlargement",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1925"
    }
   ],
   "validation": {

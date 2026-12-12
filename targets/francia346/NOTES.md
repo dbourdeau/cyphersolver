@@ -143,6 +143,11 @@ each code with the word the clerk has at that place. He reproduces no image.
   pace"). 317 stays open (blotted in the decipherment).
 - 445: the 1632 reading "tanto" (`key.tsv`, from the R75/R84 readings of `targets/ceva1632`) is contradicted twice. That
   ceva1632 reading needs a re-check (lead, not done here).
+  Answer to his question "where did you get *così* for 445?" (issue #1650, 11 Dec 2026): from him, not from us. *Così* is his own reported
+  value (round 34 comment, three places: R5655 "così sant'opera", R5646 "così grosso", R5633 "se così giudicassero"; his file 6); no one here derived
+  it. `key.tsv` row 445 says *tanto*, from `targets/ceva1632` R75 f. 82r (listed in `R75_reading.md` among the words carried by f. 82r alone,
+  `e<445> sotopo`), where the figures are a code, not a clerk word. A clerk's *tanto* there against three 1633 *così* means a misplaced word
+  in R75 or two values for one code. Not settled: 445 stays *tanto* in `key.tsv`, *così* is a lead, and R75 f. 82r on DECODE needs a re-look (not openable here).
 
 **What was checked here.** The decipherment leaves need a DECODE login, so the clerk's text itself was not seen, and
 his transcription of it is not verified. What could be checked was checked. In this folder's machine transcription

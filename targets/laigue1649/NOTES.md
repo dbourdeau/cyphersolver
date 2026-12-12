@@ -76,6 +76,7 @@ README Conventions, 16 Nov 2026: the read share counts the words written in ciph
   struck)
 - ten context values in the opening (277, 314, 321, 358, 390, 398, 400, 407, 439, 442) - blocker: no-key-material; they
   never occur in the glossed text, so they rest on sense alone; none changes a sentence
+- 442 (opening L2, *actions*) - doubt from the 11 Dec 2026 check (issue #1911): the last figure looks written over another one (perhaps a 7); the underlying figure is unreadable, so 442 = ti is kept
 
 ## Escalation
 

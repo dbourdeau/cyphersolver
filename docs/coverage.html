@@ -5,55 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sweep coverage — which volumes hold cipher</title>
 <meta name="description" content="A trial list of 3,498 archive volumes: where cipher was found, where a search found nothing, and what nobody has searched.">
-<link rel="stylesheet" href="style.css?v=468f2966">
-<link rel="stylesheet" href="pg-coverage.css?v=e77c3242">
-<meta name="date" content="2026-12-02">
-<meta name="last-modified" content="2026-12-12">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- social:start -->
-<link rel="canonical" href="https://cyphersolver.com/coverage.html">
-<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Cyphersolver">
-<meta property="og:url" content="https://cyphersolver.com/coverage.html">
-<meta property="og:title" content="Sweep coverage — which volumes hold cipher">
-<meta property="og:description" content="A trial list of 3,498 archive volumes: where cipher was found, where a search found nothing, and what nobody has searched.">
-<meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
-<meta name="twitter:card" content="summary_large_image">
-<!-- social:end -->
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top" class="pg-coverage">
-<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
-  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
-  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
-  <nav id="sitemenu" class="links" aria-label="Site">
-    <details class="menu"><summary>Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
-    <details class="menu"><summary class="active">Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
-      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html" aria-current="page"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
-    <span class="navlab">Help</span>
-    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
-    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
-    <a class="navcat" href="archives.html" aria-current="page">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
-    <a href="contributors.html">Contributors</a>
-    <a class="navsupport" href="support.html">Support</a>
-    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
-    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
-  </nav>
-</div><span id="content" tabindex="-1"></span></header>
-<div class="search" id="search" hidden>
-  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
-    <form class="sform" role="search" onsubmit="return false">
-      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
-      <button type="button" class="sclose" aria-label="Close search">Esc</button>
-    </form>
-    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
-    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
-  </div>
-</div>
+<body id="top">
+<!-- site:nav -->
 
 <section class="hero">
   <h1>Sweep coverage</h1>
@@ -106,10 +61,7 @@
 <p>The shelves are a trial. For Riksarkivet, 18 series (the Diplomatica series and Skrivelser till konungen) are counted against the archive&rsquo;s own list of volumes: each of those series shows how many volumes the archive holds and how many have images online. Everything else, and all of the BnF, lists only volumes the project has listed, searched or worked on. It comes from the <a href="catalogue.html">catalogue</a>, the write-ups, the project&rsquo;s search notes and <a href="https://github.com/dbourdeau/cyphersolver/blob/main/sweep_coverage.json">the search records</a>. Some volumes are left out on purpose.</p>
 <p>A volume keeps every search made of it. A new search is added beside the old ones. When a find is not in the catalogue yet, the list says only that cipher was found. Found a mistake? <a href="contribute.html">Tell us</a>.</p>
 </main>
-<footer><div class="in">
-  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
-  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
-</div></footer>
+<!-- site:footer -->
 <script id="vmeta" type="application/json">{"status": {"green": ["✓", "Cipher found"], "orange": ["?", "Possible cipher"], "red": ["○", "Nothing found"], "grey": ["–", "Not fully searched"]}, "archives": {"bnf": ["Bibliothèque nationale de France", "Paris"], "riksarkivet": ["Riksarkivet", "Stockholm"], "x-archivo-hist-rico-nacional": ["Archivo Histórico Nacional", ""], "x-danish-rigsarkivet": ["Danish Rigsarkivet", ""], "x-lwl-vereinigte-westf-lische-adelsarchive": ["LWL / Vereinigte Westfälische Adelsarchive", ""], "x-rigsarkivet-denmark": ["Rigsarkivet (Denmark)", ""], "x-sterreichisches-staatsarchiv-hungaricana": ["Österreichisches Staatsarchiv / Hungaricana", ""]}, "labels": {"unread": "some still unread", "read": "read", "found": "found", "reported": "reported", "flagged": "flagged", "none found": "nothing found", "part": "partly checked", "none": "not checked"}, "inv": {"Skrivelser till konungen": [296, 73], "Diplomatica Americana": [5, 3], "Diplomatica Anglica": [540, 3], "Diplomatica Brandenburgico-Borussica": [208, 0], "Diplomatica Danica": [578, 2], "Diplomatica Gallica": [548, 9], "Diplomatica Germanica": [1063, 1], "Diplomatica Helvetica": [11, 0], "Diplomatica Hispanica": [64, 0], "Diplomatica Hollandica": [989, 4], "Diplomatica Italica": [65, 6], "Diplomatica Livonica": [81, 0], "Diplomatica Maroccana": [36, 19], "Diplomatica Muscovitica": [643, 16], "Diplomatica Persica": [2, 0], "Diplomatica Polonica": [329, 28], "Diplomatica Portugallica": [32, 0], "Diplomatica Turcica": [148, 69]}, "req": {"bnf": [34, "archives.html#q=Bibliothèque%20nationale%20de%20France"], "riksarkivet": [34, "archives.html#q=Riksarkivet"]}, "next": ["riks:SE/RA/1133/1133.07/35", "riks:SE/RA/2119/2119.1/I/6/11", "riks:SE/RA/2119/2119.1/I/6/12", "riks:SE/RA/2119/2119.1/I/9/30", "riks:SE/RA/2119/2119.7/4", "riks:SE/RA/2115/I/5/18", "riks:SE/RA/2115/I/22/108", "riks:SE/RA/2115/I/22/110", "riks:SE/RA/2115/II/3/248", "riks:SE/RA/710003/02/007/d/2/K 228", "riks:SE/RA/710003/02/007/d/2/K 229", "riks:SE/RA/710003/02/007/d/2/K 230", "riks:SE/RA/710003/02/007/d/2/K 231", "riks:SE/RA/710003/02/007/d/2/K 232", "riks:SE/RA/710003/02/007/d/2/K 233", "riks:SE/RA/710003/02/007/d/2/K 237", "riks:SE/RA/710003/02/007/d/2/K 240", "riks:SE/RA/710003/02/007/d/2/K 241", "riks:SE/RA/710003/02/007/d/2/K 242", "riks:SE/RA/710003/02/007/d/2/K 243"], "repo": "https://github.com/dbourdeau/cyphersolver"}</script>
 <script>
 
@@ -306,6 +258,5 @@ load();show(view);window.addEventListener('hashchange',function(){lsel=null;lpic
 })();
 
 </script>
-<script src="site.js?v=468f2966"></script>
 </body>
 </html>

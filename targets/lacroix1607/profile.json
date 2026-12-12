@@ -20,8 +20,8 @@
         "source": "No contemporary decipherment of this passage located."
       },
       "length": {
-        "tokens": 445,
-        "distinct": 91,
+        "tokens": 662,
+        "distinct": 137,
         "unit": "symbols",
         "measured": true,
         "file": "transcription.tsv"
@@ -134,6 +134,12 @@
       "technique": [
         "plaintext matching"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Write-up pass: fetched canvas 536 from the BnF IIIF service (openapi.bnf.fr) and cut the lower part of the recto, the cipher lines B05 to B11, as the page's cipher snip (docs/lacroix1607_cipher.jpg). No sign was re-transcribed. The NOTES sections Transcription doubts, Remaining gaps and Escalation were put into the checker's format without changing their content; no new escalation work was done.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -213,6 +219,28 @@
     "fraction_read": 0.49707602339181284,
     "fraction_read_unit": "tokens",
     "fraction_read_method": "measured",
-    "fraction_read_source": "decryption.tsv counts 85 strict groups among 171 cipher groups. Some groups represent part of a word. Clear script is excluded."
+    "fraction_read_source": "decryption.tsv counts 85 strict groups among 171 cipher groups. Some groups represent part of a word. Clear script is excluded.",
+    "gaps": [
+      {
+        "item": "Groups with no key value (50: 25 single codes or signs and 25 letter groups with at least one unvalued sign)",
+        "blocker": "no-key-material",
+        "detail": "No key or glossed passage gives these signs a value; the only key in the volume is Gueffier's of 1610, which is not La Croix's."
+      },
+      {
+        "item": "Jargon words esabelle (twice) and ocara (once)",
+        "blocker": "no-key-material",
+        "detail": "The clerk glosses esabelle both as Espagne and as Espagnols, ocara is not glossed, and no list of La Croix's jargon is known."
+      },
+      {
+        "item": "Groups with key values that are not credited (33)",
+        "blocker": "too-short",
+        "detail": "Short words standing between unread groups, so there is no sentence to check them in; they will be credited only when their neighbours are read."
+      },
+      {
+        "item": "Cover names in ordinary script (le mousquet, plombier, la plate forme, de la poste, three months, l'aulne)",
+        "blocker": "no-key-material",
+        "detail": "Not glossed in the 11 May or 13 May letters or in the glossed passages of 7 June; no key or deciphered copy of La Croix's jargon is known."
+      }
+    ]
   }
 }

@@ -29,7 +29,9 @@ Whole letters: 988 of 2,690 cipher groups lie in strict words (0.367), measured 
 - 592B (Prague), the line ends of the second page (scan 310L): 277 groups lie in runs with a doubtful sign - blocker: needs-physical-access; the signs at the gutter are not visible on the public scan.
 - Codes without a value even in the extended table: 161 groups outside the aligned phrases (27 in 592A, 134 in 592B), for example 175, 218, 244 and 182 - blocker: open-codes; the glossed sheet f. 312 gives 74 signs and not these; no key was found in DECODE or the BNP catalogue.
 - Word slots inside the aligned phrases: 64 with a sign absent from the table frozen before the gloss was consulted, and 25 with another spelling - blocker: no-key-material; the values from context have no outside confirmation, and values first seen on f. 312 are not counted because the strict count uses the earlier table. A second glossed letter or the key would confirm them.
-- 72 groups outside the aligned phrases with no outside obstacle found (44 decode with the earlier table; 28 need a value known only from f. 312) - blocker: workable; not yet divided into words and graded; this is the next step.
+- 15 groups in three runs outside the aligned phrases (592A 307R.07, 592B 309R.21 and 310L.26) decode to a word whose sense in the sentence is not fixed, or the two tables disagree - blocker: no-key-material; a second glossed letter or a clear copy would settle them (graded 11 December 2026 in [unaligned_runs_graded.tsv](unaligned_runs_graded.tsv)).
+
+The other 57 of the 72 groups that had no outside obstacle (20 in 592A, 37 in 592B, ten runs) were divided into words and graded on 11 December 2026: all ten read as probable Portuguese words in their sentences (for example *ja lojado na corte*, *nao he crivel o gosto com que recebi a sua carta*). They stay out of the strict count, which uses the table frozen before the gloss and only the aligned phrases, so the read share above is unchanged and remains a lower bound. The grading is by the same model family that built the key, not an independent reader.
 
 ## Escalation
 
@@ -39,6 +41,7 @@ Whole letters: 988 of 2,690 cipher groups lie in strict words (0.367), measured 
 - [x] print: Google Books searches by sender, recipient, dates, shelfmark and phrases; Miranda (2002) in snippets only, its documentary appendix and CD-ROM not reached; DECODE, George Lasry’s lists and Cryptiana; see PRIOR_ART.md. Cluny (1999) and Nizza da Silva were located but not read in full.
 - [x] key-rebuild: context values for syllables and word signs were sealed before f. 312 was consulted; the extended table adds the corrections from the gloss.
 - [x] retry: every doubtful sign was rechecked against the scan, the decode and the independent transcription; 130/150 and 360/350 stay unresolved.
+- [x] retry (second pass, 11 December 2026): the 72 groups outside the aligned phrases with no outside obstacle were decoded with both tables, divided into words and graded in unaligned_runs_graded.tsv: 57 groups read as probable words, 15 stay unresolved. No key was changed; the strict counts are unchanged.
 
 Checks asked for in the review of 11 December 2026:
 

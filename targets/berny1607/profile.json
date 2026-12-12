@@ -114,7 +114,8 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.993 (whole), 0.98 (deciphered passages); state read.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-11", "kind": "verification", "what": "Verification by ajbeling (issue #1896, two AI agents, blind, no person checked the images): the whole cipher block of f. 132r (11 rows, about 266 elements) transcribed and deciphered with Lasry's key; agrees row by row, no key change. Clear-text corrections on the page from the image: ceste, marquis d'Auray, Brulart de Berny; lower-left postscript not transcribed. Lasry's readable.md left as filed.", "result": "worked"}
   ],
   "outcome": {
     "class": "read",
@@ -146,6 +147,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "checked the whole cipher block of f. 132r against the Gallica image: two AI agents transcribed the signs blind to the repository text (rows 1-5 and 6-11) and deciphered them with Lasry's key; all rows agree; found the slips 'seeste' and 'd'Itaures'/'et de Berny' in the clear text; no person checked the images",
+        "date": "2026-12-11",
+        "source": "issue #1896 (dbourdeau/cyphersolver): https://github.com/dbourdeau/cyphersolver/issues/1896"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Fully interlined; also printed in Jeannin (1875) p. 104. 95.9% identified.",

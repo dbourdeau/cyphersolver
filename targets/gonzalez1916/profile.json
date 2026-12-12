@@ -11,6 +11,10 @@
       "year": 1916,
       "country": "Mexico",
       "route": "Arnulfo Gonzalez (Durango) -> Alvaro Obregon (Ciudad Juarez, Chihuahua)",
+      "places": {
+        "from": "Durango",
+        "to": "Ciudad Juárez"
+      },
       "language": "Spanish",
       "pages": 3,
       "cleartext_in_document": "separate passages",
@@ -133,6 +137,12 @@
       ],
       "what": "Post-break sibling verification: UNM 506 fol. 38 (Obregon -> Trevino, 9 May 1916, clear Spanish + 4-band key RBHD) independently confirmed 13/13 repaired words verbatim (0 unconfirmed holes, 30/30 read); frozen QJSV applied zero-shot to #5766 (215 tokens, lex=0.7907, z=+17.84, o5=-1.5532) and #5772 (151 tokens, lex=0.7550, z=+16.57, o5=-1.4440).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Write-up check (11 Dec 2026): a web search for a published text or reading of Gonzalez's telegram of 8 May 1916 (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio) found background on the governor and on Calixto Contreras only, no telegram text. The UNM item pages state the rights as CC BY-NC-ND 4.0, so no crop of the scans is published on the write-up.",
+      "result": "failed"
     }
   ],
   "outcome": {

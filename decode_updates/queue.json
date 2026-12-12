@@ -7326,7 +7326,7 @@
     "R478": {
      "decode_status": "Non-decrypted",
      "proposed": "Decrypted",
-     "note": "Read with key R609 unchanged (413/414 groups; 50 = ba from context); written at Jászvásár (Iaşi), 8 Mar 1706. Transcription corrected in 7 places.",
+     "note": "Read with key R609 unchanged (414/415 groups; 50 = ba from context); written at Jászvásár (Iaşi), 8 Mar 1706. Transcription corrected in 9 places (cipher line 3 group 2 is 28, not 24; a missing 86 after 60 23 7 in line 4; the two latest found in an outside check, issue #1917 of dbourdeau/cyphersolver, 11 Dec 2026).",
      "reading": [
       {
        "file": "decode_updates/decryptions/R478.txt"
@@ -17346,8 +17346,92 @@
    },
    "hold": "The contributor's transcription (transcription.tsv) is not attached to the queue entry: hold until Craig Vander Galien agrees."
   },
-  "map1443": {
-   "skip": "Not on DECODE: catalogue 2374 vetting (6 Nov 2026) and the 9 Dec 2026 work found no DECODE record for MAP CXXXVII 40 or its sibling MAP V 513, so there is no record to correct; both letters are unread."
+  "breisach1634": {
+   "skip": "Not a DECODE record: Clm 10406 n. 215 (Bayerische Staatsbibliothek) is not on DECODE (checked in the repository's harvested records and update queue, Cryptoole, HCPortal); nothing to correct and nothing to send."
+  },
+  "kun1919": {
+   "skip": "Not a DECODE record: the intercept (CAW-WBH I.301.8.628/1 p. 35, catalogue 7070) is not on DECODE (the vetting of 8 Dec 2026 found no matching DECODE record); the catalogue correction is made in catalogue.json and nothing is sent to DECODE."
+  },
+  "rakovsky1919": {
+   "skip": "Not a DECODE record: catalogue 7064 is a CAW-WBH I.301.8.628/1 intercept that is not on DECODE, so there is no record to correct."
+  },
+  "rossia1920": {
+   "skip": "No DECODE record: the catalogue items carry no decode_ids, and DECODE was not searched again for this write-up, so nothing on DECODE is known to need correcting (the page and the repository folder carry the reading). No contributed transcription is sent to DECODE."
+  },
+  "natisk1920": {
+   "skip": "Not DECODE records: the telegrams are in the Polish CAW-WBH collection (I.301.8.648-672), not on DECODE, so there is no record to correct."
+  },
+  "kopp1920": {
+   "skip": "Not DECODE records: the telegrams are in the Polish CAW-WBH collection (I.301.8.660), not on DECODE, so there is no record to correct."
+  },
+  "violet1920": {
+   "skip": "No DECODE record: the catalogue items carry no decode_ids, and DECODE was not searched again for this write-up, so nothing on DECODE is known to need correcting (the page and the repository folder carry the reading). No contributed transcription is sent to DECODE."
+  },
+  "seriesg1922": {
+   "skip": "Not DECODE records: catalogue 6959, 6960, 6962 and 6963 are CAW-WBH I.301.8.654 part 6 intercepts that are not on DECODE, so there is no record to correct."
+  },
+  "calles1916": {
+   "skip": "Not a DECODE record: the telegram (FAPECFT inv. 81 fol. 8, UNM item 507) has no DECODE record located in the catalogue vetting of entry 5771 (prior_art.decode: no exact existing record located), so there is no record to correct."
+  },
+  "carranza1916": {
+   "skip": "Not DECODE records: the telegrams (FAPECFT inv. 73 and 75, UNM items 499 and 501) have no DECODE record located in the catalogue check of 8 Dec 2026, so there is nothing to correct."
+  },
+  "castro1916": {
+   "skip": "Not DECODE records: the telegrams (FAPECFT, UNM items 501 and 506; catalogue 5651 and 5768) have no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "gonzalez1916": {
+   "skip": "Not a DECODE record: the telegram (FAPECFT inv. 79, UNM item 505) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is nothing to correct."
+  },
+  "millan1916": {
+   "skip": "Not DECODE records: the telegrams (FAPECFT, UNM item 505; catalogue 5758, 5762, 5763) have no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "pablogonzalez1916": {
+   "skip": "Not DECODE records: the telegrams (FAPECFT, UNM item 504; catalogue 5755 and 5757) have no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "pesqueira1916": {
+   "skip": "Not DECODE records: the two telegrams (FAPECFT inv. 79 fols. 29-31 and inv. 81 fol. 2, UNM items 505 and 507) have no DECODE record located in the catalogue vetting of the entries 5759 and 5770 (prior_art.decode: no exact existing record located), so there is no record to correct."
+  },
+  "trevino1916": {
+   "skip": "Not DECODE records: the five telegrams (FAPECFT inv. 81 fols. 19-20, 52, 66 and inv. 82 fols. 4, 35, UNM items 507 and 508) have no DECODE record located in the catalogue vetting of the entries 5773, 5775, 5776, 5778 and 5779 (prior_art.decode: no exact existing record located), so there is no record to correct."
+  },
+  "lacroix1607": {
+   "skip": "Not a DECODE record: catalogue item 2916 (BnF fr. 16913, 6 May 1607) has no decode_ids and the vetting of 15-16 Nov 2026 found no DECODE record; nothing is sent to DECODE. The reading and key are in targets/lacroix1607."
+  },
+  "noceto1537": {
+   "skip": "Not a DECODE record: catalogue item 2332 (ASF Mediceo del Principato 331 c. 71r) has no decode_ids and was not found on DECODE at vetting; nothing is sent to DECODE. The reading and key are in targets/noceto1537."
+  },
+  "deutschlandsberg1901": {
+   "skip": "Not a DECODE record: catalogue items 5506 and 7264 (the same Deutsch-Landsberg postcard, Josef Moser scans on Wikimedia Commons) have no decode_ids and were not found on DECODE at vetting; the duplicate and the reading are recorded in catalogue.json/CATALOGUE.md and targets/deutschlandsberg1901; nothing is sent to DECODE."
+  },
+  "foyos1697": {
+   "skip": "No DECODE record: DECODE (current database and legacy list of 10,106 records) was searched on 11 December 2026 for Foyos, Foios, Brochado, Fonte Arcada, Luís da Cunha, the Academia volumes and Cadaval and has none, and the repository folder and the page carry the reading, so nothing on DECODE is known to need correcting. The contributed transcriptions are not sent to DECODE; held until Craig Vander Galien agrees."
+  },
+  "brochado1701a": {
+   "skip": "No DECODE record: DECODE (current database and legacy list of 10,106 records) was searched on 11 December 2026 for Foyos, Foios, Brochado, Fonte Arcada, Luís da Cunha, the Academia volumes and Cadaval and has none, and the repository folder and the page carry the reading, so nothing on DECODE is known to need correcting. The contributed transcriptions are not sent to DECODE; held until Craig Vander Galien agrees."
+  },
+  "brochado1701b": {
+   "skip": "Not a DECODE record: Academia das Ciencias de Lisboa, Azul, is not on DECODE (current database and the 10,106-record legacy list searched 11 Dec 2026); nothing to correct and nothing to send."
+  },
+  "pacheco1702": {
+   "skip": "Not a DECODE record: Academia das Ciencias de Lisboa, Azul, is not on DECODE (current database and the 10,106-record legacy list searched 11 Dec 2026); nothing to correct and nothing to send."
+  },
+  "infantemanuel1723": {
+   "skip": "Not a DECODE record: Academia das Ciencias de Lisboa, Azul, is not on DECODE (current database and the 10,106-record legacy list searched 11 Dec 2026); nothing to correct and nothing to send."
+  },
+  "redcode1898": {
+   "skip": "Not a DECODE record: NARA RG 59 despatches on microfilm (T20, M31, T31, M76); no DECODE record to correct."
+  },
+  "figaro1881jeannette": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5696); no DECODE record to correct."
+  },
+  "figaro1882linette": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5746); no DECODE record to correct."
+  },
+  "figaro1887polyphone": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5953 and 5955); no DECODE record to correct."
+  },
+  "serristori1538": {
+   "skip": "Not a DECODE record: catalogue item 2335 (ASF Mediceo del Principato 335 cc. 132, 139) has no decode_ids and was not found on DECODE at vetting (6 Nov 2026); nothing is sent to DECODE. The reading and key are in targets/serristori1538."
   }
  },
  "rauchhaupt1580": {

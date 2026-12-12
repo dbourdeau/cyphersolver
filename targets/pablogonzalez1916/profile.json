@@ -11,6 +11,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón",
+   "places": {"from": "Mexico City", "to": "Ciudad Juárez"},
    "language": "Spanish",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -41,6 +42,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón",
+   "places": {"from": "Mexico City", "to": "Ciudad Juárez"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -136,7 +138,8 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 152 tokens, 53 types, es-modern order 4: reading -2.776 per letter; random keys -5.963 (z 6.7); key annealed onto shuffled ciphertext best -2.538 (mean -2.61, z -2.6); annealer on the real text -2.582. Verdict: underdetermined.", "result": "partial"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 152 tokens, 53 types, es-modern order 4: reading -2.776 per letter; random keys -5.963 (z 6.7); key annealed onto shuffled ciphertext best -2.538 (mean -2.61, z -2.6); annealer on the real text -2.582. Verdict: underdetermined.", "result": "partial"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["contextual inference"], "what": "Write-up pass: compared the readings of 5755/5757 with the independent decode of 5762 in millan1916 (table ZFLH): Obregon's wire of 8 May reports Gonzalez's complaint that Topilejo and other places are still ungarrisoned and asks for them to be garrisoned against an enemy attack on the rear; 5755 says the same in table JKGM (Topilejo, enemigo, retaguardia). Agreement of content only, not a statistical test; both readings are by the same team. Also read the UNM rights record (CC BY-NC-ND 4.0) and published no crop; built the decipher-reveal from the whole cipher run of 5757 (69 signs).", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 152, "types": 53, "tokens_per_type": 2.87, "score": -2.776, "nulls": {"random keys": {"n": 200, "mean": -5.963, "sd": 0.476, "max": -4.64, "z": 6.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.61, "sd": 0.063, "max": -2.538, "z": -2.6, "p": 1.0}}, "power": -2.582, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.776; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.582"}, 
   "class": "read in part",

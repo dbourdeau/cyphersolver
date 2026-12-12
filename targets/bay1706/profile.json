@@ -20,7 +20,7 @@
     "source": "No prior plaintext; read here with Rakoczi's key DECODE R609."
    },
    "length": {
-    "tokens": 414,
+    "tokens": 415,
     "unit": "code groups",
     "measured": true,
     "file": "R478_transcription.txt"
@@ -120,7 +120,7 @@
   {
    "date": "2026-09-21",
    "kind": "reading",
-   "what": "decode.py: 414 groups, 413 with R609 values, 50 = ba from context; one ~10-group stretch reads letter by letter without clear sense.",
+   "what": "decode.py: 415 groups, 414 with R609 values, 50 = ba from context; one ~10-group stretch reads letter by letter without clear sense.",
    "result": "worked"
   },
   {
@@ -137,7 +137,8 @@
   },
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): linked R478_transcription.txt (DECODE's transcription corrected against the images) and R478_read.txt (raw key output); copied the normalised reading with its English gist from NOTES.md to texts/R478_decryption.md.", "result": "worked"},
   {"date": "2026-10-23", "kind": "verification", "what": "Verification 5 (plain-bar rows): R478 was listed as English; the text is Hungarian (1706). Body written to texts/R478_reading.md under a ## Reading heading, gist to texts/R478_en.md, language set to hu. hu word list does not know the period text (plain 0.059), so the explicit-hole share is the bar: 0.706 (12/17). Keeps read.", "result": "worked"},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-12-11", "kind": "verification", "what": "Verification report (issue #1917, ajbeling with AI agents, 11 Dec 2026): cipher lines 1-5 of p. 1 (78 groups) transcribed from the DECODE R478 image before the repository text. Two transcription errors in the 2020 DECODE transcription found: line 3 group 2 24 -> 28 (van az mint) and a missing 86 after 60 23 7 in line 4 (olyat mondottak). Corrected in R478_transcription.txt, decode.py re-run: 415 groups, 414 with an R609 value, about 405 read as sense. Key values unchanged; reading unchanged. Not re-checked on the image here; no person checked the images.", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",
@@ -146,7 +147,7 @@
   "class": "read in part",
   "fraction_read": 0.976,
   "fraction_read_method": "measured",
-  "fraction_read_source": "decode.py over R478_transcription.txt: 414 cipher groups all given values; ~10 groups in one p. 2 stretch read letter by letter but not as sense, counted unread (404/414).",
+  "fraction_read_source": "decode.py over R478_transcription.txt: 415 cipher groups all given values; ~10 groups in one p. 2 stretch read letter by letter but not as sense, counted unread (405/415).",
   "key": "recovered",
   "codes_open": {
    "open": 1,
@@ -159,7 +160,8 @@
   ],
   "notes": "Report from the Moldavian court: Muscovite and Polish envoys, Tsar seeking peace with Charles XII, Pekri's message to the voivode, the Swede at Vilna.",
   "credits": [
-    {"who": "contemporary", "role": "key or decipherment used", "note": "Rákóczi chancery syllabic key, DECODE R609, read the letter unchanged"}
+    {"who": "contemporary", "role": "key or decipherment used", "note": "Rákóczi chancery syllabic key, DECODE R609, read the letter unchanged"},
+    {"who": "ajbeling", "role": "verification", "note": "with AI agents (no person checked the images): transcribed cipher lines 1-5 of p. 1 (78 groups) from the DECODE image R478 before opening the transcription; found two transcription errors (24 for 28, a missing 86); everything else agrees; rest of p. 1 and p. 2 not compared", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1917"}
   ],
   "texts": [
    {"doc": "R478", "label": "Bay to Rákóczi, Jászvásár 8 Mar 1706", "transcription": "R478_transcription.txt", "decryption": ["texts/R478_decryption.md", "R478_read.txt"], "summary": "András Bay reports to Ferenc Rákóczi II from Jászvásár (Iași, Moldavia) that Muscovite and Polish envoys have come to the voivode's court and that the Tsar is asking the Swede for peace, offering back the fortresses taken and his war expenses; Pekri has sent word to the voivode that, once Rákóczi settles the Hungarians' affairs with the Emperor, his whole intention is war against the Turk; the Swede has moved to Vilna.", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v5 check 23 Oct 2026: the plain-bar list took this entry as English (no language field; the sweep scored the whole decryption file, English gist included: plain 0.29, explicit 0.839). The text is Hungarian of 1706, which the hu word list does not know (plain 0.059 on the body alone), so the explicit-hole share is the bar. Body under a ## Reading heading in texts/R478_reading.md (English gist in R478_en.md): explicit 0.706 (12/17), hole rate 0.097. Read as a reader the sentences hold except the stretch on the interpreter ('[? ha az … asseráltad-é ?]') and the opening conditional about the Swede. Keeps read; language set to hu."}, "language": "hu", "translation": "texts/R478_en.md", "reading": "texts/R478_reading.md", "state": "read in part", "read_share": 0.942, "note": "24 Oct 2026: 94.2% of the words of texts/R478_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."}

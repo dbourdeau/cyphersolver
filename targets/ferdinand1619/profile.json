@@ -338,6 +338,15 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): key.txt applied to transcription.txt (decode.py's rule with solve.py's parse(): two-digit numbers are letters, z and c end a word, the line-end sign carries a word over, other groups are nomenclator groups and stay open), against R9426_reading.md as one run; clear text left out on both sides; counted over cipher words. 353 letter words, 106 open nomenclator words. 352 of 353 words are the key's output as printed, the eight [?word] included. The one difference was unmarked: the last transcribed word, zzthun (P9.14, cut off by the line-end sign), is not in the reading, which ends at religion. One bracket added to R9426_reading.md (religio[n], the letter beside the gap) with a header sentence; no letter changed. Now every difference is marked (replay: reproduces; 351 exact, 2 marked). R9426_reading.md was joined by script from reading.txt, the decoder's output, so agreement is expected. R9425 is not replayed: r9425/reading.md is a normalised rendering (Herrn for hern, geliebten for gliebten), not the key's letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1922 (ajbeling): one AI agent compared seven lines of f. 281r (113 groups and signs; P1.08-P1.09, P1.17-P1.21) with the DECODE image, read blind; nine figures differed in the 0/6, 2/7, 8 ambiguities (00/60, 30/60, 70/20, 10/16, 52/58, 42/52, 04/64, 02/62) and were settled on the image with the sense (already known: key.txt line 4); all agree with the transcription. P1.17 04 changed to 64 (cosmetic, both read i); the other 04 places not re-looked at. No key or count change.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -377,6 +386,15 @@
    "transcription",
    "key recovered",
    "sender or date identified"
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. Seven cipher lines of f. 281r (113 groups and signs; DECODE image R9426 P1) read blind by one AI agent; nine figures differed in the 0/6, 2/7, 8 ambiguities and were settled on the image with the sense; P1.17 04 read as 64",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1922"
+   }
   ],
   "class": "read",
   "key": "partial",

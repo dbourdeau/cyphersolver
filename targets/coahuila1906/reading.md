@@ -50,7 +50,7 @@ supplied); the counts above include it. Before: 42 certain, 31 probable, 3 resto
 
 - certain (9): un, indio, firmarle (*le* in clear), americano, a (33, the Spanish personal preposition before Román), indio, si, americanos, indios
 - probable (10): Bentley ×2 (bent-le-11: y = 11 read after the freeze), y (11), todos (code "todo", the plural by sense),
-  documento (copy "do-o-cu-m" + `<in>` + "to": doubled o, *en* from the translator), comisionado ("comi" + `<if>` + "onado"),
+  documento (copy "do-o-cu-m" + `<in>` + "to": doubled o, *en* from the translator; the 70 may be an erasure on the frame (ajbeling's AI check, issue #1921), in which case the run is "do-cu-m" and no doubled o is needed), comisionado ("comi" + `<if>` + "onado"),
   campamento ("campam" + `<in>` + "to"), Román ("oman" 30 84 73 98, the *r* missing in both copies and supplied; 84 m is grade C),
   Galán ("g" 72 + `<to>` + "an" 33 18: *al* rendered "to" by the translator), y (11, read after the freeze)
   (Willy Nilsson, issue #1146, 2 Dec 2026; Roman Galan is named with Bentley and Ludlow in exhibits 23, 25 and 193 of the

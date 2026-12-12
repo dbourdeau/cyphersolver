@@ -28,7 +28,7 @@
     "by": "llm from images",
     "source": "Nationaal Archief digital images 0058, 0041 and 0063, read by the contributor",
     "image_quality": "unknown",
-    "notes": "The contributor's groups, taken from the issue (#1206) text. 30 groups on image 0058 counted by decode.py. Images not seen in the review (the archive host is blocked). The contributor used the image crop alone for a second reading of the 2 December groups (second group of line 1 = 34, first group of line 3 = 39). The 16 Dec manuscript has a final group read 32 with 82 possible."
+    "notes": "The contributor's groups, taken from the issue (#1206) text. 30 groups on image 0058 counted by decode.py. Images not seen in the maintainer review (the archive host is blocked); issue #1907 (ajbeling, AI agents, 11 Dec 2026) read the three passages on the full-size scans, no person checked the images. The contributor used the image crop alone for a second reading of the 2 December groups (second group of line 1 = 34, first group of line 3 = 39). The 16 Dec manuscript has a final group read 32 with 82 possible; its second group is 54 (issue #1907)."
    }
   }
  ],
@@ -137,7 +137,8 @@
    "what": "Maintainer review (round 13): key.tsv rebuilt from the issue's tables and the three passages decoded by decode.py; the tier counts of the 2 Dec passage (19 earlier table, 7 other letters, 4 proposed) and every letter of the three phrases agree with the contributor's. No image seen; the 1725 edition, the glossed sibling letters and the contributor's local program were not seen; the proposed values (4, 5, 20, 21, 32, 46, 55, 57, 58) are fixed by the words they stand in, so they cannot test the reading.",
    "result": "partial",
    "date": "2026-12-05"
-  }
+  },
+  {"date": "2026-12-11", "kind": "verification", "what": "Issue #1907 (ajbeling, AI agents): the three passages compared with the full-size scans; all 30 groups of image 0058 and the 18 Oct line agree; the 16 Dec second group is 54, not 59 (transcription.txt, decode_output.txt qvalijck, NOTES and key.tsv updated); 32 vs 82 left open; counts unchanged (5 of 7 = 71.4%, the comparison passages are not counted).", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -178,7 +179,8 @@
     "note": "interlinear readings of letters of 1653 in inv. 2010 and 2011 (the glosses, as reported by the contributor) that give the earlier table and its extensions",
     "date": "1653",
     "source": "Nationaal Archief 3.01.17, inv. 2010 and 2011 (as reported in issue #1206)"
-   }
+   },
+   {"who": "ajbeling", "role": "verification", "note": "AI agents compared the passage with the images; no person checked the images. Covers the three cipher lines of 2 Dec 1653 (image 0058) and the 18 Oct and 16 Dec comparison passages (0041, 0063): figures transcribed from the full-size Nationaal Archief scans before opening the repository; the 16 Dec line read by a second AI agent blind; settled the second group on 16 Dec as 54, not 59.", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1907"}
   ],
   "validation": {
    "date": "2026-12-05",
@@ -192,9 +194,9 @@
     "detail": "Each is fixed by the word it stands in; only a gloss of these groups in a sibling letter would anchor them."
    },
    {
-    "item": "16 Dec qualijck: 59 (manuscript) against 54 (print), and the last group 32 or 82",
+    "item": "16 Dec qualijck: the last group 32 or 82 (the second group is settled as 54, issue #1907)",
     "blocker": "illegible",
-    "detail": "Needs the manuscript image; the contributor's normalization of u, w and v is a proposal."
+    "detail": "32 read on the full-size scan by two AI readers (82 is outside the table range 4-63); the contributor's normalization of u and v is a proposal."
    },
    {
     "item": "The rest of the 2 Dec letter and of inv. 2011: any further cipher beyond the three lines (the print has four runs of dots) was not transcribed",

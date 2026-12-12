@@ -116,7 +116,8 @@
       "kind": "verification",
       "what": "outcome.texts: George Lasry's Readable text by folio from his report PDF of 24 Oct 2026 (lasry/report/readable.md, extracted unedited; attribution in lasry/report/ATTRIBUTION.md) is now listed as the entry's decryption as well as its reading; it was listed only as the reading, so the full-texts check reported no decryption file. No text changed, nothing re-deciphered. His report status: 3/4 pages transcribed; 1 more in part; 3/3 cipher pages deciphered. The transcription of the cipher is not in the PDF or the folder (requested from him, research/reading_audit/TRANSCRIPTIONS_WANTED.md); that message stays open.",
       "result": "partial"
-    }
+    },
+    {"date": "2026-12-11", "kind": "verification", "what": "Verification by ajbeling (issue #1898, AI agent, blind, no person checked the images): all five figure runs (107 elements) compared with Lasry's 16-value key; all agree. Proposals recorded in NOTES, not adopted: canciller for cancildr, 23 = j for don ? uan (one occurrence, from the clear name). Key, readable text and read share unchanged.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -148,6 +149,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "checked all five figure runs (the 107 cipher elements, views 135-137 of fr. 23054) against the Gallica image: an AI agent read the figures blind to the repository text and deciphered them with Lasry's key; all agree; proposed canciller for 'cancildr' and 23 = j for 'don ? uan'; no person checked the images",
+        "date": "2026-12-11",
+        "source": "issue #1898 (dbourdeau/cyphersolver): https://github.com/dbourdeau/cyphersolver/issues/1898"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Only 107 cipher elements (numbers in clear Spanish text); 16-value key from a short sample, so mostly context-driven. f71r itself is clear text; f72 holds most cipher.",

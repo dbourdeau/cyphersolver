@@ -69,3 +69,10 @@ The intercepts are held by the Central Military Archive of the Military Historic
 Daniel Bourdeau and the Cyphersolver project catalogued the intercepts. Marek Grajek described the archival collection, and Michael Peterson identifies SALAMBO as a historical system. The columnar solver, Russian corpus and controls come from the 1921 Stomoniakov study by tttzqw with Gemini 4 Carbon; the orders here were fitted separately. [Stomoniakov study](../stomoniakov1921/NOTES.md) · [Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57) · [Peterson, *Before BOURBON*](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf).
 
 AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction: Codex transcribed, fitted and edited the telegrams, Gemini made the independent transcriptions and reviews, and Claude compared the typed lines with the scans. Responsibility for this submission rests with Craig Vander Galien. Please credit him for these readings.
+
+## Write-up check (11 December 2026)
+
+- The site page was written from this file and profile.json; every figure on it was recomputed from them. No new search, key attempt or escalation step was run for the page.
+- Statistical token-key test: recorded as not applicable (transposition; the letters are unchanged). The controls are those in the table above.
+- No crop of the scans is on the page: the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository, so the page links the public archived PDFs and shows the cipher as transcribed text.
+- `replay.py` is this folder's own check script, not a `docs/_replay.py` adapter (no `mechanical()` or `reading()`), so `python docs/_replay.py kopp1920` cannot run it.

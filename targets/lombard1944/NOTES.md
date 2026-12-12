@@ -50,6 +50,7 @@ again on the image on 29 Nov 2026 (`VERIFICATION-2911.md`, in French). Canonical
 - PTTSX pos. 4 (S or E, under a stroke) - read: S; checked: image, decode; it decodes to S where BOB is meant (BO[B]), so it stays a restored letter either way.
 - PSRTE, CTORG, ORTTB, ULNTT (letters under a stroke) - read: as transcribed; checked: image, decode; PSRTE and CTORG decode into sure words; ORTTB pos. 5 (B for P) and ULNTT pos. 2-3 (L for C, N for E) are received errors restored from the sense.
 - Struck-out group after XDNBT ("MA?", 3 signs) - read: left out; checked: image, decode; the 320-letter body decrypts in full, so no group was lost (the "lost group" variant of the pre-registration is refuted).
+- RUORH pos. 3 (O as transcribed, in two passes; D in two blind AI readings of issue #1906) - read: O; checked: image (500 x 655 px reproduction, a letter about 6 px high), decode; not decided on the reproduction. With D the key gives DU directly and the count would be 53 sure of 63 (0.841), still read in part. The other restored letters (ORTTB 5 P/B, TIUNP 4 M/N, ULNTT 3 E/Y/N) were read differently by the two AI readers as well (split readings, #1906); no change.
 - WMDAQ (ShadowWolf: WNDAQ), UOAVQ (ROAVQ), MNPVB (KNPVS), MNEAR (MNEAS), TOTLR (TOTLE) - read: ours, not ShadowWolf's; checked: image (29 Nov 2026), decode, transcription; ours decodes into the plaintext, ShadowWolf's (Cipherbrain comment 3) is the independent copy it was compared with.
 
 ## Method (pre-registered)

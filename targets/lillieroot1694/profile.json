@@ -232,6 +232,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1011 tokens, 170 types, nl-modern order 4: reading -2.959 per letter; random keys -5.458 (z 11.3); key annealed onto shuffled ciphertext best -3.135 (mean -3.18, z 5.8); annealer on the real text -2.917. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verification report (issue #1913, ajbeling with AI agents, 11 Dec 2026): item 6 on 00322 (49 groups, five lines, the writer's syllables) transcribed from the full-size image before the repository transcription; all agree. Glosses over 201 (L02) and 111 (L04) are blotted, and one group (group 7) carries no gloss; values come from the key, not in conflict. Because the writer glossed every group this tests the transcription, not the key. No correction; no person checked the images.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -287,6 +293,13 @@
     "note": "five images transcribed, a syllable and word table from the interlinear reading, a held-out test on leaf 324 and a transfer to the Swedish dispatch, with AI agents",
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1376"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents (no person checked the images), transcribed groups and writer's syllables of item 6 on 00322 (49 groups, 5 lines) from the full-size image before seeing the transcription; all agree; two glosses blotted; as the writer glossed every group this tests the transcription, not the key",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1913"
    }
   ],
   "gaps": [

@@ -48,3 +48,7 @@ The 119 words for 6959 include one disputed segmentation (столь). The stric
 The archive, shelfmarks, scan links, page ranges and PDF digests are listed in [sources.tsv](sources.tsv). The Russian editions and English translations are under [telegrams](telegrams/). Brackets mark conjectural letters, words and expansions. A bare ellipsis marks damage of unknown extent.
 
 Polish radio-intelligence personnel supplied the intercepts and the gloss on no. 32/ch. Daniel Bourdeau catalogued and vetted the targets; Marek Grajek described the collection. AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction; responsibility rests with him. Please credit him for these readings.
+
+## Key replay (11 Dec 2026)
+
+`replay.py` also holds the adapter for `python docs/_replay.py seriesg1922` (Cyrillic transliterated; the divider sign passed over). Of 669 words of the four readings, 394 are exactly the key's output and 163 are marked; 78 differ without a mark: telegraphic punctuation words (зпт, тчк, скб) that the readings leave out, and slips corrected without brackets, mostly in 6962 (`replay.tsv`). The readings were not changed. Until they mark these places, the checker's key-replay item stays open.

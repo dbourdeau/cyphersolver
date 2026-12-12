@@ -11,6 +11,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp → Georgy Chicherin (body apparently signed Brodowski, for the Polish Bureau)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 3,
       "cleartext_in_document": "separate passages",
@@ -152,7 +156,7 @@
     "validation": {
       "date": "2026-12-11",
       "verdict": "not applicable",
-      "notes": "The stock pairs test measures substitution values. These keys permute positions in transliterated Russian. verify.py replays all seven grids, re-encrypts every slot and checks the independent 4-gram and shuffled controls."
+      "notes": "The stock pairs test measures substitution values. These keys permute positions in transliterated Russian. replay.py replays the grid, re-encrypts every slot and checks the 4-gram, plant and shuffle controls."
     },
     "provenance": "contributed",
     "credits": [

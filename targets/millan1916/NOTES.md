@@ -76,3 +76,10 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Write-up notes (11 Dec 2026)
+
+- Images: the University of New Mexico rights record (item 504) gives the scans as CC BY-NC-ND 4.0, rights held by FAPECFT. That licence does not allow adapted copies, so the page publishes no crop and links the scans (decision of the write-up, 11 Dec 2026; the coordinator may decide otherwise).
+- The wires 5762 and 5763 say in clear that they are in the Serrano–Sáenz key; both decode with ZFLH, as does 5758. That names the table; it does not give values.
+- The catalogue lists a related wire not read here: Obregón's acknowledgement of 5758 at UNM item 506 fol. 45 and its forwarding to Pablo González in a separately ciphered wire (fols. 47–48).
+- The decipher-reveal shows the held-out runs of 5758 (ff.21–23, 155 signs).

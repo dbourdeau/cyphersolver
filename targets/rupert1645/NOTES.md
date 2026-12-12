@@ -45,6 +45,7 @@ letters of 27 and 30 April (Warburton iii 77–81) and with Rupert's march on Ox
 - Code groups 61, 211, 186, 214, 376, 148, 412 (412ant = warrant), 327, c1, d4, e4 (probably "if"), o1, 03, 05.
   Most are read from context only.
 - A few letter slips: "eravght" (draught), "seaevgh" (…s enough), "thow". Either the King's slips or transcription.
+- Line 2, fourth group (`n1` in transcription.txt) - doubt from the 11 Dec 2026 check (issue #1918): of three AI readers, two read h1 and one n1. With h1 = no, `47 54 85 n1 79 38 47 55` would read "know no t how", "[I] know not how to follow it", which removes the inserted [that] and the "thow" slip. Not changed: the DECODE R4921 image was not opened here and no person has judged it, so transcription.txt, reading.md and the page keep n1. A struck 7-shaped sign at the end of cipher line 1, seen by both readers, is not in transcription.txt; it does not change the reading.
 
 ## Corrections
 

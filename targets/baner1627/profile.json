@@ -150,6 +150,15 @@
       ],
       "what": "Write-up: the gutter groups re-read on the full-size Riksarkivet image of 357 (4930 px): the group after 'skola wara 34,' is lost; in P1 L0, P6 L15 and P7 L18 only the first figure (5, 7, 3) shows; the ring over the 3 of utgår is visible. Nothing changes in the reading or the count.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Issue #1924 (ajbeling): AI agents compared the cipher runs P1-P7 (132 groups) on image 357 left with the transcription, part blind; agree on every group except the first of P3 L5 (read 45, 46 or 48 on the image; 46 = p kept, the parallel letter on image 353 has 'en hop'), now listed in Transcription doubts, and the gutter groups already marked. No key, count or class change; no person checked the images.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -212,6 +221,13 @@
         "note": "found the parallel clear letter of 31 Mar 1627, transcription, key and reading, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1573"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "AI agents compared the passage with the images; no person checked the images. Cipher runs P1-P7 on R0000623 image 357 left, group by group (132 groups; P7 L20 and the clear text not checked), part of it read blind before the repository text and deciphered with key.tsv; agrees except for the first group of P3 L5 (46 kept) and the gutter groups",
+        "date": "2026-12-11",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1924"
       }
     ],
     "gaps": [

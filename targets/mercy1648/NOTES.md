@@ -97,6 +97,7 @@ ends in a half-cut 15. These 18 restored letters (and the unrestored ones) are n
   "burgstorf" is exact apart from d written t, "rad" and "on" are exact, the part before is two letters off (copu for con, l for v), and
   the writer drops an a in "cmarero". Burgsdorff was Oberkammerherr (= camarero mayor) from 1642 and the Elector's confidant; "para quien
   se os embian cartas de creencia" is the letters of credence for the Elector and him. The same title comes back at v01-v02: "y al camare[ro] mayor si querra encargarse della". Grade I.
+  Marking (issue #1920, ajbeling's AI image check of rows r15-r20, 11 Dec 2026): `f22_reading.md` kept the cipher's spelling here with no mark; the three emended words are now marked in the file's `[x]` convention (`co[n]rad`, `[v]on`, `c[a]marero`) and count as holes. `reading.txt` (the decryption) is unchanged. Measured with `research/reading_audit/v10_relabel.measure_detail`: 13 holes in 290 words, read_share 0.957 (was 0.967, 10 holes in 293 words); still over the 0.95 bar.
 * **Cheureuse** (the clerk's spelling of Chevreuse, as on f. 21r), **Cleues** (Cleves), **Brandenburg** are spelled out.
 
 ## The reading (`reading.txt`, `reading.tsv`)
