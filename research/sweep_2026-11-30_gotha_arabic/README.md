@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Labdanum beside the storax group](ladan.md) · Two more bands on Paris view 24 and checks on views 46, 62 and 72.
+
 > [A proposed reading of the last four signs in the bird list](raven.md) · Paris view 46, with a counterexample on view 67.
 
 > [Water, wealth and the six sherd panels](water.md) · Gotha 106r–v and 117r–v compared with Paris views 76 and 63.
