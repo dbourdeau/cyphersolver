@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Water, wealth and the six sherd panels](water.md) · Gotha 106r–v and 117r–v compared with Paris views 76 and 63.
+
 > [Plain Arabic parallels for two proposed qafs](witnesses.md) · Views 12 and 95, and two gaps revisited on view 67.
 
 > [Cross-checks on views 22, 33 and 44](parallels.md) · Repeated words across line breaks and two unresolved letter distinctions.
