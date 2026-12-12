@@ -302,3 +302,86 @@ do
 done
 python gutter_n.py "$work"
 ~~~
+
+## Two remaining row ends on 83L, 12 December 2026
+
+The comparison above failed to insert either parallel spelling exactly.
+Two period spellings give a more useful test. [The four aligned passages](spices.tsv)
+show each emitting sign with its deposited output. Brackets in the
+passage column mark the two new proposals.
+
+### 83L 13.22 · uauldro[?i]ct bien
+
+At the end of [row 13](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-13.jpg)
+the last identified sign is `ne` for o. A narrow stroke remains near
+the fold. [Row 14](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-14.jpg)
+begins with the looped `p` and `inf3`, giving **ct**. All 82 occurrences
+of the sign labeled `p` give c. Copy 41 gives *uauldroit bien* and 44
+gives *uauldroient bien*. Both put i immediately after o.
+
+**Vauldroict** is attested in a different text. See Laure Le Moal's
+transcription of the Breton chancery remission for Jehan Cheval,
+[Loire-Atlantique B 29, no. 56, PDF p. 103](https://criminocorpus.org/media/filer_public/b3/7b/b37b9eac-5052-4718-8ead-a4567677d21a/b_28-29_1523_lm.pdf#page=103),
+*il te vauldroict myeulx*. Thus one i gives a documented singular form
+without suppressing the initial c of row 14. This spelling is unusual
+in this material. There is no other uninterrupted *oict* in the
+unbracketed cipher streams. The example supports the spelling only.
+
+### 83L 12.21 · desg[?i]ceryes
+
+Copies 41 and 44 both give *despiceries*. The visible y in 43 is
+consistent with *espiceryes* in the [1526 shipping agreement for the
+Verrazzano voyage, Moreau 770, ff. 60–62, excerpt p. 15](https://www.duboysfresney.fr/downloaddocu/docu4034.pdf#page=15)
+and [another edition of that agreement](https://www.gutenberg.org/cache/epub/5252/pg5252.html#id00270).
+Supplying i places it between the disputed g and `s` giving ce.
+The likely sense is *d'espiceryes*. This requires a local g/p
+discrepancy in addition to the missing letter.
+
+There are two other g/p disagreements in the same report. At the
+escort passage, 41 has *nauires de guere* while 43 and 44 give *de
+puere* with different p signs. For the location, 41 has *palice*
+against *galice* in 43 and 44. These are differences between copies,
+not proof that a single cipher sign can take either value.
+
+On [row 12](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-12.jpg)
+the deposit has `x_r` at 20. The small mark to its right might be
+part of a doubled `x2`. Compare 12.15, 18.20 and 23.12 for `x_r`
+with 8.17, 18.8 and 22.4 for `x2`. Those are all the other examples
+on 83L. The five letters give 48 g outputs for `x_r` and 71 p outputs
+for `x2`. Preserve the original label.
+
+For a sensitivity check crop x=1324 to 1336, 1340, 1344 or 1346,
+y=45 to 70 in Robinson's row JPEG, upper endpoints excluded. The
+edition box ends at 1340. Stretch each crop's grey range to 0–255
+ink intensity. Trim to the bounding rectangle at each cutoff,
+resize to 32 × 24 and compare by Pearson correlation. The controls
+are manually cropped. Each is also tested against the other five.
+
+| Cutoff | Correct controls | Nearest class for increasing right edge |
+|---|---|---|
+| 64 | 5/6 | x_r, x_r, x_r, x2 |
+| 96 | 4/6 | x_r throughout |
+| 128 | 5/6 | x_r throughout |
+| 160 | 5/6 | x_r throughout |
+
+The one reversal includes the faint mark next to the gutter. These
+are repeated measurements of the same image, with imperfect controls.
+Neither row end identifies a particular i sign. The key permits
+`cc`, `hash_i` and `longs`. All 27 damaged positions now have at least a
+contextual proposal across the three tables. All remain open for
+confirmation. The replay still gives 8,819/8,857, with N10_4 separate.
+
+Run `python spices.py` to check the passages and regenerate spices.tsv.
+For the optional image check use Python 3.10+ and Pillow with the
+following rows from [Robinson's edition](https://angusrobinson.github.io/historical-decipherment/seure/decryption.html#43mid).
+
+~~~sh
+base=https://angusrobinson.github.io/historical-decipherment/seure/rows
+work=$(mktemp -d)
+for i in 8 12 18 22 23
+do
+    name=43mid-43mid-83L-$i.jpg
+    curl -fsSL "$base/$name" -o "$work/$name"
+done
+python spices.py "$work"
+~~~
