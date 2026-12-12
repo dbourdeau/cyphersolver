@@ -74,3 +74,5 @@ work on the camp defences too late. This places the proposed noun
 in the same historical context as the following *[?kranckheit]*.
 It does not establish the noun, the chronology of the postscript
 or what Moritz could or could not do. Sample 67 remains unread.
+
+See [the two possible calendar readings](dateline-replay.md#which-october-30) before aligning the postscript with the siege chronology.

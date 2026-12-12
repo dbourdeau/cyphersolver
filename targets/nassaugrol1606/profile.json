@@ -69,7 +69,8 @@
     {"date": "2026-12-12", "kind": "verification", "what": "Compared lower-right corners and pronouns on S 995 frame 4 with same-hand controls and 1609 group 39 for ich. B14 der and P12 Sachen … ich. Frost depends on a faint trace.", "result": "partial"},
     {"date": "2026-12-12", "kind": "control", "technique": ["language-model scoring"], "what": "German de-1500s ranked meine 18 of 162 and reise 7 of 72 without dots. The top contextual candidate freit at B14 has no standalone occurrence in the training corpus.", "result": "failed"},
     {"date": "2026-12-12", "kind": "hypothesis", "technique": ["exhaustive search"], "what": "P05 sample 65 compared with 26,213,633 windows. The prefix Circumvallation in Dilich is closest but conflicts at four positions. No new secure word.", "result": "partial"},
-    {"date": "2026-12-12", "kind": "control", "what": "A length-matched opening control won intact and damaged. None of 1,000 shuffles matched the observed prefix costs. The later DTA collection did not confirm the term.", "result": "worked"}
+    {"date": "2026-12-12", "kind": "control", "what": "A length-matched opening control won intact and damaged. None of 1,000 shuffles matched the observed prefix costs. The later DTA collection did not confirm the term.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "verification", "what": "S 995 frame 11 gives 31 over 21 December 1609. Compared the neighboring cipher and edition and checked three possible numerals in P02–04. The calendar style of 30 October 1606 remains open.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
