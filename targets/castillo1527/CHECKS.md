@@ -1198,3 +1198,51 @@ do
 done
 python closing_phrases.py /tmp/cc46.txt /tmp/cc47.txt /tmp/cc54.txt /tmp/cc68.txt
 ~~~
+
+## 13 December 2026 · The vessel noun and the b in cabo
+
+[Justiniano I, act 1147, 1 April 1527, PDF p. 393](https://hdiecan.org/wp-content/uploads/tainacan-items/5/6240/GALVAN-1990-Protocolos-de-Bernardino-Justiniano-1526-1527-tomo-I.pdf#page=393)
+describes a quarter share in a fishing boat. The printed abstract has
+*un barco de pescar*. The 1519 accounts have *vn barco en* on
+[PDF p. 69](https://www.mercaba.es/renacimiento/pacifico_I_de_carlos_I_de_espana.pdf#page=69)
+and [PDF p. 190](https://www.mercaba.es/renacimiento/pacifico_I_de_carlos_I_de_espana.pdf#page=190).
+I checked all three against the printed pages. Only the first supplies
+the complete wording proposed before the capacity. These are parallels
+for Spanish usage. None identifies the vessel in Castillo's letter.
+
+Fix the outer limits 177–185. Withhold 137–277 from the key, including
+the vessel, unit and fare. Collect every run of whole words totaling
+nine letters in the two Justiniano volumes, the Academy records and
+the 1519 accounts. Require whitespace between words within a page or
+Academy record. Use the same line-end joins and spelling normalization
+as in the freight comparison. There are 28,959 distinct normalized
+strings, including 11,879 attested as three words. Test them all
+without imposing internal breaks. A question mark costs nothing.
+Each different known letter costs one. No insertion or deletion is allowed.
+
+| Key source | Original groups | Reviewed groups | Candidates at cost one, original / reviewed |
+|---|---|---|---:|
+| Recto | unbareode | unbareode | 1 / 1 |
+| Verso | un???eode | un?a?eode | 14 / 6 |
+| Both | unb?reode | unbareode | 1 / 1 |
+
+No exact match occurs. Every singleton is *un barco de*, changing
+**182** from e to c. Removing act 1147 would remove that phrase
+from the comparison altogether. The two account examples continue
+with *en*, where both faces give *de*.
+
+The reviewed recto gets **b** at 179 from sign 2 in *cabo* at 48.
+Withhold the word starting at 46 and the resulting *un?areode*
+also permits *un carro de* and *vn jarro de* (1519 accounts,
+PDF pp. 108, 128 and 182). Conversely, keeping *cabo* and removing
+both sources of the r (*Truxillo* and *Honduras*, starts 297 and 321)
+leaves *un barco de* alone. Removing all three gives the same six
+candidates as the reviewed verso. The uniqueness thus depends on a
+single outside b and on the comparison texts. The manuscript sign
+at 182 still gives e, so *[?barco]* stays conjectural.
+
+Use the Poppler extracts and Academy text prepared above.
+
+~~~sh
+python vessel_span.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt /tmp/accounts.txt
+~~~
