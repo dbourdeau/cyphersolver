@@ -720,3 +720,10 @@ parallels. RAH Addenda B 19, 20, 27 and 28 share reference 18690-128.
 R9607 f. 66 uses both posdata and postdata. The June court text
 supports en este medio and the reading of xog g. Keep the proposal
 of amigos and the inference about the Venetian answer provisional.
+
+## The alleged letters from camp, 13 December 2026
+
+[Paired sign tests](r9610/fingi.md) by minimumnz with OpenAI Codex GPT-6.
+At R9607 65r.25–65v.2 try fingiendo and fingi, with havisavan in
+between. The alternative sinti is possible if oo gives t. At 65r.21
+de miedo explains vuc. The proposed names on 65r.13 lack surnames.

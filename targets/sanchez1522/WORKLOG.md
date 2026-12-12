@@ -23,3 +23,4 @@
 - Matched R9607 to RAH addenda B 28. Tested the three bolv- spellings, Ispruc and the Gorizia warning against the deposited signs and Sanuto. No access to the detached decipherment.
 - Checked the debt paragraph against Sanuto and compared gim across six letters. Preserved both court transcriptions. Linked three additional Gayangos entries for future verification.
 - Combined Crema and Swiss readings without conflicting rows. Checked May f. 66 against the October postscript, the June court text and Sanuto XXXIII cols. 226–227 and 234.
+- Compared the two P ai (& or t4) oo ai runs across line breaks, checked all five havisa- contexts and tested the May arrival, wheat and biscuit passages. Preserved the alternative reading and the unresolved verb on 65r.25.
