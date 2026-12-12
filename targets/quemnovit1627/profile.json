@@ -207,6 +207,15 @@
    ],
    "what": "Integration check of PR #588: images 465 and 466 (api.rigsarkivet.dk/ao/v1/images/48900949 and 48900950, 4473 x 3436) fetched and looked at. Same hand and sign repertoire as image 443; closing page signed 'Quem novit E.'. key_B.txt unchanged reads the opening 'gnedigster konig', then 'in den siebenden tagk' and 'wegen', and the dating line '.118. den 25 iulii an[no] tausendt 6 c. undt zwantzigk sieben' (about 12 cipher words read by eye; the body was not transcribed). In the number word the sign n, which has no value in key_B, stands twice where 'zwantzigk' needs z, so n = z is supported on the image; key_B.txt is left as stamped and no count for image 443 changes. The second letter is Prizmic's reading and is not added to this folder. A further independent key for the same letters was reported on the issue by Brice Dudout (16 of 16 shared letter values equal to key_B, value z proposed for the sign without a value); no files were sent, so it is recorded as reported, not checked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Review of PR #1785 (Brice Dudout's independent key H2, independent-1111/): SHA-256 of KEY-H2.txt, PROTOCOLE-B.md, mesure_B.frozen.py, GAZETTEER.txt and both held-out files match the logged hashes (local log only, no timestamp token); lang/lexicons/de.json.gz matches its logged hash; the standard-library port mesure_B.py reproduces the original run exactly (46 cipher words, 303 letters, coverage 0.875, best of 200 shuffled-key controls 0.548, margin 0.327). The decoded held-out lines of image 466 left are German. Key and metric were tuned on 443 right and 465, so this confirms key_B; it is not a blind test of it. No count for image 443 changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -258,6 +267,13 @@
     "note": "found and read the sibling letter of 25 July 1627 at images 465-466 of the same unit (same hand, same key), which corrects the sibling sweep and the gloss of code 118 as the place of writing; issue #450 comment of 14 Nov 2026",
     "date": "2026-11-14",
     "source": "https://doi.org/10.5281/zenodo.24210516"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "independent key H2 built on images 443 and 465 (11 Nov 2026, before issue #450); 16 of 16 shared values equal to key_B, z for the sign without a value; one held-out measurement on image 466 left; files in independent-1111/",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1785"
    }
   ],
   "gaps": [
