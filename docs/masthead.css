@@ -1,0 +1,120 @@
+/* The Cyphersolver compass and hand-lettered wordmark. Keep the linked
+   site name in the document for assistive technology and print. */
+header.nav {
+  --rule:rgba(232,194,135,.22);--gold:#efc27c;--gold2:#ffdaa0;
+  --ink:#fff7e8;--ink2:#d9d9d6;--muted:#a0afbd;--head:#fff;
+  --bg2:#0e1a28;--bg:#080f19;--panel2:#ffffff0f;--gold-ink:#181108;
+  background:linear-gradient(105deg,#13213280,transparent 35%),#070e18f7;
+  border-bottom:1px solid var(--rule);font-family:var(--ui);
+}
+:root[data-theme="light"] header.nav {
+  --ink:#101f30;--ink2:#27394d;--head:#101923;--muted:#546374;
+  --rule:#a3783d54;--bg2:#fffaf1;--bg:#f9f5ed;--panel2:#37220b0d;
+  --gold:#8e5416;--gold2:#704407;--gold-ink:#fff;
+  background:#fcf8eff7;
+}
+header.nav .in {
+  max-width:none;width:min(88%,1300px);min-height:calc(var(--mast-height,81px) - 1px);padding:0;gap:1rem;
+}
+header.nav .brand, a.cipher-brand {
+  display:inline-flex;align-items:center;flex:none;gap:.55rem;
+  --word:clamp(175px,14.4vw,214px);--rose:calc(var(--word)*.243);
+  text-decoration:none;border:0;line-height:1;
+}
+header.nav .brand .glyph {display:none}
+header.nav .brand::before,a.cipher-brand::before {
+  content:"";width:var(--rose);height:var(--rose);flex:none;
+  background:url("compass.svg") center/contain no-repeat;
+  transition:transform .6s cubic-bezier(.18,.82,.23,1);
+}
+header.nav .brand > span:not(.glyph),a.cipher-brand span {
+  display:block;position:relative;width:var(--word);height:calc(var(--word)*90/483);
+  font-size:0;letter-spacing:0;text-transform:none;
+}
+header.nav .brand > span:not(.glyph)::before,a.cipher-brand span::before {
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,var(--ink,#fff6e4) 53.35%,var(--gold,#f1c37d) 53.35%);
+  mask:url("cyphersolver.svg") center/contain no-repeat;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  header.nav .brand:hover::before,a.cipher-brand:hover::before {transform:rotate(45deg)}
+}
+header.nav .links > a.navsupport {
+  border:1px solid var(--rule);border-radius:5px;background:none;color:var(--gold2);padding:.48rem 1rem;
+}
+header.nav .links > a.navsupport::after {display:none}
+header.nav .links > a.navsupport:hover {background:var(--gold);color:var(--gold-ink)}
+header.nav .links :is(a,summary):hover {color:var(--gold2)}
+header.nav .panel {border-radius:10px;border-color:var(--rule);font-family:var(--ui)}
+@media(min-width:901px){
+  header.nav .links {gap:clamp(.75rem,1.45vw,1.65rem);font:400 .875rem/1.5 var(--ui)}
+  header.nav .navlab,header.nav .searchbtn kbd {display:none}
+  header.nav .links > a.navcat + a:not(.navcat) {border:0;padding-left:0}
+  header.nav .links > a.navcat > .ncpre {display:inline}
+  header.nav :is(.theme,.searchbtn) {background:none;border:0;padding:6px}
+  header.nav :is(.theme,.searchbtn) svg {width:19px;height:19px}
+  header.nav .panel {top:calc(100% + 1rem);max-height:calc(100dvh - 95px);overflow:auto}
+  header.nav .panel::before {display:none}
+}
+@media(min-width:901px) and (max-width:1250px){
+  header.nav .in {width:95%;gap:.5rem}
+  header.nav .brand {--word:clamp(145px,15vw,188px)}
+  header.nav .links {gap:1.1vw;font-size:clamp(.78rem,1.18vw,.86rem)}
+  header.nav .links > a.navcat > .ncpre {display:block}
+  header.nav .panel.wp {left:calc(50% + 110px)}
+  header.nav .links > a.navsupport {padding:.45rem .7rem}
+}
+@media(max-width:900px){
+  header.nav .in {padding:10px 0}
+  header.nav.open {max-height:95svh;overflow:auto;overscroll-behavior:contain}
+  header.nav .brand {--word:clamp(130px,42vw,181px);gap:.4rem}
+  header.nav .navtoggle {border-color:var(--rule);border-radius:7px}
+}
+@media print,(forced-colors:active){
+  header.nav .brand > span:not(.glyph),a.cipher-brand span {font:1.3rem Georgia,serif;width:auto;height:auto}
+  header.nav .brand > span:not(.glyph)::before,a.cipher-brand span::before {display:none}
+}
+
+/* Specialist viewers have their own toolbars and a compact return link. */
+.cipher-mast {
+  --ink:#fff7e8;--gold:#efc27c;box-sizing:border-box;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:80px;padding:0 max(6vw,calc(50% - 650px));margin:0;
+  border-bottom:1px solid #dfba7640;background:linear-gradient(105deg,#13213280,transparent 35%),#070e18;
+}
+.cipher-mast > a:not(.cipher-brand) {color:#f7d598;text-decoration:none;font:500 .9rem system-ui,sans-serif}
+.cipher-mast > a:not(.cipher-brand):hover {text-decoration:underline}
+.cipher-mast > a.cipher-brand {color:#fff6e4;--word:clamp(175px,14.4vw,214px)}
+body.moved {margin:0;max-width:none;padding:0;background:var(--bg);color:var(--ink)}
+body.moved main {max-width:46rem;padding-top:3rem}
+body.moved main a {color:var(--gold2)}
+header.glass:has(.cipher-brand) {background:#09121eed;border-color:#eebf7340;--accent:#efc27c}
+header.glass a.cipher-brand {--word:130px;--gold:#efc27c;--ink:#fff7e8;gap:6px;margin-bottom:6px}
+@media(max-width:900px){
+  .cipher-mast {min-height:68px}
+  .cipher-mast > a.cipher-brand {--word:clamp(130px,42vw,181px);gap:.4rem}
+}
+@media(max-width:440px){.cipher-mast > a:not(.cipher-brand){display:none}}
+@media print {.cipher-mast,header.glass a.cipher-brand {display:none}}
+
+
+/* Reserve the same space below the masthead for each sticky toolbar. */
+html:has(header.nav) {--mast-height:81px;scroll-padding-top:calc(var(--mast-height) + 1rem)}
+@media(max-width:900px){html:has(header.nav){--mast-height:69px}}
+
+html body.pg-archives .cfilters,html body.pg-coverage .vtool,html body.pg-highlights .hl-bar {top:var(--mast-height)}
+@media(max-width:760px){
+  html body.pg-catalogue .cfilters,html body.pg-further .qbar {top:var(--mast-height)}
+}
+@media(min-width:761px){
+  html body.pg-highlights .hl:first-child .hl-fig {top:calc(var(--mast-height) + 4.2rem)}
+}
+@media(min-width:901px){
+  html body.pg-keys .kw-wrap:not(.full) .kw-side,html body.pg-secret .sl-out {top:calc(var(--mast-height) + 1rem)}
+}
+@media(min-width:1001px){
+  html body.pg-coverage .vpane {
+    top:calc(var(--mast-height) + var(--vtb,7.5rem) + 1.2rem);
+    max-height:calc(100vh - var(--mast-height) - var(--vtb,7.5rem) - 2.2rem);
+  }
+}
