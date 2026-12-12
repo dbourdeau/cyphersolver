@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breisach inspection report (18 August 1634)</title>
+<meta name="description" content="A Spanish report from Breisach of 18 August 1634 (Munich, Clm 10406, n. 215), in a numerical syllabary with clear Spanish between the cipher. A key was recovered from the cipher numbers alone and 421 words are supported, but outside a few passages they do not build sentences: decoded, not read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<p class="kicker">Breisach &rarr; a recipient addressed as V.S. Ill.ma &middot; numerical syllabary with clear Spanish &middot; 18 August 1634 &middot; decoded, not read</p>
+<h1>The Breisach inspection report, 18 August 1634</h1>
+<p class="sub">Two writers report on their inspection of Breisach in Spanish, with the sensitive parts in numbers; a key recovered from the numbers supports 421 words, but the text is decoded, not read.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; key partial, decoded, not read &middot; 883 of 2,144 cipher tokens in supported words</span></p>
+<dl>
+  <dt>The document</dt><dd>A report in Spanish, dated 18 August 1634, on an inspection at Breisach. The writers say officials wanted them to show their instructions. The recipient is addressed only as <i>V.S. Ill.ma</i> and is not identified.</dd>
+  <dt>Where</dt><dd>M&uuml;nchen, Bayerische Staatsbibliothek, Clm 10406, n. 215, ff. 193r&ndash;198r (scans 697&ndash;707). Karl Halm catalogued it in 1874. It is not on DECODE.</dd>
+  <dt>The cipher</dt><dd>Numbers in a syllabary of five-vowel rows (such as 70&ndash;74 for <i>ca, ce, ci, co, cu</i>), single letters with homophones, and separate codes. Clear Spanish stands between the cipher.</dd>
+  <dt>How it was decoded</dt><dd>No key and no crib were known. AI models fitted Spanish letter models to the number runs and a key came out. The evidence for the cipher system is stronger than for any complete key.</dd>
+  <dt>What it says</dt><dd>On scan 703 the cipher gives <i>les mostrasemos la instrucion</i>, &ldquo;we should show them the instruction&rdquo;. Elsewhere the supported words stand alone between unread stretches.</dd>
+  <dt>Still open</dt><dd>1,016 signs outside the supported words, 57 code groups, 148 lost figures; no second text in this key and no decipherment is known.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien directed the work and takes responsibility for it; Claude, Codex and Gemini did the transcription, fitting, translation and checks.</dd>
+</dl>
+</div>
+
+<h2 id="report"><span class="num">01</span> The report</h2>
+<p>Eleven scans hold a report of two writers about their visit to Breisach, with a clear Spanish text into which the cipher numbers are written. The writers say that officials wanted them to show their instructions. On scan 703 the cipher gives <i>les mostrasemos la instrucion</i>, and the ordinary Spanish before it supplies <i>en querer que</i>, &ldquo;in wanting [us] to&rdquo;. Philipp Ruppert records the other side of the same dispute: the Margrave of Baden complained on 3 August that the commissioners would only read their instructions aloud.</p>
+<p>The raw transcript of the signature on scan 707 gives <i>Ant. Cristiani</i>; a second look suggested <i>Ant. Cristanell[o?]</i>. The Italian signature is doubtful, the other signature is unresolved, and the recipient is addressed by honorific only.</p>
+<figure data-credit="M&uuml;nchen, Bayerische Staatsbibliothek, Clm 10406, n. 215, scan 703 (bsb00116454), via MDZ; Public Domain Mark 1.0 in the IIIF manifest"><img src="breisach1634_scan703.jpg" width="1160" height="1000" alt="Top of scan 703: lines of clear Spanish with numerals written between the words" loading="lazy"><figcaption>The top of scan 703. Ordinary Spanish and the cipher numbers share each line; a figure with a dot under it is written with a mark below. Crop made here from the scan.</figcaption></figure>
+
+<h2 id="key"><span class="num">02</span> The cipher and the key</h2>
+<p>The report uses five-vowel syllabic rows, single letters with homophones, and separate crossed or longer codes. For example the fitted row 70&ndash;74 gives <i>ca, ce, ci, co, cu</i>, where each is attested; unattested cells are conjectural. Galende D&iacute;az describes other Spanish tables of this general design under Philip IV, but their numerical assignments differ from this one. A dot after a figure in the transcription stands for a mark under it.</p>
+<p>A single-letter model failed. Spanish language-model fits to the numerical runs then recovered syllabic values without a lexical crib. The first solver had seen the whole manuscript when it chose the cipher family, so the split-half test measures transfer of fitted values inside a known family. Eight consonant series agreed across the two ordinary half-fits, and the later reading key fixed fourteen series. Grade A marks a replicated series, B a stable value in the selected fits and C a weaker value; these grades are model-based. The figure below runs the key over the first ten lines of scan 703.</p>
+<figure class="creveal" data-src="reveal/breisach1634.json"></figure>
+
+<h2 id="reading"><span class="num">03</span> Decoded, not read</h2>
+<p>The Spanish and English texts give the whole report in manuscript order: the clear Spanish as transcribed, the 421 cipher words that the key supports in bold, and [&hellip;] for unread cipher, codes and losses. A supported word is a complete-looking item whose letters all come from consecutive, non-doubtful signs of grade A or B. Of 443 complete-looking items, 421 match exactly after spelling normalization, five involve a weaker or doubtful sign and seventeen have no exact alignment. An exact letter match does not prove a word boundary.</p>
+<p>The 421 words stand in 241 separate runs. Thirty runs have clear Spanish directly on both sides, 126 on one side and 85 on neither. A few passages do read with the clear text around them, such as <i>en querer que les mostrasemos la instrucion</i> on scan 703 and <i>todas las menudencias</i> on scan 699. Elsewhere the words stand alone between unread stretches, so the report is decoded, not read.</p>
+<p>Counted in tokens, 883 of the 2,144 cipher tokens (2,030 ordinary signs and 114 codes) lie inside the 421 words, 41%. That is the share given a supported value, not the share read as sense; the page makes no claim of a reading. (The draft count of 470 of 722 items counted pieces on opposite sides of some lacunae separately, and is not used.)</p>
+
+<h2 id="evidence"><span class="num">04</span> How far the key is tested</h2>
+<p><b>Whole-text test.</b> Every ordinary sign takes its key value, grades A, B and C alike; doubtful figures take the value of their transcribed label; codes, losses and clear Spanish break the sequence. On 2,030 tokens of 145 types the key scores &minus;2.084 per letter under the Golden Age Spanish letter model. Random keys of the same structure score &minus;3.616 (z 11.5). Keys annealed onto the shuffled ciphertext reach at best &minus;2.441 (z 13.9 above their mean), and the same annealer on the real text from a random start reaches &minus;2.416. The verdict is a pass. The key was fitted to this letter, so this is not a held-out test: it shows that the whole key gives more Spanish-like letter sequences than a key fitted to shuffled text can. An earlier test on the 421 chosen words was withdrawn.</p>
+<p><b>Second reader.</b> A second model transcribed scans 699 and 704 before seeing the first transcription, assignments or reading; it knew the five-vowel hypothesis and later consulted the model specification, and it is inside the same project, so this is not an independent verification. The two-page fit agreed with 24 of 43 comparable within-series values; expanding it to all eleven pages gave 58 of 63. On those two pages the independent transcription with the two-page key reproduced 40 of 114 eligible unmarked word items, and the expanded key 99 of 114.</p>
+<p><b>Replay.</b> <code>replay.py</code> rebuilds the Spanish text page by page from the transcription and the word list, checks every admitted letter against its sign, grade and doubt flag, and recounts the runs: 421 of 421 words are the key's output.</p>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li><b>Signs with grade A or B values outside the supported words (1,016 signs in 306 runs).</b> The key gives them letters, but the letters do not divide into Spanish words that fit the clear text. Some values are probably wrong, or the system has homophones the key does not hold; plain 90&ndash;94 and several single-letter values are the least secure. Blocker: the only check on a value is the Spanish it gives in this letter. A second text in the same key or a contemporary decipherment would test them, and none is known.</li>
+<li><b>Grade C values (112 signs) and doubtful figures (19 signs) outside the words.</b> Left out by rule. A C value rests on one fit; the doubtful figures are unclear on the only copy online, a black-and-white microfilm scan.</li>
+<li><b>Codes (114 occurrences of 57 groups).</b> Crossed and longer codes, such as +99 (10 times) and +150 (8 times), probably stand for names and words. None has a value, and the clear Spanish does not identify them. The wording on scan 704 does not warrant assigning names to +99 or +150, or translating the damaged verb there as an accusation.</li>
+<li><b>Losses (148).</b> Figures are lost at line ends and in the gutter. The original in Munich has not been seen.</li>
+</ul>
+<p>Transcription doubts that remain: at 699.02 a second reader saw a dotted 16 where the revised transcription leaves a loss; at 704.22 a disputed underdotted sign can start a different reading; at 704.26 the two copies have dotted 26 and dotted 76, both <i>re</i> under this key; the crossed groups +103 or +163, and +108 or +106, differ between the copies and stay unidentified.</p>
+<p><b>Escalation, all negative.</b> Halm's catalogue of the Camerariana was searched for Breisach, the signatures, Saavedra and the Spanish commanders of 1633&ndash;1634: n. 215 is the only Breisach letter of 1634 and the only item by these writers, and Halm notes no key, copy or decipherment. The 1634 volumes of the Saavedra correspondence (Aldea Vaquero, CSIC) have no preview online; a library copy is the blocker. DECODE (as harvested here), Cryptoole, HCPortal, Tomokiyo's list and Lasry's list have no record of the letter. No published table matches this one. A clear copy would most likely lie in the recipient's papers, but the recipient is not identified, so no archive can be named.</p>
+<p><b>Prior work.</b> Searches of Cyphersolver, Google Books and Zenodo found Halm's notice, other Camerariana letters and historical accounts; Ruppert's account of the inspection and provisioning dispute predates this work. No edition of the 18 August report was located. Unindexed copies remain possible.</p>
+<p>Craig Vander Galien directed the work and takes responsibility for the contribution. AI tools (Claude for the first transcription and fit, Codex for an independent two-page transcription and the word audit, Gemini for the restored clear Spanish, the English and the whole-text test) did the transcription, key fitting, translation and checks. No person has checked a reading, and none is claimed.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>M&uuml;nchen, Bayerische Staatsbibliothek, Clm 10406, n. 215: <a href="https://www.digitale-sammlungen.de/en/view/bsb00116454?page=697">first page (scan 697)</a>, <a href="https://www.digitale-sammlungen.de/en/view/bsb00116454?page=703">scan 703</a>, <a href="https://www.digitale-sammlungen.de/en/view/bsb00116454?page=707">signatures (scan 707)</a>. The IIIF manifest carries the Public Domain Mark 1.0 (<a href="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00116454/manifest">manifest</a>).</li>
+<li>Karl Halm, catalogue of the Camerariana, Cam. 56, n. 215 (<a href="https://www.digitale-sammlungen.de/en/view/bsb11184610?page=145">MDZ</a>).</li>
+<li>Philipp Ruppert on the dispute over the instructions, pp. 343&ndash;347 (<a href="https://books.google.com/books?id=t_gtAAAAYAAJ&amp;pg=PA344">Google Books</a>).</li>
+<li>Galende D&iacute;az on Spanish tables under Philip IV (<a href="https://dialnet.unirioja.es/descarga/articulo/6561357.pdf">Dialnet</a>).</li>
+<li>Saavedra correspondence: Quint&iacute;n Aldea Vaquero (ed.), <i>Espa&ntilde;a y Europa en el siglo XVII</i> (CSIC, 1986&ndash;2008), volume I in <a href="https://books.google.com/books?id=HL06BdjN04UC">partial view</a>.</li>
+</ul>
+<p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/breisach1634"><code>targets/breisach1634/</code></a> (transcription, key with grades, word positions, Spanish and English texts, replay, validation, independent comparison).</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

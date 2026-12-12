@@ -354,7 +354,11 @@ def forget_target_modules():
 
 
 def has_adapter(folder):
-    return os.path.exists(os.path.join(ROOT, 'targets', folder, 'replay.py'))
+    p = os.path.join(ROOT, 'targets', folder, 'replay.py')
+    if not os.path.exists(p):
+        return False
+    with open(p, encoding='utf8') as f:      # a folder's own check script (no mechanical()) is not an adapter
+        return 'def mechanical' in f.read()
 
 
 def saved(folder):

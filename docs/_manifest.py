@@ -805,6 +805,11 @@ PAGES = [
          blurb='Six royal cipher letters kept undeciphered in the Santa Cruz papers (AHNOB SANTA CRUZ C.51 D.99, D.107, D.113, D.118, D.143, D.145), July 1634 to May 1635, all in the cipher of 1634. Craig Vander Galien rebuilt the key from the decipherments of sibling letters and read 590 of 658 cipher words as sure (89.7%): the levies for Milan and Naples, the galleys standing by at Genoa, the Marseille enterprise, and the fleet sent towards Milan after the French took the Valtellina. Contributed by Craig Vander Galien.',
          quote='&ldquo;qu&aacute;n desguarnecido de gente quedaba el estado de Mil&aacute;n&rdquo;',
          rights='Archivo Hist&oacute;rico de la Nobleza (PARES); edition: Craig Vander Galien, CC BY 4.0'),
+    dict(slug='breisach1634', label='Breisach inspection report 1634', year='18 August 1634', footer_date='December 2026', y=1634.63, place='Breisach &rarr; unidentified recipient', st='stuck', stt='key in part, decoded, not read',
+         title='The Breisach inspection report, 18 August 1634',
+         blurb='A Spanish report of two writers on their inspection of Breisach, with clear Spanish between numerical cipher (M&uuml;nchen, Clm 10406, n. 215). Craig Vander Galien, with Claude, Codex and Gemini, recovered a partial key from the cipher numbers alone: five-vowel syllabic rows, homophonic letters and unvalued codes. It supports 421 words in 241 separate runs (883 of 2,144 cipher tokens, 41%); only a few passages build sentences with the clear text, so the report is decoded, not read.',
+         quote='&ldquo;les mostrasemos la instrucion&rdquo;',
+         rights='Bayerische Staatsbibliothek, Clm 10406 (Public Domain Mark 1.0, via MDZ); transcription, key and tests by Craig Vander Galien with AI tools'),
     dict(slug='ferdinand1634', label='Ferdinand to Trauttmansdorff 1634', year='1634', y=1634.87, place='Ferdinand &rarr; Trauttmansdorff', st='stuck', stt='cipher not seen',
          title='Ferdinand to Trauttmansdorff, 1634',
          blurb='A copy of a cipher letter of 13 November 1634 from Ferdinand, King of Hungary and Bohemia, to his high steward Maximilian von Trauttmansdorff, during the Pirna talks with Saxony (SOA Plze&#328;, RA Trauttmansdorff&#367;, kart. 6, inv. &#269;. 68). M&iacute;rka (2012) describes a cipher of two- and three-digit numbers that he could not break. No image is online or in print, so the ciphertext was not seen; Ferdinand&rsquo;s graphic-sign cipher of October 1634 is a different system.',
@@ -3372,11 +3377,41 @@ PAGES = [
          blurb='A cipher letter from a friend of General Reyes, governor of Nuevo Le&oacute;n, at the moment he was being pushed aside before the 1910 election. Alberto Garv&iacute;a Garc&iacute;a found the numerical key from two telegrams with plaintext (28 values), checked here on the images: the letter reads as Spanish (enemigo, te pronuncies, temor, calma y prudencia, clubs de Guadalajara) and the note of 29 July names Limantour. 88.8% of the groups read.',
          quote='&ldquo;Hay que tener calma y prudencia&rdquo;',
          rights='Letters: Centro de Estudios de Historia de M&eacute;xico (CEHM), Archivo del General Bernardo Reyes, DLI.39.7680.2 and DLI.39.7712.1; key by Alberto Garv&iacute;a Garc&iacute;a'),
+    dict(slug='kun1919', label='Rudny&aacute;nszky to B&eacute;la Kun 1919', year='6 July 1919', footer_date='December 2026', y=1919.51, place='Moscow &rarr; Budapest', st='partial', stt='ciphertext-only break, partial',
+         title='Rudny&aacute;nszky (Moscow) to B&eacute;la Kun (Budapest), wireless of 6 July 1919',
+         blurb='A wireless telegram typed by Polish Field Radio Station No. 6, from Endre Rudny&aacute;nszky in Moscow to B&eacute;la Kun in Budapest, in a columnar transposition of 26 columns and 22 rows. Craig Vander Galien, with AI models, recovered the column order from the cipher letters alone; the Hungarian text builds sentences (the radio, prisoners of war, material for Moscow, conscription at Kiev and the Proskurov front), but only 30 of 80 words are exact under the strict count, the rest carrying the typist&rsquo;s slips.',
+         quote='&ldquo;Budapeszt de Moskwa&rdquo;',
+         rights='Typed intercept log, CAW-WBH I.301.8.628/1, p. 35 (linked, no image shown); key and reading by Craig Vander Galien with AI models'),
+    dict(slug='rakovsky1919', label='Budapest to Rakovsky 1919', year='7 July 1919', footer_date='December 2026', y=1919.52, place='Budapest &rarr; Kiev', st='partial', stt='key from the ciphertext, partial',
+         title='Budapest wireless telegram to Christian Rakovsky, 7 July 1919',
+         blurb='A German wireless telegram from the Foreign Commissariat in Budapest to Christian Rakovsky in Kiev, typed by a Polish radio station, scrambled by a columnar transposition of 19 columns and 9 rows. The key was recovered from the ciphertext alone: the aircraft sent to Kiev has crashed, Genossin Fried is unhurt and stays in Budapest, no aircraft fit for the long flight is available. Only 6 of 26 words are exact because the typist&rsquo;s copy has slips.',
+         quote='&ldquo;Genossin Fried blieb unverletzt&rdquo;',
+         rights='Centralne Archiwum Wojskowe (CAW-WBH), public PDF, linked in Sources; transcription, key and reading by Craig Vander Galien with AI tools (PR #1929)'),
     dict(slug='soviet1919', label='Seven courier letters, Germany to Russia 1919&ndash;20', year='1919&ndash;20', y=1920.1, place='Germany &rarr; Russia', st='solved', stt='key from the ciphertext',
          title='Seven courier letters from communists in Germany to Soviet officials in Russia, 1919&ndash;20',
          blurb='Typed copies of seven German letters carried by couriers on an aeroplane forced down in Latvia in April 1920, in two columnar transpositions of German. George Lasry recovered both keys (19 and 25 columns) from the ciphertext alone; six parts read in full and one in part, and the State Department&rsquo;s 1920 translations of five parts agree.',
          quote='&ldquo;Flugsendung gut angekommen. Material nicht wiederholen, neues senden.&rdquo;',
          rights='National Archives and Records Administration, RG 59, M336 roll 75; keys and readings by George Lasry'),
+    dict(slug='rossia1920', label='Chicherin to Litvinov, ROSSIA 1920', year='1920', y=1920.12, place='Moscow &rarr; Copenhagen', st='partial', stt='key recovered, partial',
+         title='Five ROSSIA telegrams from Chicherin to Litvinov, Moscow to Copenhagen, 1920',
+         blurb='Five Soviet radio telegrams of February to May 1920, copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, four column orders, each recovered from the ciphertext alone. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged. 312 of 653 cipher words are deciphered (47.8%); the rest needs another witness of the same telegrams.',
+         quote='&ldquo;Lansbury presses especially for paper.&rdquo;',
+         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890)'),
+    dict(slug='natisk1920', footer_date='December 2026', label='Seven Soviet NATISK radiograms 1920', year='Jul&ndash;Aug 1920', y=1920.6, place='Soviet field staffs, as copied in Poland', st='partial', stt='key from adjacent plaintext',
+         title='Seven Soviet NATISK radiograms, July&ndash;August 1920',
+         blurb='Seven radiograms of Soviet army and cavalry-corps staffs, copied by Polish radio intelligence and written in digit pairs for Russian letters. Polish glosses on the start and end of one of them (no. 6978) gave a table of 30 pairs; with it the rest of that message and three more telegrams are deciphered in part (83 of 234 cipher words), and three further telegrams are decoded but not read. G. D. Gai printed a shorter version of 6978 in 1928.',
+         quote='&ldquo;I request the most [urgent] measures&rdquo;',
+         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.648, 669, 670, 671 and 672; transcriptions and readings by Craig Vander Galien with AI tools (PR #1890); table rebuilt from the Polish glosses; G. D. Gai, Na Varshavu! (1928)'),
+    dict(slug='kopp1920', footer_date='December 2026', label='Kopp&rsquo;s SALAMBO telegrams 1920', year='30 Nov and 7 Dec 1920', y=1920.92, place='Berlin &rarr; Moscow', st='partial', stt='key from the ciphertext',
+         title='Kopp&rsquo;s SALAMBO telegrams, Berlin to Moscow, 1920',
+         blurb='Three Soviet telegrams from Viktor Kopp in Berlin to Moscow, copied by Polish radio intelligence: an offer of peas and beans from the Berlin council, an offer of tanning and dyeing extracts held in Danzig, and a report of a Polish memorandum on a Soviet envoy in Warsaw. Each is a single columnar transposition of Russian in Latin letters with its own column order (27, 31 and 23 columns); the orders were fitted from the ciphertext alone and tested against wrong orders and shuffled letters. 117 of 232 cipher words are deciphered exactly.',
+         quote='&ldquo;Lezhava. [Berlin council offers to sell] peas and beans&rdquo;',
+         rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660; transcriptions, orders and readings by Craig Vander Galien with AI tools (PR #1890); solver from the Stomoniakov study by tttzqw with Gemini 4 Carbon'),
+    dict(slug='violet1920', label='Kopp to Chicherin, VIOLET 1920', year='21 December 1920', y=1920.97, place='Berlin &rarr; Moscow', st='partial', stt='key recovered, partial',
+         title='Kopp to Chicherin: the VIOLET telegram, 21 December 1920',
+         blurb='A pencil copy of Viktor Kopp&rsquo;s radiogram no. 812 from Berlin to Moscow, intercepted by the Poles: a single columnar transposition of Russian in Latin letters, width 18, the order recovered from the ciphertext alone. The Berlin bureau of the Comintern has no million to give, Babinskaya sails by Reval, and the sender sets rules for enciphering. 66 of 114 cipher words are deciphered (57.9%).',
+         quote='&ldquo;The signature too must be enciphered.&rdquo;',
+         rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.660 part 7, public PDF; transcription, column order and reading by Craig Vander Galien with AI tools (PR #1890)'),
     dict(slug='kopp1921', label='Kopp and Chicherin 1921', year='1921', y=1921.3, place='Berlin &rarr; Moscow', st='stuck', stt='not solved',
          title='The Kopp and Chicherin radiograms, 1921',
          blurb='Soviet radio telegrams intercepted at Constantinople and filed unread by the State Department (NARA M316 rolls 40&ndash;48). The file holds several systems. The small 4-figure table Kopp and Lutovinov used shows literal phrase repeats, but no group value was recovered and each hypothesis failed its control.',
@@ -3417,6 +3452,11 @@ PAGES = [
          blurb='Eleven runs of lower-case cipher words in a clear Spanish letter, read with the shift key 313 that the letter names and that Narv&aacute;ez published for another letter of the fondo: the death of a General Landeros, a newspaper &ldquo;El L&aacute;tigo&rdquo; to be printed in Tlaxcala, greetings from friends, a cover address in Puebla, the signature. 23 of 32 cipher words read as typed. Read in part.',
          quote='&ldquo;anule la 103, y haga uso de la 313&rdquo;',
          rights='Images: CEHM-Carso, Fondo DCXXI (Archivo de F&eacute;lix D&iacute;az), via visor.cehm.org.mx; transcription and application of the key by WAINUT'),
+    dict(slug='seriesg1922', label='Four Series G radiograms 1922', year='1922', footer_date='December 2026', y=1922.1, place='Ukraine', st='partial', stt='key from adjacent plaintext, partial',
+         title='Four Soviet Series G radiograms, Ukraine, 1922',
+         blurb='Four Soviet wireless messages of January and February 1922, heard by Polish radio intelligence, in one numerical code: each three-digit number stands for two Russian letters in a 30 &times; 30 square, rebuilt from a contemporary Polish gloss on a fifth message. 337 of 814 cipher words read exactly: Shklyar&rsquo;s request to replace his division commander, an order to guard seed-grain trains, a Kyiv loss report and the end of a complaint about recruits.',
+         quote='',
+         rights='Centralne Archiwum Wojskowe (CAW-WBH), public PDF, linked in Sources; transcriptions, key and readings by Craig Vander Galien with AI tools (PR #1891)'),
     dict(slug='wellington1922b', label='Wellington letters 1922', year='1922', y=1922.8, place='&ldquo;J.W.Wellington&rdquo; &rarr; unknown recipient', st='partial', stt='read in part',
          title='&ldquo;J.W.Wellington&rdquo;: three letters in number-letter groups, October&ndash;November 1922',
          blurb='Three typed letters of the Wellington network, filed in F&eacute;lix D&iacute;az&rsquo;s archive, 1922, hide names and sentences in hyphenated groups of numbers and letters, one sign per letter; the third also has 19 runs of red letters in a 4-3-2 shift. Pencil slips filed with the letters give the plain text of most groups: the key was rebuilt from the slips of two letters and, in a test frozen and timestamped before it ran, read the third against its own slip (98.8% of 258 signs). 225 of 258 cipher words come out clean (87%); the rest are the encipherer&rsquo;s typing slips, three unread signs, doubtful names and one run that gives no words. All the work is by AI agents, and no person has checked it.',
@@ -4573,6 +4613,8 @@ IMAGES['exiles1736'] = None
 IMAGES['fossey1710'] = None
 IMAGES['guastalla1717'] = None
 IMAGES['soviet1919'] = None
+IMAGES['rossia1920'] = None
+IMAGES['violet1920'] = None
 IMAGES['mexico1911'] = ('mexico1911_lead.jpg', 'The cipher as typed on the Western Union form: the ten coded words are the unspaced letter strings among the clear Spanish words', 'Centro de Estudios de Historia de M&eacute;xico (CEHM), Fundaci&oacute;n Carlos Slim, Archivo Federico Gonz&aacute;lez Garza, CMXV.18.1770.2-4, public image on the CEHM viewer (crop)')
 IMAGES['hernandez1911'] = ('hernandez1911_lead.jpg', 'The telegram as typed: the coded words are the strings that do not read as Spanish, among the clear words', 'Centro de Estudios de Historia de M&eacute;xico (CEHM), Fundaci&oacute;n Carlos Slim, Archivo Federico Gonz&aacute;lez Garza, CMXV.15.1420.3-6, public image on the CEHM viewer (crop)')
 IMAGES['mccarty1911'] = ('mccarty1911_lead.jpg', 'The cipher as typed on the Texas Telegraph Company form: the coded words are the letter strings among clear Spanish', 'Centro de Estudios de Historia de M&eacute;xico (CEHM), Fundaci&oacute;n Carlos Slim, Archivo Federico Gonz&aacute;lez Garza, CMXV.15.1432.1-4, public image on the CEHM viewer (crop)')
@@ -4644,6 +4686,8 @@ IMAGES['schoenberg1665'] = None
 IMAGES['flak1940'] = None
 IMAGES['coahuila1906'] = None
 IMAGES['krassin1921'] = None
+IMAGES['natisk1920'] = None
+IMAGES['kopp1920'] = None
 IMAGES['rubio1913'] = ('rubio1913_telegram.jpg', 'Rubio&rsquo;s telegram of 18 March 1914: the plain words &ldquo;con toda atenci&oacute;n que&rdquo; and the first runs of numbers', 'Centro de Estudios de Historia de M&eacute;xico (CEHM-Carso), fondo DLXXIII, DLXXIII.2.41.13-41 image 1, via the CEHM public viewer (crop; the viewer&rsquo;s watermark is partly visible)')
 IMAGES['portstemarie1729'] = ('portstemarie1729_lead.jpg', 'mssBLA 191 p. 5: the head of the coded report, no gloss', 'Huntington Library, William Blathwayt papers addenda, mssBLA 191 p. 5, via the Huntington Digital Library')
 IMAGES['napoleon'] = ('napoleon_plate.jpg', 'Page 3 of the dispatch: the archivist&rsquo;s notes, the salutation &ldquo;Sire,&rdquo; and the first lines of the cipher', 'J. Vilcoq, Revue historique de l&rsquo;Arm&eacute;e 1969 no. 4, plate after p. 24 (Archives nationales), via Pers&eacute;e')
@@ -4816,6 +4860,9 @@ IMAGES['seward1867'] = None
 IMAGES['carpi1515'] = None
 IMAGES['moronus1514'] = None
 IMAGES['kurtzalthan1624'] = None
+IMAGES['breisach1634'] = None
+IMAGES['kun1919'] = None
+IMAGES['rakovsky1919'] = None
 IMAGES['kurtz1623'] = ('kurtz1623_dec.jpg', 'Letter of 23 December 1623, passage 42 after the clear &ldquo;sonderlich aber&rdquo;; the large triangle is the word sign for Bethlen', 'Haus-, Hof- und Staatsarchiv Wien, T&uuml;rkei I, Kt. 109, Kv. 1, f. 169 (facsimile 7), via the QhoD edition (GAMS, Graz)')
 IMAGES['ruggieri1543'] = None
 IMAGES['forbes1760'] = None
@@ -4873,3 +4920,4 @@ IMAGES['ticha1903'] = ('ticha1903_b1.jpg', 'The first block of the cipher, six l
 IMAGES['turel7269'] = ('turel7269_card.jpg', 'The message: a guessed opening, &ldquo;M9 B261 92m66&rdquo; = &ldquo;Ma bien aim&eacute;e&rdquo;, gave the first key', 'Pierre Vanzeveren\'s card, as printed in Cartafana Canard no. 36 (February 2007), p. 13, left card; crop enlarged twice here')
 IMAGES['bethlen1667'] = None
 IMAGES['bourdeaux1806'] = ('bourdeaux1806_cipher.jpg', 'Dispatch 57: the serial, the ministry&rsquo;s docket of 25 July 1806, the date and the first cipher lines', 'Nationaal Archief, The Hague, 2.01.08 inv. 260, scan 0037 (public domain or CC0 per the archive&rsquo;s terms of use)')
+IMAGES['seriesg1922'] = None

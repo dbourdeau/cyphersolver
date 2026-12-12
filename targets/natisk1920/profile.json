@@ -285,9 +285,15 @@
       "kind": "reading",
       "what": "Moved 6978 into this folder, marked 6993, 7000 and 7001 decoded, not read, and measured cipher words and holes for all seven telegrams.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up check for the site page: recomputed every figure and the credits against NOTES.md and profile.json; built the reveal passage from the 6978 middle (214 pairs, 18 without a table value). The statistical token-key test was not run (recorded as not applicable). No scan crop was made, because the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository. No new search or key attempt was run.",
+      "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "The pair table was built from the Polish glosses on the same sheets, so the token-key test (a key annealed on the reading against shuffled ciphertext) was not run and no validation.tsv pairs file was made; the table is checked on the 6980 gloss and by shuffled controls in replay.py."}, 
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The pair table is rebuilt from the Polish glosses on the 6978 sheet (pp. 72–74) and the opening of 6980; the 6978 middle passage and the other telegrams are read with it. Gai's shorter 1928 text of 6978 was found afterwards and helped check the table.",
     "contribution": [

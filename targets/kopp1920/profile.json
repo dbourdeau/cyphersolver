@@ -11,6 +11,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp → Georgy Chicherin, for Lezhava",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 1,
       "cleartext_in_document": "separate passages",
@@ -41,6 +45,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp → Moscow, for Lezhava",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -199,9 +207,15 @@
       "kind": "reading",
       "what": "Measured cipher words and holes of the three telegrams with one rule (replay.py).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up check for the site page: recomputed every figure and the credits against NOTES.md and profile.json; the statistical token-key test is recorded as not applicable (transposition). No scan crop was made, because the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository; the page links the public archived PDFs instead. No new search or key attempt was run.",
+      "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Transposition: letters are unchanged, so the token-key test does not apply; shuffled-letter controls and 2,000 wrong column orders per telegram are in controls.json and evidence/."}, 
     "method": "key recovered from ciphertext-only",
     "method_basis": "Each order was fitted on the transcribed telegram with the published Stomoniakov method, without plaintext cribs. No 1921 message key was used.",
     "contribution": [

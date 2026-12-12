@@ -6854,6 +6854,94 @@
    "by": "Craig Vander Galien with Claude and OpenAI Codex",
    "year": 1667,
    "note": "Fitted to rows 1-4 of the printed enclosure (89 numbers) against a five-gram letter model of 384 other letters of the edition, then tested on rows 5-7 (-1.899 per letter; 0 of 2,000 permuted keys as good). 19 assignments from the fit, 41 = h chosen on the sense. The key of the 27 Jul 1666 letters (edition nos. 26-27) and the Bethlen family key of transylvania1645 were not tested. targets/bethlen1667/key.json."
+  },
+  {
+   "id": "k-breisach1634",
+   "label": "Breisach report syllabary, 1634: five-vowel number rows, homophones and codes (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with Claude, OpenAI Codex and Google Gemini",
+   "year": 1634,
+   "note": "Fitted to the number runs of Clm 10406 n. 215 with Spanish language models, no crib; partial key with model-based grades A, B, C. Scores -2.084 per letter on the whole text against -3.616 for random keys (fitted to this letter, not held out). Galende Diaz's Philip IV tables have other numbers. targets/breisach1634/key.tsv."
+  },
+  {
+   "id": "k-kun1919",
+   "label": "Moscow to Budapest wireless of 6 July 1919: 26-column transposition, indicator 20204 (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI models",
+   "year": 1919,
+   "note": "Column order found from the typed cipher letters alone (annealing with a Hungarian four-letter model, then joining rows into words); scores -3.934 per letter against -5.518 for 2,000 random orders (z 11.4). Applied to this one telegram only; no second message with indicator 20204 is known. targets/kun1919/key.json."
+  },
+  {
+   "id": "k-rakovsky1919",
+   "label": "Budapest to Rakovsky 1919 columnar key, 19 columns (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1919,
+   "note": "Single columnar transposition over a 19 x 9 rectangle, column order 9 4 8 3 10 11 6 1 12 19 5 14 18 2 15 16 17 13 7, recovered from the typed cipher groups alone (German four-letter model, block search around VORLAEUFIG, row joins). Tested on this one text only; at nine rows the letter model does not single it out. Not the 19-column key of indicator 27001 in soviet1919. targets/rakovsky1919/key.json."
+  },
+  {
+   "id": "k-rossia1920-6243",
+   "label": "ROSSIA 7805 column order, 6243 (23 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib; the three clauses of the 1920 press release lie in order in its Russian (as shipped in parallel.tsv, not re-checked against the newspaper)."
+  },
+  {
+   "id": "k-rossia1920-6245",
+   "label": "Column order of 6245 and 6604 (25 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib; the same order reads 6245 (17 Feb 1920) and 6604 (2 May 1920)."
+  },
+  {
+   "id": "k-rossia1920-6217",
+   "label": "ROSSIA 25605 column order, 6217 (25 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib."
+  },
+  {
+   "id": "k-rossia1920-6284",
+   "label": "ROSSIAN 71920 column order, 6284 (23 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib."
+  },
+  {
+   "id": "k-natisk1920",
+   "label": "Digit-pair table of the NATISK radiograms, 1920 (30 pairs for 27 Russian letters and the stop)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1920,
+   "note": "Rebuilt from the Polish interlinear glosses on no. 6978 (29 pairs) plus 64 = щ from the opening of 6980; two pairs each for а and с. targets/natisk1920/frozen/key.json. Tested on the 6980 gloss and on independent copies."
+  },
+  {
+   "id": "k-kopp1920",
+   "label": "Column orders of Kopp's SALAMBO telegrams 608, 669 and 673, 1920 (27, 31 and 23 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1920,
+   "note": "Each order fitted on its own telegram with the Stomoniakov columnar solver, no crib. targets/kopp1920/keys.json (6208, 6644) and frozen/key.json (6645). One order per telegram; none was found to fit another telegram."
+  },
+  {
+   "id": "k-violet1920-6714",
+   "label": "VIOLET 70679 column order, 6714 (18 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib."
+  },
+  {
+   "id": "k-seriesg1922",
+   "label": "Series G 30 x 30 digraph square, 1922 (frozen/key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1922,
+   "note": "A three-digit number n (001-900) gives the two letters at row and column of cell n-1 of a 30 x 30 square; the 30-symbol alphabet and the square were set from the Polish analysts' contemporary gloss on no. 32/ch (CAW-WBH I.301.8.654 part 6, pp. 43-46 and 70), with the end of the alphabet partly inferred on no. 30/ch. targets/seriesg1922/frozen/key.json. Not the NATISK 1920 table (targets/natisk1920)."
   }
  ],
  "links": [
@@ -11308,6 +11396,72 @@
    "target": "bethlen1667",
    "how": "rebuilt from",
    "note": "21 of 22 words; held-out rows 5-7 at -1.899 per letter; 41 = h chosen on the sense"
+  },
+  {
+   "key": "k-breisach1634",
+   "target": "breisach1634",
+   "how": "partial",
+   "note": "421 supported words in 241 runs; 883 of 2,144 cipher tokens (41%); decoded, not read"
+  },
+  {
+   "key": "k-kun1919",
+   "target": "kun1919",
+   "how": "rebuilt from",
+   "note": "30 of 80 cipher words exact under the strict count; sentences build throughout"
+  },
+  {
+   "key": "k-rakovsky1919",
+   "target": "rakovsky1919",
+   "how": "rebuilt from",
+   "note": "6 of 26 words exact in the 7 July 1919 telegram; the key rests on the reading at nine rows"
+  },
+  {
+   "key": "k-rossia1920-6243",
+   "target": "rossia1920",
+   "how": "rebuilt from",
+   "note": "Telegram 6243. Recovered from the ciphertext by the Stomoniakov solver."
+  },
+  {
+   "key": "k-rossia1920-6245",
+   "target": "rossia1920",
+   "how": "rebuilt from",
+   "note": "Telegrams 6245 and 6604 share this order. Recovered from the ciphertext by the Stomoniakov solver."
+  },
+  {
+   "key": "k-rossia1920-6217",
+   "target": "rossia1920",
+   "how": "rebuilt from",
+   "note": "Telegram 6217. Recovered from the ciphertext by the Stomoniakov solver."
+  },
+  {
+   "key": "k-rossia1920-6284",
+   "target": "rossia1920",
+   "how": "rebuilt from",
+   "note": "Telegram 6284. Recovered from the ciphertext by the Stomoniakov solver."
+  },
+  {
+   "key": "k-natisk1920",
+   "target": "natisk1920",
+   "how": "rebuilt from",
+   "note": "83 of 234 cipher words in four telegrams; the contemporary Polish glosses and Gai (1928) are the adjacent plaintext"
+  },
+  {
+   "key": "k-kopp1920",
+   "target": "kopp1920",
+   "how": "rebuilt from",
+   "note": "117 of 232 cipher words deciphered exactly; z 14.25, 15.52 and 26.12 against 2,000 wrong orders"
+  },
+  {
+   "key": "k-violet1920-6714",
+   "target": "violet1920",
+   "how": "rebuilt from",
+   "note": "Telegram 6714. Recovered from the ciphertext by the Stomoniakov solver."
+  },
+  {
+   "key": "k-seriesg1922",
+   "target": "seriesg1922",
+   "how": "rebuilt from",
+   "note": "337 of 814 cipher words in four 1922 radiograms; calibrated on the contemporary gloss of no. 32/ch (25 values and eight separate letter pairs reproduced)"
   }
  ],
  "sources": [
@@ -13260,6 +13414,50 @@
   {
    "source": "s-cyphersolver",
    "key": "k-bethlen1667"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-breisach1634"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kun1919"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rakovsky1919"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rossia1920-6243"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rossia1920-6245"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rossia1920-6217"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rossia1920-6284"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-natisk1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kopp1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-violet1920-6714"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-seriesg1922"
   }
  ],
  "unlinked": {
@@ -14979,6 +15177,46 @@
    "key": "k-bourdeaux1808",
    "target": "bourdeaux1806",
    "note": "applied unchanged to dispatches 57 and 94: 106 of 542 and 62 of 326 clear-copy words, scores 0.8302 and 0.8065 against controls up to 0.41 and 0.47, below the 0.85 threshold; isolated groups and short runs agree"
+  },
+  {
+   "key": "k-soviet1919",
+   "target": "kun1919",
+   "note": "Lasry's two soviet1919 keys (indicators 27001 and 27003, 19 and 25 columns) were compared; neither has this width or order."
+  },
+  {
+   "key": "k-voikov1921",
+   "target": "rossia1920",
+   "note": "the recovered 1921 orders of the Stomoniakov, Voikov and Lejava targets were tried on the five telegrams; none reads them (11 Dec 2026)"
+  },
+  {
+   "key": "k-lejava1921",
+   "target": "rossia1920",
+   "note": "tried with the Voikov and Stomoniakov orders; none reads these telegrams (11 Dec 2026)"
+  },
+  {
+   "key": "k-lejava1921",
+   "target": "kopp1920",
+   "note": "the 1921 Stomoniakov-system orders (Stomoniakov, Voikov, Lejava) were compared with the three 1920 telegrams: no shared order"
+  },
+  {
+   "key": "k-voikov1921",
+   "target": "kopp1920",
+   "note": "as above: no shared order"
+  },
+  {
+   "key": "k-voikov1921",
+   "target": "violet1920",
+   "note": "the recovered 1921 orders of the Stomoniakov, Voikov and Lejava targets were tried; none reads this telegram (11 Dec 2026)"
+  },
+  {
+   "key": "k-lejava1921",
+   "target": "violet1920",
+   "note": "tried with the Voikov and Stomoniakov orders; none reads this telegram (11 Dec 2026)"
+  },
+  {
+   "key": "k-soviet1919",
+   "target": "rakovsky1919",
+   "note": "the two keys of soviet1919 (27001, 27003) applied to these cells with soviet1919's own decrypt: -6.50 and -6.49 per letter against -4.44; neither reads"
   }
  ]
 }

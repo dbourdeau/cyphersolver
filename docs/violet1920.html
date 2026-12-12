@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopp to Chicherin: the VIOLET telegram (21 December 1920)</title>
+<meta name="description" content="A pencil copy of Viktor Kopp's telegram no. 812 from Berlin to Moscow, 21 December 1920, in a Polish intercept. A single columnar transposition of Russian in Latin letters, width 18; the order was recovered from the ciphertext alone. 66 of 114 cipher words read (57.9%): no money for the Berlin Comintern bureau, Babinskaya's journey, rules for enciphering.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>GHARE ROECB AHOSS BSTSA VNOMA GHENA</span><br><span>dlia x polg?wro r poluehili vash</span></div>
+<p class="kicker">Berlin &rarr; Moscow &middot; single columnar transposition, width 18 &middot; 21 December 1920 &middot; key recovered from the ciphertext, partly deciphered</p>
+<h1>Kopp to Chicherin: the VIOLET telegram, 21 December 1920</h1>
+<p class="sub">One Soviet telegram from Berlin to Moscow, copied in pencil by a Polish intercept station, comes out as Russian under a column order recovered here: 66 of 114 cipher words read, so the reading is partial.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partly deciphered &middot; 66 of 114 cipher words (57.9%)</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Viktor Kopp in Berlin to Georgy Chicherin in Moscow, 21 December 1920: a repeat of Kopp&rsquo;s no. 812, indicator VIOLET 70679. The body is for the &ldquo;Polish Bureau&rdquo; and is signed Brodowski. Catalogue number 6714.</dd>
+  <dt>Where</dt><dd>Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, Division II records, I.301.8.660 part 7, PDF pages 7&ndash;9. A pencil copy; the public PDF is archived and linked below.</dd>
+  <dt>The cipher</dt><dd>Russian in Latin letters, written across a grid 18 letters wide and sent column by column in a fixed order, in groups of five letters, 679 slots. The only VIOLET telegram of the group, so it has its own page.</dd>
+  <dt>How it was deciphered</dt><dd>The order was fitted on the transcribed telegram with the published Stomoniakov solver, with no plaintext crib, and tested against 2,000 random orders and an optimised shuffle. An independent sample transcription and a collation of every line against the scan checked the letters.</dd>
+  <dt>What it says</dt><dd>The Berlin bureau of the Comintern was told to give one million but has nothing to give; Babinskaya leaves on the 24th via Reval on the steamer <em>Oberb&uuml;rgermeister Haken</em>; and the sender lays down rules for enciphering.</dd>
+  <dt>Still open</dt><dd>Letters wrong in the received copy, and a few stretches that do not form Russian. Every gap needs a second witness of the same telegram. The British decrypts (TNA HW 12) and the Comintern files are unchecked.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien (pull request #1890), with Codex, Claude and Gemini under his direction: transcription, order, collation and reading. The solver, the Russian corpus and the controls come from the 1921 Stomoniakov study by tttzqw with Gemini 4 Carbon.</dd>
+</dl>
+</div>
+
+<h2 id="the-telegram"><span class="num">01</span> The telegram</h2>
+<p>This telegram belongs to a group of Soviet radio telegrams of 1920 that Polish stations intercepted and copied. The copies are kept in the Central Military Archive in Warsaw (CAW-WBH), in the records of Division II of the Polish Supreme Command (I.301.8.653 and I.301.8.660). The group is written up by key system, one page each: <a href="rossia1920.html">Chicherin to Litvinov under ROSSIA</a>, <a href="kopp1920.html">Kopp in Berlin to Moscow under SALAMBO</a>, this page (Kopp under VIOLET), and <a href="natisk1920.html">the NATISK pair table</a>. The cipher system of this page and of the ROSSIA and SALAMBO pages is the same, a single columnar transposition, but each telegram has its own column order, so each indicator has its own key.</p>
+<table>
+<thead><tr><th>Catalogue</th><th>Date (1920)</th><th>Dispatch &middot; indicator</th><th>Correspondents</th><th>Cipher words read</th></tr></thead>
+<tbody>
+<tr><td><a href="https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=7">6714</a></td><td>21 December</td><td>812 (repeat) &middot; VIOLET 70679</td><td>Kopp &rarr; Chicherin (body for the Polish Bureau, signed Brodowski)</td><td>66 of 114</td></tr>
+</tbody>
+</table>
+<p>The pencil copy has 136 groups; the continuation pages are numbered 2 and 3 and the closing check matches. A word counts as read only when the received letters give it with nothing supplied or corrected; the transmitted abbreviation <em>stp</em> (stop) counts as a word. Unread stretches count as one hole per L letters, rounded, where L is the mean length of the read words. The count is made by <code translate="no">replay.py</code> in the repository and agrees with the profile. 57.9% is well under the 95% a complete reading needs, so the deciphering is partial.</p>
+
+<h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>Russian in Latin transliteration was written across a grid 18 letters wide and sent by columns. Five-letter groups run across word boundaries and the final group is short; the indicator 70679 agrees with the 679 slots of the grid. The zero-based read-out order of the columns is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/violet1920/keys.json">keys.json</a>:</p>
+<p><code translate="no">8 9 13 1 15 7 5 12 17 4 11 16 2 6 14 0 10 3</code></p>
+<p>The order was fitted on the first transcription with the Stomoniakov solver (the one used on <a href="voikov1921.html">Voikov&rsquo;s telegram</a> and <a href="lejava1921.html">Lejava&rsquo;s</a> of 1921), without plaintext cribs. The orders of the Stomoniakov, Voikov and Lejava targets of 1921 were also tried; none reads this telegram.</p>
+<table>
+<thead><tr><th>Slots</th><th>z, 2,000 keys</th><th>z, 200 keys</th><th>Edition z, 200 keys</th><th>Shuffled fit z</th><th>Blind sample, first transcription</th><th>Blind sample, collated</th></tr></thead>
+<tbody>
+<tr><td>679</td><td>16.84</td><td>16.58</td><td>18.11</td><td>5.76</td><td>22/31 groups (144/155 letters)</td><td>26/31 groups (148/155 letters)</td></tr>
+</tbody>
+</table>
+<p>The score is a four-gram model of Russian built from the last 40% of the frozen Russian Wikipedia corpus of the Stomoniakov target. The telegram beats all 2,000 random orders and the optimised shuffle, and the saved matched-length plant recovers its generating order. The blind sample is an independent transcription of part of the sheet, made before the collation. The saved results have no external timestamp, so the order of the controls rests on the record in the repository.</p>
+<p>No earlier reading of no. 812 was found: searches of <em>Dokumenty vneshnei politiki SSSR</em> III, <em>Sovetsko-germanskie otnosheniia</em> II and Google Books located none (see <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/violet1920/PRIOR_ART.md">PRIOR_ART.md</a>). A November 1920 shipping notice names the steamer on another Baltic voyage. The British decrypts of the Government Code and Cypher School (series HW 12 at The National Archives) and the Comintern files were not consulted, so whether an earlier reading exists stays unknown.</p>
+
+<h2 id="collation"><span class="num">03</span> Checked against the scan</h2>
+<p>Every line of the pencil copy was compared with the scan on 11 December 2026. 29 of 136 groups were misread in the first transcription; each change is listed in <code translate="no">6714/collation.tsv</code>, and the first transcription is kept in <code translate="no">6714/first/</code> because the key and the controls were fitted on it. Where the hand allows two readings and the scan reading gives no better Russian, the first transcription is kept (NVTEG, SAOTN, NVYVH, NQOLG, and the fourth letter of NGEEH). Two groups the first transcription read as four and six letters, BTSA and IXUDOS, are five letters on the scan (BSTSA, IXUDO); the key puts their letters into words, so only YOESBI stays masked.</p>
+
+<h2 id="what-it-says"><span class="num">04</span> What the telegram says</h2>
+<p>The Russian reading and the English translation are in the full text below; brackets mark supplied or corrected letters and words, an ellipsis marks unread text. In outline: for the Polish Bureau, the Berlin bureau of the Comintern has received an order to give &ldquo;ours&rdquo; one million, but cannot, as it has nothing itself. Babinskaya leaves on the 24th via Reval on the steamer <em>Oberb&uuml;rgermeister Haken</em>. Telegrams are to be addressed to the sender without additions, and the Foreign Department will answer no. 107. It is criminal to telegraph [&hellip;] in &ldquo;our legal organ&rdquo;. In future the numbers are to be broken into groups of six figures, the last group filled with zeros, and the whole telegram, signature included, is to be enciphered, leaving no words in clear in the middle or at the end. It is signed [Brodowski].</p>
+<p>Who Babinskaya and Brodowski were, and what the million was for, was not looked into here: the account above is only what the text gives.</p>
+
+<h2 id="uncertain"><span class="num">05</span> What remains uncertain</h2>
+<p>Every gap below has an outside blocker: the pencil copy is the only witness seen.</p>
+<ul>
+<li>Letters wrong in the received text (for example <em>stop</em> written <code translate="no">stp</code>, and brackets in words such as Ко[м]инте[р]на, полу[ч]или, ши[ф]ро[в]ана). Each line was compared with the scan and the clerk&rsquo;s letters are as transcribed or cannot be told apart; the transmitted letters can come only from another witness (the Soviet file copy, or a British intercept in TNA HW 12).</li>
+<li>The opening serials (<code translate="no">r</code>, <code translate="no">sodin</code>, <code translate="no">go</code>, <code translate="no">?nimer</code>), the passage after &ldquo;телеграфировать&rdquo; (<code translate="no">kleromokovyehk</code>), the clause after &ldquo;органе&rdquo; (<code translate="no">nooinyxhovychki</code>), the letter u after &ldquo;пароходом&rdquo; and the letters before &ldquo;три шесть&rdquo; (<code translate="no">vanin?n</code>). Checked on the scan; no Russian reading fits the letters without several changes.</li>
+<li><code translate="no">YOESBI</code>: six letters in a five-letter position on the only copy, so one is extra; the group stays masked.</li>
+</ul>
+<p>Doubtful signs: <code translate="no">NVTEG</code>, <code translate="no">SAOTN</code>, <code translate="no">NVYVH</code> and <code translate="no">NQOLG</code> (pencil letters g/q, n/m and h/k cannot be told apart at full resolution; read as first transcribed), and the short final group <code translate="no">HLVR</code>, which is kept. The notes do not give these the letter grades of the README conventions, so none is graded here. The reading grade in the full text is by an AI agent reviewing the pull request, not by a person; whether a person has compared the reading with the scan without AI help is not recorded.</p>
+<p>Not done: the independent sample covers only part of the sheet. The first message on the same sheet, a repeat of no. 658 of 6 December under VIOLET 96215, is another document of this indicator; it was not transcribed or read here, and trying this order on it is a task for that document.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Polish intercept, Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, Division II records, I.301.8.660 part 7, PDF pages 7&ndash;9, via the archived <a href="https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=7">public PDF</a>. This page reproduces no scan: the archive&rsquo;s terms for reusing the scans were not checked, so no crop of the cipher is shown. <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/violet1920/sources.tsv">Scan reference</a>.</li>
+<li>The solver, the Russian corpus and the controls: the 1921 Stomoniakov study by tttzqw with Gemini 4 Carbon, reused here; the order for this telegram was fitted separately. See also <a href="voikov1921.html">Voikov to Stomoniakov</a> and <a href="lejava1921.html">Lejava</a>.</li>
+<li>Craig Vander Galien, regrouped submission of the 1920 Soviet intercepts, <a href="https://github.com/dbourdeau/cyphersolver/pull/1890">pull request #1890</a>, December 2026. AI tools (Codex, Claude, Gemini) were used under his direction: Codex transcribed and fitted the telegram, Gemini made the independent sample and review, and Claude collated the transcription with the scan and read it again. Responsibility for the submission rests with Craig Vander Galien.</li>
+<li>Daniel Bourdeau and the Cyphersolver project catalogued the intercept.</li>
+<li>Other key systems of the same intercept collection, each with its own page: <a href="rossia1920.html">rossia1920</a>, <a href="kopp1920.html">kopp1920</a>, <a href="natisk1920.html">natisk1920</a>.</li>
+</ul>
+<p class="muted">Key, transcription, collation, reading, translation, controls and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/violet1920">targets/violet1920/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

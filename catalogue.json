@@ -262973,79 +262973,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6208,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-11-30",
-   "title": "Berlin–Moscow radiogram 608 to Chicherin (1920-11-30)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin/Nauen → Moscow",
-   "language": "German service heading; message language uncertain",
-   "region": "Germany",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, folio 23, PDF p. 24, Funkspruch 608",
-   "folio_note": "Complete typed interception sheet, folio 23, with dispatch heading, five-letter groups and end of message. Nauen reception on 2 December 1920 at 09:15. The written-out number 58404 is repeated at the end.",
-   "cls": "B",
-   "status": "The service heading and cipher body survive on the Polish intercept. No matching plaintext was located in the sources checked.",
-   "why": "A distinct dispatch to the Soviet foreign commissar with a legible body of five-letter groups and the marker Galambo.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "A whole identified intercept supports comparison with related broadcasts and any surviving key material.",
-   "verify": "Compare the heading number 608, date 1920-11-30 and opening IPOHO IPOHO HOHIA AEANS against repeat intercepts and diplomatic editions.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "Archival scan, PDF p. 24",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=24"
-    },
-    {
-     "label": "Grajek, archival survey §4.10",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
-    },
-    {
-     "label": "Soviet diplomatic documents, vol. 3",
-     "href": "https://militera.lib.ru/docs/da/dvp/03/index.html"
-    },
-    {
-     "label": "Related Kopp and Chicherin cipher traffic",
-     "href": "https://cyphersolver.com/kopp1921.html"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=24",
-     "extent": "Complete typed interception sheet, folio 23, with dispatch heading, five-letter groups and end of message. Nauen reception on 2 December 1920 at 09:15. The written-out number 58404 is repeated at the end.",
-     "cipher": "Marker Galambo. Opening: IPOHO IPOHO HOHIA AEANS."
-    },
-    "prior_art": {
-     "decode": "No exact matching record surfaced in searches by dispatch number, date and opening groups.",
-     "tomokiyo": "No exact reading surfaced in the targeted Berlin–Moscow searches.",
-     "lasry": "No exact reading surfaced in the targeted searches for published solutions.",
-     "edition": "Searches by sender, correspondent and date around Soviet Diplomatic Documents volume 3 found related traffic but no exact plaintext match.",
-     "literature": "Grajek §4.10 identifies the Berlin–Moscow intercept series. The Cyphersolver Kopp and Chicherin study treats related Soviet diplomatic traffic but does not give a reading for this dispatch."
-    },
-    "key_check": "Heading contains Galambo and a number written out in Russian. No applicable key or matching plaintext identified.",
-    "duplicates": "Compared exact dispatch 608, 1920-11-30, and opening IPOHO IPOHO HOHIA AEANS against catalogue, intake and the existing related reading pages. Each of the four selected forms has a different header and body.",
-    "searches": [
-     {
-      "query": "Chicherin Kopp Берлин Чичерину 1920-11-30 Funkspruch 608 IPOHO IPOHO HOHIA AEANS",
-      "result": "Related diplomatic correspondence, but no duplicate or plaintext for this exact message."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6209,
    "counted": true,
    "year": 1921,
@@ -263616,79 +263543,6 @@
     "searches": [
      {
       "query": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 278 intercepted 14 February 1920",
-      "result": "No exact reading found in targeted public searches or the current catalogue text."
-     }
-    ]
-   },
-   "score_note": "The original cipher and identifying service header support comparison with other intercepts and diplomatic editions.",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6217,
-   "counted": true,
-   "year": 1920,
-   "date": "18 February 1920",
-   "title": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 326",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian (likely), with clear transit headings in several languages",
-   "region": "Scandinavia",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 1, PDF p. 47",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "Part 1 PDF pages 47, 48. Pencil leaves 46–47, Polish field station no. 9. Radio number 351, 148 groups reported, transmitted 19 February at 00:45. French footer states 18 February 1920 and no. 326. The clear series no. 232 sits in the address.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The original Polish radio intercept preserves unglossed ciphertext.",
-   "why": "Two station sheets preserve unglossed five-letter groups including AGSIT AMENU NAPTK NIAIN OOMIG. The spelled-out indicator 25605 appears at both ends.",
-   "verify": "Search exact serials and date across government copies and British intercept translations before claiming a first reading.",
-   "links": [
-    {
-     "label": "WBH original scan, part 1 PDF page 47",
-     "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=47"
-    },
-    {
-     "label": "WBH original scan, part 1 PDF page 48",
-     "href": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=48"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    },
-    {
-     "label": "British intercepts and key exchanges, historical study",
-     "href": "https://www.studocu.com/en-gb/document/the-hazeley-academy/history/0268452042000-222911-b-dienst-dokument-9/33559641?origin=related-document"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=47",
-     "extent": "Part 1 PDF pages 47, 48. Pencil leaves 46–47, Polish field station no. 9. Radio number 351, 148 groups reported, transmitted 19 February at 00:45. French footer states 18 February 1920 and no. 326. The clear series no. 232 sits in the address.",
-     "cipher": "Two station sheets preserve unglossed five-letter groups including AGSIT AMENU NAPTK NIAIN OOMIG. The spelled-out indicator 25605 appears at both ends."
-    },
-    "prior_art": {
-     "edition": "Russian diplomatic document index and exact correspondent/date searches checked. Related publications cover other dates or the opposite direction. No exact reading traced.",
-     "literature": "Early Soviet diplomatic traffic was read by multiple services. The original message-level comparison is distinct from known 1921 NARA Moscow↔Berlin traffic.",
-     "decode": "Targeted route, dates and dispatch searches found no matching DECODE record.",
-     "tomokiyo": "The targeted dispatch and names searches found no Cryptiana reading.",
-     "lasry": "The targeted dispatch and names searches found no matching reading credited to Lasry."
-    },
-    "key_check": "The radio heading identifies circulation and sometimes a repeated clear indicator. No contemporary reading or exact applicable key was identified for this message. The related six-digit military tables concern different traffic. British signals intelligence research documents key exchanges and later Marta use on the Copenhagen route. Its applicability to this dispatch is unverified.",
-    "duplicates": "Visually reviewed all 130 scanned pages of this file part. Grouped adjacent continuation sheets and compared date, diplomatic sequence, source radio serial, opening groups and signature.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov at Copenhagen, cipher dispatch no. 326",
       "result": "No exact reading found in targeted public searches or the current catalogue text."
      }
     ]
@@ -265596,75 +265450,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6243,
-   "counted": true,
-   "year": 1920,
-   "date": "13 February 1920",
-   "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 279",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Scandinavia",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 2, PDF p. 28",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 28, 29. Source radio received 14 February at 08:30, Copenhagen series no. 212. The manuscript closing gives Chicherin, 13 February and no. 279. The later Polish date line gives the year 1920.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "RUSSIA 7805 appears around two sheets of five-letter groups including SDLII AIUES EMIUS PPEAE. Distinct from dispatch no. 278 of part 1, for Copenhagen series no. 211 and indicator 6840.",
-   "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 2 PDF p. 28",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=28"
-    },
-    {
-     "label": "WBH original scan, part 2 PDF p. 29",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=29"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=28",
-     "extent": "Source radio received 14 February at 08:30, Copenhagen series no. 212. The manuscript closing gives Chicherin, 13 February and no. 279. The later Polish date line gives the year 1920.",
-     "cipher": "RUSSIA 7805 appears around two sheets of five-letter groups including SDLII AIUES EMIUS PPEAE. Distinct from dispatch no. 278 of part 1, for Copenhagen series no. 211 and indicator 6840."
-    },
-    "prior_art": {
-     "edition": "Targeted searches in the Russian historical documents index and Soviet foreign-policy collections surfaced contextual records and other dates, with no matching plaintext.",
-     "literature": "Grajek describes the file. Published Polish or British intelligence literature checked for the route and cipher, without locating a reading of this dispatch.",
-     "decode": "Targeted DECODE searches for correspondent and route found no exact matching record.",
-     "tomokiyo": "Targeted Cryptiana searches for correspondent and route failed to locate an exact transcription or reading.",
-     "lasry": "Searches for an identified reading credited to Lasry on the route found no matching dispatch."
-    },
-    "key_check": "Historical research documents later Marta use on the Copenhagen circuit, but no exact key match or contemporary plaintext was found. The numeric indicator in this intercept is retained as comparison evidence.",
-    "duplicates": "All 130 pages of part 2 reviewed and compared against part 1 catalogue and exact group openings. No independently numbered case with the same body was found.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 279, 13 February 1920",
-      "result": "No matching open catalogue target or exact public reading traced in the checked sources."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6244,
    "counted": true,
    "year": 1920,
@@ -265725,79 +265510,6 @@
     "searches": [
      {
       "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 291, 14 February 1920",
-      "result": "No matching open catalogue target or exact public reading traced in the checked sources."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6245,
-   "counted": true,
-   "year": 1920,
-   "date": "17 February 1920",
-   "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 325",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Scandinavia",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 2, PDF p. 127",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 127, 128, 129. Polish field station no. 9, radio no. 352 at 00:46 on 19 February, Copenhagen series no. 231. The final leaf gives 17 February 1920 and Chicherin no. 325.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "Clear digits spell indicator 41750. The five-letter body begins OAACA NISFG LPSIS EGSTT. Distinct in date and dispatch number from no. 326 on part 1 pp. 47–48.",
-   "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 2 PDF p. 127",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=127"
-    },
-    {
-     "label": "WBH original scan, part 2 PDF p. 128",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=128"
-    },
-    {
-     "label": "WBH original scan, part 2 PDF p. 129",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=129"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=127",
-     "extent": "Polish field station no. 9, radio no. 352 at 00:46 on 19 February, Copenhagen series no. 231. The final leaf gives 17 February 1920 and Chicherin no. 325.",
-     "cipher": "Clear digits spell indicator 41750. The five-letter body begins OAACA NISFG LPSIS EGSTT. Distinct in date and dispatch number from no. 326 on part 1 pp. 47–48."
-    },
-    "prior_art": {
-     "edition": "Targeted searches in the Russian historical documents index and Soviet foreign-policy collections surfaced contextual records and other dates, with no matching plaintext.",
-     "literature": "Grajek describes the file. Published Polish or British intelligence literature checked for the route and cipher, without locating a reading of this dispatch.",
-     "decode": "Targeted DECODE searches for correspondent and route found no exact matching record.",
-     "tomokiyo": "Targeted Cryptiana searches for correspondent and route failed to locate an exact transcription or reading.",
-     "lasry": "Searches for an identified reading credited to Lasry on the route found no matching dispatch."
-    },
-    "key_check": "Historical research documents later Marta use on the Copenhagen circuit, but no exact key match or contemporary plaintext was found. The numeric indicator in this intercept is retained as comparison evidence.",
-    "duplicates": "All 130 pages of part 2 reviewed and compared against part 1 catalogue and exact group openings. No independently numbered case with the same body was found.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 325, 17 February 1920",
       "result": "No matching open catalogue target or exact public reading traced in the checked sources."
      }
     ]
@@ -268504,75 +268216,6 @@
     "searches": [
      {
       "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 469, 1 March 1920",
-      "result": "No exact reading found in targeted public searches for the correspondent, route and date."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6284,
-   "counted": true,
-   "year": 1920,
-   "date": "10 March 1920",
-   "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 607",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Scandinavia",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 3, PDF p. 97",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 97, 98. Field station no. 22. Radio no. 423 on 11 March at 07:50, series no. 333. The footer expressly gives 10 March 1920, Chicherin and no. 607.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "Two pages of unglossed cipher follow 71920 and begin APYEN RSILZ XIBXA NIARE STQIE. Distinct from the same sender's 8 March wire.",
-   "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 3 PDF p. 97",
-     "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=97"
-    },
-    {
-     "label": "WBH original scan, part 3 PDF p. 98",
-     "href": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=98"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=97",
-     "extent": "Field station no. 22. Radio no. 423 on 11 March at 07:50, series no. 333. The footer expressly gives 10 March 1920, Chicherin and no. 607.",
-     "cipher": "Two pages of unglossed cipher follow 71920 and begin APYEN RSILZ XIBXA NIARE STQIE. Distinct from the same sender's 8 March wire."
-    },
-    "prior_art": {
-     "edition": "Targeted searches in the Russian historical documents index and Soviet foreign-policy collections surfaced contextual records and other dates, with no matching plaintext.",
-     "literature": "Grajek describes the file. Published Polish or British intelligence literature checked for the route and cipher, without locating a reading of this dispatch.",
-     "decode": "Targeted DECODE searches for correspondent and route found no exact matching record.",
-     "tomokiyo": "Targeted Cryptiana searches for correspondent and route failed to locate an exact transcription or reading.",
-     "lasry": "Searches for an identified reading credited to Lasry on the route found no matching dispatch."
-    },
-    "key_check": "Historical research documents later Marta use on the Copenhagen circuit, but no exact key match or contemporary plaintext was found. The numeric indicator in this intercept is retained as comparison evidence.",
-    "duplicates": "Part 3's 130 scans were reviewed and compared to part 1 and 2 catalogue material. No matching catalogue item was traced.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 607, 10 March 1920",
       "result": "No exact reading found in targeted public searches for the correspondent, route and date."
      }
     ]
@@ -290536,83 +290179,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6604,
-   "counted": true,
-   "year": 1920,
-   "date": "2 May 1920",
-   "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1272",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 6, Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1272",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF p. 119 and alternate witness scans linked below. The Lwów copy gives original no. 1272, also repeated as 12072, with Chicherin and 2 May 1920. Radio no. 941 was sent at 22:00 that day and bears Copenhagen series no. 625.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "The original intercept shows ROSSIA 81975 followed by IOMACT EOTCD NUGIY MTTTP YMOXY. Extensive five-letter cipher, with multiple receiving copies and distinct opening from other 2 May items. No plaintext reading accompanies the cipher body.",
-   "verify": "Collate additional radio witnesses and check foreign commissariat files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 6 PDF p. 119",
-     "href": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=119"
-    },
-    {
-     "label": "WBH original scan, part 6 PDF p. 120",
-     "href": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=120"
-    },
-    {
-     "label": "WBH original scan, part 6 PDF p. 121",
-     "href": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=121"
-    },
-    {
-     "label": "WBH original scan, part 6 PDF p. 122",
-     "href": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=122"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=119",
-     "extent": "The Lwów copy gives original no. 1272, also repeated as 12072, with Chicherin and 2 May 1920. Radio no. 941 was sent at 22:00 that day and bears Copenhagen series no. 625.",
-     "cipher": "The original intercept shows ROSSIA 81975 followed by IOMACT EOTCD NUGIY MTTTP YMOXY. Extensive five-letter cipher, with multiple receiving copies and distinct opening from other 2 May items. No plaintext reading accompanies the cipher body."
-    },
-    "prior_art": {
-     "edition": "Targeted searches in Documents of Soviet Foreign Policy and the Russian historical documents index for the dates, dispatch numbers and recipients surfaced contextual records without an exact public reading.",
-     "literature": "Grajek §4.11 describes this cipher-material file. Targeted historical literature searches for the exact route, date and named indicator found no matching decipherment.",
-     "decode": "Exact anchor and targeted DECODE route/indicator searches found no matching record.",
-     "tomokiyo": "Targeted Cryptiana searches for this route and visible indicator surfaced no exact transcription or reading.",
-     "lasry": "Targeted searches for a Lasry decipherment of this material found no matching dispatch."
-    },
-    "key_check": "The scan carries the ROSSIA 81975 indicator. Searches of available Polish cryptologic literature and public key material found no established exact key or working read for this message.",
-    "duplicates": "Compared scan headers, serials and multiple ciphertext groups across parts 5 and 6, against earlier parts and catalogue searches. Identified repeat witnesses are grouped here.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1272; 2 May 1920; IOMACT EOTCD NUGIY MTTTP YMOXY; ROSSIA 81975",
-      "result": "No matching open catalogue entry or publicly accessible plaintext located in the sources checked."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6605,
    "counted": true,
    "year": 1921,
@@ -293294,160 +292860,6 @@
     "searches": [
      {
       "query": "Berlin → Moscow 1920-12-15 7289 SOBOL Yuri Lomonosov, Soviet railway mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
-      "result": "No exact same-number published plaintext located in the editions, project records or targeted searches checked."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6644,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-12-07",
-   "title": "Soviet cipher radiogram no. 669, Berlin to Moscow, 7 December 1920",
-   "correspondents": "Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
-   "place": "Berlin → Moscow",
-   "language": "Russian expected, alphabetic cipher with transliterated Russian indicator",
-   "region": "Germany",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 669, Nauen relay L.120, WBH f. 680",
-   "folio_note": "PDF p. 120. First typewritten message on p. 120, with Kopp signature. P. 122 is a differently inked copy with the same complete body and closing group 46463. Count the two as one.",
-   "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
-   "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The intercept preserves a substantial cipher body with a distinct header, date, and witness. Some groups can have copyist garbles.",
-   "verify": "Open PDF p. 120 and find original radio serial 669 under Nauen relay L.120, WBH f. 680. Compare SALAMBO and the ciphertext identified by LUSOS UEOCT SESOS. First typewritten message on p. 120, with Kopp signature. P. 122 is a differently inked copy with the same complete body and closing group 46463. Count the two as one.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921. Polish military radio intercept files.",
-   "links": [
-    {
-     "label": "Original CAW-WBH archive scan, PDF p. 120",
-     "href": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120"
-    },
-    {
-     "label": "Documents of Soviet Foreign Policy, volume III, 1920–1921",
-     "href": "https://ru.djvu.online/file/fJQFbdonIJglH"
-    },
-    {
-     "label": "Soviet–German Relations, volume II, 1919–1922",
-     "href": "https://djvu.online/file/pnoXnV8OgRe8D"
-    },
-    {
-     "label": "Historical description of SALAMBO, NSA Cryptologic Quarterly",
-     "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4"
-    },
-    {
-     "label": "Second archival witness, PDF p. 122",
-     "href": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=122"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
-     "extent": "PDF p. 120, original serial 669, Nauen relay L.120, WBH f. 680. First typewritten message on p. 120, with Kopp signature. P. 122 is a differently inked copy with the same complete body and closing group 46463. Count the two as one.",
-     "cipher": "SALAMBO marker and LUSOS UEOCT SESOS."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading identified in the source searches.",
-     "tomokiyo": "No same-date, same-number reading located in the project checks.",
-     "lasry": "No same-date, same-number reading located in the project checks.",
-     "edition": "Date and correspondent checks against the two Soviet documentary editions surfaced related material without a matching radio serial or identifiable running text.",
-     "literature": "The date falls outside the American 1921 intercept corpus already indexed in the project. No specific reading located in the Soviet diplomatic editions or exact-date literature searches."
-    },
-    "key_check": "The U.S. cryptologic history identifies SALAMBO as an early Soviet transposition system. This does not supply a working key or plaintext for the specific dispatch.",
-    "duplicates": "First typewritten message on p. 120, with Kopp signature. P. 122 is a differently inked copy with the same complete body and closing group 46463. Count the two as one.",
-    "searches": [
-     {
-      "query": "Berlin → Moscow 1920-12-07 669 SALAMBO Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
-      "result": "No exact same-number published plaintext located in the editions, project records or targeted searches checked."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6645,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-12-07",
-   "title": "Soviet cipher radiogram no. 673, Berlin to Moscow, 7 December 1920",
-   "correspondents": "Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
-   "place": "Berlin → Moscow",
-   "language": "Russian expected, alphabetic cipher with transliterated Russian indicator",
-   "region": "Germany",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 5, original radiogram 673, Berlin relay 109, WBH ff. 680–681",
-   "folio_note": "PDF pp. 120–121. Second typewritten body on p. 120. The cipher continues onto p. 121 and closes with the Kopp signature and check group 90749. P. 122 duplicates the opening of no. 673 only.",
-   "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
-   "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The intercept preserves a substantial cipher body with a distinct header, date, and witness. Some groups can have copyist garbles.",
-   "verify": "Open PDF pp. 120–121 and find original radio serial 673 under Berlin relay 109, WBH ff. 680–681. Compare SALAMBO and the ciphertext identified by DADTO NXSTU EIBXC. Second typewritten body on p. 120. The cipher continues onto p. 121 and closes with the Kopp signature and check group 90749. P. 122 duplicates the opening of no. 673 only.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921. Polish military radio intercept files.",
-   "links": [
-    {
-     "label": "Original CAW-WBH archive scan, PDF pp. 120–121",
-     "href": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120"
-    },
-    {
-     "label": "Documents of Soviet Foreign Policy, volume III, 1920–1921",
-     "href": "https://ru.djvu.online/file/fJQFbdonIJglH"
-    },
-    {
-     "label": "Soviet–German Relations, volume II, 1919–1922",
-     "href": "https://djvu.online/file/pnoXnV8OgRe8D"
-    },
-    {
-     "label": "Historical description of SALAMBO, NSA Cryptologic Quarterly",
-     "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4"
-    },
-    {
-     "label": "Second archival witness, PDF p. 122",
-     "href": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=122"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
-     "extent": "PDF pp. 120–121, original serial 673, Berlin relay 109, WBH ff. 680–681. Second typewritten body on p. 120. The cipher continues onto p. 121 and closes with the Kopp signature and check group 90749. P. 122 duplicates the opening of no. 673 only.",
-     "cipher": "SALAMBO marker and DADTO NXSTU EIBXC."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading identified in the source searches.",
-     "tomokiyo": "No same-date, same-number reading located in the project checks.",
-     "lasry": "No same-date, same-number reading located in the project checks.",
-     "edition": "Date and correspondent checks against the two Soviet documentary editions surfaced related material without a matching radio serial or identifiable running text.",
-     "literature": "The date falls outside the American 1921 intercept corpus already indexed in the project. No specific reading located in the Soviet diplomatic editions or exact-date literature searches."
-    },
-    "key_check": "The U.S. cryptologic history identifies SALAMBO as an early Soviet transposition system. This does not supply a working key or plaintext for the specific dispatch.",
-    "duplicates": "Second typewritten body on p. 120. The cipher continues onto p. 121 and closes with the Kopp signature and check group 90749. P. 122 duplicates the opening of no. 673 only.",
-    "searches": [
-     {
-      "query": "Berlin → Moscow 1920-12-07 673 SALAMBO Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
       "result": "No exact same-number published plaintext located in the editions, project records or targeted searches checked."
      }
     ]
@@ -298168,79 +297580,6 @@
     "searches": [
      {
       "query": "6 December 1920 653 Kopp Chicherin Lezhava Копп Чичерин Лежава VIOLET",
-      "result": "No exact matching reading located by original date, number or names in the sources checked."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6714,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-12-21",
-   "title": "Soviet cipher radiogram no. 812, Berlin to Moscow, 21 December 1920",
-   "correspondents": "Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
-   "place": "Berlin → Moscow",
-   "language": "Russian expected, alphabetic ciphertext with multilingual radio headers",
-   "region": "Germany",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, original radiogram 812, Berlin relay 47 W156, station 165, WBH ff. 847–849",
-   "folio_note": "PDF pp. 7–9. Begins below No. 653 on p. 7, continues through pp. 8–9 and ends with 70679 and Kopp. Its repeat notation identifies the original serial.",
-   "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
-   "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The intercept preserves a substantial cipher body with a distinct header, date, and witness. Some groups can have copyist garbles.",
-   "verify": "Locate original serial 812 under Berlin relay 47 W156, station 165, WBH ff. 847–849, with VIOLET preamble and 70679 spelled out in header; letter groups under STOP. Begins below No. 653 on p. 7, continues through pp. 8–9 and ends with 70679 and Kopp. Its repeat notation identifies the original serial.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921. Polish military radio intercept files.",
-   "links": [
-    {
-     "label": "Original CAW-WBH archive scan, PDF pp. 7–9",
-     "href": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=7"
-    },
-    {
-     "label": "Documents of Soviet Foreign Policy, volume III, 1920–1921",
-     "href": "https://ru.djvu.online/file/fJQFbdonIJglH"
-    },
-    {
-     "label": "Soviet–German Relations, volume II, 1919–1922",
-     "href": "https://djvu.online/file/pnoXnV8OgRe8D"
-    },
-    {
-     "label": "NSA historical account of early Soviet cipher systems",
-     "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=7",
-     "extent": "PDF pp. 7–9, original serial 812, Berlin relay 47 W156, station 165, WBH ff. 847–849. Begins below No. 653 on p. 7, continues through pp. 8–9 and ends with 70679 and Kopp. Its repeat notation identifies the original serial.",
-     "cipher": "VIOLET preamble and running letter groups. Identifying sequence 70679 spelled out in header; letter groups under STOP."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading identified in the source searches.",
-     "tomokiyo": "No same-date, same-number reading located in the project checks.",
-     "lasry": "No same-date, same-number reading located in the project checks.",
-     "edition": "Date, correspondent and volume checks against the Soviet diplomatic editions located no exact radio serial or attributable plaintext for this dispatch.",
-     "literature": "The NSA cryptologic history discusses early Soviet cipher systems. It supplies no verified full reading for this original radio serial and date."
-    },
-    "key_check": "VIOLET is visible in the heading; no verified replay or applicable table for this body was located.",
-    "duplicates": "Exact original serial and date checked against the earlier project catalogue and Polish archive handoffs. Adjacent dispatches are distinguished by original serial and body.",
-    "searches": [
-     {
-      "query": "21 December 1920 812 Kopp Chicherin Lezhava Копп Чичерин Лежава VIOLET",
       "result": "No exact matching reading located by original date, number or names in the sources checked."
      }
     ]
@@ -315806,136 +315145,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6959,
-   "counted": true,
-   "year": 1922,
-   "date": "1922-02-04",
-   "title": "Soviet Series G cipher radiogram no. 30/ch naming Ekaterinoslav and Odessa, 4 February 1922",
-   "correspondents": "Soviet station Sul → station Rak; clear address line names a Revolutionary Military Council member and Ekaterinoslav and Odessa",
-   "place": "Ekaterinoslav (now Dnipro) and Odessa named on the dispatch",
-   "language": "Russian expected, numeric body and Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 6, Original no. 30/ch, transmission no. 4; WBH ff. 763–766",
-   "folio_note": "PDF pp. 71–74. The dispatch is dated 4 February in the clear line and closing. The Polish Direction-Finding Station No. 2 heard it at 06:50 on 6 February, then submitted its Równe report dated 7 February. Page 73 closes the 374-group message, and p. 74 is the relay docket.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified body in the sources checked.",
-   "why": "The dated Odessa dispatch on pp. 43–46 and 70 is another wire, no. 32/ch, with opening 134574 709678 403019 and a contemporary reading. Comparison of both openings and original serials separates it. The pp. 71–73 body contains group corrections but no running plaintext. No matching catalogue entry or published text surfaced in exact date, original serial, locality and ciphertext queries.",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The facsimile and distinct opening permit reproducible checking. See the scan notes for the extent and date.",
-   "verify": "PDF pp. 71–74. The dispatch is dated 4 February in the clear line and closing. The Polish Direction-Finding Station No. 2 heard it at 06:50 on 6 February, then submitted its Równe report dated 7 February. Page 73 closes the 374-group message, and p. 74 is the relay docket. Opening checkpoint 393167 603408 126108 856153 544126. Closing checkpoint 253426 459284 436284 264281 856658.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .654 part 6 archival scan, PDF p. 71",
-     "href": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=71"
-    },
-    {
-     "label": "Grajek's catalogue of the Polish codebreaking records",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/158"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=71",
-     "extent": "PDF pp. 71–74. The dispatch is dated 4 February in the clear line and closing. The Polish Direction-Finding Station No. 2 heard it at 06:50 on 6 February, then submitted its Równe report dated 7 February. Page 73 closes the 374-group message, and p. 74 is the relay docket.",
-     "cipher": "Numeric body checked against page. Opening checkpoint 393167 603408 126108 856153 544126. Closing checkpoint 253426 459284 436284 264281 856658."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located in checks of exact locators and body.",
-     "tomokiyo": "No matching archival wire in project and search checks.",
-     "lasry": "No matching archival wire in project and search checks.",
-     "edition": "No edition with the exact dated wire or matching body found.",
-     "literature": "Grajek, section 4.17, describes the archive record group but does not supply the exact text."
-    },
-    "key_check": "Adjacent messages with a similar six-digit format have partial or extensive working readings that may assist. No exact key replay was established for no. 30/ch.",
-    "duplicates": "The dated Odessa dispatch on pp. 43–46 and 70 is another wire, no. 32/ch, with opening 134574 709678 403019 and a contemporary reading. Comparison of both openings and original serials separates it. The pp. 71–73 body contains group corrections but no running plaintext. No matching catalogue entry or published text surfaced in exact date, original serial, locality and ciphertext queries.",
-    "searches": [
-     {
-      "query": "\"30/ч\" \"Одесса\" \"4 февраля 1922\" радиограмма Екатеринослав РВС; \"393167\" \"603408\" Odessa cipher",
-      "result": "No exact duplicate or complete reading located within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6960,
-   "counted": true,
-   "year": 1922,
-   "date": "1922-01-27",
-   "title": "Soviet radiogram no. 133, UKR to RAK, 27 January 1922, unread portions",
-   "correspondents": "Soviet stations UKR → RAK, call signs as written",
-   "place": "Soviet radio network, intercepted at Równe (now Rivne)",
-   "language": "Russian expected, numeric body and Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 6, Transmission 47; message no. 133; WBH ff. 773–774",
-   "folio_note": "PDF pp. 81–82. Station heading dates transmission no. 47 to 27 January at 22:10. Polish General Staff copy notes capture on 28 January at 09:40 and Równe docket on 29 January. The ending before the operator line reads `nr 133`. A short patch of Russian syllables occurs near the top of p. 81. The remaining large body extends uninterrupted to p. 82.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified body in the sources checked.",
-   "why": "The earlier UKR → RAK intercept pp. 54–57, transmission 38, is dated 22 January and begins 279153 123005 061519. Its original number and its four following groups differ. No exact duplicate or full reading was located for no. 133.",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The facsimile and distinct opening permit reproducible checking. See the scan notes for the extent and date.",
-   "verify": "PDF pp. 81–82. Station heading dates transmission no. 47 to 27 January at 22:10. Polish General Staff copy notes capture on 28 January at 09:40 and Równe docket on 29 January. The ending before the operator line reads `nr 133`. A short patch of Russian syllables occurs near the top of p. 81. The remaining large body extends uninterrupted to p. 82. Opening checkpoint 279153 123024 167958 853061 479395. Closing checkpoint 123396 370402 128788 030030.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .654 part 6 archival scan, PDF p. 81",
-     "href": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=81"
-    },
-    {
-     "label": "Grajek's catalogue of the Polish codebreaking records",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/158"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=81",
-     "extent": "PDF pp. 81–82. Station heading dates transmission no. 47 to 27 January at 22:10. Polish General Staff copy notes capture on 28 January at 09:40 and Równe docket on 29 January. The ending before the operator line reads `nr 133`. A short patch of Russian syllables occurs near the top of p. 81. The remaining large body extends uninterrupted to p. 82.",
-     "cipher": "Numeric body checked against page. Opening checkpoint 279153 123024 167958 853061 479395. Closing checkpoint 123396 370402 128788 030030."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located in checks of exact locators and body.",
-     "tomokiyo": "No matching archival wire in project and search checks.",
-     "lasry": "No matching archival wire in project and search checks.",
-     "edition": "No edition with the exact dated wire or matching body found.",
-     "literature": "Grajek, section 4.17, describes the archive record group but does not supply the exact text."
-    },
-    "key_check": "Scattered local syllable annotations on p. 81 and similar-format readings for other transmissions can aid reconstruction. This entry concerns only the unglossed extent of pp. 81–82.",
-    "duplicates": "The earlier UKR → RAK intercept pp. 54–57, transmission 38, is dated 22 January and begins 279153 123005 061519. Its original number and its four following groups differ. No exact duplicate or full reading was located for no. 133.",
-    "searches": [
-     {
-      "query": "\"279153\" \"123024\" 1922 cipher; CAW cipher radiogram no. 133 UKR RAK 27 January 1922",
-      "result": "No exact duplicate or complete reading located within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6961,
    "counted": true,
    "year": 1922,
@@ -315992,136 +315201,6 @@
     "searches": [
      {
       "query": "\"34252\" \"63635\" \"13191\" telegram 1922; \"7 февраля 1922\" \"Севастополь\" \"комиссар\" \"телеграмма\" архив",
-      "result": "No exact duplicate or complete reading located within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6962,
-   "counted": true,
-   "year": 1922,
-   "date": "Early 1922",
-   "title": "Soviet six-digit radiogram no. 106/ch, Lwów intercept, early 1922, unread portions",
-   "correspondents": "Stations identified only by coded forms as transcribed → Polish General Staff copy via Lwów intercept",
-   "place": "Lwów listening station (now Lviv)",
-   "language": "Russian expected, numeric body and Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 6, Original no. 106/ch, Lwów relay no. 725; red sheet nos. 298–302; WBH ff. 797–801",
-   "folio_note": "PDF pp. 106–110, all parts of one original. Polish header says `początku brak` (opening missing). The first two lines of p. 106 contain a short working Russian gloss. Pages 107–110 and most of p. 106 preserve the unglossed continuation. P. 110 gives original No. 106/ch and Lwów relay no. 725 at 09:46 on day 18. The surrounding dated pages indicate early 1922, probably February.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified body in the sources checked.",
-   "why": "Opening and closing sequence differ from the handwritten pp. 103–105 and 111–114 and typed no. 616 at p. 120. The separately numbered pages 298–302 are one transmission under the single 106/ch closing. Catalogue and exact-string checks located no alternate reading.",
-   "importance": 4,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The facsimile and distinct opening permit reproducible checking. See the scan notes for the extent and date.",
-   "verify": "PDF pp. 106–110, all parts of one original. Polish header says `początku brak` (opening missing). The first two lines of p. 106 contain a short working Russian gloss. Pages 107–110 and most of p. 106 preserve the unglossed continuation. P. 110 gives original No. 106/ch and Lwów relay no. 725 at 09:46 on day 18. The surrounding dated pages indicate early 1922, probably February. Opening checkpoint 407392 40934 313402 413163 361104. Closing checkpoint 406314 090242.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .654 part 6 archival scan, PDF p. 106",
-     "href": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=106"
-    },
-    {
-     "label": "Grajek's catalogue of the Polish codebreaking records",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/158"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=106",
-     "extent": "PDF pp. 106–110, all parts of one original. Polish header says `początku brak` (opening missing). The first two lines of p. 106 contain a short working Russian gloss. Pages 107–110 and most of p. 106 preserve the unglossed continuation. P. 110 gives original No. 106/ch and Lwów relay no. 725 at 09:46 on day 18. The surrounding dated pages indicate early 1922, probably February.",
-     "cipher": "Numeric body checked against page. Opening checkpoint 407392 40934 313402 413163 361104. Closing checkpoint 406314 090242."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located in checks of exact locators and body.",
-     "tomokiyo": "No matching archival wire in project and search checks.",
-     "lasry": "No matching archival wire in project and search checks.",
-     "edition": "No edition with the exact dated wire or matching body found.",
-     "literature": "Grajek, section 4.17, describes the archive record group but does not supply the exact text."
-    },
-    "key_check": "A short initial gloss gives potential cribs. This scope is the substantial unglossed remainder. No verified replay was located.",
-    "duplicates": "Opening and closing sequence differ from the handwritten pp. 103–105 and 111–114 and typed no. 616 at p. 120. The separately numbered pages 298–302 are one transmission under the single 106/ch closing. Catalogue and exact-string checks located no alternate reading.",
-    "searches": [
-     {
-      "query": "\"407392\" \"40934\" \"313402\" .654; \"I.301.8.654\" \"106\" \"1922\" szyfr depesza",
-      "result": "No exact duplicate or complete reading located within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6963,
-   "counted": true,
-   "year": 1922,
-   "date": "Early 1922",
-   "title": "Unidentified six-digit Soviet radiogram, RAT station, Lwów intercept no. 616, early 1922",
-   "correspondents": "Soviet station RAT as logged → Polish General Staff archival copy from the Lwów intercept",
-   "place": "Lwów listening station (now Lviv)",
-   "language": "Russian expected, numeric body and Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.654, part 6, Lwów relay no. 616; WBH f. 811",
-   "folio_note": "PDF p. 120. Polish header says `ze stacji rat /początku brak/` (from station RAT, opening missing), handwritten six-digit unlabeled classification, and final station record gives relay No. 616, day 10 at 17:24. The month and year are unstated on this leaf; adjacent reports suggest early 1922.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified body in the sources checked.",
-   "why": "Opening, ending and Lwów relay number differ from the typed no. 725 on pp. 106–110. No exact parallel was located in the screened .654/5–6 pages or catalogue. The printed six-digit groups are the target; docketing and diagonal strike are archival marks.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "The facsimile and distinct opening permit reproducible checking. See the scan notes for the extent and date.",
-   "verify": "PDF p. 120. Polish header says `ze stacji rat /początku brak/` (from station RAT, opening missing), handwritten six-digit unlabeled classification, and final station record gives relay No. 616, day 10 at 17:24. The month and year are unstated on this leaf; adjacent reports suggest early 1922. Opening checkpoint 255401 374253 17545? 104133 407519 436242. Closing checkpoint 533486 356136 032707.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .654 part 6 archival scan, PDF p. 120",
-     "href": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=120"
-    },
-    {
-     "label": "Grajek's catalogue of the Polish codebreaking records",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/158"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703135532id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_6.pdf#page=120",
-     "extent": "PDF p. 120. Polish header says `ze stacji rat /początku brak/` (from station RAT, opening missing), handwritten six-digit unlabeled classification, and final station record gives relay No. 616, day 10 at 17:24. The month and year are unstated on this leaf; adjacent reports suggest early 1922.",
-     "cipher": "Numeric body checked against page. Opening checkpoint 255401 374253 17545? 104133 407519 436242. Closing checkpoint 533486 356136 032707."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located in checks of exact locators and body.",
-     "tomokiyo": "No matching archival wire in project and search checks.",
-     "lasry": "No matching archival wire in project and search checks.",
-     "edition": "No edition with the exact dated wire or matching body found.",
-     "literature": "Grajek, section 4.17, describes the archive record group but does not supply the exact text."
-    },
-    "key_check": "Classified on the original as six-digit without a cipher name; no exact replay or table for this partial intercept located.",
-    "duplicates": "Opening, ending and Lwów relay number differ from the typed no. 725 on pp. 106–110. No exact parallel was located in the screened .654/5–6 pages or catalogue. The printed six-digit groups are the target; docketing and diagonal strike are archival marks.",
-    "searches": [
-     {
-      "query": "\"255401\" \"374253\" \"104133\" 1922 radiogram; CAW .654 Lwów RAT relay 616",
       "result": "No exact duplicate or complete reading located within the search scope."
      }
     ]
@@ -317076,79 +316155,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6978,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-08-02",
-   "title": "Unread middle of Soviet station 3 RU to 1 OEZ radiogram no. 16, 2 August 1920",
-   "correspondents": "Station 3 RU → station 1 OEZ; opening gloss addresses the Fourth Army command and Revolutionary Military Council",
-   "place": "Polish–Soviet front",
-   "language": "Russian recorded or expected, with Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.670, part 2, ff. 209–211, Soviet no. 16, Polish First Army relay no. 333",
-   "folio_note": "PDF pp. 72–74. P. 72 heads no. 16, 72/22, 175 groups, 2 August at 23:30, and Polish First Army relay 333 of 4 August at 11:15. The Polish reception note on p. 74 gives field station 24, 3 August at 17:25. Scope is p. 73 from its third strip down. The rest of this dispatch includes historical interlinear text.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
-   "why": "The no. 16 and the 175-group heading distinguish this from the nearby no. 17 on pp. 63–65. P. 72 and the first part of p. 73 carry a Russian reading, which resumes at the p. 74 close. The intervening eight number strips on p. 73 have no continuous visible reading.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The archived facsimile and numeric checkpoints anchor the exact message portion.",
-   "verify": "PDF pp. 72–74. P. 72 heads no. 16, 72/22, 175 groups, 2 August at 23:30, and Polish First Army relay 333 of 4 August at 11:15. The Polish reception note on p. 74 gives field station 24, 3 August at 17:25. Scope is p. 73 from its third strip down. The rest of this dispatch includes historical interlinear text. Residual opens 81673 21862 09625 53475 67587 58175 18538 46276 55598 40951 34625 on the third strip. The final p. 73 strip ends 46281 16533 24032 34627 55100 18345 17552 12755.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .670 part 2 archival scan, PDF p. 73",
-     "href": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=73"
-    },
-    {
-     "label": "Same archival dispatch, PDF p. 72",
-     "href": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=72"
-    },
-    {
-     "label": "Same archival dispatch, PDF p. 74",
-     "href": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=74"
-    },
-    {
-     "label": "Nowik's study of Polish radio intelligence during the Polish–Soviet War",
-     "href": "https://wydawnictwo.isppan.waw.pl/produkt/zanim-zlamano-enigme-rozszyfrowano-rewolucje-polski-radiowywiad-podczas-wojny-z-bolszewicka-rosja-1918-1920/"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200704021115id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_670_2.pdf#page=73",
-     "extent": "PDF pp. 72–74. P. 72 heads no. 16, 72/22, 175 groups, 2 August at 23:30, and Polish First Army relay 333 of 4 August at 11:15. The Polish reception note on p. 74 gives field station 24, 3 August at 17:25. Scope is p. 73 from its third strip down. The rest of this dispatch includes historical interlinear text.",
-     "cipher": "Residual opens 81673 21862 09625 53475 67587 58175 18538 46276 55598 40951 34625 on the third strip. The final p. 73 strip ends 46281 16533 24032 34627 55100 18345 17552 12755."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located in checks of exact locator and numeric groups.",
-     "tomokiyo": "No matching wire in project and search checks.",
-     "lasry": "No matching wire in project and search checks.",
-     "edition": "Exact date, routing or relay information, and numeric sequence searches did not locate a matching reading.",
-     "literature": "Nowik's general study and searchable literature establish the radio-intelligence setting. The available text searched did not establish a reading for the specified part."
-    },
-    "key_check": "Contemporary interlinear work elsewhere in the same dispatch offers known plaintext. No successful replay for the specified portion was established.",
-    "duplicates": "The no. 16 and the 175-group heading distinguish this from the nearby no. 17 on pp. 63–65. P. 72 and the first part of p. 73 carry a Russian reading, which resumes at the p. 74 close. The intervening eight number strips on p. 73 have no continuous visible reading. No exact locator or checkpoint overlap surfaced in repository searches.",
-    "searches": [
-     {
-      "query": "\"81673 21862\" \"09625\"; 3 RU 1 OEZ no. 16, 2 August 1920, 175 groups; Корк \"критическом положении\" 2 августа 1920; .670 ff. 209–211",
-      "result": "No exact duplicate or reading located within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6979,
    "counted": true,
    "year": 1920,
@@ -317217,83 +316223,6 @@
     "searches": [
      {
       "query": "Soviet radiogram 200 relayed from Wilno by the Polish Seventh Army 5 July 1920, exact CAW .669 identifier and cipher group anchors",
-      "result": "No exact prior reading or existing catalogue item found. Both .669 parts were visually screened."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6980,
-   "counted": true,
-   "year": 1920,
-   "date": "15 July 1920",
-   "title": "8-NQ to TVUE radiogram 19 intercepted at Chełm, residual cipher",
-   "correspondents": "Soviet field stations 8-NQ → TVUE, copied by Barnowski and forwarded from Chełm to the Polish radio section in Warsaw",
-   "place": "Soviet field radio network, Polish Chełm–Warsaw interception relay",
-   "language": "Russian",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.669, part 1, PDF pp. 31–32, Chełm radiogram 19",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 31–32, ink folios 29–30. Chełm 9 relay at 17:00, intercept at 10:20 on 15 July, Polish intake L.dz. 142, two consecutive telegram sheets.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked for the specified numeric span. The witness preserves limited period annotations.",
-   "why": "The first three body lines carry a red period reading. The following ten lines and the continuation on p. 32 form the residual target. Anchors include `34526 55934 53840 33863` and `38093 37334 09380 93273`. The continuation includes `75816 28458 09327 33909 62744 37684 53633` and supplies the Polish intake number.",
-   "verify": "Check the exact cipher groups against archival translation files and surviving cipher tables.",
-   "links": [
-    {
-     "label": "WBH original scan, part 1 PDF p. 31",
-     "href": "https://web.archive.org/web/20200703150840id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_669_1.pdf#page=31"
-    },
-    {
-     "label": "WBH original scan, part 1 PDF p. 32",
-     "href": "https://web.archive.org/web/20200703150840id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_669_1.pdf#page=32"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §§4.38 and 5",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=6"
-    },
-    {
-     "label": "UNESCO register nomination, Polish radio intelligence intercepts and selected readings",
-     "href": "https://media.unesco.org/sites/default/files/webform/mow001/2016-106polishradiointelligence.pdf#page=4"
-    },
-    {
-     "label": "Published Soviet front directives, document index",
-     "href": "https://docs.historyrussia.org/ru/nodes/245627-dokumenty?page=3"
-    }
-   ],
-   "score_note": "Dated station or relay identifiers and substantial visible numerical material support precise verification.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703150840id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_669_1.pdf#page=31",
-     "extent": "PDF pp. 31–32, ink folios 29–30. Chełm 9 relay at 17:00, intercept at 10:20 on 15 July, Polish intake L.dz. 142, two consecutive telegram sheets.",
-     "cipher": "The first three body lines carry a red period reading. The following ten lines and the continuation on p. 32 form the residual target. Anchors include `34526 55934 53840 33863` and `38093 37334 09380 93273`. The continuation includes `75816 28458 09327 33909 62744 37684 53633` and supplies the Polish intake number."
-    },
-    "prior_art": {
-     "edition": "Checked the published Soviet directives index, selected translations and the UNESCO radio-intelligence nomination. No exact station or relay match emerged.",
-     "literature": "Grajek §4.38 identifies the mostly military intercepts in this file. Exact relay, date, radiogram identifiers and numerical-body searches produced no prior reading.",
-     "decode": "No exact result in targeted public indexed DECODE searches.",
-     "tomokiyo": "No exact result in targeted Cryptiana searches.",
-     "lasry": "No exact reading in indexed Lasry material."
-    },
-    "key_check": "The partial digit-pair substitution drawn from I.301.8.667/1 pp. 129–134 did not yield intelligible output on the target at either direct alignment or when testing deletion of a constant-position dummy digit. No exact published key was located.",
-    "duplicates": "Consecutive forms, continuous cipher and p. 32 footer join the pages as one message. Chełm intercepts from 16 and 23 July in .668/2 p. 108 and .669/1 pp. 51–52 carry different routes and bodies. No exact duplicate found in the 175 scans.",
-    "searches": [
-     {
-      "query": "8-NQ to TVUE radiogram 19 intercepted at Chełm, residual cipher 15 July 1920, exact CAW .669 identifier and cipher group anchors",
       "result": "No exact prior reading or existing catalogue item found. Both .669 parts were visually screened."
      }
     ]
@@ -317997,83 +316926,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6991,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-07-16",
-   "title": "248-group Soviet five-digit intercept section from 8 NQ and 5 LS, 16 July 1920",
-   "correspondents": "Stations 8 NQ and 5 LS named in the copied service line; Polish operator Rozanowski",
-   "place": "Polish–Soviet front",
-   "language": "Russian expected, numeric cipher with Polish intercept docket",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.671, part 2, Rozanowski intercept, 248 groups, inner ff. 166–169",
-   "folio_note": "Part 2 PDF pp. 27–30. Starts on p. 27 after the earlier 112-group communication closes and the line names `8 nq ae 5 ls dane 3 oeastx`, apparently a third part. The p. 30 footer identifies 248 groups, 16 July 05:00, Rozanowski. Scope is this preserved section only.",
-   "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
-   "why": "No continuous Russian transcription on this distinct section across the four pages. The opening, heading and receiver distinguish it from the separate `8 nq a 7 ov` third section opening 18513 45313 on p. 11.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Exact archival page and numeric evidence available.",
-   "verify": "Part 2 PDF pp. 27–30. Starts on p. 27 after the earlier 112-group communication closes and the line names `8 nq ae 5 ls dane 3 oeastx`, apparently a third part. The p. 30 footer identifies 248 groups, 16 July 05:00, Rozanowski. Scope is this preserved section only. Opens 36275 84094 37379 53630 91875 34708 11243, repeated with small variations. Middle begins 46218 84621 25384 09516 on p. 28. Closes 84623 80967 12726 26712 76606 27066.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. Polish military radio interception files.",
-   "links": [
-    {
-     "label": "CAW–WBH .671 part 2, PDF p. 27",
-     "href": "https://web.archive.org/web/20200705114733id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_2.pdf#page=27"
-    },
-    {
-     "label": "CAW–WBH .671 part 2, PDF p. 28",
-     "href": "https://web.archive.org/web/20200705114733id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_2.pdf#page=28"
-    },
-    {
-     "label": "CAW–WBH .671 part 2, PDF p. 29",
-     "href": "https://web.archive.org/web/20200705114733id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_2.pdf#page=29"
-    },
-    {
-     "label": "CAW–WBH .671 part 2, PDF p. 30",
-     "href": "https://web.archive.org/web/20200705114733id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_2.pdf#page=30"
-    },
-    {
-     "label": "Grajek’s catalogue of the Polish codebreaking records, section 4.1",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200705114733id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_671_2.pdf#page=27",
-     "extent": "Part 2 PDF pp. 27–30. Starts on p. 27 after the earlier 112-group communication closes and the line names `8 nq ae 5 ls dane 3 oeastx`, apparently a third part. The p. 30 footer identifies 248 groups, 16 July 05:00, Rozanowski. Scope is this preserved section only.",
-     "cipher": "Opens 36275 84094 37379 53630 91875 34708 11243, repeated with small variations. Middle begins 46218 84621 25384 09516 on p. 28. Closes 84623 80967 12726 26712 76606 27066."
-    },
-    "prior_art": {
-     "decode": "No indexed matching reading located using archival identifiers and cipher groups.",
-     "tomokiyo": "No matching record in the checks run.",
-     "lasry": "No matching record in the checks run.",
-     "edition": "No exact text surfaced in queries by date, station or relay metadata, and numeric groups.",
-     "literature": "Grajek, section 4.1, describes this collection without supplying the exact text. Searches of available campaign literature did not identify the specified reading."
-    },
-    "key_check": "No successful key replay was established for the specified portion.",
-    "duplicates": "No continuous Russian transcription on this distinct section across the four pages. The opening, heading and receiver distinguish it from the separate `8 nq a 7 ov` third section opening 18513 45313 on p. 11. No exact target locator or diagnostic opening match surfaced in repository checks.",
-    "searches": [
-     {
-      "query": "248-group Soviet five-digit intercept section from 8 NQ and 5 LS, 16 July 1920; Opens 36275 84094 37379 53630 91875 34708 11243, repeated with small variations. Middle begins 46218 84621 25384 09516 on p. 28. Closes 84623 80967 12726 26712 76606 27066.",
-      "result": "No exact duplicate or reading surfaced within the search scope."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6992,
    "counted": true,
    "year": 1920,
@@ -318156,7 +317008,7 @@
    "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.671, part 1, Lwów relay 3585, Soviet no. 32, inner ff. 130–132",
    "folio_note": "Part 1 PDF pp. 131–133. The Lwów relay date is 18 July at 16:30. The header gives 428 groups and the p. 133 footer identifies no. 32 first part and Lwów station no. 583. The scope comprises the nine full numeric strips on p. 132 without a sustained reading. The outer leaves contain Russian working.",
    "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
+   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked. Update 2026-12-11: decoded with the digit-pair table of targets/natisk1920 (rebuilt from the Polish glosses on no. 6978) but not read: the exact words do not build sentences. See https://cyphersolver.com/natisk1920.html.",
    "why": "Lwów relay 3583 on part 2 pp. 3–4 gives a different incoming number and different body with sustained annotations. The typography and annotations on parts of p. 132 do not provide a complete reading of the target passage.",
    "importance": 3,
    "solvability": 2,
@@ -318213,7 +317065,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open"
   },
   {
    "id": 6994,
@@ -318655,7 +317508,7 @@
    "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.672, part 3, Monitoring copy 1301, Soviet no. 14, folio 287, older mark 844",
    "folio_note": "PDF p. 10 middle. The page is dated 3 August 1920. The target is within the 06:36 intercept, headed `1 óz à 3 ru = nr 14 dla 2 is`. Red interlinear covers its first rows and stops some five numbered rows before the service closure. The shorter outgoing messages above and below are separate and excluded.",
    "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
+   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked. Update 2026-12-11: decoded with the digit-pair table of targets/natisk1920 (rebuilt from the Polish glosses on no. 6978) but not read: the exact words do not build sentences. See https://cyphersolver.com/natisk1920.html.",
    "why": "The 3 RU→1 ÓZ message no. 17 on p. 13 is a different 363-group wire in the reverse direction. The .670/2 no. 16 is likewise 3 RU→1 OEZ with a 2 August original date and a different sequence.",
    "importance": 3,
    "solvability": 2,
@@ -318704,7 +317557,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "outcome": "attempted, open"
   },
   {
    "id": 7001,
@@ -318720,7 +317574,7 @@
    "shelfmark": "CAW–WBH, NDWP Division II, I.301.8.672, part 3, Łęgno–Warsaw relay 269, ff. 299–301, file docket 1352",
    "folio_note": "PDF pp. 22–24. The hand-copy says the heading is missing. P. 22 has a partial Russian interlinear, p. 23 holds the unglossed continuation of 25 rows, and p. 24 closes with reception 12 August 1920 at 07:25. The forwarding stamp on p. 24 gives 12 August 1920 at about 12:30.",
    "cls": "B",
-   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked.",
+   "status": "Archival interception visually verified. No exact reading located for the specified ciphertext in the sources checked. Update 2026-12-11: decoded with the digit-pair table of targets/natisk1920 (rebuilt from the Polish glosses on no. 6978) but not read: the exact words do not build sentences. See https://cyphersolver.com/natisk1920.html.",
    "why": "Other numbered manuscripts in the same local block are independently headed and partly read. The no. 5 of 13 August in pp. 25–30 is an unrelated published order. The p. 23 uninterrupted numeric continuation has no visible sustained plaintext.",
    "importance": 3,
    "solvability": 2,
@@ -318777,7 +317631,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open"
   },
   {
    "id": 7002,
@@ -322104,75 +320959,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 7064,
-   "counted": true,
-   "year": 1919,
-   "date": "Early July 1919",
-   "title": "Budapest wireless no. 74 to Christian Rakovsky",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.628 part 1, p. 38, Budapest no. 74",
-   "correspondents": "Budapest wireless station → Christian Rakovsky in Kyiv; intercepted by Polish Field Radio Station No. 6",
-   "place": "Budapest to Kyiv",
-   "language": "Unknown",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "source": "Wojskowe Biuro Historyczne / Centralne Archiwum Wojskowe, original station log",
-   "folio_note": "Polish Field Radio Station No. 6 reception log, PDF p. 38, folio 36, separate Budapest message no. 74 addressed to Kyiv for Rakovsky.",
-   "cls": "C",
-   "status": "The typed cipher body is unglossed in this witness. No matching reading or applicable key was located.",
-   "why": "The routing and message number identify a separately bounded coded message amid clear intercept reports.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Several lines of five-letter groups beginning xeove vgorg tfzue firiul peotg and ending before a clear German acknowledgment of telegrams 33 and 37.",
-   "verify": "Compare exact service header and groups with any preserved Budapest or Kyiv counterpart.",
-   "links": [
-    {
-     "label": "Original station log scan",
-     "href": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=38"
-    },
-    {
-     "label": "Bak, Budapest–Moscow telegram edition",
-     "href": "https://www.ifz-muenchen.de/heftarchiv/1971_2_4_bak.pdf"
-    },
-    {
-     "label": "Hungarian–Soviet relations documentary edition index",
-     "href": "https://docs.historyrussia.org/ru/nodes/245646-dokumenty"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "where": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=38",
-     "extent": "Polish Field Radio Station No. 6 reception log, PDF p. 38, folio 36, separate Budapest message no. 74 addressed to Kyiv for Rakovsky.",
-     "cipher": "Several lines of five-letter groups beginning xeove vgorg tfzue firiul peotg and ending before a clear German acknowledgment of telegrams 33 and 37.",
-     "kind": "scan"
-    },
-    "prior_art": {
-     "decode": "No matching archive address, issue number and group anchor in current catalogue.",
-     "tomokiyo": "Public exact searches yielded no matching material.",
-     "lasry": "Public exact searches yielded no matching material.",
-     "edition": "The Budapest–Moscow telegram edition and Russian documentary index provide comparison, with no identified Budapest–Kyiv wire matching this numbered item.",
-     "literature": "Compared July entries in the documentary index and exact searches by recipient and numeric/text anchors."
-    },
-    "key_check": "No key is visible with the cipher or in adjacent sheets. Nearby Budapest messages in other formats have different headers and groups.",
-    "duplicates": "Adjacent coded Budapest item no. 73 has a different docket and cipher format.",
-    "searches": [
-     {
-      "query": "Budapest Rakovsky July 1919 radiogram 74 Several lines of five-letter groups beginning xeove vgorg tfzue firiul peotg and",
-      "result": "No exact public reading found."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 7065,
    "counted": true,
    "year": 1919,
@@ -322530,79 +321316,6 @@
     "searches": [
      {
       "query": "20222 Bela Kun Rudnyanszky Chicherin early July 1919 telegram",
-      "result": "No matching publication found; reference retained for further archival comparison."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 7070,
-   "counted": true,
-   "year": 1919,
-   "date": "Early July 1919 (adjacent intercept dates)",
-   "title": "Béla Kun wireless to Moscow, reference 20204",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.628 part 1, p. 35, Budapest reference 20204",
-   "correspondents": "Béla Kun, Budapest → Moscow; the sign-off names Rudnyánszky; intercepted by Polish Field Radio Station No. 6",
-   "place": "Budapest to Moscow",
-   "language": "Unknown",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "source": "Wojskowe Biuro Historyczne / Centralne Archiwum Wojskowe, original listening log",
-   "folio_note": "Field Radio Station No. 6 listening log, PDF p. 35, ink folio 33. The coded body sits under the Budapest-to-Moscow heading, gives code 20204 and 572, and precedes separate clear no. 682.",
-   "cls": "C",
-   "status": "The original has a substantial unglossed body. Exact docket and recipient checks did not identify a published reading or an applicable key.",
-   "why": "The clear route and distinct reference tie the cipher groups to a specific intercept rather than the neighboring news service broadcasts.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Many lines of five-letter groups, with an opening including GRKOR, and closing bearing 572, 20204, and a Rudnyánszky 55 notation.",
-   "verify": "Match the reference, time and clear route to a counterpart in Hungarian and Russian diplomatic records.",
-   "links": [
-    {
-     "label": "Original station log scan",
-     "href": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=35"
-    },
-    {
-     "label": "Bak edition of Budapest–Moscow telegrams",
-     "href": "https://www.ifz-muenchen.de/heftarchiv/1971_2_4_bak.pdf"
-    },
-    {
-     "label": "Hungarian documentary collection contents",
-     "href": "https://www.antikvarium.hu/konyv/a-magyar-munkasmozgalom-tortenetenek-valogatott-dokumentumai-vi-b-158759-0"
-    },
-    {
-     "label": "Russian documentary collection index",
-     "href": "https://docs.historyrussia.org/ru/nodes/245646-dokumenty"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "where": "https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=35",
-     "extent": "Field Radio Station No. 6 listening log, PDF p. 35, ink folio 33. The coded body sits under the Budapest-to-Moscow heading, gives code 20204 and 572, and precedes separate clear no. 682.",
-     "cipher": "Many lines of five-letter groups, with an opening including GRKOR, and closing bearing 572, 20204, and a Rudnyánszky 55 notation.",
-     "kind": "scan"
-    },
-    "prior_art": {
-     "decode": "No exact reference and routing match in catalogue and research leads.",
-     "tomokiyo": "Public code and correspondent searches yielded no exact reading.",
-     "lasry": "Public code and correspondent searches yielded no exact reading.",
-     "edition": "Bak publishes a selection of the Budapest–Moscow exchange. The Hungarian documentary contents and Russian index identify later 14 and 28 July counterparts without matching these references and recorded neighborhood dates.",
-     "literature": "Compared Bak’s documentary survey and date-indexed sections of the 1960 Hungarian and 1972 Russian source editions."
-    },
-    "key_check": "No key or continuous interlinear working is visible for this block. Similar formats and nearby code groups were checked as separate messages.",
-    "duplicates": "Nearby Budapest–Kyiv entries have distinct named recipient, service references and body boundaries. The other Budapest–Moscow head has a different reference.",
-    "searches": [
-     {
-      "query": "20204 Bela Kun Rudnyanszky Chicherin early July 1919 telegram",
       "result": "No matching publication found; reference retained for further archival comparison."
      }
     ]
@@ -323109,79 +321822,6 @@
     "searches": [
      {
       "query": "Soviet NATISK intercept in Mińsk relay no. 62, 3 July 1920; Polish relay 62, folio 1; long visible group sequences; I.301.8.648",
-      "result": "No exact current catalogue record or prior reading was located."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 7078,
-   "counted": true,
-   "year": 1920,
-   "date": "31 July 1920",
-   "title": "Soviet 8NQ–TOV NATISK radiogram no. 48 of 31 July 1920",
-   "correspondents": "Soviet callsigns 8NQ and TOV, copied by Polish Station No. 2 operator Rydlewski",
-   "place": "Polish–Soviet front, Polish Station No. 2",
-   "language": "Russian",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.648, part 1, Soviet no. 48, folio 4",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF p. 6, folio 4. Soviet header gives no. 48, 45 groups, 31 July at 21:00. The Polish operator’s footer gives Station No. 2, receiver no. 2, 2 August at 06:10, and says the copy was received without interference.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The original intercept preserves the numerical body.",
-   "why": "A complete handwritten witness marked `Natisk`. The body opens `34538 16275 67325 38416 62768 47552 09346 30967 32407 58161 84630 96731`. It ends `76000 84533 83453 81627 70000 18750 98412 75520` before the clear service close. There is no interlinear reading in this witness.",
-   "verify": "Compare the date, serial and extended cipher groups against other contemporary copies, readings and keys.",
-   "links": [
-    {
-     "label": "WBH original scan, part 1 PDF p. 6",
-     "href": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf#page=6"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.7",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
-    },
-    {
-     "label": "Selected Polish radio-intercept readings and NATISK history",
-     "href": "https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/reports-research/FOLDER_264/41761019080017.pdf#page=198"
-    },
-    {
-     "label": "Soviet Western Front documentary index",
-     "href": "https://docs.historyrussia.org/ru/nodes/245627-dokumenty?page=3"
-    }
-   ],
-   "score_note": "The exact radio identifiers, extended numeric runs and archival scans allow comparison with other intercepted copies and period readings.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf#page=6",
-     "extent": "PDF p. 6, folio 4. Soviet header gives no. 48, 45 groups, 31 July at 21:00. The Polish operator’s footer gives Station No. 2, receiver no. 2, 2 August at 06:10, and says the copy was received without interference.",
-     "cipher": "A complete handwritten witness marked `Natisk`. The body opens `34538 16275 67325 38416 62768 47552 09346 30967 32407 58161 84630 96731`. It ends `76000 84533 83453 81627 70000 18750 98412 75520` before the clear service close. There is no interlinear reading in this witness."
-    },
-    "prior_art": {
-     "edition": "Checked selected Polish and TICOM readings and the Soviet Western Front documentary index by date, sender and serial. No exact reading was located.",
-     "literature": "Grajek §4.7 describes the file. Checked original scans in parts 1 and 2, selected worked witnesses from part 3, and targeted searches for the cipher groups and date.",
-     "decode": "No exact reading found in targeted indexed DECODE material.",
-     "tomokiyo": "No exact reading found in targeted indexed Cryptiana material.",
-     "lasry": "No exact reading found in targeted indexed Lasry material."
-    },
-    "key_check": "The named NATISK system has worked examples in parts 1–3, but the available samples and mentions do not supply a matching key table or clear body for this exact radiogram.",
-    "duplicates": "Part 1 p. 5 is an 18 July 8NQ to 8AV reading, with a different recipient and date. Part 3 pp. 34 and 56 include a separate 4 August Rydlewski/NATISK intercept and a 17 July 8NQ–8AV intercept with different text. The reported .670/2 and .671/2 anchors differ. Exact anchor searches in the current project research catalogue yielded no match.",
-    "searches": [
-     {
-      "query": "Soviet 8NQ–TOV NATISK radiogram no. 48 of 31 July 1920; Soviet no. 48, folio 4; long visible group sequences; I.301.8.648",
       "result": "No exact current catalogue record or prior reading was located."
      }
     ]

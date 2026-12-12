@@ -14,6 +14,54 @@
    ],
    "rows": [
     {
+     "target": "**Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)**, VIOLET 70679, repeat of radiogram no. 812, pencil copy in a Polish intercept, CAW-WBH I.301.8.660 part 7, PDF pp. 7–9 (catalogue 6714, removed; contributed by Craig Vander Galien, PR #1890)",
+     "date": "21 Dec 1920",
+     "landed": "11 Dec 2026",
+     "extent": "partial (66 of 114 cipher words, 57.9%)",
+     "result": "**Key recovered from the ciphertext alone**: single columnar transposition of Russian in Latin letters, width 18, fitted with the published Stomoniakov solver and no crib; beats 2,000 random orders (z 16.84) and an optimised shuffle; an independent sample transcription agrees with 148 of 155 collated letters; every line collated against the scan. The Berlin bureau of the Comintern was told to give one million but has nothing to give; Babinskaya leaves on the 24th via Reval on the steamer Oberbürgermeister Haken; rules for enciphering (groups of six figures, signature enciphered). Open: single wrong letters in the received copy and a few unread stretches, all needing another witness (Soviet file copy or TNA HW 12, unchecked).",
+     "where": "[`targets/violet1920/`](targets/violet1920/) · [write-up](https://cyphersolver.com/violet1920.html)"
+    },
+    {
+     "target": "**Viktor Kopp (Berlin) → Georgy Chicherin and → Moscow**, three SALAMBO telegrams, CAW-WBH I.301.8.660 part 1 PDF p. 24 and part 5 PDF pp. 120–122 (nos. 608, 669, 673; catalogue items 6208, 6644, 6645, class B); transcriptions and orders by Craig Vander Galien with AI tools, PR #1890",
+     "date": "30 Nov 1920; 7 Dec 1920",
+     "landed": "10 Dec 2026",
+     "extent": "partial (117 of 232 cipher words, 50.4%: 27 of 61, 41 of 71, 49 of 100)",
+     "result": "**Key recovered from ciphertext-only**: each telegram is a single columnar transposition of Russian in Latin letters with its own column order (27, 31 and 23 columns), fitted with the Stomoniakov columnar solver and a Russian corpus, no crib, no 1921 key. Controls: z 14.25, 15.52 and 26.12 against 2,000 wrong orders; the same search on shuffled letters reaches z 8.20 and 7.55 (6645: delta 0.18 against 1.53); planted controls recover their orders; independent transcriptions agree (78 of 83 and 91 of 93 groups; 5 letters in 754). The Berlin council's offer of peas and beans at five marks a kilogram; an offer of tanning and dyeing extracts held in Danzig; Kopp relays a report of Urbanowicz's memorandum on a Soviet envoy in Warsaw. Open: letters wrong in the typed copies, two short garbled groups in 6208, one overstruck letter in 6645; only another witness could restore them.",
+     "where": "[`targets/kopp1920/`](targets/kopp1920/) · [write-up](https://cyphersolver.com/kopp1920.html)"
+    },
+    {
+     "target": "**Georgy Chicherin → Maxim Litvinov (Moscow → Copenhagen)**, five radio telegrams under the ROSSIA indicators in Polish intercepts, CAW-WBH I.301.8.653 parts 1, 2, 3 and 6, PDF pp. 28–29, 127–129, 47–48, 97–98 and 119–120 (catalogue 6243, 6245, 6217, 6284 and 6604, removed; contributed by Craig Vander Galien, PR #1890)",
+     "date": "13 Feb; 17 Feb; 18 Feb; 10 Mar; 2 May 1920",
+     "landed": "11 Dec 2026",
+     "extent": "partial (312 of 653 cipher words, 47.8%: 6243 100 of 125, 6245 70 of 113, 6217 61 of 95, 6284 34 of 144, 6604 47 of 176)",
+     "result": "**Key recovered from the ciphertext alone**: single columnar transposition of Russian in Latin letters, four column orders (6245 and 6604 share one; widths 23 and 25), each fitted with the published Stomoniakov solver and no crib; each beats 2,000 random orders (z 15.63 to 18.98) and an optimised shuffle; independent sample transcriptions agree with the collated groups at 97–99% of letters; 6245, 6217 and 6243 collated against the scans. 6243: the Daily Herald, Lansbury, Kropotkin and Patriarch Tikhon, paper from Sweden; three clauses of it were printed from an Admiralty release in 1920 (as shipped in parallel.tsv, not re-checked against the newspaper: Papers Past is behind a CAPTCHA). 6245 and 6217: Niessel's recruiting in Germany, Bermondt, the Kleinmichel circle. 6284: a ship from Murmansk, pay for the crew of the Vladimir, seed. 6604: whether Reed can be exchanged, the League of Nations. Open: single wrong letters in the received copies and unread stretches, all needing another witness (Soviet file copy or TNA HW 12, unchecked).",
+     "where": "[`targets/rossia1920/`](targets/rossia1920/) · [write-up](https://cyphersolver.com/rossia1920.html)"
+    },
+    {
+     "target": "**Foreign Commissariat (Budapest, no. 119) → Christian Rakovsky (Kiev)**, wireless telegram no. 74, indicator 10003, 171 letters, intercepted and typed by Polish Field Radio Station No. 6, CAW-WBH I.301.8.628/1, PDF p. 38 (catalogue 7064, class C); contributed by Craig Vander Galien, PR #1929",
+     "date": "7 Jul 1919",
+     "landed": "11 Dec 2026",
+     "extent": "partial (6 of 26 cipher words exact; the sentences read, 23 typist's slips corrected, last 7 cells unread)",
+     "result": "**Key recovered from ciphertext-only**: single columnar transposition, 19 columns × 9 rows, order found by annealing with a German four-letter model and an exhaustive block search around VORLAEUFIG, then five row joins that complete words; a second model's search over 87,697 rival orders ranked it first by dictionary score. At nine rows the letter model alone does not single it out (z about 7). German: the aircraft sent to Kiev crashed; Genossin Fried unhurt, staying in Budapest; no aircraft fit for the long flight available. Open: slips in the typed copy, two empty cells, the last seven cells.",
+     "where": "[`targets/rakovsky1919/`](targets/rakovsky1919/) · [write-up](https://cyphersolver.com/rakovsky1919.html)"
+    },
+    {
+     "target": "**Endre Rudnyánszky (Moscow) → Béla Kun (Budapest)**, wireless telegram intercepted and typed by Polish Field Radio Station No. 6, CAW-WBH I.301.8.628/1, PDF p. 35 (catalogue item 7070; not on DECODE; contributed by Craig Vander Galien, PR #1928)",
+     "date": "6 Jul 1919",
+     "landed": "11 Dec 2026",
+     "extent": "partial (30 of 80 cipher words exact, 37.5%; sentences build throughout)",
+     "result": "**Key recovered from ciphertext-only**: a single columnar transposition of 26 columns and 22 rows (572 letters), the order found by annealing with a Hungarian four-letter model and joining rows into words, with no crib or earlier key (Craig Vander Galien with AI models). The key scores −3.934 per letter against −5.518 for 2,000 random orders (best −5.051, z 11.4) and beats all 3,225 one-step neighbours; a second model's independent search ranked the same order first (inside the project). The decryption is Hungarian in a wire spelling and builds sentences (graded B by an AI reviewer; no person has checked it): radio matters, prisoner-of-war questions, greetings for a Johansen in Reval, congress and counter-revolution material for Moscow, Kiev conscription (306 of 2,000 fit), the First Regiment on the Proskurov front. Strict count: 30 of 80 cipher words exact; 50 holes where the typist's copy has a wrong letter (83 letters, mostly u for n, c for e, o for a) or no letter (10 cells); four doubtful words. Corrects catalogue 7070 (direction was reversed). Open: the typed log is the only known witness; the Budapest file copy and Bak's edition (which skips this telegram) are unchecked for a clear text.",
+     "where": "[`targets/kun1919/`](targets/kun1919/) · [write-up](https://cyphersolver.com/kun1919.html)"
+    },
+    {
+     "target": "**Report of two writers on the inspection of Breisach, to a recipient addressed as V.S. Ill.ma**, München, Bayerische Staatsbibliothek, Clm 10406, n. 215, ff. 193r–198r (scans 697–707; Halm, Cam. 56; not on DECODE; contributed by Craig Vander Galien, PR #1866)",
+     "date": "18 Aug 1634",
+     "landed": "11 Dec 2026",
+     "extent": "partial (key partial; 883 of 2,144 cipher tokens in supported words, 41%; decoded, not read)",
+     "result": "**Key recovered from ciphertext-only**: five-vowel syllabic rows (such as 70–74 = ca ce ci co cu), homophonic letters and separate codes, fitted by Spanish language models to the number runs (Craig Vander Galien with Claude, OpenAI Codex and Google Gemini; the first solver had seen the whole manuscript when it chose the cipher family). 421 words in 241 runs are supported (30 runs have clear Spanish on both sides, 126 on one side, 85 on neither); outside a few passages (*les mostrasemos la instrucion*, *todas las menudencias*) they do not build sentences, so the report is **decoded, not read**. Whole-text test, fitted to this letter and not held out: −2.084 per letter against −3.616 for random keys (z 11.5) and at best −2.441 for keys fitted to shuffled text (z 13.9). A second reader's independent transcription of two pages agreed on 24 of 43 comparable values (58 of 63 with the expanded key). Open: 1,016 signs outside the supported words, 112 grade C values, 57 code groups (114 uses), 148 lost figures; no second text in this key and no decipherment is known.",
+     "where": "[`targets/breisach1634/`](targets/breisach1634/) · [write-up](https://cyphersolver.com/breisach1634.html)"
+    },
+    {
      "target": "**Miklós Bethlen (Teremi) → László Gyulafi**, enclosure in a letter of 13 Aug 1667 in a number-for-letter substitution of 20 numbers, MNL OL P 659, 29. csomó, no. 740; ed. Jankovics, Bethlen Miklós levelei I, no. 70, p. 186 (Láng C.BethM.03; catalogue 2238, class C, removed; contributed by Craig Vander Galien, PR #1872)",
      "date": "13 Aug 1667",
      "landed": "11 Dec 2026",
@@ -1691,6 +1739,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Four Series G radiograms, Ukraine 1922** (Shklyar → Degtyarev 4 Feb; Kyiv loss report UKR → RAK 27 Jan; Red Cossack corps order via Lwów, Feb; RAT station fragment), CAW-WBH NDWP Division II, I.301.8.654 part 6, PDF pp. 71–74, 81–82, 106–110, 120 (catalogue 6959, 6960, 6962, 6963); contributed by Craig Vander Galien, PRs #1868 and #1891",
+     "date": "27 Jan – Feb 1922",
+     "landed": "10 Dec 2026",
+     "extent": "partial (337 of 814 cipher words, 41.4%)",
+     "result": "**Key recovered based on adjacent plaintext**: a 30 × 30 digraph square (a three-digit number stands for two Russian letters) set from the Polish analysts' gloss on no. 32/ch of the same file, which reproduces 25 calibration values and eight separate letter pairs; the end of the alphabet partly inferred. Blind transcriptions of all four: the true square beats 500 permuted alphabets. 119 of 252, 38 of 117, 165 of 391 and 15 of 54 words exact. Shklyar asks for his division commander to be replaced; an order on guarding seed-grain trains; a Kyiv loss report. Open: damaged digits, the 6960 signatures, the missing opening of 6963, the end of the alphabet; the readings leave 78 words that differ from the key's output unmarked.",
+     "where": "[`targets/seriesg1922/`](targets/seriesg1922/) · [write-up](https://cyphersolver.com/seriesg1922.html)"
+    },
+    {
+     "target": "**Seven Soviet NATISK field radiograms (army and cavalry-corps staffs), copied by Polish radio intelligence**, CAW-WBH I.301.8.648 part 1, 669 part 1, 670 part 2, 671 parts 1 and 2, 672 part 3 (catalogue items 6978, 6980, 6991, 6993, 7000, 7001, 7078); transcriptions and readings by Craig Vander Galien with AI tools, PR #1890",
+     "date": "14 Jul – 12 Aug 1920",
+     "landed": "10 Dec 2026",
+     "extent": "partial (83 of 234 cipher words, 35.5%, in four counted telegrams: 17 of 38, 16 of 61, 43 of 117, 7 of 18; three more decoded, not read)",
+     "result": "**Key recovered based on adjacent plaintext**: a table of 30 digit pairs for Russian letters, rebuilt from the Polish interlinear glosses on the start and end of no. 6978 (24 pairs from the opening predict 36 of 45 letters of the closing gloss, best of 1,000 shuffles 12) and tested on the gloss at the opening of 6980 (37 of 38 letters, best shuffle 15). It deciphers the unglossed middle of 6978 (196 of 214 pairs) and parts of 6980, 6991 and 7078; 6993, 7000 and 7001 are decoded, not read. G. D. Gai's shorter printed text of 6978 (1928) was found afterwards. The 6978 frame (opening and signature) comes from the Polish decipherment. Open: pairs with no table value, damaged groups, the three decoded-not-read telegrams.",
+     "where": "[`targets/natisk1920/`](targets/natisk1920/) · [write-up](https://cyphersolver.com/natisk1920.html)"
+    },
     {
      "target": "**Itō Miyoji (secretary-general) → Itō Hirobumi (Prime Minister)**, two cipher telegrams, National Diet Library, Itō Hirobumi Papers (1), Documents 344-5 (PID 11031780) and 344-7 (PID 11031782) (catalogue 4651 and 4637, class C, removed; contributed by Craig Vander Galien)",
      "date": "20 Nov 1894; 14 Feb 1895",

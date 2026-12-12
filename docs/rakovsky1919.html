@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budapest wireless to Rakovsky (7 July 1919)</title>
+<meta name="description" content="A German wireless telegram of 7 July 1919 from the Foreign Commissariat in Budapest to Christian Rakovsky in Kiev, caught and typed by a Polish radio station. Its 171 letters were scrambled by a columnar transposition of 19 columns and 9 rows; the key was recovered from the ciphertext alone. The sentences read: the aircraft sent to Kiev has crashed, Genossin Fried is unhurt, no aircraft fit for the long flight is available. Read in part: 6 of 26 words exactly, the rest marked.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip"><span>vgerg tfzue firiul peotg oeaet</span><span>dafuaehxk?iwxgesaud &rarr; das nach x kiew x gesandte</span><span>key: 19 columns, order 9 4 8 3 10 11 6 1 12 19 5 14 18 2 15 16 17 13 7</span></div>
+<p class="kicker">Budapest &rarr; Kiev &middot; German, single columnar transposition, 19 &times; 9 &middot; 7 July 1919 &middot; partly deciphered (6 of 26 words exact), key from the ciphertext alone</p>
+<h1>Budapest wireless telegram to Christian Rakovsky, 7 July 1919</h1>
+<p class="sub">A short German message about an aircraft crash, scrambled by a transposition of 19 columns; the key was found from the letters alone, but the typed copy has so many slips that only 6 of 26 words are exact.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial &middot; 6 of 26 cipher words exact</span></p>
+<dl>
+<dt>The telegram</dt><dd>Wireless no. 119 of the People&rsquo;s Commissariat for Foreign Affairs, Budapest, to Christian Rakovsky in Kiev, 7 July 1919, sent as telegram no. 74 of the Budapest station. Polish Field Radio Station No. 6 heard it and typed it into its log.</dd>
+<dt>Where</dt><dd>Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne (CAW-WBH), I.301.8.628/1, PDF page 38, log sheet 61. Catalogue 7064; not on DECODE.</dd>
+<dt>The cipher</dt><dd>The 171 letters fill a rectangle of 19 columns and 9 rows. They were written in the columns in the order sent, and the plaintext is taken off along the rows. The indicator 10003 and the count 171 stand in clear before and after the text.</dd>
+<dt>How it was deciphered</dt><dd>The column order came from the letters alone: a German letter model and a search around the block that spells <em>vorlaeufig</em>, then five row joins that complete words. A second model found the same order independently, but at nine rows the letter statistics alone do not single it out, so the order rests on the reading.</dd>
+<dt>What it says</dt><dd>The aircraft sent to Kiev has crashed. Comrade Fried (Genossin, the feminine form) was unhurt and stays in Budapest for the time being. An aircraft fit for the long flight is not available(?) for now.</dd>
+<dt>Still open</dt><dd>23 letters are typist&rsquo;s slips, 2 cells have no letter on the copy, and the last 7 cells (probably filler) are not read. Only another copy of the telegram could settle them.</dd>
+<dt>Credit</dt><dd>Craig Vander Galien (pull request #1929) directed the AI tools that made the transcriptions, the key and the reading. Polish Field Radio Station No. 6 typed the only known copy. George Lasry&rsquo;s <a href="soviet1919.html">soviet1919</a> described this family of indicator-and-count columnar telegrams.</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<p>The sheet is a page of the reception log of Polish Field Radio Station No. 6. It records the time and heading in clear, <em>Kiew de Budapeszt: ss bdpst nr. 74</em>, the addressee <em>rakowski kiew</em>, the indicator <em>10003</em> and the count <em>171</em>; then 34 groups of letters as typed; then, in clear German, <em>telegramme nummer 33 und 37 erhalten</em> and <em>volkskommissariat des ausw&auml;rtigen nummer 119</em>, a receipt for two earlier telegrams and the sender&rsquo;s number. The catalogue&rsquo;s route (Budapest to Kiev, for Rakovsky) is right; the day, 7 July, is on the sheet, and the month and year come from the neighbouring entries of the log. The language is German. The Polish scan is linked in the sources; its reuse terms are not stated on the pages consulted, so no crop of it is shown here.</p>
+<p>Fried is not identified, and nothing in the text says she was on board. An edition of the Moscow&ndash;Budapest telegrams by Bak (1971) shows an earlier request, in April 1919, for a package to be collected by air.</p>
+
+<h2 id="the-key"><span class="num">02</span> The cipher and its key</h2>
+<figure class="creveal" data-src="reveal/rakovsky1919.json"></figure>
+<p>This is a single columnar transposition over a complete rectangle, 19 &times; 9 = 171 letters. The cells are written into the columns in the order sent, each column from top to bottom, and the plaintext is the rows read left to right. Numbering the plaintext columns 1 to 19 by the order in which they were sent, the order over the columns, left to right, is 9 4 8 3 10 11 6 1 12 19 5 14 18 2 15 16 17 13 7 (key.json). The plaintext has no word division. It is in the German wire spelling: <em>ae, oe, ue</em> for the umlauts, <em>x</em> before and after names and <em>stop</em> between sentences.</p>
+<p>The typed log has 31 groups of five letters, two of six and one of four with a dash where a letter was not received. As in the sister telegram <a href="kun1919.html">kun1919</a>, every group was treated as five cells (fit.tsv lists the three exceptions). This is not the 19-column key of indicator 27001 in <a href="soviet1919.html">soviet1919</a>, and that target&rsquo;s two keys do not read these cells.</p>
+<p>How the order was found: annealing at 19 columns with a German four-letter model, then an exhaustive search around the block of columns that spells <em>vorlaeufig</em> in two rows; the words <em>unverletzt</em> and <em>geeignetes</em> each came out one column short, which showed that one more column belongs in the block; the row joins <em>gesand|te, blei|bt, buda|pest, f|lug</em> and <em>flugze|ug</em> then fixed the first and last columns. No crib, parallel text or earlier key was used.</p>
+
+<h2 id="evidence"><span class="num">03</span> How sure the key is</h2>
+<ul>
+<li><strong>Honest limit.</strong> At nine rows the letter model does not decide the order by itself. The annealer finds orders that score higher than the key and do not read, and it did the same on planted German texts of this size (it recovered 5 to 9 of the 18 column joins). The key stands on the reading: <em>vorlaeufig</em> twice, five row joins that complete words, three names between x marks, and the word counts.</li>
+<li><strong>Controls</strong> (<code>controls.py</code>, the repository&rsquo;s German model and a German word list, on the uncorrected decryption): the key scores &minus;4.444 per letter; 2,000 random column orders reach at best &minus;5.523 (z 7.2), and 20 cells inside long words against 21 for the key. Among the 1,293 orders one step from the key, one scores slightly higher on the letter model (two columns swapped, which breaks <em>Flugzeug</em> and <em>Genossin</em>) and 17 cover as many cells or more. These local measures do not single out the key. The two keys of soviet1919 score about &minus;6.5 on the same cells.</li>
+<li><strong>A second model.</strong> A search by another AI model that keeps the best 8,000 candidates at each step (GPT-6.3 Astra) with a public German word list and no word from the reading recovered the same order, in each of 12 variants of the doubtful groups. Of 87,697 orders it gathered, 1,641 beat the key on the letter model, but the key had the best dictionary score and kept all 24 claimed words, against at most 18 for any rival. That review was inside the project and is not an independent verification.</li>
+<li><strong>Transcription.</strong> Two models transcribed the sheet independently and agreed on all but two cipher letters; a reviewing model made a blind copy that differed in one letter, now read as <em>oeaet</em>. Every doubtful sign was compared with the full-size scan (NOTES.md, Transcription doubts).</li>
+<li><strong>The count.</strong> A word counts as deciphered only when every letter is exactly what the key gives for its cell. 6 of 26 words qualify (<em>fried, bleibt, flug, geeignetes,</em> the second <em>flugzeug</em>, the first <em>stop</em>). Of the other 20, 18 have a corrected letter, one has a supplied letter, and the unread end counts as one word. <code>replay.py</code> reproduces the counts.</li>
+<li><strong>Prior readings.</strong> None found (Cyphersolver, DECODE, Cryptiana, Lasry&rsquo;s list, Zenodo, GitHub, Google Books, Bak 1971, Nowik 2023, the contents of the Hungarian and Russian document collections). Not reached: the 1961 selection by G&aacute;bor S&aacute;ndorn&eacute;, Nowik&rsquo;s print book and the 1919 files of the Ukrainian Soviet government and the Hungarian Foreign Commissariat.</li>
+</ul>
+
+<h2 id="reading"><span class="num">04</span> The reading</h2>
+<p>With the slips in square brackets (in the wire spelling), the text reads:</p>
+<blockquote translate="no"><p>da[s] [n]a[c]h x k[ie]w x gesa[n]dte [f]lugzeug gestuer[z]t. stop. ge[n]ossin x fried x [b]lieb u[n]verletzt, bleibt vor[l]aeufig i[n] x b[u]dap[e]st x. st[op]. zu[m] weite[n] flug geeignetes flugzeug vorlaeu[f]ig [n]i[c]ht [ve]rfuegbar(?). s[t]op. [&hellip;]</p></blockquote>
+<p>In ordinary German and English: <em>Das nach Kiew gesandte Flugzeug gest&uuml;rzt. Stop. Genossin Fried blieb unverletzt, bleibt vorl&auml;ufig in Budapest. Stop. Zum weiten Flug geeignetes Flugzeug vorl&auml;ufig nicht verf&uuml;gbar(?).</em> &ldquo;The aircraft sent to Kiev has crashed. Comrade Fried was unhurt and is staying in Budapest for the time being. An aircraft fit for the long flight is not available(?) for the time being.&rdquo; The full transcription, decryption, reading and translation are in Full texts below.</p>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li>The typist&rsquo;s slips: 23 letters in 18 words (<em>u</em> typed for <em>n</em> five times, <em>e</em> for <em>c</em> twice, single others). Blocker: needs physical access; the typed log is the only known copy of the telegram, and every typed letter was checked on the scan.</li>
+<li>Two cells with no letter: the dash in <em>in-gs</em> (the <em>i</em> of <em>kiew</em>) and the last cell (the <em>t</em> of the last <em>stop</em>). Same blocker.</li>
+<li>The last seven cells, N ? X X X X E. Blocker: too short; probably filler of the last row, but nothing shows what the clerk put there.</li>
+<li><em>verfuegbar(?)</em>: the cells give XXRFUEGBAR; the length and eight letters fit, the first two are typed as x. Probable, not certain.</li>
+<li>Second telegram on the same key: none known for indicator 10003; the key was applied to this text only. Other telegrams of 6&ndash;7 July on the same log were compared: 7070 has its own key (<a href="kun1919.html">kun1919</a>); 7069 has another length and this key gives no German; 7063 is a two-figure system.</li>
+</ul>
+<p>All gaps have outside blockers, so the target is closed as a partial decipherment (6 of 26 words exact). Escalation steps (siblings, clear pages, known keys, print, key rebuild, retry) are recorded in NOTES.md.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>CAW-WBH I.301.8.628/1, <a href="https://web.archive.org/web/20200703154206id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_628_1.pdf#page=38">public PDF, page 38</a> (archived copy), log sheet 61, ink folio 36.</li>
+<li>Craig Vander Galien, transcriptions, key, reading, controls, <a href="https://github.com/dbourdeau/cyphersolver/pull/1929">pull request #1929</a>.</li>
+<li>G. Lasry, <a href="soviet1919.html">soviet1919</a>, for this family of columnar telegrams; <a href="kun1919.html">kun1919</a>, the sister telegram of 7 July.</li>
+</ul>
+<p class="muted">Transcription, key, replay, controls, reading and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rakovsky1919">targets/rakovsky1919/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body></html>

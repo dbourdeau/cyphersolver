@@ -185,9 +185,26 @@
       "kind": "reading",
       "what": "Renamed the folder after the key (seriesg1922, formerly shklyar1922), split it from the NATISK and SALAMBO folders, and measured cipher words and holes for the four telegrams.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up review: added a replay adapter (transliterated Cyrillic) to replay.py and ran docs/_replay.py. 59% of the words of the readings are exact, 24% marked; 78 words differ without a mark: telegraphic punctuation words (zpt, tchk, skb) and corrected slips left out of the brackets, mostly in 6962. The readings were not edited here.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "what": "Built the watch-it-decipher file from the first five rows of 6959 (50 numbers, exact words from strict_words.tsv unmarked). No new reading.",
+      "result": "worked"
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "not applicable",
+      "notes": "the square was set from the Polish gloss on no. 32/ch, not fitted to these telegrams by a solver, so the substitution-value test has nothing to refit. The checks are replay.py (25 calibration values and eight separate letter pairs of 32/ch reproduced; every word counted as read re-derived), check_blind.py (true square against 500 permuted alphabets on blind and corrected copies) and the key replay of docs/_replay.py (which still lists unmarked differences, see NOTES.md)."
+    },
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The number n from 001 through 900 represents the two letters at the row and column of n−1 in a row-major 30-by-30 square. Six digits contain two such numbers. The alphabet follows the Polish analysts’ gloss on no. 32/ch. The extreme tail was partly inferred on no. 30/ch. The sign transcribed э often divides words.",
     "contribution": [
