@@ -13,7 +13,13 @@ def transcription():
     parts["v8.1"] = ("upright_with_right_foot", "dots_below")
     parts["r20.4"] = ("left_open_curl", "none")
     parts["v10.4"] = ("double_looped_bar", "ticks_above")
-    changes = {r["position"]: r for r in read("last-line-review.tsv")}
+    parts["r20.2"] = ("cup", "none")
+    changes = {}
+    for change in read("last-line-review.tsv"):
+        ref = change["position"]
+        if ref in changes:
+            raise ValueError(f"Duplicate review at {ref}")
+        changes[ref] = change
     for row in read("signs.tsv"):
         ref = f"{row['face']}{row['line']}.{row['position']}"
         if row["surface"] != "candidate" or ref not in baseline:

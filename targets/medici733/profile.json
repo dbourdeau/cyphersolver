@@ -143,6 +143,120 @@
       ],
       "what": "PR #1809: repeat_control.py compares the exact cross-face repeats of 3-7 signs (33, 15, 7, 3, 1 pairs) with 3,000 randomized Euler-circuit shuffles per face that keep every directed sign pair (seed 2395). Control maxima 22, 5, 3, 2, 1: no trial reaches the observed count at lengths 3-6, one ties at length 7. The transcription was partly revised using the repeats themselves. Reproduced at review.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Compared the clear 1,000-ducat request with Schiner’s 15 May letter and the distinct 1,050-ducat instrument of 29 May. No lender securely identified for the request.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Combined the 741r and 741v image reviews with #1809. Kept the r8.24–25 join, withdrew the v12.9 pairing, kept r14.11 open and checked the two cups at r13.14 and r14.10. The export has 886 of 1,104 positions in 98 recurring families.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Checked the four matching signs at r4.24–27 and v13.5–8. Found five repeated full triples touching the loan continuation, one four-sign match and no longer match through eight.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Compared one-gap alignments at lengths 7–9 with 734. Counts are 26, 13, 4 for 733 and 3, 0, 0 for 734. The omission is ambiguous even with a known key.",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Replayed repeat_control.py on the combined export. Cross-face counts for lengths 3–7 are 36, 16, 7, 3, 1. One of 3,000 pair-preserving controls ties the final count.",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Checked fixed rotation, base order and missing-sign predictions. Same-line rotation requires at least 22 cycles. Immediate flanks correctly predicted 76 classified families and missed 67.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Tested full and shortened Appiano and Fossano names and applied the candidate keys outside the loan passage. No verified plaintext.",
+      "result": "failed",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Tested the three paired bases, their successor marks and a shared vowel mapping on both faces. The preferred order does not generalize to the other starters.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Reran the fixed-letter trial on 886 classified signs. The held-out score was −3.162 across 310 windows. Synthetic control 152/330, document 734 control 111/116. No verified reading.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transferred the lower slant of v9.5 to r13.18 and checked the registered reverse at 25 shifts. The trial in crossing_trace.py proposes a crossed seven. The main export leaves the join open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Checked the stroke trace against 885 labelled examples and compared whole crops with opposite-face examples. The trial in crossing_controls.py also proposes r17.5 at r6.7. Main export unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Compared nearest examples on each face at three crop heights across all families. Of 128 stable classified matches, 126 agree with the ledger. The separate family_controls.py trial proposes a crossed cap at r23.2 and a baseline with two uprights at r4.13.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Joined four proposals in combined_trial.py and tested their repeat contributions separately. The third occurrence at r4.13 retains 23 of 24 image matches after withholding r6.22 and v2.17. Kept v13.12 open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tested mark agreement across faces with matching adjacent bases in mark_context.py. Following contexts give 106 of 249 against a shuffle mean of 68.277. The different-base result depends on which shapes are included.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Compared stopping at gaps with marginalizing unknown letters inside four-letter windows. Ten batches improved masked 734 from 32.7 to 46.9 correct of 85 on average. No unanimous supported test positions on 733.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Matched ten May dispatches from Rome and three April or May dispatches from Zürich to decipherments in the Florence inventory. The year alone cannot identify the correspondent of either 1522 key. See dispatch_pairs.tsv and dispatch_index.py.",
+      "result": "partial"
     }
   ],
   "outcome": {
