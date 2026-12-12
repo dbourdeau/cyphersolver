@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "figaro1893bob24",
+ "title": "Bob 24 in Le Figaro, 8 October 1893",
+ "documents": [
+  {
+   "id": "6091",
+   "shelfmark": "Le Figaro, Paris, 1893-10-08, personal notices, 18931008-Bob24. Catalogue 6091.",
+   "year": 1893,
+   "date": "1893-10-08",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Modern published reading by Daniel Navarro Leiva, linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/6091/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931008-Bob24.jpg",
+    "image_quality": "good",
+    "notes": "Didier Müller crop from Gallica. Double brackets mark the cipher groups."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Write the five vowels A E I O U as 1 2 3 4 5 and each consonant as the preceding letter of the alphabet.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Daniel Navarro Leiva, Ciphers, Solved/Le Figaro. Sources linked in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), image and source comparison, code, reading, translation and notes"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "Cyphersolver repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Matched the published solution to the dated crop identifiers listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Compared the cipher groups on the scans with the published transcriptions. See Transcription doubts in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published key on the marked groups in line order. Checked each reading against the result and counted bracketed words as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 50 tokens, 15 types, fr-modern order 4: reading -2.171 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 50,
+   "types": 15,
+   "tokens_per_type": 3.33,
+   "score": -2.171,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.171; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied the key Daniel Navarro Leiva published for this material.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 10 printed cipher groups in notices/*/decryption.tsv. Each word with brackets counts as one hole.",
+  "key_file": "key.tsv",
+  "key_evidence": "Published substitution in the linked solution by Daniel Navarro Leiva. The table lists the signs encountered here.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "key or decipherment used",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1889-1893%20222%20family/Dimanche%208.10.1893%20-%2018931008-Bob24.md",
+    "note": "Published the key, transcriptions and readings."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted verification against the print, letter replay and translation."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6091",
+    "label": "6091 · 1893-10-08 · Bob 24",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/6091/transcription.txt",
+    "decryption": "notices/6091/decryption.tsv",
+    "reading": "notices/6091/reading.txt",
+    "translation": "notices/6091/english.txt",
+    "summary": "The writer urges someone to stay, mentions cholera and says how sad they are.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 10,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "10 of 10 cipher words, 0 holes."
+   }
+  ],
+  "gaps": []
+ }
+}
