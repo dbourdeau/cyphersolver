@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Paris view 71 and two Gotha lists](seeds.md) · Eggshell, two possible spices and a second candidate for the seeds on view 67.
+
 > [Gotha 34v gives a plain Arabic parallel for 32 Paris signs](gotha_list.md) · The two middle ingredients exchange places.
 
 > [Two incomplete phrases on views 67 and 69](kernels.md) · A possible tree name and tests of two hook shapes.
