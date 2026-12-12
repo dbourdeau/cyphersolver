@@ -1,5 +1,7 @@
 # Two sons in Sánchez's dispatch of 2 June 1522
 
+> [Latest May trial](R9607_swiss.txt) · [The French debt, proposed Swiss creditors and four Gayangos records](swiss.md)
+
 > [May trial and archival lead](ispruc.md) — the RAH inventory locates a contemporary decipherment of R9607 in the Gayangos papers.
 
 > The [latest June trial](R9610_lodi.txt) includes [Lodi and Knin](lodi.md), [Bergamo](bergamo.md), [the Ottoman envoy](envoy.md) and [the transit guarantee](banisio.md). It keeps both jewel and election amounts open. The original comparison below documents the earlier stage.

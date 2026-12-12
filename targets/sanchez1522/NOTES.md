@@ -705,3 +705,11 @@ RAH inventory 3090 and Addenda al apéndice B no. 28 locate a separate
 contemporary decipherment of R9607 in the Gayangos papers, 18690-128.
 Catalogue only. At 66r.5–6 the signs give Ispruc directly. The title
 and the proposed destinations Triest and Goricia remain conjectural.
+
+## The French debt, 13 December 2026
+
+[May trial and evidence](r9610/swiss.md) by minimumnz with OpenAI Codex GPT-6.
+The French obligation at 67r.18–22 fits the report of the Swiss
+leaving with money still due in Sanuto XXXIII, cols. 236–237.
+Check gim as suyços against the two uncertain or conflicting court
+parallels. RAH Addenda B 19, 20, 27 and 28 share reference 18690-128.
