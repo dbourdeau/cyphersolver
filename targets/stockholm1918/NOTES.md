@@ -1,9 +1,76 @@
 # German Foreign Office → Legation Stockholm, numeric-code telegrams, 2 and 22–27 July 1918 (catalogue 654)
 
-Status: attempted, open. Not deciphered. Nine full copies and one truncated copy, in at least four separate numeric
-systems, with no key anywhere we could reach. What the work added: a checked transcription, the telegrams' own running
-numbers and a corrected date for the first batch. Catalogue 656, the Ludendorff telegram and the five-figure
-legation telegrams from the same batches, has its own folder: `targets/ludendorff1918/`.
+Status: read in part (11 Dec 2026). Seven of the ten telegrams read, four of them in part, with George Lasry's keys as
+published on ww1ciphers.com (message records and codebook pages linked below): System A is code 97 (9700) with additive
+under indicator 1219, System B is code 4401 (a repaginated 13040 variant), System C is code 12900 (an 18470 variant).
+w735 and w2635 (code 97) are decoded but not read, and w643 (System D) is not decoded. The earlier work below (a checked
+transcription, the telegrams' running numbers, the corrected date of the first batch) stands. Catalogue 656, the
+Ludendorff telegram and the five-figure legation telegrams from the same batches, has its own folder: `targets/ludendorff1918/`.
+## The readings (ww1ciphers.com, 11 Dec 2026)
+
+Each telegram was matched to its record on [ww1ciphers.com](https://www.ww1ciphers.com) by roll and frame, date and opening
+groups. The decryptions are George Lasry's: codes 4401 and 12900 from October 2026 (page tables of TNA ADM 223/764–765),
+and the code 97 additive 04960823457091720, recovered on 8 December 2026 against the Foreign Office plaintext drafts of
+Nr. 1010 and 1012 (Politisches Archiv des Auswärtigen Amts, RZ 201/6138). The code 97 groups and the additive are relative:
+all may differ from the true ones by one constant, which does not change the reading.
+
+For each document: `read/<id>_decryption.txt` (transmitted group / code group after the key / meaning, line by line
+against `transcription.txt`), `read/<id>_reading.md` (German) and `read/<id>_en.md` (English). The key values used are in
+`key_ww1ciphers.tsv`. Holes are `[...]`. For w763 and w765 the reading is the Foreign Office draft, which the decryption
+matches group by group where the code 97 value is known; the words under the decryption's `[...]` groups are supplied by
+the draft, not by the key, so these two are counted "read in part" by the share of groups the key gives (0.82 and 0.78).
+read_share is measured on code groups, not words (an estimate).
+
+| Telegram | Message record | Codebook | State | What it says |
+|---|---|---|---|---|
+| w763 | [nara-rg59-m367-r141-1256-97](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1256-97) | [hat-97](https://www.ww1ciphers.com/code/hat-97) | read in part | Murman coast, Finland and Sweden: Germany wants to feed the quarrel between Finland and England over the Murman coast; Finnish–Russian peace talks open 29 July, aiming to give Finland East Karelia and part of the Murman coast; Sweden is not to be snubbed in the mediation question but told to deal with the Finns directly or through Germany, not through the Entente. |
+| w765 | [nara-rg59-m367-r141-1265-97](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1265-97) | [hat-97](https://www.ww1ciphers.com/code/hat-97) | read in part | Repeats No. 324 to Helsingfors: the Supreme Army Command quotes General von der Goltz on the Finnish monarchy question (decision postponed for want of a two-thirds majority), the Finnish wish for a secret military alliance, and the replies of the Supreme Army Command (a military convention now; a son of the Kaiser no longer in question); the Legation is to report whether the Swedish government has approached it. |
+| w752 | [nara-rg59-m367-r141-1259-12900](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1259-12900) | [12900](https://www.ww1ciphers.com/code/12900) | read in part | Following No. 991: by wish from the highest level, comment on the murder of the Tsar should stress how the Entente, England above all, abandoned the Tsar and his family; the text breaks off after 73 of 120 groups. |
+| w749 | [nara-rg59-m367-r141-1261-4401](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1261-4401) | [4401](https://www.ww1ciphers.com/code/4401) | read | War Office for Oppeln: with reference to telegram 6 of February, ask whether a Swedish export permit can be expected for further coats for Finland. |
+| w746 | [nara-rg59-m367-r141-1263-4401](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1263-4401) | [4401](https://www.ww1ciphers.com/code/4401) | read | War Office to Oppeln, for Steinbach: Director Bredow of the rubber delivery office needs a Swedish entry visa for a journey on earlier rubber deliveries; the same information to be given if the Swedish authorities ask. |
+| w735 | [nara-rg59-m367-r141-1262-97](https://www.ww1ciphers.com/message/nara-rg59-m367-r141-1262-97) | [hat-97](https://www.ww1ciphers.com/code/hat-97) | decoded, not read | Code 97, signed Bussche; only bitte is identified. |
+| w643 | none | not identified | not decoded | System D; no record on ww1ciphers.com. |
+| w2635 | [nara-rg59-m367-r114-0416-97](https://www.ww1ciphers.com/message/nara-rg59-m367-r114-0416-97) | [hat-97](https://www.ww1ciphers.com/code/hat-97) | decoded, not read | Code 97, signed Stumm; the additive of 2 July is not recovered. |
+| w512 | [nara-rg59-m367-r114-0417-4401](https://www.ww1ciphers.com/message/nara-rg59-m367-r114-0417-4401) | [4401](https://www.ww1ciphers.com/code/4401) | read | War Office for the information office: report on the joint-stock company Var[...], Stymansgatan 30. |
+| w513 | [nara-rg59-m367-r114-0418-4401](https://www.ww1ciphers.com/message/nara-rg59-m367-r114-0418-4401) | [4401](https://www.ww1ciphers.com/code/4401) | read in part | Wool association, for Steinbach: steamer Vesta, hair not yet stored, fear of heating in loading, weighing; report already sent with letter 10 of 17 December. |
+
+Root codes for the 4401 and 12900 conversions: [13040](https://www.ww1ciphers.com/code/13040), [18470](https://www.ww1ciphers.com/code/18470).
+
+**Context.** The July 1918 telegrams sit between the German intervention in Finland and the Finnish–Russian talks in Berlin:
+Berlin wants Finland against England on the Murman coast and East Karelia, keeps Sweden away from the Entente in the
+mediation question, and handles the Finnish monarchy and a military convention through von der Goltz.
+w752 is the propaganda line on the murder of the Tsar (17 July), and the 4401 telegrams are War Office trade business
+(Steinbach, Oppeln) on Swedish exports, wool and rubber. Dates: our records give 1 July for Nr. 923 and 924 (the heads
+read "vom 1. Juli"), the copies carry 2 as the day of transmission.
+
+## Transcription doubts
+
+Every doubt was checked on the NARA scans at full size (M367 roll 141 frames 1256, 1259, 1263, 1265-1266; roll 114 frames 416 and 418), against the decode and against the transcription on ww1ciphers.com. The transcription shows what is typed; where the decode needs another figure, the decode value is given here and the transcription keeps the typed figure.
+
+- 1115 (w765, f. 1265 line 8) - read: 1115 as typed (5 clear, unlike the 3 of 3913 on the same line); checked: image, decode, transcription; decodes as 1113 = ruhig (dadurch ruhig aufgenommen): typist's or encoder's error?
+- 2137 (w765, f. 1265) - read: 2137; checked: image, decode, transcription; typed 2137 (not 2127), decode Militär (Militärconvention)
+- 07544? (w765, f. 1266 line 1) - read: 07544, probable (heavy ink, flat top of a 5); checked: image, decode, transcription; decodes as 07344 = der finnischen
+- 5552? (w763, f. 1256 line 8) - read: 5552 or 5582 (third figure overstruck); checked: image, decode, transcription; 5552 decodes as etwaige
+- 41323 (w752, f. 1259 row 4) - read: 41323 as typed (clear); checked: image, decode, transcription; decodes as 41333 = Particip. Praesentis (im Stiche lassend): typist's or encoder's error?
+- 29851 (w752, f. 1259) - read: 29851 (clear on this frame); checked: image, decode, transcription; the relay copy (roll 108 f. 701) has 29351; decode Punkt
+- 20337 (w746, f. 1263) - read: 20337 as typed (clear); checked: image, decode, transcription; decodes as 20338 = abliefer-ung (Kautschuk-Ablieferungsstelle): typist's or encoder's error?
+- 7381? (w513, roll 114 f. 418 line 3) - read: 7381, probable (6 and 8 nearly alike in this type); checked: image, decode, transcription; the relay copy (roll 108 f. 512) has 7361; decode HART-
+- 2112 (w513, roll 114 f. 418 line 5) - read: 2112 (clear; not 2113); checked: image, decode, transcription; decode Perfekt Indikativ (übersandt)
+- 36582? (w765, f. 1265 row 10) - read: typed "3 65bs2" (letters b, s garbled); checked: image, decode, transcription; ww1ciphers.com reads 3672 = Ost- (ostkarelisch); mark kept
+- 58761? (w765, f. 1265 row 16) - read: typed "5 s761" (letter s); checked: image, decode, transcription; ww1ciphers.com reads und Militär-; mark kept
+- 323?? 3952 0892 (w765, f. 1265 row 22) - read: typed "323se 39520892" (letters s, e; eight figures run together); checked: image, decode, transcription; split kept, the header count 284 needs it (Kaisersohn, then a hole)
+- 39?61 (w765, f. 1265 last row) - read: typed "39ew61" (letters e, w); checked: image, decode, transcription; ww1ciphers.com reads zu Dank
+- 0100? (w765, f. 1265 last row) - read: typed "0ia00" (letters i, a); checked: image, decode, transcription; the same sequence on row 2 has 0300 clearly typed
+- 8995? (w765, f. 1265 row 16) - read: 8995, probable (flat-topped 5); checked: image, decode, transcription; decodes as 8993 = von
+- 4485?, 23657, 8812, 12?03 (w765, f. 1265-1266) - read: 4485 (probable), 23657 (probable), 8812 (probable, closed upper loop), typed "12b03" (letter b); checked: image, decode, transcription; ww1ciphers.com has 4485, 25657, 0812, 12b03; none decodes to a known value either way
+- 753 (w765, f. 1265 row 3) - read: 753, three figures typed, no trace of a fourth; checked: image, decode, transcription; 2762 Entscheidung is meant
+- 6829, 3152 (w763, f. 1256) - read: 6829 (probable, heavy ink), 3152 (clear), four figures each; checked: image, decode, transcription; the record notes a figure missing; kept
+- 425 (w752, f. 1259 header) - read: 425, probable (heavy ink could hide a 3); checked: image, decode, transcription; the record transcribes 435 and reads 425 from the cable copy (Nr. 1011)
+- 30045 (w752, f. 1259 row 6) - read: "30", a blot over two figures, "45"; checked: image, decode, transcription; 30045 = England is typed cleanly twice on the same page; kept
+- 14?75 (w746, f. 1263 row 2) - read: typed "14GE75" (letters G, E); checked: image, decode, transcription; no value
+- 10819? (w513, roll 114 f. 418 last line) - read: typed as two groups "10" and "819"; checked: image, decode, transcription; = Brief 10 vom 17. Dezember; header count 40 needs one group; kept
+- 0804 9188 7690 6224 (w2635, roll 114 f. 416) - read: 0804 (probable), 9188 (clear), 7690 (probable, scratch over the 0), 6224 (probable); checked: image, decode, transcription; the record has 0604 9128 769? 6324, not supported by the scan
+- c54?8 (w763 header, f. 1256) - read: third figure overstruck (2 or 3); checked: image, decode, transcription; the record has No. 5438
 
 ## The documents
 
@@ -119,10 +186,12 @@ additive (section of that date below); still not tested, for want of the code. C
 
 ## Remaining gaps
 
-- All four systems, 938 groups - blocker: no-key-material; no code book or skeleton for marks 1219, 44xx, or for C and D reached online
+- w2635 (code 97), the additive of 2 July - blocker: no-key-material; the PAAA draft of Nr. 925 would give it
+- w735 (code 97), 23 of 24 groups - blocker: no-key-material; the PAAA draft of Nr. 1015
+- Unidentified code 97 groups of w763 and w765, supplied by the drafts - blocker: no-key-material
+- w643, System D, 142 groups - blocker: no-key-material; no record on ww1ciphers.com, system not identified
 - w752, the last 47 of 120 groups - blocker: no-key-material; missing from both American copies
 - Any MI-8 or Room 40 decode - blocker: needs-physical-access; RG 165 MID 10xxx and RG 457 at NARA, TNA HW 7 for 1918 are not online
-- System A (code 97/9700 with additive, indicator 1219): the SSA files IR 4763 (reconstruction of 9700, instructions for 1219), IR 4764 (encoding table) and IR 4765 (worksheets), cited in the 1945 SSA report (NARA naId 2809899, container 1029) - blocker: needs-physical-access; current shelfmarks not located (issue #1161)
 
 ## Escalation
 
@@ -141,6 +210,9 @@ of 26–27 July 1918 to Stockholm. Those drafts would be the crib for all four s
 it needs an archive visit.
 
 ## Sources
+
+- [ww1ciphers.com](https://www.ww1ciphers.com): message records and codebook pages (linked in the table above); George Lasry's decryptions.
+- Tools: the decryption files were generated with Python from the ww1ciphers.com records and aligned to this transcription; written with Claude (AI agent). The readings were not re-checked against the images in this pass.
 
 - NARA RG 59, M367: [roll 141](https://catalog.archives.gov/id/27158076) ff. 1255–1266, [roll 114](https://catalog.archives.gov/id/27133946)
   ff. 0415–0418, [roll 122](https://catalog.archives.gov/id/27140577) ff. 0154–0155, [roll 108](https://catalog.archives.gov/id/27128808)
