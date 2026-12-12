@@ -465,3 +465,81 @@ python targets/castillo1527/plume_scan.py "$sample/corrected.txt" lang/corpora/e
 
 The reported SHA-256 prefixes are `e1a78cc49e80`, `9b8fe67372c5` and
 `31f878b88141` in that order.
+
+## 12 December 2026 · Does 186 actually resemble the plume at 438?
+
+The [town-context test](#12-december-2026--can-the-town-passage-distinguish-fifteen-from-twenty)
+depends on crossing from one face to the other. The following check
+uses the pixels from [Mena García, pp. 251–252](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33).
+I favor the same sign family at 186 and 438. A near match to the
+digit 6 at 569 is a reason for caution.
+
+### Search the opposite page
+
+Take the capacity initial at 186 as a template. Scan the entire verso
+by normalized correlation. Then use the town sign at 438 to scan the
+entire recto. No sign boundaries are supplied on the searched page.
+The box for 186 stops above the diagonal descending to the right.
+The template scales are 0.8, 1 and 1.2. The scan keeps local peaks in
+a 15 × 15 neighborhood, discarding another peak within 17 pixels on
+both axes of a stronger one. Scores below are the best retained peaks
+at the indicated signs. Sigma is the Gaussian blur in pixels on the
+native page before resizing the template. Zero uses the bitonal scan.
+
+| Sigma | 186 → 438 | 186 → 569 | 438 → 186 | Rank of 186 on recto |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | .6278 | .6492 | .5849 | 2 |
+| .65 | .7479 | .7504 | .6884 | 2 |
+| 1.1 | .8298 | .8214 | .7855 | 2 |
+| 1.6 | .8849 | .8693 | .8661 | 2 |
+
+At all four settings the two best verso peaks are the sign at 438
+(near x=417, y=449) and the 6 of *recaudo* at 569 (727,676).
+In the reverse search the strongest peak is always the other
+double stem at 336, near (362,1287). Without smoothing the third
+recto peak near (909,1206) spans ink from adjacent lines. Searching
+a page can match fragments of different signs.
+
+### Local comparisons in both directions
+
+Compare the initial with every other reviewed double stem (123, 336,
+438), all five signs transcribed as 6 (46, 170, 396, 412, 569), and
+four u examples. The latter are the following vowels in the three
+*que* groups and the first sign of *veinte* at 216. The proposed
+capacity alternative *veinte* would begin with u under normalization.
+These examples do not exhaust the ways Castillo wrote u.
+
+Use the same scales and search within nine pixels of each hand-picked
+target center on each axis. Average the best correlations in the two
+directions, then average over the original source box and four
+one-pixel shifts, left, right, up and down. Leave 186 out of the
+reference set throughout.
+
+| Sigma | Mean with double stems | Mean with 6 | Mean with u | Closest after averaging |
+| ---: | ---: | ---: | ---: | --- |
+| 0 | .5866 | .5354 | .3441 | 438 |
+| .65 | .7009 | .6619 | .4261 | 438 |
+| 1.1 | .7928 | .7571 | .5022 | 438 |
+| 1.6 | .8561 | .8194 | .5674 | 438 |
+
+Across the 20 individual settings, the closest example is a double
+stem 17 times and a 6 three times. The settings reuse the same ink.
+Testing each of the twelve references against the remaining eleven
+after averaging shifts gives the correct family for all three double
+stems and all five 6 signs at every sigma. Among the four u controls
+only 439 fails, always matching a 6. It has a loop and crossed strokes
+where the other three have the form 30. The known labels and crops
+were visible during development. These similarities support the
+conditional q reading. They cannot exclude another sign for u,
+explain 191 or identify the spelling of fifteen.
+
+From this directory with OpenCV and NumPy installed, run the following.
+
+~~~sh
+pdfimages -png -f 33 -l 34 mena.pdf /tmp/castillo-stem
+python stem_scan.py /tmp/castillo-stem-000.png /tmp/castillo-stem-001.png
+~~~
+
+The script rotates both bitmaps counterclockwise to 1100 × 1700.
+Input PDF SHA-256 was `9d4c29aad1bd569c237652e3e8e17fa8591b36dc4aa1f7c4b7d148dd012c6807`.
+These results use OpenCV 5.1.0 and NumPy 2.5.5.
