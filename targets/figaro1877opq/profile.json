@@ -1,0 +1,243 @@
+{
+ "schema_version": 1,
+ "target": "figaro1877opq",
+ "title": "Two O. P. Q. notices in Le Figaro, April and October 1877",
+ "documents": [
+  {
+   "id": "5622",
+   "shelfmark": "Le Figaro, Paris, 1877-04-12, classified notices, O. P. Q.; Müller crop 18770412-OPQ.jpg",
+   "year": 1877,
+   "date": "1877-04-12",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the notice is known."
+   },
+   "length": {
+    "tokens": 33,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5622/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770412-OPQ.jpg",
+    "image_quality": "good",
+    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark the cipher groups; the rubric and Pardon are in clear. The print joins the two lines after 3.2.8.6.3.7.1.2.24."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "5633",
+   "shelfmark": "Le Figaro, Paris, 1877-10-06, classified notices, O. P. Q.; Müller crop 18771006-OPQ.jpg",
+   "year": 1877,
+   "date": "1877-10-06",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No clear copy of the notice is known."
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 11,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5633/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771006-OPQ.jpg",
+    "image_quality": "good",
+    "notes": "BnF Gallica, crop by Didier Müller. The double brackets mark the cipher groups. The second group breaks across the line after 19. and is joined here."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each dotted number stands for one letter of Didier Müller's published table 777; groups between dashes are words; 12 = h and 15 = j are added here.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "dots"
+  },
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading of the notices was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "models": [
+   "Google Gemini 4 Neon (proposed the keys and readings)",
+   "OpenAI Codex GPT Astra (second-model review: blind transcription of the crops, replay of each word against Müller's tables, novelty check against earlier readings)",
+   "Anthropic Claude Opus 5.5 (packaging; transcription checked against the crops; prior-art recheck on 11 Dec 2026)"
+  ],
+  "tools": [
+   "replay.py (this folder)",
+   "docs/_replay.py, docs/_validate.py, docs/_check_profile.py, docs/_check_reading.py"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Transcribed every printed sign from Didier Müller's crops and rechecked the doubtful signs on the crops (NOTES.md, Transcription doubts).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Applied Müller's published table 777 [2308] to both notices: with its blank cells left open it reads demain ?iudi miromenil deu ?eur et demi and plesier pari ofemon.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key matching"
+   ],
+   "what": "Filled the blank cells 12 = h and 15 = j from heur and jiudi in the April notice; checked them on the O. P. Q. notice of 9 October 1877 (15.7.14.20.2 = jeudi) and the D. E. F. G. notice of 1876 (je, chaser).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Second-model review (OpenAI Codex, GPT Astra; same toolchain, not independent): blind transcription of the crops before opening the proposal, replay of every word against the key, and novelty check against earlier readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 50 tokens, 16 types, fr-modern order 4: reading -3.25 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 50, "types": 16, "tokens_per_type": 3.12, "score": -3.25, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -3.25; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Didier Müller's published table 777 [2308] applied to the two notices; its blank cells 12 and 15 are filled here as h and j from the April notice (heur, jiudi), and the same values give jeudi in the O. P. Q. notice of 9 October 1877 and je, chaser in the D. E. F. G. notice of 1876.",
+  "parts": [
+   {
+    "label": "5622 · O. P. Q.",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "Every cipher group gives a word under the table; 12 = h and 15 = j are the two values added here. The writer spells jiudi and drops the endings of deux heures; the reading marks those letters. Miromenil is the period spelling of Miromesnil."
+   },
+   {
+    "label": "5633 · O. P. Q.",
+    "method": "read after matching with key from external sources",
+    "extent": "complete",
+    "basis": "The three cipher groups read literally plesier, pari and ofemon under the published table alone. Plaisir, Paris and Offémont (Oise) are the likely meanings; the reading keeps the printed letters. The rest of the notice is clear, abbreviated French and a German close."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": ["key confirms"],
+  "fraction_read": 0.7,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "7 of 10 cipher words read with no bracket or hole (a word with an emended, supplied or unread letter counts as a hole); counted from notices/*/reading.txt by finish.py, cross-checked by docs/_replay.py.",
+  "key_file": "key.tsv",
+  "key_evidence": "With 12 and 15 masked, the published table alone reads demain, miromenil, deu, et, demi and all three groups of 6 October; the two added values each make words in two notices of the series and in the D. E. F. G. notice (see NOTES.md).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcription, reading and translation."
+   },
+   {
+    "who": "didier-muller",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
+    "note": "Cropped and indexed the facsimiles and published table 777 [2308] from his readings of the 777 notices of 1878."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5622",
+    "label": "5622 · 1877-04-12 · O. P. Q.",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/5622/transcription.txt",
+    "decryption": "notices/5622/decryption.tsv",
+    "reading": "notices/5622/reading.txt",
+    "translation": "notices/5622/english.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Sets a meeting for the next day, Thursday, at half past two in the rue de Miromesnil, Paris, and asks forgiveness.",
+    "cipher_words": 7,
+    "holes": 3,
+    "read_share": 0.571429,
+    "note": "Every cipher group gives a word under the table; 12 = h and 15 = j are the two values added here. The writer spells jiudi and drops the endings of deux heures; the reading marks those letters. Miromenil is the period spelling of Miromesnil. Measured: 7 cipher words, 3 with a bracket or hole (j[e]udi, deu[x], heur[es]); 33 signs, 0 unread."
+   },
+   {
+    "doc": "5633",
+    "label": "5633 · 1877-10-06 · O. P. Q.",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5633/transcription.txt",
+    "decryption": "notices/5633/decryption.tsv",
+    "reading": "notices/5633/reading.txt",
+    "translation": "notices/5633/english.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Thanks the correspondent for a letter and names Saturday and Wednesday, Pari (probably Paris), Ofemon (probably Offémont) and a quarter past ten; it closes in German.",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "The three cipher groups read literally plesier, pari and ofemon under the published table alone. Plaisir, Paris and Offémont (Oise) are the likely meanings; the reading keeps the printed letters. The rest of the notice is clear, abbreviated French and a German close. Measured: 3 cipher words, 0 with a bracket or hole; 17 signs, 0 unread."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The identification of Ofemon and Pari in 5633",
+    "blocker": "too-short",
+    "detail": "The letters are certain under the table; Offémont (Oise) and Paris are the likely places, but the notice gives no more context and the series no second mention."
+   }
+  ]
+ }
+}
