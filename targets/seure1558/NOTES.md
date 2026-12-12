@@ -205,7 +205,7 @@ the online title explicitly gives `N4.19 · P = null`. Of 140 occurrences of `P`
 That resolves whether the omission occurs in both editions. Its reason remains
 unknown. In [39 row 10](https://angusrobinson.github.io/historical-decipherment/seure/rows/39--10.jpg)
 the fourth sign has a curved upper stroke and a lower hook. It differs from the
-D-shaped *vostre* at 41.77R.1.13, 41.77R.5.10, 43open.16.3, 43mid.82L.15.22,
+D-shaped *vostre* at 41.77R.1.12, 41.77R.5.10, 43open.16.3, 43mid.82L.15.22,
 43mid.82L.19.15, 44A.1.8 and 44A.5.2. A second homophone is possible.
 
 ## Comparing plain and cipher passages, 12 December 2026
@@ -385,3 +385,31 @@ do
 done
 python spices.py "$work"
 ~~~
+
+## Testing the possessive in no. 39, 12 December 2026
+
+Run `python contexts.py` to print the one-based sign positions and surrounding
+letters in the five replayed streams. The first D on 77R is sign 12 in the
+deposited transcription. Sign 13 is a silent bow.
+
+Four D tokens precede forms of *majesté* and three precede *enemy*. The
+second group rules out restricting D to the royal title. All three repeat
+one passage. None supplies *vostre amy*. The other three apparent matches
+for *amy* split across *à la my [oc]tobre* in 41 and *à la my octobre* in
+43 and 44. Only 39.10.5 actually gives the noun.
+
+The same letter pairs *acheué ses deux ans* (39.10–11) with *acheuer mes
+deux ans* (39.17–18) and closes in clear with *certain amy*. Seure himself
+is a plausible referent. In a later letter dated 12 February 1559 he asks
+for recall, a successor and payment to settle debts. See Falgairolle,
+[letter IV, printed p. 82](https://communication.academiedenimes.org/wp-content/uploads/2016/11/M%C3%A9moires-1895-web.pdf#page=125).
+That supports the personal circumstances only. Keep N10_4 unassigned and
+*[vostre]* conjectural. The Paris copies of other correspondence are
+already under study in [#1656, B2](https://github.com/dbourdeau/cyphersolver/issues/1656).
+
+A control for repeated reports is the Azores sum. The exact string
+`huictouneufcensmilleescuz` starts at 41.77R.14.11, 43mid.82L.29.22 and
+44A.14.14. These parallel passages give one estimate of 800,000–900,000
+écus. Keep it separate from the description in no. 40, where the estimate
+of nearly a million in gold is in clear and *tercera* (40O.7.6) occurs in
+cipher in the discussion of recovery.
