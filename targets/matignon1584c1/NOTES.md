@@ -366,3 +366,60 @@ of cipher line 7 is disputed, and the clear text reads *bonne* before
 the box. Neither transcript establishes *vous* at position 4. Leave
 the box unresolved. These are partial recoveries inside two composite
 spans. I have kept the published span count unchanged.
+
+## 13 December 2026 · A possible word sign before en on f. 24r
+
+I propose **[?vous]** at cipher 5.32 and 8.4. The first site has a
+clear counterpart in item 52. The second would put the start of the
+next clause at the fourth sign of item 74. The evidence is local.
+
+1. The [first pass](f24/test_D/f24_pass1.txt) distinguished a large
+   looped form `Sz` at 5.31 and 8.4. Its comment on line 5 also allows
+   `3h`. The [arbitration](f24/test_D/f24_portion_final.txt) normalizes
+   `Sz` to `3h`. In the filed transcription both forms give o. The
+   change from 5.31 to 5.32 follows the extra n earlier in line 5.
+2. In Kvant's transcription the corresponding signs have **different**
+   labels, `CG` and `C3`. Each is followed by an epsilon and three
+   dots. The clear lines 5 and 7 both begin with an abbreviated
+   *Vo[us] en*. Compare the long downward return after the o in both
+   places. In line 7 it meets the descender from *fault* above.
+3. With the same proposed expansion at these two sites alone,
+   Kvant's key gives `ie [uous] en ai` (5.30–36) and
+   `nom [uous] en userec` (8.1–12). See the preceding check for the
+   final c/z. Dudout’s transcription lacks the three dots after the
+   epsilon at 5.33, so that version cannot give the entire first
+   phrase without restoring n.
+
+This leaves **8.1–3** between the line break and the proposed pronoun.
+It strengthens the case for considering *nom* separately, but the
+alternative *nrm*, the crossed last sign of line 7 and the clerk's
+*bonne* all remain problems for *bon nom*. No spelling has been
+supplied inside the box.
+
+### Shape check and counterexample
+
+Run `python f24/check_vous.py` for the context lists. To compare
+[the signs](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4490,0,4200,2800/max/0/default.jpg)
+with [the clear lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29/4990,2510,3430,1810/max/0/default.jpg)
+use the JPEGs from the royal check and run
+`uv run --no-project --with opencv-python-headless python f24/check_vous.py "$work"`.
+The top row of `vous.png` shows the two proposed signs, the first
+pass's 3.30, then the o in *voulu*, *acoustumee*, *contre* and *importe*.
+
+Take the nearest connected component over 125 pixels by centroid.
+For each of five ink thresholds, measure the mean horizontal pixel
+position in its bottom fifth, relative to the component’s left edge
+and divided by its width. The two candidates have a low return to
+the left (0.176–0.192) and widths of 41–46 pixels. The four ordinary
+o controls give 0.346–0.407 and widths of 22–27 pixels. These are
+selected examples from the same image. The measure was chosen after
+inspection. An exploratory whole-page comparison of resized components
+at threshold 95 placed 8.4 at rank 29 from 5.32 and 5.32 at rank 3
+from 8.4 among 453 other components.
+
+The low return alone would also admit 3.30 (0.134–0.137), which has
+a tall straight shaft beside the loops. The first pass also labels
+8.34 and 9.1 as `Sz`. Even the pair `Sz e` occurs again at 8.34–35.
+None of those three contexts independently supplies *vous*. I would
+keep the two proposed expansions marked, without changing the key
+for `Sz`, `3h`, `CG` or `C3` generally.
