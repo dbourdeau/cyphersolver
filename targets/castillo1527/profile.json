@@ -309,6 +309,36 @@
       "kind": "literature search",
       "what": "PR #1847: contemporary parallels and archival leads for the probable words: Lezcano's charter and Enciso (freight constructions, fasta), Albítez 1527 (trabaxo), Ramírez 1528 (supieron como), Gil González 1524 (unos pueblos), Trueba on toneles and toneladas, the 1522 eighty-ton rule, Salcedo's proceedings (a Trujillo bergantín), the 1550 treasury certificate, Hernán Pérez Jarada's 1525 licence and 1563 estate file, Castillo's 20 and 31 May 1527 letters and the Somoza foliation. None supplies the cipher's text; the probable words stay probable.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Compared the internal repetitions of the price at 205–221 without the key. The 520 wording fits. Three 530 constructions each need at least two exceptional positions.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Tested every single-sign gap in the capacity numeral against individual witnesses. The final a of Granada alone singles out position 191 for both quinze and veinte.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "Checked collisions across the date, freight, capacity, price and town spans together. The first proposed pueblos adds two exceptions. See joint_check.py and CHECKS.md.",
+      "result": "partial"
     }
   ],
   "outcome": {
