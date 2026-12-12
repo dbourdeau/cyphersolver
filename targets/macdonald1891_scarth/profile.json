@@ -1,0 +1,202 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1891_scarth",
+ "title": "Sir John A. Macdonald to W. B. Scarth, 7 February 1891",
+ "documents": [
+  {
+   "id": "scarth-1891-02-07",
+   "read": "read",
+   "date": "7 February 1891",
+   "year": 1891,
+   "country": "Canada",
+   "route": "Sir John A. Macdonald → W. B. Scarth, Winnipeg",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), letterbook press copy, image e008466370",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 6,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_scarth.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466370",
+    "image_quality": "poor",
+    "notes": "Whole press-copy message transcribed. See NOTES.md for the collation and doubtful words."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "symbol_kind": "letters",
+  "distinct_symbols": 6,
+  "word_division": "kept",
+  "key_order": "alphabetical",
+  "homophones": {
+   "used": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "summary": "Robert Slater’s Telegraphic Code (1888). The sender adds -3449 to the printed plain row modulo 25,000."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment of this telegram was found in the sources listed in PRIOR_ART.md. The recipient’s copy was unavailable."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Craig Vander Galien directed the work. The named models transcribed, compared and checked the image.",
+  "models": [
+   "OpenAI GPT-6.3 Astra",
+   "Claude Opus 5.5",
+   "OpenAI GPT-6.2 Sol"
+  ],
+  "tools": [
+   "Slater 1888 page images and OCR rank index",
+   "offset sweep",
+   "replay.py"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the entire interleaved clear and coded message from the press copy.",
+   "result": "worked"
+  },
+  {
+   "kind": "prediction",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Brown’s Scarth telegrams of 4 February 1888, 25 June 1890 and 13 December 1890 give −3452, −3431 and −3443. The rule gives −3449 here.",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "what": "Compared the manuscript readings, checked the arithmetic against the printed codebook and kept doubtful readings marked.",
+   "result": "partial"
+  },
+  {
+   "kind": "literature search",
+   "what": "Rechecked prior readings in Cyphersolver, Undeciphered.ca, Brown’s sheet and other sources listed in PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 4 tokens, 4 types, en-modern order 4: reading -2.124 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 4,
+   "types": 4,
+   "tokens_per_type": 1.0,
+   "score": -2.124,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.124; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Brown’s Scarth telegrams of 4 February 1888, 25 June 1890 and 13 December 1890 give −3452, −3431 and −3443. The rule gives −3449 here.",
+  "key_evidence": "Brown’s Scarth telegrams of 4 February 1888, 25 June 1890 and 13 December 1890 give −3452, −3431 and −3443. The rule gives −3449 here.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_scarth.md: words inside ⟦⟧, with bracketed words counted as holes by replay.py.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "note": "Press-copy transcription and proposed reading under his direction."
+   },
+   {
+    "who": "brown",
+    "role": "key or decipherment used",
+    "date": "2021",
+    "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0",
+    "note": "Identified Slater’s codebook and published the correspondent’s day rule and parallel telegrams."
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "source": "https://undeciphered.ca/slater-codebook/",
+    "note": "Undeciphered.ca documents Brown’s findings and indexes related published readings."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?advise] and [?position]",
+    "blocker": "illegible",
+    "detail": "The press-copy ink cannot settle syncope and looseness. A clearer impression or received copy could."
+   },
+   {
+    "item": "[?third] in clear text",
+    "blocker": "illegible",
+    "detail": "The overmarked word could also read first. It is outside the cipher word count."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "scarth-1891-02-07",
+    "label": "Sir John A. Macdonald to W. B. Scarth, 7 February 1891",
+    "transcription": "transcription_scarth.txt",
+    "decryption": "decryption_scarth.txt",
+    "reading": "reading_scarth.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 6,
+    "holes": 2,
+    "read_share": 0.667,
+    "floor_used": true,
+    "summary": "Macdonald confirms Sir Donald’s candidacy for West Montreal. His advice to Scarth about risking his present position has two doubtful words."
+   }
+  ],
+  "notes": "The repository’s short-text floor applies. OpenAI GPT-6.3 Astra made the initial transcriptions, offset searches and readings. Claude Opus 5.5 collated the press copies and printed codebook rows and tested the offsets. OpenAI GPT-6.2 Sol re-read the disputed Tupper and Van Horne groups and all nine Pope groups, then checked sources and packaged the readings. The second reader had six proposed spellings in view. Craig Vander Galien directed the work. The image checks were performed by the named models."
+ }
+}
