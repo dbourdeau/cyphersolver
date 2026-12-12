@@ -46,3 +46,5 @@ A question mark also covers traces by a damaged edge where the number of signs i
 ## Remaining gaps
 
 No new plaintext accepted. Obtain separate photographs of 24215 and the remaining working sheets, especially any versions distinguishing the cup forms and the four cross forms sketched at lower right of fig. 6. Check the unmarked and marked stems on 7 and 8 independently. Resolve the missing line and broken right edge before treating the 19 rows as contiguous text. The [older tests](RESULT.md) remain applicable to their shorter input.
+
+[Whole-drawing substitution and control tests](join_search.md) compare the printed assignments with a free key and omit the three rows with historical cup readings.

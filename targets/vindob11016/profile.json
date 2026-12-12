@@ -76,7 +76,8 @@
   "tools": [
    "Python annealer (sa2.py)",
    "Arabic, vocalised Arabic, Coptic and Greek n-gram models",
-   "names lexicon test"
+   "names lexicon test",
+   "join_search.py and join_search.cpp with lang ar-mamluk"
   ],
   "models": [
    "Claude Opus 5.5",
@@ -187,6 +188,36 @@
    "date": "2026-12-12",
    "kind": "verification",
    "what": "check_join.py locates the printed groups on lines 5, 8 and 11. The line 5 cup value conflicts with the line 1 and 7 pencil trials if treated as one sign.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Synthetic substitution at 147 letters recovered 147/147 intact and 138/140 after splitting and masking.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Free and constrained keys on the reunited drawing with marks pooled or separate. The cup varies after omitting lines 1, 5 and 7. No continuous reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "Pooled free score exceeded 99 within-line and 99 interior shuffles. Four assignments survived each single-row omission, still unverified.",
    "result": "partial"
   }
  ],
