@@ -36,6 +36,74 @@
     "image_quality": "unknown",
     "notes": "Ten lines, eight right of the photograph and two below; spacing, capitals and punctuation normalised by the contributor. The 6 of 6h292 (line 8) is partly under the HCPortal stamp and visible on the scan (closed bowl, rising stroke); a closing flourish is not transcribed (not readable as cipher)."
    }
+  },
+  {
+   "id": "ormond1907",
+   "read": "read in part",
+   "shelfmark": "Nicholas Gessler’s Duke-hosted collection, item N (https://people.duke.edu/~ng46/collections/crypto-paper.htm)",
+   "date": "24 January 1907",
+   "year": 1907,
+   "country": "United States",
+   "route": "Ormond Beach, Florida -> Canaan, Connecticut",
+   "places": {
+    "from": "Ormond Beach, Florida",
+    "to": "Canaan, Connecticut"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The source collection supplies images. No earlier reading of this card was located in the saved overlap search."
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "mixed",
+    "measured": true,
+    "file": "later_cards/ormond1907/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nicholas Gessler’s Duke-hosted collection, item N (https://people.duke.edu/~ng46/collections/crypto-paper.htm); two independent Sol high transcriptions, reconciled after applying Youngwoo Yoon’s published key.",
+    "image_quality": "fair",
+    "notes": "Four cipher lines on the picture side. Six word forms remain context-assisted. The initials are ambiguous and appear separately in the line table."
+   }
+  },
+  {
+   "id": "paso1908",
+   "read": "read in part",
+   "shelfmark": "Nicholas Gessler’s Duke-hosted collection, item O (https://people.duke.edu/~ng46/collections/crypto-paper.htm)",
+   "date": "31 May 1908",
+   "year": 1908,
+   "country": "United States",
+   "route": "Paso Robles, California -> Canaan, Connecticut",
+   "places": {
+    "from": "Paso Robles, California",
+    "to": "Canaan, Connecticut"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The source collection supplies images. No earlier reading of this card was located in the saved overlap search."
+   },
+   "length": {
+    "tokens": 30,
+    "unit": "mixed",
+    "measured": true,
+    "file": "later_cards/paso1908/cipher_words.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nicholas Gessler’s Duke-hosted collection, item O (https://people.duke.edu/~ng46/collections/crypto-paper.htm); two independent Sol high transcriptions, reconciled after applying Youngwoo Yoon’s published key.",
+    "image_quality": "fair",
+    "notes": "Nine main cipher lines and one interlinear word on the address side. The literal number, direction words, and the unresolved sign-off are described in the reading notes."
+   }
   }
  ],
  "system": {
@@ -129,30 +197,94 @@
    "kind": "verification",
    "what": "Transcription compared with the scan, HCPortal media 3336 (issue #1878, Craig Vander Galien; review round 11 Dec 2026): all ten lines agree; the 6 of 6h292 (line 8) is visible under the stamp, so 'there' is sure; the F of F457d has its crossbar; the closing flourish is not readable as cipher. 34 of 34 cipher words read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Two independent Sol high image transcriptions of each later postcard were compared with the earlier local transcriptions before a reading was finalized.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published nine-digit Great Barrington key unchanged on both later cards; the same values give connected English on cards mailed to Mrs S. J. Briggs at the same Canaan address.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Counted 16 of 22 Ormond Beach words and 28 of 30 Paso Robles words as exact. Context-assisted wording is marked in the reading files.",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "the cipher replaces only nine letters and leaves the others in clear: the test refits one value per cipher sign over an all-cipher text and cannot hold the 48 clear letters fixed; the key replays on all 34 cipher words, and the contributor's pattern check against Norvig's word lists finds one joint key"}, 
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
+  "method_basis": "Youngwoo Yoon recovered the digit values from the 1905 Great Barrington postcard (issue #1737).",
+  "key_evidence": "Yoon’s published nine-digit key, recovered from the separate 1905 Great Barrington card, replays on the two later witnesses.",
+  "parts": [
+   {
+    "label": "1905 Great Barrington postcard",
+    "records": "5317",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Youngwoo Yoon, issue #1737; the first-break designation applies to this postcard."
+   },
+   {
+    "label": "1907 Ormond Beach and 1908 Paso Robles postcards",
+    "records": "ormond1907, paso1908",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "Andrew Beling with AI agents applied Yoon’s 1905 key to the two later image witnesses."
+   }
+  ],
   "first_break": true,
   "contribution": [
    "none"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.9069767441860465,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md: 34 cipher words in the contributor's transcription, compared with the scan (issue #1878), 34 read with nothing supplied; the closing flourish not counted.",
+  "fraction_read_source": "1905 reading.md: 34 of 34 cipher words (same measurement). Later cards: 16 of 22 Ormond Beach and 28 of 30 Paso Robles, using the strict counts in later_cards/word_counts.tsv and the per-card ciphertext files. Family total 78 of 86.",
   "verification": [
    "key confirms"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "notes": "The transcription is the contributor's AI-assisted one; it was compared with the scan on 11 Dec 2026 (issue #1878) and all ten lines agree. The key was fitted to the card it reads; it replays exactly.",
   "gaps": [
    {
     "item": "the flourish after 'With love'",
     "blocker": "illegible",
     "detail": "perhaps a signature; extent unknown; not counted"
+   },
+   {
+    "item": "Ormond Beach lines 1–4, six uncertain word forms",
+    "blocker": "illegible",
+    "detail": "Inclosed, improving, weather, pleasant, perhaps and better have weak or joined strokes. The context-assisted forms are bracketed."
+   },
+   {
+    "item": "Ormond Beach closing initials",
+    "blocker": "illegible",
+    "detail": "The middle stroke could be T or 7. The initials are outside the word count."
+   },
+   {
+    "item": "Paso Robles interlinear word and line 9 place name",
+    "blocker": "illegible",
+    "detail": "The contextual readings south and Francisco depend on uncertain signs; the literal key output is sotth and nrancis?o."
+   },
+   {
+    "item": "Paso Robles parenthesized group",
+    "blocker": "too-short",
+    "detail": "The clearly written 286 fits the distance construction, while the key gives est. Its function remains uncertain and the group is outside the word count."
+   },
+   {
+    "item": "Paso Robles closing group",
+    "blocker": "illegible",
+    "detail": "The opening drawing and last stroke are unresolved. The signature is outside the word count."
    }
   ],
   "credits": [
@@ -168,6 +300,21 @@
     "date": "2026-12-11",
     "note": "Compared the transcription with the scan (issue #1878)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1878"
+   },
+   {
+    "who": "yoon",
+    "role": "key or decipherment used",
+    "date": "2026-12-12",
+    "note": "Nine-digit key published with the 1905 Great Barrington reading.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1737",
+    "covers": "the 1907 Ormond Beach and 1908 Paso Robles postcards"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-12",
+    "note": "Read both later cards with AI agents by applying Yoon’s published 1905 key. Image and contextual uncertainties are marked.",
+    "covers": "the 1907 Ormond Beach and 1908 Paso Robles postcards"
    }
   ],
   "key_file": "key.json",
@@ -195,6 +342,43 @@
     "cipher_words": 34,
     "holes": 0,
     "state": "read"
+   },
+   {
+    "doc": "ormond1907",
+    "label": "Postcard, Ormond Beach to Canaan, 24 January 1907",
+    "transcription": [
+     "later_cards/ormond1907/transcription.txt"
+    ],
+    "decryption": [
+     "later_cards/ormond1907/decryption.txt"
+    ],
+    "summary": "The writer acknowledges a letter and an enclosure, regrets that the recipient is recovering slowly, and hopes pleasant weather might help.",
+    "language": "en",
+    "reading": "later_cards/ormond1907/reading.md",
+    "read_share": 0.7272727272727273,
+    "cipher_words": 22,
+    "holes": 6,
+    "state": "read in part",
+    "note": "Square brackets flag uncertain words counted as holes in later_cards/word_counts.tsv. The date and initials are outside the word count."
+   },
+   {
+    "doc": "paso1908",
+    "label": "Postcard, Paso Robles to Canaan, 31 May 1908",
+    "transcription": [
+     "later_cards/paso1908/transcription.txt"
+    ],
+    "decryption": [
+     "later_cards/paso1908/decryption.txt"
+    ],
+    "summary": "The writer acknowledges a letter, says there is no hurry about the interest, and describes doing chamber work in a hotel.",
+    "language": "en",
+    "reading": "later_cards/paso1908/reading.md",
+    "read_share": 0.9333333333333333,
+    "cipher_words": 30,
+    "holes": 2,
+    "state": "read in part",
+    "clear_markup": "⟨⟩",
+    "note": "Square brackets flag uncertain words counted as holes in later_cards/word_counts.tsv. The word to-day counts once. The provisional clear numeral (286), date and uncertain sign-off are outside the word count."
    }
   ]
  }
