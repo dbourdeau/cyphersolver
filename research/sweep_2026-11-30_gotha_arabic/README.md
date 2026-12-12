@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [Cross-checks on views 22, 33 and 44](parallels.md) · Repeated words across line breaks and two unresolved letter distinctions.
+
 > [Further Paris comparisons](resins.md) · A glossed list of birds, two parallel incense lists and five proposed occurrences of blue bdellium.
 
 > [Paris incense passages, views 67 and 69](incense.md). A tentative reading of the repeated frankincense group with a local sign comparison.
