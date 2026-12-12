@@ -864,3 +864,11 @@ The [image test](sysA_1616/letter90/height92.py) favors 369 at a
 position both editions give as 367. C02 now yields *conioncture*
 with merged g11. The value of g11 rests on sense, so *conjoncture*
 remains probable. See the 92R15 comparison at the end of the letter90 README.
+
+### 12 December 2026 · A possible end to the first sentence of 90R
+
+[Replay](sysA_1616/letter90/days90.py) of D with g11 = 368 and g13 = 578?
+gives *je viens de recevoir ces jours passés. En effet…* at 90R03.
+The 101R.01 cipher and 102R.01 clear support *jours*. The first digit
+of g13 is uncertain. See letter90 README for the 1766 usage parallel
+and image comparisons.

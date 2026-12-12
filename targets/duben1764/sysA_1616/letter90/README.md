@@ -433,3 +433,74 @@ overlap. Strong thresholds break faint strokes, even reversing the
 order of the control medians at 60%. A short span cannot settle g11.
 These are sensitivity checks on the same scan. The earlier editions,
 scores and the unresolved 90R03 reading stand.
+
+### 12 December 2026 · 90R03, ces jours passés
+
+I propose reading the end of the first sentence as *votre lettre du
+28 févr. que je viens de recevoir ces jours passés.* The next sentence
+opens *En effet, que pourroit-il m'arriver de plus sensible…*
+The phrase means he received the letter a few days ago.
+
+In [Kvant D](../../kvant_90R-93L/r31_2026-12-09/transcription_90R_93L_D.tsv)
+change g11 from 367 to **368** and g13 from 678 to **578?**. With
+the unmodified r31 key the whole line becomes
+`jeviensderecevoircesjourspasseseneffet`. This uses D's 555 at g6.
+The other edition has 557 there. Both agree on the two groups I question.
+
+| Groups | r31 output |
+|---|---|
+| 170 578 | ces |
+| 368 649 578 | jours |
+| 499 578 583 579 17 | passes |
+| 257 249 279 608 | eneffet |
+
+This replaces the uncertain *seroit* and the hole in rows 30–31.
+The group 678 used for *vous* in row 31 belongs to the proposed
+*jours*. The vertical stroke after it falls just before *passés*.
+The same triplet 368 649 578 occurs after 721 in [101R.01](../../tx/c1764-03-06.txt)
+where the [period clear at 102R.01](../../tx/p1764-03-06.txt)
+reads *Deux jours*. For contemporary usage compare
+[Ledermüller, Deuxième cinquantaine des Amusemens microscopiques, Nuremberg, 1766, p. 62](https://www.microscopemuseum.eu/books/Martin_Ledermuller_1764_Amusement_microscopique_tant_pour_l_esprit_que_pour_les_yeux_vol_2.pdf#page=64),
+“J'ai reçu ces Jours passés une Lettre”. This is a usage parallel only.
+
+#### Image comparison and uncertainty
+
+Inspect x=4820–5420, y=1130–1235 on [image 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg).
+The disputed end of g11 has a loop on the left and a stroke to the
+right of the stem like the upper portion of nearby eights. The lower
+loop is incomplete. The low head of g13 fits a 5, though the curve
+at the bottom makes a 6 plausible. I had already conjectured the
+phrase when selecting the comparison figures.
+
+Run here with Pillow and NumPy using the original JPEG.
+
+```sh
+python days90.py /path/to/90.jpg
+python figure_test.py /path/to/90.jpg --omit-90R03-g11
+```
+
+The first script compares the first digits of groups beginning with
+5 or 6 and the last digits of three-digit groups ending in 7 or 8
+on lines 1–8. It reads [days90.tsv](days90.tsv) and reuses sevens
+from figure_boxes.tsv. Only the digit under study has to agree between
+the two editions. Each comparison excludes the entire query line.
+The score is the mean cosine similarity of the three closest examples
+of each digit after resizing to 12 × 19 and measuring ink against the
+local background. Outputs give half-width, ink exponent, correct
+control counts, central scores and calls at offsets (0,0), (−3,0),
+(3,0), (0,−3), (0,3), (7,0). The last offset includes the earlier
+x=5005 center for g11. The script also repeats the central test with
+1,000 equal-sized draws per setting (seed 90).
+
+- **G11** favors 8 in 36/36 settings and every balanced draw.
+  The central comparisons identify 11–12 of 13 sevens and all 23 eights.
+  The earlier 1/7 test used this disputed figure as a control. Omitting
+  it leaves the three original vote counts unchanged at 17, 9 and 30.
+- **G13** favors 5 in 29/36 settings. Central comparisons identify
+  25–26 of 30 fives and 21–23 of 25 sixes. At half-width 24 with
+  linear ink all balanced draws favor 6. With square-root ink at
+  that width 995 of 1,000 favor 5.
+
+The repeated settings reuse the same pixels. Treat *ces jours passés*
+as a conjectural restoration, especially the second 578. Neither
+edition, key nor published count has been changed.

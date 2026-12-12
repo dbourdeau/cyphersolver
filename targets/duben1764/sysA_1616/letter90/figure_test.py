@@ -57,6 +57,8 @@ def main(path):
         raise ValueError("Expected the original IIIF image")
     im = Image.open(path).convert("L")
     data = list(labels())
+    if "--omit-90R03-g11" in sys.argv[2:]:
+        data = [row for row in data if row[0] != (3, 11, 3)]
     assert {r for r, v, _, _ in data if v == "?"} == TEST
     votes = {ref: 0 for ref, _, _, _ in data}
     for fraction in (0.05, 0.10, 0.15, 0.20, 0.25, 0.30):
