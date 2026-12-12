@@ -8,8 +8,11 @@ from pathlib import Path
 import re
 import sys
 
+from santiago import collate
+
 HERE = Path(__file__).resolve().parent
-SOURCES = dict(key='key.tsv', transcription='transcription.txt', reading='reading_es.md')
+SOURCES = dict(key='key.tsv', transcription='transcription.txt', reading='reading_es.md',
+               folios='santiago.txt')
 DIVIDED = False  # group divisions need not coincide with Spanish word divisions
 POLYPHONY = {}
 
@@ -47,6 +50,7 @@ def decipher():
 
 def mechanical():
     _, rows = decipher()
+    assert collate(text(SOURCES['folios']), rows) == text('folio_check.tsv')
     return [('126', [[(k, None if v == '?' else v)] for _, _, k, v, _ in rows])]
 
 
@@ -83,6 +87,10 @@ def order_check():
 
 def verify(write=False):
     gs, rows = decipher()
+    check = collate(text(SOURCES['folios']), rows)
+    if write:
+        (HERE / 'folio_check.tsv').write_text(check, encoding='utf-8')
+    assert check == text('folio_check.tsv')
     grades = []
     alignment = ['first\tlast\tgroup\toutput\tgrade']
     pairs = ['# model: es-modern', '# source: transcription.txt and key.tsv',

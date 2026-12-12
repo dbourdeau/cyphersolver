@@ -19,3 +19,5 @@ Mexican Embassy, Buenos Aires, Argentina.
 Ambassador de Alba.
 
 For transmission by order of Pedro de Alba, Ambassador of Mexico.
+
+Mexican Embassy address, 8 Seminario.

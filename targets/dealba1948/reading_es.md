@@ -23,3 +23,5 @@ EMBAJADOR DEALBA.
 Transmítase:
 Pedro de Alba,
 Embajador de México.
+
+Domicilio de la Embajada de México, Seminario No. 8.

@@ -19,7 +19,7 @@
           "separate folio"
         ],
         "partial": true,
-        "source": "The upper part of p. 432 gives groups 1–3 and a pointer to 50161. Page 433 resumes at group 105 and leaves MOKER untranslated."
+        "source": "Santiago worksheet for 126, ff. 273 (above the rule) and 274. It glosses 1–3 and 105–118. The intervening reference to 50161 supplies no quotation. MOKER is unglossed. Below the rule is 127."
       },
       "length": {
         "tokens": 119,
@@ -32,7 +32,7 @@
         "by": "llm from images",
         "source": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing (PDF pp. 428 and 430)",
         "image_quality": "fair",
-        "notes": "Two typewritten sheets. Retains PAHUY at 87. The corrected rank is marked in the reading. See NOTES.md for the comparisons of damaged letters."
+        "notes": "Collated against ff. 271–274 retrieved by Craig Vander Galien. These are the same sheets as PDF pp. 428, 430 and 432–433. See santiago.txt for both worksheets and the stock form. PAHUY at 87 is corrected only in the reading."
       }
     }
   ],
@@ -73,7 +73,7 @@
       "exists": "partial",
       "found": "before attempt",
       "used": true,
-      "where": "Contemporary worksheets, pp. 432–433, give only the frame of 126. The pointer indicates that the embassy had 50161 in clear. No copy of that period text or earlier modern reading of the quotation was located."
+      "where": "Partial contemporary plaintext of telegram 126 in the Santiago encoding worksheets, ff. 273–274. The clerks refer to 50161 by number. No running plaintext or earlier modern reading of the quotation was located."
     },
     "inputs": [
       "images",
@@ -82,7 +82,7 @@
       "cleartext context"
     ],
     "attack": "known plaintext",
-    "human_role": "Craig Vander Galien directed the work. AI tools performed the transcription and comparisons.",
+    "human_role": "Craig Vander Galien directed the work and retrieved the Santiago file copy from the SRE portal. AI tools transcribed and compared the sheets.",
     "models": [
       "OpenAI Codex (transcription, reconstruction, edition and replay)",
       "Anthropic Claude Opus 5.5 (image and code-order review)"
@@ -153,6 +153,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 110 tokens, 80 types, es-modern order 4: reading -2.073 per letter; random keys -2.149 (z 2.4); key annealed onto shuffled ciphertext best -1.899 (mean -1.912, z -22.5); annealer on the real text -1.907. Verdict: underdetermined.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "result": "partial",
+      "what": "Collated ff. 271–274 with the PDF and matched the lower part of f. 273 to telegram 127. The sheets gloss 17 positions directly. The 18 repeated positions in the quotation were already read. None of the 15 restorations or 3 conjectural groups occurs with a gloss. Their accuracy cannot be measured here."
     }
   ],
   "outcome": {
@@ -189,7 +195,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "The key was reconstructed from the embassy’s decoding worksheets and parallel clear copies in AEMCHI-1-3.",
+    "method_basis": "The embassy’s worksheets and parallel clear copies in AEMCHI-1-3 supply code values. The Santiago sheets give the frame of 126. Code order and syntax suggest restorations inside the omitted quotation.",
     "key_evidence": "Other messages give DOZAY = CESA (427), FAZUY = COMISIÓN and SAKUZ = OFICIAL (232), FIJAD = CONFERIDO (691/695) and KATAX = PASAPORTES DIPLOMÁTICOS (371).",
     "contribution": [
       "transcription",
@@ -198,7 +204,7 @@
     ],
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_es.md, quoted cipher only. All restorations, conjectures, corrections and gaps count as holes. Attached pronouns stay with their verbs.",
+    "fraction_read_source": "All cipher passages of telegram 126 marked > in reading_es.md, including the opening and close. Restorations, conjectures, corrections and gaps count as holes. Attached pronouns stay with their verbs.",
     "fraction_read": 0.785047,
     "verification": [
       "contemporary decipherment",
@@ -210,14 +216,14 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-12",
-        "note": "Partial reconstruction with OpenAI Codex and Anthropic Claude Opus 5.5."
+        "note": "Retrieved the Santiago file copy and directed the partial reconstruction with OpenAI Codex and Anthropic Claude Opus 5.5."
       },
       {
         "who": "contemporary",
         "role": "key or decipherment used",
         "date": "1948",
         "source": "SRE AEMCHI-1-3, especially pp. 232, 371, 427 and 432–433.",
-        "note": "Mexican embassy staff in Santiago. Worksheet glosses and partial decipherment of 126."
+        "note": "Mexican embassy staff in Santiago. Code glosses and encoding worksheets for the opening and close of 126."
       },
       {
         "who": "bourdeau",
@@ -257,12 +263,12 @@
       {
         "item": "MOKER (119)",
         "blocker": "open-codes",
-        "detail": "The worksheet repeats it without a gloss."
+        "detail": "MOKER appears alone at the end of both worksheets, without a paired value."
       },
       {
         "item": "Incoming 50161",
         "blocker": "needs-physical-access",
-        "detail": "The pointer on p. 432 shows the embassy had a period text. Its wording is missing here."
+        "detail": "Folio 273 gives a reference to 50161. The wording of the incoming telegram remains missing."
       },
       {
         "item": "Buenos Aires copy of 126",
@@ -284,7 +290,7 @@
         "holes": 23,
         "read_share": 0.785047,
         "summary": "Relaciones announces the end of General Guevara’s commission. It permits further travel and gives passport and forwarding instructions. De Alba expects him in Buenos Aires on 29 January.",
-        "note": "The word count covers the telegram. The separate four-grade count in NOTES.md covers the quoted groups, including punctuation. No. 123 on p. 419 supplies the given name Gabriel."
+        "note": "The word count covers the whole telegram. NOTES.md also counts groups, including punctuation. See folio_check.tsv for worksheet matches and all untested groups. No. 123 on p. 419 supplies the given name Gabriel."
       }
     ]
   }

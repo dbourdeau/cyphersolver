@@ -2,17 +2,29 @@
 
 **Pedro de Alba to the Mexican embassy in Buenos Aires, telegram 126, Santiago, 22 January 1948.** Catalogue 5019. Status: partial.
 
-Relaciones relays a request from an office or official whose title is unread. The quotation tells General Guevara (Gabriel Guevara, named in no. 123 on p. 419) that, as of that date, his official commission as *visitador* (inspector) of the offices of Mexico's military attachés in South America ends. It also tells him he may continue his journey through South American countries if he wishes, in a capacity that remains unclear. If he continues, his diplomatic passports are to be cancelled and an official passport issued to him. The embassy is to carry out the message. If Guevara has left, it is to forward the message in full to the Mexican embassy in the country where he is. De Alba adds that Guevara will reach Buenos Aires on 29 January.
-
-* Restored from code order: *visitador*, *oficinas*, *agregados*, *Sudamérica*, *sudamericanos*, *desea*, *diferentes*, *quiera*, *cancelar*, *extendiéndole*, *sírvase*, *ahí*, *íntegramente*, *encuentre* and *ruega*.
-* Conjectural: *por su (conducto)* and *preinserto*.
-* Unread: the requesting office or official, the capacity of travel and the request verb.
+Relaciones tells General Guevara that his official commission ends that day. His role as *visitador* of the offices of Mexico’s military attachés in South America is a restoration. He may continue his journey, but the capacity in which he may travel is unread. The passport clause appears to call for cancelling diplomatic passports and issuing an official one. Both verbs are restored. The embassy is to forward the message if Guevara has left. De Alba adds that the general will arrive on 29 January. Telegram 123 (p. 419) supplies the given name Gabriel.
 
 ## The missing quotation
 
 The [SRE, Acervo Histórico Diplomático Genaro Estrada, AEMCHI-1-3](https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing#page=428) preserves the radiogram on PDF pp. 428 and 430. Page 7 indexes it as forwarding 50161, exp. 139.
 
-The upper worksheet on p. 432 gives the opening three groups and substitutes a reference to Relaciones telegram 50161 for the quotation. The clerk resumes on p. 433 at KUROP (105), one group after the page break. The lower worksheet on p. 432 belongs to telegram 127 on p. 434. That separate reply says Guevara had left for the southern lakes and that the embassy had forwarded 50161. This corroborates the instruction without supplying its words. No. 126 reports neither the arrival nor the execution of the passport instruction.
+Craig Vander Galien retrieved the [Santiago file copy](https://portales.sre.gob.mx/acervo/acervo/74-acervo-historico-diplomatico/servicios/516-chile-asilo-11) from the SRE portal. Its four folios reproduce the same sheets as the PDF. See the [full transcription](santiago.txt), including the material for 127 below the rule on f. 273.
+
+| Folio | PDF page | What survives |
+|---|---:|---|
+| 271 | 428 | Eight cipher rows of 126, groups 1–103. LIZEJ at 1 and LIZEL at 4 are distinct. |
+| 272 | 430 | Two rows, 104–119. BESEX ends the quotation. The embassy address is in the form’s address field. |
+| 273 above the rule | 432 | The clerk pairs groups 1–3 with the introduction, then types “TEXTO DEL TELEGRAMA Nº 50161” followed by dots. The first digit is overwritten. |
+| 273 below the rule | 432 | No. 127 to Mexico City, matching the separate radiogram on p. 434. The clerk divides 50161 into 50,000 + 100 + 61 (FACIY FABIL LOLOR). |
+| 274 | 433 | The first entry is *punto* KUROP (105). The pairs continue through SALUDOS LITUS (118). MOKER (119) is alone in the left column. |
+
+No. 127 reports the departure for the southern lakes and the forwarding of 50161. Neither worksheet gives the wording of the quotation. The surviving plaintext of 126 covers only its opening and close. Nothing on these sheets records an actual arrival or action on the passports.
+
+### What the worksheets can test
+
+The [comparison by position](folio_check.tsv) lists every match and every restoration, conjecture and unread group. The worksheets gloss 17 positions directly (1–3 and 105–118), counting punctuation and both parts of PEDUS-TAFUR. The opening abbreviation SECR/REL/EXT/ has EXT struck through. Its expansion follows the key. Another 18 positions inside the quotation use codes glossed elsewhere on these sheets. They were already read. The rank at 87 remains an editorial correction.
+
+None of the 15 restorations or 3 conjectural groups has a gloss here. There are **zero confirmations, zero contradictions and 18 untested groups**. A hit rate cannot be calculated. PALUS means *ruégole* at 114. It cannot verify PALUB at 5. KILUP supplies two proposed words (*por su*), while KITEX and RAYAK together propose one (*preinserto*). LIZEL, DOFOP and MACET remain unread. Both worksheets repeat MOKER without assigning a value.
 
 The [Spanish reading](reading_es.md) and [translation](translation_en.md) mark every supply. The worksheets and their structure account for 80 of the 101 quoted groups, eight with damaged or mistyped letters. Fifteen are restored from code order and syntax. Three are conjectural and three remain unread.
 
@@ -26,7 +38,7 @@ The group totals include punctuation. The eight affected positions are 9, 29, 38
 
 ## Method
 
-**key recovered based on adjacent plaintext**. The embassy’s decoding worksheets and aligned copies in this file supply the values. For *cesa en la comisión oficial que se le había conferido*, compare DOZAY on p. 427, FAZUY and SAKUZ on p. 232, DETEZ on p. 254 and FIJAD on pp. 691/695. FEROC has a conflicting early alignment on p. 70, but the repeated gloss on pp. 216, 239, 254 and 196 is CON. Attached LE occurs in *corresponderle* and *imposibilítanle* on pp. 232 and 279.
+**key recovered based on adjacent plaintext**. The embassy’s worksheets and aligned copies in this file supply the values. The Spanish supplied in brackets relies on order and syntax except where marked as a correction or conjecture. For *cesa en la comisión oficial que se le había conferido*, compare DOZAY on p. 427, FAZUY and SAKUZ on p. 232, DETEZ on p. 254 and FIJAD on pp. 691/695. FEROC has a conflicting early alignment on p. 70, but the repeated gloss on pp. 216, 239, 254 and 196 is CON. Attached LE occurs in *corresponderle* and *imposibilítanle* on pp. 232 and 279.
 
 ### Section letters and syllables
 
@@ -73,8 +85,8 @@ The [transcription](transcription.txt) preserves ten typewritten rows. Question 
 - DOFOP (55) - blocker: open-codes. No gloss gives the qualifier.
 - MACET (69) - blocker: open-codes. *Sugiero*, *suplica* and *suplicamos* all fit.
 - KITEX–RAYAK (82–83) - blocker: open-codes. The two parts of *preinserto* lack a parallel in code.
-- MOKER (119) - blocker: open-codes. The worksheet repeats it without a gloss.
-- Incoming 50161 - blocker: needs-physical-access. The pointer on p. 432 shows the embassy had a period text. Its wording is missing here.
+- MOKER (119) - blocker: open-codes. MOKER appears alone at the end of both worksheets, without a paired value.
+- Incoming 50161 - blocker: needs-physical-access. Folio 273 gives a reference to 50161. The wording of the incoming telegram remains missing.
 - Buenos Aires copy of 126 - blocker: needs-physical-access. No accessible register or recipient copy was located.
 
 ## Escalation
@@ -84,7 +96,7 @@ The [transcription](transcription.txt) preserves ten typewritten rows. Question 
 - [x] known-keys - The catalogue identifies glosses in this volume. Applied the same-file values throughout. No separate codebook for this traffic surfaced in the catalogue, DECODE or print.
 - [x] print - Searched editions, inventories, other embassy holdings, Lasry and Tomokiyo. See [the search record](PRIOR_ART.md) for queries and access limits.
 - [x] key-rebuild - Expanded the table, retained conflicting values, tested local alphabetical order and separated letter and syllable entries.
-- [x] retry - Rechecked each doubtful group against the image and its neighbours. The requesting title, capacity and request verb still admit alternatives. A copy of 50161 or the Buenos Aires telegram could decide them.
+- [x] retry - Rechecked doubtful groups against the full-size sheets and compared the entire code sequence of 127 with the lower worksheet. The requesting title, capacity and request verb still admit alternatives. A copy of 50161 or the Buenos Aires telegram could decide them.
 
 ## Reproduction and limits
 
@@ -102,4 +114,4 @@ python docs/_validate.py dealba1948
 
 The source is the SRE Acervo Histórico Diplomático Genaro Estrada. The embassy’s clerks supplied the contemporary glosses. Daniel Bourdeau with Codex identified the omitted quotation in the AEMCHI survey. The official PDF was publicly linked. The recorded download notice concerned file size and virus scanning. No signed reproduction order or special agreement is recorded. Image reuse rights are unconfirmed. Only transcriptions and links are included.
 
-Craig Vander Galien directed the work. OpenAI Codex transcribed the two cipher sheets, aligned the embassy worksheets, compared letter shapes and drafted the Spanish and English texts. Anthropic Claude Opus 5.5 reviewed the doubtful groups and the section letters, distinguished DESE·ABA and checked the order argument for *cancelar*. Codex incorporated those decisions and prepared the replay. No human verification of the signs or Spanish is claimed.
+Craig Vander Galien directed the work and obtained the four folios. No additional terms accompanied the supplied files. OpenAI Codex transcribed both radiogram sheets and both worksheets, aligned the embassy worksheets, compared letter shapes and drafted the Spanish and English texts. Anthropic Claude Opus 5.5 reviewed the doubtful groups and the section letters, distinguished DESE·ABA and checked the order argument for *cancelar*. Codex incorporated those decisions and prepared the replay. No human verification of the signs or Spanish is claimed.
