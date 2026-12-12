@@ -2963,3 +2963,67 @@ including that 3. Consult decipherment.tsv and positions 186–192 in
 word_alignment.tsv for the full span. As a negative control, removing
 the brackets in memory from either *quinze* or the following freight
 preposition *por* yields one silent difference for that word.
+
+### The two initials in Granada and gobernador
+
+The [separate graphic transcription](verso_collation/reader.tsv) calls
+the signs at 492 and 550 `86`, and those at 373 and 588 `flat8+6`.
+The [reader's notation](verso_collation/reader-notes.txt) describes
+the latter as narrow with a wide cap. This distinction matters because
+the original transcription used 86 throughout. Applying its usual t
+to all four gives *Tranada* and *tobrnador* alongside *partido* and
+*muerte*. The reviewed key gives g to the first pair.
+
+Run from this directory with Pillow and Poppler. Use the [colour
+catalogue, p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60),
+the publisher's [recto](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
+and [verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png)
+and [Mena García, PDF pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33).
+
+~~~sh
+work=$(mktemp -d)
+pdfimages -f 60 -l 60 -j catalogue.pdf "$work/color"
+pdfimages -png -f 33 -l 34 mena.pdf "$work/scan"
+python stacked_pairs.py "$work/color-006.jpg" img-1.png img-2.png \
+    "$work/scan-000.png" "$work/scan-001.png"
+~~~
+
+The script checks all eleven original 86 locations. In each manual
+box select the largest eight-connected ink component and find the
+four-connected paper regions it encloses. Require the two largest
+to have at least two pixels each. Call them stacked when the distance
+between their centres of mass is greater vertically than horizontally.
+The table reports all pocket areas on the one-bit plates. The shift
+column repeats the test at all translations by up to two pixels each
+way, including the original box. The last column uses the publisher's
+images and the eleven contrast levels in [the earlier eight
+comparison](verso_collation/eight_forms.md).
+
+| Position | Reading | Areas in pixels | Stacked / 25 shifts | Stacked / 11 levels |
+|---|---|---|---:|---:|
+| 9 | presente? | 6 | 0 | 0 |
+| 80 | harto | none | 0 | 0 |
+| 137 | traer | 15 | 0 | 0 |
+| 159 | tomamos | 20 | 0 | 0 |
+| 220 | veinte | 33, 15, 4, 3 | 0 | 0 |
+| 248 | harto | 13 | 5 | 1 |
+| 297 | Truxillo | 22, 11 | 0 | 0 |
+| 373 | partido | 4, 1 | 0 | 0 |
+| 492 | Granada | 29, 24, 8 | 25 | 6 |
+| 550 | gobernador? | 25, 15, 8 | 25 | 6 |
+| 588 | muerte | 5 | 0 | 0 |
+
+At the unshifted coordinates only 492 and 550 pass on the printed
+sheets. Both also pass at the middle contrast level on the publisher's
+verso. None of the seven colour recto examples passes at any level.
+I selected the orientation test after seeing the extra pockets in
+*veinte*. The shifted *harto* example shows the risk of picking up
+neighbouring ink. Reproductions and shifts repeat the same handwriting.
+
+This supports grouping the two proposed initials together. The letter
+g still comes from the reading. The missing vowel of *gobernador*
+remains unexplained. The first-line 36/86 dispute also remains open.
+Dudout's [reading of 36](https://github.com/dbourdeau/cyphersolver/pull/1671#issuecomment-7578527332)
+would give a label with no other occurrence here. The earlier digit
+test found only two matches in six two-digit pairs, so the difference
+of five in the tens digit cannot establish t.
