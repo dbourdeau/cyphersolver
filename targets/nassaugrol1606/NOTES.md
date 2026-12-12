@@ -77,3 +77,11 @@ See [the manuscript comparisons](winter.md) for the measurements,
 the 1609 pronoun control, and the postscript ending *Sachen … ich*.
 The 77 samples now contain 313 fixed positions, 226 with unknown
 dot counts and five with open shapes.
+
+## 12 December 2026 · The long group after Moritz
+
+[Sample 65](postscript-65.md) may refer to the siege works.
+*Circumvallation* is a unique nearest match as a prefix in the period
+texts. It conflicts with two outlines and two further point counts
+and remains a hole. Run `python3 postscript_check.py` for the corpus
+search, permutations and damaged control. No transcription change.

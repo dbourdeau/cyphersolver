@@ -1321,7 +1321,7 @@ m. Its point is clearer than the traces in the
 first and fourth cells of the same outline. The
 last three cells give `ie{dnx}`. The middle has
 several marks that touch the strokes, so the
-full run remains unresolved.
+full run remains unresolved. See [the trial reading](postscript-65.md) for the four conflicts with *Circumvallation*.
 
 The next line has a seven-cell group at frame 4
 x=1302–1365, y=1438–1453. It repeats the outline

@@ -30,7 +30,7 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
+[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
 
 
 ## The possible obstacle to travel
@@ -72,7 +72,7 @@ give the image coordinates for individual groups and the
 > […] zu **[?marchiren]** […]
 >
 > **[?gantzen] K [?alhie angelangt]** [?gewest, daß] **Moritz** [?die]
-> **[15 cipher signs]** […]
+> **[?Circumvallation]** […]
 >
 > […] **[?gelegen]** [?nit haben] **[9 cipher signs]** [?können] […]
 >
@@ -81,6 +81,7 @@ give the image coordinates for individual groups and the
 > […] **[cup and K-like mark]** [?ich] **[?consvmiren]** [?wil], [?und ich]
 > **[?derhalben]** […] **K gie [?vfzvbrechen]**
 
+The [proposed siege term](postscript-65.md) disagrees with four cells.
 These excerpts follow the lines on frame 4, from y≈1345 to y≈1508.
 Only the two clear postscript instances of **K** are copied as written. **gie** is the
 letter-by-letter decoding of three signs and has no secure reading

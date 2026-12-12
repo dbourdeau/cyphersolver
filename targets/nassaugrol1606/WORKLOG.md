@@ -22,3 +22,6 @@
 - 2026-12-12 — Tested 54 previous, 12 revised and 108 shape-only strings against the German lexicon. The revised set admits freit and frost. The weather reading is provisional.
 - 2026-12-12 — Compared seven dot groups with S 995 frames 7–8 item 39. Matched Sachen and ich at P12 on both exposures. The right group at B13 remains unresolved.
 - 2026-12-12 — Ranked the B14 alternatives with de-1500s. The contextual model preferred freit but missed both known opening controls in isolation. All 27 freit prefixes in the normalised training corpus belong to Freitag forms. No promotion from this test.
+- 2026-12-12 — Tested the long group after Moritz. No exact period word. Compared Circumvallation with both photographs. Positions 3, 5, 10 and 14 conflict. Kept all four as transcribed.
+- 2026-12-12 — Located the prefix in Dilich 1607 and checked Wagenaar's account of Grol. Searched the continuous early and later corpora. The later collection gave no second witness. Sample 67 still lacks an exact word.
+- 2026-12-12 — Compared 1,000 permutations and the combined opening control with two changed shapes and two changed point counts. The control survived. The proposed noun remains conjectural.
