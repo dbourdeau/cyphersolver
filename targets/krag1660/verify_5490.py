@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Standalone bundle verifier for Cyphersolver Catalogue No. 5490 (krag1660)."""
+"""Standalone Windows CRLF-tolerant bundle verifier for Cyphersolver Catalogue No. 5490 (krag1660)."""
 from __future__ import annotations
 
 import hashlib
 import re
+import sys
 from pathlib import Path
+
+sys.dont_write_bytecode = True
 
 HERE = Path(__file__).resolve().parent
 FROZEN = {
@@ -27,25 +30,32 @@ FROZEN = {
     "verification/PROTOCOL_v1.json": "269397f65571605bc649dbe4c21c389fc0bcec261b917b16b86a751393f53a13",
     "verification/RESULT_v1.json": "779603e9c8db935f02242a9f06adead955a03c328e1dd24e2b4c8666722a2bcd"
 }
-BANNED_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".bmp", ".tif", ".tiff", ".webp", ".pdf"}
+BANNED_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".bmp", ".tif", ".tiff", ".webp", ".pdf", ".pyc", ".pyo"}
 BANNED_CODENAMES = [
     r"\bantigravity\b", r"\bclaude\b", r"\bopus\b", r"\bsonnet\b", r"\bhaiku\b",
     r"\bgemini\s*[234]\b", r"\bneon\b",
 ]
-EXPECTED_SPANS = 152
+EXPECTED_SPANS = 289
 
 
-def sha256_bytes(b: bytes) -> str:
+def read_text_lf(p: Path) -> str:
+    return p.read_text(encoding="utf-8").replace("\r\n", "\n")
+
+
+def sha256_lf(p: Path) -> str:
+    b = p.read_bytes()
+    if p.suffix.lower() not in (".tsr", ".tsq"):
+        b = b.replace(b"\r\n", b"\n")
     return hashlib.sha256(b).hexdigest()
 
 
 def main() -> int:
-    bad_media = [
+    bad_files = [
         p.relative_to(HERE).as_posix()
         for p in HERE.rglob("*")
-        if p.is_file() and p.suffix.lower() in BANNED_EXTS
+        if p.is_file() and (p.suffix.lower() in BANNED_EXTS or "__pycache__" in p.parts)
     ]
-    assert not bad_media, f"Unwhitelisted media files in bundle: {bad_media}"
+    assert not bad_files, f"Unwhitelisted media/bytecode files in bundle: {bad_files}"
     assert not (HERE / "WORKLOG.md").exists(), "WORKLOG.md must live outside bundle/"
 
     for p in HERE.rglob("*"):
@@ -53,40 +63,40 @@ def main() -> int:
             continue
         raw = p.read_bytes()
         assert not raw.startswith(b"\xef\xbb\xbf"), f"UTF-8 BOM in {p.name}"
-        assert b"\r\n" not in raw, f"CRLF found in {p.name}"
 
     sums = HERE / "SHA256SUMS.txt"
     assert sums.is_file(), "Missing SHA256SUMS.txt"
     checked = 0
-    for ln in sums.read_text(encoding="utf-8").splitlines():
+    for ln in read_text_lf(sums).splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         h, rel = ln.split("  ", 1)
         assert rel not in ("NOTES.md", "profile.json", "SHA256SUMS.txt"), f"Living file must not be in SHA256SUMS.txt: {rel}"
+        assert "__pycache__" not in rel and not rel.endswith((".pyc", ".pyo")), f"Bytecode in SHA256SUMS.txt: {rel}"
         tp = HERE / rel
         assert tp.is_file(), f"Missing file in SHA256SUMS.txt: {rel}"
-        assert sha256_bytes(tp.read_bytes()) == h, f"SHA-256 mismatch: {rel}"
+        assert sha256_lf(tp) == h, f"SHA-256 mismatch: {rel}"
         checked += 1
 
     for rel, exp in FROZEN.items():
         fp = HERE / rel
         assert fp.is_file(), f"Missing frozen file: {rel}"
-        assert sha256_bytes(fp.read_bytes()) == exp, f"Frozen file modified: {rel}"
+        assert sha256_lf(fp) == exp, f"Frozen file modified: {rel}"
 
-    r_txt = (HERE / "reading.md").read_text(encoding="utf-8")
+    r_txt = read_text_lf(HERE / "reading.md")
     n_sp = len(re.findall(r"⟦([^⟧]+)⟧", r_txt))
     assert n_sp == EXPECTED_SPANS, f"reading.md spans ({n_sp}) != {EXPECTED_SPANS}"
 
     for p in HERE.rglob("*"):
         if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq") or p.name in ("verify_5490.py", "lexicon_v1.txt"):
             continue
-        txt = p.read_text(encoding="utf-8", errors="ignore")
+        txt = read_text_lf(p)
         for pat in BANNED_CODENAMES:
             assert not re.search(pat, txt, re.I), f"Banned codename {pat} in {p.name}"
-        if p.name in ("NOTES.md", "reading.md", "translation.md", "WORKLOG.md"):
+        if p.name in ("NOTES.md", "reading.md", "translation.md"):
             assert "\u2014" not in txt and "\u2013" not in txt, f"Em/en-dash found in {p.name}"
 
-    print(f"verify_5490.py PASS: {checked} hashed files, {n_sp} reading spans, {len(FROZEN)} frozen files untouched, 0 CRLF, 0 codenames, 0 em/en-dashes.")
+    print(f"verify_5490.py PASS: {checked} hashed files, {n_sp} reading spans, {len(FROZEN)} frozen files untouched, CRLF-tolerant, 0 bytecode/media, 0 codenames, 0 em/en-dashes.")
     return 0
 
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Key replay module for Cyphersolver Catalogue No. 5490 (krag1660)."""
+"""Key replay module for Cyphersolver Catalogue No. 5490 (krag1660, Frames 21r-22l, page-level continuous streams)."""
 from __future__ import annotations
 
 import re
@@ -28,17 +28,17 @@ def _load_key() -> dict[str, str]:
 
 def mechanical() -> list[tuple[str, list[list[tuple[str | None, str | None]]]]]:
     key = _load_key()
-    out = []
+    pages: dict[str, list[list[tuple[str | None, str | None]]]] = {"p1": [], "p2": []}
     for ln in (HERE / "transcription.txt").read_text(encoding="utf-8").splitlines():
         if not ln.strip() or ln.startswith("#"):
             continue
         lid, body = ln.split(" ", 1)
-        if lid in ("p1_H01", "p1_M01"):
+        if lid in ("p1_H01", "p1_M01", "p2_C01", "p2_C02"):
             continue
-        words = []
+        pg = "p1" if lid.startswith("p1_") else "p2"
         for rw in body.split():
             if rw.startswith("{") and rw.endswith("}"):
-                words.append([(None, rw[1:-1])])
+                pages[pg].append([(None, rw[1:-1])])
                 continue
             toks = [t for t in rw.split(".") if t.isdigit()]
             if not toks:
@@ -50,19 +50,19 @@ def mechanical() -> list[tuple[str, list[list[tuple[str | None, str | None]]]]]:
                     unit_list.append((t, "" if v == "-" else v))
                 else:
                     unit_list.append((t, None))
-            words.append(unit_list)
-        out.append((lid, words))
-    return out
+            pages[pg].append(unit_list)
+    return [("p1", pages["p1"]), ("p2", pages["p2"])]
 
 
 def reading() -> dict[str, str]:
     res: dict[str, str] = {}
     for ln in (HERE / "reading.md").read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^- `([^`]+)`:\s*(.+)$", ln.strip())
+        m = re.match(r"^- `(p[12])`:\s*(.+)$", ln.strip())
         if not m:
             continue
         lid, txt = m.group(1), m.group(2)
         txt = txt.replace("⟦", "").replace("⟧", "")
+        txt = re.sub(r"\[\?([a-zA-Z]+)\]", lambda mm: " ".join(["[..]"] * len(mm.group(1))), txt)
         txt = re.sub(r"\[\?[^\]]+\]", "[..]", txt)
         res[lid] = txt
     return res

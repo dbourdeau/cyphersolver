@@ -1,13 +1,8 @@
-# Translation: Catalogue #5490 (krag1660), Frame 21r (Dispatch No. 12)
+# Translation: Catalogue #5490 (krag1660), Frames 21r-22l (Dispatch No. 12)
 
-## Historical Context and Summary
+## Summary of Recovered Clauses (Phrase-Level Partial Decoding)
 
-This undated 1660 Danish chancery dispatch (headed `12`, margin `Otte Krag Buchwalt`) from King Frederik III's chancery in Copenhagen to the Danish envoys Otto Krag and Gosche von Buchwaldt in The Hague concerns peace negotiations with the King of Sweden (`Kongen af Sverrig`) and the States General during the Dano-Swedish War (1658-1660). Key recovered clauses include:
+- **Frame 21r (`p1_L01..p1_L40`):** Royal Danish chancery dispatch from Frederik III to Otto Krag and Gosche von Buchwaldt in The Hague (`1660`), opening *Wi wille eder her med nadigst ... at Kongen af Sverrig hafuer ... dennem ... Declaration anlangendis ... fred ... til Gottenburg oc begiert sig det ... tractat ... Trondhiem ... Mens eftersom som ... af dem ... fuld[kommet] ... freden ... fundament ... billig ... at representere ... nogen satisfactions ... til forgiefs ... amuserit ... woris allierede ... nogen hielp ... af dennem ... nermere ... fred at indgaa til*.
+- **Frame 22l (`p2_L01..p2_L41` + closing clear lines):** Continues on peace terms with Sweden and the States General (*samtlig fred ... til ligemaade ... middel ... snar fred ... woris allierede ... samblede ... skrifuer ... freden ... deferere ... som ... fra denne ... billig ... franske ambassadeurerne ... credite ... englands ... tilstand ... allieredis ... sicherhed ... finde ... pengemiddel ... tilbyde ... forslag ... instruction ... melder ... skulle*), closing in clear Danish: *wilde wi wor til effterretning haffue eder naadigst forstendiget / wermet*.
 
-- `p1_L01-L02`: *Vi ville eder [?914] med naadigst [?681] foruden at de p...* (We wish most graciously to [inform] you ... besides that they ...)
-- `p1_L03-L05`: *Staters deputerede [?623] hid [?1089] fra har og med [drenger] at Kongen af Sverrig har [?1180] at [?818] dennem [?1746] [?1764] Declaration anlangend...* (The States' deputies ... hither ... from ... that the King of Sweden has ... them ... Declaration concerning ...)
-- `p1_L15-L22`: *af dem ... [k]ommet ... behov ud [?1740] fuldm[agt] ... at den ved Kongen af Sverrig med [?180] freden med paa at ville ... paa et f[u]ndament ... slut[tet] ... vi billig ...* (of them ... come ... need ... full powers ... that with the King of Sweden ... the peace ... on a foundation ... concluded ... we equitably ...)
-- `p1_L28-L30`: *med [?700] at representere og ... at vi ... nogen satisfactions ...* (... to represent and ... that we ... any satisfaction ...)
-- `p1_L33-L40`: *til forgiefs har vaeret ... woris allierede ... os vi [?633] nogen hielp ... af dennem ... nermere at for[?1338] ... fred at indgaa ... til* (... in vain has been ... our allies ... us we ... any help ... of them ... nearer to ... to enter into peace ...)
-
-Unanchored 3-4-digit nomenclator groups remain marked `[?code]` throughout. Frame 22l (continuation) was unreachable due to Rigsarkivet timeout.
+All unanchored nomenclator codes (`[?code]`) and unresolved spelled fragments (`[?raw]`) remain marked as holes.

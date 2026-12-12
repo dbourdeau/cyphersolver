@@ -1,46 +1,15 @@
 <!-- measure: cipher_markup=⟦⟧ -->
-# Diplomatic Reading: Catalogue #5490 (krag1660), Frame 21r (Dispatch No. 12)
+# Diplomatic Decoding: Catalogue #5490 (krag1660), Frames 21r-22l (Dispatch No. 12)
 
 Header `p1_H01`: {12}  
 Margin `p1_M01`: {Otte Krag Buchwalt}
 
-- `p1_L01`: ⟦wiwilleeder⟧ [?914] ⟦med⟧
-- `p1_L02`: ⟦nadigst⟧ [?681] {foruden} ⟦at⟧ ⟦de⟧ ⟦p⟧
-- `p1_L03`: {Staterß} ⟦depute⟧ [?623] {hiid} [?1089] {fra} ⟦hafuer⟧ ⟦oc⟧ ⟦med⟧ {drenger}
-- `p1_L04`: ⟦at⟧ ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ ⟦hafuer⟧ [?1180] ⟦at⟧ [?818] ⟦denne⟧ ⟦m⟧ [?1746]
-- `p1_L05`: [?1764] {Declaration} ⟦a⟧ [?889] ⟦langendm⟧
-- `p1_L06`: ⟦s⟧ [?1977] ⟦fred⟧ [?1252] ⟦wed⟧ [?538] {oc} ⟦bor⟧
-- `p1_L07`: ⟦eist⟧ ⟦til⟧ [?779] ⟦oc⟧ {begiert} [?1744] ⟦den⟧ [?48]
-- `p1_L08`: ⟦agisgls⟧ [?1899] [?1717] ⟦edis⟧
-- `p1_L09`: {wore} ⟦den⟧ ⟦lae⟧ ⟦at⟧ [?497] ⟦acceptation⟧ {skall} [?1745] ⟦den⟧ ⟦at⟧
-- `p1_L10`: ⟦hans⟧ ⟦wilde⟧ [?172] [?1835] ⟦med⟧ [?599] {udi} [?191] {haffue} [?1776] ⟦den⟧
-- `p1_L11`: ⟦hagisge⟧ [?1899] ⟦os⟧ ⟦for⟧ ⟦m⟧
-- `p1_L12`: ⟦elder⟧ [?766] [?1252] [?606] [?1776] [?1771] ⟦for⟧
-- `p1_L13`: ⟦ha⟧ [?79] ⟦ninger⟧ ⟦paa⟧ {giffue} ⟦oc⟧ ⟦pf⟧
-- `p1_L14`: ⟦te⟧ ⟦af⟧ [?1247] [?623] {giffuet} ⟦oc⟧ ⟦wi⟧
-- `p1_L15`: ⟦af⟧ ⟦de⟧ ⟦m⟧ {formind} {therudj} [?428] ⟦for⟧ ⟦lede⟧
-- `p1_L16`: ⟦nhost⟧ {behoef} ⟦ud⟧ [?1740] ⟦fuldm⟧
-- `p1_L17`: ⟦ommet⟧ [?1713] [?339] {thi} ⟦for⟧ ⟦sic⟧
-- `p1_L18`: ⟦lredl⟧ [?1276] ⟦at⟧ ⟦den⟧ ⟦wed⟧ ⟦kongen⟧ ⟦af⟧
-- `p1_L19`: ⟦sverrig⟧ {med} [?180] ⟦freden⟧ ⟦med⟧ ⟦paa⟧ ⟦at⟧
-- `p1_L20`: ⟦wilde⟧ [?873] [?1441] ⟦den⟧ ⟦fsndament⟧
-- `p1_L21`: [?1776] [?981] {dem} ⟦hacg⟧ [?1223] ⟦wed⟧ ⟦sluto⟧
-- `p1_L22`: ⟦ep⟧ [?575] ⟦bere⟧ {wi} ⟦billig⟧ [?1913]
-- `p1_L23`: ⟦os⟧ ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ [?1007] [?1316] {skulle} ⟦sere⟧
-- `p1_L24`: [?190] {med} ⟦til⟧ ⟦for⟧ ⟦n⟧ [?940] ⟦w⟧ [?1172] ⟦elig⟧
-- `p1_L25`: [?1753] ⟦oc⟧ ⟦os⟧ {forting} ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ ⟦paa⟧ ⟦oc⟧ {woris}
-- `p1_L26`: [?1629] ⟦oc⟧ [?1156] [?2000] ⟦denne⟧ [?1364] ⟦hafuer⟧ ⟦for⟧ [?149] [?1723]
-- `p1_L27`: ⟦et⟧ ⟦hafuer⟧ [?981] {huor} ⟦beho⟧ [?509] ⟦f⟧ [?815]
-- `p1_L28`: ⟦med⟧ [?700] ⟦at⟧ {representere} ⟦oc⟧ [?524] [?1792] [?1711]
-- `p1_L29`: ⟦sbilsih⟧ [?48] ⟦ed⟧ ⟦at⟧ {wi} [?177] [?1771] [?1989]
-- `p1_L30`: ⟦nogensatisfactions⟧ [?43]
-- `p1_L31`: ⟦uele⟧ {taler} [?981] {spørgsmaal} {skulle} [?981] ⟦dri⟧
-- `p1_L32`: ⟦ffe⟧ [?538] [?1441] ⟦at⟧ [?1316] ⟦si⟧ [?1717] [?1165]
-- `p1_L33`: ⟦til⟧ ⟦for⟧ ⟦giefs⟧ ⟦hafuer⟧ ⟦were⟧ ⟦ams⟧
-- `p1_L34`: ⟦serit⟧ ⟦oc⟧ [?1367] ⟦oc⟧ {dissimulerer} [?1873]
-- `p1_L35`: ⟦hafuer⟧ ⟦were⟧ [?682] [?149] [?1723] ⟦et⟧ ⟦paa⟧ ⟦med⟧
-- `p1_L36`: ⟦wori⟧ [?676] ⟦sallierede⟧
-- `p1_L37`: ⟦os⟧ ⟦wi⟧ [?633] {nogen} ⟦hielp⟧
-- `p1_L38`: ⟦af⟧ ⟦denne⟧ ⟦m⟧ [?930] [?2024] [?2000] [?1766] ⟦oc⟧
-- `p1_L39`: [?1282] ⟦nermere⟧ ⟦at⟧ ⟦for⟧ [?1338]
-- `p1_L40`: [?1001] ⟦fred⟧ ⟦at⟧ {indgaa} [?1989] [?543] ⟦til⟧
+## Page `p1`
+
+- `p1`: ⟦wi⟧ ⟦wille⟧ ⟦eder⟧ ⟦her⟧ ⟦med⟧ ⟦nadigst⟧ [?681] {foruden} ⟦at⟧ ⟦de⟧ [?p] {Staterß} ⟦depute⟧ ⟦er⟧ {hiid} [?1089] {fra} ⟦hafuer⟧ ⟦oc⟧ ⟦med⟧ {drenger} ⟦at⟧ ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ ⟦hafuer⟧ [?1180] ⟦at⟧ [?818] ⟦dennem⟧ [?1746] [?1764] {Declaration} ⟦anlangendis⟧ [?1977] ⟦fred⟧ ⟦mens⟧ ⟦wed⟧ ⟦der⟧ {offuer} [?boreist] ⟦til⟧ ⟦gottenburg⟧ ⟦oc⟧ {begiert} ⟦sig⟧ ⟦det⟧ [?48] [?agisgl] [?960] ⟦tractat⟧ ⟦saa⟧ [?ledis] {wore} ⟦det⟧ [?lae] ⟦at⟧ [?497] ⟦acceptation⟧ {skall} [?1745] ⟦de⟧ ⟦at⟧ ⟦hans⟧ ⟦wilde⟧ [?172] ⟦trondhiem⟧ ⟦med⟧ ⟦en⟧ {udi} ⟦andre⟧ {haffue} ⟦som⟧ ⟦det⟧ [?hagisge] ⟦tractat⟧ ⟦om⟧ ⟦formelder⟧ [?766] ⟦mens⟧ ⟦eftersom⟧ ⟦som⟧ [?1771] ⟦for⟧ [?ha] [?79] [?ninger] ⟦os⟧ {giffue} ⟦oc⟧ [?pfte] ⟦af⟧ [?1247] ⟦er⟧ {giffuet} ⟦oc⟧ ⟦wi⟧ ⟦af⟧ ⟦dem⟧ {formind} {therudj} [?428] ⟦forleden⟧ [?host] {behoef} ⟦ud⟧ [?1740] [?fuldmommet] [?1713] [?339] {thi} ⟦for⟧ [?siclredl] [?1276] ⟦at⟧ ⟦det⟧ ⟦wed⟧ ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ {med} [?180] ⟦freden⟧ ⟦med⟧ ⟦os⟧ ⟦at⟧ ⟦wilde⟧ [?873] ⟦paa⟧ ⟦det⟧ ⟦fundament⟧ ⟦som⟧ ⟦i⟧ {dem} [?hacg] [?1223] ⟦wed⟧ [?slutoep] [?575] [?bere] {wi} ⟦billig⟧ [?1913] ⟦om⟧ ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ [?1007] ⟦nu⟧ {skulle} [?sere] ⟦anden⟧ {med} ⟦til⟧ ⟦for⟧ [?n] [?940] [?w] [?1172] [?elig] [?1753] ⟦oc⟧ ⟦om⟧ {forting} ⟦kongen⟧ ⟦af⟧ ⟦sverrig⟧ ⟦os⟧ ⟦oc⟧ {woris} [?1629] ⟦oc⟧ [?1156] ⟦woris⟧ ⟦denne⟧ [?1364] ⟦hafuer⟧ ⟦for⟧ [?149] [?1723] ⟦et⟧ ⟦hafuer⟧ ⟦i⟧ {huor} [?beho] [?509] [?f] [?815] ⟦med⟧ [?700] ⟦at⟧ {representere} ⟦oc⟧ ⟦den⟧ [?1792] [?1711] [?sbilsih] [?48] [?ed] ⟦at⟧ {wi} ⟦ald⟧ [?1771] ⟦wi⟧ ⟦nogen⟧ ⟦satisfactions⟧ [?kuele] {taler} ⟦i⟧ {spørgsmaal} {skulle} ⟦i⟧ ⟦driffe⟧ ⟦der⟧ ⟦paa⟧ ⟦at⟧ ⟦nu⟧ [?si] ⟦saa⟧ [?1165] ⟦til⟧ ⟦forgiefs⟧ ⟦hafuer⟧ ⟦were⟧ ⟦amuserit⟧ ⟦oc⟧ [?1367] ⟦oc⟧ {dissimulerer} ⟦tid⟧ ⟦hafuer⟧ ⟦were⟧ [?682] [?149] [?1723] ⟦et⟧ ⟦os⟧ ⟦med⟧ [?wori] [?676] [?s] ⟦allierede⟧ ⟦om⟧ ⟦wi⟧ [?633] {nogen} ⟦hielp⟧ ⟦af⟧ ⟦dennem⟧ [?930] [?2024] ⟦woris⟧ [?1766] ⟦oc⟧ [?1282] ⟦nermere⟧ ⟦at⟧ ⟦for⟧ [?1338] [?1001] ⟦fred⟧ ⟦at⟧ {indgaa} ⟦wi⟧ [?543] ⟦til⟧
+
+## Page `p2`
+
+- `p2`: [?borlig] [?inelusion] ⟦saa⟧ ⟦at⟧ ⟦wi⟧ ⟦samtlig⟧ ⟦freden⟧ ⟦til⟧ ⟦ligemaade⟧ [?elottemide] [?115] [?515] ⟦er⟧ ⟦det⟧ [?314] ⟦oc⟧ [?siefr] [?2257] ⟦middel⟧ ⟦med⟧ {som} {faar} [?551] [?werch] ⟦at⟧ [?1087] ⟦oc⟧ ⟦til⟧ ⟦en⟧ ⟦snar⟧ ⟦fred⟧ ⟦at⟧ [?g] [?78] [?lanpe] ⟦at⟧ ⟦wi⟧ [?1178] [?1900] ⟦om⟧ ⟦en⟧ [?798] ⟦fred⟧ ⟦til⟧ [?798] ⟦nu⟧ ⟦alle⟧ ⟦andre⟧ ⟦woris⟧ ⟦allierede⟧ ⟦der⟧ ⟦er⟧ ⟦for⟧ {samblede} ⟦oc⟧ ⟦der⟧ ⟦som⟧ [?551] ⟦skulle⟧ [?515] {skrifuer} ⟦at⟧ ⟦de⟧ ⟦andre⟧ ⟦allierede⟧ ⟦woris⟧ ⟦en⟧ ⟦eller⟧ ⟦andre⟧ [?sdfluet] ⟦skulle⟧ {sige} ⟦freden⟧ ⟦at⟧ ⟦om⟧ [?slode] [?585] ⟦wilde⟧ ⟦wi⟧ ⟦i⟧ [?1770] [?1834] [?586] [?179] {deferere} ⟦de⟧ ⟦her⟧ [?erstarer] [?798] ⟦som⟧ ⟦woris⟧ ⟦acceptation⟧ [?731] [?sre] ⟦allieredis⟧ ⟦sentiment⟧ ⟦oc⟧ [?sogm] ⟦woris⟧ [?1409] ⟦en⟧ ⟦snar⟧ ⟦oc⟧ [?823] ⟦en⟧ ⟦de⟧ ⟦fra⟧ ⟦denne⟧ [?1093] ⟦at⟧ [?1087] ⟦formodendis⟧ {wiß} ⟦at⟧ ⟦saa⟧ ⟦som⟧ [?527] ⟦i⟧ [?1799] [?1734] ⟦er⟧ ⟦ret⟧ ⟦oc⟧ ⟦billig⟧ ⟦saa⟧ ⟦skulle⟧ ⟦de⟧ ⟦her⟧ [?ct] ⟦stater⟧ ⟦icke⟧ [?909] ⟦were⟧ ⟦der⟧ ⟦i⟧ [?1269] ⟦kongen⟧ ⟦oc⟧ [?668] [?323] [?rettis] ⟦oc⟧ ⟦foruist⟧ ⟦at⟧ [?888] [?1180] ⟦at⟧ ⟦wilde⟧ {procurere} ⟦en⟧ [?798] ⟦fred⟧ ⟦den⟧ ⟦franske⟧ ⟦ambassadeurerne⟧ [?terloi] ⟦hafuer⟧ [?616] [?942] {credite} ⟦til⟧ ⟦os⟧ ⟦eller⟧ [?795] ⟦til⟧ ⟦denne⟧ [?frad] ⟦at⟧ [?slute] ⟦englands⟧ ⟦tilstand⟧ ⟦er⟧ ⟦der⟧ [?ce] [?1082] ⟦saa⟧ ⟦der⟧ ⟦wi⟧ ⟦woris⟧ ⟦andre⟧ {allieredis} [?inelusion] [?1001] ⟦sicherhed⟧ ⟦i⟧ [?frcden] ⟦er⟧ ⟦at⟧ ⟦finde⟧ [?500] ⟦penge⟧ ⟦middel⟧ ⟦behof⟧ [?fuig] [?617] ⟦til⟧ [?1093] [?ee] [?106] [?447] {huor} ⟦for⟧ ⟦i⟧ [?1225] ⟦tilbyde⟧ [?878] ⟦for⟧ [?944] ⟦de⟧ ⟦os⟧ [?2022] [?laaene] [?709_for] [?sicdring] ⟦i⟧ [?1382] [?1816] ⟦saa⟧ [?remt] ⟦de⟧ ⟦andre⟧ ⟦forslag⟧ ⟦som⟧ ⟦eders⟧ [?1013] ⟦instruction⟧ ⟦om⟧ ⟦melder⟧ [?984] [?951] {skulle} [?341] [?an] [?1852]
+
+Closing clear lines (`p2_C01`-`p2_C02`): {wilde wi wor til effterretning haffue eder naadigst forstendiget} {wermet}
