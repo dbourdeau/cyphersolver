@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [The Raven Well and seven measures of dinars](raven_well.md) · Two separate entries and another copy of the last three panels on Paris view 63.
+
 > [The fifth sherd panel](fifth.md) · One crowded Gotha line corresponds to two Paris rows.
 
 > [Paris view 71 and two Gotha lists](seeds.md) · Eggshell, two possible spices and a second candidate for the seeds on view 67.
