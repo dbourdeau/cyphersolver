@@ -1,5 +1,7 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
+> [A proposed reading of the last four signs in the bird list](raven.md) · Paris view 46, with a counterexample on view 67.
+
 > [Water, wealth and the six sherd panels](water.md) · Gotha 106r–v and 117r–v compared with Paris views 76 and 63.
 
 > [Plain Arabic parallels for two proposed qafs](witnesses.md) · Views 12 and 95, and two gaps revisited on view 67.
