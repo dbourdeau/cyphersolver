@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: twenty-eight outgoing telegrams, January to December 1920
 
-Status: read in part. The twenty-eight messages yield 408 of 658 cipher words (62.0%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The twenty-eight messages yield 407 of 657 cipher words (61.9%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -17,10 +17,10 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [7169](texts/7169_reading.md) | 7401/III | 12 Jul 1920 | Lida | 76 | 21 | 72.4% | read in part | [English](texts/7169_translation.md) |
 | [6258](texts/6258_reading.md) | 53984/II | 26 Nov 1920 | Budapest | 31 | 13 | 58.1% | read in part | [English](texts/6258_translation.md) |
 | [6408](texts/6408_reading.md) | 49533/II | 29 Oct 1920 | Paris for Dowbor | 24 | 10 | 58.3% | read in part | [English](texts/6408_translation.md) |
-| [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 18 | 7 | 61.1% | read in part | [English](texts/6419_translation.md) |
+| [6419](texts/6419_reading.md) | 57352/II | 14 Dec 1920 | Riga for Matuszewski | 17 | 6 | 64.7% | read in part | [English](texts/6419_translation.md) |
 | [7039](texts/7039_reading.md) | 28161/II | 1 Jul 1920 | Helsinki | 17 | 5 | 70.6% | read in part | [English](texts/7039_translation.md) |
 | [7034](texts/7034_reading.md) | 27717/II | 2 Jul 1920 | Helsinki | 19 | 5 | 73.7% | read in part | [English](texts/7034_translation.md) |
-| [6678](texts/6678_reading.md) | 43030/II | 21 Sep 1920 | Helsinki | 18 | 7 | 61.1% | read in part | [English](texts/6678_translation.md) |
+| [6678](texts/6678_reading.md) | 43030/II | 21 Sep 1920 | Helsinki | 18 | 8 | 55.6% | read in part | [English](texts/6678_translation.md) |
 | [7168](texts/7168_reading.md) | 29198/II | 12 Jul 1920 | Bucharest | 13 | 8 | 38.5% | read in part | [English](texts/7168_translation.md) |
 | [6850](texts/6850_reading.md) | Ew/4 12480/II | 30 Mar 1920 | Belgrade | 17 | 7 | 58.8% | read in part | [English](texts/6850_translation.md) |
 | [6843](texts/6843_reading.md) | Ew/5 11970/II | 21 Mar 1920 | Bucharest | 29 | 14 | 51.7% | read in part | [English](texts/6843_translation.md) |
@@ -47,9 +47,9 @@ Basis of each reading. Nine texts have plaintext of their own from an external s
 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481 and 6410. Their values come from other documents; where a value rests on the telegram itself it is
 marked or bracketed (Remaining gaps).
 
-Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
+Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Seven units that this fix had first raised from C to B on the grades of fewer than three lane tables (0996, 1671, 4355, 5100, 7573, 9121, 9786) are back at C after a review by GPT-6.3 Astra (Codex) of 12 December; the words that use them are bracketed (6678 *[powołaniem]*, whose length sign 5100 is one of them). Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
 
-Value decisions of 11-12 December. The lanes then settled most of the remaining differences (VALUE_CONFLICTS.md sections 7-8; the lab's table of record rebuilt from them). `key.tsv` takes the decided values, and every value decided or first given after the cross-provider review is graded C here until a cross-provider review of the change, so the words that rest on such values stay bracketed; where a decided value changes what a bracket stands for, the bracket's content follows the decision (for example 6756 *[oficerskim?]*, 6388 *[10]*, 6405 *[czasie]* and *dywizj[ami]*, 6408 *[go]* and *de [Santa] [Anna]*). The gap notes name the values the lane tables gave before the decisions. The units 9588, 1016, 5763 and 4683 stay bracketed as disputed.
+Value decisions of 11-12 December. The lanes then settled most of the remaining differences (VALUE_CONFLICTS.md sections 7-8; the lab's table of record rebuilt from them). `key.tsv` takes the decided values: the 45 values changed or first given by that fold (commit 0661820b9, against the key of the Gemini-review fix) are graded C here until a cross-provider review of the change, so the words that rest on such values stay bracketed; decisions already in the key before the fold keep their grade, and the disputed units keep theirs but stay bracketed (4683 *ć* is B in all three lane tables and is bracketed in 6410); 9758 takes the decided eight-letter head *ewakuacj* at C (7169 *[ewakuacji]*); where a decided value changes what a bracket stands for, the bracket's content follows the decision (for example 6756 *[oficerskim?]*, 6388 *[10]*, 6405 *[czasie]* and *dywizj[ami]*, 6408 *[go]* and *de [Santa] [Anna]*). The gap notes name the values the lane tables gave before the decisions. The units 9588, 1016, 5763 and 4683 stay bracketed as disputed.
 
 ## The documents
 
@@ -235,7 +235,7 @@ groups of five, divided into 55 groups of four for the code.
 The one group of 6731 outside the vocabulary is *stycznia* (January): the frame has no January telegram, and the
 group occurs 9 times in the stripped sheets of I.301.8.652 (copies counted each time).
 
-**Code values.** [key.tsv](key.tsv) lists the 611 units used here, including 54 open entries. A means two plaintext places or one with
+**Code values.** [key.tsv](key.tsv) lists the 691 units used here, including 47 open entries (1189 code units in the decryption files, 51 of them open). A means two plaintext places or one with
 supporting contexts. B means a natural cut at one place or a recurring contextual pattern. C marks tentative
 cuts and conjectures. A draft can establish a whole word without settling the cut inside it. Positions in the
 evidence column identify the catalogue number or the draft register, segment numbered from zero and position
@@ -323,7 +323,9 @@ Departures from the key output, all marked:
   the code's full stop.
 - 6841: the group 0374 after *zosta-* is unit 7581 *ł* in all three lane tables, so the draft's *został* is the key
   output. The draft's *W.P.* has no unit: 3122, read *wp* in the earlier key, is the generic ending by the decision of 11 December.
-  *[11794/2]*: the number units rest on this draft alone. *Nacz. Dow.* is one group. The register on the sheet is
+  *[11794/2]*: the number units rest on this draft alone, and the key gives *1794/2* (1, 79, 4, /, 2): the bracket restores the
+  draft's first 1. The unit after *Nacz. Dow.* (3122) has no secure expansion; the draft's *W.P.* stays in the draft file and the
+  sheet's clear footer, not in the reading. *Nacz. Dow.* is one group. The register on the sheet is
   11794A/II; the number cited in the text is 11794/II, as in the draft.
 
 - 6655. The draft reads *depeszach Witka*. With the pencilled insertion the key gives *depesz-ych wi-t-ka*.
@@ -366,7 +368,8 @@ Departures from the key output, all marked:
   much of this passage. The colonel's name reads de [Santa] [Anna] with values first given after the review (grade C here); the pronoun is *[go]* (9869, decided go).
 - 6419. The slash occurs in a reference in the draft of 3897A/II. The date formula has December parallels
   in 6420, 6423 and 6424. The last instruction combines *sprawdz-ić*, also in 6435, with *powtórzyć* in
-  the drafts of 222a/II and 228/II. The end of the quotation is not known; unit 2011 (*ż*, grade B in all three lane tables) is shown after the first bracket. The words inside are unknown.
+  the drafts of 222a/II and 228/II. Unit 2011 (*ż*, grade B in all three lane tables) is shown after the bracket; the fragment *szy … łączność* inside it is kept in
+  both languages. The words inside are not otherwise known.
 
 For these three sheets each missing reference counts as one hole. Unresolved spans have unknown extent.
 The month unit 1016 is read *październik* (it was *bm*). Its one aligned place, the 6442 print, has "14-go bm." for
@@ -374,7 +377,8 @@ the same day. Its contexts decide it: "z dniem 15 [1016]-a b.r.", "z dnia 12 [10
 and 14 of its 19 texts dated October 1920. The southern lane's table still has *bm*, so the unit is treated as
 disputed and 6258, 6408, 6388 and 6405 bracket the whole word, *[października]*.
 
-The quotation in 6419 counts as two holes, before and after *ż*. The last three digits on each of 6258 and 6408,
+The quotation in 6419 counts as one hole, before *ż*; the two units after *ż* (0380 *.* and 5210 *)*, grade C punctuation) close
+it and are shown as the closing quotation mark, which is not counted. The last three digits on each of 6258 and 6408,
 and the last digit of 6367, are on the sheet and in the decryption. They are not counted and do not enter the fit
 as complete groups.
 
@@ -389,8 +393,9 @@ as complete groups.
 
 - 6405, 6388 and 6367 (no drafts). 6405: the 6442 print of 15 October has the same raid, date and wording (*zarządziło
   wypad*, *Korosteń … 10 … zajęty*); the name rests on two units that no lane table has (1418, 4455), so *[Korosteń]* is
-  bracketed; *zostaną* is the key output (8738 *zosta*). Two first digits on the sheet are overstruck or stained; the
-  round-4B readers give 8 and 6, and the words they touch are bracketed. 6388: the same directive as 6408 (Paris); *udziel-* and *wiz-y* are grade B, the ending *enie* is
+  bracketed; *zostaną* is the key output (8738 *zosta*). Two first digits on the sheet are damaged: the overtyped first digit
+  of 86805 is read 8 (round-4B records: unclear, 8, 3 or 8, 8), and the stained first digit of 64977 stays unresolved (records 8, 6,
+  6 or 8, 6; the replay uses 6, which leaves unit 93 open; 8 would give *skierowan-e*); the words they touch are bracketed. 6388: the same directive as 6408 (Paris); *udziel-* and *wiz-y* are grade B, the ending *enie* is
   grade C (*udziel[enie] wizy*). 6367: the recall formula of 7040 and 6375; *zosta[je]* because the ending unit is
   grade C.
 
@@ -446,7 +451,7 @@ The evidence for these readings comes from the documents and parallels.
 - 7169 Wiln[a] twice, przeciw[ko], atak[u], Lid[ę] - blocker: no-key-material; The edition gives these inflections. The two Wilno endings vary, the two stems lack their final letters, and the unit after Lid- has no value the lane tables share.
 - 7169 [1-ej?] and [planowym?] - blocker: no-key-material; The print lacks the ordinal and has planowanym. The key gives 1-go and pla-nowy-m (0555 grade C). No second copy of the cipher or code book settles these readings.
 - 7169 odpowiedzi[e]ć, gwarant[ować], zagroż[onym] - blocker: no-key-material; The key gives odpowiedzi-ć, gwarant-yć and za-groż-ony-ym. Only the printed parallel supplies the correct forms.
-- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], ewakuac[j]i, [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the lane tables valued differently before the decisions (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
+- 7169 bolszewik[om], Litwino[m], ewentualn[ym], opuszcz[en]iu, zniszcz[en]ia, planow[ej], [ewakuacji], [uprzedzenia], [uprzedzenie], [uspokojenie] - blocker: no-key-material; ending and stem units that the lane tables valued differently before the decisions (7608 j or a length sign, 6783 om or ów, 9667 m or iem, 0684 ym, m or im, 8500 en or eń, 3779 ej, j or go, 5245 uprzedz or uprzed, 6345 and 7910 spokoj-enie or spokoje-nie); the printed order gives the words
 - 6559 Opening through Warszaw[ą], with [się] - blocker: no-key-material; Zwrot, ustępstw, korzyść and porażką depend on a paraphrase. The ending of Finlandji is unstable and Warszawą lacks its final vowel. 0978 was się in two lane tables and a comma in the third before the decisions.
 - 6559 From [dąży?] through [bałtyckiemi?] - blocker: no-key-material; No exact source for dąży, nawiązania, styczności and bałtyckiemi. The preposition do is absent and the ending of bezpośredniej needs a repair.
 - 6559 [z] before państwami - blocker: illegible; An overtyped 1 or 0 gives z or an unknown code. No duplicate settles the digit.
@@ -469,7 +474,7 @@ The evidence for these readings comes from the documents and parallels.
 - 7039 n[a] fron[cie] bolszewick[im] - blocker: no-key-material; 1636 supplies only n. The ending for front is missing and the proposed case of the adjective depends on that repair.
 - 7034 [tam.], [Finów?] and the final predicate - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate.
 - 6678 Telegram number, verb and description of officers - blocker: no-key-material; No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables before the decisions.
-- 6678 [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
+- 6678 [powołaniem], [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
 - 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables before the decisions (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
 - 6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [czasie], [skierowane] - blocker: no-key-material; Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables before the decisions; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date.
 - 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ami], [Sawinkowa?], najbliż[szym], [prze…], Ukrai[nę] - blocker: no-key-material; 9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables before the decisions, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę.
@@ -511,7 +516,7 @@ and a second key test. (4) More sheets in the key of 6841 (list 20, 8 February),
 - 5972 / 6972 (6730, group 8; tape p. 38) - read: 6972 (office sheet), tape [6|5]; checked: image, decode, transcription; the tape prints the left half of 6 faintly; the office sheet reads 6972 (a comma group in the decode)
 - 1205 / 1206 (6730, group 19; tape p. 38) - read: 1206 (office sheet), tape [6|5]; checked: image, decode, transcription; same tape defect; 1206 gives dnia
 - 3114, 3990, 3014 (6730, groups 11, 15, 23; tape p. 38) - read: 8114, 8990, 8014 (office sheet), tape [8|3]; checked: image, decode, transcription; the tape's faint 8 again
-- 7057 0374 (6841, groups 2-3) - read: 7057 0374; checked: image, decode, transcription; both clear on the scan; they give został and the unread unit, which the draft does not have
+- 7057 0374 (6841, groups 2-3) - read: 7057 0374; checked: image, decode, transcription; both clear on the scan; they give zosta-ł (8738 zosta, 7581 ł), with no extra unread unit
 
 - 1808 (6655, tenth body group of five) - read: 18[0]08; checked: image, decode, transcription; the typed group has only four digits. One witness includes a second zero. A pencil loop and the draft support the insertion without proving it.
 - 2528, 8801, 1888 (6756) - read: as on the office sheet; checked: image, decode, transcription; the tape has uncertain 8 or 3 in each. Its address and indicator identify the same Bucharest transmission.
@@ -531,8 +536,8 @@ and a second key test. (4) More sheets in the key of 6841 (list 20, 8 February),
 - Preamble (6408) - read: cancellation before vingtneuf; checked: image, transcription; only 64288 is the indicator. The tail 294 is legible.
 
 - 78344 (6678) - read: 78344; checked: image, decode, transcription; the middle digit is faint under enlargement. Its only possible effect is on unresolved unit 21.
-- 86805 (6405, group 12) - read: 86805; checked: image, decode, transcription, round-4B re-reading; the first digit is heavily overstruck; the third and fourth readers give 8, which makes unit 13 9869 (je-go); 6123 życz- follows in either case
-- 64977 (6405, group 76) - read: 64977; checked: image, decode, transcription, round-4B re-reading; the first digit lies under a stain; the readers give 6, which leaves unit 93 (6790) open; 8 would give e before na Krym. The reading brackets the word either way
+- 86805 (6405, group 12) - read: 86805, first digit preferred 8; checked: image, decode, transcription, round-4B re-reading; the first digit is overtyped; the four records give unclear, 8, 3 or 8, and 8; 8 (two closed areas, like the adjacent 8) makes unit 13 9869 (je-[go?]); 3 would give 9839 (no value in any table) and 2, an earlier reading, 9889 (open); 6123 życz- follows in every case
+- 64977 / 84977 (6405, group 76) - read: unresolved; the replay uses 64977; checked: image, decode, transcription, round-4B re-reading; the first digit lies under a stain that covers the upper loop of an 8; the four records give 8, 6, 6 or 8, and 6, and the earlier model witnesses 84977 and 64977; with 6 unit 93 is 6790 (open), with 8 it is 6760 (e in the three lane tables, skierowan-e); unit 94 is 4778 (na) either way. The reading brackets [skierowane] either way
 - the first group (6388) - read: 54832 is the indicator; checked: image, decode, transcription; a model transcription inserted a placeholder before it; the decode with 54832 as indicator maps every unit
 - 4 (6367, terminal digit) - read: 4; checked: image, decode, transcription; 145 body digits leave one digit after 36 units; it is kept on the sheet and counted as one hole
 

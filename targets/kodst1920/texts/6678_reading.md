@@ -2,4 +2,4 @@
 
 ## Reading
 
-Z powołaniem [się] na depeszę z 14 bm. Nr […] [donieść?] nazwiska, […ych] oficerów niemieck[ich] i [źródło?] powyższ[ej] wiadomości.
+Z [powołaniem] [się] na depeszę z 14 bm. Nr […] [donieść?] nazwiska, […ych] oficerów niemieck[ich] i [źródło?] powyższ[ej] wiadomości.
