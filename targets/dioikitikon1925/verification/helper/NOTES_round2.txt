@@ -1,0 +1,38 @@
+Held-out batch 2 - folder 173.103 (35 images, 18 items), blind transcription, 11 Dec 2026
+
+Rules kept: only the 35 named images were opened; local only; no decoding, no look-ups; written only
+inside heldout2/ (scripts and crops in heldout2/helper/). Nothing deleted.
+
+Files
+- heldout2/triage.tsv  : one row per item (18 items): pages, code groups yes/no, interlinear words yes/no,
+  approximate group count, first words of the body, one image-proof detail. No interlinear text quoted.
+- heldout2/groups.tsv  : every token of the 11 transcribed items in reading order, header fields as
+  # HEADER lines. Contains no interlinear text. Token confidence high/medium/low; '?' marks a doubtful digit.
+- heldout2/glosses.tsv : one row per token carrying a written word above it; token_index matches groups.tsv.
+- helper/items.txt is the single source (all readings); helper/build.py writes groups.tsv and glosses.tsv;
+  helper/triage.py writes triage.tsv; helper/crop.py, bands.py, glines.py made the crops in helper/crops/.
+
+Triage result
+- Code groups with interlinear words (transcribed): 173.103.10, 11, 12, 34, 38, 39, 40, 41, 46, 47, 48.
+- Code groups, no interlinear words (triage only): 173.103.49.
+- No code groups (triage only): 173.103.09, 15, 35, 36, 44, 45. (36 cites one telegram number, 21625;
+  44 has the address number 42098; neither is a code group.)
+- No item carries a separate written decipherment of the whole text; the interlinear words are the only
+  readings on the sheets.
+
+Method
+- Each page cut into bands of about two lines in two overlapping halves at 1.7x, greyscale autocontrast;
+  faint lines re-cut in thirds at 2.4-2.5x. Strips (teleprinter tape) read well; handwriting and
+  pencil less so.
+
+Main uncertainties
+- 173.103.46 is in very faint, smeared pencil, with bold black '2'/'3' corrections written over digits;
+  most of its groups are medium or low confidence and several are unreadable under the archive stamp.
+- 173.103.10 line 5: an ink blot hides the end of the group after ΣΤΟΠ (read 92??).
+- 173.103.12 page 1 line 1: the strip is cut and re-pasted; the group across the joint is read '0' + '?05?24'.
+- 173.103.41: a torn corner and the archive stamp remove the end of lines 7 and 8 on page 1.
+- 173.103.47: several groups are enclosed in pencil brackets and a bold '3' is written over the second
+  digit of three 7354 groups; on page 3 the last digits of 72?? are struck through in pencil.
+- Interlinear words: written in a fast cursive; most are low confidence. Where a word sits between two
+  groups the note column of glosses.tsv says which groups it may belong to.
+- Header field readings (clerk names, purple stamps) are low confidence throughout.
