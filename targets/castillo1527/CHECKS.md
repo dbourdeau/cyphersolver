@@ -391,3 +391,77 @@ Run in this directory with the same `sample` folder.
 python naming_scan.py "$sample/entry-meta.csv"
 python naming_scan.py "$sample/entry-meta.csv" --volumes "$sample"/vol[1-5].xml
 ~~~
+
+## 12 December 2026 · Can the town passage distinguish fifteen from twenty?
+
+The [verso reader](verso_collation/reader-notes.txt) called the sign
+at 438 *plume*. The [plate comparison](NOTES.md#native-plate-check-of-the-capacitys-initial-double-stem)
+links it to 186, the first capacity sign. I checked the two crops again
+on the native bitmaps. Both have a rightward cap and two descending
+strokes with white between them. The diagonal below the recto sign is
+absent from the verso. The calculation depends on grouping them together.
+
+**Predict the initial without supplying the conjunction.** Use the
+independent labels and only the 26 accepted verso words outside 417–539
+after removing every *que*. Require unanimous evidence for a value.
+Positions 436–442 are `doubleb 24 plume loopHash hash2 ovalbar 18`,
+giving `os?uees`. The window crosses the proposed word boundaries. It
+uses neither the questionable beginning of *pueblos* nor a supplied
+division into words. The accepted training words themselves come from
+the draft decipherment.
+
+Normalize as in capacity_check.py, retain only a–z and count all
+overlapping substrings. The script prints every seven-position window
+in the withheld region with a single interior unknown, including
+misses. Seven was selected after exploring window lengths. Counts are
+occurrences and may include repeated passages or OCR errors.
+
+| Test at 438 | Regional documents | Quijote | Memorias |
+| --- | ---: | ---: | ---: |
+| All 26, `os?uees` | 9/9 | 80/80 | 54/54 |
+| Omit setenta, `os?uee?` | 37/37 | 233/239 | 154/157 |
+| Omit cavallo, `?s?uees` | 28/28 | 200/201 | 163/165 |
+| Omit sin, `o??uees` | 22/22 | 179/184 | 136/136 |
+
+Each fraction counts **q** at the third position over all matches.
+These are all the single omissions changing the window. The test has
+limited reach. At 476, also proposed as *que*, `ndos?ue` admits both
+q and e in the regional sample, while u leads q by four to three in
+Memorias. The matches around 471 in `hern?nd` all give a. The reader
+merged several forms as `cupm`, so that local result cannot be applied
+to all such signs.
+
+**Transfer to the recto.** Pair each editorial sign in 186–192 with
+all its occurrences on the verso. Require just one reader label for
+each editorial sign, then use the value from the training words, or
+the unique corpus completion for *plume*. This is a one-way mapping.
+In particular the reader gives both V and U? for editorial V, so the
+third position stays unknown. Compare all six- and seven-letter forms
+in `capacity_quantities.cardinals()` against the fixed seven slots,
+skipping one sign only when required by length.
+
+| Editorial labels | Capacity mask | Matching numbers |
+| --- | --- | --- |
+| Original | `q??n??e` | 5, 15 |
+| Revised | `q??n?ae` | 15 |
+| Revised without the prediction at 438 | `???n?ae` | 15, 20 |
+
+In the original, sign 3 maps to both 3 and slash3 because of 537.
+Skipping 186 admits *cinque*. The [revision](shape_review.tsv) at
+v.10.15 separates slash3. With **a** at 191, all three fits skip
+that position and give *quince*, *quinse* or *quinze*. The same
+position is skipped for *veinte* when the initial is unknown.
+This test favors fifteen within a single-cardinal model. It neither
+accounts for the extra sign nor resolves the two singleton forms at
+187 and 190. Retain the question mark.
+
+Prepare [the corrected regional text](regional_trial.md#reproduce).
+From the repository root run the following with the same sample folder.
+
+~~~sh
+python -m lang.corpora es-quijote es-vasto-memorias
+python targets/castillo1527/plume_scan.py "$sample/corrected.txt" lang/corpora/es-quijote.txt lang/corpora/es-vasto-memorias.txt
+~~~
+
+The reported SHA-256 prefixes are `e1a78cc49e80`, `9b8fe67372c5` and
+`31f878b88141` in that order.
