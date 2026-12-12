@@ -655,3 +655,10 @@ The May trial reads *tiene cient velas* and *labran en la*.
 Three sud sites suggest *gran*. The June court text distinguishes
 two readings of transcribed fud. Both R9610 passes support Dudout's
 *de un tesoro del Turco*. The price remains unresolved.
+
+## The Hungarian envoy's itinerary, 13 December 2026
+
+[Seven tests of him](r9610/rome.md) by minimumnz with OpenAI Codex GPT-6.
+Sanuto XXXIII col. 219 supports the earlier suggestion of Roma.
+The May trial identifies Ferara and leaves tog open. November's
+second addressee after Juan Manuel matches the October Sesa sequence.
