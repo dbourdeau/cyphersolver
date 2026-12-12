@@ -1,6 +1,6 @@
-# Kod St I, the Polish General Staff code of 1919-1920: twenty-eight outgoing telegrams, January to December 1920
+# Kod St I, the Polish General Staff code of 1919-1920: forty-three outgoing telegrams, January to December 1920
 
-Status: read in part. The twenty-eight messages yield 407 of 657 cipher words (61.9%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: read in part. The forty-three messages yield 603 of 1007 cipher words (59.9%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
 A related order helps with 6756. The order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 
@@ -34,6 +34,21 @@ The short message listed as read (6731) meets the short-text floor. The counts b
 | [6435](texts/6435_reading.md) | 23919/II | 8 Jun 1920 | military attaché, Budapest | 24 | 11 | 54.2% | read in part | [English](texts/6435_translation.md) |
 | [6481](texts/6481_reading.md) | 31739/II | 24 Jul 1920 | military attaché, Brussels | 15 | 9 | 40.0% | read in part | [English](texts/6481_translation.md) |
 | [6410](texts/6410_reading.md) | 47000/II | 23 Oct 1920 | Polish mission, Paris, for Morstin | 18 | 8 | 55.6% | read in part | [English](texts/6410_translation.md) |
+| [6305](texts/6305_reading.md) | disp. 52823 | 17 Nov 1920 | Belgrade | 17 | 3 | 82.4% | read in part | [English](texts/6305_translation.md) |
+| [6378](texts/6378_reading.md) | disp. 48444 | 25 Oct 1920 | Sevastopol | 35 | 19 | 45.7% | read in part | [English](texts/6378_translation.md) |
+| [6394](texts/6394_reading.md) | disp. 43967 | 2 Oct 1920 | Riga | 14 | 5 | 64.3% | read in part | [English](texts/6394_translation.md) |
+| [6434](texts/6434_reading.md) | disp. 22607 | 7 Jun 1920 | Reval for Captain Bogusławski | 13 | 6 | 53.8% | read in part | [English](texts/6434_translation.md) |
+| [6444](texts/6444_reading.md) | disp. 46387 | 12 Oct 1920 | Paris | 14 | 9 | 35.7% | read in part | [English](texts/6444_translation.md) |
+| [6478](texts/6478_reading.md) | disp. 30866 | 24 Jul 1920 | Sevastopol | 40 | 23 | 42.5% | read in part | [English](texts/6478_translation.md) |
+| [6488](texts/6488_reading.md) | disp. 32313 | 26 Jul 1920 | Bucharest | 16 | 8 | 50.0% | read in part | [English](texts/6488_translation.md) |
+| [6494](texts/6494_reading.md) | disp. 31859 | 29 Jul 1920 | Sevastopol | 11 | 5 | 54.5% | read in part | [English](texts/6494_translation.md) |
+| [6497](texts/6497_reading.md) | disp. 31885 | 30 Jul 1920 | Helsinki | 16 | 7 | 56.2% | read in part | [English](texts/6497_translation.md) |
+| [6553](texts/6553_reading.md) | disp. 37503 | 21 Aug 1920 | Bucharest | 24 | 12 | 50.0% | read in part | [English](texts/6553_translation.md) |
+| [6588](texts/6588_reading.md) | disp. 33513a | 6 Aug 1920 | London | 30 | 13 | 56.7% | read in part | [English](texts/6588_translation.md) |
+| [6662](texts/6662_reading.md) | disp. 42966 | 16 Sep 1920 | Sevastopol | 35 | 21 | 40.0% | read in part | [English](texts/6662_translation.md) |
+| [7021](texts/7021_reading.md) | disp. 26206 | 20 Jun 1920 | Sevastopol | 54 | 11 | 79.6% | read in part | [English](texts/7021_translation.md) |
+| [7024](texts/7024_reading.md) | disp. 17589a | 22 Jun 1920 | Bucharest | 20 | 8 | 60.0% | read in part | [English](texts/7024_translation.md) |
+| [7033](texts/7033_reading.md) | disp. 27336 | 1 Jul 1920 | Reval | 11 | 4 | 63.6% | read in part | [English](texts/7033_translation.md) |
 
 Method: key recovered based on plaintext from external sources, in two parts. (1) Digit layer, ciphertext-only: the
 digit substitution of each sheet was recovered from code-vocabulary counts in other telegrams, with no plaintext
@@ -43,11 +58,10 @@ Bureau's outgoing drafts (of 6730, 6731, 6806, 6841, 6655, 7020 and the order 27
 other telegrams. No historical key or code book was found.
 
 Basis of each reading. Nine texts have plaintext of their own from an external source: drafts for 6730, 6731, 6806,
-6841, 6655, 7020 and the Vienna sheet of 6732; printed texts for 7169 (the order) and 6559 (one question). Nineteen have none and are read with the recovered key alone: 6756 (a related January order only), 7168, 6850, 6843, 6258,
-6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481 and 6410. Their values come from other documents; where a value rests on the telegram itself it is
+6841, 6655, 7020 and the Vienna sheet of 6732; printed texts for 7169 (the order) and 6559 (one question). Thirty-four have none and are read with the recovered key alone: 6756 (a related January order only), 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 and 7033. Their values come from other documents; where a value rests on the telegram itself it is
 marked or bracketed (Remaining gaps).
 
-Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Seven units that this fix had first raised from C to B on the grades of fewer than three lane tables (0996, 1671, 4355, 5100, 7573, 9121, 9786) are back at C after a review by GPT-6.3 Astra (Codex) of 12 December; the words that use them are bracketed (6678 *[powołaniem]*, whose length sign 5100 is one of them). Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
+Grades and brackets (11 December 2026, after a cross-provider review by Gemini 4 Carbon). The grades in `key.tsv` follow the latest tables of the three working lanes (main, Baltic, southern) at the lowest grade any of them gives, except that no unit is raised to A and a unit that was grade C rises only to B, and only when all three tables give at least B. Where the tables give different values the unit is grade C; where all three agree on a value that differs from the earlier key, that value is taken (8738 *zosta* and 7581 *ł*, 0867 *1*, 6119 *2*, 5282 *da*, 3971 *ny*, 7547 *możność*, and the length signs 6028 and 9565). Units set only from the telegram they occur in are grade C (1388, 8522, 1418, 4455), and units known from one plaintext place and no other context are at most grade B. Seven units that this fix had first raised from C to B on the grades of fewer than three lane tables (0996, 1671, 4355, 5100, 7573, 9121, 9786) are back at C after a review by GPT-6.3 Astra (Codex) of 12 December; the words that use them are bracketed (6678 *[powołaniem]*, whose length sign 5100 is one of them). Rows added with the texts of 11-12 December take the value and grade of the lab's table of record (sha256 935d040e1b52c488…, built from five lane tables and the decisions of VALUE_CONFLICTS.md; A/B values that disagree give C), the table against which the cross-provider review by OpenAI GPT-6.2 Sol checked those texts. Rows already in the key keep their grade, so a word of an added text that uses a unit graded C here is bracketed. Units 9588, 1016, 5763 and 4683 are disputed between the lanes. In the readings no letter or digit outside square brackets comes from a grade C, open or disputed unit or differs from the key output; a word with such a letter is bracketed and counts as one hole. Punctuation is editorial and is not counted.
 
 Value decisions of 11-12 December. The lanes then settled most of the remaining differences (VALUE_CONFLICTS.md sections 7-8; the lab's table of record rebuilt from them). `key.tsv` takes the decided values: the 45 values changed or first given by that fold (commit 0661820b9, against the key of the Gemini-review fix) are graded C here until a cross-provider review of the change, so the words that rest on such values stay bracketed; decisions already in the key before the fold keep their grade, and the disputed units keep theirs but stay bracketed (4683 *ć* is B in all three lane tables and is bracketed in 6410); 9758 takes the decided eight-letter head *ewakuacj* at C (7169 *[ewakuacji]*); where a decided value changes what a bracket stands for, the bracket's content follows the decision (for example 6756 *[oficerskim?]*, 6388 *[10]*, 6405 *[czasie]* and *dywizj[ami]*, 6408 *[go]* and *de [Santa] [Anna]*). The gap notes name the values the lane tables gave before the decisions. The units 9588, 1016, 5763 and 4683 stay bracketed as disputed.
 
@@ -56,7 +70,7 @@ Value decisions of 11-12 December. The lanes then settled most of the remaining 
 The messages are typed office sheets in CAW-WBH (Centralne Archiwum Wojskowe, Wojskowe Biuro Historyczne), Warsaw,
 Naczelne Dowództwo WP, Oddział II, I.301.8.640 and 652, with surviving drafts in the Cipher Bureau files I.301.8.630 and 647.
 Each sheet has a clear preamble (address, register number, date), an indicator group, the body in groups of four digits
-(five on 6258, 6311, 6367, 6388, 6396, 6405, 6408, 6410, 6419, 6559, 6655 and 6678), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
+(five on 6258, 6305, 6311, 6367, 6378, 6388, 6394, 6396, 6405, 6408, 6410, 6419, 6444, 6559, 6655, 6662 and 6678), and a clear footer (Warsaw date, "Szyfrował", "Szef Biura Szyfrowego", "Hughes" or radio station, "Nadać").
 Each draft is the Supreme Command's printed form with the subject, addressee, register number, the "Szyfrowano"
 stamp and the text of the telegram as drafted.
 
@@ -90,6 +104,21 @@ stamp and the text of the telegram as drafted.
 | 7035 | [640 part 4, PDF p. 72](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=72) | No draft found | 5637 | 36 |
 | 6311 | [640 part 1, PDF p. 107](https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=107) | No draft found | 61388 | 40 |
 | 6396 | [640 part 3, PDF p. 32](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=32) | No draft found | 51422 | 15 |
+| 6305 | [640 part 1, PDF p. 96](https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=96) | No draft found | 54637 | 35 |
+| 6378 | [640 part 3, PDF p. 5](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=5) | No draft found | 30644 | 75 |
+| 6394 | [640 part 3, PDF p. 29](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=29) | No draft found | 61277 | 25 |
+| 6434 | [640 part 3, PDF p. 110](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=110) | No draft found | 6353 | 21 |
+| 6444 | [640 part 3, PDF p. 80](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=80) | No draft found | 64382 | 23 |
+| 6478 | [640 part 5, PDF p. 51](https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=51) | No draft found | 3075 | 75 |
+| 6488 | [640 part 5, PDF p. 60](https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=60) | No draft found | 5695 | 38 |
+| 6494 | [640 part 5, PDF p. 71](https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=71) | No draft found | 3076 | 25 |
+| 6497 | [640 part 5, PDF p. 80](https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=80) | No draft found | 5845 | 25 |
+| 6553 | [640 part 6, PDF p. 28](https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=28) | No draft found | 5666 | 55 |
+| 6588 | [640 part 5, PDF p. 104](https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=104) | No draft found | 4769 | 49 |
+| 6662 | [640 part 7, PDF p. 39](https://web.archive.org/web/20200703134704id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_7.pdf#page=39) | No draft found | 30824 | 75 |
+| 7021 | [640 part 4, PDF p. 38](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=38) | No draft found | 3064 | 97 |
+| 7024 | [640 part 4, PDF p. 41](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=41) | No draft found | 5648 | 30 |
+| 7033 | [640 part 4, PDF p. 62](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=62) | No draft found | 6395 | 20 |
 
 Scans: WBH published the PDFs of these files in 2020; the links here go to the Internet Archive copies
 ([652 part 1](https://web.archive.org/web/20200703165229id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_1.pdf),
@@ -155,6 +184,36 @@ Scans: WBH published the PDFs of these files in 2020; the links here go to the I
 
 - **6410, Paris for Morstin, 23 October.** The Polish legation in [Berlin] is to be [informed] of a […]tion by the staff of General [Nollet]. No draft; read with the key alone.
 
+- **6305, Belgrade, 17 November.** In reply to no. 403. Do not [grant] the visa. From Colonel Diekterew […] news about the [Soviet] army and the 13th division Lid- No draft; read with the key alone.
+
+- **6378, Sevastopol, 25 October.** A Bolshevik press radio bulletin gives news of a [ra…] of [Red] cavalry by way of […]sk – Bolsh[oi] Takma[k] – [Gulyaipole] [and] of [great] […] [achieved] in it, and of the killing of […] […]abo[…] […]. Give the details [exactly] and [report] the matter of Wrangel's [latest] defeats […] No draft; read with the key alone.
+
+- **6394, Riga, 2 October.** A reminder to deal with [...] of this office's B.W. No. [...]/2 of the [..] inst. [...]. No draft; read with the key alone.
+
+- **6434, Reval for Captain Bogusławski, 7 June.** Repeat the [name?] of the [Ukrainian] colonel given in [your] telegram no. [16] of [29] May No draft; read with the key alone.
+
+- **6444, Paris, 12 October.** Please [issue?] visas for Poland to [senior] [Russian] [military] men […] upon [prior] [agreement] with the Supreme Command No draft; read with the key alone.
+
+- **6478, Sevastopol, 24 July.** A colonel of the reserve […] at [Sevastopol], […]manski, […] has [applied], [in view of] the difficulties [made] by the [local] [command], to the Ministry of [Military] [Affairs] for […] […] to the home country. Examine the […] of the [above-named], [as] a [Pole] and an officer, and in the [event] of a […] […], [take] […]. No draft; read with the key alone.
+
+- **6488, Bucharest, 26 July.** The Ministry of Military Affairs is sending 2 transports of Bredov's men, [numbering] […] in all. Further ones [after] the [receipt] of [clear] information about the [removal] of the [obstacles] No draft; read with the key alone.
+
+- **6494, Sevastopol, 29 July.** In reply to no. [10] […]. The [granting] of a visa to Kuganowicz is, in view of the abandonment of [Grod]no, not [possible] No draft; read with the key alone.
+
+- **6497, Helsinki, 30 July.** [I inform you?] that at the conference in [Riga?] you are to [represent?] the Polish military authorities together with [Major?] [Myszkowski]. No draft; read with the key alone.
+
+- **6553, Bucharest, 21 August.** The Romanian authorities [have] stopped at [Niepołokowce] a transport [of] 42 [former] officers of Wrangel's army, of [Polish] […], […] to the country. [Intervene] so that it is […] [as] [quickly] as possible. Details by post No draft; read with the key alone.
+
+- **6588, London, 6 August.** The High Command [agrees] to the arrival of Captain […ludana] with the detachment. The passage through Gdańsk to Warsaw will be […]. The terms […] the [contract] […] concluded in [Warsaw?]. [Notify] […] Division II of the day of […] No draft; read with the key alone.
+
+- **6662, Sevastopol, 16 September.** [Report] and […] the [organisation] [and] […] of [Makhno] and his attitude to Wrangel. Whether [Makhno] […] [Wrangel's] [instru]ctors. […] […] whether a "[sovieshchanie]" [has been] […] in the Crimea […] so[wie]szcz[anie]). Give the name of the [chief] of the French [military] mission in the [Crimea] […]. No draft; read with the key alone.
+
+- **7021, Sevastopol, 20 June.** Report at once: the [strength] and composition of Wrangel's forces [conducting] the offensive, and of the reserves with their disposition. The Bolshevik forces [on] the [Crimean] [front] by [strength] and numbers of units. The [Bolshevik] forces [present] now in the Caucasus according to the [data] [in hand]. Obtain further information urgently and pass it on quickly; report also the news about Bolshevik transports from the Caucasus. The need for an […] reply is stressed No draft; read with the key alone.
+
+- **7024, Bucharest, 22 June.** In reply to [your] no. […] and [further to?] [our?] no. [58…]/II: Captain […] is to report at once at the Supreme Command. No draft; read with the key alone.
+
+- **7033, Reval, 1 July.** Reminder of the order [to send] information on the internal situation in [Soviet] Russia No draft; read with the key alone.
+
 ## The system: Kod St I
 
 A four-digit code whose digits are enciphered by a substitution of the ten digits.
@@ -179,7 +238,7 @@ A four-digit code whose digits are enciphered by a substitution of the ten digit
 - **Key-change groups.** A group of one repeated digit inside a telegram (55555, 4444, 6666) switches to another key:
   before it the text fits the telegram's key, after it the fit falls to chance, and in 19 segments of the 1920 frame
   the new key is that of another day of the same list. In I.301.8.652 the sheet of 269/II (21 January 1920) changes
-  key at the group 6666. None of the twenty-eight telegrams here has a key change.
+  key at the group 6666. None of the forty-three telegrams here has a key change.
 - **One code all year.** The 1920 sheets of I.301.8.640 (June-December) were brought into one common digit frame:
   299 telegrams, 22,954 units, 3,801 distinct. The January-March sheets of I.301.8.652 map onto that vocabulary with
   no plaintext (43 of 48 sheets pass; The key), so the code book did not change during 1920; only the key lists did.
@@ -224,10 +283,25 @@ digit, and a score 15 above the best of 10 searches on the same groups with thei
 | 6435 | 3602791548 | 103.07 | 91.17 | -33.44 | 49 of 51 | pass |
 | 6481 | 5731408962 | 49.40 | 29.55 | 8.65 | 22 of 23 | pass |
 | 6410 | 7540381269 | 64.77 | 52.84 | -2.50 | 31 of 31 | pass |
+| 6305 | 9213846507 | 84.26 | 51.66 | -9.23 | 35 of 35 | pass |
+| 6378 | 3170829546 | 106.98 | 124.77 | -67.27 | 69 of 75 | pass |
+| 6394 | 5946238017 | 37.17 | 17.12 | 3.89 | 23 of 25 | pass |
+| 6434 | 5976320841 | 52.86 | 30.49 | 8.34 | 21 of 21 | pass |
+| 6444 | 9451863027 | 44.14 | 20.07 | 3.13 | 23 of 23 | pass |
+| 6478 | 0382954617 | 141.12 | 147.20 | -71.97 | 74 of 75 | pass |
+| 6488 | 9218340675 | 72.96 | 67.23 | -16.46 | 38 of 38 | pass |
+| 6494 | 5942610873 | 52.12 | 38.79 | 5.43 | 25 of 25 | pass |
+| 6497 | 1968453702 | 37.73 | 29.08 | 1.55 | 23 of 25 | pass |
+| 6553 | 6485273109 | 106.41 | 82.50 | -41.05 | 52 of 55 | pass |
+| 6588 | 6018594732 | 93.71 | 81.29 | -33.28 | 47 of 49 | pass |
+| 6662 | 6137029458 | 126.89 | 108.30 | -69.61 | 72 of 75 | pass |
+| 7021 | 5741932806 | 190.18 | 201.03 | -90.92 | 94 of 97 | pass |
+| 7024 | 9248316750 | 65.45 | 37.68 | -3.15 | 29 of 30 | pass |
+| 7033 | 9028471356 | 36.66 | 29.04 | 9.70 | 20 of 20 | pass |
 
-For 6258, 6408, 6419, 6559, 6655, 6678, 7020, 7034, 7039, 7168, 7169, 6367, 6388, 6405, 6396, 6311, 7035, 6435, 6481 and 6410 the published frame includes the sheets themselves. The refit subtracts their own recorded
+For 6258, 6408, 6419, 6559, 6655, 6678, 7020, 7034, 7039, 7168, 7169, 6367, 6388, 6405, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 and 7033 the published frame includes the sheets themselves. The refit subtracts their own recorded
 counts before each search, omitting positions absent from the original counts
-(6405 positions 13–14 and 93–94, 6419 positions 9–10, 6559 positions 37–38, 6655 positions 12–13 and 7169 positions 23 and 27–28).
+(6405 positions 13–14 and 93–94, 6419 positions 9–10, 6559 positions 37–38, 6655 positions 12–13, 7169 positions 23 and 27–28, 6305 positions 31–32 and 6588 positions 6 and 29).
 This is a retrospective check of the recorded substitutions. It does not validate the pencil insertion.
 On 6655 the indicator occupies five digits. The proposed insertion gives 220 body digits in transmission
 groups of five, divided into 55 groups of four for the code.
@@ -235,7 +309,7 @@ groups of five, divided into 55 groups of four for the code.
 The one group of 6731 outside the vocabulary is *stycznia* (January): the frame has no January telegram, and the
 group occurs 9 times in the stripped sheets of I.301.8.652 (copies counted each time).
 
-**Code values.** [key.tsv](key.tsv) lists the 691 units used here, including 47 open entries (1189 code units in the decryption files, 51 of them open). A means two plaintext places or one with
+**Code values.** [key.tsv](key.tsv) lists the 927 units used here, including 126 open entries (1857 code units in the decryption files, 131 of them open). A means two plaintext places or one with
 supporting contexts. B means a natural cut at one place or a recurring contextual pattern. C marks tentative
 cuts and conjectures. A draft can establish a whole word without settling the cut inside it. Positions in the
 evidence column identify the catalogue number or the draft register, segment numbered from zero and position
@@ -306,6 +380,21 @@ and 1 a number; the group 0374 is left unread. The single-occurrence draft cuts 
 | 7035 | [Polish reading](texts/7035_reading.md) | [English translation](texts/7035_translation.md) |
 | 6311 | [Polish reading](texts/6311_reading.md) | [English translation](texts/6311_translation.md) |
 | 6396 | [Polish reading](texts/6396_reading.md) | [English translation](texts/6396_translation.md) |
+| 6305 | [Polish reading](texts/6305_reading.md) | [English translation](texts/6305_translation.md) |
+| 6378 | [Polish reading](texts/6378_reading.md) | [English translation](texts/6378_translation.md) |
+| 6394 | [Polish reading](texts/6394_reading.md) | [English translation](texts/6394_translation.md) |
+| 6434 | [Polish reading](texts/6434_reading.md) | [English translation](texts/6434_translation.md) |
+| 6444 | [Polish reading](texts/6444_reading.md) | [English translation](texts/6444_translation.md) |
+| 6478 | [Polish reading](texts/6478_reading.md) | [English translation](texts/6478_translation.md) |
+| 6488 | [Polish reading](texts/6488_reading.md) | [English translation](texts/6488_translation.md) |
+| 6494 | [Polish reading](texts/6494_reading.md) | [English translation](texts/6494_translation.md) |
+| 6497 | [Polish reading](texts/6497_reading.md) | [English translation](texts/6497_translation.md) |
+| 6553 | [Polish reading](texts/6553_reading.md) | [English translation](texts/6553_translation.md) |
+| 6588 | [Polish reading](texts/6588_reading.md) | [English translation](texts/6588_translation.md) |
+| 6662 | [Polish reading](texts/6662_reading.md) | [English translation](texts/6662_translation.md) |
+| 7021 | [Polish reading](texts/7021_reading.md) | [English translation](texts/7021_translation.md) |
+| 7024 | [Polish reading](texts/7024_reading.md) | [English translation](texts/7024_translation.md) |
+| 7033 | [Polish reading](texts/7033_reading.md) | [English translation](texts/7033_translation.md) |
 
 Departures from the key output, all marked:
 
@@ -411,6 +500,8 @@ as complete groups.
   bracketed; Bauer is read. 6481 and 6410 keep the brackets of the cross-provider review by GPT-6.3 Astra over plain
   grade B words (warunki, belgijskich, żołnierzy; Nolleta, zawiadomić). 6410 has one terminal digit (5), not counted.
 
+- 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 and 7033 (no drafts; added on 11-12 December). Lab readings vetted by the cross-provider review of OpenAI GPT-6.2 Sol (Codex). Where they use a unit that this key grades C (values decided after the earlier review, heads stored cut before a length sign, or optional letters), the word is bracketed here although the reviewed reading prints it; the English brackets follow.
+
 Counting: words are runs of letters in the reading (*o ile* is two words, numbers are not counted unless bracketed),
 and each word with a bracket is a hole. This is how the repository's read measure counts. `replay.py` checks the counts
 against profile.json.
@@ -420,7 +511,7 @@ against profile.json.
 - `texts/<doc>_sheet.txt`: the complete cipher body with clear text in place; clear text in braces, cipher groups bare, handwriting
   and stamps after @; `[struck x]` marks a group cancelled on the sheet. `texts/<doc>_tape.txt`: the Hughes tape of 6730, 6756 or 7020,
   with doubtful signs as `[x|y]`.
-- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6258, 6408, 6419, 6559, 6678, 6756, 6843, 6850, 7034, 7039, 7168 7169, 6396, 6311, 7035, 6435, 6481 or 6410.
+- `texts/<doc>_draft.txt`: the contemporary draft, limited to the message for 6655 and 7020, and to item 3 (Vienna) for 6732. No matching drafts for 6258, 6408, 6419, 6559, 6678, 6756, 6843, 6850, 7034, 7039, 7168, 7169, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 or 7033.
 - `texts/<doc>_decryption.txt`: each body group, its frame unit and the key's value, unedited.
 - `texts/<doc>_reading.md` and `_translation.md`: the Polish reading with marks, and the English.
 - `key.tsv`, `sheet_keys.tsv`: the key. `frame_counts.tsv`: the vocabulary used by fit.py. `validation.tsv`: the
@@ -428,10 +519,10 @@ against profile.json.
 
 ## Statistical validation
 
-The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,189 complete groups, 51
-remain open or unresolved. The key scores -2.564 per letter against a random-key mean of -3.001
-(z 10.8). Refitting keys to shuffled text reaches -2.320.
-With 644 types among 1,138 scored tokens the test cannot rule out overfitting.
+The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,857 complete groups, 131
+remain open or unresolved. The key scores -2.565 per letter against a random-key mean of -2.964
+(z 10.7). Refitting keys to shuffled text reaches -2.306.
+With 801 types among 1,726 scored tokens the test cannot rule out overfitting.
 The evidence for these readings comes from the documents and parallels.
 
 ## Remaining gaps
@@ -468,16 +559,16 @@ The evidence for these readings comes from the documents and parallels.
 - 6258 sytuac[j]ę, polit[yczn?]ą, przeprowadzen[ia], należał[oby], [też?] and Rumun[j]ę - blocker: no-key-material; There is no separate j in either noun. Only the proposed political adjective supports 5626. 0267 is ia or ie in the lane tables before the decisions and 5752 (oby) is grade C. The comparison for 1513 in 6564 does not settle the adverb.
 - 6408 Order reference, [października], visa ending and name - blocker: no-key-material; The number and day are incomplete; the month unit 1016 is disputed between the lanes. udziel- and wiz- are grade B; the ending 7910 is enie or nie in the lane tables before the decisions. 6045 is san in the table of record of 12 December (grade C here), which gives the name de Santa Anna; the colonel is not otherwise identified. The order in 6388 is related, not independent proof.
 - 6408 [Według], [wskutek], niemoż[liwem], [go] - blocker: no-key-material; 6337, 9788, 3118 and 9667 are grade C or valued differently by the lane tables before the decisions; 9869 is go by the decision of 11 December (was ich; grade C here).
-- 6419 [tam.] and the earlier telegram - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage, which occupies nine code units with unknown word division; unit 2011 (ż) is read. No matching earlier copy was located.
+- 6419 [tam.] and the earlier telegram - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage (units 17-24, with the fragment szy … łączność), which counts as one hole; unit 2011 (ż) is read, and the grade C punctuation units 0380 and 5210 close the quotation. No matching earlier copy was located.
 - 6419 koń[ca] - blocker: no-key-material; 4315 gives the stem in other texts. No parallel establishes ca for 3208.
 - 7039 and 7034 Reference and nationality - blocker: no-key-material; The repeated 3021 9383 may start with 7 (grade C). The rest of the number is unknown. The nationality fits two spellings but the two messages are related and no separate plaintext identifies the detachment.
 - 7039 n[a] fron[cie] bolszewick[im] - blocker: no-key-material; 1636 supplies only n. The ending for front is missing and the proposed case of the adjective depends on that repair.
 - 7034 [tam.], [Finów?] and the final predicate - blocker: no-key-material; The lane tables differed on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate.
 - 6678 Telegram number, verb and description of officers - blocker: no-key-material; No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables before the decisions.
-- 6678 [powołaniem], [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
-- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables before the decisions (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
+- 6678 [powołaniem], [się], [źródło?] powyższ[ej] - blocker: no-key-material; The length sign 5100 (^7) after powołan- is in two lane tables only (grade C). 0978 was się in two lane tables and a comma in the third before the decisions. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
+- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overtyped; it is read 8 (round-4B records unclear, 8, 3 or 8, 8), so the unit after je is 9869, ich or go in the lane tables before the decisions (grade C; je-go fits; 3 would give 9839, which has no value). 9868 is iem (grade C). The first spelling of the name (5016 kor, 6736 ost, both grade C) and 0240 jako are tentative.
 - 6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [czasie], [skierowane] - blocker: no-key-material; Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables before the decisions; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date.
-- 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ami], [Sawinkowa?], najbliż[szym], [prze…], Ukrai[nę] - blocker: no-key-material; 9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables before the decisions, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę.
+- 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ami], [Sawinkowa?], najbliż[szym], [prze…], Ukrai[nę] - blocker: no-key-material; units 66-69 are 9283 and 0902 (open), 1923 znajd and 6432 ując (grade C), so […]e is one hole; 9906 prze is grade C and 7635 open; 0978 is się or a comma and 1013 sz or szy in the lane tables before the decisions, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę. The stained first digit of group 76 (64977) is unresolved: with 8, unit 93 would give e (skierowan-e).
 - 6388 […], [12] [10], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […] - blocker: no-key-material; The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and 9474 is 10 by the decision of 12 December (was bm; grade C here); the month unit 1016 is disputed between the lanes.
 - 6388 [Według], udziel[enie], [wjazd?], oficer[om], nie[możliw?]e - blocker: no-key-material; 6337, 7910, 1343, 6783 and 1866 are grade C or valued differently by the lane tables before the decisions (one place each for 1343 and 1866).
 - 6367 [dniem], […] (day), […], zosta[je], przeznacz[ony], Nacz. Dow.[…], [zdać], […], Pęd[ra]c[…] - blocker: no-key-material; The day (3491) and the unit after grudnia (8509) have no secure value; 4009, 0555, 5342, 7212 and 7560 are grade C or valued differently by the lane tables before the decisions; 5763 is disputed between the lanes; the units after the name have no value.
@@ -489,6 +580,21 @@ The evidence for these readings comes from the documents and parallels.
 - 6435 [Gazeta?], [Berlina?], [generał] [Luetwitz], [major] [Bischhoff], i […] i […]ją, Budapesz[cie], [wynik]u [natychmiast?] - blocker: no-key-material; The names and titles rest on grade C units or on values decided after the review (grade C here); two units of the list are open; the newspaper and the city are bracketed as in the cross-provider review. No draft of 23919/II was found.
 - 6481 [tam.], [107?], [warunki?], [belgijskich?], [żołnierzy?], […]ających, […], wojsk[a] polsk[iego] - blocker: no-key-material; 0634 and the number units are grade C; warunk-, belgijsk- and żołnierz- are bracketed as in the cross-provider review; the unit before -ających is grade C and the one after it open; the ending unit after polsk is grade C here. No draft of 31739/II was found.
 - 6410 [tam.], nr […]8/a, [10], […]cji, [Nolleta?], [zawiadomić?], polsk[ie], [Berlinie] - blocker: no-key-material; 0634, 9474, 0383 and 9641 are grade C here (values decided or contested between the lanes); the first unit of the number and the noun in -cja are open; the name is bracketed as in the cross-provider review. No draft of 47000/II was found.
+- 6305 [udzielać], […]ać, [sowieckiej] - blocker: no-key-material; Units with no value: 1772; grade C here: 3779 (j). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [sowieckiej].
+- 6378 prasow[y], poda[j]e, [ra…], [czerwon]e[j], […]sk, Bolsz[oj], Takma[k], [Gulajpole], [i], [osiągnięt]ych, [duż]ych, […]ach, … - blocker: no-key-material; Units with no value: 0065, 0347, 0419, 2892, 3043, 3296, 3570, 3982, 4221, 5411, 7786, 7868, 8676, 9613; grade C here: 3779 (j), 4410 (dokładnie), 4604 (donieść), 7814 (a), 7827 (ch), 9243 (ra). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Gulajpole], [i], [ostatnich], [ra…].
+- 6394 […], tutejsz[ego], […]/2 - blocker: no-key-material; Units with no value: 2056, 4441, 5785, 6711, 6826, 9843. No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number).
+- 6434 [nazwisko?], [ukraińskiego], podan[ego], [tamt], [16], [29] - blocker: no-key-material; Grade C here: 0634 (tam), 5538 (16), 9715 (29). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [16], [29], [tamt], [ukraińskiego].
+- 6444 [wydawać?], [wyższym], [wojskowym], [Rosjanom], wiz[y], Polsk[i], […], [uprzednim], [porozumieniem] - blocker: no-key-material; Units with no value: 6493; grade C here: 0555 (m), 0684 (m), 5245 (uprzedz), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [porozumieniem], [Rosjanom], [uprzednim], [wojskowym], [wyższym].
+- 6478 […]a, [Sewastopolu], […]manski, […], [zwrócił], [wobec], [czynionych], [tamtejsze], [dowództwo], trudnoś[c]i, [Spraw], [Wojskowych], … - blocker: no-key-material; Units with no value: 0127, 0137, 0159, 0429, 0942, 1255, 2207, 2817, 3817, 7189, 8128, 8945, 9308; grade C here: 0240 (jako), 0766 (se), 6614 (wypad), 7045 (tamt), 7827 (ch), 9173 (ił), 9659 (j), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [czynionych], [jako], [Sewastopolu], [Spraw], [tamtejsze], [wobec], [wymienionego], [wypadku], [zwrócił].
+- 6488 licz[ące], […], [po], [otrzymaniu], [wyra…nych], inform[acj]i, [usunięciu], [przeszkód] - blocker: no-key-material; Units with no value: 1445, 3016, 3517, 4428, 4616, 7390, 7403; grade C here: 1056 (w), 3846 (an), 4550 (ę), 7827 (ch). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [otrzymaniu], [usunięciu], [wyra…nych].
+- 6494 [10], […], [Udzielenie], [Grod]na, nie[możliw]e - blocker: no-key-material; Units with no value: 2173; grade C here: 0216 (możliw), 5317 (grod), 6642 (10), 7910 (enie). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [10], [Udzielenie].
+- 6497 [Zawiadamiam?], [Rydze?], [reprezentować?], [majorem?], [Myszkowskim], wojskow[e], polsk[ie] - blocker: no-key-material; Grade C here: 1190 (major), 7176 (zawiadamiam), 9515 (szk). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Myszkowskim].
+- 6553 zatrzym[ały], [Niepołokowcach], licz[ący], [byłych], arm[ji], […i], [polskiej], […]ych, [Interwenjować], [jak], [szybsze]go, […]szczenia - blocker: no-key-material; Units with no value: 1104, 1166, 1233, 2250, 2546, 2748, 6497, 7477, 8055; grade C here: 0749 (ej), 1750 (jak), 5652 (ch), 7827 (ch). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […i], [byłych], [jak], [Niepołokowcach].
+- 6588 […]i, […ludana], Warszaw[y], […]ony, Warunk[i], […]ia, […], [kontrakt], [Warszawie?], […]u, [zawiadomić] - blocker: no-key-material; Units with no value: 0109, 2110, 2398, 3544, 6834, 9170; grade C here: 0067 (lu), 0383 (zawiadomi), 2003 (poselstwo), 7373 (wyjazd), 8773 (warszawy). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […ludana], [kontrakt], [zawiadomić].
+- 6662 [Donieść], […], [organizacj]ę, [i], no[…], [Machny], [Machno], [instru]ktorów, [Wranglowskich], […]an, [sowieszczanje], so[wie]szcz[anie], … - blocker: no-key-material; Units with no value: 1393, 1862, 2953, 3228, 5087, 5146, 5895, 8505, 8747, 9625, 9803, 9989; grade C here: 3779 (j), 3846 (an), 4604 (donieść), 5652 (ch), 6909 (i), 7827 (ch), 9288 (organiza). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Machny], [Machno], [sowieszczanje], [wojskowej], [Wranglowskich].
+- 7021 [liczebność], prowadz[…], [na, [krymskim], [liczeb…], [bolszewickie], [znajdujące], [posiadanych], [danych], konieczn[ość], […włocznej] - blocker: no-key-material; Units with no value: 2270, 6446, 7371, 7660, 9973; grade C here: 0538 (ość), 0684 (m), 1923 (znajd), 2215 (ch), 3779 (j), 3920 (liczebność), 5652 (ch). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […włocznej], [bolszewickie], [danych], [krymskim], [posiadanych], [znajdujące].
+- 7024 [tamt], […], [uzupełnieniu], [nr], [58], […]/2, […mański] - blocker: no-key-material; Units with no value: 0400, 0546, 6406, 8819; grade C here: 0634 (tam), 5143 (ński), 5772 (nr), 8349 (58). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […mański], [tamt].
+- 7033 […]nia, wewnętrzn[e]j, Ros[ji], [sowieckiej] - blocker: no-key-material; Units with no value: 5534; grade C here: 3934 (ła). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [sowieckiej].
 
 ## Escalation
 
@@ -561,7 +667,7 @@ The quoted passages support the alignments and cannot independently verify value
 ```sh
 python3 targets/kodst1920/replay.py              # hashes, decryptions = key output, counts against profile.json
 python3 docs/_replay.py kodst1920 --check         # every difference between key output and reading is marked
-python3 targets/kodst1920/fit.py                 # refit the twenty-eight digit substitutions (NumPy)
+python3 targets/kodst1920/fit.py                 # refit the forty-three digit substitutions (NumPy)
 python3 docs/_validate.py kodst1920
 ```
 
@@ -579,5 +685,5 @@ The work was done with AI tools under Craig Vander Galien's direction. Anthropic
 syllabic structure, built the table, aligned the drafts and made the readings; Anthropic's Claude Opus 5.5
 characterised the digit layer of the 1920 telegrams, prepared the original four whole-page transcriptions and checked those scans. OpenAI's GPT-6.3 Astra (Codex) and an earlier Codex
 worker reviewed the tables, the controls and the readings. Astra also checked the eleven additional sheets against the scans and prepared their texts and counts; Claude Opus 5.5 rechecked 6678, 7034 and 7039 before they were added. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. GPT-6.3 Astra first read 7168, 6850, 6843 and the Vienna sheet of 6732; Claude Opus 5.5 reviewed those four against the scans, the draft of 279/II and the key, and prepared their files. Claude Opus 5.5 also reviewed 6405, 6388 and 6367 (first read by GPT-6.3 Astra) and prepared their files. Claude Opus 5.5 also prepared 6396 and 6311 (read by Claude Fable 5.2, reviewed by GPT-6.3 Astra and Gemini 4 Carbon) and 7035 (read by GPT-6.3 Astra, reviewed by Claude Opus 5.5 and Gemini 4 Carbon), and 6435, 6481 and 6410 (read by Claude Fable 5.2, reviewed by GPT-6.3 Astra and Gemini 4 Carbon). Google's Gemini 4 Neon and OpenAI's GPT 6.2 Sol made the
-two independent transcriptions the work started from. No person outside this workflow has checked the readings; the
+two independent transcriptions the work started from. The texts 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024 and 7033 were added on 11-12 December from the lab's folders: first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane), read by Claude Fable 5.2 (Baltic lane) and read by Claude Fable 5.2 (main lane); each was vetted by a cross-provider review by OpenAI GPT-6.2 Sol (Codex) against the scan, the lab's table of record and the bracket rule; Claude Opus 5.5 packaged them. No person outside this workflow has checked the readings; the
 maintainers' review is pending. Responsibility for the readings rests with Craig Vander Galien.
