@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1890_caron",
+ "title": "Sir John A. Macdonald to Sir Adolphe Caron, coded telegram probably of 21 July 1890, in Slater's telegraphic code (new lead; near catalogue 5299)",
+ "documents": [
+  {
+   "id": "macdonald-caron-1890-07-21",
+   "read": "read",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), vol. 530, letterbook 27 (microfilm reel C-36): press copy of an outgoing telegram; image e008465999 (shortly before the telegram to Bowell, e008466002, in the same letterbook)",
+   "date": "21(?) July 90",
+   "year": 1890,
+   "country": "Canada",
+   "route": "Macdonald (origin unspecified) -> Sir Adolphe Caron, Quebec",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_caron.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LAC public image e008465999 (1000 x 1509 px) and enlarged crops of it",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Faint press copy on microfilm. Seven words agree across the initial readings. A separate blind witness supports two more. Two are doubtful (NOTES.md, Transcription doubts). The day of the date reads 21 or 20."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Robert Slater's Telegraphic Code (London, 1888 edition; archive.org telegraphiccodet00slatuoft): a numbered vocabulary of 25 000 English words and names (00001-25000), used word for word with a private additive: code number = plain number + K (mod 25000). Here K = 1021 = 1000 + the day of the month, a rule attested for Caron and Colville. One clear sentence precedes the code words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 11,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "distinct_symbols counts the distinct code words of the document. The additive is the method of Example I in Slater's own introduction."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No reading located in the listed sources (searched 2026-12-11, rechecked 2026-12-12). See PRIOR_ART.md for access limits.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work. AI tools transcribed and checked the images and prepared the readings.",
+  "tools": [
+   "curl (LAC image server, Heritage Canadiana IIIF, archive.org page images)",
+   "archive.org OCR layout of Slater 1888 (number table), page images of Slater 1888 (row checks by eye)",
+   "replay.py, sweep.py (this folder)"
+  ],
+  "models": [
+   "Claude Fable 5.2",
+   "Gemini 4 Neon",
+   "Gemini 4 Hydrogen",
+   "OpenAI GPT-6.2 Sol",
+   "OpenAI GPT-6.3 Astra",
+   "Claude Opus 5.5"
+  ],
+  "sessions": 3,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Fetched the letterbook images around the telegram to Bowell (LAC image server, by image number, 4 s apart) and used a vision model to screen nearby pages. This telegram stands shortly before it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Brown's list, Undeciphered.ca data, the Cyphersolver catalogue and issues, Zenodo, GitHub code search, the Google Books feed, Pope's Correspondence (1921), the DECODE record list: nothing on this telegram.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "All 25 000 additives on the seven code words read before any key: 1021 ranks first among 18,303 scorable keys (sweep.py: 21.51 against 16.14 for the next; 300 random draws of seven numbers reach 19.79 at most).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "1021 = 1000 + 21, consistent with a tentative date of 21 July. This follows the rule that reads Macdonald's telegrams to Caron of 2 January 1891 (1002) and 13 February 1891 (1013) in Brown's list, and to Colville of 5 and 10 July 1889 (1005, 1010; plain texts in Pope's letters). Recognised after the sweep.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Twenty-four printed rows checked by eye on the page images of Slater 1888 (Jargon 12424, which the OCR had as 'argon'); reading written from the key output; two doubtful code words kept as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Recheck before submission (04:40-04:55 UTC): Cyphersolver catalogue, targets, the 41 open pull requests (changed files) and issues; the live Undeciphered.ca entry, Macdonald-era and unsolved pages and its repository (last push 30 November 2026, no new issue); Zenodo; DataCite; GitHub code and repository search; the Google Books feed; the comments under Schmeh's post of 30 June 2021. Nothing new.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 9 tokens, 9 types, en-modern order 4: reading -1.642 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The codebook was known (Matthew Brown, 2021). The private number 1021 was found by trying all 25 000 additives on the seven code words read before any key, and turned out to be Caron's rule 1000 + day.",
+  "key_evidence": "1021 = 1000 + the probable day (21). The same rule reads Macdonald's telegrams to Caron of 2 January and 13 February 1891 (Brown's list) and two telegrams to Colville of July 1889 whose plain text Joseph Pope wrote down in the same letterbook (LAC e008465406, e008465428).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_caron.md: words inside the cipher marks; a word carrying [ ] is a hole (counted by replay.py)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.818,
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "Slater rank index and corrections from hill1893 used for the replay sweep. The offsets were recovered separately."
+   },
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-11",
+    "note": "Found the telegram in the letterbook, the private number 1021 and the reading (AI tools under his direction)."
+   },
+   {
+    "who": "brown",
+    "role": "key or decipherment used",
+    "date": "2021",
+    "note": "Slater's code and the additive practice in Macdonald's telegrams; his list has the Caron telegrams of 1891 at 1002 and 1013.",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2021/06/30/wie-matthew-brown-die-verschluesselten-telegramme-des-ersten-kanadischen-premierministers-loeste/"
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "date": "2026-11",
+    "note": "Undeciphered.ca gives Joseph Pope's contemporary plain texts of Macdonald's telegrams to Colville of 5 and 10 July 1889, which show the same 1000 + day rule (1005, 1010).",
+    "source": "https://undeciphered.ca/ciphers/macdonald-colville-1889-jul05-lac555945/"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?say]: the third code word (sluttish?)",
+    "blocker": "illegible",
+    "detail": "Faint press copy. No reader had 'sluttish' before the key (shuttle, shuttlecock, shuttled)."
+   },
+   {
+    "item": "[?opponent]: the sixth code word (pieced or pierced)",
+    "blocker": "illegible",
+    "detail": "Pieced 16560 gives opponent, Pierced 16563 gives opportunity; the middle letters cannot be told on the 1000-pixel image."
+   },
+   {
+    "item": "The subject and the election are not identified",
+    "blocker": "needs-physical-access",
+    "detail": "No initiating message was located. The available correspondence on Héritage did not resolve the question."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "macdonald-caron-1890-07-21",
+    "label": "To Caron, probably 21 July 1890",
+    "transcription": "transcription_caron.txt",
+    "decryption": "decryption_caron.txt",
+    "reading": "reading_caron.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 11,
+    "holes": 2,
+    "read_share": 0.818,
+    "floor_used": true,
+    "summary": "The subject will go to Parliament next session. The election is said to offer no better chance of success. Nine of eleven cipher words read. [?say] and [?opponent] remain uncertain."
+   }
+  ],
+  "notes": "Short text qualifying under the floor (eleven cipher words, two holes). Claude Fable 5.2 prepared the reading. Gemini 4 Hydrogen screened pages and Gemini 4 Neon supplied blind transcriptions. OpenAI GPT-6.2 Sol supplied blind readings and review. OpenAI GPT-6.3 Astra reviewed and packaged the work under Craig Vander Galien’s direction. Claude Opus 5.5 rechecked prior art, ran the gates and opened the pull request. No human image check is claimed.",
+  "validation": {
+   "date": "2026-12-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 9,
+   "types": 9,
+   "tokens_per_type": 1.0,
+   "score": -1.642,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.642; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}
