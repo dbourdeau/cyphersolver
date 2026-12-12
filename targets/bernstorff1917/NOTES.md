@@ -90,6 +90,8 @@ re-read about 117 groups on the full-resolution scans and redid the alignment wi
 
 ## 5. The reading of telegram No. 205
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 The line-by-line decryption is in `decryption_tel205.txt` (output of `python decode.py`), with the alignment in
 `align_205.tsv`. The sentences are in `reading_tel205.md` and the English in `translation_tel205.md`. Holes:
 `[958]` is a group without a value; `[?words]` are words of the print that sit on a run of groups whose split is not
@@ -138,6 +140,8 @@ fixed, so they are not read from the groups.
 
 ## 6. Why the alignment is not chance (`python decode.py --controls`)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 Every code group that recurs in groups 0-146 recurs where the printed text repeats the word: 0352 Lansing (6, 84);
 2373 Wilson (18, 78, 96, 112); 7937 mit (25, 31, 38, 83, 133); 9699 wird (10, 35, 44, 80, 145); 0197 von (77, 95,
 118); 7424 bis (36, 92); 2765 er (89, 93); 5810 muß (66, 102); 8693 auf (55, 111); 6356 werden (54, 72); 2012 ist
@@ -165,12 +169,16 @@ cover groups 0-146 without gaps.
 
 ## 7. Part 2 (groups 147-576)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 `decryption_part2.txt` fills in the groups already fixed by No. 205: 69 of 430 (16.0%), from the 82 base groups.
 Nearly all are function words (ich, daß, hat, auf, für, Wilson, Friedens-). No sentence can be built, and no
 plaintext is claimed. Part 2 opens 6497 8511; the same pair recurs at 277-278 (and 96497, 98511 elsewhere), perhaps a
 heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-514).
 
 ## 8. Earlier work
+
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
 
 - The plaintext of No. 205 is in print (Bernstorff 1920; Official German Documents 1923), as above. We credit
   Bernstorff's 1920 print as the source of the crib (role "key or decipherment used").
@@ -186,6 +194,8 @@ heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-5
 
 ## 9. Proposed catalogue corrections (entry 657)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 - folio_note: 577 groups (505 four-figure, 67 five-figure, 4 three-figure, 1 six-figure), not "about 150";
   frame 0786 is sheet 2, not a reversed or offset image.
 - status: groups 0-146 are Bernstorff's telegram No. 205 of 10 Jan 1917 (printed in Bernstorff 1920 pp. 325-326 and
@@ -195,6 +205,8 @@ heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-5
 - Suggested status: read in part (telegram No. 205 aligned; the second text open).
 
 ## 10. Second pass, 2 Nov 2026: the second text, not read
+
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
 
 The aim was to read groups 147-576. They were not read. No plaintext and no sibling ciphertext could be reached.
 
@@ -381,10 +393,10 @@ records of the five telegrams and the Code 75 codebook page, <https://www.ww1cip
 
 ## Transcription doubts
 
-- 9762 / 9782 (groups 152, 217, No. 206) - read: 9782 in `transcription_tel206.txt` (Repository); checked: transcription (Repository 9782), decode (FO meine; 9762 = Brief in No. 209); image not seen, `transcription.txt` keeps 9762
-- 2876 / 2878 (group 202, No. 206) - read: 2878 (Repository); checked: transcription, decode (2878 = Euere Exzellenz in No. 205, the print, and in No. 208; FO von Euerer Exzellenz); image not seen
-- 89861 / 89881 (group 469, No. 209) - read: 89881 (Repository, #1767); checked: transcription, decode (FO aufgehoben); image not seen
-- 5446 / 5448 (group 538, No. 209) - read: 5448 (Repository, #1767); checked: transcription, decode (FO Kosten); image not seen
+- 9782 (groups 152, 217, No. 206, frame 0785) - read: 9782 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (FO meine), transcription (Repository 9782)
+- 2878 (group 202, No. 206, frame 0785) - read: 2878 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (2878 = Euere Exzellenz in No. 205, the print, and in No. 208; FO von Euerer Exzellenz), transcription (Repository 2878)
+- 89881 (group 469, No. 209, frame 0786) - read: 89881 in both transcriptions; checked: image (third and fourth figures both 8, compared with the 6s and 8s on the same page), decode (FO aufgehoben), transcription (Repository 89881, #1767)
+- 5448 (group 538, No. 209, frame 0786) - read: 5448 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (FO Kosten), transcription (Repository 5448, #1767)
 - pencil 6064 5756 at 429-430 - read: an insertion between 5965 and 4003 (Repository note; FO "Nr. 3. 1."); checked: transcription, decode; image not seen. The typed groups are kept in the transcription; 3043 / 3041 at 444: the Repository takes 3041
 - 28648 / 26648 (group 447), 4066 (group 464), 84781 (group 479), 54147 (group 169), 7599 (group 180), 0280 (group 19), 0089 (group 126), 8096 (group 136) and 108609 (group 377) - read: as typed; figures marked doubtful here or in the Repository; image not seen
 ## Remaining gaps
@@ -392,7 +404,7 @@ records of the five telegrams and the Code 75 codebook page, <https://www.ww1cip
 - No. 207, groups 277-338: 30 of 62 groups without a value - blocker: workable; more Code 75 text (Mendelsohn's messages, the Repository's other Code 75 records) or the Foreign Office file copy of No. 207 (PA AA)
 - No. 208, groups 339-424: 23 of 86 groups without a value - blocker: workable; Peking's Code 27 version (NARA RG 65 M1085 roll 284, frames 0803-0804, on ww1ciphers.com) as a parallel, and the proposals of #1767 (3003 4358 kundgeben; 85322 against gedrängt)
 - No. 205: 4349 (no value; perhaps a null), groups 125-128 and 131 (6436 0089 5051 5052, 7325), and 4003 where the print has erst - blocker: workable; more Code 75 text
-- The five figures at 152, 202, 217, 469 and 538 and the pencil insertion at 429-430 - blocker: workable; check on the NARA scans of frames 0785-0786
+- The pencil insertion at 429-430 - blocker: workable; check on the NARA scan of frame 0786 (the five figures at 152, 202, 217, 469 and 538 were checked on the scans on 12 Dec 2026: all typed with an 8)
 ## Escalation
 
 - [x] print (10 Dec 2026, issue #1767): the WWI Cipher Repository (Lasry) gives Nos. 205-209 with the FO decipherments of Nos. 206 and 209; transcription and key compared (section 11)

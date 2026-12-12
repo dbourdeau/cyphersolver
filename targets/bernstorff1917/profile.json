@@ -461,14 +461,19 @@
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "first_break": false,
-  "method_basis": "82 code groups recovered by aligning groups 0-146 with the German text of telegram No. 205 that Bernstorff printed in 1920; no codebook was used.",
+  "method_basis": "Code 75 codebook reconstructed by George Lasry (ww1ciphers.com, code page hat-75), applied mechanically by decode_code75.py with key_code75.tsv. No. 205: plaintext from Bernstorff's 1920 print (the October 2026 work here recovered 82 code groups by aligning groups 0-146 with that print). Nos. 206 and 209: the readings follow the German Foreign Office decipherments (PAAA RZ 201/2178 and RZ 201/18558). Nos. 207 and 208: no contemporary decipherment is known; read in part with George Lasry's codebook.",
+  "parts": [
+   {"label": "No. 205 (tel205)", "method": "key recovered based on plaintext from external sources", "extent": "partial", "basis": "Bernstorff's 1920 print"},
+   {"label": "Nos. 206 and 209 (tel206, tel209)", "method": "read from existing decipherment", "extent": "complete", "basis": "German Foreign Office decipherments, PAAA RZ 201/2178 and RZ 201/18558"},
+   {"label": "Nos. 207 and 208 (tel207, tel208)", "method": "key recovered based on plaintext from external sources", "extent": "partial", "basis": "George Lasry's reconstruction of Code 75"}
+  ],
   "contribution": [
    "transcription",
    "key recovered",
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.873,
+  "fraction_read": 0.896,
   "fraction_read_method": "measured",
   "fraction_read_source": "decode_code75.py with key_code75.tsv: 517 of 577 groups have a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152); word-level holes per document in outcome.texts (read_share).",
   "codes_open": {
