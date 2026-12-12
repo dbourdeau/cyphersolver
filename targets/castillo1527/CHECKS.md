@@ -332,3 +332,62 @@ From this directory run `python office_scan.py` (30,440 forms) and
 `python office_scan.py --corpus "$sample/corrected.txt"` (9,016 forms)
 after [regional preparation](regional_trial.md#reproduce). Output pairs
 give the normalized form and the one-based index of the deleted letter.
+
+## 12 December 2026 · Finding the towns without their boundaries
+
+Can the [independent verso labels](verso_collation/reader.tsv) locate
+the two names that supply the final *a* used in the capacity test?
+Withhold **417–539** from training. The other 27 accepted verso word
+occurrences give 44 reader labels with unanimous values. Unseen and
+conflicting labels start unassigned. No recto labels or editorial sign
+equivalences enter this test.
+
+[Castillo's letter of 20 May, printed first page](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1)
+has *que se llaman Leon e Granada* below the marginal note. Take just
+*que se llaman* as a clue. Search every start on the verso for this
+phrase followed by two distinct names in either order with *e* or
+*y* between them. A repeated label must keep the same letter throughout
+a trial. The normalization folds y into i. There is no supplied start,
+end or name length. The prefix fits only at 476. Extend each candidate
+with successively longer prefixes of *e sabiendo* from the current draft.
+
+| Name pool | No extension | e | es | esa | esab | esabiendo |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 10,703 index forms | 8 | 2 | 2 | 2 | 2 | 2 |
+| 13,354 forms including headword components | 110 | 22 | 4 | 4 | 2 | 2 |
+
+Counts include both conjunctions. The last two fits in each row are
+**León e Granada** and **León y Granada**, ending at 498. The reader's
+`knot` at 491 occurs only once. The other letter supports *e*.
+At 499 the sign is `ff`, independently read as *e*. The smaller pool
+also allows *grana*, *irana* and *urana* before the extension. Each
+ends at 496 where the next sign, `cross8`, expects *d*. The wider pool
+admits one-letter components *l* and *o* as a pair through *esa*.
+The fourth letter excludes that split.
+
+- Removing the value of `3` from training preserves the counts in both
+  rows. Both readings still end the list in *a* at 498, where the
+  reader copied `3`. This supports the [capacity witness](#one-witness-for-the-capacity-gap)
+  without importing a value for that digit. It does not choose the tonnage.
+- The first *l* of *llaman* and the initial of *León* share `doubleO`
+  at 481 and 487. Reset all assignments learned from the prefix before
+  testing names and 25 or 35 first names survive the full suffix.
+- Remove one training word at a time. Only dropping *recaudo* changes
+  the final fits in the smaller pool. Its final *o* at 573 is the only
+  retained training example of `wedge` at 489. Without it, 30 first
+  names survive, or 47 in the larger pool. In the larger pool removing
+  *muerte* at 584 also adds *lloco* and *lloro* paired with *canada*.
+  Its *r* supplies `tcomb` at 493. These are normalized strings only.
+
+This checks the published reading under stated clues. The reader
+labeled the image independently, but the training words and suffix
+come from the existing decipherment. No word changes status.
+
+Use the [pinned index and five TEI volumes](NOTES.md#the-seven-place-names-against-alcedos-gazetteer-11-december-2026)
+from the download commands immediately before the hardship section.
+Run in this directory with the same `sample` folder.
+
+~~~sh
+python naming_scan.py "$sample/entry-meta.csv"
+python naming_scan.py "$sample/entry-meta.csv" --volumes "$sample"/vol[1-5].xml
+~~~
