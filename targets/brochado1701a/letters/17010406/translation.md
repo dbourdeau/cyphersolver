@@ -1,0 +1,1 @@
+A courier arrived Saturday night with a proposed alliance, which was immediately signed. I do not know how it will be received at your court and in Europe; you will have much to hear, and we shall have the vindictive [139] against us. […] What troubles me most is how little means and preparation there is in our country for defending ourselves against large fleets and many bombs.

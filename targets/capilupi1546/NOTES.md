@@ -197,6 +197,8 @@ checked the work.
 folder's key) and are read in part (90.5% strict). 46r-46v are a held-out decode, with the limits above. In his comment of 10 Dec 2026 (20:36 UTC, issue #1650) he asked for a claim while he looks for a blind second transcription of 44r-46v; it is recorded in `catalogue.json` (round 35, `_check_catalogue.py --claim 2188`, Jason Alan Merchant, until 24 Dec 2026). He also confirms the 191/211 (90.5%) count. The target as a whole stays in progress, and no page
 is made.
 
+**Blind second transcription (issue #1650, 10 Dec 2026, 23:01 UTC; round 36).** Jason Alan Merchant filed a second digit transcription of 44r-46v, read by Claude Opus 5.5 from the Estense IIIF images. He reports that it was written in full before Pass 1, Pass 2, the decode or KEY-1555 were opened; that is self-reported and has no timestamp. Pass 1 and 2 were Gemini's, so this is a second reader of another model, not a human palaeographer. Files: gist jasonm-ai/f581cd84dc5c80c235cd1f280b3b1dda, rev a86433c, copied unchanged to `merchant_2188/blind2/`. Checked here: the three blind files give the same 1,393 digits (44r 279, 44v 766, 46r 199, 46v 149). Line-by-line difflib gives 1382 cells in agreement with Pass 1 and 1378 with Pass 2, out of 1394 (the sum of the longer line lengths; 44v_04 has one more digit in Pass 1/2). On the held-out pages 46r agrees 199/199 and 46v 148/149; the one difference is 46v_01 (blind 3? against 7?), doubtful in both readings. The frozen `measure_1555.py` on the blind 46r+46v gives M = 0.808 (controls max 0.152), PASS; that cell explains the difference from 0.821. All 44r-46v gives M = 0.768. His second look at the 15 cells that differ from Pass 2 was not blind and was not checked here (image host refused): 3 slips in the blind copy, 4 Pass-2 errors, 8 unsettled (`blind2/REPORT.md`). Three of the four post-decode Pass-2 changes (44v_07, 44v_14, 44v_15) are not supported by the image, and the fourth (44r_07) is unsettled, which backs counting them as holes. The strict count is unchanged: 191 of 211 cipher words sure (90.5%), read in part.
+
 **His other two notes**, kept in `merchant_2188/`:
 - **System X (03r, 09r), keyless attack, negative.** He tested 698 layouts of 1-2 digit codes against controls, and
   none reaches the level of a right layout. He read 27 glosses from the image (one reader), and no layout fits them.
@@ -215,14 +217,11 @@ is made.
 - **Date (1545 or 1546).** Blocker: needs-physical-access. The docket year conflicts with the content.
 - **Carta mapping of the image labels.** Blocker: needs-physical-access.
 - **A human reader of transcription and reading.** Blocker: not-attempted.
-- **Catalogue 2188 (cc. 44-47), read in part, 191 of 211 cipher words sure (90.5%, Pass-1 digits; issue #1650).** The
-  digits and the clear text are a single machine transcription (Gemini), and the four post-decode corrections are not
-  blind. Blocker: workable. Make a blind second reading of 44r-46v on the Estense images. The host is refused only by
-  this session's proxy. Settle the 14 restored words and ‹cotzichi› (44v). Check Chiesi for prior art.
+- **Catalogue 2188 (cc. 44-47), read in part, 191 of 211 cipher words sure (90.5%, Pass-1 digits; issue #1650).** The blind second reading of the digits on 44r-46v is done (Claude Opus 5.5, 10 Dec 2026, `merchant_2188/blind2/`): 98.9-99.1% agreement, with the held-out 46r-46v confirmed (347 of 348 digits). Open: the 8 cells his second look left unsettled (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01), the 14 restored words and ‹cotzichi› (44v), a second reading of the clear text, and a human check. Blocker: workable. The Estense images are online; the host is refused only by this session's proxy. Check Chiesi for prior art.
 
 ## Escalation
 
-- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here).
+- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here). Blind second transcription of 44r-46v (issue #1650, 10 Dec 2026): 46r 199/199, 46v 148/149, M on the blind 46r+46v 0.808, PASS.
 - [x] clear-pages: the second-hand glosses of 03r and 09r recorded (partial, not alignable). No clear text or gloss on the Y folios.
 - [ ] known-keys: no table of Ippolito or Camillo for this system is known. The 1556 and 1560 tables mentioned in capilupi1545 were not tried.
 - [ ] print: no printed edition checked. Nothing found in the repository, the issues or catalogue 1555.
@@ -236,7 +235,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 - **Claude Opus 5.5:** transcription and arbitration, protocol, failed key attempts, gate, measure, count and reading.
 - **Claude Fable 5.2 (API):** the key proposal.
 - **WAINUT (LcCompany, capilupi1545):** the transcriptions of Camillo Capilupi's c. 48 and c. 49r, which were part of the build set, and the Estense manifest of cc. 80a-80h.
-- **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
+- **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control, the blind second transcription of 44r-46v (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
 - **Daniel Bourdeau:** catalogue 1555.
 - **The Biblioteca Estense Universitaria** holds the originals.
 
@@ -256,6 +255,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 | `dudout/KEY-1555.json` | the frozen key (SHA-256 76ab7684...955e), PR #521 |
 | `dudout/lexicon_1555.txt` | the word list of the measure (SHA-256 328049d3...d533), PR #521 |
 | `merchant_2188/` | catalogue 2188 (issue #1650, Jason Alan Merchant): his notes, two transcription passes, decodes, reading, measures, Gemini's clear text, decoder, addenda; our measure inputs and English translation |
+| `merchant_2188/blind2/` | catalogue 2188: Jason Alan Merchant's blind second digit transcription of 44r-46v (Claude Opus 5.5, issue #1650, 10 Dec 2026), its comparisons with Pass 1 and 2, his report and the IIIF image ids |
 | `dudout/HASHES-1555.md` | hashes and the re-run command, PR #521 |
 | `profile.json` | the target profile |
 

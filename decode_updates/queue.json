@@ -1,6 +1,37 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "cobe1644": {
+   "writeup": "https://cyphersolver.com/cobe1644.html",
+   "cite": "Craig Vander Galien, edition of the ciphered Pronota, Hesse-Darmstadt 1644: v1.0.0 (transcription, letter key from the ciphertext alone, partial reading; Zenodo 10.5281/zenodo.25074616) and v1.1.0 (the contemporary clear copy in HStAD E 8 A Nr. 212/2 transcribed and collated with every cipher slot), GitHub CraigVG/cobe-1644-pronota-cipher, all versions Zenodo 10.5281/zenodo.25074615, CC BY 4.0; checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 115/5, images 12 (right leaf) and 13 (both leaves) (Arcinsys archivalDescriptionId 2973724; https://digitalisate-he.arcinsys.de/hstad/d_4/115--5/hstad_d_4_nr_115--5_012.jpg and _013.jpg)",
+     "what": "Unsigned 'Pronota' (memorandum) of 1644 for the envoy of Landgrave Johann of Hesse-Braubach, in the file on Rat Johann Christoph Cobe's mission to Friedrich, archbishop-elect of Bremen and bishop of Verden (not Friedrich III of Holstein-Gottorp, as the archive title has it: credential of 26 June 1644, image 11). German, 63 lines, 1,715 signs of 55 classes (figures, letter shapes, drawn marks; homophones, 19 null signs, dotted variants) and 73 code slots of 19 types (numbers 43-105 and capitals), with a few clear words. Johann asks his brother Georg II of Hesse-Darmstadt for a mustering place; Georg's conditions on France, the King of Denmark and the Hessian opposing party. Letter key recovered from the ciphertext alone by Craig Vander Galien (10 Dec 2026; 223 of 231 words in letter signs); he then found the contemporary clear copy (fair copy, images 3, 4, 9, and corrected draft, images 5-8) in HStAD E 8 A Nr. 212/2, which gives the code words and confirms 217 of those 223 words: 300 of 304 cipher words and code signs give sense; open only the code ß (3 places, no word) and one variant word (gewe(s)en against the clear copies' gestanden). Georg's conditions: France must stay out and the Lower Hessians must permit the recruiting in the Lower County of Katzenelnbogen. The same alphabet as the glossed letters of D 4 113/9 fol. 2 and 5. No DECODE record found. Suggested as a new record, proposed status Decrypted, with the clear copy E 8 A Nr. 212/2 cited as the plaintext.",
+     "transcription": [
+      "targets/cobe1644/transcription.txt"
+     ],
+     "reading": "targets/cobe1644/reading_resolved_de.md",
+     "key": {
+      "file": "targets/cobe1644/key.tsv",
+      "lang": "de",
+      "how": "letter key recovered from the cipher by simulated annealing with a German letter model (contributor), checked against the 1643 interlinear decipherment of D 4 113/9; code values from the clear copy, E 8 A Nr. 212/2 (codes.tsv, witnesses/collation.tsv)"
+     },
+     "consent": "CraigVG agreed to DECODE use, same credit and CC BY licence (issue #1792, 11 Dec 2026); hold removed",
+     "sent": false
+    },
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 113/9, fol. 2 and fol. 5 (images 2 and 3; https://digitalisate-he.arcinsys.de/hstad/d_4/113--9/hstad_d_4_nr_113--9_002.jpg and _003.jpg)",
+     "what": "Two letters of November 1643 in the file of Johann of Hesse-Braubach (1642-43), with ciphered words in the alphabet of D 4 115/5 and a contemporary interlinear decipherment; a note on fol. 5 names the alphabet, as read by the contributor, 'obristl. Willichs Alphabeth'. 250 signs aligned with the glosses by Craig Vander Galien (gloss_113_9.tsv). Already noted in the project's catalogue 568. Suggested as a new record, proposed status Decrypted (contemporary), linked to D 4 115/5.",
+     "transcription": [
+      "targets/cobe1644/gloss_113_9.tsv"
+     ],
+     "consent": "CraigVG agreed to DECODE use, same credit and CC BY licence (issue #1792, 11 Dec 2026); hold removed",
+     "sent": false
+    }
+   ]
+  },
   "morosini1588": {
    "writeup": "https://cyphersolver.com/morosini1588.html",
    "key": {
@@ -6955,7 +6986,7 @@
     "R10198": {
      "decode_status": "Partially decrypted",
      "proposed": "Decrypted",
-     "note": "Read with Tomokiyo's table (Cryptiana 11B, from Alexandre Pillon's alignment): 456 of 471 groups (96.8%) attested, 12 group types not in the table. The figure lines must be concatenated; the clear text is written out of sync with them and the last 22 figure lines carry the decipherment with no French above (printed in L'Intermediaire des curieux 50, 1904). Pointed out by yuanyi-350 in issue #28 of dbourdeau/cyphersolver. Reading attached.",
+     "note": "Read with Tomokiyo's table (Cryptiana 11B, from Alexandre Pillon's alignment): 457 of 471 groups (97.0%) attested, 11 group types not in the table. The figure lines must be concatenated; the clear text is written out of sync with them and the last 22 figure lines carry the decipherment with no French above (printed in L'Intermediaire des chercheurs et curieux 50, 1904, col. 835-836). Pointed out by yuanyi-350 in issue #28 of dbourdeau/cyphersolver. The transcription was collated with the 1904 print by mikaelhammarlind-spec (issue #1840, 11 Dec 2026): two groups corrected (189 -> 489, 1 -> 4). Reading and transcription attached.",
      "reading": "decode_updates/decryptions/R10198.txt",
      "sent": false,
      "transcription": [
@@ -17251,6 +17282,70 @@
     }
    }
   },
+  "tocht1676": {
+   "skip": "Not on DECODE: the catalogue vetting of entry 4424 (6 Dec 2026) and the contributor's search found no DECODE record for Van der Tocht, Fagel or NL-HaNA 3.01.18 inv. 270; nothing to correct there. The letter, its gloss of the time and the reading are in targets/tocht1676/ if a record is ever made."
+  },
+  "colbert1650": {
+   "skip": "Not on DECODE: the search of the full DECODE record list on 24 Oct 2026 found no Clairambault 460 record (clair460* NOTES), and neither relation (pp. 95-101, 133-141) has one; nothing to correct there. Transcriptions, key and readings are in targets/colbert1650/cvg/ if a record is ever made."
+  },
+  "kurtz1623": {
+   "skip": "Not a DECODE record: the letters (HHStA Türkei I Kt. 109 Kv. 1 and Kv. 2, regests 59078 and 59133) are not on DECODE, so there is no record to correct."
+  },
+  "briggs1905": {
+   "skip": "Not a DECODE record: the card is on HCPortal only (cryptogram 1092, Tobias Schrödel collection); no DECODE record to correct. The HCPortal record (listed as not solved) should be told of the reading instead."
+  },
+  "obregon1923": {
+   "skip": "Not a DECODE record: the telegram (FAPECFT inv. 786 (5), UNM item 6699) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "portales1836": {
+   "skip": "Not a DECODE record: the letter (Navy archive item 23653) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
+  },
+  "ito1894": {
+   "skip": "No DECODE record is known for the two telegrams (NDL Itō Hirobumi Papers 344-5 and 344-7, catalogue 4651 and 4637): neither the catalogue entries nor NOTES cite one, and DECODE was not searched again in the write-up pass, so there is nothing to correct on record."
+  },
+  "ticha1903": {
+   "skip": "Not a DECODE record: the card is on HCPortal only (record 1564, pc_hcp_245); no DECODE record to correct. The HCPortal entry (marked Not solved) should be told of the reading instead; the contributed transcription and reading stay held until Craig Vander Galien agrees to send them."
+  },
+  "turel7269": {
+   "skip": "Not a DECODE record: the card was published in Cartafana Canard no. 36 (Feb 2007) and is not on DECODE; no record to correct."
+  },
+  "bethlen1667": {
+   "skip": "No DECODE record located: the letter (MNL OL P 659, 29. csomo, no. 740; Jankovics I, no. 70) is catalogue 2238, and the catalogue vetting of 5 Nov 2026 (local DECODE harvest) found no record, so there is nothing to correct or add."
+  },
+  "bourdeaux1806": {
+   "skip": "No DECODE record located: the dispatches (Nationaal Archief 2.01.08 inv. 260, part of lead 7049) were reported by Brice Dudout from the archive's own inventory; DECODE was not searched for this write-up, and the lead and notes name no record, so no edit is queued."
+  },
+  "landmann1913": {
+   "writeup": "https://cyphersolver.com/landmann1913.html",
+   "key": {
+    "file": "targets/landmann1913/key.tsv",
+    "lang": "DE",
+    "how": "digits 0-9 for one to three consonants each (vowels and j in clear), recovered from the card's repeated groups and German vocabulary"
+   },
+   "cite": "Craig Vander Galien with AI tools (11 Dec 2026), checked in the review round of 11 Dec 2026. A parallel complete reading by Eugen Antal with OpenAI GPT is entry 2057 in the HCPortal AI Decipherment Register (10 Dec 2026, https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf), found after this reading and not used; the two differ at Sonntag. Schrödel, Cryptographic postcards (HistoCrypt 2021), is a survey that does not mention this card.",
+   "fields": {
+    "plaintext_lang": "German",
+    "cipher_types": "polyphonic digit substitution, vowels in clear",
+    "date": "13 Jun 1913",
+    "place": "local delivery (post office …AU, probably Glauchau)",
+    "receiver": "Else Landmann",
+    "sender": "unknown (signs \"Fliege\")"
+   },
+   "records": {
+    "R3136": {
+     "decode_status": "TODO: fetch the current status",
+     "proposed": "Decrypted",
+     "note": "Postcard to Else Landmann, 13 June 1913 (König-Georg-Stift): key recovered from the ciphertext alone, 99 of 100 cipher words; one literal misfit (Sonntach) and one conjectural expansion (s. g. w.). The contributed transcription is held back until Craig Vander Galien agrees. A parallel reading by Eugen Antal (HCPortal AI register 2057) exists; the two differ at Sonntag.",
+     "reading": [
+      {
+       "file": "decode_updates/decryptions/R3136.txt"
+      }
+     ],
+     "sent": false
+    }
+   },
+   "hold": "The contributor's transcription (transcription.tsv) is not attached to the queue entry: hold until Craig Vander Galien agrees."
+  },
   "map1443": {
    "skip": "Not on DECODE: catalogue 2374 vetting (6 Nov 2026) and the 9 Dec 2026 work found no DECODE record for MAP CXXXVII 40 or its sibling MAP V 513, so there is no record to correct; both letters are unread."
   }
@@ -17263,6 +17358,86 @@
  },
  "eraso1552": {
   "writeup": "https://cyphersolver.com/eraso1552.html",
-  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there."
+  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there.",
+  "mauborgne1919": {
+   "key": {
+    "none": "no key tape or depth located: a single 5-unit AT&T/Vernam printing-telegraph stream (867 symbols); see targets/mauborgne1919/NOTES.md"
+   },
+   "cite": "NSA William F. Friedman Collection of Official Papers, FOLDER 545, REF ID A4148928 (2 pp.) and the companion letter A4148927; G. S. Vernam, U.S. Patent 1,310,719; S. M. Bellovin, CUCS-005-11. Transcription by impossiblebearclaw (PR #1844, 11 Dec 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "NSA, William F. Friedman Collection of Official Papers, FOLDER 545, REF ID A4148928, pp. 1-2 (41783269082231.pdf)",
+     "what": "Lt. Col. Joseph O. Mauborgne (Office of the Chief Signal Officer) to Col. George Fabyan (Riverbank Laboratories), 29 March 1919: covering letter (p. 1, clear, English) and a corrected challenge ciphertext of the Signal Corps / AT&T printing-telegraph cipher (p. 2: 20 lines of 5-character teleprinter groups, 867 symbols of the 32-symbol 5-unit Baudot alphabet, 173 groups plus closing DE), captioned 'This message furnished Colonel Fabyan for solution, 29th, March 1919'. Not read: one message with no depth under a key tape; no key tape, worksheet or plaintext found in FOLDER 545/546 (A4148929 concerns AT&T's separate June 1918 Message No. 3). Catalogue 4165 of dbourdeau/cyphersolver. No DECODE record found. Suggested as a new record, status Non-decrypted, cipher type Vernam (5-unit Baudot, additive key tape), language English, with the transcription attached.",
+     "transcription": [
+      "targets/mauborgne1919/transcription.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "sophie1644": {
+   "key": {
+    "none": "no key sheet found in HStAD D 4 245/1, 141/2 or 239/1; the 1644 Hesse-Darmstadt key of cobe1644 does not fit the letter cipher"
+   },
+   "cite": "Transcription, sign inventory and key search by impossiblebearclaw (PR #1846, 11 Dec 2026), targets/sophie1644.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Darmstadt, Hessisches Staatsarchiv (HStAD), D 4 Nr. 245/1, microfilm spreads 015-027 (https://digitalisate-he.arcinsys.de/hstad/d_4/245--1/hstad_d_4_nr_245--1_015.jpg to _027.jpg; Arcinsys archivalDescriptionId 2406030)",
+     "what": "Landgravine Sophie Eleonore of Hesse-Darmstadt to her son Ludwig VI (at Gottorp), five German letters of 1649 (22 Jan, 7 Feb, 20 Feb, 22 Feb, 30 Jul) in a file of 220 letters of 1644-1670, with persons replaced by graphic signs (105 occurrences, 16 types) and 36 words in an inline letter cipher (about 145 letters). Not read; no key or decipherment found (D 4 141/2 and 239/1 searched). Catalogue 2028 of dbourdeau/cyphersolver. No DECODE record found. Suggested as a new record, status Non-decrypted, cipher types nomenclator (person signs) and substitution (letter cipher), language German, with the transcription attached.",
+     "transcription": [
+      "targets/sophie1644/transcription.txt",
+      "targets/sophie1644/cipher_tokens.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "seure1559": {
+   "key": {
+    "none": "no key read for no. 5: same system as seure1558 (BnF fr. 3151, Robinson's key), but the 19th-century copyist redrew the signs; working table only (targets/seure1559/key_table_working.tsv), not validated"
+   },
+   "cite": "Work of Brice Dudout with AI agents (PR #1782, lead 7045, issue #1519); E. Falgairolle, Jean Nicot ... sa correspondance diplomatique (1897), which edits the St Petersburg manuscript but not these two letters.",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423), images 41 and 47-55: a 19th-century copy of ms. 110 of the autograph collection of the Imperial Library, St Petersburg (very probably the former Dupuy 475), 'Dépêches originales du chevalier de Seure et du Sr de Nicot, ambassadeur de France en Portugal' (1559-1561)",
+     "what": "Michel de Seure, French ambassador in Lisbon, to Henri II, early 1559 (undated in the copy; after the December 1558 letters of BnF fr. 3151), French. No. 4 (image 41): a cipher block of 262 signs followed in the copy by its clear text (already deciphered). No. 5 (images 47-55, 'N° 5', margin 'F. 12a' to 'F. 14a'): nine pages of cipher, 4,269 signs, then clear (images 56-59), signed 'Le Chevalier de Seure', address 'Au Roy'; not read, no decipherment in the copy or in print. Same nomenclator family as BnF fr. 3151 (seure1558). No DECODE record found. Suggested as a new record, status Partially decrypted (no. 4 only), language French, with the transcriptions attached.",
+     "transcription": [
+      "targets/seure1559/transcription_f041_f047-f052.tsv",
+      "targets/seure1559/transcription_f053-f055_heldout.tsv"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "egmond": {
+   "writeup": "https://cyphersolver.com/egmond.html",
+   "key": {
+    "file": "targets/egmond/audited_key.json",
+    "lang": "fr",
+    "how": "simple substitution with nulls, recovered here from the ciphertext alone (independent re-solution); the same key was recovered by George Lasry in 2023 (Cryptiana GL.htm s.2) and the letter was first deciphered in print in 1899 (Busken Huet and Van Veen)"
+   },
+   "cite": "G. Busken Huet and J. S. van Veen, Verslag van onderzoekingen naar archivalia te Parijs (The Hague 1899), p. 16 no. 81 (decipherment of fr. 3015 f. 16), pp. 16-19 no. 82 (fr. 4050 f. 49), appendix pp. 132-133 (the cipher); G. Lasry, key on Cryptiana GL.htm s.2 (2023); collation and address comparison by minimumnz (issue #1849, PR #1850, 11 Dec 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "BnF, français 3015, no. 8, fol. 16",
+     "what": "Charles of Egmond, duke of Guelders, Arnhem, 18 July [1528], to Anne de Montmorency, grand master of France: letter body (16 lines and two insertions) and ciphered address ('A mon bon cousin / Monsieur le grant maistre / de France'), French, simple substitution with nulls. Deciphered in print by Busken Huet and Van Veen (1899, no. 81, p. 16); key also on Cryptiana (Lasry 2023). No DECODE record found. Suggested as a new record, status Decrypted, with the transcription and reading attached.",
+     "transcription": [
+      "targets/egmond/body_complete_tokens.txt",
+      "targets/egmond/address_complete_tokens.txt"
+     ],
+     "reading": "targets/egmond/texts/letter-body_reading.md",
+     "sent": false
+    },
+    {
+     "shelfmark": "BnF, français 4050, fol. 49",
+     "what": "Charles of Egmond to 'le Commandeur de Sainct Jehan de Lateran, nostre ambassadeur' (probably Guillaume Quignon), 14 September [1528], French; in the same cipher signs as fr. 3015 f. 16 according to the 1899 editors, who print its decipherment (Busken Huet and Van Veen 1899, no. 82, pp. 16-19). Not seen here: an image of the manuscript is still needed to check the match. Same-key sibling of fr. 3015 f. 16. No DECODE record found. Suggested as a new record, status Decrypted (printed decipherment).",
+     "sent": false
+    }
+   ]
+  }
  }
 }
