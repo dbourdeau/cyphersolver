@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "motono1874",
+ "title": "Motono (London) to Ōkuma, Telegram No. 170, 6 Nov 1874: a warship offered for £110,000 (1874 grid read with the digits swapped; read in part)",
+ "documents": [
+  {
+   "id": "waseda-i14_a4582",
+   "read": "read in part",
+   "shelfmark": "Waseda University Library, Ōkuma Shigenobu Papers (大隈文書) i14_a4582 (repository record 34552, handle 2065/27375), image 1",
+   "date": "6 November 1874 (London, 1.38 pm); given in at Nagasaki 7 November 1874",
+   "year": 1874,
+   "country": "Japan",
+   "route": "London -> Tokyo",
+   "places": {
+    "from": "London",
+    "to": "Tokyo (Yedo)"
+   },
+   "language": "Japanese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Red kana by a clerk of 1874 over every group: the grid read column digit first, which gives no sense; no decode of this telegram is filed with it."
+   },
+   "length": {
+    "tokens": 83,
+    "distinct": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/settled.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Waseda University repository PDF (open)",
+    "image_quality": "good",
+    "notes": "Figures: reader A (main agent) and blind reader B (AI helper) agree on 83 of 83 groups. Red kana read blind by B: 68 equal the column-first grid value, 10 fit once the shape is explained, 2 blotted, 3 differ (transcription/settled.tsv). Both readers Claude Opus 5.5, 11 Dec 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "1874 Foreign Ministry 9 x 9 kana grid (電信秘號九九格), two-digit groups; the sender wrote the row digit first in 60 of the 68 groups whose digits differ (8 column first; 15 read the same either way); a voiced sign missing from the grid takes 00 (5500 = ジ); column 9 holds word signs",
+  "symbol_kind": "digits",
+  "distinct_symbols": 39,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The clerk's red kana of 1874 (column digit first) do not read; Daniel Bourdeau's sessions of 16 Nov and 5 Dec 2026 (DB leads 2879, 2881) matched them to the grid and left the stream unread; no other reading found (DECODE, Tomokiyo, Lasry, web, 5 Dec 2026). Waseda's printed 大隈重信関係文書 not opened."
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling chose the lane; the work was done by AI agents for him. No person has checked the transcription or the reading.",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11",
+  "tools": [
+   "scripts/decode.py",
+   "test/v1/scripts/layer_test.py (frozen family search with trigram scoring, plants and shuffled nulls)",
+   "test/rerun_v1.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "PDFs of i14_a4582, the grid i14_a0133 and related items from the Waseda University repository.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Figures by two readers (83/83 agree); red kana by a blind reader; settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "The clerk's red kana = the 1874 grid read column digit first; no sense.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Stamped plan v1 (DigiCert 00:14:24 GMT 12 Dec): 373 keyed variants of the grid x 5 reading orders (1,865 decodes), trigram score and lexicon coverage; plants 20/20. Best = row digit first, S -6.050 against null p99 -6.587 (max -6.387); lexicon coverage 0.141 against a bar of 0.50: missed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 2 (stamped 00:21:36 GMT): row digit first, eight groups column first, two one-sign slips; reading checked by an independent AI reader who reached the same text.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key is the 1874 grid filed in the same papers (i14_a0133), already tied to this telegram by DB lead 2879; what was found here is that the sender wrote the digits in the other order in 60 of the 68 groups whose digits differ. The registered test missed its lexicon bar; the reading is a round-2 result.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.667,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/decode.py: 16 certain of 24 words; 5 probable and 3 holes not counted (21/24 = 0.875 with probable words).",
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "two transcriptions, a registered test (missed its lexicon bar), the swapped digit order, the reading and translation, with AI agents (Claude Opus 5.5)",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "DB lead 2879 (NDL sweep of 15 Nov 2026, vetted 5 Dec 2026): found the telegram; lead 2881 and the 16 Nov 2026 pass matched the clerk's red kana to the 1874 grid"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the 1874 grid (Yanagiwara, i14_a0133) and the clerk's red kana (read in the wrong digit order)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "waseda-i14_a4582",
+    "transcription": "transcription/settled.tsv",
+    "decryption": "reading/DECRYPTION.txt",
+    "reading": "reading/READING.md",
+    "translation": "reading/READING.en.md",
+    "language": "ja",
+    "state": "read in part",
+    "read_share": 0.667,
+    "cipher_words": 24,
+    "holes": 8,
+    "note": "Holes = 3 unread or emended words + 5 probable words (column-first groups or a doubtful spelling), counted as not read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The first five groups (スウゴネン) are not understood.",
+    "blocker": "workable"
+   },
+   {
+    "item": "サンジエサン and ネデン read only with one sign changed.",
+    "blocker": "workable"
+   },
+   {
+    "item": "The ship is not identified.",
+    "blocker": "workable"
+   },
+   {
+    "item": "No held-out test of the swapped digit order: no other London telegram in this key with its figures is known.",
+    "blocker": "workable"
+   },
+   {
+    "item": "Waseda's printed 大隈重信関係文書 not opened.",
+    "blocker": "workable"
+   }
+  ]
+ }
+}
