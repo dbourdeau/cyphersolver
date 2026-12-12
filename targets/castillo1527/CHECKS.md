@@ -89,3 +89,69 @@ Castillo intended **64**. All three words remain conjectural.
 From this directory run `python digit_control.py` for the project lexicon
 (30,440 normalized forms) and `python digit_control.py --corpus "$sample/corrected.txt"`
 for the [regional sample](regional_trial.md#reproduce) (9,016 forms).
+
+## 12 December 2026 · Can the verso alone locate the amount and date?
+
+**Only 520 pesos de oro fits at any starting position in the recto** among
+the 900 amount strings tested. This holds even before applying the sign
+corrections. The same restriction on evidence leaves the month open.
+
+Run `python targets/castillo1527/paired_witness.py` from the repository
+root. Compare the [image-only verso labels](verso_collation/reader.tsv)
+with each of the original and revised editorial streams separately.
+Remove the reader's separators and strip the editorial uncertainty
+prefix as in replay.py. Require matching line counts and lengths.
+Pair the signs by position. Keep an editorial label only if it maps to
+one unqualified reader label and that reader label maps back to just
+that editorial label across the entire verso. Then require a single
+letter from at least two distinct normalized *read* words on the verso.
+For example, two instances of *que* alone cannot establish a letter.
+The script prints every surviving pair and its witnesses.
+
+There are no recto words or key.tsv values in this fit. The two
+transcriptions concern the same object, and the accepted verso readings
+were developed using both faces. This is a sensitivity check on the
+existing reading. It is neither a blind test nor an independent account
+of the payment.
+
+| Stream | Sign classes retained | Recto positions filled out of 365 | Positions 205–231 |
+|---|---:|---:|---|
+| Original | 25 | 157 | `?uin??n??seu?i???pesosde??o` |
+| Revised | 29 | 181 | `?uin??n??seu?i?t?pesosde??o` |
+
+Scan every offset, allowing each question mark to match any one letter,
+even if the same unknown sign occurred earlier. The 100–999 spellings
+follow the earlier [three-digit comparison](NOTES.md#all-three-digit-amounts-under-the-internal-sign-test),
+one spelling per amount. Normalization merges v with u and y with i.
+
+| Phrase sought | Original start/amount pairs | Revised start/amount pairs |
+|---|---:|---:|
+| Number alone | 65 | 18 |
+| Number followed by *pesos* | 4 | 1 |
+| Number followed by *pesos de oro* | 1 | 1 |
+
+At 205 the bare numbers 500, 501 and 520 all fit both streams because
+the shorter strings can stop early. Requiring even *pesos* leaves only
+520 there. With the full currency phrase the 530 form fails everywhere
+even allowing any one proposed letter to be dropped. This does not
+exclude different spelling, multiple errors or a different payment in
+the [memorial, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1).
+
+**Remove whole sign classes.** For each candidate at each offset,
+collect the distinct known labels at mismatches. These are precisely
+the classes that must be made unknown to admit that alignment. On the
+revised stream 520 at 205 remains unique after removing any one class.
+On the original stream removing 30 admits 515 at 205 and removing phi
+admits 100 at 70. The distinction is visible at 216 and 220. The 515
+ending *quinze* needs q and z where the revised pairs 30/3o and
+86/flat8+6 give u and t. The second pair draws on *partido* and *muerte*.
+The original stream lacks that second constraint.
+
+**Calendar and capacity.** Searching *en [day] de [month]* with the
+spellings in calendar_check.py over all 365 dates gives 27 start/date
+pairs at five starts in the original stream. In the revision the only
+start is 60. Both masks there begin `?n?in?o`. All nine revised matches
+are the fifth of a month, January through August or October. Neither
+stream determines March by this test. The revised mask at 186–204 is
+`???n?ae????l??ass?r`. Neither the initial q nor the initial t of the
+unit survives the two-word requirement. No word status changes.

@@ -357,3 +357,4 @@ The five listed items are other manuscripts. The PARES check timed out.
 - 2026-12-12 — Compared r.16.10–11 with r.12.4 on the recto plate. The adjacent 24 and 64 support keeping 24 in the transcription.
 - 2026-12-12 — Withheld both personas, the first por and later pueblos. Either face and either list allow only personas for ?ersonas.
 - 2026-12-12 — Tried one-digit neighbors of 24 at 3, 202 and 431. Only 202 gives a regional word. The project list admits alternatives. See CHECKS.md.
+- 2026-12-12 — Paired the independent verso labels with both editorial streams. Required one-to-one agreement and two accepted verso word types per letter assignment. Searched the recto without supplying offsets for dates and 900 amounts. The currency phrase singles out 520 twice. With the revised labels any one class can be removed without changing that result. The calendar test leaves nine months and the capacity unresolved. PARES 121902 timed out.
