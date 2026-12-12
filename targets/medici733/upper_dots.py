@@ -42,6 +42,21 @@ def contrast(page, x, y, k):
     return pixels[-18:].mean() - pixels[:k].mean()
 
 
+def contrast_test(pages):
+    @lru_cache(None)
+    def compare(face, x, y):
+        a, b, c, d, e, f = OPPOSITE[face]
+        u, v = round(a * x + b * y + c), round(d * x + e * y + f)
+        reverse = "r" if face == "v" else "v"
+        values = [
+            contrast(pages[face], x, y, k) - contrast(pages[reverse], u + dx, v + dy, k)
+            for k, dx, dy in product((4, 8, 12), range(-2, 3), range(-2, 3))
+        ]
+        return tuple(round(float(z), 2) for z in (values[37], min(values), max(values)))
+
+    return compare
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scans", type=Path)
@@ -54,17 +69,7 @@ def main():
     rows = list(transcription())
     refs = {r[2]: r for r in rows}
 
-    @lru_cache(None)
-    def compare(face, x, y):
-        a, b, c, d, e, f = OPPOSITE[face]
-        u, v = round(a * x + b * y + c), round(d * x + e * y + f)
-        reverse = "r" if face == "v" else "v"
-        values = [
-            contrast(pages[face], x, y, k) - contrast(pages[reverse], u + dx, v + dy, k)
-            for k, dx, dy in product((4, 8, 12), range(-2, 3), range(-2, 3))
-        ]
-        return tuple(round(float(z), 2) for z in (values[37], min(values), max(values)))
-
+    compare = contrast_test(pages)
     print("extra spot", compare("v", 770, 566))
     print("classified with upper dots", sum(r[7] == "dots_above" for r in rows))
     for cutoff in (96, 106, 116):

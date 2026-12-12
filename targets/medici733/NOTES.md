@@ -1976,3 +1976,93 @@ python -B upper_dots.py "$SCANS" --trial "$d/trial.tsv"
 python -B inspect_signs.py "$SCANS" "$d/dots.png" --context v7.19 v7.23 r12.32 r22.26 r18.12 r11.32
 python -B inspect_signs.py "$SCANS" "$d/controls.png" --context r13.17 r16.11 r23.12 r20.20
 ~~~
+
+### Lower dots at two crowded brackets
+
+On [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+I now favor **r7.33 at v10.25** in a separate trial. Keep **v9.13**
+open. The [earlier review](FOLIO-CHECK.md) identifies the reverse
+loop and upright that make the two junctions uncertain. There are two
+checks, the side bearing the dots and the extent of the upright on
+each side of the bracket.
+
+Use [the upper-dot contrast test](upper_dots.py) with the same sizes,
+cutoffs and shifts. Move the search box down by 42, 48 and 54 pixels
+from the earlier placement and deduplicate identical pairs per sign.
+At cutoff 106 the contrast differences at v10.25 are +24.47 and
++16.83 at (1042,795) and (1040,804), with minima +18.67 and +8.81.
+At v9.13 they are +14.71 and −2.18 at (607,735) and (606,749).
+The second difference ranges from −9.75 to +1.75. It also lies
+just above v10.13. Neither its face nor its line is secure.
+
+Center a 31-column box on the top dot. Require grayscale below
+130 and more than ten levels darker than the aligned reverse.
+Find the three-row bands with most occupied columns starting at
+vertical offsets −34 to −22 and −18 to −10, breaking ties toward
+the lower band. From the last row of the first band up to but
+excluding the second band, find the largest fraction of rows
+with ink in a four-column strip starting at horizontal offsets
+−13 through −4 on the left and +1 through +9 on the right.
+
+| Position | Occupied columns, upper / lower | Left / right fractions |
+| --- | --- | --- |
+| r7.33 | 19 / 20 | .083 / 1 |
+| r4.20, opposite orientation | 16 / 27 | 1 / .111 |
+| v10.25 | 23 / 21 | .500 / 1 |
+| v9.13 | 18 / 18 | 0 / .333 |
+| r8.7 | 17 / 18 | .267 / .867 |
+
+Require positive dot evidence throughout, at least twelve columns
+in both bands, right fraction at least .8 and right minus left
+at least .25. At cutoff 106 this selects four of thirteen existing
+r7.33 positions and no other classified example. Of the open cases
+v10.25 passes in 25 of 25 shifts of the reverse within two pixels,
+r8.7 in 19. At a stricter contrast margin of 20 with no shift
+r8.7 loses the lower arm and right edge by these criteria. The
+trial retains v10.25 alone, which also passes at margins 0 and 20.
+It adds no exact repeated pair, so there is no corroboration from
+a repeated sequence.
+
+These settings followed image inspection. False matches occur at
+the other dot cutoffs. At 96 r11.32 can claim the same two spots
+proposed above r12.32. At 116 the rounded arch v8.30 passes in
+24 shifts. The screen measures occupied pixels, not connected
+pen strokes. Both orientations and the reverse should be reviewed.
+
+### All five image trials together
+
+[joint_shapes.py](joint_shapes.py) checks the five headerless exports
+against the main transcription. There are nine changes, eight new
+assignments and one relabelling, giving **894 of 1,104 positions in
+99 recurring families**. The main file stays at 886 in 98 families.
+No plaintext is assigned.
+
+Using the [same repeat count](combined_trial.py) as the earlier
+four-position trial, the changes add 13 full-sign pairs of length
+two, four of length three and one of length four. They also **lose
+two matches**. Both use the line break at r12.32–r13.1, which in
+the main export matches r7.10–11 and v9.21–22. This is a reason
+to keep the proposed dots at r12.32 provisional.
+
+Ignoring marks adds 30 pairs of length two, 13 of length three
+and three of length four with no losses. Two new four-base matches
+place v7.16–19 alongside r6.24–27 and v2.19–22. The latter two
+have the same full signs. At v7.16–19 only the middle two agree
+in full. Dots above replace a curl at the start and a seven at
+the end. The comparisons overlap and include shorter parts of
+longer matches.
+
+Run here with the hash-checked scans, Python 3.10+, NumPy, OpenCV
+and Pillow. Outputs are local and start from the same main export.
+
+~~~sh
+d=$(mktemp -d)
+export OPENBLAS_NUM_THREADS=1
+for f in crossing_controls family_controls footed_cross upper_dots lower_brackets
+do
+    python -B "$f.py" "$SCANS" --trial "$d/$f.tsv" > "$d/$f.log"
+done
+python -B joint_shapes.py "$d" --output "$d/all.tsv"
+python -B inspect_signs.py "$SCANS" "$d/arms.png" --context v10.25 v9.13 r8.7 r7.33 r4.20 v4.6
+python -B inspect_signs.py "$SCANS" "$d/repeats.png" --context r12.32 r13.1 v9.21 v9.22 r7.10 r7.11
+~~~
