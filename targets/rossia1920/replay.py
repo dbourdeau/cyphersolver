@@ -1,4 +1,4 @@
-"""Replay the five ROSSIA telegrams from Chicherin to Litvinov (Moscow to Copenhagen, 1920).
+"""Replay the twelve ROSSIA telegrams from Chicherin to Litvinov (Moscow to Copenhagen, 1920).
 
 Run from the repository root with NumPy installed:  python3 targets/rossia1920/replay.py
 
@@ -9,9 +9,12 @@ For each telegram the script
      applies the edition edits and checks the edition stream (ciphertext.txt);
   3. decrypts both streams with the frozen key (keys.json), re-encrypts them, and compares decryption.txt;
   4. replays the saved controls on the fitted stream: 2,000 and 200 random keys, the matched plant and the optimised
-     shuffle (saved in controls.json), and the independent sample transcription (blind_groups.txt);
+     shuffle (saved in controls.json), and the independent sample transcription (blind_groups.txt) where there is one;
   5. audits the word alignment of the edition (alignment.tsv, or revised_alignment.tsv) and measures cipher words
-     and holes with the rule in measure(); the counts must equal those in profile.json.
+     and holes with the rule in measure(); the counts must equal those in profile.json. Where the alignment has a
+     latin column (the telegrams added in December 2026), every word counted as read must equal its cells;
+  6. for a telegram kept in two copies (6603), rebuilds and decrypts the second copy (copy_b/) the same way and
+     checks its cells in the alignment; a word counts as read when each letter stands in one of the copies.
 The language model and the frozen Russian corpus come from the stomoniakov1921 target. No solver run or network.
 Other folders (kopp1920, violet1920) import this file and call run() with their own list of telegrams.
 """
@@ -127,12 +130,19 @@ def plant_and_shuffle(ident, ct, order, saved, heldout):
     return dec_col(shuffled, saved['shuffled_solver_order'])
 
 
-def audit_words(path, plaintext, full=False):
-    """Check every unit's offsets against the plaintext; return the units in order with gaps marked."""
+def audit_words(path, plaintext, full=False, second=None):
+    """Check every unit's offsets against the plaintext; return the units in order with gaps marked. With a latin
+    column, a unit counted as read must equal its cells (or, with a second copy, take each letter from one copy)."""
     items, end = [], 0
     for row in rows(path):
         start, stop = int(row['start']), int(row['end'])
         assert start >= end and plaintext[start:stop] == row['raw'], (path, start)
+        if second is not None:
+            assert second[start:stop] == row['raw_b'], (path, start)
+        if 'latin' in row and row['strict'] == '1':
+            cells = list(zip(row['raw'], row['raw_b'])) if second is not None else [(c,) for c in row['raw']]
+            assert len(row['latin']) == len(cells) and all(x in c and x != '?' for x, c in zip(row['latin'], cells)), \
+                (path, start, row['latin'])
         if full:
             assert start == end, (path, start)
         if start > end:
@@ -167,6 +177,16 @@ def measure(items):
     return words, words - read
 
 
+def second_copy(folder, order):
+    """The second copy of a telegram (copy_b/): rebuild its stream from the page files and edits, decrypt and check."""
+    groups = [g for *_, g in page_groups(folder)]
+    edition = apply_edits(groups, folder / 'edits.tsv')
+    assert edition == stream(folder / 'ciphertext.txt')
+    plain = dec_col(edition, order)
+    assert enc(plain, order) == edition and plain == stream(folder / 'decryption.txt')
+    return plain
+
+
 def run(here, docs, extra=None, sub='', others=()):
     """Replay the listed telegrams of a folder (in here/sub/<id>); others are documents of the folder replayed by
     its own code. Returns (words read, cipher words) over the counted texts."""
@@ -197,14 +217,18 @@ def run(here, docs, extra=None, sub='', others=()):
             assert dec_col(fitted, order) == stream(folder / 'fitted_decryption.txt')
         if initial_order != order:
             assert fitted_plain == stream(folder / 'initial_decryption.txt')
-        sample = (folder / 'blind_groups.txt').read_text(encoding='utf-8').split()
-        skip = saved.get('blind_skip', [])
-        b1 = blind(first, sample, saved['blind_start_group'], skip)
-        assert b1 == (saved['blind_groups_exact'], saved['blind_letters_exact'], saved['blind_letters_compared'])
-        b2 = blind(pages, sample, saved['blind_start_group'], skip)
-        if 'collated_blind_groups_exact' in saved or pages != first:
-            assert b2 == (saved['collated_blind_groups_exact'], saved['collated_blind_letters_exact'],
-                          saved['blind_letters_compared']), (ident, b2)
+        if (folder / 'blind_groups.txt').exists():
+            sample = (folder / 'blind_groups.txt').read_text(encoding='utf-8').split()
+            skip = saved.get('blind_skip', [])
+            b1 = blind(first, sample, saved['blind_start_group'], skip)
+            assert b1 == (saved['blind_groups_exact'], saved['blind_letters_exact'], saved['blind_letters_compared'])
+            b2 = blind(pages, sample, saved['blind_start_group'], skip)
+            if 'collated_blind_groups_exact' in saved or pages != first:
+                assert b2 == (saved['collated_blind_groups_exact'], saved['collated_blind_letters_exact'],
+                              saved['blind_letters_compared']), (ident, b2)
+        else:
+            assert 'blind_start_group' not in saved, ident
+            sample, b1, b2 = [], ('-',), ('-',)
         # the first word count, made on the fitted text with the initial key
         if (folder / 'first_alignment.tsv').exists() or 'strict' in saved:
             first_al = folder / ('first_alignment.tsv' if (folder / 'first_alignment.tsv').exists() else 'alignment.tsv')
@@ -228,7 +252,8 @@ def run(here, docs, extra=None, sub='', others=()):
             assert zshuffle == saved['shuffled_z200'] and lp4(plain, log_prob) > lp4(shuffled, log_prob)
         # the edition: word alignment and the read bar
         al = folder / ('revised_alignment.tsv' if (folder / 'revised_alignment.tsv').exists() else 'alignment.tsv')
-        items = audit_words(al, plain, full=saved.get('edition_full', False))
+        second = second_copy(folder / 'copy_b', order) if (folder / 'copy_b').is_dir() else None
+        items = audit_words(al, plain, full=saved.get('edition_full', False), second=second)
         words, holes = measure(items)
         entry = texts[ident]
         assert (entry.get('cipher_words'), entry.get('holes')) == (words, holes), (ident, words, holes)
@@ -238,7 +263,7 @@ def run(here, docs, extra=None, sub='', others=()):
         if extra:
             extra(ident, folder, plain)
         print(f'{ident:>8}  {len(edition):5}  {z2000:5.2f}  {saved["z200"]:5.2f}  {z_edition:12.2f}  {str(zshuffle):>12}  '
-              f'{b1[0]}/{len(sample)} groups  {b2[0]}/{len(sample)} groups  {words - holes}/{words}')
+              f'{b1[0]}/{len(sample) or "-"} groups  {b2[0]}/{len(sample) or "-"} groups  {words - holes}/{words}')
     return total_read, total_words
 
 
@@ -257,11 +282,123 @@ def check_6243(ident, folder, plain):
     print('    6243: the three clauses of the 1920 press release lie in order in the edition')
 
 
+# Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (the seven
+# added in December 2026): each cell of the edition is a unit and the decryption is the key's output; the reading is
+# the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
+# cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
+# declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.
+DIVIDED = False
+SOURCES = {'key': 'keys.json', 'transcription': '<telegram>/ciphertext.txt (and copy_b/ciphertext.txt)',
+           'reading': '<telegram>/alignment.tsv, latin column'}
+
+
+def _latin_folders():
+    out = []
+    for ident in TELEGRAMS:
+        al = HERE / ident / 'alignment.tsv'
+        if al.exists() and 'latin' in al.read_text(encoding='utf-8').split('\n', 1)[0].split('\t'):
+            out.append(ident)
+    return out
+
+
+def _cells(ident):
+    plain = stream(HERE / ident / 'decryption.txt')
+    second = stream(HERE / ident / 'copy_b' / 'decryption.txt') if (HERE / ident / 'copy_b').is_dir() else None
+    return plain, second
+
+
+def _poly():
+    poly = {}
+    for ident in _latin_folders():
+        plain, second = _cells(ident)
+        if second:
+            for i, (a, b) in enumerate(zip(plain, second)):
+                if a != '?' and b != '?' and a != b:
+                    poly[f'{ident}:{i}'] = [b]
+    return poly
+
+
+POLYPHONY = {}  # filled after TELEGRAMS is defined
+
+
+def mechanical():
+    out = []
+    for ident in _latin_folders():
+        plain, second = _cells(ident)
+        words = []
+        for row in rows(HERE / ident / 'alignment.tsv'):
+            a, b = int(row['start']), int(row['end'])
+            if a == b:
+                continue
+            word = []
+            for i in range(a, b):
+                v = plain[i] if plain[i] != '?' else (second[i] if second and second[i] != '?' else None)
+                word.append((f'{ident}:{i}', v))
+            words.append(word)
+        out.append((ident, words))
+    return out
+
+
+def _bracket(latin, cells, alt):
+    """latin with every letter that does not stand in its cell (or the other copy's cell) in brackets."""
+    import difflib
+    if len(latin) == len(cells):
+        bad = [x != c and x != o for x, c, o in zip(latin, cells, alt)]
+    else:
+        bad = [True] * len(latin)
+        for i, j, n in difflib.SequenceMatcher(None, cells, latin, autojunk=False).get_matching_blocks():
+            for k in range(n):
+                bad[j + k] = False
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, cells, latin, autojunk=False).get_opcodes():
+            if tag == 'delete':                         # a cell the reading leaves out: mark its neighbours
+                for j in (j1 - 1, j1):
+                    if 0 <= j < len(latin):
+                        bad[j] = True
+    out, inb = [], False
+    for x, b in zip(latin, bad):
+        if b and not inb:
+            out.append('['); inb = True
+        if not b and inb:
+            out.append(']'); inb = False
+        out.append(x)
+    if inb:
+        out.append(']')
+    return ''.join(out)
+
+
+def reading():
+    out = {}
+    for ident in _latin_folders():
+        plain, second = _cells(ident)
+        words = []
+        for row in rows(HERE / ident / 'alignment.tsv'):
+            a, b = int(row['start']), int(row['end'])
+            cells = plain[a:b]
+            alt = second[a:b] if second else cells
+            if a == b:
+                continue                       # a word supplied with no cell: nothing for the key to give
+            if row['strict'] == 'separator':
+                words.append('x' if 'x' in (cells + alt) else '[x]')
+            elif not row['latin']:
+                words.append('#' * (b - a))     # an unread stretch: one hole per cell
+            else:
+                words.append(_bracket(row['latin'], cells, alt))
+        out[ident] = ' '.join(words)
+    return out
+
+
+TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246']
+SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608')]
+POLYPHONY.update(_poly())
+
+
 def main():
-    read, words = run(HERE, ['6245', '6217', '6284', '6604', '6243'], check_6243)
+    read, words = run(HERE, TELEGRAMS, check_6243)
     check_share(HERE, read, words)
     keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
-    assert keys['6245']['readout_order_zero_based'] == keys['6604']['readout_order_zero_based']
+    for a, b in SAME_ORDER:
+        assert keys[a]['readout_order_zero_based'] == keys[b]['readout_order_zero_based'], (a, b)
+    print('Shared orders: ' + ', '.join(f'{a} = {b}' for a, b in SAME_ORDER) + '.')
 
 
 if __name__ == '__main__':
