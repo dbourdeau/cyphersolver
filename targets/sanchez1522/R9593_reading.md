@@ -16,6 +16,8 @@ See also the [March comparisons](r9610/monza.md) for 27r.14 and 27v.10–19. The
 
 [The Adda and the warning to Adorno](r9610/adda.md) covers 27v.4–6 and 12.
 
+See [the noun endings and the proposed verb](r9610/endings.md) for the different treatment of lif at 27r.12 and 28.
+
 ## Reading
 
 Esta noche passada de[?spache] un aposta para vuestra magestad con cartas que don Ioan me enbio del primero desta, con
@@ -25,7 +27,7 @@ Adorno.
 Esta mañana fuy con los desta republica y dixeles que bien sabian lo que postreramente les havia dicho a[?cerqua] el
 passe de los [?lansquenetes]; que yo no havia creydo lo que me hera estado escrito, pero que ahora començava a de creer
 lo, por que me lo bolbian a escrevir y a firmar los que tienen cargo [la] vuestra magestad de conduzir a los dichos
-[?lansquenetes]; y me dezian [..] havisados que [da] con [..] de esta señoria havia ydo a [lif]r lo y obviar el passe de
+[?lansquenetes]; y me dezian [..] havisados que [da] con [..] de esta señoria havia ydo a [?proveer] lo y obviar el passe de
 Valcamonica; que yo me quexava y dolia [?mucho] que [fu] hayan mendado, que era muy [sag]a de lo que de personas tan
 sabias devian; que se acordasen lo que tantas vezes me han dicho.
 
@@ -34,7 +36,7 @@ que Andrea Griti havia enbiado un oficial a ver si havian echo algun danyo [la] 
 [?lansquenetes], y que [..] que no havian echo danyo [nif]; y que assi seria partido [?aquel] oficial con la gente;
 que [ram] y que esto era [..]; que [tag] y estado no acostunbra dezir; si no lo que es, dix[e]ra que si podia escrevir
 a vuestra magestad en su nonbre [..] que los [?lansquenetes] podian passar seguramente. Dixeronme como yo [..]; y que si
-dixera que [paf] [..] en [zom] [..]. [..] su [..] de [..] que [..] buen [fag] [pil] y [lif] [..] de [dug] y todo lo
+dixera que [paf] [..] en [zom] [..]. [..] su [..] de [..] que [..] buen [?tratamento] y [lif] [..] de [dug] y todo lo
 [?necessario] por sus [..] a los [?lansquenetes] de vuestra magestad. Dixeronme que lo havia[n] echo, y que en lo que
 con su honra podian se servira vuestra magestad, que lo hazian y harian. No [nad] do me [..] la dificultad que [..] en
 el dicho passe [..] dezir [..] que la tiene de la passada de los otros dos [..] buen testimonio de lo que dize; pero de

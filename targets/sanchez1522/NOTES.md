@@ -623,3 +623,10 @@ has gaps.
 after *passado* and *deven de yr sobre si* in the warning. The crossing
 point remains open. The reading marks *enbargante* and *palabras*
 as tentative.
+
+### Noun endings and the Alpine pass
+
+[The ending pil and the stem lif](r9610/endings.md) compare two
+June court readings, the October reference to Adorno's plan and
+all seven May instances of lif. The second March occurrence still
+fails. The March reading marks *proveer* and *tratamento* tentative.
