@@ -45,3 +45,4 @@
 - 2026-12-12 — Checked the round 37 disagreements with #1851 and searched for a further edition of 90R–93L. No additional clear copy located.
 - 2026-12-12 — Located 74 comparison digits and the three disputed figures on A0073297_00090. Continuous dark runs missed faint strokes. Whole-crop comparisons changed with placement.
 - 2026-12-12 — Ran figure_test.py with each line withheld from its own comparison. Only the last digit of 90R17 g10 favors 7 across all six contrasts and five placements. Compared 361 and 367 in Kvant's table against row 154.
+- 2026-12-12 — Checked 367 on K 259 images 97, 102, 108 and 114. Replayed the four alignments with check_367.py. June's residual gives sinteresser at 90R17. A single expansion fails across 90R03 and 92R15. Left keys and counts unchanged.

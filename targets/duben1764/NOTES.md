@@ -850,3 +850,10 @@ Neither 90R05 g2 nor 90R13 g5 is stable across contrast settings.
 The test uses the earlier transcriptions for control labels and the
 public Riksarkivet photograph. The proposed French was known before
 the test. Counts and keys are unchanged.
+
+### 12 December 2026 · 367 in four contemporary decipherments
+
+[Four alignments](sysA_1616/letter90/README.md#12-december-2026--what-does-367-supply-at-90r17)
+leave *interets*, *interet*, *interes*, *interets* under fixed r31
+neighbors. The June stem accounts for both s's in the proposed
+*s'intéresser* at 90R17. The other two D occurrences remain unresolved.

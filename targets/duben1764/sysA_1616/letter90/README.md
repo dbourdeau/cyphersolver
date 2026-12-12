@@ -339,3 +339,42 @@ literal *sintereser* for 579 17 367 583 552, supporting the editorial
 This comparison tests the digit only. It leaves the difference between
 Kvant's value and C02's *rets* open. No earlier transcription, key or
 word count has been changed.
+
+### 12 December 2026 · What does 367 supply at 90R17?
+
+Run `python check_367.py` here. I checked the four cipher groups below
+on the scans. The French comes from the repository transcriptions of
+the contemporary decipherments. The script checks the selected passages
+and removes the neighboring values in Kvant's r31 table, keeping 367
+unknown. Brackets show the letters left over. Coordinates are x,y of
+the upper left corner of a 1200 × 136 pixel strip in each full image.
+
+| Cipher and scan | x,y | Groups | Clear witness | Alignment |
+|---|---|---|---|---|
+| [97L03–04](https://lbiiif.riksarkivet.se/arkis!A0073297_00097/full/max/0/default.jpg) | 2100,862 | 141 367 221 | L096, *nuiroit aux interets du Roi* | aux[interets]du |
+| [102L03–04](https://lbiiif.riksarkivet.se/arkis!A0073297_00102/full/max/0/default.jpg) | 2160,752 | 218 397 8 367 218 400 | 102R.17 | de l'[interet] de la |
+| [108R04](https://lbiiif.riksarkivet.se/arkis!A0073297_00108/full/max/0/default.jpg) | 5110,1692 | 213 367 581 472 106 | 109R.02–03, *interes= / sant* | d'[interes]sant a |
+| [114R13–14](https://lbiiif.riksarkivet.se/arkis!A0073297_00114/full/max/0/default.jpg) | 3500,3382 | 135 690 367 505 553 | 116.22, *aux interets personels* | aux[interets]per… |
+
+The two plurals even spell *aux* differently. At 97L the single
+group 141 supplies it all. C02's *rets* would leave *inte* unaccounted
+for there. The four passages share *intere*, with varying endings.
+These letters contributed to key recovery, so this is an audit of
+the alignment. The boundaries depend on neighboring values and on how
+the decipherer expanded the spelling.
+
+June gives a more specific local prediction. With 581 = *sa* and
+472 = *nt*, stripping *sant* from *interessant* leaves *interes*.
+Applying that same stem at 90R17 gives 579 17 367 583 552 =
+*s + ∅ + interes + se + r*, exactly *sinteresser* after removing
+the apostrophe and accent. This accounts for the second s in the
+existing proposal without changing 583. The clear's line break is
+a feature of the copy and does not prove a code boundary.
+
+Keep this reading **probable**. The other two occurrences of 367 in
+Kvant D, 90R03 before 649 and 92R15 after 184, still resist this
+expansion. In particular, *conjoncture* would require an explanation
+for the middle of 184 367 169 621 555. A comparison for 90R03 is
+101R.01, where 368 649 578 corresponds to *jours* in 102R.01.
+The similar sequence alone cannot justify changing 367 to 368.
+No global key replacement, new clear for 90R–93L or score change.
