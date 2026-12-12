@@ -48,9 +48,19 @@ The [doublet and null comparison](DOUBLETS.md) corrects the two joins on r12, gi
   no new mismatch.
 - The dating evidence (14 May 1522) is Andrew Beling's, reviewed in #1577.
 
+## Combined transcription, 12 December 2026
+
+Run `python last_line.py` for the coordinate export. It applies the final
+image reviews after `sign_stream.py --latest`. Of 1,104 positions on 38
+lines, 886 belong to 98 recurring sign families (556 recto, 330 verso).
+These are shape assignments. No plaintext value has been established.
+Earlier running totals below describe intermediate transcriptions.
+The [four-sign match](LETTER-TESTS.md#repeating-the-loan-search-on-the-coordinate-export)
+at r4.24–27 and v13.5–8 reaches into the passage following the loan request.
+
 ## Remaining gaps
 
-- the whole cipher of 741r-v (1,107 positions, 263 unclassified; PR #1796 and #1827) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
+- the whole cipher of 741r-v (1,104 positions, 218 unclassified; PR #1796, PR #1809, PR #1827) - blocker: not-attempted; no key and no reading yet; the transcription is the first step
 - the Galeotto letters of 15 May 1522 with contemporary decipherments (Otto di Pratica, Responsive, filza 25, items 45-46; PR #1755 pairs them with decipherments on cc. 102 and 94, and items 43 and 31 with cc. 66 and 103) - blocker: not-attempted; their keys have not been tried on doc. 733
 - the two Florentine key sheets dated 1522 in Gabbrielli's volume II of cipher alphabets (ASFi, DECODE R5899 = ASFi_SIVol2_15 and R5900 = ASFi_SIVol2_16; name and date checked on the live record pages at review, 10 Dec 2026) - blocker: not-attempted; the public previews are too small to read and the full images need a DECODE login, which can still be asked for, so this is not an outside blocker yet
 
@@ -83,6 +93,14 @@ Of the 111 records named `ASFi_SIVol2_` followed by a number in Palma and Megyes
 The catalogue links can be checked against a known case. Entry 23 in the same series, R5907, is the key Andrew Aymeloglu identified for Domenico Canigiani in issue #1103. The state inventory independently cites Canigiani's key as *Cifrari, 2, n. 23 (c. 51rv)*. This supports the volume and entry numbering. Canigiani's identification applies to entry 23 alone. [Cyphersolver's Canigiani brief](https://cyphersolver.com/solve/3798.html) · [Inventory, filza 37, n. 47](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/6920605475308.pdf#page=116)
 
 A possible alphabet has two checks here. First reconstruct its values from one paired dispatch, then use the other dispatch and its filed decipherment to check each proposed value where the signs recur. Only matching distinctive forms and a coherent new reading on 741r or 741v would support transferring it to Giulio's letter. The [twelve-sign alignment](BASE-PASSAGES.md#a-twelve-sign-passage-across-the-first-line-break) gives an additional test for a proposed key on 733 itself.
+
+## Sign boundaries and a recurring sequence (11 December 2026)
+
+Comparing the two faces resolves two double-counted positions. A separate comparison at r11.4–7 and v2.20–23 finds four matching base shapes with a change in the upper mark of the third sign. The updated export assigns 834 positions to repeated shapes. The letter remains unread. [Positions, image comparisons and replay](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
+
+## Checking both ends of repeated passages (11 December 2026)
+
+Two repeats stop at visibly different signs. After the seven-sign match on recto line 6 and verso line 2, the recto continues with a looped upright and the verso with a barred arch. Before a five-sign match on recto line 10 and verso line 5, only the verso bowl has a descending stroke. Checking both faces added 20 sign assignments. The fixed-letter trial can now score 304 held-out verso positions and still yields no coherent passage. [Manuscript comparisons and coordinates](LAST-LINE.md#where-two-repeated-passages-end-11-december-2026) · [Solver and controls](LETTER-TESTS.md#rerun-with-the-folio-741-coordinate-transcription-11-december-2026)
 
 On 15 May 1522, the day after Giulio's letter, Schiner sought 1,000 ducats from unnamed people in Rome. The [May loan records](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522) identify the agent instructed to help raise funds and distinguish a documented 1,050-ducat loan from the sum Giulio mentions. The identity of the prospective lenders and the reading of the neighboring cipher remain open.
 
@@ -194,7 +212,7 @@ put two more tests of key reuse within a
 few days of Giulio's letter.
 [Inventory p. 400, items 54–55 and nn. 22–24, 28](https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf#page=458)
 
-### Two unclassified marks in recto line 14
+### Two marks in recto line 14
 
 At **r14.10**, two high strokes are visible, as in the
 families represented by **r19.27** and **r6.20**. The
@@ -207,8 +225,9 @@ shape form a cluster. It is denser than the clear
 vertical pair below the arch at **r19.22**. The
 registered reverse includes dark spots at the cluster
 as well. This location supplies no secure assignment
-to that dotted arch family. Keep both positions
-unclassified.
+to that dotted arch family. Leave r14.11 open. Retain
+the provisional single cup at r14.10 from #1809 because
+the central downstroke is stronger on the verso.
 
 From the repository root, with the four archive JPEGs
 in `SCANS`:
@@ -231,8 +250,8 @@ right terminal, as at **r21.16** and **r23.25**. The
 lower horizontal and medial upright are darker on the
 registered reverse. The reviewed transcription assigns
 r14.18 to the plain right-terminal bar family **r18.14**.
-The coordinate export now classifies **852 of 1,107**
-positions in 97 families.
+The combined export now classifies **886 of 1,104**
+positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-corner-check.jpg \
@@ -356,11 +375,11 @@ classified centers, then count predictions for gaps.
 
 | Compared values | Neighbors per side | Correct | Wrong | Conflicting witnesses at classified centers | Gaps with a prediction |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Full family | 1 | 68 | 62 | 3 | 14 |
+| Full family | 1 | 76 | 67 | 8 | 12 |
 | Full family | 2 | 18 | 4 | 0 | 0 |
 | Full family | 3 | 2 | 4 | 0 | 0 |
-| Base shape | 1 | 80 | 110 | 111 | 32 |
-| Base shape | 2 | 29 | 4 | 0 | 0 |
+| Base shape | 1 | 81 | 110 | 148 | 33 |
+| Base shape | 2 | 31 | 4 | 0 | 0 |
 | Base shape | 3 | 6 | 2 | 0 | 0 |
 
 Agreement between immediate neighbors is weak evidence
@@ -369,7 +388,7 @@ with two witnesses are **r7.23** and **v14.10**.
 The crops show overlapping ink at the stem and bowl
 of r7.23, and at the terminal of v14.10. Both remain
 open. Run `python targets/medici733/context_predictions.py`
-to list all fourteen full-family predictions from the
+to list all twelve full-family predictions from the
 immediate flanks.
 
 ~~~sh
@@ -385,18 +404,19 @@ sign families in these comparisons.
 
 | Neighbors before + after | Correct | Wrong | Conflicting witnesses at classified centers | Gaps with a prediction |
 | --- | ---: | ---: | ---: | ---: |
-| 2 + 1 | 32 | 16 | 0 | 1 |
-| 1 + 2 | 32 | 8 | 0 | 1 |
-| 3 + 0 | 30 | 22 | 7 | 4 |
-| 0 + 3 | 23 | 30 | 9 | 2 |
+| 2 + 1 | 36 | 16 | 0 | 1 |
+| 1 + 2 | 36 | 8 | 0 | 2 |
+| 3 + 0 | 34 | 28 | 10 | 3 |
+| 0 + 3 | 27 | 36 | 12 | 1 |
 
 The two tests using both sides predict **r15.22** at
-**r15.20** and **r4.21** at **r19.14**. At r15.20 the
+**r15.20**, **r4.21** at **r19.14** and **r17.5** at **r13.18**. At r15.20 the
 foreground includes a low curve under the bar, unlike
 the crossing and raised right tip in the witnesses.
 At r19.14 the dark upper ink overlaps writing on the
 reverse, and the visible base lacks a secure ring.
-Leave both positions open. The extra one-sided
+At r13.18 the apparent second slant intersects a dark reverse
+loop. All three remain open. The extra one-sided
 predictions are listed by the script for image checks.
 
 ~~~sh
@@ -424,7 +444,8 @@ uprights. At **r19.31**, the apparent bar and strokes
 are faint and the registered reverse is clipped at
 the folio edge. The prediction of the same family as
 **v3.18** remains tentative. These comparisons leave
-the three positions unclassified, as with the
+v8.18 unclassified. The combined ledger retains the earlier
+image assignments at r10.24 and r19.31. Also open are the
 previously checked **r19.11** and **r19.14**.
 
 ~~~sh
@@ -441,8 +462,7 @@ detached top mark is a short horizontal, as at **v6.28**,
 lobes are visible on the verso. The crossing upright
 and lower spot coincide with the darker recto ink.
 Assign v13.22 to the three with upper bar family
-**v6.28**. The reviewed coordinate export now has
-**853 of 1,107** classified positions in 97 families.
+**v6.28**. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-three-comparison.jpg \
@@ -520,8 +540,7 @@ on the registered reverse does not account for the straight upright
 or the crossbar. Assign r17.1 to that family. At **r17.3** and
 **r17.15–16**, opposing ink obscures the lower strokes. The ring
 at **r17.32** also has a faint ring at the corresponding reverse
-position. Those positions remain open. The export now has
-**854 of 1,107** assigned signs in 97 families.
+position. Those positions remain open. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-target.jpg \
@@ -543,8 +562,7 @@ At **r17.25** the dots are visible but opposing writing
 obscures the positions of the lower uprights. At **r17.12**
 and **r17.13** the neighboring cups and tall strokes overlap
 opposing writing, and **r17.33** remains faint at the edge.
-Leave their families open. The export now has **854 of
-1,107** assigned signs in 97 families.
+Leave their families open. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-r17-underline.jpg \
@@ -586,8 +604,7 @@ and the placement of the curl match **r5.17**. Assign v7.14
 to that family. By comparison, **v7.19** has two clear dots
 but its terminal upright is dark on both faces, and **v8.6**
 has almost the same closed outline on both faces. Leave the
-two family assignments open. The coordinate export now has
-**856 of 1,107** assigned positions in 97 families.
+two family assignments open. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v7-curl.jpg \
@@ -643,8 +660,7 @@ base–base–family returned 38 correct and 12 incorrect
 predictions. It proposed **v2.21** at **r7.9**. The square
 outline with a slanted leg is clearer on the registered
 verso than on the recto, so it cannot establish that family.
-The counts precede the r2.26 assignment. The final export
-now has **857 of 1,107** classified positions in 97 families.
+The counts precede the r2.26 assignment. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-mixed-context.jpg \
@@ -667,9 +683,7 @@ of the upright. Assign **v1.23** to **r7.30**.
 At **v15.21**, the apparent curl and much of the body
 appear strongly on the registered recto. At **r16.4**,
 the foot and second upright overlap opposing ink and
-the next sign. These two remain open. The final export
-now has **858 of 1,107** classified positions in 97
-families.
+the next sign. These two remain open. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-v123.jpg \
@@ -689,8 +703,7 @@ visible without competing strokes in the registered verso
 crop. Their placement matches the overbarred ring **r4.21**.
 Add both assignments. At **r13.17**, the dark reverse
 includes a lower enclosure, so the outline of the overbarred
-body still cannot be classified securely. The final export
-now has **860 of 1,107** assigned signs in 97 families.
+body still cannot be classified securely. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-overbars-new.jpg \
@@ -788,9 +801,9 @@ exact repeat were:
 
 | Block size | At least five signs | At least six signs | At least seven signs |
 | --- | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
-| 2 | 3 | 0 | 0 |
-| 3 | 14 | 1 | 0 |
+| 1 | 0 | 0 | 0 |
+| 2 | 2 | 0 | 0 |
+| 3 | 15 | 3 | 0 |
 
 The seven-sign repeat is unusual under these particular
 randomizations. The shuffles break longer dependencies,
@@ -1247,8 +1260,7 @@ Each of those three is followed by the zigzag r2.3,
 as is r13.19. Their next signs after the zigzag differ.
 The matching visible strokes and the repeated two-sign
 sequence together support adding r13.19 to v8.1.
-The upper dot remains uncertain in the image. The
-export now assigns 871 of 1,107 signs in 98 families.
+The upper dot remains uncertain in the image. The combined export assigns 886 of 1,104 positions in 98 families.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/medici-right-foot.png \
@@ -1269,7 +1281,7 @@ shows different dark strokes in that position.
 The adjacent signs around r13.9 match the context
 of v8.3, an angular sign with two dots below. The
 recto crop does not establish that angular form or
-its dots. Keep r13.9 open. Both the looped-bar
+its dots. Retain the provisional plain loop from #1809 at r13.9. Both the looped-bar
 comparison and the contextual prediction depend on
 details obscured by the opposing writing.
 
@@ -1371,9 +1383,7 @@ in the verso view is stronger and lies to the left.
 
 Group these two signs as v10.28. Their lower curl
 distinguishes them from the upper-curl family v5.1.
-The new family accounts for two positions, bringing
-the export to 873 of 1,107 assigned signs in 99
-families.
+The pair contributes two of the 886 assigned signs in the combined export.
 
 ~~~sh
 python targets/medici733/inspect_signs.py SCANS /tmp/med-curl-low.png \

@@ -90,6 +90,23 @@ The [last-line comparison](LAST-LINE.md) identifies a complete sequence at r8.26
 
 On 11 December 2026, compared the interior of 741v with 741r. A dotted corner followed by a zigzag recurs three times, with a probable fourth example at r13.19. Eleven additional positions can now be assigned to repeated forms. The export covers 831 of 1,107 positions, with 95 shape families. [Image coordinates and replay](LAST-LINE.md#a-dotted-corner-followed-by-a-zigzag)
 
+11 December 2026 — Rechecked r9.12–16 and v7.1–5 against the registered reverse. Removed two duplicate positions and compared two four-sign passages whose third upper mark differs. A second model checked both local counts and the marks. [Reproduction commands](LAST-LINE.md#two-sign-boundaries-and-a-four-sign-comparison)
+- 11 Dec 2026 — Followed the seven-sign and five-sign repeats to their flanks on both photographs; checked independent image readings and a shuffled comparison of 36 sign crops. Assigned 20 more positions, including the probable fourth sign at the faded margin. Recorded the remaining doubt at r12.32. Re-ran the recto-to-verso fixed-letter trial and its controls on both coordinate exports. No plaintext recovered.
+
+- 12 December 2026. Tested cross-face repeats against 3,000 randomized face-level circuits preserving directed sign pairs. The observed counts exceed all trials at each tested length. Checked edge preservation independently on 50 trials per face.
+
+- 12 December 2026. Joined the slant and hook on r8.24–25 after comparing both scans. Kept v8.18 open and replayed the coordinate export and repeat control.
+
+- 12 December 2026. Matched the dots above v3.25 to the darker pair under r2.2 and assigned its plain ring. Replayed the repeat control.
+
+- 12 December 2026. Classified the ring at v10.8 after tracing its apparent lower dot and right upright to r10.20. Left the obscured rings at v1.8 and r12.19 open.
+
+- 12 December 2026. Compared two curly marks on verso lines 1 and 7 with recto examples. Classified v1.23 and provisionally classified v7.14.
+
+- 12 December 2026. Compared the cross at v4.25 and the probable crossed seven at v9.5 against both scans. Replayed the export and the randomized repeat comparison.
+
+- 12 December 2026. Assigned the overbarred forms at r13.26 and v11.10 after checking both scans. The curled squares at v10.23 and v15.19 remain open.
+
 11 December 2026 (claim #1826). Compared the clear loan request and dated closing on 741v–741 bis r with the printed pages of Büchi II, nos. 832–833. An independent OpenAI Codex pass checked the sums, parties, collateral and cancellation against both sources. The [source comparison](CLEAR-PASSAGES.md#schiners-instructions-from-rome-15-may-1522) records the evidence and the unresolved link to Giulio.
 - 12 December 2026. Tested whether the longest exact repeat extends to an eighth sign in the latest coordinate export. The image comparison leaves r7.1 unresolved, with no secure match to the overbarred arch at v2.23.
 - 12 December 2026. Verified the barred cup and dotted arch sequence at r19.21–22 and v15.24–25. The following signs differ. Added crop coordinates and a replay of the pair count.
@@ -303,3 +320,14 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 - Compared three ticked cups and three hanging loops with classified controls on both faces. Opposing ink leaves the base details or mark ownership unresolved.
 
 - Checked how often five identical signs extend by two. Only one of four fully classified pairs extends by both signs, so the two-gap manuscript predictions still require visual confirmation.
+
+### 12 December 2026 · Reconciliation with #1809
+
+- Compared the coordinate exports at 0700bfe3c and f1c8b7c27. They assign 873/1,107 and 863/1,104 respectively. The earlier family ledger lacks the final image reviews.
+- Checked the ends of the r8.24–25 bar. Retained the join, withdrawing v12.9 as a family. Kept each matching assignment from the two tables once.
+- Compared r14.10, r14.11 and r14.18 with the reverse and control shapes. Kept the cup and right terminal. Withdrew the dotted arch because the lower points also show on the reverse.
+- Rechecked the double cup at r13.14 against r1.10 and r16.3. Chose r1.10. Kept the provisional single cup at r11.16 and the loop at r13.9.
+- Replayed last_line.py, one_mark.py, the loan windows and the physical line comparison. Verified r4.24–27 and v13.5–8 in the paired scans.
+- Tested cycles, base order and gap predictions. The new prediction at r13.18 remains open where reverse ink crosses the slants.
+- Repeated the single-gap test, block shuffles and transition-preserving control. Updated the results in LETTER-TESTS.md, NOTES.md and LAST-LINE.md.
+- Rechecked successor bases, pair roles and marks. Reran the fixed-letter solver on 886 assigned signs. The combined export leaves 218 unidentified and the cipher unread.

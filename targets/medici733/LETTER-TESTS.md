@@ -1,5 +1,9 @@
 # Fixed-letter trials on the partial sign stream
 
+The [combined coordinate export](NOTES.md#combined-transcription-12-december-2026)
+assigns 886 of 1,104 positions to 98 families. Counts with other
+denominators below refer to earlier stages of the image review.
+
 Document 733 remains unread. The trial assigns one Italian letter to each identified sign family, allows different families to share a letter, and leaves the 339 unclassified units as holes. A key fitted on the recto gave no coherent held-out passage on the verso. A known cipher with the same pattern of holes was also difficult for this solver.
 
 ## Held-out Italian language score
@@ -35,6 +39,25 @@ We also tested whether adjacent signs tend to alternate between two groups. On o
 | 734 last six → first six lines | 88/126 (69.8%) | 50.7% | .0005 |
 
 The 733 partition predicts some alternation on the other face. Many processes can yield that pattern. The two labels have no established vowel, consonant or syllable values. This comparison retains the ordinary 734 null symbols as classes and excludes its marked deletions and unresolved final AC. Reproduce it with `python test_alternation.py`.
+
+## Rerun with the folio 741 coordinate transcription (11 December 2026)
+
+The 20 additional sign identifications extend the cipher that can be tested on the verso. Fitting the fixed-letter key on recto lines 1–23 and applying it on the verso still produces no connected Italian passage. The comparison below uses the same training book, seed and solver settings on both exports.
+
+| Transcription | Classified positions | 733 held-out mean log score (supported windows) | Same trial with rows shuffled | Synthetic control, known letters recovered on the verso |
+| --- | ---: | ---: | ---: | ---: |
+| Before this check, commit `7d7ecc786` | 834 | −2.952 (286) | −3.424 (286) | 133/311 |
+| Earlier review #1809 | 854 | −3.081 (304) | −3.494 (301) | 141/314 |
+| Combined, 12 December | 886 | −3.162 (310) | −3.379 (305) | 152/330 |
+
+The supported windows differ between the two transcriptions. The synthetic control also regenerates its cipher from each transcription’s family frequencies and missing positions. Its known letters show that the fitter can get many assignments wrong even for a cipher constructed on its own assumptions. The doc. 734 control still recovers 111/116 held-out positions after removing its known nulls. None of these scores assigns a plaintext value to a sign in 733.
+
+Use the book and control files listed above. Running without the optional coordinate file reproduces the original trial.
+
+```sh
+python last_line.py > /tmp/medici733-signs.tsv
+python letter_trial/run.py /tmp/medici733-pg56498.txt --coordinates /tmp/medici733-signs.tsv
+```
 
 ### Fixed-letter openings after the loan request
 
@@ -682,19 +705,15 @@ The repeat searches above use the family ledger from
 `sign_stream.py`. The coordinate export from
 `last_line.py` also applies the image decisions in
 `last-line-review.tsv`. At this revision the latter
-classifies **852 of 1,107 positions** in 97 families.
-Repeating the fully classified search on that export,
-with line breaks joined inside each cipher section,
-gives two full-form triples touching the continuation.
-One is r19.25 / v13.29. The other starts at **r8.26,
-r16.19, and v15.1**, the sequence already identified
-in the last-line collation. The base-only search
-gives seven distinct triples touching the continuation.
-There is still no fully classified repeat of length
-four through eight in either representation. The
-extra full-form triple is the effect of the existing
-coordinate decisions. It supplies no plaintext by
-itself.
+classifies **886 of 1,104 positions** in 98 families.
+Joining lines inside each cipher section gives five repeated full-form
+triples touching the continuation. Two overlap in **r4.24–27 / v13.5–8**,
+the only repeated four-sign string touching it. The other triples start
+at r8.26 / r16.19 / v15.1, r19.25 / v13.29 and v4.27 / v14.24.
+Comparing only bases gives nine distinct repeated triples and the
+same four-sign string. Neither comparison finds a repeat of length
+five through eight touching the continuation. Matching four signs
+does not identify a name or a sum.
 [Last-line collation](LAST-LINE.md)
 
 Replay from this directory with the coordinate export:
@@ -1010,7 +1029,7 @@ and W the same value. The third alignment has different
 plaintext under the key. The sign search by itself would also
 allow omitting AA in the genuine pair.
 
-For 733 the same comparison gives 22, 11 and 4 alignments at
+For 733 the same comparison gives 26, 13 and 4 alignments at
 lengths seven, eight and nine. The four longest fall in the
 known r1/v5 and r9/v8 correspondences. In the latter, either
 r9.22 or its neighbor r9.23 can be omitted at the same cost.

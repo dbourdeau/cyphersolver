@@ -48,40 +48,37 @@ python sign_stream.py --latest
 
 ## Did the writer rotate through alternate signs for each letter?
 
-One way to hide repeated letters is to give a letter several signs and use them in a fixed order. Folio 741 places a limit on that explanation. With the present transcription and a fresh start allowed on every line, **six drawn forms cannot have a partner in such a rotation**. At least 19 separate rotations, including those of length one, would be needed to account for all 92 classified forms under that rule. These figures constrain the choice of signs. They give no letter values.
+One way to hide repeated letters is to give a letter several signs and use them in a fixed order. Folio 741 places a limit on that explanation. With the present transcription and a fresh start allowed on every line, **six drawn forms cannot have a partner in such a rotation**. At least 20 separate rotations, including those of length one, would be needed to account for all 94 classified forms under that rule. These figures constrain the choice of signs. They give no letter values.
 
 Consider a letter written successively as A, B, C, A. Between one A and the next, both B and C must appear, however many other letters or unrelated null signs intervene. Any form absent from a fully transcribed interval between successive As cannot be an alternate for A. Two such intervals with no intervening form in common leave A without any alternate. This test assumes each sign belongs to one value, appears once per turn in that value’s rotation and keeps its place between the occurrences under comparison.
 
 On verso line 5, the right-bowled sign with a foot to the left is recorded at positions 5, 12 and 19. The six intervening signs in the first interval have no full marked form in common with the six in the second. On recto line 12, the angular crossed seven is recorded at positions 22, 28 and 31. The last interval contains a rectangle and a horizontal ending in an upright. Neither form occurs between 22 and 28 in the current copy. A separate image reader recognized the recurring crossed construction, but found the middle occurrence denser and some intervening marks hard to assign. The last bowl on v5 also overlaps ink from the reverse. The table includes a check that discards both disputed positions. [Florence, 741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
 
-| Evidence used | Complete recurrence intervals | Pairs excluded, of 4,186 | Forms with no possible partner | Minimum number of cycles established |
+| Evidence used | Complete recurrence intervals | Pairs excluded, of 4,371 | Forms with no possible partner | Minimum number of cycles established |
 | --- | ---: | ---: | ---: | ---: |
-| Each physical line separately | 26 | 1,589 | 6 | 19 |
-| Cipher lines joined within each section | 31 | 1,723 | 8 | 21 |
-| Each line separately, original high-confidence positions only | 9 | 692 | 1 | 9 |
-| Cipher lines joined, original high-confidence positions only | 10 | 774 | 1 | 10 |
-| Each line separately, omitting r12.28 and v5.19 | 22 | 1,579 | 3 | 18 |
+| Each physical line separately | 29 | 1,698 | 6 | 20 |
+| Cipher lines joined within each section | 37 | 1,907 | 8 | 24 |
+| Each line separately, original high-confidence positions only | 9 | 708 | 1 | 9 |
+| Cipher lines joined, original high-confidence positions only | 11 | 871 | 1 | 11 |
+| Each line separately, omitting r12.28 and v5.19 | 25 | 1,692 | 4 | 19 |
 
 All five tests break at every unclassified position. The joined version also breaks at the turn of the leaf and at the ordinary Italian between v11 and v12. It assumes that the rotation continues across the remaining line ends and that the margins conceal no intervening sign. The original confidence ratings concern the position readings and predate later shape comparisons. The six forms without a partner in the first test are r10.18, r10.19, r10.25, r12.9, r17.5 and r20.17. Each has a recurrence with a fully classified interior, so a previously unseen sign could not supply a missing partner there either.
 
-Run `python cycle_test.py` from the target directory. The script prints a set of mutually incompatible forms for each lower bound. A second model independently reproduced the bounds and pair counts. On generated text that actually cycles through four groups of signs, all ten true within-group pairs pass. On neighboring document 734, **all seven pairs of signs known to represent the same letter fail**. For example, C and R both encode *c*, but line 4 positions 15–18 read `C X E C`, with no R between the two Cs. An excluded pair in 733 could likewise represent the same letter if the writer chose signs freely. A key that reuses forms for different values, resets within the tested intervals, or gives some signs a separate function needs its own test. [734 transcription](../medici1521/transcription-revised.txt) · [734 key](../medici1521/KEY.tsv) · [Reproduction script](cycle_test.py)
+Run `python cycle_test.py` from the target directory. The script prints a set of mutually incompatible forms for each lower bound. The earlier bounds were checked separately before the ledger changed. On generated text that actually cycles through four groups of signs, all ten true within-group pairs pass. On neighboring document 734, **all seven pairs of signs known to represent the same letter fail**. For example, C and R both encode *c*, but line 4 positions 15–18 read `C X E C`, with no R between the two Cs. An excluded pair in 733 could likewise represent the same letter if the writer chose signs freely. A key that reuses forms for different values, resets within the tested intervals, or gives some signs a separate function needs its own test. [734 transcription](../medici1521/transcription-revised.txt) · [734 key](../medici1521/KEY.tsv) · [Reproduction script](cycle_test.py)
 
-### Recheck with the 95-family coordinate export
+### Recheck with the 98-family coordinate export
 
-The revised export still has 26 complete same-line recurrence
-intervals, and the same six families cannot have a partner under
-the fixed-rotation hypothesis. The lower bound stays at 19
-cycles, or 21 if cipher lines are joined within each section.
-The absolute number of excluded same-line pairs rises from
-1,589 to 1,649, while the number of possible pairs rises from
-4,186 to 4,465. The excluded share thus falls from 38.0% to
-36.9%. The test using only the original high-confidence
-positions still establishes a lower bound of nine cycles.
+The 32 complete same-line recurrence intervals exclude 1,930
+of 4,753 pairs. Seven forms lack a possible partner, including
+r18.14 in addition to the six listed above. At least 22 cycles
+are needed, rising to 26 if lines are joined within each section.
+Keeping only the original high-confidence positions gives bounds
+of 10 and 13 respectively. Omitting r12.28 and v5.19 gives 21
+for separate lines.
 
 Run `python cycle_test.py --coordinate-export`. The
 option also runs the four-cycle generated control and the
-comparison with document 734. The default reproduces the
-older result. The bounds apply to a fixed rotation and
+comparison with document 734. The default uses the intermediate family ledger. The bounds apply to a fixed rotation and
 supply no plaintext values.
 
 ### A three-sign constraint that the pair test misses
@@ -131,9 +128,9 @@ position breaks the projected sequence.
 
 | Evidence used | Triples that pass the pair test | Triples that require both orders |
 | --- | ---: | ---: |
-| Each physical line separately | 67,597 | 9,304 |
-| Lines joined within cipher sections | 62,296 | 11,445 |
-| Each line separately, original H ratings only | 105,996 | 4,482 |
+| Each physical line separately | 67,606 | 10,084 |
+| Lines joined within cipher sections | 59,732 | 13,569 |
+| Each line separately, original H ratings only | 109,737 | 4,942 |
 
 A direct enumeration of the two orders reproduces the
 same-line count. The five pairwise-compatible triples in
@@ -474,7 +471,7 @@ python targets/medici733/inspect_signs.py SCANS /tmp/medici-r22-flanks.jpg \
 ### Predicting the following base across folio 741
 
 Run `python targets/medici733/successor_bases.py` from the repository root.
-Use the 873 assigned positions in the 1,107-position export. For each
+Use the 886 assigned positions in the 1,104-position export. For each
 recto base, take its immediate same-line successors with classified
 bases. Retain every base with at least three such observations and
 only one successor base. Ignore detached marks when fitting the rules.
@@ -547,9 +544,9 @@ The two-downstroke counts are identical across faces.
 As a check on extending that reading, keep both ending bases and the
 five marks, but take every other classified preceding base on the
 same line as a potential consonant. The proposed order ranks 113/120
-on 34 recto examples and 116/120 on 21 verso examples. Requiring at
+on 35 recto examples and 116/120 on 22 verso examples. Requiring at
 least two examples per preceding base on that face gives ranks 103/120
-and 101/120. These other combinations may have different functions.
+and 81/120. These other combinations may have different functions.
 The check argues against applying the proposed key generally. It
 cannot exclude a special use confined to the three starters.
 
@@ -557,7 +554,7 @@ A separate check removes both members of all three pair types from
 the training face, preserving gaps. The existing alternation routine
 groups bases to maximize transitions between two classes. The two
 ending bases fall in opposite classes on both faces, including 23/23
-recto and 13/15 verso fits omitting one line at a time. These fits
+recto and 9/15 verso fits omitting one line at a time. These fits
 overlap. Class names have no phonetic interpretation.
 
 Applying each partition to the opposite face, the base immediately
@@ -565,9 +562,9 @@ before the squared loop shares a class with the base immediately
 after it in 9/9 scorable cases. Counting each directed training edge
 once gives the same result. Six of the nine left neighbors are
 left-opening brackets, two are right-terminal bars and one is a cross.
-For the other two starters combined, agreement is 6/11. With full
+For the other two starters combined, agreement is 6/13. With full
 marked signs and distinct directed training edges the squared loop
-result falls to 6/9. These observations motivate keeping the squared
+result falls to 7/9. These observations motivate keeping the squared
 loop separate in future trials. They do not establish a syllable.
 
 Run from the repository root with NumPy and the checksum-verified

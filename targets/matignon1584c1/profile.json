@@ -245,6 +245,12 @@
    "kind": "verification",
    "what": "Maintainer review (round 34): PR #1720's folder matignon1584 merged into this target (one key, one folder): contributor_tydverk/ and verification/. f. 24r seen at the Gallica image: the clear paragraph under the cipher is its decipherment. f. 151v had been decoded in part in this folder since 17-27 Nov (Dudout), so 'untouched' holds for the contributor only. Status stays in progress (ff. 151r-152r strict 0.541; f. 24 89/114).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "PR #1841 (Viktor Kvant): C4 = a / P4 = g split in contributor_tydverk/key.tsv and the transcription (three 4s of f. 24 l. 1 checked at the Gallica image in review: ung plain, beaucoup crossed, gens plain); f. 24 aligned word by word with its period decipherment: 93 of 114 as written, 106 of 114 (93.0%) with the clear text; decodes of f. 151v (170 of 270) and f. 152r (45 of 65), decoded, not read; key_comparison.tsv. verify_replay 0 mismatches; holdout check valid. Counts recomputed from the word tables.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -276,6 +282,13 @@
     "note": "f. 24 aligned with its period decipherment and read with Tomokiyo's table (89 of 114 words), f. 151r lines 1-8 read (62 of 91), four RFC 3161 held-out runs on ff. 151r-v (H4 validated), with AI agents",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1720 and issue #1721"
+   },
+   {
+    "who": "kvant",
+    "role": "transcription",
+    "note": "f. 151v and f. 152r transcribed and decoded, the C4/P4 split, f. 24 aligned with its period decipherment, with AI agents; PR #1841",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1841"
    }
   ],
   "contribution": [
@@ -310,16 +323,42 @@
     "language": "fr",
     "state": "read in part",
     "cipher_words": 114,
-    "holes": 25,
-    "read_share": 0.781,
+    "holes": 8,
+    "read_share": 0.93,
     "summary": "Matignon reports a rumour that the regiment of Oraizon is to be given to La Marque, who is accused of robberies and of trying to surprise the Chateau du Ha at Bordeaux; he spread evil rumours against the King's honour while passing through the city, and Matignon would have had him arrested had he known first.",
-    "note": "Strict count of the contributor's word table: 89 of 114 words decode as written; 13 emended (W_typo) and 12 unread are holes. The period decipherment under the cipher gives most of the held words; a recount against it is owed. Brice Dudout's earlier decode of this leaf (f24/, strict 38 of 93, decoded, not read) is kept and agrees where it reads (court ici un ... dont beaucoup).",
+    "note": "Count after PR #1841 (C4 = a / P4 = g split, word-by-word alignment with the period decipherment, f24_word_alignment.tsv): 93 of 114 words decode as written (81.6%); with the 13 words the clear text gives, 106 of 114 are read (93.0%); 8 holes. Round 34's strict count was 89 of 114. Brice Dudout's earlier decode of this leaf (f24/, strict 38 of 93, decoded, not read) is kept and agrees where it reads (court ici un ... dont beaucoup).",
     "reading_review": {
      "grade": "A",
      "by": "maintainer review (Claude)",
      "date": "2026-12-10",
      "note": "Coherent French sentences matching the period decipherment under the cipher; holes at the opening flourish, the smudged span the clear leaves blank, and a few clusters. The repeated a-for-g emendations (ung, gens, regiment) point to a 4-shaped g sign conflated with plain 4 (= a), a key or transcription point to settle."
     }
+   },
+   {
+    "doc": "ff151-152",
+    "label": "fr. 15568 f. 151v, 30 lines (Viktor Kvant's decode, PR #1841)",
+    "transcription": "contributor_tydverk/transcription_f151v.txt",
+    "decryption": "contributor_tydverk/decryption_f151v.txt",
+    "reading": "contributor_tydverk/reading_f151v.txt",
+    "translation": "contributor_tydverk/translation_f151v_en.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 270,
+    "holes": 100,
+    "note": "Word table reading_f151v_words.tsv: 170 W, 47 W_typo, 53 HOLE (170 of 270 = 63.0%) with the contributor's key.tsv. Holes in most sentences; Dudout's reading of ff. 151r-152r stays the letter's text (review of PR #1841, 11 Dec 2026)."
+   },
+   {
+    "doc": "ff151-152",
+    "label": "fr. 15568 f. 152r, 7 lines (Viktor Kvant's decode, PR #1841)",
+    "transcription": "contributor_tydverk/transcription_f152r.txt",
+    "decryption": "contributor_tydverk/decryption_f152r.txt",
+    "reading": "contributor_tydverk/reading_f152r.txt",
+    "translation": "contributor_tydverk/translation_f152r_en.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 65,
+    "holes": 20,
+    "note": "Word table reading_f152r_words.tsv: 45 W, 6 W_typo, 14 HOLE (45 of 65 = 69.2%); the contributor's 50 of 65 assumes 6 = m / 6^ = p and g3 = z, not checked. Holes in most sentences (review of PR #1841, 11 Dec 2026)."
    }
   ],
   "gaps": [

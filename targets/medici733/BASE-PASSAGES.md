@@ -1,5 +1,9 @@
 # Five recurring bases on the recto of folio 741
 
+The [combined coordinate export](NOTES.md#combined-transcription-12-december-2026)
+assigns 886 of 1,104 positions to 98 families. Counts with other
+denominators below refer to earlier stages of the image review.
+
 On lines 15 and 23, five consecutive signs share their bases in order. Only the first and third also share every observed mark. The sign before the run differs, as does the sign after it. An independent reader checked the marks and the boundaries against the reverse side. Among 250 fully classified windows of five signs, 16 pairs share all five bases. This pair alone has three mark changes. The count includes overlapping windows within longer repeated passages. The words remain unknown.
 
 | Place in run | Base | Recto line 15 | Recto line 23 |
@@ -153,7 +157,7 @@ The next positions break the exact order when the ticked loop
 changes place.
 
 When the same twelve base shapes may occur in a different order,
-the revised export still gives only the known pair, among 4,684
+the revised export still gives only the known pair, among 11,530
 nonoverlapping comparisons. The earlier export gave 3,721
 comparisons at that length. Adding the later classifications
 therefore exposes more complete stretches but no second example
@@ -168,19 +172,20 @@ python order_check.py --coordinate-export --width 12
 
 ### Physical lines and repeated runs
 
-Across the two faces, the current coordinate export gives seven
-maximal exact runs of at least four classified signs and eight
+Across the two faces, the current coordinate export gives nine
+maximal exact runs of at least four classified signs and eleven
 when just the ordered bases are compared. A run is maximal here
 if it cannot be extended by another classified match at either
 end. A question mark stops the match. The search allows a run
 to cross an ordinary cipher line ending and breaks at the clear
 Italian between v11 and v12.
 
-None of the seven exact runs crosses a line break, nor does any
-of the eight base runs. One exact run ends both at the last
-position of a recto line and within a verso line, r6.21–27
-against v2.16–22. The first sign of r7 remains unclassified.
-Every other run ends within a line on both faces. The eight-base
+All nine exact runs stay within lines. Two finish at a recto line
+end but inside a verso line, r6.21–27 / v2.16–22 and r19.28–31 /
+v3.15–18. The latter extends one place across the recto break if
+marks are ignored. The right-terminal bars at r20.1 and v3.19
+then agree. This is the only base run crossing a line end.
+The eight-base
 run at r1.13/v5.6 also stays within the lines, although the
 twelve-sign comparison discussed above crosses a recto line
 break once the loop's change of order is allowed. The physical
@@ -916,15 +921,12 @@ The export now classifies 842 of 1,107 positions in
 95 families. The only repeats among the first 17 positions
 of the continuation remain v12.4/v13.3 and v12.1/v13.4.
 
-### 12 December 2026 — A second example of the plain crossed bar
+### 12 December 2026 — Withdrawing the match to the plain crossed bar
 
-The horizontal at v12.9 has a single rising stroke across
-it and a plain right end. At r8.24 the rising stroke and
-horizontal match that construction. The apparent loop at
-the left and the dark mark at the right coincide with
-dark writing on the reverse. The adjacent foreground
-corner starts farther right. Add the pair as a provisional
-family with v12.9 as the clearer example.
+The diagonal at r8.24 crosses a bar like v12.9. In the wider crop,
+the bar continues to the right hook at r8.25. The [joined sign](LAST-LINE.md#a-bar-counted-twice-on-recto-line-8)
+takes the r15.22 family. This removes the only proposed partner
+of v12.9, which returns to the unassigned positions.
 
 The previous candidates r8.10 and r7.18 have an angular
 descending terminal. At v13.12 the reverse is dark across
@@ -938,7 +940,7 @@ python inspect_signs.py /path/to/scans /tmp/crossed-bars.png --context \
 python last_line.py
 ~~~
 
-The export classifies 844 of 1,107 positions in 96 families.
+The combined export classifies 886 of 1,104 positions in 98 families.
 The new pair adds no shared adjacent pair or longer exact
 cross-face sequence. The first 15 signs of the loan
 continuation still have no repeated assigned family.

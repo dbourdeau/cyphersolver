@@ -1,5 +1,9 @@
 # A barred curl on both faces of Medici 733
 
+The [combined coordinate export](NOTES.md#combined-transcription-12-december-2026)
+assigns 886 of 1,104 positions to 98 families. Counts with other
+denominators below refer to earlier stages of the image review.
+
 On folio 741, the scribe twice drew a rounded stroke opening to the left, with a short bar above it. One copy occurs at recto line 19, position 5. The other is across the sheet at verso line 9, position 2, outside the repeated passage that first drew attention to the recto sign. Both the curl and its bar are darker on the face being read. The second occurrence supports keeping this shape distinct when testing keys. Its sound or meaning remains unknown. [Florence archive record](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
 
 The three copies of the surrounding recto passage put different signs in the corresponding place. At r9.22 the opening points upward and there is a bar above it. At r19.5 the opening points left and the bar is visible. At v8.12 reverse ink overlaps the curl and a separate overbar is uncertain. A more angular sign at r15.1 also opens left and carries a bar, but its horizontal arms meet at a squared end. An independent model reading of the paired images grouped r19.5 with v9.2 before seeing the proposed match. [Earlier three-way comparison](three-way.tsv)
@@ -1611,8 +1615,10 @@ the hanging portion of the loop is stronger on the
 recto. The registration does not isolate the two
 upper edges clearly enough to decide whether it
 has an overbar of its own. At r7.16 and r13.9 the
-reverse also crosses the hanging loop. Leave the
-six candidates unassigned.
+reverse also crosses the hanging loop. The combined export keeps the provisional assignments from
+#1809 for r14.10 and r11.16 (single cups with high ticks) and
+r13.9 (plain loop). The overlap limits confidence in each.
+The other three remain unassigned.
 
 ~~~sh
 python inspect_signs.py SCANS ticked-cups.png \

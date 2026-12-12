@@ -226,6 +226,89 @@
       "kind": "verification",
       "what": "Withheld all occurrences of que, nos and quinientos plus both freight and capacity spans. Two sets of signs then read ?uenos and quenos. Their relative clauses give contextual support to the first sign of the vessel capacity. Quisiese supplies the remaining q for the second passage. The literal number still has an extra sign.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "Tested the opening formula 'La presente es para hazer saber a' against a key built from words after position 44, against repeated signs on line 1, and against two lexicons. 22 of 27 letters agree, 4 disagree, 1 has no witness; sign 24 would need both p and s. With r.1.6 read as 18 the 13 conflict goes and presente is the only closest lexicon form (2 mismatches). Parallels: Castillo 26 May 1527, Polanco 26 Oct 1554 (PR #1818).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search"
+      ],
+      "what": "With sign values from 64 accepted recto words (cabo, Española, Truxillo and Honduras set aside), searched both faces at every offset for the five settlements in Pedrarias's report of 10 Feb 1527 and the 1528 variants. On the verso León fits only at 487 and Granada only at 492, giving l?one?ranada; no other name fits. Recto-only values give amuima?recaudo at 560-573 (PR #1806).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "Corrected the hasta/fasta scoring at position 151 to score every letter with its full left context (the earlier five-letter windows skipped the candidate). With only e_asta supported elsewhere, h ranks first in both models (GA h/f/s 1/4/8). Known-letter control on 332 six-letter strings: 175 first (was 85) in GA, 217 (was 122) regional (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "hypothesis",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Tested whether the r.9.2 blot carries a letter (fleyte/fleite) or is cancelled (flete). One-letter/none ratio 3.39 GA, 12.45 regional, but i+y against none only 0.061 GA (about 0.03 regional); the preferred retained letters (s, q, n) make no freight word. Control on 282 accepted strings: 178 and 190 correct (GA). Spelling left open (PR #1823).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Searched all 66,795 recto spans with sign values from 37 verso words (price word types excluded). The 520-peso wording fits at cost 0 only at 205-231; the 530 wording costs 3 at the same span; 12 or more elsewhere; stable across 30 single-type omissions (PR #1823).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Located Castillo's memorial in Álvarez Rubiano 1944 as appendix 141, p. 661 (HathiTrust EF counts, Michigan and Texas); the page's four veinte and one treinta fit Somoza's 530, with a maize/fare swap left undistinguished. Compared Cereceda's F/H spellings of Hernández and tested f for the rPlus sign at all five sites; h retained (PR #1823).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "exhaustive search",
+        "statistical test"
+      ],
+      "what": "PR #1847: face-by-face and withheld-witness checks of the probable words with calendar_check.py and candidate_check.py: the landing date (only en cinco de março fits with no edit; day and month closest sets kept in 32/32 single-word omissions), the vessel (recto favours barco; verso ties barco/batel/galeon/navio; batel conflicts with toneladas at tDouble), the capacity (15 toneladas best in 31 of 32 omissions), the freight tens and price boundary, the towns (leonegranada at 487-498 in 43/43 omissions) and the closing que lo. No count change (116/142). Both scripts rerun at review.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "PR #1847: sign comparisons on the colour recto plate and the native 200 ppi verso image: crossed s sign in the first Cape Honduras, the two dark4 marks, the three bar4low signs (b in trabajo, final consonant of traba?o left open), the singleton at r.5.10 against dottedX, the fifth signs of the two town nouns, the barred stems and the disputed 15/45 in the second Hernandes (still open; PARES image 366 not checked). Reading change: cómo -> como (word 525-528), translation 'a boat with a capacity of fifteen toneladas'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "PR #1847: contemporary parallels and archival leads for the probable words: Lezcano's charter and Enciso (freight constructions, fasta), Albítez 1527 (trabaxo), Ramírez 1528 (supieron como), Gil González 1524 (unos pueblos), Trueba on toneles and toneladas, the 1522 eighty-ton rule, Salcedo's proceedings (a Trujillo bergantín), the 1550 treasury certificate, Hernán Pérez Jarada's 1525 licence and 1563 estate file, Castillo's 20 and 31 May 1527 letters and the Somoza foliation. None supplies the cipher's text; the probable words stay probable.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -297,7 +380,7 @@
       {
         "item": "Ending after que [?lo]",
         "blocker": "illegible",
-        "detail": "No further cipher body visible on the published verso. Further text or its whereabouts unknown."
+        "detail": "Both faces support the five letters quelo. The published verso has no further cipher body to show whether lo is a complete word. The archive inventories the following leaves as a separate letter and testimony."
       }
     ]
   }
