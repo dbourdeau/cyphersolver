@@ -151,3 +151,37 @@ has *Läger wider auffzubrechen* (repository file
 possible word order only. It gives no basis to read *gie* as *wider*.
 The small verb counts and the inconclusive earlier control limit what
 this comparison can tell us about P08.
+
+### Could the group after K mean “here”?
+
+There is a close comparison on the same sheet. P05 ends the proposed
+*alhie* with `]0 ┘0 □0`. P08 has `┐0 ┘0 □0` after K. Restoring a
+bottom stroke on its first sign would turn *gie* into *hie*. Wilhelm
+Ludwig uses the shorter adverb in connection with leaving in letter
+CCCXXII of 28 September 1604, [printed p. 320](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=490),
+*Wir stehen hie auff unserm auffzug*. I checked the printed page.
+The exact verb construction differs.
+
+Run `python3 departure_corner.py /path/to/s995` with Pillow and the two
+original JPEGs. Measure the left end of each top bar and the corresponding
+area at the foot of the sign. Each entry gives the median gray level
+of a nearby 11 × 3 paper strip above the cell minus the mean of a
+3 × 3 patch, rounded to gray levels. Higher values indicate darker ink.
+The last column includes all nine shifts of the bottom patch by up to
+one pixel in each direction. Coordinates were selected by eye.
+
+| Sign | Top, frames 4 / 3 | Bottom, frames 4 / 3 | Bottom range, frames 4 / 3 |
+| --- | --- | --- | --- |
+| g of gantzen | 82 / 77 | −1 / −3 | −3…8 / −5…13 |
+| first g of angelangt | 37 / 43 | −2 / 4 | −4…20 / −4…31 |
+| second g of angelangt | 53 / 58 | 1 / 17 | −2…26 / 2…58 |
+| h of alhie | 73 / 87 | 115 / 114 | 69…117 / 63…114 |
+| h of vfzvbrechen | 107 / 81 | 125 / 126 | 91…139 / 62…132 |
+| first sign of P08 gie | 57 / 69 | 16 / 26 | 5…16 / 8…36 |
+
+The faint trace is measurable in both photographs. Even the darkest
+shifted patch there is lighter than the lightest shifted patch for
+either h. The ranges overlap those of the g signs. These are five
+local comparisons from provisional readings and two photographs of
+one page. An omitted stroke is still possible. I retain *gie* and leave
+*hie* out of the translation.

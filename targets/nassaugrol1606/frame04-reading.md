@@ -1654,7 +1654,7 @@ retaining the bar and upright. The faint mark below
 the left end is diffuse. The replay therefore uses the
 bare corner for g. The spacing leaves these three
 cells separate from K. The resulting `gie` still
-has no secure reading as an independent word.
+has no secure reading as an independent word. See the [test of *hie*](names-and-dateline-k.md#could-the-group-after-k-mean-here).
 A longer run follows at x=1726–1851, y=1492–1507.
 Eleven cells fit *vfzvbrechen*, modern *aufzubrechen*
 (“to depart”). The first four cells are `[? ∪0 ∪? [?`
