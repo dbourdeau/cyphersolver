@@ -5,3 +5,5 @@
 - 2026-12-12 — Tried mirrored reverse-side ink with Pillow, subtracting a 13 px Gaussian background from a 1.5 px blur. The gutter still obscures the signs.
 - 2026-12-12 — Replayed the five transcriptions, preserving bracketed readings, cancellations and one unexplained suppression in 39. Compared nos. 41, 43 and 44. Rejected a six-letter match to a different passage.
 - 2026-12-12 — Checked clear text on views 86R and 87L. Computed minimum sign counts and masked known positions. Eight contextual supplements, no new key assignments. Regenerated the table and compared it byte for byte.
+- 2026-12-12 — Checked N4.19 and N10.4 against Robinson's annotated rows and all seven D examples. A web search for Seure, Fresne, Lisbonne, 1558 and the *vostre amy* phrase yielded no second key.
+- 2026-12-12 — Matched the complete web and deposited label sets. Compared the six specific online identifications with the scans and same-hand forms. Retained three contextual readings and recorded three non-emitting shapes. Checked cancellations across row boundaries.

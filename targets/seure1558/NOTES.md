@@ -163,3 +163,47 @@ The input has 9,405 positions, 8,857 signifying, 8,819 assigned without brackets
 The replay retains Robinson's zero output for `P` at 39 row 4 position 19.
 The sign is visible in view 72 and there is no following `tri`. The printed key
 would give *que* there. I left this editorial exception and all source files intact.
+
+## Six labels supplied by Robinson's online edition, 12 December 2026
+
+[Robinson's annotated rows](https://angusrobinson.github.io/historical-decipherment/seure/decryption.html#43mid)
+identify six positions left as question-mark IDs in the deposited transcription.
+These are Robinson's identifications. The web edition and deposit are two versions
+of the same work. [edition_labels.tsv](edition_labels.tsv) preserves both readings
+without replacing the original files. To reproduce from the target directory run
+
+```sh
+curl -fLsS https://angusrobinson.github.io/historical-decipherment/seure/decryption.html -o /tmp/seure-decryption.html
+python compare_edition.py /tmp/seure-decryption.html
+```
+
+The HTML used here had SHA-256 `a811d432f43104d51ba75c151d0b6af5f04af2b4689765e8b8efaaff448de5dd`.
+The script checks the 397 row names, all 9,405 positions and the occurrence IDs of
+the placeholders. It ignores labels still written as `?` or `UNK_...`.
+
+- [83L row 29](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-29.jpg).
+  The four indexed positions read `R | tri | 14 | 7`. Compare the loop and foot of
+  `R` with [row 28](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-28.jpg)
+  sign 3. The triangle cancels *de*, and 14 and 7 are nulls. The output remains
+  `∅ | ⌫ | ∅ | ∅`. The last ID ends in .5 although this is slot 4. Neither
+  version indexes the intervening 2-shaped mark. Its status is open.
+- [82L row 13](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-82L-13.jpg)
+  sign 20 has a visible cluster of short strokes with a central loop. The online
+  label is `mon`, proposed value *[?France]* in *tout emene en ...*. It occurs
+  once and has no independent key confirmation. Keep the bracketed reading.
+- [83L row 5](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-5.jpg)
+  sign 20 preserves a tall curved stroke compatible with `brace` (*[?par]*,
+  compare row 9 signs 3 and 7). [Row 6](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-83L-6.jpg)
+  sign 20 shows the left part of a low horizontal mark compatible with `eq`
+  (*[?n]*, compare row 21 signs 10 and 13). The fold prevents full comparison.
+  These three contextual readings and three non-emitting positions change
+  neither the 27 unread damaged positions nor the assigned count.
+
+For the exceptional [39 row 4](https://angusrobinson.github.io/historical-decipherment/seure/rows/39--4.jpg)
+the online title explicitly gives `N4.19 · P = null`. Of 140 occurrences of `P`,
+132 emit *que*, seven precede `tri` and only this one is silent without `tri`.
+That resolves whether the omission occurs in both editions. Its reason remains
+unknown. In [39 row 10](https://angusrobinson.github.io/historical-decipherment/seure/rows/39--10.jpg)
+the fourth sign has a curved upper stroke and a lower hook. It differs from the
+D-shaped *vostre* at 41.77R.1.13, 41.77R.5.10, 43open.16.3, 43mid.82L.15.22,
+43mid.82L.19.15, 44A.1.8 and 44A.5.2. A second homophone is possible.
