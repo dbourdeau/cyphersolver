@@ -11,6 +11,8 @@ Pairs of digits stand for Russian letters. TRUD was a Red Army field cipher of t
 
 In all, 34 of 49 cipher words are read (69.4%). Each exact word of the cipher segments (`strict_words.tsv`) is one read word; the other letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the rule of natisk1920). For 6957, which survives in two copies, a letter counts as received when it stands in either copy. `replay.py` measures these figures and checks them against profile.json. [6957 Russian](telegrams/6957/reading.md) · [English](telegrams/6957/translation.md) · [6965 Russian](telegrams/6965/reading.md) · [English](telegrams/6965/translation.md).
 
+Grzegorz Nowik (2004) quotes the trophy-return order in 6957 and passages of the 3 July operational report matching 6965 in Polish. He also records the Cipher Bureau's distribution of the TRUD key on 7 July. *Bitwa o Ukrainę*, part 3/2 (Nowik and Tym, eds., 2020), prints the Bureau's Polish translation of the 10 July report used here as source 6986. This edition contributes the digit transcriptions (with two copies collated for 6957), the partial Russian readings, and the pair-table reconstruction, corrections and shift evidence from the archive. The printed excerpts were found after the readings. [Publication evidence](PRIOR_ART.md#polish-editions).
+
 ## The table
 
 `frozen/key.json` holds three layers:
@@ -53,7 +55,7 @@ Two more checks come from outside the reading:
 - [x] siblings — The table is read off the gloss on 6986 and reads 6957, 6964 and 6965 at shift 99 (6964 is not included; its directive number and surnames are open).
 - [x] clear-pages — The clear words of each tape (stations, numbers, hour, the cipher name TRUD) are kept in the readings and agree with them (6957: 12 before часам, zpt between the signatures; 6965: Novograd-Volynsk in the heading and in the cipher).
 - [x] known-keys — The NATISK table of natisk1920 does not read these tapes at any shift: its best trigram gain over all 100 shifts is 4.4 bits on 6957 and 2.9 on 6965, against 39.2 and 32.1 for the TRUD gloss table at shift 99.
-- [x] print — Google Books full-text feed, Zenodo, GitHub and Cyphersolver were searched for the decoded phrases and names (PRIOR_ART.md). *Krasnyi arkhiv* (1941; documents of the 1st Cavalry Army, June–July 1920), the 12th Army documents and Nowik's annex were not checked: they are not online in full text.
+- [x] print — Searched the Google Books feed in Russian and Polish, Zenodo, GitHub and Cyphersolver. Nowik (2004) and *Bitwa o Ukrainę*, part 3/2, yielded the excerpts in PRIOR_ART.md. Full pages of those volumes and *Bitwa o Ukrainę*, part 3/1, Nowik's 2010 annex, *Krasnyi arkhiv* (1941) and the 12th Army document collections remain unchecked.
 - [x] key-rebuild — The gloss layer is rebuilt by replay.py and tested on p. 47; the changes are listed with every context.
 - [x] retry — The catalogue's primary copy of 6957 was read and collated (12 December 2026). 6986 itself is not edited here: with the full table it decodes much further than the nine exact words of its earlier reading, but that edition has not been made.
 
