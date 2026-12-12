@@ -1,0 +1,25 @@
+# Code E (the Emperor-Empress code of 1859): values from Napoleon III's draft of 2 August 1870 (AN 400AP/68).
+# Craig Vander Galien, 11-12 Dec 2026 (AI-assisted; see ../NOTES.md, section "2 August 1870").
+#
+# How the values were obtained: the eleven groups of the draft stand where the clear text printed by Germain Bapst,
+# Le maréchal Canrobert, IV (Paris, Plon, 1909), p. 199, has "tenir à Vimercati le langage" ("Je saurai tenir à
+# Vimercati le langage qu'il convient"). Of the eleven groups, four are already in the published key (lasry_key.csv,
+# apples/key.tsv) with exactly the value the printed text needs; the other seven are new, and each sorts strictly
+# between the nearest known entries below and above, as a one-part alphabetical book requires.
+# check_draft_1870.py enumerates every cut of the printed words into eleven pieces: only this one passes.
+#
+# status: "confirmed by 1870" = value already in the published key, found again with the same value in a second,
+#         later document; "derived (known plaintext, one occurrence)" = new value, from this one alignment only:
+#         one occurrence, printed clear text, alphabetical place fits. Treat these as probable, not confirmed.
+# code	value	status	below (known entry)	above (known entry)	note
+1255	ten	derived (known plaintext, one occurrence)	1249 te	1261 tes	first piece of "tenir"; the draft has "tenir" struck out just before the groups
+658	ir	derived (known plaintext, one occurrence)	656 ions	660 is	second piece of "tenir"
+30	à	confirmed by 1870			Lasry "a", Apples "à"
+1352	vi	derived (known plaintext, one occurrence)	1346 ver	1376 vons	first piece of "Vimercati"
+785	mer	confirmed by 1870			Lasry and Apples "mer"
+181	ca	derived (known plaintext, one occurrence)	179 c	195 cas	third piece of "Vimercati"
+1265	ti	confirmed by 1870			Lasry and Apples "ti"; the last figure is the long 5 of this hand, not 1261
+708	le	confirmed by 1870			Lasry and Apples "le"
+705	lan	derived (known plaintext, one occurrence)	704 lai (Lasry, uncertain) / laient (Apples)	708 le	first piece of "langage"; either value of 704 sorts before "lan"
+549	ga	derived (known plaintext, one occurrence)	548 g	553 gen	second piece of "langage"
+552	ge	derived (known plaintext, one occurrence)	548 g	553 gen	third piece of "langage"; ga (549) sorts before ge (552), as it should
