@@ -361,3 +361,4 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 ### 13 December 2026 · Contemporary keys and dispatches
 
 - OpenAI Codex GPT-6 for minimumnz. Checked the public DECODE previews and Yale reel 58 index views. No secure alphabet recovered. Matched four earlier May dispatches from Galeotto and three Zürich comparisons to filed decipherments. Verified the 13-row table against a fresh download of Responsive III*.
+- 2026-12-13 — minimumnz with OpenAI Codex GPT-6, issue #2089. Checked source hashes and four bracket/loop examples on both faces. Tested internal spacing holding ordered pairs fixed, with and without line adjustment. Kept all readings unchanged.

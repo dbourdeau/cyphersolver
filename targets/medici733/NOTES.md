@@ -1766,3 +1766,53 @@ associations described earlier have different wording.
 curl -fsSL https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/69206049580e4.pdf -o /tmp/responsive-iii.pdf
 python dispatch_index.py /tmp/responsive-iii.pdf | diff -u dispatch_pairs.tsv -
 ~~~
+
+### Spacing inside the same pair on both faces
+
+Run `python -B spacing.py` in this directory. The earlier
+[seven repeat comparisons](BASE-PASSAGES.md#leading-and-trailing-gaps-at-the-other-exact-repeats)
+look at the ends of repeats. Here the distance measured is **inside**
+an ordered pair. Holding the pair fixed helps control for sign widths.
+
+On [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+compare r6.25–26 (x 1112 and 1140, y 521) with r11.4–5 (221 and
+253, y 831). On [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+see v2.20–21 (865 and 890, y 257) and v4.19–20 (800 and 837, y 393).
+All four have a bracket with an upper curl followed by a squared loop
+with a slant. The bracket follows the same right arm with curl at
+r6.24 and v2.19. Their gaps of 28 and 25 pixels fall 12 and 12.5
+pixels below their respective line medians. At r11.4 and v4.19
+the preceding signs differ from that arm and the gaps fall only
+2 and 1.5 pixels below the medians.
+
+Use the reviewed 886 assignments. For each pair type compare every
+recto occurrence with every verso occurrence. Require a classified
+third sign on the specified side on the same line. Retain pair types
+with both matching and differing third signs. Within each type take
+the mean absolute gap difference for each group, then give each type
+equal weight. Subtract the line median before comparing, including
+all foreground gaps on the line when estimating that median.
+
+| Classification | Third sign | Pair types | Comparisons same / different | Mean pixels same / different | Shuffles reaching the observed reduction |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Family | preceding | 7 | 10 / 22 | 3.071 / 6.447 | 124 |
+| Family | following | 9 | 11 / 17 | 2.889 / 5.167 | 526 |
+| Base only | preceding | 26 | 42 / 118 | 3.978 / 6.622 | 13 |
+| Base only | following | 24 | 28 / 104 | 4.281 / 6.231 | 135 |
+
+Each run shuffles the gap measurements among occurrences of the
+same pair on the same face 10,000 times. The script prints raw pixels
+(1), line-adjusted pixels (2), then a check excluding the measured gap
+and its immediate neighbors from the median (4). For families with
+a preceding sign the corresponding means are 3.286 / 6.912,
+3.071 / 6.447 and 3.036 / 7.060. Removing any one pair type leaves
+at least 2.522 pixels of reduction in the main comparison. Results
+are weaker with the following sign. For base shapes alone the raw
+following comparison is almost flat at 5.646 / 5.776.
+
+This exploratory check followed inspection of the repeated passages.
+Longer repeats contribute overlapping pairs and shuffling does not
+preserve local changes in pen spacing. A matching third sign can
+also affect how the pen approaches the pair. The observations support
+checking internal spacing when comparing repeated groups. They do
+not identify word boundaries or supply a plaintext value.
