@@ -8,8 +8,8 @@ below. No human palaeographer has checked the text. An independent AI language-m
 review lowered both letters to "decoded, not read" (see "Reading review").
 
 Status: read in part (maintainer review of PR #1698, 10 Dec 2026). minimumnz's second reading (OpenAI Codex, December 2026;
-`second-reading/`) gives a new sign copy of both letters and readings that build sentences: 24874 92 of 111 words sure,
-24876 38 of 48 (0.818 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
+`second-reading/`) gives a new sign copy of both letters and readings that build sentences: after [three consonants were checked against the signed letter](second-reading/24874.md#three-consonants-in-the-request-for-a-report), 24874 has 101 of 111 words sure,
+24876 42 of 48 (143 of 159, 0.899 over both; word measure on `second-reading/lettura-*.txt`, clear abbreviations left out). The holes
 are blocked by the resolution of the only images (Vlnas's photographs of a microfilm screen). The November edition below,
 with its "decoded, not read" review, is kept as the first pass; its counts are superseded. 24873 (with 24873_1, 24873_2) is
 the key source and a control, not claimed.
@@ -234,13 +234,13 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
   `lettura-24876.txt`; marked. Both readings read as Italian sentences against the translations (an AI agent for the
   maintainers, not a person): coherent, holes scattered, grade B. The photographs were not seen in review (theses.cz is
   refused by this session's proxy); the reading reviews in the profile are by the contributor's model readers.
-- The homograph choices (s/5, g/q/9) are counted as sure, as in the November edition; counted strictly, 46 of 110 words of
-  24874 carry neither a repair nor a class sign.
+- The homograph choices (s/5, g/q/9) are counted as sure, as in the November edition; counted strictly, 51 of 110 words of
+  24874 carry neither a repair, a doubt marker nor an S/G class sign (check_frame.py).
 
 ## Remaining gaps
 
-- 24874: 19 bracketed words (16 marked repairs, io/so on L13, la on L07) - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
-- 24876: 10 bracketed words (vengono, et, tuttavia, conforme, importa, in, particolare, il, tutti, modi) - blocker: illegible; same photographs; V. E. is a conjectural clear abbreviation outside the count
+- 24874: 10 words marked uncertain by the reading measure (Alteza, Serenissima, la twice, che, essibisce, dal, avertimenti, io, Aspeta), including the L13 io/so and L07 la - blocker: illegible; the only images are photographs of a microfilm-reader screen (a letter about 15-20 px high); a clean scan would have to be ordered from SOA Zámrsk
+- 24876: six bracketed words (vengono, et, conforme, in, tutti, modi) - blocker: illegible; same photographs. V. E. is read as clear initials and excluded from the count.
 - s/5 and g/q/9 homographs decided by sense - blocker: illegible; the two forms are not separable at this resolution
 - clear passages around the cipher, given as draft readings (outside the count) - blocker: illegible; same photographs
 
@@ -256,9 +256,11 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 ## Transcription doubts
 
 - titulature and blotted letters, 24874 L03-L06 - read: [Alteza?] [Serenissima?], [la?], [che?], [essibisce?]; checked: image, decode, transcription (two separate model copies); the photograph does not settle them, kept as holes
-- t/6 and f/p look-alikes, 24874 L08-L11 - read: [militia?], [politico?], [perfeta?]; checked: image, decode; kept as holes
+- t and f, 24874 L08-L11 - read: militia, politico, perfeta; checked: image (model readers), decode, comparison with the signed 24873 and 24873_1; the later t of avertimenti on L12 stays doubtful. [Images, coordinates and sign comparisons](second-reading/24874.md#three-consonants-in-the-request-for-a-report)
 - io/so and the S. A. strokes, 24874 L13-L14 - read: [io?], [S. A.?]; checked: image, decode; kept as holes (S. A. outside the count)
-- 24876 repairs, L01-L08 - read: the ten bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
+- 24876 repairs, L01-L08 - read: the six bracketed words listed under Remaining gaps; checked: image, decode, transcription (passages.tsv); kept as holes
+
+The signed December follow-up 24880 names the same envoy as 24874. In the cipher his given name reads *Michel*, and the interlinear gloss gives *Miguel*. Boccamaggiore’s 13 and 25 November reports suggest a conditional date range for the undated 24874. [Source readings, dates and image coordinates](second-reading/24874.md#when-did-salamanca-pass-through)
 
 ## Files
 
@@ -267,3 +269,35 @@ From issue #1697 and PR #1698 by minimumnz, with OpenAI Codex (GPT-6): `second-r
 `translation_24876.md`, `key.tsv`, `key_frozen.tsv`, `heldout_24873_2_*.txt`, `scripts/decrypt.py`,
 `scripts/reading.py`, `scripts/check_marks.py`, `scripts/signs.py`, `VERIFY.md`. The scripts use the standard library
 only. Scans and the thesis are not in git.
+
+## Direct address and the word for “requires” in 24876, 11 December 2026
+
+In the report about the duke of Bavaria wanting peace, Boccamaggiore asks Piccolomini to consider what advantage that would give them. The clear initials after *puol* in cipher line 8 match the address in the ordinary opening of the same page. In the preceding report about the Bavarian court, the cipher gives *inporta*. The companion letter also uses *n* before *p*, in *inconparabile*. The [new sign table](second-reading/frame-24876.tsv) places the 47 cipher words on all ten physical lines. Four words require a repair in the current frame. See the [reading, comparison coordinates and source photograph](second-reading/24876.md#who-is-asked-to-consider-the-advantage-of-peace).
+
+## Current replay totals for the two letters
+
+The latest frame tables and continuous Italian give the
+counts below. The earlier review figures above describe
+earlier copies.
+
+| Frame | Words in the sign copy | Words with a marked repair in the frame table | Exact against the default key | Needs a permitted class alternative | Marked difference in the project replay |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 24874 | 110 | 7 | 62 | 43 | 5 |
+| 24876 | 47 | 4 | 19 | 24 | 4 |
+
+For 24874 the frame table marks two uncertain extra
+strokes, in *la* (L04) and *che* (L05). The project
+comparison can consume these as open signs without
+counting a word-level difference. That accounts for
+the difference between seven frame repairs and five
+marked word differences. The exact column includes
+words whose class sign already takes its default value.
+The stricter frame counts of words with no repair or
+**S**, **G** or doubtful sign are 51 and 14. The separate
+profile counts bracketed uncertainty, including words
+that follow the key but remain doubtful from the
+photograph.
+
+Run `python docs/_replay.py piccolomini1646 --check`
+and `python targets/piccolomini1646/second-reading/check_frame.py 24874`
+(or `24876`) from the repository root.
