@@ -37,3 +37,15 @@ The [three cases](candidates.json) cover nine impressions. Compare Obregón’s 
 | [7272](https://econtent.unm.edu/digital/collection/fapecft/id/7272) | 8 | 8dc2eb29e5afa9a185f2bc7f59c04dd1810354ae0d312ca6ea729e4ea38e8e6e |
 | [8123](https://econtent.unm.edu/digital/collection/fapecft/id/8123) | 25 | 95b45db1216e3d8ba2e13639ebd6fcc61dbf9da4b4a5bfe308382eb2608ae3dc |
 | [9767](https://econtent.unm.edu/digital/collection/fapecft/id/9767) | 124 | 096a896f909c6cf4aca53dfdc2f6b563eeaacb059cdf3215e0004571e61c47e1 |
+
+## Additional screening
+
+OCR covered another 86 pages across two folders. The following exclusions and holds refer to PDF page numbers. Neither folder adds a calendar entry in this pass.
+
+- [6699](https://econtent.unm.edu/digital/collection/fapecft/id/6699) contains several copies of the 10 November telegram K 79 on pp. 20–22 and 38–39. Compare the clear draft on p. 40 before considering these. The reply on pp. 23–25 has a received copy on p. 41 with a handwritten Spanish reading above the groups. The three copies of S.P. K.601 on pp. 43–45 match the [existing solution](../../targets/obregon1923/NOTES.md).
+- [7107](https://econtent.unm.edu/digital/collection/fapecft/id/7107) has interlinear writing on pp. 8 and 30. On p. 14 the [Enrique replay](../sweep_2026-12-08_clave_enrique_replay/replay.mjs) gives HANQUEDADO for 07 16 27 11 20 12 10 01 11 01. The SPA-33 circulation copies beginning on p. 17 have a clear counterpart on pp. 21–22. Other numeric passages still need comparison with their handling copies.
+
+| UNM item | Pages | SHA-256 |
+| --- | ---: | --- |
+| 6699 | 48 | be630d5c87a769e443de00d2443530e787905bdaf82ba2e87154646598ee04b1 |
+| 7107 | 38 | 6430ba49ff3326fae7d57122b8eba1a869ca27cf524cb591a4b9853df4bc223a |
