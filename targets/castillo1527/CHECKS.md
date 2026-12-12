@@ -1016,3 +1016,66 @@ pdftotext -layout -f 6 -l 398 tomo-II.pdf /tmp/acts2.txt
 pdftotext -layout accounts.pdf /tmp/accounts.txt
 python freight_protocols.py /tmp/acts1.txt /tmp/acts2.txt /tmp/accounts.txt
 ~~~
+
+## 13 December 2026 · The unit before the price
+
+I now read *toneladas* at 193–201. This adds one word to the working
+reading, bringing it to **117 of 142**. It leaves the quantity in
+*[?quinze] toneladas* open. The initial t is inferred from the word.
+The other eight letters follow from the recto even when the passage
+from *traer* through *personas* is excluded.
+
+The earlier word searches assumed an end at 201. To check that boundary,
+withhold **137–277**, including both instances of `smallM`, and train on
+one face at a time. At 186–204 the resulting strings are
+
+~~~text
+recto  q?in?ae?oneladassor
+verso  q?in?ae?o?eladassor
+~~~
+
+Take the start of *quinientos* at 205 as fixed. Try every start from
+186 through 203 and every possible division of the remaining signs into
+two nonempty words ending at 204. Unknown letters are free. A mismatch
+at a known letter costs one substitution. No signs may be skipped.
+This scores positions independently. It allows even a repeated sign
+to take different letters at unknown positions.
+
+For the word containing the disputed sign, require the first of the
+two words to cover 193. This permits a start earlier than 193 and any
+break after it. All six searches give zero exact pairs. With **one**
+substitution, every pair begins with *toneladas* at 193–201, and every
+substitution falls in the following word.
+
+| Vocabulary | Pairs per face | Second words, normalized |
+|---|---:|---|
+| Justiniano I | 4 | dor, por, ser, son |
+| Justiniano II | 5 | por, ser, sol, son, tor |
+| Academy | 4 | por, ser, soi, son |
+
+The candidates are extracted strings, including fragments. The sense
+favors *por* before a price, but 202 gives s elsewhere. Keep *[?por]*.
+With two substitutions the singular *tonelada* becomes possible in
+both Justiniano volumes, and the verso also admits *soberadas* in II.
+If 193 need not be covered, the first competing start at a cost of at
+most one is 198 (*adas* in I), leaving five signs between the proposed
+numeral and that fragment. The test checks a local division conditional
+on the two-word construction. It cannot validate the preceding numeral.
+
+The decision rests on the eight outside letters, the shared sign in
+the freight word and the stable boundary in a maritime context. The
+freight spelling remains conjectural. To avoid feeding the inferred t
+back into the test of the blot, `freight_check.py` continues to withhold
+the unit. Earlier analyses using the 116-word alignment can be replayed
+at commit `31fbf5e06`.
+
+Use the two Poppler extracts and the Academy text prepared above.
+
+~~~sh
+python unit_boundary.py /tmp/acts1.txt /tmp/acts2.txt /tmp/pg56452.txt
+python replay.py --check
+~~~
+
+The search results were identical before and after changing the status
+of the unit. Replay also compares the Spanish words and their brackets
+with the alignment, excluding the heading and clear abbreviations.
