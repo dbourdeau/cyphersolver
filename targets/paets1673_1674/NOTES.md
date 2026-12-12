@@ -6,6 +6,8 @@ adopted for the Madrid embassy in 1672. They are read with the key that **minimu
 `paets1675_feb`, `paets1675_mar`, `paets1675_jun`). F.J.L. Krämer compiled the same key in 1892 and quoted
 sentences of all three letters from the originals. Method: **read with known key**.
 
+Status: read with known key, 96.7% of cipher words (1,569 of 1,622), written up on the site as `paets1673-1674` (12 Dec 2026).
+
 ## Documents
 
 | document | scans | catalogue | cipher words | holes | read share |
@@ -113,6 +115,8 @@ letters from the decryption tables and checks the figures in `profile.json`.
    first readings of the reviewer differed (one 37 read as 33, three 13 read as 17) and the zoomed image gave the
    transcription's figure each time; one figure stays doubtful (0082R, below). All 35 slips and 4 lost digits were looked at on the images: the digits are as
    recorded. This is a check inside the same toolchain, not an independent verification.
+
+5. **Image on the write-up page (12 Dec 2026).** The page shows the top of scan 0145R (5 December 1674), cut from the full-size scan of the Nationaal Archief (CC0, IIIF service). The figures of its lines 2, 3, 5 and 6 and the codes 165, 404, 158 and 142 were read by eye against `transcription_1674-12-05.txt`: no difference. One band, not an audit.
 
 ## Notes on the published key (offered to minimumnz)
 
