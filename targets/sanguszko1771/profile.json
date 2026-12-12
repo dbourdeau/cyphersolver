@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "sanguszko1771",
+ "title": "Józef Sanguszko to Barbara Sanguszkowa, 4 November [1768-1771], sign cipher with its decipherment of the time (DECODE R7523): key rebuilt and held-out test passed",
+ "documents": [
+  {
+   "id": "R7523",
+   "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 288/5 (DECODE R7523, images I33987, I33988), ff. 153, 155",
+   "year": 1770,
+   "date": "4 November (\"4 9bra\"); year not settled, 1768-1771: the cipher asks for news of Repnin and expects Saldern's arrival (he reached Warsaw in mid-April 1771), and the clear opening speaks of news of the war (Ottoman declaration, October 1768)",
+   "country": "Polish-Lithuanian Commonwealth",
+   "language": "Polish, with French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Decipherment of the time written above every cipher line (img33987); transcribed by the main agent in transcription/gloss_A.txt."
+   },
+   "length": {
+    "tokens": 484,
+    "distinct": 32,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/R7523_settled_v1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE full-resolution images of R7523 (not shipped)",
+    "image_quality": "good",
+    "notes": "Blind reader B (Claude Opus 5.5) from a sign plate and the image, with blind shape classes of two lumped signs; the main agent checked it sign by sign (C01-C11 at 2x, C12-C13 at 1x) after seeing B's file, so not an independent second transcription. Token count from the blind reader's report; not measured by docs/_check_profile.py --measure."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "About 30 numeral-like and geometric signs for letters (2,3,4,5,9 forms, triangles up and down, rectangles, a divided box, arch, infinity, zeta, delta), written without word spaces; a few letters have two signs (a, e, y). The same alphabet enciphers Polish and French.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 32,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Carets over some signs; meaning unknown."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling chose the work; it was done by AI agents for him. No person has checked it.",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11",
+  "tools": [
+   "scripts/align.py, build_key.py, build_key_full.py, make_settled.py, reading_count.py",
+   "test/heldout_R7523.py"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "DECODE R7523 images (2) fetched with the project's reader account earlier the same day.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Blind reader B transcribed 13 cipher lines (484 signs) from the image with a sign plate of another letter, proving image access; later classed two lumped signs by shape, blind; the main agent checked B sign by sign and settled one difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "Key rebuilt by aligning signs with the period decipherment on lines C01-C07 only (scripts/build_key.py); frozen with its inputs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Plan and freeze list stamped (DigiCert 23:15:20 GMT); frozen key applied to held-out lines C08-C13: S 0.881 against permuted-key max 0.276 (bar 0.70 and +0.30). Pass; 35 of 49 held-out gloss words letter for letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Full key from all lines (post-test); reading in the cipher's spelling, strict count 79 of 102 words (77.5%); modern-spelling reading and English translation.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": [
+   "key/key_full.json",
+   "key/key_train.json"
+  ],
+  "key_evidence": "Held-out passage: the key built from lines C01-C07 only, frozen and stamped (RFC 3161, DigiCert, 23:15:20 GMT 11 Dec 2026), reproduced the decipherment of the time on lines C08-C13 (letter agreement 0.881 against at most 0.276 for 1,000 permuted keys; test/results/RESULT_heldout_R7523.json). The decipherment of the time is the plain-text witness.",
+  "method": "read from existing decipherment",
+  "method_basis": "Every cipher line carries a decipherment of the time; the key was rebuilt from it (C01-C07), passed a stamped held-out test on C08-C13, and the reading follows the key and the decipherment together. Held-out letter agreement 0.881 against at most 0.276 for 1,000 permuted keys (test/results/RESULT_heldout_R7523.json); docs/_validate.py not run.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.775,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py: 79 of 102 reading words given letter for letter by the full key; 23 holes (cold check of 11 Dec 2026 joined Zamoyski iego and Saldern a into one word each).",
+  "provenance": "project",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decipherment written above the cipher lines by its first reader (hand not identified)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "blind sign transcription, key rebuilt from the period decipherment with a stamped held-out test, reading and translation, with AI agents (Claude Opus 5.5); no key existed before, so nothing was corrected",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "images and metadata of R7523"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7523",
+    "transcription": "transcription/R7523_settled_v1.txt",
+    "decryption": "reading/DECRYPTION.txt",
+    "reading": "reading/READING.pl.md",
+    "translation": "reading/READING.en.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.775,
+    "cipher_words": 102,
+    "holes": 23,
+    "note": "Words counted on the reading (the cipher has no word spaces): 102 words, 79 given letter for letter by the full key.",
+    "summary": "Józef Sanguszko asks his mother how he should go abroad, perhaps to Wrocław, Gdańsk or Königsberg near the border, and says Zamoyski should be consulted. He wonders that he has no word of Repnin, the Russian ambassador, and expects Saldern's arrival to change things (Warsaw under Russian influence, 1768-1771)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "23 hole words, incl. the struck-through groups of C01 and C07 and the blot in C03.",
+    "blocker": "workable"
+   },
+   {
+    "item": "Seven signs seen once or not valued (lambda-like 4, ß, centred-stem 9, dot, 7-like, box with diagonal, Z/7); no other letter in this alphabet is known.",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Period decipherment lines 1-7 transcribed from 1x strips only (lines 8-13 reread at 3x by the cold check).",
+    "blocker": "workable"
+   },
+   {
+    "item": "No independent second transcription of the signs (the cold check read C08-C11 only).",
+    "blocker": "workable"
+   },
+   {
+    "item": "Writer and year inferred (DECODE metadata; Repnin, Saldern and the news of war); year 1768-1771.",
+    "blocker": "workable"
+   }
+  ]
+ }
+}
