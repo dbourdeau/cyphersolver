@@ -412,3 +412,41 @@ Count check, 14 Nov 2026 (settled): gaps.json keyed the "de moyen" gap as f150v.
 - The f.150v/151v gap line had no blocker type; added (open-codes for 284 and 473, illegible for the fold).
 - Class unchanged: read in part (1391 under the word bar); method read after matching with an external key.
 
+
+## 12 December 2026 · Two readings before campagne
+
+The 13 August despatch has **364 661 653 671 / 2 661 548** at
+f.148r.13–14. The first digit of 671 has the loop seen in 661
+and 653 to its left. The last is a short upright, unlike the final
+3 in 653. Compare **673** in *la situation* immediately above and
+**171** in *saisira* two lines below. The literal result remains
+*fin-i-ra bateau / campagne i-ci*. The previous *[?sa]* changes
+the first digit to give 171. Changing just the last digit to 3
+instead gives **673**, *la*. Both are single-digit emendations.
+[Photograph, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Alphabetical table](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+
+A letter by Vaudreuil supplies a parallel with the same verb.
+On 9 May 1760, writing from Montréal to Lévis about Bougainville,
+he uses *finir la campagne de Québec*. The place follows the noun,
+as *ici* does in August, although *de Québec* qualifies the campaign
+and *ici* can qualify the verb. He also uses *rendre sa campagne
+décisive* of Montcalm on 11 July 1758. These letters support both
+determiners in his usage. Neither repeats the sentence about Villemont.
+[Lettres du marquis de Vaudreuil au chevalier de Lévis, CX, pp. 176–177](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=175)
+· [XXIV, pp. 48–49](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=47)
+
+The four working transcriptions contain just one complete 671.
+The three other complete occurrences of 2 give *les campagnes*
+(f.55v.2), *en campagne* (f.64r.19) and *cette campagne* (f.68v.5).
+They supply no direct choice. The conjecture in the reading and
+the open group in gaps.json remain unchanged.
+
+Run `python tools/campagne.py` here to list the single-digit alternatives
+and every exact occurrence of 671, 171, 673 and 2 with four groups of
+context on each side where available. The counts include syllables
+inside words. Parenthetical comments are excluded. A code followed
+by a damage or correction mark is excluded from the exact counts.
+The common key and overrides are applied without editorial repairs.
+`python tools/stats.py` here still gives 2,360/2,424 August groups
+with 18 legible groups open and 46 gutter losses.

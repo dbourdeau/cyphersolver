@@ -52,3 +52,8 @@
 - 11 Dec 2026 — The April cipher confirms the idiom n’en ont point du tout and the spelling of triste. The August figures preserve 284 where tout would require 224. Fusil and the full powder figure remain uncertain. Marked the supplied letters in intérieur, ferai and suggérer.
 
 - 11 Dec 2026 — Reconciled the Champlain and Ontario passage with the two separate letters of 7 August, Pouchot’s report of the Iroquoise grounding and Amherst’s dispatch. Corrected the summary of the fleets and supplies, kept the comparison after à beaucoup près open, and marked three missing word parts or groups in the French.
+
+## 12 December 2026 · minimumnz with OpenAI Codex, issue #1991
+- Checked f.148r.13 against nearby 673 and 171 on the right of e000875754. Retain 671.
+- Enumerated one-digit alternatives and the four-letter concordance with tools/campagne.py. No other complete 671.
+- Checked Vaudreuil to Lévis, letters CX and XXIV. The May parallel supports la, while sa remains possible. No reading or count change.
