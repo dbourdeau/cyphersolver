@@ -70,6 +70,11 @@ NEW_PLACES = {
     'Utrecht': [52.091, 5.122],  # dumas1777: Dumas's first report to the Committee, dated from Utrecht, 30 April 1776
     'Great Barrington, Massachusetts': [42.196, -73.362], 'Canaan, Connecticut': [42.027, -73.329],  # briggs1905: postcard postmarked Great Barrington to Briggs at Canaan, 12 Aug 1905
     'Celaya': [20.5235, -100.8157],  # obregon1923: Obregón at Celaya, Guanajuato, to Serrano in Mexico City, 14 Nov 1923
+    'Agua Prieta': [31.3267, -109.5480],  # calles1916: Calles at Agua Prieta, Sonora, to Obregón at Ciudad Juárez, 10 May 1916
+    'Ciudad Juárez': [31.6904, -106.4245],  # calles1916, carranza1916, gonzalez1916: Obregón's headquarters in May 1916
+    'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
+    'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
+    'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place
 ALIASES = {
