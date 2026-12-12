@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noceto&rsquo;s enclosure on the Florentine exiles (1537)</title>
-<meta name="description" content="An unsigned page of cipher in two-figure groups that Giovanni Noceto forwarded from Bagnone with his letter of 2 May 1537. The key was recovered from the figures alone and tested blind on a held-out passage; 158 of the 171 Italian words deciphered, 92.4%, and 13 stay open.">
+<meta name="description" content="An unsigned page of cipher in two-figure groups that Giovanni Noceto forwarded from Bagnone with his letter of 2 May 1537. The letter table was recovered from the figures alone and tested blind on lines 13-20; 158 of the 171 Italian words are deciphered (92.4%, on the corrected transcription and later word values), and 13 stay open.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
 <div class="cipherstrip" translate="no">42 13 30 13 30 71 12 30 32 20 25 46<br>i&nbsp;&nbsp;o&nbsp;&nbsp;n&nbsp;&nbsp;o&nbsp;&nbsp;n&nbsp;&nbsp;m&nbsp;&nbsp;a&nbsp;&nbsp;n&nbsp;&nbsp;c&nbsp;&nbsp;h&nbsp;&nbsp;e&nbsp;&nbsp;r<br>14 = che &middot; 16 = non &middot; 18 = in &middot; 91 = et</div>
 <p class="kicker">Bagnone &rarr; Florence &middot; cipher of two-figure groups with a few word and name codes &middot; May 1537 &middot; key recovered, partial</p>
 <h1>The enclosure forwarded by Giovanni Noceto, Bagnone, 2 May 1537</h1>
-<p class="sub">An informant&rsquo;s page of Italian in two-figure groups, with its key recovered from the figures alone and tested blind: 158 of 171 words are deciphered, and the persons behind three name codes are not identified.</p>
+<p class="sub">An informant&rsquo;s page of Italian in two-figure groups, with its letter table recovered from the figures alone and tested blind on lines 13&ndash;20 only. The count of 158 of 171 words rests on the corrected transcription and on word values added by sense after that test. The persons behind three name codes are not identified.</p>
 <p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
@@ -31,8 +31,8 @@
 </div>
 
 <h2 id="document"><span class="num">01</span> The enclosure</h2>
-<p>The Archivio di Stato di Firenze holds the original as <i>Mediceo del Principato</i> 331, cc. 70&ndash;71. Its <i>Carteggio universale</i> inventory describes c. 71 as an enclosure to c. 70, Noceto&rsquo;s clear covering letter to Francesco Campana. The catalogue entry calls Campana first secretary of Cosimo I and the page the earliest cipher piece found in that series; that is the catalogue&rsquo;s statement, not checked again here. In the transcription c. 71r has 20 lines of figures, and the catalogue notes no clear word. The page of c. 72r that follows is a different letter and has no key or clear copy.</p>
-<p><b>No scan is shown here.</b> The archive serves its images openly, but its page on reproductions (read on 24 Nov 2026 for another target) allows publication on a free site only on its own terms (notice to the Direction and the Ministry&rsquo;s credit line), which were not met here, so no crop is published. The transcription is in the Full texts below, and the reproductions are linked in Sources.</p>
+<p>The Archivio di Stato di Firenze holds the original as <i>Mediceo del Principato</i> 331, cc. 70&ndash;71. Its <i>Carteggio universale</i> inventory describes c. 71 as an enclosure to c. 70, Noceto&rsquo;s clear covering letter to Francesco Campana. The catalogue entry calls Campana first secretary of Cosimo I and the page the earliest cipher piece found in that series (not from the sources and not checked here). In the transcription c. 71r has 20 lines of figures, and the catalogue notes no clear word. The page of c. 72r that follows is a different letter and has no key or clear copy.</p>
+<p><b>No scan is shown here.</b> The archive serves its images openly, but its page on reproductions allows publication on a free site only on its own terms (notice to the Direction and the Ministry&rsquo;s credit line), which were not met here, so no crop is published. The transcription is in the Full texts below, and the reproductions are linked in Sources.</p>
 
 <h2 id="cipher"><span class="num">02</span> The cipher and the key</h2>
 <p>All the groups are two figures, run on without word division. The transcription has 28 distinct groups: one for each letter (u and v share 95), four for the common words <i>che</i>, <i>non</i>, <i>in</i> and <i>et</i>, and three name codes, 21, 22 and 35. One more group, 96, occurs once and has no secure value. The file <code>key.tsv</code> gives every group, and <code>key.json</code> lists each place where a word group, a name code or a rare letter stands. The word values fit all 22 places where those groups occur, 40 = q fits all 8, and 50 = z gives both <i>importanza</i> and <i>in questo mezo</i>.</p>
@@ -42,7 +42,7 @@
 <li><b>Blind test.</b> On the last eight lines, which hold 242 sign positions, the frozen table gives connected Italian. An independent fit using the twelve training lines alone gave the same table; 19 of 20 new seeds gave it again and the twentieth changed one sign. The held-out score is &minus;2.044 per letter; the highest score from 200 refits to shuffled training signs is &minus;3.189. A second transcription of the reserve supports 35 words in grammatical runs (165 figure groups), and five more groups could spell <i>buono</i>, which would make 36.</li>
 <li><b>Word groups.</b> 14, 16, 18 and 91 were then valued by sense and tested at every place they occur; 40 = q and 50 = z came the same way. These and the corrected transcription came after the blind test and are not covered by it.</li>
 </ol>
-<p>The whole corrected text with this key scores &minus;1.939 per letter (<code>docs/_validate.py</code> with the repository&rsquo;s sixteenth-century Italian model, 672 tokens). The best of 200 random keys reaches &minus;3.985 and the best key fitted to shuffled text &minus;3.211; the verdict is a pass. The replay reproduces 160 of the 166 words of the reading in the cipher passages from the key, and the six that differ are marked in the reading.</p>
+<p>The whole corrected text with this key scores &minus;1.939 per letter (<code>docs/_validate.py</code> with the repository&rsquo;s sixteenth-century Italian model, 672 tokens). The best of 200 random keys reaches &minus;3.985 and the best key fitted to shuffled text &minus;3.211 (that control is only n=6, p=0.14); the verdict is a pass. The replay reproduces 160 of the 166 words of the reading in the cipher passages from the key, and the six that differ are marked in the reading.</p>
 <p>The notes do not say how the order of freeze and result was shown (a git timestamp, a registry or an issue comment), so the blind test rests on the contributor&rsquo;s own record.</p>
 
 <h2 id="transcription"><span class="num">03</span> The transcription</h2>
@@ -63,7 +63,7 @@
 <blockquote>
 <p>I shall not fail to let you know whatever I can that touches your affairs, as I have done in the past, and you may be sure of it. I tell you that if [22] could lay hands on your affairs, then whenever he saw a good opportunity he would take them for himself, on the grounds of the claims he makes there, as you know.</p>
 <p>As far as I can understand, if he helps the exiles, it will be half-heartedly. He is indeed trying to [draw them in] in order to see that [21] cannot make use of this any less than of that [state?]. But they do not want to spend or do anything of importance unless they first see the Turk in action, and [22] putting in something [worthwhile].</p>
-<p>In short, if [22] can act for himself, he will. Otherwise, out of spite against [21], he might help the [35]. This is as much as I can understand. If I learn more, you will hear it faithfully. Keep well.</p>
+<p>In short, if [22] can act for himself, he will. Otherwise, out of spite against [21], he might help the [35]. This is as much as I can understand. If I learn more, and more comes to my notice, you will hear it faithfully, if I can. Meanwhile I commend myself and my affairs to you on every occasion. Keep well.</p>
 </blockquote>
 <p>Which Ottoman undertaking <i>il Turcho in essere</i> means is not clear from the text. The sentences build throughout; an AI reviewer for the maintainers graded the reading B (coherent, but raw). No person has checked it, and the Italian is a model&rsquo;s reading.</p>
 
@@ -77,12 +77,12 @@
 <li><b><i>sta[&hellip;]to</i> (10.30):</b> an ink blot covers the group on the largest image the archive serves.</li>
 </ul>
 <p><b>Escalation.</b> The covering letter c. 70r, the versos and the following letter c. 72r were examined: none has a key or a clear copy. No contemporary key of this cipher was located, so none could be tried. The <i>Carteggio universale</i> inventory, Dini, Ferrai and searchable Florentine correspondence give references and background but no earlier decipherment; the Simoncelli volume was not checked page by page. The key was extended from what reads, and every place where key and sense disagreed was re-read on the full-size image (above).</p>
-<p>Craig Vander Galien directed the AI-assisted work. OpenAI Codex made the first fit and the first text; Anthropic Claude made the second transcription of the reserve, the fit checks, the image re-check and the reading key of 11 December 2026. The catalogue item (2332) was already in the catalogue before this work, so no finder&rsquo;s credit is recorded.</p>
+<p>Craig Vander Galien directed the AI-assisted work. OpenAI Codex made the first fit and the first text; Anthropic Claude made the second transcription of the reserve, the fit checks, the image re-check and the reading key of 11 December 2026.</p>
 
 <h2 id="sources"><span class="num">06</span> Sources</h2>
 <ul>
 <li>Archivio di Stato di Firenze, <i>Mediceo del Principato</i> 331: <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=472019&amp;ua=373">enclosure, c. 71r</a> and <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=472017&amp;ua=373">Noceto&rsquo;s covering letter, c. 70r</a>. Linked only; no reproduction is included here.</li>
-<li><i>Carteggio universale di Cosimo I</i>, inventory (ASF), vol. I p. 30: c. 71 &ldquo;Informazione [per Giovanni Noceto], [1537]&rdquo;, note &ldquo;Cifra allegata a c. 70&rdquo;.</li>
+<li><i>Carteggio universale di Cosimo I</i>, inventory (ASF): c. 71 &ldquo;Informazione&rdquo;, note &ldquo;Cifra allegata a c. 70&rdquo; (as listed in the sweep notes, <code>research/sweep_2026-11_asf_florence_2</code>; volume and page not checked here).</li>
 </ul>
 <p class="muted">Files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/noceto1537"><code>targets/noceto1537/</code></a> (transcription and first copy, collation, key, decryption, reading, translation, blind-test files, replay, validation).</p>
 </main>

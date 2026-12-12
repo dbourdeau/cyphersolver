@@ -12,7 +12,7 @@
 <section class="hero">
 <p class="kicker">Turin &rarr; Henri IV &middot; nomenclator cipher with ordinary-script cover names &middot; 6 May 1607 &middot; key recovered, partial</p>
 <h1>Jean de La Croix de Chevri&egrave;res to Henri IV, Turin, 6 May 1607</h1>
-<p class="sub">The cipher ending of an ambassador&rsquo;s dispatch, deciphered in part with a key rebuilt from the clerk&rsquo;s interlinear French on a sibling dispatch: 85 of 171 cipher groups are credited, and the rest have no key.</p>
+<p class="sub">The cipher ending of an ambassador&rsquo;s dispatch, deciphered in part with a key rebuilt from the clerk&rsquo;s interlinear French on a sibling dispatch: 85 of 171 cipher groups are credited, and the other 86 stay open: 50 have no key value for a sign, 33 have key values that no sentence checks, and 3 are jargon words.</p>
 <p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
@@ -31,7 +31,7 @@
 
 <h2 id="dispatch"><span class="num">01</span> The dispatch</h2>
 <p>The manuscript is Fran&ccedil;ais 16913 in the Biblioth&egrave;que nationale de France. The two faces are in reverse order on the film. The folio number 37 on canvas 536 shows through the paper on canvas 535, so the leaf is probably f. 37r&ndash;v; the canvas numbers are the secure references. The cipher ending has 171 groups, and 22 stretches of ordinary script are written among them.</p>
-<p><b>Catalogue correction.</b> Catalogue item 2916 cited Stieve, <i>Briefe und Acten</i>, volume V. The edition that mentions this dispatch is Moriz Ritter, <i>Die Union und Heinrich IV.</i>, volume II of <i>Briefe und Acten zur Geschichte des Drei&szlig;igj&auml;hrigen Krieges</i> (1874), note 1 to no. 294, p. 554. Ritter prints extracts from the dispatch of <b>11 May</b> as no. 294; his note summarizes the clear text of <b>6 May</b> and describes the cipher ending as unresolved. That note is the only earlier trace of the 6 May ending that was found.</p>
+<p><b>Catalogue correction.</b> Catalogue item 2916 cited Stieve, <i>Briefe und Acten</i>, volume V. The edition that mentions this dispatch is Moriz Ritter, <i>Die Union und Heinrich IV.</i>, volume II of <i>Briefe und Acten zur Geschichte des Drei&szlig;igj&auml;hrigen Krieges</i> (1874), note 1 to no. 294, p. 554. Ritter prints extracts from the dispatch of <b>11 May</b> as no. 294; his note summarizes the clear text of <b>6 May</b> and describes the cipher ending as unresolved. That note is the only earlier mention of the cipher ending of the 6 May dispatch that was found; Philippson also cites the dispatch.</p>
 <figure data-credit="Biblioth&egrave;que nationale de France, D&eacute;partement des Manuscrits, Fran&ccedil;ais 16913, canvas 536 (probably f. 37r), via Gallica (IIIF); BnF rights statement: No Copyright &ndash; Non-Commercial Use Only"><img src="lacroix1607_cipher.jpg" alt="The lower part of the recto: ten lines of cipher signs mixed with ordinary script, with underlined groups and the words plombier, la plate forme, le mousquet and de la poste in ordinary hand" loading="lazy"><figcaption>The lower part of the recto (canvas 536): the cipher lines B02 at the top to B11 at the bottom. Cipher signs, overbars and dots alternate with ordinary script. Examples of that script are <i>plombier</i> (B05, right), <i>la plate forme</i> (B06) and <i>le mousquet</i> (B08).</figcaption></figure>
 
 <h2 id="cipher"><span class="num">02</span> The cipher and its key</h2>
@@ -45,7 +45,7 @@
 <p>A second reader independently transcribed the two faces and checked sixteen gloss alignments on the other dispatch, with visual labels of its own. Three free-standing <i>q</i> signs glossed <i>le</i> support the readings <i>par-le</i>, <i>pour le</i> and <i>le projet</i>.</p>
 <h3>Checks that do not depend on the reading</h3>
 <ul>
-<li><b>Statistics.</b> With the repository&rsquo;s French model of about 1600 (order 4), the credited text scores &minus;1.933 per letter. 200 random keys score &minus;3.763 on average (z 6.9), and a key fitted to shuffled ciphertext reaches &minus;2.119 at best (z 6.3); the verdict is a pass. The test covers 236 tokens, and it is a test of the key, not of the translation.</li>
+<li><b>Statistics.</b> With the repository&rsquo;s French model of about 1600 (order 4), the credited text scores &minus;1.933 per letter. 200 random keys score &minus;3.763 on average (z 6.9), and a key fitted to shuffled ciphertext reaches &minus;2.119 at best (z 6.3, but the shuffled-refit control is only n=6, p=0.14); the verdict is a pass. The test covers 236 tokens (the credited, validated subset; the transcription itself has 662 tokens, 137 distinct), and it is a test of the key, not of the translation.</li>
 <li><b>Replay.</b> <code>replay.py</code> applies the key sign by sign and reproduces all 85 credited groups, with no unmarked difference. The other groups come out as 28 with no value for any of their signs and 58 where the key gives letters that no sentence supports.</li>
 </ul>
 
@@ -61,7 +61,7 @@
 <li><b>M01&ndash;M05 (verso).</b> [&hellip;] of the state of Milan, <i>and</i> the complaint [&hellip;] Spaniards [&hellip;] his privileges broken [&hellip;] thousand [&hellip;] per day [&hellip;] <i>&ldquo;the month of July&rdquo;</i>.</li>
 <li><b>M05&ndash;M07.</b> <i>le mousquet</i> L&eacute;opold du mariage duquel on parle: Leopold, of whose marriage one speaks, with <i>&ldquo;the month of October&rdquo;</i>; and the marquis de Castillon ha parl&eacute; pour: the Marquis of Castillon has spoken for someone.</li>
 </ul>
-<p>The strict reading is made of fragments: about a third of its sentences are clean (one hole in ten words at most). The person Castillon spoke for is not named in the credited text, and the spouse proposed for L&eacute;opold is not identified. One should not infer a wedding date from a month that is a cover name. The full French reading, the English translation, the transcription, the group-by-group evidence and the key are in the Full texts below. An AI reviewer for the maintainers graded the reading B (coherent, but raw); no person has checked it, and the French is a model&rsquo;s reading, not a native reader&rsquo;s.</p>
+<p>The strict reading is made of fragments: about a third of its sentences are clean (one hole in ten words at most). The person Castillon spoke for is not named in the credited text, and the spouse proposed for L&eacute;opold is not identified. One should not infer a wedding date from a month that is a cover name. The full French reading, the English translation, the transcription, the group-by-group evidence and the key are in the Full texts below. An AI reviewer for the maintainers graded the reading B; no person has checked it, and the French is a model&rsquo;s reading, not a native reader&rsquo;s.</p>
 
 <h2 id="doubts"><span class="num">05</span> Transcription doubts</h2>
 <ul>

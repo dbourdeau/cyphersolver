@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linette in Le Figaro (10 October 1882)</title>
-<meta name="description" content="A personal notice in Le Figaro of 10 October 1882 addressed to Linette: 25 numbers that follow a simple alphabet rule. The vowels A E I O U come first, then the other letters in order with each successive triple reversed. The rule was recovered from the notice alone and gives every printed number. The writer says her silence is causing him grief.">
+<meta name="description" content="A personal notice in Le Figaro of 10 October 1882 addressed to Linette: 25 numbers that follow a simple alphabet rule. The vowels A E I O U come first, then the other letters in order with each successive triple reversed. The rule gives every printed number. The text reads <em>rien de toi, je meurs de chagrin</em>.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
 <div class="cipherstrip" translate="no"><span>LINETTE. 19.3.2.16.6.2.23.4.3.14.2.17.2.5.19.18.6.2.7.9.1.10.19.3.16.</span><br><span>Linette. r i e n d e t o i j e m e u r s d e c h a g r i n</span></div>
 <p class="kicker">Paris &middot; personal notice in a newspaper &middot; numbers for letters, by a rule &middot; 10 October 1882 &middot; key recovered from the ciphertext alone</p>
 <h1>Linette in Le Figaro, 10 October 1882</h1>
-<p class="sub">A notice of 25 numbers after the name Linette becomes <em>rien de toi, je meurs de chagrin</em> under a short alphabet rule that fits every number and was found from the notice alone.</p>
+<p class="sub">A notice of 25 numbers after the name Linette becomes <em>rien de toi, je meurs de chagrin</em> under a short alphabet rule that fits every number; no earlier source for this rule was found.</p>
 <p class="meta">Daniel Bourdeau</p>
 </section>
 <main>
@@ -23,8 +23,8 @@
   <dt>The notice</dt><dd>A short advertisement in Le Figaro, Paris, 10 October 1882, in the personal column. It opens with the name Linette in clear and goes on in numbers separated by full stops. Catalogue number 5746.</dd>
   <dt>Where</dt><dd>Bibliothèque nationale de France, Gallica, Le Figaro of 10 October 1882. The crop used here was made and indexed by Didier M&uuml;ller.</dd>
   <dt>The cipher</dt><dd>Each number stands for a letter. The vowels A, E, I, O, U are 1 to 5. The other letters follow in alphabetical order, with each successive group of three reversed, so 6 is D, 7 is C, 8 is B, 9 is H.</dd>
-  <dt>How it was deciphered</dt><dd>The rule was proposed from the notice itself and gives every one of the 25 printed numbers. The repository&rsquo;s French statistical test calls the notice &ldquo;too short&rdquo; (25 numbers), so the evidence is the rule and the sense of the words.</dd>
-  <dt>What it says</dt><dd>The writer tells Linette that her silence is causing him grief: <em>rien de toi, je meurs de chagrin</em>.</dd>
+  <dt>How it was deciphered</dt><dd>The rule is a hypothesis about the key structure; no earlier source for it was found. It gives every one of the 25 printed numbers. The repository&rsquo;s French statistical test calls the notice &ldquo;too short&rdquo; (25 numbers), so the evidence is the rule and the sense of the words.</dd>
+  <dt>What it says</dt><dd>The text reads <em>rien de toi, je meurs de chagrin</em>: no word from her, and he is dying of grief.</dd>
   <dt>Still open</dt><dd>The letters whose numbers do not occur in the notice follow only from the proposed rule. A second Linette notice could test those.</dd>
   <dt>Credit</dt><dd>Craig Vander Galien directed the AI-assisted reading (pull request #1869). Didier M&uuml;ller cropped and indexed the facsimile and is credited as a pointer. Daniel Navarro Leiva published a comparison transcription.</dd>
 </dl>
@@ -32,7 +32,7 @@
 
 <h2 id="the-notice"><span class="num">01</span> The notice</h2>
 <figure data-credit="Le Figaro, 10 October 1882, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)"><img src="figaro1882linette_notice.jpg" alt="A printed notice: the name Linette followed by two lines of numbers separated by full stops, from 19.3.2.16 to 19.3.16" loading="lazy"><figcaption>The notice as printed. The name is in clear; the 25 numbers follow. The seventh number is 23: both digits are visible.</figcaption></figure>
-<p>This notice, catalogue number 5746, is in Didier M&uuml;ller&rsquo;s archive of Le Figaro crops without a reading, and the prior-art checks recorded in the repository found none (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1882linette/PRIOR_ART.md">PRIOR_ART.md</a>). Its method is the ciphertext-only one: the rule was found from the printed numbers, and M&uuml;ller is credited only for the crop and the index. No other notice of the series is on this site yet, so this page links to none.</p>
+<p>This notice, number 5746, is in Didier M&uuml;ller&rsquo;s archive of Le Figaro crops without a reading, and the prior-art checks recorded in the repository found none (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1882linette/PRIOR_ART.md">PRIOR_ART.md</a>). The profile records a ciphertext-only attack with a key-structure hypothesis; M&uuml;ller is credited only for the crop and the index.</p>
 
 <h2 id="the-cipher"><span class="num">02</span> The cipher and the key</h2>
 <p>Number the letters A E I O U as 1 to 5. Then take the other twenty-one letters in alphabetical order and write them in triples, B C D | F G H | J K L ..., reversing each triple: D C B, H G F, L K J, and so on. That gives 6 = D, 7 = C, 8 = B, 9 = H, 10 = G, 11 = F, 12 = L, 13 = K, 14 = J, 15 = P, 16 = N, 17 = M, 18 = S, 19 = R, 20 = Q, 21 = W, 22 = V, 23 = T, 24 = Z, 25 = Y, 26 = X. The table is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1882linette/key.tsv">key.tsv</a>.</p>

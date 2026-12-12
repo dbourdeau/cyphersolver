@@ -22,9 +22,9 @@
 <dt>Where</dt><dd>Fondo &Aacute;lvaro Obreg&oacute;n, Archivo Fernando Torreblanca, Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca (FAPECFT), inventory 75 fols. 1&ndash;2 (University of New Mexico item 501) and inventory 80 fol. 44 (item 506, PDF p. 44). Catalogue 5651 and 5768. Neither is on DECODE as far as the catalogue check of 8 December 2026 found.</dd>
 <dt>The cipher</dt><dd>100 two-digit signs in four rows. Each row counts forward through the alphabet, from U, T, L and H, so a letter has three or four signs. Nulls, a nomenclator and word division are not used.</dd>
 <dt>How it was deciphered</dt><dd>The four starting letters were fitted by computer to part of the 4 May report and tested on the rest of it, then again on the 9 May telegram. No clear text and no earlier key were given to the fitter.</dd>
-<dt>What it says</dt><dd>Castro passes on a colonel&rsquo;s report that forces across the Guatemalan border were firing on Mexicans near the line and that a hostile faction there was preparing an invasion. Obreg&oacute;n orders &ldquo;the strictest possible watch&rdquo; on the frontier.</dd>
+<dt>What it says</dt><dd>Castro passes on a colonel&rsquo;s report that forces across the Guatemalan border were firing on Mexicans near the line and that a hostile faction there was preparing an invasion. Obreg&oacute;n tells Castro to repeat his orders (<i>reiterar &oacute;rdenes</i>) so that a close watch is kept on the Guatemalan frontier; the word for &ldquo;strictest&rdquo; is damaged and bracketed in the reading.</dd>
 <dt>Still open</dt><dd>20 cipher words: 5 where the table gives a wrong letter and the only scan cannot show whose slip it is, and 15 on a torn or faint edge. No person&rsquo;s check of the transcriptions against the scans is recorded.</dd>
-<dt>Credit</dt><dd>Craig Vander Galien (PR #1861), directing OpenAI Codex (transcription, key fitting, readings, translations) and Anthropic Claude (checks against the images, hole counts).</dd>
+<dt>Credit</dt><dd>Craig Vander Galien (PR #1861; telegram 5768 came with PR #1883), directing OpenAI Codex (transcription, key fitting, readings, translations) and Anthropic Claude (checks against the images, hole counts).</dd>
 </dl>
 </div>
 
@@ -44,7 +44,7 @@
 </table>
 <p><b>5651.</b> Castro relays Colonel J. A. Gonz&aacute;lez, military commander in Chiapas. For three days forces posted along the frontier have been firing on Mexicans who approach the dividing line; there have been deaths, and the dead are collected across the Suchiate. Opponents across the border (the reading has &ldquo;Felicistas&rdquo;, a partly damaged word) are said to be organising to enter Mexican territory, circulating proclamations and announcing an invasion, perhaps with help from Guatemalan troops. Castro says he lacks the force to repel it and renews his request for troops for Chiapas. He adds that Gonz&aacute;lez reports the arrest near Tapachula of a so-called General Carlos Pi&ntilde;ero and five other chiefs. These are claims of informants, relayed by Castro.</p>
 <p><b>5768.</b> Obreg&oacute;n says he is in conferences to arrange the departure of American forces from Mexican territory, that he has passed Castro&rsquo;s message on to the First Chief, and that Castro should renew the orders for the watch. (The background of the American forces, and who the First Chief and the Felicistas were, is not from the sources and was not checked here.)</p>
-<p>Three wrong-looking words were repaired and marked: in 5768 the table gives <i>huatemala</i> for Guatemala, with every sign legible, so it is a slip of the sender or the telegraph; in 5651 four words (<i>oisparan</i>, <i>pexiccno</i>, <i>prsxima</i>, <i>invaaion</i>) are of the same kind. Only another copy from the other office could show whose slip they are.</p>
+<p>Five wrong-looking words were repaired and marked: in 5768 the table gives <i>huatemala</i> for Guatemala, with every sign legible, so it is a slip of the sender or the telegraph; in 5651 four words (<i>oisparan</i>, <i>pexiccno</i>, <i>prsxima</i>, <i>invaaion</i>) are of the same kind. Only another copy from the other office could show whose slip they are.</p>
 
 <h2 id="how-sure"><span class="num">03</span> How sure it is</h2>
 <ul>
@@ -54,7 +54,7 @@
 <li><strong>The site&rsquo;s validation</strong> (<code translate="no">docs/_validate.py</code>, 366 signs, 66 types) gives &minus;2.488 per letter for the reading, against &minus;6.916 for random keys (z 11.0) and &minus;3.028 for the best of keys fitted to shuffled text (z 6.5): <b>pass</b>.</li>
 <li><strong>The order of the work.</strong> The fits were saved with their digests and file times (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/castro1916/freeze_times.tsv">freeze_times.tsv</a>, 11 December 2026). No outside timestamp is recorded in the folder, so the order rests on the contributor&rsquo;s record.</li>
 <li><strong>The transcriptions</strong> were made by AI tools from the University of New Mexico images, with doubtful digits kept as <code translate="no">?</code>: 14 are left unresolved. Claude checked them against the images; no person&rsquo;s check is recorded in the notes.</li>
-<li><strong>Review.</strong> An AI agent, reviewing PR #1861 for the maintainers and not a person, read the two readings as sentences: 5651 grade B (torn left edge, many clipped words, coherent where present), 5768 grade A.</li>
+<li><strong>Review.</strong> An AI agent, reviewing PR #1861 (5651) and PR #1883 (5768) for the maintainers and not a person, read the two readings as sentences: 5651 grade B (torn left edge, many clipped words, coherent where present), 5768 grade A.</li>
 <li><strong>Earlier readings.</strong> None found in the searches of <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/castro1916/PRIOR_ART.md">PRIOR_ART.md</a> (Cyphersolver, the 1918 <i>Libro Rojo</i>, FRUS 1916, GitHub). The full text of Narv&aacute;ez (2019) and the volumes of Fabela&rsquo;s <i>Documentos hist&oacute;ricos de la Revoluci&oacute;n mexicana</i> were not available and were not checked.</li>
 </ul>
 
@@ -70,7 +70,7 @@
 <h2 id="sources">Sources</h2>
 <ul>
 <li>FAPECFT, Archivo Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n; University of New Mexico Digital Repository: <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/501/download#page=1">item 501, PDF p. 1</a> (5651), <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/506/download#page=44">item 506, PDF p. 44</a> (5768), <a href="https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/504">the collection and rights record</a>.</li>
-<li>Craig Vander Galien, transcriptions, key, readings, translations and controls made with OpenAI Codex and Anthropic Claude, <a href="https://github.com/dbourdeau/cyphersolver/pull/1861">PR #1861</a>.</li>
+<li>Craig Vander Galien, transcriptions, key, readings, translations and controls made with OpenAI Codex and Anthropic Claude, <a href="https://github.com/dbourdeau/cyphersolver/pull/1861">PR #1861</a>; telegram 5768 with <a href="https://github.com/dbourdeau/cyphersolver/pull/1883">PR #1883</a>.</li>
 </ul>
 <p class="muted">Transcriptions, key, readings, translations, controls and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/castro1916">targets/castro1916/</a> in the repository.</p>
 </main>
