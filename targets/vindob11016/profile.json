@@ -77,7 +77,7 @@
    "Python annealer (sa2.py)",
    "Arabic, vocalised Arabic, Coptic and Greek n-gram models",
    "names lexicon test",
-   "join_search.py and join_search.cpp with lang ar-mamluk"
+   "join_search.py and join_search.cpp with lang ar-mamluk and ar-jahiz"
   ],
   "models": [
    "Claude Opus 5.5",
@@ -218,6 +218,16 @@
     "repeat/pattern analysis"
    ],
    "what": "Pooled free score exceeded 99 within-line and 99 interior shuffles. Four assignments survived each single-row omission, still unverified.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "ar-jahiz recovered 146/147 clean and 134/140 split. Across two models and four manuscript variants, jointly masking five pairs weakens the article hypothesis. Row 16 depends on pooling the slit loops.",
    "result": "partial"
   }
  ],

@@ -41,3 +41,42 @@ These fits share almost all their data. There is no independent key verification
 Fixing A B K O T Y to ع و ك ل ا ز respectively and leaving the cup free gives ر in all five best restarts for both mark treatments. Adding the printed د and ت assignments for Q+ and X- gives the same outcome. These constraints virtually supply the surrounding letters of زروعك on 5. Omit all three lines with historical cup readings (1, 5 and 7) and refit with all eight constraints. Of the five highest restarts, two give ي and three ر with marks pooled. Two give ن and three ر with marks separate. The free fit also varies. No stable resolution of the cup from the other lines.
 
 The photo in [ÖNB fig. 7](https://www.onb.ac.at/fileadmin/_processed_/7/c/csm_Abb.7_f467606157.jpg) shows a dark round cup on 5 between the fork and the tall 6. On 1 and 7 the right limb next to the crossed triangle is much fainter. Those two occurrences do not support a reliable subdivision by eye at this resolution.
+
+## Do the five pairs predict the Arabic article?
+
+The single-row omissions leave at least four copies of the pair in training. Here we hide **all five** on rows 1, 2, 10, 11 and 16, leaving the rest of the text in place. Any four-gram touching a hidden position is discarded. In a second check we remove those five rows altogether. These comparisons use the same solver with pooled marks. Run both from this directory.
+
+```
+PYTHONPATH=../.. python3 join_search.py --loops ar-jahiz
+PYTHONPATH=../.. python3 join_search.py --loops ar-mamluk
+```
+
+The first command uses [al-Jahiz, Rasail, OpenITI Hindawi selection](https://github.com/OpenITI/0275AH/blob/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0255Jahiz/0255Jahiz.Rasail/0255Jahiz.Rasail.Hindawi047090584-ara1), a ninth-century literary comparison containing some modern editorial matter. It recovered 146/147 on the clean free control and 134/140 on the split one. Both models see the same damaged text, use the same space convention and share a search algorithm.
+
+### Manuscript variants
+
+Compare [A.P. 11016](https://iiif.onb.ac.at/images/REPO/4865249/00000001.jpg/full/full/0/default.jpg) with [reader 9's earlier shape descriptions](tr/reader9_ap1255.md). Coordinates below refer to the 636-pixel-wide image.
+
+* **drawing** uses the pooled drawing throughout.
+* **narrow** assigns G to three thick stems with a slit at the foot. In reading order these start the final groups on rows 12, 16 and 17 (old lines 5, 9 and 10, x = 160–222, 263–322 and 252–300). The fit now requires G and B to differ. This is a sensitivity test. They could be variant forms of one sign.
+* **reader9** changes only the last group on row 17. The drawing has B I? X B V U B. The earlier manuscript reading allows B O X B N K, with N a comb, the second B faint and the final K uncertain. The pointed ring at x = 223–247 and the traces at x = 95–165 are particularly consequential. This changes the number of scored four-grams from 120 to 119.
+* **reader9-narrow** combines the two changes. The same five positions are masked even when the row 16 pair is now G T.
+
+### Output of the best fit
+
+These are **trial assignments to B T**, not readings of the papyrus. In narrow runs they apply to only four of the five positions. The script prints assignments in B T D O K E G order for each omission.
+
+| Model | Input | Full | Five pairs masked | Five rows removed |
+|---|---|---|---|---|
+| ar-jahiz | drawing | ال | ان | ان |
+| ar-jahiz | narrow | ال | ال | ال |
+| ar-jahiz | reader9 | ال | ال | ال |
+| ar-jahiz | reader9-narrow | ال | ال | نم |
+| ar-mamluk | drawing | ال | ان | ير |
+| ar-mamluk | narrow | ال | ال | نم |
+| ar-mamluk | reader9 | ال | نه | نم |
+| ar-mamluk | reader9-narrow | ال | نه | نم |
+
+On the drawing alone both models prefer ان after masking, and disagree after the larger deletion. The article remains conjectural. Removing so much context can also destabilize the solver. No alternative pair is established by this test.
+
+In all eight fits withholding row 11 alone, O K O gives وهو [?], while the preceding group never gives اليوم. Withholding row 17 alone gives علي [?] for F T D in all eight fits. The latter spelling admits more than one interpretation. Withholding row 16 alone gives اليه [?] in the four runs pooling the loop shapes, but فليه, حليه or صليه in the four splitting them. The initial letter of that group therefore depends on a disputed shape. There is no continuous reading to select any of these trials. All comparisons are exploratory and the eight fits overlap.

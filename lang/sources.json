@@ -196,6 +196,7 @@
   "pl-1790": {"language": "pl", "period": "1780-1795 (respelled 19th-c. text + Deboli clear despatches)", "genre": "literature + diplomatic letters",
     "title": "pl-gutenberg respelled to late-18th-c. conventions (iest, moie, wczoray, -cya), plus the ZbPop 419 Deboli despatches transcribed in targets/deboli1789/clear",
     "local": ["lang/corpora/pl-1790.txt"], "note": "Built by python -m lang.build_pl1790; rerun after adding clear despatches.", "first_used": "deboli1789"},
+  "ar-jahiz": {"language": "ar", "period": "9th century", "genre": "literary epistles", "title": "al-Jahiz, Rasail (Hindawi selection, OpenITI)", "url": ["https://raw.githubusercontent.com/OpenITI/0275AH/bcd338b0a4d98cfda90ff189320ddc4142e0f992/data/0255Jahiz/0255Jahiz.Rasail/0255Jahiz.Rasail.Hindawi047090584-ara1"], "note": "Includes modern editorial matter. Literary prose proxy for early Abbasid Arabic.", "first_used": "vindob11016"},
   "ar-classical-poetry": {"language": "ar", "period": "pre-Islamic-1517", "genre": "poetry",
     "title": "Classical Arabic verse from the Ashaar dataset (arbml/Ashaar_dataset, aldiwan.net): Mamluk, Ayyubid, Fatimid, Abbasid, Andalusian, Umayyad and earlier poets, 788,143 verses",
     "local": ["lang/corpora/ar-classical-poetry.txt"], "note": "Built by python -m lang.build_ar_poetry (downloads two parquet files from Hugging Face; needs pyarrow).", "first_used": "ljs51"},

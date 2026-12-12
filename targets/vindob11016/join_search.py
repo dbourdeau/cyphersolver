@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import random
+import argparse
 from lang import lm
 
 text = Path("tr/karabacek19.txt").read_text()
@@ -20,7 +21,10 @@ cut = next(
 )
 plain = lm.norm_arabic(control[:cut])
 print(length, plain)
-model = lm.load("ar-mamluk", order=4, spaces=True)
+parser = argparse.ArgumentParser()
+parser.add_argument("--loops", choices=["ar-mamluk", "ar-jahiz"])
+args = parser.parse_args()
+model = lm.load(args.loops or "ar-mamluk", order=4, spaces=True)
 alpha = model.alpha
 
 
@@ -108,6 +112,54 @@ with tempfile.TemporaryDirectory() as tmp:
         "of",
         sum(x in alpha[1:] for x in truth),
     )
+    if args.loops:
+        sample = [[s.rstrip("?-+:") or "?" for s in row] for row in rows]
+        free = {"|": " "}
+        for variant in ("drawing", "narrow", "reader9", "reader9-narrow"):
+            trial = [row[:] for row in sample]
+            if "reader9" in variant:
+                # Old line 10, positions 7-12, first alternatives, comb kept distinct.
+                assert trial[16][-8:] == list("BIXBVUB|")
+                trial[16][-8:] = list("BOXBNK|")
+            if "narrow" in variant:
+                for line in [12, 16, 17]:
+                    row = trial[line - 1]
+                    i = row.index("|", 0, len(row) - 1) if line != 17 else 5
+                    assert row[i] == "|" and row[i + 1] == "B"
+                    row[i + 1] = "G"
+            print(variant)
+            search(trial, free)
+            masked = [row[:] for row in trial]
+            for row in masked:
+                for j in range(len(row) - 1):
+                    if row[j] in ("B", "G") and row[j + 1] == "T":
+                        row[j : j + 2] = ["?", "?"]
+            key = search(masked, free, quiet="key")
+            print("mask BT", "".join(key.get(x, "?") for x in "BTDOKEG"))
+            for omitted in [
+                {1, 2, 10, 11, 16},
+                {12, 16, 17},
+                {10, 11},
+                {7},
+                {11},
+                {12},
+                {14},
+                {16},
+                {17},
+            ]:
+                part = [row for i, row in enumerate(trial, 1) if i not in omitted]
+                key = search(part, free, quiet="key")
+                print(
+                    "omit",
+                    sorted(omitted),
+                    "BTDOKEG",
+                    "".join(key.get(x, "?") for x in "BTDOKEG"),
+                    "/".join(
+                        "".join(key.get(x, "?") for x in trial[i - 1])
+                        for i in sorted(omitted)
+                    ),
+                )
+        raise SystemExit
     for marks in [False, True]:
         print("keep marks", marks)
         sample = [
