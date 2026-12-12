@@ -4,4 +4,4 @@ Translation of 6846_reading.md (catalogue 6846, Ew/7 12189/II, 2 Apr 1920). Squa
 
 ## Translation
 
-[The commission] […] [inter-Allied] in […] gives assurances that Polish troops in [Siberia] will be […] together with the Allies. […] [repatriation] of those [troops].
+[The commission] […] [inter-Allied] in […] gives assurances that Polish troops in [Siberia] will be […] together with the Allies. […] [repatriation] of those troops.

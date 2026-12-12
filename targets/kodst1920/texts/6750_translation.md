@@ -4,4 +4,4 @@ Translation of 6750_reading.md (catalogue 6750, Ew/4 2877/II, 30 Jan 1920). Squa
 
 ## Translation
 
-A dispatch from […] of [25] January [reports] that […] [notified] […] Romanian […] [that] […] [inter-Allied commission] for Romanian affairs […] [that] in […] [Bessarabia] […] Romania, […] [Supreme] […].
+A dispatch from […] of [25] January [reports] that […] [notified] […] Romanian […] [that] […] [inter-Allied commission] for Romanian affairs […] [that] in […] [Bessarabia] […] Romania, […] Supreme […].

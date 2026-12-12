@@ -2,4 +2,4 @@
 
 ## Reading
 
-[Komisja] […] […] […] między[sojusznic]za w […] zapewnia że polsk[ie] wojsk[a] na [Syberji] zostaną razem z aljan[tam]i […]on[…]. […]ony […] gen[…]wski […] […]ie […]cia [się] [repa]tria[…] tych [wojsk]
+[Komisja] […] […] […] między[sojusznic]za w […] zapewnia że polsk[ie] wojsk[a] na [Syberji] zostaną razem z aljan[tam]i […]on[…]. […]ony […] gen[…]wski […] […]ie […]cia [się] [repa]tria[…] tych wojsk

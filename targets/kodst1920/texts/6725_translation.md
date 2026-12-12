@@ -4,4 +4,4 @@ Translation of 6725_reading.md (catalogue 6725, Ew/4 15/II, 10 Jan 1920). Square
 
 ## Translation
 
-[Decipher] the following [German] dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] War[saw]. […]
+[Decipher] the following German dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] Warsaw. […]

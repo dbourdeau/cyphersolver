@@ -3699,10 +3699,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.528,
+  "fraction_read": 0.532,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 1567 of 2965 cipher words read, 1398 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 1578 of 2965 cipher words read, 1387 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -4022,8 +4022,8 @@
     "translation": "texts/6419_translation.md",
     "summary": "Warsaw asks the mission to check and repeat the end of an earlier telegram. The quotation identifying where to begin remains unread.",
     "cipher_words": 17,
-    "holes": 6,
-    "read_share": 0.647,
+    "holes": 5,
+    "read_share": 0.706,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. The missing reference and unresolved spans count at minimum extent. The quotation (units 17-24, with the fragment szy … łączność) has unknown word division and counts as one hole; unit 2011 (ż, grade B in all three lane tables) is read after it, and the two grade C punctuation units after ż (0380, 5210) close the quotation and are not counted. The lane tables differed on 0634 (tam or tamt)."
    },
    {
@@ -5006,10 +5006,10 @@
     "decryption": "texts/6849_decryption.txt",
     "reading": "texts/6849_reading.md",
     "translation": "texts/6849_translation.md",
-    "summary": "Give [every] [support] to the mission [sent] on [16] March by General [Sos]nkowski to [Sal]jon[ik]k ([Salonika?]: the units give …-jon-…-k, with an ambiguous or doubled ending, so the place is a restoration) and the [port], in order to [take over] […] [wagons] of French [ammunition?] […] (the quantity is unread; \"wagons\" is the grade C value of the unit) No draft; read with the recovered key alone.",
+    "summary": "Give [every] [support] to the mission [sent] on [16] March by General [Sos]nkowski to Saljonikk ([Salonika?]: the units give sal-jon-ik-k, with a doubled ending; the identification is ours) and the [port], in order to [take over] […] [wagons] of French [ammunition?] […] (the quantity is unread; \"wagons\" is the grade C value of the unit) No draft; read with the recovered key alone.",
     "cipher_words": 22,
-    "holes": 13,
-    "read_share": 0.409,
+    "holes": 12,
+    "read_share": 0.455,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading first read by GPT-6.3 Astra (Codex lane), revised by Claude Fable 5.2 (southern lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): vetted (\"Mission date, destination and cargo are all marked to the extent they are recoverable.\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5040,10 +5040,10 @@
     "decryption": "texts/6733_decryption.txt",
     "reading": "texts/6733_reading.md",
     "translation": "texts/6733_translation.md",
-    "summary": "In reply to the telegram […]. […] about the [Italian] demand for [payment] of transport costs […] by the general's telegram. [Not knowing] their […] I [ask] for […] and for the [further] execution of the transports, because […] bringing troops to the front […] with the Bolsheviks does not [allow] [delay]. No draft; read with the recovered key alone.",
+    "summary": "In reply to the telegram […]. […] about the [Italian] demand for [payment] of transport costs […] by the general's telegram. Not knowing their […] I [ask] for […] and for the [further] execution of the transports, because […] bringing troops to the front […] with the Bolsheviks does not allow [delay]. No draft; read with the recovered key alone.",
     "cipher_words": 58,
-    "holes": 27,
-    "read_share": 0.534,
+    "holes": 25,
+    "read_share": 0.569,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected request about Italian payment for transports; scan, key, brackets and counts check out\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5091,10 +5091,10 @@
     "decryption": "texts/6750_decryption.txt",
     "reading": "texts/6750_reading.md",
     "translation": "texts/6750_translation.md",
-    "summary": "A dispatch from […] of [25] January [reports] that […] [notified] […] Romanian […] [that] […] [inter-Allied commission] for Romanian affairs […] [that] in […] [Bessarabia] […] Romania, […] [Supreme] […]. No draft; read with the recovered key alone.",
+    "summary": "A dispatch from […] of [25] January [reports] that […] [notified] […] Romanian […] [that] […] [inter-Allied commission] for Romanian affairs […] [that] in […] [Bessarabia] […] Romania, […] Supreme […]. No draft; read with the recovered key alone.",
     "cipher_words": 39,
-    "holes": 29,
-    "read_share": 0.256,
+    "holes": 28,
+    "read_share": 0.282,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"thin but connected; every unbracketed word follows from A/B units; English matches\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5159,10 +5159,10 @@
     "decryption": "texts/6846_decryption.txt",
     "reading": "texts/6846_reading.md",
     "translation": "texts/6846_translation.md",
-    "summary": "[The commission] […] [inter-Allied] in […] gives assurances that Polish troops in [Siberia] will be […] together with the Allies. […] [repatriation] of those [troops]. No draft; read with the recovered key alone.",
+    "summary": "[The commission] […] [inter-Allied] in […] gives assurances that Polish troops in [Siberia] will be […] together with the Allies. […] [repatriation] of those troops. No draft; read with the recovered key alone.",
     "cipher_words": 28,
-    "holes": 20,
-    "read_share": 0.286,
+    "holes": 19,
+    "read_share": 0.321,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected assurance clause from A/B units; scan, key, brackets, counts and English check out\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5176,10 +5176,10 @@
     "decryption": "texts/6851_decryption.txt",
     "reading": "texts/6851_reading.md",
     "translation": "texts/6851_translation.md",
-    "summary": "Command of the […] front [reports] by telegram […] March that […] all […] to the [side] of […], on the [railway] [Sza]tmar [Nemeti] – […] fighting with […]. […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and [report]. No draft; read with the recovered key alone.",
+    "summary": "Command of the […] front [reports] by telegram […] March that […] all […] to the [side] of […], on the [railway] [Sza]tmar [Nemeti] – […] fighting with […]. […] east of [Marmarosziget] […] towards Szat[mar]n[e]meti. [Verify] and report. No draft; read with the recovered key alone.",
     "cipher_words": 49,
-    "holes": 31,
-    "read_share": 0.367,
+    "holes": 30,
+    "read_share": 0.388,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: vetted (\"connected front report with both place names confirmed by repetition; scan, key, brackets, counts and English check out\"). Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5312,10 +5312,10 @@
     "decryption": "texts/6725_decryption.txt",
     "reading": "texts/6725_reading.md",
     "translation": "texts/6725_translation.md",
-    "summary": "[Decipher] the following [German] dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] War[saw]. […] No draft; read with the recovered key alone.",
+    "summary": "[Decipher] the following German dispatch and […] […]ritz “[…] ([Pacher]) in the [Hungarian] delegat[i]on [to be handed over], [at the latest] […]day [in the evening]. [Wednesday] morning [travels] [from] […] a [secure] [opportunity] [to] Warsaw. […] No draft; read with the recovered key alone.",
     "cipher_words": 36,
-    "holes": 29,
-    "read_share": 0.194,
+    "holes": 27,
+    "read_share": 0.25,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: \"candidate: German passage read from A/B units is sound; fix [spa]ete[s]ns -> [ste], join or bracket 'K K' and recount, bracket [from] (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5348,8 +5348,8 @@
     "translation": "texts/6796_translation.md",
     "summary": "[One should] [immediately collect] information on forces and [quantities] of [railway] [materials] and […] that [can be] […] in the [American Ministry of War] and report on this without delay […]. No draft; read with the recovered key alone.",
     "cipher_words": 26,
-    "holes": 14,
-    "read_share": 0.462,
+    "holes": 13,
+    "read_share": 0.5,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane); cross-provider review by Claude Opus 5.5: \"candidate: urgent request for railway-material information is sound; fix the bracket [poselstwo] -> [poselstwu] (dative) (the required fixes of the review applied exactly as written)\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5450,8 +5450,8 @@
     "translation": "texts/7013_translation.md",
     "summary": "[Supplement] to No. [...]. Financial help is to be given on [condition?] that the insurgents destroy the [railway] [lines?] (a hypothesis: warunkiem and linij rest on grade C units) in the [province?] of […]skie[j] and [now…iej] (two adjectives of place, partly read). … No draft; read with the recovered key alone.",
     "cipher_words": 24,
-    "holes": 14,
-    "read_share": 0.417,
+    "holes": 13,
+    "read_share": 0.458,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by Claude Fable 5.2 (Baltic lane); cross-provider review by OpenAI GPT-6.2 Sol (Codex): \"vetted: The decided report gloss is cited and its use in the damaged clause remains qualified.\". Words on open, grade C or disputed units and supplied letters are bracketed."
    },
    {
@@ -5675,11 +5675,6 @@
     "item": "6419 [tam.] and the earlier telegram",
     "blocker": "no-key-material",
     "detail": "The lane tables differed on 0634 (tam or tamt). Only the slash is supported in the reference. The day is unknown, as are the expression after od and the quoted passage (units 17-24, with the fragment szy … łączność), which counts as one hole; unit 2011 (ż) is read, and the grade C punctuation units 0380 and 5210 close the quotation. No matching earlier copy was located."
-   },
-   {
-    "item": "6419 koń[ca]",
-    "blocker": "no-key-material",
-    "detail": "4315 gives the stem in other texts. No parallel establishes ca for 3208."
    },
    {
     "item": "7039 and 7034 Reference and nationality",
@@ -5962,19 +5957,9 @@
     "detail": "Units with no value: 0167, 0224, 2616, 3107, 3462, 3751, 5389, 6891, 7477, 9202, 9589; grade C here: 0383 (zawiadomi), 0947 (nocy), 2413 (port), 3021 (7), 5538 (16), 8500 (en). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [16], [7], [zawiadomieniu]."
    },
    {
-    "item": "6849 [wszelkiego], [poparci]a, mis[ji], [wysłanej], [16]-go, [Sos]nkowski[ego], [Sal]jon[ik]k, [portu], [odbior]u, […], [wagonów], [amunicji]",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 5307, 7147, 7676, 9124; grade C here: 2413 (port), 3779 (j), 5538 (16), 7496 (wagonów), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [wszelkiego], [wysłanej], [16…], [odbioru], [odbior]u […] [wagonów]."
-   },
-   {
     "item": "7032 [tamtejszy], […]3, 8[…)], […]-go, […], [20?], [(20?], [Imiona], [własne], [osób], [miejscowośc]i, [wyra]żenia, …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0395, 0649, 1039, 1301, 1773, 3016, 3982, 4714, 5937, 6398, 6466, 7865, 8747, 9650; grade C here: 2099 (20), 2265 (szy), 3693 (ować), 5772 (nr), 7045 (tamt), 9659 (j). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tamtejszy], [Imiona], [szyfrować]."
-   },
-   {
-    "item": "6733 […], Wło[ch], [zapłaty], [zna]jąc, [proszę], [tejże], […]y, […]nia, [dalszego], […]zenia, […j], […]ej, …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 1464, 1861, 1862, 2677, 3016, 3355, 3618, 3927, 5248, 5654, 5662, 5701, 6517, 7139, 7681, 7890, 8182, 8386, 8607, 9065, 9904, 9989; grade C here: 1236 (zwa), 3779 (j), 9659 (j), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zapłaty], [tejże], [dalszego], […j]."
    },
    {
     "item": "6739 […], [generał], [Hennocque], k[…], [10], [były], [głównodow…], […]ej, […]ie, koń[cu], [owany], […]ma, …",
@@ -5987,11 +5972,6 @@
     "detail": "Units with no value: 0074, 0218, 0915, 1820, 4298, 4922, 5284, 6250, 6306, 7025, 7994, 8731; grade C here: 0240 (jako), 0634 (tam), 3566 (ka), 6918 (4). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [tam], [4…], [Jakobsohn…], [jako]."
    },
    {
-    "item": "6750 Depesz[a], […]u, [25-go], [donosi], […], […]a, [zawiadomiła], […]je, rumuńsk[…], [że], między[sojusznic]za, [komisja], …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0355, 0649, 0942, 1290, 1681, 2041, 3151, 3957, 4207, 4208, 4696, 5193, 5771, 6991, 7493, 7845, 8358, 9171, 9707, 9721; grade C here: 0383 (zawiadomi), 1152 (że), 1606 (komisja), 1847 (naj), 4292 (25), 7872 (besarab), 8370 (iż), 8771 (sa). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomiła], [iż], […ygnięcia], [25-go]."
-   },
-   {
     "item": "6752 Przesła[ć], […], […j], […]jący, […]ut, [w], [Wie]dniu, [którym], [tamtejszy], [10], [9][20]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0902, 3938, 4142, 4617, 5497, 7017, 8505, 9179, 9657; grade C here: 2099 (20), 2265 (szy), 3779 (j), 4531 (9), 6642 (10), 7045 (tamt), 9659 (j), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […j], [w], [którym], [tamtejszy], [10]."
@@ -6000,16 +5980,6 @@
     "item": "6754 Res[paldi]za, [?], [Donieść], […], […]ia, [wyjazd]u, Warszaw[y], naj[krót]s[zą], [czy], [spo][tka]nie, [generałem], […]nkowsk[im], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0224, 2953, 3253, 5944, 6698, 7081, 7147, 7592, 8566, 8579; grade C here: 4497 (generał), 4604 (donieść), 6828 (enia), 7373 (wyjazd), 8773 (warszawy), 9115 (paldi). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [generałem]."
-   },
-   {
-    "item": "6846 [Komisja], […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], […]ony, gen[…]wski, […]ie, […]cia, …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0208, 0557, 0891, 2334, 2338, 4477, 5087, 5193, 6860, 7079, 7417, 7868, 8393, 9273; grade C here: 0931 (syberja), 1606 (komisja), 7898 (wojsk). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się]."
-   },
-   {
-    "item": "6851 […iego], [donosi], […], w[…], […]ce, [stronę], [kolejowej], [Sza]tmar, [Nemeti], […]ami, [Marmarosziget], Szat[mar]n[e]meti, …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0071, 0677, 0849, 1124, 1254, 1316, 1842, 2655, 3189, 3563, 3829, 4711, 4807, 5771, 5993, 6545, 6889, 7601, 7907, 8032, 8095, 8279, 9142, 9434, 9843; grade C here: 0908 (pułku), 2658 (t), 4550 (ę), 4769 (ne). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […iego], [stronę], [kolejowej], [Nemeti], [Marmarosziget]."
    },
    {
     "item": "6402 […], [październik]a, […]u, tutejsz[e]go, [46797/2], [wysył]ka, B[red]owców, [materjału], [powodu], trudnoś[c]i, […ch], [w], …",
@@ -6047,16 +6017,6 @@
     "detail": "Units with no value: 1626, 1688, 1701, 2176, 2722, 3139, 4303, 4850, 4997, 5316, 6202, 7141, 8108, 8417, 9157, 9663; grade C here: 0634 (tam), 0684 (m), 0971 (ukraińsk), 1152 (że), 2829 (ę), 3021 (7), 3401 (sk), 6783 (om), 9282 (września), 9573 (ciągu). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [7], [komunikuje], [ukraińskiemu], [tam], [bolszewikom], [na], [dalszym], [z], [wojsk]."
    },
    {
-    "item": "6725 [niemiec]ką, [deszyfrować], […], h[…], […szem], […]ritz, […]te, sil[…], [sch][…]en, […]ons[…], […]er, [Pacher], …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0011, 0158, 0182, 0319, 0488, 0722, 1613, 1904, 2410, 4784, 4839, 5102, 5598, 5777, 5992, 6228, 7856, 8107, 8417, 8714, 9130, 9631, 9680, 9802; grade C here: 0704 (sch), 2215 (ch), 2658 (t), 3945 (s), 5652 (ch), 7569 (ei), 7827 (ch), 8106 (jon), 8364 (niemiec), 8500 (en), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [deszyfrować], […szem], [Pacher], [ungarischen], [zuebergeben], [Mittwoch], [reist], [sichere], [Gelegenheit]."
-   },
-   {
-    "item": "6796 [Należy], [natychmiast], ze[brać], i[lośc]i, [materja]łów, [kolejowych], […]ców, [można], […], [amerykańskim], [ministerstw]ie, [wojny], …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 1253, 2986, 4607, 5956, 6997, 7301, 8621; grade C here: 1026 (materia), 2003 (poselstwo), 3109 (im), 6533 (amerykańsk), 7528 (za), 7827 (ch), 8230 (natychmiast). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Należy], [kolejowych], [amerykańskim]."
-   },
-   {
     "item": "6798 [piln]ie, [telegraficznie], [majora], [Pro]chazki, [któriego], [żądan], [wyjaśni]enia",
     "blocker": "no-key-material",
     "detail": "Units with no value: 8102, 8433, 9518; grade C here: 1190 (major), 9351 (piln), 9732 (telegraficznie). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [majora], [któriego], [żądan]."
@@ -6080,11 +6040,6 @@
     "item": "7005 [wojskowych], [sfer], […], [11]-go, armj[i], [bolszewickiej], [udając]ej, [Wynik]",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0546, 3805, 4451, 7189, 8401, 8756, 9364; grade C here: 3779 (j), 6201 (wynik). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [bolszewickiej], [Wynik]."
-   },
-   {
-    "item": "7013 [Uzupełnienie], […], pomoc[y], [warunkiem?], [linij?], [kolejowych], [gubernji?], […]skie[j], [now…iej], [raport], szczegół[owy], akcj[i], …",
-    "blocker": "no-key-material",
-    "detail": "Units with no value: 0711, 0902, 2603, 4968, 6360; grade C here: 0996 (nowo), 2215 (ch), 2868 (owy), 4218 (lin), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kolejowych], [now…iej], [Uzupełnienie]."
    },
    {
     "item": "7022 zmi[e]nianie, [jej], [redakcj]i, [przekazania], [szef]owi, mis[ji], [wojskowej], [ukraińskiej], Bukaresz[cie], [generałowi], […], [misji], …",
@@ -6150,6 +6105,46 @@
     "item": "6749 […m], […u], [wyjechał]o, [kurjerów], […], [których], [dotychczas], [Powodem], [tego], [zapewne], trudnoś[c]i, stawian[e], …",
     "blocker": "no-key-material",
     "detail": "Units with no value: 0271, 0423, 2513, 2970, 3339, 4309, 6771, 7756, 8585, 8626, 9531, 9977; grade C here: 0336 (kurjer), 0383 (zawiadomi), 7773 (miesiąc), 7827 (ch), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […m], […u], [kurjerów], [których], [zawiadomić]."
+   },
+   {
+    "item": "6849 [wszelkiego], [poparci]a, mis[ji], [wysłanej], [16]-go, [Sos]nkowski[ego], [portu], [odbior]u, […], [wagonów], [amunicji]",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 5307, 7147, 7676, 9124; grade C here: 2413 (port), 3779 (j), 5538 (16), 7496 (wagonów), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [wszelkiego], [wysłanej], [16…], [odbioru], [odbior]u […] [wagonów]."
+   },
+   {
+    "item": "6733 […], Wło[ch], [zapłaty], [proszę], [tejże], […]y, […]nia, [dalszego], […]zenia, […j], […]ej, zw[lek]anie",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 1464, 1861, 2677, 3016, 3355, 3618, 3927, 5248, 5654, 5662, 5701, 6517, 7139, 7681, 7890, 8182, 8386, 8607, 9065, 9904; grade C here: 3779 (j), 9659 (j), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zapłaty], [tejże], [dalszego], […j]."
+   },
+   {
+    "item": "6750 Depesz[a], […]u, [25-go], [donosi], […], […]a, [zawiadomiła], […]je, rumuńsk[…], [że], między[sojusznic]za, [komisja], …",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0355, 0942, 1290, 1681, 2041, 3151, 3957, 4207, 4208, 4696, 5193, 5771, 6991, 7493, 7845, 8358, 9171, 9707, 9721; grade C here: 0383 (zawiadomi), 1606 (komisja), 4292 (25), 7872 (besarab), 8370 (iż), 8771 (sa). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [zawiadomiła], [iż], […ygnięcia], [25-go]."
+   },
+   {
+    "item": "6846 [Komisja], […], między[sojusznic]za, polsk[ie], wojsk[a], [Syberji], aljan[tam]i, […]on[…], […]ony, gen[…]wski, […]ie, […]cia, …",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0208, 0557, 0891, 2334, 2338, 4477, 5087, 5193, 6860, 7079, 7417, 8393, 9273; grade C here: 0931 (syberja), 1606 (komisja). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [się]."
+   },
+   {
+    "item": "6851 […iego], [donosi], […], w[…], […]ce, [stronę], [kolejowej], [Sza]tmar, [Nemeti], […]ami, [Marmarosziget], Szat[mar]n[e]meti, …",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0071, 0677, 0849, 1124, 1254, 1316, 1842, 2655, 3189, 3563, 3829, 4711, 4807, 5771, 5993, 6545, 6889, 7601, 7907, 8032, 8095, 8279, 9142, 9434, 9843; grade C here: 0908 (pułku), 2658 (t), 4550 (ę), 4769 (ne). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): […iego], [stronę], [kolejowej], [Nemeti], [Marmarosziget]."
+   },
+   {
+    "item": "6725 [deszyfrować], […], h[…], […szem], […]ritz, […]te, sil[…], [sch][…]en, […]ons[…], […]er, [Pacher], [ungarischen], …",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0011, 0158, 0182, 0319, 0488, 0722, 1613, 1904, 2410, 4784, 4839, 5102, 5598, 5777, 5992, 6228, 7856, 8107, 8417, 8714, 9130, 9631, 9680, 9802; grade C here: 2215 (ch), 2658 (t), 3945 (s), 5652 (ch), 7569 (ei), 7827 (ch), 8106 (jon), 8500 (en), 9667 (m). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [deszyfrować], […szem], [Pacher], [ungarischen], [zuebergeben], [Mittwoch], [reist], [sichere], [Gelegenheit]."
+   },
+   {
+    "item": "6796 [Należy], [natychmiast], ze[brać], i[lośc]i, [materja]łów, [kolejowych], […]ców, [można], […], [amerykańskim], [ministerstw]ie, [wojny], …",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 1253, 2986, 4607, 5956, 6997, 7301, 8621; grade C here: 2003 (poselstwo), 3109 (im), 6533 (amerykańsk), 7827 (ch), 8230 (natychmiast). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [Należy], [kolejowych], [amerykańskim]."
+   },
+   {
+    "item": "7013 [Uzupełnienie], […], pomoc[y], [warunkiem?], [linij?], [kolejowych], [gubernji?], […]skie[j], [now…iej], [raport], akcj[i], […]ych",
+    "blocker": "no-key-material",
+    "detail": "Units with no value: 0711, 0902, 2603, 4968, 6360; grade C here: 0996 (nowo), 2215 (ch), 4218 (lin), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [kolejowych], [now…iej], [Uzupełnienie]."
    }
   ]
  }
