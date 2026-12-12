@@ -1,0 +1,65 @@
+# Cipher lines 1-7 of R4500 (before "dahero"), read from the period decipherment on HStAM 4 d Nr. 1218, image 0248
+# (DECODE R4536): the German letters a decipherer wrote over every sign of a second copy of this cipher.
+# Counted by the README strict rule: cipher words only; probable, supplied, corrected and illegible words are holes.
+# R = read (the period decipherment gives every letter of the word, after his struck nulls are removed and his own
+#     corrections written above are taken in); H = hole.
+# Key column: whether the repository key (NOTES.md) on R4500's own signs gives the same word (decode_l1_7.py), and
+# whether the word rests on one of the period key's values that differ from the repository key.
+# Gloss letters from blind reader R1 (blind/gloss_R1.txt); R2 agrees except where noted in gloss_reading.txt.
+#
+# n	word (normalised)	period decipherment (copy line)	state	repository key on R4500 / key correction
+1	die	die (G01)	R	R4500 gives "iie" (transcription) or "die" (CTTS, first sign 1): same with the CTTS reading
+2	[?Landtstand]	Landts Hand (G01)	H	the decipherer reads the marked w-sign as H; "Landtstand" would need it to be st (our conjecture). The L of Landts rests on A = l (repository: A = a)
+3	inhaeriren	in hae {d}ri {d}ren (G01)	R	repository "ta?dinhae rir": same letters with the 1s as nulls; the word is a Latin loan (inhäriren, persist); our word division
+4	noch	noch (G01)	R	same
+5	zur	zu {d}r, z written over n (G01-G02)	R	decipherer's correction: the sign is a plain 0 (n) in both copies (repository "nu" + "12" = r); "1 2" = null + r
+6	zeit	s eit, z written above s (G02)	R	repository "eit"; the z is the decipherer's correction
+7	ihren	ih{d}ren (G02)	R	same ("ihr" + en)
+8	[?deschall]	dc shall, "schall" written above (G02)	H	not made out
+9	der	edr, "der" written above (G02)	R	decipherer's correction
+10	[?über]brachten	rudr b{d}racht, "uber" above; en (G02-G03)	H	"uber" is written above signs that give r-u-[d]-r (2 9 1 2), and R4500 has other signs at this place (7 4 1 2, "ihr"), so the correction does not carry to R4500; "brachten" alone: the copy has 9 marked (b) and 4 (h) where R4500's transcription has 9 and F (cold check, 12 Dec 2026: hole)
+11	beschwerungen	enbeschwe{d}rungen (G03)	R	repository "enueschw er ungen": same with 9 marked = b
+12	ich	ich (G03)	R	same
+13	kan	k[blot] r n, "a" written above (G03)	R	decipherer's correction; R4500's own interlinear gloss also has "kann" here (NOTES: "das kann dieses orths halber"), though R4500's transcription has other signs ("A 3 9 1 7", repository "agudi"): the copies or the transcriptions differ, not compared further
+14	dieses	diese s (G03)	R	repository "eseso": same from "di-"
+15	orts	{d}rts (G03)	R	same ("1 2" = r)
+16	halber	hal bedr (G04)	R	same (9 marked = b)
+17	[?das]	{x}as{t}, faint "as" above (G04)	H	R4500's own interlinear gloss reads "observiren" here; the two period decipherments disagree
+18	[?begehren]	be[g]{d}rir (G04)	H	not made out
+19	[?Stände]	{t}endä (G04)	H	not made out
+20	gegen	gegen (G04)	R	same
+21	denselben	denselb / en (G04-G05)	R	same
+22	etwas	etwas (G05)	R	same
+23	tentiert	tent ie{d}rt (G05)	R	same
+24	werden	we{d}rden (G05)	R	same with the CTTS 1
+25	solte	solte (G05)	R	same
+26	[?zumahl]	zuh / mahl (G05-G06)	H	a stray h; the repository supplies m (zu[m]ahl)
+27	nicht	nnicht (G06)	R	same (a stray n before it, belonging to no word)
+28	unbekandt	unbekandt (G06)	R	**rests on a corrected value**: the copy writes 9 marked twice, read b then k; the repository reads "unbewandt"
+29	[?was]	ẅ·a: (G06)	H	not made out
+30	[?und]	band (G06)	H	not made out
+31	[?ob]	öß (G06)	H	not made out
+32	[?en]	en (G06)	H	a stray syllable or the end of a word
+33	gebührender	gepuh{d}rend / e{d}r (G06-G07)	R	repository "bengebuh rend er": same word; the copy spells it gepührender (t-shaped sign = p)
+34	Mantenirung	m an{h}t eni{d}rung (G07)	R	the decipherer writes "mantenirung" (French maintenir), dropping the 9; repository "manutenirung"
+35	der	de{d}r (G07)	R	same
+36	[?Keiserl.]	kei se{d}{d}re (G07)	H	the k rests on 9 marked = k; ending not made out
+37	Mait.	Mait (G08)	R	same
+38	und	und (G08)	R	same
+39	dem	dem (G08)	R	same
+40	Reich	{d}reich (G08)	R	same
+41	wie	wie (G08)	R	same
+42	auch	auch (G08)	R	same; the copy then has "E. Fürstl. Durchl." in clear (not a cipher word)
+43	bei	bei (G09)	R	same (9 marked = b)
+44	diesen	diesen (G09)	R	same
+45	conjunctur	conjunc tu{d}r (G09)	R	same with the CTTS theta
+46	[?ungelegen]	[blot: a?]gelegen (G09)	H	a blotted letter; R4500 "n gelegen"
+#
+# Totals: 46 cipher words, 33 read, 13 holes: 71.7%. Of the 33 read words, one rests on a period value that differs
+# from the repository key (unbekandt, 9 marked = k); four take in the decipherer's own corrections written above or
+# over his letters (zur, zeit, der, kan), where the corrected letter is not what the period alphabet gives the sign
+# (the margin note says he corrected slips in this way); "kan" also stands in R4500's own interlinear gloss. Word 10
+# ([?über]brachten) was counted read in the first version of this file and is a hole after the cold check of 12 Dec
+# 2026: its "über" is a correction over signs that R4500 does not share. For the rest, the key column says where the
+# repository decode of R4500's own signs agrees and where the two copies, or the two transcriptions, have different
+# signs.

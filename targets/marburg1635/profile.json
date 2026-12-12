@@ -280,6 +280,21 @@
    ],
    "what": "Lines 1-3: the CTTS readings at the two theta/d-shaped-s places of l. 2 (T->?F after 6 0 0 8, F->T after 6 0 1) score worse than the old readings (-3.115 vs -2.691 for ll. 1-3; -2.861 with T restored at the first). No reading of ll. 1-3 found; both places stay doubtful.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Image 0248 of HStAM 4 d Nr. 1218 (DECODE R4536) found to be a second copy of the cipher with a period decipherment over every sign and the alphabet (blind transcriptions by two AI readers align with cipher_tokens.txt at 0.960 and 0.944 against shuffled max 0.450; frozen and time-stamped). Period values differing from the rebuilt key: A = l, 2 = r (once f), 1 often a null, marked 9 = b or k, t-shaped sign = p.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Lines 1-7 read from the period decipherment by the strict word rule: 33 of 46 cipher words (13 holes); lines 8-14: 'aus' corrected to 'auf' by the decipherer's correction.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -314,16 +329,16 @@
    "notes": "claimed per-occurrence score -2.204; polyphony 0.002; 14 unread tokens left out; annealer on the real text from random keys reached -2.179"
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The substitution was rebuilt by homophonic annealing against a 1500s German model, seeded with repeated 'und'/'under' patterns; the contemporary interlinear gloss on cipher lines 1-4 of R4500 served as the control and fixed two values (M = w, 8 = o).",
+  "method_basis": "The substitution was rebuilt by homophonic annealing against a 1500s German model, seeded with repeated 'und'/'under' patterns; the contemporary interlinear gloss on cipher lines 1-4 of R4500 served as the control and fixed two values (M = w, 8 = o). Cipher lines 1-7 are read from the period decipherment over a second copy of the cipher (HStAM 4 d Nr. 1218 image 0248, 12 Dec 2026), whose alphabet corrects five values of the rebuilt key (NOTES).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.52,
+  "fraction_read": 0.86,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit 22 Oct 2026: signs in the cipher lines that read as sentences, ll. 8-14 = 280 of 538 (reading_tokens.txt); ll. 1-7 (258) are decoded, not read. Withdrawn as a reading figure: 0.974 = reading_tokens.txt: 538 cipher signs (12 joined = one), 14 marked ? unread.",
+  "fraction_read_source": "12 Dec 2026, by cipher words: lines 8-14 46 words (texts/R4500_l08-14_reading.md, read_share 1.0, not recounted except 'aus' -> 'auf') + lines 1-7 33 of 46 read from the period decipherment on HStAM 4 d Nr. 1218 image 0248 (r4536/reading_l01-07_strict.txt): 79/92. Before: 0.52 = signs in lines that read as sentences (280 of 538).",
   "verification": [
    "contemporary decipherment",
    "historical consistency",
@@ -352,6 +367,21 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear gloss on cipher lines 1-4 used as control; fixed two values"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "a second copy of the cipher with a full letter-by-letter decipherment, the alphabet and a French note on the nulls, HStAM 4 d Nr. 1218 image 0248 (DECODE R4536); lines 1-7 read from it, 12 Dec 2026"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "note": "matched image 0248 (DECODE R4536) to this letter by a frozen, time-stamped comparison (identity 0.960/0.944 against shuffled max 0.450), two blind transcriptions, recount of lines 1-7 and the key comparison; with AI agents (Claude Opus 5.5), 12 Dec 2026"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "note": "A = l (not a), 2 = r or f (not s), marked 9 = b or k, crossed t = p, 1 often a null: values of the rebuilt key corrected from the period alphabet, margin note and decipherment on HStAM 4 d Nr. 1218 image 0248 (NOTES, r4536/key_comparison.tsv); with AI agents (Claude Opus 5.5), 12 Dec 2026"
    }
   ],
   "texts": [
@@ -381,11 +411,19 @@
     "transcription": "cipher_tokens.txt",
     "decryption": [
      "reading_tokens.txt",
-     "texts/R4500_l01-07_reading.md"
+     "texts/R4500_l01-07_reading.md",
+     "r4536/reading_l01-07_strict.txt",
+     "r4536/gloss_reading.txt"
     ],
     "language": "de",
-    "state": "decoded, not read",
-    "note": "Re-read 23 Oct 2026 (b30), still decoded, not read: the one DECODE image and the record re-opened (no attachment or decipherment), the volume's 126 records already searched for a key or clear copy (none); the interlinear gloss of ll. 1-4 re-read on native crops: it matches the signs at 'dieses orts halber', 'dagegen denselben', 'etwas tentiert werden solte', 'zumahl nicht unbewandt' but not at 'insonderheit' or 'observiren', and is faded and cramped. Partial reading texts/R4500_l01-07_reading.md (ll. 4-7 build a clause; ll. 1-3 do not): 0.00 clean sentences (0/5), explicit holes 0.20. Blocker: illegible (end of l. 1, l. 7 blots, the l. 2-3 gloss on the only scan). Revised 20 Nov 2026 on the CTTS re-transcription (texts/R4500_ctts_tokens.txt, texts/R4500_ctts_test.md): ll. 4-7 build a clause with six supplied letters ('… etwas tentiert werden solte, zumahl nicht unbewandt … bei diesen conjuncturn gelegen'); ll. 1-3 still do not; reader review pending."
+    "state": "read in part",
+    "note": "12 Dec 2026: read from the period decipherment written over a second copy of this cipher (HStAM 4 d Nr. 1218 image 0248, DECODE R4536; same text, frozen comparison 0.960/0.944 vs shuffled max 0.450): 33 of 46 cipher words, 13 holes; one read word (unbekandt) rests on a period value that differs from the rebuilt key (marked 9 = k). Before: Re-read 23 Oct 2026 (b30), still decoded, not read: the one DECODE image and the record re-opened (no attachment or decipherment), the volume's 126 records already searched for a key or clear copy (none); the interlinear gloss of ll. 1-4 re-read on native crops: it matches the signs at 'dieses orts halber', 'dagegen denselben', 'etwas tentiert werden solte', 'zumahl nicht unbewandt' but not at 'insonderheit' or 'observiren', and is faded and cramped. Partial reading texts/R4500_l01-07_reading.md (ll. 4-7 build a clause; ll. 1-3 do not): 0.00 clean sentences (0/5), explicit holes 0.20. Blocker: illegible (end of l. 1, l. 7 blots, the l. 2-3 gloss on the only scan). Revised 20 Nov 2026 on the CTTS re-transcription (texts/R4500_ctts_tokens.txt, texts/R4500_ctts_test.md): ll. 4-7 build a clause with six supplied letters ('… etwas tentiert werden solte, zumahl nicht unbewandt … bei diesen conjuncturn gelegen'); ll. 1-3 still do not; reader review pending.",
+    "cipher_words": 46,
+    "holes": 13,
+    "read_share": 0.717,
+    "reading": "r4536/reading_l01-07_strict.txt",
+    "translation": "r4536/l01-07_en.md",
+    "summary": "The estates persist in their [complaints?] about the burdens brought over; something may be attempted against them, not without harm to the due maintenance of the Emperor and the Empire and of His Princely Highness in these circumstances. Read from the period decipherment of a second copy (HStAM 4 d Nr. 1218 image 0248); thirteen holes."
    }
   ],
   "key_file": "texts/key.md"
