@@ -1816,3 +1816,76 @@ preserve local changes in pen spacing. A matching third sign can
 also affect how the pen approaches the pair. The observations support
 checking internal spacing when comparing repeated groups. They do
 not identify word boundaries or supply a plaintext value.
+
+### Two crosses with a rising curl and a low bar
+
+I propose comparing **r15.24 and r21.20** as one new family in a
+separate trial. On [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185)
+look for the rising S above the horizontal and a second horizontal
+with a short upright below. On [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+**v2.12** has a similar lower structure but two dots above. Keep
+the dotted form separate. No letter value follows.
+
+Compare all 23,653 pairs of the 218 unclassified positions using the
+[earlier image comparison](crossing_controls.py). Average correlations
+for (height, reverse fraction) of (52, .4), (66, .62) and (44, 0).
+Subtract the better of the two signs' best scores against the 886
+classified positions. Nine pairs have a positive margin. Two include
+v2.12, which is the closest image for both recto signs.
+
+| Pair with v2.12 | Mean correlation | Margin | Rank by margin |
+| --- | ---: | ---: | ---: |
+| r21.20 | .7008 | .0739 | 1 |
+| r15.24 | .6208 | .0008 | 9 |
+
+The second margin is tiny. The two recto forms themselves score only
+.5425. The proposed link relies on the upper curl and the lower bar
+seen on inspection. Among 142 pairs of classified signs that are each
+other's closest image in the full set, 132 share a base and only 120
+share the whole family. The unknown signs were harder to classify in
+the first place, so those rates cannot be assumed for the new pairs.
+
+#### Which line owns the low bar?
+
+The ledger raises this doubt explicitly for r15.24. The next line has
+its own angular seven at r16.27. At r21.20 the next line has dots at
+r22.22 and a curl at r22.23. The low bar appears above those marks.
+The aligned reverse at r15.24 contributes a triangle to the middle of
+the cross. At r21.20 a long reverse stroke runs through the stem.
+The continuity of the stem remains uncertain.
+
+Count columns with ink in the best four consecutive rows within
+25 pixels of width centered on each sign. Use rows −7 through +6
+for the middle and +17 through +30 for the foot. Require grayscale
+below 130 and more than ten levels darker than the aligned reverse.
+Take the minimum separately for each band across all 25 translations
+of the reverse by up to two pixels on both axes.
+
+| Position | Middle | Foot |
+| --- | ---: | ---: |
+| r15.24 | 11 | 25 |
+| r21.20 | 17 | 20 |
+| v2.12 | 18 | 24 |
+| r17.4 | 6 | 0 |
+| v4.13 | 10 | 0 |
+
+Nine of ten existing cross examples have at most three columns in
+the lower band by this measure. The exception **v10.21** scores 22.
+Its ledger centre sits near the overbar. Moving the centre down
+16 pixels to the cross changes 22 to zero. Applying the same shift
+at **v10.20** gives 25 and 24, but there the upper stem appears to
+end on the middle bar and the lower stroke lies near the next row.
+Leave it open. This exploratory screen measures ink, and ownership
+still requires judgement.
+
+Using the checked scans, Python, Pillow, NumPy and OpenCV, run here
+with SCANS set to their directory. The trial uses the headerless
+format of family_controls.py and gives 888 classified positions in
+99 families. It changes only the two recto rows relative to the
+main export and does not include earlier trial assignments.
+
+~~~sh
+d=$(mktemp -d)
+python -B footed_cross.py "$SCANS" --trial "$d/trial.tsv"
+python -B inspect_signs.py "$SCANS" "$d/cross.jpg" --context r15.24 r21.20 v2.12 v10.20 v10.21 r17.4 v4.13
+~~~
