@@ -1,0 +1,178 @@
+{
+  "target": "chicherin1920no53",
+  "schema_version": 1,
+  "title": "Chicherin to Litvinov, dispatch 53 (7 January 1920)",
+  "documents": [
+    {
+      "id": "6242",
+      "read": "read in part",
+      "date": "1920-01-07",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 50–52, dispatch 53.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The intercept preserves clear routing and closing. The underlying news items were public Field Staff communiqués of 5–7 January 1920. The prior-art file credits their publication and Okunev’s contemporary account."
+      },
+      "length": {
+        "tokens": 1034,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=50",
+        "notes": "Full body and witness transcriptions are linked in outcome.texts."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single 27-column transposition of Latin-script Russian. The indicators 69540 and 69494 delimit two blocks of one report.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "unknown",
+      "used": false,
+      "where": "No matching earlier cipher reading in the sources searched in PRIOR_ART.md. British HW 12 decrypts and the Soviet file copy remain unchecked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for this submission.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Fable 5.2",
+      "OpenAI Codex"
+    ],
+    "tools": [
+      "Column search derived from the Stomoniakov columnar solver by tttzqw with Gemini 4 Carbon."
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed the full body from the Polish intercept. Applied re-read groups from the blind review.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Searched the first block without a crib. A second search on the other block returned the order at the same width.",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Replayed the full text and aligned a Russian reading and English translation with open words marked.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.358491,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "57 of 159 cipher words exact. An aligned word counts if all its letters stand in the received text. Corrected and uncertain words are holes. Name markers and clear service text are excluded. The second reader checked 54 groups; 153 remain provisional. Larger holes are estimated from the run-on decode.",
+    "verification": [
+      "key confirms",
+      "matched control"
+    ],
+    "key_evidence": "The same 27-column order reads both blocks and gives a sentence across their join. A blind sample of 54 groups supports the key and supplies nine of eleven masked letters.",
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "These keys permute positions. The substitution-pairs validator cannot score them. The full-grid replay rebuilds and reverses every position."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Unresolved phrases, weak place names and the first digit of the railway mission’s strength",
+        "blocker": "illegible",
+        "detail": "Pencil strokes are ambiguous. 153 groups have one transcription and are provisional. A contemporary decipherment or sending copy would help."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Searched the first block without a crib. A second search on the other block returned the order at the same width."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6242",
+        "label": "Catalogue 6242 · 1920-01-07 · dispatch 53 · Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page050.txt",
+          "page051a.txt",
+          "page051b.txt",
+          "page052.txt",
+          "blind_sample.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "The report describes the withdrawal from Dvinsk, fighting in Ukraine and a British railway mission near Taiga.",
+        "cipher_words": 159,
+        "holes": 102,
+        "read_share": 0.358491,
+        "note": "57 of 159 cipher words exact. An aligned word counts if all its letters stand in the received text. Corrected and uncertain words are holes. Name markers and clear service text are excluded. The second reader checked 54 groups; 153 remain provisional. Larger holes are estimated from the run-on decode."
+      }
+    ]
+  }
+}
