@@ -19,7 +19,8 @@ As for my journey, […] my affairs […] [possible] […]
 to everything necessary] […] [concerning the common lands] and
 [put it in order], and Ernst Casimir […] for some time yet at The Hague
 […] on account of [possibly wedding] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
-[…] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
+[…] [but especially in the territory I govern] […] [provincial assemblies]
+[…] [my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
@@ -42,6 +43,11 @@ Wilhelm Ludwig, Count of Nassau.
 
 [Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
 
+
+The [assembly passage](frame04-reading.md#assemblies-and-the-governorship)
+has a cancellation before “my presence”. “Circumstances” depends on a
+proposed regional spelling. The link between the assemblies
+and the writer’s plans remains uncertain.
 
 ## The possible obstacle to travel
 

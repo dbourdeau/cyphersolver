@@ -32,3 +32,4 @@
 - 2026-12-12 — Transcribed C01–08 into B01 and translated the opening. Checked letter CCCXLVI, pp. 383–384, for the address, date and travel verbs. Retained the five cells of alhie and the written date.
 - 2026-12-12 — Measured B03 against the neighboring gap on frames 4 and 3 with brother_dots.py. Indexed tentative wir and joined the clause over the B03–05 line breaks. Left sample 74 unchanged.
 - 2026-12-12 — Tested B05–06 with hague_word.py. Compared 5,809 forms and 144,657 adjacent pairs. Checked the disputed eighth sign against 1609 controls and retained the bracket. Added a conjecture to the translation.
+- 2026-12-12 — Compared B07–09 with the 1604 and 1617 letters and a 1607 Landdag reference. Ran assembly_words.py with and without dots. Three groups gave unique matches within the collections. Sample 35 gave none.

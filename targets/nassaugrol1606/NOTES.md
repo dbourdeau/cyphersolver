@@ -120,3 +120,10 @@ the four. Two weak peripheral marks and the disputed letter in
 may refer to wedding affairs. *Hochzeitlichen* is the only candidate
 within one sign of the joined transcription in the two collections.
 The eighth sign still looks like a bracket where t requires a corner.
+
+## 12 December 2026 · The assemblies
+
+[The B07–09 passage](frame04-reading.md#assemblies-and-the-governorship)
+may refer to the territory Wilhelm Ludwig governed. His own 1604
+letter describes two concurrent winter assemblies. The 1606
+manuscript leaves the location and exact connection uncertain.

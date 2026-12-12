@@ -907,7 +907,7 @@ tall loop and ends in a tall upright. Frame 3 is
 covered in the corresponding area (x=1503–1757,
 y=884–923). The later proposed *testament* is entirely
 in cipher, so it offers no handwriting comparison
-for this noun. The reference remains open. The line join supports
+for this noun. See [the proposed Gubernament reading below](#assemblies-and-the-governorship). The line join supports
 “as Your Dilections may see further from […] reply”.
 The three cells before *andtwort* are recorded separately
 in the replay. Their points and the source of the reply
@@ -1048,6 +1048,72 @@ for *meine gegenwert bey dieser betrangten gelegentheit*,
 giving “my presence in these difficult circumstances was
 deemed necessary”. The writing between *landtagen* and
 *meine* is still uncertain.
+
+### Assemblies and the governorship
+
+The passage can now be followed across two line breaks. In B07
+the ordinary script suggests a reference to the writer's jurisdiction.
+
+| Line | Reading in manuscript order |
+| --- | --- |
+| B07 | können, [?vornemlich aber] in meinem [?Gubernament] […] |
+| B08 | **[?landtagen]** [partly cancelled] meine **[?gegenwert]** bey dieser **[?betrangten] [?gelegentheit]** |
+| B09 | [?vor noth angesehen worden] und […] |
+
+On [frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+inspect x=1596–1705, y=900–932. The initial has a high loop and a
+low turn to the left. Compare the initial of *Gottes* in C07 at
+x=1617–1675, y=708–734. A raised stroke follows low ink near the
+start of the B07 noun. The ending looks like *-ament* with a tall
+final t. The intervening low strokes do not determine every vowel.
+
+Two letters by Wilhelm Ludwig supply separate checks in Groen van
+Prinsterer, second series II.
+
+- [Letter CCCCXIX, pp. 505–506](https://archive.org/details/archivesoucorres02groe/page/505/mode/2up)
+  to Ernst Casimir, 14/24 April 1617. In the postscript on
+  [PDF page 676](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=676)
+  he writes *beide meine gubernamenten*. The proposed singular in
+  B07 uses this spelling and takes *meinem* as its determiner.
+- [Extract at the foot of p. 278](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=448)
+  continuing onto p. 279, 10 January 1604. Writing from Groningen
+  to his father, he must stay for a *landtag* there while hoping
+  to leave soon for the *landag* already begun in Leeuwarden.
+  The extract begins below the address of Brederode's preceding
+  December 1603 letter. It documents overlapping winter assemblies
+  affecting this writer's travel.
+
+For the following winter, [G. van Essen, *Het stadsfabrieksambt*,
+p. 123, notes 167–168](https://research-portal.uu.nl/ws/files/811244/essen.pdf#page=124)
+cites Groningen GA 2/1291, including a Landdag extract of 27 February
+1607, art. 7. The discussion concerns the Ommelanden and provincial
+public works. That date alone cannot identify the assemblies intended
+at Grol or establish the writer's attendance. The gap after the noun
+in B07 and the cancellation on B08 leave the connection uncertain.
+
+### Checking the four B08 groups
+
+Run `python assembly_words.py` with NumPy and the project de-1500s
+corpus. It compares each recorded group with the union of the project
+German lexicon and normalized period words, using v for u and i for j.
+Each row gives the entire exact match list. Ignoring even the known
+point counts gives the same lists.
+
+| Sample | Forms tested | Match | Period occurrences | In lexicon |
+| --- | ---: | --- | ---: | --- |
+| 56 | 30,377 | landtagen | 9 | yes |
+| 55 | 30,377 | gegenwert | 1 | no |
+| 34 | 27,275 | betrangten | 2 | yes |
+| 35 | 15,396 | none | — | — |
+
+The context of the rare forms matters. Search
+`lang/corpora/de-dta-1470-1610.txt` at lines 24254 and 41613 for
+*in gegenwert des Sultans* and *in solchen betrangten zeiten*.
+The first supports the sense “presence” and the second shows the
+adjective applied to difficult times. The collections overlap and
+these matches depend on the copied outlines. In particular, treating
+the eighth sign of sample 55 as a box would lose *gegenwert*.
+Sample 35 retains the regional spelling conjecture discussed above.
 
 ## The danger of the winter crossing
 
