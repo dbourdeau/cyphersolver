@@ -229,3 +229,55 @@ This measures dependence on the accepted words under one transcription
 and one grammatical construction. The examples were selected after
 seeing the draft. They cannot establish that the passage is a date,
 choose between *março* and *marzo*, or rule out an error in the signs.
+
+## 12 December 2026 · Does the mark inside the freight word count?
+
+Position 148 is the fourth sign in `?le?te`. Treating it as a vowel
+allows *fleyte* or *fleite*. Skipping it allows *flete*. The mark has
+a pale opening like some signs for **i**, surrounded by much heavier
+ink. This comparison leaves its value and the word length unresolved.
+
+Extract the original JPEG from the [exhibition catalogue, PDF page 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60).
+With Poppler and Pillow installed, run from the repository root
+
+    pdfimages -f 60 -l 60 -j catalogue.pdf plate
+    python targets/castillo1527/blot_check.py plate-006.jpg
+
+The script checks the JPEG hash. Coordinates start at the upper left
+of the 566 × 796 image. The first pass searches the entire writing
+area x=63–538, y=143–733. For each square take its brightest pixel
+on Pillow's 0–255 grey scale. Rank these values from dark to light,
+skipping centers within 13 pixels in both coordinates of any earlier
+selection. The four darkest 5 × 5 squares coincide with the four
+alterations already flagged on the recto. The next score is 150.
+
+| Position | Center | Brightest in square | Largest enclosed light area at 140, pixels |
+| --- | --- | ---: | ---: |
+| r.6.14 after *navío* | 410,296 | 70 | 2 |
+| r.9.2 freight | 114,372 | 79 | 10 |
+| r.14.14 at the o in *traxo* | 471,507 | 81 | 0 |
+| r.22.7 at the 30 in *governador* | 272,705 | 93 | 1 |
+
+This grouping depends on scale. At 7 × 7 the same four lead in a
+different order and the freight mark comes fourth, only five grey
+levels ahead of the next patch. At 3 × 3 and 9 × 9 the first four
+are different sets. The script reports all four widths. These are
+properties of a compressed reproduction. They cannot identify inks
+or establish when a correction was made.
+
+For the second pass, the script checks its control list against
+every recto **i** or **y** in words marked read. Treat pixels at
+or above each cutoff as light. Join adjacent light pixels including
+diagonals and discard regions touching a crop edge. For the freight
+mark the largest remaining area is 15 pixels at 100, 10 at 140,
+4 at 180 and zero at 200. At 140 two of the twelve controls have
+enclosures, both labeled `curl`. These are position 133 in *quisiese*
+(13 pixels) and 218 in *veinte* (9 pixels). The other two accepted
+curls, 175 and 207, have no enclosure at 140. The areas at 140 hold
+when each crop edge moves two pixels inward or outward.
+
+The controls' darkest 5 × 5 squares score 191–231, far lighter than
+79. Even a similar opening cannot justify assigning `curl` to 148.
+Conversely, two other unusually dark patches occur at positions
+where the alignment still reads a letter. Retain `blotR09` and the
+question mark pending a clearer view.
