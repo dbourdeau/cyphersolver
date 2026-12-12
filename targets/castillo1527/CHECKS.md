@@ -281,3 +281,54 @@ The controls' darkest 5 × 5 squares score 191–231, far lighter than
 Conversely, two other unusually dark patches occur at positions
 where the alignment still reads a letter. Retain `blotR09` and the
 question mark pending a clearer view.
+
+## 12 December 2026 · Can the first ten verso lines locate the later office?
+
+I used the [independent reader's sign labels](verso_collation/reader.tsv)
+literally, keeping even `doubleb?` separate from `doubleb`. The first
+ten lines supply 33 complete words marked read in the alignment. Give a
+label its normalized letter only when all its training occurrences agree.
+Keep the last four lines out of that mapping. These lines contain 66
+positions after excluding the terminal slash on line 13.
+
+Search all 58 nine-position windows for any ten-letter form with one
+letter removed. The lengths and the one-deletion model come from the
+existing office hypothesis. The scan uses no word breaks on the test
+lines, no recto words and no editorial mapping of the reader's signs.
+Each unknown position is a wildcard. The training words still come
+from the working reading.
+
+| Start | Earlier-line evidence | Project list | Regional list |
+|---|---|---|---|
+| 550 | `gobrnad?r` | gobernador, omit letter 4 | gobernador, omit letter 4 |
+| 590 | `de??et?an` | demuestran, omit letter 6 | none |
+
+These are all the hits. The second spans *de*, a cursive abbreviation
+and part of *Hernandes*. It illustrates why the word list alone cannot
+decide a reading. At 550 the reader recorded `86 doubleb 4bar 15 phi
+flat8 foot3 2o 13`. The earlier lines give no value for `2o`.
+
+Withholding one training word at a time changes this nine-letter pattern
+in five cases. Omitting *Granada* at 492 or *partido* at 370 leaves the same
+unique restoration in both lists. Without *hera* at 366 the project list
+also admits *gobernadas*. Without *cavallo* at 396 the regional list adds
+`gcbernador`, an OCR error for *Gobernador* in [document 5, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2005.pdf#page=3)
+after *Capitan e*. I retained the OCR form for reproducibility.
+
+Only removing *poblados* at 446 makes the deletion site ambiguous.
+The unknown third letter of `go?rnad?r` can then be the *e* after a
+missing *b*, or the *b* before a missing *e*. The regional list also
+allows *gouernador* under both deletions. Withholding *Granada* as well
+adds regional matches at 548 and 549, including apparent OCR forms.
+Thus the earlier `4bar` in *poblados* locates the supplied vowel under
+this model. Keep *gobernador* conjectural.
+
+I also checked an apparent outside match for `Gobrnador` in the OCR of
+[Memoria Chilena, printed p. 88, PDF p. 87](https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0033234.pdf#page=87).
+The print after *el dicho* before *le dió y encomendó* has *Gobernador*.
+It supplies no evidence for the omission.
+
+From this directory run `python office_scan.py` (30,440 forms) and
+`python office_scan.py --corpus "$sample/corrected.txt"` (9,016 forms)
+after [regional preparation](regional_trial.md#reproduce). Output pairs
+give the normalized form and the one-based index of the deleted letter.
