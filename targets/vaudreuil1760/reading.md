@@ -25,9 +25,9 @@ M. Danjac. Préparatifs: nous [de]vons
 
 ## f.147v (right edge lost)
 en effet tout craindre de l'extrême supériorité des forces maritimes [qui] tiennent ce poste et [?ces] navires [b]loqués. M. Danjac fera,
-je pense, de son mieux pour suiv[re] à la lettre les ordres que [je lui] ai donnés suivant l'exigence [...] des cas, mais son [?zèle] pourra t[...]
+je pense, de son mieux pour suiv[re] à la lettre les ordres que [je lui] ai donnés suivant l'exigence [...] des cas, mais son [?zèle] pourra-t-[?il être]
 à l'épreuve de la persévérance et de l'opini[â]treté de l'ennemi qui voudra quelque prix que ce soit s'em[parer] de ces navires, vivres et
-munitions. Le temps nous apprendra ce qu'il vaincra. Le seul espoir qui me reste, et que je désire encore plus [...]
+munitions ? Le temps nous apprendra ce qu'il vaincra. Le seul espoir qui me reste, et que je désire encore plus [...]
 que M. Danjac, ayant reçu mes dépêches pour vous, Monseigneur, [...] ordres pressans que je lui ai [don]né à cette occasion,
 se sera [dé]cidé à faire partir la frégate [la] Machault, que le Sr Lagirauday au[ra] [sa]isi un instant favorable pour passer de nuit devant les vaisseaux ennemis[...]
 

@@ -334,7 +334,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (19 partly visible and not restored, 27 wholly lost; 12 of the 46 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
-- f.147v.4 has 661 (*i*) before *navires*. The December 12 comparison suggests 561 (*ces*) as an emendation. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
+- f.147v.4 has 661 (*i*) before *navires*. The December 12 comparison suggests 561 (*ces*) as an emendation. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. The December 12 comparison suggests inversion in *pourra-t-[?il être]*. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
 - f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
@@ -491,3 +491,44 @@ lists one-digit alternatives and the contexts of each exact 561, 661
 and 151. The transcription and key remain unchanged. The supplied
 word stays in gaps.json as an unresolved group. The bracketed initial
 of *bloqués* remains a separate loss.
+
+## 12 December 2026 · A question at f.147v.9–10
+
+The proposed reading is *mais son [?zèle] pourra-t-[?il être] à
+l'épreuve de la persévérance et de l'opini[â]treté de l'ennemi… ?*
+The question concerns whether d'Angeac's zeal can withstand the
+enemy's persistence. The two words in the fold and the punctuation
+are editorial. This does not resolve *se-le* before *pourra*.
+
+On the [left page, line 9](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf),
+the last intact groups are **144 653 51** (*pour-ra-t*). At the
+binding a short top stroke and curved lower stroke resemble the 5
+in 51 immediately to the left. Keep **5~**. The next line begins
+**163 67 471 65 322 132** (*à l'épreuve*).
+
+Two comparisons can be checked on [one 8 April photograph](https://central.bac-lac.gc.ca/.item?id=e000874957&op=img&app=nf).
+On the left, f.55v.10 has the identical six groups after the final
+*ra* of *sera*. The sentence continues with *de leur opiniâtreté*.
+On the right, f.56r.8–9 ends *restera-t-il* with **653 / 51 565**.
+A 5 May 1760 letter also has *être à l'épreuve* after a modal verb
+in *rien ne doit être à l'épreuve de votre armée*.
+[Vaudreuil to Lévis, CVIII, p. 171](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=170)
+
+There is a real competitor. On 10 April the clerk wrote *pourra
+tenir* as **144 653 / 107 400 271** across
+[71r, last line](https://central.bac-lac.gc.ca/.item?id=e000874972&op=img&app=nf)
+and [71v, first line](https://central.bac-lac.gc.ca/.item?id=e000874973&op=img&app=nf).
+Even allowing different divisions, after the fixed 51 all five
+exact encodings of *tenir* need 471 (*e*) or 608 (*en*) next.
+Neither starts with 5.
+
+Run `python tools/pourra.py` here. The script strips accents and
+nonletters, uses the existing overrides, and tries all segmentations
+of each listed phrase. For *t-il être* six of fifteen encodings
+after fixing 51 fit the surviving digit. The shortest is
+**51 565 69**. The same digit allows *t-il tenir*, which needs at
+least four groups after 51. The subject *son [?zèle]* favors *il*
+over *on*. The test assumes the digit is 5 and exact spelling.
+The sequence 565 69 has no complete parallel in these four letters.
+The fold prevents counting the missing groups, so the supplied
+words remain conjectural and the score is unchanged.

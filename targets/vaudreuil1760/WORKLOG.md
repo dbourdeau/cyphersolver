@@ -59,3 +59,6 @@
 - Checked Vaudreuil to Lévis, letters CX and XXIV. The May parallel supports la, while sa remains possible. No reading or count change.
 - 12 December 2026, minimumnz with OpenAI Codex. Compared f.147v.4 and 14 with f.75v.18–19 on the LAC scans. Verified the written 661 and the two 561 sequences.
 - 12 December 2026. Listed all six navires contexts with tools/campagne.py --navires. Added conjectural ces in the reading and these in the translation. The gap remains counted.
+- 12 December 2026. Compared August f.147v.9 with the April photographs for restera-t-il, à l'épreuve and pourra tenir.
+- 12 December 2026. Enumerated spellings after 51 with tools/pourra.py. Proposed an inverted question, retaining all gap markers in gaps.json.
+- 12 December 2026. Checked the modal construction in the printed May 5 letter to Lévis, p. 171.
