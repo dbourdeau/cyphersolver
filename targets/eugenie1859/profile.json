@@ -28,6 +28,39 @@
     "source": "George Lasry, with ChatGPT Astra 6 and Anthropic Opus 5.5, \"BnF cipher research\", 10 October 2026, sent to Daniel Bourdeau on 13 October 2026",
     "notes": "Transcription by George Lasry (LLM-assisted); counts from his report: 440 elements, 370 identified (84.1%); 4 assumed readings; 50 ?. Not re-measured here."
    }
+  },
+  {
+   "id": "napoleon1870_0802",
+   "read": "read",
+   "shelfmark": "Archives nationales, Fonds Napoléon, 400AP/68, dossier 3 (frames DAFANCH97_MIC018002957-2958)",
+   "date": "2 Aug 1870",
+   "year": 1870,
+   "country": "France",
+   "route": "Metz -> Saint-Cloud",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Germain Bapst, Le maréchal Canrobert, IV (Paris, Plon, 1909), p. 199, prints the whole telegram in clear, ending \"Je saurai tenir à Vimercati le langage qu'il convient\"; also in a 1906 volume and in La Revue hebdomadaire 1908 (\"qui convient\"). None of them gives the code groups.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "vandergalien/draft_1870-08-02_ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Craig Vander Galien with Claude Fable 5.2, 11 Dec 2026, from the Archives nationales frames at full size (vandergalien/draft_1870-08-02_transcription.txt)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Napoleon III's own draft, headed twice \"Chiffre spécial à traduire\"; clear except one clause of eleven code groups. The groups were read a second time, blind, by OpenAI GPT-6.2 Sol from the same crop (the same eleven numbers) and checked again on the frame by Claude Opus 5.5 (12 Dec 2026). Doubt: the seventh group, 1265 not 1261 (the long 5 of this hand)."
+   }
   }
  ],
  "system": {
@@ -187,6 +220,57 @@
    "kind": "control",
    "what": "Brice Dudout's report (issue #1157, 2 Dec 2026), not checked here: Jimmy Apples' code-E key on f. 21r (Emperor to War, 20 June 1859) gives groups above 1396, 11 of 78 groups with an entry and none of the code-E function words, so f. 21r is another code, as Lasry's own control found; f. 16 probably the same, untested. Recorded in NOTES (decision by Daniel Bourdeau, 3 Dec 2026); nothing else changes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Craig Vander Galien (with Claude Fable 5.2) went through the telegraph file of the Imperial headquarters, August 1870 (Archives nationales, 400AP/68, dossiers 1-3, digitised microfilm), looking for the imperial couple's private code. In the day folder \"2 Août\" (frames DAFANCH97_MIC018002957-2958): the Emperor's draft to the Empress at Saint-Cloud, Metz 2 Aug 1870 3.55 p.m., headed \"Chiffre spécial à traduire\", in clear except eleven code groups. No other piece in this code was seen in the file (contact-sheet pass; a short run of numbers inside a clear telegram could have been missed).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "The eleven groups transcribed at full size: 1255 658 30 / 1352 785 181 1265 708 / 705 549 552, after \"Je saurai\" and a struck-out \"tenir\", before \"qu'il convient\". A blind second reading by OpenAI GPT-6.2 Sol from the same crop gave the same eleven numbers; Claude Opus 5.5 checked them again on the frame (12 Dec 2026).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "The clause set against the clear text printed by Germain Bapst (Le maréchal Canrobert, IV, 1909, p. 199): \"Je saurai tenir à Vimercati le langage qu'il convient\". With code E the groups read ten-ir à Vi-mer-ca-ti le lan-ga-ge: four groups are in the published key with exactly the needed value (30 à, 785 mer, 1265 ti, 708 le); the other seven are new values, each strictly between the nearest known entries below and above in both lasry_key.csv and apples/key.tsv (1255 ten, 658 ir, 1352 vi, 181 ca, 705 lan, 549 ga, 552 ge). So the 1870 \"chiffre spécial\" is code E, and the key gains seven values (vandergalien/key_1870_additions.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "key matching"
+   ],
+   "what": "Every cut of the printed words \"tenir à Vimercati le langage\" into eleven pieces, one per group, tested against both published keys (exact value where a key has the group, strict alphabetical bracket where it does not): of 27,132 cuts inside the words one passes, and of 1,144,066 cuts allowed across words the same one (vandergalien/check_draft_1870.py). Controls: the other Napoleon III code in print (Daniel Tant, ARCSI 377 and its partial copy 382, a two-part code of about 1865-67) gives unrelated words at these numbers (1255 résist..., 658 mal, 705 Il,s,se ...).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "Review by OpenAI GPT-6.2 Sol (our own toolchain, not an independent verification): re-read the date, address, both \"Chiffre spécial à traduire\" notes and the groups on the frames, checked Bapst p. 199 on the page image, re-ran the alignment and the enumeration of cuts (only the cut above passes). Verdict vetted for the identification and the seven values, with the limit that it shows reuse of code E in this draft, not that the whole book was unchanged or used throughout the campaign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Prior art for the identification (vandergalien/PRIOR_ART.md): Cyphersolver repository, issues and pull requests; GitHub code and repositories; Zenodo and DataCite; Cryptiana (napoleoniii.htm, GL.htm); Tant's ARCSI codes; Google Books feed and Internet Archive full text (11 Dec); the web. The sentence is in print in clear since 1906-1909; nothing found sets it beside the code groups or names the code.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -199,15 +283,28 @@
     "method": "key recovered from ciphertext-only",
     "extent": "partial",
     "basis": "George Lasry, BnF cipher research, 10 Oct 2026"
+   },
+   {
+    "label": "Napoleon III's draft of 2 Aug 1870 (AN 400AP/68): the coded clause",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "The clear text of the telegram is printed by Bapst (1909, p. 199); code E (Lasry's and Apples' keys) gives four of the eleven groups exactly and the printed text supplies the other seven. Contributed by Craig Vander Galien, 12 Dec 2026."
+   },
+   {
+    "label": "Seven new values of code E from the 2 Aug 1870 draft",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "Key extended: 1255 ten, 658 ir, 1352 vi, 181 ca, 705 lan, 549 ga, 552 ge, from the alignment of the draft's groups with the printed clear text; each sorts into its alphabetical place; one occurrence each (vandergalien/key_1870_additions.tsv)."
    }
   ],
   "method_basis": "Method category from our spot-check of Lasry's report (ciphertext-only: Yes).",
   "contribution": [
-   "none"
+   "transcription",
+   "key extended or corrected"
   ],
   "fraction_read": 0.948,
   "fraction_read_method": "measured",
-  "fraction_read_source": "24 Oct 2026: deciphered passages of George Lasry's Readable text (lasry/report/readable.md) 0.948 (bare ? counted as unread); whole text 0.982 (v10_relabel.measure).",
+  "fraction_read_source": "24 Oct 2026: deciphered passages of George Lasry's Readable text (lasry/report/readable.md) 0.948 (bare ? counted as unread); whole text 0.982 (v10_relabel.measure). The 2 Aug 1870 draft (napoleon1870_0802; 5 cipher words, all read, measured separately on its own entry) is not in this figure.",
   "verification": [
    "independent verification"
   ],
@@ -248,9 +345,32 @@
     "note": "issue #1157: Apples' key.tsv compared with Lasry's key (219 shared groups, 181 identical as written); his key applied to f. 21r (Brescia, 20 Jun 1859) does not fit (groups above 1396, 11 of 78 groups with an entry, no code-E function word), so f. 21 is another code. No claim on the code-E telegrams",
     "date": "2026-12-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1157#issuecomment-7356115871"
+   },
+   {
+    "who": "vandergalien",
+    "role": "identification",
+    "covers": "the 2 Aug 1870 draft (AN 400AP/68)",
+    "note": "found Napoleon III's draft of 2 Aug 1870 and identified its coded clause (\"chiffre spécial\") as code E, the 1859 book; transcription of the eleven groups (with Claude Fable 5.2; review by OpenAI GPT-6.2 Sol)",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key corrected",
+    "covers": "the 2 Aug 1870 draft (AN 400AP/68)",
+    "note": "seven new values from the 1870 draft aligned with Bapst's printed clear text: 1255 ten, 658 ir, 1352 vi, 181 ca, 705 lan, 549 ga, 552 ge; four published values found again (30, 785, 1265, 708)",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "bapst",
+    "role": "key or decipherment used",
+    "covers": "the 2 Aug 1870 draft (AN 400AP/68)",
+    "note": "printed the telegram in clear, Le maréchal Canrobert, IV (1909), p. 199",
+    "date": "1909",
+    "source": "https://archive.org/details/lemarchalcanrobe04baps",
+    "published": true
    }
   ],
-  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. 84.1% identified, 50 ?; 2 cipher pages only in part. Telegrams of 1859 were partly printed in the press (he cites L Echo saumurois 28 June 1859) - external plaintext available for f35r. 22 Oct 2026, reading audit: the token table (four pages) and the report excerpts read; Krajcovic's corrections are not prose; fraction_read 0.841 (Lasry's figure) -> about 0.31, what the repository shows. Prior art (recorded 2 Dec 2026, issue #1157): Jimmy Apples published his own decipherment of the same code on X on 5 Oct 2026 (by his statement), before Lasry's report of 10 Oct; his files are in apples/. Whether Lasry knew of it is not known.",
+  "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. 84.1% identified, 50 ?; 2 cipher pages only in part. Telegrams of 1859 were partly printed in the press (he cites L Echo saumurois 28 June 1859) - external plaintext available for f35r. 22 Oct 2026, reading audit: the token table (four pages) and the report excerpts read; Krajcovic's corrections are not prose; fraction_read 0.841 (Lasry's figure) -> about 0.31, what the repository shows. Prior art (recorded 2 Dec 2026, issue #1157): Jimmy Apples published his own decipherment of the same code on X on 5 Oct 2026 (by his statement), before Lasry's report of 10 Oct; his files are in apples/. Whether Lasry knew of it is not known. Added 12 Dec 2026 (Craig Vander Galien): Napoleon III's draft to the Empress of 2 Aug 1870 (AN 400AP/68) has one clause in code E, so the couple's \"chiffre spécial\" of August 1870 is the 1859 book; the printed clear text (Bapst 1909) gives seven new values (vandergalien/).",
   "texts": [
    {
     "doc": "eugenie1859",
@@ -302,6 +422,23 @@
     "language": "fr",
     "state": "not prose",
     "note": "Jozef Krajcovic's list of proposed token corrections and verification notes (issue #39), not a decipherment text (reading audit, 22 Oct 2026)."
+   },
+   {
+    "doc": "napoleon1870_0802",
+    "label": "Napoleon III to the Empress, Metz, 2 Aug 1870 (AN 400AP/68): the Emperor's draft, one clause in code E",
+    "transcription": "vandergalien/draft_1870-08-02_transcription.txt",
+    "decryption": "vandergalien/draft_1870-08-02_decryption.txt",
+    "reading": "texts/napoleon1870_0802_reading.md",
+    "translation": "texts/napoleon1870_0802_en.md",
+    "language": "fr",
+    "state": "read",
+    "cipher_markup": "**",
+    "floor_used": true,
+    "cipher_words": 5,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Napoleon III to the Empress at Saint-Cloud from Metz, 2 August 1870, the day of the engagement at Saarbrücken: the Prince Imperial's baptism of fire, and one clause in their private code, \"Je saurai tenir à Vimercati le langage qu'il convient\". Count Vimercati was at Metz with the draft treaty with Italy and Austria.",
+    "note": "Clear text except one clause of eleven code groups, read with code E (four published values, seven added from this document: vandergalien/key_1870_additions.tsv). The clause is printed in clear by Bapst (1909, p. 199). Short text: 5 cipher words, no hole. No reading_review: the readers and reviewer are the contributor's own tools."
    }
   ],
   "gaps": [
@@ -315,6 +452,11 @@
     "blocker": "no-key-material",
     "detail": "his report status says so; outside this project's work, no other key or plaintext known"
    }
+  ],
+  "key_file": [
+   "lasry_key.csv",
+   "apples/key.tsv",
+   "vandergalien/key_1870_additions.tsv"
   ]
  }
 }

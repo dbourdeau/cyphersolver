@@ -295,3 +295,110 @@ fall: f. 29r Lasry "Quand on est loin, il faut y regarder à deux fois", Apples 
 (151 bataille, his 22 Oct answer), Apples' repository "une main sur Chiese" but the issue "[1325] [751] sur la Chiese". The
 issue's note "f15 Lasry reads 981 where we read 310" mixes two groups: both read 310 *cueille*, and Lasry's own correction
 was 981 to 381 *do*. The contributor's `check.py` was read, not run; its figures are his. Not checked on the images.
+
+## 2 August 1870: code E in use in 1870 (Craig Vander Galien, 12 Dec 2026)
+
+Contributed by Craig Vander Galien with AI tools (AI disclosure below). Files: `vandergalien/` (its README lists
+them), the reading `texts/napoleon1870_0802_reading.md` and its translation `texts/napoleon1870_0802_en.md`.
+
+**Result.** The private code of the Emperor and the Empress in August 1870, which the Emperor's cabinet marked
+"chiffre spécial", is code E, the one-part alphabetical book of the 1859 telegrams above. A draft of 2 August 1870
+shows it, and the printed clear text of that draft adds seven values to the key.
+
+**The document.** Archives nationales (Paris), Fonds Napoléon, 400AP/68, dossier 3 ("Dépêches diverses, août 1870"),
+day folder "2 Août", microfilm frames DAFANCH97_MIC018002957 and ...2958
+(https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_053754/c-abwtr6ykc--w5kuyaziezu7). Napoleon III's
+own draft of a telegram from Metz to the Empress at Saint-Cloud, "Metz 2 Août 1870 3-55 soir", headed twice "Chiffre
+spécial à traduire", with clerks' notes in the margin ("N° 712", "Remise 4-35"). It tells of the Prince Imperial's
+baptism of fire at Saarbrücken and is in clear except one clause:
+
+    Je saurai [tenir, struck out] 1255 658 30 / 1352 785 181 1265 708 / 705 549 552 qu'il convient.
+
+The whole draft, with its struck-out words, is in `vandergalien/draft_1870-08-02_transcription.txt`; the groups alone
+in `vandergalien/draft_1870-08-02_ciphertext.txt`. The images are not copied (their reuse is under the Archives
+nationales' conditions); the frames are open in its online reading room.
+
+**The clear text in print.** Germain Bapst, *Le maréchal Canrobert*, IV (Paris, Plon, 1909), p. 199, prints the
+telegram in clear, ending "Nous t'embrassons tendrement. Je saurai tenir à Vimercati le langage qu'il convient."
+(page image https://archive.org/download/lemarchalcanrobe04baps/page/n212.jpg); the same sentence, with "qui
+convient", is in a 1906 volume on the Défense nationale and in *La Revue hebdomadaire* 1908. Bapst gives the hour as
+5 h. 55; the address, the Saarbrücken account and the closing tie his text to this draft. None of these prints the
+groups or names the code. Count Vimercati was at Metz with the draft treaty with Italy and Austria.
+
+**Decryption** (`vandergalien/draft_1870-08-02_decryption.txt`, written by `vandergalien/check_draft_1870.py`):
+
+| group | piece of the printed text | code E (lasry_key.csv / apples/key.tsv) | check |
+|---:|---|---|---|
+| 1255 | ten | not in either key | between 1249 te and 1261 tes |
+| 658 | ir | not in either key | between 656 ions and 660 is |
+| 30 | à | a (Lasry) / à (Apples) | same value |
+| 1352 | vi | not in either key | between 1346 ver and 1376 vons |
+| 785 | mer | mer | same value |
+| 181 | ca | not in either key | between 179 c and 195 cas |
+| 1265 | ti | ti | same value |
+| 708 | le | le | same value |
+| 705 | lan | not in either key | between 704 lai (Lasry, uncertain) / laient (Apples) and 708 le |
+| 549 | ga | not in either key | between 548 g and 553 gen |
+| 552 | ge | not in either key | between 548 g and 553 gen; after 549 ga, as it should be |
+
+Reading: Je saurai **ten-ir à Vi-mer-ca-ti le lan-ga-ge** qu'il convient: "tenir à Vimercati le langage", the five
+words of the printed text, no hole. The word struck out just before the groups, "tenir", is what the first two
+groups say.
+
+**What is added to the key** (`vandergalien/key_1870_additions.tsv`): 1255 ten, 658 ir, 1352 vi, 181 ca, 705 lan,
+549 ga, 552 ge, each from this one occurrence, graded "derived (known plaintext, one occurrence)", to be treated as
+probable, not confirmed. Four published values are found again in a second, later document: 30 à, 785 mer, 1265 ti,
+708 le.
+
+**Method.** Two parts in `profile.json`: the clause is "read from existing decipherment" (the printed clear text);
+the seven values are "key recovered based on plaintext from external sources", that is a key extension from the
+alignment of the groups with the printed text. The research lane (Claude Fable 5.2) says it read the clause from the
+1859 key and the alphabetical places before it searched for the sentence in print; that order cannot be shown to a
+reader, and the result does not rest on it: the check below uses the printed text as known plaintext.
+
+**Checks** (`python3 targets/eugenie1859/vandergalien/check_draft_1870.py --check`; output in `check_expected.txt`):
+- Every way of cutting the printed words "tenir à Vimercati le langage" into eleven pieces, one per group, tested
+  against both published keys (the key's value where a key has the group, a strict alphabetical bracket in each key
+  where it does not): one cut of 27,132 passes; with pieces allowed across word boundaries, the same one of 1,144,066.
+- `python docs/_replay.py eugenie1859/vandergalien --check`: 5 of 5 words and 11 of 11 groups are the key's output.
+  The replay covers the 1870 draft only, not the 1859 readings.
+- Control: the other Napoleon III code in print, Daniel Tant's transcription of a two-part code of about 1865-67
+  (ARCSI 377, and 382, a partial copy), gives unrelated words at these numbers (1255 résist..., 658 mal, 30 les,
+  705 Il,s,se, 552 mou,r).
+- The script also prints the chance that eleven numbers drawn independently and uniformly from 1 to 1396 would agree
+  with the keys as well (6.6e-29). That figure holds only under those assumptions and is an illustration, not a
+  calibrated probability that the identification is right.
+
+**Limits** (from the review). The draft shows that code E was used for this telegram in August 1870. It does not show
+that the whole book was unchanged since 1859, or that it was the only private code of the campaign. The seven new
+values rest on one occurrence each. The lane went through 400AP/68 dossiers 1 to 3 on contact sheets and saw no other
+piece in this code; a short run of numbers inside a clear telegram could have been missed.
+
+**Open item, not a reading.** The printed "Dépêches de la cour" (*Papiers et correspondance de la famille
+impériale*, I, 1870, no. 13, pp. 420-421) has the Empress to the Emperor, Paris, 7 August 1870, 2.25 p.m., with a
+clause of thirteen groups its editors could not translate: 56, 924, 39, 413, 873, 281, 247, 540, 47, 899, 161, 897,
+681. Same correspondents five days later and the same form (a clear telegram with one coded clause), and all thirteen
+groups are inside 1 to 1396, so code E is a candidate. But only 681 has a published value ("je vous", uncertain in
+both keys), and the places the other twelve take between known entries give no clause we can defend. Not read; the
+key attribution is a lead only. More values of code E (the unread groups of the 1859 telegrams, any other 1870
+telegram in this code) are what could test it.
+
+**Credits.** Craig Vander Galien: found the draft, identified the clause as code E, transcribed the groups and
+extended the key (AI-assisted). Germain Bapst (1909): the printed clear text ("key or decipherment used"). George
+Lasry and Jimmy Apples: the code E keys from which the four known values and the brackets come; their credits on this
+target are unchanged, as are Jozef Krajčovič's and Brice Dudout's.
+
+**AI disclosure.** Claude Fable 5.2 (Anthropic) ran the research lane: it searched the Archives nationales file,
+found and transcribed the draft, made the alignment and searched for prior art. OpenAI GPT-6.2 Sol read the eleven
+groups a second time, blind, and reviewed the result (verdict: vetted, with the limits above). Claude Opus 5.5
+(Anthropic) made this folder: it checked the groups and the header again on the frames, wrote the check script and
+the replay adapter, redid the prior-art search on 12 Dec 2026 (`vandergalien/PRIOR_ART.md`) and edited this NOTES
+section and `profile.json`. The review is by tools of the contributor's own toolchain and is not claimed as an
+independent verification; no `reading_review` is written for the new text. Responsibility rests with Craig Vander
+Galien.
+
+## Transcription doubts
+
+- 1265 (2 Aug 1870 draft, AN 400AP/68 frame ...2958, second line of groups, fourth group) - read: 1265 (ti), not 1261; checked: image, decode, transcription; the last figure has the long descending stroke of every 5 in this hand (1255, 658, 1352, 785, 705, 549, 552), a blind second transcription (OpenAI GPT-6.2 Sol) also has 1265, and 1265 = ti is in both published keys where the printed text needs "ti".
+- the other ten groups of the 2 Aug 1870 draft - read: as transcribed; checked: image, decode, transcription; read at full size, the same in the blind second transcription, none marked doubtful by either reader, and each agrees with the printed clear text under code E.
+- the 1859 telegrams (NAF 11355; summarised here from "Proposed sign corrections from blind shape checks" above, not re-checked by this contribution) - read: as George Lasry's transcription (f. 30r "768", "162z", "565"; f. 9r "?51", "485"); checked: image, decode, transcription (Brice Dudout's blind shape plates 116 and 151; Jimmy Apples' transcription as a third witness); open, awaiting George Lasry's yes or no.
