@@ -207,3 +207,98 @@ unknown. In [39 row 10](https://angusrobinson.github.io/historical-decipherment/
 the fourth sign has a curved upper stroke and a lower hook. It differs from the
 D-shaped *vostre* at 41.77R.1.13, 41.77R.5.10, 43open.16.3, 43mid.82L.15.22,
 43mid.82L.19.15, 44A.1.8 and 44A.5.2. A second homophone is possible.
+
+## Comparing plain and cipher passages, 12 December 2026
+
+The strongest new identification is **[?N] giving [?qui]** at
+[82L row 12, sign 22](https://angusrobinson.github.io/historical-decipherment/seure/rows/43mid-43mid-82L-12.jpg).
+Read across the line break as *mesmes qui y estoient [?qui]lz eusent*.
+The first *qui* is the clear N at slot 14. At the right edge, after
+`2stem`, a much narrower pair of strokes with a diagonal survives.
+Compare x=2198–2217, y=816–859 on [the full view](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f082.jpg).
+Both [77R](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f077.jpg)
+and [85R](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f085.jpg)
+have *qu'ilz* in ordinary writing just above the cipher, after the account
+of Dieppe and La Rochelle. This also distinguishes row 6 *pe[?n]soient*
+from the similar phrase in the later Oran passage.
+
+[N review](n_review.tsv) gives each occurrence in its row. All 74
+uncancelled N signs emit *qui*, and six others precede a cancellation.
+The proposed occurrence is followed by `c_h | n` (*lz*). No other single
+entry gives *qui*. A sequence of separate letters is possible. The two
+plain copies establish the wording much more securely than the shape.
+
+### Image check
+
+Compare all 849 edition boxes on 82L. The uncorrected nearest boxes
+are other row ends affected by the fold. To suppress this band, subtract
+each column's 80th percentile and add 200, clipping to 0–255. Scale
+each box from its 85th percentile (background) to its second (ink).
+Trim to pixels at or above the stated fraction of this contrast, resize
+to 24 × 32, then correlate the grey values. At .50 the nearest signs
+are 8.5, 21.8, 12.14 and 28.11, all N (.804, .780, .744 and .717).
+21.8 is cancelled but supplies a shape. At .65 and .80 an N still
+ranks first. With no trim or .35 the nearest box is unresolved 9.23.
+
+Among the 842 edition boxes with labels, using each as a query against
+the others at .50 retrieves N for five of eight known N signs and for
+three other signs. At .65 and .80 the counts are five and one. These
+settings were explored after seeing the expected word. The method also
+stretches narrow remnants. Keep the proposed identification provisional.
+
+### Seventeen further comparisons
+
+[mixed_rows.tsv](mixed_rows.tsv) records the hand-selected contexts,
+the key's minimum sign counts and the two corresponding readings.
+Nine use ordinary writing in nos. 41 and 44. Eight use sign positions
+in the parallel ciphers. The vertical bar before the gap at 83L row 5
+stands for the already bracketed *par*. The script verifies each
+context in the edition. This is a collation, with no claim of a blind
+prediction. The earlier masking results apply only to parallel.tsv.
+
+| View | Row ends and suggested text |
+|---|---|
+| 78L | 2 *uiro[?y]*, 3 *[?is]les*, 22 *neu[?st] iamais* |
+| 82L | 6 *pe[?n]soient*, 7 *sub[?i]ectz*, 8 *Ro[?c]helle*, 9 *troy[?s]*, 12 *[?qui]lz* |
+| 83L | 3 *entendeme[?n]t*, 4 *dura[?n]t*, 5 *[?l]a princese*, 7 *bie[?n] entendu*, 10 *[?ce]la*, 20 *e[?n] Galice*, 24 *a[?ssi]ege*, 25 *[?au]oient*, 26 *ho[?m]es* |
+
+* At 78L 3 both parallels have `cc | vb` after *esdictes*. No. 43
+  then has *s* where the others have *les*. The exact fit is with 44.
+* The ordinary copies give *subiectz*. No. 43 itself has *subgectz*
+  at 81R 19, making **g** a real alternative at 82L 7.
+* Compare the appointment passage at the foot of [78L and top of 78R](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f078.jpg)
+  with the first four lines of [87R](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f087.jpg).
+  Both add *bon* before *entendement*. The month determiner differs.
+  At 83L 10 both cipher copies use `s` for *ce*, followed by *la*
+  in 41 and *le* in 44. At row 20 the locations read *palice* and *galice*.
+* In the Oran passage both parallels use `hash_s | beta` for *ssi*.
+  A single `beta` would allow *asiege*. At row 25 both split *au*
+  into two signs although `mw` could do it alone. At row 26 both
+  write *homes* with one m.
+
+Together the tables propose text at 25 of 27 damaged positions.
+At [83L](https://angusrobinson.github.io/historical-decipherment/seure/scans/fr3151-f083.jpg)
+12 the parallels give *despiceries* against *desg[…]ceryes*. At
+13 they give *uauldroit* and *uauldroient* against *uauldro[…]ct*.
+Neither site can be restored exactly by insertion alone. The two
+tables preserve all readings as proposals. The verified count remains
+8,819/8,857, including no new unbracketed assignments. N10_4 in 39
+is a different sign and remains open.
+
+### Reproduction
+
+Run from this directory. The first command also runs collate.py.
+The image test uses OpenCV and NumPy with Robinson's public edition.
+
+~~~sh
+python mixed_rows.py
+base=https://angusrobinson.github.io/historical-decipherment/seure
+work=$(mktemp -d)
+curl -fsSL "$base/decryption.html" -o "$work/decryption.html"
+for i in $(seq 1 38)
+do
+    name=43mid-43mid-82L-$i.jpg
+    curl -fsSL "$base/rows/$name" -o "$work/$name"
+done
+python gutter_n.py "$work"
+~~~
