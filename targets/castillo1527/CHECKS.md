@@ -2885,3 +2885,54 @@ for i in $(seq -w 1 17); do
 done
 python port_clause.py "$sample"/??.txt
 ~~~
+
+### Do the numerals fall into pairs?
+
+Run `python digit_steps.py` here with Python 3.13. The input consists
+of the digit-only labels in the reviewed transcription. Assign a letter
+only when all its occurrences in words marked read agree. Each label
+counts once. The 25 labels give an unexpected regularity among the
+seven single digits.
+
+| Difference of five in one digit | Same letter | Different letters |
+|---|---|---|
+| One-digit signs | 2/7 (b), 3/8 (a), 4/9 (u) | none |
+| Two digits, units change | 64/69 (p) | 13/18 (r/s), 22/27 (b/h), 30/35 (u/p) |
+| Two digits, tens change | 13/63 (r) | 14/64 (s/p) |
+
+Compare the signs for b in *saber* (r.2.7) and *cabo* (r.3.9),
+and u in *causa* (r.5.15) and *Truxillo* (r.18.8) on the
+[colour plate](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60).
+For the capacity at r.11.11, even if the value of 3 were withheld,
+its partner 8 would suggest a. Both labels independently give a
+in accepted words (15 and 14 occurrences respectively). This leaves
+the extra a in the way of *quinze*. Omitting every word touching
+137–231 and both occurrences of Honduras leaves the table unchanged.
+
+The limits matter for the other passages. The final 68 of the first
+proposed *Honduras* (r.4.1) has two possible partners. Changing the
+tens digit gives 18 (s), while changing the units gives 63 (r).
+The proposed s cannot be deduced from this pattern. No partner for
+24 occurs in accepted words. In particular 24 and 64 differ by four
+in the tens place. The pairing gives no reason to change the initial
+of the proposed *por* at 202 or *pueblos* at 431.
+
+**Exploratory control.** Compare labels of equal length differing at
+exactly one digit, without carrying. For absolute differences 1 through
+7 the numbers of agreements are 1/11, 1/10, 0/11, 1/6, 5/9, 0/4 and
+0/1. No pair differs by 8 or 9. Among the 630 distinct arrangements
+of aabbcuu on the seven single digits, six have three agreements at
+difference five. Thirty have at least three at some difference.
+Shuffling single and double label values separately 50,000 times
+(seed 1527) gives five or more agreements 47 times at difference
+five and 220 times at any one difference. The statistic is the count
+of agreeing pairs. The comparison allows the choice of difference
+within this family only. I noticed the pattern after inspecting the
+key. The counts cannot establish the maker's procedure.
+
+Four single digits (2, 7, 4 and 9) each have only one accepted witness.
+Requiring two witnesses per label leaves just 2/5 agreements at
+difference five. Using the original groups and requiring unanimity
+leaves 3/7. The original 3, 8 and 9 all have conflicting readings.
+This dependence on the shape review and isolated examples precludes
+using the pairing alone to promote a reading.
