@@ -30,7 +30,7 @@ serving", "the next diet") are less sure than the rest.
 
 Our ministers give the Emperor little advice towards an amicable reconciliation with the King, malice or imprudence
 being the cause. I fear the intrigues will have no end, since some [lords?] do very well out of them. [Malart?] has
-obtained a fief in Savoy worth 70,000 gold scudi. The Landgrave of Leuchtenberg is finally to lay claim [to it]. The
+obtained a fief in Savoy worth 70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The
 Landgrave of Leuchtenberg conducts everything alone, as they say, much without the Emperor's knowledge. He would like
 the Emperor to go into the Empire. It will now be very hard for others to go on serving at this court in such
 circumstances; one would almost have to fall into disgrace or at least into suspicion either with the Emperor

@@ -1,0 +1,113 @@
+{
+ "model": {
+  "corpus": "libro_rojo_ia.txt (sources.tsv)",
+  "letters": 787299,
+  "ngram": 4
+ },
+ "runs": [
+  40,
+  27,
+  30,
+  34
+ ],
+ "signs": 131,
+ "whole_telegram": {
+  "best_key": "ZZZR",
+  "score": -5.0173,
+  "next": [
+   [
+    "ZZZV",
+    -5.1837
+   ],
+   [
+    "ZZZF",
+    -5.3464
+   ],
+   [
+    "ZZZL",
+    -5.4701
+   ],
+   [
+    "ZZZZ",
+    -5.4973
+   ],
+   [
+    "ZZZN",
+    -5.5087
+   ]
+  ],
+  "literal": [
+   "suaquigrandeunkgruesapartidayaquisaualto",
+   "errotandolshastaestemomento",
+   "elreferidocakitanynuesedetropa",
+   "seenfiaronfufrzauaprotejerlaregion"
+  ]
+ },
+ "held_out": {
+  "train_signs": 67,
+  "test_signs": 64,
+  "train_best_key": "ZZZR",
+  "train_score": -4.9509,
+  "train_next": [
+   [
+    "ZZZV",
+    -5.0912
+   ],
+   [
+    "ZZZF",
+    -5.1118
+   ],
+   [
+    "ZZZZ",
+    -5.1862
+   ]
+  ],
+  "test_score_frozen_key": -5.0871,
+  "test_literal": [
+   "elreferidocakitanynuesedetropa",
+   "seenfiaronfufrzauaprotejerlaregion"
+  ],
+  "test_shuffles": {
+   "n": 2000,
+   "mean": -6.7554,
+   "sd": 0.2604,
+   "max": -5.8729,
+   "n_ge": 0,
+   "z": 6.4
+  },
+  "test_random_keys": {
+   "n": 20000,
+   "mean": -7.7095,
+   "sd": 0.1502,
+   "max": -5.9891,
+   "n_ge": 0
+  },
+  "test_rank_of_frozen_key_among_all_keys": 1
+ },
+ "refit_on_shuffled_telegram": {
+  "n": 200,
+  "mean_best": -6.6965,
+  "sd": 0.1439,
+  "max_best": -6.2504,
+  "observed": -5.0173,
+  "n_ge": 0,
+  "z": 11.7
+ },
+ "refit_band_preserving": {
+  "n": 199,
+  "seed": 19085771,
+  "mean_best": -6.6942,
+  "sd": 0.1263,
+  "max_best": -6.2459,
+  "observed": -5.0173,
+  "n_ge": 0
+ },
+ "planted": {
+  "n": 60,
+  "sign_error_rate": 0.07,
+  "key_recovered": 60,
+  "best_score_median": -4.5406,
+  "best_score_p05": -5.0074,
+  "best_score_p95": -4.1122
+ }
+}

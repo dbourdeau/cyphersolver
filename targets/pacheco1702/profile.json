@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "pacheco1702",
+  "title": "Sousa Pacheco to Luís da Cunha, The Hague, 21 April 1702",
+  "documents": [
+    {
+      "id": "17020421",
+      "read": "read in part",
+      "shelfmark": "Academia das Ciências de Lisboa, Série Azul 176, ff. 1r–4r",
+      "date": "21 April 1702",
+      "year": 1702,
+      "country": "Portugal",
+      "route": "Francisco de Sousa Pacheco → Luís da Cunha",
+      "language": "Portuguese",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel clear text established for this witness."
+      },
+      "length": {
+        "tokens": 1381,
+        "unit": "code groups",
+        "measured": true,
+        "file": "letters/17020421/transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://biblioteca.acad-ciencias.pt/pacweb/files/ma0176_md.pdf#page=5",
+        "notes": "Scan coordinates refer to PDF pages and side of spread. Question marks identify doubtful signs. Gutter losses may cover several groups."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Numbers, letters and letter pairs encode a homophonic alphabet with higher whole-word codes.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 69,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No earlier solution located for these exact cipher passages in the sources checked. Print and manuscript coverage is incomplete."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex",
+      "Anthropic Claude",
+      "Google Gemini"
+    ],
+    "tools": [
+      "Historical Portuguese character language model",
+      "Simulated annealing"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "The alphabet was fitted on PDF 6L–7L with a Portuguese letter model. Two fits agreed. A null-capable fit deleted necessary letters and was discarded.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The unchanged key gave 148 strict words on the fit pages and 92 on reserved 7R–8L. The planted recovery scored 843/844 letters. Zero of 1,000 fixed-key shuffles matched either segment. The independent sample agreed on 101/114 groups before adjudication.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 511 tokens, 54 types, pt-modern order 4: reading -2.296 per letter; random keys -6.105 (z 8.6); key annealed onto shuffled ciphertext best -2.961 (mean -3.046, z 12.5); annealer on the real text -2.435. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "DECODE (current database and legacy list), George Lasry’s solutions list (GL.htm), the Cyphersolver Lasry index and Cryptiana (contents and unsolved list) searched for Sousa Pacheco, Luís da Cunha, the Academia volumes or Cadaval: no record, key or reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Located Pacheco’s letters to Cunha in the BNP catalogue: COD. 8580 (1702, 103 signed originals) and COD. 6687//3 (1700–01). Neither is digitised, so no sibling in the same table could be compared.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Whole-letter read share measured (words): 240 of 309 = 0.777; replay.py checks it.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "pt-modern",
+      "file": "validation.tsv",
+      "tokens": 511,
+      "types": 54,
+      "tokens_per_type": 9.46,
+      "score": -2.296,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.105,
+          "sd": 0.444,
+          "max": -4.966,
+          "z": 8.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.046,
+          "sd": 0.06,
+          "max": -2.961,
+          "z": 12.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.435,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.296; polyphony 0.0; 22 unread tokens left out; annealer on the real text from random keys reached -2.435"
+    },
+    "provenance": "contributed",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The alphabet was fitted on PDF 6L–7L with a Portuguese letter model. Two fits agreed. A null-capable fit deleted necessary letters and was discarded.",
+    "key_evidence": "The unchanged key gave 148 strict words on the fit pages and 92 on reserved 7R–8L. The planted recovery scored 843/844 letters. Zero of 1,000 fixed-key shuffles matched either segment. The independent sample agreed on 101/114 groups before adjudication.",
+    "fraction_read": 0.777,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 240 of 309 = 0.777. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17020421 240/309. Holes by cause: 16 sign without a value, 42 spelling, 11 doubtful sign. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
+    "gaps": [
+      {
+        "item": "Code groups without a value: 16 word slots (higher whole-word codes such as 120 and 126)",
+        "blocker": "open-codes",
+        "detail": "no key or decipherment has been found. Pacheco’s other letters to Cunha, BNP COD. 8580 (1702, 103 signed originals) and COD. 6687//3 (1700–01), may use the same table; they are not digitised."
+      },
+      {
+        "item": "Doubtful signs: 11 word slots, including the two unresolved q/d readings",
+        "blocker": "needs-physical-access",
+        "detail": "checked against the scan, the decode and the independent sample; the public PDF is the only image."
+      },
+      {
+        "item": "Spelling outside the accepted list under the frozen key: 42 word slots",
+        "blocker": "no-key-material",
+        "detail": "the values were retried at every occurrence; a clear copy or a sibling letter in the same table (BNP COD. 8580, COD. 6687//3) would settle them, and neither is online."
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "17020421",
+        "language": "pt",
+        "state": "read in part",
+        "transcription": "letters/17020421/transcription.tsv",
+        "decryption": "letters/17020421/decryption.tsv",
+        "reading": "letters/17020421/reading.md",
+        "translation": "letters/17020421/translation.md",
+        "clear_markup": "*",
+        "summary": "They would spare nothing to release us from [our] treaty.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1867 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as two connected paragraphs: Pacheco's conversation with Marlborough and the Pensionary about a declaration of war and release from the treaty obligations; he answers only as his own opinion and stays silent after. Continuous discourse, 240 of 309 word slots read (0.777), but 7 of 27 sentences clean (0.259), many bracketed guesses and nine [...] gaps, and the second paragraph is thinner than the first. Reads as sense, short of a good reading: B."
+        }
+      }
+    ],
+    "key_file": [
+      "keys/PHASE1_FROZEN_KEY.json"
+    ],
+    "class": "read in part"
+  }
+}
