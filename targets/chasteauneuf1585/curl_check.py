@@ -33,6 +33,27 @@ def slip_test():
     assert shared == {"quil"}
 
 
+def peaks(images, t):
+    import cv2 as cv
+    import numpy as np
+
+    peaks = []
+    for page, image in enumerate(images):
+        for factor in (.8, 1, 1.2, 1.4):
+            crop = cv.resize(t, None, fx=factor, fy=factor)
+            dy, dx = crop.shape
+            s = cv.matchTemplate(image, crop, cv.TM_CCOEFF_NORMED)
+            maxima = cv.dilate(s, np.ones((15, 15), np.uint8))
+            for j, i in zip(*np.where((s == maxima) & (s > .39))):
+                peaks.append((float(s[j, i]), page, int(i+dx//2), int(j+dy//2)))
+    kept = []
+    for score, p, u, v in sorted(peaks, reverse=True):
+        if any(p == q and abs(a-u) < 17 and abs(b-v) < 20 for _, q, a, b in kept):
+            continue
+        kept.append((round(score, 4), p, u, v))
+    return kept
+
+
 def scan(paths):
     import cv2 as cv
     import numpy as np
@@ -45,20 +66,7 @@ def scan(paths):
             images = [cv.GaussianBlur(a, (0, 0), sigma) if sigma else a for a in pages]
             for w, h in ((14, 20), (16, 22), (18, 24)):
                 t = images[source][y-h:y+h, x-w:x+w]
-                peaks = []
-                for page, image in enumerate(images):
-                    for factor in (.8, 1, 1.2, 1.4):
-                        crop = cv.resize(t, None, fx=factor, fy=factor)
-                        dy, dx = crop.shape
-                        s = cv.matchTemplate(image, crop, cv.TM_CCOEFF_NORMED)
-                        maxima = cv.dilate(s, np.ones((15, 15), np.uint8))
-                        for j, i in zip(*np.where((s == maxima) & (s > .39))):
-                            peaks.append((float(s[j, i]), page, int(i+dx//2), int(j+dy//2)))
-                kept = []
-                for score, p, u, v in sorted(peaks, reverse=True):
-                    if any(p == q and abs(a-u) < 17 and abs(b-v) < 20 for _, q, a, b in kept):
-                        continue
-                    kept.append((round(score, 4), p, u, v))
+                kept = peaks(images, t)
                 assert kept[0][1:] == (source, x, y)
                 if not sigma and w == 16:
                     print(name, "after self", kept[1:5])

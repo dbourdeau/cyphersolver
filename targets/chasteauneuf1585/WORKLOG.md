@@ -22,3 +22,4 @@
 - 12 December 2026. Replayed the 92 foot positions against the start of the slip. Accepted the initial p of principaux and withheld the article at F2.7. Checked four shape groups across the page turn.
 - 12 December 2026. Read part of the ordinary paragraph following the cipher. Checked the proposed identification of Edmund Hay in the Oxford Dictionary of National Biography.
 - 13 December 2026. OpenAI Codex for minimumnz. Compared the tall curls on both BnF details and enumerated all consecutive divisions between surrounding anchors. Counted qu’il at 2.22, 4.30 and F3.8. Updated the upper comparison to 170/189 and the foot to 86/92. Kept the plural mark and est open.
+- 13 December 2026. OpenAI Codex for minimumnz. Found the curve at 1.31 from the a at 2.14 while testing the proposed plural mark. Checked reciprocal matches under shifts, corrected the attribution of 1.15 to asseuré and counted 1.31. Replayed both blocks, with 171/189 above and 86/92 below.

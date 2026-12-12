@@ -47,7 +47,7 @@ The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the t
 
 ## Whole upper block, 13 December 2026
 
-**170 of 189 positions** align with the contemporary decipherment.
+**171 of 189 positions** align with the contemporary decipherment.
 Run `python compare_block.py --show` here. Columns give the position,
 November label, November value, comparison value, slip segment and
 decision. The script checks the normalized slip text from *Chose*
@@ -55,7 +55,7 @@ through *du Roy* and the number of entries on each line.
 
 | Line | Aligned | Open positions |
 | --- | ---: | --- |
-| 1 | 25/32 | 7, 14, 20, 27–28, 31–32 |
+| 1 | 26/32 | 7, 14, 20, 27–28, 32 |
 | 2 | 30/32 | 7, 32 |
 | 3 | 31/32 | 13 |
 | 4 | 31/33 | 29, 31 |
@@ -94,7 +94,7 @@ where the slip reads *ceux*.
 - 1.7 and 1.14, je and bien - blocker: open-codes; Neither word sign has a second secure occurrence.
 - 1.20, end of asseuré - blocker: too-short; Only one ticked vowel here. The five consonant controls do not settle the extra e.
 - 1.27–28, poinct et - blocker: open-codes; Two signs span both words. The second normally gives r.
-- 1.31–32, middle of jamais - blocker: too-short; No secure second context for the small open curve or dotted stem.
+- 1.32, m of jamais - blocker: too-short; No secure second context for the dotted stem.
 - 2.7 and 2.32, y and final t - blocker: too-short; The crossed angle and final hook lack a second secure reading in these blocks.
 - 4.31, end of qu’ilz - blocker: open-codes; The repeated curl gives qu’il. The following proposed plural mark has no second witness.
 - 3.13, Royne d’Angleterre - blocker: open-codes; Only the slip identifies the title at this fork.
@@ -122,7 +122,7 @@ where the slip reads *ceux*.
 - large loop (1.27) - read: ?; checked: image, decode, November transcription; two signs for poinct et.
 - crossed diagonal (1.28) - read: ?; checked: image, decode, November transcription; ordinary r fails between nestre and que.
 - upright over loops (1.30) - read: i; checked: image, decode, November transcription; published i3, initial of iamais.
-- open curve (1.31) - read: [?a]; checked: image, decode, November transcription; less complete than 1.15.
+- open curve (1.31) - read: a; checked: image, decode, November transcription; reciprocal match to 2.14, also F1.14 and F2.24.
 - dotted stem (1.32) - read: [?m]; checked: image, decode, November transcription; no secure match to published m.
 - looped descender (2.5) - read: l; checked: image, decode, November transcription; published l1.
 - angular form with long crossing (2.7) - read: [?y]; checked: image, decode, November transcription; slip and adjacent letters.
@@ -377,7 +377,7 @@ Use (1010, 177)–(1400, 246) for line 4 and
 
 The November label `ꝺ` occurs at 1.15, 2.14 and
 4.31 in the upper block. The first two align with
-**a** in *ay* and *entrera*. They have a broad
+**a** in *asseuré* and *entrera*. They have a broad
 descending curve ending in a small inward return.
 The return at 4.31 sweeps farther left, with an
 angled dark stroke and a small separate dot at
@@ -500,9 +500,8 @@ secure match to the alphabet's **m**.
 
 Line 2 starts with independently supported
 **a i s**. The two lines therefore give support
-for the initial **i/j** and the ending *-ais*,
-while the slip supplies *jamais* and leaves the
-middle of the word uncertain under the key.
+for **ia** and the ending *-ais* after the [curve comparison](#the-first-a-in-jamais).
+The slip supplies the middle **m** of *jamais*.
 
 On the 1432 × 361 detail use (1280, 10)–(1415, 87)
 for line 1, (10, 76)–(159, 135) for the start of
@@ -770,7 +769,7 @@ differ from November. The short **p** at F1.7 matches F2.11 and 3.18. F2.7 is no
 excluded because 6.27 gives a second royal context but leaves the
 article uncertain. F3.31 has a distinct published value for *le Roy
 d’Espaigne*. The preceding block is a comparison source. The catalogue
-block on view 41 has 170 of 189 positions aligned.
+block on view 41 has 171 of 189 positions aligned.
 
 ### The o and u of resolu
 
@@ -869,3 +868,49 @@ use the [foot detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618
 and the [upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 at 1384 × 286 and 1432 × 361. With OpenCV 5.1.0 and NumPy 2.5.5 run
 `python curl_check.py foot.jpg upper.jpg`.
+
+## The first a in jamais
+
+The earlier comparison of the proposed plural mark at 4.31 used
+1.15 and 2.14 as examples of **a**. Searching the two details with
+2.14 found the faint curve at **1.31**. I now count it as **a**.
+The loop at the bottom is less distinct here, but the descending
+right side and inward turn match the final vowel of *entrera*.
+The first line ends in *ia?* and the second begins with *ais*.
+The dotted stem at 1.32 still needs a value, so the whole word
+remains bracketed in the French comparison.
+
+Run `python curve_check.py foot.jpg upper.jpg` with the two
+[BnF images and versions used for the curls](#three-curls-on-two-leaves).
+The script uses the same peak search. Each centered trial compares
+one template with both details, excludes the self-match and reports
+the highest remaining peak. The nine settings combine three sizes
+with no smoothing or Gaussian smoothing at 0.65 or 1.1 pixels.
+Coordinates within eight pixels on both axes identify the listed
+sites. The unblurred 34 × 34 template centered at (1338,31) gives
+these first three matches.
+
+| Location | Word | Position in image | Correlation |
+|---|---|---|---:|
+| 2.14 | entrera | (605,96) | 0.8830 |
+| F1.14 | principaux | (628,79) | 0.8042 |
+| 1.15 | asseuré | (656,43) | 0.7966 |
+
+All three already give **a** without 1.31. In reverse, 2.14 picks
+1.31 first, F1.14 second and the article in *signé la ligue*
+at F2.24 third. In each direction the first match survives all
+nine settings and the 36 further runs moving the source one pixel
+left, right, up or down. These are sensitivity checks on one pair.
+
+The same search gives no stable basis for extending **a** to 4.31.
+None of the nine first matches there lands on the four comparison
+vowels or 1.31. The unblurred middle crop finds the lower part
+of the e at 5.22 (999,271). Likewise 4.29 and 5.30 never pick
+one another first. Keep both 4.29 and 4.31 open.
+
+The smaller a-like signs at F2.7 and 6.27 pick each other first in
+all nine centered trials. The sign at 1.7 picks 6.27 twice.
+The slip gives *le Roy* at F2.7 but *du Roy* across 6.26–27.
+A literal assignment of *le Roy* to the small sign cannot give
+the ending *du Roy* by simple concatenation. The comparison supports
+a common royal reference while leaving the article unresolved.

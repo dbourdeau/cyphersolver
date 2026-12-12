@@ -155,6 +155,12 @@
       "kind": "verification",
       "what": "Compared the tall curls at F3.8, 2.22 and 4.30 by image search and enumerated divisions of the corresponding slip passages. Counted qu’il at all three. The six-line block gives 170/189 and the preceding block 86/92. The proposed plural sign stays open.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Compared the small curve in jamais against both BnF details. Positions 1.31 and 2.14 are reciprocal nearest matches under all 45 settings. Counted the a at 1.31, bringing the alignment to 171/189. Kept the neighboring m and the article in du Roy open.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -210,10 +216,10 @@
       }
     ],
     "key": "partial",
-    "fraction_read": 0.8994708994708994,
+    "fraction_read": 0.9047619047619048,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "compare_block.py --show compares ciphertext.tsv and november_values.tsv with slip_fr.txt. 170 of 189 signs in the six-line block align, including spelling variants.",
+    "fraction_read_source": "compare_block.py --show compares ciphertext.tsv and november_values.tsv with slip_fr.txt. 171 of 189 signs in the six-line block align, including spelling variants.",
     "gaps": [
       {
         "item": "1.7 and 1.14, je and bien",
@@ -231,9 +237,9 @@
         "detail": "Two signs span both words. The second normally gives r."
       },
       {
-        "item": "1.31–32, middle of jamais",
+        "item": "1.32, m of jamais",
         "blocker": "too-short",
-        "detail": "No secure second context for the small open curve or dotted stem."
+        "detail": "No secure second context for the dotted stem."
       },
       {
         "item": "2.7 and 2.32, y and final t",
