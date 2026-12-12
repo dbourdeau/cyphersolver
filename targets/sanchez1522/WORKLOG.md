@@ -12,3 +12,4 @@
 - Matched Ada in the March transcript to Sanuto XXXIII cols. 9 and 12. Checked both xig groups in the warning to Adorno and the separated letter pairs. Left Rivolta out of the reading and retained two tentative words.
 - Aligned pil twice to the June court text and compared the October line break with CSP Spain II no. 491. Tested lif at seven May positions and both March sites. Kept the March 27r.28 verb open. Compared all five full trials with the prior supplement.
 - Checked R9607 65v against Sanuto XXXIII cols. 186, 235–236, 269 and 395. Compared Piero and cinquenta across the five primary transcriptions by lot. Kept the surname and two May uses of dug unresolved. Saved the 146-line May trial separately.
+- Checked the May title at 65v.9, 65v.12 and 66v.21 against both June passes. Verified Sanuto XXXIII cols. 231, 237, 239, 241, 253 and the index. Compared all 21 May m o pairs and seven dud positions. Saved a separate trial with 240 open groups.

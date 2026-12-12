@@ -638,3 +638,12 @@ Piero fits the five transcribed letters. Reports of his departure
 and the size of his company suggest Piero Longena. The surname
 remains open in the separate trial. Check the fourth sign of
 *cinquenta*, the division of req and the punctuation after *suya*.
+
+### Who reported the truce in May?
+
+[The Bastard of Savoy, Gritti and Montmorency](r9610/savoy.md).
+Three supposed ambassador references in R9607 repeat the title
+in R9610 133r.17. The new trial also joins Memoranci and reads
+the report of Pizzighettone's surrender. See the comparison for the
+disagreement about when the news arrived and the tentative letter
+joins. The original translations and benchmarks remain unchanged.
