@@ -4,4 +4,4 @@ Translation of 6736_reading.md (catalogue 6736, 501/II, 3 Jan 1920). Square brac
 
 ## Translation
 
-To the […] [tel.] no. [7] […]: the High Command refuses to grant a visa to […]o-[Slo]. […] […] […] to […]
+To the […] [tel.] no. [7] […]: the High Command refuses to grant a visa to […]o-Slo. […] […] […] to […]

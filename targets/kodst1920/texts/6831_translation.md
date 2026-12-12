@@ -4,4 +4,4 @@ Translation of 6831_reading.md (catalogue 6831, Ew/4 10060/II, 6 Mar 1920). Squa
 
 ## Translation
 
-To the […] no. […] […] of 2 [March]. The High Command sent no [special] […] for the Romanian [military] [representatives]. Our [envoy] [Count] [Skrzyński] [was to] […] this. The [departure] is to be [held back] until the […] […] of the Romanian [military] [delegation]
+To the […] no. […] […] of 2 [March]. The High Command sent no [special] […] for the Romanian [military] [representatives]. Our envoy [Count] [Skrzyński] was to […] this. The [departure] is to be [held back] until the […] […] of the Romanian [military] [delegation]

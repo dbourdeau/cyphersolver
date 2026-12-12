@@ -4,4 +4,4 @@ Translation of 6835_reading.md (catalogue 6835, Ew/7 10797/II, 20 Mar 1920). Squ
 
 ## Translation
 
-In reply to [letter] no. 228[…]. […]. Notice is given that [General] Bar[ano]wski [arrived] in [Shan]ghai and that in […] [Siberian] [matters] one should communicate with [him]. [Communication] with him is […] […]. Reports from [Siberia] [should] continue to be [sent].
+In reply to [letter] no. 228[…]. […]. Notice is given that [General] Baranowski [arrived] in [Shan]ghai and that in […] [Siberian] [matters] one should communicate with [him]. [Communication] with him is […] […]. Reports from [Siberia] [should] continue to be [sent].
