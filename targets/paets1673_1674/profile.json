@@ -1,0 +1,334 @@
+{
+ "schema_version": 1,
+ "target": "paets1673_1674",
+ "title": "Adriaen Paets (Madrid) to Grand Pensionary Gaspar Fagel, 21 June 1673, 17 January 1674 and 5 December 1674: three numeric cipher letters read with the published key (Nationaal Archief 3.01.18 inv. 385, catalogue 4334, 4335, 4338)",
+ "documents": [
+  {
+   "id": "1673-06-21",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0073R-0076R (the copy without decipherment, read here; it ends with the Dutch translation of the Queen Regent's answer of 21 June 1673 and a note in the margin); a second copy of the same letter, enciphered separately and with the clerk's decipherment over the figures, is on 0077R-0080L; catalogue 4334",
+   "date": "1673-06-21",
+   "year": 1673,
+   "country": "Netherlands",
+   "route": "Adriaen Paets (Dutch envoy, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 7,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "The second copy on scans 0077R-0080L carries the clerk's interlinear decipherment of its own cipher passages (not the same passages: the two copies were enciphered separately); it was kept out of the work until the reading of 0073R-0076R was frozen and then used as a held-out test. Krämer (1892), pp. 110-111, paraphrases part of the letter from the original."
+   },
+   "length": {
+    "tokens": 1927,
+    "distinct": 62,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1673-06-21.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0073",
+    "image_quality": "good",
+    "notes": "Three model witnesses per band of about ten lines (GPT 6.2 Sol, Gemini 4 Carbon, Gemini 4 Hydrogen), merged number by number without use of sense; every number without a majority, and every cipher word that did not decode to Dutch, Latin, French or Spanish, was read on the enlarged full-size scan (219 numbers settled by eye). A second model of the same toolchain (Claude Opus 5.5) re-read three bands (0073R lines 13-24, 0075L lines 11-20, 0076L lines 11-20 with the margin note), 397 numbers, from the scans and agreed on every digit after zoom. No human has checked the scans."
+   }
+  },
+  {
+   "id": "1674-01-17",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0081R-0087L (no contemporary decipherment); catalogue 4335",
+   "date": "1674-01-17",
+   "year": 1674,
+   "country": "Netherlands",
+   "route": "Adriaen Paets (Dutch envoy, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 12,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "Krämer (1892) quotes sentences of this letter from the original in the States General archive (pp. 43-44, 136-137, 187); no decipherment of this copy."
+   },
+   "length": {
+    "tokens": 4713,
+    "distinct": 48,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1674-01-17.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0081",
+    "image_quality": "good",
+    "notes": "Three model witnesses per band of about ten lines (GPT 6.2 Sol, Gemini 4 Carbon, Gemini 4 Hydrogen), merged number by number without use of sense; every number without a majority, and every cipher word that did not decode to Dutch, Latin, French or Spanish, was read on the enlarged full-size scan (243 numbers settled by eye). A second model of the same toolchain (Claude Opus 5.5) re-read three bands (0082R lines 21-30, 0084R lines 1-11, 0085R lines 21-30), 581 numbers, from the scans and agreed on every digit after zoom. No human has checked the scans."
+   }
+  },
+  {
+   "id": "1674-12-05",
+   "read": "read",
+   "shelfmark": "Nationaal Archief (The Hague), Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 385, scans 0143R-0147R (no contemporary decipherment; docket on 0148); catalogue 4338",
+   "date": "1674-12-05",
+   "year": 1674,
+   "country": "Netherlands",
+   "route": "Adriaen Paets (Dutch envoy, Madrid) -> Gaspar Fagel (Grand Pensionary, The Hague)",
+   "places": {
+    "from": "Madrid",
+    "to": "The Hague"
+   },
+   "language": "Dutch",
+   "pages": 9,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "partial": true,
+    "source": "Krämer (1892) quotes and paraphrases sentences of this letter from the original (pp. 187-189, 197, 205-206); no decipherment of this copy."
+   },
+   "length": {
+    "tokens": 1545,
+    "distinct": 84,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1674-12-05.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0143",
+    "image_quality": "good",
+    "notes": "Three model witnesses per band of about ten lines (GPT 6.2 Sol, Gemini 4 Carbon, Gemini 4 Hydrogen), merged number by number without use of sense; every number without a majority, and every cipher word that did not decode to Dutch, Latin, French or Spanish, was read on the enlarged full-size scan (every cipher band read whole by eye after a second model round for this clerk's figures (he writes 8 as an open figure with a hook, which all three first-round witnesses read as 0)). A second model of the same toolchain (Claude Opus 5.5) re-read five bands (0144R lines 1-12, 0145L lines 1-11, 0145R lines 28-36, 0146R lines 1-11, 0147L lines 23-33), 506 numbers, from the scans and agreed on every digit after zoom. No human has checked the scans."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "The States General's cipher for the Madrid embassy (1672): five numeric alphabets of 23 letters (one sign for u/v, one for i/j, c also for k), each a run of consecutive numbers, switched by a one-digit indicator (6: A 10-32; 3: B 32=a, 10-31 = b-z; 5: C 33-55; 9: D 77-55 downwards; 4: E 78-100), plus three-digit codes for names, titles and frequent words. A comma joins the numbers of a word and a full stop ends it.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 106,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 36,
+   "kinds": [
+    "names",
+    "titles",
+    "places",
+    "common words"
+   ],
+   "unread_groups": 9
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "sibling_key": "The same key as minimumnz's seven targets paets1673_feb, paets1673_mar, paets1674_oct, paets1674_oct24, paets1675_feb, paets1675_mar and paets1675_jun (catalogue 4332, 4333, 4336, 4337, 4339-4341)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": false,
+   "where": "F.J.L. Krämer, De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen (Utrecht 1892), compiled the key (preface) and quotes or paraphrases sentences of all three letters from Paets's originals in the States General archive; he printed neither the key nor a letter in full. The key itself was published by minimumnz on Cyphersolver (7-8 Dec 2026). No full text of the three letters was found in print or online (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+  "tools": [
+   "three-witness model transcription merged number by number",
+   "decode with the published tables",
+   "held-out test against the clerk's decipherment of the second copy of 21 June 1673",
+   "docs/_replay.py, docs/_validate.py, docs/_check_profile.py"
+  ],
+  "models": [
+   "Anthropic Claude Fable 5.2 (merging, decoding, by-eye checks, readings, translations)",
+   "Anthropic Claude Opus 5.5 (second reading of sample bands and of every slip on the scans, key audit, packaging)",
+   "OpenAI GPT 6.2 Sol, Google Gemini 4 Carbon and Gemini 4 Hydrogen (transcription witnesses)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "The 176 open scans of inv. 385 (CC0) fetched from the Nationaal Archief viewer, one request at a time; 57 at full size.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "sibling key",
+   "what": "minimumnz's published tables (A-E) and 29 code values applied unchanged; nine further code values read from clerks' glosses on other letters of inv. 385, each on the full-size image (key.tsv).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "All cipher of the three letters transcribed (8,185 numbers) by three model witnesses, merged without sense, then 843 numbers settled on the enlarged scans; the hand of 5 December 1674 read whole by eye.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Held-out test: the reading of the copy of 21 June 1673 without decipherment was frozen (hash) before the clerk's decipherment on the second copy was read; 261-263 of 284 cipher words stand at the matching place of the clerk's text (controls with shifted, swapped or shuffled tables: 3-8, at most 18 of 100 shuffles).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Second reading inside the same toolchain (Claude Opus 5.5): 11 bands (1,484 numbers by hand count) re-read from the scans with no digit difference after zoom; all 35 slips and 4 lost digits seen on the images; the key notes checked on scans 0095R, 0098R, 0125R, 0133R, 0136L, 0138L, 0138R and 0164L.",
+   "result": "worked"
+  },
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 7852 tokens, 116 types, nl-modern order 4: reading -3.136 per letter; random keys -6.256 (z 8.4); key annealed onto shuffled ciphertext best -3.578 (mean -3.616, z 17.9); annealer on the real text -2.751. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-11", "model": "nl-modern", "file": "validation.tsv", "tokens": 7852, "types": 116, "tokens_per_type": 67.69, "score": -3.136, "nulls": {"random keys": {"n": 200, "mean": -6.256, "sd": 0.373, "max": -5.034, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.616, "sd": 0.027, "max": -3.578, "z": 17.9, "p": 0.1429}}, "power": -2.751, "verdict": "pass", "notes": "claimed per-occurrence score -3.172; polyphony 0.0; 333 unread tokens left out; annealer on the real text from random keys reached -2.751"}, 
+  "class": "read",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "minimumnz's published tables and code values, applied unchanged; nine code values added from clerks' glosses in the same folder; nine codes without a gloss stay holes.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Craig Vander Galien directed the AI-assisted transcription, readings and translations of the three letters."
+   },
+   {
+    "who": "minimumnz",
+    "role": "key or decipherment used",
+    "date": "2026-12-08",
+    "source": "https://github.com/minimumnz",
+    "note": "the five letter tables and 29 code values of targets paets1673_feb .. paets1675_jun, and his readings of the seven sibling letters (whose words were the lexicon of the controls)"
+   },
+   {
+    "who": "kramer",
+    "role": "prior solution",
+    "date": "1892",
+    "note": "compiled the key of the five-alphabet cipher of 1672 and quoted sentences of all three letters from the originals (De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen, Utrecht 1892); no full text"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1673",
+    "note": "the clerks' interlinear glosses in inv. 385 that give the nine added code values (scans 0095R, 0133R, 0136L, 0138L, 0138R, 0164L) and the decipherment on the second copy of 21 June 1673 (0077R-0080L), used as the held-out test"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1673-06-21",
+    "label": "21 June 1673, scans 0073R-0076R (catalogue 4334)",
+    "transcription": "transcription_1673-06-21.txt",
+    "decryption": "decryption_1673-06-21.tsv",
+    "reading": "reading_1673-06-21.md",
+    "translation": "translation_1673-06-21.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "summary": "The Queen Regent works on the Emperor and will remit money to the Netherlands, but Spain will not enter the war alone while France does not attack it directly; the King of England threatens to drop his guarantee of the Treaty of Aachen over Charleroi; Paets has told the court that Spain must show its part in the war per belli societatem; then, in Dutch translation, the Queen's answer of 21 June 1673, with Paets's note in the margin that one statement rests on a misunderstanding.",
+    "cipher_words": 408,
+    "holes": 10,
+    "read_share": 0.9755,
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 398 of 408 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+   },
+   {
+    "doc": "1674-01-17",
+    "label": "17 January 1674, scans 0081R-0087L (catalogue 4335)",
+    "transcription": "transcription_1674-01-17.txt",
+    "decryption": "decryption_1674-01-17.tsv",
+    "reading": "reading_1674-01-17.md",
+    "translation": "translation_1674-01-17.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "summary": "On the ratifications of the treaty of August 1673 and the secret convention on a rupture with England, which the Queen Regent has not approved; the faint answers of the Constable of Castile; two suppositions that make Spain lukewarm; the Spanish preparations (14,000-15,000 men in Catalonia, 2,000 for the Netherlands, two new ships, galleys for the Mediterranean); treaties with Denmark and Brandenburg; subsidies to the Emperor; the ban on French goods.",
+    "cipher_words": 920,
+    "holes": 35,
+    "read_share": 0.962,
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 885 of 920 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+   },
+   {
+    "doc": "1674-12-05",
+    "label": "5 December 1674, scans 0143R-0147R (catalogue 4338)",
+    "transcription": "transcription_1674-12-05.txt",
+    "decryption": "decryption_1674-12-05.tsv",
+    "reading": "reading_1674-12-05.md",
+    "translation": "translation_1674-12-05.md",
+    "language": "nl",
+    "state": "read",
+    "cipher_markup": "*",
+    "summary": "The Spanish request for Dutch ships at Cadiz against the rebellion of Messina; the Admiral of Castile, the Duke of Alburquerque and the Duke of Medina Celi named to the three great offices of the King's household, and the spite of the Constable of Castile; the States' wish that the Count of Monterey stay as governor; Don Juan of Austria and the government of the Spanish Netherlands; the Pope's offer of mediation and the place of negotiation; 300,000 pistoles spent in Catalonia.",
+    "cipher_words": 294,
+    "holes": 8,
+    "read_share": 0.9728,
+    "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 286 of 294 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Catalogue 4334, 4335 and 4338 (NL-HaNA 3.01.18 inv. 385). 1673-06-21: 398 of 408 cipher words read; 1674-01-17: 885 of 920 cipher words read; 1674-12-05: 286 of 294 cipher words read; together 1569 of 1622 (0.9673).",
+  "fraction_read": 0.9673,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_*.md by the bracket rule, recounted by replay.py: 1569 of 1622 cipher words read, 53 holes (slips and lost digits with supplied letters in [ ], and codes without a known value). Numerals and clear text are not counted.",
+  "codes_open": {
+   "open": 9,
+   "total": 36,
+   "tokens_open": 14
+  },
+  "gaps": [
+   {
+    "item": "codes without a gloss: 301 (1673-06-21); 190, 220, 311, 320 x4 (1674-01-17); 139, 144, 158 x3, 405 (1674-12-05)",
+    "blocker": "open-codes",
+    "detail": "no gloss for them in the glossed letters of inv. 385 that were read; Krämer's paraphrases of the same sentences name the persons behind 301, 320, 139 and 158, and print 390 (Tractaet) where this copy has 190; kept as holes because the wording of the value is not attested"
+   },
+   {
+    "item": "35 slips of the encipherer (9, 25 and 1)",
+    "blocker": "needs-physical-access",
+    "detail": "the digits are clear on the scans and give a non-word; the letter meant is supplied in [ ]. Only another copy can show what was meant: for 21 June 1673 the second copy in this folder does (still holes by the bracket rule); for the other two only Paets's originals to the States General (NA 1.01.02, used by Krämer), not consulted"
+   },
+   {
+    "item": "4 lost digits (3 in 1674-01-17, 1 in 1674-12-05)",
+    "blocker": "illegible",
+    "detail": "a hole in the paper or an ink blot over one digit, on the only image there is; the letter is supplied in [ ]"
+   }
+  ]
+ }
+}
