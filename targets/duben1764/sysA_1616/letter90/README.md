@@ -277,3 +277,390 @@ The comparison also exposes losses. Among changed rows formerly marked sure whos
 ## Comparison with the maintainers' third reading of 90R (maintainer note, review of PR #1851, 11 Dec 2026)
 
 The maintainers read the 37 differing places of 90R a third time on 10 Dec 2026 (`../../kvant_90R-93L/third_reading_2026-12-10.tsv`, NOTES.md, round 37). Of the 13 places in `90r-third-reading.tsv`, four agree with that reading (90R11 g15 533, 90R12 g5 302, 90R14 g15 649, 90R16 g14 403). Six were left undecided there and are decided here: 90R04 g19 218 (218 or 219), 90R06 g16 283 (282 or 283), 90R12 g18 373 (370 or 373), 90R15 g20 449 (447 or 449), 90R16 g6 431 (401 or 431), 90R16 g10 278 (274 or 278). Three disagree: 90R05 g2 675 (there 615), 90R13 g5 667 (there 661) and 90R17 g10 367 (there 361?). In all three the digit is a short-headed 1 or 7 in this hand, and the value chosen here is the one that gives the expected French (*voir*, *vo* in *voilà*, *intere* in *s'intéresser*). Treat these three as open until a reading made without the keys settles them; the replay applies them, so its 69 changed groups include them. The places on 91L-93L had no third reading before this PR.
+
+### 12 December 2026 · Distinguishing 1 and 7 on 90R
+
+Of the three disagreements highlighted in the review above, **90R17
+group 10 favors 367**. Its last digit has a horizontal stroke that
+persists as the contrast requirement rises. The tests leave **615/675**
+at 90R05 g2 and **661/667** at 90R13 g5 unresolved.
+
+Run from this directory with Pillow and the public [K 259 image 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg)
+at 6600 × 4296.
+
+    python figure_test.py /path/to/90.jpg
+
+[Figure centers](figure_boxes.tsv) use native pixels from the upper
+left. Line, group and digit numbers start at one and omit vertical
+rules. I marked the centers manually on line strips. For the 74
+comparison figures the script requires agreement on the **entire group**
+between D and the merged transcription. The three test labels are
+masked. The comparison uses no key file or French text. I had already
+seen the proposed readings and inspected the crops while developing
+the test. This is an exploratory comparison, not a blind transcription.
+
+For each center the program measures how far a fine stroke extends
+across the upper part of the figure. On each row from y−24 to y+4 it
+counts columns in a 32-pixel strip where the pixel is darker than
+both pixels seven rows above and below it. It takes the largest count
+on any one row. The minimum difference is a fraction of local contrast
+(median minus 71st darkest grey value in the 32 × 60 crop). A broken
+or faint head can thus register even when it has gaps. An ordinary
+diagonal without a horizontal head tends to score lower.
+
+For each figure, omit all controls on its line. Call 7 above the
+midpoint of the two remaining class medians and 1 otherwise.
+The first two columns of counts below use the original centers.
+The other columns count calls of 7 at the center and with the test
+crop displaced three pixels left, right, up and down.
+
+| Fraction | Correct 1 of 41 | Correct 7 of 33 | 05 g2 of 5 | 13 g5 of 5 | 17 g10 of 5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| .05 | 40 | 29 | 5 | 5 | 5 |
+| .10 | 39 | 32 | 5 | 4 | 5 |
+| .15 | 38 | 28 | 5 | 0 | 5 |
+| .20 | 37 | 28 | 2 | 0 | 5 |
+| .25 | 38 | 25 | 0 | 0 | 5 |
+| .30 | 36 | 25 | 0 | 0 | 5 |
+
+Of the controls, 17 of 33 sevens and none of 41 ones receive 30
+calls of 7. The highest count for a one is 21 at 90R05 g10, digit 3.
+The disputed figures receive 17, 9 and 30 respectively. These are
+repeated tests of the same pixels. The controls are selected agreement
+cases and may be easier than the disputed figures. Thin writing and
+strokes of neighboring digits can affect the score. Earlier exploratory
+checks using uninterrupted dark runs and whole-crop similarity were
+sensitive to gaps and crop placement.
+
+In [Kvant's table](../../kvant_90R-93L/r31_2026-12-09/key_490_plus_30_provenance.tsv),
+361 gives *in* and 367 gives *intere*. With 17 null, the latter gives
+literal *sintereser* for 579 17 367 583 552, supporting the editorial
+*s'intéresser* in [row 154](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+This comparison tests the digit only. It leaves the difference between
+Kvant's value and C02's *rets* open. No earlier transcription, key or
+word count has been changed.
+
+### 12 December 2026 · What does 367 supply at 90R17?
+
+Run `python check_367.py` here. I checked the four cipher groups below
+on the scans. The French comes from the repository transcriptions of
+the contemporary decipherments. The script checks the selected passages
+and removes the neighboring values in Kvant's r31 table, keeping 367
+unknown. Brackets show the letters left over. Coordinates are x,y of
+the upper left corner of a 1200 × 136 pixel strip in each full image.
+
+| Cipher and scan | x,y | Groups | Clear witness | Alignment |
+|---|---|---|---|---|
+| [97L03–04](https://lbiiif.riksarkivet.se/arkis!A0073297_00097/full/max/0/default.jpg) | 2100,862 | 141 367 221 | L096, *nuiroit aux interets du Roi* | aux[interets]du |
+| [102L03–04](https://lbiiif.riksarkivet.se/arkis!A0073297_00102/full/max/0/default.jpg) | 2160,752 | 218 397 8 367 218 400 | 102R.17 | de l'[interet] de la |
+| [108R04](https://lbiiif.riksarkivet.se/arkis!A0073297_00108/full/max/0/default.jpg) | 5110,1692 | 213 367 581 472 106 | 109R.02–03, *interes= / sant* | d'[interes]sant a |
+| [114R13–14](https://lbiiif.riksarkivet.se/arkis!A0073297_00114/full/max/0/default.jpg) | 3500,3382 | 135 690 367 505 553 | 116.22, *aux interets personels* | aux[interets]per… |
+
+The two plurals even spell *aux* differently. At 97L the single
+group 141 supplies it all. C02's *rets* would leave *inte* unaccounted
+for there. The four passages share *intere*, with varying endings.
+These letters contributed to key recovery, so this is an audit of
+the alignment. The boundaries depend on neighboring values and on how
+the decipherer expanded the spelling.
+
+June gives a more specific local prediction. With 581 = *sa* and
+472 = *nt*, stripping *sant* from *interessant* leaves *interes*.
+Applying that same stem at 90R17 gives 579 17 367 583 552 =
+*s + ∅ + interes + se + r*, exactly *sinteresser* after removing
+the apostrophe and accent. This accounts for the second s in the
+existing proposal without changing 583. The clear's line break is
+a feature of the copy and does not prove a code boundary.
+
+Keep this reading **probable**. The other two occurrences of 367 in
+Kvant D, 90R03 before 649 and 92R15 after 184, still resist this
+expansion. In particular, *conjoncture* would require an explanation
+for the middle of 184 367 169 621 555. A comparison for 90R03 is
+101R.01, where 368 649 578 corresponds to *jours* in 102R.01.
+The similar sequence alone cannot justify changing 367 to 368.
+No global key replacement, new clear for 90R–93L or score change.
+
+### 12 December 2026 · A shared 7/9 error at 92R15?
+
+I propose **369** at 92R15 g10. Both the merged text and D have
+367, so the previous comparison of disagreements skipped this group.
+On [image 92](https://lbiiif.riksarkivet.se/arkis!A0073297_00092/full/max/0/default.jpg)
+inspect x=5180–5460, y=3350–3480. The final figure has a curved head,
+a faint return on the left and a long descending stroke below the
+base of the 6. Compare the end of 169 at the start of line 16.
+
+The payoff is a reading of *conjoncture* that accounts for the
+middle of [row 713](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+Holding the merged reading of g11 fixed, C02 gives
+
+| 92R15 g9–13 | Literal output |
+|---|---|
+| 184 367 167 621 555 | conretscture |
+| 184 369 167 621 555 | conioncture |
+
+Interpreting the i of *ion* as consonantal j is an editorial step.
+C02 learned 369 from training alignments. Compare 364 369 in
+[100R.10](../c100R_letter96_end.txt) with *instruction* in the
+[L096 clear](../../dudout/system_a/clears/L096_clear_contemporary.txt)
+and 175 132 369 with the end of *negociation* in
+[125R.01–02](../../tx/g1765-11-15.txt). Kvant's table has *on* for 369.
+C02's 167 = *c* was inferred by sense from this very letter.
+G11 is short and dark. Both 167 and 168 yield *c* under C02.
+D's 169 would yield *ca*. The spelling therefore remains **probable**.
+
+#### Measuring the final figures
+
+Run `python height92.py /path/to/92.jpg` with Pillow using the full
+6728 × 4424 image above. The script prints the image comparison before
+opening the key. I selected the figures in [figures92.tsv](figures92.tsv)
+by hand after seeing the disputed readings. The 56 comparison labels
+use agreement on the final digit only. Group numbers follow the merged
+text, accounting for D's missing 1 on line 3.
+
+For each 34 × 82 pixel window centered horizontally at x and starting
+at y−36, measure the tallest run of rows with at least three dark
+pixels, bridging gaps of up to three rows. Darkness is measured from
+the 90th toward the 2nd percentile of local brightness. At 30% and
+the listed centers, the 31 sevens have median height 43 pixels and
+maximum 49. The 25 nines have median 55 and maximum 68. Sixteen
+nines exceed the tallest seven. G10 measures **60**, g11 **38**,
+and 92R16 g1 **65**.
+
+At five contrast levels from 20% to 60% and horizontal offsets of
+−3, 0 and +3 pixels, g10 exceeds the tallest comparison seven in all
+15 settings. Some left shifts catch the previous 6 and inflate the
+height. I moved the center from x=5260 to 5264 after seeing that
+overlap. Strong thresholds break faint strokes, even reversing the
+order of the control medians at 60%. A short span cannot settle g11.
+These are sensitivity checks on the same scan. The earlier editions,
+scores and the unresolved 90R03 reading stand.
+
+### 12 December 2026 · 90R03, ces jours passés
+
+I propose reading the end of the first sentence as *votre lettre du
+28 févr. que je viens de recevoir ces jours passés.* The next sentence
+opens *En effet, que pourroit-il m'arriver de plus sensible…*
+The phrase means he received the letter a few days ago.
+
+In [Kvant D](../../kvant_90R-93L/r31_2026-12-09/transcription_90R_93L_D.tsv)
+change g11 from 367 to **368** and g13 from 678 to **578?**. With
+the unmodified r31 key the whole line becomes
+`jeviensderecevoircesjourspasseseneffet`. This uses D's 555 at g6.
+The other edition has 557 there. Both agree on the two groups I question.
+
+| Groups | r31 output |
+|---|---|
+| 170 578 | ces |
+| 368 649 578 | jours |
+| 499 578 583 579 17 | passes |
+| 257 249 279 608 | eneffet |
+
+This replaces the uncertain *seroit* and the hole in rows 30–31.
+The group 678 used for *vous* in row 31 belongs to the proposed
+*jours*. The vertical stroke after it falls just before *passés*.
+The same triplet 368 649 578 occurs after 721 in [101R.01](../../tx/c1764-03-06.txt)
+where the [period clear at 102R.01](../../tx/p1764-03-06.txt)
+reads *Deux jours*. For contemporary usage compare
+[Ledermüller, Deuxième cinquantaine des Amusemens microscopiques, Nuremberg, 1766, p. 62](https://www.microscopemuseum.eu/books/Martin_Ledermuller_1764_Amusement_microscopique_tant_pour_l_esprit_que_pour_les_yeux_vol_2.pdf#page=64),
+“J'ai reçu ces Jours passés une Lettre”. This is a usage parallel only.
+
+#### Image comparison and uncertainty
+
+Inspect x=4820–5420, y=1130–1235 on [image 90](https://lbiiif.riksarkivet.se/arkis!A0073297_00090/full/max/0/default.jpg).
+The disputed end of g11 has a loop on the left and a stroke to the
+right of the stem like the upper portion of nearby eights. The lower
+loop is incomplete. The low head of g13 fits a 5, though the curve
+at the bottom makes a 6 plausible. I had already conjectured the
+phrase when selecting the comparison figures.
+
+Run here with Pillow and NumPy using the original JPEG.
+
+```sh
+python days90.py /path/to/90.jpg
+python figure_test.py /path/to/90.jpg --omit-90R03-g11
+```
+
+The first script compares the first digits of groups beginning with
+5 or 6 and the last digits of three-digit groups ending in 7 or 8
+on lines 1–8. It reads [days90.tsv](days90.tsv) and reuses sevens
+from figure_boxes.tsv. Only the digit under study has to agree between
+the two editions. Each comparison excludes the entire query line.
+The score is the mean cosine similarity of the three closest examples
+of each digit after resizing to 12 × 19 and measuring ink against the
+local background. Outputs give half-width, ink exponent, correct
+control counts, central scores and calls at offsets (0,0), (−3,0),
+(3,0), (0,−3), (0,3), (7,0). The last offset includes the earlier
+x=5005 center for g11. The script also repeats the central test with
+1,000 equal-sized draws per setting (seed 90).
+
+- **G11** favors 8 in 36/36 settings and every balanced draw.
+  The central comparisons identify 11–12 of 13 sevens and all 23 eights.
+  The earlier 1/7 test used this disputed figure as a control. Omitting
+  it leaves the three original vote counts unchanged at 17, 9 and 30.
+- **G13** favors 5 in 29/36 settings. Central comparisons identify
+  25–26 of 30 fives and 21–23 of 25 sixes. At half-width 24 with
+  linear ink all balanced draws favor 6. With square-root ink at
+  that width 995 of 1,000 favor 5.
+
+The repeated settings reuse the same pixels. Treat *ces jours passés*
+as a conjectural restoration, especially the second 578. Neither
+edition, key nor published count has been changed.
+
+### 12 December 2026 · The August witness for 732
+
+The round 29 and 31 notes understate the evidence for *vingt*.
+Kvant's [r31 table](../../kvant_90R-93L/r31_2026-12-09/key_490_plus_30_provenance.tsv)
+already cites 1721 at 112L for the date hypothesis, and [Vander Galien's
+attestations](../../cvg_87-89/counts/key_attestations.tsv) cite it for
+720. I checked the cipher and clear images and replayed the alignment
+without using either r31 value of 732. Run `python date732.py` here.
+
+On [112L13](https://lbiiif.riksarkivet.se/arkis!A0073297_00112/full/max/0/default.jpg)
+(x=1240–3300, y=3210–3490), there are small crosses before 740 and
+732, and a struck group between 732 and 720. Both transcription passes
+agree on the surviving numbers. On [116.09](https://lbiiif.riksarkivet.se/arkis!A0073297_00116/full/max/0/default.jpg)
+(x=900–3520, y=2010–2350), the decipherer spells out the year.
+
+| Groups | Period French |
+|---|---|
+| 218 435 397 401 583 497 607 | de mille sept |
+| 740 732 [struck] 720 | cent vingt un |
+| 6 265 538 254 | ∅ et qu'Elle |
+
+The ordinary r31 values reproduce both flanks exactly. One number
+word per surviving group yields 740 = *cent*, **732 = vingt** and
+720 = *un*. This fits 401 720 at 107R09 (*Le premier*, 107L.08),
+and the independent day slot 170 732 709 on 100R.11. In November,
+[125R.11C and 125R.10G](../../tx/g1765-11-15.txt) give another
+check on the tens. Removing the readings of 401 6 and 218 170 436 373
+from *le 30 de ce mois* leaves 733 for 30. See [image 125](https://lbiiif.riksarkivet.se/arkis!A0073297_00125/full/max/0/default.jpg)
+(x=4600–6520, y=2460–2910). The automatic *ce* + *nt* for 740 732
+accounts only for *cent*, leaving *vingt* unexplained.
+
+Both copies of 90R have 732 727 twice. Interpolating 727 = 8 between
+726 = 7 (101R.02) and 729 = 10 (105R02) gives **28** in both places.
+This depends on consecutive units, additive composition and the same
+use of 732 with and without the cross. I leave the function of the
+cross open.
+
+The month evidence is mixed. February at 709 and June at 713 suggest
+710 for March. But [105R03](https://lbiiif.riksarkivet.se/arkis!A0073297_00105/full/max/0/default.jpg)
+(x=3400–5320, y=957–1147) reads 213 711 218 710, while
+[106R.02](https://lbiiif.riksarkivet.se/arkis!A0073297_00106/full/max/0/default.jpg)
+(x=3550–5550, y=785–1023) strikes *d'Avril* and gives *de May*.
+The next date has 731 against an inked-over 22. Keep these conflicts
+visible. The day has stronger support than the full date. The second
+month group on 90R02 remains 703 or 709, and these numbers do not
+establish the year of 90R.
+
+### 12 December 2026 · Where the two additions on 91L belong
+
+The small writing on [K 259 image 91](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg)
+has a brace beneath it in each case. Its point leads down into the
+line below. Run `python insertions91.py` here to compare the positions
+with [D](../../kvant_90R-93L/r31_2026-12-09/transcription_90R_93L_D.tsv)
+and the [r31 word assignments](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv).
+Coordinates below refer to full-size images.
+
+| Addition in D | Point of brace | Groups | r31 output |
+|---|---|---|---|
+| R02b_INS | 91L03 after g19, between 107 and 415 | 474 449 409 | on les |
+| R12b_INS | 91L13 after g17, between 262 and 17 | 264 620 660 170 540 351 | et tout ce que je |
+
+**First addition, x=2650–3340, y=930–1260.** The middle group looks
+like 449, with a pale second 4 matching the first. The merged 91L03G
+has 459. In row 175 the addition interrupts *laquelle*. Joining
+399 545 at the end of line 2 to 401 at the start of line 3 gives
+*laquelle* exactly. The addition instead falls at the end of line 3.
+A fine stroke runs through 415. I tentatively read this as a
+replacement of *l'on* by *on les*. Keeping both gives *on les l'on
+crut*. Replacing 415 gives *on les crut*, with Kvant's conjectural
+206 = *cru*. The preceding 26 107 still gives *la* and is unresolved.
+
+D then gives *ou fit semblant* twice, the second time ending in
+*semblanou*. Keep both runs in a diplomatic transcription. Reading
+the second as an accidental repetition gives the tentative sentence
+*On les crut ou fit semblant de les croire* (“They believed those
+assurances or pretended to believe them”). The first run relies on
+D's 472 at g10, disputed in the earlier image comparison.
+
+**Second addition, x=2440–3300, y=2715–2960.** A struck group after
+351 is excluded in both copies. Row 255 attaches the six surviving
+groups to *de* between *Maréchal* and *la Diète*. Row 266 supplies
+*tout ce que je* later without those groups. Moving them once to the
+brace and taking 17 as in the earlier image check gives
+`ideesettoutcequejedi` across 344 218 262 / 264 620 660 170 540 351 /
+17 219. This accounts for *idées, et tout ce que je di-*.
+D's 117 would add *ai*. The rest of *disois* still needs editorial help.
+
+### A check on combattre in the next line
+
+[Vander Galien's entry for 145](../../cvg_87-89/counts/key_attestations.tsv)
+proposes *combattre*. To test it without using the sense of 91L14,
+remove r31 readings of the trailing groups in three other words.
+The script checks the cipher and clear text files. I checked the
+following cipher windows on the scans.
+
+| Cipher and window | Groups | Clear | Residual |
+|---|---|---|---|
+| [112L08](https://lbiiif.riksarkivet.se/arkis!A0073297_00112/full/max/0/default.jpg) x=1400–2920 y=2360–2520 | 182 430 170 | 116.05 | [com]mence |
+| [115.07](https://lbiiif.riksarkivet.se/arkis!A0073297_00115/full/max/0/default.jpg) x=2020–3540 y=2170–2330 | 182 431 | 117.04 | [com]ment |
+| [88R11](https://lbiiif.riksarkivet.se/arkis!A0073297_00088/full/max/0/default.jpg) x=4680–6200 y=2770–2930 | 145 448 218 609 | [86R.18](https://lbiiif.riksarkivet.se/arkis!A0073297_00086/full/max/0/default.jpg) | [ba]ndet |
+
+With these local values the merged 182 145 609 628 gives *com-ba-t-tre*
+exactly. D's 142 145 607 628 leaves *[142]battre*. On image 91
+(x=390–1910, y=2940–3125) the middle figure of g5 is ambiguous
+between 4 and 8. My earlier visual preference was 142?. The verbal
+fit favors 182. These residuals depend on syllable boundaries, and
+the Swedish example assumes the shared code. Kvant gives 145 = *au*,
+and the middle digit of 107R13 g14 is obscured by
+ink. I leave *pour les combattre* probable and retain both transcriptions.
+No key or score change.
+
+### 12 December 2026 · 91R16–17, que le ministère se règle
+
+I propose *ministère* for the gap in [rows 445–446](../../kvant_90R-93L/r31_2026-12-09/reading_90R_93L.tsv)
+where the edition suggests *public*. Both earlier passes and the
+merged transcription have 439 at 91R16 g17. I agree with them.
+On [image 91](https://lbiiif.riksarkivet.se/arkis!A0073297_00091/full/max/0/default.jpg)
+(x=5460–6185, y=3423–3507), the middle figure opens to the left
+like the 3 ending 583 beside it. The last has a curved head and a
+long descending stroke like the 9 of 396 earlier on the line.
+The words *ministère* and *public* give different accounts of whose
+conduct depends on the Empress's reception of the writer.
+
+Run `python ministry91.py` here. It checks the group sequence across
+the line break and derives the local value from June before applying
+it to the merged numbers.
+
+| Reading of 540 402 … 583 555 302 402 | Literal output |
+|---|---|
+| D, 407 under r31 | queleloseregle |
+| Merged, 439 under r31 | quelenisteseregle |
+| Merged, 439 from June | queleministereseregle |
+
+The [27 November evidence for 105L05](../letter104/clear_values_2711.tsv)
+already proposes 439 = *ministère* elsewhere in this system. I checked
+the following windows on the scans. Coordinates are x range / y range.
+
+- [108R.03](https://lbiiif.riksarkivet.se/arkis!A0073297_00108/full/max/0/default.jpg)
+  3400–4840 / 1465–1635 reads 221 439 | 586 552. In
+  [109R.01–02](https://lbiiif.riksarkivet.se/arkis!A0073297_00109/full/max/0/default.jpg)
+  the phrase runs across the line as *du Mi= / nistere sur*. Removing
+  221 = *du* and 586 552 = *sur* leaves the whole word for 439.
+- [101R.13](https://lbiiif.riksarkivet.se/arkis!A0073297_00101/full/max/0/default.jpg)
+  4960–6400 / 2965–3135 has 401 439 217 for
+  [102R.12](https://lbiiif.riksarkivet.se/arkis!A0073297_00102/full/max/0/default.jpg)
+  *le Ministere Danois*. In the same March letter,
+  [105L05](https://lbiiif.riksarkivet.se/arkis!A0073297_00105/full/max/0/default.jpg)
+  2380–3330 / 1225–1410 has 439 213 7 350 215 for
+  [103R.06](https://lbiiif.riksarkivet.se/arkis!A0073297_00103/full/max/0/default.jpg)
+  *Ministere d'ici dans*. The preceding article looks like *la* in
+  the copy, while 401 gives *le*. These are two passages in one letter.
+- [96 L10](https://lbiiif.riksarkivet.se/arkis!A0073297_00096/full/max/0/default.jpg)
+  170–1610 / 2405–2575 remains a counterexample. The transcription
+  gives 213 439 242 555 553 452 for *d'operer ne*, requiring C02's
+  *op*. The middle figure of g3 is heavily inked. Reading 489 here
+  would give *op* under r31, but I cannot establish the 8 visually.
+
+Keep *ministère* probable. The replay changes only the local expansion
+at 91R16. It preserves the sources, keys and counts.

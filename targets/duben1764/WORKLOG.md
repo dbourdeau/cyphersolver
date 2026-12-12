@@ -41,3 +41,13 @@
 - 2026-11-14 Verification: 15 Nov 1765 gloss compared with the images (124R-126): agrees except 126.06G "en honneur" -> "en homme" (corrected in tx/g1765-11-15.txt only).
 - 2026-11-14 Reading: strict counts with v10_relabel.share: 6 Mar 622 words, 1 doubtful, 0.998; 15 Nov 610 words (gloss 367), 0 holes, 1.000. English translations written (sysA_1616/reading_*.md).
 - 2026-11-14 English translation of the 5 Oct 1764 clear (tx/p1764-10-05_en.md), linked in profile outcome.texts; it was missing and failed the PR reading check.
+
+- 2026-12-12 — Checked the round 37 disagreements with #1851 and searched for a further edition of 90R–93L. No additional clear copy located.
+- 2026-12-12 — Located 74 comparison digits and the three disputed figures on A0073297_00090. Continuous dark runs missed faint strokes. Whole-crop comparisons changed with placement.
+- 2026-12-12 — Ran figure_test.py with each line withheld from its own comparison. Only the last digit of 90R17 g10 favors 7 across all six contrasts and five placements. Compared 361 and 367 in Kvant's table against row 154.
+- 2026-12-12 — Checked 367 on K 259 images 97, 102, 108 and 114. Replayed the four alignments with check_367.py. June's residual gives sinteresser at 90R17. A single expansion fails across 90R03 and 92R15. Left keys and counts unchanged.
+- 2026-12-12 — Compared 92R15 g10 with 56 final figures on image 92. A neighboring 6 inflated some heights. Recentered and varied contrast and placement. The long stroke favors 369. Checked C02 provenance and kept g11 uncertain.
+- 2026-12-12 — Compared 90R03 with 101R.01 and inspected Ledermüller 1766 p. 62. Tested 368 and 578 against 91 comparison figures. G13 depends on contrast and placement. Replayed all four readings and reran the 1/7 test without g11.
+- 2026-12-12 — Compared 90R02 with 93L01. The first group of chagrin remains unclear. Verified the 112L13/116.09 number passage and 125R.11C/10G on the images. Replayed the day hypothesis and checked the conflicting May correction on 105R/106R.
+- 2026-12-12 — Checked the election chronology against earlier work. No additional date witness found. Traced both 91L braces and replayed the additions. Compared 182 and 145 on images 112, 115, 88 and 86. The first group of combattre and the cancellation at 415 remain uncertain.
+- 2026-12-12 — Read 91R16 g17 as 439. Replayed the June and March alignments for ministère and checked the contrary occurrence on 96 L10. The possible alternative 489 there is unconfirmed.
