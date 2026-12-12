@@ -49,8 +49,6 @@ def body(doc):
             line = line.replace('18[0]08', '18008')
         if doc == '6559':
             line = line.replace('9077[1|0]', '90771')
-        if doc == '6405':
-            line = line.replace('[2|8]6805', '26805').replace('[8|6]4977', '84977')
         groups.extend(line.split())
     width = 5 if doc in ('6655', '6559', '6258', '6408', '6419', '6678', '6405', '6388', '6367', '6396', '6311') else 4
     if not all(g.isdigit() and len(g) == width for g in groups):

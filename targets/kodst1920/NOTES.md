@@ -201,7 +201,7 @@ digit, and a score 15 above the best of 10 searches on the same groups with thei
 | 6850 | 6350974128 | 57.83 | 48.92 | -1.63 | 30 of 33 | pass |
 | 6843 | 9326471850 | 79.27 | 66.97 | -25.50 | 43 of 46 | pass |
 | 6732 | 6548031729 | 27.99 | 28.02 | 2.92 | 28 of 31 | pass |
-| 6405 | 1583029764 | 173.92 | 199.02 | -108.75 | 93 of 100 | pass |
+| 6405 | 1583029764 | 177.89 | 195.93 | -107.42 | 94 of 100 | pass |
 | 6388 | 0439175286 | 95.74 | 78.11 | -26.60 | 46 of 50 | pass |
 | 6367 | 8690231475 | 66.48 | 38.80 | -1.91 | 35 of 36 | pass |
 | 6396 | 6520487193 | 30.72 | 18.65 | 12.05 | 15 of 15 | pass |
@@ -369,8 +369,8 @@ as complete groups.
 
 - 6405, 6388 and 6367 (no drafts). 6405: the 6442 print of 15 October has the same raid, date and wording (*zarządziło
   wypad*, *Korosteń … 10 … zajęty*); the name rests on two units that no lane table has (1418, 4455), so *[Korosteń]* is
-  bracketed; *zostaną* is the key output (8738 *zosta*). Two first digits on the sheet are doubtful and the units they
-  touch are marked. 6388: the same directive as 6408 (Paris); *udziel-* and *wiz-y* are grade B, the ending *enie* is
+  bracketed; *zostaną* is the key output (8738 *zosta*). Two first digits on the sheet are overstruck or stained; the
+  round-4B readers give 8 and 6, and the words they touch are bracketed. 6388: the same directive as 6408 (Paris); *udziel-* and *wiz-y* are grade B, the ending *enie* is
   grade C (*udziel[enie] wizy*). 6367: the recall formula of 7040 and 6375; *zosta[je]* because the ending unit is
   grade C.
 
@@ -400,9 +400,9 @@ against profile.json.
 ## Statistical validation
 
 The whole-text test (`docs/_validate.py`, pl-modern) is **underdetermined**. Of 1,084 complete groups, 69
-remain open or unresolved. The key scores -2.561 per letter against a random-key mean of -2.966
-(z 8.8). Refitting keys to shuffled text reaches -2.274.
-With 589 types among 1,015 scored tokens the test cannot rule out overfitting.
+remain open or unresolved. The key scores -2.562 per letter against a random-key mean of -2.966
+(z 10.3). Refitting keys to shuffled text reaches -2.259.
+With 588 types among 1,015 scored tokens the test cannot rule out overfitting.
 The evidence for these readings comes from the documents and parallels.
 
 ## Remaining gaps
@@ -447,7 +447,7 @@ The evidence for these readings comes from the documents and parallels.
 - 7034 [tamt.], [Finów?] and the final predicate - blocker: no-key-material; The lane tables differ on 0634 (tam or tamt). Cutting nowo to now (sign 6028) gives a possible Finów after fi. No parallel fixes that cut or the predicate.
 - 6678 Telegram number, verb and description of officers - blocker: no-key-material; No exact draft fixes 3406 9139 or the three codes before ych. The reporting verb is inferred from other requests. The ending unit 7827 is ych or ch in the lane tables.
 - 6678 [się], [źródło?] powyższ[ej] - blocker: no-key-material; 0978 is się in two lane tables and a comma in the third. The noun is supported by other requests but remains tentative. The key has e where a genitive singular requires ej.
-- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: illegible; The first digit of the twelfth group is overstruck (2 or 8); with 2 the unit after je is open and 6123 życz- follows (with 8 it would be ich). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
+- 6405 je[go?] życz[eniem], [Korosteń?], [jako?] - blocker: no-key-material; The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative.
 - 6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [terminie], [skierowane] - blocker: no-key-material; Kor- and ost- (1418, 4455) are in no lane table and are set from this telegram alone; 0383, 6614, 6642, 6014, 6918, 7479 and 5572 are grade C or valued differently by the lane tables; 5763 and 1016 are disputed between the lanes. The 6442 print reports the raid and date.
 - 6405 obecne[j], wszystkie oddziały […]e [się], Polsc[e], dywizj[ą], [Sawinkowa?], najbliż[szym], […], Ukrai[nę] - blocker: no-key-material; 9283-6432 and 9906-7635 have no values; 0978 is się or a comma and 1013 sz or szy in the lane tables, and the ending 9667 is grade C. Sa-win-kow-a: the printed texts of 7169 and 6442 give win and kow-a and name Savinkov; the identification stays marked. The key gives ukraiń-ę; the reader writes Ukrainę.
 - 6388 […], [12] [bm.], Nr 3[…], Nr […]2/2, z […] [października], […]ny[m], […] - blocker: no-key-material; The opening reference, the numbers, the day and the end (6202, 8980, 4843, 7243, 4421, 1470) have no value, 8739 (12) is grade C and one lane table gives 10 for 9474 (bm); the month unit 1016 is disputed between the lanes.
@@ -505,8 +505,8 @@ and a second key test. (4) More sheets in the key of 6841 (list 20, 8 February),
 - Preamble (6408) - read: cancellation before vingtneuf; checked: image, transcription; only 64288 is the indicator. The tail 294 is legible.
 
 - 78344 (6678) - read: 78344; checked: image, decode, transcription; the middle digit is faint under enlargement. Its only possible effect is on unresolved unit 21.
-- [2|8]6805 (6405, group 12) - read: 26805; checked: image, decode, transcription; the first digit is heavily overstruck; 2 leaves unit 13 open and gives 6123 życz- at unit 14, 8 would give ich
-- [8|6]4977 (6405, group 76) - read: 84977; checked: image, decode, transcription; the first digit lies under a stain; 8 gives e before na Krym, 6 gives an open unit
+- 86805 (6405, group 12) - read: 86805; checked: image, decode, transcription, round-4B re-reading; the first digit is heavily overstruck; the third and fourth readers give 8, which makes unit 13 9869 (je-go); 6123 życz- follows in either case
+- 64977 (6405, group 76) - read: 64977; checked: image, decode, transcription, round-4B re-reading; the first digit lies under a stain; the readers give 6, which leaves unit 93 (6790) open; 8 would give e before na Krym. The reading brackets the word either way
 - the first group (6388) - read: 54832 is the indicator; checked: image, decode, transcription; a model transcription inserted a placeholder before it; the decode with 54832 as indicator maps every unit
 - 4 (6367, terminal digit) - read: 4; checked: image, decode, transcription; 145 body digits leave one digit after 36 units; it is kept on the sheet and counted as one hole
 

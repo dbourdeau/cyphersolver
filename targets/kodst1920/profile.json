@@ -1080,7 +1080,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 1,084 complete units. 69 are open or unresolved. The remaining 1,015 tokens give -2.561 per letter. Refitting shuffled text reaches -2.274. Verdict underdetermined.",
+   "what": "The whole key was tested on all 1,084 complete units. 69 are open or unresolved. The remaining 1,015 tokens give -2.562 per letter. Refitting shuffled text reaches -2.259. Verdict underdetermined.",
    "result": "partial"
   }
  ],
@@ -1090,30 +1090,30 @@
    "model": "pl-modern",
    "file": "validation.tsv",
    "tokens": 1015,
-   "types": 589,
-   "tokens_per_type": 1.72,
-   "score": -2.561,
+   "types": 588,
+   "tokens_per_type": 1.73,
+   "score": -2.562,
    "nulls": {
     "random keys": {
      "n": 200,
      "mean": -2.966,
-     "sd": 0.046,
-     "max": -2.821,
-     "z": 8.8,
+     "sd": 0.039,
+     "max": -2.873,
+     "z": 10.3,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.313,
-     "sd": 0.02,
-     "max": -2.274,
-     "z": -12.3,
+     "mean": -2.296,
+     "sd": 0.024,
+     "max": -2.259,
+     "z": -10.9,
      "p": 1.0
     }
    },
-   "power": -2.28,
+   "power": -2.292,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.561. Polyphony 0.0. The test left out 69 unread units. Refitting from random keys on the actual text reached -2.280."
+   "notes": "Claimed per-occurrence score -2.562. Polyphony 0.0. The test left out 69 unread units. Refitting from random keys on the actual text reached -2.292."
   },
   "class": "read in part",
   "key": "partial",
@@ -1812,8 +1812,8 @@
    },
    {
     "item": "6405 je[go?] życz[eniem], [Korosteń?], [jako?]",
-    "blocker": "illegible",
-    "detail": "The first digit of the twelfth group is overstruck (2 or 8); with 2 the unit after je is open and 6123 życz- follows (with 8 it would be ich). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative."
+    "blocker": "no-key-material",
+    "detail": "The first digit of the twelfth group is overstruck; the round-4B readers give 8, so the unit after je is 9869, ich or go in the lane tables (grade C; je-go fits). 9868 has no value. The first spelling of the name (5016 ko, 6736) and 0240 jako are tentative."
    },
    {
     "item": "6405 [Zawiadomić], [wypad], [Korosteń], [10] [października], kontratak[ują], [4], [terminie], [skierowane]",
