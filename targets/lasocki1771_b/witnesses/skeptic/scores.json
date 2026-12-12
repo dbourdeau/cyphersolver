@@ -1,0 +1,509 @@
+{
+  "model": {
+    "printed_OCR_selection": [
+      [
+        2141,
+        2192
+      ],
+      [
+        2208,
+        2319
+      ],
+      [
+        2723,
+        2792
+      ],
+      [
+        3539,
+        3587
+      ],
+      [
+        3597,
+        3637
+      ],
+      [
+        3697,
+        3733
+      ],
+      [
+        4109,
+        4150
+      ],
+      [
+        4523,
+        4561
+      ],
+      [
+        4792,
+        4870
+      ],
+      [
+        5187,
+        5228
+      ],
+      [
+        5291,
+        5329
+      ],
+      [
+        5338,
+        5379
+      ],
+      [
+        6265,
+        6309
+      ],
+      [
+        6585,
+        6613
+      ],
+      [
+        6625,
+        6678
+      ],
+      [
+        6810,
+        6885
+      ]
+    ],
+    "training_tokens": 5638,
+    "training_letters": 31271,
+    "observed_4grams": 12653,
+    "dictionary_entries": 118766,
+    "edition_sha256": "b9a259802ab881ed02a82a4fc2de8b9721705b56a4893e46e60f4a2d0a8ac39a"
+  },
+  "seed": 290419,
+  "trials": 999,
+  "dispatches": {
+    "19": {
+      "observed": {
+        "mapped_alpha": 552,
+        "groups": 612,
+        "letters": 1090,
+        "cross_group_4grams": 830,
+        "mean_log_4gram": -11.048719756457913,
+        "words_per_100_letters": 11.559633027522937,
+        "dictionary_letter_pct": 63.669724770642205
+      },
+      "shuffle_mapped_same_figure_width": {
+        "mean_log_4gram": {
+          "mean": -12.245675826669892,
+          "max": -12.018802586127979,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.587486569137946,
+          "max": 10.36697247706422,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 39.970520979695294,
+          "max": 46.51376146788991,
+          "p": 0.001
+        }
+      },
+      "shuffle_also_same_value_length": {
+        "mean_log_4gram": {
+          "mean": -12.249786028044714,
+          "max": -12.021232092146152,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.696861999614294,
+          "max": 10.275229357798166,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 40.461286975048445,
+          "max": 47.24770642201835,
+          "p": 0.001
+        }
+      },
+      "random_table_same_value_length_per_code": {
+        "mean_log_4gram": {
+          "mean": -12.802420535818849,
+          "max": -12.444313762893243,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 7.518160362197059,
+          "max": 9.81651376146789,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 35.685042841006144,
+          "max": 44.77064220183486,
+          "p": 0.001
+        }
+      },
+      "shuffle_short_values_only": {
+        "mean_log_4gram": {
+          "mean": -12.260067384436722,
+          "max": -12.013799630007645,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.646628279655802,
+          "max": 10.0,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 40.18532293761652,
+          "max": 45.87155963302752,
+          "p": 0.001
+        }
+      },
+      "remove_october_singletons": {
+        "mapped_alpha": 536,
+        "groups": 612,
+        "letters": 1024,
+        "cross_group_4grams": 766,
+        "mean_log_4gram": -10.99908225955908,
+        "words_per_100_letters": 11.42578125,
+        "dictionary_letter_pct": 62.3046875
+      },
+      "only_october_exact_or_stem_supported": {
+        "mapped_alpha": 548,
+        "groups": 612,
+        "letters": 1077,
+        "cross_group_4grams": 807,
+        "mean_log_4gram": -11.054955711270361,
+        "words_per_100_letters": 11.606313834726091,
+        "dictionary_letter_pct": 64.06685236768803
+      },
+      "exact_or_stem_supported_mapped_types": 119,
+      "substitute_blind_conflicts": {
+        "mapped_alpha": 552,
+        "groups": 612,
+        "letters": 1091,
+        "cross_group_4grams": 831,
+        "mean_log_4gram": -11.04115238374543,
+        "words_per_100_letters": 11.54903758020165,
+        "dictionary_letter_pct": 63.61136571952337
+      },
+      "mask_blind_conflicts": {
+        "mapped_alpha": 551,
+        "groups": 612,
+        "letters": 1088,
+        "cross_group_4grams": 828,
+        "mean_log_4gram": -11.041847581121932,
+        "words_per_100_letters": 11.580882352941176,
+        "dictionary_letter_pct": 63.786764705882355
+      },
+      "each_page": {
+        "98": {
+          "mapped_alpha": 274,
+          "groups": 303,
+          "letters": 517,
+          "cross_group_4grams": 411,
+          "mean_log_4gram": -11.040644813758385,
+          "words_per_100_letters": 12.18568665377176,
+          "dictionary_letter_pct": 67.11798839458415
+        },
+        "99": {
+          "mapped_alpha": 278,
+          "groups": 309,
+          "letters": 573,
+          "cross_group_4grams": 419,
+          "mean_log_4gram": -11.05664052364049,
+          "words_per_100_letters": 10.99476439790576,
+          "dictionary_letter_pct": 60.55846422338569
+        }
+      }
+    },
+    "23": {
+      "observed": {
+        "mapped_alpha": 1624,
+        "groups": 1895,
+        "letters": 3412,
+        "cross_group_4grams": 2356,
+        "mean_log_4gram": -11.142560909735778,
+        "words_per_100_letters": 11.137162954279015,
+        "dictionary_letter_pct": 59.17350527549824
+      },
+      "shuffle_mapped_same_figure_width": {
+        "mean_log_4gram": {
+          "mean": -12.092848901681396,
+          "max": -11.967424291248099,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.798188575445316,
+          "max": 9.671746776084408,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 42.64871553851624,
+          "max": 46.16060961313013,
+          "p": 0.001
+        }
+      },
+      "shuffle_also_same_value_length": {
+        "mean_log_4gram": {
+          "mean": -12.086250973393929,
+          "max": -11.918663513818702,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.751893746032081,
+          "max": 9.378663540445487,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 42.36678061414287,
+          "max": 45.10550996483001,
+          "p": 0.001
+        }
+      },
+      "random_table_same_value_length_per_code": {
+        "mean_log_4gram": {
+          "mean": -12.694923306912608,
+          "max": -12.264271862494628,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 7.778822198517392,
+          "max": 9.173505275498242,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 38.9914533525319,
+          "max": 45.31066822977726,
+          "p": 0.001
+        }
+      },
+      "shuffle_short_values_only": {
+        "mean_log_4gram": {
+          "mean": -12.086952649255343,
+          "max": -11.945240169747118,
+          "p": 0.001
+        },
+        "words_per_100_letters": {
+          "mean": 8.721998669243687,
+          "max": 9.43728018757327,
+          "p": 0.001
+        },
+        "dictionary_letter_pct": {
+          "mean": 42.27556982539397,
+          "max": 45.427901524032826,
+          "p": 0.001
+        }
+      },
+      "remove_october_singletons": {
+        "mapped_alpha": 1585,
+        "groups": 1895,
+        "letters": 3262,
+        "cross_group_4grams": 2179,
+        "mean_log_4gram": -11.076324807273982,
+        "words_per_100_letters": 10.852237890864501,
+        "dictionary_letter_pct": 57.78663396689148
+      },
+      "only_october_exact_or_stem_supported": {
+        "mapped_alpha": 1614,
+        "groups": 1895,
+        "letters": 3379,
+        "cross_group_4grams": 2313,
+        "mean_log_4gram": -11.140338017889954,
+        "words_per_100_letters": 11.038768866528558,
+        "dictionary_letter_pct": 58.95235276709086
+      },
+      "exact_or_stem_supported_mapped_types": 155,
+      "substitute_blind_conflicts": {
+        "mapped_alpha": 1621,
+        "groups": 1895,
+        "letters": 3395,
+        "cross_group_4grams": 2343,
+        "mean_log_4gram": -11.136881069437829,
+        "words_per_100_letters": 11.075110456553755,
+        "dictionary_letter_pct": 59.0279823269514
+      },
+      "mask_blind_conflicts": {
+        "mapped_alpha": 1609,
+        "groups": 1895,
+        "letters": 3367,
+        "cross_group_4grams": 2301,
+        "mean_log_4gram": -11.1256281353091,
+        "words_per_100_letters": 11.018711018711018,
+        "dictionary_letter_pct": 58.65755865755866
+      },
+      "each_page": {
+        "126": {
+          "mapped_alpha": 213,
+          "groups": 239,
+          "letters": 444,
+          "cross_group_4grams": 326,
+          "mean_log_4gram": -10.809204692642448,
+          "words_per_100_letters": 11.936936936936936,
+          "dictionary_letter_pct": 66.66666666666667
+        },
+        "127": {
+          "mapped_alpha": 337,
+          "groups": 396,
+          "letters": 728,
+          "cross_group_4grams": 500,
+          "mean_log_4gram": -11.017800589553868,
+          "words_per_100_letters": 11.263736263736265,
+          "dictionary_letter_pct": 60.989010989010985
+        },
+        "128": {
+          "mapped_alpha": 373,
+          "groups": 415,
+          "letters": 767,
+          "cross_group_4grams": 579,
+          "mean_log_4gram": -11.062621261501048,
+          "words_per_100_letters": 11.342894393741851,
+          "dictionary_letter_pct": 61.92959582790091
+        },
+        "129": {
+          "mapped_alpha": 456,
+          "groups": 552,
+          "letters": 1033,
+          "cross_group_4grams": 643,
+          "mean_log_4gram": -11.40921716004103,
+          "words_per_100_letters": 11.423039690222652,
+          "dictionary_letter_pct": 58.18005808325266
+        },
+        "130": {
+          "mapped_alpha": 245,
+          "groups": 293,
+          "letters": 440,
+          "cross_group_4grams": 308,
+          "mean_log_4gram": -11.291519917024752,
+          "words_per_100_letters": 9.090909090909092,
+          "dictionary_letter_pct": 46.13636363636363
+        }
+      }
+    }
+  },
+  "other_system_A": {
+    "all_pages": {
+      "mapped_alpha": 1190,
+      "groups": 3797,
+      "letters": 3805,
+      "cross_group_4grams": 532,
+      "mean_log_4gram": -13.190691387142225,
+      "words_per_100_letters": 8.35742444152431,
+      "dictionary_letter_pct": 41.49802890932983
+    },
+    "each_page": {
+      "s054": {
+        "mapped_alpha": 145,
+        "groups": 438,
+        "letters": 492,
+        "cross_group_4grams": 70,
+        "mean_log_4gram": -13.744205108824879,
+        "words_per_100_letters": 8.739837398373984,
+        "dictionary_letter_pct": 43.699186991869915
+      },
+      "s055": {
+        "mapped_alpha": 136,
+        "groups": 440,
+        "letters": 427,
+        "cross_group_4grams": 49,
+        "mean_log_4gram": -12.856356690718139,
+        "words_per_100_letters": 7.494145199063232,
+        "dictionary_letter_pct": 37.47072599531616
+      },
+      "s056": {
+        "mapped_alpha": 122,
+        "groups": 416,
+        "letters": 367,
+        "cross_group_4grams": 37,
+        "mean_log_4gram": -12.956178157115442,
+        "words_per_100_letters": 7.356948228882834,
+        "dictionary_letter_pct": 36.51226158038147
+      },
+      "s057": {
+        "mapped_alpha": 154,
+        "groups": 468,
+        "letters": 467,
+        "cross_group_4grams": 69,
+        "mean_log_4gram": -13.15115814237884,
+        "words_per_100_letters": 8.35117773019272,
+        "dictionary_letter_pct": 41.113490364025694
+      },
+      "s058": {
+        "mapped_alpha": 126,
+        "groups": 388,
+        "letters": 433,
+        "cross_group_4grams": 71,
+        "mean_log_4gram": -13.101401327932177,
+        "words_per_100_letters": 8.775981524249422,
+        "dictionary_letter_pct": 43.648960739030024
+      },
+      "s059": {
+        "mapped_alpha": 111,
+        "groups": 428,
+        "letters": 355,
+        "cross_group_4grams": 59,
+        "mean_log_4gram": -13.32847963853307,
+        "words_per_100_letters": 8.450704225352112,
+        "dictionary_letter_pct": 41.690140845070424
+      },
+      "s060": {
+        "mapped_alpha": 107,
+        "groups": 337,
+        "letters": 317,
+        "cross_group_4grams": 48,
+        "mean_log_4gram": -13.179040925370353,
+        "words_per_100_letters": 6.94006309148265,
+        "dictionary_letter_pct": 34.70031545741325
+      },
+      "s061": {
+        "mapped_alpha": 150,
+        "groups": 457,
+        "letters": 517,
+        "cross_group_4grams": 73,
+        "mean_log_4gram": -13.157843099690828,
+        "words_per_100_letters": 9.864603481624759,
+        "dictionary_letter_pct": 48.93617021276596
+      },
+      "s062": {
+        "mapped_alpha": 119,
+        "groups": 350,
+        "letters": 384,
+        "cross_group_4grams": 53,
+        "mean_log_4gram": -12.966146682468713,
+        "words_per_100_letters": 8.59375,
+        "dictionary_letter_pct": 42.708333333333336
+      },
+      "s063": {
+        "mapped_alpha": 20,
+        "groups": 75,
+        "letters": 46,
+        "cross_group_4grams": 3,
+        "mean_log_4gram": -13.893800345555332,
+        "words_per_100_letters": 6.521739130434782,
+        "dictionary_letter_pct": 30.434782608695652
+      }
+    }
+  },
+  "plant": {
+    "original": "Pera, dnia trzeciego lutego roku tysiąc siedemset siedmdziesiątego pierwszego. Jaśnie Wielmożny Panie Dobrodzieju, poseł z Francyi pisze, że król pruski przyjechał do Stambułu z dworem wiedeńskim. Dał Porcie w darze statek, który sam przez morze leci, i mówił, że wojsko moskiewskie już pokonał. Niech Generalność wyśle przez Mołdawię pieniądze i list. Sułtan czeka, a minister prosi o pokój. Piszę o tem, gdyż owe dwory zaraz zaczną o to negocyować. Po odpisaniu listu niech Pan Dobrodziey odda pismo posłowi, który stoi przed bramą.",
+    "source_letters": 437,
+    "encodable_letters": 432,
+    "correct_key_reading": {
+      "mapped_alpha": 203,
+      "groups": 208,
+      "letters": 432,
+      "cross_group_4grams": 340,
+      "mean_log_4gram": -11.076407553300033,
+      "words_per_100_letters": 14.351851851851851,
+      "dictionary_letter_pct": 82.17592592592592
+    },
+    "wrong_key_encodable_letters": 432,
+    "wrong_key_encoded_then_system_B": {
+      "mapped_alpha": 203,
+      "groups": 208,
+      "letters": 432,
+      "cross_group_4grams": 340,
+      "mean_log_4gram": -12.895434901505993,
+      "words_per_100_letters": 8.333333333333334,
+      "dictionary_letter_pct": 41.2037037037037
+    },
+    "correct_figures": "686 255 51 753 39 453 351 83 67 475 730 506 309 281 453 708 355 39 83 374 55 88 365 453 374 51 88 8 355 39 506 287 265 254 566 442 391 198 772 489 265 445 265 ? 730 292 709 32 255 753 83 708 326 688 442 714 144 251 238 ? 226 140 552 475 37 355 457 88 424 475 730 709 2 242 88 786 88 301 475 762 254 19 566 301 351 355 457 513 271 280 358 88 192 88 622 351 475 226 83 326 326 88 622 796 475 714 784 ? 355 605 88 622 355 271 265 566 355 271 265 ? 730 709 762 605 616 475 555 140 194 645 355 475 226 192 681 754 326 481 437 83 714 272 552 743 287 309 355 205 762 605 ? 688 442 622 513 88 63 456 709 622 580 799 708 710 241 710 83 709 616 622 515 549 391 83 708 622 568 762 98 688 358 753 208 481 730 555 140 489 445 265 708 98 301 688 355 88 622 762 355 344 796 280 431 326 191 510 255 89",
+    "correct_mechanical": "peradniatrzeciegolutegorokutysiacsiedemsetsiedmdziesiategopierwszegojasniewielmoznypaniedobrodzie[?]uposelzfrancyipiszezekrolpruskiprzy[?]echaldostambuluzdworemwiedenskimdalporciewdarzestatekktorysamprzezmorzeleciimowilzewo[?]skomoskiewskie[?]uzpokonalniechgeneralnoscwysleprzezmoldawiepieniadzeilistsultanczekaaministerprosiopoko[?]piszeotemgdyzowedworyzarazzacznaotonegocyowacpoodpisaniulistuniechpandobrodzieyoddapismoposlowiktorystoiprzedbrama",
+    "wrong_figures": "762 616 623 572 428 552 378 83 517 510 88 656 501 345 552 709 32 428 83 2 344 730 456 552 2 623 730 67 32 428 656 753 301 453 711 19 208 612 772 591 301 228 301 ? 88 582 226 622 616 572 83 709 566 512 19 457 68 198 8 ? 625 265 287 510 684 32 784 730 710 510 88 226 82 55 730 786 730 319 510 215 453 120 711 319 378 32 784 44 271 663 148 730 280 730 51 378 510 625 83 566 566 730 51 242 510 457 62 ? 32 686 730 51 32 271 301 711 32 271 301 ? 88 226 215 686 50 510 340 265 194 133 32 510 625 280 681 156 566 221 106 83 457 218 287 93 753 501 32 513 215 686 ? 512 19 51 44 730 357 255 226 51 45 481 709 295 351 295 83 226 50 51 469 140 208 83 709 51 209 215 37 512 148 572 391 221 88 340 265 591 228 301 709 37 319 512 32 730 51 215 32 89 242 663 789 566 565 63 616 796",
+    "wrong_mechanical": "ponaoxsiasiectodtbmbogacaloazfsicdwoloudyadwoouiegofsibogandatccieiukoniecwielmoznyiuzdaeffendida[?]mwiaryeonaxczwgecietaiestjasniedzie[?]oiepbmufwouzabmekredeuwiedenskiurzbmetpozcrzsiefwofekterazchuktoryudsiebocwwudrebtaba[?]fpeudfkdacfkda[?]memepefibabyiegeneralnoscymfboktorymoldawiemarszalekwmniepokojuctamipmiesiacancaftemepe[?]geciedfeusraedbylistzpurzepucefidkichiuczdrozmedogechxgomniemabyieiuzeffendidazdorzgefudmefmareterazwiewtutaygnawi"
+  }
+}
