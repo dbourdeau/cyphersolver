@@ -7,7 +7,7 @@ I have dealt by ordinary letters with what has happened in the various parts of 
 of giving you. I have kept for this enciphered letter the particulars which it would be dangerous for the enemy to learn at this
 critical moment. You will easily judge, Monseigneur, the danger run by the three ships, the stores and the troops that are at
 Restigouche under M. d'Angeac's orders. [Given the] preparations, we must indeed fear everything from the extreme superiority of the
-naval forces [which] hold this post and keep [?] ships [blockaded]. M. d'Angeac will, I think, do his best to follow to the letter the orders
+naval forces [which] hold this post and keep [?these] ships [blockaded]. M. d'Angeac will, I think, do his best to follow to the letter the orders
 I have given him according to what the cases require, but his [?zeal] will be able to [...] the test of the enemy's perseverance and obstinacy, who will seize
 those ships, provisions and munitions at whatever price, time will show what he will conquer. The only hope left to me, and which I
 desire still more [...] is that M. d'Angeac, having received my despatches for you, Monseigneur, [...] urgent orders that I [gave] him on this occasion, will have decided to send off the frigate Machault, that Sr de La Giraudais [will have seized] a

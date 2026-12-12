@@ -57,3 +57,5 @@
 - Checked f.148r.13 against nearby 673 and 171 on the right of e000875754. Retain 671.
 - Enumerated one-digit alternatives and the four-letter concordance with tools/campagne.py. No other complete 671.
 - Checked Vaudreuil to Lévis, letters CX and XXIV. The May parallel supports la, while sa remains possible. No reading or count change.
+- 12 December 2026, minimumnz with OpenAI Codex. Compared f.147v.4 and 14 with f.75v.18–19 on the LAC scans. Verified the written 661 and the two 561 sequences.
+- 12 December 2026. Listed all six navires contexts with tools/campagne.py --navires. Added conjectural ces in the reading and these in the translation. The gap remains counted.

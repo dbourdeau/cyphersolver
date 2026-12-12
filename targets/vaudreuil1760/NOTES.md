@@ -334,7 +334,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (19 partly visible and not restored, 27 wholly lost; 12 of the 46 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
-- f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
+- f.147v.4 has 661 (*i*) before *navires*. The December 12 comparison suggests 561 (*ces*) as an emendation. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
 - f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
@@ -450,3 +450,44 @@ by a damage or correction mark is excluded from the exact counts.
 The common key and overrides are applied without editorial repairs.
 `python tools/stats.py` here still gives 2,360/2,424 August groups
 with 18 legible groups open and 46 gutter losses.
+
+## 12 December 2026 · A possible repeated phrase at f.147v.4
+
+Read *qui tiennent ce poste et [?ces] navires [b]loqués* with an
+emendation of **661** to **561** at group 7. Ten lines later, the
+same paragraph has *s'em[parer] de ces navires, vivres et munitions*.
+This gives a local antecedent in the three ships already mentioned on
+the recto and a second occurrence of the proposed wording on the verso.
+
+The photograph supports the original **661**. Both sixes in line 4
+have a loop, unlike the angular start of 561 in line 14. Compare
+the digit 5 in the following 151 in both lines. The numerical key
+puts 561 (*ces*) and 661 (*i*) in the same column and row of
+successive hundreds. The layout alone does not tell us which table
+the clerk used. The recto itself uses 661 as *i* in *trois*.
+[August photograph, left page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Numerical sheet, first column](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf)
+
+All six complete **151 235** (*navire-s*) sequences in the four
+transcriptions have the following immediate predecessors.
+
+| Date | Start of 151 235 | Preceding group | Reading |
+| --- | --- | --- | --- |
+| 16 April 1759 | 75r.10.4 | 453 | des |
+| 16 April 1759 | 75v.13.3 | 430 | les |
+| 16 April 1759 | 75v.18.7 | 561 | ces |
+| 13 August 1760 | 147r.14.3 | 235 | final s of trois |
+| 13 August 1760 | 147v.4.8 | 661 | i |
+| 13 August 1760 | 147v.14.3 | 561 | ces |
+
+The [April image, left page](https://central.bac-lac.gc.ca/.item?id=e000874977&op=img&app=nf)
+has **642 561 151 / 235** at the line break in *le fret de ces navires*.
+Those ships belong to a different report. Of the preceding groups
+seen elsewhere here, only 561 is one digit away from 661. This small
+comparison does not rule out a different phrase or a superfluous group.
+
+Run `python tools/campagne.py --navires` from this folder. The script
+lists one-digit alternatives and the contexts of each exact 561, 661
+and 151. The transcription and key remain unchanged. The supplied
+word stays in gaps.json as an unresolved group. The bracketed initial
+of *bloqués* remains a separate loss.
