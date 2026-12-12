@@ -17291,6 +17291,18 @@
   "kurtz1623": {
    "skip": "Not a DECODE record: the letters (HHStA Türkei I Kt. 109 Kv. 1 and Kv. 2, regests 59078 and 59133) are not on DECODE, so there is no record to correct."
   },
+  "backnang1914": {
+   "skip": "Not a DECODE record: the card is in the Museumsstiftung Post und Telekommunikation online collection (inv. 4.2019.873 is the museum's own solved sibling); no DECODE record located, so there is nothing to correct."
+  },
+  "tittling1902": {
+   "skip": "Not a DECODE record: the card is in the Dreiburgenland-Tittling local-history gallery; the DECODE public index was checked on 11 Dec 2026 and has no record, so there is nothing to correct."
+  },
+  "berlinpostcard1902": {
+   "skip": "Not a DECODE record located: the card is on HCPortal only (cryptogram 903, Tobias Schrödel collection); DECODE was not checked (it needs a login), so no edit is queued. The HCPortal entry (recorded as not solved) should be told of the reading."
+  },
+  "badgasteinpostcard1908": {
+   "skip": "Not a DECODE record located: the card is a private Willhaben listing; DECODE was not checked (it needs a login), so no edit is queued."
+  },
   "briggs1905": {
    "skip": "Not a DECODE record: the card is on HCPortal only (cryptogram 1092, Tobias Schrödel collection); no DECODE record to correct. The HCPortal record (listed as not solved) should be told of the reading instead."
   },
@@ -17357,6 +17369,12 @@
   },
   "rossia1920": {
    "skip": "No DECODE record: the catalogue items carry no decode_ids, and DECODE was not searched again for this write-up, so nothing on DECODE is known to need correcting (the page and the repository folder carry the reading). No contributed transcription is sent to DECODE."
+  },
+  "trud1920": {
+   "skip": "Not DECODE records: the telegrams are in the Polish CAW-WBH collection (I.301.8.667), not on DECODE, so there is no record to correct."
+  },
+  "perekop1921": {
+   "skip": "Not a DECODE record: catalogue 6784 is a CAW-WBH I.301.8.663/1 intercept with no decode_ids, so there is no DECODE record to correct. The correction to the catalogue's opening groups (нодве рдвов еафот усьхд) is a catalogue.json edit."
   },
   "natisk1920": {
    "skip": "Not DECODE records: the telegrams are in the Polish CAW-WBH collection (I.301.8.648-672), not on DECODE, so there is no record to correct."
@@ -17464,6 +17482,37 @@
      ]
     }
    }
+  },
+  "macdonald1890_caron": {
+   "skip": "Not a DECODE record: a letterbook press copy in the Macdonald fonds at Library and Archives Canada (image e008465999); no DECODE record exists to correct."
+  },
+  "macdonald1891_tupper": {
+   "skip": "Not a DECODE record: a letterbook press copy in the Macdonald fonds at Library and Archives Canada (image e008466328); no DECODE record exists to correct."
+  },
+  "macdonald1891_vanhorne": {
+   "skip": "Not a DECODE record: a letterbook press copy in the Macdonald fonds at Library and Archives Canada (image e008466347); no DECODE record exists to correct."
+  },
+  "macdonald1891_scarth": {
+   "skip": "Not a DECODE record: a letterbook press copy in the Macdonald fonds at Library and Archives Canada (image e008466370); no DECODE record exists to correct."
+  },
+  "chicherin1919no1499": {
+   "skip": "Not a DECODE record: the dispatch is in the Polish CAW-WBH collection (I.301.8.653/2) and catalogue 6238, not on DECODE (targeted DECODE searches by correspondent and route found nothing), so there is no record to correct. No transcription is sent to DECODE."
+  },
+  "chicherin1919no1586": {
+   "skip": "Not a DECODE record: the dispatch is in the Polish CAW-WBH collection (I.301.8.653/2) and catalogue 6240, not on DECODE (targeted DECODE searches by correspondent and route found nothing), so there is no record to correct. No transcription is sent to DECODE."
+  },
+  "alifuad1921": {
+   "skip": "Not a DECODE record: catalogue 7003 and the four other sheets come from a sweep of CAW I.301.8.658 and are in no DECODE record (NOTES, siblings: not in DECODE; checked 12 Dec 2026), so there is no record to correct or send."
+  },
+  "cabrera1916": {
+   "skip": "Not a DECODE record: telegram 623 (FAPECFT inv. 79 fols. 82-89, UNM item 505, catalogue 5782) has no DECODE record; PRIOR_ART.md searched DECODE and found none, so there is no record to correct."
+  },
+  "hyde1818": {
+   "skip": "Not a DECODE record: the dispatch is catalogue item 6155 (Archives diplomatiques 340PO/A/144, French foreign ministry viewer); PRIOR_ART.md records blank public DECODE searches, so there is no record to correct."
+  },
+  "kain1915": {
+   "skip": "No DECODE record: the telegram is in the National Archives of India (Abhilekh Patal PR_000004052138, p. 68; lead 2470), not a DECODE target, so nothing on DECODE to correct. A new DECODE record with the transcription (targets/kain1915/transcription.txt) and the partial reading (reading.md) could be offered; held until Andrew Beling, who contributed the transcription and reading, agrees.",
+   "writeup": "https://cyphersolver.com/kain1915.html"
   }
  },
  "rauchhaupt1580": {
@@ -17555,5 +17604,9 @@
     }
    ]
   }
+ },
+ "paets1673-1674": {
+  "writeup": "https://cyphersolver.com/paets1673-1674.html",
+  "skip": "Not a DECODE target: catalogue 4334, 4335 and 4338 (Nationaal Archief 3.01.18 inv. 385) have no DECODE record (PRIOR_ART.md: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record whose status or metadata this work could correct. The transcriptions, decryptions and key are in the target folder if DECODE wants them; they are Craig Vander Galien's contribution (PR #1972), so ask him before sending them."
  }
 }

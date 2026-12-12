@@ -9,6 +9,38 @@
    "note": "Numbered vocabulary of 25,000 words (LoC HE7675 .S6 1890); code word = word at plain rank + 200 (Stephen) or + 400 (Daly), mod 25000. The offset 200 was found by Daniel Bourdeau from Hill's clear and coded cables of August 1895 (MNHS 00698, 5137, 5140-5142); index built from the archive.org OCR and corrected on the page images (targets/hill1893/slater1890_index.json, slater1890_patch.json)."
   },
   {
+   "id": "k-slater1888-macdonald-scarth",
+   "label": "Slater's Telegraphic Code (1888) with Macdonald's day rule for Scarth: -3456 + day (-3449 on 7 Feb 1891)",
+   "kind": "scholar's key",
+   "by": "Matthew Brown",
+   "year": 1891,
+   "note": "Brown (2021) published Scarth telegrams at -3452, -3431 and -3443 (4 Feb 1888, 25 Jun 1890, 13 Dec 1890), each -3456 + day; applied here to 7 February 1891. targets/macdonald1891_scarth/key.tsv."
+  },
+  {
+   "id": "k-slater1888-macdonald-vanhorne",
+   "label": "Slater's Telegraphic Code (1888) with Macdonald's day rule for Van Horne: -1000 - day (-1002 on 2 Feb 1891)",
+   "kind": "scholar's key",
+   "by": "Matthew Brown",
+   "year": 1891,
+   "note": "Brown (2021) published Van Horne telegrams of 4 and 12 Feb 1891 at -1004 and -1012; applied here to 2 February 1891. targets/macdonald1891_vanhorne/key.tsv."
+  },
+  {
+   "id": "k-slater1888-macdonald-tupper",
+   "label": "Slater's Telegraphic Code (1888) with Macdonald's day rule for Tupper: 1234 + day (1256 on 22 Jan 1891)",
+   "kind": "scholar's key",
+   "by": "Matthew Brown",
+   "year": 1891,
+   "note": "Brown (2021) published that Macdonald's telegrams to Tupper fit 1234 + day; applied here to 22 January 1891. targets/macdonald1891_tupper/key.tsv."
+  },
+  {
+   "id": "k-slater1888-macdonald-caron",
+   "label": "Slater's Telegraphic Code (London, 1888) with the private number 1021 (1000 + the day), Macdonald to Caron, July 1890",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI tools",
+   "year": 1890,
+   "note": "Code number = plain number + 1021 mod 25000; 1021 found by an exhaustive search on seven code words read before any key, then recognised as the rule 1000 + day attested for Caron (1891) and Colville (1889). targets/macdonald1890_caron/key.tsv."
+  },
+  {
    "id": "k-humphreys1799",
    "label": "David Humphreys's code, 1791-1801 (Boyd's Code No. 8?): one-part code of about 1,600 numbers, table rebuilt by Andrew Beling",
    "kind": "rebuilt here",
@@ -6307,6 +6339,14 @@
    "note": "Recovered from the ciphertext alone by simulated annealing against a 6-gram model of the clear text of the QhoD Kurtz edition; 30 = y, a word sign (ihr May.?) and an abbreviation mark set from the sense. Not Kurtz's homophonic main key. targets/kurtzalthan1624/contributor_jaeger/key_system2.tsv."
   },
   {
+   "id": "k-kain1915",
+   "label": "Kain 1915 telegram: 3 x 9 grid key, row figure first (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1915,
+   "note": "Recovered from the 167 cells of the telegram alone by a frozen hill-climbing solver with a German letter 4-gram model (12 Dec 2026); cells 15 (M to F) and 18 (P to M) changed by reading after the run, cell 36 set to unknown. targets/kain1915/key.tsv."
+  },
+  {
    "id": "k-danzay-1557",
    "label": "Danzay's 1557 symbol cipher (Tomokiyo's reconstruction, extended by Craig Vander Galien)",
    "kind": "scholar's key",
@@ -6799,6 +6839,46 @@
    "note": "Partial substitution recovered from the card alone by word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists; every other letter is in clear. targets/briggs1905/key.json."
   },
   {
+   "id": "k-backnang1914",
+   "label": "Backnang postcard, 1914: digits 1-5 for a e i o u, 6 7 8 9 0 for l n m r s (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with Claude Fable 5.2",
+   "year": 1914,
+   "note": "Partial substitution recovered from the card alone from the repeated group for komme and from Ludwigsburg; every other letter is in clear. Not the key of the museum's solved card inv. 4.2019.873 (7 and 8 the other way round). targets/backnang1914/key.json."
+  },
+  {
+   "id": "k-tittling1902",
+   "label": "Tittling postcard, 1902: a-m e-l i-f o-s u-h swapped (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with Claude Fable 5.2",
+   "year": 1902,
+   "note": "Five reciprocal swaps, each vowel with one consonant, every other letter as itself. First key from a crib on the printed place name Tittling, o-s corrected on the full image; recovered again, without the crib, by an exhaustive fit of 2,441,880 keys on the lower half of two blind transcriptions. targets/tittling1902/key.tsv."
+  },
+  {
+   "id": "k-berlinpostcard1902",
+   "label": "Berlin postcard, 1902: partial key for a hand-drawn alphabet, 21 symbol forms (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI GPT-6.3 Astra",
+   "year": 1902,
+   "note": "Partial key inferred from the cipher rows and compared with a ciphertext-only annealing search; the symbols for b and t, and for d and u, are not separated. targets/berlinpostcard1902/key.json."
+  },
+  {
+   "id": "k-badgasteinpostcard1908",
+   "label": "Bad Gastein postcard, 1908: partial key for a hand-drawn alphabet among clear Kurrent, 21 symbol forms (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI GPT-6.3 Astra",
+   "year": 1908,
+   "note": "Partial key recovered from clear Kurrent words beside the cipher runs (cribs); a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept). targets/badgasteinpostcard1908/key.json."
+  },
+  {
+   "id": "k-cabrera1916",
+   "label": "Cabrera-Amador reciprocal key, 1916: 13 letter pairs (key.tsv)",
+   "kind": "scholar's key",
+   "by": "akmathes (Allen Matheson); pair j/k added by Craig Vander Galien",
+   "year": 1916,
+   "note": "Reciprocal letter substitution a/v b/r c/q d/p e/y f/x g/o h/m i/s l/u n/z t/w, recovered by akmathes from the typed telegram 5765 (PR #1893, keys/cabrera_amador.json); the pair j/k (jefe, mensaje) added in targets/cabrera1916 by reciprocal closure. Also serves the telegrams 5754 and 5765."
+  },
+  {
    "id": "k-obregon1923",
    "label": "Obregón-Serrano telegram S.P. K.601, 1923: 20-letter substitution (key.tsv)",
    "kind": "rebuilt here",
@@ -6912,12 +6992,52 @@
    "note": "Recovered from the ciphertext with the Stomoniakov solver, no crib."
   },
   {
+   "id": "k-chicherin1919no1586",
+   "label": "Indicator 42300 column order, 6240 (20 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1919,
+   "note": "Recovered from the ciphertext with a gap-aware search derived from the Stomoniakov solver, no crib. targets/chicherin1919no1586/key.json."
+  },
+  {
+   "id": "k-chicherin1919no1499",
+   "label": "Indicator 22550 column order, 6238 (22 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1919,
+   "note": "Recovered from the ciphertext with a gap-aware search derived from the Stomoniakov solver, no crib. targets/chicherin1919no1499/key.json."
+  },
+  {
    "id": "k-natisk1920",
    "label": "Digit-pair table of the NATISK radiograms, 1920 (30 pairs for 27 Russian letters and the stop)",
    "kind": "rebuilt here",
    "by": "Craig Vander Galien with AI tools",
    "year": 1920,
    "note": "Rebuilt from the Polish interlinear glosses on no. 6978 (29 pairs) plus 64 = щ from the opening of 6980; two pairs each for а and с. targets/natisk1920/frozen/key.json. Tested on the 6980 gloss and on independent copies."
+  },
+  {
+   "id": "k-trud1920",
+   "label": "TRUD digit-pair table of the 12th Army and 1st Cavalry Army radiograms, 1920 (46 pairs, shift 99)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1920,
+   "note": "37 pairs read off the Polish cipher office's pencil gloss on TRUD message 6986 (CAW I.301.8.671/1 pp. 45 and 47); 85 corrected to л; nine values added from contexts. Applied to 6957 and 6965 with every written number lowered by one (shift 99). targets/trud1920/frozen/key.json. Not the NATISK table (k-natisk1920)."
+  },
+  {
+   "id": "k-perekop1921",
+   "label": "PEREKOP 1058 column order, Joffe's telegram no. 761 (26 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1921,
+   "note": "Recovered from the ciphertext with column-move annealing on the Stomoniakov solver's frozen Russian corpus, no crib; order 3 25 21 11 23 8 10 1 0 12 6 19 4 15 13 24 5 16 20 22 9 17 2 7 18 14 (targets/perekop1921/frozen/key.json). z = 20.9 against 2,000 random orders. Not the order of any 1920-21 Soviet columnar target compared (none has width 26)."
+  },
+  {
+   "id": "k-alifuad1921-B",
+   "label": "Key B of the Ankara embassy letter cipher, Moscow 1921 (42 groups)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1921,
+   "note": "Recovered from the Polish intercepts of March 1921 alone (annealing a letter-and-space model of Ottoman Turkish), corrected by hand; the printed text of the report was found afterwards. Not the embassy's keys A (March-April 1921) and D (July 1921), which are candidates for their own folders. targets/alifuad1921/key_B.tsv."
   },
   {
    "id": "k-kopp1920",
@@ -7118,6 +7238,14 @@
    "by": "Cosimo I's chancery, as read on DECODE",
    "year": 1537,
    "note": "One- and two-digit letter codes and word signs, some under a bar. targets/cosimo1537 (in progress) may add its own node for the same table: if it does, reuse that id instead of this one."
+  },
+  {
+   "id": "k-hyde1818",
+   "label": "Hyde de Neuville's numerical code, Washington 1817-20: working key (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1820,
+   "note": "A working key of 286 rows (letters, syllables, words; 119 graded C, 60 M, 107 I; some rows are comparison values read only on other letters), recovered from the clear words of the dispatch, the contemporary decipherment on f. 86r and the pencil glosses of 22 Dec 1817, 23 Mar 1818 and 9 Sep 1819. No codebook found. Statistical test underdetermined. targets/hyde1818/key.tsv."
   }
  ],
  "links": [
@@ -7126,6 +7254,30 @@
    "target": "hill1893",
    "how": "read unchanged",
    "note": "all four cables of 15-17 Jan 1893 read with the codebook and the two offsets; 516 of 534 cipher words"
+  },
+  {
+   "key": "k-slater1888-macdonald-scarth",
+   "target": "macdonald1891_scarth",
+   "how": "adapted",
+   "note": "rule applied to 7 Feb 1891; 4 of 6 cipher words"
+  },
+  {
+   "key": "k-slater1888-macdonald-vanhorne",
+   "target": "macdonald1891_vanhorne",
+   "how": "adapted",
+   "note": "rule applied to 2 Feb 1891; 9 of 10 cipher words"
+  },
+  {
+   "key": "k-slater1888-macdonald-tupper",
+   "target": "macdonald1891_tupper",
+   "how": "adapted",
+   "note": "rule applied to a telegram not on Brown's sheet; 16 of 16 cipher words"
+  },
+  {
+   "key": "k-slater1888-macdonald-caron",
+   "target": "macdonald1890_caron",
+   "how": "rebuilt from",
+   "note": "9 of 11 cipher words; 1021 first of 25,000 offsets on seven words"
   },
   {
    "key": "k-humphreys1799",
@@ -11148,6 +11300,12 @@
    "note": "184 of 189 cipher words read (0.974); replay 1,031 of 1,033 valued signs; same key with the parallel letter to the Emperor removed from the model"
   },
   {
+   "key": "k-kain1915",
+   "target": "kain1915",
+   "how": "rebuilt from",
+   "note": "24 of 27 words read, 18 sure; replay 147 of 167 cells exact, every difference marked; two cells changed by reading after the frozen run"
+  },
+  {
    "key": "k-danzay-1557",
    "target": "danzay1557",
    "how": "adapted",
@@ -11206,6 +11364,12 @@
    "target": "paets1675-jun",
    "how": "read unchanged",
    "note": "Alphabets A-C applied unchanged; 397 from the gloss on 0172R of the same letter, 142 and 371 from sibling glosses"
+  },
+  {
+   "key": "k-paets1673-feb",
+   "target": "paets1673-1674",
+   "how": "adapted",
+   "note": "Alphabets A-E and 29 code values applied unchanged (minimumnz's published key); nine code values added from clerks' glosses on other letters of inv. 385 (336, 165, 381, 380, 391, 402, 148, 378, 407)"
   },
   {
    "key": "k-caulaincourt1814",
@@ -11532,6 +11696,36 @@
    "note": "34 of 34 cipher words; replay exact (83 digits)"
   },
   {
+   "key": "k-backnang1914",
+   "target": "backnang1914",
+   "how": "rebuilt from",
+   "note": "25 of 25 words; replay exact (72 digits)"
+  },
+  {
+   "key": "k-tittling1902",
+   "target": "tittling1902",
+   "how": "rebuilt from",
+   "note": "29 of 34 cipher words; 36 of 43 with the initials in the replay"
+  },
+  {
+   "key": "k-berlinpostcard1902",
+   "target": "berlinpostcard1902",
+   "how": "partial",
+   "note": "26 of 41 cipher words; replay exact on 163 of 181 symbols"
+  },
+  {
+   "key": "k-badgasteinpostcard1908",
+   "target": "badgasteinpostcard1908",
+   "how": "partial",
+   "note": "17 of 21 cipher words; replay exact on 98 of 104 symbols"
+  },
+  {
+   "key": "k-cabrera1916",
+   "target": "cabrera1916",
+   "how": "adapted",
+   "note": "168 of 229 cipher words exact; 24 letters from PR #1893, the pair j/k added here"
+  },
+  {
    "key": "k-obregon1923",
    "target": "obregon1923",
    "how": "rebuilt from",
@@ -11616,10 +11810,40 @@
    "note": "Telegram 6284. Recovered from the ciphertext by the Stomoniakov solver."
   },
   {
+   "key": "k-chicherin1919no1586",
+   "target": "chicherin1919no1586",
+   "how": "rebuilt from",
+   "note": "Dispatch 1586 (6240). Recovered from the ciphertext by a solver derived from the Stomoniakov one."
+  },
+  {
+   "key": "k-chicherin1919no1499",
+   "target": "chicherin1919no1499",
+   "how": "rebuilt from",
+   "note": "Dispatch 1499 (6238). Recovered from the ciphertext by a solver derived from the Stomoniakov one."
+  },
+  {
    "key": "k-natisk1920",
    "target": "natisk1920",
    "how": "rebuilt from",
    "note": "83 of 234 cipher words in four telegrams; the contemporary Polish glosses and Gai (1928) are the adjacent plaintext"
+  },
+  {
+   "key": "k-trud1920",
+   "target": "trud1920",
+   "how": "adapted",
+   "note": "gloss table of 6986 used at shift 99 with one value corrected and nine added; 34 of 49 cipher words in two telegrams"
+  },
+  {
+   "key": "k-perekop1921",
+   "target": "perekop1921",
+   "how": "rebuilt from",
+   "note": "62 of 88 cipher words exact; z 20.9 against 2,000 wrong orders"
+  },
+  {
+   "key": "k-alifuad1921-B",
+   "target": "alifuad1921",
+   "how": "rebuilt from",
+   "note": "154 of 463 cipher words decode cleanly; the key is supported by held-out tests, the text is decoded, not read"
   },
   {
    "key": "k-kopp1920",
@@ -11764,6 +11988,12 @@
    "target": "serristori1538",
    "how": "rebuilt from",
    "note": "88 of 124 cipher words; the barred 49 and seven groups open"
+  },
+  {
+   "key": "k-hyde1818",
+   "target": "hyde1818",
+   "how": "rebuilt from",
+   "note": "90 of 114 cipher words; 153 of 169 numbers valued; replay 93 of 104 words"
   }
  ],
  "sources": [
@@ -13559,11 +13789,31 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-kain1915"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-kurtz1623"
   },
   {
    "source": "s-cyphersolver",
    "key": "k-briggs1905"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-badgasteinpostcard1908"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-berlinpostcard1902"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tittling1902"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-backnang1914"
   },
   {
    "source": "s-tomokiyo",
@@ -13747,7 +13997,27 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-chicherin1919no1586"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chicherin1919no1499"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-natisk1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-trud1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-perekop1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-alifuad1921-B"
   },
   {
    "source": "s-cyphersolver",
@@ -13832,6 +14102,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-serristori1538"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-slater1888-macdonald-caron"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-hyde1818"
   }
  ],
  "unlinked": {
@@ -15611,6 +15889,51 @@
    "key": "k-niccolini-r4033",
    "target": "serristori1538",
    "note": "Cosimo I's key table for Agnolo Niccolini (DECODE R4033) gives no sustained Italian on the recto; its barred 49 is the Viceroy of Naples, so it is a different cipher"
+  },
+  {
+   "key": "k-rossia1920-6243",
+   "target": "chicherin1919no1499",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6245",
+   "target": "chicherin1919no1499",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6217",
+   "target": "chicherin1919no1499",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6284",
+   "target": "chicherin1919no1499",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6243",
+   "target": "chicherin1919no1586",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6245",
+   "target": "chicherin1919no1586",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6217",
+   "target": "chicherin1919no1586",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-rossia1920-6284",
+   "target": "chicherin1919no1586",
+   "note": "the NOTES compare the recovered order with the accepted ROSSIA orders; every one has a different width, so it cannot read this dispatch (12 Dec 2026)"
+  },
+  {
+   "key": "k-natisk1920",
+   "target": "trud1920",
+   "note": "the NATISK table does not read these tapes at any shift: best trigram gain over all 100 shifts 4.4 bits on 6957 and 2.9 on 6965, against 39.2 and 32.1 for the TRUD gloss table at shift 99"
   }
  ]
 }
