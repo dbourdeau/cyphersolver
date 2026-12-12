@@ -242,6 +242,15 @@
       "kind": "control",
       "what": "Tested mark agreement across faces with matching adjacent bases in mark_context.py. Following contexts give 106 of 249 against a shuffle mean of 68.277. The different-base result depends on which shapes are included.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Compared stopping at gaps with marginalizing unknown letters inside four-letter windows. Ten batches improved masked 734 from 32.7 to 46.9 correct of 85 on average. No unanimous supported test positions on 733.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
     }
   ],
   "outcome": {

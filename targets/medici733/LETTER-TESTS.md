@@ -1464,3 +1464,59 @@ for group in groups.values():
         if left != right or abs(i - j) >= 7:
             print(a, b, x, y)
 ~~~
+
+### 13 December 2026 · Scoring across missing signs
+
+Can a letter on the far side of a gap help constrain a key? The original
+fit stops its context at every hole. The optional `--bridge` mode assumes
+each hole represents exactly one unknown letter. It leaves the hole
+unscored and sums over its possible values when predicting a later
+classified sign. Both fits still stop at each physical line break.
+
+For a target with up to three previous positions, multiply the original
+smoothed probabilities to form the joint distribution of that window.
+Sum over the unknown history positions and normalize over the target.
+This uses only the training book. No value is assigned permanently to a
+gap. A dropped sign, a null or a multi-letter code can violate the length
+assumption. The script checks normalization and agreement with the
+original probabilities when the history is complete.
+
+Both methods use the reviewed 886-position export for 733. Fit on the
+recto and evaluate on the verso. For 734, remove known nulls and unresolved
+signs as in the earlier control, train on six lines and hold out six.
+The masked version additionally hides positions using the start of the
+733 missing-sign pattern in reading order. The synthetic homophones use
+the same Pandolfini sample and 733 mask as in run.py.
+
+Each batch retains the best training key from 60 restarts of 60,000
+proposals. The first batch uses sorted sign names. The other nine
+permute the sign indices with Python seeds 1–9, changing which signs
+receive the optimizer's seeded proposals. These are repeated searches
+on the same text. Scores below are ten-batch means. Both fitted keys
+are evaluated with the same marginal table on the same supported
+windows in each row. A separate Python calculation checks the C++ score.
+Correct counts include every visible test position in the denominator,
+including signs absent from training.
+
+| Input | Windows | Stop log score | Bridge log score | Stop correct | Bridge correct |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 734 | 104 | −2.271 | −2.271 | 111/116 | 111/116 |
+| 734 masked | 62 | −3.320 | −2.898 | 32.7/85 | 46.9/85 |
+| Synthetic | 314 | −2.953 | −2.942 | 151.6/330 | 148.2/330 |
+| 733 | 302 | −3.183 | −3.158 | unknown | unknown |
+| 733, one fixed shuffle | 298 | −3.553 | −3.616 | unknown | unknown |
+
+A higher score can accompany fewer correct letters, as in the synthetic
+control. In bridge mode the ten fits agree on 113 visible test positions
+of 734 (111 correct), 11 of masked 734 (all correct), and 11 of the
+synthetic sample (all correct). On 733 neither method has even one
+unanimous supported test position. The last bridge key gives no coherent
+verso reading. The shuffle comparison alone cannot validate a key.
+
+Run from this directory with NumPy, a C++17 compiler and the same
+checksum-verified book. The two printed columns of 733 strings are
+the last batch's tentative output and the unanimous positions.
+
+~~~sh
+python letter_trial/bridge.py /tmp/medici733-pg56498.txt
+~~~

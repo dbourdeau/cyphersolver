@@ -353,3 +353,7 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 ### 13 December 2026 · Marks and neighbouring bases
 
 - OpenAI Codex GPT-6 for minimumnz. Compared both faces in both reading directions, downweighted repeated base pairs, and separately shuffled mark names within bases. Recomputed both different-base scores by directly summing residual products. Replayed the four-position trial. No new plaintext assignments.
+
+### 13 December 2026 · Unknown letters inside four-letter windows
+
+- OpenAI Codex GPT-6 for minimumnz. Added optional marginal scoring to letter_trial/fit.cpp and reran the original coordinate trial. Reproduced the earlier 111/116 and 152/330 controls. Compared ten batches per mode on 733, its shuffle, 734, masked 734 and the synthetic cipher. No stable 733 test letters. See LETTER-TESTS.md.
