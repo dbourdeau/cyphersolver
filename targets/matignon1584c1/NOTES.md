@@ -244,3 +244,67 @@ Files in `contributor_tydverk/` only (key, transcription, readings, word tables,
 Key: Satoshi Tomokiyo (cryptiana, "French ciphers during the Reigns of Charles IX and Henry III", Matignon's
 Cipher-1 table). Images: Source gallica.bnf.fr / BnF. Transcription, extension and test: Brice Dudout with
 Claude Opus 5.5 (Claude Code), 16 Nov 2026.
+
+## 13 December 2026 · Who is said to want the transfer? (f. 24r, catalogue 2838)
+
+I read **que le Roy veult faire bailler le regiment** in the second
+line of the period decipherment. The report attributes the intention
+to the king. It reports a rumour and gives no confirmation of an order.
+The corresponding English passage would read “that the king wishes to
+have the regiment of Oraizon given to La Marque.”
+
+This agrees with [Dudout’s cipher reading, L02](f24/reading.md).
+It differs from [Kvant’s clear L02](contributor_tydverk/f24_clear.txt)
+and [alignment item 19](contributor_tydverk/f24_word_alignment.tsv).
+I first encountered the discrepancy while comparing royal titles for
+Chasteauneuf (#1789). This is a check with both readings in hand.
+The evidence below comes from Matignon’s page and key alone.
+
+[Source gallica.bnf.fr / BnF, Français 15567, view 29, right leaf](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f29.item).
+Count each transcription separately from one. In the last column the
+numbers refer to the clear lines below the cipher.
+
+| Cipher line | Dudout, start and labels | Kvant, start and labels as filed | Clear text as I read it |
+| --- | --- | --- | --- |
+| 2 | 25 · Dp th | 23 · Q9 HSH C3 DOT3 | 2 · que le Roy |
+| 6 | 30 · D z th | 29 · DIA WAV2 OVB | 5 · du Roy |
+| 10 | 16 · D z th Dp tt 3h n | 15 · DIA WAV2 OVB Q9 HSH C3 DOT3 | 8 · du Roy que l’on |
+
+The third pair supplies both comparisons. In clear line 8 the loop
+above the R and the low right turn ending *Roy* match the same
+features before *veult* on line 2 and after *service du* on line 5.
+In *que l’on* later on line 8, the ascending stroke of the l crosses
+the long horizontal coming from *que*. There is no descending y.
+
+On cipher line 10 the barred oval follows the diamond and wavy sign.
+A separate group follows it, with a curled sign, a hash, a hooked
+stroke and three dots. On line 2 between the curl and the waves of
+*veult* I see the barred oval, with no space occupied by the hook and
+three dots seen on line 10. The vertical hairline crosses its edge.
+Compare the barred oval at line 6 just after the waves.
+
+I propose **Q9 OVB** for item 19, giving literal **que leroy** with
+[Kvant’s existing key](contributor_tydverk/key.tsv). Retain the four
+signs of item 92, *que l’on*. This changes the person named in the
+rumour. It leaves the key, the eight gaps and the 106/114 tally on
+the original span boundaries alone. The review copy has 497 signs
+instead of 499. No earlier transcription or test file has been edited.
+
+### Reproduce the comparison
+
+Run `python f24/check_roy.py` in this directory. It checks that the
+114 filed spans give the filed sign stream and literal values before
+making the one proposed change in memory. To see all twelve lines of
+the proposal and the three pairs above, use Pillow and a new output
+directory. Each strip of cipher in `pairs.png` has its clear text below
+it. The two text files use one field per sign, with `[null]` for an
+empty output. They preserve Kvant’s other readings without assessing
+them. The image files stay local.
+
+~~~sh
+work=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f29
+curl -fsSL "$base/4490,0,4200,2800/max/0/default.jpg" -o "$work/mat.jpg"
+curl -fsSL "$base/4990,2510,3430,1810/max/0/default.jpg" -o "$work/plain.jpg"
+python f24/check_roy.py "$work/review"
+~~~
