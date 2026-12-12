@@ -1,5 +1,7 @@
 # Feathers and resins in the Paris treasure manual
 
+> [Later comparison](concordance.md) favors sandarac at E4.5–10. The earlier trial below is preserved.
+
 Follow-up by minimumnz with OpenAI Codex GPT-6, 13 December 2026.
 BnF Arabe 2764. The [earlier trial](incense.md) used Gallica views 67
 and 69. Views 46, 62 and 72 provide more comparisons for the alphabet

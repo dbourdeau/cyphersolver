@@ -1,5 +1,7 @@
 # Labdanum beside the storax group
 
+> [Later comparison](concordance.md) revises the view 72 parallel. The view 24 reading of sandalwood remains unchanged.
+
 Paris, BnF Arabe 2764, [view 24, right page](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b110024829/f24/2600,1530,1650,650/1500,/0/default.jpg).
 Proposed readings by minimumnz with OpenAI Codex GPT-6, 13 December 2026.
 
