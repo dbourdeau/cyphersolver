@@ -1,0 +1,265 @@
+{
+ "schema_version": 1,
+ "target": "macdonald1890",
+ "title": "Sir John A. Macdonald to Mackenzie Bowell, coded telegram of 21 July 1890 (McGee cypher), in Slater's telegraphic code (catalogue 5299)",
+ "documents": [
+  {
+   "id": "macdonald-bowell-1890-07-21",
+   "read": "read",
+   "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds (MG 26 A), vol. 530, letterbook 27 (microfilm reel C-36): press copy of an outgoing telegram; LAC IdNumber 559036, image e008466002",
+   "date": "21 July 90",
+   "year": 1890,
+   "country": "Canada",
+   "route": "Macdonald (origin unspecified) -> Mackenzie Bowell, Ottawa",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 6,
+    "distinct": 6,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5299.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LAC public image e008466002 (1000 x 1509 px) and enlarged crops of it",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Faint press copy on microfilm; the public image is small. Five of the six code words were read alike by every reader before any key (Matthew Brown 2021, Jeff Fedor 2026, this submission, a blind model reading); the first is doubtful (NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Robert Slater's Telegraphic Code (London, 1888 edition; archive.org telegraphiccodet00slatuoft): a numbered vocabulary of 25 000 English words and names (00001-25000), used word for word with a private additive: code number = plain number + K (mod 25000). Here K = 300, recovered from the code words. The clear instruction names \"McGee cypher\" and may refer to a reply.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 6,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "notes": "distinct_symbols counts the distinct code words of the document. The additive is the method of Example I in Slater's own introduction."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No reading found. Matthew Brown's list (2021) has the telegram with no key and no plain text; Undeciphered.ca lists it as \"Key unidentified\" with the six Slater numbers and an exhaustive sweep reported negative (entry fetched 2026-12-11 and again 2026-12-12); Cyphersolver catalogue 5299 open, no open pull request on it (2026-12-12). See PRIOR_ART.md.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work. AI tools transcribed and checked the images and prepared the readings.",
+  "tools": [
+   "curl (LAC image server, Heritage Canadiana IIIF, archive.org page images)",
+   "archive.org OCR layout of Slater 1888 (number table), page images of Slater 1888 (row checks by eye)",
+   "replay.py, sweep.py (this folder)"
+  ],
+  "models": [
+   "Claude Fable 5.2",
+   "Gemini 4 Neon",
+   "Gemini 4 Hydrogen",
+   "OpenAI GPT-6.2 Sol",
+   "OpenAI GPT-6.3 Astra",
+   "Claude Opus 5.5"
+  ],
+  "sessions": 4,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Read the Undeciphered.ca entry and its GitHub issues #6 and #10, Matthew Brown's list of 2021 (Klaus Schmeh's blog, 30 June 2021), the Cyphersolver catalogue; searched Zenodo, GitHub, the Google Books feed and Pope's Correspondence (1921). No reading found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "Fetched the LAC image e008466002 and the neighbouring letterbook images; built a number table of Slater 1888 from the archive.org OCR layout (24 697 of 25 000 rows).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Key families tried with the first word read as 'remand': alternating add and subtract, a stepping additive, the digit rearrangements of Slater's Examples III to V with every additive, date keys. Nothing above chance.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "All 25 000 additives over alternative readings of the two outer code words, ranked by word frequency and read by eye: 300 gave a connected phrase (Elliot on Bureau Statistics staff). On the five sure words it ranks 10 of 25 000 by a plain frequency score, so the sweep alone does not prove it.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The Langevin worksheets of 25 June 1879 and 4 September 1880 both add 300. The first has 'oxygenated' written over 'on', the same pair as here (LAC e008486968; on Undeciphered.ca).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The likely referents of Bureau Statistics and Elliot are the Bureau of Labor Statistics under Carling (53 Vict. c. 15, 16 May 1890) and R. R. Elliott of Uxbridge, who called on Bowell at Ottawa on 21 July 1890 (Toronto World, 22 July) and appears under Labour Statistics in the Auditor General’s 1890–91 report. The telegram cannot establish an appointment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Twelve printed rows checked by eye on the page images of Slater 1888; reading written from the key output with the cipher words marked; the first code word kept as a hole.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Recheck before submission (04:40-04:55 UTC): Cyphersolver catalogue, targets, the 41 open pull requests (changed files) and issues; the live Undeciphered.ca entry, Macdonald-era and unsolved pages and its repository (last push 30 November 2026, no new issue); Zenodo; DataCite; GitHub code and repository search; the Google Books feed; the comments under Schmeh's post of 30 June 2021. Nothing new.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 5 tokens, 5 types, en-modern order 4: reading -2.854 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The codebook was known (Matthew Brown, 2021). The private offset was recovered from ciphertext by trying all 25,000 shifts and inspecting the outputs. An earlier Langevin worksheet independently confirms the arithmetic.",
+  "key_evidence": "Macdonald's coding worksheet of 25 June 1879 (LAC MG 26 A vol. 226 p. 97020, image e008486968) has 'oxygenated' written over 'on': the same code word and plain word, 300 apart. The 1890–91 sources support R. R. Elliott as the likely referent (NOTES.md).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_5299.md: words inside the cipher marks; a word carrying [ ] is a hole (counted by replay.py)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.833,
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12",
+    "note": "Slater rank index and corrections from hill1893 used for the replay sweep. The offsets were recovered separately."
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Private number 300, the reading and the proposed identification of Elliot and the bureau (AI tools under his direction)."
+   },
+   {
+    "who": "brown",
+    "role": "key or decipherment used",
+    "date": "2021",
+    "note": "Found that Macdonald's telegrams use Slater's Telegraphic Code with a private additive; first transcription of this telegram, listed without a key.",
+    "source": "https://scienceblogs.de/klausis-krypto-kolumne/2021/06/30/wie-matthew-brown-die-verschluesselten-telegramme-des-ersten-kanadischen-premierministers-loeste/"
+   },
+   {
+    "who": "prabal",
+    "role": "pointer",
+    "date": "2026-11",
+    "note": "Undeciphered.ca entry: the six Slater numbers, the 1879 and 1880 worksheets at +300, the 1895 'McGee cipher' cable, the incoming-correspondence reference (with Jeff Fedor's corrections, issues #6 and #10).",
+    "source": "https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-08",
+    "note": "Catalogue 5299 (with Codex)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "[?put]: the first code word (rammed?)",
+    "blocker": "illegible",
+    "detail": "Faint press copy, 1000-pixel image. 'rammed' (18275) gives put; 'remand' (18914), the earlier transcription, gives recriminatory. No higher-resolution copy or received form was located."
+   },
+   {
+    "item": "The received copy not collated",
+    "blocker": "needs-physical-access",
+    "detail": "LAC MG 26 E (Bowell papers), vol. 8, pp. 3770-3989, May-December 1890: not digitised."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "macdonald-bowell-1890-07-21",
+    "label": "To Bowell, 21 July 1890 (catalogue 5299)",
+    "transcription": "transcription_5299.txt",
+    "decryption": "decryption_5299.txt",
+    "reading": "reading_5299.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 6,
+    "holes": 1,
+    "read_share": 0.833,
+    "floor_used": true,
+    "summary": "Macdonald asks Bowell to see Carling about Elliot and the Bureau Statistics staff. Five of six cipher words read. The verb [?put] is conjectural."
+   }
+  ],
+  "notes": "Short text qualifying under the floor (six cipher words, one hole). The sweep statistics are weak for five words (sweep.py prints them); the key rests on the 1879 worksheet and on the names in the plain text. Claude Fable 5.2 prepared the reading. Gemini 4 Hydrogen screened pages and Gemini 4 Neon supplied blind transcriptions. OpenAI GPT-6.2 Sol supplied blind readings and review. OpenAI GPT-6.3 Astra reviewed and packaged the work under Craig Vander Galien’s direction. Claude Opus 5.5 rechecked prior art, ran the gates and opened the pull request. No human image check is claimed.",
+  "validation": {
+   "date": "2026-12-11",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 5,
+   "types": 5,
+   "tokens_per_type": 1.0,
+   "score": -2.854,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.854; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"
+  }
+ }
+}
