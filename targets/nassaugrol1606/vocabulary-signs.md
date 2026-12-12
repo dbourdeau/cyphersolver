@@ -273,3 +273,38 @@ They do not identify the two adjacent name signs.
 
 [States General inventory, Wouw act](https://nationaalarchief.nl/onderzoeken/archief/1.01.02?page=326)
 · [Moers agreement, entry for 24 April 1607](https://www.mainz-neustadt.de/schmitzsaga/chronik.html)
+
+## The States General at the start of the postscript
+
+On [S 995 frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+at x=1348–1366, y=1351–1364 a small box has **both horizontal lines
+extended to the right**. The internal vertical reaches both lines.
+The right side stays open. The long rising stroke above belongs to
+the writing on the preceding line. The sign stands after *der* in
+the first short line to the left of the signature.
+
+1. On [C 667 frame 43](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860796),
+   right leaf, first column, second entry (x=1238–1279, y=628–676),
+   this form is labelled *General Staten*. The entry above adds a
+   short horizontal through the divider. The entries for Friesland
+   and Holland below have strokes hanging from the upper edge only.
+2. On [S 995 frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
+   the December 1609 letter uses the same outline at numbered group
+   **5** (x=1882–1904, y=701–718). Compare the fifth entry of the
+   [decipherment on frame 8](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783106)
+   at x=1460–1660, y=611–643. It repeats the drawing and gives the
+   two-word gloss in the reverse order, apparently *Staten general*.
+   This corroborates the institution independently of the 1606 syntax.
+3. Group 30 (frame 7 x=1575–1598, y=977–996) looks similar at low
+   resolution. Its right compartment has an extra upright. Entry 30
+   on frame 8 gives the United Provinces. I would keep these forms
+   separate. The closed double box of the 1606 signature also differs.
+
+The handwriting around the 1606 sign may read *[?Deputirten] der*
+**General Staten** *[?sind]*. The first word is cramped against the
+left edge and remains conjectural. [Wagenaar](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
+discusses the States' authorization during the Grol episode. That
+account does not establish the wording or place deputies at the scene.
+The isolated P on the next line remains unassigned. On C 667 frame 49
+a plain P heads a category and the individual entries have additional
+strokes. There is no secure identification of the people arriving.

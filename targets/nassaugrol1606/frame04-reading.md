@@ -1649,3 +1649,40 @@ from this list. For the nine cells the only entry within one change
 is *gebrudere*, failing at cell 8 in both tests. The lexicon cannot
 resolve whether this is a scribal slip, ink closing a bracket or a
 different word missing from the list.
+
+## 12 December 2026 · Line order and the left edge of the postscript
+
+Run `python3 line_order.py` from this directory. The [index](line-order.tsv)
+follows the sloping lines of S 995 frame 4, starting at *meine reise*
+(B01), through the date (B24), signature and smaller postscript (P01–12).
+The salutation, preceding cursive lines, marginal docket and address
+are outside this index. The y ranges are overlapping search bands at
+native resolution. Read them from left to right using the neighbouring
+groups to follow the slope.
+
+Numbers refer to one-based data rows in frame04-samples.tsv. The script
+checks that every row occurs once and shows the lower-grid alternatives.
+An @ marks a separate sign, sometimes provisional, with its name or
+shape as a locator. A leading ? marks a feature needing identification
+or even a decision whether it is cipher. A dash means no sample indexed.
+Ordinary handwriting is omitted. These are selected anchors, not an
+exhaustive sign census. For example 38 and 39 are two pieces of one
+possible word across a line break. The 544 positions in 77 sample runs
+cannot serve as a word denominator or as a count of all cipher symbols.
+
+[P01](vocabulary-signs.md#the-states-general-at-the-start-of-the-postscript)
+now has a key match confirmed by the 1609 decipherment. Three additional
+runs near the left edge remain unread. The bounds below refer to frame 4.
+Check the same area about 5–6 pixels left and 13–14 higher on frame 3.
+
+| Line and sample | Native area | Evidence |
+| --- | --- | --- |
+| P06, 75 | x=1252–1299, y=1434–1451 | Before *gelegen* a vertical stroke and a lower-right corner might join as a cup. The first position stands for the whole uncertain cluster. An arch, box and arch follow. |
+| P07, 76 | x=1251–1278, y=1453–1469 | A trace before an empty box might be part of a sign. The last bracket has ink on the left but no certain detached point. The preceding line ends close to the margin. No word division inferred. |
+| P08, 77 | x=1251–1299, y=1473–1495 | The second cap has a short right leg, much weaker than the left one. The replay tries an arch. The third cell is a bare lower-right corner. A gap follows the fifth cell. |
+
+Beyond 77, x=1301–1324, y=1474–1490, a cup and a K-like form
+precede probable cursive *ich*. The K-like form has a detached upper
+tip and no continuous upper arm in either image. It is an additional
+possible K beyond the three previously compared, and might belong
+with the cup. Neither its identity nor a word value is established.

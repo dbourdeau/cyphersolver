@@ -30,7 +30,7 @@ and write Your Dilections my [probable opinion] […]
 Dated [unread K] at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
+[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
 
 
 ## German reading of the will and administration passage
@@ -56,6 +56,8 @@ give the image coordinates for individual groups and the
 
 ## German reading of the postscript through the departure passage
 
+> [?Deputirten] der **General Staten** [?sind] […]
+>
 > […] [?an] **[?kommen]** […]
 >
 > […] zu **[?marchiren]** […]
@@ -67,11 +69,11 @@ give the image coordinates for individual groups and the
 >
 > […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
 >
-> […] **K** […] [?ich] **[?consvmiren]** [?wil], [?und ich]
+> […] **[cup and K-like mark]** [?ich] **[?consvmiren]** [?wil], [?und ich]
 > **[?derhalben]** […] **K gie [?vfzvbrechen]**
 
-Each block follows a line of frame 4, from y≈1384 to y≈1508.
-The three instances of **K** are copied as written. **gie** is the
+These excerpts follow the lines on frame 4, from y≈1345 to y≈1508.
+Only the two clear postscript instances of **K** are copied as written. **gie** is the
 letter-by-letter decoding of three signs and has no secure reading
 as a word. The manuscript sequence leaves open who arrived, who
 fell ill, and whether the writer is the subject of the departure

@@ -15,3 +15,6 @@
 - 2026-12-12 — Transcribed the seven cells after aber. The lower grid admits rhatsam. Checked the spelling in two German sources.
 - 2026-12-12 — Compared the four bars on S 995 frames 3 and 4 with C 667 frame 52. Transcribed nine adjacent cells. The eighth conflicts with gebrvdere.
 - 2026-12-12 — Checked the two groups against the German lexicon with and without dots and replayed 74 runs. The new groups remain provisional.
+- 2026-12-12 — Matched the open divided box on the first postscript line to General Staten on C 667 frame 43. Checked S 995 group 5 against the gloss on frame 8 and distinguished group 30. The title before der is conjectural.
+- 2026-12-12 — Registered runs 75–77 across S 995 frames 3 and 4. Kept the cup and possible fourth K outside the alphabetic replay.
+- 2026-12-12 — Indexed all 77 samples once in writing order. The replay counts 312 fixed positions, 227 unresolved dot counts and five unknown shapes. No full word share yet.
