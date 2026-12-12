@@ -43,7 +43,7 @@ def mechanical():
     assert [(r['ink'].rstrip('?'),r['raw_value']) for r in G]==pairs
     assert len(G)==169 and [r['image'] for r in G]==['089L']*59+['092R']*110
     assert G[59]['ink']=='1069' and G[148]['ink']=='688'
-    assert [r['ink'] for r in G if r['claim']=='unread']==['126','17','1042','685?','921?','1056']
+    assert [r['ink'] for r in G if r['claim']=='unread']==['126','17','1042','685?','921?','1056?']
     # Respect the end of the extant decipherment. Do not align its last word with
     # any of the five groups beyond it, even if that costs fewer edits.
     return [('6155',all_units[:-5]), ('after f. 86',all_units[-5:])]

@@ -30,8 +30,8 @@ which closes with Hyde’s signature. Compare the repetition of 1154 on [image 5
 five strokes interrupt the coded phrases where 81v has words in clear. A blank on 86r corresponds
 to *tiendra* on 85r. The note and pencil are probably the receiving side’s work. The hands are
 unidentified. Two AI readings of the upper paragraph give *céder*, *donner*, *puissance européenne*,
-*rien à craindre* and *la France*. Only one returned the lower paragraph, also read from the scan
-in the comparison. The manuscript is a single witness.
+*rien à craindre* and *la France*. Two also read the lower paragraph. The reverse on 95 left shows the same ink through the paper.
+All are readings of one manuscript witness.
 
 The phrase about Spain ceding or giving the territory to a European power survived a second model’s
 critical review and the searches in [Prior art](PRIOR_ART.md). Its wording is **vetted as a recovery**
@@ -49,7 +49,32 @@ The stem *donn-* recurs with different endings. The entry 721 rests on *Europe* 
 *européenne* in January. The pencil alone is too weak. Compare 794 at the start of *cé-de-r* with
 *ce que vous devez* in March. The faint 1817 gloss may instead end in n. One cannot generalise
 from the single 457 before *la France*. The March pencil p under 701 could be a long f.
-The entries for 97, 589, 639, 702, 936 and 1169 have competing cuts or values.
+The entries for 97, 589, 639, 936 and 1169 have competing cuts or values.
+
+## Readings of particular groups
+
+- 846 gives *mais* twice on 85r and closes *ja-mais* in March. Its use before clear *votre*
+  is a transfer. The note begins at *votre avocat*.
+- Both new digit readings give 31 1185 920 540 806. Compare *je* in the 1817 pencil,
+  *t* in *cabinet*, *ter* in *territoire* and *flatter*, and *de l’avant* in September 1819.
+  One reader saw *en avoit*. The other read *jetter en avant* on both sides of the sheet.
+- *De-vr-a* and *vi-vr-a* share 243. The reverse clarifies the text under the stamp.
+  *Votre* is preferred to *notre*, also proposed, by comparison with clear *votre avocat*.
+- The note favours singular *avantage qui pourroit*. 599 gives *tout* in March before
+  *le fonds*. The ending of *avantag-* is missing from the working key. Read 371 after
+  *pour* with caution. December has 79 1177 371 beside January 79 156 371, both *qui pour…*.
+  Neither locates the end of the verb. The letters after *donner* remain uncertain in the code.
+- The pencil under 608 163 gives *on lui*. Both readers of the lower paragraph found
+  *nous* by a dash here. In the next conditional both read *si on refuse de la mettre*.
+  The comparison for *nous* in March is 7?2, possibly 732 as in the 1819 pencil.
+  It does not establish a second meaning of 702.
+- The note has *droit légitime et réellement incontestable*. Compare 145 373 with
+  *es-ti-me* in December, and 1169 with the end of *Clausel* in March. The cuts remain
+  provisional. The key gives plural *droits* and does not spell *incontestable*.
+- In the indexed comparisons, 126 occurs only as the first group, here and in March.
+  The three occurrences of 17 are third, fourth and fifth from the end of the coded text
+  in November, December and January respectively. Opening and closing signs are possible.
+  A recurring closing phrase could also explain 17. No number has been discarded as a null.
 
 ## Measurement
 
@@ -58,8 +83,8 @@ a mechanical lookup at 153 of 169 positions. The statistical result is **underde
 Refitting the key to shuffled groups scored better than the proposed assignments. The test adds
 no support to the archival reading. No held-out result is claimed.
 
-The strict count is **80 of 114 cipher words (70.2%)** by the repository’s word counter.
-All 34 holes are included, even words supplied by the contemporary note if the key gives
+The strict count is **90 of 114 cipher words (78.9%)** by the repository’s word counter.
+All 24 holes are included, even words supplied by the contemporary note if the key gives
 something different or the figures are doubtful. The counter splits on apostrophes and hyphens. Both readers saw Louisiane, but the marked 345? keeps it out of this count.
 The gap at the turn is charged once without adding a cipher group. The length of the five final
 groups in words is unknown. One bare mark counts the minimum of one word. Clear passages, dates,
@@ -74,19 +99,21 @@ their displayed digits. The unmarked numerical stream is only for counting.
 Line numbers restart with the first cipher line on each image. Positions run through the body.
 Evidence after each check gives the reason for selecting or retaining a doubtful form.
 
-- 35/23 (89L l.1, 3) - read: 23?; checked: image, decode, transcription; blurred initial, required for a-vo-c-a-t.
+- 35/23/73/?3 (89L l.1, 3) - read: 23?; checked: image, decode, transcription; blurred initial, required for a-vo-c-a-t.
 - 608/682 (89L l.1, 5) - read: 682?; checked: image, decode, transcription; dark centre, 682 supplies c as in the comparison alphabet.
-- 82/23 (89L l.1, 6) - read: 23?; checked: image, decode, transcription; short final stroke and the second a favour 23.
-- 546/540 (89L l.2, 11) - read: 540?; checked: image, decode, transcription; joined right loop, pencil en elsewhere. One transcript of 86r has en avoit.
-- 385/345 (89L l.3, 22) - read: 345?; checked: image, decode, transcription; thick middle stroke, si in Louisiane.
+- 82/23/83 (89L l.1, 6) - read: 23?; checked: image, decode, transcription; short final stroke and the second a favour 23.
+- 546/540 (89L l.2, 11) - read: 540; checked: image, decode, transcription; both new strips have 540. Pencil en elsewhere. One transcript of 86r has en avoit.
+- 385/345/315 (89L l.3, 22) - read: 345?; checked: image, decode, transcription; thick middle stroke, si in Louisiane.
 - 22/23 (89L l.6, 47) - read: 23; checked: image, decode, transcription; curved final like 23 on l.7, à before une.
 - 1169/1069 (89L foot) - read: 1069; checked: image, decode, transcription; short oval as in 1006. Two new blind reads agree against the initial pair.
 - 350/330 (92R l.1, 61) - read: 330; checked: image, decode, transcription; second figure resembles first. Naturellement is tentative.
 - 51/57 (92R l.1, 66) - read: 51?; checked: image, decode, transcription; head joins 5, no clear descent. The sheet gives vraisemblable without a secure cut.
+- 225/285 (92R l.2, 77) - read: 225; checked: image, decode, transcription; the first two figures match. One new reader gave 285.
 - 805/803 (92R l.2, 79) - read: 803; checked: image, decode, transcription; no long top stroke of 5. Tant between two que.
 - 124/184 (92R l.3, 83) - read: 184; checked: image, decode, transcription; dark joined middle like 184 on 81v, puissance again.
 - 38/34 (92R l.3, 89) - read: 34; checked: image, decode, transcription; angular final stroke like the 4 in 41 on this line. Par-fait with feminine ending supplied.
 - 29/23 (92R l.4, 102) - read: 23; checked: image, decode, transcription; no long tail of 9, à in the note.
+- 444/441 (92R l.5, 110) - read: 444?; checked: image, decode, transcription; both new strips give 441, both earlier readings 444. The final stroke has a crossbar. Neither has a key value.
 - 767/757 (92R l.5, 112) - read: 757?; checked: image, decode, transcription; linked top and rounded foot. The note does not settle the cut.
 - 128/138 (92R l.5, 113) - read: 138?; checked: image, decode, transcription; dark middle. Do not infer ra in the phrase from pourra.
 - 146/846 (92R l.6, 118) - read: 846; checked: image, decode, transcription; loop at left like the second mais on l.8.
@@ -94,24 +121,25 @@ Evidence after each check gives the reason for selecting or retaining a doubtful
 - 299/239 (92R l.6, 121) - read: 239; checked: image, decode, transcription; only last figure descends. Compare se on l.4.
 - 558/552 (92R l.6, 122) - read: 552; checked: image, decode, transcription; final narrow hook like 2. Fla-t-ter is a provisional division.
 - 22/82 (92R l.8, 135) - read: 82; checked: image, decode, transcription; tall loop before 2. Compare de on 81v.
-- 638/698 (92R l.9, 142) - read: 638?; checked: image, decode, transcription; the blind strips differ. Compare 638 in refusera on l.4.
+- 638/698 (92R l.9, 142) - read: 638; checked: image, decode, transcription; the strips differ. The middle digit ends level with 6 and 8. Compare 638 in refusera on l.4 and the long 9 of 898 on this line.
 - 638/688 (92R l.9, 149) - read: 688; checked: image, decode, transcription; paired loops, both new readers give 688. Compare d’un droit on 86r.
-- 421/431 (92R l.10, 152) - read: 431?; checked: image, decode, transcription; centre filled in. Gi is conjectural.
-- 691/omitted (92R l.10, 158) - read: 691?; checked: image, decode, transcription; distinct figures beside a black stroke. Cancellation uncertain. Ré-el-le-ment fits if retained.
+- 421/431 (92R l.10, 152) - read: 431; checked: image, decode, transcription; both fresh readings give 431. The note gives légitime. March 1818 au surplus (f. 36) gives 421 as sur, which does not fit here. Gi is provisional.
+- 691/omitted (92R l.10, 158) - read: 691; checked: image, decode, transcription; both fresh readings place the cancellation after 691. The strokes lie to the right of the 1 and leave the 6 and 9 intact. Retaining 691 gives ré-el-le-ment.
 - 1132/1133 (92R l.11, 162) - read: 1133?; checked: image, decode, transcription; final resembles its neighbour. The value tions fails here. Incontestable comes from 86r.
-- 1166/1168 (92R l.11, 164) - read: 1168?; checked: image, decode, transcription; joined loops. No securely segmented ending.
+- 1166/1168 (92R l.11, 164) - read: 1166?; checked: image, decode, transcription; both new strips have 1166. A joined loop permits 1168. No securely segmented ending.
 - 635/685 (92R l.11, 167) - read: 685?; checked: image, decode, transcription; middle loop dark, no parallel after incontestable.
 - 924/921 (92R l.11, 168) - read: 921?; checked: image, decode, transcription; no clear crossbar, no parallel.
+- 1056/1096 (92R l.11, 169) - read: 1056?; checked: image, decode, transcription; both earlier readings and one new reading have 1056. No clear descending 9.
 - 429/489 (40R, comparison after 82) - read: 489? or 429; checked: image, decode, transcription; Carbon 489, Astra 429. The note favours bien pénétrer. No new value taken.
 - 219/209 (41R, comparison before 130) - read: 219? or 209; checked: image, decode, transcription; both give 219. The short middle stroke is ambiguous. Conduire in March cannot establish 209 by transfer.
 
 ## Remaining gaps
 
 - Opening 126 - blocker: no-key-material. Also opens the March code. Neither note assigns a word.
-- Opening, jetter en avant and geography - blocker: illegible. Several dark digits and revisions on 86r. The reading le Mexique uses 621 for le as in March. The second reader saw l’ameriq. Mais has no counterpart at the start of the note.
+- Opening and geography - blocker: illegible. Several dark digits and revisions on 86r. The reading le Mexique uses 621 for le as in March. The second reader saw l’ameriq. Mais has no counterpart at the start of the note.
 - End of line 6 and page turn - blocker: illegible. Overwriting after présent and the unmatched word on line 7 leave the ending and order open.
 - Wording and endings on 85r - blocker: needs-physical-access. The stamp, erasures and dark figures obscure the parenthesis, the number of tout avantage qui pourrait, non seulement and several syllables of the last clause. The working copy does not distinguish every ending.
-- Final 17 1042 685? 921? 1056 - blocker: too-short. Two other occurrences of 17 in November and December give no usable phrase. The note ends before these groups.
+- Final 17 1042 685? 921? 1056? - blocker: too-short. Two other occurrences of 17 in November and December give no usable phrase. The note ends before these groups.
 
 ## Escalation
 

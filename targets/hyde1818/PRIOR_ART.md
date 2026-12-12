@@ -63,6 +63,16 @@ intitle:"Mémoires et souvenirs du baron Hyde de Neuville"
 "Hyde de Neuville" "Texas" "article VIII" Spain Louisiana 1820 French ships New Orleans
 ```
 
+The [ministry register for January–December 1820](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/w3c4tjlngh7b)
+is 39CP/77. Its inventory names Hyde de Neuville and Roth. It does not supply the text of this
+legation letter to a consul. The [American State Papers, Foreign Relations V](https://tile.loc.gov/storage-services/service/ll/llscd/llsp005/llsp005.pdf#page=650)
+print related diplomatic exchanges on Article VIII, including Pasquier to Gallatin on
+[13 September 1820](https://tile.loc.gov/storage-services/service/ll/llscd/llsp005/llsp005.pdf#page=658).
+In [Hyde to Adams, 15 May 1821](https://tile.loc.gov/storage-services/service/ll/llscd/llsp005/llsp005.pdf#page=181)
+the reference to European powers concerns treaty practice. I found no corresponding argument
+about a Spanish gift of territory in these exchanges. French memoirs II and III remain unchecked
+in full. Their absence from the accessible Internet Archive copies does not exclude a printed parallel.
+
 ## Cipher catalogues and earlier contributions
 
 - The public [DECODE](https://de-crypt.org/decrypt-web/RecordsList) searches “Guillemin”,

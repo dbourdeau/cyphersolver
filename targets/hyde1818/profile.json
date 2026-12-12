@@ -146,6 +146,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 153 tokens, 110 types, fr-modern order 4: reading -1.912 per letter; random keys -2.441 (z 7.1); key annealed onto shuffled ciphertext best -1.757 (mean -1.776, z -5.2); annealer on the real text -1.777. Verdict: underdetermined.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared the lower paragraph and show-through, the repeated conditional and additional independent readings of the digits. The single sheet and ambiguous endings limit certainty.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -207,12 +213,11 @@
     ],
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_fr.md, cipher spans only. v10_relabel counts 80 of 114 words unmarked, 34 holes including supplies, doubts and unknown extents.",
-    "fraction_read": 0.701754,
+    "fraction_read_source": "reading_fr.md, cipher spans only. v10_relabel counts 90 of 114 words unmarked, 24 holes including supplies, doubts and unknown extents.",
+    "fraction_read": 0.789474,
     "grades": {
-      "I": 1,
-      "C": 133,
-      "M": 29
+      "C": 143,
+      "M": 20
     },
     "verification": [
       "contemporary decipherment"
@@ -255,8 +260,8 @@
         "language": "fr",
         "cipher_markup": "⟦⟧",
         "cipher_words": 114,
-        "holes": 34,
-        "read_share": 0.701754,
+        "holes": 24,
+        "read_share": 0.789474,
         "summary": "Hyde suggests that counsel raise a possible Spanish cession to France while arguing for French trading rights in Louisiana.",
         "note": "Cipher passage only. Word count includes conservative allowances for the turn and the tail of unknown extent. The clear text and enclosures do not enter the share."
       }
@@ -270,7 +275,7 @@
       {
         "item": "Opening and place name",
         "blocker": "illegible",
-        "detail": "Blurred figures in avocat, en and Louisiane. Reworked jetter en avant and contracted second place on f. 86. Mais has no parallel here."
+        "detail": "Blurred digits in avocat and Louisiane. The second place is disputed. Mais transfers from two later uses."
       },
       {
         "item": "Turn after France",
@@ -283,9 +288,9 @@
         "detail": "Stamp, overwritten strokes and variant digits affect the parenthesis, advantages, non seulement and the last clause. The film does not distinguish every inflection or word boundary."
       },
       {
-        "item": "17 1042 685? 921? 1056",
+        "item": "17 1042 685? 921? 1056?",
         "blocker": "too-short",
-        "detail": "Beyond the end of the note. No usable parallel for the five groups."
+        "detail": "Beyond the note. The position of 17 suggests a boundary. No lexical value or proof of padding."
       }
     ]
   }
