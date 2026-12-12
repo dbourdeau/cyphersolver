@@ -914,3 +914,82 @@ The slip gives *le Roy* at F2.7 but *du Roy* across 6.26–27.
 A literal assignment of *le Roy* to the small sign cannot give
 the ending *du Roy* by simple concatenation. The comparison supports
 a common royal reference while leaving the article unresolved.
+
+## Testing the two proposed m signs against other letters
+
+I still leave the dotted stem at 1.32 and the fork at 6.3 open.
+The comparison below separates a check of the two French words from
+a check of the two ink forms. It also tests 2.7 and the hook at 2.32.
+
+### Correspondence in the Xivrey edition
+
+Use all five volumes of the project's `fr-henri4` source, including
+notes and headings. The sample is the extracted text of the editions.
+Counts include transcription errors. The words of the BnF slip were
+known when selecting the positions.
+
+Take the runs between unresolved signs in the current comparison.
+Mask the sign under test even when the November table has a value.
+Normalize accents and fold j to i and v to u. Search every contiguous
+window spanning the unknown with at least one known letter on each
+side. Allow one letter at the gap. First ignore spaces and punctuation.
+Then require the two outer ends of the window to coincide with breaks
+in the printed text as extracted. Apostrophes count as breaks. The
+table gives all longest matches in each search, with a dot for the gap.
+
+| Position | Unrestricted ends | Ends at breaks |
+|---|---|---|
+| 1.32 | queia.aisil → m | queia.ais → m (99), u (1) |
+| 2.7 | iln.entrera, siln.entrer → y | iln.entrera → y |
+| 2.32 | r.recerches → e (2) | or.rece → d |
+| 6.3 | s.aintenircontrelese → m | les.aintenir → m (7) |
+
+I checked the following two pages against their printed images.
+[Vol. III, p. 371](https://archive.org/download/recueildeslettre03henr/page/371/mode/1up)
+has *qu’il n’y entrera aucun secours* in the letter to Nevers dated
+11 April 1591. The second unrestricted y match runs across a suspected quotation
+mark extracted as *Il* in vol. V, lines 21928–29.
+[Vol. III, p. 603](https://archive.org/download/recueildeslettre03henr/page/603/mode/1up)
+has *vous maintenir contre les entreprises* in the letter to Rennes
+of 30 March 1592. The long match starts inside *vous* and ends inside
+*entreprises*. Only the shorter *les maintenir* has both boundaries.
+
+In the text layers, the single u at 1.32 comes from *que j’avais*
+(III, line 38933). The longer m match ends inside *ils* (II, line
+23373). The two e matches at 2.32 come from *d’estre recerchés*
+(I, lines 26686 and 26775), and d comes from *ordre ce* (V, line
+32116). Neither supplies the t of *fort*. A long letter match can
+cross quite different words. The y and m matches support the French
+readings without providing a second use of any of the cipher signs.
+
+### Contrast and the published m
+
+Compare the [upper detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
+with [Tomokiyo’s reconstructed alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png).
+The [source description](https://cryptiana.web.fc2.com/code/henryiii.htm#Chasteauneuf)
+ties this table to the same dispatch. Its shapes cannot serve as an
+independent decipherment.
+
+The script compares the strongest connected stroke with m1 and a2
+after centering and scaling by its ink distribution. Separate dots
+are deliberately excluded. For 6.3 the stroke shrinks from 27 × 14
+to 9 × 12 pixels as the ink threshold rises from 65 to 140. At a
+table threshold of 85 its similarity to m1 rises from 0.703 to 0.911
+as the faint baseline disappears. The 1.32 stem favors m1 over a2
+at all eight threshold pairs. So do all three **a** controls at
+1.12, 3.12 and 6.4. This test fails to distinguish the letters.
+
+Run from the target directory using the same OpenCV and NumPy
+versions as the curl comparison. The text check prints file hashes.
+The five file sizes in volume order were 1813605, 1582625, 2186162,
+2683874 and 1860347 bytes.
+
+~~~sh
+mkdir -p /tmp/chletters
+for id in recueildeslettre01henr recueildeslettr02henr recueildeslettre03henr recueildeslettre04henr recueildeslettre05henr
+do
+    curl -fsSL "https://archive.org/download/$id/${id}_djvu.txt" -o "/tmp/chletters/$id.txt" || exit 1
+done
+python letter_context.py /tmp/chletters
+python stem_control.py upper.jpg henryiii_Chasteauneuf.png
+~~~
