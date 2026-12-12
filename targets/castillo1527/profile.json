@@ -441,6 +441,12 @@
       "kind": "verification",
       "what": "Compared the contours of all 27 chi, triangle and x forms in cape_shapes.py. At 57 the upper opening differs from the nearest image match at 356. The first Honduras still needs an editorial change from s to r.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Tested the vowel at 384 against all sixteen tDouble forms and seven control areas in double_bar.py. With both con tokens held out, each face gives con at 383 if 384 is a variant. Retained the separate label.",
+      "result": "partial"
     }
   ],
   "outcome": {

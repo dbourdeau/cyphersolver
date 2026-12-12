@@ -843,3 +843,51 @@ with Poppler. Run from this directory with OpenCV and NumPy.
 pdfimages -png -f 33 -l 34 mena.pdf /tmp/cape
 python cape_shapes.py /tmp/cape-000.png /tmp/cape-001.png
 ~~~
+
+## 13 December 2026 · The vowel before *setenta*
+
+The initial group of v.2 is position 384. The
+[independent reader](verso_collation/reader.tsv) wrote `doubleb?`
+here and `doubleb` at 402, 436, 461, 474 and 551. All five unqualified
+examples have the editorial label `tDouble`. The question mark matters.
+The comparison below asks whether the upright form at 384 could
+belong to this family. It leaves the independent labels, the editorial
+split and the frozen agreement test intact.
+
+On the native [Mena García plates, pp. 33–34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33),
+the two short bars cross a stem ending in a very narrow foot. I took
+40-pixel-high templates at 384, with widths 25, 29 and 33 pixels.
+For each width I searched the writing area of each face at four blur
+settings and three template scales using the correlation code in
+`stem_scan.py`. Each search keeps the highest peak across scales.
+On the verso I excluded the template's own peak.
+
+| Leading match | Recto, 12 settings | Verso, 12 settings |
+|---|---:|---:|
+| 33, proposed *cómo* | 5 | |
+| 160, *tomamos* | 6 | |
+| 436, proposed *pueblos* | | 11 |
+| Other | 1 | 1 |
+
+The exceptions are the area near the end of *hallar* at (598,737)
+with width 25 and sigma 0.65 and the strokes between 436 and 438 at
+(376,462) with width 33 and sigma 1.6. I added both areas as controls
+alongside 74, 209, 293, 385 and 391. For the local check, compare 384
+with each control and all sixteen `tDouble` forms in both directions,
+averaging the two correlations at each of five template offsets. The
+leader is always 160 or 436. The second exceptional area is a strong
+competitor. Only one to four of the sixteen forms beat it on the mean
+across offsets. These settings reuse the same images and are correlated.
+
+Withhold both occurrences of *con*. Each face separately gives
+`c?n` at 383–385. Grouping 384 with `tDouble` gives *con* on each
+face. The recto supplies six o positions in *navío*, *nos*, *tomamos*,
+*oro*, *peligro* and *Truxillo*. The verso supplies one in *cavallo*.
+This gives a graphic reason for the vowel already read in *con setenta*.
+The initial of the earlier *[?con]* after the date is a different problem.
+The reading count stays at 116 of 142.
+
+~~~sh
+pdfimages -png -f 33 -l 34 mena.pdf /tmp/bars
+python double_bar.py /tmp/bars-000.png /tmp/bars-001.png
+~~~
