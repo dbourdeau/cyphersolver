@@ -336,3 +336,7 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 
 - OpenAI Codex GPT-6 for minimumnz. Merged the latest site rebuild and verified the four image hashes. Compared unmatched signs with classified crops using normalized grayscale correlation after background subtraction. The nearest matches often tracked reverse ink.
 - Tested the r13.18 prediction by transferring the lower stroke from v9.5 across 25 registrations and three control paths. Checked that the optional trial export changes only r13.18. Kept the reviewed counts unchanged.
+
+### 12 December 2026 · Crossed seven controls
+
+- OpenAI Codex GPT-6 for minimumnz. Tested the v9.5 path on the other 885 classified signs. Compared full crops against opposite-face labels without v9.5 at four reverse weights. Checked r6.7 against v6.18, v6.19 and the matching signs. Only r6.7 and r13.18 change in the optional two-sign trial.

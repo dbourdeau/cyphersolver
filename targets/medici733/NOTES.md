@@ -1477,3 +1477,53 @@ Diagnostics go to standard error.
 python inspect_signs.py SCANS /tmp/crossing.png r13.18 v9.5 r21.24 r17.5
 python crossing_trace.py SCANS --trial > /tmp/733-crossing.tsv
 ~~~
+
+### A second candidate at r6.7 and controls for r13.18
+
+The eight points transferred from v9.5 measure one stroke. How specific
+is that test? Exclude v9.5 throughout. Require a darker foreground at
+seven or more points for every one of the 25 shifts. This selects only
+5 of 29 other crossed sevens and **67 of 856** other classified signs.
+It can support the presence of ink but is poor at identifying the sign.
+
+For a separate check, compare a 32 by 52 pixel crop at every centre with
+labelled examples from the opposite face. Subtract a fraction of the
+registered reverse darkness from the local foreground darkness. Both
+are measured relative to Gaussian smoothing at sigma 7. Remove a further
+10 gray levels, floor at zero and smooth at sigma 1.4. Sample every other
+pixel, centre and normalize each patch. Use the best correlation over
+translations of up to four pixels horizontally and eight vertically in
+steps of two. Average the two directions of comparison. The closest
+opposite-face example supplies the prediction. No neighbouring sign
+labels or word guesses enter this test.
+
+| Reverse fraction | Crossed sevens selected / 29 | Others selected / 856 | Closest to r6.7 | Closest to r13.18 |
+| --- | ---: | ---: | --- | --- |
+| 0 | 24 | 7 | v4.29 | v14.5 |
+| 0.4 | 27 | 7 | v14.26 | v11.17 |
+| 0.62 | 23 | 5 | v14.26 | v11.17 |
+| 0.8 | 20 | 8 | v7.8 | v10.9 |
+
+The same 16 classified crossed sevens passed at all four settings.
+No other classified sign did. **r6.7** is the only unassigned sign to
+pass at all four. Its ledger description already records two oblique
+strokes crossing a horizontal. In the reflected verso, v6.18 accounts
+for a short high bar and a stroke sloping down to the right. On the
+recto two strokes slope down to the left, as in v14.26. I propose r17.5
+at r6.7. The original v9.5 trace misses it.
+
+At r13.18 the closest sign with no subtraction is a different family.
+The other three settings support the earlier trial, but the result
+depends on how the two faces are separated. At r4.18 the ticks coincide
+with v4.10 and the prediction varies. Keep r4.18 open. These controls
+are exploratory. The labels come from the same editorial work and
+the four settings reuse the same images.
+
+Use the checked scans, Pillow, NumPy and OpenCV. The optional new file
+adds r6.7 to the r13.18 trial, giving **888 of 1,104** classified positions.
+The main export stays at 886. No letter values are implied.
+
+~~~sh
+python inspect_signs.py SCANS /tmp/medici-six.png r6.7 v6.18 v6.19 v14.26 v7.8
+OPENBLAS_NUM_THREADS=1 python crossing_controls.py SCANS --trial /tmp/733-two-crossings.tsv
+~~~
