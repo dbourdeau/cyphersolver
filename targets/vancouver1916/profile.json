@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "vancouver1916",
+ "title": "Two Bureau of National Loans telegrams to the Chinese Consulate at Vancouver, May and June 1916 (lead 2471)",
+ "documents": [
+  {
+   "id": "scan31",
+   "read": "read",
+   "shelfmark": "National Archives of India, Foreign and Political, Deposit Cypher 1917 no. 19, PR_000004084171, scan 31",
+   "year": 1916,
+   "date": "5 May 1916, date on intercepted copy",
+   "country": "China",
+   "language": "Chinese",
+   "route": "Peking to Vancouver",
+   "places": {
+    "from": "Beijing",
+    "to": "Vancouver"
+   },
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "General Staff translation transmitted by Grant, D.O. 199 G.C., 21 September 1916. Slip O cited but not located among the 71 scans."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 48,
+    "unit": "code groups",
+    "measured": true,
+    "file": "lookup31.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Abhilekh Patal, scan 31",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "scan22",
+   "read": "read",
+   "shelfmark": "National Archives of India, Foreign and Political, Deposit Cypher 1917 no. 19, PR_000004084171, scan 22",
+   "year": 1916,
+   "date": "22 June 1916, date on intercepted copy",
+   "country": "China",
+   "language": "Chinese",
+   "route": "Peking to Vancouver",
+   "places": {
+    "from": "Beijing",
+    "to": "Vancouver"
+   },
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "General Staff translation transmitted by Grant, D.O. 199 G.C., 21 September 1916. Slip A cited but not located among the 71 scans."
+   },
+   "length": {
+    "tokens": 29,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "lookup22.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Abhilekh Patal, scan 22",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Ordinary Chinese telegraph code, regrouped in fives. No additional encipherment detected.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "The two messages end in the standard seal and three or four spare zeros respectively."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "not found",
+   "used": false,
+   "where": "General Staff translations reported in the case papers, scans 25, 35 and 36–37. Grant, D.O. 199 G.C., 21 September 1916, Slips A and O. The statements of prior work were seen. No earlier text was used to derive the Chinese."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the archive search. No human reading claimed.",
+  "models": [
+   "OpenAI Codex",
+   "GPT-6.2 Sol"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Read the two messages in order across the rows of the Indian copies.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Standard Chinese telegraph table in targets/sunyatsen/tw.csv. One character fails in context.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The public four-digit telegraph code applies directly. No new key recovered.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9891,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "91/92 characters as written. One unresolved code on scan 31. Include the standard address, signature, day and seal in both, exclude spare zeros.",
+  "first_break": "unpublished prior",
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "scan31",
+    "label": "Peking to Vancouver, 5 May 1916",
+    "transcription": "scan31.txt",
+    "decryption": "decryption31.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 63,
+    "holes": 1,
+    "language": "zh",
+    "read_share": 0.9841,
+    "summary": "The Bureau asks for reissued bond certificates to be returned and the total telegraphed first."
+   },
+   {
+    "doc": "scan22",
+    "label": "Peking to Vancouver, 22 June 1916",
+    "transcription": "scan22.txt",
+    "decryption": "decryption22.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read",
+    "cipher_words": 29,
+    "holes": 0,
+    "language": "zh",
+    "read_share": 1.0,
+    "summary": "The Bureau asks for action on its earlier wire of the fourth."
+   }
+  ],
+  "credits": [
+   {
+    "who": "india_general_staff",
+    "role": "prior solution",
+    "note": "The Indian Army General Staff decoded Vancouver traffic in 1916. The attribution applies to the file, without claiming every earlier translation survives."
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Recovered the two Chinese texts by applying the standard code and supplied English translations with AI agents.",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Transcribed the two numeric telegrams in lead 2471 with AI agents.",
+    "date": "2026-12-12"
+   }
+  ],
+  "class": "read",
+  "gaps": [
+   {
+    "item": "Scan 31, position 47. 4337 gives 磺, where 銀 would be expected.",
+    "blocker": "workable",
+    "detail": "Duplicate scans repeat the same digits. Seek Slip O in the India Office packet of 22 September 1916 and check the contemporary telegraph table."
+   }
+  ]
+ }
+}
