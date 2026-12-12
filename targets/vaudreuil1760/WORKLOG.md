@@ -65,3 +65,5 @@
 - 12 December 2026. Compared 665 and 565 in the photographs. Checked the two-group spellings and listed the contexts with tools/iles.py.
 - 12 December 2026. Compared Vaudreuil to Lévis, 17 August, p. 207 and Relations et journaux, p. 250. Proposed [?îles], retaining the manuscript lake name.
 - 12 December 2026. Separated totals with and without restorations in tools/stats.py and reran the word measure.
+- 12 December 2026. Checked 141 and 441 across four letters, corrected the April folio reference and compared Vaudreuil to Lévis, CXV, p. 186.
+- 12 December 2026. Compared all seven complete 642 … 55 sequences and checked both occurrences followed by elle on f.150v. Kept [?la].

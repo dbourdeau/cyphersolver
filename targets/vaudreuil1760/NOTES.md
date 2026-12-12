@@ -571,3 +571,37 @@ The August group count is unchanged. The word counter now gives
 1,359 words and 102 holes after the expanded question at f.147v.9.
 The tool counts the hyphenated *t* and the bracketed words differently
 from the earlier *t[...]*. No cipher group was promoted.
+
+### Bien loin and de la Colonie, 12 Dec 2026
+
+Run `python tools/parallels.py` from this directory. It prints the position
+of the middle group and the surrounding text in the four transcriptions,
+including groups across line breaks. It requires exact numeric matches for
+the groups being compared. A clipped 55~ does not count as 55.
+
+The [10 April page](https://central.bac-lac.gc.ca/.item?id=e000874973&op=img&app=nf)
+places *bien [?loin] de lui* at f.71v.2. The first digit of **141** lacks
+the crossbar visible on the 4 immediately beside it and in the preceding
+174. The other **141** works as keyed in **144 141 480 85**, *pour ob-vi-er*
+([f.70v.23](https://central.bac-lac.gc.ca/.item?id=e000874972&op=img&app=nf)).
+Both complete **441** groups also work as keyed, in [*au loin*, f.60r.23](https://central.bac-lac.gc.ca/.item?id=e000874961&op=img&app=nf)
+and *bien loin d’avoir*, f.150v.16 (**174 441 544 657 83 271**).
+Vaudreuil uses the same construction with a reproach in [his letter to
+Lévis of 15 May 1760, CXV, pp. 185–186](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=185),
+“bien loin d’avoir aucun reproche à nous faire”. This supports the syntax.
+It gives no direct witness to the April wording.
+
+The [13 August page](https://central.bac-lac.gc.ca/.item?id=e000875757&op=img&app=nf)
+provides a longer parallel for *de [?la] Colonie*. Compare the left page
+near the top and bottom.
+
+| Line | Groups | Literal reading |
+| --- | --- | --- |
+| f.150v.2 | 642 **673** 55 498 130 | de la Colonie elle va |
+| f.150v.23 | 642 **473** 55 498 309 653 | de moyen Colonie elle se-ra |
+
+All six other complete **642 … 55** sequences have **673** in the middle,
+one in each April letter and three in August. The April 8 *petits moyens*
+(f.61v.3, **473 235**) confirms *moyen* independently. Both proposed
+changes affect one occurrence only. The readings retain their brackets
+and the literal group totals stand.
