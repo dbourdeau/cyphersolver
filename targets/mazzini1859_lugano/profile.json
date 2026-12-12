@@ -1,0 +1,221 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1859_lugano",
+ "title": "Giuseppe Mazzini, letter of [Nov] 1859, cipher postscript of cover addresses (Edizione Nazionale vol. 65 p. 216): decoded, not read, with the Inferno I key the editors name for p. 192",
+ "documents": [
+  {
+   "id": "v65p216",
+   "read": "not read",
+   "shelfmark": "Printed: Scritti editi ed inediti di Giuseppe Mazzini, Edizione Nazionale, vol. 65 (Epistolario XXXVIII), p. 216; Internet Archive scrittieditiedin65mazz leaf n231. Autograph not located",
+   "date": "[Nov] 1859",
+   "year": 1859,
+   "country": "Italy (Mazzini's party)",
+   "route": "Giuseppe Mazzini -> correspondent not identified here",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition prints p. 216 with no reading and no note. The p. 192 letter of the same volume has an editors' footnote with its reading and the key (held-out test only)."
+   },
+   "length": {
+    "tokens": 62,
+    "distinct": 27,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_v65p216.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin65mazz/page/n231/mode/1up",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "62 letter positions (measured with docs/_check_profile.py --measure --digits) plus 14 Roman line numerals = 76 cipher tokens. Blind second transcription by an isolated agent: 76/76 tokens agree (alignment_blind_v1_0.txt)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Verse book cipher: Roman numeral = line of the key poem (Dante, Inferno I 1-13), Arabic number = letter position in that line; the line persists until the next numeral; dashes divide words.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "separator symbol",
+  "notes": "distinct_symbols counts the distinct Arabic numbers in the passage (measured); Roman numerals in the print select the line. Every occurrence of a letter in the key verses is a usable homophone. key_order 'keyword-derived' = the key is a text (verses), not an alphabet. Words are divided by printed dashes."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of p. 216 found (PRIOR_ART.md: DECODE 0 records for Mazzini and Lugano with a working control; Cyphersolver 0 issues/PRs; the edition leaves it bare). The key text is printed by the editors for p. 192.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Malcolm McBratney chose the Mazzini census, set the rules (prior art first, freeze before decode, first pass is the figure of record, held-out test, 5,000-key and shuffled-ciphertext controls at seeds 20261112 and 7, blind second transcription, external timestamps, the 65% line). No person checked the transcription, key or reading by hand.",
+  "tools": [
+   "decode.py (standard library; frozen)",
+   "scripts/ledger.py, scripts/align_blind.py, scripts/key_tsv.py, scripts/compare_names.py (standard library)",
+   "census/census.py, census/summarise.py"
+  ],
+  "models": [
+   "Claude Opus sub-agents 11 Dec 2026 (exact id not recorded); claude-opus-5-5 for assembly 12 Dec 2026 (effort not exposed)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Prior art: Zenodo, OpenAlex, GitHub, Cyphersolver, web; later DECODE signed in. CLEAR as far as checked (PRIOR_ART.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "statistics",
+   "technique": [
+    "automated search (unspecified)"
+   ],
+   "what": "Census of numeric cipher passages in 57 Epistolario volumes (archive.org OCR), method frozen first: 429 unique passages, 253 bare; controls 3/3 (census/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "p. 192 words 1-2 fit Inferno I.1 (6/6 constraints, best window in the Commedia); the editors' footnote on p. 192 names the Inferno. Key v1.0 = Gutenberg 1012 text of Inferno I 1-13, frozen with the transcriptions (FREEZE_v1_0.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Held-out p. 192 words 3-16: 60/86 = 0.698; 0/5,000 key shuffles and 0/5,000 ciphertext shuffles at seeds 20261112 and 7 (heldout/decryption_v65p192_controls.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "One decode of p. 216 with key v1.0 (figure of record): 33/62 letters read (ledger S) = 0.532, under the 65% line. Bigram statistic beats >= 99.8% of key and ciphertext shuffles at both seeds (not 0/5,000 in every set).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Key v1.1: Inferno I.5 'questa', I.7 'Tanto' inferred from the held-out p. 192 (secondary, not a test). p. 216 then 52/62 letters (33 S + 19 E). Line 8 left unemended.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Blind second transcription of p. 216 by an isolated agent from images only: 76/76 cipher tokens agree (p. 192 109/109, not blind). Clear-name comparison after decode: v1.0 36/48, v1.1 47/48.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key text (Inferno I) is named by the editors' footnote on p. 192 (Valeggia's statement); matched to p. 192 letter positions, tested on held-out p. 192 text, then applied once to the bare p. 216 passage.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_v65p216.md: first pass 4 of 10 cipher words whole (letters 33/62 = 0.532, ledger_v65p216.tsv); secondary v1.1 6/10 words, 52/62 letters",
+  "fraction_read": 0.4,
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "mcbratney",
+    "role": "new cipher",
+    "note": "census of the cipher passages of the Edizione Nazionale Epistolario, which found the bare p. 216 passage; with AI agents",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "p. 216 twice (one blind) and p. 192, from the archive.org images, with AI agents",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Valeggia's statement, printed in the editors' footnote to vol. 65 p. 192, that the key was the opening verses of the Inferno",
+    "date": "2026-12-11"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "letters 53-58 'itdrri' (XIII.26.29.17, VIII.5.7.21)",
+    "blocker": "workable",
+    "detail": "unread under both keys; the Dante edition Mazzini used is not identified"
+   },
+   {
+    "item": "letters 50-52 'ccv' (III.1.1.13)",
+    "blocker": "illegible",
+    "detail": "printed tight '1. 1.13.'; possibly a mis-set group; the autograph would settle it"
+   },
+   {
+    "item": "key verses 5 and 7 (v1.1)",
+    "blocker": "workable",
+    "detail": "emendations inferred, edition not identified"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "v65p216",
+    "label": "Mazzini, [Nov] 1859, Edizione Nazionale vol. 65 p. 216, cipher postscript",
+    "transcription": [
+     "transcription_v65p216.txt",
+     "transcription_v65p216_blind.txt"
+    ],
+    "decryption": "decryption_v65p216.txt",
+    "reading": "reading_v65p216.md",
+    "translation": "translation_v65p216.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "read_share": 0.4,
+    "summary": "Cover addresses for letters to Mazzini at the end of a letter of late 1859: women's names (Mariana Simoni, [Luigia] Zappa, Caterina Bro[ggi], [Maria Fraschina]), 'tutti' [at Lugano]. First pass 33/62 letters; secondary v1.1 52/62.",
+    "note": "Marked 'decoded, not read' by our own rule: the first pass (figure of record, key v1.0) reads 33/62 letters = 0.532, under our 65% line, and docs/_check_reading.py scores it 'not a reading'. The names read are shown in reading_v65p216.md with every hole; the v1.1 reading (52/62) is secondary and labelled so."
+   }
+  ]
+ }
+}
