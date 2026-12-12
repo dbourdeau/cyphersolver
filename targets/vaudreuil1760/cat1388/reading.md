@@ -87,7 +87,7 @@ occupés au loin, ne seroient plus assujettis à des
 marches dures et pénibles, à trouver des expédients pour faciliter et accélérer le transport des approvisionement de leur armée; ils pourroient se réunir et pénétrer avec rapidité aussi avant qu'ils voudroient; 3o enfin, si nous avions
 la paix, ils se trouveroient à peu de frais en possession des postes que nous aurions évacués et par conséquent de l'immense étendue de pays qui en dépendent.
 
-Il n'en est pas de même de Québec; je crains bien que les Anglois ont une envie de mesurer et de le
+Il n'en est pas de même de Québec; je crois bien [que] les Anglois ont une envie démesurée de le
 
 ## f.61r
 conquérir; mais 1o il n'est pas bien positif qu'ils aient à souhait tout ce qu'il leur faut pour une aussi importante expédition; 2o je dois naturellement me croire assuré, le Roy ayant été instruit par vous, Monseigneur, et de l'insuffisance

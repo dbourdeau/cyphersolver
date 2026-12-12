@@ -357,7 +357,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 
 The 1757 table is Vaudreuil's working key from at least April 1759 to August 1760, not only a 1757-58 key. Transcribed in full here and decoded
 with the same table and overrides (`tools/sib.py`); each reads as French. They had targets of their own from 5 to 24 Nov 2026 (`vaudreuil1759a/b/c`) and are now part of this target (`cat1388/`, `cat1389/`, `cat1390/`; see "The merge" above; `sibs/` keeps the first, uncorrected transcriptions of 5 Nov). They also served
-as extra text for cell checks (5 cells settled on them: 452 fret, 301 trou, 133 oit, 367 crai, 195 vrai, 613 cas).
+as extra text for cell checks (452 fret, 301 trou, 133 oit, 195 vrai and 613 cas, with 367 revised to croi on 13 December).
 - cat. 1388 (8 Apr 1759, ff.54-66, LAC e000874955-67, 13 images, 3637 groups): `sibs/1388.txt`, decode `sibs/1388_decode.txt`. Reports on the winter and the defence plan:
   famine and loss of draught animals, 20-25 000 men against Niagara, Fort Duquesne evacuated, Montcalm's absence, numbered requests (1o battalions, 2o munitions, 3o provisions).
 - cat. 1389 (10 Apr 1759, ff.68-72, e000874969-73, 1225 groups, 32 partly cut at the gutter): `sibs/1389.txt`, decode `sibs/1389_decode.txt`. Encloses Montcalm's letter and
@@ -605,3 +605,62 @@ one in each April letter and three in August. The April 8 *petits moyens*
 (f.61v.3, **473 235**) confirms *moyen* independently. Both proposed
 changes affect one occurrence only. The readings retain their brackets
 and the literal group totals stand.
+
+### 13 December 2026 — Québec and the April parallel for *son zèle*
+
+Brice Dudout’s [April reading](cat1388/dudout/reading_1388.md) already
+proposes *crois* and *démesurée*. The shared decoder still gave *crai*
+for 367. On the [8 April spread](https://central.bac-lac.gc.ca/.item?id=e000874962&op=img&app=nf)
+the last three lines of f.60v and the first of f.61r give
+
+    145 642 312 44 367 235 174       même de Québec je croi s bien
+    430 118 306 494 471 608         les Anglois ont un e en
+    167 642 340 471 642 341         vie de mesure e de le
+    533 547 271 76                  con que r ir
+
+The other 367 is on the facing page, line 9. There *me* + **367 674**
+requires *me croire*. The same stem with **235** gives *crois*.
+The old *crains* would need an extra n. The key entry itself is hard
+to read, so *croi* is a contextual expansion. The three groups
+**642 340 471** spell *démesurée*, agreeing with *envie*. The old
+*de mesurer et* would need an r and a conjunction. I supply *[que]*
+between *bien* and *les*, where the line break has no visible group.
+The English now attributes a strong desire to the English and a belief
+to Vaudreuil. The word measure gives 2,054 words and eight holes.
+
+I compared [Dudout’s table](cat1388/dudout/key.tsv) with the working
+key, the [alphabetical sheet](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+and the [numerical sheet](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf).
+The overrides now incorporate these seven of his readings. The raw
+table remains available for comparison.
+
+| Group | Working value before | Revised | Complete occurrences | Check |
+|---|---|---|---:|---|
+| 111 | bu | hu | 1 | *huit bataillons*, f.56r.19 |
+| 168 | donc | dont | 7 | *les attaques dont ils nous menacent*, f.55r.21 |
+| 367 | crai | croi | 2 | *crois*, *croire* |
+| 375 | son | sou | 4 | *soutenir*, *soutenoient*, *souffrent*, *sous* |
+| 404 | vient | oient | 18 | Between *oi* and *ois* under O, also visible beside 404 on the numerical sheet |
+| 556 | fl | fi | 4 | *infirmes*, *suffisance*, *confiance*, *infiniment* |
+| 585 | ba | ho | 2 | *Pouchot*, *exhortations* |
+
+The two additional **556~** in the April 10 decode retain their
+uncertainty marks. These corrections affect 38 complete groups, many
+already understood in the French reading. They add no groups to the
+August total.
+
+The first two lines of [f.70r, 10 April](https://central.bac-lac.gc.ca/.item?id=e000874971&op=img&app=nf)
+now decode *ra-ni-m-oient son z-e-le et son ar-de-u-r*. The **104 358
+471 / 341** proves the phrase *son zèle* occurs in this correspondence.
+All three complete April spellings use **358 471 341**. All three
+complete August spellings use **358 424 471**. A fourth August example
+at f.149v.11 ends in a partial group.
+
+At [f.147v.9, 13 August](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+the photograph gives **104 309 341**. Of the three ways to spell
+*zèle* with the working values, even the shortest takes three groups
+after *son*. The only other **309 341** pairs occur together across
+a word boundary and its repetition at f.148r.22 (*dépas-se le se le
+lac*). Keep *son [?zèle]* and the two unresolved groups. Run
+`python tools/zele.py` for the complete matches and the seven cells
+in context.

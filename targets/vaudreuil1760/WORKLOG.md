@@ -67,3 +67,5 @@
 - 12 December 2026. Separated totals with and without restorations in tools/stats.py and reran the word measure.
 - 12 December 2026. Checked 141 and 441 across four letters, corrected the April folio reference and compared Vaudreuil to Lévis, CXV, p. 186.
 - 12 December 2026. Compared all seven complete 642 … 55 sequences and checked both occurrences followed by elle on f.150v. Kept [?la].
+- 13 December 2026, minimumnz with OpenAI Codex. Verified Dudout’s April Québec reading on ff.60v–61r and incorporated seven of his key values across four letters. Updated the three April decodes, French and English for Québec and the word measure.
+- 13 December 2026. Compared son zèle at f.70r with f.147v and enumerated the exact spellings using tools/zele.py. Retained the August gaps.
