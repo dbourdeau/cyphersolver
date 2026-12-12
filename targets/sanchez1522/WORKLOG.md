@@ -13,3 +13,4 @@
 - Aligned pil twice to the June court text and compared the October line break with CSP Spain II no. 491. Tested lif at seven May positions and both March sites. Kept the March 27r.28 verb open. Compared all five full trials with the prior supplement.
 - Checked R9607 65v against Sanuto XXXIII cols. 186, 235–236, 269 and 395. Compared Piero and cinquenta across the five primary transcriptions by lot. Kept the surname and two May uses of dug unresolved. Saved the 146-line May trial separately.
 - Checked the May title at 65v.9, 65v.12 and 66v.21 against both June passes. Verified Sanuto XXXIII cols. 231, 237, 239, 241, 253 and the index. Compared all 21 May m o pairs and seven dud positions. Saved a separate trial with 240 open groups.
+- Compared the Corfu report with Sanuto XXXIII col. 238 and the June court copy. Tested three sud, seven fud and five tac sites and both passes of the June treasure phrase. Saved a separate May trial with 212 open groups.

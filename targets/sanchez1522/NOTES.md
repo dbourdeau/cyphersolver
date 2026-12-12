@@ -647,3 +647,11 @@ in R9610 133r.17. The new trial also joins Memoranci and reads
 the report of Pizzighettone's surrender. See the comparison for the
 disagreement about when the news arrived and the tentative letter
 joins. The original translations and benchmarks remain unchanged.
+
+## Corfu and the June parallels, 13 December 2026
+
+[Evidence and translation](r9610/corfu.md) by minimumnz with OpenAI Codex GPT-6.
+The May trial reads *tiene cient velas* and *labran en la*.
+Three sud sites suggest *gran*. The June court text distinguishes
+two readings of transcribed fud. Both R9610 passes support Dudout's
+*de un tesoro del Turco*. The price remains unresolved.
