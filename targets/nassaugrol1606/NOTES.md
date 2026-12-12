@@ -98,3 +98,11 @@ could also be a null. No 1606 symbol has been discarded.
 a contextual translation. The comparison with the 1609 images favors
 *Gebrüdere* in six of eight combined searches. Two final outlines
 remain hard to separate. The strict transcription is unchanged.
+
+## 12 December 2026 · The opening and the date
+
+[The opening](frame04-reading.md#the-opening-in-ordinary-script) separates
+the writer’s wish to see his father again from the plans for his own
+journey. [A 1607 letter](dateline-replay.md#a-single-date-in-1607) to
+his brothers supplies a single Old Style date and two arrival phrases.
+The calendar and the subject of the arrival at Grol remain open.

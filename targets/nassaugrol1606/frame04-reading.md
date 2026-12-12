@@ -10,12 +10,41 @@ imply that every word in those areas has been transcribed.
 
 | Area | Approximate native y range | Anchors and open text |
 | --- | --- | --- |
-| Salutation and opening | 555–750 | Plural address to the brothers. Clear text largely unread in this draft. |
+| Salutation and opening | 555–750 | [News of the father’s death and the transition to the journey](#the-opening-in-ordinary-script). |
 | First cipher passages | 750–970 | **meine reise**. The next line gives **meine Sachen**, followed later by **mir**. **[?mvglich]** and **[?bedacht bin]** follow. **Ernst Casimir** and **Hage** occur in the following lines. Intervening code groups and most adjacent script remain open. |
 | Middle | 970–1207 | ⟨die⟩ **reise** ⟨zu⟩ **[?wasser]** ⟨[?beym]⟩ **Winter**. The key also gives **Februarius** near another occurrence of *reise*. Other groups and adjoining script are open. |
 | Closing body | 1207–1345 | ⟨meine⟩ **[?meinunge zu]** ⟨Schreiben möge⟩. Most preceding cipher and parts of the clear closing still require transcription. |
 | Dateline and signature | 1335–1390 | ⟨Datum⟩ [K] ⟨am⟩ **Grol den 30 October** ⟨1606⟩. **Wilhelm Ludwig, Count of Nassau**. A separate docket names November. |
 | Postscript | 1350–1575 | Two mentions of **Moritz** in smaller writing. The rest of the postscript is open. |
+
+## The opening in ordinary script
+
+On [S 995 frame 4](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+crop x=1280–1958, y=550–788. Count eight handwritten lines above
+the first grid signs. C08 ends at the right margin with *Was*.
+B01 begins at the left with *aber*. The line labels C01–08 are
+local to this extract. Spacing, punctuation and capitals are editorial.
+Ellipses leave words unread and [?] flags doubtful readings.
+
+| Line | Working reading |
+| --- | --- |
+| C01 | Wolgeborne freundtliche liebe Brüder. Den […] abgang weilandt des auch |
+| C02 | Wolgebornen meines geliebten Herrn Vatters […] Gedächtnus hab Ich mit hertz- |
+| C03 | [?betrübtem] und bekummertem gemüth, wie gebürlich und billich, auß E. L. L. schreiben |
+| C04 | vernommen, und wolte Gott dem Allmechtigen […] daß […] S. L. absterben |
+| C05 | noch lange were [?auffgezogen] worden, umb so viel desto mehr weil alzeit mein höchstes verlangen |
+| C06 | gewesen […] daß ich S. L. […] in Ihrem […] und [?wolbetagten] alter noch einmal hett |
+| C07 | sehen und sprechen mögen. Nachdem aber Gottes Vatterlicher will also gewesen, müssen |
+| C08 | wir uns demselb[en] [?ergeben] […] und mit kindtlicher gedult unterwerffen. Was |
+| B01 | aber **meine reise** anlangen thut, […] |
+
+The first-person *hab Ich* takes *vernommen* on C04. The brothers'
+letter is the source of the news. The wish to see and speak to his
+father once more belongs to the preceding account of his death.
+The change of topic *Was aber … anlangen thut* frames samples 1–2.
+It confirms whose journey is at issue and leaves the destination and
+companions unstated. For the salutation and the distinct arrival verbs
+in a later letter see [the 1607 comparison](dateline-replay.md#a-single-date-in-1607).
 
 ## Two more occurrences of the journey word
 

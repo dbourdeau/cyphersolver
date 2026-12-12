@@ -45,6 +45,30 @@ November. One on 30 October Gregorian could not report that interruption
 as past. The verb in sample 67 and the subject of the arrival are still
 unsettled, so I have left the calendar open.
 
+### A single date in 1607
+
+[Groen van Prinsterer, second series II, letter CCCXLVI, pp. 383–384](https://archive.org/details/archivesoucorres02groe/page/383/mode/2up)
+prints a letter from Wilhelm Ludwig to his brothers in Germany.
+Check [PDF pages 553–554](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=553),
+from the heading near the foot of p. 383 through the dateline above
+the French commentary. The Hague dateline explicitly adds *stilo veteri*
+to 30 May 1607. This gives a precedent for a single Old Style date to
+the brothers seven months later. The 1606 dateline lacks that explicit
+qualification. The November docket could also mark receipt.
+
+Three comparisons with the printed text matter for the transcription.
+
+- The address *Wolgeborne freundtliche liebe Brudere* supports C01.
+- French envoys *alhier ankommen* on p. 383. On p. 384 the writer says
+  *Ich bin vor 2 dagen alhier angelangt*. These parallel P02–03
+  (*an kommen*) and P05 (samples 64 and 63, *alhie angelangt*).
+  The five signs in 64 leave no space for the printed final **r**.
+  The two different subjects illustrate why the arrival verbs alone
+  cannot identify the traveller at Grol.
+- The writer next plans to return to Friesland, using *zu begeben*.
+  That construction fits the travel passage around B15. Friesland is
+  the destination in the 1607 letter only.
+
 ### A double date in the same correspondence
 
 On [S 995 frame 11](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00011.jpg),

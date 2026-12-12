@@ -5,9 +5,16 @@
 Brackets retain uncertainty in the German evidence. Ellipses mark
 untranslated stretches.
 
-Noble and dear brothers, […] the sad death of my beloved father […]
+Noble and dear brothers, I learned from your letter […] of the death
+of my beloved father […] with a [grieving] and troubled heart. […]
+Would to Almighty God that his death had been [long delayed], all the
+more because my greatest wish had always been […] to see and speak to
+him once more in his […] old age. But since such was God’s fatherly
+will, we must […] submit to it with filial patience.
 
-[…] my journey […] my affairs […] [possible] […] [advisable] […] [four] [possibly brothers] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
+[Opening, lines C01–08](frame04-reading.md#the-opening-in-ordinary-script)
+
+As for my journey, […] my affairs […] [possible] […] [advisable] […] [four] [possibly brothers] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
 […] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
 […] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
