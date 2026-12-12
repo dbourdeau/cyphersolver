@@ -18,7 +18,7 @@
         "location": [
           "none"
         ],
-        "source": "No matching contemporary decipherment or published text of the target block was located. Clear witnesses of Nos. 20 and 21 supply the key evidence.",
+        "source": "The searches documented in NOTES.md located no matching period decipherment or printed text of this target block. Period decipherments of Nos. 20 and 21 supply the crib for the shared key.",
         "partial": false
       },
       "length": {
@@ -50,7 +50,7 @@
         "location": [
           "none"
         ],
-        "source": "No matching contemporary decipherment or published text of the target block was located. Clear witnesses of Nos. 20 and 21 supply the key evidence.",
+        "source": "The searches documented in NOTES.md located no matching period decipherment or printed text of this target block. Period decipherments of Nos. 20 and 21 supply the crib for the shared key.",
         "partial": false
       },
       "length": {
@@ -104,7 +104,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "No matching reading of Nos. 19 or 23 was located. Contemporary clear decipherments survive for distinct October letters Nos. 20 and 21, and were used to recover the shared key.",
+      "where": "No prior reading of either target was located in the sources searched in NOTES.md. Period decipherments of Nos. 20 and 21 are crib witnesses.",
       "found": "not found",
       "used": false
     },
@@ -129,8 +129,8 @@
     {
       "date": "2026-12-11",
       "kind": "literature search",
-      "what": "The Wessel sweep and existing System A inventory identify 4690 and 4691 as distinct. No exact earlier reading found. Published Polish and French Ogiński keys gave no connected reading in the opening samples.",
-      "result": "worked"
+      "what": "The Wessel sweep and System A inventory distinguished 4690 and 4691. Pułaski IV and Konopczyński's 1928 source selection were checked through OCR and selected page images. The 1936–38 monograph check was limited to the 1991 reissue contents and a 2017 volume II preview. The searches found no matching printed target text. See the scope and correspondence leads in NOTES.md.",
+      "result": "partial"
     },
     {
       "date": "2026-12-11",
@@ -139,7 +139,7 @@
         "plaintext matching",
         "manual reconstruction"
       ],
-      "what": "Aligned the figures of Nos. 20 and 21 with their October clear witnesses in the same archival unit. Recorded 217 values and the local SHA-256 freeze before the saved target replays.",
+      "what": "Aligned the figures of Nos. 20 and 21 with their period decipherments in the same archival unit and recorded 217 values. These two period decipherments are the crib.",
       "result": "worked"
     },
     {
@@ -148,7 +148,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "Applied the frozen key to 49 lines of No. 19 and 135 of No. 23. Both beat all 999 matched shuffles in the original test; independent scoring also beat 999/999 draws in four control families. Local freeze, no external preregistration.",
+      "what": "Applied the locally recorded table to 49 lines of No. 19 and 135 of No. 23. Both beat all 999 matched shuffles in the original test. Separate scoring beat all 999 draws in four control families. The only freeze evidence is a local SHA-256 and local records. There was no DigiCert RFC 3161 token or freeze registry #1023 post before the key was applied to Nos. 19 and 23. The test is retrospective under the ledger rules.",
       "result": "worked"
     },
     {
@@ -168,8 +168,8 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Contemporary decipherments of Nos. 20 and 21 in the same unit support the reconstructed values. The frozen table transfers to Nos. 19 and 23.",
-    "key_evidence": "Original figures of No. 20 (s101–102 and s106) and No. 21 (s108–112 and s117) aligned against contemporary clear copies (s103–105 and s113–116).",
+    "method_basis": "Method — key recovered from adjacent plaintext. The period decipherments of Nos. 20 and 21 supplied the crib for the shared table. The proposed readings are Nos. 19 and 23.",
+    "key_evidence": "Original figures of No. 20 (s101–102 and s106) and No. 21 (s108–112 and s117) aligned against contemporary clear copies (s103–105 and s113–116). The only freeze evidence is a local SHA-256 and local records. There was no DigiCert RFC 3161 token or freeze registry #1023 post before the key was applied to Nos. 19 and 23. The test is retrospective under the ledger rules.",
     "contribution": [
       "transcription",
       "key recovered",
@@ -181,8 +181,7 @@
     ],
     "verification": [
       "contemporary decipherment",
-      "matched control",
-      "independent verification"
+      "matched control"
     ],
     "fraction_read": 0.86797,
     "fraction_read_method": "measured",
@@ -199,7 +198,7 @@
         "language": "pl",
         "state": "read in part",
         "summary": "Lasocki reports on the Viennese court’s response and discussions involving Prince Kaunitz, the Muscovite envoy and the French envoy. Several clauses about their actions and proposals remain open.",
-        "note": "Proposed editorial grade. Cipher insertions only. Some gaps have unknown word extent. The independent A/B ledger review and eligibility for a finished write-up are pending.",
+        "note": "Proposed editorial grade for the cipher insertions. Strict count with sized gaps at their minimum estimate and unsized gaps counted as one word. Sentence checker flagged this reading. Formal A/B ledger review is pending.",
         "read_share": 0.674,
         "cipher_words": 230,
         "holes": 75
@@ -214,7 +213,7 @@
         "language": "pl",
         "state": "read in part",
         "summary": "Lasocki reports on Prussia, mediation and Russian peace proposals. He asks Wessel to lay matters before the Generalność and complains that Poland is absent from the negotiations.",
-        "note": "Proposed editorial grade. Cipher insertions only. Some gaps have unknown word extent. The independent A/B ledger review and eligibility for a finished write-up are pending.",
+        "note": "Proposed editorial grade for the cipher insertions. Strict count with sized gaps at their minimum estimate and unsized gaps counted as one word. Sentence checker flagged this reading. Formal A/B ledger review is pending.",
         "read_share": 0.625,
         "cipher_words": 672,
         "holes": 252
@@ -239,6 +238,28 @@
         "role": "key or decipherment used",
         "covers": "the two October source dispatches",
         "note": "Period clear decipherments of Nos. 20 and 21 supply the alignment evidence."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Nos. 19 and 23, unvalued groups and high-number clusters, especially the close of No. 23",
+        "blocker": "no-key-material",
+        "detail": "Settling these values and whether all the high groups belong to the nomenclator needs a period key sheet or another same-key cipher and clear-text pair. The available October alignments leave them open."
+      },
+      {
+        "item": "No. 19, the precise role of the Muscovite envoy and the wording of the Vienna proposals, and No. 23, the fragmentary mediation clauses and unsized gaps",
+        "blocker": "no-key-material",
+        "detail": "A contemporary decipherment or a parallel copy of the same passages is needed to fix the wording and the extent of the unsized gaps. The current replays allow competing readings."
+      },
+      {
+        "item": "Nos. 19 and 23, disputed digits and segmentation, including the end of No. 23",
+        "blocker": "needs-physical-access",
+        "detail": "The surviving digital witnesses leave the ink ambiguous at the locations in the doubt register. A clearer photograph or inspection of the Łódź originals is needed to settle those figures."
+      },
+      {
+        "item": "Crib No. 21, last six cipher lines on s117",
+        "blocker": "no-key-material",
+        "detail": "A continuation of the period decipherment or a parallel copy of the postscript is needed to align these lines. The surviving clear witness ends before them."
       }
     ]
   }

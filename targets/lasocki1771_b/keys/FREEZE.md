@@ -1,10 +1,10 @@
 # System B, October known-plaintext freeze
 
-Created locally 2026-12-11T19:13:00.072876+00:00, before any replay on Nos. 19 and 23.
+Local record dated 2026-12-11T19:13:00.072876+00:00, before the saved target replays. The only freeze evidence is a local SHA-256 and local records. There was no DigiCert RFC 3161 token or freeze registry #1023 post before the key was applied to Nos. 19 and 23. The test is retrospective under the ledger rules.
 
 Only the October 17 and 24 figure runs and their clear witnesses supplied values. The table renders unaccented syllables, letters and lexical stems, with case in the mechanical replay left as encoded. Unassigned groups, including high-number clusters, survive as brackets. The table neither inserts Polish completions at gaps nor assigns nulls.
 
-Target transcriptions from job 26 predate this work. The new target images were inspected as images during inventory. This freeze precedes every application of this map to target figures. Scores count cross-group Polish 5-grams and preserve the gap mask in the shuffles.
+Target transcriptions from job 26 predate this work. The new target images were inspected as images during inventory. Scores count cross-group Polish 5-grams and preserve the gap mask in the shuffles.
 
 | File | SHA-256 |
 |---|---|
