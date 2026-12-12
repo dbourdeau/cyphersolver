@@ -42,6 +42,8 @@ What was tried for the identification, 11 December 2026:
 - [x] print: Müller's 1877 display has no plaintext for any of the three O. P. Q. notices; aureleindicia's campaign 022 tested the O. P. Q. series and found no reading.
 - [ ] gazetteer: Offémont (château and hamlet near Compiègne, Oise) is the nearest name to *ofemon*; no source tying the notice to it was found.
 - [n/a] clear-pages: personal notices with no clear counterpart.
+- [x] key-rebuild: the two blank cells that occur in these notices (12 and 15) are filled here from what reads and checked on two other notices of the table; the other blank cells (10, 11, 17, 21, 23, 26) do not occur in 5622 or 5633.
+- [x] retry: every group of both notices was read again with the extended key; all ten give words, and the three marked words of 5622 differ from French spelling only by the writer's letters (*jiudi*, *deu*, *heur*). The open question in 5633 is which places the letters name, not what the letters are.
 
 ## Sources and verification
 
