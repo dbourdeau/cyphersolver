@@ -290,7 +290,31 @@ def check_share(here, total_read, total_words):
     print(f'{total_read} of {total_words} cipher words read in the counted texts ({total_read / total_words:.1%}).')
 
 
-def check_6243(ident, folder, plain):
+def check_reception(ident, folder, plain):
+    if ident == '6277':
+        collated = rows(folder / 'witness_groups.tsv')
+        typed = [r['typed'] for r in collated if r['typed'] != '-']
+        manuscript = [r['manuscript'] for r in collated if r['manuscript'] != '-']
+        def originals(name):
+            return [token for line in (folder / name).read_text(encoding='utf-8').splitlines()
+                    for token in line.partition('#')[0].split()]
+        t = originals('typed_reception.txt')
+        t.remove('taifi')
+        t.remove('dchoms')
+        t.remove('na---')
+        t.remove('[przeszkody]')
+        t.remove('laaos')
+        assert t == typed
+        m = originals('manuscript_reception.txt')
+        assert m[:m.index('isches') + 1] == manuscript
+        assert ''.join(r['collated'] for r in collated) == stream(folder / 'ciphertext.txt')
+        assert ''.join(r['manuscript_slots'] for r in collated) == stream(folder / 'copy_b/ciphertext.txt')
+        shared = [(r['typed'], r['manuscript']) for r in collated[:-1] if '-' not in (r['typed'], r['manuscript'])]
+        comparable = [(a, b) for t, m in shared if len(t) == len(m) == 5 and '.' not in m
+                      for a, b in zip(t, m) if a.isalpha() and b.isalpha()]
+        assert (sum(a == b for a, b in comparable), len(comparable), len(shared)) == (454, 490, 104)
+        print('    6277: 454 of 490 comparable letters agree across 104 shared groups')
+        return
     if ident != '6243':
         return
     end = 0
@@ -404,13 +428,13 @@ def reading():
     return out
 
 
-TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246', '6607', '6606']
-SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608')]
+TELEGRAMS = ['6245', '6217', '6284', '6604', '6243', '6244', '6276', '6283', '6219', '6608', '6603', '6246', '6607', '6606', '6277']
+SAME_ORDER = [('6245', '6604'), ('6276', '6603'), ('6283', '6219'), ('6246', '6608'), ('6277', '6607')]
 POLYPHONY.update(_poly())
 
 
 def main():
-    read, words = run(HERE, TELEGRAMS, check_6243)
+    read, words = run(HERE, TELEGRAMS, check_reception)
     check_share(HERE, read, words)
     keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
     for a, b in SAME_ORDER:

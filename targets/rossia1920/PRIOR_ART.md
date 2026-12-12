@@ -41,3 +41,7 @@ The searches did not locate a decipherment or plaintext witness of either interc
 | Karjalan Aamulehti | National Library of Finland binding 1208061, no. 74, 30 March 1920, p. 2 | The editorial “Silmät auki, tasavaltalaiset!” names Tampere, Turku and Hanko in the passage about German officers. It corroborates the newspaper report in 6607. [Page 2](https://digi.kansalliskirjasto.fi/sanomalehti/binding/1208061?page=2). |
 
 The prior-solution field remains unknown. The British decrypts in The National Archives, GC&CS HW 12, and a Soviet file copy or second reception of either installment remain to be checked.
+
+## 6277 (20 February 1920)
+
+The first paragraph condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages. [Searches for dispatch 351](6277/PRIOR_ART.md).
