@@ -1654,3 +1654,70 @@ OPENBLAS_NUM_THREADS=1 python combined_trial.py /tmp/733-bars.tsv /tmp/733-two-c
 python inspect_signs.py SCANS /tmp/733-three.png r4.13 r4.14 r4.15 r4.16 r6.22 r6.23 r6.24 r6.25 v2.17 v2.18 v2.19 v2.20
 python inspect_signs.py SCANS /tmp/733-other.png r7.23 r10.18 v5.5 v13.12 v13.13 v13.14
 ~~~
+
+### What can a mark tell us about the next sign? 13 December 2026
+
+On folio 741 the choice of mark on a given shape is associated with
+the following base. Evidence for a mark having the same function on
+*different* shapes is much weaker. Keep the full signs separate in
+decipherment trials. No vowel or syllable assignments follow from this.
+
+#### Same base on both faces
+
+Use the reviewed export. For every classified adjacent pair in a physical
+line, record the first base, its mark and the second base. Include
+`none` as a mark. Retain first bases with at least two observed marks.
+Compare each recto occurrence with every verso occurrence having the
+same two bases in order. Count how often the first marks agree. As a
+control, shuffle the first marks within each first base and face among
+eligible occurrences. This preserves both base streams, the gaps and
+the mark counts. Repeat in the other direction.
+
+| Neighbour | Equal marks / comparisons | Mean in 9,999 shuffles | Shuffles at least as high |
+| --- | ---: | ---: | ---: |
+| Following | 106/249 | 68.277 | 0 |
+| Preceding | 97/303 | 80.273 | 199 |
+
+The first row includes twelve comparisons of a looped bar followed by
+a zigzag. Six recto occurrences and two verso occurrences all have high
+ticks on the looped bar. To limit the influence of repeated phrases,
+give each ordered base pair total weight one, using the fraction of
+its comparisons that agree. For following neighbours the sum is
+29.440 across 72 pairs, against 21.026 on average (6 shuffles as high).
+For preceding neighbours it is 26.995 across 71 pairs against 21.417
+(202 as high). In either direction, restricting to comparisons with
+*different* full neighbour signs leaves 32 agreements in 117 comparisons.
+The two directions reuse the same manuscript and are dependent.
+
+#### Does this extend across bases?
+
+For each face and focal base, tabulate marks against neighbouring bases.
+Subtract each cell's expected count under independence, the product
+of its margins divided by the table total. Sum products of recto and
+verso residuals for the same mark and neighbour but **different** focal
+bases. A positive score means similar departures from expectation.
+Shuffle the mark names within each base, applying the same renaming
+on both faces. This preserves the entire same-base result above.
+
+| Neighbour and selection | Score | Shuffles at least as high / 9,999 |
+| --- | ---: | ---: |
+| Following, all | 19.267 | 354 |
+| Following, omit unmarked focal signs | 12.491 | 452 |
+| Following, omit left-open bracket as focal base | 12.091 | 930 |
+| Following, omit right-terminal bar as focal base | 10.591 | 1,267 |
+| Preceding, all | −7.309 | 7,697 |
+
+The two omitted shapes were selected after exploring individual bases.
+These are sensitivity checks. The first statistic can also arise if
+different marks simply distinguish unrelated full signs in repeated
+words. Neither test proves a common mark key.
+
+With all four provisional assignments the following-neighbour result
+is 107/250, and the different-base score is 20.225 (304 shuffles as high).
+Run from this directory with NumPy. The second command uses the optional
+combined export from the preceding section.
+
+~~~sh
+python mark_context.py
+python mark_context.py --trial /tmp/733-four.tsv
+~~~

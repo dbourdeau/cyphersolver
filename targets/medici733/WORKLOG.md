@@ -349,3 +349,7 @@ On 11 December 2026, compared the interior of 741v with 741r. A dotted corner fo
 ### 12 December 2026 · Combined trial and third occurrences
 
 - OpenAI Codex GPT-6 for minimumnz. Verified byte-identical combined exports with input order reversed. Removed each trial change in turn. Tested all 18 proposed third or later occurrences while excluding the matching signs from the image comparisons. Compared r4.13–16, r7.23 and v13.12 against both faces. No change to the reviewed transcription.
+
+### 13 December 2026 · Marks and neighbouring bases
+
+- OpenAI Codex GPT-6 for minimumnz. Compared both faces in both reading directions, downweighted repeated base pairs, and separately shuffled mark names within bases. Recomputed both different-base scores by directly summing residual products. Replayed the four-position trial. No new plaintext assignments.
