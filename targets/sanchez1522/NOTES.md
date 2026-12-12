@@ -676,3 +676,10 @@ doing no harm as a requested condition. Check oo at 66r.23–24.
 Both passes support fia/dores on 132r.21–22. The trial also proposes
 el Mantuano and a mi opinion, with a counterexample to muc = opinion
 in the June court alignment. The possible courier name remains open.
+
+## The Ottoman envoy, 13 December 2026
+
+[June comparison](r9610/envoy.md) by minimumnz with OpenAI Codex GPT-6.
+Compare gid at 133v.13 with the envoy's remarks in Sanuto XXXIII
+col. 267. The next line gives a different figure. The trial joins
+the two door-watch lines and proposes Montmorenci on 134r.3.

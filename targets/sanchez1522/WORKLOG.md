@@ -17,3 +17,4 @@
 - Compared seven him sites, the Ferara spellings and both occurrences of the Duke of Sessa sequence. Checked Sanuto XXXIII col. 219 and CSP Spain II nos. 483, 489 and 496. Retained Roma as a trial reading.
 - Compared Crema and Cremona with Sanuto XXXIII cols. 227 and 236. Checked both spellings of potestad, the June safe-conduct passages and court parallels to hiziesen. Saved a 146-line trial with 180 angle groups and retained lam as a gap.
 - Checked the Banisio passage in both R9610 passes and tested muc at all four sites. Compared the route with Sanuto XXXIII cols. 291–292 and geographical index. Saved the 127-row June trial with 103 open groups.
+- Checked both June transcripts for the door passage and the two fleet reports. Verified Sanuto XXXIII cols. 266–268, 275 and 314. Tested P at San Marco and Montmorenci. The 127-row trial retains 70 gaps and both cu values.
