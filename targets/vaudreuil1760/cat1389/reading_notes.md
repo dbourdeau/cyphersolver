@@ -19,7 +19,7 @@ f.68v "m le ma r qu i s de mon t ca l [38~]" = m (389). Short numbers that are r
 
 Unread (10 groups, recounted 6 Dec 2026): f.69r line 1 "nu e malheureusement" (254 471, 2 groups; the plates give 254 = nu where 234 = qu was read, so "que" is no longer given by the group and the two are marked `[?] [?]`) and f.68v "de l diver m es re po [convoy~] c es" (8 groups, 683 "ment" is now 685 "po", the memorandum described as 2o: the sense "on the other side [...]" is not recovered; the cell 139 divers does not give it);
 f.70v "j au r ois [Monseigneur] effectué" is read: the group is 501 (ois) on the image, not 301 (trou) as first transcribed (corrected 5 Nov, with six like cases in cat. 1388); f.70v "j employ e les voye s de la douceur" is read since 6 Dec 2026 (451 voye + 235 s on the plates; 431 "sans" was a 3/5 slip).
-Other oddities left as written: "qu diver ment" (139, f.70r) read "qu'autrement"; f.70r "bien ob de lui en faire paraître" (141 "ob") read "bien loin de ..."; f.71r "m r s" = Messieurs.
+Other oddities left as written: "qu diver ment" (139, f.70r) read "qu'autrement"; f.71v.2 "bien ob de lui en faire paraître" (141 "ob") read "bien loin de ..."; f.71r "m r s" = Messieurs.
 Marks on the page not read: a flourish "&" at the end of f.68r line 11 and f.68v line 12/ f.70v, and two crossed-out clear words on f.69r (lines 4 and 9).
 
 ## Image and key check, 10 Dec 2026

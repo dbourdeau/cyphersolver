@@ -624,6 +624,102 @@
    "kind": "verification",
    "what": "Checked the August appeal against the 8 April cipher and 8 May interlined copy, and entry 19 against both key tables. Matched the June circulars explaining the dispute over bills of exchange. See NOTES.md and issue #1731.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared 671 at f.148r.13 with 673 and 171 on the same photograph. Retained the written number.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "Enumerated single-digit alternatives and the contexts of 671, 673, 171 and 2 in all four letters using tools/campagne.py. Neither proposed correction has a direct match before campagne.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Vaudreuil to Lévis, 9 May 1760, uses finir la campagne. The 11 July 1758 letter has sa campagne with another verb. Both emendations of 671 remain possible. Issue #1991.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Checked the first digit of 661 at f.147v.4 against 561 at f.147v.14 and the numerical table. The manuscript has 661.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared all six instances of navires across the four letters. The August and April photographs support 561 151 235 elsewhere. Proposed [?ces] for 661 only here, leaving the gap counted.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared 147v.9–10 with the photographs of 55v.10, 56r.8–9 and 71r–v. The two April letters show the inversion and the competing verb.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Enumerated key spellings after 51 at the fold. The visible 5 fits 565 il but excludes all five exact completions of tenir. Proposed a question with the supplied words still marked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Checked Vaudreuil to Lévis on 5 May 1760, letter CVIII, p. 171, for the phrase être à l’épreuve.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Checked the written 665 against the numerical key and the 565 in bataille. Enumerated two-group spellings of îles and isles. Only 565 123 fits with one digit changed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Compared the 17 August letter to Lévis about the islands above Berthier and the campaign account on p. 250. Retained St François and marked îles conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Recounted the French text after the bracketed supplements. Separated the 24 gutter restorations from the August count of groups read as written in tools/stats.py.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Compared 141 and 441 in all four letters against the photographs. Corrected the folio for bien [?loin] to f.71v.2.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Checked the parallel bien loin d’avoir in Vaudreuil to Lévis, CXV, 15 May 1760, p. 186.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Checked all complete 642 … 55 sequences and both continuations with elle on f.150v. Kept 473 as written and la conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Compared Dudout’s table with the two 1757 sheets and 38 complete groups. Adopted seven values, checked the Québec passage against ff.60v–61r and kept August zèle conjectural after checking the April parallel.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Tested cross-letter matches on 7,471 numeric positions with tools/cross_letters.py. Five neighbors support four supplements but also yield 14 wrong unique answers in intact passages. Kept all four readings bracketed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -686,8 +782,8 @@
     "state": "read in part",
     "summary": "Vaudreuil reports to the minister on the eve of the capitulation: three ships and troops bound for Restigouche under d'Angeac, the frigate Machault (La Giraudais) to run the British blockade, a flotilla he cannot repair on Lake Champlain, a grounded corvette and an unfinished hull on Lake Ontario, scarce powder and provisions, Amherst, Murray and the British fleet converging on Montréal, Murray's circular letter against the paper money, and a request that the King be told the colony will fall only at the last extremity.",
     "language": "fr",
-    "read_share": 0.931,
-    "note": "11 Dec, ff.149v–150r: 1,358 read words, 101 holes after marking three gutter supplies. Two clear dispatches, Pouchot and Amherst identify the state of the flotillas. 11 Dec, ff.150v–151v: 1,361 read words, 98 holes. April supports the conjectural militia phrase and the adjective tristes. The exact quantity of powder is open. 11 Dec, f.151v: 1,364 read words, 96 holes. A comparison of the handwritten 7s and 9s identifies 498 as elle in the closing conditional. The April and May letters confirm the appeal to the minister. Both key tables support 19 = denrée. 11 Dec, ff.148r–v: 1,364 read words and 102 holes. The final 159 in Rouge is visible. The proposed p in Cap requires transposing 257 to 527. Both St François and 665 = allié differ from the independent account of the islands of Lake Saint-Pierre. 11 Dec, ff.149v–150v: 1,371 read words and 99 holes. The conditional about the detachments and the comparison of the smallest army are now readable with bracketed supplies. Two further visible groups have unresolved sense. 11 Dec 2026: 1,375 read words and 95 holes after checking the f.147v–148r passages on d’Angeac’s orders and Villemont. 10 Dec 2026: 1,374 read words and 108 holes. The written 161 at f.149r.7 gives obstacle, leaving séduisantes conjectural. read_share is the README word measure on the reading body (ff.147r-152r), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 1,375 words read, 107 holes (supplied, restored and unread), 0.928 (1 Dec 2026: 1,374 and 109, 0.927; 14 Nov 2026: 1,383 and 100, 0.933). Changes of 6 Dec: 104 son read where 404 gave 'viennent' (one [?] gone) and 194 roit read as written (one bracket gone); 19 reads '[denrées]' as a bracketed word. The former 0.96 was the share of groups (tools/stats.py), which stays in fraction_read.",
+    "read_share": 0.930,
+    "note": "12 Dec, 1,359 words and 102 holes after expanding the proposed question on f.147v. 11 Dec, ff.149v–150r: 1,358 read words, 101 holes after marking three gutter supplies. Two clear dispatches, Pouchot and Amherst identify the state of the flotillas. 11 Dec, ff.150v–151v: 1,361 read words, 98 holes. April supports the conjectural militia phrase and the adjective tristes. The exact quantity of powder is open. 11 Dec, f.151v: 1,364 read words, 96 holes. A comparison of the handwritten 7s and 9s identifies 498 as elle in the closing conditional. The April and May letters confirm the appeal to the minister. Both key tables support 19 = denrée. 11 Dec, ff.148r–v: 1,364 read words and 102 holes. The final 159 in Rouge is visible. The proposed p in Cap requires transposing 257 to 527. Both St François and 665 = allié differ from the independent account of the islands of Lake Saint-Pierre. 11 Dec, ff.149v–150v: 1,371 read words and 99 holes. The conditional about the detachments and the comparison of the smallest army are now readable with bracketed supplies. Two further visible groups have unresolved sense. 11 Dec 2026: 1,375 read words and 95 holes after checking the f.147v–148r passages on d’Angeac’s orders and Villemont. 10 Dec 2026: 1,374 read words and 108 holes. The written 161 at f.149r.7 gives obstacle, leaving séduisantes conjectural. read_share is the README word measure on the reading body (ff.147r-152r), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 1,375 words read, 107 holes (supplied, restored and unread), 0.928 (1 Dec 2026: 1,374 and 109, 0.927; 14 Nov 2026: 1,383 and 100, 0.933). Changes of 6 Dec: 104 son read where 404 gave 'viennent' (one [?] gone) and 194 roit read as written (one bracket gone); 19 reads '[denrées]' as a bracketed word. The former 0.96 was the share of groups (tools/stats.py), which stays in fraction_read.",
     "translation": "reading_en.md",
     "reading": "reading.md",
     "reading_review": {
@@ -710,14 +806,14 @@
     "language": "fr",
     "translation": "cat1388/reading_en.md",
     "reading": "cat1388/reading.md",
-    "read_share": 0.997,
+    "read_share": 0.996,
     "reading_review": {
      "grade": "A",
      "by": "integration review of 24 Nov 2026 (AI agent, for the maintainers); not a person",
      "date": "2026-11-24",
      "note": "Read cat1388/reading.md as French sentences from f.54r to f.66r, checking it against cat1388/decode.txt (the syllable decode) paragraph by paragraph. It builds one coherent despatch: the famine and the loss of the draught animals, the census of the three governments (6356 + 5455 + 1313), the four points to defend numbered 1o-4o, the plan to fall back on Québec and give battle, the requests for battalions, munitions and provisions. Holes are scattered (23 groups, the longest the 10 groups on f.64r) and none leaves a sentence unreadable; a few readings are strained where the groups are kept as written ('par cette représaille j'équivale', 'car poudre, bombes, boulets', 's-in-d-re' read 'moindre'), and seven words are supplied from the sense. Independent outside check found in this review: Francis Parkman, Montcalm and Wolfe (1884), ch. 23, translates the Québec passage of f.62r-62v ('If the English attack Quebec, I shall always hold myself free to go thither myself ... give battle ... again and again') and cites this date for the census of a little over 13,000 men; both agree with this reading. Images not compared group by group in this review. Not a person; I did not make this reading. Replaces the solver-side review of 5 Nov 2026 (Claude Sonnet 5.5, the model that made the reading)."
     },
-    "note": "11 Dec, f.66r: 2,057 read words, seven holes after restoring the transcribed groups 608 and 352 to the French. 10 Dec 2026: 2,055 read words and seven holes, measured on cat1388/reading.md. All seven previously unplaced number groups are accounted for. Supplied words and marks outside the numerical cipher remain bracketed. read_share is the README word measure on cat1388/reading.md (v10_relabel.measure_text), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 2051 words, 14 holes (unread, supplied and restored words), 0.993. Before: 2154 words, 38 holes, 0.983, 24 Nov 2026. The 24 Nov count included the reading's header paragraph (about 100 words and its legend marks); that paragraph is now marked 'Conventions:' and left out. The 5 Nov 2026 figure was a share of cipher groups."
+    "note": "13 Dec, f.60v. Recounted 2,054 read words and eight holes after adopting crois and démesurée and marking [que] supplied. 11 Dec, f.66r: 2,057 read words, seven holes after restoring the transcribed groups 608 and 352 to the French. 10 Dec 2026: 2,055 read words and seven holes, measured on cat1388/reading.md. All seven previously unplaced number groups are accounted for. Supplied words and marks outside the numerical cipher remain bracketed. read_share is the README word measure on cat1388/reading.md (v10_relabel.measure_text), recounted from the file on 6 Dec 2026 after the digit corrections of that day: 2051 words, 14 holes (unread, supplied and restored words), 0.993. Before: 2154 words, 38 holes, 0.983, 24 Nov 2026. The 24 Nov count included the reading's header paragraph (about 100 words and its legend marks); that paragraph is now marked 'Conventions:' and left out. The 5 Nov 2026 figure was a share of cipher groups."
    },
    {
     "doc": "C",
@@ -768,7 +864,7 @@
    "key/key274.json",
    "key/overrides.json"
   ],
-  "notes": "No control run: the key was found, not recovered from the ciphertext. Brice Dudout's pre-registered validation of his own transcription of the table (0.972 against 0.185 for permuted keys, cat1388/dudout/validation.txt) is recorded as a step. The class is read in part because the letter of 13 Aug 1760 is under the word bar (0.931); the April 1759 letters give word shares of 0.997, 0.987 and 0.988.",
+  "notes": "No control run: the key was found, not recovered from the ciphertext. Brice Dudout's pre-registered validation of his own transcription of the table (0.972 against 0.185 for permuted keys, cat1388/dudout/validation.txt) is recorded as a step. The class is read in part because the letter of 13 Aug 1760 is under the word bar (0.930); the April 1759 letters give word shares of 0.997, 0.987 and 0.988.",
   "credits": [
    {
     "who": "contemporary",

@@ -1,6 +1,6 @@
 # Vaudreuil to the minister (Berryer), four cipher letters in his 1757 table, Montréal, Apr 1759 and Aug 1760
 
-The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.931. Across the four letters 7,534 of 7,631 numerical groups give sense as written. These figures were checked on 11 December 2026.
+The four letters were written in Montréal. The April 1759 letters (catalogue 1388–1390) reach the project's word threshold, at 0.997, 0.987 and 0.988. Vaudreuil's report of 13 August 1760 (1391) is **read in part**, at 0.930 after the 12 December word recount. Across the four letters 7,534 of 7,631 numerical groups give sense as written. The group counts follow the review of 11 December 2026.
 
 ## The merge (24 Nov 2026)
 
@@ -17,9 +17,9 @@ prefixed with the catalogue number) and removed. The old folder names had no pag
 | B | 1388 | 8 Apr 1759 | C11A 104 ff.54-66 | e000874955-67 (13) | 3632 | 0 | 2057 | 7 | 0.997 | read |
 | C | 1389 | 10 Apr 1759 | C11A 104 ff.68-72 | e000874969-73 (5) | 1221 | 1 legible + 8 supplied | 707 | 9 | 0.987 | read |
 | D | 1390 | 16 Apr 1759 | C11A 104 ff.75-76 | e000874976-77 (2) | 354 | 0 | 237 | 3 | 0.988 | read |
-| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1358 (body) | 101 | 0.931 | read in part |
+| A | 1391 | 13 Aug 1760 | C11A 105 ff.147-152 | e000875753-58 (6) | 2424 | 18 legible + 46 gutter | 1359 (body) | 102 | 0.930 | read in part |
 
-The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 11 Dec 2026
+The word measures are `research/reading_audit/v10_relabel.measure_text` on each `reading.md`, recounted from the files on 12 Dec 2026
 (see "Digit corrections applied and the readings remade" below; the figures of 24 Nov 2026 and 14 Nov 2026 are in the sections that give them). The 1759 figures recorded on 5 Nov 2026 (99.4%, 99.2%, 99.4%) were shares of groups.
 The three 1759 letters: 1388 reports on the winter and the defence plan (famine, the census of the three governments, the four
 points to defend, the plan to fight at Québec, requests for battalions, munitions and provisions); 1389 sends Montcalm's letter of
@@ -279,7 +279,7 @@ The place reported on line 20 reads **445 257 412 322 159**, literally *ca-gre-r
 
 A line-by-line check also found five earlier manuscript corrections missing from the August numbers-only export. At f.147r.15, f.148r.19 and f.152r.10 the accepted figure is 104, at f.151v.6 it is 19, and at f.152r.13 it is 194. These are the readings adopted in December’s digit comparison. The 252 export lines now reproduce all 2,397 visible or partly visible groups, with the edge marks retained. [Earlier manuscript checks](REREAD_dudout_20261205.md) · [Numerical export](ct.txt)
 
-The same campaign account makes a geographical discrepancy visible. At f.148r.22 Vaudreuil’s clerk wrote **St François** in clear. The next line gives **453 665 123** (*des allié-es*) before *qui sont à la sortie de ce lac*. Both key sheets assign **665** to *allié* and **95** to *isle*. On printed p. 250 the account places the attempted obstruction of Murray’s fleet among the **islands at the head of Lake Saint-Pierre**. It says the defenders fell back to the Sorel River on 8 August. This is a close parallel for the episode. Transferring its place name and its word for islands into the decipherment would require changing both the cleartext and the cipher groups. The French preserves *St François* and marks the uncertain sense of *alliées*. The source gives no explanation for the discrepancy. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Campaign account, printed p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
+The same campaign account makes a geographical discrepancy visible. At f.148r.22 Vaudreuil’s clerk wrote **St François** in clear. The next line gives **453 665 123** (*des allié-es*) before *qui sont à la sortie de ce lac*. Both key sheets assign **665** to *allié* and **95** to *isle*. On printed p. 250 the account places the attempted obstruction of Murray’s fleet among the **islands at the head of Lake Saint-Pierre**. It says the defenders fell back to the Sorel River on 8 August. This is a close parallel for the episode. Transferring its place name and its word for islands into the decipherment would require changing both the cleartext and the cipher groups. The earlier reading preserved *St François* and marked the uncertain sense of *alliées*. See the 12 December comparison below for a syllabic alternative. The source gives no explanation for the discrepancy. [August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf) · [Campaign account, printed p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
 
 
 ## The appeal to the minister and the bills of exchange, 11 December 2026
@@ -334,9 +334,10 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 
 ## Remaining gaps
 - groups cut by the binding at the right edge of ff.147v-151v (19 partly visible and not restored, 27 wholly lost; 12 of the 46 carry a bracketed supplement since 1 Dec 2026, counted as holes) - blocker: illegible; microfilm image, a clear copy would restore them
-- f.147v.4 has 661 (*i*) before *navires*. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
+- f.147v.4 has 661 (*i*) before *navires*. The December 12 comparison suggests 561 (*ces*) as an emendation. At f.147v.9, groups 5–6 give *se-le* for conjectural *zèle* and group 9 is *t* before the gutter. The December 12 comparison suggests inversion in *pourra-t-[?il être]*. These four intact groups remain open - blocker: open-codes; cells confirmed on the key sheets, the words are not identified.
 - f.147v.24–25: three complete groups (*au*, *i*, *si*) flank the cut edge in probable *au[ra] [sa]isi*. The omitted groups and their number remain unverified - blocker: illegible; cut by the binding, no second image or copy (the C-2402 transcript at the expected place is a different letter).
 - f.148r.13 group 11 reads 671 (*bateau*) in *finira [?sa] campagne ici*. A new witness could establish the intended determiner - blocker: open-codes; 671 is *bateau* on both sheets and does not fit the phrase.
+- f.148r.23 group 3 is 665. Reading *[?îles]* requires 565 before 123. See the 12 December comparison below - blocker: open-codes; the intended noun remains uncertain.
 - f.148v.17 "de b l[..]" (2 groups) after "quinze autres chargés du" - blocker: open-codes; the word is not identified
 - f.149r.7 group 8 is 161, *obstacle*, where *séduisantes* requires *i* (661). The manuscript gives 161. See the April 8 comparison above - blocker: open-codes; a writing slip for 661 fits the sense but stays conjectural.
 - f.149v.17–18 has three intact groups, 79, 494 and 152, separated by a fold loss. The comparison still requires an emendation and a supplied word. Blocker: open-codes.
@@ -356,7 +357,7 @@ For the cipher itself, f.149v.18–20 gives **419… / 107** (*pe…te*) and f.1
 
 The 1757 table is Vaudreuil's working key from at least April 1759 to August 1760, not only a 1757-58 key. Transcribed in full here and decoded
 with the same table and overrides (`tools/sib.py`); each reads as French. They had targets of their own from 5 to 24 Nov 2026 (`vaudreuil1759a/b/c`) and are now part of this target (`cat1388/`, `cat1389/`, `cat1390/`; see "The merge" above; `sibs/` keeps the first, uncorrected transcriptions of 5 Nov). They also served
-as extra text for cell checks (5 cells settled on them: 452 fret, 301 trou, 133 oit, 367 crai, 195 vrai, 613 cas).
+as extra text for cell checks (452 fret, 301 trou, 133 oit, 195 vrai and 613 cas, with 367 revised to croi on 13 December).
 - cat. 1388 (8 Apr 1759, ff.54-66, LAC e000874955-67, 13 images, 3637 groups): `sibs/1388.txt`, decode `sibs/1388_decode.txt`. Reports on the winter and the defence plan:
   famine and loss of draught animals, 20-25 000 men against Niagara, Fort Duquesne evacuated, Montcalm's absence, numbered requests (1o battalions, 2o munitions, 3o provisions).
 - cat. 1389 (10 Apr 1759, ff.68-72, e000874969-73, 1225 groups, 32 partly cut at the gutter): `sibs/1389.txt`, decode `sibs/1389_decode.txt`. Encloses Montcalm's letter and
@@ -412,3 +413,299 @@ Count check, 14 Nov 2026 (settled): gaps.json keyed the "de moyen" gap as f150v.
 - The f.150v/151v gap line had no blocker type; added (open-codes for 284 and 473, illegible for the fold).
 - Class unchanged: read in part (1391 under the word bar); method read after matching with an external key.
 
+
+## 12 December 2026 · Two readings before campagne
+
+The 13 August despatch has **364 661 653 671 / 2 661 548** at
+f.148r.13–14. The first digit of 671 has the loop seen in 661
+and 653 to its left. The last is a short upright, unlike the final
+3 in 653. Compare **673** in *la situation* immediately above and
+**171** in *saisira* two lines below. The literal result remains
+*fin-i-ra bateau / campagne i-ci*. The previous *[?sa]* changes
+the first digit to give 171. Changing just the last digit to 3
+instead gives **673**, *la*. Both are single-digit emendations.
+[Photograph, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Alphabetical table](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+
+A letter by Vaudreuil supplies a parallel with the same verb.
+On 9 May 1760, writing from Montréal to Lévis about Bougainville,
+he uses *finir la campagne de Québec*. The place follows the noun,
+as *ici* does in August, although *de Québec* qualifies the campaign
+and *ici* can qualify the verb. He also uses *rendre sa campagne
+décisive* of Montcalm on 11 July 1758. These letters support both
+determiners in his usage. Neither repeats the sentence about Villemont.
+[Lettres du marquis de Vaudreuil au chevalier de Lévis, CX, pp. 176–177](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=175)
+· [XXIV, pp. 48–49](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=47)
+
+The four working transcriptions contain just one complete 671.
+The three other complete occurrences of 2 give *les campagnes*
+(f.55v.2), *en campagne* (f.64r.19) and *cette campagne* (f.68v.5).
+They supply no direct choice. The conjecture in the reading and
+the open group in gaps.json remain unchanged.
+
+Run `python tools/campagne.py` here to list the single-digit alternatives
+and every exact occurrence of 671, 171, 673 and 2 with four groups of
+context on each side where available. The counts include syllables
+inside words. Parenthetical comments are excluded. A code followed
+by a damage or correction mark is excluded from the exact counts.
+The common key and overrides are applied without editorial repairs.
+`python tools/stats.py` here still gives 2,360/2,424 August groups
+including 24 restorations (2,336 as written), with 18 legible groups open and 46 gutter losses.
+
+## 12 December 2026 · A possible repeated phrase at f.147v.4
+
+Read *qui tiennent ce poste et [?ces] navires [b]loqués* with an
+emendation of **661** to **561** at group 7. Ten lines later, the
+same paragraph has *s'em[parer] de ces navires, vivres et munitions*.
+This gives a local antecedent in the three ships already mentioned on
+the recto and a second occurrence of the proposed wording on the verso.
+
+The photograph supports the original **661**. Both sixes in line 4
+have a loop, unlike the angular start of 561 in line 14. Compare
+the digit 5 in the following 151 in both lines. The numerical key
+puts 561 (*ces*) and 661 (*i*) in the same column and row of
+successive hundreds. The layout alone does not tell us which table
+the clerk used. The recto itself uses 661 as *i* in *trois*.
+[August photograph, left page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Numerical sheet, first column](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf)
+
+All six complete **151 235** (*navire-s*) sequences in the four
+transcriptions have the following immediate predecessors.
+
+| Date | Start of 151 235 | Preceding group | Reading |
+| --- | --- | --- | --- |
+| 16 April 1759 | 75r.10.4 | 453 | des |
+| 16 April 1759 | 75v.13.3 | 430 | les |
+| 16 April 1759 | 75v.18.7 | 561 | ces |
+| 13 August 1760 | 147r.14.3 | 235 | final s of trois |
+| 13 August 1760 | 147v.4.8 | 661 | i |
+| 13 August 1760 | 147v.14.3 | 561 | ces |
+
+The [April image, left page](https://central.bac-lac.gc.ca/.item?id=e000874977&op=img&app=nf)
+has **642 561 151 / 235** at the line break in *le fret de ces navires*.
+Those ships belong to a different report. Of the preceding groups
+seen elsewhere here, only 561 is one digit away from 661. This small
+comparison does not rule out a different phrase or a superfluous group.
+
+Run `python tools/campagne.py --navires` from this folder. The script
+lists one-digit alternatives and the contexts of each exact 561, 661
+and 151. The transcription and key remain unchanged. The supplied
+word stays in gaps.json as an unresolved group. The bracketed initial
+of *bloqués* remains a separate loss.
+
+## 12 December 2026 · A question at f.147v.9–10
+
+The proposed reading is *mais son [?zèle] pourra-t-[?il être] à
+l'épreuve de la persévérance et de l'opini[â]treté de l'ennemi… ?*
+The question concerns whether d'Angeac's zeal can withstand the
+enemy's persistence. The two words in the fold and the punctuation
+are editorial. This does not resolve *se-le* before *pourra*.
+
+On the [left page, line 9](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf),
+the last intact groups are **144 653 51** (*pour-ra-t*). At the
+binding a short top stroke and curved lower stroke resemble the 5
+in 51 immediately to the left. Keep **5~**. The next line begins
+**163 67 471 65 322 132** (*à l'épreuve*).
+
+Two comparisons can be checked on [one 8 April photograph](https://central.bac-lac.gc.ca/.item?id=e000874957&op=img&app=nf).
+On the left, f.55v.10 has the identical six groups after the final
+*ra* of *sera*. The sentence continues with *de leur opiniâtreté*.
+On the right, f.56r.8–9 ends *restera-t-il* with **653 / 51 565**.
+A 5 May 1760 letter also has *être à l'épreuve* after a modal verb
+in *rien ne doit être à l'épreuve de votre armée*.
+[Vaudreuil to Lévis, CVIII, p. 171](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=170)
+
+There is a real competitor. On 10 April the clerk wrote *pourra
+tenir* as **144 653 / 107 400 271** across
+[71r, last line](https://central.bac-lac.gc.ca/.item?id=e000874972&op=img&app=nf)
+and [71v, first line](https://central.bac-lac.gc.ca/.item?id=e000874973&op=img&app=nf).
+Even allowing different divisions, after the fixed 51 all five
+exact encodings of *tenir* need 471 (*e*) or 608 (*en*) next.
+Neither starts with 5.
+
+Run `python tools/pourra.py` here. The script strips accents and
+nonletters, uses the existing overrides, and tries all segmentations
+of each listed phrase. For *t-il être* six of fifteen encodings
+after fixing 51 fit the surviving digit. The shortest is
+**51 565 69**. The same digit allows *t-il tenir*, which needs at
+least four groups after 51. The subject *son [?zèle]* favors *il*
+over *on*. The test assumes the digit is 5 and exact spelling.
+The sequence 565 69 has no complete parallel in these four letters.
+The fold prevents counting the missing groups, so the supplied
+words remain conjectural and the score is unchanged.
+
+## 12 December 2026 · A second way to write îles
+
+At f.148r.22–23 I propose *le passage des [?îles] qui sont à la
+sortie de ce lac*. The earlier comparison considered the whole-word
+code 95 (*Isle*). The syllables **565 123** give *il-es* with only
+one change to **665 123**. The first two digits in the photograph
+both have loops. Keep **665** in the transcription and *allié* in the
+key. The proposed change from 6 to 5 in the hundreds place is like
+the conjecture before *navires* at f.147v.4. Neither proves the other.
+[August manuscript, right page](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+· [Numerical key, fifth column](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf)
+
+The [next opening, right page](https://central.bac-lac.gc.ca/.item?id=e000875755&op=img&app=nf)
+shows 565 used inside *bataille* (**21 / 686 565 341**, f.149r.2–3).
+On f.148r.10–11, **355 / 123** gives *premier-es*. Neither syllable
+requires a new key value. Run `python tools/iles.py` here to compare
+all two-group spellings, enumerate single-digit alternatives for 665
+and list occurrences of 95, 565, 665 and 123. The other two-group
+spelling of *îles*, **661 430**, changes four digits. The spelling
+*isles* gives **95 235**. There is no intact *565 123* elsewhere in
+these four transcriptions.
+
+Four days later Vaudreuil told Lévis how difficult it was to defend
+the islands and discussed evacuating those above Berthier. The
+campaign account uses *au passage des îles qui sont* when describing
+the attempt to stop the fleet. It names Lake Saint-Pierre. The
+August 13 manuscript has *St François* in clear. Neither source
+settles this discrepancy or supplies the missing certainty about
+the number. The French and English keep the lake name and mark
+the new noun conjectural.
+[Vaudreuil to Lévis, Montréal, 17 August 1760, CXXIV, p. 207](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=206)
+· [Relations et journaux, p. 250](https://bibnum2.banq.qc.ca/bna/numtexte/64947-11.pdf#page=245)
+
+The August group count is unchanged. The word counter now gives
+1,359 words and 102 holes after the expanded question at f.147v.9.
+The tool counts the hyphenated *t* and the bracketed words differently
+from the earlier *t[...]*. No cipher group was promoted.
+
+### Bien loin and de la Colonie, 12 Dec 2026
+
+Run `python tools/parallels.py` from this directory. It prints the position
+of the middle group and the surrounding text in the four transcriptions,
+including groups across line breaks. It requires exact numeric matches for
+the groups being compared. A clipped 55~ does not count as 55.
+
+The [10 April page](https://central.bac-lac.gc.ca/.item?id=e000874973&op=img&app=nf)
+places *bien [?loin] de lui* at f.71v.2. The first digit of **141** lacks
+the crossbar visible on the 4 immediately beside it and in the preceding
+174. The other **141** works as keyed in **144 141 480 85**, *pour ob-vi-er*
+([f.70v.23](https://central.bac-lac.gc.ca/.item?id=e000874972&op=img&app=nf)).
+Both complete **441** groups also work as keyed, in [*au loin*, f.60r.23](https://central.bac-lac.gc.ca/.item?id=e000874961&op=img&app=nf)
+and *bien loin d’avoir*, f.150v.16 (**174 441 544 657 83 271**).
+Vaudreuil uses the same construction with a reproach in [his letter to
+Lévis of 15 May 1760, CXV, pp. 185–186](https://bibnum2.banq.qc.ca/bna/numtexte/64947-8.pdf#page=185),
+“bien loin d’avoir aucun reproche à nous faire”. This supports the syntax.
+It gives no direct witness to the April wording.
+
+The [13 August page](https://central.bac-lac.gc.ca/.item?id=e000875757&op=img&app=nf)
+provides a longer parallel for *de [?la] Colonie*. Compare the left page
+near the top and bottom.
+
+| Line | Groups | Literal reading |
+| --- | --- | --- |
+| f.150v.2 | 642 **673** 55 498 130 | de la Colonie elle va |
+| f.150v.23 | 642 **473** 55 498 309 653 | de moyen Colonie elle se-ra |
+
+All six other complete **642 … 55** sequences have **673** in the middle,
+one in each April letter and three in August. The April 8 *petits moyens*
+(f.61v.3, **473 235**) confirms *moyen* independently. Both proposed
+changes affect one occurrence only. The readings retain their brackets
+and the literal group totals stand.
+
+### 13 December 2026 — Québec and the April parallel for *son zèle*
+
+Brice Dudout’s [April reading](cat1388/dudout/reading_1388.md) already
+proposes *crois* and *démesurée*. The shared decoder still gave *crai*
+for 367. On the [8 April spread](https://central.bac-lac.gc.ca/.item?id=e000874962&op=img&app=nf)
+the last three lines of f.60v and the first of f.61r give
+
+    145 642 312 44 367 235 174       même de Québec je croi s bien
+    430 118 306 494 471 608         les Anglois ont un e en
+    167 642 340 471 642 341         vie de mesure e de le
+    533 547 271 76                  con que r ir
+
+The other 367 is on the facing page, line 9. There *me* + **367 674**
+requires *me croire*. The same stem with **235** gives *crois*.
+The old *crains* would need an extra n. The key entry itself is hard
+to read, so *croi* is a contextual expansion. The three groups
+**642 340 471** spell *démesurée*, agreeing with *envie*. The old
+*de mesurer et* would need an r and a conjunction. I supply *[que]*
+between *bien* and *les*, where the line break has no visible group.
+The English now attributes a strong desire to the English and a belief
+to Vaudreuil. The word measure gives 2,054 words and eight holes.
+
+I compared [Dudout’s table](cat1388/dudout/key.tsv) with the working
+key, the [alphabetical sheet](https://central.bac-lac.gc.ca/.item?id=e001295269&op=img&app=nf)
+and the [numerical sheet](https://central.bac-lac.gc.ca/.item?id=e001295274&op=img&app=nf).
+The overrides now incorporate these seven of his readings. The raw
+table remains available for comparison.
+
+| Group | Working value before | Revised | Complete occurrences | Check |
+|---|---|---|---:|---|
+| 111 | bu | hu | 1 | *huit bataillons*, f.56r.19 |
+| 168 | donc | dont | 7 | *les attaques dont ils nous menacent*, f.55r.21 |
+| 367 | crai | croi | 2 | *crois*, *croire* |
+| 375 | son | sou | 4 | *soutenir*, *soutenoient*, *souffrent*, *sous* |
+| 404 | vient | oient | 18 | Between *oi* and *ois* under O, also visible beside 404 on the numerical sheet |
+| 556 | fl | fi | 4 | *infirmes*, *suffisance*, *confiance*, *infiniment* |
+| 585 | ba | ho | 2 | *Pouchot*, *exhortations* |
+
+The two additional **556~** in the April 10 decode retain their
+uncertainty marks. These corrections affect 38 complete groups, many
+already understood in the French reading. They add no groups to the
+August total.
+
+The first two lines of [f.70r, 10 April](https://central.bac-lac.gc.ca/.item?id=e000874971&op=img&app=nf)
+now decode *ra-ni-m-oient son z-e-le et son ar-de-u-r*. The **104 358
+471 / 341** proves the phrase *son zèle* occurs in this correspondence.
+All three complete April spellings use **358 471 341**. All three
+complete August spellings use **358 424 471**. A fourth August example
+at f.149v.11 ends in a partial group.
+
+At [f.147v.9, 13 August](https://central.bac-lac.gc.ca/.item?id=e000875754&op=img&app=nf)
+the photograph gives **104 309 341**. Of the three ways to spell
+*zèle* with the working values, even the shortest takes three groups
+after *son*. The only other **309 341** pairs occur together across
+a word boundary and its repetition at f.148r.22 (*dépas-se le se le
+lac*). Keep *son [?zèle]* and the two unresolved groups. Run
+`python tools/zele.py` for the complete matches and the seven cells
+in context.
+
+### How often does another letter predict the missing group? 13 December 2026
+
+Run `python tools/cross_letters.py` from this directory. For each
+position the program searches only the other three letters. It matches
+contiguous, intact numeric groups on both sides, taking at least one on
+each side and trying every split of the stated total. It pools the
+answers across splits and counts each position once per row. No key,
+French text or restoration file enters the prediction. For a cut group
+the program also reports which candidates fit the surviving prefix.
+
+| Neighbors | Correct unique | Wrong unique | Several candidates | No match |
+|---:|---:|---:|---:|---:|
+| 3 | 493 | 277 | 114 | 6587 |
+| 4 | 254 | 63 | 6 | 7148 |
+| 5 | 139 | 14 | 0 | 7318 |
+| 6 | 52 | 6 | 0 | 7413 |
+| 7 | 12 | 4 | 0 | 7455 |
+
+The denominator is 7,471 unmarked numeric positions, including those
+near document ends. The controls measure agreement with the current
+transcriptions. The same pair can contribute in both directions.
+These are retrospective checks on known readings. The rows overlap.
+
+Five neighbors yield just four predictions at cut or lost groups.
+All agree with existing supplements. Six or seven yield none.
+
+| Gap | Proposed group | Complete witness for the middle group | Reading |
+|---|---:|---|---|
+| f.75v.9.8, 33… | 337 | f.66r.1.4 and f.70r.19.1 | de vou[loi]r bien |
+| f.147v.11.10 | 163 | f.55v.11.6 | opini[â]treté |
+| f.149v.10.10 | 608 | f.56v.21.3 | Canadi[en]s |
+| f.150v.19.10 | 306 | f.55r.2.4 | n’en [ont] point du |
+
+The first row has a third witness with four neighbors at f.151v.20.6.
+The next two reproduce Chen-Yu Chu’s proposals in issue #1031.
+The last match stops at *du*, leaving the next written **284** open.
+
+Even seven neighbors produce two pairs of false friends. In
+**65 478 544 … 341 230 642 683**, f.58r.10 needs **674** in *va en
+reprendre le commandement* while f.72r.10 needs **653** in *il prendra
+le commandement*. At f.65v.8 and f.76r.12, *supplément aux* precedes
+**474** (*vivres*) and **436** (*envois*) respectively, both followed
+by **235** for the plural. The surrounding digits alone cannot settle
+either choice. All four supplied readings keep their brackets.

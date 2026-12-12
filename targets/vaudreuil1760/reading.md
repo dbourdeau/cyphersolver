@@ -24,10 +24,10 @@ Monseigneur, du danger que courent les trois navires, les effets et les troupes 
 M. Danjac. Préparatifs: nous [de]vons
 
 ## f.147v (right edge lost)
-en effet tout craindre de l'extrême supériorité des forces maritimes [qui] tiennent ce poste et [?] navires [b]loqués. M. Danjac fera,
-je pense, de son mieux pour suiv[re] à la lettre les ordres que [je lui] ai donnés suivant l'exigence [...] des cas, mais son [?zèle] pourra t[...]
+en effet tout craindre de l'extrême supériorité des forces maritimes [qui] tiennent ce poste et [?ces] navires [b]loqués. M. Danjac fera,
+je pense, de son mieux pour suiv[re] à la lettre les ordres que [je lui] ai donnés suivant l'exigence [...] des cas, mais son [?zèle] pourra-t-[?il être]
 à l'épreuve de la persévérance et de l'opini[â]treté de l'ennemi qui voudra quelque prix que ce soit s'em[parer] de ces navires, vivres et
-munitions. Le temps nous apprendra ce qu'il vaincra. Le seul espoir qui me reste, et que je désire encore plus [...]
+munitions ? Le temps nous apprendra ce qu'il vaincra. Le seul espoir qui me reste, et que je désire encore plus [...]
 que M. Danjac, ayant reçu mes dépêches pour vous, Monseigneur, [...] ordres pressans que je lui ai [don]né à cette occasion,
 se sera [dé]cidé à faire partir la frégate [la] Machault, que le Sr Lagirauday au[ra] [sa]isi un instant favorable pour passer de nuit devant les vaisseaux ennemis[...]
 
@@ -38,7 +38,7 @@ M. de Villemont, à qui j'avois accordé l'agrément de vous porter les premièr
 me rendre compte de la situation. Cet officier, qui est rempli de zèle, finira [?sa] campagne ici, et je suis bien persuadé qu'il saisira
 toutes les occasions pour se signaler. Nous sommes sans marine ni même rien d'approchant. Les Anglois sont maîtres de nos
 eaux; ils peuvent se porter partout où ils voudront dans le fleuve; leur flotte a actuellement dépassé [le] (se le répété) le lac St François;
-le passage des [?alliées] qui sont à la sortie de ce lac ne peut être embarrassé. Nous n'avons absolument rien dans la Colonie pour cela:
+le passage des [?îles] qui sont à la sortie de ce lac ne peut être embarrassé. Nous n'avons absolument rien dans la Colonie pour cela:
 la flûte du Roy la Marie, nos felouques ont plus à craindre qu'à entre[prendre].
 
 ## f.148v (right edge lost)
