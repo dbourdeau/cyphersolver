@@ -1,0 +1,5 @@
+# Catalogue 5758 · Agustín Millán → Álvaro Obregón · 1916-05-08
+
+I have the honor to refer to your telegram of today's date. Before the Undersecretariat of War and the Navy I have protested [repeated syllable?] against the assertions of General Pablo [González]. I personally visited the garrisons in question on a six-day expedition and became convinced that the places concerned were properly staffed. Moreover, General [Fermín Carpio?] took responsibility for that zone from the beginning, saying that his forces were sufficient to secure it. In greater detail he reports their distribution.
+
+Topilejo, one hundred and fifty [men]. Milpa Alta, [one hundred] and fifty. [San] Gregorio [place-name uncertain], fifty. [San] Mateo Xalpa, [fifty]. [Xochimilco], forty. [Santa?] Cruz, twenty-five. [Nativitas], [twenty-five]. And the day before yesterday I reinforced the [Xochimilco] detachment with one hundred [men] [of] the Supremos [Poderes]. General [P.] [González] insists that […] hundreds of [men] be assigned at Topilejo, [whom] we do not have. Respectfully yours, […] A. Millán.
