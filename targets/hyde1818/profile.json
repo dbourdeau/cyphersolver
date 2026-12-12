@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "target": "hyde1818",
+  "title": "Hyde de Neuville to Guillemin, Washington, 26 January 1820 (catalogue 6155)",
+  "documents": [
+    {
+      "id": "6155",
+      "read": "read in part",
+      "shelfmark": "France, Archives du ministère des Affaires étrangères, 340PO/A/144, ff. 80r–81v and 85r–v. Code on 81v and 85r.",
+      "date": "26 January 1820",
+      "year": 1820,
+      "country": "France",
+      "route": "Washington → New Orleans",
+      "language": "French",
+      "pages": 6,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "interlinear"
+        ],
+        "source": "Working decipherment on f. 86r and faint pencil under the numbers.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 169,
+        "distinct": 126,
+        "unit": "code groups",
+        "measured": true,
+        "file": "numbers.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
+        "image_quality": "fair",
+        "notes": "Images 89 left and 92 right. Dot separators normalised to spaces. The catchword does not count twice. See the transcription doubts in NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic",
+      "homophonic"
+    ],
+    "summary": "Numerical two-part code for whole words, syllables and letters. Multiple numbers can stand for a common word.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "dots"
+    },
+    "distinct_symbols": 126,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "word parts",
+        "common words",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "No ordering established. Group 126 might be an opening sign. One working key for this dispatch and the comparison letters."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The archive contains a partial contemporary decipherment, used here. Earlier publication remains unknown. See PRIOR_ART.md.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Craig Vander Galien directed the project. No human sign check is claimed.",
+    "models": [
+      "OpenAI Codex GPT-6.3 Astra",
+      "Anthropic Claude Fable 5.2",
+      "Gemini 4 Carbon and Neon",
+      "GPT-6.2 Sol and Astra",
+      "Gemini 4 Hydrogen (inventory)"
+    ],
+    "tools": [
+      "Image crops, double transcription, parallel-text alignment and key replay"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Compared two number streams against the scans and the interlinear notes in this register.",
+      "result": "partial",
+      "date": "2026-12-11"
+    },
+    {
+      "kind": "sibling key",
+      "what": "The pencil in December 1817 and September 1819 supplies partial values. The proposed Union for 721 failed on reinspection.",
+      "result": "partial",
+      "date": "2026-12-11"
+    },
+    {
+      "kind": "control",
+      "what": "A planned test of additional pencil readings stopped at the training criterion. No held-out result claimed.",
+      "result": "failed",
+      "date": "2026-12-11"
+    },
+    {
+      "kind": "reading",
+      "what": "Matched the gaps of f. 86 to the clear words on 81v and tiendra on 85r. The contemporary text gives the verbs and names France.",
+      "result": "worked",
+      "date": "2026-12-11"
+    },
+    {
+      "kind": "verification",
+      "what": "Two fresh AI readers agreed on 1069 below the final line and 688 before 866. March readings remain doubtful. The signature on 85v and the two enclosures support the join.",
+      "result": "partial",
+      "date": "2026-12-12"
+    },
+    {
+      "kind": "literature search",
+      "what": "Checked Watel, memoirs, the catalogue, previous work and correspondence searches. Some editions and the outgoing minutes remain unchecked.",
+      "result": "partial",
+      "date": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 153 tokens, 110 types, fr-modern order 4: reading -1.912 per letter; random keys -2.441 (z 7.1); key annealed onto shuffled ciphertext best -1.757 (mean -1.776, z -5.2); annealer on the real text -1.777. Verdict: underdetermined.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 153,
+      "types": 110,
+      "tokens_per_type": 1.39,
+      "score": -1.912,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -2.441,
+          "sd": 0.074,
+          "max": -2.237,
+          "z": 7.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -1.776,
+          "sd": 0.026,
+          "max": -1.757,
+          "z": -5.2,
+          "p": 1.0
+        }
+      },
+      "power": -1.777,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -1.912; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -1.777"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "parts": [
+      {
+        "label": "Passage",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "records": "6155",
+        "basis": "Contemporary decipherment on f. 86r."
+      },
+      {
+        "label": "Working values",
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial",
+        "records": "6155",
+        "basis": "Comparison with the pencil and ff. 36 and 86, not a surviving table."
+      }
+    ],
+    "method_basis": "Folio 86 supplies the French on either side of the 1069 catchword.",
+    "key_evidence": "Interlinear pencil in the letters of 22 December 1817 and 9 September 1819, March 1818 rough text on f. 36, January working decipherment on f. 86.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_fr.md, cipher spans only. v10_relabel counts 80 of 114 words unmarked, 34 holes including supplies, doubts and unknown extents.",
+    "fraction_read": 0.701754,
+    "grades": {
+      "I": 1,
+      "C": 133,
+      "M": 29
+    },
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "AI-assisted recovery and partial key. No claim to first decipherment."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "note": "Catalogue 6155 and adjacent-letter leads, with Codex.",
+        "source": "Cyphersolver, Washington survey, 8 December 2026"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "source": "https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/srmxzk3q8g9c",
+        "note": "Unidentified contemporary decipherer of f. 86 and the hands responsible for the comparison notes and pencil."
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "6155",
+        "transcription": [
+          "transcription.txt",
+          "dispatch.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_fr.md",
+        "contemporary": "contemporary.txt",
+        "translation": "translation_en.md",
+        "state": "read in part",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 114,
+        "holes": 34,
+        "read_share": 0.701754,
+        "summary": "Hyde suggests that counsel raise a possible Spanish cession to France while arguing for French trading rights in Louisiana.",
+        "note": "Cipher passage only. Word count includes conservative allowances for the turn and the tail of unknown extent. The clear text and enclosures do not enter the share."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "126",
+        "blocker": "no-key-material",
+        "detail": "Also at the start in March. No corresponding word or extant table."
+      },
+      {
+        "item": "Opening and place name",
+        "blocker": "illegible",
+        "detail": "Blurred figures in avocat, en and Louisiane. Reworked jetter en avant and contracted second place on f. 86. Mais has no parallel here."
+      },
+      {
+        "item": "Turn after France",
+        "blocker": "illegible",
+        "detail": "End of line 6 blotted. The apparent extra word on line 7 has no secure group. The tense and division at alors remain doubtful."
+      },
+      {
+        "item": "Folio 85 wording and endings",
+        "blocker": "needs-physical-access",
+        "detail": "Stamp, overwritten strokes and variant digits affect the parenthesis, advantages, non seulement and the last clause. The film does not distinguish every inflection or word boundary."
+      },
+      {
+        "item": "17 1042 685? 921? 1056",
+        "blocker": "too-short",
+        "detail": "Beyond the end of the note. No usable parallel for the five groups."
+      }
+    ]
+  }
+}
