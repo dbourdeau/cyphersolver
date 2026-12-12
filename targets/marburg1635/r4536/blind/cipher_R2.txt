@@ -1,0 +1,57 @@
+# Transcriber: blind reader R2, AI agent (Claude). No deciphering done; signs copied as seen.
+# Time: 2026-12-12T04:49Z (UTC)
+# Images used: m248/strips/overview.png, B1.png-B6.png, margin.png; enlarged crops (sips, 2x-4x) in m248/blindR2/crops/
+# Line pairs: 17 cipher lines (C01-C17), each with a gloss line directly above (G01-G17). Alphabet row below C17.
+# Sign codes:
+#   0-9  digits as written. 0 is a small round or open-top (u-like) loop; I did not separate those two forms.
+#   T    theta (oval crossed by a horizontal bar).
+#   D    plain triangle.
+#   A    A-like / crossed triangle: triangle whose left stroke runs up past the apex (looks like a bold A or a closed 4). Seen in C01 (A with crossbar), C10, C13, C15, C17; same form as the sign above "l" in the alphabet.
+#   W    w-like sign (omega shape).
+#   F    d-shaped sign, ordinary form: round body, ascender arching to the right, crossed by ONE short horizontal stroke.
+#   F2   d-shaped sign, looped form: ascender curls into a closed loop at the top, no cross stroke. Mostly before W or 5.
+#   G    d-shaped sign crossed by TWO horizontal strokes (C06, C10, C16 x2).
+#   B    b-like sign with a looped ascender (only C03; may be a variant of F2).
+#   S    long s with a cross stroke (f-like), descends below the line.
+#   X    crossed-t-like sign (t shape), written joined to the preceding 6 (C06, C16); same as the sign above "p" in the alphabet.
+#   Xi   xi-like sign (zigzag / section-mark shape with a descender) (C16); same as the sign above "b" in the alphabet.
+#   q    4- or 9-like sign with a cross stroke on a descending stem (a "+" under the sign).
+#   Z    z-like sign: a 2 or 3 shape with a long descending tail (C07, C11, C12).
+#   R    rhombus/diamond sign (alphabet row only, above q; not seen in C01-C17).
+#   m_   letter-like "m" written over a heavy underline bar.
+#   ^    after a sign: a mark above it. Mark types per line are listed under MARKS below.
+#   _    after a sign: a mark below it (used only in m_).
+#   ?    after a sign: best reading, uncertain (see doubts_R2.tsv).
+#   .    a dot written on the line (C08 only).
+#   " / " visible gap between groups.
+#   [clear: ...] ordinary letters written in the cipher line itself (C08 end).
+# MARKS (type of each ^):
+#   C01: W^ two short vertical strokes (diaeresis); 0^ two short strokes above, sitting between the gloss z and the 0.
+#   C02: D^ diaeresis; 9^ tilde.
+#   C03: both 9^ tilde/curl.
+#   C04: 4^ small acute tick; 9^ (x3) tilde; 5^ small v-shaped tick at upper right of the 5.
+#   C05: 0^ diaeresis.
+#   C06: both 9^ tilde.
+#   C09: 9^ tilde.
+#   C10: D^ slanting bar above the triangle.
+#   C12: 9^ hook/curl above.
+#   C13: D^ tilde.
+#   C14: 0^ acute stroke, possibly the tail of the gloss letter z above.
+# Interlinear: below C12, under the q of "q 5 7", a bold 6 is written joined to the q's descending stem (not counted in C12).
+C01: 1 7 6 A 5 0 1 W S W^ 5 0 1 7 0 4 5 6 1 2 7 1 2 6 0 0 8 T 4 0^ 9
+C02: 1 2 F 6 7 W 7 4 1 2 6 0 1 T F 4 5 D^ 9 6 1 2 / 2 9 1 2 / 9^ 1 2 5 T 4 W
+C03: 6 0 9^ 6 F T 4 m_ 6 1 2 / 9 0 3 6 0 / 7 T 4 9^ 2 0 1 7 / 6 F B? F 8 / 1 2 W F
+C04: 4^ 5 D 9^ 6 1 2 2 5 F W / 9^ 6 3 1 2 7 2 / 2 6 0 1 5^ / 3 6 3? 6 0 1 6 0 F 6 D 9^
+C05: 6 0 6 W m_ 5 S W 6 0 W / 7 6 1 2 W m_ 6 1 2 1 6 0 / F 8 D W 6 / 0^ 9 4
+C06: 5 4 D 0 0 7 T 4 W 9 0 9^ 6 9^ 5 0 1 W / m_ 5 S 5 0 1 8 / G / 6 0 3 6 X 9 4
+C07: 1 2 6 0 1 / 6 1 2 q / 5 0 4 W 6 0 7 1 2 9 0 3 / 2? 6 1 2 9 6 7 / F 6 1 1 2 Z?
+C08: q 5 7 W . / 9 0 1 / 1 6 q 1 2 6 7 T 4 m_ 7 6 / 5 9 T 4 / [clear: E Fürstl. Durchl.]
+C09: 9^ 6 7 1 7 6 F 6 0 / T 8 0 7 9 0 T W 9 1 2 0 3 6 D 6 3 6 0 / 1 5 4 6 1 2 8 / 7 T 4
+C10: 0 7 T 4 5 0 / 9 0 1 6 1 2 A 5 G 6 0 F 8 / D^ 6 0 1 / 7 6 0 8 W / W 9 1 2 / 2 W
+C11: 1 7 6 / F 6 1 2 9 6 / F2 W / 9 0 3 F 8 m_ 8 D 5 D D 6 1 2 4 8 T F2 W Z / 7 4 1 2
+C12: 9^ 6 7 F? 6 1 Z / q 5 7 6 F2 W 6 0 / 5 D F2 5 9 T 4 / 7 4 1 2 6 1 2 T 4 9 1 2 2 / 1 9
+C13: 1 2 T 4 A / 7 0 9 5 7 6 1 2 0 / 8 4 0 / D 6 0 3 F2 W / 0 8 T 4 / q 5 D / F2 5 / D^ 6
+C14: 1 2 9 0 1 6 1 2 W 4 6 0 7 3 F2 W / 9 0 1 / 9 0 1 6 1 2 W 4 6 0 7 3 F2 W / 5 0 0^? / 9 1 6
+C15: 9 W 6 0 / 1 8 q 7 W / 7 T 4 5 9 2 / 5 D 6 0 5 2 D 6 0 W F T 4 9 A 1 7 3 W
+C16: G 6 7 0 / 9 0 1 6 G 5? 0 / q 6 7 0 6 q / 3 6 X 9 4 1 2 6 0 1 6 0 Xi 6 1 2 7 T 4 W 5 0
+C17: 3 6 4 8 2 2 7 3 6 0 8 1 2 W / 6 0 0 7 T 4 W / 6 1 2 q / 5 0 3 6 A 6 0 / q 8 T 4 W 6?
