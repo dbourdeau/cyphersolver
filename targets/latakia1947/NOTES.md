@@ -1,6 +1,6 @@
 # Latakia, 2 August 1947 · Exeter EUL MS 215/1/6, no. 155
 
-Cyphersolver 4508 (Exeter EUL MS 215/1/6, no. 155, p. 12; the Governor of Latakia to the Syrian Ministry of the Interior, 2 August 1947). The enciphered passages use a two-digit table: Arabic letters in alphabetical order with gaps, written right to left across five-figure groups. The key was recovered from the adjacent clear draft (p. 13), which covers the first three passages. The final 62 groups, which have no clear draft, read: "The police and gendarmerie forces are not sufficient to keep order if several incidents break out in the city. I have therefore ordered the garrison commander to dress a hundred of his men in gendarmerie uniform to serve as a reserve force. I have also ordered him to put the army on alert." 153 of 155 pairs are read. The closing sign is unread and one figure under a blot is restored. No earlier reading was found. The 1991 Qasimiyah edition of the Al-Azmah papers was not seen.
+Cyphersolver 4508 (Exeter EUL MS 215/1/6, no. 155, p. 12; the Governor of Latakia to the Syrian Ministry of the Interior, 2 August 1947). The enciphered passages use a two-digit table: Arabic letters in alphabetical order with gaps, written right to left across five-figure groups. The key was recovered from the adjacent clear draft (p. 13), which covers the first three passages. The final 62 groups, which have no clear draft, read: "The police and gendarmerie forces are not sufficient to keep order if several incidents break out in the city. I have therefore ordered the garrison commander to dress a hundred of his men in gendarmerie uniform to serve as a reserve force. I have also ordered him to put the army on alert." 153 of 155 pairs are read. The closing sign is unread and one figure under a blot is restored.
 
 **Status: read in part.** Method: key recovered based on adjacent plaintext. The sender is the Governor of Latakia (probably Adil Al-Azmah, appointed 1946). The office and date are legible, the signature is not. See the [appointment record](https://humanities-collections.exeter.ac.uk/dame/s/ar/item/1832). The writer reports giving orders. Their execution is unknown.
 
@@ -49,9 +49,13 @@ A trailing question mark flags a group checked again. A question mark inside the
 - [x] siblings. Checked the adjacent material on pp. 9–14 in [Box 1 (vi)](https://humanities-collections.exeter.ac.uk/dame/s/en/item/1836) and the appointment in Box 1 (iv).
 - [x] clear-pages. Compared both drafts as above. No matching ending or interlinear gloss.
 - [x] known-keys. No listed key or DECODE match. The Nabih letter's odd-number rule cannot cover even pairs here and assigns different letters.
-- [x] print. [Search record](PRIOR_ART.md). The 1991 selection remains unchecked.
+- [x] print. See [Prior art](#prior-art) and the [search record](PRIOR_ART.md#editions).
 - [x] key-rebuild. Extended the alphabet by order, then added 46 after the test.
 - [x] retry. Checked all six occurrences, the lone 47, the short word, the blot and the final sign against the enlarged image and the resulting Arabic.
+
+## Prior art
+
+On 12 December 2026, Craig Vander Galien searched Khayriyah Qasimiyah’s 1991 edition of the Al-Azmah papers on Google Books. Access was limited to snippets. Searches within the volume for the wording of the 2 August 1947 Latakia report and the orders to the garrison found no matching passage. Whether the edition prints the report or includes its deciphered ending remains unknown.
 
 ## Files and reproduction
 
