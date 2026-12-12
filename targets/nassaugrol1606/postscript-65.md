@@ -76,3 +76,70 @@ It does not establish the noun, the chronology of the postscript
 or what Moritz could or could not do. Sample 67 remains unread.
 
 See [the two possible calendar readings](dateline-replay.md#which-october-30) before aligning the postscript with the siege chronology.
+
+## Reading the images against a second letter
+
+The 15-cell group still favors *Circumvallation* when the search
+uses the photographs directly, without taking the 1606 sign classes
+from the transcription. **Cell 3 continues to disagree.** The word
+remains a conjecture. The same test fails to recover a consistent
+verb for sample 67.
+
+Run `python sibling_shapes.py /path/to/s995` in this directory with
+NumPy, Pillow and the project de-1500s corpus. Use the native S 995
+JPEGs [00003.jpg](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00003.jpg),
+[00004.jpg](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00004.jpg)
+and [00007.jpg](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00007.jpg).
+The script checks their hashes. Compare the group numbers on frame 7
+with the [1609 gloss list on frame 8](https://digitalisate-he.arcinsys.de/hhstaw/171/s_995/00008.jpg).
+I used these working alignments to label 72 reference crops. The
+spellings are fitted to the cipher cells, including v for u. They
+are not diplomatic transcriptions of the glosses.
+
+| Group | Alignment | Group | Alignment |
+| --- | --- | --- | --- |
+| 15 | vertrawen | 19 | eingelassen |
+| 25 | generalschaft | 26 | vorgezogen |
+| 27 | vorweis | 33, part | brvder rathe |
+| 36 | vatterlandt | | |
+
+The x boundaries and first and last center heights are manual. The
+script interpolates the heights and trims each crop to the rectangle
+enclosing pixels darker than 180 minus the threshold. It rescales the
+ink to 9 × 9 pixels. Each proposed letter receives the highest cosine
+similarity to any reference crop of its outline. This lets *i* and *s*
+share a score. The word score sums the cell scores. The procedure
+does not enforce point counts, though points can affect the pixels.
+
+| Threshold | 1609 outline /72 | 1609 exact letter /72 | Lead over second prefix, frame 4 | Lead, frame 3 |
+| ---: | ---: | ---: | ---: | ---: |
+| 40 | 59 | 37 | 1.0157 | 0.4275 |
+| 60 | 57 | 40 | 1.0222 | 0.7568 |
+| 80 | 49 | 30 | 0.6304 | 0.3728 |
+| 100 | 44 | 31 | 0.1531 | 0.1093 |
+
+The first two counts compare each crop to its nearest example
+outside its numbered group. They measure agreement with the working
+labels. They cannot distinguish dots lost in reproduction from errors
+in labeling, segmentation or classification. As a transfer check,
+*meine* and *reise* each tie for first among 11,555 five-letter words
+at the first three settings. Both miss at 100.
+
+* *Circumvallation* wins alone among the same 4,271 period prefixes
+  at all eight frame and threshold combinations. It also wins in all
+  56 runs omitting one reference group. Shifting every crop one pixel
+  left, right, up or down preserves the win in 28 of 32 runs. All
+  four losses are on frame 3 shifted left.
+* At cell 3 the best match to the copied lower-right corner exceeds
+  the best match to the required right bracket in all eight runs.
+  At cell 10 the proposed open bracket beats the box in five of
+  eight. This leaves the two point-count conflicts at 5 and 14
+  untested by the word ranking.
+* For sample 67, even restricting the search to 4,512 nine-letter
+  forms ending in *en*, the two exposures have no shared winner at
+  any threshold. This pool includes nonverbs and may lack the word.
+
+The images repeat the same ink and the candidate list reuses the
+earlier corpus. These checks test the sensitivity to the transcription
+and crop boundaries. They supply no independent occurrence of the
+proposed term in a letter about Grol.
