@@ -727,3 +727,11 @@ of amigos and the inference about the Venetian answer provisional.
 At R9607 65r.25–65v.2 try fingiendo and fingi, with havisavan in
 between. The alternative sinti is possible if oo gives t. At 65r.21
 de miedo explains vuc. The proposed names on 65r.13 lack surnames.
+
+## Asti and the petition, 13 December 2026
+
+[Proposed readings](r9610/asti.md) by minimumnz with OpenAI Codex GPT-6.
+The June court text supports no rod as mucha importa- at 209r.9.
+The second no is in the May report of arrivals at Ast. The number
+conflicts with Sanuto under the proposed extrapolation. Keep ca open.
+The petition and the later report about Lautrec share the stem atorg-.
