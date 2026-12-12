@@ -9,3 +9,11 @@
 
 - Checked the manuscript table of contents for Français 17870 and the six Chasteauneuf dispatches at ff. 29r–38r. The first is dated 21 December 1585, the next has no dateline, and the other four are from May 1586 and March–May 1587. The undated letter to the king mentions a decipherer. The following dated letter refers to a dispatch just written to the king, suggesting that they went together. Two readers found no parallel to the October passage in these copies. [Contents](https://gallica.bnf.fr/ark:/12148/btv1b9061412v/f636.item) · [First dateline](https://gallica.bnf.fr/ark:/12148/btv1b9061412v/f62.item) · [Undated letter and following dispatch](https://gallica.bnf.fr/ark:/12148/btv1b9061412v/f66.item) · [End of section](https://gallica.bnf.fr/ark:/12148/btv1b9061412v/f78.item)
 - A reader grouped seven October sign crops by their pen strokes before seeing the key. They grouped 4.9, 2.30 and 5.27 as hooks, and 3.3, 2.17 and 5.12 as square steps. A seventh crop, 6.24, lacked the left stroke and was excluded as a control. The groups matched the published o3 and c1. A separate manuscript reading identified the repeated short curl for *l* and delimited the sign in the queen clause using the foot block. These comparisons use the existing slip. Only 2.30 changes the numerical tally for line 2.
+
+## 12 December 2026
+
+- Rechecked the project review and the November comparison against the six-line BnF detail. Retained Dudout’s earlier suggestion for the queen group in the discussion.
+- Retrieved separate BnF crops at 6.19, 2.8, 3.4 and 4.26. The open foot at 6.19 matches the first two controls. Read e.
+- Compared 5.16 with the published x and the r forms on line 2. Corrected the previous description of x and read ceulx.
+- Replayed the normalized slip and counted all 189 positions. Kept 21 out, including the final three marks and the proposed word signs.
+- Updated the credits, gaps and doubtful signs. Removed the author-side review from the profile.

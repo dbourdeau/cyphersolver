@@ -21,7 +21,8 @@
       "length": {
         "tokens": 189,
         "unit": "symbols",
-        "measured": false
+        "measured": true,
+        "file": "ciphertext.tsv"
       },
       "transcription": {
         "by": "mixed",
@@ -100,6 +101,36 @@
       "kind": "verification",
       "what": "Separated hooked o3 from angular c1 on the manuscript. Position 30 of line 2 matches o3 in occasion and religion, bringing supported positions to 29/32. Identified a repeated l in les, luy and religion, and delimited a single sign for the queen clause.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Separated the fork at 3.13 from the hooked h at 3.7. Compared a at 3.12 with the February gloss and p at 3.18 with depuis. The title remains conjectural.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared double-letter ticks, the two d forms, the two royal abbreviations, the long curl and the three-upright grid. Could not partition poinct et or l’on dict securely.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Checked 6.9 against the barred n in contre and 6.19 against the open e of entrera. The latter completes the second les.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Compared the rising onset of 5.16 with x in the published table and flat r at 2.11 and 2.31. Read ceulx in the cipher.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Aligned all 189 signs to the contemporary slip in compare_block.py. Counted 168 aligned signs and 21 unresolved, preserving 29 of 32 for line 2.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -112,7 +143,7 @@
     "contribution": [
       "transcription"
     ],
-    "provenance": "mixed",
+    "provenance": "contributed",
     "texts": [
       {
         "doc": "top",
@@ -124,20 +155,19 @@
         "language": "fr",
         "state": "read in part",
         "note": "The French reading and English translation follow the surviving slip. The separate cipher_comparison files mark words with unresolved signs.",
-        "reading_review": {
-          "grade": "A",
-          "by": "OpenAI Codex, separate model reader for minimumnz",
-          "reader_kind": "model",
-          "independent": true,
-          "date": "2026-12-11",
-          "note": "I read the difficult middle rows on the view 40 slip before comparing the proposed wording. I then compared the full upper-block sentence in reading_fr.txt with that slip and its English translation. The denial and the condition involving the English queen and the Protestants are clear in both. Grade A applies to this reading from the contemporary decipherment. The check on line 2 of the cipher gives 28 of 32 positions with previously available values; the full six-line sign alignment remains partial."
-        }
+        "summary": "The envoy denies that the king has joined the Catholic League and explains what might move him to do so."
       }
     ],
     "credits": [
       {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Decipherment slip on view 40, right leaf.",
+        "source": "https://gallica.bnf.fr/ark:/12148/btv1b90618802/f40.item"
+      },
+      {
         "who": "dudout",
-        "role": "solution",
+        "role": "identification",
         "note": "First alignment of both cipher blocks to the slip.",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/760"
       },
@@ -149,9 +179,79 @@
       },
       {
         "who": "minimumnz",
-        "role": "transcription",
-        "note": "Revised slip transcription and sign comparison with OpenAI Codex."
+        "role": "solution",
+        "note": "Partial six-line reading from the contemporary decipherment, revised slip transcription and sign comparisons with OpenAI Codex.",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1789"
       }
-    ]
+    ],
+    "key": "partial",
+    "fraction_read": 0.8888888888888888,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "compare_block.py --show compares ciphertext.tsv and november_values.tsv with slip_fr.txt. 168 of 189 signs in the six-line block align, including spelling variants.",
+    "gaps": [
+      {
+        "item": "1.7 and 1.14, je and bien",
+        "blocker": "open-codes",
+        "detail": "Neither word sign has a second secure occurrence."
+      },
+      {
+        "item": "1.20, end of asseuré",
+        "blocker": "too-short",
+        "detail": "Only one ticked vowel here. The five consonant controls do not settle the extra e."
+      },
+      {
+        "item": "1.27–28, poinct et",
+        "blocker": "open-codes",
+        "detail": "Two signs span both words. The second normally gives r."
+      },
+      {
+        "item": "1.31–32, middle of jamais",
+        "blocker": "too-short",
+        "detail": "No secure second context for the small open curve or dotted stem."
+      },
+      {
+        "item": "2.7 and 2.32, y and final t",
+        "blocker": "too-short",
+        "detail": "The crossed angle and final hook lack a second secure reading in these blocks."
+      },
+      {
+        "item": "2.22 and 4.30–31, qu’il and qu’ilz",
+        "blocker": "open-codes",
+        "detail": "The long curl recurs, but the following plural mark remains unexplained."
+      },
+      {
+        "item": "3.13, Royne d’Angleterre",
+        "blocker": "open-codes",
+        "detail": "Only the slip identifies the title at this fork."
+      },
+      {
+        "item": "4.29, end of l’on and dict",
+        "blocker": "open-codes",
+        "detail": "The loop normally gives l. There is no separate sequence spelling dict."
+      },
+      {
+        "item": "5.29, pour",
+        "blocker": "open-codes",
+        "detail": "The three-upright grid occurs only here."
+      },
+      {
+        "item": "6.3, initial of maintenir",
+        "blocker": "too-short",
+        "detail": "The short fork above a baseline has no second secure m context."
+      },
+      {
+        "item": "6.26–27, du Roy",
+        "blocker": "open-codes",
+        "detail": "The article and royal title cannot be divided securely between the signs."
+      },
+      {
+        "item": "6.28–30, final marks",
+        "blocker": "too-short",
+        "detail": "Each terminal mark occurs once. The slip ends before all three."
+      }
+    ],
+    "key_evidence": "Tomokiyo’s published alphabet, the Cabrian gloss in Français 15572 and the view 40 slip and foot block."
   }
 }

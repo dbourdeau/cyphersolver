@@ -29,7 +29,7 @@ Two more comparisons follow from the conditional sentence. Line 3 begins with ei
 
 Positions below count from one at the left of each cipher line. On line 2, signs 17 and 30 had both been transcribed as ч. At 17 in *encores* the pen makes a square step and goes down. At 30 in *fort* the upper stroke slants and the lower stroke hooks back to the left. The same hooked sign occurs at 4.9 in *occasion* and 5.27 in *religion*. The angular form recurs at 3.3 in *recerche* and 5.12 in *ceux*. A reader grouped crops of the signs by their strokes before looking at the alphabet, which lists the angular sign under *c* and the hook under *o*. This accounts for the *o* in *fort* even with its final sign unresolved. [All six lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg) · [Tomokiyo’s alphabet](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
 
-A different sign has a rounded head and a short curled foot. Giving it the value *l* spells *les* after the conjunction (3.15), *luy* after *ne* (3.30), and *religion* (5.23). It also begins *l’on* after *que* at 4.27. The November label Ꞩ had grouped this form with the tall descending sign at 2.22. At 5.15 the short form occurs again, after *ceu-* and before one more sign. Reading *ceul-* there would account for the otherwise extra sign in *ceux*. The foot block has the same short curl after *principau-* and also has a further sign, consistent with the historical spelling *principaulx*. The last signs of the two words differ in shape, and their values remain uncertain. The short curl may be a rounded version of the published second *l* sign. [Contemporary decipherment](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f40.item) · [Cipher on the next leaf](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f41.item)
+A different sign has a rounded head and a short curled foot. Giving it the value *l* spells *les* after the conjunction (3.15), *luy* after *ne* (3.30), and *religion* (5.23). It also begins *l’on* after *que* at 4.27. The November label Ꞩ had grouped this form with the tall descending sign at 2.22. At 5.15 the short form occurs again, after *ceu-* and before one more sign. Reading *ceul-* there would account for the otherwise extra sign in *ceux*. The foot block has the same short curl after *principau-* and also has a further sign, consistent with the historical spelling *principaulx*. The last signs differ. The comparison below supports *x* in *ceulx* and leaves the ending of *principaulx* uncertain. The short curl may be a rounded version of the published second *l* sign. [Contemporary decipherment](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f40.item) · [Cipher on the next leaf](https://gallica.bnf.fr/ark:/12148/btv1b90618802/f41.item)
 
 On line 3, *si la* precedes a single y-shaped sign at position 13. The three horizontal strokes immediately after it also occur on the previous leaf, between *catholique* and *qu’il* where the slip gives the conjunction. Reading them as *et* in both places leaves just the y-shaped sign for *Royne d’Angleterre*. The surrounding words fix its place in this sentence. A second use of this sign for the queen would establish whether it denoted her title more generally. [Foot block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f40/1314,4912,2769,573/max/0/default.jpg) · [Six-line block](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4743,864,2865,723/max/0/default.jpg)
 
@@ -45,9 +45,119 @@ The [seven-sign comparison](february_gloss.tsv) numbers alphabet rows from the t
 - [Full contemporary decipherment](slip_fr.txt), [French text of the six-line block as given by the slip](reading_fr.txt) and [its English translation](reading_en.txt). The separate [French cipher comparison](cipher_comparison_fr.txt) and [corresponding English rendering](cipher_comparison_en.txt) mark words that still depend on the slip. The word after *s'en* has been corrected by the slip's writer. The upper block begins at *Chose*. Three signs at the end have no counterpart on the slip.
 - Run `python3 compare_line2.py` in this folder. It checks the six line lengths, reports the 28/32 baseline, and applies the separately recorded manuscript comparison for position 30. It does not use the new *qu'il* assignment as an input key value.
 
+## Whole upper block, 12 December 2026
+
+**168 of 189 positions** align with the contemporary decipherment.
+Run `python compare_block.py --show` here. Columns give the position,
+November label, November value, comparison value, slip segment and
+decision. The script checks the normalized slip text from *Chose*
+through *du Roy* and the number of entries on each line.
+
+| Line | Aligned | Open positions |
+| --- | ---: | --- |
+| 1 | 25/32 | 7, 14, 20, 27–28, 31–32 |
+| 2 | 29/32 | 7, 22, 32 |
+| 3 | 31/32 | 13 |
+| 4 | 30/33 | 29–31 |
+| 5 | 29/30 | 29 |
+| 6 | 24/30 | 3, 26–30 |
+
+Dudout counted 109 in aligned stretches using an earlier reading of
+the slip. This count tests each position separately. It retains local
+values from his rows where they fit, including the barred five for **n**.
+It includes the shape comparisons documented below. A doubled letter
+counts once. The spellings *iamais*, *recerche*, *ceulx* and *edict*
+account for the differences at 1.30, 3.3, 5.15 and 6.25. No cipher sign
+is assigned the missing **h** or **z**. The additional **e** at 1.20
+is unresolved because the doubling mark itself is disputed in meaning.
+A slip segment such as `ndict` at 4.29 records the text left over between
+anchors. It does not assign that value to the loop. Conjectural word
+signs and the three marks after the slip ends stay outside the count.
+This measures agreement with a known decipherment. It cannot measure
+how much an independent key would recover without the slip.
+
+### The last sign of ceulx
+
+[5.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/6111,1336,104,96/max/0/default.jpg)
+starts low, rises to a peak and drops into a rightward hook.
+The first strokes of the two **r** signs at
+[2.11](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/5651,1024,104,96/max/0/default.jpg)
+and [2.31](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/7365,988,104,96/max/0/default.jpg)
+start high and run nearly horizontally before dropping. The earlier
+description of a crossed **x** was mistaken. In [Tomokiyo’s table](https://cryptiana.web.fc2.com/code/henryiii_Chasteauneuf.png)
+the crossed form belongs to **t**. The rising and falling form under
+**x** matches 5.16. With the short curl at 5.15 this gives *ceulx*,
+where the slip reads *ceux*.
+
 ## Remaining gaps
 
-The full wording survives on the slip. The cipher still leaves parts of *bien asseuré*, the beginning of *jamais*, the exact value of the single queen sign, part of *que l'on dict qu'ilz*, the final three signs and several single signs unresolved. The project previously classified this letter as partly read from an existing decipherment. The two readers worked from the same images and used the published sign inventory for the comparison. This check establishes no independent whole-letter decipherment.
+- 1.7 and 1.14, je and bien - blocker: open-codes; Neither word sign has a second secure occurrence.
+- 1.20, end of asseuré - blocker: too-short; Only one ticked vowel here. The five consonant controls do not settle the extra e.
+- 1.27–28, poinct et - blocker: open-codes; Two signs span both words. The second normally gives r.
+- 1.31–32, middle of jamais - blocker: too-short; No secure second context for the small open curve or dotted stem.
+- 2.7 and 2.32, y and final t - blocker: too-short; The crossed angle and final hook lack a second secure reading in these blocks.
+- 2.22 and 4.30–31, qu’il and qu’ilz - blocker: open-codes; The long curl recurs, but the following plural mark remains unexplained.
+- 3.13, Royne d’Angleterre - blocker: open-codes; Only the slip identifies the title at this fork.
+- 4.29, end of l’on and dict - blocker: open-codes; The loop normally gives l. There is no separate sequence spelling dict.
+- 5.29, pour - blocker: open-codes; The three-upright grid occurs only here.
+- 6.3, initial of maintenir - blocker: too-short; The short fork above a baseline has no second secure m context.
+- 6.26–27, du Roy - blocker: open-codes; The article and royal title cannot be divided securely between the signs.
+- 6.28–30, final marks - blocker: too-short; Each terminal mark occurs once. The slip ends before all three.
+
+## Escalation
+
+- [x] siblings — Checked the foot block, the February *Cabrian* gloss in Français 15572 and dispatches in Français 17870. See WORKLOG.md.
+- [x] clear-pages — Read the contemporary slip on view 40 through the last words on view 41.
+- [x] known-keys — Compared Tomokiyo’s alphabet and Dudout’s November assignments.
+- [x] print — Checked the printed inventory against the BnF references, including the conflicting 183 and 283. No second decipherment emerged.
+- [x] key-rebuild — Separated several shapes grouped under the same November label, retaining the original rows for comparison.
+- [x] retry — Compared all six rows again after revising the readings of 5.16 and 6.19.
+
+## Transcription doubts
+
+- closed a-like form (1.7) - read: [?je]; checked: image, decode, November transcription; slip and distinct shape.
+- crossed upright (1.14) - read: [?bien]; checked: image, decode, November transcription; unlike the glossed b in Cabrian.
+- crossed upright with right loop (1.18) - read: u; checked: image, decode, November transcription; comparison with 4.32 in veullent.
+- barred loops with paired ticks (1.20) - read: ee [?]; checked: image, decode, November transcription; doubling comparison.
+- large loop (1.27) - read: ?; checked: image, decode, November transcription; two signs for poinct et.
+- crossed diagonal (1.28) - read: ?; checked: image, decode, November transcription; ordinary r fails between nestre and que.
+- upright over loops (1.30) - read: i; checked: image, decode, November transcription; published i3, initial of iamais.
+- open curve (1.31) - read: [?a]; checked: image, decode, November transcription; less complete than 1.15.
+- dotted stem (1.32) - read: [?m]; checked: image, decode, November transcription; no secure match to published m.
+- looped descender (2.5) - read: l; checked: image, decode, November transcription; published l1.
+- angular form with long crossing (2.7) - read: [?y]; checked: image, decode, November transcription; slip and adjacent letters.
+- angular step (2.17) - read: c; checked: image, decode, November transcription; alphabet and 3.3 and 5.12.
+- tall double curl (2.22) - read: [?quil]; checked: image, decode, November transcription; slip and comparison with 4.30 and view 40.
+- two uprights and two crossbars (2.29) - read: f; checked: image, decode, November transcription; published alphabet.
+- hooked return (2.30) - read: o; checked: image, decode, November transcription; alphabet and 4.9 and 5.27.
+- short head with left hook (2.32) - read: ?; checked: image, decode, November transcription; slip suggests t.
+- upright with horizontal base (3.12) - read: a; checked: image, decode, November transcription; comparison with 1.12 and February gloss.
+- open fork with tapered diagonal (3.13) - read: [?royne d angleterre]; checked: image, decode, November transcription; slip and distinct shape from 3.7.
+- short curl (3.15) - read: l; checked: image, decode, November transcription; also 3.30 in luy.
+- short descender with dark left foot (3.18) - read: p; checked: image, decode, November transcription; comparison with depuis on view 40.
+- short curl (3.30) - read: l; checked: image, decode, November transcription; also 5.23 in religion.
+- two uprights and one crossbar (3.32) - read: y; checked: image, decode, November transcription; alphabet and luy.
+- nine with leftward tail (4.3) - read: d; checked: image, decode, November transcription; matches 5.6.
+- short curl (4.27) - read: l; checked: image, decode, November transcription; matches 3.15.
+- heavy descender (4.29) - read: ?; checked: image, decode, November transcription; ordinary l leaves n dict unexplained.
+- tall double curl (4.30) - read: [?quil]; checked: image, decode, November transcription; comparison with 2.22 and view 40.
+- loop with marked lower return (4.31) - read: ?; checked: image, decode, November transcription; slip suggests plural ending.
+- crossed loop (4.32) - read: v; checked: image, decode, November transcription; compare 1.18 with u/v folded.
+- descending nine (5.1) - read: u; checked: image, decode, November transcription; distinct from 4.3 and 5.6.
+- nine with leftward tail (5.6) - read: d; checked: image, decode, November transcription; same initial as donnent.
+- short curl (5.15) - read: l; checked: image, decode, November transcription; compare short curl at 3.30 and final x.
+- rising entry and upturned right foot (5.16) - read: x; checked: image, decode, November transcription; published x contrasted with flat entries at 2.11 and 2.31.
+- short curl (5.23) - read: l; checked: image, decode, November transcription; compare 3.15 in les.
+- hooked return (5.27) - read: o; checked: image, decode, November transcription; compare 4.9 and 2.30.
+- three uprights and one crossbar (5.29) - read: [?pour]; checked: image, decode, November transcription; slip and adjacent letters.
+- fork on baseline (6.3) - read: [?m]; checked: image, decode, November transcription; only the context maintenir.
+- barred five with left-turning foot (6.9) - read: n; checked: image, decode, November transcription; shape match with 6.14 in contre.
+- open lower hook with dark foot (6.19) - read: e; checked: image, decode, November transcription; compare 2.8 and 3.4 against closed 4.26.
+- A-like mark (6.26) - read: [?du]; checked: image, decode, November transcription; article before Roy unresolved.
+- a-like form with crossed right side (6.27) - read: [?roy]; checked: image, decode, November transcription; slip and comparison with view 40.
+- comma (6.28) - read: ?; checked: image, decode, November transcription; no counterpart after Roy.
+- looped stem (6.29) - read: ?; checked: image, decode, November transcription; no counterpart after Roy.
+- broad terminal loop (6.30) - read: ?; checked: image, decode, November transcription; possible flourish.
 
 ## The final sign of fort
 
@@ -136,12 +246,10 @@ Reading the shared curl as **l** makes the two
 spans equally long and puts the unresolved letter
 at the end of each proposed plural, *principaulx*
 and *ceulx*. The C-shaped sign and the trailing
-stroke are visibly different, and neither has
-the crossed body of the alphabet's **x**. This
-supports keeping the shared **l** comparison
-and marking both final-letter assignments as
-conjectural. The slip gives the two words.
-It leaves the allocation of their final signs open.
+stroke are visibly different, and the published **x** has a rising entry and an upturned end.
+The [comparison of entry strokes](#the-last-sign-of-ceulx) supports **x** at 5.16. The C-shaped sign
+in the foot block remains uncertain. The slip gives the two words.
+The foot-block spelling need not match the upper one.
 
 For the first pair use the middle of line 1 of the
 foot-block detail, immediately after the plus form
@@ -217,14 +325,15 @@ values. The middle sign in the second copy has a
 curved return, distinct from the flattened top
 and lower loops of the first copy's `ϖ`.
 
-The November comparison groups this second middle
-sign with the 6-like figure that precedes *l’on*
-at 4.26 and gives *que* there. Transferring that
-word value to 6.19 would give `l[que]s`.
-The contemporary decipherment and the earlier
-letter-for-letter *les* support the word in the
-closing clause. They do not independently show
-that 6.19 belongs in the ordinary **e** column.
+The November comparison groups 6.19 with the 6-like figure
+for *que* at 4.26. The decisive comparison is with a different
+**e** form. The [middle of the second les](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/6391,1456,104,96/max/0/default.jpg)
+has an open lower curve ending in a dark foot to the left, as at
+[2.8 in entrera](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/5413,1024,104,96/max/0/default.jpg)
+and [3.4 in recerche](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/4979,1116,104,96/max/0/default.jpg).
+The [que sign at 4.26](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90618802/f41/6801,1220,104,96/max/0/default.jpg)
+closes into a loop. Reading 6.19 as the published e3 completes
+**les** at 6.18–20.
 
 On the 1432 × 361 detail, compare (1333, 215)–(1395, 285)
 and (4, 278)–(112, 350) for the first occurrence,
@@ -526,6 +635,11 @@ forms are in the section on *asseuré* above.
 · [Earlier alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md)
 
 ## Distinguishing la and the queen sign
+
+[Brice Dudout’s November alignment](../../research/dudout_2026-11-17_chasteauneuf2842/ALIGNMENT.md#top-block-leaf-foliated-36-view-41-sign-by-sign)
+already suggested a code group for the queen in the stretch including
+3.11–13. The new comparison narrows it to 3.13. Tomokiyo’s first **h**
+also resembles a y. The different endings in the photograph matter here.
 
 The upright at 3.12 has a small horizontal base.
 Its proportions match the sign at 1.12 in *ay*
