@@ -7,7 +7,7 @@ untranslated stretches.
 
 Noble and dear brothers, […] the sad death of my beloved father […]
 
-[…] my journey […] my affairs […] [possible] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
+[…] my journey […] my affairs […] [possible] […] [advisable] […] [four] [unresolved word] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
 […] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
 […] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]

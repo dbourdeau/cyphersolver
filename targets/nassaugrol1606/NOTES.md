@@ -22,7 +22,7 @@ For image locations
 and prior work see [letter extent](letter-extent.md).
 
 Run `python replay_frame04.py` from this directory. The sample
-transcription and mechanical output cover 72 selected runs (7 reviewed, 65 provisional). The total
+transcription and mechanical output cover 74 selected runs (7 reviewed, 67 provisional). The total
 number of cipher words on the leaf is still unmeasured. Faint points,
 some code groups, most of the opening and the remainder of the
 postscript still require transcription. The K in the dateline and
@@ -33,8 +33,8 @@ some of the clause boundaries remain open.
 ## Remaining gaps
 
 - Most cipher runs of frame 4 and the connecting script between the sampled passages - blocker: not-attempted; whole-letter transcription and a measured word share are the next step.
-- Faint dot counts in the 65 provisional runs (alternatives in braces in frame04-replay.txt) - blocker: not-attempted; to be retried at native resolution before any is called illegible.
-- The capital K before *am Grol* in the dateline and in the postscript, and the nomenclator signs not yet matched - blocker: open-codes; C 667 frames 43-55 not yet searched sign by sign.
+- Faint dot counts in the 67 provisional runs (alternatives in braces in frame04-replay.txt) - blocker: not-attempted; to be retried at native resolution before any is called illegible.
+- The capital K before *am Grol* in the dateline and in the postscript, and the nomenclator signs not yet matched - blocker: open-codes; C 667 frames 42-55 checked for K, full sign inventory pending.
 - Most of the postscript (arrival, illness, departure, neutrality at Cleve) - blocker: not-attempted beyond the sampled runs.
 
 ## Escalation
@@ -45,3 +45,16 @@ some of the clause boundaries remain open.
 - [x] print: Groen van Prinsterer, 2nd series, vol. II, October 1606 pages checked; no counterpart
 - [ ] key-rebuild: nomenclator values from context once the letter is transcribed
 - [ ] retry: whole-letter transcription of frame 4, then the word share by the read bar
+
+## 12 December 2026 · Opening and dateline
+
+Two additional runs in [the reading](frame04-reading.md#12-december-2026--advice-and-a-number-in-the-opening)
+support provisional *rhatsam* and a number 4 before an unresolved
+nine-cell word. Run `python3 opening_check.py` for the spelling test.
+The [K comparison](names-and-dateline-k.md) leaves *Läger* conjectural.
+The earlier review applies to the original 72 runs only.
+
+## Transcription doubts
+
+- Opening after *aber*, cells 3–6. The shape sequence admits *atsa*. Points remain uncertain in frame 4 and the loose sheet covers the area on frame 3.
+- Opening after probable 4, cell 8. Read as a box in both frames. The conjecture *gebrvdere* requires a bracket. All unresolved point counts retain question marks in the TSV.

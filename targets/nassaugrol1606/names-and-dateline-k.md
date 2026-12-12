@@ -32,7 +32,7 @@ bar. The dateline's K remains unresolved.
 - [1609 letter, S 995 frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
 - [1609 decipherment, S 995 frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)
 - [Nassau family table, C 667 frame 43](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860796)
-- [Military vocabulary, C 667 frame 47](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00047.jpg)
+- [Military vocabulary, C 667 frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
 - [Artillery vocabulary, C 667 frame 51](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00051.jpg)
 
 ## The Hague in the same passage as Ernst Casimir
@@ -88,3 +88,17 @@ for a camp term before a place, without supplying
 a key value for K.
 
 [1536 correspondence, printed p. 58](https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg24_Karl-HAFNER-Der-%C3%B6sterreichische-Feldzug-in-Italien-1536-Schlu%C3%9F.pdf#page=20)
+
+## 12 December 2026 · Testing Läger
+
+The [review of #1843](https://github.com/dbourdeau/cyphersolver/pull/1843)
+suggests *Läger* (camp). This works as a location in the date and is
+possible after *gantzen*. The third occurrence before *gie* supplies
+no secure syntactic check. I looked for a second plain K on C 667
+frames 42–55. The K series on frame 51 remains the only plain K
+assignment I found. The [military table on 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
+uses distinct triangles for *Quartier* and *Logiren*. The
+[null table on 54](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860807)
+also supplies no plain K that would justify dropping the sign.
+I retain K in all three places. An explicit parallel date or a gloss
+using that sign would carry more weight than the setting alone.

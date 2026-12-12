@@ -1603,3 +1603,49 @@ the Elder comes from the separate four-part rectangle
 before the verb.
 
 [Griesbach protocols, 1604–1606](https://genwiki39.genealogy.net/Bad_Griesbach_im_Rottal/Landgericht_Griesbach_Briefprotokolle_1604-1606)
+
+## 12 December 2026 · Advice and a number in the opening
+
+In [S 995 frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+the line with *bedacht bin* continues as follows. The ellipsis covers
+the intervening handwriting and faint marks.
+
+    [heart] <aber> ]1 ]0 ┌? ┌? ┘? ┌? └1 … [four bars] ┐0 □0 [? ]1 [? ∩? □? □? □?
+    [?dieweil] aber [?rhatsam]          … [?4]        ge{blv}r{blv}{dnx}{eoy}{eoy}{eoy}
+
+The seven cells at x=1678–1748, y=811–829 start with two right
+brackets. A point inside the first and the bare second give *rh*.
+The lower-left corner at the end has one point, giving *m*.
+The three upper-left corners admit a, t, a and the lower-right
+corner admits s. This gives *rhatsam* (“advisable”) without changing
+an outline. The placement of h matters. *Rathsam* would put the
+second bracket fourth, where a corner stands. The loose sheet in
+frame 3 obscures this word. Compare the spelling in
+[the sixteenth-century church ordinances, vol. 18](https://digi.hadw-bw.de/view/eko18/0648?ui_lang=ger)
+and [the Weingarten record of 1630](https://enzkreis-geschichte.de/berichte/rentamtsprotokoll1-fuer-die-kellerei-weingarten-1630/).
+These attest the spelling only. The clause remains incomplete.
+
+The upright at x≈1865 has lateral strokes at y≈822, 825, 828 and 832.
+On [frame 3](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783101)
+they appear near y=811, 815, 818 and 821. These are two exposures
+of the same writing. Compare the first column of the right leaf on
+[C 667 frame 52](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860805).
+Four strokes give **4**. The entry above has three and the 30 of
+the dateline has a curved cap. I see no cap here.
+
+The nine cells at x=1880–1965, y=823–845 could then concern brothers.
+The conjecture *gebrvdere* requires one **change of outline**.
+Cell 8, immediately before the final box, looks closed in both
+exposures. It would have to open on the left and carry a point for r
+like cell 4. I retain the box and leave the word unresolved. Neither
+the number nor the address establishes which brothers were meant.
+
+Run `python3 opening_check.py` for a check against the project's
+German lexicon. It treats u as v and tests every word of matching
+length, first with the recorded dots and then ignoring all dots.
+The known *reise* and a deliberate first-letter mismatch check the
+comparison. No entry fits the seven cells exactly. *Rhatsam* is absent
+from this list. For the nine cells the only entry within one change
+is *gebrudere*, failing at cell 8 in both tests. The lexicon cannot
+resolve whether this is a scribal slip, ink closing a bracket or a
+different word missing from the list.

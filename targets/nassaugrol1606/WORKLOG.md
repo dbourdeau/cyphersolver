@@ -11,3 +11,7 @@
 - Linked the winter crossing to evident danger and the will to continued administration. The timing and subject of the possible February journey remain open.
 - Found two likely instances of *neutraliteit*. Matched the oval after *bey* to the towns-table form for Cleve and read an archduke title later in that line. The terms of any arrangement remain uncertain.
 - Added probable postscript references to arriving, marching, illness and departure. The repeated K has a plausible artillery value in one postscript context. Its value in the dateline remains unresolved.
+- 2026-12-12 — Checked the three K forms against C 667 frames 42–55. No keyed support found for Läger.
+- 2026-12-12 — Transcribed the seven cells after aber. The lower grid admits rhatsam. Checked the spelling in two German sources.
+- 2026-12-12 — Compared the four bars on S 995 frames 3 and 4 with C 667 frame 52. Transcribed nine adjacent cells. The eighth conflicts with gebrvdere.
+- 2026-12-12 — Checked the two groups against the German lexicon with and without dots and replayed 74 runs. The new groups remain provisional.
