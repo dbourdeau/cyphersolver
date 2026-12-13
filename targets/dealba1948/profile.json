@@ -290,7 +290,15 @@
         "holes": 23,
         "read_share": 0.785047,
         "summary": "Relaciones announces the end of General Guevara’s commission. It permits further travel and gives passport and forwarding instructions. De Alba expects him in Buenos Aires on 29 January.",
-        "note": "The word count covers the whole telegram. NOTES.md also counts groups, including punctuation. See folio_check.tsv for worksheet matches and all untested groups. No. 123 on p. 419 supplies the given name Gabriel."
+        "note": "The word count covers the whole telegram. NOTES.md also counts groups, including punctuation. See folio_check.tsv for worksheet matches and all untested groups. No. 123 on p. 419 supplies the given name Gabriel.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2076 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Re-ran replay.py, _replay.py --check and _validate.py: 84/107 words sure, all 18 restorations/conjectures sit inside the alphabetical bounds of worksheets.tsv; transcription of PDF pp. 428, 432, 433 sampled against the scans. Reads as coherent Spanish; the quotation rests on 15 bracketed restorations and 3 conjectures, validation verdict underdetermined."
+        }
       }
     ]
   }
