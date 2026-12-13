@@ -1,6 +1,6 @@
 # Dispatch 383 · CAW-WBH I.301.8.653/3
 
-[CAW-WBH I.301.8.653/3, pp. 41–43](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=41), pencil 300–302. Station 9, radio 1451, 23 February at 22:45, Copenhagen 259. The clear date after the indicator is garbled, but the preamble is clear. The preamble and final number follow 1450 and 382, and the decoded opening completes the preceding sentence. I found no second copy in the adjacent February forms checked.
+[CAW-WBH I.301.8.653/3, pp. 41–43](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=41), pencil 300–302. Station 9, radio 1451, 23 February at 22:45, Copenhagen 259. The clear date after the indicator is garbled, but the preamble is clear. The preamble and final number follow 1450 and 382, and the decoded opening completes the preceding sentence. Catalogue 9473 lists a parallel in part 1, pp. 54–55. This grid uses station 9 alone.
 
 ROSSIA 69725, K29 from 6244. Two copies of gieya occur five fields apart on the second page, with a dotted field and a near repeat between them. Treat the first gieya through giyea as a false start, retaining the second gieya. This removes the five surplus fields. There is no cancellation mark proving the choice. Dots and irregular group lengths are masked. The hand leaves s/e, v/r, n/u and several group boundaries doubtful.
 

@@ -1,6 +1,6 @@
 # Dispatch 338 · CAW-WBH I.301.8.653/3
 
-[CAW-WBH I.301.8.653/3, pp. 3–4](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=3), pencil 262–263, station 6, Oksza. The Copenhagen series number breaks off after “two hundred”. The date and final number 338 are legible. The previous typescript ends with 325, a different dispatch. No second copy of 338 was identified among the sheets checked.
+[CAW-WBH I.301.8.653/3, pp. 3–4](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=3), pencil 262–263, station 6, Oksza. The Copenhagen series number breaks off after “two hundred”. The date and final number 338 are legible. The previous typescript ends with 325, a different dispatch. Catalogue 9488 also lists part 2, p. 125. This grid uses the part 3 typescript alone.
 
 Both ends give four spoken figures, 4957. W29 from 6607 gives a full rectangle at 957. Collapse the adjacent ilruc / ilru? and cuail / cuail pairs. The form reports 193 groups, so the two apparent repeats are an editorial inference from the layout. The final rotchet is taken as ro plus the start of the repeated indicator. Keep the dashes, mask irregular fields and make no further changes. Faint overtypes and e, o, c are uncertain.
 

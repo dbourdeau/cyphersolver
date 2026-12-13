@@ -452,9 +452,9 @@ def run_two_receptions():
 
 
 
-MORE = {'caw-653-3-p31': '6246', 'caw-653-3-p95': '6244', 'caw-653-3-p87': '6607', 'caw-653-3-p28': None, 'caw-653-3-p62': '6283', 'caw-653-3-p76': '6607', 'caw-653-3-p85': '6607', '6609': None}
-FOLLOWUP = {**MORE, 'caw-653-3-p3': '6607', 'caw-653-3-p44': '6607', 'caw-653-3-p41': '6244',
-            'caw-653-3-p47': '6276', 'caw-653-3-p46': '6607'}
+MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None}
+FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
+            '9498': '6276', '9497': '6607'}
 
 
 
@@ -465,7 +465,7 @@ def check_rescan(folder, fields):
         return
     original = read_fields(first)
     audit = rows(folder / 'collation.tsv')
-    if folder.name == 'caw-653-3-p87':
+    if folder.name == '9502':
         for r in audit:
             seq = original[r['section']]
             idx = int(r['source_field_1']) - 1
@@ -500,7 +500,7 @@ def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
     ident = folder.name
-    if ident == 'caw-653-3-p31':
+    if ident == '9493':
         groups = fields['s10']
         audit = rows(folder / 'collation.tsv')
         assert len(groups) == len(audit) == 116
@@ -510,7 +510,7 @@ def more_streams(folder, fields):
         assert groups[68:71] == ['igzsr', '?llov', 'reoye']
         groups[68:71] = ['?????'] * 3
         return [aligned(groups, 600, {70, 71, 72, 73})]
-    if ident == 'caw-653-3-p95':
+    if ident == '9504':
         groups = fields['s6'] + fields['s6b']
         for row in rows(folder / 'collation.tsv'):
             i = int(row['index_1']) - 1
@@ -528,16 +528,16 @@ def more_streams(folder, fields):
         assert fields['s9'][:3] == ['mthei', 'vrjlc', 'kseva']
         skips = {1, 68, 82, 90, 99, 111, 127, 128, 135, 136, 137, 149, 159}
         return [aligned(fields['s22'], 792, skips), aligned(fields['s9'], 792)]
-    if ident == 'caw-653-3-p28':
+    if ident == '9472':
         assert fields['s9'][0] == 'eaiix' and fields['s9'][-1] == 'gku'
         return [aligned(fields['s9'], 378)]
-    if ident == 'caw-653-3-p62':
+    if ident == '9485':
         return [aligned(fields['s10'], 494), aligned(fields['s3'], 494, {*range(1, 7), 20, 21})]
-    if ident == 'caw-653-3-p76':
+    if ident == '9505':
         assert fields['ms'][-1] == 'ddn' and fields['s3'][-1] == 'ddndv'
         return [aligned(fields['ms'], 928, range(1, 16)),
                 aligned(fields['s3'], 928, {82, 113, *range(170, 175)})]
-    if ident == 'caw-653-3-p87':
+    if ident == '9502':
         a, b, c, d, e = [fields[k] for k in ('s6', 't2', 't3', 't4', 't5')]
         assert b[-4:] == ['?????', '?riie', 'srjae', 'atbia'] and d[0] == 'ovcki'
         typed = a + b[:-4] + b[-2:] + c + d + e
@@ -547,7 +547,7 @@ def more_streams(folder, fields):
         assert y[-2:] == ['srjae', 'otbia'] and z[20:25] == ['thihr', 'ihlsa', 'pkiyp', 'ovc?i', 'o?lsi']
         missing = {*range(38, 57), *range(88, 109), 122, *range(140, 147), 153, 156}
         return [aligned(typed, 999, losses), aligned(x + y + z + w, 999, missing)]
-    assert ident == 'caw-653-3-p85'
+    assert ident == '9477'
     t = [g for i, g in enumerate(fields['s6'], 1) if i not in (20, 25, 36, 129, 130)]
     slot = t.pop(155)
     assert slot == '?????' and fields['s10'][47] == 'oeeri'
@@ -563,8 +563,8 @@ def more_streams(folder, fields):
 
 
 def check_stations(folder, joined, copies):
-    labels = {'caw-653-3-p87': ('s6', 's10'), '6609': ('s22', 's9'), 'caw-653-3-p62': ('s10', 's3'),
-              'caw-653-3-p76': ('ms', 's3'), 'caw-653-3-p85': ('s6', 's10')}
+    labels = {'9502': ('s6', 's10'), '6609': ('s22', 's9'), '9485': ('s10', 's3'),
+              '9505': ('ms', 's3'), '9477': ('s6', 's10')}
     if folder.name not in labels:
         assert len(copies) == 1
         return
@@ -602,18 +602,18 @@ def followup_streams(folder):
     def cells(groups):
         return ''.join(g if re.fullmatch('[a-z?]{5}', g) else '?????' for g in groups)
 
-    number = int(folder.name.split('-p')[-1])
+    ident = folder.name
     a = fields['body']
-    if number == 3:
+    if ident == '9488':
         assert a[-1][:2] == 'ro'
         a.remove('ilru?')
         a.remove('cuail')
         return [cells(a[:-1]) + 'ro']
-    if number == 41:
+    if ident == '9473':
         assert a[122] == a[127] == 'gieya'
         return [cells(a[:122] + a[127:])]
     t, m = fields['T'], fields['M']
-    if number == 46:
+    if ident == '9497':
         assert t[60] == 'zelpnsthkd' and t[50] == 'edou' and t[55] == 'olbhn'
         assert m[55:57] == ['rzonh', 'vleln'] and m[-6:-4] == ['vnoaq', 'vnqaq']
         t[60:61] = ['zelpn', 'sthkd']
@@ -622,7 +622,7 @@ def followup_streams(folder):
         m.remove('vnoaq')
         assert t[-1] == m[-1] == 'ln'
         return [''.join(g) for g in (t, m)]
-    if number == 44:
+    if ident == '9496':
         assert t[0] == 'hsti' and m[0] == 'shest'
         t, m = t[1:], m[1:]
         assert t[3:5] == ['vnipacet', 'kcnigt']
@@ -635,7 +635,7 @@ def followup_streams(folder):
         del t[98]
         assert t[-1] == m[-1] == 'dv'
         return ['hsti?' + cells(t[:-1]) + 'dv', '?????' + cells(m[:-1]) + 'dv']
-    assert number == 47 and m[49] == 'oindo' and t[57] == '????'
+    assert ident == '9498' and m[49] == 'oindo' and t[57] == '????'
     t[7:9] = ['nhnni', 'qtaos']
     t[93:94] = ['fteep', 'ikmim']
     del t[57]
@@ -682,20 +682,20 @@ def run_followup():
     total = exact = 0
     for ident in FOLLOWUP:
         grid, *copies = followup_cells(ident)
-        if ident == 'caw-653-3-p31':
+        if ident == '9493':
             assert grid[283:290] == '??budet'
             assert grid[452:493] == 'formaobme?atovarovnato?arynaoiotricaetsia'
             audit = rows(HERE / ident / 'alignment.tsv')
             assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [36, 50, 12]
             assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 74
             assert [r['reading'] for r in audit if r['start'] == '283'] == ['[?не]']
-        if ident == 'caw-653-3-p95':
+        if ident == '9504':
             assert grid[852:868] == 'dipia?noltysiach'
             audit = rows(HERE / ident / 'alignment.tsv')
             assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [26, 93, 24]
             assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 131
             assert [r['reading'] for r in audit if r['start'] in ('852', '854')] == ['[…]', '[…]']
-        if ident in ('caw-653-3-p28', 'caw-653-3-p41'):
+        if ident in ('9472', '9473'):
             assert 'kooych' in grid
         end = words = read = 0
         displayed = []
@@ -712,7 +712,7 @@ def run_followup():
             displayed.append(r['reading'])
             assert not latin or len(latin) == b - a
             supported = bool(latin) and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
-            sure = supported and not (ident == 'caw-653-3-p41' and latin == 'sem')
+            sure = supported and not (ident == '9473' and latin == 'sem')
             if ident in MORE:
                 assert r['status'] in ('exact', 'corrected', 'unread')
                 if r['status'] != 'unread':
