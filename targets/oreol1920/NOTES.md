@@ -1,6 +1,6 @@
 # Oreol, Red Army radio traffic in May 1920
 
-**Status.** Key recovered based on adjacent plaintext. Five documents read in part. The word count gives 122 secure words out of an estimated 310 (39.4%). The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
+**Status.** Key recovered based on adjacent plaintext. Four documents read in part; the fifth (OCA no. 4) is decoded, not read. The word count gives 122 secure words out of an estimated 310 (39.4%). The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
 
 | Dispatch | Call signs and date | Cipher groups | Sure | Holes | Share |
 |---|---|---:|---:|---:|---:|
