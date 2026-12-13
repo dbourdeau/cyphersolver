@@ -1,6 +1,6 @@
 # VIOLET no. 947, Berlin to Moscow, 7 January 1921
 
-Status: read in part.
+Status: in progress (read in part, 60% of words exact; below the 80% open-avenues tier, so not written up yet).
 
 The report attributes a postponement of the Entente decision to the
 Polish government and discusses the Paris agenda, the Riga negotiations
