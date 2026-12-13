@@ -10,3 +10,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the double-barred sign on 158r.2, 161r.2 and 209r.21 with three F controls. Accepted standalone fois in French and English. Only 158r.2 changes literal label. See fois.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all twelve J signs and the open and returning X arms in tall_j.md. Revised [?l’apoinctement] to l’apoinctement. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Checked the three disputed signs in feniere at 3.18–21 on view 167, compared the parallel on 208v and accepted the spelling in French and English. The referent and second-hand initial remain open. Literal replay unchanged.

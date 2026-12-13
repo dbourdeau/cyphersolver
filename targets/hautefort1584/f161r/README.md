@@ -18,8 +18,8 @@ measurement and [review](earlier-review.json) stand separately.
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 90 unbracketed words in 100 minimum
-cipher positions. The other 10 comprise 9 conjectures and one gap of
+The [French](reading_fr.txt) has 91 unbracketed words in 100 minimum
+cipher positions. The other 9 comprise 8 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -68,6 +68,41 @@ appear to describe the same meeting. The meaning or location of
   *Monsieur de* on [207v.5](../f207v/README.md)
   ([left page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)).
   Neither the function of this phrase nor the missing name is secure.
+
+## The spelling at the meeting
+
+I read *feniere* on 161r.3. The [unchanged first-hand key](../key_hand1_v3.json)
+gives all seven letters directly. The English retains *fenière* because
+[the regional usage](../f208v/README.md) allows both a hayloft and a
+place name. The initial on 208v is a different sign and stays tentative.
+The parallel supports the spelling but the two accounts concern the
+same dispute.
+
+The [November pass](../f161/read2.txt) flagged all seven signs and
+had q, 8 and q where the current transcription has Q, L and Q at
+3.18, 3.19 and 3.21. Count the divider as a position. I checked all
+Q, q, L and 8 signs on lines 1–3 apart from 2.27 against the dark
+page edge. The interlinear writing was visible during this review.
+
+With the half-size view 167 downloaded as below, run
+`python f161r/feniere.py /tmp/167.jpg` from the target directory.
+[The script](feniere.py) checks both literal sequences and measures
+ink at grey cutoffs 170, 180 and 190, moving each hand-picked centre
+up to two pixels in both axes.
+
+* For Q and q, count dark pixels across a 31-pixel strip in each row
+  22–34 pixels below the centre and take the largest count. The two
+  plain q signs have 6–8. The four other Q signs have 18–31.
+  At 3.18 the range is 23–31 and at 3.21 it is 15–24. Both have a bar.
+* At 3.19 the loop closes to the left of the rising stroke. Compare
+  the loop on the right in the last sign of the word at 3.23.
+  In rows 7–20 below centre, the leftmost ink reaches the left edge
+  of a 50-pixel strip in all 75 settings at 3.19. The eight examples
+  of 8 reach at most 20 pixels left. Extending the search from 25 to
+  32 pixels left gives 25–30 at 3.19, but five examples of 8 now
+  admit ink at the new edge in some settings. The measurement depends
+  on the crop. The visible direction of the loop and the matching L
+  on 208v are important here.
 
 ## Does a tall diamond give g?
 
