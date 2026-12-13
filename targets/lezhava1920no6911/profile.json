@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "target": "lezhava1920no6911",
+  "title": "Lezhava’s rubber inquiry in Chicherin’s SALAMBO dispatch 6911 to Kopp, 26 October 1920",
+  "documents": [
+    {
+      "id": "6909",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 824, PDF p. 124, and part 7, f. 906, PDF p. 66 upper, Toruń docket 2083",
+      "date": "26 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin; the cipher body is framed as Lezhava’s message numbered 821",
+      "places": {"from": "Moscow", "to": "Berlin"},
+      "language": "Russian in Latin transliteration with English rubber grades",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"], "source": "The clear routing, check digits and closing names are service text around two cipher witnesses."},
+      "length": {"tokens": 309, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=124",
+        "image_quality": "fair",
+        "notes": "The manuscript has 309 visible letters in 62 groups. The partial typescript preserves the final 35 groups, with one terminal dot and three internal uncertain positions. Both source URLs and hashes are in sources.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "A candidate ragged 26-column order on 309 visible manuscript letters. The typescript tests the fixed order on a separately recorded suffix.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the archival collation, fit and provisional edition with AI agents.",
+    "models": ["Sol high"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription", "cleartext context"],
+    "prior_solution": {"exists": "unknown", "found": "not found", "used": false},
+    "tools": ["Ragged-column simulated annealing", "Four-gram score for historical Russian transliteration", "Fixed-order positional replay"]
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "what": "Freeze the 309-letter manuscript and the separately read partial typescript, then align the final 35 groups.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Screen widths 10–33 and recover a candidate width-26 order directly from the manuscript letters.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "control", "what": "Compare 39 same-width shuffled refits, apply the fixed order to the typed suffix and test the terminal dot as an added unknown.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "reading", "what": "Freeze a separate provisional bilingual interpretation, then test its two letter repairs against the typescript. Retain uncertain grade names.", "result": "partial"}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A Russian transliteration score fitted the order to the unedited 309 manuscript letters without a plaintext crib. The routing marks and second cipher witness support the archival identification.",
+    "key_file": "key.json",
+    "key_evidence": "The 309-letter stream round-trips exactly with the saved order. The fixed-width fit outranks 39 shuffled refits. The parallel typed suffix supports two local letter readings and preserves several adverse variants. No second message has established reuse of this order.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "retrospective selected-width Russian transliteration score with 39 matched shuffled refits",
+      "file": "recovery/deep.tsv",
+      "tokens": 309,
+      "score": 0.715514,
+      "notes": "The best shuffled refit scored 0.281066. The two cipher copies record the same telegram. The selected order was applied to the typescript without refitting."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identified both Polish copies and their matching service close.", "source": "https://cyphersolver.com/solve/6909.html"},
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, froze both cipher transcriptions and collated the surviving overlap.", "source": "evidence/witness-alignment.tsv"},
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the provisional 26-column order and prepared the witness-tested reading. Key recovery credit is scoped to this dispatch.", "source": "RECOVERY.md"}
+    ],
+    "gaps": [
+      {"item": "Uncertain rubber grades and letter repairs", "blocker": "workable", "detail": "The grade-list cluster CREPLESH and several grade spellings remain uncertain. The two witness-supported letters leave the other proposed repairs open."},
+      {"item": "Terminal dot", "blocker": "workable", "detail": "A typescript dot before XIRQ may mark an omitted position. Both 310-position sensitivity tests are retained with the order fixed."},
+      {"item": "Body provenance and independent plaintext", "blocker": "workable", "detail": "The body names Lezhava and spells 821. The administrative function of that number and the exact clear original remain unidentified in the sources checked."}
+    ],
+    "texts": [
+      {
+        "doc": "6909",
+        "label": "Lezhava’s inquiry within SALAMBO 6911",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": ["ciphertext.txt", "evidence/typescript-wire.txt"],
+        "decryption": ["decryption.txt", "evidence/typescript-projection.txt"],
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "The projection identifies Lezhava’s request for raw rubber available in Germany, with quotations, quantities, payment and delivery terms. Several grade spellings remain conjectural.",
+        "note": "The frozen ledger counts 23 exact lexical spans, 21 markers, 14 restored spans and one open span. These are editorial units, with no strict full-message read fraction."
+      }
+    ]
+  }
+}
