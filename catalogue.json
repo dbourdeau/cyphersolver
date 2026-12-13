@@ -496981,6 +496981,546 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9334,
+   "counted": true,
+   "year": 1920,
+   "date": "21 August 1920",
+   "title": "Polish military cipher telegram 36994 to General Listowski in Minsk, 21 August 1920",
+   "correspondents": "Polish General Staff to General Listowski in Minsk",
+   "place": "Warsaw → Minsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 23, dispatch 36994",
+   "folio_note": "Polish outgoing telegram, PDF 23, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 27002 87340 81791. One sheet ending 76610 67009 52796. Warsaw docket 36680 despite its position before the 19 August forms.",
+   "cls": "C",
+   "status": "Five-digit groups 27002 87340 81791. One sheet ending 76610 67009 52796. Warsaw docket 36680 despite its position before the 19 August forms. No reading for 36994 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 36994, docket 36680/II. No catalogue or lead match by either number with these groups. PDF 23 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 23, dispatch 36994. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 23, dispatch 36994",
+   "links": [
+    {
+     "label": "WBH scan, p. 23",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=23"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    },
+    {
+     "label": "AAN, Minsk negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/rokowania_w_minsku"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=23",
+     "extent": "Polish outgoing telegram, PDF 23, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 27002 87340 81791. One sheet ending 76610 67009 52796. Warsaw docket 36680 despite its position before the 19 August forms.",
+     "cipher": "Five-digit groups 27002 87340 81791. One sheet ending 76610 67009 52796. Warsaw docket 36680 despite its position before the 19 August forms."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 23, dispatch 36994.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 23, dispatch 36994.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 23, dispatch 36994.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36994 or 36680/II to General Listowski in Minsk. No 36994 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there.",
+     "literature": "No reading for 36994 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 27002 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 36994, docket 36680/II. No catalogue or lead match by either number with these groups. PDF 23 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 23, dispatch 36994",
+      "result": "Five-digit groups 27002 87340 81791. One sheet ending 76610 67009 52796. Warsaw docket 36680 despite its position before the 19 August forms."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36994, 36680, 27002 87340 81791",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 23, dispatch 36994. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36994, 36680, 27002 87340 81791",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 23, dispatch 36994. No Lasry key match identified for I.301.8.640, part 6, PDF 23, dispatch 36994."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 23, dispatch 36994",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36994 or 36680/II to General Listowski in Minsk. No 36994 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there."
+     },
+     {
+      "query": "\"I.301.8.640\" \"36994\" \"27002 87340\" deciphered odczytany",
+      "result": "No reading for 36994 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36994, 36680, 27002 87340 81791",
+      "result": "Header 36994, docket 36680/II. No catalogue or lead match by either number with these groups. PDF 23 counted once."
+     },
+     {
+      "query": "\"36994\" Listowski Mińsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 36994 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"21 sierpnia 1920\" \"36680/II\" Listowski Mińsk depesza dokumenty wydanie",
+      "result": "No reading for 36994 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9335,
+   "counted": true,
+   "year": 1920,
+   "date": "19 August 1920",
+   "title": "Polish military cipher telegram 36966 to General Listowski in Minsk, 19 August 1920",
+   "correspondents": "Polish General Staff to General Listowski in Minsk",
+   "place": "Warsaw → Minsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 27, dispatch 36966",
+   "folio_note": "Polish outgoing telegram, PDF 27, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 02799 56097 12455. One sheet ending 11551 66898. Small marks among the groups, including above 04604. Several groups cancelled with x marks, 45217 circled.",
+   "cls": "C",
+   "status": "Five-digit groups 02799 56097 12455. One sheet ending 11551 66898. Small marks among the groups, including above 04604. Several groups cancelled with x marks, 45217 circled. No reading for 36966 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 36966, docket 36673/II. No catalogue or lead match by either number with these groups. PDF 27 counted once. The Lwów order 36966/3087/VI is a separate case.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 27, dispatch 36966. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 27, dispatch 36966",
+   "links": [
+    {
+     "label": "WBH scan, p. 27",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=27"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    },
+    {
+     "label": "AAN, Minsk negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/rokowania_w_minsku"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=27",
+     "extent": "Polish outgoing telegram, PDF 27, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 02799 56097 12455. One sheet ending 11551 66898. Small marks among the groups, including above 04604. Several groups cancelled with x marks, 45217 circled.",
+     "cipher": "Five-digit groups 02799 56097 12455. One sheet ending 11551 66898. Small marks among the groups, including above 04604. Several groups cancelled with x marks, 45217 circled."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 27, dispatch 36966.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 27, dispatch 36966.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 27, dispatch 36966.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36966 or 36673/II to General Listowski in Minsk. No 36966 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there.",
+     "literature": "No reading for 36966 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 02799 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 36966, docket 36673/II. No catalogue or lead match by either number with these groups. PDF 27 counted once. The Lwów order 36966/3087/VI is a separate case.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 27, dispatch 36966",
+      "result": "Five-digit groups 02799 56097 12455. One sheet ending 11551 66898. Small marks among the groups, including above 04604. Several groups cancelled with x marks, 45217 circled."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36966, 36673, 02799 56097 12455",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 27, dispatch 36966. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36966, 36673, 02799 56097 12455",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 27, dispatch 36966. No Lasry key match identified for I.301.8.640, part 6, PDF 27, dispatch 36966."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 27, dispatch 36966",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36966 or 36673/II to General Listowski in Minsk. No 36966 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there."
+     },
+     {
+      "query": "\"I.301.8.640\" \"36966\" \"02799 56097\" deciphered odczytany",
+      "result": "No reading for 36966 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36966, 36673, 02799 56097 12455",
+      "result": "Header 36966, docket 36673/II. No catalogue or lead match by either number with these groups. PDF 27 counted once. The Lwów order 36966/3087/VI is a separate case."
+     },
+     {
+      "query": "\"36966\" Listowski Mińsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 36966 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"19 sierpnia 1920\" \"36673/II\" Listowski Mińsk depesza dokumenty wydanie",
+      "result": "No reading for 36966 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9336,
+   "counted": true,
+   "year": 1920,
+   "date": "20 August 1920",
+   "title": "Polish military cipher telegram 36981 to General Listowski in Minsk, 20 August 1920",
+   "correspondents": "Polish General Staff to General Listowski in Minsk",
+   "place": "Warsaw → Minsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 32, dispatch 36981",
+   "folio_note": "Polish outgoing telegram, PDF 32, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 75077 66508 59059. One faint sheet ending 77802 72490 57381. The last digit of the second group is overstruck. Treat 66508 as tentative.",
+   "cls": "C",
+   "status": "Five-digit groups 75077 66508 59059. One faint sheet ending 77802 72490 57381. The last digit of the second group is overstruck. Treat 66508 as tentative. No reading for 36981 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 36981, docket 36981/II. No catalogue or lead match by either number with these groups. PDF 32 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 32, dispatch 36981. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 32, dispatch 36981",
+   "links": [
+    {
+     "label": "WBH scan, p. 32",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=32"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    },
+    {
+     "label": "AAN, Minsk negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/rokowania_w_minsku"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=32",
+     "extent": "Polish outgoing telegram, PDF 32, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 75077 66508 59059. One faint sheet ending 77802 72490 57381. The last digit of the second group is overstruck. Treat 66508 as tentative.",
+     "cipher": "Five-digit groups 75077 66508 59059. One faint sheet ending 77802 72490 57381. The last digit of the second group is overstruck. Treat 66508 as tentative."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 32, dispatch 36981.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 32, dispatch 36981.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 32, dispatch 36981.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36981 or 36981/II to General Listowski in Minsk. No 36981 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there.",
+     "literature": "No reading for 36981 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 75077 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 36981, docket 36981/II. No catalogue or lead match by either number with these groups. PDF 32 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 32, dispatch 36981",
+      "result": "Five-digit groups 75077 66508 59059. One faint sheet ending 77802 72490 57381. The last digit of the second group is overstruck. Treat 66508 as tentative."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36981, 36981, 75077 66508 59059",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 32, dispatch 36981. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36981, 36981, 75077 66508 59059",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 32, dispatch 36981. No Lasry key match identified for I.301.8.640, part 6, PDF 32, dispatch 36981."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 32, dispatch 36981",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36981 or 36981/II to General Listowski in Minsk. No 36981 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there."
+     },
+     {
+      "query": "\"I.301.8.640\" \"36981\" \"75077 66508\" deciphered odczytany",
+      "result": "No reading for 36981 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 36981, 36981, 75077 66508 59059",
+      "result": "Header 36981, docket 36981/II. No catalogue or lead match by either number with these groups. PDF 32 counted once."
+     },
+     {
+      "query": "\"36981\" Listowski Mińsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 36981 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"20 sierpnia 1920\" \"36981/II\" Listowski Mińsk depesza dokumenty wydanie",
+      "result": "No reading for 36981 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9337,
+   "counted": true,
+   "year": 1920,
+   "date": "26 August 1920",
+   "title": "Polish military cipher telegram 38737 to General Listowski in Minsk, 26 August 1920",
+   "correspondents": "Polish General Staff to General Listowski in Minsk",
+   "place": "Warsaw → Minsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 54, dispatch 38737",
+   "folio_note": "Polish outgoing telegram, PDF 54, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 07384 79151 13544. One sheet ending 14868 79713 24916. The note on p. 55 refers to other numbers.",
+   "cls": "C",
+   "status": "Five-digit groups 07384 79151 13544. One sheet ending 14868 79713 24916. The note on p. 55 refers to other numbers. No reading for 38737 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 38737, docket 38558/II. No catalogue or lead match by either number with these groups. PDF 54 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 54, dispatch 38737. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 54, dispatch 38737",
+   "links": [
+    {
+     "label": "WBH scan, p. 54",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=54"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    },
+    {
+     "label": "AAN, Minsk negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/rokowania_w_minsku"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=54",
+     "extent": "Polish outgoing telegram, PDF 54, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 07384 79151 13544. One sheet ending 14868 79713 24916. The note on p. 55 refers to other numbers.",
+     "cipher": "Five-digit groups 07384 79151 13544. One sheet ending 14868 79713 24916. The note on p. 55 refers to other numbers."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 54, dispatch 38737.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 54, dispatch 38737.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 54, dispatch 38737.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38737 or 38558/II to General Listowski in Minsk. No 38737 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there.",
+     "literature": "No reading for 38737 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 07384 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 38737, docket 38558/II. No catalogue or lead match by either number with these groups. PDF 54 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 54, dispatch 38737",
+      "result": "Five-digit groups 07384 79151 13544. One sheet ending 14868 79713 24916. The note on p. 55 refers to other numbers."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38737, 38558, 07384 79151 13544",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 54, dispatch 38737. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38737, 38558, 07384 79151 13544",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 54, dispatch 38737. No Lasry key match identified for I.301.8.640, part 6, PDF 54, dispatch 38737."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 54, dispatch 38737",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38737 or 38558/II to General Listowski in Minsk. No 38737 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there."
+     },
+     {
+      "query": "\"I.301.8.640\" \"38737\" \"07384 79151\" deciphered odczytany",
+      "result": "No reading for 38737 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38737, 38558, 07384 79151 13544",
+      "result": "Header 38737, docket 38558/II. No catalogue or lead match by either number with these groups. PDF 54 counted once."
+     },
+     {
+      "query": "\"38737\" Listowski Mińsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 38737 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"26 sierpnia 1920\" \"38558/II\" Listowski Mińsk depesza dokumenty wydanie",
+      "result": "No reading for 38737 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9338,
+   "counted": true,
+   "year": 1920,
+   "date": "23 August 1920",
+   "title": "Polish military cipher telegram 38307 to General Listowski in Minsk, 23 August 1920",
+   "correspondents": "Polish General Staff to General Listowski in Minsk",
+   "place": "Warsaw → Minsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 62, dispatch 38307",
+   "folio_note": "Polish outgoing telegram, PDF 62, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 99157 81010 31357. One sheet ending 80170 15281 32634. The preceding handwritten dispatch names 37906.",
+   "cls": "C",
+   "status": "Five-digit groups 99157 81010 31357. One sheet ending 80170 15281 32634. The preceding handwritten dispatch names 37906. No reading for 38307 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 38307, docket 37472/II. No catalogue or lead match by either number with these groups. PDF 62 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 62, dispatch 38307. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 62, dispatch 38307",
+   "links": [
+    {
+     "label": "WBH scan, p. 62",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=62"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    },
+    {
+     "label": "AAN, Minsk negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/rokowania_w_minsku"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=62",
+     "extent": "Polish outgoing telegram, PDF 62, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 99157 81010 31357. One sheet ending 80170 15281 32634. The preceding handwritten dispatch names 37906.",
+     "cipher": "Five-digit groups 99157 81010 31357. One sheet ending 80170 15281 32634. The preceding handwritten dispatch names 37906."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 62, dispatch 38307.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 62, dispatch 38307.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 62, dispatch 38307.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38307 or 37472/II to General Listowski in Minsk. No 38307 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there.",
+     "literature": "No reading for 38307 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 99157 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 38307, docket 37472/II. No catalogue or lead match by either number with these groups. PDF 62 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 62, dispatch 38307",
+      "result": "Five-digit groups 99157 81010 31357. One sheet ending 80170 15281 32634. The preceding handwritten dispatch names 37906."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38307, 37472, 99157 81010 31357",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 62, dispatch 38307. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38307, 37472, 99157 81010 31357",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 62, dispatch 38307. No Lasry key match identified for I.301.8.640, part 6, PDF 62, dispatch 38307."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 62, dispatch 38307",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38307 or 37472/II to General Listowski in Minsk. No 38307 in the searchable Borzęcki volume. The AAN Minsk exhibition identifies Antoni Listowski as a delegate. No corresponding plaintext found there."
+     },
+     {
+      "query": "\"I.301.8.640\" \"38307\" \"99157 81010\" deciphered odczytany",
+      "result": "No reading for 38307 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Listowski Mińsk, General Listowski in Minsk, 38307, 37472, 99157 81010 31357",
+      "result": "Header 38307, docket 37472/II. No catalogue or lead match by either number with these groups. PDF 62 counted once."
+     },
+     {
+      "query": "\"38307\" Listowski Mińsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 38307 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"23 sierpnia 1920\" \"37472/II\" Listowski Mińsk depesza dokumenty wydanie",
+      "result": "No reading for 38307 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
