@@ -173,8 +173,8 @@
     },
     "class": "not read",
     "key": "partial",
-    "method": "read after matching with key from external sources",
-    "method_basis": "Matched and extended the 1660 Danish Hague sibling key (buchwaldt1660/KEY.json, Letter A frames 5r-9r in LETTER-A.md / LETTER-A-CODES.tsv, and external unit 261383 glosses) to 154 entries across Frames 21r-22l (883/983 tokens assigned/null), yielding phrase-level decoding (key replay 303 of 500 words = 60.6%) rather than continuous sentences. Shuffled-refit scored higher than the key (z=-2.6, p=1.0); evidence rests on parallel clear-to-cipher witnesses.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Most nomenclator codes were rebuilt here by aligning Letter A's cipher (frames 5r-9r) with its clear copy in the same unit (LETTER-A.md / LETTER-A-CODES.tsv), 72 stratum-2 codes, 67 verified directly in LETTER-A.md and 5 resting on external unit 261383 / 261380 gloss pages (snippets recorded, scans not in the repository). Some codes were taken from the sibling key buchwaldt1660/KEY.json and from examples in issue #1193 (credited to dudout). The key was extended to 154 entries across frames 21r-22l (883 of 983 tokens assigned or null), giving phrase-level decoding (key replay 303 of 500 words = 60.6%) rather than continuous sentences. The pre-registered holdout failed and the shuffled-refit control scores higher than the key (z=-2.6, p=1.0); evidence rests on the parallel clear-to-cipher witnesses.",
     "key_evidence": "Direct parallel clear-to-cipher witnesses: Letter A in unit 261375 (frames 5r-9r, transcribed in LETTER-A.md and tabulated in LETTER-A-CODES.tsv), sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json, and external Rigsarkivet unit 261383 interlinear glosses (verbatim snippets recorded in LETTER-A-CODES.tsv; scans not in repository). Pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED) and shuffled-refit scored higher than the key (z=-2.6, p=1.0).",
     "contribution": [
       "transcription",
