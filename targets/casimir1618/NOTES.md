@@ -1,6 +1,6 @@
 # Ernst Casimir's cipher keys, KHA A23-311 (1590s-1627)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
+Status: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words, three to check on the scan). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
 
 ## Source
 
@@ -105,16 +105,38 @@ originals found. The recipient is unnamed, so his own archive cannot be searched
 Blocker for scan 027: needs-physical-access (KHA A22-278 and the geheimschrift files; KHA research request via
 koninklijkeverzamelingen.nl "Onderzoek aanvragen").
 
+## Key recovered (13 Dec 2026, contributed, issue #2213)
+
+William L. L. Williams V, with Google Gemini, recovered the key from the ciphertext alone; replayed here on
+`cipher_027_v2.txt` unchanged with Claude (`replay.py`, `key.json`, `decryption.txt`; reading and translation in
+`reading.md`).
+
+- System: one-for-one substitution, 20 letter signs (S01 d, S02 e, S03 n, S05 l, S06 z, S07 t, S09 i/j, S10 u/v,
+  S12 b, S13 h, S14 p, S15 k, S16 o, S18 c, S19 g, S20 w, S21 a, S22 r, S23 s, S29 m); 7 nulls (S04, S08, S11, S17,
+  S25, S26, S27; 37 tokens, 14.3%), mostly at word ends but not a strict word divider; the two word signs of sheet
+  028 (S28 staten, S32 soldaat). The earlier anneals failed because they gave the nulls letter values.
+- All 259 signs valued. 47 cipher words, 44 read as they decode (0.936, read in part); three need a transcription
+  change, listed below. Every run joins the clear text on both sides (e.g. "[ock der heeren] Staten kriegsvolck
+  voor maio nit [verdick is]").
+- Contents: hold out until the end of June; wet weather keeps the field unusable; the States' troops not ready
+  before May; the reinforcement asked for is put off. Run-up to the siege of Groningen, 1594.
+- S06, S14, S25 and S29 occur once each; their values are fixed by context only.
+- Not checked against the scan by a person. Prior solution: none found (this file's escalation list, DECODE,
+  HistoCrypt proceedings).
+
 ## Transcription doubts
 - S01 / S21 (run 2, side by side) - read: two signs; checked: image (`crops/rc_*`), transcription; S01 has a straight stem, S21 a stem bent into a flag. Kept apart.
 - S18 / S23 - read: two signs; checked: image; one open bowl with a hook against two open bowls. Kept apart.
 - S10 / S11 - read: two signs; checked: image; looped curl against a closed small 8. Kept apart.
 - S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - checked: image; merged in `cipher_027_v2.txt` (`recheck_027.md`).
 - S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
-- No decode exists to check any of these against, so each stays a transcription judgement.
+- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S21; checked: decode; *weders* wants S01 (the known S01/S21 pair). Open: check on the image.
+- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: three S16; checked: decode; *voor* wants two, likely a crop duplicate. Open: check on the image.
+- Run 6 position 24 (S12 in `abur`) - read: S12 (recheck, was S02); checked: decode; *aver* read from the sense. Open: check on the image.
 
 ## Remaining gaps
-- scan 027, all cipher runs (259 signs) - blocker: no-key-material; no key in A23-311 fits (sheets 003, 016, 028, 029 and the 1590s alphabets 012, 017, 030, 031, 040 tried) and ciphertext-only solves in Dutch, French and German do not read; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52, the list explaining the cipher Willem Lodewijk and the Gedeputeerde Staten of Friesland used, c. 1593 (catalogue 2713, vetted 14 Nov 2026: not digitised, scan count 0).
+- run 2 `weaers`, run 3 `uooor`, run 6 `abur` (3 of 47 cipher words) - blocker: needs-image-check; each reads only with a transcription change (see Transcription doubts).
+- the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation
 - [x] siblings: every sheet of A23-311 inventoried (`inventory.md`); the 028 key shares the word signs; KHA A22 searched through the catalogue API (`kha_a22_hits.json`): the only scanned 1594 item, A22-19-79, is another letter.

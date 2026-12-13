@@ -17,7 +17,7 @@
         "location": [
           "none"
         ],
-        "source": "No decipherment on the scan."
+        "source": "No decipherment on the scan; reading from the key recovered in issue #2213 (reading.md)."
       },
       "length": {
         "tokens": 259,
@@ -36,28 +36,31 @@
   ],
   "system": {
     "types": [
-      "unknown"
+      "monoalphabetic",
+      "nomenclator"
     ],
-    "summary": "Greek-like and invented signs in runs inside clear Dutch; word signs shared with the 028 key (staten, soldaat).",
+    "summary": "Monoalphabetic substitution: 20 letter signs, 7 nulls (mostly at word ends) and two word signs shared with the 028 key (S28 staten, S32 soldaat); Greek-like and invented signs in runs inside clear Dutch.",
     "symbol_kind": "symbols",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 29,
     "diacritics": {
       "used": "unknown"
     },
     "homophones": {
-      "used": "unknown"
+      "used": false
     },
     "nomenclator": {
       "present": true,
-      "entries": "unknown",
+      "entries": 2,
       "kinds": [
         "common words"
       ],
-      "unread_groups": "unknown"
+      "unread_groups": 0
     },
-    "nulls": "unknown",
+    "nulls": {
+      "present": true
+    },
     "key_order": "unknown",
-    "word_division": "unknown",
+    "word_division": "partial",
     "doubled_letters": "unknown",
     "sibling_key": "unknown",
     "notes": "The folder holds about 26 keys (inventory.md)."
@@ -72,18 +75,19 @@
     "inputs": [
       "images"
     ],
-    "attack": "unknown",
+    "attack": "ciphertext-only",
     "human_role": "Asked to take KHA lead K2 from the sweep.",
     "tools": [
       "Koninklijke Verzamelingen image API",
       "python"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Google Gemini (contributor)"
     ],
-    "sessions": 2,
+    "sessions": 3,
     "first_date": "2026-10-24",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -195,16 +199,32 @@
       "kind": "literature search",
       "what": "Write-up check: catalogue 2713 (Tresoar 323 inv. 5592.52, Willem Lodewijk's cipher list of c. 1593, not digitised) recorded as a possible source of the key.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "William L. L. Williams V with Google Gemini (issue #2213): seven high-frequency signs (S04 S08 S11 S17 S25 S26 S27, 37 tokens, 14.3%) taken as nulls; the remaining 20 letter signs fitted as a one-for-one substitution against period Dutch; all nine runs read and join the clear text on both sides. Earlier anneals had treated the nulls as letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "replay.py applies key.json to cipher_027_v2.txt unchanged: 259 of 259 signs valued, decryption.txt; 44 of 47 cipher words read as they decode, three need a transcription change to be checked on the scan.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "No key in the folder fits and ciphertext-only solves against Dutch, French and German do not read; 259 signs with suspected word signs.",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Key recovered from the ciphertext alone (issue #2213): nulls identified, then a one-for-one substitution fitted; the reading joins the clear text of the letter at every run.",
     "contribution": [
-      "transcription"
+      "none"
     ],
-    "class": "not read",
-    "fraction_read": 0,
+    "class": "read in part",
+    "fraction_read": 0.936,
     "grades": {
       "H": "unknown",
       "C": "unknown",
@@ -212,14 +232,55 @@
       "I": "unknown"
     },
     "verification": [
-      "unknown"
+      "key confirms"
     ],
-    "notes": "Attempted, open: the letter of 5 April 1594 (scan 027) is transcribed by sign labels (259 signs, 29 distinct); no key in KHA A23-311 fits and ciphertext-only solves do not read. The folder's other keys are inventoried and the numeric ones transcribed.",
+    "notes": "Key contributed by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026) and replayed on the project's transcription unchanged. Not yet checked against the scan.",
     "gaps": [
       {
-        "item": "scan 027 cipher runs",
+        "item": "three words (run 2 weaers, run 3 uooor, run 6 abur)",
+        "blocker": "workable",
+        "detail": "Each reads only with a transcription change (S21->S01; one S16 fewer; the S12 at run 6 position 24, itself a recheck correction); to be checked on the full-size scan."
+      },
+      {
+        "item": "recipient and context",
         "blocker": "no-key-material",
-        "detail": "No key in A23-311 fits; the key or a clear copy may be in KHA A22-278 or A22-51/191/195 (not scanned) or Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised)."
+        "detail": "The recipient is unnamed; the clear copy or key may be in KHA A22-278 or Tresoar 323 inv. 5592.52 (not digitised)."
+      }
+    ],
+    "key": "recovered",
+    "first_break": true,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: 47 cipher words, 44 read as they decode; weaers, uooor and abur counted as holes until checked on the scan.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "issue #2213: key and reading, with Google Gemini; replay checked with Claude",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2213"
+      }
+    ],
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "A23-311 scan 027",
+        "label": "Willem Lodewijk to an officer, Leeuwarden, 5 April 1594",
+        "transcription": [
+          "cipher_027_v2.txt"
+        ],
+        "decryption": [
+          "decryption.txt"
+        ],
+        "reading": "reading.md",
+        "translation": "reading.md",
+        "language": "nl",
+        "summary": "The recipient must hold out until the end of June: the wet weather keeps the field unusable and the States' troops will not be ready before May; the reinforcement of soldiers he asks for is put off until he answers better. Run-up to the siege of Groningen, 1594.",
+        "read_share": 0.936,
+        "cipher_words": 47,
+        "holes": 3,
+        "state": "read in part"
       }
     ]
   }
