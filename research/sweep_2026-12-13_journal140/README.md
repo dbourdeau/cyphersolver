@@ -1,0 +1,13 @@
+# Le Journal, 5 Paris issues
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 140](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_140.parquet). All 5 notices remain open. Spellings and notice boundaries require checking against the page. Exclude the account balance following tjbs. The Maud text has different groups from the two earlier November and December messages. The isolated digits in this export may be letter recognition errors. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9845 | [1902-07-23](https://gallica.bnf.fr/ark:/12148/bpt6k7626021f) | A.A.A. | 1171 | 313803:313946 | d7b260442918e11bb5ccfdd574bd97a15736a1258b3ca463fbf96cd4e069d37b | French statements and short letter groups alternate across three lines. Keep the closing line with the message before WRAITH. |
+| 9846 | [1901-10-21](https://gallica.bnf.fr/ark:/12148/bpt6k76242270) | Ban | 3387 | 219453:219628 | 5a946b32fcb9f860e117c2fe66232b7e1728371ac1376327f370770f82f74738 | Two lines repeat A2 and use 2 and 3 inside letter groups. The OCR includes damaged punctuation near the end. |
+| 9847 | [1900-06-29](https://gallica.bnf.fr/ark:/12148/bpt6k76253608) | 25 C. | 4002 | 223705:224004 | 138d9f1b341f9ec59030bc2eeca7e218aee8cd8ef04be1470b4a928972ff2462 | Five lines mix letter groups with French abbreviations. The pair sjpx and sfji recurs in this series but the passage continues through tjbs before the balance. |
+| 9848 | [1900-11-08](https://gallica.bnf.fr/ark:/12148/bpt6k7623319g) | 8. M. E. | 5518 | 196626:196795 | 99e46f269fcbf151466d4bd52b36090774c447bbccd12b2ccf5845bd1d2c84d8 | Three lines include an appointment at 3 h. and a closing Am. The opening and the groups around the time differ from the 2 November text. |
+| 9849 | [1899-12-30](https://gallica.bnf.fr/ark:/12148/bpt6k76227258) | U à Maud | 7081 | 135106:135216 | 866c69fc92448af4f8341b24fbddc97a318d2158d9ec50013148bea5b312025a | A sequence of mostly isolated letters contains two adjacent ones in the OCR. Compare the longer runs under Maud on 13 December. Preserve the uncertain opening U. |
