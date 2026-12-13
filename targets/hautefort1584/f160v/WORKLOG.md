@@ -12,3 +12,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Withheld seven curl sites from same-page image matching and checked the son Altese parallel in 207v. Changed D to S at 3.7, 5.2, 5.15 and 8.22. Regenerated literal output and accepted six words across both languages. Kept the fork conjectural.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared line 14 against lines 8 and 11 and measured the four tails with revol.py. Read frequente and Revol, leaving the title and identity open.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 36 q and 9 descenders on lines 1–15. The curved foot at 2.16 gives 9 and the unchanged key gives ouï dire.

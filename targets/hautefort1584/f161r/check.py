@@ -61,6 +61,12 @@ def main():
     key = json.loads((BASE / "key_hand1_v3.json").read_text())
     assert signs(rows, 7)[18:24] == ["DEL", "20", "9", "&", "O", "Q"]
     assert key["20"] == "nous"
+    # The n in qu’en is also the start of the repeated nce sequence.
+    opening = signs(rows, 10)[:5]
+    assert opening[1:3] == signs(read("f158v"), 10)[2:4] == ["B", "L"]
+    assert opening[2:] == signs(rows, 9)[12:15] == ["L", "z", "8"]
+    assert "".join(key[s] for s in signs(rows, 9)[-2:] + opening) == "pasquence"
+    assert rows[10]["reading"].startswith("qu’en ce cas ")
     first = signs(rows, 11)[10:18]
     assert "".join(key[s] for s in first) == "hairrien"
     other = json.loads((BASE / "key_hand2.json").read_text())

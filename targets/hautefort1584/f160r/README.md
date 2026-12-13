@@ -26,7 +26,7 @@ On line 8, `W P L + S Q H 5 r O v W 4 14 S2` followed by `D 5 L q 3 8 k H Q O` g
 
 - **Lines 1–5.** The initial `40` remains unresolved. Read [the star as *roi*](../star.md). Plain and round-headed variants of the s/m sign can be hard to distinguish, particularly in *Espiart, esclaircisiés, vous* and *ainsi*. The looped t-form in *doubtois* recurs in *estre* on line 7 and fits Tomokiyo's t column. The mark before line 4’s initial **e** resembles a small caret where the sense calls for *de*. Read [*le roi de N. donoit*](../navarre.md) for the literal *leroidendonoit*. The expansion of N as Navarre remains conjectural.
 - **Lines 6–11.** The [two crossed J signs and the short x](../tall_j.md) suggest *aparance* for *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Read [the pointed loop as m](../pointed_m.md), as in *mesmement* and *Marseile* on f. 161r. The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Line 10 has *quele autre cause*, probably modern *quelle autre cause*. The [hooked foot and lower curve](../occasion.md) support *occasion* on line 11, as on 161r and 209r.
-- **Lines 12–16.** Read [*sobsoner* and *ne soit*](#what-does-hautefort-suspect). Line 14 has `sebaouir` after *Servain*. The comparison below supports *se fait ouïr*. The following *conversation* can mean habitual association. Line 16 gives `i coebape`; *qui combatte* makes sense in the clause about what weighs against suspicion. The [forked sign](../f158-enclosure.md#the-word-across-lines-24-and-25) supports tt. The e where m is expected remains a difficulty.
+- **Lines 12–16.** Read [*sobsoner* and *ne soit*](#what-does-hautefort-suspect). Line 14 has `sebaouir` after *Servain*. The comparison below supports *se fait ouïr*. The following *conversation* can mean habitual association. On line 16 [the unbarred sign](#the-third-sign-in-combatte) gives `i combape`. The reading *qui combatte* makes sense in the clause about what weighs against suspicion. The [forked sign](../f158-enclosure.md#the-word-across-lines-24-and-25) supports tt.
 - **Lines 17–18.** The two shapes after *cognoisance que* form the number `20`, matching *nous* on f. 161v. The frozen key and the existing verso reading give the join *de la groseur de l’entendement | du personnaige*. [Comparison on f. 161v](../f161v/README.md)
 
 ## What does Hautefort suspect?
@@ -106,3 +106,26 @@ python targets/hautefort1584/f160r/servain.py
 ```
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. Transcription and reading by minimumnz with OpenAI Codex, 11 December 2026.
+
+
+## The third sign in combatte
+
+On [line 16](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item) I previously transcribed sign 7 as 8 for e. The [large detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5462,5196,116,116/116,/0/default.jpg) shows an uninterrupted curve. The short mark on the right stops outside it. Compare the diagonal through the head of the 8 four places later and again at 16.19. On inspecting every D and 8 on the page, I see a diagonal in all 42 other examples of 8. The unbarred curve recurs in *advertisement* (4.12), *mesme* (8.3), *Montpelier* (9.1, partly under a stamp) and *entendement* (18.23). Read D for m at 16.7.
+
+The three small strokes [above the sign](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5000,5090,950,300/max/0/default.jpg) resemble the annotation above m in *Moyrenc* on 158v.8.21. Compare the two marks above each e in *ceste* farther along line 16. The annotation prompted this reinspection. I knew the proposed word. The shape of the sign itself is the stronger evidence.
+
+With the same key, `z P D 1 4 Z 8` gives `combape`. Reading the [forked Z](../f158-enclosure.md#the-word-across-lines-24-and-25) as tt gives *combatte*. This is the only project lexicon match for *comba* plus one or two letters plus *e*. The value of Z remains conjectural. Keep the brackets in both languages.
+
+Run from the target with Python 3.10+, Pillow and curl. No images are checked in.
+
+~~~sh
+d=$(mktemp -d)
+for n in 164 165 166 167; do
+  curl -fsSL "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f$n/full/pct:50/0/default.jpg" -o "$d/$n.jpg"
+done
+python f160r/combatte.py "$d"
+python f158r/tails.py
+python f160r/servain.py
+~~~
+
+Inspect heads.png in line order. The sheet omits the proposed labels. The counts above are visual. A search for four arms around an apparent crossing also found false crossings on unbarred curves. In combatte.png the right crop enlarges the annotation. The script prints the areas of eight-connected marks of at least six pixels at grey cutoffs 50, 80 and 110 in manually selected 31 × 19 windows. The target and *Moyrenc* give three marks throughout. All five e and two n controls give two. The middle stroke in *Maugiron* is faint and only two components survive. The last two strokes over *mande* merge at 80 and 110. These marks cannot identify m on count alone.

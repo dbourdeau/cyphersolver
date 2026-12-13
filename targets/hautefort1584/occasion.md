@@ -28,7 +28,7 @@ to the right. I now read S in *Voire i auroit occasion de…*. Both
 first-hand rows also had f, giving n with the frozen key. The revised
 replay marks the hooked form separately.
 
-The [comparison](f160r/loops.py) includes all 33 S and D labels on
+The [comparison](f160r/loops.py) includes all 34 S and D labels on
 the page. It measures the left edge of the bottom 32% of the ink
 minus that of the top 32%. Negative means the foot extends left of
 the head. Distances below are in pixels on the half-size scan.
@@ -39,10 +39,11 @@ the head. Distances below are in pixels on the half-size scan.
 | 8.3 | mesme | 3 to 24 | 3 to 24 |
 | 9.1 | Montpelier | 0 to 15 | 0 to 14.5 |
 | 11.22 | occasion | −4 to −3 | −3.5 to −3 |
+| 16.7 | [combatte](f160r/README.md#the-third-sign-in-combatte) | 18 to 26 | 18 to 26.5 |
 | 18.23 | entendement | 9 to 16 | 7.5 to 16 |
 
 Seven of the 28 other S signs give negative offsets at all six
-thresholds. None of the four D signs do. A library stamp overlaps
+thresholds. None of the five D signs do. A library stamp overlaps
 9.1. Faint strokes can break up, especially at lower thresholds.
 The script takes the connected component with most ink in the central
 square after smoothing. The thresholds and measurements were chosen

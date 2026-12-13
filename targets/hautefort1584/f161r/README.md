@@ -18,8 +18,8 @@ measurement and [review](earlier-review.json) stand separately.
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 95 unbracketed words in 100 minimum
-cipher positions. The other 5 comprise 4 conjectures and one gap of
+The [French](reading_fr.txt) has 96 unbracketed words in 100 minimum
+cipher positions. The other 4 comprise 3 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -35,7 +35,7 @@ The writer attributes the argument to Lesdiguières.
 
 The next clause starts literally *or si tant est*. A similar hook
 before l can give *qu’il*. Read [*occasion*](../occasion.md) across lines 12–13 and *senble*
-as *semble*. Line 10 supplies an e in *qu’en*. The steep hook in
+as *semble*. See [the division of *qu’en ce*](#the-start-of-line-10). The steep hook in
 *Huguenotz* may represent final z as in *veuz* on line 3. The last s
 on line 14 starts the word counted in [the continuation](../f161r-end/).
 At the opening *duquel* refers back to Marquet, and the [crescent comparison](../crescents.md) supports f
@@ -316,3 +316,24 @@ with Pillow and curl. The script checks both hands and writes
 four examples from the same hand and five from the second hand.
 The last tile shows the only remaining separate first-hand o at 161v.9.4.
 It follows a barred loop rather than a 2. Keep *[?leur]* there.
+
+## The start of line 10
+
+The [earlier reading](../f161/reading_en.md) already gives *qu’en ce cas*.
+I had bracketed *qu’en* in the new edition. Both November passes
+agree on the first five signs of [line 10](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/4920,2380,1280,420/max/0/default.jpg).
+Together with the last two of line 9 they give `3 4 | S B L z 8`,
+or *pas qu’en ce* under the unchanged key. The e is part of B = que.
+Compare B L at [158v.10.3–4](../f158v/lines.tsv) in *que nous*
+and L z 8 at 161r.9.13–15 in *inteligence*. The two comparisons
+overlap at L. The first disagreement between the passes on line 10
+is the next sign, the initial of *cas*. Run `python f161r/check.py`
+to verify the two matches and the word division.
+
+At the end of [line 7](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/7350,1750,940,450/max/0/default.jpg)
+the page edge obscures the sign after B W. The [second pass](../f161/read2.txt)
+calls it U, a label for a clipped sign in [the reconciliation](../f161/read_final.txt).
+The key file gives U the value o. Compare B W 5 L in *que l’on*
+at [15.11–14](../f161r-end/lines.tsv). This supports the phrase,
+but the obscured sign cannot be securely identified as 5. Keep *l’on*
+bracketed here.

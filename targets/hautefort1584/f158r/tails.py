@@ -60,12 +60,9 @@ def main():
         signs["f158v", 1][-1:] + signs["f158v", 2][:5],
     ]
     answers = []
-    for frame, expected in zip(frames, ["n?_e", "coeba_e", "a_endent", "_oulse"]):
+    for frame, expected in zip(frames, ["n?_e", "comba_e", "a_endent", "_oulse"]):
         mask = "".join("_" if t in ("Z", "y") else key.get(t, "?") for t in frame)
         assert mask == expected, mask
-        if mask == "coeba_e":
-            print(mask, [w for w in lex if re.fullmatch("coeba[a-z]{1,2}e", w)])
-            mask = "co?ba_e"  # retain the independent difficulty at position 7
         rx = re.compile(mask.replace("?", ".").replace("_", "([a-z]{1,2})"))
         hits = {w: m[1] for w in lex if (m := rx.fullmatch(w))}
         answers.append(set(hits.values()))

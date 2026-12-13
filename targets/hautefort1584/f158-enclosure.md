@@ -115,12 +115,11 @@ I tested a common value for the three long forked signs in the project French le
 | Site | Pattern | Matches |
 | --- | --- | --- |
 | 158r.24–25 | n?_e | 70, reduced to *nette* if the fork gives tt |
-| [160r.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5100,5040,1220,420/max/0/default.jpg) | coeba_e | none |
-| same, allowing an error at sign 7 | co?ba_e | *combatte* |
+| [160r.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/5100,5040,1220,420/max/0/default.jpg) | comba_e | *combatte* |
 | [160v.12–13](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/3430,3100,900,530/max/0/default.jpg) | a_endent | *attendent* |
 | [158v.1–2, oval head](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/3650,660,795,515/max/0/default.jpg) | _oulse | *poulse* |
 
-Both comparisons suggest tt and so predict e under the overwrite. They depend on the chosen word breaks. *Combatte* requires m for e, and the test of *attendent* excludes the preceding sign, now [read as s](f160v/README.md#which-end-curls-inward). This is a check of readings already considered. The lexicon misses historical spellings and cannot establish doubling by itself. These three sites and the [fourth example in Lafitte](middle-leaves.md) receive [tt?] in proposed replay. The transcription retains the unknown sign.
+Both comparisons suggest tt and so predict e under the overwrite. They depend on the chosen word breaks. [The unbarred sign on 160r](f160r/README.md#the-third-sign-in-combatte) gives m. The test of *attendent* excludes the preceding sign, now [read as s](f160v/README.md#which-end-curls-inward). This is a check of readings already considered. The lexicon misses historical spellings and cannot establish doubling by itself. These three sites and the [fourth example in Lafitte](middle-leaves.md) receive [tt?] in proposed replay. The transcription retains the unknown sign.
 
 Run from the repository root with curl and Pillow available.
 

@@ -184,8 +184,7 @@ both passes with the image, including the writing above the signs.
 This is a retrospective reading.
 
 * Lines 1–4. Restore 3 after *du* to give *personaige*. The sign after
-  *fascho-* appears struck through. The key gives *oui tire*.
-  I propose *ouï dire*. The preceding recto ends *de l’entendement*.
+  *fascho-* appears struck through. Read [*ouï dire*](#the-curved-foot-in-dire). The preceding recto ends *de l’entendement*.
 * Lines 5–6. [After Savoye](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2360,1840,1900,510/max/0/default.jpg)
   the output *cresentement* could represent *présentement*, requiring
   p for c. The first sign also starts *cour* on line 8,
@@ -235,11 +234,11 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **84 of 92**
+reading. Words can cross lines. **85 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 8 include the gap of unknown extent.
+and u/v or i/j. The other 7 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
-masked text. The automatic French reading check accepts one of six sentences. The new reading awaits review.
+masked text. The automatic French reading check accepts four of six sentences. The new reading awaits review.
 
 ## A second occurrence of the group after *retour*
 
@@ -301,3 +300,29 @@ curl -fsSL "$base/btv1b90639282/f167/2380,2810,1850,320/max/0/default.jpg" -o "$
 curl -fsSL "$base/btv1b9063927n/f215/6030,1990,1530,400/max/0/default.jpg" -o "$d/h207box.jpg"
 python targets/hautefort1584/f160v/boxes.py "$d"
 ~~~
+
+
+## The curved foot in dire
+
+Both November passes read q at 2.16. Compare the [two tails on line 2](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2110,1280,790,310/max/0/default.jpg). The last sign of *souvent* descends almost straight. Four signs later the foot curves to the left, as it does at the start of *du personaige* on line 1. Compare the adjacent q and 9 in *poinct de* (4.22–23). Read 9 here too. The unchanged key gives *ouidire* from `P X ^ 9 H O 8`. Compare `9 & O Q` after *nous* on [161r.7](../f161r/README.md#who-was-told).
+
+I compared every q and 9 in these fifteen lines after seeing the proposed reading. Run from the target with OpenCV, NumPy and Pillow. The script writes dire.png with the sites in order and prints measurements in pixels.
+
+~~~sh
+d=$(mktemp -d)
+curl -fsSL https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/full/pct:50/0/default.jpg -o "$d/167.jpg"
+python f160v/dire.py "$d"
+python f160v/check.py
+~~~
+
+Take the connected ink with the most pixels near the marked stem. Subtract the median x of its last five rows from the median x in rows 37–46 of the crop, counting from zero. Positive numbers mean the foot is farther left. The tail at 11.16 touches a sign below and initially gave 10–11 pixels. I capped all measurements at row 73 to limit that interference. A disconnected or short stroke can leave no measurement.
+
+| Ink below | 22 other q | 13 earlier 9 | 2.16 |
+| --- | ---: | ---: | ---: |
+| 170 | −1 to 4 | 7 to 27.5 | 9 to 10 |
+| 190 | −1 to 4 | 4.5 to 27 | 8 to 9 |
+| 200 | −1 to 4 | 7 to 27 | 9 to 10 |
+| 205 | −1 to 4 | 7 to 27.5 | 9 to 10 |
+| 210 | −2 to 4 | 7 to 26 | 9 to 10 |
+
+Ranges include nine positions per crop, shifting each axis by −2, 0 or 2 pixels. At 170 there are 3 missing q and 39 missing 9 measurements, at 190 six missing 9 measurements. The lighter cutoffs recover all 36 sites in every position. The placements and thresholds were chosen while inspecting this page. This is a check of the transcription, separate from the earlier blind test.

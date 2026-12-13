@@ -46,14 +46,14 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
             signs[9:11] = ['14']
         # Forked head and broad returning tail, unlike the round-headed p on 158v.
         tails = {('f158r', '25'): (1, 'y'), ('f160r', '16'): (10, 'Z'),
-                 ('f160v', '12'): (24, 'Z'), ('f161r-end', '22'): (23, 'Y')}
+                 ('f160v', '12'): (24, 'Z'), ('f161r-end', '22'): (24, 'Y')}
         tail = tails.get((args.folio, row['line'])) if args.proposed else None
         if tail:
             assert signs[tail[0]-1] == tail[1]
         for index, sign in enumerate(signs, 1):
-            # Two open right arms. The returned X on 158r.18 stays u.
+            # Three open right arms. The returned X on 158r.18 stays u.
             if args.proposed and (args.folio, row['line'], index) in {
-                    ('f158r', '02', 8), ('f161r', '04', 3)}:
+                    ('f158r', '02', 8), ('f161r', '04', 3), ('f161r-end', '15', 2)}:
                 assert sign == 'X'
                 output.append('[p?]')
                 continue

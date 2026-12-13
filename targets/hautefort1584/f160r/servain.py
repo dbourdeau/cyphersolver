@@ -65,7 +65,7 @@ proposal = subprocess.check_output([sys.executable, BASE / "f161v/replay.py",
                                     "--folio", "f160r", "--proposed"], text=True)
 assert "queleroidendonoit" in proposal and "au[roi]parle[sieur]deplesis" in proposal
 assert "seruainse[fait]ouir[qui?]lauoitgrand" in proposal
-assert "[qui?]coeba[tt?]e" in proposal  # 1 and 4 still give ba here
+assert "[qui?]comba[tt?]e" in proposal  # 1 and 4 still give ba here
 with (HERE / "lines.tsv").open(encoding="utf8") as src:
     words = " ".join(row["reading"] for row in csv.DictReader(src, delimiter="\t")).split()
 assert words == (HERE / "reading_fr.txt").read_text().split()

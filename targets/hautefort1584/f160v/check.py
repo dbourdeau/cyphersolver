@@ -24,6 +24,8 @@ def main():
     holes = sum(w.startswith("[") for w in tokens)
     print(len(tokens) - holes, "of", len(tokens), "words,", holes, "holes")
     key = json.loads((BASE / "key_hand1_v3.json").read_text())
+    phrase = rows[1]["signs"].split()[12:19]
+    assert "".join(key[s] for s in phrase) == "ouidire"
     total = flagged = unchanged = 0
     for n, (earlier, row) in enumerate(zip(old, rows, strict=True), 1):
         assert int(row["line"]) == n

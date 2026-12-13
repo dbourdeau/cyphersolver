@@ -17,3 +17,4 @@
 
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the returning foot in occasion with 209r.8. See ../occasion.md. Retained the conjecture on 160r and accepted the reading on 161r.
 - 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared 7.20 with all nine earlier 20 groups. Read nous after the deletion. See twenty.py. Both November passes and the key are unchanged.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Checked B L and L z 8 against 158v.10 and 161r.9. Restored the earlier reading qu’en with no insertion. Both languages now leave three conjectures and one gap. Literal stream unchanged.
