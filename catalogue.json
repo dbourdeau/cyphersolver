@@ -31857,66 +31857,6 @@
    ]
   },
   {
-   "id": 1040,
-   "counted": true,
-   "year": 1608,
-   "date": "7 Apr 1608 (as printed; context is the Earl's flight, so the year may be 1607, to confirm)",
-   "title": "Sir Arthur Chichester (Lord Deputy) to the Earl of Salisbury: short numerical cipher passage printed in the calendar, 'to be expounded by the cipher your Lordship sent unto me'",
-   "correspondents": "Sir Arthur Chichester → Robert Cecil, Earl of Salisbury",
-   "place": "Howth, near Dublin",
-   "language": "English",
-   "region": "England",
-   "period": "1598-1610",
-   "shelfmark": "TNA, State Papers Ireland, SP 63/223, no. 69; Calendar of the State Papers relating to Ireland, James I, 1606-1608 (ed. Russell & Prendergast, 1874), entry 634, p. 464",
-   "folio_note": "About 55 number groups interleaved with plain words ('the partie named ... to have had the Lord ... Chancellors mony ... his weife'); Pp. 5, holograph",
-   "cls": "B",
-   "status": "Calendar prints the numbers unread and says only that Salisbury's cipher is to be used. Salisbury-Chichester cipher letters elsewhere in the same volumes are deciphered or printed in clear.",
-   "why": "Chichester's report on the Earl of Tyrone's flight and Sir Garret Moore; the cipher names who had the Lord Chancellor's money.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored from the printed calendar/edition text during the Oct 2026 Internet Archive pass-2b sweep (research/ia_pass2_b/); not viewed against the original",
-   "verify": "Read calendar p. 464; view SP 63/223 f. 69; look for the Salisbury-Chichester cipher among the other numerical passages of 1607-08.",
-   "links": [
-    {
-     "label": "CSP Ireland James I 1606-08 (full text, search)",
-     "href": "https://archive.org/details/calendarofstatep02grea_0?q=To+be+expounded+by+the+cipher"
-    },
-    {
-     "label": "Plain-text OCR",
-     "href": "https://archive.org/download/calendarofstatep02grea_0/calendarofstatep02grea_0_djvu.txt"
-    }
-   ],
-   "seen": "image",
-   "source": "Internet Archive full-text sweep, pass 2b",
-   "prior_art": "open (checked 28 Oct 2026: printed calendar only; cryptiana/HistoCrypt not searched)",
-   "ark": "",
-   "scored": "vetted",
-   "access": "archive",
-   "access_note": "TNA SP original: imaged only in Gale State Papers Online (subscription), not on Discovery (checked 28 Oct 2026)",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 16",
-    "seen": {
-     "kind": "transcription",
-     "where": "Calendar of State Papers Ireland 1606-08 (Russell and Prendergast), archive.org calendarofstatep02grea_0 OCR read 29 Oct 2026: p. 464, no. 634, SP 63/223 no. 69, Howth 7 April 1608.",
-     "extent": "56 numbers in four runs (14, 16, 18, 8 numbers), values 6 to 60, interleaved with plain words.",
-     "cipher": "Calendar prints: 'In cipher. - The partie named [14 numbers] to have had the Lord [16] Chancellors mony was [18] his weife. [8]', closing 'To be expounded by the cipher your Lordship sent unto me.' The numbers are not read in print."
-    },
-    "prior_art": {
-     "decode": "Repo DECODE dumps searched via known.py on Chichester, SP 63/223: no record.",
-     "tomokiyo": "No Tomokiyo page on Salisbury-Chichester ciphers found.",
-     "lasry": "No Lasry paper on this letter known to the repo or found.",
-     "edition": "The calendar prints the figures unread; HMC Salisbury (Hatfield) was not searched for a copy.",
-     "literature": "Web searches (Chichester Salisbury cipher 1608; Howth, Moore and the Lord Chancellor) found only background on Tyrone's flight and Howth's accusation of Moore."
-    },
-    "key_check": "Salisbury's own cipher ('the cipher your Lordship sent unto me') is not held in the repo or print; the numbers stop at 60, so it is a small alphabet-type table. Not applied.",
-    "duplicates": "known.py on Chichester, SP 63/223, Salisbury: only the ia_pass2_b lead; no catalogue duplicate. The date (7 April 1608 or 1607) is unconfirmed.",
-    "verdict": "open"
-   },
-   "repository": "tna"
-  },
-  {
    "id": 1041,
    "counted": true,
    "year": 1472,
@@ -65742,7 +65682,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25 (Brev till kanslipresidenten, 1740 - )",
    "folio_note": "463 images (R0003628). Image 8 shows a heavily underlined interlinear opening; images 53, 99 and 329 carry rows of numbers (thumbnail size).",
    "cls": "A",
-   "status": "Catalogue: plain letters; cipher seen at thumbnail size only. Same hand and same four-digit code as the sibling volumes 9/20-9/23, 9/28 and 9/29; the numbers are glossed between the lines.",
+   "status": "Catalogue: plain letters; cipher seen at thumbnail size only. Same hand and same four-digit code as the sibling volumes 9/20-9/23, 9/28 and 9/29; the numbers are glossed between the lines. 13 Dec 2026 (issue #2048, shimakaze-maker): two dispatches exist both glossed and bare: 29 Jan/9 Feb 1740 (image 50 glossed, 53 bare, four-digit code) and 9 April 1740 (images 93-95 glossed, 97-99 bare, three-digit code); both pairs checked against the scans.",
    "why": "Sweden-Ottoman diplomacy in the run-up to the 1741 Russo-Swedish war; one more slice of the same code with plaintext cribs.",
    "importance": 3,
    "solvability": 4,
@@ -65783,7 +65723,7 @@
      "kind": "scan",
      "where": "Riksarkivet IIIF R0003628 (Diplomatica Turcica SE/RA/2119/2119.1/I/9/25, Brev till kanslipresidenten 1740-): every 12th image of 463 at 360 px; 97 at 2200 px with crops; 96 and 98 at 1200 px; viewed 6 Nov 2026",
      "extent": "463 images. Images 97-98 (and the letter's continuation): a Swedish letter of 1740 with long bare runs of a three-digit code, about 25 lines of groups on the two openings seen (Erzurum, Nadir Shah's envoy, Bonneval, the Neapolitan treaty envoy Sinochetti). Glossed four-digit passages on 37, 49, 61, 73, 85, 109, 193. Images 8, 53, 99, 329 named by the sweep were not opened at full size.",
-     "cipher": "Three-digit code (values about 100-880, some groups with a superscript mark) inside clear Swedish: \"Dett är 404 568 660 170 177 308 230 682 552 128 som man ...\" (97). At 2200 px no interlinear writing, no gloss and no key on the leaf. The four-digit code passages elsewhere in the volume carry decipherments between the lines."
+     "cipher": "Three-digit code (values about 100-880, some groups with a superscript mark) inside clear Swedish: \"Dett är 404 568 660 170 177 308 230 682 552 128 som man ...\" (97). At 2200 px no interlinear writing, no gloss and no key on the leaf (97-98; the gloss is on 93-95, issue #2048). The four-digit code passages elsewhere in the volume carry decipherments between the lines."
     },
     "prior_art": {
      "decode": "known.py (harvested DECODE dump, repo ledgers) on \"I/9/25\", \"R0003628\", \"Lillienberg\", \"Troilius\": only this lead and sweep D's row; no DECODE record of a Swedish three-digit or four-digit code of 1740.",
@@ -65793,7 +65733,7 @@
      "literature": "Searches in Swedish and English (1740, three-digit code, subsidies, SU historical-cipher project) found Bodensten on subsidies and the DECODE project page; nothing on this code."
     },
     "key_check": "No key known for the three-digit code of 97-98; targets/hopken1739/key.tsv: 184 groups of the four-digit code (values 1000-1749) rebuilt from the glossed passages of vol. 9/21 (85 confirmed values) does not apply to it (different group length). The four-digit glossed passages of this volume were not used.",
-    "key_in_volume": "Partial for the four-digit code only (glossed passages 37, 49, 61, 73, 85, 109, 193); none seen for the three-digit code.",
+    "key_in_volume": "Partial for the four-digit code (glossed passages 37, 49, 61, 73, 85, 109, 193; image 50 glosses the bare image 53). For the three-digit code: images 93-95 are the glossed copy of the bare images 97-99 (found by shimakaze-maker, issue #2048; the 6 Nov 2026 vetting did not see it).",
     "key_held": "targets/hopken1739/key.tsv: 184 groups of the four-digit code (values 1000-1749) rebuilt from the glossed passages of vol. 9/21 (85 confirmed values) (targets/hopken1739), for the four-digit code only; not applicable to the bare three-digit letter.",
     "duplicates": "known.py as above; targets/hopken1739 (in progress, another session) covers vol. I/9/21 only (R0003582, images 255-263; NOTES.md and every script name R0003582 and no other image series); vol. 9/25 is not part of it. No catalogue entry or lead covers vol. 9/25; siblings 1771, 2244, 1770, 2240-2248 are other volumes.",
     "verdict": "open",
@@ -65812,7 +65752,10 @@
      }
     ]
    },
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "Pairing of glossed and bare copies, checked 13 Dec 2026 against the scans (issue #2048, shimakaze-maker; targets/hopken1740, section Glossed and bare pairs in I/9/25): 29 Jan/9 Feb 1740, image 50 (glossed) = image 53 (bare), four-digit code, line for line; 9 April 1740, images 93-95 (glossed, Pera 9 April 1740) = images 97-99 (bare), three-digit code, same groups and line breaks (two digits differ at the Bonneval line, read as handwriting). The chancery's gloss is the existing decipherment; nothing has been rebuilt or read here.",
+   "open": "Rebuild the three-digit code from images 93-95, read 97-99 and the continuation with it, and test it on another bare page; use image 53 as a held-out page for the second-code key of targets/hopken1740. Outcome method for such work: read from existing decipherment unless a key is rebuilt and tested.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 2247,
@@ -238019,7 +237962,11 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read, key from an existing table (targets/figaro1889po; write-up not yet written)",
+   "known": "Read, all 32 coded signs (targets/figaro1889po): Müller's POYA table of 16 Oct 1889 (credited to dm) matched to this notice by Anxo (@jgs) with OpenAI Codex (issue #2053): R TES LET MERCI RECEVR LET SAM POST REST (Reçu tes lettres. Merci. Recevr[ai/as] lettre samedi poste restante). Four of the nine groups recur on 16 Oct.",
+   "open": "Müller's own table page was not seen here (the table is taken from the issue): the contributor was asked for the exact link, and whether Müller lists a reading for 23 Oct (reported credited to jgs). The continuation of recevr (ai or as) is editorial. The write-up page is still to be written (cipher snip, claims review).",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5885,
@@ -240413,7 +240360,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read, key recovered from ciphertext-only (targets/figaro1885ksv; write-up not yet written)",
+   "known": "Read, 49 of 50 body letters (targets/figaro1885ksv): the fourth letter set aside, the other 49 reversed in pairs and shifted back by 1, 2, 1, 2, 1 in blocks of ten; Mon coeur suit partout le cher objet de ses tendres pensées. By Anxo (@jgs) with OpenAI Codex (issue #2052); Müller's index is reported by the contributor to credit it to jgs (not seen here).",
+   "open": "Letter 4 (b) is unexplained (null, printing error or part of the schedule; needs another exemplar of the issue). No second notice is known to use the schedule, so no held-out test exists. The write-up page is still to be written (cipher snip, claims review).",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5919,
