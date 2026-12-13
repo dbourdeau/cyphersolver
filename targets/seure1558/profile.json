@@ -271,7 +271,11 @@
   {"date": "2026-10-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9367 tokens, 121 types, fr-1530-despatches order 4: reading -2.269 per letter; random keys -5.406 (z 13.0); key annealed onto shuffled ciphertext best -3.653 (mean -3.697, z 56.0); annealer on the real text -2.634. Verdict: pass.", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): Angus Robinson's KEY_AND_DECRYPTION.txt split mechanically per letter into texts/noXX_transcription.txt (sign rows) and texts/noXX_decryption.txt (his output per row); key KEY_AND_DECRYPTION.txt / KEY.svg; his continuous French readings and translations are only on his site", "result": "worked"},
   {"date": "2026-10-23", "kind": "reading", "what": "Verification 3 (v3_below_b): nos. 40, 41, 43, 44 flagged (0.0-0.125) because their decryption files are unspaced letter rows. Robinson's word-divided French and English editions of nos. 39-44 fetched from his site (readings.html, parsed by v3b_seure_extract.py) and saved as texts/noNN_reading.md / _en.md: explicit holes 0.97-1.0 (no. 39 0.776), plain 0.58-0.77; cipher passages alone 0.955-1.0. All kept read; no. 39 (unscored by the sweep) given the same files.", "result": "worked", "technique": ["statistical test"]},
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 5 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 5 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-12-12", "kind": "verification", "what": "Collated the three parallel copies (nos. 41, 43, 44) position by position (collate.py): 8,819 of 8,857 assigned positions, 9,405 in all; copy 41 748 exact, 38 different, 1,006 abstain; copy 43 753/36/2,651; copy 44 750/3/1,089. Used to propose textual supplements for the 27 damaged positions; all 27 stay open at the symbol level.", "result": "partial", "technique": ["plaintext matching"]},
+  {"date": "2026-12-12", "kind": "verification", "what": "Compared the transcription with Robinson's web edition (compare_edition.py, decryption.html, same SHA-256): six new edition labels, credited to Robinson as his identifications; no symbol values added.", "result": "worked"},
+  {"date": "2026-12-12", "kind": "control", "what": "Tested N at 82L row 12 (position 12.22) against 849 boxes cut from the 38 row images (gutter_n.py): at trim .50 the four nearest boxes are all N (.804 to .717), at .65 and .80 an N ranks first, but at no trim and at .35 the nearest is an unresolved box and N is retrieved 5 of 8 times. Weak shape evidence (fold, stretched remnant); the text evidence (two clear copies) carries the proposal. The parameters were tuned after seeing the expected word.", "result": "partial", "technique": ["statistical test"]},
+  {"date": "2026-12-12", "kind": "verification", "what": "Compared 17 mixed rows (mixed_rows.py) and checked the spellings in the spices passage of 83L (spices.py: 5 rows; 'oict' occurs 0 times in the unbracketed streams of nos. 39-44) and the possessive and Azores strings (contexts.py: 7 vostre tokens, 4 amy hits, the Azores string at three starts). At 83L rows 12 and 13 the exact insertion for g/p failed ('desg[?i]ceryes' needs a g/p discrepancy).", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-18", "model": "fr-1530-despatches", "file": "validation.tsv", "tokens": 9367, "types": 121, "tokens_per_type": 77.41, "score": -2.269, "nulls": {"random keys": {"n": 200, "mean": -5.406, "sd": 0.241, "max": -4.851, "z": 13.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.697, "sd": 0.025, "max": -3.653, "z": 56.0, "p": 0.1429}}, "power": -2.634, "verdict": "pass", "notes": "claimed per-occurrence score -2.231; polyphony 0.007; 38 unread tokens left out; annealer on the real text from random keys reached -2.634"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -307,6 +311,13 @@
     "note": "PR #40: key (118 signs, 21 nulls, cancellation sign) and full decipherment of nos. 39-41, 43-44, from cribs on the adjacent deciphered leaf plus annealing and manual correction",
     "date": "2026-10-16",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/40"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2024",
+    "note": "With OpenAI Codex (PR #2024, issue #2023): textual supplements, as proposals, for the 27 damaged positions, from the parallel copies and Robinson's edition; image test of N at 82L row 12. No symbol values added; the 27 positions stay open."
    }
   ],
   "codes_open": {

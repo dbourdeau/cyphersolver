@@ -161,6 +161,16 @@
       ],
       "what": "Whole-letter read share measured (tokens): 988 of 2690 = 0.367; replay.py checks it.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Retry on the 72 groups outside the aligned phrases with no outside obstacle: decoded with the earlier and the extended table, divided into words and graded by hand (unaligned_runs_graded.tsv). 57 groups in ten runs read as probable Portuguese words; 15 groups in three runs stay unresolved. Strict counts and the key are unchanged.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -225,9 +235,9 @@
         "detail": "the values from context have no outside confirmation, and values first seen on f. 312 are not counted because the strict count uses the earlier table. A second glossed letter or the key would confirm them."
       },
       {
-        "item": "72 groups outside the aligned phrases with no outside obstacle found (44 decode with the earlier table; 28 need a value known only from f. 312)",
-        "blocker": "workable",
-        "detail": "not yet divided into words and graded; this is the next step."
+        "item": "15 groups in three runs outside the aligned phrases (592A 307R.07, 592B 309R.21 and 310L.26) that decode to a word whose sense is not fixed, or where the two tables disagree",
+        "blocker": "no-key-material",
+        "detail": "graded on 11 December 2026 in unaligned_runs_graded.tsv; a second glossed letter or a clear copy would settle them. The other 57 groups of the 72 with no outside obstacle read as probable words and stay outside the strict count."
       }
     ],
     "contribution": [
