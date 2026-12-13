@@ -1,5 +1,7 @@
 # Chicherin to Kopp, 8 December 1920 · Warsaw radiogram 10453
 
+Status: in progress
+
 The Kopp 551 order missed the 0.35 threshold on all eight alignments, even after fitting eleven missing groups. The best projection scored **0.348223**. An earlier order fitted directly to 10453 scored **0.373234** on the same 383-position collation with a different placement of the missing material. Both fitted projections have **438 cells, 79 masked**. They contain recognizably related Russian fragments. The manuscript geometry and the continuous reading remain open. [Fitted key](key.json) · [Recovery and controls](RECOVERY.md) · [Russian fragments](reading-ru.md) · [English translation](translation.md)
 
 ## Witnesses and attribution
