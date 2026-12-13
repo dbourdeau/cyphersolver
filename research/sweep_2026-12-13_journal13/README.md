@@ -1,0 +1,14 @@
+# Le Journal, 4 Paris issues
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 13](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_13.parquet). All 6 notices remain open. Spellings and notice boundaries require checking against the page. The normalized index match on tfsbju spans two OCR landmarks of a different Bébé notice. The July D.U. text is separate from the E.E.E. message immediately above it. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9791 | [1902-07-24](https://gallica.bnf.fr/ark:/12148/bpt6k7626022v) | E.E.E. | 2788 | 200282:200576 | deaf12020d28bfdac6469530563d6ac8c0b220bcf7fff5318ad1bf9c755d22e8 | Three lines alternate French abbreviations with groups including npj. No separate heading is visible at Don.-m., so keep the text together until D.U. |
+| 9792 | [1902-07-24](https://gallica.bnf.fr/ark:/12148/bpt6k7626022v) | D.U. | 2788 | 200578:201255 | 832d4aa13d531218ed5cfb8cf2f8c3166ff2050c5b2e85c292c309e4333e7f72 | The passage repeats nb near the opening and has several questions. Compare the different October 1901 notice under these initials. |
+| 9793 | [1902-05-26](https://gallica.bnf.fr/ark:/12148/bpt6k7626707k) | E.F.T.Q.M. | 3759 | 209981:210135 | 188a556e3d996ef5d669ba8ac3318e44975531b4c62448ffe18667d049a2ae75 | French words alternate with groups in two lines ending before the next heading. The form ending in tcgy also appears in the August 1901 notice with a longer label. |
+| 9794 | [1900-10-31](https://gallica.bnf.fr/ark:/12148/bpt6k76233115) | L. V. 350 | 6199 | 246847:246952 | 22164e14beff1438dfb57649fa82a203bab5e0f66b7d49c55eea83ece20b1df0 | Two lines with isolated numerals and abbreviations between letter clusters. The groups before the closing jka differ from earlier 350 messages. |
+| 9795 | [1900-10-31](https://gallica.bnf.fr/ark:/12148/bpt6k76233115) | 11 (Npo Ejfv) | 6199 | 247140:247458 | c5fdca218d6a5cc5bc7f8cbaa800ee060b0d4ff4fa614c01d917cfcd2b6498c1 | A long paragraph with two consecutive instances of the same apostrophized phrase after Ujfoof. Retain the closing 29. |
+| 9796 | [1899-09-16](https://gallica.bnf.fr/ark:/12148/bpt6k7622620v) | Z. Hfm | 6531 | 142121:142169 | 09b156dd30e48278298b691c3d9db64b82b1e8e81da6f16a9ab794a2b0fcc5a1 | Nine groups after Z. including several with v. The body differs from the line headed Z. two weeks earlier. |
