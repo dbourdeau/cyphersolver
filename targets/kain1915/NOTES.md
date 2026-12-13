@@ -47,8 +47,8 @@ and was not used.
     telegram to Ispahan" on the third day after their arrival and got no reply. The Russian party that later reached Kain
     "consisted of 80 Cossacks". New sent the Russian officer Samsonoff "a copy of the cypher telegram sent by the Germans
     while at Kain". This fits the reading: "angeblich achtzig Kosaken", sent from Kain to Isfahan.
-  - So the message is the one cipher telegram the Germans sent from Kain, to Isfahan (the German consulate there,
-    inferred), about 27 July 1915.
+  - So the message is the one cipher telegram the Germans sent from Kain, to Isfahan (the German consulate there, as the consul's
+    telegram 189-C reports, p. 71), about 27 July 1915.
 - **The test the key did not see.** The page carries two red-ink corrections on the British copy, and the solver
   ran without them.
   - 83616 -> 82616 turns ACHTZI- + F into ACHTZIG.
@@ -159,3 +159,14 @@ and was not used.
 - [x] print: India Office Records L/PS/10/473 and 490 on the Qatar Digital Library (signature Fischer, destination Isfahan, 80 Cossacks; no decipherment), Kelly 2013 (abstract only), van Kampen and Lasry 2026 (Cryptologia, German WWI diplomatic codes; Persian traffic in codes 92705 and 1303, no field grid), web searches on Kain, Fischer and Turbat 1915: no reading found
 - [x] key-rebuild: the frozen key and the two reading changes cover every cell that occurs; the unused cells (19, 33, 37, 39) cannot be fixed from this text
 - [x] retry: the unread words were re-read with the reading key; no one-cell change makes EDE or HAHHAH read
+
+## Write-up pass (12 Dec 2026)
+- Key replay added (`replay.py`, `replay.tsv`, `replay.json`; `python docs/_replay.py kain1915`): key.tsv applied to
+  transcription.txt with the two red-ink corrections, against `reading.md` with the three unread words sized to their
+  letters. 147 of 167 cells and 21 of 27 words are the key's output exactly; ZWISCHAL, EINGETROFEN and TELEGRAM differ
+  only inside marked brackets; 20 cells are unread; no difference is unmarked. The reading verdict is "accepted in part".
+- Correction: the destination "German consulate at Isfahan" was marked "inferred" above and in the profile; the consul's
+  telegram 189-C (p. 71) says the telegram "was addressed to German Consulate at Ispahan", so it is reported, not inferred.
+- No further escalation was run in this pass: the Russian decipherment, the India Office and General Staff copies of the
+  figures and the Russian papers were not searched. The NAI images were not opened again, and no crop of page 68 is
+  published because the reuse terms of Abhilekh Patal images were not checked.

@@ -74,7 +74,7 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "in archive",
       "where": "The archive contains a partial contemporary decipherment, used here. Earlier publication remains unknown. See PRIOR_ART.md.",
       "found": "during attempt",
       "used": true
@@ -151,6 +151,12 @@
       "date": "2026-12-12",
       "kind": "verification",
       "what": "Compared the lower paragraph and show-through, the repeated conditional and additional independent readings of the digits. The single sheet and ambiguous endings limit certainty.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Write-up round: reran the key replay (93 of 104 words, 150 of 153 units, every difference marked) and the reading verdict (not established, because the statistical test is underdetermined; profile share 0.789 counts words, the verdict's 0.905 counts tokens). Set prior_solution.exists to in archive. Built the watch-it-decipher file from groups.tsv. No crop of the cipher was published: the Archives diplomatiques viewer states Etalab 2.0 for its contents unless marked otherwise but not for the digitised images, and no scan was fetched.",
       "result": "partial"
     }
   ],

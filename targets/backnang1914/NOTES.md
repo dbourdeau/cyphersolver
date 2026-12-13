@@ -43,6 +43,6 @@ An OpenAI GPT-6.2 Sol review re-read the disputed signs on the full IIIF image: 
 
 ## Sources and credit
 
-Museumsstiftung Post und Telekommunikation, inv. 4.2019.869 ([record](https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f)). Daniel Bourdeau catalogued the card (catalogue 5463). This edition contains a transcription and a link; no image is reproduced.
+Museumsstiftung Post und Telekommunikation, inv. 4.2019.869 ([record](https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f)). Daniel Bourdeau catalogued the card (catalogue 5463). The museum's record gives the image credit "© CC BY SA 4.0 Museumsstiftung Post und Telekommunikation" (checked 12 Dec 2026), so the site shows a crop of the message panel with that credit (`docs/backnang1914_card.jpg`). No earlier reading of this card was found; the museum solved a sibling card (inv. 4.2019.873), so this folder does not claim a first break.
 
 AI tools were used under Craig Vander Galien's direction: Claude Fable 5.2 transcribed the card, found the key and read it; an OpenAI GPT-6.2 Sol review reran the decode and the control and re-read the disputed signs (our own toolchain, not independent verification); Claude Opus 5.5 packaged the folder. Responsibility rests with Craig Vander Galien.
