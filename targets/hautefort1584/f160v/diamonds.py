@@ -50,6 +50,11 @@ def check():
     for p in POINTS[:9]:
         folio = next(f for f, v in views.items() if v == p[0] and (f, p[1]) in text)
         print(p[:3], text[folio, p[1]])
+    # Test the interlinear spelling locally. Keep the key and raw replay intact.
+    for line, start, expected in [(8, 21, "moyrenc"), (9, 5, "cyenclos")]:
+        run = [signs[165, line, i] for i in range(start, start + len(expected))]
+        assert "".join("y" if s == "◊" else key[s] for s in run) == expected
+    assert "dici" in text["f158v", 7][-1:] + text["f158v", 8][:3]
     first = text["f160v-end", 21] + text["f160v-end", 22]
     second = (BASE / "f208v/decryption.tsv").read_text().splitlines()[7]
     assert "bienvousdiraiie" in first and "bienvousdiraiie" in second
@@ -80,6 +85,10 @@ def images(folder):
                                     (167, 1160, 940), (167, 2760, 1560)]):
         out.paste(pages[v].crop((x, y, x+900, y+130)), (10, 284+130*j))
     out.save(folder / "diamonds.png")
+    pair = Image.new("L", (600, 212), 255)
+    for row, (_, _, _, x, y) in enumerate(POINTS[:2]):
+        pair.paste(pages[165].crop((x-255, y-74, x+345, y+32)), (0, row*106))
+    pair.save(folder / "moyrenc.png")
 
 
 if __name__ == "__main__":

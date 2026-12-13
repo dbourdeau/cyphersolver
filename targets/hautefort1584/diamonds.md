@@ -21,7 +21,7 @@ The following output substitutes i for ◊ alone in the v3 key.
 
 | Site | Output in context | Editorial decision |
 | --- | --- | --- |
-| [158v.8.23](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f165.item) | amoirenc | Keep *Moyrenc* bracketed. The [identification](f158-enclosure.md) remains tentative. |
+| [158v.8.23](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f165.item) | amoirenc | Read *Moyrenc* following the interlinear y. The [identification](f158-enclosure.md) remains tentative. |
 | 158v.9.6 | cienclos | *cy enclos*, compare *d’icy* with ^ at 158v.8.3 |
 | [160r.15.19](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item) | auecluiet | *avec luy et*, compare *avec lui* at [207r.14](f207r/lines.tsv) |
 | 160v.4.15 | nauoitpoinct | *n’avoit poinct*, compare *avoit* with ^ at 160r.14 |
@@ -45,6 +45,16 @@ Run from the repository root with curl and Pillow.
 d=$(mktemp -d)
 python targets/hautefort1584/f160v/diamonds.py "$d"
 ~~~
+
+The separate moyrenc.png shows 158v.8 above 158v.9, with the diamonds
+aligned vertically. The letter immediately before the diamond in
+`D P ◊ n 8 L z` is P (o). The y above the gap between P and ◊ has a
+descender curving left. The same sign in `z ◊ 8 L z W P S` gives
+*cy enclos*, with *d’icy* earlier on line 8 as a control. Using y in
+both positions gives *Moyrenc* without changing any other value.
+The [Grenoble letter of 1574](https://www.projetgordes.fr/displayLettres%5B1350%5D%5BlettresGordes%5D)
+uses both spellings for the same château (lines 4 and 26).
+This supports printing the name even if the modern location is uncertain.
 
 The first nine details of diamonds.png show ◊ in the table order.
 The next seven show ^ on the same lines or nearby. Labels give
