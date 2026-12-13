@@ -1,0 +1,56 @@
+{
+ "10096": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_24.parquet",
+   "extent": "gallica_presse_24.parquet, row 4735, complete_text[166504:166668]. OCR landmarks: eu9yu8p7s8 … e343s8.",
+   "cipher": "Four lines of short digit and letter groups between the correspondence and DIVERS headings. Verify the escaped ampersand and the capital after p3sb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75307671 eu9yu8p7s8 e343s8.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75307671 eu9yu8p7s8 e343s8.",
+   "lasry": "No Lasry key match found for bpt6k75307671 eu9yu8p7s8 e343s8.",
+   "edition": "Inspected gallica_presse_24.parquet, row 4735, complete_text[166504:166668]. The surrounding notices supply no explicit decipherment of eu9yu8p7s8. This check covers the text export only.",
+   "literature": "No reading of the 3p6b28 notice containing eu9yu8p7s8 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside eu9yu8p7s8 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 3p6b28 on 1913-11-30. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1913-11-30, classified notices, 3p6b28 (bpt6k75307671)",
+    "result": "Four lines of short digit and letter groups between the correspondence and DIVERS headings. Verify the escaped ampersand and the capital after p3sb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75307671 eu9yu8p7s8 e343s8",
+    "result": "No matching DECODE or portal record for bpt6k75307671 eu9yu8p7s8 e343s8."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75307671 eu9yu8p7s8 e343s8",
+    "result": "No corresponding Cryptiana listing for bpt6k75307671 eu9yu8p7s8 e343s8. No Lasry key match found for bpt6k75307671 eu9yu8p7s8 e343s8."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_24.parquet, row 4735, complete_text[166504:166668]",
+    "result": "Inspected gallica_presse_24.parquet, row 4735, complete_text[166504:166668]. The surrounding notices supply no explicit decipherment of eu9yu8p7s8. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k75307671 eu9yu8p7s8 e343s8",
+    "result": "No issue or project match by identifier and distinctive groups for 3p6b28 on 1913-11-30. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"30 novembre 1913\" petite correspondance cryptogramme déchiffré",
+    "result": "No matching published reading located for 3p6b28 in the results."
+   },
+   {
+    "query": "\"eu9yu8p7s8\" \"e343s8\" Gil Blas cipher solution 1913",
+    "result": "No matching published reading located for 3p6b28 in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"30 novembre 1913\" \"3p6b28\" édition transcription annonce",
+    "result": "No matching published reading located for 3p6b28 in the results."
+   }
+  ]
+ }
+}
