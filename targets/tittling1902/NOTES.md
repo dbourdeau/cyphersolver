@@ -100,7 +100,7 @@ It flagged four points:
 - The c/o-shaped inside of *dfcu* and the second sign of *Gstt* are less clear than the translation suggests.
 - The salutation and closing initials should stay initials.
 
-This folder follows all four. No `reading_review` is written here.
+This folder follows all four. A `reading_review` (grade A, PR #1975 review by an AI agent) is recorded in `profile.json`.
 
 ## Transcription doubts
 

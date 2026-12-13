@@ -1,6 +1,6 @@
 # Johan Kock (Danzig) to Karl X Gustav, May-September 1655: number-cipher passages in three Swedish letters (catalogue 6181, 6182, 6183)
 
-Status: read in part (53 of 59 cipher words, 0.898; key recovered based on adjacent plaintext); written up 9 Dec 2026
+Status: read in part (51 of 59 cipher words, 0.864; key recovered based on adjacent plaintext); written up 9 Dec 2026
 (docs/kock1655.html; claims review owed)
 
 Stockholm, Riksarkivet, *Diplomatica Polonica, Kommissarien Johan Kock, Brev till Kungl. Maj:t*, SE/RA/2115/II/3/249
@@ -40,8 +40,8 @@ copied). His gist could not be reached from here. Files in `contributor_kvant/`.
   ...) and the top of 297R (10.102.70.6.8.73.86 ...) agree with the transcription. The 10 before *tusend man* is written
   as a numeral, as he says. 200R-201L, 289L and 298 were not compared.
 - **Recount** by the read bar (probable, corrected and unread are holes): 6182 3 of 3; 6183 5 of 6 (*kruta*, read
-  [?kruth]); 6181 45 of 50 (defen[s]ion, *härmstet*, *mie(b)* and the unread group after it in 297R L09, *hee* in 298L
-  L14); together 53 of 59, 0.898. His count was 56 of 60 with the probable words and the supplied s counted as read and
+  [?kruth]); 6181 43 of 50 (defen[s]ion, *härmstet*, *mie(b)* and the unread group after it in 297R L09, *hee* in 298L
+  L14, *Churfürste[?n]* 297L L02, *[?t]ill* 297L L05); together 51 of 59, 0.864. His count was 56 of 60 with the probable words and the supplied s counted as read and
   the numeral 10 as a word.
 - **Statistical test** (`docs/_validate.py`, sv-modern, nulls fixed): reading -3.374 per letter, random keys -6.425
   (z 9.0), a key fitted to shuffled text -3.324: underdetermined. With 124 types (most of them nulls) a letter model cannot
@@ -58,7 +58,7 @@ copied). His gist could not be reached from here. Files in `contributor_kvant/`.
   writer's 7 as in 73 on 297L, so 71 (a) as transcribed; the slip stands. Nothing changes in the reading or the count.
 
 Outcome: **key recovered based on adjacent plaintext** (glosses on other letters of the same volume), class read in part
-(0.898); 6182 read in full.
+(0.864); 6182 read in full.
 
 ## Prior art
 
@@ -72,6 +72,8 @@ Cantersten 1648 (issue #1375, Zenodo 10.5281/zenodo.24899808); his claim that it
   bleed-through from the facing page, figures uncertain on the scan
 - 6181 defen[s]ion (297R L04-05) and 6183 *kruta* for kruth (289L L05) - blocker: illegible; a missing s at the page edge
   and a writer's slip, read as written and counted as holes
+
+- 6181 *Churfürste[?n]* (297L L02) and *[?t]ill* (297L L05) - blocker: illegible; the figures read 23 and 162 on the image where the transcription has 73 and 102; a person should look at both
 
 ## Escalation
 
@@ -90,3 +92,6 @@ Cantersten 1648 (issue #1375, Zenodo 10.5281/zenodo.24899808); his claim that it
 - 297R L03 101 in *sin* - read: 101 (n); checked: image, decode, his crops; at full size the group after 17 is largely covered by a blot from 298L and was not confirmed here; his two readers read 101 on enlarged crops; kept as read on their record.
 - 297R L04-05 *defen|ion* - read: no s; checked: image, decode, his crops; at full size L04 ends with 73 (n) at the edge and L05 begins 64 (i), no group between; counted as a hole.
 - 289L L05 71 in *kruta* - read: 71 (a); checked: image, decode, his crops; at full size the first figure is the writer's hooked 7 (as in 73 on 297L), not a 3; his reading kruth; a writer's slip, counted as a hole.
+- 297L L02 group 7 (73 in *Churfürsten*) - read: 73 (n) as transcribed; checked: image, decode (full-size image, three AI readers, 12 Dec 2026, issue #1948): looks like 23 (flat top, diagonal, foot, as the 2 of 271), which has no value; the n is then supplied by the sense; counted as a hole
+- 297L L05 group 1 (102 in *till sigh*) - read: 102 (t) as transcribed; checked: image, decode (full-size image, same readers): looks like 162 (closed bowl with a rising stem; this hand's 0 is small and round), a null by the rule, which leaves *ill sigh*; counted as a hole
+- 297L L04 sign after 179 - read: 611 (null) as transcribed; checked: image, decode (full-size image, AI readers, issue #1948): they take it for letters ("bu."); null either way, no change to the decryption
