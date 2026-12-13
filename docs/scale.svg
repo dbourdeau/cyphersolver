@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-330 -330 660 660" fill="none" stroke="#eac47e">
+  <defs>
+    <path id="alphabet" d="M0 -207a207 207 0 1 1 0 414a207 207 0 1 1 0 -414"/>
+    <path id="groups" d="M0 -167a167 167 0 1 1 0 334a167 167 0 1 1 0 -334"/>
+    <path id="spoke" d="M0 -325V-251M0 -245V-232M0 -201V-188M0 -160V-148M0 -135V-104"/>
+    <g id="quadrant">
+      <use xlink:href="#spoke"/>
+      <use xlink:href="#spoke" transform="rotate(15)"/>
+      <use xlink:href="#spoke" transform="rotate(30)"/>
+      <use xlink:href="#spoke" transform="rotate(45)"/>
+      <use xlink:href="#spoke" transform="rotate(60)"/>
+      <use xlink:href="#spoke" transform="rotate(75)"/>
+      <path d="M0 -268l5 10 -5 9 -5 -9z" fill="#eac47e"/>
+      <circle cy="-150" r="62" opacity=".52"/>
+    </g>
+    <g id="star" fill="#ffe5af"><path d="M0 -10L1.7 -1.7L9 0L1.7 1.7L0 10L-1.7 1.7L-9 0L-1.7 -1.7Z"/></g>
+  </defs>
+  <g transform="rotate(21)">
+    <circle r="293" stroke-dasharray="1 6"/>
+    <circle r="277" opacity=".5"/>
+    <circle r="258"/>
+    <circle r="245" stroke-width="2"/>
+    <circle r="237" stroke-width="7" pathLength="360" stroke-dasharray=".2 1.8"/>
+    <circle r="230"/><circle r="202"/><circle r="198"/>
+    <circle r="191" stroke-width="6" pathLength="180" stroke-dasharray=".17 1.83"/>
+    <circle r="184"/><circle r="161"/><circle r="151"/>
+    <use xlink:href="#quadrant"/><use xlink:href="#quadrant" transform="rotate(90)"/>
+    <use xlink:href="#quadrant" transform="rotate(180)"/><use xlink:href="#quadrant" transform="rotate(270)"/>
+    <g stroke="none" fill="#ffda94" font-family="Georgia,serif" font-size="20">
+      <text letter-spacing="35"><textPath xlink:href="#alphabet">ABCDEFGHIJKLMNOPQRSTUVWXYZ</textPath></text>
+      <text font-size="13" letter-spacing="6"><textPath xlink:href="#groups">14 · 61 · 37 · 22 · 05 · 48 · 53 · 30 · 26 · 71 · 09 · 44 · 14 · 61 · 37 · 22 · 05 · 48</textPath></text>
+    </g>
+    <g transform="rotate(-44)">
+      <ellipse rx="135" ry="51"/><ellipse rx="135" ry="51" transform="rotate(60)"/><ellipse rx="135" ry="51" transform="rotate(120)"/>
+      <circle r="117" stroke-dasharray="2 5"/><circle r="78"/>
+      <path d="M0 -294V294M-294 0H294M-201 -201L201 201M201 -201L-201 201" opacity=".65"/>
+      <path d="M0 -153L12 0L0 153L-12 0Z"/><path d="M0 -153L12 0H0ZM0 153L-12 0H0Z" fill="#eac47e"/>
+      <circle r="24" stroke-width="3"/><circle r="18" fill="#162c3d"/><circle r="7" fill="#ffcb83"/>
+    </g>
+    <use xlink:href="#star" x="104" y="-207"/><use xlink:href="#star" x="-160" y="-212"/>
+    <use xlink:href="#star" x="-87" y="25"/><use xlink:href="#star" x="-204" y="154"/>
+  </g>
+</svg>

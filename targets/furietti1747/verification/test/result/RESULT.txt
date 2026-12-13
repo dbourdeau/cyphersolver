@@ -1,0 +1,19 @@
+run at 2026-12-11T19:20:58Z
+null n=1000 mean=0.465 sd=0.051 p99=0.575 max=0.626
+REAL coverage=0.756 over 817 decoded letters; z=5.7; nulls above real: 0
+-- R8374
+null n=1000 mean=0.462 sd=0.070 p99=0.616 max=0.651
+REAL coverage=0.691 over 181 decoded letters; z=3.2; nulls above real: 0
+-- R8376
+null n=1000 mean=0.469 sd=0.062 p99=0.609 max=0.648
+REAL coverage=0.754 over 280 decoded letters; z=4.6; nulls above real: 0
+-- R8380
+null n=1000 mean=0.462 sd=0.063 p99=0.590 max=0.632
+REAL coverage=0.792 over 356 decoded letters; z=5.3; nulls above real: 0
+== registered metric (minimum word length 4, as PROTOCOL.md states) 2026-12-11T19:21:12Z
+minlen 4: null n=1000 mean=0.189 p99=0.266 max=0.294; REAL=0.580 over 817 letters; z=13.0; nulls>=real: 0
+R8374 minlen 4: null n=1000 mean=0.175 p99=0.289 max=0.330; REAL=0.575 over 181 letters; z=8.5; nulls>=real: 0
+R8376 minlen 4: null n=1000 mean=0.186 p99=0.292 max=0.335; REAL=0.586 over 280 letters; z=9.9; nulls>=real: 0
+R8380 minlen 4: null n=1000 mean=0.199 p99=0.304 max=0.364; REAL=0.579 over 356 letters; z=9.1; nulls>=real: 0
+== AFTER-TEST rerun with v2 decoder (page-header bug fixed), not the registered result 2026-12-11T19:22:56Z
+minlen 4: null n=1000 mean=0.222 p99=0.295 max=0.321; REAL=0.591 over 1041 letters; z=12.5; nulls>=real: 0
