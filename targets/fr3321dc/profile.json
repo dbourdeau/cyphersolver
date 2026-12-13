@@ -93,7 +93,8 @@
     },
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
     {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3321): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.996 (whole), 0.889 (deciphered passages); state read in part.", "result": "partial"}
+    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.996 (whole), 0.889 (deciphered passages); state read in part.", "result": "partial"},
+    {"date": "2026-12-11", "kind": "verification", "what": "Verification by ajbeling (issue #1900, AI agent blind plus a second AI reader on crops, no person checked the images): all seven cipher groups of f. 103r (49 elements) compared with Lasry's key; all agree. Open question, not a correction: the last group 'suscitez par [dotted box]' is Navarre in Lasry's reading, the interlinear may be Espernon.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -126,6 +127,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "checked all seven cipher groups of f. 103r (49 elements) against the Gallica image: an AI agent transcribed them blind to the repository text and deciphered them with Lasry's key, a second AI reader read the disputed interlinear words from crops; all groups agree; raised the question whether the dotted box is Espernon rather than Navarre; no person checked the images",
+        "date": "2026-12-11",
+        "source": "issue #1900 (dbourdeau/cyphersolver): https://github.com/dbourdeau/cyphersolver/issues/1900"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Only 49 cipher elements; 93.9% identified (<95%). Signed with monogram, \"xxme may\". Ligue context (union vs Epernon) suggests 1588.",
@@ -151,7 +159,7 @@
     ],
     "gaps": [
       {
-        "item": "f103r: 3 of 49 cipher elements unread (2 ?, 1 unidentified), several named opponents uncertain",
+        "item": "f103r: 3 of 49 cipher elements unread (2 ?, 1 unidentified), several named opponents uncertain; last group 'suscitez par [dotted box]': Lasry reads Navarre, the interlinear over it may be Espernon (open, Beling issue #1900)",
         "blocker": "too-short",
         "detail": "49 elements in all; the interlinear does not resolve them"
       }

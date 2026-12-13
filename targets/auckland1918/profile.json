@@ -162,6 +162,12 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): cable 1 16/16 (read), cable 2 41/50 (0.82, read in part); the nine restored letters are now marked in the text of reading.md, not only in its header.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verification report (issue #1916, ajbeling with AI agents, 11 Dec 2026): both cables transcribed in full from NARA frames 0113-0114 before the repository text, and rows 2-4 of the reply read blind by a second agent. All letters agree except group 10 letter 7 (read as u struck with i, not h; only u gives period under FEBRUARY), plus possible overstrikes at group 28 letter 10 and group 6 letter 1. The frame was not opened here, so no change to transcription.txt or decryption.txt: a doubt line was added to NOTES only. Read share unchanged (period stays a hole). No person checked the images.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -194,6 +200,13 @@
     "role": "solution",
     "note": "key found and checked on the held-out cable; both cables read, garbles listed, English translation",
     "date": "2026-10-28"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents (no person checked the images), transcribed both cables in full (94 + 305 letters) from the NARA frames 0113-0114 before seeing the repository text; a second agent read rows 2-4 of the reply blind; all letters agree except one overstruck letter (group 10 letter 7: u struck with i, not h) and two further overstrikes noted",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1916"
    }
   ],
   "texts": [

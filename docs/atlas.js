@@ -54,6 +54,12 @@
   let W=1200,H=700,proj,path,K=1;
   const svg=d3.select(root).insert('svg',':first-child').attr('role','img').attr('aria-label','Map of the routes of the ciphered letters');
   const defs=svg.append('defs'); defs.append('clipPath').attr('id','pinclip').append('circle').attr('r',13);
+  const water=defs.append('radialGradient').attr('id','x-water');
+  water.append('stop').attr('stop-color','#113654');
+  water.append('stop').attr('offset','1').attr('stop-color','#061424');
+  const coast=defs.append('pattern').attr('id','x-coast').attr('patternUnits','userSpaceOnUse').attr('width',4).attr('height',4);
+  coast.append('rect').attr('width',4).attr('height',4).attr('fill','#183541');
+  coast.append('path').attr('d','M0 4L4 0').attr('stroke','#71959b').attr('stroke-opacity',.19).attr('stroke-width',.7);
   const sea=svg.append('rect').attr('class','sea');
   const g=svg.append('g');
   const pGrat=g.append('path').attr('class','grat'), pLand=g.append('path').attr('class','land');
@@ -432,7 +438,10 @@
     const busy=letters.some(l=>l.year>prev&&l.year<prev+6&&matches(l));   // slow down where the letters are, hurry through empty years
     S.T=Math.min(prev+dt*(busy?13:60),YMAX); update();
     let newest=null; for(const l of letters){ if(l.year>S.T) break; if(l.year>prev&&!S.hide.has(l.fam)&&matches(l)){ newest=l; pulse(l); } }
-    if(newest) feed.innerHTML=`<b>${esc(newest.date||Math.floor(newest.year))}</b> · ${esc(rt(newest))} · <button type="button" class="linky" data-l="${newest.i}">${esc(label(newest))}</button>`;
+    if(newest){
+      feed.innerHTML=`<b>${esc(newest.date||Math.floor(newest.year))}</b> · ${esc(rt(newest))} · <button type="button" class="linky" data-l="${newest.i}">${esc(label(newest))}</button>`;
+      root.dispatchEvent(new CustomEvent('atlas-letter',{detail:newest.slug}));
+    }
     if(S.T>=YMAX) return stopPlay(); raf=requestAnimationFrame(step); }
   btn.addEventListener('click',()=>{ if(raf) return stopPlay();
     if(S.T==null||S.T>=YMAX-1||S.range) S.T=YMIN;

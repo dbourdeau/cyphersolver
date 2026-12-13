@@ -66,6 +66,10 @@ brother's plenipotentiary power. Caveat: `docs/_check_reading.py` cannot score 1
 1645 letters from Szilágyi 1885); explicit-hole share (b17_score.py HOLES=1) 0.94, 0.90, 1.00.
 fraction_read 0.59 (estimated; R4938 and R4939 untranscribed).
 
+## Image check 12 Dec 2026 (ajbeling, issue #1958)
+
+An AI agent read lines 1-5 of R4937 (135 cipher letters plus the clear words) from the DECODE image at up to 3x before opening the transcription: every cipher letter and clear word agrees after one first-pass difference (two c's, not three, in *oncckdzwnw*). Marks the transcription does not record, with no effect on any letter: a small cross above the second y of ybypq (l.2) and above the final o of wkkwio (l.4); a stroke through the l of fyly (l.5). No person checked the images.
+
 ## Remaining gaps
 
 - R4937, R4942 read 23 Oct 2026 (b15). R4936 decoded, not read (verify sweep 23 Oct 2026; state unchanged by the 24 Nov 2026 shape check and sheets C and D below): 12 letters (0.6%) still on look-alike alternates after sheet D (4 g=t places, one of them the figure Q, 3 c=y, 3 g=g, a, n), 94 g->q relabels made by an AI pass that count as probable until a blind reader checks them, eight [?words] and three [...] runs (reading lines 9, 16, 22) - blocker: illegible; the DECODE scan (1,704 px, no larger file) leaves 17 g-shaped places undecided at 3-4x, and no contemporary or printed text confirms the choices
