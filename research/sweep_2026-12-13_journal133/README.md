@@ -1,0 +1,13 @@
+# Le Journal, 2 Paris issues
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 133](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_133.parquet). All 5 notices remain open. Spellings and notice boundaries require checking against the page. Of the three D. 11 passages on 17 October only two are counted. The short fragment matches the start of the last passage. The local xfoesfej hit is part of a longer group in a different January notice. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9828 | [1900-08-29](https://gallica.bnf.fr/ark:/12148/bpt6k7623248v) | D. Zfjofn | 848 | 235836:235946 | e4b403add756887a8cdf40f8b5a73585055ecc8c07798476d4cad03855384a5d | Groups surrounding the French rue D. give way to a request about a letter and parcel. The opening before D. is damaged. |
+| 9829 | [1900-08-29](https://gallica.bnf.fr/ark:/12148/bpt6k7623248v) | DU | 848 | 238204:238385 | 433e7ad3a6ec0fa4f46613406bc73c5ce59293305fcc87dacfba44aaf7270ac4 | Long sequence with internal 31 and 28. The ending after 28 includes a group resembling the newspaper title. Keep the line together. |
+| 9830 | [1900-10-17](https://gallica.bnf.fr/ark:/12148/bpt6k7623297b) | 13. A.L. | 6694 | 252233:252408 | ef120a8b14e395c7b1a0bd6528f0845b0a738ce91b1b220ef7a9fab2f7b5c993 | A long sequence beginning with Oayr and 3. The middle repeats yekn around pleo. Compare the different November A. L. passage. |
+| 9831 | [1900-10-17](https://gallica.bnf.fr/ark:/12148/bpt6k7623297b) | D. 11 (Upvkpvst) | 6694 | 253805:254043 | 24242687e0824b67bf0c187b5a7646ce9d47aa2bfcb9ffb8b341ed758c90e25f | The opening resembles the 7 March message, but the groups after qpvs and the body differ. It ends with Gj. 15. before a balance. |
+| 9832 | [1900-10-17](https://gallica.bnf.fr/ark:/12148/bpt6k7623297b) | D. 11 (xpzbhfpot) | 6694 | 254226:254375 | 19c65d4d438008c646b988c2c9632b6ddc32bc9fe8e9498ed24ec50d220b5d21 | Three lines after intervening French notices. An earlier short fragment on this page shares the opening and is not counted again. The intervening D. 11 text also ends in 15 but otherwise differs. |
