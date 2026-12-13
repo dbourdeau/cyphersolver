@@ -3502,3 +3502,39 @@ in 6/6 Somoza and 5/6 Gutenberg settings. Justiniano gives r in
 The Justiniano fit for *puertos* contradicts both accepted b readings.
 Neither the individual word matches nor the joint scores establish
 the p and l needed at 431 and 435. Keep *pueblos* probable.
+
+### Does the passenger parallel fit with its possessive?
+
+A witness reports instructions allowing a Spaniard who wished to
+come on a ship sent to Jamaica to do so *por su flete*. See
+[Somoza VI, p. 454, answer X](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo06.pdf#page=456).
+[IV, p. 276, question XXVII](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo04.pdf#page=280)
+uses the same expression for carrying animals. Both readings were
+checked on the printed pages. Neither passage concerns Castillo.
+A [1510 order, p. 235](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_235)
+uses both *sus fleytes* and *por el fleyte* for delays in port.
+For the spelling variants, Isasi et al. list *fleyte*, *fleytes*,
+*fleites* and *freite*, including the last two in a 1539 copy
+of Bilbao material from 1515 ([Oihenart 20, p. 127](https://www.eusko-ikaskuntza.eus/PDFAnlt/literatura/20/20073201.pdf#page=55)).
+
+Run `python freight_articles.py "$sample"/??.txt` with the 17 Somoza
+layout files above. Within each page join hyphenated lines and
+search letter runs for f followed by l or r, e, optional i or y,
+te and optional s. Of 98 *flete* and 122 *fletes* tokens, the only
+ones within two words after *por* are the two *por su flete* examples
+and three *por el flete*. No bare *por flete* occurs in this extraction.
+The search can miss OCR errors and page breaks.
+
+[The same script](freight_articles.py) withholds 137–277 and fits
+*traer por … que* to 137–158 using accepted words on each face
+separately. Both give *traerpor?le??e?as* at the start. The l at
+146 has three recto and two verso supports. The e at 147 has eight
+on each face. With *su flete* those positions require u and f.
+Allowing insertions, deletions and substitutions at unit cost, the
+minimum costs on both faces are zero for the bare noun, two with
+*su* or *el*, and three with *sus* or *los*. The minima hold with
+and without the blot at 148. The search includes the four stems
+*flete, fleyte, frete, freite*, matching singular or plural, and
+*asta, hasta, fasta*. The passenger parallel supports the meaning
+of the proposed noun. Its full wording does not fit, and both
+*fleyte hasta* and *fleytes asta* still fit with the blot retained.
