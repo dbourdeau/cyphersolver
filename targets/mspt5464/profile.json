@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "target": "mspt5464",
+  "title": "Frieß to Kottler, 3 December 1900. Cross-written instruction and a candidate alignment",
+  "documents": [
+    {
+      "id": "mspt-4.2019.871",
+      "read": "not read",
+      "shelfmark": "Museumsstiftung Post und Telekommunikation, 4.2019.871",
+      "date": "3 Dec 1900",
+      "year": 1900,
+      "country": "Germany",
+      "route": "Stuttgart -> Beuren",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate paragraph"
+        ],
+        "source": "Possible overlap with the perpendicular instruction in the 270-degree view. Readings at 73 and 75 are disputed. The ending of Karte[n] is uncertain.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 48,
+        "unit": "code groups",
+        "measured": false,
+        "file": "grid.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://onlinesammlung.museumsstiftung.de/detail/collection/5c4e1af7-95a0-4ce3-9723-ac9e2ea75614",
+        "image_quality": "fair",
+        "notes": "48 hypothetical positions in the dark layer only. Partial slot inventory. Final row and number of words per slot uncertain."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Word-order concealment. An eight-by-six grid and a four-reflection route are hypotheses.",
+    "symbol_kind": "letters",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "notes": "No substitution layer is posited. The working model has no nulls. The actual route has not been recovered."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No prior solution located in the bounded searches documented in NOTES.md."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "crib",
+    "human_role": "Task selection and submission decision. No independent review asserted.",
+    "tools": [
+      "Museum IIIF",
+      "Python standard library"
+    ],
+    "models": [
+      "OpenAI Codex (GPT-6)",
+      "Claude Fable 5.2 (AI assessment)",
+      "Claude Sonnet 5.5 (image assessment)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Compared the museum record, project catalogue, related discussion and previous submissions.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Separated the 180-degree and 270-degree layers and recorded selected groups.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "crib",
+      "what": "Tested four possible positions conditionally. Two dark readings are disputed and the noun ending is uncertain.",
+      "result": "partial",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Enumerated the 65,536 masks forced by four proposed anchor positions. The route remains ambiguous.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Rejected two proposed direct continuations under the stated model.",
+      "result": "ruled out"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "method": "not solved",
+    "key": "none",
+    "method_basis": "Four proposed crib slots are insufficient to establish the key or a connected plaintext.",
+    "verification": [
+      "none"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "gaps": [
+      {
+        "item": "Word order and possible stencil",
+        "blocker": "workable"
+      },
+      {
+        "item": "Crossed handwriting and final row",
+        "blocker": "illegible"
+      }
+    ],
+    "notes": "Conditional model only. No word-match rate or percentage of deciphered text is established."
+  }
+}
