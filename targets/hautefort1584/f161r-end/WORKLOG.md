@@ -4,3 +4,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all twelve J signs and the open and returning X arms in tall_j.md. Revised [?aux] to aux. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all four first-hand y signs with six gamma examples and 29 other loops. Read mesmement and Marseile in both languages. See ../pointed_m.md. Literal output unchanged.

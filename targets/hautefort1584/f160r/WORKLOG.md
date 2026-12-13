@@ -21,3 +21,4 @@ The same claim now covers the two faces of f. 158. The first twenty lines had an
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all twelve J signs and the open and returning X arms in tall_j.md. Revised [?aparence] to [?aparance]. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all four first-hand y signs with six gamma examples and 29 other loops. Read mesme in both languages. See ../pointed_m.md. Literal output unchanged.
