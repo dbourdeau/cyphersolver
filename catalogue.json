@@ -492053,6 +492053,678 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9286,
+   "counted": true,
+   "year": 1920,
+   "date": "28 December 1920",
+   "title": "Polish military cipher telegram 57345 from Piskor to Bucharest, 28 December 1920",
+   "correspondents": "Piskor to Militpologne in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 18, dispatch 57345",
+   "folio_note": "Polish outgoing telegram, PDF 18, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 21 five-digit groups across 3 lines, beginning 56422 53666 02532 and ending 25852. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "21 five-digit groups across 3 lines, beginning 56422 53666 02532 and ending 25852. The dated footer supports the date in the heading. No reading for 57345 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 57345, office docket 58965/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 18, dispatch 57345. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 18, dispatch 57345",
+   "links": [
+    {
+     "label": "WBH scan, p. 18",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=18"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=18",
+     "extent": "Polish outgoing telegram, PDF 18, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 21 five-digit groups across 3 lines, beginning 56422 53666 02532 and ending 25852. The dated footer supports the date in the heading.",
+     "cipher": "21 five-digit groups across 3 lines, beginning 56422 53666 02532 and ending 25852. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 18, dispatch 57345.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 18, dispatch 57345.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 18, dispatch 57345.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Piskor dispatch to Bucharest. No 57345 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 57345 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 57345, office docket 58965/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 18, dispatch 57345",
+      "result": "21 five-digit groups across 3 lines, beginning 56422 53666 02532 and ending 25852. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Piskor, Militpologne, Bucharest, 57345, 58965, 56422 53666 02532",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 18, dispatch 57345. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Piskor, Militpologne, Bucharest, 57345, 58965, 56422 53666 02532",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 18, dispatch 57345. No Lasry key match identified for I.301.8.640, part 2, PDF 18, dispatch 57345."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 18, dispatch 57345",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Piskor dispatch to Bucharest. No 57345 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"57345\" \"56422 53666\" odczytane deciphered",
+      "result": "No reading for 57345 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Piskor, Militpologne, Bucharest, 57345, 58965, 56422 53666 02532",
+      "result": "Header 57345, office docket 58965/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Piskor\" \"57345\" Militpologne Bucarest 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 57345 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"28 grudnia 1920\" \"58965\" Bukareszt Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 57345 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9287,
+   "counted": true,
+   "year": 1920,
+   "date": "14 December 1920",
+   "title": "Polish military cipher telegram 57353 from Stanslicki to Bucharest, 14 December 1920",
+   "correspondents": "Stanslicki to Militpologne in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 19, dispatch 57353",
+   "folio_note": "Polish outgoing telegram, PDF 19, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 18 five-digit groups across 3 lines, beginning 56288 72624 08036 and ending 01531. The handwritten dispatch date supports the date in the heading.",
+   "cls": "C",
+   "status": "18 five-digit groups across 3 lines, beginning 56288 72624 08036 and ending 01531. The handwritten dispatch date supports the date in the heading. No reading for 57353 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 57353, office docket 57353/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 19, dispatch 57353. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 19, dispatch 57353",
+   "links": [
+    {
+     "label": "WBH scan, p. 19",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=19"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=19",
+     "extent": "Polish outgoing telegram, PDF 19, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 18 five-digit groups across 3 lines, beginning 56288 72624 08036 and ending 01531. The handwritten dispatch date supports the date in the heading.",
+     "cipher": "18 five-digit groups across 3 lines, beginning 56288 72624 08036 and ending 01531. The handwritten dispatch date supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 19, dispatch 57353.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 19, dispatch 57353.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 19, dispatch 57353.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Bucharest. No 57353 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 57353 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 57353, office docket 57353/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 19, dispatch 57353",
+      "result": "18 five-digit groups across 3 lines, beginning 56288 72624 08036 and ending 01531. The handwritten dispatch date supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Stanslicki, Militpologne, Bucharest, 57353, 57353, 56288 72624 08036",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 19, dispatch 57353. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Stanslicki, Militpologne, Bucharest, 57353, 57353, 56288 72624 08036",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 19, dispatch 57353. No Lasry key match identified for I.301.8.640, part 2, PDF 19, dispatch 57353."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 19, dispatch 57353",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Bucharest. No 57353 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"57353\" \"56288 72624\" odczytane deciphered",
+      "result": "No reading for 57353 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Stanslicki, Militpologne, Bucharest, 57353, 57353, 56288 72624 08036",
+      "result": "Header 57353, office docket 57353/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Stanslicki\" \"57353\" Militpologne Bucarest 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 57353 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"14 grudnia 1920\" \"57353\" Bukareszt Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 57353 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9288,
+   "counted": true,
+   "year": 1920,
+   "date": "11 December 1920",
+   "title": "Polish military cipher telegram 55617 from Rozwadowski to Bucharest, 11 December 1920",
+   "correspondents": "Rozwadowski to Militpologne in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 20, dispatch 55617",
+   "folio_note": "Polish outgoing telegram, PDF 20, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 28 five-digit groups across 4 lines, beginning 56941 77145 62447 and ending 96079. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "28 five-digit groups across 4 lines, beginning 56941 77145 62447 and ending 96079. The dated footer supports the date in the heading. No reading for 55617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 55617, office docket 57333/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 20, dispatch 55617. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 20, dispatch 55617",
+   "links": [
+    {
+     "label": "WBH scan, p. 20",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=20"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=20",
+     "extent": "Polish outgoing telegram, PDF 20, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 28 five-digit groups across 4 lines, beginning 56941 77145 62447 and ending 96079. The dated footer supports the date in the heading.",
+     "cipher": "28 five-digit groups across 4 lines, beginning 56941 77145 62447 and ending 96079. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 20, dispatch 55617.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 20, dispatch 55617.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 20, dispatch 55617.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Rozwadowski dispatch to Bucharest. No 55617 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 55617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 55617, office docket 57333/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 20, dispatch 55617",
+      "result": "28 five-digit groups across 4 lines, beginning 56941 77145 62447 and ending 96079. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski, Militpologne, Bucharest, 55617, 57333, 56941 77145 62447",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 20, dispatch 55617. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski, Militpologne, Bucharest, 55617, 57333, 56941 77145 62447",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 20, dispatch 55617. No Lasry key match identified for I.301.8.640, part 2, PDF 20, dispatch 55617."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 20, dispatch 55617",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Rozwadowski dispatch to Bucharest. No 55617 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"55617\" \"56941 77145\" odczytane deciphered",
+      "result": "No reading for 55617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski, Militpologne, Bucharest, 55617, 57333, 56941 77145 62447",
+      "result": "Header 55617, office docket 57333/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Rozwadowski\" \"55617\" Militpologne Bucarest 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 55617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"11 grudnia 1920\" \"57333\" Bukareszt Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 55617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9289,
+   "counted": true,
+   "year": 1920,
+   "date": "6 December 1920",
+   "title": "Polish military cipher telegram 55880 from Kuliński to Bucharest, 6 December 1920",
+   "correspondents": "Kuliński to Militpologne in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 21, dispatch 55880",
+   "folio_note": "Polish outgoing telegram, PDF 21, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 16 five-digit groups across 3 lines, beginning 56288 42484 30770 and ending 03634. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "16 five-digit groups across 3 lines, beginning 56288 42484 30770 and ending 03634. The dated footer supports the date in the heading. No reading for 55880 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 55880, office docket 55188/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 21, dispatch 55880. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 21, dispatch 55880",
+   "links": [
+    {
+     "label": "WBH scan, p. 21",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=21"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=21",
+     "extent": "Polish outgoing telegram, PDF 21, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 16 five-digit groups across 3 lines, beginning 56288 42484 30770 and ending 03634. The dated footer supports the date in the heading.",
+     "cipher": "16 five-digit groups across 3 lines, beginning 56288 42484 30770 and ending 03634. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 21, dispatch 55880.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 21, dispatch 55880.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 21, dispatch 55880.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Kuliński dispatch to Bucharest. No 55880 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 55880 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 55880, office docket 55188/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 21, dispatch 55880",
+      "result": "16 five-digit groups across 3 lines, beginning 56288 42484 30770 and ending 03634. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński, Militpologne, Bucharest, 55880, 55188, 56288 42484 30770",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 21, dispatch 55880. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński, Militpologne, Bucharest, 55880, 55188, 56288 42484 30770",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 21, dispatch 55880. No Lasry key match identified for I.301.8.640, part 2, PDF 21, dispatch 55880."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 21, dispatch 55880",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Kuliński dispatch to Bucharest. No 55880 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"55880\" \"56288 42484\" odczytane deciphered",
+      "result": "No reading for 55880 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński, Militpologne, Bucharest, 55880, 55188, 56288 42484 30770",
+      "result": "Header 55880, office docket 55188/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Kuliński\" \"55880\" Militpologne Bucarest 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 55880 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"6 grudnia 1920\" \"55188\" Bukareszt Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 55880 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9290,
+   "counted": true,
+   "year": 1920,
+   "date": "3 December 1920",
+   "title": "Polish military cipher telegram 54314 from Kierzkowski to Bucharest, 3 December 1920",
+   "correspondents": "Kierzkowski to Militpologne in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 22, dispatch 54314",
+   "folio_note": "Polish outgoing telegram, PDF 22, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 9 five-digit groups across 2 lines, beginning 56748 81270 26292 and ending 72515. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "9 five-digit groups across 2 lines, beginning 56748 81270 26292 and ending 72515. The dated footer supports the date in the heading. No reading for 54314 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 54314, office docket 55165/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 22, dispatch 54314. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 22, dispatch 54314",
+   "links": [
+    {
+     "label": "WBH scan, p. 22",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=22"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=22",
+     "extent": "Polish outgoing telegram, PDF 22, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 9 five-digit groups across 2 lines, beginning 56748 81270 26292 and ending 72515. The dated footer supports the date in the heading.",
+     "cipher": "9 five-digit groups across 2 lines, beginning 56748 81270 26292 and ending 72515. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 22, dispatch 54314.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 22, dispatch 54314.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 22, dispatch 54314.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Kierzkowski dispatch to Bucharest. No 54314 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 54314 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 54314, office docket 55165/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 22, dispatch 54314",
+      "result": "9 five-digit groups across 2 lines, beginning 56748 81270 26292 and ending 72515. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kierzkowski, Militpologne, Bucharest, 54314, 55165, 56748 81270 26292",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 22, dispatch 54314. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kierzkowski, Militpologne, Bucharest, 54314, 55165, 56748 81270 26292",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 22, dispatch 54314. No Lasry key match identified for I.301.8.640, part 2, PDF 22, dispatch 54314."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 22, dispatch 54314",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Kierzkowski dispatch to Bucharest. No 54314 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"54314\" \"56748 81270\" odczytane deciphered",
+      "result": "No reading for 54314 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kierzkowski, Militpologne, Bucharest, 54314, 55165, 56748 81270 26292",
+      "result": "Header 54314, office docket 55165/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Kierzkowski\" \"54314\" Militpologne Bucarest 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 54314 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"3 grudnia 1920\" \"55165\" Bukareszt Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 54314 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9291,
+   "counted": true,
+   "year": 1920,
+   "date": "3 December 1920",
+   "title": "Polish military cipher telegram 55158 from Stanslicki to Vienna, 3 December 1920",
+   "correspondents": "Stanslicki to Militpologne in Vienna",
+   "place": "Warsaw → Vienna",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 24, dispatch 55158",
+   "folio_note": "Polish outgoing telegram, PDF 24, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 11 five-digit groups across 2 lines, beginning 70246 37353 15082 and ending 09613. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "11 five-digit groups across 2 lines, beginning 70246 37353 15082 and ending 09613. The dated footer supports the date in the heading. No reading for 55158 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 55158, office docket 55158/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 24, dispatch 55158. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 24, dispatch 55158",
+   "links": [
+    {
+     "label": "WBH scan, p. 24",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=24"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=24",
+     "extent": "Polish outgoing telegram, PDF 24, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 11 five-digit groups across 2 lines, beginning 70246 37353 15082 and ending 09613. The dated footer supports the date in the heading.",
+     "cipher": "11 five-digit groups across 2 lines, beginning 70246 37353 15082 and ending 09613. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 24, dispatch 55158.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 24, dispatch 55158.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 24, dispatch 55158.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Vienna. No 55158 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 55158 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 55158, office docket 55158/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 24, dispatch 55158",
+      "result": "11 five-digit groups across 2 lines, beginning 70246 37353 15082 and ending 09613. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Stanslicki, Militpologne, Vienna, 55158, 55158, 70246 37353 15082",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 24, dispatch 55158. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Stanslicki, Militpologne, Vienna, 55158, 55158, 70246 37353 15082",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 24, dispatch 55158. No Lasry key match identified for I.301.8.640, part 2, PDF 24, dispatch 55158."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 24, dispatch 55158",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Vienna. No 55158 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"55158\" \"70246 37353\" odczytane deciphered",
+      "result": "No reading for 55158 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Stanslicki, Militpologne, Vienna, 55158, 55158, 70246 37353 15082",
+      "result": "Header 55158, office docket 55158/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Stanslicki\" \"55158\" Militpologne Vienne 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 55158 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"3 grudnia 1920\" \"55158\" Wiedeń Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 55158 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9292,
+   "counted": true,
+   "year": 1920,
+   "date": "20 December 1920",
+   "title": "Polish military cipher telegram 57092 from Stanslicki to Vienna, 20 December 1920",
+   "correspondents": "Stanslicki to Militpologne in Vienna",
+   "place": "Warsaw → Vienna",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 25, dispatch 57092",
+   "folio_note": "Polish outgoing telegram, PDF 25, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 7 five-digit groups across 2 lines, beginning 70522 92879 83533 and ending 10261. The dated footer supports the date in the heading.",
+   "cls": "C",
+   "status": "7 five-digit groups across 2 lines, beginning 70522 92879 83533 and ending 10261. The dated footer supports the date in the heading. No reading for 57092 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 57092, office docket 57092/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Short five-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 2, PDF 25, dispatch 57092. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 25, dispatch 57092",
+   "links": [
+    {
+     "label": "WBH scan, p. 25",
+     "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=25"
+    },
+    {
+     "label": "Piłsudski Institute, folder 33",
+     "href": "https://archiwa.pilsudski.org/teczka.php?nrar=701&nrzesp=2&sygn=33"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=25",
+     "extent": "Polish outgoing telegram, PDF 25, one sheet, inspected the text and docket at 1500 pixels across. No interlinear decipherment or associated reading identified. 7 five-digit groups across 2 lines, beginning 70522 92879 83533 and ending 10261. The dated footer supports the date in the heading.",
+     "cipher": "7 five-digit groups across 2 lines, beginning 70522 92879 83533 and ending 10261. The dated footer supports the date in the heading."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 25, dispatch 57092.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 25, dispatch 57092.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 2, PDF 25, dispatch 57092.",
+     "edition": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Vienna. No 57092 in the searchable Dwa bratanki text. No corresponding printed reading located.",
+     "literature": "No reading for 57092 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "Heading includes rzymdwa. The five-digit groups are outside the four-digit sheet table in PR #1926. No applicable key identified or tested.",
+    "duplicates": "Header 57092, office docket 57092/II. Both checked. No match by route, date and opening groups in the catalogue or leads.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 2, PDF 25, dispatch 57092",
+      "result": "7 five-digit groups across 2 lines, beginning 70522 92879 83533 and ending 10261. The dated footer supports the date in the heading."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Stanslicki, Militpologne, Vienna, 57092, 57092, 70522 92879 83533",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 2, PDF 25, dispatch 57092. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Stanslicki, Militpologne, Vienna, 57092, 57092, 70522 92879 83533",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 2, PDF 25, dispatch 57092. No Lasry key match identified for I.301.8.640, part 2, PDF 25, dispatch 57092."
+     },
+     {
+      "query": "WBH, Piłsudski Institute and Dwa bratanki | I.301.8.640, part 2, PDF 25, dispatch 57092",
+      "result": "Piłsudski Institute folder 701/2/33 lists diplomatic and staff papers but identifies no matched Stanslicki dispatch to Vienna. No 57092 in the searchable Dwa bratanki text. No corresponding printed reading located."
+     },
+     {
+      "query": "\"I.301.8.640\" \"57092\" \"70522 92879\" odczytane deciphered",
+      "result": "No reading for 57092 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Stanslicki, Militpologne, Vienna, 57092, 57092, 70522 92879 83533",
+      "result": "Header 57092, office docket 57092/II. Both checked. No match by route, date and opening groups in the catalogue or leads."
+     },
+     {
+      "query": "\"Stanslicki\" \"57092\" Militpologne Vienne 1920 Polish cipher telegram rzymdwa",
+      "result": "No reading for 57092 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"20 grudnia 1920\" \"57092\" Wiedeń Naczelne Dowództwo dokumenty depesza edycja",
+      "result": "No reading for 57092 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
