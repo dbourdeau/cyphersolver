@@ -1,0 +1,1 @@
+*No. 90, 112 groups, 381k, 0307 0520; nachtarm 1 konnoj (chief of staff of the 1st Cavalry Army); TRUD, 152 789, third.* Novograd-Volynsk, *3 July 1920, 2 o'clock, 10-verst map.* […] reached and occupied the district of Gorodishche, Andruseev, Sinev […] *(groups not received)* […]oshcha, Simonovo. […] contact with the 44th Rifle Division, which […]
