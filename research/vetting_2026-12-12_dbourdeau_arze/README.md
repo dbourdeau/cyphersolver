@@ -1,0 +1,14 @@
+# Vetting of the Gualterio papers by dbourdeau with Codex (GPT-6), 2026-12-12
+
+[The 1877 inventory, volume II](https://archive.org/details/catalogueofmanu02brit) distinguishes encrypted passages by item. Each collective notice counts once. The five Rome entries may share a key. All eight cases remain open on catalogue evidence pending inspection of originals for interlinear readings or attached deciphers.
+
+| ID | Reference | Date | Scope |
+|---|---|---|---|
+| 8679 | Add MS 20568, item 4, f. 153 | 3 May 1717 to 19 February 1721 | The notice starts at f. 153 and covers 105 letters on private matters and court news. The precise subset in cipher is unspecified. One case for the entire run. The project’s Ronquillo correspondence and Balbases key of the 1670s predate this generation. |
+| 8680 | Add MS 20573, item 6, f. 8 | 6 August 1706 | Gayangos gives the subject and date. The author of the following letter is not assumed here. Distinct from the later Rome letters. Item 7 at f. 10 is described only by reference to the preceding item and is excluded. |
+| 8681 | Add MS 20573, item 54, f. 215 | 20 May 1713 | Gayangos identifies this letter separately by date and opening folio. The Rome sequence in Add MS 20573 distinguishes this dispatch at f. 215 from the letters on other dates. DECODE’s Add MS 20443 concerns other correspondence. |
+| 8682 | Add MS 20573, item 56, f. 219 | 3 June 1713 | Gayangos identifies this letter separately by date and opening folio. The Rome sequence in Add MS 20573 distinguishes this dispatch at f. 219 from the letters on other dates. DECODE’s Add MS 20443 concerns other correspondence. |
+| 8683 | Add MS 20573, item 57, f. 224 | 24 June 1713 | Gayangos identifies this letter separately by date and opening folio. The Rome sequence in Add MS 20573 distinguishes this dispatch at f. 224 from the letters on other dates. DECODE’s Add MS 20443 concerns other correspondence. |
+| 8684 | Add MS 20573, item 62, f. 239 | 22 July 1713 | The letter encloses copies of orders from the viceroy of Naples. The cipher description applies to the letter. The Rome sequence in Add MS 20573 distinguishes this dispatch at f. 239 from the letters on other dates. DECODE’s Add MS 20443 concerns other correspondence. |
+| 8685 | Add MS 20573, item 63, ff. 242–248 | 29 July to 19 August 1713 | One collective notice for four letters. Gayangos does not allocate the encrypted text to individual dates. Count the four letters once. They follow the 22 July letter at f. 239 and precede the 26 August letter at f. 252. |
+| 8686 | Add MS 20574, item 113, f. 259 | undated in the 1715–1728 volume | The original lacks an address, signature and date. The sorting year is the start of the volume range. The collection supplies the regional association. Separate volume from the 1713 Rome sequence. The preceding signed letter at f. 257 has a date and named sender. |
