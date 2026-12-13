@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "target": "newcastle1909",
+  "title": "New Year greetings in flag semaphore, Newcastle, New South Wales, 1909",
+  "documents": [
+    {
+      "id": "newcastle-bennett",
+      "read": "read",
+      "shelfmark": "Nicholas Gessler, Collections in Cryptology, item M (Newcastle Encrypted Post Card), verso",
+      "date": "1909-12-31",
+      "year": 1909,
+      "country": "Australia",
+      "route": "Newcastle, New South Wales, to Miss E. Bennett, Merewether, Newcastle",
+      "places": {
+        "from": "Newcastle, New South Wales",
+        "to": "Merewether, Newcastle, New South Wales"
+      },
+      "language": "English",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The front is pictorial. The address, handwritten date and cancellation are in the clear on the back.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 33,
+        "distinct": 18,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Gessler teaching collection, item M, original back JPEG. Both digitized faces examined.",
+        "image_quality": "good",
+        "notes": "Two independent sign inventories agreed in all 33 positions. Wider spaces in rows 1 and 2 and probable spaces in rows 3 and 4 are recorded separately. The middle of the postal cancellation is partly obscured."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Drawn, receiver-facing positions of the two arms of standard flag semaphore. Each pair stands for one letter. When one arm points down it shares the stem; only the other ray is visibly separate.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Gessler published both images. No exact prior reading was found in the checked sources. The flag alphabet itself is published.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the work. Two separate Sol high sessions independently recorded the visible directions and matched the standard flag alphabet to the same original back image. The staging session reconciled their sign labels and replayed the shared reading. The card’s sender is unidentified.",
+    "models": [
+      "Sol (high), original transcription and reading",
+      "Sol (high), independent cold image pass",
+      "Sol (high), reconciliation and staged replay"
+    ],
+    "tools": [
+      "Python replay and the repository’s English lexicon for descriptive controls"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "access",
+      "what": "Nicholas Gessler’s Duke-hosted teaching collection shows both faces as item M. The card carries the written date 31-12-09.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Two sign inventories, one frozen before exposure to the earlier reading, agree on all 33 positions when an implicit downward arm is expanded and ray order is ignored.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Matched the angles to the published receiver-view flag semaphore alphabet and applied those fixed values to the greeting, Jack and M.A.S.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Alternative orientations score at most 2 of 7 words. The best of 999 sign-order shuffles scores 3 of 7. The original orientation gives all 7 greeting words. Segmentation was chosen after recognition.",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "The greeting wishes Miss E. Bennett a happy New Year. Jack and M.A.S. are written separately below it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Indexed searches and the checked catalogue and database snapshots located the Gessler images but no separate exact reading.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "read after matching with key from external sources",
+    "method_basis": "An established flag-signalling alphabet was recognized from the drawn directions, then applied unchanged. The published chart is independent of this postcard.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 1.0,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "33/33 decoded signs, from two fully agreeing sign inventories. The reading has seven greeting words, JACK, and the separate dotted initialism M.A.S.",
+    "key_file": "semaphore.tsv",
+    "verification": [
+      "key confirms",
+      "independent verification"
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-12",
+        "note": "Located this postcard in the Gessler collection and read the 33 positions with AI agents using the standard flag semaphore alphabet.",
+        "source": "https://people.duke.edu/~ng46/collections/crypto-paper.htm"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Two independent AI image readings agree on the direction pairs for all 33 signs."
+      },
+      {
+        "who": "nicholas-gessler",
+        "role": "pointer",
+        "note": "Published both sides as item M in Collections in Cryptology.",
+        "source": "https://people.duke.edu/~ng46/collections/crypto-paper.htm"
+      },
+      {
+        "who": "jim-croft-semaphore",
+        "role": "key or decipherment used",
+        "note": "Prepared the published reference chart for the established flag semaphore alphabet applied here.",
+        "source": "https://www.cpbr.gov.au/flags/semaphore.html"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Sender and the relationship between JACK and M.A.S.",
+        "blocker": "workable",
+        "detail": "Both inscriptions are legible. Neither face identifies the sender or expands the initials."
+      },
+      {
+        "item": "Postal cancellation date",
+        "blocker": "illegible",
+        "detail": "Newcastle, N.S.W. is visible; the cancellation’s center is partly obscured. Use the handwritten date."
+      },
+      {
+        "item": "Publication priority",
+        "blocker": "workable",
+        "detail": "The checked indexed sources contained no separate reading. Secure priority would require wider coverage."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "newcastle-bennett",
+        "label": "Verso, greeting and two underlined inscriptions",
+        "transcription": "transcription.tsv",
+        "decryption": "literal.txt",
+        "reading": "reading.md",
+        "state": "read",
+        "language": "en",
+        "read_share": 1.0,
+        "cipher_words": 9,
+        "holes": 0,
+        "summary": "The sender wishes Miss E. Bennett a happy New Year, with Jack and M.A.S. written separately beneath the greeting.",
+        "note": "Seven words in the greeting, plus Jack and the initialism counted as one group each. All 33 signs replay. Names and dates in the postal address are outside the cipher."
+      }
+    ]
+  }
+}
