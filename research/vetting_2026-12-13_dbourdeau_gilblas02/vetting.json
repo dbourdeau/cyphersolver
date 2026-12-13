@@ -1,0 +1,56 @@
+{
+ "9719": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_47.parquet",
+   "extent": "gallica_presse_47.parquet, row 2183, complete_text[184428:184578]. OCR landmarks: 3sb688 … d85p89m68.",
+   "cipher": "Three lines of letter and digit groups with repeated cb7d, ending before the business section. Retain the escaped ampersand and check the first group. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7537247q 3sb688 d85p89m68.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7537247q 3sb688 d85p89m68.",
+   "lasry": "No Lasry key match found for bpt6k7537247q 3sb688 d85p89m68.",
+   "edition": "Inspected gallica_presse_47.parquet, row 2183, complete_text[184428:184578]. The surrounding notices supply no explicit decipherment of 3sb688. This check covers the text export only.",
+   "literature": "No reading of the 3eu8 notice containing 3sb688 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside 3sb688 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 3eu8 on 1914-01-12. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-01-12, classified notices, 3eu8 (bpt6k7537247q)",
+    "result": "Three lines of letter and digit groups with repeated cb7d, ending before the business section. Retain the escaped ampersand and check the first group. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7537247q 3sb688 d85p89m68",
+    "result": "No matching DECODE or portal record for bpt6k7537247q 3sb688 d85p89m68."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7537247q 3sb688 d85p89m68",
+    "result": "No corresponding Cryptiana listing for bpt6k7537247q 3sb688 d85p89m68. No Lasry key match found for bpt6k7537247q 3sb688 d85p89m68."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_47.parquet, row 2183, complete_text[184428:184578]",
+    "result": "Inspected gallica_presse_47.parquet, row 2183, complete_text[184428:184578]. The surrounding notices supply no explicit decipherment of 3sb688. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k7537247q 3sb688 d85p89m68",
+    "result": "No issue or project match by identifier and distinctive groups for 3eu8 on 1914-01-12. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"12 janvier 1914\" petite correspondance chiffrée cryptogramme déchiffré Paris",
+    "result": "No matching published reading located for 3eu8 in the results."
+   },
+   {
+    "query": "\"d85p89m68\" \"cb7d\" Gil Blas January 1914 cipher solution newspaper 3ue8",
+    "result": "No matching published reading located for 3eu8 in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"12 janvier 1914\" \"3sb688\" annonce personnelle transcription édition journal",
+    "result": "No matching published reading located for 3eu8 in the results."
+   }
+  ]
+ }
+}
