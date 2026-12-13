@@ -54,7 +54,7 @@ def paths(mask, root, penalty):
             yield i, w, left[i]+score+right[i+len(w)]-right[0]
 
 
-def test(root, penalty, omit):
+def test(root, penalty, omit, search=paths):
     print("withheld", *sorted(omit))
     signs = [s for r in rows("decipherment.tsv") for s in r["reviewed_groups"].split()]
     train, stops = [], set()
@@ -68,7 +68,7 @@ def test(root, penalty, omit):
     for i in stops:
         mask[i] = "|"
     options = {i: {} for i, s in enumerate(signs) if s in omit}
-    for start, word, score in paths("".join(mask), root, penalty):
+    for start, word, score in search("".join(mask), root, penalty):
         for j, c in enumerate(word, start):
             if j in options:
                 by_letter = options[j]

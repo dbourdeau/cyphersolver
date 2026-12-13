@@ -3377,3 +3377,69 @@ returns *barco* at 179–183. The others give *barto* and *baru*.
 These comparisons reuse the same manuscript and previously explored
 texts. The scores describe the chosen vocabulary and segmentation
 rule and do not measure confidence in the readings.
+
+### Do adjacent word counts help with the fare and the towns?
+
+Two leading matches in the previous test come from damaged OCR.
+In [Somoza I, XIV, PDF p. 12](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2014.pdf#page=12)
+the top line reads *harto riesgo*. Compare the h in *harto trabajo*
+further down the same page. This removes the only *barto* in this
+sample. In [XIX, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2019.pdf#page=3)
+the phrase *pueble e pacifique* was extracted as *pueb1e e pacifique*.
+Splitting at the digit put the fragment *pueb* into the vocabulary.
+These repairs apply only to the temporary Somoza sample.
+
+From the target directory use the same d as above.
+
+~~~sh
+fixed=$(mktemp)
+sed -e 's/\bpuebio\b/pueblo/g' -e 's/\bbarto riesgo\b/harto riesgo/g' \
+    -e 's/\bpueb1e\b/pueble/g' "$d/corrected.txt" > "$fixed"
+for n in 1 2
+do
+    python word_pairs.py "$n" "$fixed"
+    python word_pairs.py "$n" "$d/pg56452.txt"
+    python word_pairs.py "$n" "$d/acts1.txt" "$d/acts2.txt"
+done
+~~~
+
+[The paired search](word_pairs.py) uses the same masks and letter
+controls as [the single-word search](word_paths.py). It scores
+the first word by relative frequency. Each later word b following
+a receives the log of
+
+    (1 - w) count(b) / total + w count(a b) / count(a)
+
+Pairs are consecutive tokens within a file, including across punctuation
+and page breaks. The count threshold restricts eligible words. Counts
+in the formula use all tokens. Single unmatched characters stay available
+at frequency 1/total, with no pair bonus for unknowns or separators.
+For each possible word placement keep the best prefix ending with
+that word and the best suffix beginning with the next word. The two
+passes must agree on the optimum. Report the strongest path for each
+candidate letter as in the previous test.
+
+| Position and signs hidden | Somoza I, I–XXV | Gutenberg 56452 | Justiniano I–II |
+|---|---|---|---|
+| 153, 24 | hasta | hasta | santa at w=.25, otherwise hasta |
+| 202, 24 | por | por at minimum 1, asi at 2 | por |
+| 431, 24 | que | que | que |
+| 431, 24 and V | pueblos | pueblos | puertos |
+| 182, oHash and kinkTwo | rio at 181 | baru at 179 | barco |
+| 419, oHash and kinkTwo | nicaragua | para | uaras |
+| 525, oHash and kinkTwo | como | como | como |
+
+Each cell covers weights .25, .50 and .75 at both thresholds.
+At minimum 1 before the two new repairs, Somoza gave *barto* and
+*pueb* at all three weights. The changes to *rio* and *que* remove
+two false leads without supplying a name for the vessel. The
+Justiniano result for 431 with both signs hidden changes from
+*puestos* in the single-word search to *puertos* here. The letter
+speaks of settlements called León and Granada, so that result needs
+a check against the actual context.
+
+The tests recover just 3–5 of the 10 accepted s readings of 24,
+2–7 of 8 controls for V, 7–9 of 9 for oHash and 4–5 of 6 for
+kinkTwo. Even the consistent *como* at 525 needs c where the
+accepted controls give e. These runs reuse the same texts and
+manuscript. They leave the disputed words marked.
