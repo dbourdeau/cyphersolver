@@ -155,6 +155,67 @@ def language_score():
     return score
 
 
+RUSSIAN = 'абвгдежзийклмнопрстуфхцчшщъыьэюя'
+LATIN = dict(zip(RUSSIAN, ['a', 'b', 'w', 'g', 'd', 'e', 'qa', 'z', 'i', 'qi', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's',
+                            't', 'u', 'f', 'h', 'c', 'qc', 'qs', 'qt', 'qb', 'qe', 'qr', 'qd', 'qu', 'qk']))
+LATIN['ё'] = 'e'
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {"key": "frozen/key.json",
+           "transcription": "telegrams/{6957,6957/primary_copy,6965}/{transcription,segments}.txt",
+           "reading": "telegrams/{6957,6965}/reading.md"}
+
+
+def lat(text):
+    return ''.join(LATIN.get(c, c) for c in text.lower())
+
+
+def reading():
+    out = {}
+    for doc in DOCS:
+        path = TARGET / "telegrams" / str(doc) / "reading.md"
+        body = path.read_text(encoding="utf-8").splitlines()[2]
+        spans = [s.strip() for s in body.split("*")[::2] if s.strip()]
+        if doc == 6957:
+            spans = [" ".join(spans)]
+        else:
+            assert len(spans) == 4 and spans[2].startswith("[…]оща")
+            # Expand each gap over the received but unread pairs (strict_words.tsv).
+            pairs = runs(path.parent)
+            assert spans[1].endswith("[…]") and spans[3].startswith("[…]")
+            spans[1] = spans[1][:-3] + "#" * (len(split_pairs(pairs["2"])) - 39)
+            spans[3] = "#" * 12 + spans[3][3:]
+            # Keep the lost prefix attached to the surviving fragment.
+            spans[2] = "[#]" + spans[2][3:]
+        for i, span in enumerate(spans, 1):
+            out[f"{doc}.{i}"] = lat(span)
+    return out
+
+
+def mechanical():
+    for doc in DOCS:
+        folder = TARGET / "telegrams" / str(doc)
+        data = runs(folder)
+        if doc == 6957:
+            primary = runs(folder / "primary_copy")
+            assert {k: len(s) for k, s in primary.items()} == {k: len(s) for k, s in data.items()}
+            # Use the primary reception except for run 2 (командарма).
+            primary["2"] = data["2"]
+            data = primary
+        blocks = []
+        for digits in data.values():
+            block = []
+            for p in split_pairs(digits):
+                c = value(p, KEYS["shift"][str(doc)], KEYS["final"])
+                block.append((p, None if c == "#" else lat(c)))
+            blocks.append(block)
+        if doc == 6957:
+            yield "6957.1", blocks
+        else:
+            for i, block in enumerate(blocks, 1):
+                yield f"6965.{i}", [block]
+
+
 def main():
     check_hashes()
     gloss, final = gloss_table()
