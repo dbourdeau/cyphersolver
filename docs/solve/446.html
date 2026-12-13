@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Private aristocratic cipher in the Sanguszko papers. An unread cipher of undated, late 18th c. (Dubno; a pencil heading names a daughter of Prince Hieronim and her sister Anna, so not mid-18th c.), with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 446","item":"https://cyphersolver.com/solve/446.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=a7dd3bb1">
+<link rel="stylesheet" href="style.css?v=e87c2cd6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,7 +66,7 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@ajbeling</b>, since 2026-12-12, last activity 2026-12-12: <a href="https://github.com/dbourdeau/cyphersolver/pull/1967" rel="noopener">pull request #1967</a></li></ul></div>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanguszkowna1790/NOTES.md" rel="noopener">targets/sanguszkowna1790</a> is working on this cipher (status: in progress (decoded by a key completed after the registered tests missed; 106 of 141 cipher words are sure).). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/446.html</p>
@@ -76,10 +76,12 @@ This page: https://cyphersolver.com/solve/446.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @ajbeling, since 2026-12-12, last activity 2026-12-12: pull request #1967 https://github.com/dbourdeau/cyphersolver/pull/1967
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanguszkowna1790/NOTES.md  (status: in progress (decoded by a key completed after the registered tests missed; 106 of 141 cipher words are sure).)
+
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+446&amp;catalogue=446
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Marianna Sanguszkówna → Anna Jabłonowska (?), letter with cipher
@@ -93,19 +95,20 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: DECODE R7516 (status N/A, cipher type unknown, private ciphertext, uploaded by the Archiwum Narodowe w Krakowie 2023; no key or decryption file on the records). Not in repo (known.py on each R-number: no hits).
-  Outcome so far: Claimed on GitHub by @ajbeling, since 2026-12-12, last activity 2026-12-12: pull request #1967 https://github.com/dbourdeau/cyphersolver/pull/1967.
+  Outcome so far: In progress here, in targets/sanguszkowna1790/.
   Prior-art check: open (checked 26 Oct 2026: known.py, web search for Wąsowicz/Lubomirski cipher: nothing)
   Check first: Log in to DECODE and open the images; check sibling keys in the same teka.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanguszkowna1790/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/sanguszkowna1790/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/sanguszkowna1790/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -145,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/sanguszkowna1790/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+446&amp;target=catalogue+446
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,9 +167,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 
 <p><b>Status and prior art.</b> DECODE R7516 (status N/A, cipher type unknown, private ciphertext, uploaded by the Archiwum Narodowe w Krakowie 2023; no key or decryption file on the records). Not in repo (known.py on each R-number: no hits).</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @ajbeling, since 2026-12-12, last activity 2026-12-12: pull request #1967 https://github.com/dbourdeau/cyphersolver/pull/1967. Prior-art check: open (checked 26 Oct 2026: known.py, web search for Wąsowicz/Lubomirski cipher: nothing).</p>
+<p><b>Outcome so far.</b> In progress here, in targets/sanguszkowna1790/. Prior-art check: open (checked 26 Oct 2026: known.py, web search for Wąsowicz/Lubomirski cipher: nothing).</p>
 <p><b>Check first.</b> Log in to DECODE and open the images; check sibling keys in the same teka.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanguszkowna1790/NOTES.md" rel="noopener">targets/sanguszkowna1790/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanguszkowna1790" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -189,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=126b9c49"></script>
-<script src="site.js?v=a7dd3bb1"></script>
+<script src="catalogue-data.js?v=f033bb1b"></script>
+<script src="site.js?v=e87c2cd6"></script>
 </body>
 </html>
