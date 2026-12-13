@@ -1,0 +1,33 @@
+Held-out test result (plan heldout/PLAN.md, sha256 276d88b4...9a2, DigiCert RFC 3161 time 12 Dec 2026 02:51:28 GMT,
+verified to DigiCert Trusted Root G4 with the token's chain; glosses.tsv first opened 02:52:04 UTC). Scored by hand by
+the main agent (Claude Opus 5.5) against the 1937 dictionary page images.
+
+VERDICT: MISS (too few scorable items: 4, the pass mark needs at least 5). Of the 4, 3 hit; null rate 0 of 12.
+
+Scorable items (held-out group in the rule's domain, blind helper's gloss rated medium or high):
+  H2 3103   gloss Ἀξίωμα (medium)      window p9 idx 27-49   ἀξίωμα = p9 row 04, idx 40          HIT
+  H2 5128   gloss Δημοκρατία (medium)  window p19 idx 42-64  δημοκρατία = p19 row 97, idx 47     HIT
+  H2 0892   gloss δυνηθῇ (medium)      window p22.88-p23.10  δύναμαι = p22 row 37, idx 97        HIT
+  H2 07736  gloss ἤδη? (medium)        window p24 idx 77-99  ἤδη is under Η, not on p24          MISS
+Hit rate 3/4 = 75%. Null (each gloss against the other three windows, 12 pairs): 0 hits.
+
+Not scored (low-confidence glosses), for information only:
+  H2 39057 ἀγαθῶ? -> ἀγαθός p1 idx 39, window p1 25-47: inside.
+  H1 38053 ἀδι..(ἀδιαμφισβήτητον?) -> would sit near p2 idx 30, window p2 25-47: inside if the reading is right.
+  H1 00488 ἐπίσημον -> ἐπίσημος late on p31, window p31 2-24: outside.
+  H2 0584 ἀμέσως? -> ἀμέσως is p4, window p26: outside.
+  H1 51878 δηλ?σ?ιαν -> δημοσία p19 idx 52 / δήλωσις idx 29, window p19 53-75: outside (δημοσία one place short).
+  H1 0892 Ἀναφέρεται? (same group as H2 0892 δυνηθῇ; helper notes the H1 gloss position is ambiguous): outside.
+  H2 3216, 32018, 0792, 9412: illegible or out of domain.
+
+Recurring groups (build code-book word vs held-out gloss), not part of the pass mark:
+  1197: build καί (C, medium) / held-out καί (high): confirmed.
+  91498: build 'οασιν?/βασιν' (D, low) / held-out πᾶσαν (medium): consistent (same group, same word read better).
+  51878 vs build 51876 'δημοσιας?' (low): same base, held-out reading low; not decided.
+  7354 (5 times): build gloss 'ζωηρο?σι?' (low, probably belongs to the neighbouring group) / held-out 'προσωπικόν'
+  (medium) once: not confirmed; 7354 is the commonest group and its meaning stays open.
+
+What the miss means: the rule could not be tested at the strength set in advance, because the two held-out telegrams
+carry only four medium-or-high glosses on groups in the rule's domain (labels 00-09, 29-39, 49-58, pages 1-35). It does
+not rule out the model; the three hits and the build checks (ἐπέμβασις p30, δραχμή p22, εἷς/ἕκαστος/ἑκατόν p25,
+ἀδελφός and ἀνά p2/p5, διά p19, δίκαιος p21, δυσχέρεια p23, ἔναρξις p27) all fit it.
