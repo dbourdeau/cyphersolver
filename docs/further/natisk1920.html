@@ -10,12 +10,12 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/further/natisk1920.html">
 <meta property="og:title" content="Seven Soviet NATISK radiograms, July–August 1920 — read it further">
-<meta property="og:description" content="A cipher read in part (35.5%), with its open gaps and instructions for an AI agent to take it further.">
+<meta property="og:description" content="A cipher read in part (41.0%), with its open gaps and instructions for an AI agent to take it further.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="A cipher read in part (35.5%), with its open gaps and instructions for an AI agent to take it further.">
+<meta name="description" content="A cipher read in part (41.0%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Seven Soviet NATISK radiograms 1920","item":"https://cyphersolver.com/further/natisk1920.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=50df6e45">
+<link rel="stylesheet" href="style.css?v=a7dd3bb1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,15 +52,15 @@
 </div>
 
 <section class="hero">
-  <p class="kicker"><a href="further.html">Read further</a> · read 35.5% · key from adjacent plaintext &middot; partial</p>
+  <p class="kicker"><a href="further.html">Read further</a> · read 41.0% · key from adjacent plaintext &middot; partial</p>
   <h1>Seven Soviet NATISK radiograms, July&ndash;August 1920</h1>
   <p class="sub">Seven radiograms of Soviet army and cavalry-corps staffs, copied by Polish radio intelligence and written in digit pairs for Russian letters. Polish glosses on the start and end of one of them (no. 6978) gave a table of 30 pairs; with it the rest of that message and three more telegrams are deciphered in part (83 of 234 cipher words), and three further telegrams are decoded but not read. G. D. Gai printed a shorter version of 6978 in 1928.</p>
   <dl class="facts">
     <dt>Date</dt><dd>Jul&ndash;Aug 1920</dd>
-    <dt>Read now</dt><dd>35.5% of the cipher tokens give sense</dd>
+    <dt>Read now</dt><dd>41.0% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="natisk1920.html">natisk1920.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/natisk1920" rel="noopener">targets/natisk1920</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">too short to break ×2</span><span class="gap">hard to read on the scan ×2</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">too short to break ×3</span><span class="gap">hard to read on the scan ×3</span></dd>
   </dl>
 </section>
 
@@ -79,7 +79,7 @@ THE READING
   Write-up:   https://cyphersolver.com/natisk1920.html (read it first: how the text was read, the key, the reading)
   Date:       Jul–Aug 1920
   Outcome:    key from adjacent plaintext · partial
-  Read now:   35.5% of the deciphered cipher tokens give sense (pieces below may be untouched)
+  Read now:   41.0% of the deciphered cipher tokens give sense (pieces below may be untouched)
   Files:      https://github.com/dbourdeau/cyphersolver/tree/main/targets/natisk1920 (NOTES.md, key, transcription, reading, scripts)
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
@@ -87,12 +87,14 @@ OPEN GAPS (from NOTES.md, "## Remaining gaps")
   2. [illegible: needs a new source] Clipped groups, short fields and digits under pencil, red ink or the service stroke (6980, 6991, 6993, 7000) - blocker: illegible; checked on the scans; no other copy of these strips exists except the independent transcriptions already compared.
   3. [too-short: needs a new source] 6993, 7000 and 7001, the passages beyond the exact words - blocker: too-short; with the unvalued pairs and the uncertain pair phase after restarts, the exact words do not build sentences; these three are marked decoded, not read.
   4. [illegible: needs a new source] 6978, the damaged serial and minute - blocker: illegible; the tape is damaged there; Gai prints the serial 1033, which is not counted as read.
+  5. [too-short: needs a new source] 6999 and 7077, pairs with no value in the table at shift 1 (ф in шифр and шифром, у in получении, в in ваша and военком, г in десятаго) - blocker: too-short; they occur in no gloss but that of 6999 itself and in too few places to fix a value for the shared table; the letters the sense needs are bracketed and counted as holes.
+  6. [illegible: needs a new source] 6999, the lost beginning, three digits of row 9 not received and the damaged end of row 10 - blocker: illegible; the operator typed "Początku brak" and dots for the digits not received; no other copy of the radiogram is known.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
-  [x] siblings: — The same pair table reads seven intercepts; the 6978 sheet and the opening of 6980 supply its values.
+  [x] siblings: — The same pair table reads nine intercepts; the 6978 sheet and the opening of 6980 supply its values; 6999 and 7077 read with it at shift 1, and the 6999 gloss confirms the shift.
   [x] clear-pages: — Compared the printed and pencilled interlinear text with the unglossed strips and with the adjacent dispatches.
   [x] known-keys: — Applied the historical table rebuilt from 6978 and the first strips of 6980.
-  [x] print: — Compared Gai (1928) and the July directives with the messages listed in PRIOR_ART.md; Nowik (2010) and *Bitwa o Ukrainę* were not checked.
+  [x] print: — Compared Gai (1928) and the July directives as recorded in PRIOR_ART.md. For 6999 and 7077, the Google Books feed was searched in Russian and Polish, with Zenodo, GitHub and Cyphersolver also checked on 12 December 2026. Nowik (2004) quotes 6999 in Polish. Part 3/1 of *Bitwa o Ukrainę* could not be consulted in full. Nowik (2004) and *Bitwa o Ukrainę* part 3/2 (2020) also print Polish versions of five of the seven telegrams (6980, 6991, 6993, 7000, 7001), found on 12 Dec 2026 from snippets only (issue #2010); the full pages are not read. The *Bitwa Warszawska* volumes remain unchecked.
   [x] key-rebuild: — On 6980 the earlier table predicts every covered letter before one entry is added from the gloss; values suggested only by context are not added to the table.
   [x] retry: — Replayed the independent and primary copies; alternate phases and inferred values are left out of the exact count.
 
@@ -134,8 +136,8 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">too short to break</span> Pairs with no value in the table (for example the pair supplied as х in Олевске необ[х]одимые and in [ч]еты[р]е) - blocker: too-short; these pairs occur neither in the Polish glosses nor in Gai's text, and they occur too few times in seven short telegrams to fix a value; the values the sense suggests are supplied in brackets and counted as holes.</li><li><span class="gap">hard to read on the scan</span> Clipped groups, short fields and digits under pencil, red ink or the service stroke (6980, 6991, 6993, 7000) - blocker: illegible; checked on the scans; no other copy of these strips exists except the independent transcriptions already compared.</li><li><span class="gap">too short to break</span> 6993, 7000 and 7001, the passages beyond the exact words - blocker: too-short; with the unvalued pairs and the uncertain pair phase after restarts, the exact words do not build sentences; these three are marked decoded, not read.</li><li><span class="gap">hard to read on the scan</span> 6978, the damaged serial and minute - blocker: illegible; the tape is damaged there; Gai prints the serial 1033, which is not counted as read.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — The same pair table reads seven intercepts; the 6978 sheet and the opening of 6980 supply its values.</li><li>&#9745; <b>clear-pages</b> — Compared the printed and pencilled interlinear text with the unglossed strips and with the adjacent dispatches.</li><li>&#9745; <b>known-keys</b> — Applied the historical table rebuilt from 6978 and the first strips of 6980.</li><li>&#9745; <b>print</b> — Compared Gai (1928) and the July directives with the messages listed in PRIOR_ART.md; Nowik (2010) and *Bitwa o Ukrainę* were not checked.</li><li>&#9745; <b>key-rebuild</b> — On 6980 the earlier table predicts every covered letter before one entry is added from the gloss; values suggested only by context are not added to the table.</li><li>&#9745; <b>retry</b> — Replayed the independent and primary copies; alternate phases and inferred values are left out of the exact count.</li></ul>
+<ul class="gaplist"><li><span class="gap">too short to break</span> Pairs with no value in the table (for example the pair supplied as х in Олевске необ[х]одимые and in [ч]еты[р]е) - blocker: too-short; these pairs occur neither in the Polish glosses nor in Gai's text, and they occur too few times in seven short telegrams to fix a value; the values the sense suggests are supplied in brackets and counted as holes.</li><li><span class="gap">hard to read on the scan</span> Clipped groups, short fields and digits under pencil, red ink or the service stroke (6980, 6991, 6993, 7000) - blocker: illegible; checked on the scans; no other copy of these strips exists except the independent transcriptions already compared.</li><li><span class="gap">too short to break</span> 6993, 7000 and 7001, the passages beyond the exact words - blocker: too-short; with the unvalued pairs and the uncertain pair phase after restarts, the exact words do not build sentences; these three are marked decoded, not read.</li><li><span class="gap">hard to read on the scan</span> 6978, the damaged serial and minute - blocker: illegible; the tape is damaged there; Gai prints the serial 1033, which is not counted as read.</li><li><span class="gap">too short to break</span> 6999 and 7077, pairs with no value in the table at shift 1 (ф in шифр and шифром, у in получении, в in ваша and военком, г in десятаго) - blocker: too-short; they occur in no gloss but that of 6999 itself and in too few places to fix a value for the shared table; the letters the sense needs are bracketed and counted as holes.</li><li><span class="gap">hard to read on the scan</span> 6999, the lost beginning, three digits of row 9 not received and the damaged end of row 10 - blocker: illegible; the operator typed "Początku brak" and dots for the digits not received; no other copy of the radiogram is known.</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> — The same pair table reads nine intercepts; the 6978 sheet and the opening of 6980 supply its values; 6999 and 7077 read with it at shift 1, and the 6999 gloss confirms the shift.</li><li>&#9745; <b>clear-pages</b> — Compared the printed and pencilled interlinear text with the unglossed strips and with the adjacent dispatches.</li><li>&#9745; <b>known-keys</b> — Applied the historical table rebuilt from 6978 and the first strips of 6980.</li><li>&#9745; <b>print</b> — Compared Gai (1928) and the July directives as recorded in PRIOR_ART.md. For 6999 and 7077, the Google Books feed was searched in Russian and Polish, with Zenodo, GitHub and Cyphersolver also checked on 12 December 2026. Nowik (2004) quotes 6999 in Polish. Part 3/1 of *Bitwa o Ukrainę* could not be consulted in full. Nowik (2004) and *Bitwa o Ukrainę* part 3/2 (2020) also print Polish versions of five of the seven telegrams (6980, 6991, 6993, 7000, 7001), found on 12 Dec 2026 from snippets only (issue #2010); the full pages are not read. The *Bitwa Warszawska* volumes remain unchecked.</li><li>&#9745; <b>key-rebuild</b> — On 6980 the earlier table predicts every covered letter before one entry is added from the gloss; values suggested only by context are not added to the table.</li><li>&#9745; <b>retry</b> — Replayed the independent and primary copies; alternate phases and inferred values are left out of the exact count.</li></ul>
 
 
 <h2>Send a result</h2>
@@ -148,6 +150,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/natisk1920.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=50df6e45"></script>
+<script src="site.js?v=a7dd3bb1"></script>
 </body>
 </html>
