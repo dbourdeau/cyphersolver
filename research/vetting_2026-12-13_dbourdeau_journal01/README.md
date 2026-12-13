@@ -1,0 +1,18 @@
+# Vetting, dbourdeau (2026-12-13)
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 1](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_1.parquet). All ten notices remain open. Gallica denied direct access (HTTP 403), so spellings and notice boundaries require checking against the page. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. In particular, the J. M. and A. C. X. Z. selections retain surrounding words where a break is uncertain. The short reversed line beginning with 16 on 18 October is excluded.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9628 | [1899-07-05](https://gallica.bnf.fr/ark:/12148/bpt6k7622546r) | B. F. M. 32 | 910 | 160792:160915 | 31f26f6af90601cf05fbf923e013964356be823880575c74d540cd8431262354 | Letter and digit clusters interrupt two ordinary French clauses. The first and last groups share a long ending. |
+| 9629 | [1899-12-13](https://gallica.bnf.fr/ark:/12148/bpt6k7622708r) | 11 | 3253 | 133176:133240 | 129b8788ebb08761665e91ba3ca6b692932f6fb7469e94aa37ebada10c7eb42c | The short passage between two 11 marks has spaced groups with unusual consonant clusters. |
+| 9630 | [1899-12-13](https://gallica.bnf.fr/ark:/12148/bpt6k7622708r) | Opiaxp | 3253 | 133867:133953 | d1b80e2414ee614fc917397177eebe4928448ae181fe3f351b8edbcc7b37402e | Two lines repeat yt between longer groups. The initial numeral is uncertain. |
+| 9631 | [1899-12-13](https://gallica.bnf.fr/ark:/12148/bpt6k7622708r) | J. M. | 3253 | 133955:134063 | 903078a033fb9ac306a6c972168fa9a3d33b7eea35bb531804d7083502068ad3 | Ordinary French alternates with clusters including sjfo and nfobdf. Keep the following line with it pending a check of the type. |
+| 9632 | [1899-12-13](https://gallica.bnf.fr/ark:/12148/bpt6k7622708r) | M à Maud | 3253 | 134210:134275 | 740bb623f94f00cc64f7b9c664ae72339d717f02c9bf65862eec600828ee726e | Two long letter runs separated by punctuation and a short group. Verify lower case and word divisions. |
+| 9633 | [1900-10-18](https://gallica.bnf.fr/ark:/12148/bpt6k7623298r) | S. De rxi | 5606 | 187904:188004 | 3344b95f4b2b8b0f65a436ffd029eb25ff7ad13264d033feff3ab58c69d6ecf7 | Short spaced groups recur across several sentences, including ij twice in the first. |
+| 9634 | [1900-10-18](https://gallica.bnf.fr/ark:/12148/bpt6k7623298r) | H. Nfnf | 5606 | 188006:188058 | b229f45a73143fd9ee708e5a96ede973e405c431012c84fe0eceb5e71b4ab0c9 | The H opening runs into the first group. A short group sequence ends in hbsf before a detached O. |
+| 9635 | [1901-09-13](https://gallica.bnf.fr/ark:/12148/bpt6k7624189r) | A. C. X. Z. | 3455 | 223985:224146 | 41b65d4d0c2216fbdcdf41cadf68c60c0b8cd2ea429e1a4b0be0df676fc45fe0 | An initialled notice with several spaced letter groups and a return to French. Check where the next notice begins. |
+| 9636 | [1901-12-16](https://gallica.bnf.fr/ark:/12148/bpt6k7624283m) | H. X. | 4470 | 179275:179318 | c5d597a77b75307c1aad35e0025fdf9616efdd7fad0742dc83ac4fe17ccf3b16 | A string of short groups follows H.X. Stop before the plain notice beginning Dodo. |
+| 9637 | [1901-12-16](https://gallica.bnf.fr/ark:/12148/bpt6k7624283m) | A. R. L. | 4470 | 179534:179751 | 3d90c650ec9028106fe9776b8dec75db3f2cb16fd9dc709c155660fc251f072d | Two lines with recurring ftu and vof and a long series of letter groups, ending near 15.B. |
