@@ -2225,3 +2225,50 @@ d=$(mktemp -d)
 OPENBLAS_NUM_THREADS=1 python mutual_shapes.py "$SCANS" --trial "$d/triangle.tsv"
 python inspect_signs.py "$SCANS" "$d/triangles.png" --context r2.6 v2.20 v5.18 r13.11 r20.19 v2.16
 ~~~
+
+### A possible sixth sign on verso line 8
+
+The five signs at **v8.13–17** match **r9.24–28**. The next recto sign
+is a crossed bar with an upturned hook, family r15.22. At **v8.18**
+the slant across the horizontal is visible but the end overlaps the
+reflected ink of recto line 8. The match in context alone has little
+predictive power. Applying the five-sign left context test to the
+classified positions gives six correct predictions and eight wrong
+ones. Both directions of a matching pair can contribute.
+
+I tested whether the image at v8.18 would still resemble that family
+after excluding the two related recto passages from the candidates.
+[hook_extension.py](hook_extension.py) uses the registered scans and
+the same patch comparison as [crossing_controls.py](crossing_controls.py).
+It excludes r9.18–33 and r19.1–17, all open signs and the query itself.
+All three closest remaining images must belong to r15.22. At height
+52 and weight 0.5 they are r16.1, r6.11 and v9.1.
+
+| Reverse weight | Known hooks recovered out of 17 at heights 40, 52, 64 | v8.18 |
+|---|---|---|
+| 0 | 14, 14, 13 | all three heights |
+| 0.25 | 16, 16, 15 | all three |
+| 0.5 | 13, 14, 14 | all three |
+| 0.75 | 10, 9, 9 | none |
+| 1 | 5, 5, 5 | none |
+
+None of the other 869 classified signs passes at any setting.
+The unknown v14.15 passes through weight 0.75, but two spots below
+overlap the reflected ring and dots of r15.11. Leave it open.
+The comparison rule was chosen after looking at nearby matches.
+These labels come from the same scans, and increasing the weight
+also loses many known hooks. The test cannot separate the terminal
+stroke securely from the reverse.
+
+The optional export changes only v8.18. It extends the match to
+**r9.24–29 and v8.13–18**, adding one pair at each length from two
+through six at both family and base level. All five pairs are suffixes
+of the same proposed repeat. The following v8.19 remains open.
+The working export stays at 886 classified positions. No plaintext
+value is implied.
+
+~~~sh
+d=$(mktemp -d)
+OPENBLAS_NUM_THREADS=1 python hook_extension.py SCANS --trial "$d/hook.tsv"
+python inspect_signs.py SCANS "$d/compare.png" v8.18 r9.29 r19.13 r16.1 r6.11 v9.1 v14.15 r15.11
+~~~
