@@ -1002,7 +1002,7 @@ PAGES = [
          rights='St&aacute;tn&iacute; oblastn&iacute; archiv v Plzni, via DECODE R3811&ndash;R4736'),
     dict(slug='marburg1635', label='Marburg cipher report', year='1635&ndash;52', y=1635.5, place='Unknown &rarr; Hesse-Kassel', st='partial', stt='read in part',
          title='Cipher report to Hesse-Kassel, Thirty Years&rsquo; War',
-         blurb='DECODE R4500, a German report in the Hesse-Kassel cipher files at Marburg, ends in fourteen lines of digits and symbols. The key was recovered from the ciphertext alone and checked against a contemporary decipherment of the first four lines. About 97% of the symbols are deciphered: the writer has laid the matter before the Emperor and the Elector of Bavaria and asks to be held excused.',
+         blurb='An officer writing from a fortress asks to be excused. The key recovered from his fourteen lines of cipher at Marburg (R4500) reads the closing sentence. A second copy (R4536) carries a period decipherment that brings the total to 75 of 92 cipher words.',
          quote='&ldquo;damit ich aus allen fall entschuldigt sein&rdquo;',
          rights='Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, via DECODE'),
     dict(slug='malsburg1637', label='Malsburg to Wilhelm V 1637', year='1637', y=1637.1, place='Westphalia &rarr; Kassel', st='partial', stt='read in part',
