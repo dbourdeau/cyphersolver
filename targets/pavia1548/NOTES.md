@@ -1,0 +1,72 @@
+# The cipher of the bishop of Pavia’s correspondence with Cosimo I
+
+**Partial readings of seven documents.** The Florentine chancery deciphered six at the time. Pairing its text on MdP 424 c. 135r with the figures on c. 136r–v yields a table that also fits the two May enclosures, the Vitelli report, the Gonzaga report and the short Ferrara slip. Together with the signed letters, these matches link the reports to the correspondence of Giovanni Girolamo de’ Rossi, bishop of Pavia, with Cosimo I de’ Medici.
+
+The new partial reading concerns the two bare rows on [MdP 391 c. 287r](texts/287/reading_it.txt), dated 26 December 1548. No legible decipherment accompanies them. The second row ends “vole per [non] mancare a la tregua”. The bracketed word uses a secondary value of 17. Across the seven documents, 1,234 of 1,602 cipher words count as sure (77.03%). The 243 partial and 125 unread words count as holes. No piece reaches 95%. No priority is claimed.
+
+The contemporary key very probably survives as ASF SIVol3 no. 58 ([DECODE R6053](https://de-crypt.org/decrypt-web/RecordsView/6053), 1548–1550). The pencil note “Cifra n. 58” on 399 c. 643r matches its number. No. 59 ([R6054](https://de-crypt.org/decrypt-web/RecordsView/6054), 1548–1554) may be related. An alphabet above figures and a nomenclator in the preview of no. 58 are consistent with the reconstruction. Full resolution is restricted. No values could be compared or taken from either key.
+
+## What the witnesses establish
+
+De’ Rossi signs as bishop of Pavia on 391 c. 287r, within the letter containing the two rows. His signed cover, 426 c. 500r, is dated Rome, 17 May 1554. The inventory assigns cc. 501–505 to this correspondence and supplies Rome and May, without a day. Both 500r and 504r mention the ambassador’s secretary. The signed letter on 424 c. 134 mentions Civitavecchia and the Prior’s galleys, as does the neighbouring report. The May report recalls the hundred horse in the unsigned Vitelli piece. The weakest link is the pencilled attribution on 399.
+
+The attribution is to a correspondence. A secretary, another holder of the table or a forwarded report could account for an unsigned text. The biographical dates of restoration to the see do not override the wording of a subscription. The date on the larger sheet behind 393 c. 263 cannot date the smaller slip. [Clear letters](CONTEXT.md), [image references](sources.tsv), [earlier work](PRIOR_ART.md) and [proposed lead corrections](LEADS.md) give the evidence and its limits.
+
+## Method
+
+The table was recovered based on adjacent plaintext. On the build pair the decipherment on 135r guided the alignment of 136r–v. The local snapshot A predates the main tests. Its SHA-256 is a3c179c88dcc56379a050c700abf4714a0249b2efeedc08148d1b5cb68106e8c. It was never publicly preregistered. Familiarity with the correspondence and an early inspection of a few signs preclude a claim of isolation. A first join of overlapping strips on 160 produced a spurious repetition. The revised transcription keeps the row structure and the new complete image pass.
+
+First values of A are tested with 1–5 opening a pair and all other figures standing alone. The long crossbar is part of 4. The prefix rule restarts on each row. Unvalued units interrupt the validation stream. The [control table](controls.tsv) uses the same rule against each edited slip, with headings, deleted words, punctuation and accents removed, u/v and i/j folded. S is one minus letter edit distance divided by the longer length. R shuffles pair values within their first digit and output length, leaving singletons fixed. U shuffles intact units in each line, keeping a trailing incomplete prefix last. R and U start at seed 393 for each document. A second stream starting at seed 1 deals all values (K1), separates letters from longer values (K2) and shuffles digits within each row before recutting (F). Columns ending in ge count draws equalling or exceeding S. Do not pool the trials. The build row is circular. The other rows are retrospective tests on recollated images. They support the core mapping, without establishing every later code.
+
+The keyed reading uses A, later additions B and local readings C in [the table](key.tsv). The spaces between units in figures.txt are editorial, chosen with the slips in view. Rejoining them must reproduce the row. The first value of each chosen unit goes into decode.txt without repairs. The dotted alternatives of 14, 15, 17, 18 and 19 can yield Francia, Franzesi, non, con and a title. Inconsistent dot visibility precludes automatic restoration. These contextual expansions cost a hole whenever the first value would not give them. The two-line application on 287r has no readable parallel decipherment.
+
+[Validation input](validation.tsv) uses the whole of 505r–v, including the last row on the back. It uses A alone and the ordinary prefix rule, independent of the selected word cuts. The Italian model is the upstream it-cinquecento model at order four without spaces. It uses the Gutenberg Renaissance texts and the Internet Archive Nuntiaturberichte through the standard remote recipes. A pass concerns the language of the whole stream.
+
+## Reading conventions
+
+The figures files have three tab-separated fields for the line, continuous figures and cut. A question mark represents an uncertain or missing position. Under a blot or at a fold it need not be the only lost mark. In decode.txt a braced unit has no assigned value. Each positions.txt separates the individual figures for measurement.
+
+The Italian and English enclose cipher passages in ⟦ ⟧. The chancery’s lineated text is separate. The Italian reading combines that evidence with the decode. It retains cipher spellings where possible, adding capitals, accents, punctuation and word division. A square bracket marks a change or supply, a leading question mark a conjecture, and […] an unresolved word. In the English a bracket may span a phrase for the corresponding supply. Clear text remains in position on 287r. A dagger there represents illegible writing of unknown extent. Neither cancelled words nor the clear prose enter the count.
+
+Count each space-delimited cipher word once, including every supply. A title such as S.M.tà counts once, as does the single uncertain name code on 287r. The two bare holes are the minimum of one word each. The words.tsv ledgers distinguish exact, partial and unread. A partial word has at least half its letters aligned to the first values but has a doubt, interruption or mismatch. The rest of the marked words count as unread. Both categories cost a full hole. The alignment charges a surplus cipher run to a neighbouring word. An unvalued sign interrupting a word costs a hole even if its other letters fit, as in g{?}/ia on 505r rows 8–9. Tentative readings of 13, 55, 63 and 69 are discounted even if they fit. Alignment is not unique. The upstream replay also counts some bracketed matches as exact and separates added and unvalued words. Its denominator does not decide read share.
+
+## Transcription doubts
+
+The row-by-row apparatus is in each witnesses.tsv. The primary is Carbon, except for the May sheets, where it is the earlier May transcription. The new pass was recorded from the images before opening the earlier figure files. The brief and the reviews had disclosed particular traps and some proposed readings. The other column gives Sol where available, plus the earlier 287r variant, the earlier Codex reading on 263r or the selected May amendments. The latter are derivative. There was no outside reviewer. The two edit columns use one-based primary positions followed by old and new characters, with a dash for absence. An insertion follows the indicated position, including zero. The complete 3/5/8 index and the primary’s reported dots refer to that same unaltered row. Dots are reports, not mechanically accepted signs. Agreements were retained, with exceptions after image inspection. The default tie reading is the primary. A retained reading can still be wrong. Brackets preserve departures from the decode.
+
+- Open S, 3 and 8 (all rows) - read: see each figure row and variant ledger. checked: image, decode, transcription. A hook or open S can be 5. On 136r row 1 the loop favours 48 in “ha … un”. On 505r row 25 the open form gives 58 in “al papa et”. On 160r row 5 a hooked 5 against two earlier 1s favours Pauolo. The name remains doubtful.
+- Narrow 1, 7 and joined 10 (especially 505r rows 7 and 28) - read: three upright strokes at Vitello, two 7s in the nocere sequence and a final 7. checked: image, decode, transcription. The last word continues as impri / sa.
+- Cancellation (287r rows 1–2) - read: 23 25 and 18 in nostra, then 66 ? 7. checked: image, decode, transcription. The obscured S after 66 allows 8 or 5, hence ei or poi. The first row gives conra. A t in contra would be supplied. No transaction or place is identified.
+- Gutter starts (263r rows 1, 2, 6 and 7) - read: uncertain initial traces. checked: image, decode, transcription. The longer letter behind is excluded. The cipher has patritianis. The reading of the idiom on 262r is tentative.
+- Leaf edge (643r rows 1–3 and 643v) - read: row 2 ends at 20. checked: image, decode, transcription. The apparent 66 crosses onto the protruding leaf. The dark 5/8 in casi and some verso endings are doubtful. The first digit of the pencil number is overwritten. The preferred reading is 58, with 38 still possible on the image alone.
+- Fold, bars and blots (136r–v and 160r–v) - read: uncertain positions as question marks. checked: image, decode, transcription. In particular the dark run at the left of 160r row 11 could belong to the margin. The streak across rows 15–17 and the inner ends of 136v and 160v obscure individual strokes. The extent of the lost writing is unknown.
+- Three 3s (160r row 6) - read: 83 33 600 82 33. checked: image, decode, transcription. The dash after 8333 is visible. The first 3 closes 83 and the next two make et. No deletion is required. Row 16 has 83 33 82 34.
+- Starts and overwritten figures (502r rows 1–5, 9) - read: 24 and 20 at the first two starts. checked: image, decode, transcription. A stroke above the correction on row 3 is uncertain. The blot before 4 on row 9 cannot establish munitioni. Row 8 supports intendo and sull’Orvetano. The earlier mentirne in the slip instead reads intendere against row 2.
+- End blots and overwriting (505r rows 5, 8, 17, 22 and 505v) - read: question marks in the transcription. checked: image, decode, transcription. The edge blots have no reliable length. The overwritten penultimate section of 505v does not give avviso unambiguously.
+- Draft changes (504r lines 10, 14 and 15) - read: Piti-gliano, potria(?) above cacciarli(?), then a doubtful e si vi andassi. checked: image, decode, transcription. The figures favour chi ve andasse. The preceding line can be divided “come l’ho così la vendo”. The ending of 159r line 21 is particularly unclear. The cipher suggests la cosa secreta. These decisions do not overwrite the filed versions.
+
+## Remaining gaps
+
+- 391 c. 287r - blocker: no-key-material. No secure deciphered parallel for 80 or 94.
+- 391, 426 cc. 160, 502 and 505 - blocker: illegible. Cancellation, blots, overwritten figures and folded starts remain as marked.
+- 393, 399, 424 and 426 - blocker: illegible. The innermost strokes are not recoverable with confidence on the available images.
+- 399 c. 643r - blocker: illegible. The overwritten digit in the pencil reference leaves a residual doubt between 58 and 38.
+- Historical key - blocker: needs-physical-access. Only 200 × 266 pixel previews were available for nos. 58 and 59, even after sign-in. The figures and names cannot be checked at that scale.
+- Nomenclator - blocker: open-codes. The unresolved 31 and 49 and tentative 39 and 60 lack decisive parallel uses. The proposed 78 needs confirmation.
+
+## Escalation
+
+- [x] siblings - compared the named May pair, the signed covers, 391, 393, 399, 424 and 426. The reverse of 392 c. 49 timed out. The recto is excluded pending proof of extent. Earlier attempts at 393 c. 261r and 426 c. 503v timed out. MdP 391 A beyond c. 517 was unavailable.
+- [x] clear-pages - checked filed slips on 393 c. 262, 399 c. 642, 424 c. 135 and 426 cc. 159, 501 and 504. Compared 392 c. 48 with the visible recto only. No legible parallel on 391.
+- [x] known-keys - compared the reconstruction against the Cortona, Nucci, Babbi and Griffoli pairs without a match. Compared the pencil reference with the dates, numbering and preview evidence in [the DECODE records](PRIOR_ART.md). A legible copy of no. 58 would test the identification.
+- [x] print - checked Canestrini and Desjardins, Serristori, the inventory, Lasry and Tomokiyo. See PRIOR_ART.md for queries and limits.
+- [x] key-rebuild - compared the prefix table with the additional titles, names, dotted readings and local 82 and 83 cuts. A global replacement breaks ordinary words.
+- [x] retry - reapplied the keys to all included rows and marked each unsupported word. An exact match on the build text alone cannot validate a proposed value.
+
+## Credits and AI disclosure
+
+The original work of decipherment belongs to the Florentine chancery. Credit the Archivio di Stato di Firenze, the editors of the Carteggio universale, the Cyphersolver Florence sweeps and November vetters, Jason Alan Merchant for the distinct Babbi work, and Canestrini’s Serristori text for the earlier language scoring. Claude Fable reconstructed the table. Gemini Carbon and GPT Sol read images. Claude Opus checked selected passages. OpenAI Codex read and collated the May pieces, made a further complete figure pass, edited and translated the texts and ran the tests. Craig Vander Galien directed the work and reported what the DECODE previews show on 12 December 2026. The transcriptions use the public ASF viewer images linked in sources.tsv. No reproduction was ordered. No archive or DECODE image is included. No outside human sign check or reading grade is claimed.
+
+## Reproduction
+
+Run `python docs/_replay.py pavia1548 --check` and `python docs/_validate.py pavia1548` from the upstream root. For the line decodes, counts, hashes and deterministic control rerun use `python targets/pavia1548/replay.py --controls`.

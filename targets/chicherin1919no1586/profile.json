@@ -102,6 +102,24 @@
       "kind": "reading",
       "what": "Replayed and re-enciphered the complete grid and made a Russian reading and English translation with uncertain and supplied words marked.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Searched DECODE, Tomokiyo, Lasry's list, the WWI cipher repository, DVP II and III OCR text, Nowik 2004, the HW 12/2 catalogue, Zenodo, GitHub and this repository for an earlier reading of the dispatch (PRIOR_ART.md). Nothing found; the prior solution stays unknown, and the British decrypts and the Moscow file copy are unchecked.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Maintainer review for the write-up: reran replay.py and check_order.py on the committed files and compared the p. 77 groups with the original scan. Result: 38 exact, 12 corrected, 0 unread of 50 words; key z 13.75 against 2,000 random orders, best of 190 swaps below the key; groups match the scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Corrected the clear heading of the sheet from 'nr 226' to 'nr 220' (clear text only; no effect on the cipher); SHA256SUMS checked after the change.",
+      "result": "worked"
     }
   ],
   "outcome": {
