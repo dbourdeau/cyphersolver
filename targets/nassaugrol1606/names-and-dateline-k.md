@@ -1,0 +1,90 @@
+# Names and the remaining K in the 1606 Nassau letter
+
+Three square signs on S 995 frame 4 match the Nassau family column on
+the left of C 667 frame 43. The following are the coordinate boxes on
+the native 2500 × 1966 image, with origin at the top left.
+
+| S 995 frame 4 position | Shape | C 667 frame 43, left column |
+| --- | --- | --- |
+| x=1515–1576, y=1355–1400, below the date | Divided upright box, with faint upper edge on its right half | Third row, *G. Wilhelm* |
+| x=1560–1640, y=840–890, after clear *und* | Square with one rising diagonal, no clear internal dots | Seventh row, *G. Ernst Casimir* |
+| x=1560–1650, y=1418–1476, in the postscript | Square with a small cross above the top edge | First row, *Graue Moritz* |
+
+The signature has a second witness. The shape at the foot of the 1609
+letter is numbered 46 on S 995 frame 7. The attached decipherment on
+frame 9 expands the name as Wilhelm Ludwig, Count of Nassau. The same
+half-width panels and joining stroke appear in the 1606 signature.
+The key uses the shorter name Wilhelm. The autograph sample and the
+A second Codex reader independently matched all three signs and
+checked the distinctions between the rising diagonal and the
+neighboring falling diagonal and X in the table.
+decipherment support Wilhelm Ludwig as the sender.
+
+The K in the dateline resembles the unbarred capital on C 667 frame 51
+left, labelled *Geschütz*. That meaning is difficult after the apparent
+*im* and before *am Grol*. Frame 47 uses a dotted upright triangle
+for *Quartier*, so the similar meaning alone gives no basis for
+substituting it for K. The worked example on frame 55 uses a K with
+a projecting bar for *Carthaunen*. The Grol mark does not have that
+bar. The dateline's K remains unresolved.
+
+- [1606 letter, S 995 frame 4](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+- [1609 letter, S 995 frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
+- [1609 decipherment, S 995 frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)
+- [Nassau family table, C 667 frame 43](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860796)
+- [Military vocabulary, C 667 frame 47](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00047.jpg)
+- [Artillery vocabulary, C 667 frame 51](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00051.jpg)
+
+## The Hague in the same passage as Ernst Casimir
+
+On frame 4, x=1785–1860 and y=854–897, the place sign is an upright T
+with two dots on either side of the stem. The left pair is dark and
+the lower right dot is faint. The city list on C 667 frame 44, left
+page, bottom of its second column, gives *Hage* for exactly this form.
+The nearby *Der Graff* sign has one dot per side instead. The preceding preposition is uncertain. I first read *zum* and the
+independent reader favored *im*. Both readers matched the place sign.
+
+The same four-dot T dates the known December 1609 letter on S 995
+frame 7. It appears in the place slot between clear *auß* and *den*,
+with *Hage* written above in the manuscript. This supplies a usage
+check independent of the lettering in the 1606 passage.
+
+The postscript has a second box with a small cross above the center
+of its top edge at x=1508–1550, y=1504–1546. That is the same Moritz
+form as the one in the preceding postscript paragraph, independently
+matched by the second reader.
+
+[City key, C 667 frame 44](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860797)
+· [1606 body and postscript](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783102)
+· [1609 place and date](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
+
+## Possible second Ernst Casimir sign
+
+After clear *mit* before the February passage, frame 4
+x=1367–1397, y=1044–1074 shows another small square.
+At the same enlargement as x=1570–1600, y=856–886,
+the first occurrence of Ernst Casimir, it has a faint
+rising stroke across the interior. The first occurrence
+has a stronger stroke on the same diagonal. The February
+box has no obvious dot or top cross. This favors a
+second reference to Ernst Casimir, provisionally
+*mit Ernst Casimir*. The weaker interior stroke and
+unresolved adjacent cipher leave the reading tentative.
+In particular it does not establish who would travel.
+
+## Comparing the dateline K with two postscript occurrences
+
+Crop frame 4 at (1577,1329), (1325,1417) and (1658,1485),
+using 28 × 28 pixels at each position. The dateline K
+is larger and has a more pronounced foot. All three
+have a straight upright and two rightward arms, and
+none has the projecting bar of the worked-example
+*Carthaunen* sign. The postscript occurrence after
+probable *gantzen* can accommodate *Geschütz*.
+The same expansion is still awkward after *im* in
+the dateline. The period construction *Datum im
+Veldgeleger am Pass* provides a syntactic parallel
+for a camp term before a place, without supplying
+a key value for K.
+
+[1536 correspondence, printed p. 58](https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg24_Karl-HAFNER-Der-%C3%B6sterreichische-Feldzug-in-Italien-1536-Schlu%C3%9F.pdf#page=20)

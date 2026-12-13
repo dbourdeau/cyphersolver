@@ -1,0 +1,4 @@
+# CAW 6284 — frozen witness
+CAW I.301.8.653 part 3 pp97–98, station no.22, Chicherin to Litvinov at Copenhagen, diplomatic no.607 dated 10 March 1920, radio reception no.423. Both opening and closing spell SEM ODIN DEWIAT DWA NOL (71920); cipher name typewritten ROSSIAN. The two typed grid leaves have 184 groups of five; the final group on the first full body row is partly beyond the image edge (trne?). The three groups overwritten at the foot of p97 are transcribed from the visibly corrected upper line (stakn steop ponaa); lower overstruck impressions are not a second run. Group sizes are all five; literal 920 slots, one explicitly unread letter. No Polish body decipherment or worksheet other than the blank ruled grid. Residual errors may come from reception, typing or transcription. No text-based source edits used after the key search.
+
+Blind sample starts at primary group 15 (one-based).

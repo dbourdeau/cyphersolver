@@ -189,8 +189,8 @@ What the letters say, in brief:
 
 ## Remaining gaps
 
-- Other cipher items of Loc. 00695/03-04 (among them 695/03 files 0356-0381, 29 Aug 1716; 695/04 files 0103-0142, Sept 1716) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost.
-- The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and of the 29 Aug 1716 letter (files 0387-0389, 0392-0396) - blocker: not-attempted; same key.
+- Other cipher items of Loc. 00695/03-04 (among them 695/04 files 0103-0142, Sept 1716, and the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379, which the French scorer cannot test) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost. The French papers of files 0356-0378 are read in `manteuffel-aug1716b/` (11 Dec 2026).
+- The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug Duplicat - blocker: not-attempted; same key. The Duplicat's files 0387-0389 hold the body of the 29 Aug letter read from the original in `manteuffel-aug1716b/` (03-0356); they were not transcribed.
 - 203 (Kniphausen), 195 (the Prussian court) and 137 (V.E., Manteuffel) are glossed in the clear copy of Loss to Manteuffel, 25 Aug 1716 (`loss-25aug1716/`); not added to the key.
 - Unresolved name codes include 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722. The May parallels confirm 279 and 288, while 131 and 284 have abbreviated referents. See [the manuscript comparison](may/28/WITNESSES.md). - blocker: no-key-material; the 1925 slip names only five codes, and no clear copy of the passages that use the others has been found.
 - The values of 96, 101-106, 130 and the slip's 97-100 (read as y) - blocker: not-attempted; a new frozen test on an unread letter would settle them; marked as holes meanwhile.
@@ -199,7 +199,8 @@ What the letters say, in brief:
 - Loc. 00695/05 (Dec 1716-Jan 1717) items of "131": not in key v1. Andrew Beling (PR #1618) found them in DECODE key
   R5075 with its struck-number cancel rule; split at review into `targets/kirchmann1717` (another key, its own folder).
   Not a gap of this target any more.
-- The rest of the 20 Aug 1716 Duplicat (ff. 255v-258) and its first copy (files 0295-0302) - blocker: not-attempted; same key.
+- Two groups of the 20 Aug Duplicat left open in `manteuffel-aug1716b/` (run 4 {107|102}, run 8 {87|82}) that its first copy (files 0295-0302, transcribed once, blind) gives as 107 and 87 - blocker: illegible; listed, not applied, because the settled file was frozen before the collation.
+- 26 groups of the five papers of `manteuffel-aug1716b/` left open after settlement on the image (23 where the two readers disagreed, 3 that both marked doubtful), and 2 illegible under later strokes (`manteuffel-aug1716b/transcription/settlement/decisions.tsv`) - blocker: illegible; most lie under the later pen strokes and bars or are overwritten.
 
 ## Transcription doubts
 
@@ -336,6 +337,27 @@ unresolved name codes; the reading of the extract writes "[154]" in run 6 where 
 "lesconfe[?]ere[130]" ("les confédérés" in letters), an unmarked departure. The strict cover is a dictionary measure;
 the read-bar word share of these papers is not counted (not in `scripts/count.py`). Name codes 101, 135, 137/437, 150,
 162, 194, 195, 365, 424, 449, 508, 712, 733 and others are unidentified and are holes.
+
+## Five more papers of August 1716 (batch 3, 11 Dec 2026, Andrew Beling)
+
+In [manteuffel-aug1716b/](manteuffel-aug1716b/README.md), under a protocol stamped by DigiCert's RFC 3161 service before
+any transcription (11 Dec 2026 18:49:00 GMT) and a second stamp of the raw and settled transcriptions before any
+decoding (19:16:15 GMT; that transcription followed the first stamp and decoding the second rests on local file
+times): the rest of the 20 Aug 1716 Duplicat (files 0321R-0324L, 03-0321, 725 groups), Manteuffel to
+Flemming, 29 Aug 1716, no. 37, with its P.S. (0356R-0360L, 03-0356, 664), the copies of a letter to Count Werthern [?]
+(0363R, 03-0363, 234) and of a billet (0368R, 03-0368, 155) of the same day, and a copy of Loss to Manteuffel, 18 Aug
+1716 (0377R-0378L, 03-0377, 257). Key v1 unchanged, frozen round-1 scripts, two transcriptions (the second reader never
+saw the key), settled on the image. Strict cover 0.923, 0.958, 0.967, 0.898 and 0.924 against shuffled maxima of
+0.655-0.736: all five pass; the key-blind transcription alone also passes. Strict word count (`count_strict.py`, holes
+as in `scripts/count.py`): 127/157, 96/131, 37/48, 28/39, 38/61, in all 326 of 436 cipher words (0.748); not added to
+the eight-reading measure above. Three copies give checks: the first copy of the 20 Aug letter has the same groups as
+the Duplicat in the body (493 of 499 agree; 485 where neither reading is doubtful); 03-0377 is a separately enciphered copy of the Loss letter 03-0399 and
+decodes to the same French; the P.S. of 03-0356 is a separately enciphered copy of the passage of the training letter
+03-0390 and decodes to the same wording (so it adds no new text). A cipher sentence at the end of the 20 Aug P.S. calls
+the clear sentence before it a decoy for interceptors ("ie ne dis ceci que pour donner le change à ceux qui pourroient
+intercepter cette lettre"). Applications of the known key, not held-out tests.
+
+Running `manteuffel-aug1716b/verify.py` on Windows: `python -I` ignores `PYTHONUTF8`, so the frozen scripts read files as cp1252 and every decryption reports DIFFERS. Use `python -X utf8 -I verify.py` there; with that, all five decryptions and the scores in `SCORES.tsv` reproduce exactly (reviewer's rerun, 11 Dec 2026). The script itself is frozen and was not changed. The cover scores (0.90-0.97) measure French-word coverage of the decode, not the share read (0.748 strict).
 
 ## Files
 

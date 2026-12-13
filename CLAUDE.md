@@ -66,7 +66,7 @@ New finds are leads, not catalogue entries. Sweeps write `research/<sweep>/candi
 `research/COVERAGE.md` lists what is still unswept: check it before choosing a sweep, and remove a row when a sweep closes it.
 `research/README.md` indexes every research folder by area and kind: run `python research/_index.py` after adding one.
 A lead enters the catalogue only through `python docs/_check_catalogue.py --promote <id>`, which refuses it until its
-`vetting` block meets the vetting bar in README Conventions: ciphertext seen, prior art searched in DECODE, Tomokiyo,
+`vetting` block meets the vetting bar in README Conventions: ciphertext seen, prior art searched in DECODE, Tomokiyo, ww1ciphers.com (WWI-era messages),
 Lasry, the edition and the literature, keys recorded (a key in the volume, in the collection or in print does not block a lead with no known decipherment;
 record it in `vetting.key_in_volume` or `vetting.key_held`), duplicates searched, verdict `open`. Never add an entry to
 `catalogue.json` by hand or by script around the gate. `python docs/_check_catalogue.py` must print `result: valid`

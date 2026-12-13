@@ -72,9 +72,24 @@ reading of every value on image 37.
   partly circular; a code-by-code comparison of the hopken1735 and hopken1739 keys as filed, each from its own glosses,
   is needed before folders are merged (owner's decision).
 
+## Round 36 (11 Dec 2026): reading file and translation (PR #1841)
+
+- Viktor Kvant added `reading_img037.txt` (the 115 cipher words with the clear Swedish between them in `⟨...⟩`; holes
+  as `[?word]` and `[...]`) and `translation_img037_en.txt`, as asked in round 34, and linked them from `README.md` and
+  `reading.md`.
+- Checked in review of PR #1841: the 115 cipher words of the reading file match `reading_img037_words.tsv` word for word
+  and class for class (86 W, 6 W_typo, 23 HOLE: 86 of 115 = 74.8%); `verify_replay.py` 0 mismatches; holdout check valid
+  (3 results). The translation keeps every hole.
+- As sentences: the Swedish is the passage summarised in round 34, and its sense is clear, but 8 of its 9 sentences carry
+  one hole or more in ten words (only "hwad swar han fått" is clean). By the schema's rule a text with holes in most
+  sentences is "decoded, not read", so image 37 is a text entry in that state, with no `reading_review`; the target
+  stays "not read". Not checked: the transcription against the image (Riksarkivet R0003592_00037).
+- The merge question (hopken1735 / hopken1739 / this passage) is unchanged: the code-by-code comparison of the two filed
+  keys promised in round 34 is still owed by us.
+
 ## Remaining gaps
 
-- Reading file and English translation for image 37 (86 of 115 words read; word table in `reading_img037_words.tsv`) - blocker: workable
+- Image 37 as sentences: the reading file and translation exist (PR #1841), but 8 of its 9 sentences have holes, so it is "decoded, not read" (86 of 115 words read, 74.8%) - blocker: workable; the 23 HOLE words (unattested groups) and 6 emended words, against the image and further glossed passages
 - Values used on image 37 that are attested in only one volume or disagree between the hopken1735 and hopken1739 keys -
   blocker: workable; source volumes now recorded in `key_sys1.tsv` (round 34); the key state of 1738 is still to settle
 - Transcription of image 37 against the image (contributor's two blind readers agree on 305 of 308) - blocker: workable

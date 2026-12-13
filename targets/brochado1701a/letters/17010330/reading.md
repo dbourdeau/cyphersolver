@@ -1,0 +1,1 @@
+[170] e [169] esperam *(que se)* asigne *(brevemente)* liga com [166] *(se assim he)* espero uer *(a V.S.)* [?munto] cedo nesta *(terra)* as procuracois *(já)* foram *(de)* [170] e *(de)* [169] *(sey isto por)* torci. […] *(mas a nosa)* corte se afoga *(em pouca agua).*

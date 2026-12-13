@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "frankenthal1646",
- "title": "Spanish officer to Ottavio Piccolomini, camp in the Wetterau, 12 August 1646 (catalogue 2356): key rebuilt from the contemporary glosses of a sibling letter and tested on held-out cipher; inv. 25071 read in part",
+ "title": "Johann Behr von Lahr to Ottavio Piccolomini, camp at Ilbenstadt, 12 August 1646 (catalogue 2356): key rebuilt from the contemporary glosses of a sibling letter and tested on held-out cipher; inv. 25071 read in part",
  "documents": [
   {
    "id": "25071",
@@ -10,9 +10,9 @@
    "date": "12 August 1646 (\"Del Campo a Ilenstatt [?] y 12 de Agosto 1646\")",
    "year": 1646,
    "country": "Germany",
-   "route": "Spanish-speaking officer signing \"Joh: Behr [?] von ...\", imperial camp in the Wetterau -> Ottavio Piccolomini",
+   "route": "Johann Behr von Lahr, imperial camp at Ilbenstadt -> Ottavio Piccolomini",
    "places": {
-    "from": "Ilenstatt [?Ilbenstadt, Wetterau]",
+    "from": "Ilbenstadt, Wetterau (manuscript approximately Ilenstatt)",
     "to": "Spanish Netherlands"
    },
    "language": "Spanish",
@@ -67,7 +67,7 @@
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "distinct_symbols counts the 49 tokens of key_frozen.tsv (47 letter groups, 2 code groups). Groups 34 and 56 are not attested by a gloss. length counts the 216 two-figure groups of the cipher lines (code groups included, plain script and gaps not counted); distinct 43, a doubtful group (30?, 61?, 50/56, 26/20) counted by its first reading."
+  "notes": "distinct_symbols counts the 49 tokens of key_frozen.tsv (47 letter groups, 2 code groups). Separate glosses attest groups 34 (g) and 56 (y) on 25067_2 and 25069. length counts the 216 two-figure groups of the cipher lines (code groups included, plain script and gaps not counted); distinct 43, a doubtful group (30?, 61?, 50/56, 26/20) counted by its first reading."
  },
  "conditions": {
   "prior_solution": {
@@ -90,7 +90,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-11"
  },
  "solution": [
   {
@@ -153,6 +153,21 @@
    "kind": "verification",
    "what": "Integration check (12 Nov 2026): check_pairs.py and check_marks.py re-run (same results); own decoder written from key_frozen.tsv reproduces decryption_25071.txt; the key shares nothing with the piccolomini1646 or claudiamedici1646 tables. Strict count by the README rule: 36 of 42 cipher words (85.7%), because Giesen (34) and ny (56) rest on letter values no gloss attests (the contributor's 38 of 42 = 90.5% counted them); read in part confirmed. The transcription could not be compared with the photograph: theses.cz answered with a JavaScript proof-of-work page and no browser tool was available. Order of the freeze rests on the contributor's record.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "December comparison: the Italian postscript on 25067_2 attests 34=g, Spanish suyos on 25069 attests 56=y, and Giesen on 25069_1 uses 33=g. The archive inventory identifies Johann Behr von Lahr. See glosses_followup.tsv and NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "PR #1837 follow-up commit 9ccc8f774ea (minimumnz with OpenAI Codex): interlinear glosses give code groups 65 = Imperador (Italian postscript, 25067_2) and 87 = the Viscount of Turenne (25069_1, between plain que and aya), and corroborate 72 = Principe de Darmstadt on 25069_1; recorded in the working key.tsv only (key_frozen.tsv unchanged). Two more number runs from 25069_1 (fortificadose, podemos mal) added to glosses_followup.tsv. Neither 65 nor 87 occurs in 25071; the count stays 38/42. PR review: 65 and 87 checked on crops of the Vlnas photographs.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -194,9 +209,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.857,
+  "fraction_read": 0.905,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count by the README read bar (integration check, 12 Nov 2026): 42 cipher words with the three code-group occurrences (two groups) counted as words; 36 read verbatim from the signs with values a gloss attests; Giesen (group 34) and ny (group 56) rest on a letter value that no gloss attests, the two doubtful and the two repaired words are not counted. The contributor's own figure was 38 of 42 = 0.905 (scripts/check_marks.py).",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "38 of 42 cipher words (90.5%) with gloss-attested values. December comparisons confirm the values used in Giesen and ny. Two words have doubtful figures and two require repairs.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -231,26 +247,41 @@
     "role": "verification",
     "note": "one independent AI reader: blind sign check of 69 groups on 6 runs and a reading of the text as sentences against the translation; no human palaeographer",
     "date": "2026-11-12"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-11",
+    "note": "Confirmed g and y in sibling letters, identified the writer from the archive inventory and compared the dateline with a dispatch from the same camp."
+   },
+   {
+    "who": "minimumnz",
+    "role": "identification",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1837",
+    "note": "Identified the writer as Johann Behr von Lahr from the SOA Zámrsk inventory (inv. 25060-25075) and the signature on 25069_1."
    }
   ],
   "texts": [
    {
     "doc": "25071",
-    "label": "inv. 25071, camp at Ilenstatt [?], 12 August 1646",
+    "label": "inv. 25071, Johann Behr von Lahr at Ilbenstadt, 12 August 1646",
     "transcription": "transcription_25071.txt",
     "decryption": "decryption_25071.txt",
     "reading": "reading_25071.md",
     "translation": "translation_25071.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.857,
+    "read_share": 0.905,
     "summary": "The army has no intention of seeking out the enemy or risking battle unless the enemy attacks Giessen, which would have to be relieved: the Prince of Darmstadt must not be abandoned, if only for the common interest. Turenne has joined the Swedes, who on Queen Christina's orders demanded that the Prince declare himself and disarm or be attacked; he refused and said he would defend himself. The writer reports this today to the Archduke, who has promised to relieve the Prince in any case.",
-    "note": "Words 42 (code groups counted as words): 36 verbatim from the signs with a gloss-attested value (85.7%, strict); Giesen (34) and ny (56) rest on a letter value no gloss attests; 2 with a doubtful sign (aquel, a figure under an ink blot; desarmarse, group 61 of doubtful shape, possibly 51); 2 with a marked repair (cath{+e}gorica, o{u/y}); no guesses, no holes. The contributor counted 38 of 42 (90.5%), including Giesen and ny.",
+    "note": "38 of 42 cipher words read directly (90.5%). Two contain doubtful figures (aquel, desarmarse) and two require marked repairs (cathgorica, oy). Original spellings include ny for ni.",
     "reading_review": {
      "grade": "B",
-     "by": "independent AI language-model agent (blind review)",
-     "date": "2026-11-12",
-     "note": "Read as Spanish sentences against the English translation: all 16 sentences of the running text hold, and the 42 cipher words follow mechanically from transcription and frozen key, with two marked repairs (cathegorica, oy) and one doubtful sign under a blot (aquel). A blind sign check of 69 groups on 6 runs agreed on 68, with one doubtful group (L09 61/51, desarmarse, now marked doubtful); grade B, not A, because three words rest on a doubtful sign or an inferred value and the held-out test is small."
+     "by": "PR review of #1837 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Checked the new gloss attestations on the Vlnas photographs: 34 = g under malignità and pigliarsi (25067_2), 56 = y in suyos (25069), Giesen with 33 on 25069_1. check_marks.py reproduces 38 of 42 cipher words verbatim (90.5%); the Spanish builds sentences. Writer confirmed as Johann Behr von Lahr from the SOA Zámrsk guide (sign. 25060-25075). B, not A: two doubtful figures (aquel, desarmarse) and two repairs (cath{+e}gorica, o{u/y}) remain; the earlier B (blind review, 12 Nov 2026) stands for the text itself."
     }
    }
   ],
@@ -262,19 +293,9 @@
     "detail": "One figure under an ink blot; one group 61 or 51 (s or u); one figure 0 or 6. A clean scan from SOA Zámrsk would settle all three."
    },
    {
-    "item": "Groups 34 and 56 not glossed",
-    "blocker": "too-short",
-    "detail": "34 (g, 'Giesen') from the table order and the sense; 56 (y) from context on 25067_1. The worked glossed text has no gloss for them; the further glossed pages 25067_2 and 25069_1 were not worked."
-   },
-   {
     "item": "Held-out test",
     "blocker": "too-short",
-    "detail": "10 words of 25069 with the gloss visible; group 93 there is not in the key."
-   },
-   {
-    "item": "Place and writer",
-    "blocker": "needs-physical-access",
-    "detail": "Date line reads 'Del Campo a Ilenstatt', probably Ilbenstadt (Wetterau), not Frankenthal as the catalogue has it; the signature 'Joh: Behr [?] von ...' is not read and needs a clean image. The slug frankenthal1646 follows the catalogue."
+    "detail": "Original evaluation used ten words with visible glosses. The disputed group originally transcribed 93 more likely reads 33. December comparison rows are reported separately and include spelling differences."
    },
    {
     "item": "Transcription against the photograph at integration",

@@ -1,0 +1,3 @@
+# Catalogue 5755 · Pablo González, relayed by Ignacio L. Pesqueira → Álvaro Obregón · 1916-05-07
+
+General Pablo González tells you in yesterday's message, “Allow me to inform you that [Topilejo] has not been garrisoned despite your order to that effect. I therefore respectfully ask you [to repeat the order?] so that the place may be [garrisoned?] as soon as possible with four hundred [men], to prevent the enemy from [attacking us] from the rear. Please notify [him] when this has been done, for my guidance.” I understand that the key used is the one he uses directly with you. With all respect, greetings. General I. L. Pesqueira, Undersecretary.

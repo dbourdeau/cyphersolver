@@ -1,10 +1,8 @@
 # briggs1905 — cipher postcard to Samuel J. Briggs, Great Barrington to Canaan, 12 August 1905 (catalogue 5317, HCPortal 1092)
 
-Status: in progress (round-34 review, 10 Dec 2026). The key and the reading are Youngwoo Yoon's (GitHub yyw0220-rgb,
-with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and the text
-reads as English throughout, 33 of 34 cipher words with nothing supplied. It is not written up yet: the transcription
-has not been compared with the scan here, because api.hcportal.eu is refused by this session's network proxy. That
-is not an outside blocker. The comparison is the only step left before the write-up.
+Status: read, 34 of 34 cipher words; written up 11 Dec 2026 (`docs/briggs1905.html`). The key and the reading are Youngwoo Yoon's (GitHub
+yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and
+the text reads as English throughout. Compared with the scan (HCPortal media 3336, picture and message side, 3468 x 2298) on 11 Dec 2026, issue #1878 (Craig Vander Galien) and the review round of that day: all ten lines agree with the transcription, and the 6 of `6h292` on line 8 is visible, so "there" is sure.
 
 Postcard in the Tobias Schrödel collection, published on HCPortal as cryptogram 1092
 (`cpc_1905-08-12_USA_Great-Barrington_USA_Canaan,-Conneticut_`): picture side with the Gardner House, South Egremont,
@@ -14,7 +12,7 @@ postmarked Great Barrington, 12 August 1905. Lead: catalogue 5317 (vetted 8 Dec 
 
 ## The cipher
 
-The vowels and five common consonants are replaced by digits; every other letter is written in clear (a partial
+The five vowels and four common consonants (t, n, s, r) are replaced by digits; every other letter is written in clear (a partial
 monoalphabetic substitution, a common postcard device of the period). Key (`key.json`):
 
 | digit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
@@ -53,25 +51,28 @@ check, not a blind test.
 - Key fitted to the text it reads: yes (one card, no sibling). With nine digit values and 34 words of English that
   all come out as dictionary words, the key is far past the unicity distance; the question is the transcription, not
   the key.
-- Not checked: the transcription against the scan (picture side `media/3336`, address side `media/3337` on
-  api.hcportal.eu), refused by this session's network proxy.
+- The transcription against the scan (11 Dec 2026, issue #1878, Craig Vander Galien, and the review round): all
+  ten lines of HCPortal media 3336 agree with `transcription.txt`. Line 8 `6h292`: at 1:1 there is a closed bowl
+  with a stroke rising right before the h, partly under the grey HCPortal stamp, the same form as the 6 of `6h2` on
+  line 5. Line 3 `F457d`: the first sign has a clear crossbar, unlike the 7 of `746` on line 7. The flourish after
+  "With love" (line 10, lower right) is a looped stroke running into the stamp, not readable as cipher. The record
+  was found through the HCPortal API in Chrome; the image itself downloads by curl from api.hcportal.eu (the refusal
+  of 10 Dec was that session's proxy only).
 
 ## Count
 
-34 cipher words, 33 read, 1 hole: "there" on line 8 rests on a faint 6 under the watermark ("here" without it).
-33 of 34 = 0.971, measured. The flourish after "With love" is not counted (its extent and whether it is cipher are
-unknown).
+34 cipher words, 34 read, 0 holes: 34 of 34 = 1.000, measured. "there" on line 8 was counted as a hole until the
+scan comparison of 11 Dec 2026 (issue #1878) showed the 6. The flourish after "With love" is not counted (not
+readable as cipher).
 
 ## Transcription doubts
 
-- F of `F457d` (line 3) - read: F ("Found"); checked: image (contributor, enlarged: the extra crossbar distinguishes it from the 7 of `746`), decode (7457d gives no word); not checked against the image here (host refused)
-- 6 of `6h292` (line 8) - read: 6, "there" (counted as a hole); checked: image (contributor: a faint stroke under the watermark, compare `6h2` on line 5), decode ("down there" and "down here" both read); open until a clearer look at the scan
+- F of `F457d` (line 3) - read: F ("Found"); checked: image (contributor, enlarged: the extra crossbar distinguishes it from the 7 of `746`), decode (7457d gives no word); checked: image here (11 Dec 2026, issue #1878)
+- 6 of `6h292` (line 8) - read: 6, "there"; checked: image (contributor: a faint stroke under the watermark, compare `6h2` on line 5), image here (11 Dec 2026, issue #1878: a closed bowl and a rising stroke under the stamp, as `6h2` on line 5), decode ("down there" and "down here" both read); settled
 - the flourish after "With love" (line 10) - read: not read; checked: image (contributor), decode (n/a); perhaps a signature, extent unknown, not counted
 
 ## Remaining gaps
 
-- The transcription against the scan (HCPortal media 3336 and 3337) - blocker: workable; api.hcportal.eu is refused by this session's network proxy, which is not an outside blocker; a maintainer with access, or Claude in Chrome, can compare the ten lines
-- The 6 of `6h292`, line 8 ("there" or "here") - blocker: illegible; a faint stroke under the watermark on the published scan; counted as a hole
 - The flourish after "With love" - blocker: illegible; perhaps a signature; not counted
 
 ## Escalation
@@ -81,4 +82,4 @@ unknown).
 - [n/a] known-keys: a digit-for-letter key of nine values, recovered from the card itself
 - [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's check of the HCPortal AI register: no reading
 - [x] key-rebuild: key replayed here on the transcription (replay.py), exact
-- [ ] retry: the comparison of the transcription with the scan (host refused here)
+- [x] retry: the transcription compared with the scan, 11 Dec 2026 (issue #1878): all ten lines agree, the 6 of `6h292` visible

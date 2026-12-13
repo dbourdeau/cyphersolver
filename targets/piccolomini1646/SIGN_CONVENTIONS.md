@@ -23,6 +23,7 @@ photographs, the transcription uses one class token, not a guess.
 | `5` | used by the solver where the s/5 shape was judged to be a five, without a written criterion; added to this table after the independent check, which found the rule unstated. The verifier wrote every such shape as `S`. Because the judgement is not secure at this resolution, the strict count in NOTES.md also gives the words with no `S`, `G` or `5` |
 | `G` | closed bowl with a descender curving left: the digit nine, the letter g and the letter q have the same shape here (class token) |
 | `f` | long s (tall, descends below the line) |
+| `F` | In the revised transcriptions of 24874 and 24876, ordinary f with a crossing stroke. Vlnas’s table 3 gives f for f. The decoder passes this consonant through literally. The capital distinguishes it from the earlier long-s token. |
 | `b c d h k l m n p r t v z` | the letter of that shape (z: a z with a descender loop, taller than `2`) |
 | `x` | any other letter shape, written as itself |
 
