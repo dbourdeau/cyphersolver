@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no6993",
+  "title": "Chicherin’s ELLA dispatch 6993 to Kopp, 27 October 1920",
+  "documents": [
+    {
+      "id": "6701",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 830–831, PDF pp. 130–131 upper",
+      "date": "27 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear address, ELLA system label and signed close are protocol fields. The SALAMBO radiogram below the rule belongs to a separate dispatch."
+      },
+      "length": {
+        "tokens": 689,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=130",
+        "image_quality": "fair",
+        "notes": "GPT-6.2 Sol (high) transcribed 689 visible letters across 138 groups. The final group ARIN has four letters. Both folios and the held PDF checksum are listed in sources.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Candidate 26-column ragged transposition of Russian transliteration under a hypothesized 45-cell omission and 734-cell length.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the work. GPT-6.2 Sol (high) made the ink transcription, independently interpreted the fitted projection and replayed the evidence. GPT-6.3 Astra (high) coordinated the work and ran the column searches and original controls.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The exact 6993 message has no prior plaintext in the catalogue’s recorded checks. The Stomoniakov corpus and earlier Soviet telegram readings are training sources for the general model."
+    },
+    "tools": [
+      "Fit of ragged columns by seeded simulated annealing",
+      "Marginalized Russian transliteration four-grams",
+      "All-position fixed-order gap replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "GPT-6.2 Sol (high) froze 689 observed letters in 138 groups. The handover HIMTI to ASECP falls after position 420."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "failed",
+      "what": "GPT-6.3 Astra (high) tested the unpadded text at widths 11–34. The best historical score was −0.0452279 at width 31. Applying the later width-26 order without masking scored −0.750867826."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "partial",
+      "what": "Tested a hypothesized 45-cell omission at five-cell offsets and widths 16–35. The winning fitted order has width 26 and gap after 420. It scores 0.973710797 per cell, against 0.0805224 for width 35."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "The best of 39 shuffled refits at the selected width scored −0.0485737. The test is conditional on the chosen length hypothesis and width."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "GPT-6.2 Sol (high) froze the Russian and English renderings from the projection alone. Of 117 candidate lexical spans, 67 are exact, 48 restored and two unresolved. Four protocol and 26 separator spans are separate."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "result": "partial",
+      "what": "With the winning order fixed, the best of 690 offsets was 419 at 0.97795291. The best five share 726 of 734 positions and 65 of 67 exact spans. This same-input diagnostic does not place a physical gap."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The provisional rank was fitted from the 689 visible letters under a 734-cell model motivated by a possible length interpretation of the repeated service number.",
+    "key_file": "key.json",
+    "key_evidence": "The conditional order reverses to the observed body plus 45 masks. At the selected width, the observed fit exceeds every shuffled refit. No parallel clear copy or unchanged transfer confirms the order.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Marginalized Russian-transliteration four-gram log-likelihood ratio",
+      "file": "recovery/elladeep.tsv",
+      "tokens": 734,
+      "score": 0.973710797,
+      "notes": "The 734 positions include 45 hypothesized cells. Width selected on the historical input, with 39 refitted shuffles at that width. The largest shuffled score was −0.0485737. The fixed-rank offset sweep is a retrospective diagnostic."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue vetting identified ELLA 6993, both Warsaw leaves and the dispatch metadata.",
+        "source": "https://cyphersolver.com/solve/6701.html"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "The Stomoniakov study by tttzqw with Gemini 4 Carbon supplies the frozen Russian corpus, transliteration loader, related decipherments and columnar-control precedent used to build the general scoring model.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "Craig Vander Galien’s readings of distinct SALAMBO traffic contributed training text. The ELLA order was fitted separately.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed and preserved all 689 visible letters and source divisions.",
+        "source": "evidence/frozen/ink/6701.groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered the provisional 26-column order conditional on 45 modeled omissions at the sheet seam, and produced a separately frozen marked reading.",
+        "covers": "provisional order for this ELLA dispatch only",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Length, missing cells and gap placement",
+        "blocker": "workable",
+        "detail": "The service number suggests a length hypothesis. At fixed rank offset 419 is fractionally higher than the chosen page seam 420. The ink shows neither 45 positions nor their location."
+      },
+      {
+        "item": "Unresolved opening identity and other editorial restorations",
+        "blocker": "workable",
+        "detail": "PRO?KON stays open. The Curzon reference and other restored phrases are marked. A parallel wire or clear copy would test the reading."
+      },
+      {
+        "item": "Independent confirmation of the order",
+        "blocker": "not-attempted",
+        "detail": "No qualifying parallel of dispatch 6993 has been located. Transfer to another ELLA dispatch is untested."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6701",
+        "label": "Provisional projection of Chicherin’s ELLA dispatch 6993",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 117,
+        "holes": 50,
+        "summary": "The provisional projection supports a diplomatic protest concerning Batum, Georgia and Baku.",
+        "note": "The 117 are candidate lexical spans in the fitted 734-cell projection, 67 exact, 48 restored, two open. Excludes 30 protocol or separator spans. The numbers do not measure reading coverage of the original telegram."
+      }
+    ]
+  }
+}
