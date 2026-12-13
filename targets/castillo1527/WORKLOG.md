@@ -408,3 +408,4 @@ The five listed items are other manuscripts. The PARES check timed out.
 - 2026-12-13 — minimumnz with OpenAI Codex GPT-6. Measured eleven original 86 groups against the separate verso transcription. Confirmed the distinct shape at 492 and 550 across two reproductions. No new word counted.
 - 2026-12-13 — minimumnz with OpenAI Codex GPT-6. Checked the possible missing vowel in the second title against both verso reproductions, the two other bar4low groups and all 15 labels. No change to the reading.
 - 2026-12-13 — minimumnz with OpenAI Codex GPT-6. Tested 465 as a possible extra letter and compared the continuations of poblo, por lo and por los across Somoza I–XVII. Identified a competing name in editorial credits. No change in credit.
+- 2026-12-13 — minimumnz with OpenAI Codex GPT-6. Compared the two breaks around 151 with 42 three-sign controls in both reproductions. The wider second gap fails to locate the boundary reliably. No change in credit.

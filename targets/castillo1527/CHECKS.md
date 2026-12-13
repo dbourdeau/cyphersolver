@@ -3132,3 +3132,64 @@ how a nine-letter surname can match by accident. No reviewed search
 recovers the full clause with its opening *que* and the proposed
 name. The shorter reading rests on one familiar parallel. Keep
 *[?pobló]*, the handwritten name and first surname provisional.
+
+### Does spacing place the freight boundary before or after 151?
+
+The two possible breaks are **after 150** (*fleyte hasta*) and
+**after 151** (*fleytes asta*). These labels assume the dark mark
+at 148 contributes a letter. Dropping it gives the same two break
+positions for *flete hasta* and *fletes asta*. The wider space follows
+151 in both reproductions, but the same pattern occurs at both kinds
+of boundary elsewhere on the page.
+
+Use recto lines 7–10 around the passage and 13–16 after the disputed
+capacity. Mark one centre per reviewed sign on the upright printed
+plate, treating paired digits as one group. Map x coordinates linearly
+between each line's outer centres on the colour scan. Interpolate y
+between the ends of each line on each image. Between successive centres
+measure the longest run of columns with no ink in a horizontal strip
+centred at the mean y. This can include space inside a compound sign.
+
+| Reproduction | Strip height | Grey levels below which a pixel counts as ink | Gap after 150 | Gap after 151 |
+|---|---:|---|---:|---:|
+| Print | 17, 23, 29 | 128 | 10, 10, 6 | 14, 14, 14 |
+| Colour | 11, 15, 19 | 120 | 7, 7, 7 | 11, 11, 11 |
+| Colour | 11, 15, 19 | 150 or 180 | 7, 7, 7 | 11, 10, 10 |
+
+All lengths are pixels in the respective native images. At the middle
+settings (23 rows on paper, 15 in colour with cutoff 150), the 82
+internal gaps and 25 word breaks in accepted words both have median
+seven pixels in each reproduction. Across all 82 × 25 comparisons,
+the word break wins 49.9% in print and 52.2% in colour with ties
+counted half. These figures vary with the strip. For example the
+narrowest colour strip at cutoff 180 gives 65.0%.
+
+For a closer comparison, take every same-line run of three signs in
+accepted words with exactly one editorial break. Count the windows
+where both scans agree about which gap is wider at the middle settings.
+
+| Known break | Both wider first | Both wider second | Tie on either image or disagreement |
+|---|---:|---:|---:|
+| After first sign | 10 | 6 | 6 |
+| After second sign | 4 | 6 | 10 |
+
+Even requiring the second gap to win by three pixels or more on both
+images gives two false leads among seven examples. At 165–167 the
+wide gap falls inside *el* after *tomamos*. At 215–217 it falls inside
+*veinte* after *e*. This threshold was chosen after seeing the target.
+Centres are estimates, some controls overlap and the scans reproduce
+one letter. Spacing alone does not locate the break. Keep both
+freight words probable.
+
+Run with Pillow and Poppler on the [Mena García print, PDF p. 33](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=33)
+and [colour catalogue, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60).
+The optional last argument writes two comparison sheets with centre ticks.
+Blocks 0, 1 and 2 denote all lines, lines 7–10 and lines 13–16.
+The first output group uses centre distances alone.
+
+~~~sh
+work=$(mktemp -d)
+pdfimages -f 33 -l 33 -png mena.pdf "$work/print"
+pdfimages -f 60 -l 60 -j catalogue.pdf "$work/plate"
+python freight_spacing.py "$work/print-000.png" "$work/plate-006.jpg" "$work/check"
+~~~
