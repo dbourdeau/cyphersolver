@@ -564775,6 +564775,558 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 10027,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-07-11",
+   "title": "Le Journal, El Biar 31 personal notice, 1900-07-11",
+   "correspondents": "Unidentified correspondents (El Biar 31, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), 1900-07-11, Petite correspondance, El Biar 31 (bpt6k76232001)",
+   "folio_note": "gallica_presse_143.parquet, row 6472, complete_text[247857:248216]. OCR landmarks: 9. 6. 16. 21. 6. 12 … 19. 13. 7. 19. 10. 14.",
+   "cls": "C",
+   "status": "Six lines of numbers end before A. T. Verify Lb in the closing sequence and the colon after 9. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the El Biar 31 notice containing 9. 6. 16. 21. 6. 12 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for El Biar 31 on 1900-07-11. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1900-07-11, Petite correspondance, El Biar 31 (bpt6k76232001), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76232001"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_143.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_143.parquet",
+     "extent": "gallica_presse_143.parquet, row 6472, complete_text[247857:248216]. OCR landmarks: 9. 6. 16. 21. 6. 12 … 19. 13. 7. 19. 10. 14.",
+     "cipher": "Six lines of numbers end before A. T. Verify Lb in the closing sequence and the colon after 9. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14.",
+     "lasry": "No Lasry key match found for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14.",
+     "edition": "Inspected gallica_presse_143.parquet, row 6472, complete_text[247857:248216]. The surrounding notices supply no explicit decipherment of 9. 6. 16. 21. 6. 12. This check covers the text export only.",
+     "literature": "No reading of the El Biar 31 notice containing 9. 6. 16. 21. 6. 12 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside 9. 6. 16. 21. 6. 12 in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for El Biar 31 on 1900-07-11. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1900-07-11, Petite correspondance, El Biar 31 (bpt6k76232001)",
+      "result": "Six lines of numbers end before A. T. Verify Lb in the closing sequence and the colon after 9. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14",
+      "result": "No matching DECODE or portal record for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14",
+      "result": "No corresponding Cryptiana listing for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14. No Lasry key match found for bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_143.parquet, row 6472, complete_text[247857:248216]",
+      "result": "Inspected gallica_presse_143.parquet, row 6472, complete_text[247857:248216]. The surrounding notices supply no explicit decipherment of 9. 6. 16. 21. 6. 12. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76232001 9. 6. 16. 21. 6. 12 19. 13. 7. 19. 10. 14",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for El Biar 31 on 1900-07-11. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"11 juillet 1900\" \"El Biar 31\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for El Biar 31 in the results."
+     },
+     {
+      "query": "\"9. 6. 16. 21. 6. 12\" \"19. 13. 7. 19. 10. 14\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for El Biar 31 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"11 juillet 1900\" \"9. 6. 16. 21. 6. 12\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for El Biar 31 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 10028,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-02-17",
+   "title": "Le Journal, M à Maud personal notice, 1900-02-17",
+   "correspondents": "Unidentified correspondents (M à Maud, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), 1900-02-17, Petite correspondance, M à Maud (bpt6k76252279)",
+   "folio_note": "gallica_presse_221.parquet, row 7393, complete_text[254061:254147]. OCR landmarks: Uszhugnudhuggehfklxk … ufkefuiezlvd.",
+   "cls": "C",
+   "status": "The two long initial groups precede an escaped ampersand. Another appears before the mixed-case closing group. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the M à Maud notice containing Uszhugnudhuggehfklxk identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for M à Maud on 1900-02-17. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1900-02-17, Petite correspondance, M à Maud (bpt6k76252279), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76252279"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet",
+     "extent": "gallica_presse_221.parquet, row 7393, complete_text[254061:254147]. OCR landmarks: Uszhugnudhuggehfklxk … ufkefuiezlvd.",
+     "cipher": "The two long initial groups precede an escaped ampersand. Another appears before the mixed-case closing group. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd.",
+     "lasry": "No Lasry key match found for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd.",
+     "edition": "Inspected gallica_presse_221.parquet, row 7393, complete_text[254061:254147]. The surrounding notices supply no explicit decipherment of Uszhugnudhuggehfklxk. This check covers the text export only.",
+     "literature": "No reading of the M à Maud notice containing Uszhugnudhuggehfklxk identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside Uszhugnudhuggehfklxk in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for M à Maud on 1900-02-17. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1900-02-17, Petite correspondance, M à Maud (bpt6k76252279)",
+      "result": "The two long initial groups precede an escaped ampersand. Another appears before the mixed-case closing group. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd",
+      "result": "No matching DECODE or portal record for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd",
+      "result": "No corresponding Cryptiana listing for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd. No Lasry key match found for bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_221.parquet, row 7393, complete_text[254061:254147]",
+      "result": "Inspected gallica_presse_221.parquet, row 7393, complete_text[254061:254147]. The surrounding notices supply no explicit decipherment of Uszhugnudhuggehfklxk. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76252279 Uszhugnudhuggehfklxk ufkefuiezlvd",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for M à Maud on 1900-02-17. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"17 février 1900\" \"M à Maud\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for M à Maud in the results."
+     },
+     {
+      "query": "\"Uszhugnudhuggehfklxk\" \"ufkefuiezlvd\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for M à Maud in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"17 février 1900\" \"Uszhugnudhuggehfklxk\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for M à Maud in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 10029,
+   "counted": true,
+   "year": 1902,
+   "date": "1902-06-18",
+   "title": "Le Journal, k-6 personal notice, 1902-06-18",
+   "correspondents": "Unidentified correspondents (k-6, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1902-06-18, Petite correspondance, k-6 (bpt6k7626730t)",
+   "folio_note": "gallica_presse_221.parquet, row 1103, complete_text[319453:319556]. OCR landmarks: ghsnf … mfxsfteft.",
+   "cls": "C",
+   "status": "The first line ends in tbai. Check the anomalous sign inside the second line and the isolated letters at its end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the k-6 notice containing ghsnf identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for k-6 on 1902-06-18. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1902-06-18, Petite correspondance, k-6 (bpt6k7626730t), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7626730t"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet",
+     "extent": "gallica_presse_221.parquet, row 1103, complete_text[319453:319556]. OCR landmarks: ghsnf … mfxsfteft.",
+     "cipher": "The first line ends in tbai. Check the anomalous sign inside the second line and the isolated letters at its end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7626730t ghsnf mfxsfteft.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7626730t ghsnf mfxsfteft.",
+     "lasry": "No Lasry key match found for bpt6k7626730t ghsnf mfxsfteft.",
+     "edition": "Inspected gallica_presse_221.parquet, row 1103, complete_text[319453:319556]. The surrounding notices supply no explicit decipherment of ghsnf. This check covers the text export only.",
+     "literature": "No reading of the k-6 notice containing ghsnf identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside ghsnf in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for k-6 on 1902-06-18. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1902-06-18, Petite correspondance, k-6 (bpt6k7626730t)",
+      "result": "The first line ends in tbai. Check the anomalous sign inside the second line and the isolated letters at its end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7626730t ghsnf mfxsfteft",
+      "result": "No matching DECODE or portal record for bpt6k7626730t ghsnf mfxsfteft."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7626730t ghsnf mfxsfteft",
+      "result": "No corresponding Cryptiana listing for bpt6k7626730t ghsnf mfxsfteft. No Lasry key match found for bpt6k7626730t ghsnf mfxsfteft."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_221.parquet, row 1103, complete_text[319453:319556]",
+      "result": "Inspected gallica_presse_221.parquet, row 1103, complete_text[319453:319556]. The surrounding notices supply no explicit decipherment of ghsnf. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7626730t ghsnf mfxsfteft",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for k-6 on 1902-06-18. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"18 juin 1902\" \"k-6\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for k-6 in the results."
+     },
+     {
+      "query": "\"ghsnf\" \"mfxsfteft\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for k-6 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"18 juin 1902\" \"ghsnf\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for k-6 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 10030,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-08-31",
+   "title": "Le Journal, A. Z. 53 personal notice, 1901-08-31",
+   "correspondents": "Unidentified correspondents (A. Z. 53, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-08-31, Petite correspondance, A. Z. 53 (bpt6k76241764)",
+   "folio_note": "gallica_presse_127.parquet, row 3959, complete_text[333249:333348]. OCR landmarks: nccjrb … vnruu.",
+   "cls": "C",
+   "status": "Two lines from Kyxs to lyne. Check the isolated 1 at the second line start before the separate P*33 entry. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the A. Z. 53 notice containing nccjrb identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for A. Z. 53 on 1901-08-31. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-08-31, Petite correspondance, A. Z. 53 (bpt6k76241764), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76241764"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_127.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_127.parquet",
+     "extent": "gallica_presse_127.parquet, row 3959, complete_text[333249:333348]. OCR landmarks: nccjrb … vnruu.",
+     "cipher": "Two lines from Kyxs to lyne. Check the isolated 1 at the second line start before the separate P*33 entry. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76241764 nccjrb vnruu.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76241764 nccjrb vnruu.",
+     "lasry": "No Lasry key match found for bpt6k76241764 nccjrb vnruu.",
+     "edition": "Inspected gallica_presse_127.parquet, row 3959, complete_text[333249:333348]. The surrounding notices supply no explicit decipherment of nccjrb. This check covers the text export only.",
+     "literature": "No reading of the A. Z. 53 notice containing nccjrb identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside nccjrb in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for A. Z. 53 on 1901-08-31. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-08-31, Petite correspondance, A. Z. 53 (bpt6k76241764)",
+      "result": "Two lines from Kyxs to lyne. Check the isolated 1 at the second line start before the separate P*33 entry. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76241764 nccjrb vnruu",
+      "result": "No matching DECODE or portal record for bpt6k76241764 nccjrb vnruu."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76241764 nccjrb vnruu",
+      "result": "No corresponding Cryptiana listing for bpt6k76241764 nccjrb vnruu. No Lasry key match found for bpt6k76241764 nccjrb vnruu."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_127.parquet, row 3959, complete_text[333249:333348]",
+      "result": "Inspected gallica_presse_127.parquet, row 3959, complete_text[333249:333348]. The surrounding notices supply no explicit decipherment of nccjrb. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76241764 nccjrb vnruu",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for A. Z. 53 on 1901-08-31. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"31 août 1901\" \"A. Z. 53\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for A. Z. 53 in the results."
+     },
+     {
+      "query": "\"nccjrb\" \"vnruu\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for A. Z. 53 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"31 août 1901\" \"nccjrb\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for A. Z. 53 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 10031,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-09-06",
+   "title": "Le Journal, .V.350 personal notice, 1901-09-06",
+   "correspondents": "Unidentified correspondents (.V.350, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-09-06, Petite correspondance, .V.350 (bpt6k7624182v)",
+   "folio_note": "gallica_presse_215.parquet, row 688, complete_text[222067:222163]. OCR landmarks: uaxkuahg … ghux.",
+   "cls": "C",
+   "status": "An uncertain first initial precedes the 350 label. The run includes 2 and 20 before a comma near Ehnb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the .V.350 notice containing uaxkuahg identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for .V.350 on 1901-09-06. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-09-06, Petite correspondance, .V.350 (bpt6k7624182v), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7624182v"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_215.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_215.parquet",
+     "extent": "gallica_presse_215.parquet, row 688, complete_text[222067:222163]. OCR landmarks: uaxkuahg … ghux.",
+     "cipher": "An uncertain first initial precedes the 350 label. The run includes 2 and 20 before a comma near Ehnb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7624182v uaxkuahg ghux.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7624182v uaxkuahg ghux.",
+     "lasry": "No Lasry key match found for bpt6k7624182v uaxkuahg ghux.",
+     "edition": "Inspected gallica_presse_215.parquet, row 688, complete_text[222067:222163]. The surrounding notices supply no explicit decipherment of uaxkuahg. This check covers the text export only.",
+     "literature": "No reading of the .V.350 notice containing uaxkuahg identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside uaxkuahg in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for .V.350 on 1901-09-06. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-09-06, Petite correspondance, .V.350 (bpt6k7624182v)",
+      "result": "An uncertain first initial precedes the 350 label. The run includes 2 and 20 before a comma near Ehnb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7624182v uaxkuahg ghux",
+      "result": "No matching DECODE or portal record for bpt6k7624182v uaxkuahg ghux."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7624182v uaxkuahg ghux",
+      "result": "No corresponding Cryptiana listing for bpt6k7624182v uaxkuahg ghux. No Lasry key match found for bpt6k7624182v uaxkuahg ghux."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_215.parquet, row 688, complete_text[222067:222163]",
+      "result": "Inspected gallica_presse_215.parquet, row 688, complete_text[222067:222163]. The surrounding notices supply no explicit decipherment of uaxkuahg. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7624182v uaxkuahg ghux",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for .V.350 on 1901-09-06. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"6 septembre 1901\" \".V.350\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for .V.350 in the results."
+     },
+     {
+      "query": "\"uaxkuahg\" \"ghux\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for .V.350 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"6 septembre 1901\" \"uaxkuahg\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for .V.350 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 10032,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-02-17",
+   "title": "Le Journal, 15 nf 18 personal notice, 1900-02-17",
+   "correspondents": "Unidentified correspondents (15 nf 18, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), 1900-02-17, Petite correspondance, 15 nf 18 (bpt6k76252279)",
+   "folio_note": "gallica_presse_221.parquet, row 7393, complete_text[255714:255753]. OCR landmarks: lnmspffsbcns … bmfuusfeftbmj.",
+   "cls": "C",
+   "status": "A long uninterrupted string follows two numbers separated by nf. Both landmarks belong to the same string. Verify the spacing before G. 30.40. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 15 nf 18 notice containing lnmspffsbcns identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for 15 nf 18 on 1900-02-17. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1900-02-17, Petite correspondance, 15 nf 18 (bpt6k76252279), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76252279"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_221.parquet",
+     "extent": "gallica_presse_221.parquet, row 7393, complete_text[255714:255753]. OCR landmarks: lnmspffsbcns … bmfuusfeftbmj.",
+     "cipher": "A long uninterrupted string follows two numbers separated by nf. Both landmarks belong to the same string. Verify the spacing before G. 30.40. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj.",
+     "lasry": "No Lasry key match found for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj.",
+     "edition": "Inspected gallica_presse_221.parquet, row 7393, complete_text[255714:255753]. The surrounding notices supply no explicit decipherment of lnmspffsbcns. This check covers the text export only.",
+     "literature": "No reading of the 15 nf 18 notice containing lnmspffsbcns identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside lnmspffsbcns in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for 15 nf 18 on 1900-02-17. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1900-02-17, Petite correspondance, 15 nf 18 (bpt6k76252279)",
+      "result": "A long uninterrupted string follows two numbers separated by nf. Both landmarks belong to the same string. Verify the spacing before G. 30.40. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76252279 lnmspffsbcns bmfuusfeftbmj",
+      "result": "No matching DECODE or portal record for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76252279 lnmspffsbcns bmfuusfeftbmj",
+      "result": "No corresponding Cryptiana listing for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj. No Lasry key match found for bpt6k76252279 lnmspffsbcns bmfuusfeftbmj."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_221.parquet, row 7393, complete_text[255714:255753]",
+      "result": "Inspected gallica_presse_221.parquet, row 7393, complete_text[255714:255753]. The surrounding notices supply no explicit decipherment of lnmspffsbcns. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76252279 lnmspffsbcns bmfuusfeftbmj",
+      "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for 15 nf 18 on 1900-02-17. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"17 février 1900\" \"15 nf 18\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for 15 nf 18 in the results."
+     },
+     {
+      "query": "\"lnmspffsbcns\" \"bmfuusfeftbmj\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for 15 nf 18 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"17 février 1900\" \"lnmspffsbcns\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for 15 nf 18 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
