@@ -1,7 +1,7 @@
-# Vetting, dbourdeau (2026-12-12)
+# Station 22 radio no. 3, 18 May 1920
 
-Reviewed with Codex (GPT-6). The [archived WBH sheet](https://web.archive.org/web/20200703132034id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_1.pdf#page=92) carries no. 3 at 2357, followed by a Polish forwarding note dated 19 May. The form is addressed to Warsaw. This does not identify the original sender. Compare [Grajek §4.37](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=6) and [Ostanek fig. 3](https://uwm.edu.pl/cbew/2021-12-2/04_Ostanek-AA.pdf#page=11). The latter image shows different traffic.
+8968 closed as partly read on 13 December 2026. I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants.
 
-| ID | Reference | Scope |
-|---|---|---|
-| 8968 | I.301.8.646, part 1, PDF page 92, pencil folio 90 | Open. Complete form viewed at 1510 pixels across. Header 0518 2357, forwarding note 19/V. Year inferred from the file’s May 1920 traffic. The footer records reception and notation details. No running interlinear reading seen. Station 22 also forwarded catalogue 6955, a different numeric fragment on p. 25. Page 89 shares 2396 4536 but then has 7102 and a different number. Page 93 begins no. 05, 72 groups, 2130. Neither is a continuation. |
+Compare [the manuscript](https://web.archive.org/web/20200703132034id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_1.pdf#page=92) with [the first typescript](https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=3) and [the Seventh Army copy](https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=6). The latter includes readings below the later groups as well.
+
+Two other exclusions in this series explain why checking the second volume matters. The 72-group no. 05 on part 1 pp. 93–94 has readings on part 1 p. 69. The 20 May no. 16 on part 1 p. 99 matches [part 2 p. 73](https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=73) by the 01:00 header, OREOL and the 35-group relay footer. That typescript also has interlinear readings.
