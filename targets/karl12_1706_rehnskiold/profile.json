@@ -122,6 +122,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Reconstructed strictly from parallel deciphered 1703-1704 Karl XII -> Rehnskiöld letters earlier in the same volume A0069169 (0257-0299), blind-tested on 0325-0326 with DigiCert RFC 3161 (z=+23.24, 0/200), and verified by docs/_validate.py.",
+  "key_evidence": "Key taken from the deciphered 1703-1704 autograph letters earlier in the same volume (740+ aligned tokens, 0 mismatches; adjacent plaintext). The frozen holdout (RFC 3161 stamp 16:22:53 GMT) missed its own bar: coverage 0.8451, lex 0.2288 against the 0.45 bar, best of 200 shuffled controls 0.0517 (z 23.24, 0/200), verdict NOT VALIDATED. The explanation, that the key holds only the 11 witnessed nulls, is an after-the-fact reason. The stamp shows the files did not change after it, not that the two readers were isolated.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -151,6 +152,14 @@
     "language": "sv",
     "state": "read",
     "summary": "Ten days before the Battle of Fraustadt, Karl XII informs Rehnskiöld that he has marched past Grodno, trapping a large Russian infantry force inside and cutting them off from Lithuania; he will rest his troops in refreshment quarters nearby and pursue the enemy if they march into Great Poland.",
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #2193 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-13",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Replay reproduces 522 of 523 tokens; the first page (0325) was opened and matches the transcription (royal title, salutation, first cipher line); the text is continuous period Swedish (royal formula, 'förbi Grodno', refreshment quarters, Högpohlen); the date 24 Jan 1706 is an inference from content (the page says 1705); no independent human transcription; the holdout missed its own bar. B."
+    },
     "read_share": 0.976
    }
   ],
