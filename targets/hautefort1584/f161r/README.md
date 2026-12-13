@@ -177,7 +177,7 @@ syntax and other occurrences needed to check them.
   The existing conjectures *sa* and *bonne* cannot both be a single
   invariant expansion. *Nostre* fits all three noun phrases
   grammatically, but would change whose company the writer means.
-  There is no matching spelled-out context in this test. Leave 13 open.
+  The [three-context test](../thirteen.md) adds *vostre* as a possibility. Leave 13 open.
 * The two adjacent small z shapes on [207r.5](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item)
   at signs 26–27 occur together only here in these tables. The
   [second hand's inventory](../f207-209/GLYPHS-hand2.md) allows a
