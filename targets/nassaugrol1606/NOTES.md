@@ -52,7 +52,7 @@ Two additional runs in [the reading](frame04-reading.md#12-december-2026--advice
 support provisional *rhatsam* and a number 4 before an unresolved
 nine-cell word. Run `python3 opening_check.py` for the spelling test.
 Wilhelm Ludwig’s 1603 letter CCCIV supports [*Lager* for K](names-and-dateline-k.md) in the date. The key value remains conjectural.
-The earlier review applies to the original 72 runs only.
+The earlier review covered the original 72 runs. The additional runs and proposed identifications dated 12 December have not received that review.
 
 ## Transcription doubts
 
@@ -64,7 +64,7 @@ The earlier review applies to the original 72 runs only.
 ## 12 December 2026 · States General
 
 The [key and 1609 control](vocabulary-signs.md#the-states-general-at-the-start-of-the-postscript)
-identify the first postscript sign as *General Staten*. The preceding
+suggest *General Staten* for the first postscript sign. This is probable. Only one box outline survives here and group 30 (United Provinces) looks similar. The preceding
 word remains a guess. Run `python3 line_order.py` to locate all 78
 samples in writing order. The [index](line-order.tsv) also flags
 unassigned marks, including another possible K in P08.

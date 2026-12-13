@@ -15,9 +15,9 @@
 - 2026-12-12 — Transcribed the seven cells after aber. The lower grid admits rhatsam. Checked the spelling in two German sources.
 - 2026-12-12 — Compared the four bars on S 995 frames 3 and 4 with C 667 frame 52. Transcribed nine adjacent cells. The eighth conflicts with gebrvdere.
 - 2026-12-12 — Checked the two groups against the German lexicon with and without dots and replayed 74 runs. The new groups remain provisional.
-- 2026-12-12 — Matched the open divided box on the first postscript line to General Staten on C 667 frame 43. Checked S 995 group 5 against the gloss on frame 8 and distinguished group 30. The title before der is conjectural.
+- 2026-12-12 — Proposed General Staten for the open divided box on the first postscript line using the entry on C 667 frame 43. Checked S 995 group 5 against the gloss on frame 8 and noted the similar group 30. The title before der is conjectural.
 - 2026-12-12 — Registered runs 75–77 across S 995 frames 3 and 4. Kept the cup and possible fourth K outside the alphabetic replay.
-- 2026-12-12 — Indexed all 77 samples once in writing order. The replay counts 312 fixed positions, 227 unresolved dot counts and five unknown shapes. No full word share yet.
+- 2026-12-12 — The updated index covers 78 samples in writing order, with 312 fixed positions, 229 unresolved dot counts and six unknown shapes. No full word share yet.
 - 2026-12-12 — Read the triangle at B14 as der. Checked the first and last cells of 59. Compared the fourth with i and s in meine and reise. The one-pixel ranges overlap, so both letters remain possible.
 - 2026-12-12 — Tested 54 previous, 12 revised and 108 shape-only strings against the German lexicon. The revised set admits freit and frost. The weather reading is provisional.
 - 2026-12-12 — Compared seven dot groups with S 995 frames 7–8 item 39. Matched Sachen and ich at P12 on both exposures. The right group at B13 remains unresolved.
@@ -41,3 +41,4 @@
 - 2026-12-12 — Checked B14–15 against printed pp. 14 and 278–280. Compared single tokens and adjacent pairs with and without dots and line joins. Reopened 22.8–9 and recorded both verb readings. Updated translation and replay.
 - 2026-12-12 — Scanned up to three adjacent tokens for B15 with journey_pair.py. The 1635 transcription has sich zu begeben entschlossen. Checked C02, B09 and P06 against B14. Retained the cup and separated the English fragments.
 - 2026-12-12 — Compared the cup before sample 22 with the 1609 group 33 boundary and all ten sampled bare cups at four thresholds. Its size matches the f in anfang at three thresholds. Its base is weaker. No sign change.
+- 2026-12-13 — minimumnz with OpenAI Codex GPT-6. Corrected counts and review scope for #2009. Marked the States General probable and clarified conjectures in the translation.

@@ -301,7 +301,7 @@ the first short line to the left of the signature.
    separate. The closed double box of the 1606 signature also differs.
 
 The handwriting around the 1606 sign may read *[?Deputirten] der*
-**General Staten** *[?sind]*. The first word is cramped against the
+[?General Staten] *[?sind]*. The first word is cramped against the
 left edge and remains conjectural. [Wagenaar](https://www.dbnl.org/tekst/wage004vade09_01/wage004vade09_01_0060.php)
 discusses the States' authorization during the Grol episode. That
 account does not establish the wording or place deputies at the scene.

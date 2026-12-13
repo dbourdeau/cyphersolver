@@ -15,17 +15,17 @@ will, we must […] submit to it with filial patience.
 [Opening, lines C01–08](frame04-reading.md#the-opening-in-ordinary-script)
 
 As for my journey, […] my affairs […] [possible] […]
-[advisable] […] [that we four brothers be together] and [may attend
+[advisable] […] [that we four brothers be together?] and [may attend
 to everything necessary] […] [concerning the common lands] and
 [put it in order], and Ernst Casimir […] for some time yet at The Hague
-[…] on account of [possibly wedding] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
+[…] on account of [wedding affairs?] […] [as Your Dilections may see from the reply of His Princely Dilection?]
 […] [but especially in the territory I govern] […] [provincial assemblies]
 […] [my presence in these difficult circumstances was deemed necessary]
 […] [probably not only my frontier districts, but also the whole countryside]
 […] [may expect an invasion by the enemy daily]
 […] the journey by [probably water]
 in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
-[probably or] middle of February […] [possibly frost, which could easily prevent it] […] [to set out] […] [probably resolved] […] [meanwhile] […]
+[probably or] middle of February […] [frost, which could easily prevent it?] […] [to set out] […] [probably resolved] […] [meanwhile] […]
 
 […] for my part I am content that Your Dilections should open the
 [probable will] at the appropriate time and take it into deliberation
@@ -38,10 +38,10 @@ and write Your Dilections my [probable opinion] […]
 [to whom I entrust all this as a brother] […]
 [I commend you and yours to the Almighty] […]
 
-Dated [probably in camp, [K](names-and-dateline-k.md)] at Grol, 30 October 1606.
+Dated [K unread, possibly “in camp”](names-and-dateline-k.md) at Grol, 30 October 1606.
 Wilhelm Ludwig, Count of Nassau.
 
-[Postscript] [Possibly the deputies] of the States General […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
+[Postscript] [Possibly the deputies] of [probably the States General] […] [probably arrived here] […] Moritz [possibly the siege works] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […] [other] matters […] I […]
 
 
 The [assembly passage](frame04-reading.md#assemblies-and-the-governorship)
@@ -87,7 +87,7 @@ give the image coordinates for individual groups and the
 
 ## German reading of the postscript through the departure passage
 
-> [?Deputirten] der **General Staten** [?sind] […]
+> [?Deputirten] der [?General Staten] [?sind] […]
 >
 > […] [?an] **[?kommen]** […]
 >

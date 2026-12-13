@@ -146,6 +146,6 @@ doubtful: a diagnostic, not a sample of the text. No person has audited the mode
 
 ## 12 December 2026 · S 995 frame 4 (1606)
 
-The [separate Grol reading](../nassaugrol1606/NOTES.md) adds two opening
+The [separate Grol reading](../nassaugrol1606/NOTES.md) adds six opening
 runs under the lower alphabet of C 667 frame 55. The new evidence
 concerns only the 1606 letter. The dateline K remains open.
