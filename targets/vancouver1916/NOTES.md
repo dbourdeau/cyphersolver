@@ -12,8 +12,8 @@ The [Academia Sinica day table](https://archives.sinica.edu.tw/freePage/150/32) 
 
 ## Transcription doubts
 
-- Scan 31, character 47, starts at digit 185. The last digit of 66394 and the first three of 33758 make 4337, 磺. In 交通磺行 the expected name is 交通銀行. The table gives 6892 for 銀. All four digits differ. The translation marks the candidate and the count excludes it. Scan 31 reads 62 of 63.
-- Scan 22: none. It reads 29 of 29 including the seal.
+- Scan 31, character 47, starts at digit 185. The last digit of 66394 and the first three of 33758 make 4337, 磺. In 交通磺行 the expected name is 交通銀行. The table gives 6892 for 銀. All four digits differ. The translation marks the candidate and the count excludes it. Scan 31 reads 62 of 63. read: 磺, kept as the marked candidate and left out of the count (交通銀行 expected). checked: image (a GPT-6.2 Sol reader saw 66394 33758 at 300% zoom on the archive scan), decode (tw.csv gives 4337 as 磺 and 6892 as 銀), transcription (the duplicate records PR_000006080323 and PR_000006010493 repeat the same digits).
+- none for scan 22: no doubtful sign, 29 of 29 read including the seal, and two readers (Codex and GPT-6.2 Sol) transcribed it independently.
 
 ## Remaining gaps
 
