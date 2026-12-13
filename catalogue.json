@@ -499553,6 +499553,542 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9358,
+   "counted": true,
+   "year": 1920,
+   "date": "13 July 1920",
+   "title": "Polish military cipher telegram 29043 to Generals Rozwadowski in Spa and Pomiankowski in Paris, 13 July 1920",
+   "correspondents": "Polish General Staff to Generals Rozwadowski in Spa and Pomiankowski in Paris",
+   "place": "Warsaw → Spa and Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 3–4, dispatch 29043",
+   "folio_note": "Polish outgoing telegram, PDF 3–4, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4683 6214 0908. Two lines for Spa and four for Paris, which opens 4863 1769 9329. Same header and office number. Counted together without assuming identical plaintext.",
+   "cls": "C",
+   "status": "Four-digit groups 4683 6214 0908. Two lines for Spa and four for Paris, which opens 4863 1769 9329. Same header and office number. Counted together without assuming identical plaintext. No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 29043, docket 29289/II. No catalogue or lead match by either number with these groups. PDF 3–4 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 3–4, dispatch 29043. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 3–4, dispatch 29043",
+   "links": [
+    {
+     "label": "WBH scan, p. 3",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=3"
+    },
+    {
+     "label": "Related sheet, p. 4",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=4"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=3",
+     "extent": "Polish outgoing telegram, PDF 3–4, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4683 6214 0908. Two lines for Spa and four for Paris, which opens 4863 1769 9329. Same header and office number. Counted together without assuming identical plaintext.",
+     "cipher": "Four-digit groups 4683 6214 0908. Two lines for Spa and four for Paris, which opens 4863 1769 9329. Same header and office number. Counted together without assuming identical plaintext."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 3–4, dispatch 29043.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 3–4, dispatch 29043.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 3–4, dispatch 29043.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29043 or 29289/II to Generals Rozwadowski in Spa and Pomiankowski in Paris. No 29043 in searchable Dwa bratanki text.",
+     "literature": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4683 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested. PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4863 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 29043, docket 29289/II. No catalogue or lead match by either number with these groups. PDF 3–4 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 3–4, dispatch 29043",
+      "result": "Four-digit groups 4683 6214 0908. Two lines for Spa and four for Paris, which opens 4863 1769 9329. Same header and office number. Counted together without assuming identical plaintext."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Pomiankowski Spa Paryż, Generals Rozwadowski in Spa and Pomiankowski in Paris, 29043, 29289, 4683 6214 0908",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 3–4, dispatch 29043. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Pomiankowski Spa Paryż, Generals Rozwadowski in Spa and Pomiankowski in Paris, 29043, 29289, 4683 6214 0908",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 3–4, dispatch 29043. No Lasry key match identified for I.301.8.640, part 5, PDF 3–4, dispatch 29043."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 3–4, dispatch 29043",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29043 or 29289/II to Generals Rozwadowski in Spa and Pomiankowski in Paris. No 29043 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"29043\" \"4683 6214\" deciphered odczytany",
+      "result": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Pomiankowski Spa Paryż, Generals Rozwadowski in Spa and Pomiankowski in Paris, 29043, 29289, 4683 6214 0908",
+      "result": "Header 29043, docket 29289/II. No catalogue or lead match by either number with these groups. PDF 3–4 counted once."
+     },
+     {
+      "query": "\"29043\" Rozwadowski Pomiankowski Spa Paryż szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"13 lipca 1920\" \"29289/II\" Rozwadowski Pomiankowski Spa Paryż depesza dokumenty wydanie",
+      "result": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"I.301.8.640\" \"4863 1769\" Pomiankowski 29043 deciphered lipca 1920",
+      "result": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"Rozwadowski\" \"13 lipca 1920\" Spa Pomiankowski depesze dokumenty wydanie pamiętniki",
+      "result": "No reading for 29043 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9359,
+   "counted": true,
+   "year": 1920,
+   "date": "14 July 1920",
+   "title": "Polish military cipher telegram 29611 to General Borowski and other posts, 14 July 1920",
+   "correspondents": "Polish General Staff to General Borowski and other posts",
+   "place": "Warsaw → multiple posts",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 10–11, dispatch 29611",
+   "folio_note": "Polish outgoing telegram, PDF 10–11, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 1163 5948 0726. Nine lines per sheet. Both have a cancellation after 6885 and end 0850.",
+   "cls": "C",
+   "status": "Four-digit groups 1163 5948 0726. Nine lines per sheet. Both have a cancellation after 6885 and end 0850. No reading for 29611 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 29611, docket 29415/II. No catalogue or lead match by either number with these groups. PDF 10–11 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 10–11, dispatch 29611. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 10–11, dispatch 29611",
+   "links": [
+    {
+     "label": "WBH scan, p. 10",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=10"
+    },
+    {
+     "label": "Related sheet, p. 11",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=11"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=10",
+     "extent": "Polish outgoing telegram, PDF 10–11, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 1163 5948 0726. Nine lines per sheet. Both have a cancellation after 6885 and end 0850.",
+     "cipher": "Four-digit groups 1163 5948 0726. Nine lines per sheet. Both have a cancellation after 6885 and end 0850."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 10–11, dispatch 29611.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 10–11, dispatch 29611.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 10–11, dispatch 29611.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29611 or 29415/II to General Borowski and other posts. No 29611 in searchable Dwa bratanki text.",
+     "literature": "No reading for 29611 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 1163 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 29611, docket 29415/II. No catalogue or lead match by either number with these groups. PDF 10–11 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 10–11, dispatch 29611",
+      "result": "Four-digit groups 1163 5948 0726. Nine lines per sheet. Both have a cancellation after 6885 and end 0850."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 29611, 29415, 1163 5948 0726",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 10–11, dispatch 29611. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 29611, 29415, 1163 5948 0726",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 10–11, dispatch 29611. No Lasry key match identified for I.301.8.640, part 5, PDF 10–11, dispatch 29611."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 10–11, dispatch 29611",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29611 or 29415/II to General Borowski and other posts. No 29611 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"29611\" \"1163 5948\" deciphered odczytany",
+      "result": "No reading for 29611 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 29611, 29415, 1163 5948 0726",
+      "result": "Header 29611, docket 29415/II. No catalogue or lead match by either number with these groups. PDF 10–11 counted once."
+     },
+     {
+      "query": "\"29611\" Borowski Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 29611 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"14 lipca 1920\" \"29415/II\" Borowski Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 29611 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9360,
+   "counted": true,
+   "year": 1920,
+   "date": "16 July 1920",
+   "title": "Polish military cipher telegram 29340 to General Rozwadowski in Paris, 16 July 1920",
+   "correspondents": "Polish General Staff to General Rozwadowski in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 15, dispatch 29340",
+   "folio_note": "Polish outgoing telegram, PDF 15, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4073 2430 9764. Three lines to Hotel Wagram ending 7588 2390 6275. Compare 9326, addressed to Morstin a month later. Both have 2430 9764 0992 3384 7876 after their indicators but the bodies diverge.",
+   "cls": "C",
+   "status": "Four-digit groups 4073 2430 9764. Three lines to Hotel Wagram ending 7588 2390 6275. Compare 9326, addressed to Morstin a month later. Both have 2430 9764 0992 3384 7876 after their indicators but the bodies diverge. No reading for 29340 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 29340, docket 29445/II. No catalogue or lead match by either number with these groups. PDF 15 counted once. Compare catalogue 9326, with a recurring five-group sequence after a different indicator. The date, number, recipient and ending differ.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 15, dispatch 29340. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 15, dispatch 29340",
+   "links": [
+    {
+     "label": "WBH scan, p. 15",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=15"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=15",
+     "extent": "Polish outgoing telegram, PDF 15, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4073 2430 9764. Three lines to Hotel Wagram ending 7588 2390 6275. Compare 9326, addressed to Morstin a month later. Both have 2430 9764 0992 3384 7876 after their indicators but the bodies diverge.",
+     "cipher": "Four-digit groups 4073 2430 9764. Three lines to Hotel Wagram ending 7588 2390 6275. Compare 9326, addressed to Morstin a month later. Both have 2430 9764 0992 3384 7876 after their indicators but the bodies diverge."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 15, dispatch 29340.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 15, dispatch 29340.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 15, dispatch 29340.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29340 or 29445/II to General Rozwadowski in Paris. No 29340 in searchable Dwa bratanki text.",
+     "literature": "No reading for 29340 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4073 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 29340, docket 29445/II. No catalogue or lead match by either number with these groups. PDF 15 counted once. Compare catalogue 9326, with a recurring five-group sequence after a different indicator. The date, number, recipient and ending differ.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 15, dispatch 29340",
+      "result": "Four-digit groups 4073 2430 9764. Three lines to Hotel Wagram ending 7588 2390 6275. Compare 9326, addressed to Morstin a month later. Both have 2430 9764 0992 3384 7876 after their indicators but the bodies diverge."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29340, 29445, 4073 2430 9764",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 15, dispatch 29340. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29340, 29445, 4073 2430 9764",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 15, dispatch 29340. No Lasry key match identified for I.301.8.640, part 5, PDF 15, dispatch 29340."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 15, dispatch 29340",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29340 or 29445/II to General Rozwadowski in Paris. No 29340 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"29340\" \"4073 2430\" deciphered odczytany",
+      "result": "No reading for 29340 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29340, 29445, 4073 2430 9764",
+      "result": "Header 29340, docket 29445/II. No catalogue or lead match by either number with these groups. PDF 15 counted once. Compare catalogue 9326, with a recurring five-group sequence after a different indicator. The date, number, recipient and ending differ."
+     },
+     {
+      "query": "\"29340\" Rozwadowski Paryż szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 29340 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"16 lipca 1920\" \"29445/II\" Rozwadowski Paryż depesza dokumenty wydanie",
+      "result": "No reading for 29340 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9361,
+   "counted": true,
+   "year": 1920,
+   "date": "19 July 1920",
+   "title": "Polish military cipher telegram 29617 to General Rozwadowski in Paris, 19 July 1920",
+   "correspondents": "Polish General Staff to General Rozwadowski in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 32, dispatch 29617",
+   "folio_note": "Polish outgoing telegram, PDF 32, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4085 7428 5943. Two lines to Hotel Wagram ending 6027 0334 7875.",
+   "cls": "C",
+   "status": "Four-digit groups 4085 7428 5943. Two lines to Hotel Wagram ending 6027 0334 7875. No reading for 29617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 29617, docket 30465/II. No catalogue or lead match by either number with these groups. PDF 32 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 32, dispatch 29617. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 32, dispatch 29617",
+   "links": [
+    {
+     "label": "WBH scan, p. 32",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=32"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=32",
+     "extent": "Polish outgoing telegram, PDF 32, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4085 7428 5943. Two lines to Hotel Wagram ending 6027 0334 7875.",
+     "cipher": "Four-digit groups 4085 7428 5943. Two lines to Hotel Wagram ending 6027 0334 7875."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 32, dispatch 29617.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 32, dispatch 29617.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 32, dispatch 29617.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29617 or 30465/II to General Rozwadowski in Paris. No 29617 in searchable Dwa bratanki text.",
+     "literature": "No reading for 29617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4085 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 29617, docket 30465/II. No catalogue or lead match by either number with these groups. PDF 32 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 32, dispatch 29617",
+      "result": "Four-digit groups 4085 7428 5943. Two lines to Hotel Wagram ending 6027 0334 7875."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29617, 30465, 4085 7428 5943",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 32, dispatch 29617. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29617, 30465, 4085 7428 5943",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 32, dispatch 29617. No Lasry key match identified for I.301.8.640, part 5, PDF 32, dispatch 29617."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 32, dispatch 29617",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 29617 or 30465/II to General Rozwadowski in Paris. No 29617 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"29617\" \"4085 7428\" deciphered odczytany",
+      "result": "No reading for 29617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Paryż, General Rozwadowski in Paris, 29617, 30465, 4085 7428 5943",
+      "result": "Header 29617, docket 30465/II. No catalogue or lead match by either number with these groups. PDF 32 counted once."
+     },
+     {
+      "query": "\"29617\" Rozwadowski Paryż szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 29617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"19 lipca 1920\" \"30465/II\" Rozwadowski Paryż depesza dokumenty wydanie",
+      "result": "No reading for 29617 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9362,
+   "counted": true,
+   "year": 1920,
+   "date": "23 July 1920",
+   "title": "Polish military cipher telegram 31178 to Polish military mission in Paris, 23 July 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 44, dispatch 31178",
+   "folio_note": "Polish outgoing telegram, PDF 44, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4073 9534 0743. Twelve lines to Hotel Wagram ending 1024 6912 6227. The indicator also occurs on p. 15 but the following groups differ.",
+   "cls": "C",
+   "status": "Four-digit groups 4073 9534 0743. Twelve lines to Hotel Wagram ending 1024 6912 6227. The indicator also occurs on p. 15 but the following groups differ. No reading for 31178 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 31178, docket 31178/II. No catalogue or lead match by either number with these groups. PDF 44 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 44, dispatch 31178. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 44, dispatch 31178",
+   "links": [
+    {
+     "label": "WBH scan, p. 44",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=44"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=44",
+     "extent": "Polish outgoing telegram, PDF 44, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4073 9534 0743. Twelve lines to Hotel Wagram ending 1024 6912 6227. The indicator also occurs on p. 15 but the following groups differ.",
+     "cipher": "Four-digit groups 4073 9534 0743. Twelve lines to Hotel Wagram ending 1024 6912 6227. The indicator also occurs on p. 15 but the following groups differ."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 44, dispatch 31178.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 44, dispatch 31178.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 44, dispatch 31178.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31178 or 31178/II to Polish military mission in Paris. No 31178 in searchable Dwa bratanki text.",
+     "literature": "No reading for 31178 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4073 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 31178, docket 31178/II. No catalogue or lead match by either number with these groups. PDF 44 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 44, dispatch 31178",
+      "result": "Four-digit groups 4073 9534 0743. Twelve lines to Hotel Wagram ending 1024 6912 6227. The indicator also occurs on p. 15 but the following groups differ."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31178, 31178, 4073 9534 0743",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 44, dispatch 31178. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31178, 31178, 4073 9534 0743",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 44, dispatch 31178. No Lasry key match identified for I.301.8.640, part 5, PDF 44, dispatch 31178."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 44, dispatch 31178",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31178 or 31178/II to Polish military mission in Paris. No 31178 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"31178\" \"4073 9534\" deciphered odczytany",
+      "result": "No reading for 31178 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31178, 31178, 4073 9534 0743",
+      "result": "Header 31178, docket 31178/II. No catalogue or lead match by either number with these groups. PDF 44 counted once."
+     },
+     {
+      "query": "\"31178\" Misja Wojskowa Paryż szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 31178 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"23 lipca 1920\" \"31178/II\" Misja Wojskowa Paryż depesza dokumenty wydanie",
+      "result": "No reading for 31178 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
