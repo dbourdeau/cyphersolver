@@ -22,6 +22,16 @@ The bilingual interpretation was frozen from the first projection before the fit
 - **Wording and serials.** The stain still obscures two possible letters. 691 has malformed number words in the preferred fit. The final 692 has three exact number words in that fit, but DVA varies in the close alternatives. The first useful number comparison is a matching incoming copy of Kopp’s wires, independent of the separate clear preamble. The forms RAPPORTA and LEANDROVU are legible in the projection. Rapport’s possible initial K, and Nina’s and Leandrov’s identities, are unresolved. Historical sources establish Roza Radek’s name and the operating radio station at Nauen.
 - **External witness.** The Soviet outgoing file and British diplomatic decrypt volumes have not been checked at document level. The printed diplomatic editions yielded no clearance of this body. The key has no independent confirmation from a separate witness. [Prior art and archive routes](PRIOR_ART.md)
 
+## Escalation
+
+- [x] siblings — the same leaf continues with dispatch 7970. No second copy of 7950 has been identified. Its clear preamble asks for repeats of 297, 380, 394, 406 and 409; 409 survives as the January repeat (kopp1920no409) under a different order.
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.589 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.117).
+- [x] print — searched the 1959 *Dokumenty vneshnei politiki SSSR* vol. III, the 1971 Soviet–German edition, the 2011 *Moskva–Berlin* collection and Nowak's study of the Kopp reports. No same-text edition was found (PRIOR_ART.md).
+- [x] key-rebuild — ciphertext-only fit, width 26 on 526 positions: 1.163 per position against −0.013 for the best of 39 shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+
 ## Credits
 
 Polish radio intercept staff copied the signal. Daniel Bourdeau’s catalogue survey identified the dispatch and its continuation. Andrew Beling directed the contribution. GPT-6.3 Astra (high) ran the original column searches and controls. GPT-6.2 Sol (high) transcribed both leaves, settled two scan corrections, independently interpreted the fitted text and packaged and reran the evidence. The recovery inherits the frozen Russian corpus and transliteration from tttzqw with Gemini 4 Carbon and uses earlier projected texts from Craig Vander Galien and collaborators, among other contributors. Their related SALAMBO dispatches are distinct. [Attribution and prior readers](PRIOR_ART.md)

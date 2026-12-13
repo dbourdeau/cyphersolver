@@ -75,7 +75,9 @@
     "credits": [
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue survey identified the intercept, its route, date, serial and marked continuation.", "source": "https://cyphersolver.com/solve/6705.html"},
       {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed both leaves and rechecked uncertain groups against the Warsaw copy.", "source": "evidence/groups.tsv"},
-      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted and reproduced a provisional column order and supplied a separate marked reading.", "covers": "provisional order for dispatch 7950", "source": "RECOVERY.md"}
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, fitted and reproduced a provisional column order and supplied a separate marked reading.", "covers": "provisional order for dispatch 7950", "source": "RECOVERY.md"},
+      {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.", "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"},
+      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"}
     ],
     "gaps": [
       {"item": "Short groups OQSE and TVIN and terminal service figure 526", "blocker": "workable", "detail": "The preferred model inserts one position at each short group and a third at the end. Two next-best placements nearly tie. None of the added positions constitutes visible ink."},
