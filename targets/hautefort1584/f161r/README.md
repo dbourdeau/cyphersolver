@@ -18,8 +18,8 @@ measurement and [review](earlier-review.json) stand separately.
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 92 unbracketed words in 100 minimum
-cipher positions. The other 8 comprise 7 conjectures and one gap of
+The [French](reading_fr.txt) has 93 unbracketed words in 100 minimum
+cipher positions. The other 7 comprise 6 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -166,6 +166,47 @@ The other twelve stay at or below 37 pixels. Compare *charge* on
 158v.4. The third staff disappears at the darkest cutoff. Centres and
 thresholds were chosen after reading the text, so this illustrates
 the proposed distinction and cannot independently validate the names.
+
+## Comparing the same words in both hands
+
+I read *charge* on 158v.5 and *Glandaige* on 161r.5. In each case
+changing only the tall diamond from i to g reproduces the entire word
+in the other hand. The [charge on 207v.11](../f207v/lines.tsv) has
+`z m G O ^! Q`. On 158v.5 the sequence is `z m 4 n ^ Q`. The writer
+has just used *chargé* on line 4, with + for g. For *Glandaige*, compare
+the two accounts of the dispute with Gouvernet above. The second key
+already gives g for ^! in both words.
+
+The ink sometimes breaks between the stem and the diamond. For example
+the connected height for *charge* on 207v is only 30 / 17 / 19.
+[This comparison](../rising.py) counts rows containing ink 16–36 pixels
+above each centre, from one pixel left to 21 pixels right. It uses the
+same three contrast settings as stems.py. In the sample from arches.py
+plus the two parallel words, all 30 ordinary second-hand diamonds give
+at most 8 rows and all eight ^! give at least 10 at each setting.
+
+Of the 15 first-hand ^ signs here and nine [short diamonds](../diamonds.md),
+only *charge* and *Glandaige* have all 21 rows occupied at every setting.
+Both parallels in the second hand also give 21 / 21 / 21. Inspect the
+tiles too. Ink from above enters the windows at *hier* and *Moyrenc*,
+where the diamond itself stays short. *Carmaignole* gives 21 / 18 / 3
+and remains conjectural. These windows were chosen after inspection.
+The comparison supports these individual readings and leaves both
+original keys and literal outputs unchanged.
+
+Run from the target with Pillow and a directory of half-scale views.
+The output includes rising.png with all 62 labelled tiles.
+
+```sh
+mkdir -p /tmp/hautefort-strokes
+for v in 165 166 167 215 216 217
+do
+  code=btv1b90639282
+  if [ "$v" -gt 200 ]; then code=btv1b9063927n; fi
+  curl -fL "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/$code/f$v/full/pct:50/0/default.jpg" -o "/tmp/hautefort-strokes/$v.jpg"
+done
+python rising.py /tmp/hautefort-strokes
+```
 
 ## A spelled-out counterpart of code 33
 

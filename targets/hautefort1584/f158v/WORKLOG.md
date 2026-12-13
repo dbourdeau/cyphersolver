@@ -4,3 +4,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 32 as mais after testing the construction on 209v against five volumes of period letters. See ../mais.md. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read Moyrenc with the interlinear y after aligning the name with cy enclos in ../f160v/diamonds.py. Moirans remains a tentative identification. Literal replay unchanged.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read charge using the rising stroke and the spelling in the other hand. See ../rising.py and ../f161r/README.md. Literal output unchanged.

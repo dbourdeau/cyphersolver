@@ -12,3 +12,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Checked the three disputed signs in feniere at 3.18–21 on view 167, compared the parallel on 208v and accepted the spelling in French and English. The referent and second-hand initial remain open. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Checked the left edge of the stem at 3.13 against ten b signs and two other steep hooks. Read veuz with editorial z and kept nous conjectural.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read Glandaige using the rising stroke and the spelling in the other hand. See ../rising.py and ../f161r/README.md. Literal output unchanged.
