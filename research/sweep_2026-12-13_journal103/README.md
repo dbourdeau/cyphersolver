@@ -1,0 +1,14 @@
+# Le Journal, 4 Paris issues
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 103](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_103.parquet). All 6 notices remain open. Spellings and notice boundaries require checking against the page. The short normalized hits in earlier work cross unrelated word or number boundaries, including page 28 and scans in the portal, and words followed by 41 in notes. The ndmrd hits occur across words in other correspondence. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9839 | [1902-05-31](https://gallica.bnf.fr/ark:/12148/bpt6k7626712w) | 4817 | 3667 | 339705:339757 | a3f04feb65283b7b8a3ffb83665595706dd9d972d27fbf6552030546babd8271 | The first half of the line includes a long capitalized group and an apostrophe. Stop before the separate P.A.L. 321 notice. |
+| 9840 | [1902-01-25](https://gallica.bnf.fr/ark:/12148/bpt6k7626586h) | D. 11 | 4409 | 343363:343484 | 56f8a2acfc04c51051522e75000ea7b7d10a5bf57018c6617bceffba736268a4 | Two questions and a closing clause with the numeral 23. Neither of the two D. 11 messages four days later has this text. |
+| 9841 | [1902-01-25](https://gallica.bnf.fr/ark:/12148/bpt6k7626586h) | Eau | 4409 | 344418:344680 | c0b473419a840285c91787dfed19a9d59754576151b251a0c50b1e2ef961d080 | Mixed digits recur among French abbreviations, including the pair 2st and 2mp. The long passage precedes a notice addressed to F. 36. |
+| 9842 | [1901-09-24](https://gallica.bnf.fr/ark:/12148/bpt6k7624200b) | h.G.7 | 5893 | 196114:196215 | e4dbcdbf69704303a53c4af656c646711c799b85cc252ff5be562ec045571fd2 | Two lines with 26 near the start of the second. The first initial may be a damaged B. Compare the August B. G. 7 message with different groups. |
+| 9843 | [1900-08-22](https://gallica.bnf.fr/ark:/12148/bpt6k7623241z) | 9 (p28s) | 6495 | 192336:192385 | 72bf990f0892869c5caafc27a4b6236ff3d89cefe10c85a7da60e6e8fce3a7a8 | A short passage with the numeral 1 twice and digits within groups. The groups differ from later messages under 9. |
+| 9844 | [1900-08-22](https://gallica.bnf.fr/ark:/12148/bpt6k7623241z) | D 11 | 6495 | 192698:192872 | 31ad0d98fe3ee1c24ba086c717c52b68e83258b90272b8e0d6a647f0eab2baa8 | The opening contains 3 before mfuusft and the closing initials Gj precede 20. A separate balance follows. The groups around tfnbjof differ from those on 29 August. |
