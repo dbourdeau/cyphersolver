@@ -158,7 +158,7 @@
       "notes": "All 396 pairs before emendation, with 4 gaps. The target adapter supplies the Russian Wikipedia scorer to docs/_validate.py. The negative control scored weak."
     },
     "class": "read in part",
-    "method": "read with known key",
+    "method": "key recovered based on adjacent plaintext",
     "method_basis": "The Bureau’s own working on the end of 311 identifies the key, reconstructed here from the interlinear figures and letters on other dispatches.",
     "key_evidence": "CAW I.301.8.664/1, pp. 5 and 74 (287/288), 34 and 40. See glosses.tsv for the evidence for every pair.",
     "first_break": false,
@@ -223,7 +223,15 @@
         "cipher_markup": ">",
         "cipher_words": 59,
         "holes": 6,
-        "read_share": 0.898
+        "read_share": 0.898,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2166 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Body of telegram 3549/mob reads as Russian sentences in the telegraphic style (reading.md, spacing and capitals normalised; 29/29 body words exact, 53/59 over the whole wire); replay.py and _replay.py --check reproduced; station 5 typescript (p.55) compared with transcription.txt. Key reconstructed from adjacent Bureau glosses, so not an independent key."
+        }
       }
     ],
     "gaps": [

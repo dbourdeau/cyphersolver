@@ -2,7 +2,7 @@
 
 Catalogue 8532 is the [station 14 reception](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=74) of the same telegram. The header gives 311/3549 and 132 groups. The footer dates receipt to 27 December at 21:10.
 
-**Read with known key · read in part.** Mobilization telegram 3549/моб (relay serial 311) orders the recipients to expedite Front order 2480/сек on releasing Red Army men on indefinite leave, following the procedure in order 2553/сек. It asks them to acknowledge receipt. It does not establish that anyone was released.
+**Key recovered based on adjacent plaintext · read in part.** Mobilization telegram 3549/моб (relay serial 311) orders the recipients to expedite Front order 2480/сек on releasing Red Army men on indefinite leave, following the procedure in order 2553/сек. It asks them to acknowledge receipt. It does not establish that anyone was released.
 
 [Russian reading](reading.md) · [English translation](translation.md) · [Group-by-group decryption](decryption.tsv) · [Key](key.json) · [Prior work and searches](PRIOR_ART.md)
 
