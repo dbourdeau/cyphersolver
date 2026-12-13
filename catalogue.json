@@ -483193,6 +483193,106 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9200,
+   "counted": true,
+   "year": 1921,
+   "date": "29 April 1921",
+   "title": "Soviet diplomatic cipher radiogram 316, Kopp to Chicherin, 29 April 1921",
+   "correspondents": "Viktor Kopp to Georgy Chicherin",
+   "place": "Berlin → Moscow",
+   "language": "Russian (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 97–98, Funkspruch 316",
+   "folio_note": "Polish intercept, PDF 97–98, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Toruń 3285. Sheet 1b on PDF 98 gives Berlin relay 450 count 182. SWET 80246 41820 19008 11613. Sheet 2b on PDF 97 starts at the 75 counter line and closes 83914 84600 before Kopp.",
+   "cls": "C",
+   "status": "Toruń 3285. Sheet 1b on PDF 98 gives Berlin relay 450 count 182. SWET 80246 41820 19008 11613. Sheet 2b on PDF 97 starts at the 75 counter line and closes 83914 84600 before Kopp. No reading for Berlin wire 316 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.",
+   "why": "Separate from 315 (#6622) and 313 (#9079) on 29 April by opening. July 316 (#9157) goes in the other direction. The published project attempt on Karakhan 1979/S of the same day also goes to Berlin.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated radio intercept. Reception errors complicate comparison with other transmissions.",
+   "verify": "Consult I.301.8.660, part 4, PDF 97–98, Funkspruch 316. Check for attached readings. Compare other reception copies against the numeric anchors and allow for missing digits.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 97–98, Funkspruch 316",
+   "links": [
+    {
+     "label": "WBH scan, p. 98",
+     "href": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=98"
+    },
+    {
+     "label": "Continuation, p. 97",
+     "href": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=97"
+    },
+    {
+     "label": "Documents of Soviet Foreign Policy IV, docs. 65–66",
+     "href": "https://ru.djvu.online/file/m80sjB5WPlmgo"
+    },
+    {
+     "label": "Soviet–German Relations II, docs. 185–186",
+     "href": "https://djvu.online/file/pnoXnV8OgRe8D"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=98",
+     "extent": "Polish intercept, PDF 97–98, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Toruń 3285. Sheet 1b on PDF 98 gives Berlin relay 450 count 182. SWET 80246 41820 19008 11613. Sheet 2b on PDF 97 starts at the 75 counter line and closes 83914 84600 before Kopp.",
+     "cipher": "Toruń 3285. Sheet 1b on PDF 98 gives Berlin relay 450 count 182. SWET 80246 41820 19008 11613. Sheet 2b on PDF 97 starts at the 75 counter line and closes 83914 84600 before Kopp."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.660, part 4, PDF 97–98, Funkspruch 316.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.660, part 4, PDF 97–98, Funkspruch 316.",
+     "lasry": "No Lasry key match identified for I.301.8.660, part 4, PDF 97–98, Funkspruch 316.",
+     "edition": "Soviet Foreign Policy IV nos. 65–66 of 29 April address Romania and Latvia. Soviet–German Relations II nos. 185–186 run from 23 April to 3 May. No reading identified for 316.",
+     "literature": "No reading for Berlin wire 316 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920."
+    },
+    "key_check": "SWET marker. Repository kopp1921 distinguishes the five-digit traffic from the four-figure system of 417. The krassin1921 pair table concerns 451 and 523. No applicable key verified or tested.",
+    "duplicates": "Separate from 315 (#6622) and 313 (#9079) on 29 April by opening. July 316 (#9157) goes in the other direction. The published project attempt on Karakhan 1979/S of the same day also goes to Berlin.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 4, PDF 97–98, Funkspruch 316",
+      "result": "Toruń 3285. Sheet 1b on PDF 98 gives Berlin relay 450 count 182. SWET 80246 41820 19008 11613. Sheet 2b on PDF 97 starts at the 75 counter line and closes 83914 84600 before Kopp."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.660, Kopp, Tschitscherin, Chicherin, SWET, 316, 8024641820, 1900811613, 8391484600",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.660, part 4, PDF 97–98, Funkspruch 316. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.660, Kopp, Tschitscherin, Chicherin, SWET, 316, 8024641820, 1900811613, 8391484600",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.660, part 4, PDF 97–98, Funkspruch 316. No Lasry key match identified for I.301.8.660, part 4, PDF 97–98, Funkspruch 316."
+     },
+     {
+      "query": "WBH and both Soviet documentary editions | I.301.8.660, part 4, PDF 97–98, Funkspruch 316",
+      "result": "Soviet Foreign Policy IV nos. 65–66 of 29 April address Romania and Latvia. Soviet–German Relations II nos. 185–186 run from 23 April to 3 May. No reading identified for 316."
+     },
+     {
+      "query": "\"I.301.8.660\" 316 SWET Kopp 1921 radio deciphered",
+      "result": "No reading for Berlin wire 316 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.660, Kopp, Tschitscherin, Chicherin, SWET, 316, 8024641820, 1900811613, 8391484600",
+      "result": "Separate from 315 (#6622) and 313 (#9079) on 29 April by opening. July 316 (#9157) goes in the other direction. The published project attempt on Karakhan 1979/S of the same day also goes to Berlin."
+     },
+     {
+      "query": "\"29 April 1921\" Chicherin Kopp Berlin telegram 316 cipher solution",
+      "result": "No reading for Berlin wire 316 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920."
+     },
+     {
+      "query": "\"29 апреля 1921\" Чичерин Копп 316 Берлин телеграмма документы издание",
+      "result": "No reading for Berlin wire 316 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
