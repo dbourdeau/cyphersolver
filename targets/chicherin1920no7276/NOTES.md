@@ -16,6 +16,10 @@ The earliest coherent width-21 fit survives as the `restore4` trial. It puts all
 
 The historical parallels concern the library and the people involved. In his memoir Trotsky reports leaving the library in Vienna, eventually receiving it and donating it to an unnamed learned institution in Moscow. Ottokar Czernin's diary records an offer to forward the books on 10 January 1918. Verena Moritz's work independently places Mieczysław Broński in Vienna in 1920 and documents his courier traffic to Moscow. *Moskva–Berlin* documents Boris Ilyich Kantorovich's diplomatic-courier role. The historical reader found the Vienna and courier context before opening the projection and made the Kantorovich comparison afterward. These sources provide no same-wire plaintext or independently dated November shipment. [Trotsky's memoir, chapter 31](https://marxists.pages.dev/archive/trotsky/1930/mylife/ch31.htm) · [Czernin's diary](https://www.gutenberg.org/cache/epub/18160/pg18160-images.html#Page_235) · [Moritz, pp. 63–67](https://www.residenzverlag.com/en/media/download/10401#page=58) · [Courier department, doc. 51 n. 3](https://djvu.online/file/U7anxGkeJ4X5I)
 
+## Why this is more than a working order
+
+The strict word count is low: 12 of 45 words exact (27%), while 186 of 254 letter units are exact (73%; `docs/_replay.py --check`). Most misses come from the typescript's own irregularities (a repeated group, a six-letter group, four short groups) and the four masks we insert there. Across those breaks the projection still gives one connected instruction: pass a message to Bronsky [in Vienna?], at Comrade Trotsky's request arrange for his library to be sent to Moscow, part of it with the courier and the rest with the next courier. The same order on the second, independent transcription gives `BRONSKOMU`, `VXVENU` and `KANTOROV?CH` (0.823 per position, 247 of 266 positions agree). The best of 39 shuffled refits at the same width and budget scores 0.208, against 0.696. The subject also matches what is independently recorded: Trotsky's library was left in Vienna and later reached Moscow, Broński was in Vienna in 1920 and sent couriers to Moscow, and Kantorovich worked as a diplomatic courier ([PRIOR_ART.md](PRIOR_ART.md)). We therefore offer the order as a provisional key for this dispatch, not as an attempt only. The text stays **decoded, not read**.
+
 ## Remaining gaps
 
 - Intended 266-position layout — blocker: illegible. The actual lengths and causes of the apparent type errors remain uncertain.
@@ -25,6 +29,16 @@ The historical parallels concern the library and the people involved. In his mem
 The Polish interception staff made the surviving typescript. Daniel Bourdeau's 8 December catalogue work identified and vetted it. Craig Vander Galien and collaborators' readings of distinct SALAMBO messages and tttzqw's Stomoniakov corpus and transliteration are credited as precedents. The exact 19 inputs to the scorer are listed with hashes. Andrew Beling with AI agents contributed the image readings, conditional key, editorial reading and controls. Sol high performed the image, linguistic and packaging comparisons. No same-dispatch prior solution was identified in the held comparison or the documentary search. [Source receipt](sources.tsv) · [Model sources](recovery/source-hashes.txt) · [Historical sources](evidence/history-sources.tsv) · [Replay](RECOVERY.md)
 
 The frozen historical memo is retained as a record of what was known before comparison. The final historical check cites Verena Moritz's *Gegenwelten*, and dates the letter carrying the editorial excerpt from Broński's no. 158 to **12 May 1921**. The dates and roles above use the checked final references. [Frozen memo](evidence/independent-history.md) · [Checked sources](evidence/history-sources.tsv)
+
+## Escalation
+
+- [x] siblings — the other dispatch numbered 7276 (catalogue 6642, Berlin to Moscow, 13 December) is a different message. No second copy of this one has been identified.
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.581 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.129).
+- [x] print — searched the documentary editions and the Trotsky, Czernin and Moritz sources in PRIOR_ART.md; no same-text edition. Broński's 3 November report (AVP RF 04/1/1/5, ff. 19–25) is unchecked and needs archive access.
+- [x] key-rebuild — ciphertext-only fit, width 21 on 266 positions: 0.696 per position against 0.208 for the best of 39 shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
 
 ## Model attribution
 
