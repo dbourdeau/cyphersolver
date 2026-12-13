@@ -1,0 +1,56 @@
+{
+ "10240": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_117.parquet",
+   "extent": "gallica_presse_117.parquet, row 2840, complete_text[180024:180097]. OCR landmarks: 53DDS6 … 56SEU86.",
+   "cipher": "Two lines closing P63U9. M3UD86D. Verify the escaped sign near the start and the initial on the second line. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75374089 53DDS6 56SEU86.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75374089 53DDS6 56SEU86.",
+   "lasry": "No Lasry key match found for bpt6k75374089 53DDS6 56SEU86.",
+   "edition": "Inspected gallica_presse_117.parquet, row 2840, complete_text[180024:180097]. The surrounding notices supply no explicit decipherment of 53DDS6. This check covers the text export only.",
+   "literature": "No reading of the E36STJ notice containing 53DDS6 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside 53DDS6 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for E36STJ on 1914-06-21. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-06-21, classified notices, E36STJ (bpt6k75374089)",
+    "result": "Two lines closing P63U9. M3UD86D. Verify the escaped sign near the start and the initial on the second line. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75374089 53DDS6 56SEU86",
+    "result": "No matching DECODE or portal record for bpt6k75374089 53DDS6 56SEU86."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75374089 53DDS6 56SEU86",
+    "result": "No corresponding Cryptiana listing for bpt6k75374089 53DDS6 56SEU86. No Lasry key match found for bpt6k75374089 53DDS6 56SEU86."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_117.parquet, row 2840, complete_text[180024:180097]",
+    "result": "Inspected gallica_presse_117.parquet, row 2840, complete_text[180024:180097]. The surrounding notices supply no explicit decipherment of 53DDS6. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k75374089 53DDS6 56SEU86",
+    "result": "No issue or project match by identifier and distinctive groups for E36STJ on 1914-06-21. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"21 juin 1914\" petite correspondance cryptogramme déchiffré",
+    "result": "No matching published reading located for E36STJ in the results."
+   },
+   {
+    "query": "\"53DDS6\" \"56SEU86\" Gil Blas cipher solution 1914",
+    "result": "No matching published reading located for E36STJ in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"21 juin 1914\" \"E36STJ\" édition transcription annonce",
+    "result": "No matching published reading located for E36STJ in the results."
+   }
+  ]
+ }
+}
