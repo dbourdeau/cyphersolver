@@ -63,3 +63,10 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 The archive, shelfmarks, scan links, page ranges and PDF digests are listed in [sources.tsv](sources.tsv). The Russian editions and English translations are under [telegrams](telegrams/). Brackets mark conjectural letters, words and expansions. A bare ellipsis marks damage of unknown extent.
 
 Polish radio-intelligence personnel supplied the intercepts and the glosses. G. D. Gai's 1928 text of 6978 is credited as a key or decipherment used. Daniel Bourdeau catalogued and vetted the targets; Marek Grajek described the collection. AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction; responsibility rests with him. [Gai, appendix 7](https://djvu.online/file/rDKfaM4WzDMnW) · [Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57).
+
+## Write-up check (11 December 2026)
+
+- The site page was written from this file and profile.json; every figure on it was recomputed from them. No new search, key attempt or escalation step was run for the page.
+- Statistical token-key test: recorded as not applicable (the table comes from glosses on the same sheets and no pairs file was made); the gloss test on 6980 and the shuffled controls above are the checks.
+- No crop of the scans is on the page: the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository, so the page links the public archived PDFs. The "watch it decipher" figure is built from the 6978 middle (`decoded_pairs.tsv`, 214 pairs, 18 with no table value).
+- `replay.py` is this folder's own check script, not a `docs/_replay.py` adapter (no `mechanical()` or `reading()`), so `python docs/_replay.py natisk1920` cannot run it.
