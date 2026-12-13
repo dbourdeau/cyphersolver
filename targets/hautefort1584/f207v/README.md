@@ -12,6 +12,15 @@ The first letter of this page completes *il ala à l’éba|t*. Lesdiguières we
 
 The third sign on l. 6 has a looped lower foot on a double shaft. A matching form follows *Monsieur de* on 207r.13. The mark at the second *Monsieur de* on 207r.15 looks different. One reader saw the first sign on 207v.6 as O = r, the other as the low crossed form at the end of the previous line. Neither reading supplies the name. Rare signs also follow the clear *Monsieur* at 207r.1 and the enciphered *particulièrement* at 208v.24. The cipher elsewhere spells out *je vous dirai ausi*. No key assigning the unusual groups to names or nulls has been located. [Opening recto](../f207r/lines.tsv) · [Second interruption](../f208v/README.md) · [The phrase in cipher on 209r.5](../f209r/lines.tsv)
 
+**With whom did he stay?** At [7.19–23](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/2910,2990,625,220/max/0/default.jpg)
+the descender before z has a horizontal bar. The one immediately after
+z is plain. Compare the barred Q in *avec* with the plain q at the end
+of *tout* on the same line. Read Q z q r 7, giving *ectux* across the
+word boundary. [Beck](../beck/transcription.tsv) read e at 7.21.
+The edition retains *avec [?eux]*, referring to Lesdiguières and his
+company. This requires supplying a bar, as in the proposed *mieulx*
+on lines 23–24. The literal replay now shows *tux*.
+
 **Alexandre’s words.** At 207v.9 the sequence `3 O Q triangle-loop G S3 8 S` gives *pré-aces*. The missing consonant gives the probable *préfaces*, which Beck had proposed. The triangular sign has a small upper opening and a wider rounded base. Its shape and the following a-c-e-s distinguish it from the dotted oval used for m/mm. A second unambiguous use of this particular sign for f remains to be found. The next phrase, *et adjurations*, continues onto l. 10. On that line 15 occurs twice in *dict au dict Esdiguières*. The first is the reporting verb, the second points back to a man already named. [Upper lines 8–10](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/1090,3090,3090,435/1450,/0/default.jpg) · [Beck’s earlier reading](../beck/reading.md)
 
 On l. 8 the [arch in esquartés](../arches.md) gives q as in *quelque* and *qu’en*. *Esquarter* is attested with the sense of moving apart. The closing eight letters of *Alexandre* match the governor’s name on f. 207r. The [closed form of G](../closed_g.md) gives a in *Alexandre*. On l. 11 the contraction *qu’ele avoit* fits the Highness as subject and *ele* written on l. 20. [Historical spelling and usage in Arbeau](https://www.wiglaf.org/dancing/arbeau.pdf#page=87) · [Name on the recto](../f207r/lines.tsv)

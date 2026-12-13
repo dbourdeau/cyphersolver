@@ -16,13 +16,13 @@ if args.proposed:
 
     if args.folio in ('f207r', 'f207v', 'f208r', 'f208v', 'f209r'):
         key.update({'1': '[b]', '14': '[faict]', '15': '[dict]', '16': '[re]',
-                    '40': '[tout?]', 'bowl': '[f?]', 'fork': '[t?]', 'X-flat': '[p]', 'arch': '[q]'})
+                    '40': '[tout?]', 'bowl': '[f?]', 'fork': '[t]', 'X-flat': '[p]', 'arch': '[q]'})
 
     if args.folio in ('f207r', 'f207v'):
         key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy?]', 'hookfoot': '[c?]'})
 
     if args.folio == 'f207v':
-        key.update({'triangle-loop': '[f?]', 'q-or-Q': '[e?]'})
+        key.update({'triangle-loop': '[f?]'})
 
     if args.folio in ('f207r', 'f208r'):
         key.update({'bs': '[s/z?]', 'small-v': '[s/z?]'})
@@ -37,4 +37,9 @@ if args.proposed:
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):
         signs = row['signs'].split()
-        print(row['line'], ''.join(key.get(s, '[' + s + ']') for s in signs), sep='\t')
+        values = [key.get(s, '[' + s + ']') for s in signs]
+        if args.proposed and args.folio == 'f207v' and row['line'] == '07':
+            # Only this plain q needs an editorial e in the proposed eux.
+            assert signs[20:23] == ['q', 'r', '7']
+            values[20] = '[e?]'
+        print(row['line'], ''.join(values), sep='\t')

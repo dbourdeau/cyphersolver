@@ -4,3 +4,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read X-flat as p in capitaine, apoincter after measuring the lower arm. See ../x_arms.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the 26 forms of D, 8 and gamma on lines 4–9. Changed 5.29 from 8 to D and 8.7 from 8 to gamma. Read Majesté, mieulx and m’en and repeated the comparison on a second rendering. See ../m_forms.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 32 as mais after testing the construction on 209v against five volumes of period letters. See ../mais.md. Literal replay unchanged.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read atendu after comparing the fork in rabate and the two words in period letters. See atendu.md.

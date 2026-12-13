@@ -298,6 +298,16 @@
    ],
    "what": "minimumnz with OpenAI Codex GPT-6. Compared seven z and 3 signs on 207v.14–16 and five gamma forms. Read pouvoit and parmi. See f207v/pouvoit.md.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Read atendu after testing the fork in two contexts and the collocation against period letters. Identified plain q on 207v.7. Retained eux and mesmement as conjectures.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -381,7 +391,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 936/972 (96.3%) pending review.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 937/972 (96.4%) pending review.",
   "texts": [
    {
     "doc": "f158-161",
@@ -446,10 +456,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.963,
+    "read_share": 0.964,
     "cipher_words": 972,
-    "holes": 36,
-    "note": "Read pouvoit and parmi on 207v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "holes": 35,
+    "note": "Read atendu on 208v. Read pouvoit and parmi on 207v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -485,7 +495,7 @@
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
     "read_share": 0.964,
-    "note": "Read pouvoit and parmi on 207v. Read entendre at the 207v/208r join. Read arch as q. Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
+    "note": "Read plain q at 7.21. Read pouvoit and parmi on 207v. Read entendre at the 207v/208r join. Read arch as q. Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 165,
     "holes": 6
    },
@@ -522,10 +532,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.962,
-    "note": "Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.967,
+    "note": "Read atendu on 208v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 184,
-    "holes": 7
+    "holes": 6
    },
    {
     "doc": "fr15568-f207-209",
