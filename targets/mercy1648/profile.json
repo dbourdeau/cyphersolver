@@ -155,7 +155,16 @@
   },
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 527 tokens, 32 types, es-golden-age order 4: reading -2.202 per letter; random keys -5.039 (z 7.3); key annealed onto shuffled ciphertext best -3.21 (mean -3.233, z 34.9); annealer on the real text -2.896. Verdict: pass.", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): verified transcription ct_f22.tsv and reading.txt, plus NoAutopilot's original cl/ciphertext.tsv and cl/reading.txt for comparison; key key.tsv", "result": "worked"},
-  {"date": "2026-10-23", "kind": "verification", "technique": ["statistical test", "manual reconstruction"], "what": "Verification 5 (plain bar, 23 Oct 2026): Spanish of 1648 in period spelling, so the explicit-hole share is the bar: reading.txt joined 0.429 plain / 0.821 explicit; cl/reading.txt 0.471 / 0.941. Rescored with research/reading_audit/v2_score.py; all entries keep read; reading_review notes record both scores.", "result": "worked"}
+  {"date": "2026-10-23", "kind": "verification", "technique": ["statistical test", "manual reconstruction"], "what": "Verification 5 (plain bar, 23 Oct 2026): Spanish of 1648 in period spelling, so the explicit-hole share is the bar: reading.txt joined 0.429 plain / 0.821 explicit; cl/reading.txt 0.471 / 0.941. Rescored with research/reading_audit/v2_score.py; all entries keep read; reading_review notes record both scores.", "result": "worked"},
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1920 (ajbeling): AI agents compared rows r15-r20 of f. 22r (126 of 529 tokens) with the Gallica image; every digit agrees. Point taken: f22_reading.md line 18 gave copurad, lon, cmarero unmarked; now co[n]rad, [v]on, c[a]marero in the [x] convention (header gains the mark). read_share of f22 recounted with v10_relabel.measure_detail: 13 holes in 290 words, 0.957 (was 0.967); state read unchanged. reading.txt and key unchanged.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "es-golden-age", "file": "validation.tsv", "tokens": 527, "types": 32, "tokens_per_type": 16.47, "score": -2.202, "nulls": {"random keys": {"n": 200, "mean": -5.039, "sd": 0.388, "max": -4.162, "z": 7.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.233, "sd": 0.03, "max": -3.21, "z": 34.9, "p": 0.1429}}, "power": -2.896, "verdict": "pass", "notes": "claimed per-occurrence score -2.162; polyphony 0.006; 2 unread tokens left out; annealer on the real text from random keys reached -2.896"}, 
   "method": "key recovered from ciphertext-only",
@@ -200,7 +209,14 @@
   ],
   "provenance": "mixed",
   "credits": [
-    {"who": "noautopilot", "role": "new cipher with solution", "note": "GitHub issue 16: brought in f. 22 with transcription and key recovered ciphertext-only (cipher-lab); corrected and names identified here", "date": "2026-09", "source": "https://github.com/dbourdeau/cyphersolver/issues/16"}
+    {"who": "noautopilot", "role": "new cipher with solution", "note": "GitHub issue 16: brought in f. 22 with transcription and key recovered ciphertext-only (cipher-lab); corrected and names identified here", "date": "2026-09", "source": "https://github.com/dbourdeau/cyphersolver/issues/16"},
+    {
+      "who": "ajbeling",
+      "role": "verification",
+      "note": "AI agents compared the passage with the images; no person checked the images. Rows r15-r20 of BnF Espagnol 144 f. 22r (126 of 529 cipher tokens) read blind against the Gallica image: agrees with ct_f22.tsv and the project's own corrections; raised the unmarked emendations copurad/con, lon/von, cmarero/camarero in the reading, now marked",
+      "date": "2026-12-11",
+      "source": "https://github.com/dbourdeau/cyphersolver/issues/1920"
+    }
   ],
   "texts": [
    {
@@ -218,7 +234,7 @@
     "reading": "f22_reading.md",
     "translation": "f22_en.md",
     "language": "es",
-    "read_share": 0.967
+    "read_share": 0.957
    },
    {
     "doc": "f22",

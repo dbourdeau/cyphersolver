@@ -157,7 +157,13 @@
    "what": "Reading built as running French with the clear text (reading.txt) and translated (translation.txt): 77 cipher words, 76 read (98.7%), one word lost whole in the hole of L07-L08 (probably 'le'); 'l'on croit icy que la Russie;' has no verb in the letter.",
    "result": "worked"
   },
-  {"date": "2026-12-10", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 369 tokens, 91 types, fr-1750-nospace order 4: reading -2.434 per letter; random keys -6.472 (z 11.7); key annealed onto shuffled ciphertext best -2.962 (mean -2.993, z 20.6); annealer on the real text -2.869. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-10", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 369 tokens, 91 types, fr-1750-nospace order 4: reading -2.434 per letter; random keys -6.472 (z 11.7); key annealed onto shuffled ciphertext best -2.962 (mean -2.993, z 20.6); annealer on the real text -2.869. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verification report (issue #1912, ajbeling with AI agents, 11 Dec 2026): R01-R04 of scan 114 (58 groups) transcribed from the full-size image before the repository files; all groups agree, including R01 group 26, R01 18 6 18 6 and R03 group 65 (d, 'mandes'). No correction. Left page L01-L23 and R05-R11 not covered; no person checked the images.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-10", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 369, "types": 91, "tokens_per_type": 4.05, "score": -2.434, "nulls": {"random keys": {"n": 200, "mean": -6.472, "sd": 0.344, "max": -5.368, "z": 11.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.993, "sd": 0.027, "max": -2.962, "z": 20.6, "p": 0.1429}}, "power": -2.869, "verdict": "pass", "notes": "claimed per-occurrence score -2.434; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.869"}, 
   "class": "read",
@@ -179,6 +185,13 @@
     "note": "transcription of scan 114, the key (seeded from the pencil letters and clear-text cribs, extended by a homophonic solver), blind run and Candide controls, reading and translation, with Claude Opus 5.5",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1723"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents (no person checked the images), transcribed R01-R04 of scan NL-HaNA_1.02.20_33_0114 (58 groups) from the full-size image before opening the repository files; all groups agree; the repository's R01 26, 18 6 18 6 and R03 65 confirmed",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1912"
    }
   ],
   "gaps": [
