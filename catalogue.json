@@ -499121,6 +499121,438 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9354,
+   "counted": true,
+   "year": 1920,
+   "date": "25 August 1920",
+   "title": "Polish military cipher telegram 38371 to General Borowski and other posts, 25 August 1920",
+   "correspondents": "Polish General Staff to General Borowski and other posts",
+   "place": "Warsaw → multiple posts",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 77–78, dispatch 38371",
+   "folio_note": "Polish outgoing telegram, PDF 77–78, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50439 31975 98304. Twelve lines per sheet, ending 85435 72655 34726. The distribution sheet names the Hughes destinations.",
+   "cls": "C",
+   "status": "Five-digit groups 50439 31975 98304. Twelve lines per sheet, ending 85435 72655 34726. The distribution sheet names the Hughes destinations. No reading for 38371 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 38371, docket 38565/II. No catalogue or lead match by either number with these groups. PDF 77–78 counted once. The Warsaw order 38371/Int. is from June 1921.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 77–78, dispatch 38371. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 77–78, dispatch 38371",
+   "links": [
+    {
+     "label": "WBH scan, p. 77",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=77"
+    },
+    {
+     "label": "Related sheet, p. 78",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=78"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=77",
+     "extent": "Polish outgoing telegram, PDF 77–78, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50439 31975 98304. Twelve lines per sheet, ending 85435 72655 34726. The distribution sheet names the Hughes destinations.",
+     "cipher": "Five-digit groups 50439 31975 98304. Twelve lines per sheet, ending 85435 72655 34726. The distribution sheet names the Hughes destinations."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 77–78, dispatch 38371.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 77–78, dispatch 38371.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 77–78, dispatch 38371.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38371 or 38565/II to General Borowski and other posts. No 38371 in searchable Dwa bratanki text.",
+     "literature": "No reading for 38371 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 50439 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 38371, docket 38565/II. No catalogue or lead match by either number with these groups. PDF 77–78 counted once. The Warsaw order 38371/Int. is from June 1921.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 77–78, dispatch 38371",
+      "result": "Five-digit groups 50439 31975 98304. Twelve lines per sheet, ending 85435 72655 34726. The distribution sheet names the Hughes destinations."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 38371, 38565, 50439 31975 98304",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 77–78, dispatch 38371. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 38371, 38565, 50439 31975 98304",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 77–78, dispatch 38371. No Lasry key match identified for I.301.8.640, part 6, PDF 77–78, dispatch 38371."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 77–78, dispatch 38371",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 38371 or 38565/II to General Borowski and other posts. No 38371 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"38371\" \"50439 31975\" deciphered odczytany",
+      "result": "No reading for 38371 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 38371, 38565, 50439 31975 98304",
+      "result": "Header 38371, docket 38565/II. No catalogue or lead match by either number with these groups. PDF 77–78 counted once. The Warsaw order 38371/Int. is from June 1921."
+     },
+     {
+      "query": "\"38371\" Borowski Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 38371 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"25 sierpnia 1920\" \"38565/II\" Borowski Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 38371 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9355,
+   "counted": true,
+   "year": 1920,
+   "date": "30 August 1920",
+   "title": "Polish military cipher telegram 264/A.D. to Colonel Kochański via General Borowski in Gdańsk, 30 August 1920",
+   "correspondents": "Polish General Staff to Colonel Kochański via General Borowski in Gdańsk",
+   "place": "Warsaw → Gdańsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.",
+   "folio_note": "Polish outgoing telegram, PDF 99–100, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 44567 99694 70329. Five lines on each form. Both direct immediate delivery to Kochański and end 35327 21140 25753. Calendar follows p. 99, 30 August, and the heading on both copies. The second form carries a 6 September footer.",
+   "cls": "C",
+   "status": "Five-digit groups 44567 99694 70329. Five lines on each form. Both direct immediate delivery to Kochański and end 35327 21140 25753. Calendar follows p. 99, 30 August, and the heading on both copies. The second form carries a 6 September footer. No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 264/A.D., docket 38936/II. No catalogue or lead match by either number with these groups. PDF 99–100 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.",
+   "links": [
+    {
+     "label": "WBH scan, p. 99",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=99"
+    },
+    {
+     "label": "Related sheet, p. 100",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=100"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=99",
+     "extent": "Polish outgoing telegram, PDF 99–100, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 44567 99694 70329. Five lines on each form. Both direct immediate delivery to Kochański and end 35327 21140 25753. Calendar follows p. 99, 30 August, and the heading on both copies. The second form carries a 6 September footer.",
+     "cipher": "Five-digit groups 44567 99694 70329. Five lines on each form. Both direct immediate delivery to Kochański and end 35327 21140 25753. Calendar follows p. 99, 30 August, and the heading on both copies. The second form carries a 6 September footer."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D..",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D..",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D..",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 264/A.D. or 38936/II to Colonel Kochański via General Borowski in Gdańsk. Checked both footer dates. No 38936 in Dwa bratanki or the Chojnice study. The former mentions Kochański in Vienna.",
+     "literature": "No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 44567 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 264/A.D., docket 38936/II. No catalogue or lead match by either number with these groups. PDF 99–100 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.",
+      "result": "Five-digit groups 44567 99694 70329. Five lines on each form. Both direct immediate delivery to Kochański and end 35327 21140 25753. Calendar follows p. 99, 30 August, and the heading on both copies. The second form carries a 6 September footer."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kochański Borowski Gdańsk, Colonel Kochański via General Borowski in Gdańsk, 264/A.D., 38936, 44567 99694 70329",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kochański Borowski Gdańsk, Colonel Kochański via General Borowski in Gdańsk, 264/A.D., 38936, 44567 99694 70329",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.. No Lasry key match identified for I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 99–100, dispatch 264/A.D.",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 264/A.D. or 38936/II to Colonel Kochański via General Borowski in Gdańsk. Checked both footer dates. No 38936 in Dwa bratanki or the Chojnice study. The former mentions Kochański in Vienna."
+     },
+     {
+      "query": "\"I.301.8.640\" \"264/A.D.\" \"44567 99694\" deciphered odczytany",
+      "result": "No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kochański Borowski Gdańsk, Colonel Kochański via General Borowski in Gdańsk, 264/A.D., 38936, 44567 99694 70329",
+      "result": "Header 264/A.D., docket 38936/II. No catalogue or lead match by either number with these groups. PDF 99–100 counted once."
+     },
+     {
+      "query": "\"264/A.D.\" Kochański Borowski Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"30 sierpnia 1920\" \"38936/II\" Kochański Borowski Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"6 września 1920\" \"38936\" Kochański Gdańsk depesza Borowski szyfr",
+      "result": "No reading for 264/A.D. found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9356,
+   "counted": true,
+   "year": 1920,
+   "date": "31 August 1920",
+   "title": "Polish military cipher telegram 39082 to General Borowski and other posts, 31 August 1920",
+   "correspondents": "Polish General Staff to General Borowski and other posts",
+   "place": "Warsaw → multiple posts",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 104–105, dispatch 39082",
+   "folio_note": "Polish outgoing telegram, PDF 104–105, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50748 47262 31378. Eight lines per sheet. Overtyping at the start of line two. Both end 16440 32440 55167.",
+   "cls": "C",
+   "status": "Five-digit groups 50748 47262 31378. Eight lines per sheet. Overtyping at the start of line two. Both end 16440 32440 55167. No reading for 39082 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 39082, docket 38948/II. No catalogue or lead match by either number with these groups. PDF 104–105 counted once. Catalogue 9212 is a November Kopp fragment.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 104–105, dispatch 39082. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 104–105, dispatch 39082",
+   "links": [
+    {
+     "label": "WBH scan, p. 104",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=104"
+    },
+    {
+     "label": "Related sheet, p. 105",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=105"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=104",
+     "extent": "Polish outgoing telegram, PDF 104–105, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50748 47262 31378. Eight lines per sheet. Overtyping at the start of line two. Both end 16440 32440 55167.",
+     "cipher": "Five-digit groups 50748 47262 31378. Eight lines per sheet. Overtyping at the start of line two. Both end 16440 32440 55167."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 104–105, dispatch 39082.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 104–105, dispatch 39082.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 104–105, dispatch 39082.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 39082 or 38948/II to General Borowski and other posts. No 39082 in searchable Dwa bratanki text.",
+     "literature": "No reading for 39082 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 50748 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 39082, docket 38948/II. No catalogue or lead match by either number with these groups. PDF 104–105 counted once. Catalogue 9212 is a November Kopp fragment.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 104–105, dispatch 39082",
+      "result": "Five-digit groups 50748 47262 31378. Eight lines per sheet. Overtyping at the start of line two. Both end 16440 32440 55167."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 39082, 38948, 50748 47262 31378",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 104–105, dispatch 39082. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 39082, 38948, 50748 47262 31378",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 104–105, dispatch 39082. No Lasry key match identified for I.301.8.640, part 6, PDF 104–105, dispatch 39082."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 104–105, dispatch 39082",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 39082 or 38948/II to General Borowski and other posts. No 39082 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"39082\" \"50748 47262\" deciphered odczytany",
+      "result": "No reading for 39082 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Borowski Gdańsk, General Borowski and other posts, 39082, 38948, 50748 47262 31378",
+      "result": "Header 39082, docket 38948/II. No catalogue or lead match by either number with these groups. PDF 104–105 counted once. Catalogue 9212 is a November Kopp fragment."
+     },
+     {
+      "query": "\"39082\" Borowski Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 39082 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"31 sierpnia 1920\" \"38948/II\" Borowski Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 39082 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9357,
+   "counted": true,
+   "year": 1920,
+   "date": "2 September 1920",
+   "title": "Polish military cipher telegram 39097 to multiple military posts, 2 September 1920",
+   "correspondents": "Polish General Staff to multiple military posts",
+   "place": "Warsaw → multiple posts",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 109, dispatch 39097",
+   "folio_note": "Polish outgoing telegram, PDF 109, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50729 20048 16388. Eight lines on a distribution copy. An overstruck group resembling 20048 precedes 50729. Final group 61640. Docket corrected by hand.",
+   "cls": "C",
+   "status": "Five-digit groups 50729 20048 16388. Eight lines on a distribution copy. An overstruck group resembling 20048 precedes 50729. Final group 61640. Docket corrected by hand. No reading for 39097 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 39097, docket 38956/II. No catalogue or lead match by either number with these groups. PDF 109 counted once. The British diary hit for 39097 is dated August 1941.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 6, PDF 109, dispatch 39097. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 109, dispatch 39097",
+   "links": [
+    {
+     "label": "WBH scan, p. 109",
+     "href": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=109"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=109",
+     "extent": "Polish outgoing telegram, PDF 109, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50729 20048 16388. Eight lines on a distribution copy. An overstruck group resembling 20048 precedes 50729. Final group 61640. Docket corrected by hand.",
+     "cipher": "Five-digit groups 50729 20048 16388. Eight lines on a distribution copy. An overstruck group resembling 20048 precedes 50729. Final group 61640. Docket corrected by hand."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 109, dispatch 39097.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 109, dispatch 39097.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 6, PDF 109, dispatch 39097.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 39097 or 38956/II to multiple military posts. No 39097 in searchable Dwa bratanki text.",
+     "literature": "No reading for 39097 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 50729 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 39097, docket 38956/II. No catalogue or lead match by either number with these groups. PDF 109 counted once. The British diary hit for 39097 is dated August 1941.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 6, PDF 109, dispatch 39097",
+      "result": "Five-digit groups 50729 20048 16388. Eight lines on a distribution copy. An overstruck group resembling 20048 precedes 50729. Final group 61640. Docket corrected by hand."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Hughes Gdańsk, multiple military posts, 39097, 38956, 50729 20048 16388",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 6, PDF 109, dispatch 39097. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Hughes Gdańsk, multiple military posts, 39097, 38956, 50729 20048 16388",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 6, PDF 109, dispatch 39097. No Lasry key match identified for I.301.8.640, part 6, PDF 109, dispatch 39097."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 6, PDF 109, dispatch 39097",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 39097 or 38956/II to multiple military posts. No 39097 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"39097\" \"50729 20048\" deciphered odczytany",
+      "result": "No reading for 39097 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Hughes Gdańsk, multiple military posts, 39097, 38956, 50729 20048 16388",
+      "result": "Header 39097, docket 38956/II. No catalogue or lead match by either number with these groups. PDF 109 counted once. The British diary hit for 39097 is dated August 1941."
+     },
+     {
+      "query": "\"39097\" Hughes Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram September 1920 cipher",
+      "result": "No reading for 39097 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"2 września 1920\" \"38956/II\" Hughes Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 39097 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
