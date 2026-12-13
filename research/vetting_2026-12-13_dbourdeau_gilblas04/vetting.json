@@ -1,0 +1,56 @@
+{
+ "9742": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_63.parquet",
+   "extent": "gallica_presse_63.parquet, row 1288, complete_text[173733:173880]. OCR landmarks: D 82 J 8 … T 68 E 2 P.",
+   "cipher": "Three lines of widely spaced letters and digits. D 82 J 8 occurs twice on the first line. Check the opening mark and final escaped ampersand. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75373405 D 82 J 8 T 68 E 2 P.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75373405 D 82 J 8 T 68 E 2 P.",
+   "lasry": "No Lasry key match found for bpt6k75373405 D 82 J 8 T 68 E 2 P.",
+   "edition": "Inspected gallica_presse_63.parquet, row 1288, complete_text[173733:173880]. The surrounding notices supply no explicit decipherment of D 82 J 8. This check covers the text export only.",
+   "literature": "No reading of the 372 notice containing D 82 J 8 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside D 82 J 8 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 372 on 1914-04-15. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-04-15, classified notices, 372 (bpt6k75373405)",
+    "result": "Three lines of widely spaced letters and digits. D 82 J 8 occurs twice on the first line. Check the opening mark and final escaped ampersand. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75373405 D 82 J 8 T 68 E 2 P",
+    "result": "No matching DECODE or portal record for bpt6k75373405 D 82 J 8 T 68 E 2 P."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75373405 D 82 J 8 T 68 E 2 P",
+    "result": "No corresponding Cryptiana listing for bpt6k75373405 D 82 J 8 T 68 E 2 P. No Lasry key match found for bpt6k75373405 D 82 J 8 T 68 E 2 P."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_63.parquet, row 1288, complete_text[173733:173880]",
+    "result": "Inspected gallica_presse_63.parquet, row 1288, complete_text[173733:173880]. The surrounding notices supply no explicit decipherment of D 82 J 8. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k75373405 D 82 J 8 T 68 E 2 P",
+    "result": "No issue or project match by identifier and distinctive groups for 372 on 1914-04-15. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"15 avril 1914\" petite correspondance chiffre cryptogramme déchiffrement",
+    "result": "No matching published reading located for 372 in the results."
+   },
+   {
+    "query": "\"D 82 J 8\" \"635584\" Gil Blas 1914 cipher solution 3 EB 76",
+    "result": "No matching published reading located for 372 in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"15 avril 1914\" \"635584\" journal Paris édition transcription annonces",
+    "result": "No matching published reading located for 372 in the results."
+   }
+  ]
+ }
+}
