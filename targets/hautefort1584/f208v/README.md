@@ -4,7 +4,7 @@ Hautefort tells Villeroy that his correspondent's letter gives him little basis 
 
 ## What Hautefort learned at the meeting
 
-**What follows from Villeroy’s letter?** On f. 208v l. 7 the signs after *ne* are `16 F X c q 8 H W Z G S`. The letters following 16 give *sulte il pas*. With 16 = *re*, the whole clause reads *Pour le moins ne résulte-t-il pas de ce qu’il vous [a] pleu [m’en] mander*. The English takes the inversion after *pour le moins* as a negative statement, “At least that does not follow from what you were pleased to write to me about it.” The punctuation and hyphenated t in the French inversion are editorial. The signs give *resulte il*. Beck already listed 16 = *re* in his key and used it in *t[re]s grande importance* on f. 207r l. 15. Issue 1162 reports the same value six times across the letter. The four occurrences labeled 16 in Fable’s transcription are listed below. The reviewer located all four on the images. The two additional positions implied by the earlier report remain unlocated. This supplies the verb missing from Beck’s continuous reading. [Beck’s key](../beck/key.tsv) · [Earlier French and English](../beck/reading.md) · [Issue 1162](https://github.com/dbourdeau/cyphersolver/issues/1162)
+**What follows from Villeroy’s letter?** On f. 208v l. 7 the signs after *ne* are `16 F X c q 8 H W Z G S`. The letters following 16 give *sulte il pas*. With 16 = *re*, the whole clause reads *Pour le moins ne résulte-t-il pas de ce qu’il vous [a] pleu [m’en] mander*. The English takes the inversion after *pour le moins* as a negative statement, “At least that does not follow from what you were pleased to write to me about it.” The punctuation and hyphenated t in the French inversion are editorial. The signs give *resulte il*. Beck already listed 16 = *re* in his key and used it in *t[re]s grande importance* on f. 207r l. 15. The four occurrences of 16 in Fable’s transcription are listed below. [Beck’s key](../beck/key.tsv) · [Earlier French and English](../beck/reading.md) · [Issue 1162](https://github.com/dbourdeau/cyphersolver/issues/1162)
 
 | Folio and line | Signs from Fable’s rows | Local result |
 |---|---|---|
@@ -12,6 +12,15 @@ Hautefort tells Villeroy that his correspondent's letter gives him little basis 
 | 208v.7 | 16 F X c q 8 | re·sulte |
 | 208v.25 | 3 Q 16 O | pe·re·r at the end of Beck’s proposed *obtempérer* |
 | 209r.13 | H F q 16 | ist·re at the end of Beck’s proposed *s’accroistre* |
+
+Issue 1162 reports six 12s and six 16s. I checked the twelve groups in
+[Fable’s rows](../f207-209/transcription_fable.txt). Eight end in an
+angular 2 and four in a taller 6 with a lower loop. Compare both on
+[208v.25](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/2720,5820,840,230/max/0/default.jpg),
+in *obtempérer* and *que vous m’avés*. The other 12s occur at
+207r.2, 208r.26, 208v.6, 208v.8 twice, 208v.24 and 209r.5.
+The issue gives totals without locations for these codes, so the
+source of the difference remains open.
 
 **Where did they go?** [Four occurrences](../bowl.md), including the sign in *infanterie* on 207v.23, share a small angular head and a long descending stroke curving left into an open bowl. In *est [f]ort persuadé* on f. 209r l. 21 and *quel fondement y devoir [f]ere* on f. 208v ll. 16–17, an f fits both contexts. In the meeting passage, the same sign followed by `8 L H Q O 8` gives *feniere*. L, with its low left loop, matches the n later on the same line in *apoincter*. The short loops in *Monsieur*, *Maugiron* and *fusmes* immediately above differ from the proposed f. Fable’s single label y also covers an S-shaped descending sign on f. 209r l. 18. The proposed value here applies only to the long bowl. [Comparison signs on both pages of view 217](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item)
 
@@ -94,3 +103,20 @@ for part in page region; do
   python f208v/bars.py "$d/$part.jpg" "$d/$part.png"
 done
 ~~~
+
+### The extra e in *touchea*
+
+On [208v.13](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item)
+the seven signs after 20 give *touchea*. Compare *me toucha ung mot*
+and *luy toucha ung mot* in La Mothe Fénélon
+[II, p. 119](https://www.gutenberg.org/files/37987/37987-h/37987-h.htm#Page_119)
+and [III, p. 363](https://www.gutenberg.org/files/39201/39201-h/39201-h.htm#Page_363).
+Both passages describe mentioning a subject to someone.
+
+There is a reason to keep the e in the literal text.
+[Henri IV to Fresnes Canaye, 24 July 1602](https://archive.org/download/recueildeslettre05henr/page/635.jpg)
+has *retint* followed by *l’empeschea* on
+[p. 636](https://archive.org/download/recueildeslettre05henr/page/636.jpg).
+The printed edition thus gives another past tense ending in *-chea*.
+The verb differs and the example is later. The e in *touchea*
+could belong to the spelling. Keep *[?toucha]* in the edited reading.

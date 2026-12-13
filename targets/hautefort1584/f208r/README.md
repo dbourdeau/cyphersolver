@@ -13,7 +13,37 @@ Beck’s edition already described the exchange. The collation clarifies Alexand
 | 16–19 | *ne pouvoit [ne] vouloit penser à chose qui ne fust du sceu et volonté d’icelui … le dict personaige s’arresta* | The second negative starts with an overwritten sign. The following e is clear. The ordinary r-shaped sign gives u/v in *pouvoit* on l. 16. The looped lambda gives rr in *s’arresta* on l. 19. Lesdiguières’s statement explains why Alexandre stopped. [Seven rr examples](../f207v/rr.tsv) |
 | 21–23 | *pource qu’il en eust bien aprins davantaige. Qu’il en dona incontinant advis au Roy de Navarre* | Six signs, `Z 5 X O z Q`, give *pource* letter by letter. Four more, `9 5 2 G`, give *dona*. The 2 also gives n in the facing page’s *doneroit*. The break between lines falls inside *in\|continant*. This is how quickly Lesdiguières reported the approach. [Facing page, *doneroit*](../f207v/lines.tsv) |
 
-The opening of l. 2 gives *que lhors*. These two words fit the existing key and a regional spelling of *lors*. A letter in the Gordes correspondence uses the same sequence. In the English, the person whom Alexandre presses to make up his mind is understood as Lesdiguières. [Projet Gordes, letter 651](https://www.projetgordes.fr/displayLettres%5B651%5D%5BlettresGordes%5D)
+### Two short crosses
+
+At [2.6](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/4870,2300,190,160/190,/0/default.jpg)
+and [6.2](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/4600,2900,190,160/190,/0/default.jpg)
+I prefer 4 to the contextual label +e. This restores Beck’s *qu’alhors*
+and *personaige* with the existing key. Compare the ending 4 H ^! 8
+after 2 in [207v.1](../f207v/lines.tsv). At 208r.19 the doubtful
+letter of *[?personaige]* is the preceding dotted oval, a separate problem.
+
+A Codex reader saw all twelve 4, + and +e signs on the first ten lines in
+shuffled order without labels or words. The reader separated all seven
+4s from the three ordinary crosses and put both disputed signs with
+the 4s, less confidently. Their horizontal strokes extend farther left
+than right. The diagonal completing a 4 is faint. Compare 6.20 for
+the short right arm and 10.1 for an ordinary cross. At 7.20 a 4 has
+a relatively long right arm, so length alone cannot settle the question.
+
+To check the short arms, run `python f208r/cross_page.py 216.jpg`
+with Pillow and [view 216 at half size](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/full/pct:50/0/default.jpg).
+The output gives line, position, sign, centre and right arm lengths
+at grey thresholds 140, 150, 160 and 170. At 150 the two disputed
+arms measure 6 and 8 pixels. On lines 11–26, 23 of 25 numeral 4s
+and none of four ordinary crosses measure under 10. At 17.16 and
+25.12 the triangle identifies a 4 despite the longer arm. A second Codex
+reader saw these 29 tiles without labels and agreed with all 29
+transcriptions. The ten-pixel rule was chosen on the upper lines.
+
+The former reading *que lhors* remains possible. A letter in the Gordes
+correspondence uses [that wording](https://www.projetgordes.fr/displayLettres%5B651%5D%5BlettresGordes%5D).
+Both readings give “then”. The person whom Alexandre presses to
+make up his mind is understood as Lesdiguières.
 
 ## A sign following l
 
@@ -71,4 +101,4 @@ python targets/hautefort1584/f209v/replay.py --folio f208r --proposed
 
 Earlier work by Brice Dudout with Claude Fable (sign rows and second-hand key), Larry Beck with ChatGPT (independent rows and bilingual reading) and impossiblebearclaw (code comparisons). Present collation, historical work and translation by minimumnz with OpenAI Codex. Two AI readers separately transcribed the upper and lower halves of the page before comparing their rows with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
 
-An independent AI reviewer compared the French and English to all 26 manuscript lines and assigned the [previous text](earlier-review.json) grade B. With the [expansion of 15](../dict_code.md), [p in capitaine](../x_arms.md) the [join in entendre](../entendre.md), the [cancellation in estoient](#a-cancellation-in-estoient) and the [plural ending](../plurals.md), 189 of 191 word positions (99.0%) are unmarked and two are conjectural, pending review. The French sentence checker rates 14 of 17 segments clean (0.824, readable). The two words that cross page boundaries each count once in this page’s report.
+An independent AI reviewer compared the French and English to all 26 manuscript lines and assigned the [previous text](earlier-review.json) grade B. With the [expansion of 15](../dict_code.md), [p in capitaine](../x_arms.md) the [join in entendre](../entendre.md), the [cancellation in estoient](#a-cancellation-in-estoient) and the [plural ending](../plurals.md), 188 of 190 word positions (98.9%) are unmarked and two are conjectural, pending review. The French sentence checker rates 14 of 17 segments clean (0.824, readable). The two words that cross page boundaries each count once in this page’s report.

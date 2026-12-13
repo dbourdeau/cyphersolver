@@ -1,3 +1,4 @@
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared 41 signs on 208r. Restored Beck’s qu’alhors and personaige at 2.6 and 6.2. English unchanged. The apostrophe reduces the word count by one.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read code 15 as dict after comparing two spelled-out contexts. Updated both languages. See ../dict_code.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read X-flat as p in capitaine after measuring the lower arm. See ../x_arms.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read entendre across the gutter after checking the final lambda against 26 signs and two parallel passages. See ../entendre.md.
