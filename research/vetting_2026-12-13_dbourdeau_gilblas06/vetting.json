@@ -1,0 +1,56 @@
+{
+ "9783": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_106.parquet",
+   "extent": "gallica_presse_106.parquet, row 1899, complete_text[157180:157315]. OCR landmarks: SUE39RVS … DB7U443R.",
+   "cipher": "Three lines before a damaged heading. The group 5B76 occurs twice. Verify the opening numeral and escaped symbols on the second line. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7537343d SUE39RVS DB7U443R.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7537343d SUE39RVS DB7U443R.",
+   "lasry": "No Lasry key match found for bpt6k7537343d SUE39RVS DB7U443R.",
+   "edition": "Inspected gallica_presse_106.parquet, row 1899, complete_text[157180:157315]. The surrounding notices supply no explicit decipherment of SUE39RVS. This check covers the text export only.",
+   "literature": "No reading of the RV86UE notice containing SUE39RVS identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside SUE39RVS in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for RV86UE on 1914-04-17. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-04-17, classified notices, RV86UE (bpt6k7537343d)",
+    "result": "Three lines before a damaged heading. The group 5B76 occurs twice. Verify the opening numeral and escaped symbols on the second line. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7537343d SUE39RVS DB7U443R",
+    "result": "No matching DECODE or portal record for bpt6k7537343d SUE39RVS DB7U443R."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7537343d SUE39RVS DB7U443R",
+    "result": "No corresponding Cryptiana listing for bpt6k7537343d SUE39RVS DB7U443R. No Lasry key match found for bpt6k7537343d SUE39RVS DB7U443R."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_106.parquet, row 1899, complete_text[157180:157315]",
+    "result": "Inspected gallica_presse_106.parquet, row 1899, complete_text[157180:157315]. The surrounding notices supply no explicit decipherment of SUE39RVS. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k7537343d SUE39RVS DB7U443R",
+    "result": "No issue or project match by identifier and distinctive groups for RV86UE on 1914-04-17. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"17 avril 1914\" petite correspondance cryptogramme message déchiffré",
+    "result": "No matching published reading located for RV86UE in the results."
+   },
+   {
+    "query": "\"SUE39RVS\" \"DB7U443R\" Gil Blas 1914 cipher solution newspaper",
+    "result": "No matching published reading located for RV86UE in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"17 avril 1914\" \"68DP39P8\" annonces Paris édition transcription",
+    "result": "No matching published reading located for RV86UE in the results."
+   }
+  ]
+ }
+}
