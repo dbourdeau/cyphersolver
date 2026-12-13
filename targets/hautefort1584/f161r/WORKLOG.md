@@ -14,3 +14,6 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Checked the three disputed signs in feniere at 3.18–21 on view 167, compared the parallel on 208v and accepted the spelling in French and English. The referent and second-hand initial remain open. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Checked the left edge of the stem at 3.13 against ten b signs and two other steep hooks. Read veuz with editorial z and kept nous conjectural.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read Glandaige using the rising stroke and the spelling in the other hand. See ../rising.py and ../f161r/README.md. Literal output unchanged.
+
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the returning foot in occasion with 209r.8. See ../occasion.md. Retained the conjecture on 160r and accepted the reading on 161r.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared 7.20 with all nine earlier 20 groups. Read nous after the deletion. See twenty.py. Both November passes and the key are unchanged.

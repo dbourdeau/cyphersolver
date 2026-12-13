@@ -19,7 +19,7 @@ if args.proposed:
         key['O2'] = '[m]'  # Only occurrence in this hand, co|mence.
     if args.folio == 'f158r':
         key['P2'] = '[tout?]'
-    key.update({'J': '[a?]', 'x': '[p?]'})
+    key.update({'hookfoot': '[cc?]', 'J': '[a?]', 'x': '[p?]'})
     key.update({'c': '[l?]', 'C2': '[f?]', 'f2': '[fois?]', '15': '[dit?]' if args.folio == 'f160v' else '[dit]'})
     key.update({'14': '[fait]', '17': '[sieur]', 'y': '[m]', '*': '[roi]',
                 '33': '[est]', '32': '[mais]', '◊': '[i/y]'})

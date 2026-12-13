@@ -9,17 +9,17 @@ Brice Dudout's two November passes with Claude marked signs under glosses
 with !. Here the glosses were visible. On aligning pass 2 to the image,
 37 of 45 such positions keep their label. The other eight are revised.
 Run `python f161r/check.py` from the target for every difference, including
-those outside the glosses. It joins 1+z, allows for the crossed group
+those outside the glosses. It joins 1+z and z+o, allows for the crossed group
 on line 7 and aligns three clear words at one boundary on line 8.
-The 369 cipher groups exclude dividers, two deletions or blots and the
+The 368 cipher groups exclude dividers, two deletions or blots and the
 clear words. The earlier [blind reading](../f161/reading_en.md), its
 measurement and [review](earlier-review.json) stand separately.
 
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 93 unbracketed words in 100 minimum
-cipher positions. The other 7 comprise 6 conjectures and one gap of
+The [French](reading_fr.txt) has 95 unbracketed words in 100 minimum
+cipher positions. The other 5 comprise 4 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -34,7 +34,7 @@ of line 12 as *qui* gives *l’Inquisition*. See the [comparison of all thirty h
 The writer attributes the argument to Lesdiguières.
 
 The next clause starts literally *or si tant est*. A similar hook
-before l can give *qu’il*. Read *onasion* as *ocasion* and *senble*
+before l can give *qu’il*. Read [*occasion*](../occasion.md) across lines 12–13 and *senble*
 as *semble*. Line 10 supplies an e in *qu’en*. The steep hook in
 *Huguenotz* may represent final z as in *veuz* on line 3. The last s
 on line 14 starts the word counted in [the continuation](../f161r-end/).
@@ -93,7 +93,7 @@ appear to describe the same meeting. The meaning or location of
 - Line 4 gives *lauoinctement*. The [open arm of the thick X](../tall_j.md) supports p, as in
   the other hand's proposed *apoincter*. Line 5 has a crossbar on
   the e of Gouvernet. Read [17 as *sieur*](../sieur.md). Read [15 as *dit*](../dict_code.md#testing-15-in-the-first-hand).
-- Line 7 has a crossed 17 and *co* for proposed *ce*.
+- Line 7 has a crossed 17 followed by [20 for *nous*](#who-was-told).
   [Line 8](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/6540,1630,1700,750/max/0/default.jpg)
   interrupts `15 17 9 8` with clear *Je vous diray*, followed by a
   [double shaft with a returning foot](../hooked_ff.md) and *de la ...
@@ -294,3 +294,25 @@ syntax and other occurrences needed to check them.
   permit a conjecture like *qu’ilz y [ont] portées*, but neither
   the grouping nor the tense is independently established. The
   program counts the existing labels and retains both signs.
+
+## Who was told?
+
+After the crossed group on [line 7](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item),
+both November passes have `z o`. Taken separately these give *co*, which
+the previous draft changed to *ce*. The long lower stroke of the 2 and
+the detached, slanting oval also appear in the four other first-hand
+examples of 20. Compare *que nous aultres* (158r.16), *nous* at the
+start of 158v.6, *que nous avons* (160r.17) and *plus nous tient*
+(161v.10). The space between the two marks is normal for this group.
+
+Reading one group here gives `iusquesa{del}nousdire` with the existing
+key. Lesdiguières went so far as to tell **us** of the suspicion. That
+fits *les avons veuz* earlier in the account. The subject pronoun there
+is still conjectural. This comparison was made with the text in view.
+
+Run `python f161r/twenty.py /tmp/hautefort-occasion` from the target
+with Pillow and curl. The script checks both hands and writes
+`twenty.png` in that folder. The first tile is the proposed join, then
+four examples from the same hand and five from the second hand.
+The last tile shows the only remaining separate first-hand o at 161v.9.4.
+It follows a barred loop rather than a 2. Keep *[?leur]* there.

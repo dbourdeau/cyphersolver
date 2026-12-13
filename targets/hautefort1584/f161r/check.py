@@ -42,6 +42,8 @@ def main():
             earlier[8:10] = ["1+z"]
         if n == 7:
             earlier.insert(18, "(crossed)")
+            assert earlier[19:21] == ["z", "o"]
+            earlier[19:21] = ["z+o"]
         if n == 8:
             assert earlier[17] == "|"
             earlier[17:18] = ["(clear)"] * 3
@@ -57,6 +59,8 @@ def main():
             print(n, " ".join(diffs))
     print(total, "cipher groups,", flagged, "previously masked,", same, "same labels")
     key = json.loads((BASE / "key_hand1_v3.json").read_text())
+    assert signs(rows, 7)[18:24] == ["DEL", "20", "9", "&", "O", "Q"]
+    assert key["20"] == "nous"
     first = signs(rows, 11)[10:18]
     assert "".join(key[s] for s in first) == "hairrien"
     other = json.loads((BASE / "key_hand2.json").read_text())
@@ -67,7 +71,7 @@ def main():
     profile = json.loads((BASE / "profile.json").read_text())
     entry = next(t for t in profile["outcome"]["texts"] if t.get("reading") == "f161r/reading_fr.txt")
     assert (len(tokens), holes) == (entry["cipher_words"], entry["holes"])
-    assert (total, flagged, same) == (369, 45, 37)
+    assert (total, flagged, same) == (368, 45, 37)
     second = read("f208v")
     assert signs(rows, 3)[17] == "Q" and signs(second, 10)[5] == "8"
     assert signs(rows, 3)[18:23] == signs(second, 10)[6:11] == "L H Q O 8".split()

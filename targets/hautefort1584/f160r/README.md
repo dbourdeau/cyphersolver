@@ -1,6 +1,6 @@
 # Espiart, Plesis and Servain in Hautefort’s letter of 16 March 1584
 
-Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a warning conveyed through Plesis. Hautefort suspects the sieur de Servain of involvement, citing the length of his stay in Montpellier. He also discusses Chastillon. A damaged or misunderstood passage leaves open whether Hautefort counts him in or out. At the page turn Hautefort weighs this suspicion against his opinion of the man's intelligence. [Manuscript, f. 160r, right](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item) · [Continuation, f. 160v, left](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item)
+Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a warning conveyed through Plesis. Hautefort suspects the sieur de Servain of involvement, citing the length of his stay in Montpellier. He also discusses Chastillon. The signs give *ne soit de la partie*. Whether Hautefort suspects his involvement or his absence remains open. At the page turn Hautefort weighs this suspicion against his opinion of the man's intelligence. [Manuscript, f. 160r, right](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item) · [Continuation, f. 160v, left](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item)
 
 ## What can be checked
 
@@ -8,7 +8,7 @@ Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a wa
 
 All eighteen cipher lines on the recto are included. The clear salutation and the reference to another enclosed cipher precede line 1. The first enciphered group reads `40`. The last word on the page is *entendement*. The earlier edition supplies *du [personnaige] joinct …* on the verso. The image confirms the first twelve signs as `9 X 3 8 O S P 2 4 H + Q`, giving *dupersonaige* (single n). The `3` under a small interlinear mark is missing from the earlier masked transcription. The English includes these first two words to finish the phrase. [Verso detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/680,790,3620,1330/1300,/0/default.jpg) We inspected the high-resolution BnF scans and used Brice Dudout’s first-hand key derived from Satoshi Tomokiyo’s chart. This recto was part of Dudout’s key-development material. Its complete cipher text and reading did not appear in the target at revision `a613365d6`. [Earlier verso reading](../f160/reading_en.md) · [Tomokiyo’s chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Hautefort)
 
-The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 117 of 127 words are unbracketed (92.1%). No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
+The editorial column assigns each word to the line where it starts, except *ne*, placed with *soit* on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket as a hole. In this revision 121 of 128 words are unbracketed (94.5%). The new division *ne soit* replaces one conjectural word with two words. No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
 
 ## Historical cross-checks
 
@@ -25,9 +25,39 @@ On line 8, `W P L + S Q H 5 r O v W 4 14 S2` followed by `D 5 L q 3 8 k H Q O` g
 ## Difficult readings
 
 - **Lines 1–5.** The initial `40` remains unresolved. Read [the star as *roi*](../star.md). Plain and round-headed variants of the s/m sign can be hard to distinguish, particularly in *Espiart, esclaircisiés, vous* and *ainsi*. The looped t-form in *doubtois* recurs in *estre* on line 7 and fits Tomokiyo's t column. The mark before line 4’s initial **e** resembles a small caret where the sense calls for *de*. Read [*le roi de N. donoit*](../navarre.md) for the literal *leroidendonoit*. The expansion of N as Navarre remains conjectural.
-- **Lines 6–11.** The [two crossed J signs and the short x](../tall_j.md) suggest *aparance* for *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Read [the pointed loop as m](../pointed_m.md), as in *mesmement* and *Marseile* on f. 161r. The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Line 10 has *quele autre cause*, probably modern *quelle autre cause*. *Ocasion* is a contextual reading of *onamion*.
-- **Lines 12–16.** *Sobsoner* suggests *soupçonner*. The letter **n** after *Chastilon* is visible at the end of line 12. Line 13 begins *esoit*. The likely *n’estoit* can be read literally as negative, but the force of *ne* after the expression of suspicion is uncertain. Line 14 has `sebaouir` after *Servain*. The comparison below suggests *se [?fait] ouïr*. The following *conversation* can mean habitual association. Line 16 gives `i coebape`; *qui combatte* makes sense in the clause about what weighs against suspicion. The [forked sign](../f158-enclosure.md#the-word-across-lines-24-and-25) supports tt. The e where m is expected remains a difficulty.
+- **Lines 6–11.** The [two crossed J signs and the short x](../tall_j.md) suggest *aparance* for *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Read [the pointed loop as m](../pointed_m.md), as in *mesmement* and *Marseile* on f. 161r. The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Line 10 has *quele autre cause*, probably modern *quelle autre cause*. The [hooked foot and lower curve](../occasion.md) support *occasion* on line 11, as on 161r and 209r.
+- **Lines 12–16.** Read [*sobsoner* and *ne soit*](#what-does-hautefort-suspect). Line 14 has `sebaouir` after *Servain*. The comparison below supports *se fait ouïr*. The following *conversation* can mean habitual association. Line 16 gives `i coebape`; *qui combatte* makes sense in the clause about what weighs against suspicion. The [forked sign](../f158-enclosure.md#the-word-across-lines-24-and-25) supports tt. The e where m is expected remains a difficulty.
 - **Lines 17–18.** The two shapes after *cognoisance que* form the number `20`, matching *nous* on f. 161v. The frozen key and the existing verso reading give the join *de la groseur de l’entendement | du personnaige*. [Comparison on f. 161v](../f161v/README.md)
+
+## What does Hautefort suspect?
+
+At [160r.12–13](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item)
+the last two signs are L f. The L ends *Chastilon*. Join f to the
+next line’s 8 to get *ne*. The next four signs give *soit*. The
+earlier *n’estoit* would require a t between S and P. The two
+separate encodings of *de la partie* help locate the end of the clause.
+
+| Position | Signs | Key output |
+|---|---|---|
+| 160r.7.13 | a Q W 4 X° q H 8 | delapartie |
+| 160r.12.26–13.5 | f followed by 8 S P ^ q | nesoit |
+| 160r.13.6 | a 8 W 4 3 4 O K H Q | delapartie |
+| [161v.9.8](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f168.item) | / S P ^ q / | soit between dividers |
+
+The [check](servain.py) finds two further S P ^ q sequences in the
+first hand. One gives *soit* on 158v.3. The other ends *advisoit*
+across 161v.4–5. The letters alone do not determine a word boundary.
+
+For the earlier verb, S w 1 S P 2 Q O gives *sobsoner*. Compare
+S w X 1 S 5 2 P ^ q in [*soubsonoit* on 161r.8](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item).
+The X for u is absent here. I retain the key spelling and understand
+*soupçonner*. Henri IV uses *occasion de soupçonner* in a different
+context in his letter of 22 May 1599 to the constable. I checked
+the printed [heading](https://archive.org/download/recueildeslettre05henr/page/n147_w950.jpg)
+and [volume V, p. 119](https://archive.org/download/recueildeslettre05henr/page/n148_w950.jpg).
+That parallel supports the phrase only. It cannot decide whether *ne*
+negates the clause. The English uses “question whether” to keep both
+interpretations open.
 
 ## What Servain said
 
@@ -63,7 +93,7 @@ The literal output and sign columns stay unchanged.
 
 The [earlier review](earlier-review.json) covered the text with
 a two-word gap. The new reading awaits review. The automatic French
-check flags eight of eleven segments, including ones with conjectures.
+check flags six of eleven segments. The French lexicon misses names such as Espiart and spellings such as *donoit* as well as bracketed readings.
 
 ## Replay
 
