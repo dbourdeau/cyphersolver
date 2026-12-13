@@ -9,7 +9,7 @@ from PIL import Image
 
 from curls import LOWER, OPEN, inventory
 
-TARGETS = OPEN | {(2, 21), (12, 13), (12, 22)}
+TARGETS = OPEN | {(2, 21), (12, 12), (12, 21)}
 
 
 def compare(sheet):

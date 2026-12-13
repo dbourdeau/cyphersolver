@@ -11,7 +11,7 @@ PAGES = {
         (438,27),(108,67),(389,62),(691,55),(339,100),(607,90),(346,130),
         (217,174),(381,167),(536,162),(80,211),(158,208),(234,208),
         (684,228),(295,279),(400,314),(604,340),(357,429),(268,469),
-        (601,458),(205,505),(645,484)]),
+        (601,458),(38,507),(205,505),(645,484)]),
     "f207v": (216, 500, 1080, 10, [
         (565,-4),(686,1),(98,20),(309,67),(642,78),(373,105),(108,137),
         (458,187),(373,266),(486,349),(727,347)]),
@@ -20,7 +20,7 @@ PAGES = {
 }
 
 
-def sheet(folder, sites):
+def sheet(folder, sites, filename="arches.png"):
     from PIL import Image, ImageDraw
     folder.mkdir(parents=True, exist_ok=True)
     out = Image.new("L", (900, 144*((len(sites)+5)//6)), 255)
@@ -41,7 +41,7 @@ def sheet(folder, sites):
                 crops[i] = im.crop((x-25,y-25,x+25,y+25)).convert("L")
                 out.paste(crops[i].resize((120,120)),(u,w))
                 draw.text((u+2,w+122), f"{p} {n}.{k} {s}", fill=0)
-    out.save(folder/"arches.png")
+    out.save(folder/filename)
     return [crops[i] for i in range(len(sites))]
 
 
@@ -80,10 +80,15 @@ def main():
     seq = [(loc,s) for hand,loc,s in streams() if hand]
     before_u = {loc for (loc,s), (other,t) in zip(seq,seq[1:])
                 if loc[0] == other[0] and s in ("^","arch") and KEYS[1].get(t) == "u"}
+    # Preserve the original comparison before adding the a-shaped signs.
+    extra = ("f207r", "14", 1)
+    assert extra in before_u
+    before_u.remove(extra)
+    sites = [s for s in sites if s[:3] != extra]
     assert len(sites) == 40
     assert before_u == {("f207r","05",10), ("f207r","08",12), ("f207v","08",12),
                         ("f207v","20",7), ("f208v","06",22)}
-    assert {loc for loc,s in seq if s == "arch"} == before_u - {
+    assert {loc for loc,s in seq if s == "arch" and loc != extra} == before_u - {
         ("f207r","05",10), ("f207v","20",7)}
     labels = dict(seq)
     assert all(labels[p,n,k] == s for p,n,k,s,_,_ in sites)
@@ -91,7 +96,17 @@ def main():
         if loc in before_u:
             print(loc,s,[t for _,t in seq[i:i+5]])
     if len(sys.argv)==2:
-        compare(sheet(Path(sys.argv[1]),sites), sites, before_u)
+        folder = Path(sys.argv[1])
+        compare(sheet(folder,sites), sites, before_u)
+        # All 23 signs originally labelled a on 207r, in reading order.
+        coords = [(449,25),(442,61),(533,92),(307,171),(468,273),(617,307),
+                  (158,360),(414,390),(605,415),(487,462),(38,507),(124,542),
+                  (260,541),(508,532),(62,580),(175,623),(309,620),(301,658),
+                  (483,733),(551,816),(362,862),(84,945),(365,977)]
+        forms = [loc for loc,s in seq if loc[0] == "f207r" and (s == "a" or loc == extra)]
+        extended = sites + [(*loc, labels[loc], *xy) for loc,xy in zip(forms,coords,strict=True)]
+        print("Including signs formerly read as a on 207r")
+        compare(sheet(folder,extended,"arches-a.png"), extended, set(forms))
 
 
 if __name__ == "__main__":

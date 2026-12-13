@@ -19,8 +19,8 @@ for name in ('f161r', 'f161r-end'):
         rows.update({int(r['line']): r['signs'].split()
                      for r in csv.DictReader(src, delimiter='\t')})
 
-sites = {(3,17):(3530,602), (7,1):(2560,975), (9,22):(3716,1154),
-         (16,9):(3096,1711), (22,5):(2794,2372), (22,21):(3800,2349),
+sites = {(3,16):(3530,602), (7,1):(2560,975), (9,22):(3716,1154),
+         (16,9):(3096,1711), (22,5):(2794,2372), (22,22):(3800,2349),
          (23,1):(2548,2461), (24,4):(2730,2549), (24,28):(3875,2535),
          (26,12):(3102,2724)}
 assert set(sites) == {(n,i) for n,row in rows.items()
@@ -34,7 +34,7 @@ with (BASE / 'hooks.tsv').open() as src:
 
 key = json.loads((BASE / 'key_hand1_v3.json').read_text())
 prefix = ''.join(key[s] for s in rows[3][:11])
-assert prefix == 'lesauonsueu' and rows[3][11:13] == ['/','v']
+assert prefix == 'lesauonsueu' and rows[3][11] == 'v'
 print(prefix+key['b'], prefix+'z')
 
 

@@ -82,7 +82,7 @@ when the loop itself does not close.
 | Return | Line and one-based sign positions, counting dividers | Reading |
 | --- | --- | --- |
 | Upper, already S | 1.6, 1.25, 1.32, 2.6, 2.29, 3.3, 3.19 | s |
-| Upper, revised to S | 2.21, 5.6, 5.24, 6.16, 7.3, 7.7, 8.15, 9.12, 9.22, 10.5, 11.21, 12.6, 12.13, 12.22, 13.14, 13.22, 15.17 | s |
+| Upper, revised to S | 2.21, 5.6, 5.24, 6.16, 7.3, 7.7, 8.15, 9.12, 9.22, 10.5, 11.21, 12.6, 12.12, 12.21, 13.14, 13.22, 15.17 | s |
 | Lower, retained D | 1.23, 6.4, 7.9, 7.16, 10.20, 14.12, 15.3, 15.10 | m |
 | Short return, revised to S below | 3.7, 5.2, 5.15, 8.22 | s |
 
@@ -92,7 +92,7 @@ and 13 the two forms of *plus* end in an open base and a longer
 upper return. The first is faint. [Pass 2](../f160/read2.txt) already
 had S on line 11 before [arbitration](../f160/read_final.txt).
 The two occurrences of *plus* agree with one another. The upper
-loop of 12.13 gives *son Altese*, contrasting with *mon* before
+loop of 12.12 gives *son Altese*, contrasting with *mon* before
 15 on line 14. The earlier edition left both possessives
 bracketed. In *ses parens*, 2.21 resembles the
 initial s of *souvent* at 2.6. The older *mes parens* would change
@@ -134,8 +134,11 @@ as above, withholding all seven sites from the examples.
 | 5.2 | response | 15.17 | .912 | .669 |
 | 5.15 | Savoye | 8.15 | .854 | .714 |
 | 8.22 | se retirer | 1.6 | .899 | .775 |
-| 12.13 | son Altese | 5.24 | .789 | .699 |
-| 12.22 | s’ in [?s’attendent] | 8.15 | .901 | .790 |
+| 12.12 | son Altese | 5.24 | .789 | .699 |
+| 12.21 | s’ in [?s’attendent] | 8.15 | .901 | .790 |
+
+A second download changed the displayed scores by at most .001.
+All seven nearest neighbours at 80 pixels stayed the same.
 
 Run the following after curls.py above, with NumPy and OpenCV.
 
@@ -165,11 +168,16 @@ in *Savoie* on [161r.14](../f161r/decryption.tsv). In *se retirer*
 the reflexive agrees with the third-person subject of *tasche*.
 The earlier *me retirer* would change who hopes to leave.
 
-On 12.13–21 the sequence `S 5 L S2 W q Q A 8` spells *son altese*.
+On [line 12](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2300,3150,900,450/max/0/default.jpg)
+the descending stroke above the last sign of *de* belongs to the q
+at the end of *fault* on line 11. I see no separate divider between 8 and S here.
+The first pass has none and the second has one.
+
+On 12.12–20 the sequence `S 5 L S2 W q Q A 8` spells *son altese*.
 The [other hand on 207v.11](../f207v/lines.tsv) writes
 `S w L 4 W q Q A 8`. Both give *son altese* under their respective
 keys. On line 2, *ses parens* means his relatives. The identity of
-the man remains uncertain. At 12.22 the initial s is supported,
+the man remains uncertain. At 12.21 the initial s is supported,
 but the following [fork](../f158-enclosure.md#the-word-across-lines-24-and-25)
 still leaves the spelling of *s’attendent* open.
 
@@ -203,7 +211,7 @@ This is a retrospective reading.
   gives *auoint estat de son altese*. The ending of *avoint* remains provisional. *Estat* could also refer to pay or standing.
 * Lines 12–15. The working output *sapendent* needs one change
   for *s’attendent*. The [comparison of the forked signs](../f158-enclosure.md#the-word-across-lines-24-and-25)
-  suggests tt for Z. The upper loop at 12.22 supplies the initial s. The next
+  suggests tt for Z. The upper loop at 12.21 supplies the initial s. The next
   clause begins *ie sca[◊]*, read as *je scay* by [comparison of the short diamonds](../diamonds.md). Line 14 contains one
   plain and one barred descender after L. Pass 2 had an extra divider
   and Q here. I read the initial curled stem as b (f, compare *fault*
@@ -230,7 +238,7 @@ python targets/hautefort1584/f161v/replay.py --folio f160v
 python targets/hautefort1584/f160v/check.py
 ~~~
 
-The check compares every line with pass 2, allowing for the two
+The check compares every line with pass 2, allowing for the three
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected

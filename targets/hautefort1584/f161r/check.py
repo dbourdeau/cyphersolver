@@ -47,6 +47,10 @@ def main():
         if n == 8:
             assert earlier[17] == "|"
             earlier[17:18] = ["(clear)"] * 3
+        if n == 3:
+            # Pass 2 counted a divider here. No separate stroke on view 167.
+            assert earlier[11] == "|"
+            del earlier[11]
         diffs = []
         for j, (a, b) in enumerate(zip(earlier, current, strict=True), 1):
             match = a.lstrip("!").replace("|", "/") == b
@@ -79,8 +83,8 @@ def main():
     assert (len(tokens), holes) == (entry["cipher_words"], entry["holes"])
     assert (total, flagged, same) == (368, 45, 37)
     second = read("f208v")
-    assert signs(rows, 3)[17] == "Q" and signs(second, 10)[5] == "8"
-    assert signs(rows, 3)[18:23] == signs(second, 10)[6:11] == "L H Q O 8".split()
+    assert signs(rows, 3)[16] == "Q" and signs(second, 10)[5] == "8"
+    assert signs(rows, 3)[17:22] == signs(second, 10)[6:11] == "L H Q O 8".split()
     assert signs(rows, 5)[23:27] == "S2 H ^ Q".split()
     assert signs(second, 11)[18:22] == "4 H ^! 8".split()
     for folder, n, j, l, r in (("f158v", 5, 27, 4, 1), ("f161r", 5, 26, 7, 1),

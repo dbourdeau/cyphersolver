@@ -42,4 +42,7 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
             # Only this plain q needs an editorial e in the proposed eux.
             assert signs[20:23] == ['q', 'r', '7']
             values[20] = '[e?]'
+        if args.proposed and args.folio == 'f208v' and row['line'] == '17':
+            assert signs[20:25] == ['1', 'W', 'OVER', 'H', 'W']
+            values[22] = '[e?]'
         print(row['line'], ''.join(values), sep='\t')

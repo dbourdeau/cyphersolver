@@ -29,3 +29,4 @@ The same claim now covers the two faces of f. 158. The first twenty lines had an
 
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read sobsoner literally and split ne soit across lines 12–13. Checked the divided group on 161v.9, both forms of de la partie and Henri IV, volume V, pp. 118–119. Chastillon’s involvement remains open.
 - 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Reclassified 16.7 as D after comparing all 47 D and 8 forms and the interlinear strokes. The forked sign in combatte remains conjectural. No change to the word count.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared 10.4–6 with 160v.20–21. Kept the spelling quele with a single l in both passages. The key and literal replay are unchanged. 122/128 unbracketed.

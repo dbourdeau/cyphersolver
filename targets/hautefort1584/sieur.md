@@ -9,12 +9,13 @@ break in both cases.
 | Place | Before | Title | Following letters |
 |---|---|---|---|
 | [158r.3–4](f158r/lines.tsv) | D P L | S & Q X O | de montpensier |
-| [158r.13–14](f158r/lines.tsv) | 8 P L 15 | 17 | de montpensier |
+| [158r.13–14](f158r/lines.tsv) | y P L 15 | 17 | de montpensier |
 | [158v.7](f158v/lines.tsv) | D 5 L | S H 8 X O | de maugiron |
 | [208v.9](f208v/lines.tsv) | gamma w f | 17 | de maugiron |
 
-On 158r the literal prefixes give *mon* and *eon [15]*. The second
-prefix and the inserted epithet remain marked. The Maugiron comparison
+On 158r the literal prefixes give *mon* and `[y]on[15]`. The
+[pointed loop](pointed_m.md#the-second-title-of-montpensier) gives
+*mon dit* in the second title with the proposed code expansion. The Maugiron comparison
 uses [gamma = m](m_forms.md) twice on 208v, in both *mon* and the name.
 The same code also follows *du* in [the Glandaige passage](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/5140,1160,2960,530/max/0/default.jpg).
 The 17 is visible in the lower row. I cannot read an explicit expansion

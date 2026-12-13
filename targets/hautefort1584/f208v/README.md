@@ -23,10 +23,10 @@ On ll. 15–23 Hautefort says he had little basis for judging what he heard. Giv
 
 | Place | Visible signs | What the comparison supplies |
 |---|---|---|
-| 208v.17 | After *devoir*, the bowl and `8 n Q` give *fere*. After *moins*, the sequence ends in `1 W`, an overwritten sign and `H W`. | *Quel fondement y devoir fere* asks how much weight to give the account. The next words fit *me sembla-il* or *me semble-il*. The reading marks the tense as conjectural. The short 1 gives b in *sembl-* and in *obtemperer* on l. 25. Beck already gives 1 = b in his key. |
+| 208v.17 | After *devoir*, the bowl and `8 n Q` give *fere*. After *moins*, the sequence ends in `1 W`, an overwritten sign and `H W`. | *Quel fondement y devoir fere* asks how much weight to give the account. The [lower bar](#the-tense-of-sembler) favours *me semble-il* over *me sembla-il*. The tense remains conjectural. The short 1 gives b in *sembl-* and in *obtemperer* on l. 25. Beck already gives 1 = b in his key. |
 | 208v.18.3 and .23 | The first long S-shaped descender has a closed oval head. The second has an open fork. | The first is p in *à propos*. The second gives [*atendu*](atendu.md) before *mesmement la grandeur*. Comparison with the recto gives a second context for the fork. [Detail of the two signs on the same line](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/pct:12,68,30,5/1500,/0/default.jpg) |
 | 209r.18.1–10 | `O 4 6 G fork 8 O H Q L`. The third sign has the squared top of 6 = b. The fifth has the same open fork and descending tail as 208v.18.23. | *Qu’il n’en ra[b]a[t]e rien* fills the gap in the earlier reading. The writer fears the prince will give up none of his plans while he hopes to marry a Spanish infanta. Period spelling permits one t in both words. Modern French doubles it in both, so these two examples leave open whether the sign stood for t or tt. [Detail of the recto](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/pct:59,51,16,5/1050,/0/default.jpg) · [Nicot, 1606, entry *rabatre*](https://fr.wikisource.org/wiki/Page%3AThresor_de_la_langue_francoyse_-_1606_-_1_-_Nicot.djvu/536) |
-| 208v.19, 209r.3 and 209r.9 | Adjacent figures 1 and 4, formerly treated as two letters in the first passage. | The three positions give *la grandeur du [14] et des personaiges*, *pénétrer ce [14]* and *qu’il m’en eust [14] l’ouverture*. The last uses the past participle. These locate the three instances of 14 = *faict* reported in issue 1162. The initial of *grandeur* on l. 19 is a plain lozenge and lacks a clear g stroke. |
+| 208v.19, 209r.3 and 209r.9 | Adjacent figures 1 and 4, formerly treated as two letters in the first passage. | The three positions give *la grandeur du [14] et des personaiges*, *pénétrer ce [14]* and *qu’il m’en eust [14] l’ouverture*. The last uses the past participle. These locate the three instances of 14 = *faict* reported in issue 1162. The [short diamond in *grandeur*](../arches.md#three-short-diamonds-where-the-words-suggest-g) lacks a clear g stroke. |
 | 208v.24–25 | After *particulièrement* the table distinguishes nine groups: `# F r r curl b mdown 40 psi`. The next clearly legible run gives *Je vous escris ceci, Monsieur, pour obtemperer*. | The first group looks crosshatched. Much of the remaining ink appears unstruck. Reading 40 as *tout*, proposed in issue 1162, yields no continuous reading. The two r-shaped signs look alike, so *sur* would also require an emendation. The hole has unknown extent. The shapes labeled curl, b and mdown could be joined in a different transcription. |
 
 At the top of the page the writer distinguishes two kings. On l. 2 the star, `9 8` and ampersand give *Roy de Navarre*. On l. 3 the cross-shaped sign is a 4. Read with X and the star, it gives *au Roy*. The two occurrences of Beauregard’s title, here and on the preceding recto, both gave *cauitaine* when every X was read as u. The [lower arm comparison](../x_arms.md) supports *capitaine* twice. [X comparison with the facing page](../f209r/README.md#the-x-in-aprendre) The [uncrossed D at 5.29](../m_forms.md) gives m in *Majesté*. The apparent upward stroke belongs to the line above. [Preceding recto, right page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item) · [Opening of f. 208v, left page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item)
@@ -49,3 +49,48 @@ Other editorial decisions include the following.
 - On l. 12 the edition expands 15 as *dict*, following the [spelled-out forms](../dict_code.md) for the word proposed in issue 1162. On l. 13 the 2 and 0 after *Esdiguières* form code 20, which gives *nous* in four positions on f. 209v. The literal sequel is *touchea quelque chose*. The edited past tense *toucha* is conjectural. On l. 14, the written 3 and 2 between *discours* and *ce fust* support Beck’s proposed [*mais*](../mais.md). [Controls on f. 209v](../f209v/README.md)
 
 Brice Dudout and Claude Fable supplied the earlier sign rows and second-hand key. Larry Beck and ChatGPT supplied the earlier bilingual reading. Impossiblebearclaw reported comparisons across the whole letter in issue 1162. The present collation and translation are by minimumnz with OpenAI Codex. Separate AI readers transcribed the opening, middle and lower rows from the public manuscript. The initial review of ll. 6–15 counted 62 of 71 words unmarked and left the destination initial open. Two sign readers favored f from *fere* and *fort*. The revised page has 179 unmarked words in 184 minimum positions (97.3%), pending review. In the [previous full-page review](earlier-review.json), a separate AI reader assigned grade B. Of 183 printed French word positions, 166 were unmarked. Counting at least one unread word for the l. 24 lacuna gave at most 166/184 (90.2%). The two boundary words each count once. The project’s automatic sentence check rates ten of sixteen segments clean (0.625, marginal). The revised word count awaits independent review. The state for this leaf is read in part. Source gallica.bnf.fr / Bibliothèque nationale de France.
+
+## The tense of sembler
+
+On [line 17](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/3130,4470,650,340/650,/0/default.jpg)
+the sign between W and H has a short bar high up and a longer one
+below the surrounding letters. Compare the two barred descenders
+in *fere* and *me* earlier on the line. I now lean towards *et moins
+me semble-il estre à propos* (edited *semble-t-il*). The present
+would give Hautefort’s judgment as he writes. The preceding *je ne
+scavois* makes the past *sembla* plausible too. I cannot determine
+the order of the strokes or exclude a cancellation. Both editions
+keep the verb in brackets. The literal replay retains OVER.
+
+[Measure the lower bar](bars.py) against every Q, 4 and + on
+lines 15–19. The separate 4 in the number 14 is outside this set.
+At half scale, estimate the local centre line by interpolating
+between points picked by eye on nearby short signs. Blue ticks on
+the sheet mark this reference. In a strip 40 pixels wide, take the
+row with the most ink within five pixels above or below the marked
+bar, rounding the median of tied rows down. Positive distances run
+down the page. I selected the comparison after seeing the reading.
+
+| Sign | Count | Pixels below reference in two renderings |
+|---|---:|---:|
+| Q giving e | 10 | 22–36 |
+| 4 giving a | 6 | 3–13 |
+| + | 1 | −1–0 |
+| Lower bar at 17.23 | 1 | 24–25 |
+
+These ranges include three grey cutoffs (140, 165, 190) on the same
+manuscript. Shifting each reference independently by up to four
+pixels would still separate the low bar from the six 4 forms.
+The comparison tests only the position of that bar.
+
+Run from the target folder with NumPy and Pillow.
+
+~~~sh
+d=$(mktemp -d)
+base=https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217
+curl -fsSL "$base/full/pct:50/0/default.jpg" -o "$d/page.jpg"
+curl -fsSL "$base/1150,3900,3000,1280/1500,/0/default.jpg" -o "$d/region.jpg"
+for part in page region; do
+  python f208v/bars.py "$d/$part.jpg" "$d/$part.png"
+done
+~~~

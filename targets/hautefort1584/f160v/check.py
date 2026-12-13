@@ -31,7 +31,7 @@ def main():
         assert int(row["line"]) == n
         current = row["signs"].split()
         total += sum(s not in ("/", "DEL") for s in current)
-        # Compare in physical order, including divider marks. The two changes
+        # Compare in physical order, including divider marks. The three changes
         # in segmentation are explicit, so a repeated sign cannot shift a run.
         if n == 10:
             assert current[14] == "barredPair"
@@ -39,6 +39,10 @@ def main():
         if n == 14:
             assert earlier[10:13] == ["!Q", "|", "!Q"]
             del earlier[11:13]
+        if n == 12:
+            # Pass 2 counted a divider here. No separate stroke on view 167.
+            assert earlier[11] == "|"
+            del earlier[11]
         diffs = []
         for j, (before, after) in enumerate(zip(earlier, current, strict=True), 1):
             same = before.lstrip("!").replace("|", "/") == after

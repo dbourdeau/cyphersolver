@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 BASE = Path(__file__).resolve().parents[1]
-# Coordinates are half-open in the IIIF JPEG. The last image supplies two examples.
+# Coordinates are half-open in the IIIF JPEG. The mars image supplies two examples.
 DETAILS = [
     (164, "7630,4820,780,430", "end", [(168, 62, 220, 120)]),
     (164, "4760,5070,1030,440", "start", [(89, 111, 160, 186)]),
@@ -17,13 +17,14 @@ DETAILS = [
     (165, "3650,660,795,515", "pou", [(289, 112, 349, 185)]),
     (166, "5060,3340,1050,420", "mes", [(85, 112, 145, 172)]),
     (167, "6010,3470,1820,400", "mars", [(335, 146, 398, 200), (775, 147, 848, 200)]),
+    (164, "7280,2980,176,136", "mon", [(11, 4, 77, 64)]),
 ]
 
 
 def images(folder):
     from PIL import Image, ImageOps
     folder.mkdir(exist_ok=True)
-    strip = Image.new("L", (960, 120), 255)
+    strip = Image.new("L", (1080, 120), 255)
     i = 0
     for view, region, name, boxes in DETAILS:
         url = f"https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f{view}/{region}/max/0/default.jpg"
@@ -52,7 +53,7 @@ def main():
                     if token in ("y", "Z"):
                         sites.append((*loc, i, token))
     print(sites)
-    assert len(sites) == 7
+    assert len(sites) == 8
     frames = [
         signs["f158r", 24][-2:] + signs["f158r", 25][:2],
         signs["f160r", 16][4:11],

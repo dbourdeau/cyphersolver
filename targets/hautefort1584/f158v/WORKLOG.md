@@ -5,3 +5,5 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 32 as mais after testing the construction on 209v against five volumes of period letters. See ../mais.md. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read Moyrenc with the interlinear y after aligning the name with cy enclos in ../f160v/diamonds.py. Moirans remains a tentative identification. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read charge using the rising stroke and the spelling in the other hand. See ../rising.py and ../f161r/README.md. Literal output unchanged.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Aligned 158r and 158v with the disputed region excluded. The mark over 6.4 matches ink on the recto. Read D for m in aimons, update both languages and replay. See aimons.py and ../f158-enclosure.md.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all sixteen former dividers on 158 with the steep hook in Huguenotz. Read les extraictz at 9.24 and translate the plural. The French now has 68 of 71 words unbracketed. See f158r/dividers.py and f158-enclosure.md.

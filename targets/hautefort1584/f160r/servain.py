@@ -28,7 +28,13 @@ for path in sorted(BASE.glob("f1*/lines.tsv")):
     for i, (line, pos, sign) in enumerate(raw_signs):
         if sign == "S" and [r[2] for r in raw_signs[i:i+4]] == soit:
             hits.append((path.parent.name, line, pos))
+    if path.parent.name == "f160v-end":
+        verso = lines[20][-4:] + lines[21][:1]
+        assert verso == ["T", "X", "8", "k", "Q"]
+        assert decode(verso) == "quele"
     if path.parent.name == "f160r":
+        assert lines[10][3:6] == ["B", "k", "Q"]
+        assert decode(lines[10][3:16]) == "queleautrecause"
         assert decode(lines[12][2:10]) == "sobsoner"
         assert decode(lines[12][-2:] + lines[13][:15]) == "nnesoitdelapartie"
         assert decode(lines[7][12:20]) == "delapartie"

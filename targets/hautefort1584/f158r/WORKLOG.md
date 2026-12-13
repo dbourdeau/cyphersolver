@@ -17,3 +17,6 @@ The [earlier log](../f160r/WORKLOG.md) records the original transcription and re
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all twelve J signs and the open and returning X arms in tall_j.md. Revised [?eschappé] to [?eschapée]. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 32 as mais after testing the construction on 209v against five volumes of period letters. See ../mais.md. Literal replay unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Changed 13.24 from 8 to the pointed loop y after comparing lines 10–14 and the earlier title on line 3. Read mon dit sieur de Montpensier. See ../pointed_m.md. Updated both languages and the literal replay.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Restored 9 at 15.23 from the first transcription in f158/read1.txt after checking all 54 q and 9 sites. Read vouldra in both languages. See vouldra.py and ../f158-enclosure.md.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all sixteen former dividers on 158 with the steep hook in Huguenotz. Read promectz at 23.16. The following title remains tentative. See f158r/dividers.py and f158-enclosure.md.

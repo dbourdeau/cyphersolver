@@ -58,8 +58,9 @@ is tried on every occurrence, including the difficult ones.
   a noun. The adjacent *tant est qu’il* has a [parallel on 208r](f161r/README.md#a-spelled-out-counterpart-of-code-33).
 - Two steep hooks end *Huguenotz* (161r.11, 161v.5) and two end
   *fauxbourz* (161r.24 and across 161v.1–2). The [regional parallel](fauxbourz.md) has *fauxbours* without g. On
-  161r.3 the sign after *veu* is heavy and follows a divider.
+  161r.3 the sign after *veu* is heavy. I see no separate divider before it.
   The [slope comparison](f161r/README.md#the-end-of-veuz) supports *veuz*.
+- Two steep forms once taken as dividers end [*promectz* and *extraictz*](f158-enclosure.md#the-endings-of-promectz-and-extraictz).
 - The three remaining steep forms are on 158r. The literal
   *neantmintz* on line 6 still needs emendation. Line 17 gives
   *seulz* and the proposed name. The plural readings support the
@@ -79,7 +80,7 @@ python targets/hautefort1584/f161v/replay.py --folio f158r --proposed
 The first command checks all eight literal replays, the editorial
 word counts and the two proposed forms. Its text output changes
 only the hook values, skipping dividers. Omit the directory to skip
-image downloads. In hooks.png the first 31 tiles give the
+image downloads. In hooks.png the first 33 tiles give the
 first-hand signs in page order, labelled by folio, line and sign
 position including dividers. The next four tiles show the second-hand examples. The last strip shows the end of 158r.17. Coordinates are
 centres in the half-size BnF views. Source gallica.bnf.fr /

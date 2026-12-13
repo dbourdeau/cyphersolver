@@ -43,7 +43,7 @@ to the cipher value.
 | [208r.7](f208r/lines.tsv) | au dict Roy … que s’il vouloit | The king had yet to be informed, though he could participate. |
 | [208v.14](f208v/lines.tsv) | à ce discours … ce fust en termes | Lesdiguières had mentioned it, though vaguely. Beck already read *mais* here. |
 | [158r.14](f158r/lines.tsv) | Montpensier … si on le lui cède | Concession could have unwelcome consequences. |
-| [158r.23](f158r/lines.tsv) | Estats … je vous promect | The writer qualifies the preceding warning about the company. |
+| [158r.23](f158r/lines.tsv) | Estats … je vous promectz | The writer qualifies the preceding warning about the company. |
 | [158v.5–6](f158v/lines.tsv) | de sa [?charge] … nous | The writer prefers someone else to disclose the accusations. |
 
 The first hand also writes *mais* letter by letter after *Quirieu*

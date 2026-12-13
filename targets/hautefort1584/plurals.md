@@ -53,8 +53,8 @@ cutoffs on the same scans.
 | 208r.12.3 | .90 | .89 | .88 |
 
 Controls include all four v signs on 207r and the four from 208r
-already in hooks.py. At 185 the 22 first-hand low hooks range from
-−.35 to .53 and the eight steep ones from .43 to .93. These ranges
+already in hooks.py. At 185 the 23 first-hand low hooks range from
+−.35 to .53 and the ten steep ones from .43 to .94. These ranges
 overlap. The script can pick a fragment (161r.12.1) or include a
 neighbour (161v.5.25). All three disputed hooks separate from the
 eight second-hand controls at each cutoff. This comparison is

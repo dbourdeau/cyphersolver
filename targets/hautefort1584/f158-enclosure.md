@@ -11,7 +11,7 @@ This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to
 - At the page turn, the end of *bie-* on the recto joins *-n aise à descou[v]rir de quel esprit il [33] poulsé* on the verso. Two lines later, *il [33] chargé* gives a second participial construction for **33 = est**. The writer questions an unnamed man's integrity. Which of the men on the recto he has in mind remains uncertain.
 - On 158v.5 read *de sa charge*. Compare *chargé* written with + just above it and [the rising stroke](f161r/README.md#comparing-the-same-words-in-both-hands) in the other hand’s *charge* on 207v.11.
 - On f. 158v ll. 7–9 *partist hier d’icy et est tumbé malade* reads directly. The same small diamond-shaped sign, shown as ◊ in the transcription, occurs in *Mo◊renc* and *c◊ enclos*. Contemporary interlining suggests y in both places. Compare [the nine short diamonds](diamonds.md) for *cy*. A letter written in Grenoble in 1574 calls the place both Moyrenc and Moirenc, and the *Regeste dauphinois* identifies the spelling with Moirans. I print *Moyrenc* following the interlinear y. Identifying the place as modern Moirans remains tentative. They do not independently date Maugiron’s journey. [Detail of the original](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/1160,1430,3240,1030/max/0/default.jpg) · [Projet Gordes, Grenoble letter of 30 January 1574](https://www.projetgordes.fr/displayLettres%5B1350%5D%5BlettresGordes%5D) · [Regeste dauphinois](https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=143)
-- In f. 158v l. 9, *lesextraict* allows a singular extract with a repeated syllable, or plural extracts with the noun’s final s missing. In the last two lines *Langued|oc* reads across the break. The text of the news itself is absent from this leaf.
+- In f. 158v l. 9, the [steep hook](#the-endings-of-promectz-and-extraictz) completes *les extraictz*, “the extracts”. In the last two lines *Langued|oc* reads across the break. The text of the news itself is absent from this leaf.
 
 ## Difficult passages and proposed values
 
@@ -19,7 +19,7 @@ On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11
 
 The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The [small crescent](crescents.md) gives *clair* on line 15 and *Il* after *parti* on line 18. The verb after *mandé* needs emendation. The [comparison of the two initials](#the-initial-of-bourrera) suggests *bourrera* on line 21. [Code 13](thirteen.md) could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below.
 
-The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. The edition follows the [comparison of all six uses of 32](mais.md). On the verso, the form taken as *aimons* has an e-shaped sign for m, *scache* follows an uncertain pronoun, and *charge* is written like *charie*. [Earlier second-hand edition](beck/reading.md)
+The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. The edition follows the [comparison of all six uses of 32](mais.md). On the verso, the [loop in *aimons*](#the-m-in-aimons) gives m. The [crescent](crescents.md) gives *le* before *scache*. [Earlier second-hand edition](beck/reading.md)
 
 ## Maugiron does everything he can
 
@@ -56,7 +56,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 197 of 213 space-separated words on the recto and 65 of 70 on the verso are unbracketed. The automatic French check accepts twelve of nineteen recto segments and three of six verso segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. The [pointed loop in the second title](pointed_m.md#the-second-title-of-montpensier) gives *mon* on line 13. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 199 of 213 space-separated words on the recto and 68 of 71 on the verso are unbracketed. The automatic French check accepts thirteen of nineteen recto segments and four of six verso segments. A fresh review is pending.
 
 ## The initial of bourrera
 
@@ -108,7 +108,7 @@ the directory for the text checks alone.
 
 I suggest *ele se sent si [?nette] que l’en ne s’en [?done] poinct de peine*. The reading “free of blame” assumes *ele* refers to the company. [Cotgrave, Net (1611)](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/659) gives senses including clean and spotless. The intended sense here remains open.
 
-The [end of line 24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/7630,4820,780,430/max/0/default.jpg) has L and an overwritten sign, possibly 8 for e. The [start of 25](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4760,5070,1030,440/max/0/default.jpg) has y and 8. This y has a forked head and a long stroke returning to the left. Two signs labelled Z have the same features. The other Z has an oval head and the three remaining y signs have short feet.
+The [end of line 24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/7630,4820,780,430/max/0/default.jpg) has L and an overwritten sign, possibly 8 for e. The [start of 25](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4760,5070,1030,440/max/0/default.jpg) has y and 8. This y has a forked head and a long stroke returning to the left. Two signs labelled Z have the same features. The other Z has an oval head and the four remaining y signs have short feet.
 
 I tested a common value for the three long forked signs in the project French lexicon. Each underscore allows one or two letters and each question mark one letter.
 
@@ -128,7 +128,114 @@ d=$(mktemp -d)
 python targets/hautefort1584/f158r/tails.py "$d"
 ```
 
-The script lists all seven y and Z sites and runs the word tests even without a directory argument. With one it also builds tails.png. From left to right are the overwrite, the three forked signs in table order, the oval sign and the short forms at 160r.8 and 161r-end.17 (twice).
+The script lists all eight y and Z sites and runs the word tests even without a directory argument. With one it also builds tails.png. From left to right are the overwrite, the three forked signs in table order, the oval sign and the short forms at 160r.8 and 161r-end.17 (twice) and [158r.13](pointed_m.md#the-second-title-of-montpensier).
+
+## The endings of promectz and extraictz
+
+On [158r.23](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6120,4660,1420,420/1420,/0/default.jpg)
+a short diagonal after *promect* descends to the right and turns
+back up. Compare the divider after *Estast* on the same line.
+It slopes the other way. On [158v.9](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/2150,2120,1720,337/1500,/0/default.jpg)
+the same hooked diagonal follows *extraict*. I had counted both marks
+as dividers. The [steep hook](hooks.md) already supplies z after t
+in *Huguenotz* on 161r and 161v. The proposed replay now gives
+`promect[z?]` and `lesextraict[z?]des`. The frozen key gives i
+for v in both places.
+
+- Read *Mais je vous promectz, [?Monsieur], que*. Compare
+  [Louis d’Urre to Gordes, Crest, 24 November 1572, XIX f. 201](https://www.projetgordes.fr/displayLettres%5B577%5D%5BlettresGordes%5D),
+  “Je vous promectz, Monsieur, que”. The cipher still gives *mou*
+  before code 17, so the address remains tentative.
+- Read *les extraictz des nouveles*, “the extracts of the news”.
+  The plural accounts for the article and the hook. Compare “les
+  extraictz des lettres” in the [Granvelle correspondence, X,
+  appendix XC, p. 562](https://commissionroyalehistoire.be/pdf/A18CorrespondanceCardinalDeGranvelle_1565_1586/tX_1893/p391_10novembre1583_p723_errata.pdf#page=172).
+  These examples attest the spellings. They concern different letters.
+
+[dividers.py](f158r/dividers.py) compares all sixteen marks previously
+transcribed as dividers on this leaf. With the two half-size scans
+from [the aimons comparison](#the-m-in-aimons), run
+`python f158r/dividers.py "$d"` from this directory. Read dividers.png
+across each row. The last two tiles show the hooks. The script uses
+the [same direction measurement](plurals.md#measuring-the-diagonal)
+as on 207r. At cutoffs 175, 185 and 195, the correlation between x
+and y is .94–.99 at 158r.23.16 and .92–.93 at 158v.9.24 across two
+JPEG renderings. All fourteen other marks give negative values. The
+component at 158r.9.28 includes adjacent ink at the higher cutoffs.
+This is a visual comparison with hand-picked centres. The readings
+were known before measurement.
+
+## The d in vouldra
+
+The [first transcription](f158/read1.txt) already gave `X P r W 9 n 4`
+on line 15. Our later table had q instead of 9, giving *uoultra*.
+In the [detail of lines 13–16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/7140,2950,1020,820/1020,/0/default.jpg)
+the shaft at 15.23 sweeps to the left. Compare 9 in *de* two lines
+above and the straighter q in *aultres* immediately below. Restoring
+9 gives *uouldra* under the unchanged key. Read *il vouldra passer
+outre*, “he will want to go further.”
+
+[The comparison](f158r/vouldra.py) covers every 9 and q on 158r.
+Use the same half-size 164.jpg as for [the pointed loop](pointed_m.md#reproduce).
+Run `python f158r/vouldra.py "$d"` here with Pillow. The sheet
+vouldra.png shows the 54 signs in reading order.
+
+At each hand-picked shaft position, take the rightmost dark pixel
+on each row from 35 pixels left to seven right. Compare rows 14–22
+and 44–52 below the head reference, skipping empty rows. Subtract
+the rounded median x of the lower band from that of the upper band.
+At grey cutoffs 200, 205 and 210, sign 15.23 moves left by 11–12, 13
+and 12 pixels across two JPEG renderings. All 37 q signs move left by at most seven. Fourteen
+of the sixteen other 9 signs move left by at least ten at all three
+cutoffs. The short turn at 5.13 and the dark line across the foot
+at 8.32 give smaller values.
+
+The boxes and bands were adjusted after inspection. At 195 the
+faint ink at 15.23 gives no measurement in one band. The offsets
+describe the visible bend and can pick up other strokes. The
+earlier transcription and the comparison use the same manuscript.
+
+## The m in aimons
+
+I previously read 8 at [158v.6.4](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/1330,1390,1050,730/1050,/0/default.jpg)
+because a faint stroke rises above the loop. Compare the mark directly
+above the loop on [the opposite face](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6860,1540,760,340/760,/0/default.jpg).
+Its two legs and connecting stroke show through the paper. The
+diagonal across the body of 8 is missing. Compare 7.2, the e of
+*daileus*, with the bare loop in *Monsieur* at 7.5. Read D at 6.4.
+The unchanged key now gives *nous aimons mieulx*, “we prefer”.
+
+[aimons.py](f158v/aimons.py) makes two images. The first shows every
+8 and D on the verso, 33 signs in reading order. The second places
+the verso beside the reflected recto, with both faces aligned on the
+surrounding writing. Run from this target with Pillow, NumPy and OpenCV.
+Source gallica.bnf.fr / BnF, Français 15567.
+
+~~~sh
+d=$(mktemp -d)
+for v in 164 165
+do
+    curl -fsSL "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f$v/full/pct:50/0/default.jpg" -o "$d/$v.jpg"
+done
+python f158v/aimons.py "$d"
+~~~
+
+To align the scans, subtract each grey image from a blurred copy.
+Suppress strong ink on the verso, clip the remaining contrast and
+exclude x 795–884, y 795–889, which covers the disputed sign. Compare
+five surrounding squares by normalized cross-correlation against
+the reflected recto, allowing rotations from −5 to 5 degrees and
+shifts up to 220 pixels on each axis. In two downloads the best
+rotation was always 2 degrees. The verso point (840,840) mapped
+56–57 pixels left and 54–55 down on the reflected recto.
+
+The last three output columns measure the two legs and the space
+between them on the aligned recto. These are median grey levels in
+three sampling areas chosen after inspection, each three
+pixels wide and six high. The left leg gave 102–132, the gap 204–216
+and the right leg 5–72. Both strokes fall on darker ink than the
+gap. This locates the faint mark. The letter value depends on the
+shape of the underlying loop and the existing key.
 
 ## The n in done on line 25
 

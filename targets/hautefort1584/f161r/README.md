@@ -45,7 +45,10 @@ across *chi|[C2]re*. The same comparison shows the bars in *derniere*,
 ## The end of veuz
 
 The [first](../f161/read1.txt) and [second](../f161/read2.txt) November passes have !b at 3.13, just after
-a divider. The first eleven signs give *les auons ueu*. Adding b
+a divider in those transcriptions. On [view 167, line 3](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/6200,1050,800,340/max/0/default.jpg)
+I see only one dark hooked stroke after X. Compare the separate
+upright after the third sign on line 2. I count the hook as 3.12.
+The first eleven signs give *les auons ueu*. Adding b
 would give *les avons veuf*. The [dark stroke](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/4850,1040,1900,540/max/0/default.jpg)
 has a small loop at its foot, but its stem slopes down towards the right.
 Compare the b four signs later at the beginning of *feniere*.
@@ -113,7 +116,7 @@ same dispute.
 
 The [November pass](../f161/read2.txt) flagged all seven signs and
 had q, 8 and q where the current transcription has Q, L and Q at
-3.18, 3.19 and 3.21. Count the divider as a position. I checked all
+3.17, 3.18 and 3.20. I checked all
 Q, q, L and 8 signs on lines 1–3 apart from 2.27 against the dark
 page edge. The interlinear writing was visible during this review.
 
@@ -126,13 +129,13 @@ up to two pixels in both axes.
 * For Q and q, count dark pixels across a 31-pixel strip in each row
   22–34 pixels below the centre and take the largest count. The two
   plain q signs have 6–8. The four other Q signs have 18–31.
-  At 3.18 the range is 23–31 and at 3.21 it is 15–24. Both have a bar.
-* At 3.19 the loop closes to the left of the rising stroke. Compare
-  the loop on the right in the last sign of the word at 3.23.
+  At 3.17 the range is 23–31 and at 3.20 it is 15–24. Both have a bar.
+* At 3.18 the loop closes to the left of the rising stroke. Compare
+  the loop on the right in the last sign of the word at 3.22.
   In rows 7–20 below centre, the leftmost ink reaches the left edge
-  of a 50-pixel strip in all 75 settings at 3.19. The eight examples
+  of a 50-pixel strip in all 75 settings at 3.18. The eight examples
   of 8 reach at most 20 pixels left. Extending the search from 25 to
-  32 pixels left gives 25–30 at 3.19, but five examples of 8 now
+  32 pixels left gives 25–30 at 3.18, but five examples of 8 now
   admit ink at the new edge in some settings. The measurement depends
   on the crop. The visible direction of the loop and the matching L
   on 208v are important here.

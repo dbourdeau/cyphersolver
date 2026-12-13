@@ -46,7 +46,7 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
             signs[9:11] = ['14']
         # Forked head and broad returning tail, unlike the round-headed p on 158v.
         tails = {('f158r', '25'): (1, 'y'), ('f160r', '16'): (10, 'Z'),
-                 ('f160v', '12'): (24, 'Z'), ('f161r-end', '22'): (24, 'Y')}
+                 ('f160v', '12'): (23, 'Z'), ('f161r-end', '22'): (24, 'Y')}
         tail = tails.get((args.folio, row['line'])) if args.proposed else None
         if tail:
             assert signs[tail[0]-1] == tail[1]

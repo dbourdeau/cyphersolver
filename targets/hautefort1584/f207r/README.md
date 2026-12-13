@@ -42,7 +42,7 @@ python targets/hautefort1584/f209v/replay.py --folio f207r --proposed
 
 Earlier transcriptions and editions by Brice Dudout with Claude Fable and by Larry Beck with ChatGPT. Impossiblebearclaw documented letter-wide codes. Present image collation, historical comparison and translation by minimumnz with OpenAI Codex. Two AI readers separately covered the upper and lower lines and compared them with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
 
-An independent AI reviewer graded the [earlier page](earlier-review.json) B, read in part. With the currency ending, [code 15](../dict_code.md), [q in quelque](../arches.md) and [two plural endings](../plurals.md), 193 of 202 French word positions are unmarked (95.5%), five are conjectural and four gaps each count as at least one word. The automatic French sentence check rates 11 of 18 segments clean (0.611, marginal).
+An independent AI reviewer graded the [earlier page](earlier-review.json) B, read in part. With the currency ending, [code 15](../dict_code.md), [q in quelque](../arches.md) [two plural endings](../plurals.md), [the uncrossed delta](#what-calignon-told-hautefort) and [qu’il on line 14](../arches.md#the-first-sign-on-207r14), 195 of 202 French word positions are unmarked (96.5%), three are conjectural and four gaps each count as at least one word. The automatic French sentence check rates 12 of 18 segments clean (0.667, marginal).
 
 ## The two names after Monsieur de
 
@@ -62,3 +62,37 @@ Constantin’s negotiations. These sources establish a form of address
 and a plausible principal. Neither assigns this loop a name. The
 different signs could even be two codes for one person. Both gaps
 remain open.
+
+## What Calignon told Hautefort
+
+On [line 7](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7240,2750,1410,550/max/0/default.jpg)
+the sign after Calignon has a plain curved head like the m of *mil*
+at 6.20. The faint horizontal above it does not cross the curve.
+Compare the diagonal on the e in *depuis* three signs later.
+The [sign inventory](../f207-209/GLYPHS-hand2.md) calls the plain
+delta D and the crossed one 8. Correcting 7.23 to D gives *ma depuis*
+under the frozen key, or *m’a depuis raconté* with the next line.
+This attributes the account that follows to Calignon. It leaves open
+who told Hautefort the amount in the preceding sentence.
+
+Run from the target folder with NumPy, OpenCV and Pillow.
+
+~~~sh
+d=$(mktemp -d)
+curl -fsSL https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/full/pct:50/0/default.jpg -o "$d/215.jpg"
+python f207r/calignon.py "$d/215.jpg" "$d/loops.png"
+~~~
+
+The sheet covers all 26 signs transcribed as 8, D or gamma on lines
+1–8. The 22 remaining 8s show at least part of the diagonal. The
+other three controls are *Alemaigne* (4.26), *mil* (6.20) and
+*temps* (8.24). Compare the [m forms on 208v](../m_forms.md).
+
+For each of 27 crops at 7.23 the closest other match is 8.24.
+In reverse, 8.24 picks 4.26 in 24 crops and 7.23 in three.
+The script maximizes normalized correlation within each 60-pixel
+square. Templates measure 31 × 34, 35 × 38 and 39 × 42 pixels,
+with each coordinate shifted by −2, 0 or +2. These settings test
+sensitivity on one image. The earlier reading already proposed
+*m’a*, and the two gamma labels have an editorial m value. The
+criterion for D is the visible absence of the diagonal.

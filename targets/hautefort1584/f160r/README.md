@@ -8,7 +8,7 @@ Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a wa
 
 All eighteen cipher lines on the recto are included. The clear salutation and the reference to another enclosed cipher precede line 1. The first enciphered group reads `40`. The last word on the page is *entendement*. The earlier edition supplies *du [personnaige] joinct …* on the verso. The image confirms the first twelve signs as `9 X 3 8 O S P 2 4 H + Q`, giving *dupersonaige* (single n). The `3` under a small interlinear mark is missing from the earlier masked transcription. The English includes these first two words to finish the phrase. [Verso detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/680,790,3620,1330/1300,/0/default.jpg) We inspected the high-resolution BnF scans and used Brice Dudout’s first-hand key derived from Satoshi Tomokiyo’s chart. This recto was part of Dudout’s key-development material. Its complete cipher text and reading did not appear in the target at revision `a613365d6`. [Earlier verso reading](../f160/reading_en.md) · [Tomokiyo’s chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Hautefort)
 
-The editorial column assigns each word to the line where it starts, except *ne*, placed with *soit* on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket as a hole. In this revision 121 of 128 words are unbracketed (94.5%). The new division *ne soit* replaces one conjectural word with two words. No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
+The editorial column assigns each word to the line where it starts, except *ne*, placed with *soit* on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket as a hole. In this revision 122 of 128 words are unbracketed (95.3%). The new division *ne soit* replaces one conjectural word with two words. No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
 
 ## Historical cross-checks
 
@@ -25,7 +25,7 @@ On line 8, `W P L + S Q H 5 r O v W 4 14 S2` followed by `D 5 L q 3 8 k H Q O` g
 ## Difficult readings
 
 - **Lines 1–5.** The initial `40` remains unresolved. Read [the star as *roi*](../star.md). Plain and round-headed variants of the s/m sign can be hard to distinguish, particularly in *Espiart, esclaircisiés, vous* and *ainsi*. The looped t-form in *doubtois* recurs in *estre* on line 7 and fits Tomokiyo's t column. The mark before line 4’s initial **e** resembles a small caret where the sense calls for *de*. Read [*le roi de N. donoit*](../navarre.md) for the literal *leroidendonoit*. The expansion of N as Navarre remains conjectural.
-- **Lines 6–11.** The [two crossed J signs and the short x](../tall_j.md) suggest *aparance* for *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Read [the pointed loop as m](../pointed_m.md), as in *mesmement* and *Marseile* on f. 161r. The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Line 10 has *quele autre cause*, probably modern *quelle autre cause*. The [hooked foot and lower curve](../occasion.md) support *occasion* on line 11, as on 161r and 209r.
+- **Lines 6–11.** The [two crossed J signs and the short x](../tall_j.md) suggest *aparance* for *auarsnce*. *Mesme* requires a value for the penultimate sign of the word, transcribed `y`. Read [the pointed loop as m](../pointed_m.md), as in *mesmement* and *Marseile* on f. 161r. The relative after *sejour* is implicit. *Penser* spans lines 9–10. The initial consonant is an unassigned looped shape and the fourth letter is obscured by the library stamp. Read [*quele autre cause*](#the-spelling-of-quele) on line 10. The [hooked foot and lower curve](../occasion.md) support *occasion* on line 11, as on 161r and 209r.
 - **Lines 12–16.** Read [*sobsoner* and *ne soit*](#what-does-hautefort-suspect). Line 14 has `sebaouir` after *Servain*. The comparison below supports *se fait ouïr*. The following *conversation* can mean habitual association. On line 16 [the unbarred sign](#the-third-sign-in-combatte) gives `i combape`. The reading *qui combatte* makes sense in the clause about what weighs against suspicion. The [forked sign](../f158-enclosure.md#the-word-across-lines-24-and-25) supports tt.
 - **Lines 17–18.** The two shapes after *cognoisance que* form the number `20`, matching *nous* on f. 161v. The frozen key and the existing verso reading give the join *de la groseur de l’entendement | du personnaige*. [Comparison on f. 161v](../f161v/README.md)
 
@@ -129,3 +129,18 @@ python f160r/servain.py
 ~~~
 
 Inspect heads.png in line order. The sheet omits the proposed labels. The counts above are visual. A search for four arms around an apparent crossing also found false crossings on unbarred curves. In combatte.png the right crop enlarges the annotation. The script prints the areas of eight-connected marks of at least six pixels at grey cutoffs 50, 80 and 110 in manually selected 31 × 19 windows. The target and *Moyrenc* give three marks throughout. All five e and two n controls give two. The middle stroke in *Maugiron* is faint and only two components survive. The last two strokes over *mande* merge at 80 and 110. These marks cannot identify m on count alone.
+
+## The spelling of quele
+
+The [recto, 10.4–16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f166/4950,3740,1880,420/max/0/default.jpg)
+gives `B k Q 4 X q O 8 z 4 X S Q`, or *quele autre cause*. I had
+bracketed the modern spelling *quelle*. On the other side of the leaf
+the writer spells out the same five letters, one sign per letter.
+Compare [the end of 160v.20](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/3720,4780,580,320/max/0/default.jpg)
+and [the start of 160v.21](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/920,5080,910,320/max/0/default.jpg).
+There `T X 8 k | Q` gives *quele* before the proposed *opinion*.
+The shared k and barred Q give *le* in both. The noun phrase
+*autre cause* fixes the division here. Elsewhere the same letters
+can divide as *que le*, for example before *roi* on line 4.
+Run `python f160r/servain.py` from the target directory to check both
+spellings under the frozen key. The preceding *penser* remains open.

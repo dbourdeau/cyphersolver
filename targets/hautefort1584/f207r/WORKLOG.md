@@ -6,3 +6,5 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Tested both initial values in baiues against the French lexicon and checked La Huguerye and Cotgrave. Kept bagues tentative. See escus.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the signs after Monsieur de and retained both gaps. Tested Beck’s quoy in two contexts against five volumes of letters. See ../quoy.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the steep hooks after l against 38 examples. Read qu’ilz, gentilzhommes with editorial z. See ../plurals.md.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 26 delta forms on lines 1–8 in calignon.py. Changed 8 to D at 7.23. Regenerated the literal text and the continuous readings. The proposed m’a now follows from the key.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 23 former a sites on 207r with the short diamond and arch inventory. Changed 14.1 to arch and read qu’il in both languages. The frozen key remains unchanged.

@@ -27,7 +27,7 @@ def measure(page, label, x, y, threshold, width):
 
 def main(path):
     rows = read("f161r")
-    first = signs(rows, 3)[16:23]
+    first = signs(rows, 3)[15:22]
     second = signs(read("f208v"), 10)[4:11]
     key1 = json.loads((BASE / "key_hand1_v3.json").read_text())
     key2 = json.loads((BASE / "key_hand2.json").read_text())
