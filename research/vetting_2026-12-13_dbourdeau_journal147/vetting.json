@@ -1,0 +1,56 @@
+{
+ "9878": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_147.parquet",
+   "extent": "gallica_presse_147.parquet, row 315, complete_text[192296:192438]. OCR landmarks: rifmidi … rouddqiq.",
+   "cipher": "The passage ends with Moi. Compare leqbi on 15 February and Pue rifmidi on 28 March. The extra som before rikembe and the surrounding sentences distinguish this message. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k76288405 rifmidi rouddqiq.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k76288405 rifmidi rouddqiq.",
+   "lasry": "No Lasry key match found for bpt6k76288405 rifmidi rouddqiq.",
+   "edition": "Inspected gallica_presse_147.parquet, row 315, complete_text[192296:192438]. The surrounding notices supply no explicit decipherment of rifmidi. This check covers the text export only.",
+   "literature": "No reading of the Iloi notice containing rifmidi identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside rifmidi in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for Iloi on 1901-06-20. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Journal (Paris), 1901-06-20, Petite correspondance, Iloi (bpt6k76288405)",
+    "result": "The passage ends with Moi. Compare leqbi on 15 February and Pue rifmidi on 28 March. The extra som before rikembe and the surrounding sentences distinguish this message. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k76288405 rifmidi rouddqiq",
+    "result": "No matching DECODE or portal record for bpt6k76288405 rifmidi rouddqiq."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k76288405 rifmidi rouddqiq",
+    "result": "No corresponding Cryptiana listing for bpt6k76288405 rifmidi rouddqiq. No Lasry key match found for bpt6k76288405 rifmidi rouddqiq."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_147.parquet, row 315, complete_text[192296:192438]",
+    "result": "Inspected gallica_presse_147.parquet, row 315, complete_text[192296:192438]. The surrounding notices supply no explicit decipherment of rifmidi. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k76288405 rifmidi rouddqiq",
+    "result": "No issue or project match by identifier and distinctive groups for Iloi on 1901-06-20. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Journal\" \"20 juin 1901\" \"Iloi\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for Iloi in the results."
+   },
+   {
+    "query": "\"rifmidi\" \"rouddqiq\" Le Journal Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for Iloi in the results."
+   },
+   {
+    "query": "\"Le Journal\" \"20 juin 1901\" \"rifmidi\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for Iloi in the results."
+   }
+  ]
+ }
+}
