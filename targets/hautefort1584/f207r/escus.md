@@ -47,3 +47,59 @@ supports the transport of jewels. Reading *bagues* still requires an
 emendation. The two z shapes at 5.26–27 could represent 22, but no
 second occurrence establishes a verb or tense. See the [code comparison](../f161r/README.md#two-unresolved-groups).
 The amount is what Hautefort reported. The receipt does not verify it.
+
+## What Ségur said he carried
+
+A rival supplies a useful parallel for the two categories in the report.
+Michel de La Huguerye says Ségur advertised chests full of *pierreries
+et d’argent* on the German mission. He then mocks the stones as
+*pierrailles*. This is evidence about what Ségur claimed. La Huguerye
+disputed the claim, and his account gives no figure here. See
+[Léonard, p. 74](https://www.persee.fr/doc/bec_0373-6237_1933_num_94_1_449004),
+quoting La Huguerye, *Mémoires*, ed. de Ruble, II, p. 313.
+The [Bremen inventory](../f209r/README.md#calignon-and-the-german-journey)
+provides separate evidence for valuables on the journey.
+
+The distinction matters for translation. [Cotgrave, 1611, under *Bague*](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/90)
+allows both jewellery and goods more generally for the plural. The parallel
+with *pierreries* makes “jewels” plausible alongside the cash. The letter
+does not identify particular pieces or say where they ended up.
+
+### Test of the proposed spelling
+
+Run from the target directory. The test fixes the six signs between
+*les* and *du roy*. It lists every isolated 1 in this hand, then every
+six-letter entry in the project’s French lexicon within one substitution
+of each decoding. It uses no words from the reading column.
+
+```python
+import gzip
+import json
+from code_context import BASE, literal, streams
+
+rows = [(loc, s) for hand, loc, s in streams() if hand == 1]
+for i, (loc, sign) in enumerate(rows):
+    if sign == "1":
+        print(loc, literal([s for _, s in rows[i-3:i+7]], 1))
+group = [s for (page, line, k), s in rows
+         if (page, line) == ("f207r", "05") and 8 <= k <= 13]
+raw = literal(group, 1)
+with gzip.open(BASE.parents[1] / "lang/lexicons/fr.json.gz", "rt") as f:
+    words = json.load(f)
+for form in (raw, "b" + raw[1:]):
+    print(form, sorted(w for w in words if len(w) == len(form)
+                       and sum(x != y for x, y in zip(w, form)) <= 1))
+```
+
+| Value for 1 | Result | Neighbours |
+|---|---|---|
+| s, frozen key | saiues | naiues, saines, saires, sauues, suiues |
+| b, proposed replay | baiues | bagues, naiues |
+
+The controls favour b. In particular the same change gives *bien*
+in *ou bien* (207v.23), *se repentist bien* (208r.21) and *qu’il ait
+bien* (209r.15–16). Of the two neighbours of *baiues*, only *bagues*
+preserves that initial. This test assumes the word boundaries and a
+limited vocabulary. A missing spelling could change the outcome.
+The [diamond comparison](../arches.md) still favours i at 5.10.
+Keep *[?bagues]* and leave the key unchanged.
