@@ -380,6 +380,15 @@ The surviving Casa de la Contratación passenger register covers September and O
 
 Another leg of the same journey supplies a check. Writing from León to Bishop Luis Vaca on 20 May 1527, Castillo said eight days had passed since the party reached *esta tierra*. He used eight days again when reporting that the factor Domingo de Ibarra had died on arrival. Counting back eight days from 20 May gives 12 May, or 13 May with inclusive counting. Cereceda dates the party’s entry into León to **6 May**, and the council recorded Castillo presenting his commission there on **7 May**. Castillo’s next letter, to Francisco de los Cobos on 26 May, explicitly dates Ibarra’s death at León to **15 May**. The bishop’s letter leaves the geographic scope of *esta tierra* open. Its relative intervals cannot supply an exact day for either event. The cipher’s *dos meses* likewise gives no independent calendar date for the earlier landing at Trujillo. **5 March** remains the closest fit to the cipher signs. [Eight days since arrival, printed p. 222](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=2) · [Death report and 20 May closing](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=4) · [Cereceda on 6 May](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=124) · [Castillo’s presentation](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13) · [15 May death and 26 May closing](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
 
+The officers presented their commissions eight days apart
+in León. [Cereceda’s act, PDF pp. 21–23](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=21)
+records 20 March at Trujillo and 15 May at León. Compare
+[Castillo’s acts, pp. 13–14](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+on 20 March and 7 May. Taking the reported group arrival
+on 6 May literally gives delays of one day for Castillo
+and nine for Cereceda. Neither interval tells us how
+long they waited at Trujillo before 20 March.
+
 ## Dating the account that gives the freight as 530 pesos
 
 The 530-peso figure comes from Castillo’s undated account in the Muñoz collection, vol. 78, f. 191. The Somoza edition assigns it to 1527. That date fits the voyage described on the first page. It is too early for the document as printed. Near the end Castillo says he handed the gold and books to the incoming treasurer, Diego de la Tovilla. In notarial proceedings at Nicoya on 1 February 1529, Castillo described having rendered that account and said he was travelling to court. The accountant Andrés de Cereceda dates Tovilla’s arrival to November 1528. [Memorial, freight on p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Handover on p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6) · [Nicoya proceedings, pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2095.pdf#page=2) · [Cereceda’s account, f. 55](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=101)
@@ -9915,26 +9924,22 @@ for the point. The control 3 at r.2.20 is visible
 in (476, 190, 490, 206).
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 
-### Points after other occurrences of the capacity sign
+### Points after two different signs for a
 
-The detached point after the 3 at 191 has controls on
-the same face. At r.1.14 a 3 is followed by a point
-within the accepted *para* (positions 13–16). At
-r.3.6 points flank the 3 that gives the standalone
-preposition *a* (position 45). These uses put
-the point both inside a word and at a word boundary.
-In particular, the point after r.1.14 accompanies
-a sign needed for the reading, so a following point
-is insufficient evidence to cancel the 3 at 191.
-Keep the point outside the cipher stream and the
-omission in *quinze* marked as an emendation.
+At r.1.14 the 3 in *para* carries a point to its right.
+At r.3.6 the points flank an **8**, the standalone
+preposition *a* at position 45. Its lower loop closes
+back on itself. Both signs give **a** in the working
+key. Only *para* supplies a matching 3 here. Its point
+falls inside a word and the reading needs the preceding
+letter. A following point alone therefore cannot justify
+dropping the 3 at 191. Keep the omission in *quinze*
+marked as an emendation.
 
-On the 566 × 796 colour recto, inspect x418–480,
-y155–179 for *para*, x198–248, y207–230 for
-*a cabo*, and x338–366, y416–434 for the capacity
-sign and its point. Compare r.1.13–16 and r.3.5–7
-with the accepted alignment before interpreting
-the boundaries.
+Compare the reviewed groups in decipherment.tsv with the
+566 × 796 colour recto. Inspect x418–480, y155–179 for
+*para*, x198–248, y207–230 for *a cabo*, and x338–366,
+y416–434 for the capacity sign and its point.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 
 ### The shared suffix of the two proposed como groups
