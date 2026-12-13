@@ -1,0 +1,16 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Codex (GPT-6) reviewed the relevant inventory entries in the public French diplomatic archives without a login. All eight are archive-only cases. No manuscript image was used. The inventory wording establishes that the archivist identified cipher material. The survival of original groups and the absence of contemporary readings remain unverified.
+
+The July and December dates refer to individual Amoy leaves. For the other records, the dates describe archival groupings. Check the Amoy minutes for clear copies, and compare serials across the Rhodes files, before counting any additional telegrams.
+
+| ID | Archive reference | Date or range | Case | Evidence and limits |
+| --- | --- | --- | --- | --- |
+| 8542 | [32PO/A/22, f. 162](https://archivesdiplomatiques.diplomatie.gouv.fr/media/033f72d7-c451-4c7d-bfbd-5ac47e03cb8b.pdf#page=152) | 1940-07-25 | Amoy personnel message | The personnel subject is in the inventory. It may come from an office heading or readable minute. |
+| 8543 | [32PO/A/22, f. 189](https://archivesdiplomatiques.diplomatie.gouv.fr/media/033f72d7-c451-4c7d-bfbd-5ac47e03cb8b.pdf#page=152) | 1940-12-02 | Amoy cipher letter of 2 December | The catalogue gives no subject for this leaf. The same date also appears on a report about ship movements. |
+| 8544 | [32PO/A/22, f. 199](https://archivesdiplomatiques.diplomatie.gouv.fr/media/033f72d7-c451-4c7d-bfbd-5ac47e03cb8b.pdf#page=153) | 1940-12-12 | Amoy cipher letter of 12 December | This line starts the inventory page. The subsequent acknowledgment and civil registry report are separate descriptions. |
+| 8545 | [166PO/E/307, 92-12](https://archivesdiplomatiques.diplomatie.gouv.fr/media/133e422e-b8ea-424b-ba2f-57705d5ef180.pdf#page=37) | 1911–1912 | Constantinople embassy, cipher correspondence destined for Rome | The inventory places the material under wartime postal and telegraph relations during the Italo-Turkish conflict. |
+| 8546 | [166PO/E/340, 94-4-2](https://archivesdiplomatiques.diplomatie.gouv.fr/media/133e422e-b8ea-424b-ba2f-57705d5ef180.pdf#page=43) | August–September 1914 | Constantinople embassy, correspondence and cipher telegrams | The communications are listed separately under the August and September miscellaneous files. No recipients are given. |
+| 8547 | [569PO/1/5](https://archivesdiplomatiques.diplomatie.gouv.fr/media/3427e1f0-ef5a-4082-a7e7-86f9ed240224.pdf#page=4) | 1911–1920 (file sections) | Rhodes consular correspondence with cipher telegrams | The inventory lists 1911 and 1912 correspondence and continues a wider 1912–1920 subsection on p. 5. The telegram dates within the latter are unknown. |
+| 8548 | [569PO/1/6](https://archivesdiplomatiques.diplomatie.gouv.fr/media/3427e1f0-ef5a-4082-a7e7-86f9ed240224.pdf#page=5) | 1915 (inventory grouping) | Rhodes consulate, coded telegram in the 1915 correspondence | The entry sits between material about divers and correspondence involving Moudros. Neither supplies a proven subject for the coded item. |
+| 8549 | [569PO/1/9](https://archivesdiplomatiques.diplomatie.gouv.fr/media/3427e1f0-ef5a-4082-a7e7-86f9ed240224.pdf#page=6) | 1898 (inventory grouping) | Rhodes and the French embassy in Constantinople, coded telegram | The 1898 group also lists notices about local ceremonies and consular requests. The inventory gives no subject for the telegram. |
