@@ -1,0 +1,56 @@
+{
+ "9859": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_158.parquet",
+   "extent": "gallica_presse_158.parquet, row 5169, complete_text[176945:177089]. OCR landmarks: 89RB68 … 355B6P86.",
+   "cipher": "Four lines with the group E8 twice. The last ends in DD8D before a railway advertisement. Check the stops near 863U. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7534328s 89RB68 355B6P86.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7534328s 89RB68 355B6P86.",
+   "lasry": "No Lasry key match found for bpt6k7534328s 89RB68 355B6P86.",
+   "edition": "Inspected gallica_presse_158.parquet, row 5169, complete_text[176945:177089]. The surrounding notices supply no explicit decipherment of 89RB68. This check covers the text export only.",
+   "literature": "No reading of the RVSSUS notice containing 89RB68 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside 89RB68 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for RVSSUS on 1914-07-12. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-07-12, classified notices, RVSSUS (bpt6k7534328s)",
+    "result": "Four lines with the group E8 twice. The last ends in DD8D before a railway advertisement. Check the stops near 863U. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7534328s 89RB68 355B6P86",
+    "result": "No matching DECODE or portal record for bpt6k7534328s 89RB68 355B6P86."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7534328s 89RB68 355B6P86",
+    "result": "No corresponding Cryptiana listing for bpt6k7534328s 89RB68 355B6P86. No Lasry key match found for bpt6k7534328s 89RB68 355B6P86."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_158.parquet, row 5169, complete_text[176945:177089]",
+    "result": "Inspected gallica_presse_158.parquet, row 5169, complete_text[176945:177089]. The surrounding notices supply no explicit decipherment of 89RB68. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k7534328s 89RB68 355B6P86",
+    "result": "No issue or project match by identifier and distinctive groups for RVSSUS on 1914-07-12. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"12 juillet 1914\" petite correspondance message chiffré cryptogramme déchiffrement",
+    "result": "No matching published reading located for RVSSUS in the results."
+   },
+   {
+    "query": "\"89RB68\" \"355B6P86\" Gil Blas 1914 cipher solution",
+    "result": "No matching published reading located for RVSSUS in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"12 juillet 1914\" \"RVSSUS\" Paris édition transcription annonce",
+    "result": "No matching published reading located for RVSSUS in the results."
+   }
+  ]
+ }
+}
