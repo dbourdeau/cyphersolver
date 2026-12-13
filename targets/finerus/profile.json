@@ -110,9 +110,10 @@
    "kind": "reading",
    "what": "Collate three inputs against the enlarged image. Retain weak or supplied groups as holes, including all readings unattested as a complete sign group by any original reader.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-13", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 130 tokens, 22 types, sv-modern order 4: reading -2.369 per letter; random keys -6.217 (z 6.0); key annealed onto shuffled ciphertext best -3.012 (mean -3.203, z 5.6); annealer on the real text -2.665. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-13", "model": "sv-modern", "file": "validation.tsv", "tokens": 130, "types": 22, "tokens_per_type": 5.91, "score": -2.369, "nulls": {"random keys": {"n": 200, "mean": -6.217, "sd": 0.639, "max": -4.796, "z": 6.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.203, "sd": 0.149, "max": -3.012, "z": 5.6, "p": 0.1429}}, "power": -2.665, "verdict": "pass", "notes": "claimed per-occurrence score -2.369; polyphony 0.0; 89 unread tokens left out; annealer on the real text from random keys reached -2.665"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
@@ -127,9 +128,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "word-table.tsv, 33 of 51 cipher words. Any bracketed word counts as a hole.",
   "fraction_read": 0.6470588235294118,
-  "verification": [
-   "matched control"
-  ],
+  "verification": ["matched control", "statistical test"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "credits": [
@@ -178,6 +177,12 @@
     "note": "Eighteen uncertain or supplied words remain marked. The final two date digits and the spelling of the surname are unresolved.",
     "cipher_words": 51,
     "holes": 18,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2104 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "note": "Swedish prayer of 51 words builds sentences in period spelling (Margareta ... hand och hierta; Hielp herre at iag med denna dygdiga ...; samlas uti salighetens hemvist); 33 exact, 18 bracketed (35%); recovered from the ciphertext alone with a control (-815.9 vs best shuffle -930.8). Raw in places, so B."
+    },
     "read_share": 0.6470588235294118
    }
   ]
