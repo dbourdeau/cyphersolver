@@ -1,0 +1,245 @@
+{
+  "target": "gutierrez1923",
+  "schema_version": 1,
+  "title": "Álvaro Obregón to Luis Gutiérrez, SP.K-124, 1 November 1923",
+  "documents": [
+    {
+      "id": "8437",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (1), fols. 41–43, UNM 6695, PDF pp. 47–49, SP.K-124.",
+      "date": "1923-11-01",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Álvaro Obregón → Luis Gutiérrez",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment identified with these impressions."
+      },
+      "length": {
+        "tokens": 173,
+        "distinct": 46,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8437/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6695/download#page=47",
+        "notes": "The numeric rows record the whole cipher body once. Multiple impressions are not separate transmissions. See NOTES.md for variants."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Forward A–Z rows starting at 01, 27, 53 and 79, with 00 last. Heads RBG-. The fourth is unknown.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Enrique Arriola, La rebelión delahuertista (1983), p. 27 and p. 66 nn. 28–29, prints an abbreviated form of the Gutiérrez telegram. No table seen. The excerpt was found after recovery.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "Google Gemini (transcription, key recovery and reading)",
+      "OpenAI Codex (internal review, refit, translation and preparation)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated the UNM impressions and separated the numeric runs from intervening clear type.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "what": "Tested earlier Mexican tables. None gave the complete reading.",
+      "result": "ruled out",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Exhaustive Spanish four-gram search on the digits selected RBG- before the published excerpt was found. No fourth-band group occurs.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Runs 1–2 and 3–4 separately give RBG- on retrospective refitting. The same heads win after both occurrences of Coahuila are removed. The printed excerpt corroborates part of the reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Checked the output against the images, divided the Spanish into words and marked every conjecture.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Enrique Arriola, La rebelión delahuertista (1983), p. 27 and p. 66 nn. 28–29, prints an abbreviated form of the Gutiérrez telegram. No table seen. The excerpt was found after recovery.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 173 tokens, 46 types, es-modern order 4: reading -2.052 per letter; random keys -6.463 (z 10.1); key annealed onto shuffled ciphertext best -2.881 (mean -3.046, z 10.1); annealer on the real text -2.756. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 173,
+      "types": 46,
+      "tokens_per_type": 3.76,
+      "score": -2.052,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.463,
+          "sd": 0.436,
+          "max": -5.475,
+          "z": 10.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.046,
+          "sd": 0.098,
+          "max": -2.881,
+          "z": 10.1,
+          "p": 0.1429
+        }
+      },
+      "power": -2.756,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.052; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.756"
+    },
+    "class": "read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Exhaustive Spanish four-gram search on the digits selected RBG- before the published excerpt was found. No fourth-band group occurs.",
+    "key_evidence": "Runs 1–2 and 3–4 separately give RBG- on retrospective refitting. The same heads win after both occurrences of Coahuila are removed. The printed excerpt corroborates part of the reading.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "27 of 27 cipher words. Count the words inside ⟦ ⟧ in each reading.md once. Each bracketed proposal counts as one hole. See replay.py and the word ledgers.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Craig Vander Galien directed the AI-assisted transcription, key recovery and reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+        "note": "Daniel Bourdeau with Codex identified and catalogued the source material."
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "note": "Prabal Gupta identified this four-row family in earlier Mexican traffic."
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "pointer",
+        "note": "Earlier four-row examples in #1845 and #1857."
+      },
+      {
+        "who": "enrique-arriola",
+        "role": "prior solution",
+        "date": "1983",
+        "source": "https://books.google.com/books?id=UcBHY5xetNQC&pg=PA27",
+        "note": "Partial printed text, found after the recovery. No evidence that Arriola deciphered the figures himself."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "8437",
+        "label": "8437 · Álvaro Obregón → Luis Gutiérrez · SP.K-124",
+        "state": "read",
+        "language": "es",
+        "transcription": "8437/transcription.txt",
+        "decryption": "8437/decryption.tsv",
+        "reading": "8437/reading.md",
+        "translation": "8437/translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Obregón foresees possible disorder in Coahuila. He asks that troops be able to leave quickly while the city remains adequately garrisoned. Both occurrences of Coahuila are in cipher.",
+        "cipher_words": 27,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "All cipher words read directly."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Unobserved fourth band, 79–00",
+        "blocker": "no-key-material",
+        "detail": "All observed signs lie in the first three bands. No cipher word depends on the missing head."
+      }
+    ],
+    "first_break": false
+  }
+}
