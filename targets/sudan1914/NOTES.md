@@ -1,6 +1,6 @@
 # Malisudan to Ferasudan, Khartoum, 26 February 1914
 
-**Read in part.** WINDSOR with I and J sharing one position gives
+**Key recovered; text decoded, not read.** WINDSOR with I and J sharing one position gives
 `ZHOWELLSREEXAMINATIONSTOP` on the preferred five groups, 25/25 letters.
 The likely reading is “Howell’s re-examination. Stop.” The two dictionary
 code words and the uncertain name count as three holes, leaving **2/5
