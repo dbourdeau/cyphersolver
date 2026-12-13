@@ -28,7 +28,7 @@ On 20 February 1584 Duplessis-Mornay wrote to the king of Navarre about Captain 
 
 - The unenciphered *Monsieur* precedes the signs transcribed on line 1. A group of about ten signs between the salutation and *je cuide* remains uninterpreted. The name-like marks after *Monsieur de* on lines 13 and 15 look different. Both readings remain open. The heavy cancellations at the end of line 16 and start of line 17 are recorded as DEL.
 - In the account of Ségur and Calignon’s journey, *cinquante mil* is written letter by letter. The [lower stroke at 6.27](escus.md) gives s in *escus*. The object before *du roy de Navarre* yields *baiues*, probably [*bagues*](escus.md#what-ségur-said-he-carried). The short hooked sign after *qu’il* also appears in the plural pronoun on f. 208r.12. With the i/y diamond that follows, the tentative reading is *[qu’ilz] y […] portées*. The two z-shaped signs before the participle still lack a secure expansion. [The three compared endings](../f208r/README.md#a-sign-following-l) The independent Bremen receipt records jewels and supplies no cash total. [Receipt and inventory](../f209r/README.md#calignon-and-the-german-journey)
-- The [short return stroke](../x_arms.md) gives p in *s’apelle* on line 12. The edition doubles the single l of *sapele*. On lines 18 and 21 the same D-shaped sign fits *à quoy* and *sur quoy*. The words are marked as conjectural. On line 24 the proposed *acompaigné* uses the hooked c form and supplies g in *-paiiné*. A small oblique sign after *gentil* has an uncertain value. The edition marks *gentilshommes* as probable. At the start of line 11 the fourth sign is an unbarred delta (m) and the fifth is crossed (e). Together they supply *au|trement*. An inked-over sign in the following *nom* leaves that word conjectural. On lines 12–13 we regularize *seigneuu* and *atres* as *seigneur* and *autres*. [Hooked c and extended X comparisons](../f209r/README.md)
+- The [short return stroke](../x_arms.md) gives p in *s’apelle* on line 12. The edition doubles the single l of *sapele*. On lines 18 and 21 the same D-shaped sign fits *à quoy* and *sur quoy*. See the [comparison of both constructions](../quoy.md). On line 24 the proposed *acompaigné* uses the hooked c form and supplies g in *-paiiné*. A small oblique sign after *gentil* has an uncertain value. The edition marks *gentilshommes* as probable. At the start of line 11 the fourth sign is an unbarred delta (m) and the fifth is crossed (e). Together they supply *au|trement*. An inked-over sign in the following *nom* leaves that word conjectural. On lines 12–13 we regularize *seigneuu* and *atres* as *seigneur* and *autres*. [Hooked c and extended X comparisons](../f209r/README.md)
 - The English identifies the subjects of successive clauses from Calignon’s reported narrative. The line annotations place a word where it is first needed for reading. The signs column preserves all physical line breaks. The last word is counted once here, including its final t on the verso. Punctuation, accents, word division and ordinary spelling adjustments are editorial.
 
 ## Reproduce the reading
@@ -42,4 +42,23 @@ python targets/hautefort1584/f209v/replay.py --folio f207r --proposed
 
 Earlier transcriptions and editions by Brice Dudout with Claude Fable and by Larry Beck with ChatGPT. Impossiblebearclaw documented letter-wide codes. Present image collation, historical comparison and translation by minimumnz with OpenAI Codex. Two AI readers separately covered the upper and lower lines and compared them with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
 
-An independent AI reviewer graded the [earlier page](earlier-review.json) B, read in part. With the currency ending, [code 15](../dict_code.md) and [q in quelque](../arches.md), 189 of 202 French word positions are unmarked (93.6%), nine are conjectural and four gaps each count as at least one word. The automatic French sentence check rates 11 of 18 segments clean (0.611, marginal).
+An independent AI reviewer graded the [earlier page](earlier-review.json) B, read in part. With the currency ending, [code 15](../dict_code.md) and [q in quelque](../arches.md), 191 of 202 French word positions are unmarked (94.6%), seven are conjectural and four gaps each count as at least one word. The automatic French sentence check rates 11 of 18 segments clean (0.611, marginal).
+
+## The two names after Monsieur de
+
+The earlier employer and the person on whose behalf Alexandre speaks
+have different signs. On [13.22](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7700,3780,550,290/max/0/default.jpg)
+two stems share a cross stroke and the right one turns left below the
+line. On [15.13](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/6630,4150,580,285/max/0/default.jpg)
+two curves meet in a small central loop. Only the first form recurs,
+in the [interruption on the verso](../f207v/README.md).
+
+*Savoye* is a possible completion on line 15. The [letter of 15 December
+1580](https://fr.wikisource.org/wiki/Recueil_des_lettres_missives_de_Henri_IV/1580/15_d%C3%A9cembre_%E2%80%95_%C3%80_monsieur_de_Savoye)
+in the edition of Henri IV’s correspondence is headed *À monsieur de
+Savoye* and identifies Charles Emmanuel as the recipient. The [Turin
+inventory](../f209v/README.md#who-was-alexandre) connects the duke to
+Constantin’s negotiations. These sources establish a form of address
+and a plausible principal. Neither assigns this loop a name. The
+different signs could even be two codes for one person. Both gaps
+remain open.

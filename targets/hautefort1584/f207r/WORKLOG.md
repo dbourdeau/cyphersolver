@@ -3,3 +3,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Separated the arch in quelque from the short diamonds. Compared all five before u, regenerated the literal row and revised both languages. See ../arches.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read X-flat as p in s’apelle after measuring the lower arm. See ../x_arms.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Tested both initial values in baiues against the French lexicon and checked La Huguerye and Cotgrave. Kept bagues tentative. See escus.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the signs after Monsieur de and retained both gaps. Tested Beck’s quoy in two contexts against five volumes of letters. See ../quoy.md.

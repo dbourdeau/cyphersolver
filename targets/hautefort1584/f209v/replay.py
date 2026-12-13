@@ -19,7 +19,7 @@ if args.proposed:
                     '40': '[tout?]', 'bowl': '[f?]', 'fork': '[t]', 'X-flat': '[p]', 'arch': '[q]'})
 
     if args.folio in ('f207r', 'f207v'):
-        key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy?]', 'hookfoot': '[c?]'})
+        key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy]', 'hookfoot': '[c?]'})
 
     if args.folio == 'f207v':
         key.update({'triangle-loop': '[f?]'})
