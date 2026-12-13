@@ -257,6 +257,12 @@
    "kind": "verification",
    "what": "PR #2033 (minimumnz, Matignon issue #2840, ff. 151-152): Comiac en Quercy read on both faces (R03.22-33 already decodes comiacenquercy under the filed key), looped q distinguished, an unscored working reading in texts/working_reading.md (70 lines, 2,998 positions, 369 local changes, 52 omissions; consistency check only, chosen with the French in view, not a held-out test); the endorsement placed on f. 152v with the date 'probably June 1584'. The 0.541 and the readings of Dudout and Kvant stay as the baseline.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "PR #2031 (minimumnz, Matignon issue #2838, f. 24r): the royal sign of item 19 checked (Q9 OVB proposed, 'que le Roy' for 'que l'on'), D6 proposed for SIG6 at Kvant L08.17 (prudence acoustumee), and [?vous] proposed at 5.32 and 8.4. Proposals in NOTES only: key.tsv, transcriptions, the 106 of 114 count and the gaps are unchanged; chosen after inspection, not a held-out test. Scripts f24/check_roy.py, check_prudence.py, check_vous.py reproduce the strings.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -302,6 +308,13 @@
     "note": "Comiac en Quercy on both faces, looped q, unscored working reading, docket placed on f. 152v; PR #2033",
     "date": "2026-12-12",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2033"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "f. 24r: royal sign (Q9 OVB), prudence (D6) and [?vous] proposals, three check scripts; proposals only, no count changed; PR #2031",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2031"
    }
   ],
   "contribution": [
