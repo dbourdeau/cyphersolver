@@ -1,0 +1,60 @@
+{
+ "9487": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=123",
+   "extent": "PDF 123,124,126, inspected at 1500 pixels across. No interlinear or accompanying plaintext found. Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature.",
+   "cipher": "Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature."
+  },
+  "prior_art": {
+   "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable).",
+   "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable).",
+   "lasry": "No Lasry key match identified for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable).",
+   "edition": "Soviet Foreign Policy II, nos. 241–244. No. 242 is from Copenhagen to Chicherin on 17 February, the reverse direction. No matching publication of dispatch 320 identified.",
+   "literature": "No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch."
+  },
+  "key_check": "Project targets/rossia1920 holds column orders of widths 23–29 for related traffic. None attributed to radio 186. No key seen with this dispatch. Related orders not tested here.",
+  "duplicates": "Checked catalogue, leads, issues, target notes and the 17 entries in rossia1920/sources.tsv. No match for radio 186 and dispatch 320. Dispatch 326 on PDF 47–48 already has a partial reading as 6217.",
+  "searches": [
+   {
+    "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable)",
+    "result": "Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | I.301.8.653, Chicherin, Litvinov, Copenhagen, 320, 186, indicator 13810",
+    "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable). No matching portal record found."
+   },
+   {
+    "query": "Cryptiana and Lasry | I.301.8.653, Chicherin, Litvinov, Copenhagen, 320, 186, indicator 13810",
+    "result": "No Cryptiana unsolved listing identified for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable). No Lasry key match identified for I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable)."
+   },
+   {
+    "query": "WBH, Soviet Foreign Policy II and ROSSIA | I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable)",
+    "result": "Soviet Foreign Policy II, nos. 241–244. No. 242 is from Copenhagen to Chicherin on 17 February, the reverse direction. No matching publication of dispatch 320 identified."
+   },
+   {
+    "query": "\"I.301.8.653\" \"320\" \"13810\" deciphered Chicherin",
+    "result": "No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch."
+   },
+   {
+    "query": "Project registers and issues | I.301.8.653, Chicherin, Litvinov, Copenhagen, 320, 186, indicator 13810",
+    "result": "Checked catalogue, leads, issues, target notes and the 17 entries in rossia1920/sources.tsv. No match for radio 186 and dispatch 320. Dispatch 326 on PDF 47–48 already has a partial reading as 6217."
+   },
+   {
+    "query": "\"13810\" \"Litvinov\" Copenhagen Chicherin 17 February 1920 cipher \"220 (probable)\"",
+    "result": "No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch."
+   },
+   {
+    "query": "\"17 февраля 1920\" \"Литвинову\" Чичерин телеграмма \"320\" Копенгаген Документы внешней политики СССР",
+    "result": "No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch."
+   }
+  ],
+  "key_held": "Related ROSSIA column orders in targets/rossia1920/keys.json, applicability unverified.",
+  "lead_updates": {
+   "access": "image"
+  }
+ }
+}
