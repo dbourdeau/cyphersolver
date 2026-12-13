@@ -50,13 +50,19 @@ The amount is what Hautefort reported. The receipt does not verify it.
 
 ## What Ségur said he carried
 
-A rival supplies a useful parallel for the two categories in the report.
-Michel de La Huguerye says Ségur advertised chests full of *pierreries
-et d’argent* on the German mission. He then mocks the stones as
-*pierrailles*. This is evidence about what Ségur claimed. La Huguerye
-disputed the claim, and his account gives no figure here. See
-[Léonard, p. 74](https://www.persee.fr/doc/bec_0373-6237_1933_num_94_1_449004),
-quoting La Huguerye, *Mémoires*, ed. de Ruble, II, p. 313.
+In [La Huguerye, *Mémoires*, ed. de Ruble, II, p. 334](https://archive.org/download/mmoiresindit02lahuuoft/page/334.jpg),
+the writer says Ségur advertised chests full of *pierreries et
+d’argent* while soliciting the German princes. La Huguerye mocks
+the stones as *pierrailles*. He gives no sum. The narrative at the
+top of that page has reached 1585 and looks back to Ségur’s mission.
+It supplies no date for the claim about the chests.
+
+[Léonard, p. 74 n. 2](https://www.persee.fr/renderPage/bec_0373-6237_1933_num_94_1_449004/bec_0373-6237_1933_num_94_1_T1_0074_0000_1136.jpg)
+cites [p. 313](https://archive.org/download/mmoiresindit02lahuuoft/page/313.jpg)
+for this quotation. That page mentions Ségur’s dispatch and its first
+footnote dates the instructions. The passage about the contents of
+the chests is on p. 334. I checked the printed pages in both editions.
+
 The [Bremen inventory](../f209r/README.md#calignon-and-the-german-journey)
 provides separate evidence for valuables on the journey.
 
