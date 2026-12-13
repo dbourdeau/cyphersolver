@@ -12,7 +12,7 @@
       "country": "Austria",
       "route": "Malci (Amalia Lang) -> Henry B[...], artist, Vienna",
       "places": {
-        "from": "Deutsch-Landsberg (Deutschlandsberg), Styria",
+        "from": "Deutschlandsberg",
         "to": "Vienna"
       },
       "language": "German",
@@ -151,6 +151,12 @@
         "language-model scoring"
       ],
       "what": "Statistical validation (docs/_validate.py): 154 tokens, 19 types, de-modern order 4: reading -2.286 per letter; random keys -6.89 (z 8.0); key annealed onto shuffled ciphertext best -3.982 (mean -4.292, z 12.4); annealer on the real text -3.439. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Write-up pass: cut the right margin of the Commons scan (CC0, picture side) into the page's cipher snip, turned a quarter-turn clockwise and straightened by 1.4 degrees (docs/deutschlandsberg1901_margin.jpg). No sign was re-transcribed and nothing in the transcription or reading was changed.",
       "result": "worked"
     }
   ],

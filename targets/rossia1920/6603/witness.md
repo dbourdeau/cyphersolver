@@ -1,0 +1,10 @@
+# CAW 6603
+Two copies of one repeat. Copy a: CAW I.301.8.653 part 6, PDF p. 116, typescript of the Lwów station (page116.txt). Copy b: PDF pp. 117–118, handwritten copy of Polish field station no. 10 (copy_b/page117.txt, copy_b/page118.txt). Both headings record a repeat of Copenhagen series no. 595 (PETROGRAD, radio no. 938, 2 May at 22:35); the footer on p. 118 gives "no[c/r]re 12775 vingt cinq avril 1920 nr 1213", the original dispatch of 25 April. Indicator ROSSIA 12775: 775 letters.
+
+The page files are the earlier lane's transcriptions (caw_nkid), not read again from the scans for this edition. The two copies were fitted to the key separately: each has its own lost and repeated groups (edits.tsv in each folder: groups written with four or six signs are masked, repeated groups are left out, lost groups are unknown cells). Under the key they agree in 596 of the 689 cells that both give (87 %). They share some errors (e for c in chehoslovackoe, k for h in Chehiiu, e for c in denikincev), so they may go back to one intercept sheet.
+
+The reading counts a word as read when each of its letters stands in at least one of the two copies at that cell (alignment.tsv gives the cells of both). Brackets mark letters in neither copy. Twice the words need a letter for which there is no cell, [м]аршрут and [в]ыступление; both are counted as holes (the review counts [в]ыступление as an extra hole), which gives 122 words, 63 read.
+
+Review (11 December 2026): p. 116 opens `ealut iis.. loeny rgruk tdiio yarsl ctosv awmmo / aolr ymasd zsmed tcehz tksit ioibr eoiik eiiib / eoiik eiiis eimoe snksx perra oigto eeaoe nmora`; the repeat eoiik eiiib / eoiik eiiis straddles the line; p. 117 opens `iisz[?] lreny rgrnk tdiio gmrsl ctosv a[.]gie …` and plausibly loses a group after its opening. An independent column read reproduces both decryptions letter for letter.
+
+The order is that of 6276 (and of caw-6281, not part of this edition). Not read: one cell after маршрут, one between округ and Гагр, six after после, the ending of успокаива-, three cells after the second Гагры, and the single cell before не желаем (мы?).
