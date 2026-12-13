@@ -1,11 +1,13 @@
 """Known-text reconstruction. All 59 cipher positions were visible when fitting."""
 import csv
+import sys
 from pathlib import Path
 from collections import defaultdict
 
+sys.stdout.reconfigure(encoding='utf-8')
 HERE = Path(__file__).resolve().parent
-DIGITS = ''.join((HERE / 'transcription.txt').read_text().split())
-TEXT = (HERE / 'circular.txt').read_text().strip()
+DIGITS = ''.join((HERE / 'transcription.txt').read_text(encoding='utf-8').split())
+TEXT = (HERE / 'circular.txt').read_text(encoding='utf-8').strip()
 with (HERE.parent / 'sunyatsen/tw.csv').open(encoding='utf-8') as stream:
     book = {r['code']:r['character'] for r in csv.DictReader(stream)}
 standard = {v:k for k,v in book.items()}

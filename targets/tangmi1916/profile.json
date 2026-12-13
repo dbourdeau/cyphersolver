@@ -135,7 +135,13 @@
     "holes": 0,
     "language": "zh",
     "read_share": 1.0,
-    "summary": "The State Council instructs officials to lower flags for President Yuan, raise them as Li assumes office and lower them again."
+    "summary": "The State Council instructs officials to lower flags for President Yuan, raise them as Li assumes office and lower them again.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2044 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "note": "Reran reconstruct.py and decode.py (same files); 10 of 10 repeat tests at one alignment against 6; first six blocks read the heading characters and the last block reads the seal character in the standard table; displacement non-decreasing over 35 pages; circular text matches the Shen Bao OCR on zh.wikisource. Grade B, not A: the page table is fitted to the same 59 positions (22 of 35 pages seen once), the images (Abhilekh Patal, login) and the Jeffery scan were not opened, and no Chinese-reading person has read the translation."
+    }
    }
   ],
   "credits": [

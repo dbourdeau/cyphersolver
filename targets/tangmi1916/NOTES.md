@@ -33,6 +33,10 @@ Run `python3 reconstruct.py` from this directory. It reads the two transcription
 
 A second message with the same heading or an original codebook is needed to test transfer. The exact historical book title, unused assignments and cause of the offsets remain open.
 
+## Prior art searched
+
+No earlier work on this telegram was found. Searched at review (13 Dec 2026): this repository (Calcutta, Hsing Chi, 堂密), the Wenmi index page (bdudout.github.io/wenmi/en/, no 堂密) and a web search. Tomokiyo's Chinese-code pages and ww1ciphers.com were not searched in depth, and DECODE was not checked.
+
 ## Credit
 
 The State Council issued the circular. Shen Bao printed it in 1916. The General Staff credited Captain Jeffery with the contemporary translation. Andrew Beling with AI agents supplied the two transcriptions, pairing and partial table. OpenAI Codex and a separate GPT-6.2 Sol reader agreed on the ciphertext before comparison. Two GPT-6.2 Sol readers checked the printed witness, one of whom independently derived the alignment. No human image review is claimed. Source images stay with the archives.
