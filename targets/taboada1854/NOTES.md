@@ -1,6 +1,6 @@
 # Taboada to Rojo, folio 152
 
-Status: read in part. This is a reconstruction of a single photographed face, with two separately made transcriptions. The status of García Soriano’s 1954 reading of the exact face is unresolved.
+Status: in progress. 123 of 196 positions read cold (62.8%, measured by verify_positions.py), below the 80% open-avenues tier, with workable gaps still open. This is a reconstruction of a single photographed face, with two separately made transcriptions. The status of García Soriano’s 1954 reading of the exact face is unresolved.
 
 Archivo Histórico de Tucumán, Colección Anselmo Rojo, vol. II, f. 152. The photograph shows a manuscript **152** and stamp **000153**. Facundo Nanni identifies Manuel Taboada as sender, Anselmo Rojo as recipient, and dates the letter 18 July 1854. The date in the profile follows his caption. The body has *hoi lunes*. In July 1854, Saturday was the 15th, Monday the 17th and Tuesday the 18th. The uncertain first group before *quince* may read *Julio*. The captioned date, the weekday phrase and the opening require separate treatment pending the rest of the letter. [Photograph and caption](https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/4606/5044#page=11)
 
@@ -43,9 +43,9 @@ Nanni prints `79I743C` as *Urquiza* on pp. 105 and 107. The frozen 20-value tabl
 
 ## Escalation
 
-- [n/a] siblings — The visible source is one printed figure. The sibling shelfmarks and dates are recorded for a scan comparison.
+- [n/a] siblings — No sibling ciphertext is available online: the visible source is one printed figure. The sibling shelfmarks and dates are recorded for a scan comparison.
 - [x] clear-pages — Checked the article and photographed face for attached clear text or a matching edition.
-- [n/a] known-keys — The five historical tables are cited in print. Their values were unavailable in the consulted sources. Tested the group Nanni actually prints.
+- [n/a] known-keys — The five historical tables are cited in print, but García Soriano’s 1954 tables (*Humanitas* 4, pp. 257-290) were not obtained, so no known key could be tried. Tested the group Nanni actually prints.
 - [x] print — Checked Nanni, the national archive’s bibliography, the *Humanitas* holdings and the printed Paz comparison.
 - [x] key-rebuild — Two local maps and reviewed lower windows are preserved. The result remains partial.
 - [x] retry — Rechecked recurrent disputed sequences and retained the unresolved readings.
