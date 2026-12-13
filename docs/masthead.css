@@ -97,6 +97,65 @@ header.glass a.cipher-brand {--word:130px;--gold:#efc27c;--ink:#fff7e8;gap:6px;m
 @media(max-width:440px){.cipher-mast > a:not(.cipher-brand){display:none}}
 @media print {.cipher-mast,header.glass a.cipher-brand {display:none}}
 
+/* Standalone readers do not load the main site's stylesheet. */
+@media screen {
+  body:has(> header.glass) {
+    --ink:#fff7e9;--dim:#b3c2cf;--accent:#edc17b;--accent-ink:#181108;
+    --panel:#0d1a28ec;--panel-solid:#0d1926;--line:#cedae429;--r:9px;
+    background-color:#090f18;
+  }
+  body #frontdoor {background:rgba(5,11,18,.81)}
+  body #frontdoor .fd {
+    background:linear-gradient(100deg,#0d1926 48%,#0d192693),
+      url("scale.svg") no-repeat right -4rem top -9rem / 26rem,var(--panel-solid);
+    border:1px solid #d6b77a59;border-radius:12px;padding:clamp(1rem,2.3vw,2.2rem);
+  }
+  body #frontdoor h2 {
+    font:400 clamp(2.35rem,4vw,3.7rem)/1.04 "Times New Roman",serif;letter-spacing:-.042em;
+  }
+  body #frontdoor h3 {
+    font:600 .76rem/1.6 system-ui,sans-serif;letter-spacing:.14em;color:var(--accent);
+    margin:1.45rem 0 .65rem;
+  }
+  body #frontdoor :is(.lede,.foot,.card small,.ways button) {font-family:system-ui,sans-serif}
+  body #frontdoor .lede {font-size:.965rem;line-height:1.55;color:#d1dbe3;max-width:68ch}
+  body #frontdoor .fdgrid {grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+  body #frontdoor :is(a,button).card {
+    padding:.9rem;background:#122231f5;border-radius:7px;transition:background .2s,border-color .2s;
+  }
+  body #frontdoor .card b {font:400 1.2rem/1.12 Georgia,serif}
+  body #frontdoor .card small {margin-top:.42rem;line-height:1.5}
+  body #frontdoor .card:hover {border-color:var(--accent);background:#192d3f}
+  body #frontdoor .ways button {border-radius:6px;padding:.68rem .9rem}
+
+  /* Leave manuscript cutouts and cipher tables on uncoloured paper. */
+  body:has(> .cipher-mast) {
+    --paper:#faf7ef;--ink:#132438;--line:#c9bea9;--muted:#53606c;--red:#77460d;
+    background-color:var(--paper);color:var(--ink);
+  }
+  .cipher-mast + header {
+    border:0;border-bottom:1px solid #d6b77a59;color:#cbd7e1;
+    background:linear-gradient(100deg,#0d1926 46%,#0d192684),
+      url("scale.svg") no-repeat right 4% center / 26rem,#132739;
+  }
+  .cipher-mast + header .wrap {padding-block:clamp(1.5rem,3vw,3.2rem)}
+  .cipher-mast + header :is(a,b) {color:#f1c982}
+  .cipher-mast + header h1 {
+    color:#fff7e9;font:400 clamp(2.2rem,4.5vw,4.2rem)/1.08 "Times New Roman",serif;
+    letter-spacing:-.04em;margin:.25em 0;
+  }
+  .cipher-mast + header p {line-height:1.65;text-wrap:pretty}
+  .cipher-mast ~ .wrap :is(h2,h3) {letter-spacing:-.03em}
+  .cipher-mast ~ .wrap input {padding:.7rem .8rem;border-radius:5px;border:1px solid #ac9368}
+  .cipher-mast + main.sheet {background:#fff;color:#172332;border-top:3px solid #d5ae72}
+  @media(max-width:760px) {
+    .cipher-mast + header {background-position:0,right -9rem top -7rem;background-blend-mode:normal,soft-light}
+    .cipher-mast + header .wrap {width:88%}
+    body #frontdoor .fd {background:var(--panel-solid)}
+    body #frontdoor .ways button {font-size:.825rem}
+  }
+}
+
 
 /* Reserve the same space below the masthead for each sticky toolbar. */
 html:has(header.nav) {--mast-height:81px;scroll-padding-top:calc(var(--mast-height) + 1rem)}
