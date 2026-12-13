@@ -25,7 +25,7 @@ if args.proposed:
         key.update({'triangle-loop': '[f?]'})
 
     if args.folio in ('f207r', 'f208r'):
-        key.update({'bs': '[s/z?]', 'small-v': '[s/z?]'})
+        key.update({'bs': '[z]', 'small-v': '[z]'})
 
     if args.folio == 'f208r':
         key['33'] = '[est]'
