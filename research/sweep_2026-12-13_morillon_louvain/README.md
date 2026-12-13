@@ -1,0 +1,5 @@
+# Morillon to Granvelle, Louvain, 28 July 1566
+
+Screened 38 PDF links from the [Royal Historical Commission index](https://commissionroyalehistoire.be/fr/publications/ouvrages-digitalises/) in series A18 and A23. Searched extracted page text for spellings of chiffre, cifra, clef, missing translations and unexplained signs. Checked the relevant pages against the scans. One A23 link returned the same text as A18 volume XII, leaving 13,111 pages in 37 distinct texts. This is a text search subject to OCR errors.
+
+The [heading](https://commissionroyalehistoire.s303.be/wp-content/uploads/2023/06/p291_LXXIX_9juin1566_p638.pdf#page=97) identifies the Louvain letter. The [note](https://commissionroyalehistoire.s303.be/wp-content/uploads/2023/06/p291_LXXIX_9juin1566_p638.pdf#page=102) singles out two signs for which the editor lacked the key. The [catalogue group](https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3Aa80177297) distinguishes this letter from the one to Damblain at f. 223.

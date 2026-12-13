@@ -1,0 +1,41 @@
+[
+ {
+  "counted": true,
+  "year": 1918,
+  "date": "5 November 1918 (receipt, page headed 4 November)",
+  "title": "NKJ to LP, unread second part of the RIZI transmission, Childs p. 127 B2",
+  "correspondents": "NKJ to LP",
+  "place": "Eastern Front radio traffic",
+  "language": "German presumed from part one",
+  "region": "Other",
+  "period": "1901-1950",
+  "shelfmark": "J. Rives Childs, Appendix B, printed p. 127, B, 2 TL, RIZI-152",
+  "folio_note": "Part two only. Four rows, 152 slots, 104 observed ADFGVX coordinates and 48 erasures. Page heading 4 November, receipt 5 November at 9.45 p.m.",
+  "cls": "B",
+  "status": "The icekylinx source edition of Childs p. 127 marks B2 OPEN, independently of the partial reading of B1. The repository classifies B as decrypted. Its German reading follows RIZI-160. The second part has a separate coordinate display with gaps and no coherent text.",
+  "why": "Tested the WWI Cipher Repository 4–6 November key separately on each body with erasures in place. It reproduces the German in part one. In part two only 34 of 76 pairs are complete and those give no sustained reading.",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "score_note": "A period key is available, but the intercept loses almost a third of its coordinates and even intact pairs give inconsistent text.",
+  "verify": "Seek a second reception. Compare the placement of gaps against the printed rows before trying alternate alignments. Keep the readable first part outside the target.",
+  "source": "J. Rives Childs, Appendix B, printed p. 127, B, 2 TL, RIZI-152, facsimile and transcription in the icekylinx edition",
+  "links": [
+   {
+    "label": "Printed intercept",
+    "href": "https://raw.githubusercontent.com/icekylinx/adfgvx-cipher/main/experiments/open_source_records/sources/p127_B2.png"
+   },
+   {
+    "label": "Source edition",
+    "href": "https://github.com/icekylinx/adfgvx-cipher/blob/main/pages/127.md#p127-b2--heavily-erased-second-part-from-nkj"
+   },
+   {
+    "label": "WWI Cipher Repository and period key",
+    "href": "https://www.ww1ciphers.com/message/childs-ef-p127b-adfgvx"
+   }
+  ],
+  "seen": "image",
+  "access": "online",
+  "needs_archive_scan": "no"
+ }
+]
