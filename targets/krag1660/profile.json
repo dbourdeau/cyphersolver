@@ -37,7 +37,7 @@
         "source": "Rigsarkivet Arkivalieronline full-resolution scans 48900072 (4416x3436, Frame 21r) and 48900073 (4435x3436, Frame 22l), logged in frames.tsv",
         "corrections": 11,
         "image_quality": "good",
-        "notes": "Frame 21r re-audited at 4416x3436 (6 fixes from 1600px v1 preview, keeping protocol/transcription_v1.txt untouched); Frame 22l transcribed at 4435x3436 (41 cipher lines + 2 closing clear Danish lines)."
+        "notes": "Frame 21r re-audited at 4416x3436 (6 fixes from 1600px v1 preview, keeping transcription_v1.txt untouched); Frame 22l transcribed at 4435x3436 (41 cipher lines + 2 closing clear Danish lines)."
       }
     }
   ],
@@ -46,7 +46,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Three-series alphabetical homophonic substitution (1-99) with multiples of 5 as nulls and an alphabetically ordered 3-4-digit Danish/French diplomatic nomenclator (150-2025+).",
+    "summary": "Three-series alphabetical homophonic substitution (1-99) with multiples of 5 as nulls and a 3-4-digit Danish/French diplomatic nomenclator (150-2025+) sorted by first letter only, with 14 adjacent intra-letter inversions (for example 175 alle / 177 ald).",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "1-4",
@@ -77,8 +77,8 @@
     },
     "key_order": "alphabetical",
     "word_division": "none",
-    "sibling_key": "Base sibling key from research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json and unit 261383 glossed pages (v360d, v361g; Issue #1193).",
-    "notes": "144 entries in key.tsv (62 homophones, 19 multiples-of-5 nulls, 63 nomenclator words); 111 tokens across 98 distinct types remain open as [?code]."
+    "sibling_key": "Base sibling key from research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json (in repository) and unit 261383 glossed pages (v358g, v360d, v361g, v365g; external Rigsarkivet scans not in the repository, recorded in Issue #1193 and research/dudout_leads_2026-12-04_charisius1659/).",
+    "notes": "144 entries in key.tsv (62 homophones, 19 multiples-of-5 nulls, 63 nomenclator words sorted by first letter only with 14 adjacent intra-letter inversions); 111 tokens across 98 distinct types remain open as [?code]."
   },
   "conditions": {
     "prior_solution": {
@@ -95,7 +95,6 @@
     "attack": "sibling key",
     "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and review revisions; Google Gemini performed full-resolution slicing, transcription, witness-backed key rebuilding, real-word auditing, and gate verification.",
     "tools": [
-      "1660 Danish orthographic normalizer and lexicon bridge (danish_1660_lex.py)",
       "Official tools/holdout freeze.py, measure.py (9,999 controls, DigiCert RFC 3161), and check.py",
       "Official docs/_validate.py (da-modern), docs/_replay.py, and docs/_check_reading.py",
       "Standalone CRLF-tolerant verify_5490.py"
@@ -137,52 +136,52 @@
         "key matching",
         "contextual inference"
       ],
-      "what": "Post hoc completed full Letter A alignment (unit 261375 frames 5r-9r, Blocks 1-4), unit 261383 gloss harvest (1704=suenske), bounded Stratum-1 homophones (41=h, 43=k, 64=y), and strict zero-shard page-level reading/replay (144 key entries; 871/982 assigned/null tokens; strict real-word share 289/454 = 0.6366).",
+      "what": "Post hoc completed full Letter A alignment (unit 261375 frames 5r-9r, Blocks 1-4; bundled in LETTER-A.md and LETTER-A-CODES.tsv), external unit 261383 gloss harvest (1704=suenske; scans not in repository), bounded Stratum-1 homophones (41=h, 43=k, 64=y), and strict zero-shard page-level reading/replay (144 key entries; 871/982 assigned/null tokens; replay share 289 of 538 words = 53.7%). Shuffled-refit control scored higher than the key (z=-3.6, p=1.0), so key evidence rests on direct parallel witnesses.",
       "result": "partial"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "model": "da-modern",
       "file": "validation.tsv",
-      "tokens": 875,
-      "types": 126,
-      "tokens_per_type": 6.94,
-      "score": -2.882,
+      "tokens": 871,
+      "types": 125,
+      "tokens_per_type": 6.97,
+      "score": -2.908,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.463,
-          "sd": 0.166,
-          "max": -4.018,
-          "z": 9.5,
+          "mean": -4.469,
+          "sd": 0.187,
+          "max": -4.017,
+          "z": 8.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.784,
-          "sd": 0.024,
-          "max": -2.753,
-          "z": -4.0,
+          "mean": -2.757,
+          "sd": 0.042,
+          "max": -2.702,
+          "z": -3.6,
           "p": 1.0
         }
       },
-      "power": -2.604,
+      "power": -2.626,
       "verdict": "underdetermined",
-      "notes": "Underdetermined on da-modern (6.94 tokens/type, 107 unread tokens)."
+      "notes": "Underdetermined on da-modern (6.97 tokens/type, 111 unread tokens). Shuffled-refit control scored higher than the key (z=-3.6, p=1.0). Across n=6 Monte Carlo shuffled-refit runs in docs/_validate.py, z ranges around -3.6 to -4.0 (p=1.0 in every run, all 6/6 controls scoring higher than -2.908), matching dbourdeau's z=-4.0, p=1.0. Statistical test is omitted from outcome.verification and key evidence rests on direct parallel witnesses."
     },
     "class": "not read",
     "key": "partial",
     "method": "read after matching with key from external sources",
-    "method_basis": "Matched and extended the 1660 Danish Hague sibling key (buchwaldt1660/KEY.json, Letter A frames 5r-9r, and unit 261383 glosses) to 144 entries across Frames 21r-22l (871/982 tokens assigned/null), yielding phrase-level decoding (strict real-word share 289/454 = 0.6366) rather than continuous sentences.",
-    "key_evidence": "Sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json, full Letter A clear-copy alignment (unit 261375 frames 5r-9r), and unit 261383 interlinear glosses; pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED).",
+    "method_basis": "Matched and extended the 1660 Danish Hague sibling key (buchwaldt1660/KEY.json, Letter A frames 5r-9r in LETTER-A.md / LETTER-A-CODES.tsv, and unit 261383 glosses) to 144 entries across Frames 21r-22l (871/982 tokens assigned/null), yielding phrase-level decoding (key replay 289 of 538 words = 53.7%) rather than continuous sentences. Shuffled-refit scored higher than the key (p=1.0); evidence rests on parallel clear-to-cipher witnesses.",
+    "key_evidence": "Direct parallel clear-to-cipher witnesses: Letter A in unit 261375 (frames 5r-9r, transcribed in LETTER-A.md and tabulated in LETTER-A-CODES.tsv), sibling key in research/dudout_tkua_copenhagen_2026-12/buchwaldt1660/KEY.json, and external Rigsarkivet unit 261383 interlinear glosses (scans not in the repository). Pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED) and shuffled-refit scored higher than the key (z=-3.6, p=1.0; n=6 Monte Carlo range -3.6 to -4.0, p=1.0).",
     "contribution": [
       "transcription",
       "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Classified as not read (decoded, not read) because docs/_check_reading.py reports not a reading; strict zero-shard real-word share on page-level reading.md is 289/454 (0.6366, 165 holes).",
+    "fraction_read_source": "Classified as not read (decoded, not read) because docs/_check_reading.py reports not a reading; canonical docs/_replay.py share on reading.md is 289 of 538 words (53.7%, 249 unread).",
     "fraction_read_unit": "words",
     "fraction_read": 0.0,
     "codes_open": {
@@ -191,7 +190,7 @@
       "tokens_open": 111
     },
     "verification": [
-      "statistical test"
+      "key confirms"
     ],
     "provenance": "contributed",
     "credits": [
@@ -240,11 +239,11 @@
         "state": "decoded, not read",
         "language": "da",
         "cipher_markup": "⟦⟧",
-        "cipher_words": 454,
-        "holes": 165,
-        "summary": "Frames 21r-22l of Dispatch No. 12 (1660): phrase-level decoding (289/454 real whole words = 0.6366, 165 holes, 0 non-words or shards counted as read); classified as decoded, not read."
+        "cipher_words": 538,
+        "holes": 249,
+        "summary": "Frames 21r-22l of Dispatch No. 12 (1660): phrase-level decoding (289 of 538 words = 53.7% in replay.json, 249 unread, 0 non-words or shards counted as read); classified as decoded, not read."
       }
     ],
-    "notes": "Open partial decoding of Frames 21r-22l (982 numeric groups, 223 distinct; 871 assigned/null, 111 open). Pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED); docs/_check_reading.py reports not a reading."
+    "notes": "Open partial decoding of Frames 21r-22l (982 numeric groups, 223 distinct; 871 assigned/null, 111 open; replay 289 of 538 words = 53.7%). Pre-registered holdout RESULT_v1.json failed (z=0.81, NOT VALIDATED), shuffled-refit scored higher than the key (z=-3.6, p=1.0; n=6 Monte Carlo range -3.6 to -4.0, p=1.0), and docs/_check_reading.py reports not a reading."
   }
 }

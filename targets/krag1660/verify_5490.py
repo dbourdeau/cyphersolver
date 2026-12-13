@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -36,6 +37,7 @@ BANNED_CODENAMES = [
     r"\bgemini\s*[234]\b", r"\bneon\b",
 ]
 EXPECTED_SPANS = 289
+EXPECTED_S2_CODES = 63
 
 
 def read_text_lf(p: Path) -> str:
@@ -87,16 +89,52 @@ def main() -> int:
     n_sp = len(re.findall(r"⟦([^⟧]+)⟧", r_txt))
     assert n_sp == EXPECTED_SPANS, f"reading.md spans ({n_sp}) != {EXPECTED_SPANS}"
 
+    rep = json.loads(read_text_lf(HERE / "replay.json"))
+    assert rep["words"]["exact"] == 289 and rep["words"]["counted"] == 538, f"Unexpected replay.json words: {rep['words']}"
+
+    key_s2 = {}
+    for ln in read_text_lf(HERE / "key.tsv").splitlines():
+        if not ln.strip() or ln.startswith("#"):
+            continue
+        c, v = ln.split("\t", 1)
+        if int(c) >= 100:
+            key_s2[c] = v
+    assert len(key_s2) == EXPECTED_S2_CODES, f"key.tsv S2 count ({len(key_s2)}) != {EXPECTED_S2_CODES}"
+
+    la_lines = {}
+    for ln in read_text_lf(HERE / "LETTER-A.md").splitlines():
+        m = re.match(r"^- `([^`]+)`\s+(.*)$", ln)
+        if m:
+            la_lines[m.group(1)] = m.group(2)
+
+    lac_rows = [ln.split("\t") for ln in read_text_lf(HERE / "LETTER-A-CODES.tsv").splitlines()[1:] if ln.strip()]
+    assert len(lac_rows) == EXPECTED_S2_CODES, f"LETTER-A-CODES.tsv rows ({len(lac_rows)}) != {EXPECTED_S2_CODES}"
+    assert [r[0] for r in lac_rows] == sorted(key_s2.keys(), key=int), "LETTER-A-CODES.tsv codes mismatch key.tsv"
+    n_la_checked = 0
+    for code, kval, cword, unit, cloc, floc, in1193, _ctx in lac_rows:
+        assert key_s2[code] == kval, f"key_value mismatch for {code}"
+        assert in1193 in ("yes", "no"), f"Bad in_dudout_1193 value: {in1193}"
+        if unit == "261375":
+            assert cloc in la_lines, f"Missing clear_frame_line {cloc} in LETTER-A.md"
+            assert floc in la_lines, f"Missing cipher_frame_line {floc} in LETTER-A.md"
+            assert cword.lower() in la_lines[cloc].lower(), f"clear_word '{cword}' not in {cloc}"
+            assert re.search(rf"(?<!\d){re.escape(code)}(?!\d)", la_lines[floc]), f"code '{code}' not in {floc}"
+            n_la_checked += 1
+
     for p in HERE.rglob("*"):
         if not p.is_file() or p.suffix.lower() in (".tsr", ".tsq") or p.name in ("verify_5490.py", "lexicon_v1.txt"):
             continue
         txt = read_text_lf(p)
         for pat in BANNED_CODENAMES:
             assert not re.search(pat, txt, re.I), f"Banned codename {pat} in {p.name}"
-        if p.name in ("NOTES.md", "reading.md", "translation.md"):
+        if p.suffix.lower() in (".md", ".txt", ".tsv", ".json"):
             assert "\u2014" not in txt and "\u2013" not in txt, f"Em/en-dash found in {p.name}"
 
-    print(f"verify_5490.py PASS: {checked} hashed files, {n_sp} reading spans, {len(FROZEN)} frozen files untouched, CRLF-tolerant, 0 bytecode/media, 0 codenames, 0 em/en-dashes.")
+    print(
+        f"verify_5490.py PASS: {checked} hashed files, {n_sp} reading spans, {EXPECTED_S2_CODES} S2 codes "
+        f"({n_la_checked} verified in LETTER-A.md), {len(FROZEN)} frozen files untouched, "
+        f"CRLF-tolerant, 0 bytecode/media, 0 codenames, 0 em/en-dashes."
+    )
     return 0
 
 
