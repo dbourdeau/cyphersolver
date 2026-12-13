@@ -1,5 +1,7 @@
 # Kopp’s October SALAMBO dispatch, 385/395
 
+Status: in progress
+
 Two Warsaw intercepts preserve the same 28 October 1920 body under different numbers. The typescript says **395** and carries Kopp’s signature. The handwritten relay appears to say **385**. Both have the spoken groups for 30917 before the cipher, and the typescript repeats the number at its close. The provisional opening refers to no. 384. The source leaves the relationship between the two wrapper numbers open. See [shelfmarks and exact page links](sources.tsv) and [prior work](PRIOR_ART.md).
 
 | Witness | Leaves | Preserved cipher body |
@@ -22,3 +24,13 @@ The linked ledgers enumerate the other glyph doubts, including the overwritten o
 The primary machine stream is the typed-only projection with 36 masks, 25 of them in the modeled omission. The cautious Russian and English readings follow that stream. The transfer projections leave the order fixed and differ only at the manuscript strip’s positions. The original independent transcription preceded reopening the typed tape for collation. The reader already knew the pairing context. The 22-letter visual comparison occurred after the coordinator had fitted the typescript and seen the earlier pairing notes. The reading of the frozen projection preceded the strip comparison. See [recovery and controls](RECOVERY.md) and the [first reading ledger](evidence/frozen/reading/spans.frozen.tsv).
 
 Andrew Beling directed the work. GPT-6.3 Astra (high) coordinated the search, ran the typed-only key fits, recorded the tentative strip and ran the original strip controls. GPT-6.2 Sol (high) reviewed the archive, paired the witnesses, transcribed the typescript and manuscript, independently marked the projection reading, and prepared and replayed this dossier. The Polish intercept clerks preserved the two witnesses. [Earlier related priority](PRIOR_ART.md)
+
+## Escalation
+
+- [x] siblings — the two Warsaw copies (typescript 395 and handwritten 385) carry the same body, indicator and date and were collated position by position. The no. 384 named in the opening has not been located.
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.603 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.126).
+- [x] print — searched the editions named in PRIOR_ART.md; no same-text edition.
+- [x] key-rebuild — ciphertext-only fit on the typescript: all three 892-cell padded variants recover the same width-31 order (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
