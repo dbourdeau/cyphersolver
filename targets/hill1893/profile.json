@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "hill1893",
- "title": "James J. Hill's coded cables of 15-17 January 1893 to George Stephen and Marcus Daly, in Slater's telegraphic code (catalogue leads 4699-4702)",
+ "title": "James J. Hill's coded telegrams to George Stephen and Marcus Daly, 8 January to 9 February 1893, in Slater's Telegraphic Code",
  "documents": [
   {
    "id": "hill-stephen-1893-01-15",
@@ -142,6 +142,68 @@
     "image_quality": "good",
     "notes": "Typed office copy. Catalogue lead 4701."
    }
+  },
+  {
+   "id": "hill-daly-1893-01-08",
+   "read": "read",
+   "shelfmark": "Minnesota Historical Society, James J. Hill Papers (finding aid 00698), General Correspondence, selected digitized item 00698/pdf/6108.pdf",
+   "date": "8 January 1893",
+   "year": 1893,
+   "country": "United States",
+   "route": "James J. Hill to Marcus Daly, Butte, Montana (origin unstated)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 7,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_6108.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MNHS 00698/pdf/6108.pdf and a second scan of the same sheet, 00698/pdfa/00698-000321-2 p. 8",
+    "corrections": 1,
+    "image_quality": "fair",
+    "notes": "Pencil note “also sent to Helena”. The sharper scan resolves the first transcription’s “east” as “out”."
+   }
+  },
+  {
+   "id": "hill-daly-1893-02-09",
+   "read": "read",
+   "shelfmark": "Minnesota Historical Society, James J. Hill Papers (finding aid 00698), General Correspondence, selected digitized item 00698/pdf/6564.pdf",
+   "date": "9 February 1893",
+   "year": 1893,
+   "country": "United States",
+   "route": "James J. Hill to Marcus Daly, Helena, Montana (origin unstated)",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 3,
+    "distinct": 3,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_6564.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "MNHS 00698/pdf/6564.pdf and a second scan of the same sheet, 00698/pdfa/00698-000336-2 p. 4",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "The address and signature identify Hill to Daly despite the Titus to Breed inventory heading."
+   }
   }
  ],
  "system": {
@@ -150,7 +212,7 @@
   ],
   "summary": "Robert Slater's Telegraphic Code (4th ed., New York, American Code Company, 1890): a numbered vocabulary of 25 000 English words and names (00001-25000), used word for word with a private additive: code rank = plain rank + 200 (to Stephen) or + 400 (to Daly), mod 25000. Clear words mixed with code words; inflections carried on the code word; some names in two code words (Crook-ston, Dul-uth, Van Horn, D and W).",
   "symbol_kind": "letters",
-  "distinct_symbols": 269,
+  "distinct_symbols": 286,
   "diacritics": {
    "used": false
   },
@@ -166,12 +228,12 @@
   },
   "key_order": "alphabetical",
   "word_division": "kept",
-  "notes": "distinct_symbols counts distinct code words over the four documents (alignment_*.tsv). The additive is the one Slater's own introduction illustrates (Example I)."
+  "notes": "Distinct code forms in all six alignments, case folded, including unread forms and both parts of split names. Slater illustrates the additive in Example I."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Daniel Bourdeau (with Codex), Gate-1 vetting of leads 4699-4702, 7 Dec 2026: Slater 1890 with -200 / -400 reads connected clauses (research/sweep_2026-12-07_500_mnhs_hill/slater_1893_trials.md). MNHS describes all four as 'coded (not decoded)'.",
+   "where": "Daniel Bourdeau (with Codex), Gate-1 vetting of leads 4699-4702, 7 Dec 2026: Slater 1890 with -200 / -400 reads connected clauses (research/sweep_2026-12-07_500_mnhs_hill/slater_1893_trials.md). MNHS describes the four lead items as 'coded (not decoded)'. Prior readings of the coded passages in 6108 and 6564 remain unknown. Williams (1982) paraphrases the clear opening of 6108. The MNHS abstract of 6564 quotes the clear ending.",
    "found": "before attempt",
    "used": true
   },
@@ -180,20 +242,21 @@
    "published key"
   ],
   "attack": "published key",
-  "human_role": "Brice Dudout chose the leads and set the rules (pre-registration, timestamp, no publication without review); the transcription, decoding, reading and checks were done by Claude agents.",
+  "human_role": "Brice Dudout chose the four leads and set the rules for the original two sessions. Claude agents transcribed, decoded and checked those cables. Craig Vander Galien directed the work on 6108 and 6564. AI readers checked the images and the printed rows.",
   "tools": [
    "pdftoppm",
    "archive.org OCR of Slater 1890 and 1888 (rank index)",
    "archive.org page images of Slater 1890 (gap checks)",
    "scripts/align.py, gen_decryption.py, markup.py",
-   "scripts/measure.py (pre-registered, DigiCert RFC 3161)"
+   "scripts/measure.py (pre-registered, DigiCert RFC 3161)",
+   "Slater 1888 and 1890 page images, replay.py and docs/_validate.py"
   ],
   "models": [
-   "Claude Opus 5.5"
+   "Claude Opus 5.5",
+   "OpenAI Codex 6.3 Astra"
   ],
-  "sessions": 2,
   "first_date": "2026-12-08",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-12"
  },
  "solution": [
   {
@@ -243,20 +306,28 @@
    "kind": "verification",
    "what": "Claims review of docs/hill1893.html (separate read-only agent): nine findings applied (nine context values, not five; 50/12/1 split of the 63 index corrections; the vetting had already tried excerpts of 6206 at 200; content paraphrase; credit wording; source of the book identification; 'was told' for the half-million stock; editorial omissions marked (...); gap note aligned with NOTES).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Telegram 6202 compared with the MNHS PDF by AI agents and seven code values recomputed from the Slater OCR (K = 400): all agree with alignment_6202.tsv (not independent of the index). The typed copy reads pailasse (one l), not paillasse; the value (Slater 15839 - 400 = 15439, of) is unchanged; the typist's spelling is recorded in the transcription header and NOTES.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "Published codebook (Slater 1890) with a private additive (200 / 400) identified by Daniel Bourdeau in the Gate-1 vetting; full transcription and reading of the four documents in this pull request.",
+  "method_basis": "Daniel Bourdeau identified Slater and the two additives used by Brice Dudout for the original four telegrams. The two additions use the known Daly key, code rank = plain rank + 400 modulo 25000.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_*.md: words inside the cipher marks and the holes among them (6186 272/280, 6193 124/128, 6206 108/113, 6202 12/13), counted by script",
+  "fraction_read_source": "Words within ⟦ ⟧ in the six readings, with every bracketed word counted as a hole. Counted by replay.py. Split names count once.",
   "fraction_read_unit": "words",
-  "fraction_read": 0.966,
+  "fraction_read": 0.967,
   "verification": [
    "key confirms",
    "historical consistency"
@@ -276,6 +347,18 @@
     "note": "All four documents, word for word from the MNHS facsimiles (Claude); not checked by a person."
    },
    {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-12",
+    "note": "MNHS 6108 and 6564 with the known Daly setting. Codex 6.3 Astra and Claude Opus 5.5 checked the texts and Slater rows."
+   },
+   {
+    "who": "vandergalien",
+    "role": "key corrected",
+    "date": "2026-12-12",
+    "note": "Five printed index entries, including Do at 07345 for eldest in 6108 and 6202."
+   },
+   {
     "who": "bourdeau",
     "role": "key or decipherment used",
     "date": "2026-12-07",
@@ -286,6 +369,13 @@
     "role": "new cipher",
     "date": "2026-12-07",
     "note": "Leads 4699-4702 (MNHS 00698 sweep, with Codex)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1938",
+    "note": "AI agents compared the passage with the images; no person checked the images. The whole telegram 6202 (20 words, 13 code words) and seven code values recomputed from the Slater OCR."
    }
   ],
   "key_file": [
@@ -409,8 +499,68 @@
      "date": "2026-12-09",
      "note": "Short text under the floor: 13 cipher words, one hole (nosbig). Contributor's own grade was A (not independent)."
     }
+   },
+   {
+    "doc": "hill-daly-1893-01-08",
+    "label": "To Marcus Daly, 8 January 1893 (6108)",
+    "transcription": "transcription_6108.txt",
+    "decryption": "decryption_6108.txt",
+    "reading": "reading_6108.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "A lame shoulder delays Hill’s trip west. He promises to aid and co-operate in any thing Daly does. The message does not identify the undertaking.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2077 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Re-read as sentences against decryption_6108.txt / decryption_6564.txt and the MNHS sheets (hashes match SOURCES.md). Every code value checked in the Slater 1890 OCR columns. Coherent English, 0 holes; very short texts, so the statistical test is too short."
+    }
+   },
+   {
+    "doc": "hill-daly-1893-02-09",
+    "label": "To Marcus Daly, 9 February 1893 (6564)",
+    "transcription": "transcription_6564.txt",
+    "decryption": "decryption_6564.txt",
+    "reading": "reading_6564.md",
+    "state": "read",
+    "language": "en",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Hill writes “Election comes off” before the clear words “to-morrow matter will have our attention.” The punctuation and the election are uncertain.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2077 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Re-read as sentences against decryption_6108.txt / decryption_6564.txt and the MNHS sheets (hashes match SOURCES.md). Every code value checked in the Slater 1890 OCR columns. Coherent English, 0 holes; very short texts, so the statistical test is too short."
+    }
    }
   ],
-  "notes": "Held-out test in the contributor's own format (verification/): pre-registered, DigiCert RFC 3161 timestamp 2026-12-08 22:58:25 GMT, single run on 6206, S = 0.895 vs best of 200 random offsets 0.347 (pass); it is not a tools/holdout freeze on issue #1023. validation.tsv (code word -> value pairs) is provided for docs/_validate.py, which could not be run here (no numpy and no lang/corpora in our checkout); 'statistical test' is left out of outcome.verification until it is run. The MNHS images and the Slater page images are linked, not committed. The held-out test confirms a key already fixed from the 1895 cables on a cable the contributor transcribed only after the rule was registered; the key was not fitted to 6206, though the vetting had already tried short excerpts of it at 200."
+  "notes": "Held-out test in the contributor's own format (verification/): pre-registered, DigiCert RFC 3161 timestamp 2026-12-08 22:58:25 GMT, single run on 6206, S = 0.895 vs best of 200 random offsets 0.347 (pass); it is not a tools/holdout freeze on issue #1023. The original registration preceded the transcription for the test, although the earlier vetting had tried excerpts of 6206 at 200. The tests of the two settings are separate. The Stephen validation is underdetermined. The three Daly texts are too short for the statistical test. See NOTES for the page checks, the repeated eldest and Andrew Beling’s OCR check of 6202 (#1938).",
+  "parts": [
+   {
+    "label": "Three cables to Stephen and the 17 January telegram to Daly",
+    "records": "6186, 6193, 6206, 6202",
+    "method": "read after matching with key from external sources",
+    "extent": "complete",
+    "basis": "Daniel Bourdeau matched Slater to Hill’s correspondence. Brice Dudout transcribed the four items and applied the two settings."
+   },
+   {
+    "label": "Two further telegrams to Daly",
+    "records": "6108, 6564",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "The established Daly setting K = 400 gives the seven and three coded words respectively."
+   }
+  ]
  }
 }

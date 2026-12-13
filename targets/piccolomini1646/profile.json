@@ -151,7 +151,7 @@
    "OpenAI Codex (GPT-6), including separate image readings of each target and a signature and archival check."
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -274,6 +274,24 @@
     "contextual inference"
    ],
    "what": "PR #1801 (third batch, 31 commits to cb148de41a8): further sign comparisons on Vlnas's screen photographs and with the two earlier sign copies. 24874: dal bracketed (L09), io kept for S7 on L13 and carried into reading_24874.md and translation_24874.md. 24876: particolar kept as written (null o), the first sign of L06 copied as a provisional null, doubtful 7 in modi and 6 in tutti marked; 4 repairs left. check_frame.py: 633 signs, 110 words, 7 repairs (24874); 299 signs, 47 words, 4 repairs (24876). Word measure 101/111 and 42/48, 143/159 (0.899), reproduced at review. New key replay (replay.py, docs/_replay.py): 157 words, 94.3% with declared polyphony, every difference marked. Context sources added (AHN Estado libro 967D and legajo 1411 for Salamanca, a 1646 parallel for non vengono ordini, Steinecker's Lech report); none changes a count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Claim #2090, minimumnz with OpenAI Codex GPT-6. Compared 24874 L09 with 16 digits after d and 20 additional controls. The smaller set favors 3 but misclassifies all three examples of 1. Kept dal conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Compared the second disputed t of avertimenti on 24874 L12 with twelve local l/t examples before 5 or S. All four queries on 24876 matched their table letters at five heights with the primary width. Some narrower crops favour l with fewer references. Retained the repair.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Extended the excerpt of the signed 24873_2 postscript to six provisional lines. Fiandra is plausible with a doubtful F. The sibling adds context only and does not enter the word measure.",
    "result": "partial"
   }
  ],

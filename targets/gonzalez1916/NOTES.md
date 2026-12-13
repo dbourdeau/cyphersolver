@@ -79,3 +79,11 @@ Applying the frozen `QJSV` key (`key.tsv`) unchanged (zero parameter edits) to t
 - [x] print: catalogue `#5760` vetting records no prior decipherment in print or online.
 - [x] key-rebuild: 4-band shifts `(Q, J, S, V)` recovered from the 136-token Training slice alone and verified on the 50-token unseen Holdout slice.
 - [x] retry: pure algebraic 4-band key verified with `docs/_replay.py --check`, `docs/_validate.py`, `tools/holdout/check.py`, exhaustive 456,976-key matched controls, and sibling telegrams `#5766`, `#5772`, and `UNM 506 fol. 38`.
+
+## Read-bar note (write-up, 11 Dec 2026)
+
+`docs/_replay.py` counts 17 of 30 cipher words as the key's own output (56.7%); the other 13 carry a bracketed slip. `read_share` is 1.0 in `profile.json` because each of the 13 is confirmed by a second encipherment of the same report (`UNM 506 fol. 38`, 8 clear and 5 in the `RBHD` key), so none is a guess. The one-digit rule of README Conventions (14 Nov 2026) does not apply, since the key was rebuilt here and is not a surviving period key; the page therefore gives both figures. The z-scores for `#5766` and `#5772` rest on transcriptions and a script that are not in the repository (see above) and are not used as evidence on the page.
+
+## Print search (write-up, 11 Dec 2026)
+
+- A web search for the text of this telegram found background on the governor and on Calixto Contreras only, no telegram text.

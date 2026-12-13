@@ -54,7 +54,7 @@ on (19 expected) and shares its neighbours with 591: word dividers with homophon
    (-2.676 per character; the others -3.10 or worse).
 2. Correction by reading: the lam-alif and hamza groups, ص ط ف ض in place of the model's guesses, second values,
    and 17 rare groups dropped as one-digit slips of common groups (the letter they would give changes with context).
-3. Noise: the two receptions of counts 2750-3500 differ at 22% of aligned positions, mostly by one digit between neighbours
+3. Noise: the two receptions of counts 2750-3500 differ at 22% of the positions where both have a full group (141 of 637), mostly by one digit between neighbours
    in Morse (1-2, 2-3, ..., 8-9), so a single copy is wrong in about one group in nine. The readings mark every such
    place.
 
@@ -70,7 +70,7 @@ Nothing printed was used to recover the key or to read any counted word: the pri
 | held-out sheet (lab): key solved without B-0327, applied to it | 96.1% of its groups get the same letter as under the all-text key; -2.88 per character against -4.12 mean (best -3.52) for 200 permutations (`checks/heldout_B-0327.json`) |
 | held-out sheet (cross-provider recovery): a second key, fitted separately without B-0330 and without 7003 | agrees with key B at 426 of 434 shared positions of B-0330 (2,350 of 2,404 over the four main sheets); in all three clashes the review prefers key B's values (126 ء, 739 لا, 829 خ) (`checks/review_keys.tsv`, `checks/review_agreement.tsv`, `checks/review_positions_B-0330.tsv`) |
 | second reception of the same text (7003 against B-0327) | 1167 aligned positions, 637 with a full group in both copies, 496 of them equal; collation_B-0327_7003.tsv |
-| printed text of the report, found afterwards | five passages agree sentence by sentence with Cebesoy's memoir (PRIOR_ART.md) |
+| printed text of the report, found afterwards | five passages compared with Cebesoy's memoir; the first and third agree most closely, the fourth shares only its framing (PRIOR_ART.md) |
 | `docs/_validate.py` | underdetermined with `ar-mamluk`, the nearest model (no Ottoman Turkish model in `lang/`; letters folded to the Arabic alphabet): reading -3.502 per letter, random keys -5.057 (z 3.8), a key refitted to the shuffled text -3.199; the Arabic model cannot separate the reading from a fitted key on Ottoman text |
 
 The cross-provider recovery (OpenAI GPT-6.3 Astra, 11 Dec 2026) was run inside this project with its own parser,
