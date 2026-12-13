@@ -64,8 +64,9 @@ def build(pages):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For historians · Research and publish with Cyphersolver</title>
 <meta name="description" content="Explore deciphered manuscripts, help identify people and events, and collaborate on historical articles and editions with Cyphersolver.">
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body id="top" class="pg-historians">
 <!-- site:nav -->
 <section class="hero">
   <p class="kicker">For historians · Research partnerships</p>
