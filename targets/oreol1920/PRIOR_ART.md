@@ -1,10 +1,10 @@
 # Earlier work on Oreol
 
-The Polish Cipher Bureau deciphered messages in this system in 1920. Grzegorz Nowik summarized two of the reports used here to check the reconstruction. For the three other dispatches, the searches below found no matching text. Their prior publication status remains unknown.
+The Polish Cipher Bureau deciphered messages in this system in 1920. Grzegorz Nowik summarized two of the reports used here to check the reconstruction. For the four other dispatches, the searches below found no matching text. Their prior publication status remains unknown.
 
 ## Polish and Russian print
 
-On 13 December 2026 I compared dates, call signs, wording, orders and archive locations with a 217-entry index of printed intercepts, then checked Google Books snippets in Polish and Russian. Only one index entry, PI-027, points to this volume. It identifies report 2121/op, no. 93, [part 1, pp. 134–138](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=134), with Nowik’s note 58. Its typed counterpart supplies glosses on part 2 p. 39. That report is a source for the table. The three dispatches have different serials, dates and text.
+On 13 December 2026 I compared dates, call signs, wording, orders and archive locations with a 217-entry index of printed intercepts, then checked Google Books snippets in Polish and Russian. Only one index entry, PI-027, points to this volume. It identifies report 2121/op, no. 93, [part 1, pp. 134–138](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=134), with Nowik’s note 58. Its typed counterpart supplies glosses on part 2 p. 39. That report is a source for the table. The four dispatches have different serials, dates and text.
 
 Grzegorz Nowik, [*Zanim złamano „Enigmę”… Polski radiowywiad podczas wojny z bolszewicką Rosją 1918–1920*](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=02923+02946) (Warsaw, 2004), discussion of 53 DS around notes 196–198 and [call-sign list](https://books.google.com/books?id=3yhBAQAAIAAJ&dq=Siebie%C5%BC+4+gk). The two Google Books records describe the same book. The snippets do not consistently expose page numbers.
 
@@ -14,6 +14,16 @@ Grzegorz Nowik, [*Zanim złamano „Enigmę”… Polski radiowywiad podczas woj
 - **A103b.** `"pięć drezyn ręcznych"`, `"ręcznych drezyn" "1920"`, `"пять ручных дрезин"` and `"Bitwa o Ukrainę" "drezyn"`. No matching order from 9ZT to 8UC. A Nowik reference to motor trolleys concerns a different location and type of vehicle.
 
 Further queries included `"Bitwa warszawska" "Studzienica"`, `"Pepłoński" "Siebież" "1920"` and searches for `drezyn` in both works. Searches in *Директивы командования фронтов Красной Армии* for Себеж, Студеница and дрезин gave no matching text. *Bitwa o Ukrainę* part 3/1 was unavailable online. The book’s theatre is less directly relevant to these Western Front messages in Belarus. Unindexed pages of the Polish editions, the Bureau’s translation files, Russian file copies and material requiring a DECODE login remain unchecked. The name of the captured cipher Orzeł (Орел) in Nowik does not establish its identity with Ореол.
+
+## The additional readings, checked 13 December 2026
+
+The additional Polish and Russian searches used Google Books excerpts and the printed-intercept index above. The name and station matches supply context. No excerpt presented either dispatch as a whole.
+
+- **No. 1, 29 May.** `"Borewicz" "15 DK" Nowik`, `"Przedstawcie Borewiczowi"`, `"Borewiczowi" "15 DK" "4 DS"`, `"Zajcew" "Komisarz wojenny" "4 DS"` and `Studzienica "29 maja" 1920 dywizji`. Nowik’s [entry for Borewicz](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=Borewicz+15+DK) points to p. 774. The [passage](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=Przedstawcie+Borewiczowi) concerns a higher command’s instructions to send the 15th Cavalry Division into the line on the 4th Division’s sector. The text here is a report from Borevich on arrival and terrain. A July intelligence report and references to other commissars do not establish the identity of Zaitsev. Searches for `Боревич начдив 4 1920` and `Зайцев военком "4-й стрелковой дивизии" 1920` yielded no matching dispatch.
+- **No. 16, 30 May.** `Nowik "Mosiagin" OR "Mosjagin"` and `"Mosiagin" "Nowik" "53 DS" OR "radiostacj" OR "stacji"` locate [Mosiagin in Nowik’s list](https://books.google.com/books?id=3yhBAQAAIAAJ&dq=Mosiagin) near the 53 DS entry. The excerpt supports the spelling. Its columns are insufficient to establish the signatory’s office. Searches for `radiostacja Głębokie 1920 maja` and `"Nr 574" radiostacjami Dziśnie` give [630 at Połock](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=630+Po%C5%82ocku) and [574 on a link with Dzisna](https://books.google.com/books?id=3yhBAQAAIAAJ&dq=574+Dzi%C5%9Bnie) in other messages. Searches for `"01062" 1920`, `radiostacja "Nr 670" 1920` and `Мосягин 1920 связи дивизии` produced no match to the message of 30 May. The already glossed no. 16 on part 2 p. 49 has a different sender and date.
+- **A103b.** `drezyn Ziabki` and `Зябки дрезины 1920` supplied no parallel for the proposed station. The clause remains unresolved.
+
+Additional web queries `"Мосягин" "Чеизичи" радиостанции "1920" 53 дивизия`, `"Mosiagin" "01062" radiostacja "53 DS" Nowik maj 1920`, `"Боревич" "Студенице" "проволока" 1920 Зайцев 29 мая 15 кавалерийская` and `"Borewicz" "Studzienica" "Zajcew" 29 maja 1920 radiogram "15 DK"` returned no matching result. Gaps in book previews and unindexed archival translations leave earlier readings possible.
 
 ## Other checks on 13 December 2026
 

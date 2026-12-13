@@ -1,14 +1,19 @@
 # Oreol, Red Army radio traffic in May 1920
 
-**Status.** Key recovered based on adjacent plaintext. Three dispatches read in part, with 41 of 88 cipher words secure by the count below. The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
+**Status.** Key recovered based on adjacent plaintext. Four dispatches read in part, with 76 of 146 cipher words secure by the count below. The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
 
 | Dispatch | Call signs and date | Cipher groups | Sure | Holes | Share |
 |---|---|---:|---:|---:|---:|
 | [B37](B37/reading.txt), no. 15 | 3GN → 4GK, 30 May 14:00 | 62 | 21/37 | 16 | 56.8% |
-| [No. 1](no1/reading.txt), B129–130 and B139–140 | 0QU → 4OÜ, 29 May 18:30 | 68 | 11/31 | 20 | 35.5% |
-| [A103b](A103b/reading.txt), no. 18, lower message | 9ZT → 8UC, 20 May 01:00 | 39 | 9/20 | 11 | 45.0% |
+| [No. 1](no1/reading.txt), B129–130 and B139–140 | 0QU → 4OÜ, 29 May 18:30 | 68 | 16/33 | 17 | 48.5% |
+| [A103b](A103b/reading.txt), no. 18, lower message | 9ZT → 8UC, 20 May 01:00 | 39 | 11/21 | 10 | 52.4% |
+| [No. 16](no16/reading.txt), B112–114 | 2ÖF → 3QU, 30 May 21:35 | 108 | 28/55 | 27 | 50.9% |
 
-The messages belong to the Western Front radio network during the Polish–Soviet War. B37 places the radio in Sebezh. The service number 0284 is clear. The figures after the remark about contact have no secure interpretation. No. 1 reports the arrival of units in Studenitsa. Its damaged middle leaves the relation between wire and marshes unclear. The third message orders five hand trolleys sent immediately. The date inside is 19 May. The reading stops at the preposition before the destination.
+No. 1 reports the arrival of units in Studenitsa. The sender finds the terrain unsuitable for the operation and mentions wire and swamps. A break interrupts that assessment. The names under it are division chief **Боревич** and military commissar **Зайц[е]в**. The group `badelu` gives ицв. The reading marks both the spelling й for и and the missing е. The other place, Моповиче, remains unidentified.
+
+[No. 16](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=112) is a radio-service report from the 53rd Division. It gives 01062, a village read as Чеизичи (unlocated), a distance of one and a half versts and station numbers 630, 574, 525 and 625. Some digits need repairs. The division of шесть шесть один мая remains uncertain, either 661 followed by May or 66 followed by 1 May. The closing gives 30 May, no. 670 and **Мосягин**. The following groups remain unread.
+
+B37 places the radio in Sebezh. Its clear service number is 0284. The purpose of the figures after the remark about contact remains open. A103b orders five hand trolleys sent immediately. The date inside is 19 May. The later words семь шесть are clear. **[ст.] Зябки is a candidate only.** The groups `dawoka mosäza leruso öibago` give инвастзябкип. The proposed destination needs a missing н before а ст and leaves the continuation unexplained. It is excluded from the reading, translation and sure words.
 
 ## The Polish decipherers’ evidence
 
@@ -16,18 +21,38 @@ Polish operators wrote Russian Morse in Latin equivalents. Each of ä, ö, ü an
 
 The table comes from **the Polish Cipher Bureau’s 1920 interlinear decipherments**. For example, the gloss above the group `webibu` on B39 is ход, giving we → х, bi → о and bu → д. On A103b the group `ämwebu` then gives ыхд across the word boundary in ру[ч]ных дрезин. In B37, `divuna` gives беж at the end of Себеж.
 
-[Glosses](glosses.tsv) records the evidence in page order within each source set. The first set comes from A44–45 and B1–2, 5–6, 13, 16–17, 22, 26 and 49. The second comes from the typed B39, with dots restored from A134–135. On the noisy B97 relay only units already attested elsewhere vote. The [notes on B97](B97.md) separate the expanded numeral and the last two strips from the letter counts. These are extracts of key evidence. No reading of a source message is claimed.
+[Glosses](glosses.tsv) records aligned extracts from A44–45 and B1–2, 5–6, 13, 16–17, 22 and 39, with B39 diacritics checked against A134–135. The second pass replaces the earlier extracts from B26 and [B97](B97.md). The five copies on B26/28/84, B29–30, B82–83, B89–90 and B93 are all **one telegram**, no. 11. B97 carries no. 12. Only no. 11 strips enter from B82–83. The counts are letter occurrences in the extracts. Five receptions can repeat a single error.
 
-[Key](key.tsv) gives the most frequent pencil value for each of 55 units, including dissenting votes. There are 53 primary values (C, known plaintext). Six rest on a single gloss, bo, ga, mi, na, ta and we. **la** (е/и/л) and **vo** (к/н/т) remain three-way ties (M). The mechanical text gives ? for both. The base value of **üv** is ш. The alternate ц fits the dates and numerals and is bracketed. No contextual guess enters the base table.
+[Key](key.tsv) has 58 primary values (C) and five open rows (M). Each C value leads the counts for that unit. A plurality by itself does not warrant a reading. The raw output uses ш for üv, with alternate ц bracketed in the edition. The following evidence accounts for the seven changes.
+
+| Unit | Value | Evidence outside the reserved page |
+|---|---|---|
+| su | ы | Ten glosses on nos. 11 and 12. The middle of `uvsuar` is blank on B89 and clear on B83. |
+| so | б | 22 б, one к and one с. The pencil at `sosida` on B97 reads бди. Some spellings in the 2ÖF traffic still require a repair. |
+| de | ц | `deoooo` on B93 and `sidelu` on B97. The latter gives дцв even where the sense calls for див. |
+| to | м | `kutore` and `patopo` on the same message, B97. Compare `potori` giving емь in no. 16. |
+| do | и | `ardoma` gives зир on B83 and B89. `zadoka` gives тив on B97. The earlier guess н from `dorefa` fails. |
+| pe | я | Four я against one е. Compare `pehira`, `vorepe` and the exception `basope`. The new report has `mopesi` giving аяд. |
+| ni | ф | `nilamo` gives фла on B97. The red gloss бфо at `sonipa` on B93 supplies the second witness, even against the context. |
+
+The rows for **ra, la, wa, mi and bo** yield ?. For ra and la the relays disagree or lose dots. The sole proposed evidence for wa is on the reserved page. The earlier readings of mi and bo each rested on one gloss and conflict with other copies. The extracts include dissenting and uncertain pencil marks for inspection. Unlisted units have no mechanical value. The copies that seem to settle vo repeat the same word from one sender against a contrary gloss. The evidence for fi, gi and me also falls short. Neither corrected group in no. 16 contains se.
+
+## Internal comparison on part 2 p. 49
+
+The [26 May wire](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=49) is a different no. 16, sent by 3TN. Its glosses and parallel strips were reserved before the second reconstruction. Six extracts from this page had entered the earlier study. They were removed. A 900-pixel overview had already exposed so → б, so the stricter comparison removes **so** altogether.
+
+The first table rebuilt without B49 and without tied values matched 200/221 letters and 22/33 test words. The second research table, also dropping ties, matched 203/221 and 23/33. **Without so it matched 202/221 letters (91.4%) and 23/33 words.** No permutation of the letter column reached 23 words in 2,000 draws with either seed (666 and 2026). Repeating the last comparison with the narrower published key gives the same totals. Of the seven changes, only de is tested directly after removing so. The page tests the table as a whole. This internal comparison has no entry in the public freeze registry.
+
+[The test data](p49.tsv) preserve the original alignment in order, wrapped every twelve units. Question marks are excluded from letter scoring. [The word list](p49_words.txt) fixes the 33 spans, including abbreviations and a fragment, located in order before folding й to и. A later scan check favours вашей over the original ваши and resolves a circled comma. The comparison preserves the earlier readings to avoid changing the test after scoring.
 
 ## Two earlier readings used only as checks
 
-Grzegorz Nowik (2004) identifies 2ÖF with the 53rd Rifle Division and 4OÜ with XV Army field headquarters. He summarizes both reports and credits Lt. Suryn with deciphering 02923 in 1920. See [prior art](PRIOR_ART.md) for the print witnesses and the limits of the search. These texts are modern applications of the table to messages already read by Polish staff. They are excluded from the three-text count.
+Grzegorz Nowik (2004) identifies 2ÖF with the 53rd Rifle Division and 4OÜ with XV Army field headquarters. He summarizes both reports and credits Lt. Suryn with deciphering 02923 in 1920. See [prior art](PRIOR_ART.md) for the print witnesses and the limits of the search. These texts are modern applications of the table to messages already read by Polish staff. They are excluded from the four-text count.
 
 | Evidence | Reception | Cipher groups | Sure | Holes | Share |
 |---|---|---:|---:|---:|---:|
-| [No. 15](no15/reading.txt), report 02923 of 29 May | B102–103 and B115–117, 30 May 00:30 | 105 | 29/52 | 23 | 55.8% |
-| [No. 17](no17/reading.txt), report 02946 of 30 May | B59–60, 30 May 23:30 | 49 | 13/23 | 10 | 56.5% |
+| [No. 15](no15/reading.txt), report 02923 of 29 May | B102–103 and B115–117, 30 May 00:30 | 105 | 33/52 | 19 | 63.5% |
+| [No. 17](no17/reading.txt), report 02946 of 30 May | B59–60, 30 May 23:30 | 49 | 14/23 | 9 | 60.9% |
 
 The first names the 157th Brigade and the towns of Postawy and Miadzioł. Its signatures read Демяшкевич and Ломоносов. Koziany and Swiły depend on Nowik’s summary. The second reports no change on the division’s sector. Both names in its closing remain open. No. 15 here and the shorter B37 share a service serial but have different stations, times and contents.
 
@@ -35,41 +60,47 @@ The first names the 157th Brigade and the towns of Postawy and Miadzioł. Its si
 
 Each transcription and mechanical decryption has the same lines and group breaks. A trailing ? marks a doubtful group. In the output, ? means no assigned letter and _ means fill. Asterisks enclose cipher passages in the Russian readings and English translations. Clear service matter stays in place. Word breaks, capitals and punctuation are editorial. Brackets mark departures from the table, doubtful readings and supplies. The accompanying `words.tsv` files locate every span by one-based non-fill position. The two `copies.tsv` files align both receptions by group. The edition uses whole groups from one witness or the other, preferring legible units that fit their neighbours. The other service lines are in `services.txt`.
 
-Count a word only when the entire word is secure. A supplied letter, a doubtful group, a contextual choice or a fragment makes a hole. Spelled-out stops and commas count as punctuation. Spelled-out digits count separately. Clear words and oo are excluded. Boundaries inside damaged text are estimates. A bare […] has unknown extent and counts once. Sized gaps give the estimated minimum from the surviving fragments, including three words each in B37 at positions 60–75 and 135–147, four in no. 1 at 65–96 and six in A103b at 76–116. Each entire run remains in the ledger. The percentages measure this edition’s word divisions, with no credit for conjectures.
+Count a word only when the entire word is secure. A supplied letter, a doubtful group, a contextual choice or a fragment makes a hole. Spelled-out stops and commas count as punctuation. Spelled-out digits count separately. Clear words and oo are excluded. Boundaries inside damaged text are estimates. A bare […] has unknown extent and counts once. In B37 the two longer gaps count as three words each. In A103b positions 76–98 count as four. In no. 16 the longer gaps at 42–64, 108–119, 199–240, 263–275 and 311–321 count as four, two, seven, two and two words. These estimates allow about six letters per word. The [ledger](no16/words.tsv) retains every non-fill position.
 
 ## Transcription doubts
 
 - Calls and count (B37) - read: 3GN → 4GK, checked: image, decode, transcription. The header can look like 4ak. The closing 4gk and Nowik’s station list support the normalization. The 64 announced groups include clear Oreol and the number block.
-- Opening and second row (B37) - read: sähore, bimybi, bipibi, checked: image, decode. The last two groups end with the same loop as initial b. The first group gives ска, still uninterpreted.
+- Opening and second row (B37) - read: sähore, bimybi, bipibi, checked: image, decode. The last two groups end with the same loop as initial b. The first gives ска. Compare the pencil ска at orkore on B49. Its meaning remains uncertain. The ending ме[с]яц now has direct evidence for ц.
 - Fourth and fifth rows (B37) - read: himaau?, goruhi, vuhima baoooo garuhi, checked: image, decode. The first remains doubtful. Use the overwriting above the cancellations. The three later garuhi spell пят with ga.
 - B37, subsequent numbers and closing - read: kusavu, vusavu, kusavu, wobike and bevuke, checked: image, decode. Each sa gives п where the number calls for ч. The proposed с for ke remains contextual. No value is assigned to vo in livobi.
-- Stations 3 and 20 (no. 1) - read: siüvre, hisuvi, sabyne, zadysa, wobade, demoza and sähimu, checked: image, decode, transcription. Compare nihuvi in the second copy. The second copy helps with siüvmo, hibuvu and final daüvmo. The variants orcori/ttrej?, sivaka/siñaka?, bemoru/boworu? and oravih?/oravuh do not supply the missing hour or names.
-- Repetition (no. 1) - read: orhika in both copies, checked: image, decode, transcription. Positions 97–118 give несоответстветстствует. In несоответств[етст]вует the bracket contracts the repeated етстст. The ledger keeps all six letters. The stage at which they were repeated is unknown.
-- Lower message (A103b) - read: pipapi, wovuty, ämwebu, öibago, üvvusä, checked: image, decode. The first three give гог, нем and ыхд. The last two belong to the unclaimed second half. Initial lümychu? and late öiüöa? remain doubtful. The address carries over from the upper message.
+- Stations 3 and 20 (no. 1) - read: siüvre, hisuvi, sabyne, zadysa, wobade, demoza and sähimu, checked: image, decode, transcription. Compare nihuvi in the second copy. The second copy helps with siüvmo, hibuvu and final daüvmo. The variants orcori/ttrej?, sivaka/siñaka?, bemoru/boworu? and oravih?/oravuh leave the hour and some letters unresolved.
+- Middle and signatures (no. 1) - read: orhisi, moüvda, mümolä, dipama vukada vapapa, checked: image, decode, transcription. Both copies have orhisi. Compare moüvma and mumoli in the second. Positions 65–72 and 73–80 are contiguous. No missing group is posited between Моповиче and мест[н]ост[ь]. The passage опера[ц][и]и marks the alternate and the doubtful vowel. Both receptions give all seven letters of Боревич. The two units after it remain open.
+- Repetition (no. 1) - read: orhika in both copies, checked: image, decode, transcription. Positions 97–118 give несоответстветстствует. In не соответств[етст]вует the bracket contracts the repeated етстст. The ledger keeps all six letters. The stage at which they were repeated is unknown.
+- Lower message (A103b) - read: pipapi, wovuty, ämwebu, öibago, üvvusä, checked: image, decode. The first three give гог, нем and ыхд. The closed bowl favours b in öibago. The later üvvusä gives шес in шесть. Initial lümychu? and late öiüöa? remain doubtful. The address carries over from the upper message.
+- Station 22, first sheet (no. 16) - read: virehi, caresi, kusäbi, ricapa?, checked: image, decode. The clear indicator oroile, annotated Oreol in red, accounts for the difference between 109 announced and 108 cipher groups. The first three corrected groups give рат, над and ьсо. The uncertain first pair in ricapa? affects the preceding soft sign. The following capa gives но.
+- Second and third sheets (no. 16) - read: orzari, tybema, mopesi, kopoga, sareza, fitybi, checked: image, decode. The first gives сть. The middle passage depends on unresolved ra and ends irregularly at tybema, so it stays blank. The dotted i in mopesi matches caresi. The last three groups listed require repairs for четыре, пять and ноль. The odd final o in vöcko? is treated as fill. The groups poroöo?, koöva? and refcäd? remain uncertain.
 - Stations 3 and 22 (no. 15) - read: sivyty?, öhopa?, vichusa?, länisä?, orzari?, checked: image, decode, transcription. Faint strokes and differing copies leave the corresponding words marked. The alternatives at groups 24, 38, 46, 48, 55–56, 66, 68, 76, 84 and 89 are in the collation. The second station repeats groups 86–89 at the top of B117. They count once.
-- Closing (no. 15) - read: savipa, orzare, fazare, tynefa, checked: image, decode, transcription. The resulting про, ста, шта and мяш support the report and the spelling Демяшкевич. The table gives артегонь, hence арт[о]гонь.
-- Station 22 (no. 17) - read: urkomo, koposa, sumapo, faposä, dabuwo, checked: image, decode. The number still needs че[ты]ре because koposa gives чеп and su lies outside the table. The short hiku ends девять. The readings typoca, mykusi, moüvza and mobuda fit the visible letters. The groups vudeda? and puzaäm? remain uncertain. There are 49 cipher groups before the clear 267, while the receipt says 50.
+- Closing (no. 15) - read: savipa, orzare, fazare, tynefa, checked: image, decode, transcription. The resulting про, ста, шта and мяш support the report and the spelling Демяшкевич. The table gives артегонь and initial иаш, hence арт[о]гонь and [Н]аштазапу.
+- Station 22 (no. 17) - read: urkomo, koposa, sumapo, faposä, dabuwo, checked: image, decode. The number still needs че[т]ыре because koposa gives чеп. In [д]ивизии, de gives ц. The short hiku ends девять. The readings typoca, mykusi, moüvza and mobuda fit the visible letters. The groups vudeda? and puzaäm? remain uncertain. There are 49 cipher groups before the clear 267, while the receipt says 50.
 - Interlinear work (B39 and B97) - read: preserve uncertainty in overwritten places, checked: image, decode, transcription. The handwritten copy helps recover B39 diacritics. B97 has several shifted and corrected glosses, recorded separately.
 
 ## Remaining gaps
 
-- B37, address and damaged passage after но, letter positions 1–3 and 59–75 - blocker: illegible. The single copy has an uncertain group himaau? and an unsupported ke. No parallel text resolves the address or the qualification.
+- B37, address and damaged passage after но, letter positions 1–3 and 59–75 - blocker: illegible. The opening ска has a parallel but its meaning is uncertain. The only copy has a doubtful group (himaau?) and no gloss for ke after но or in месяц.
 - B37, numbers, words with supplied consonants, and positions 135–175 - blocker: needs-physical-access. The sheet gives п in three number words where the sense calls for ч. The purpose of the numbers, the clause around без and the signature require another copy or a contemporary decipherment.
-- No. 1, the copy line, place names, middle and signatures, especially 38–47, 56–118 and 135–162 - blocker: no-key-material. The two copies differ in the middle and share a repeated sequence. Neither supplies secure values for by or dy or a clear completion of the names.
+- No. 1, address, terrain and signatures, 11–24, 38–47, 65–118 and 135–162 - blocker: no-key-material. Both copies lack secure values for by and dy. Neither establishes the place called Моповиче, resolves the repetition, fills the breaks or supplies the missing vowel in Зайц[е]в.
 - No. 1, date and hour, 163–204 - blocker: too-short. The first part of the hour varies between copies. The final mu has too little evidence. The service time cannot supply the missing cipher letters.
 - A103b, opening and bracketed letters through position 75 - blocker: illegible. The first group is uncertain. The only witness leaves pu without a secure value and has three unexpected letters in the order.
-- A103b, positions 76–116 - blocker: no-key-material. No second reception or aligned gloss identifies the destination or supplies the missing units in the short, irregular closing groups.
-- Table, la and vo, and the choice of ш or ц for üv - blocker: no-key-material. The three-way splits and dual value need a contemporary table or a better aligned gloss.
+- A103b, positions 76–98 and 108–116 - blocker: no-key-material. The proposed station requires a missing letter. No parallel or aligned gloss resolves the text before семь шесть or the final groups.
+- No. 16, address, village and distance, 1–16, 42–64 and 72–95 - blocker: no-key-material. The sole reception gives ратарм, a doubtful opening of ricapa? and no secure continuation after верст. No second text identifies the village or resolves the intervening groups.
+- No. 16, communication and numbers, 108–119 and 128–198 - blocker: needs-physical-access. The apparent substitutions in the station numbers and punctuation have no parallel reception. They need a sending copy or a contemporary clear text.
+- No. 16, later passage and closing, 199–275 and 300–321 - blocker: illegible. Several groups are doubtful, including vöcko?, poroöo?, koöva? and refcäd?. Neither the division of the digits before May nor the continuation after Мосягин is secure.
+- Table, ra, la, wa, mi, bo, excluded units and the alternate ц for üv - blocker: no-key-material. Conflicting glosses, garbled relays and evidence from a single occurrence require a contemporary table or further distinct messages.
 - Historical evidence only, reports 02923 and 02946 - blocker: needs-physical-access. The gaps around Swiły and the second report’s signatures need another copy. Nowik gives summaries, without a complete Russian text.
 
 ## Escalation
 
 - [x] siblings. Compared the two receptions where available and the other May messages in both parts. The matching upper message on A60 gives no second copy of the lower A103 message.
-- [x] clear-pages. Checked the adjacent headings, receipts, annotations and glossed relays. None supplied an aligned clear copy of the three dispatches.
+- [x] clear-pages. Checked the adjacent headings, receipts, annotations and glossed relays. None supplied an aligned clear copy of the four dispatches.
 - [x] known-keys. The [worksheet at I.301.8.646/2 p. 40](https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=40) lists groups of three signs. It lacks an Oreol pair-to-letter mapping. Sampled pages of I.301.8.631 show other systems. The complete key books and part 3 of 666 were unavailable for comparison.
 - [x] print. Compared the Polish and Russian material listed in PRIOR_ART.md. The related May reports are credited above.
 - [x] key-rebuild. Recounted the glosses after checking B97. Tested the extra relay values and contextual readings. They leave competing interpretations of the damaged groups.
-- [x] retry. Reapplied the table throughout after correcting the copies. The middle of no. 1, the addressee and figures of B37, and the destination and closing of A103b still lack a continuous reading.
+- [x] retry. Reapplied the table throughout after correcting the copies. The gaps in no. 16, the hour in no. 1, the figures of B37 and the destination in A103b remain unresolved.
 
 ## Replay and validation
 
@@ -78,14 +109,15 @@ Run from the repository root with Python 3.12 and NumPy.
 ```
 python targets/oreol1920/replay.py
 python docs/_replay.py oreol1920 --check
+python targets/oreol1920/check_p49.py
 python targets/oreol1920/validate_ru.py
-python targets/oreol1920/validate_ru.py --three
+python targets/oreol1920/validate_ru.py --four
 python targets/oreol1920/validate_ru.py --control
 ```
 
 The first command checks the hashes, derives the table from the glosses, decrypts the complete texts, checks every marked span in Cyrillic and recounts the words. The second uses a prefix code for Cyrillic adapted from the PEREKOP replay because the shared checker folds ASCII. Its alignment counts include both comparison reports and punctuation, and treat a continuous gap as one span.
 
-The shared validator has no Russian language model in its registry. The adapter uses its DenseLM with the Russian Wikipedia corpus from `stomoniakov1921` by tttzqw with Gemini 4 Carbon (Wikipedia contributors, CC BY-SA 4.0), folding ё to е. It runs the original scoring, key permutations and shuffled refits on the unedited table output. No guesses enter. The five complete bodies pass. The three dispatches alone also pass, scoring −3.214 per letter against a best shuffled refit of −3.879. A shuffled negative control is underdetermined. These tests check the table’s fit. They cannot settle a particular correction.
+The shared validator has no Russian language model in its registry. The adapter uses its DenseLM with the Russian Wikipedia corpus from `stomoniakov1921` by tttzqw with Gemini 4 Carbon (Wikipedia contributors, CC BY-SA 4.0), folding ё to е. It runs the original scoring, key permutations and shuffled refits on the unedited table output. No guesses enter. The six complete bodies pass. The four dispatches alone also pass. A shuffled negative control is underdetermined. These tests check the table’s fit. They cannot settle a particular correction.
 
 ## Credits and AI use
 

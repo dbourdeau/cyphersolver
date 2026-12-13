@@ -1,4 +1,4 @@
-"""Replay the five complete cipher bodies. Run directly or via docs/_replay.py oreol1920 --check."""
+"""Replay the six complete cipher bodies. Run directly or via docs/_replay.py oreol1920 --check."""
 import csv
 import hashlib
 import json
@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-DOCS = ('B37', 'no1', 'A103b', 'no15', 'no17')
+DOCS = ('B37', 'no1', 'A103b', 'no16', 'no15', 'no17')
 DIVIDED = False
 SOURCES = {'key': 'key.tsv', 'transcription': [d+'/transcription.txt' for d in DOCS],
            'reading': [d+'/reading.txt' for d in DOCS]}
@@ -29,26 +29,33 @@ def table(path):
 def key():
     counts = defaultdict(Counter)
     for line in table('glosses.tsv'):
+        assert line['part/page'] != '2/49'
         for unit, letter in zip(line['units'].split(), line['gloss'], strict=True):
-            if letter != '?' and (line['part/page'] != '2/97' or unit in counts):
+            if letter != '?':
                 counts[unit][letter] += 1
+    unresolved = {'ra', 'la', 'wa', 'mi', 'bo'}
     values = {}
     for row in table('key.tsv'):
         u = row['unit']
-        counter = counts[u]
-        assert row['gloss_votes'] == ' '.join(f'{c}{n}' for c, n in sorted(counter.items()))
-        winners = sorted(k for k, n in counter.items() if n == max(counter.values()))
-        assert row['primary'] == (winners[0] if len(winners) == 1 else '?')
-        if len(winners) > 1:
-            assert winners == row['alternatives'].split('/')
+        assert u not in values and u not in {'vo', 'fi', 'gi', 'me', 'se'}
+        votes = counts[u]
+        assert row['gloss_votes'] == (' '.join(f'{c}{n}' for c, n in sorted(votes.items())) or '-')
+        if u in unresolved:
+            assert row['primary'] == '?' and row['grade'] == 'M'
+            assert row['alternatives'] == ('/'.join(sorted(votes)) or '-')
+        else:
+            assert row['grade'] == 'C'
+            assert [c for c, n in votes.items() if n == max(votes.values())] == [row['primary']]
         values[u] = row['primary']
-    assert len(values) == len(counts) == 55 and values['la'] == values['vo'] == '?'
+    assert len(values) == 63 and unresolved == {u for u, c in values.items() if c == '?'}
     return values
 
 
 def units(group):
     signs = re.findall('ch|.', group.rstrip('?'))
-    return [''.join(signs[i:i+2]) for i in range(0, len(signs), 2)]
+    pairs = [''.join(signs[i:i+2]) for i in range(0, len(signs), 2)]
+    # An odd final o in the doubtful group vöcko? is padding.
+    return pairs[:-1] if pairs[-1:] == ['o'] else pairs
 
 
 def decode(doc):
@@ -70,7 +77,7 @@ def decode(doc):
             decoded.append(''.join(v for u, v in chunk).replace('-', '_'))
         output.append(' '.join(decoded))
     assert '\n'.join(output)+'\n' == read(doc+'/decryption.txt'), doc
-    if doc in DOCS[:3]:
+    if doc in DOCS[:4]:
         assert cipher == read(doc+'/groups.txt').split()
     if doc in ('no15', 'no1'):
         copies = table(doc+'/copies.tsv')
@@ -101,7 +108,7 @@ def spans(doc):
         pattern = ''.join('.*' if p.startswith('[') else re.sub('[^а-я]', '', p)
                           for p in re.split(r'(\[[^]]*\])', w))
         assert re.fullmatch(pattern, raw), (doc, w, raw)
-        stop = re.sub('[^а-я]', '', w) in ('зпт', 'тчк', 'точка')
+        stop = re.sub('[^а-я]', '', w) in ('зпт', 'тчк', 'точка', 'запятая')
         state = 'stop' if stop else 'hole' if '[' in w else 'sure'
         count = re.search(r'… (\d+)', w)
         assert row['class'] == state
@@ -155,10 +162,10 @@ def check():
             total += n
             sure += counts['sure']
     assert pairs == [tuple(line.split('\t')) for line in read('validation.tsv').splitlines() if not line.startswith('#')]
-    assert read('three.tsv') == read('validation.tsv').split('# no15\n')[0]
-    assert set(texts) == set(DOCS[:3])
+    assert read('four.tsv') == read('validation.tsv').split('# no15\n')[0]
+    assert set(texts) == set(DOCS[:4])
     assert outcome['fraction_read'] == round(sure/total, 5)
-    print(f'Three texts: {sure}/{total} sure. Two historical checks excluded.')
+    print(f'Four texts: {sure}/{total} sure. Two historical checks excluded.')
 
 
 if __name__ == '__main__':
