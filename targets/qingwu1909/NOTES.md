@@ -216,8 +216,26 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
 - Code 1735 (允?) and the pair 8170 1735 in 7152 - blocker: open-codes; K1 grade B entry that does not fit its contexts
 - 49 unsettled groups (7152: 36), listed with all readings in data/settled_<cat>.tsv - blocker: illegible; the scan is the only image reached
 - No. 267 pp. 31-35 against the clear copy, where the readings are poor, and the one-digit conflicts between K1 and K2 - blocker: illegible; a better image of these forms is needed (First Historical Archives of China)
-- Collation of 7142 with the Ministry's text in item 10, character by character - blocker: open-codes; item 10 was found late and was compared only on p. 11 of 7142 (through item 8, which it quotes)
-- Item 128 (part 06 pp. 10-11), the clear letter of the same day as 7146 from the same delegates, not collated with the 7146 decode - blocker: open-codes; same subject (縮短洋藥進口年限), not a copy on a first look
+- Whether item 10 counts as the decipherment of 7142 for the read bar (165 of 247 groups face a settled character of the Ministry's text; `item10_k4/`, 11 Dec 2026) - blocker: workable; a maintainers' decision; the counts here are unchanged
+- K4 (41 values from the item-10 alignment, `item10_k4/freeze/K4.tsv`): the stamped held-out test passed by its rule, but all its hits come from 7 values K2 already held (inferred from the same telegrams); the other 34 values are untested, and 12 of the 41 give characters K1 codes otherwise - blocker: open-codes; not merged into key.tsv
+- Item 128 (part 06 pp. 10-11), the clear letter of the same day as 7146 from the same delegates, not collated with the 7146 decode - blocker: open-codes; one blind transcription since 11 Dec 2026 (`item10_k4/transcription/B_item128.txt`), no second reading, not collated
+
+## 7142 collated with item 10; K4 tested (11 Dec 2026, Andrew Beling)
+
+`item10_k4/README.md`. The pre-registration was written and stamped by DigiCert's RFC 3161 service before item 10 was
+transcribed (19:26:58 GMT). Item 10 was then transcribed twice: one reader key-blind, 226 of 239 characters agreeing as
+written, 5 left open. Its quotation was aligned with 7142's body, and K4 (41 values) was frozen and stamped (19:33:05
+GMT) before the held-out test ran. The order of the steps after each stamp rests on local file times.
+- Collation: 170 of 247 body groups face the Ministry's text, and all 58 K1-decoded groups among them give its
+  character. The 77 others lie in passages the Ministry left out when quoting the taotai. Item 8 gives those
+  passages, and its characters are what K1 decodes there. Duanfang's own closing is known only from item 10.
+- Test: K1 + K4 on 7146, 7147 and 7152 gives 13 of 42 K4 pairs in the reference bigrams (0.310). Permuted K4 reaches
+  at most 0.214, and random codes average 0.008: a pass by the registered rule, mainly on 7152 (11 of 27); 7146 and
+  7147 are too short to decide alone. A check after the run (`item10_k4/scripts/k4_hits.py`) shows that all 13 hits
+  involve 7 values K2 already held (0356, 1593, 3695, 3871, 4922, 6449, 7364), inferred earlier from these same
+  telegrams, so for them the test is not held out; without them K4 gives 11 pairs and no hit. The test therefore does
+  not support the 34 other values. The alignment does give those 7 K2 values independently of K2.
+- K4 is not merged into `key.tsv`, and the reading shares are unchanged.
 
 ## Escalation
 

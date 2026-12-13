@@ -91,7 +91,8 @@
     },
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
     {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 3414 — Dampierre, ff125r–125v): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.991 (whole), 1.0 (deciphered passages); state read.", "result": "worked"}
+    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.991 (whole), 1.0 (deciphered passages); state read.", "result": "worked"},
+    {"date": "2026-12-11", "kind": "verification", "what": "Verification by ajbeling (issue #1895, AI agent, no person checked the images): the whole cipher of f. 125r (67 elements) transcribed blind and deciphered with Lasry's key; every element agrees, no key change. f. 125v not compared. Corrections to project text: contents line (he will not move without the Duke's advice and command) and clear text (faudrons, doint) from the image. Lasry's verbatim files left as filed.", "result": "worked"}
   ],
   "outcome": {
     "class": "read",
@@ -124,6 +125,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "checked the whole cipher on f. 125r (67 elements) against the Gallica image: an AI agent transcribed all 67 elements blind to the repository text and deciphered them with Lasry's key; all agree; found the two clear-text spellings (doint, faudrons) and the contents-line wording; no person checked the images",
+        "date": "2026-12-11",
+        "source": "issue #1895 (dbourdeau/cyphersolver): https://github.com/dbourdeau/cyphersolver/issues/1895"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. No Gallica link in dossier; fr. 3414 = ark btv1b525187326. Dated 5 Nov 1589 in clear, signed. Only 67 cipher elements.",
@@ -132,7 +140,7 @@
         "doc": "dampierre1589",
         "label": "George Lasry's report entry (excerpts and translation)",
         "decryption": "lasry/report/readable.md",
-        "summary": "Dampierre reports news of the King of Navarre’s army and says the legates will arrive too late; the cipher ends with advice and instructions. (Dampierre to Duke of Nevers, 5 November 1589, as given in George Lasry's report.)",
+        "summary": "Dampierre reports news of the King of Navarre’s army and says the legates will arrive too late; he will not move without the Duke’s advice and command. (Dampierre to Duke of Nevers, 5 November 1589, as given in George Lasry's report.)",
         "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/ (lasry_pdf_extract.py): his full Readable text by folio is the reading; he gives a translation of the excerpt only (lasry/report/translation_excerpt.md), no full translation. Report status: 2/2 pages transcribed; Deciphered. Measured 24 Oct 2026: whole text 0.991 (v10_relabel.measure, 115 words); deciphered passages alone 1.0 (19 words, 0 unread groups, 0 doubtful words; a bare ? counted as unread). State: read.",
         "reading": "lasry/report/readable.md",
         "translation": "lasry/report/translation_excerpt.md",

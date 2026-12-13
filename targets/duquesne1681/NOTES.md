@@ -65,13 +65,13 @@ Translation
 
 - Batch B. Image checked: https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10027296v/f276/full/1400,/0/default.jpg
 - Folio matches the report: yes; cipher present: yes
-- What we checked: f144v lines 1-3: interlinear reads "dissimuler, Nous sommes obligez de ne pas abandonner ce poste sans des ordres expres"; his excerpt has "ce poste ni ces lieux sans les ordres expres" - extra words vs the interlinear (his own code reading may differ from the clerk; not resolved)
+- What we checked: f144v lines 1-3: interlinear reads "dissimuler, Nous sommes obligez de ne pas abandonner ce poste sans des ordres expres"; his excerpt has "ce poste ni ces lieux sans les ordres expres" - extra words vs the interlinear (resolved by AI-agent comparison, 12 Dec 2026 (issue #1942): row 3 of f. 144v carries the groups for "ni ces lieux sans les ordres expres" (35 | 52 32 | xxvij 13 [u] 37 | 72 | xxvj 32 | 43 | 13 37 29 5-grave 57 32), so Lasry's text follows the cipher and the clerk's interlinear is shortened ("ce poste sans des ordres expres"))
 - Verdict: **partly confirmed** (method key recovered based on adjacent plaintext, extent complete). The check is a sample, not a re-solution.
 - Notes: Signed Duquesne; note at foot dated 25 Sept 1681. Lower half of f144v is show-through of another cipher page. 98.9% identified, all 4 pages.
 
 ## Notes and corrections
 
-Lasry's excerpt is fuller than the contemporary interlinear: he gives "ce poste ni ces lieux sans les ordres expres", the interlinear reads "ce poste sans des ordres expres". His reading of the codes may differ from the clerk's.
+Lasry's excerpt is fuller than the contemporary interlinear: he gives "ce poste ni ces lieux sans les ordres expres", the interlinear reads "ce poste sans des ordres expres". This is resolved by AI-agent comparison, 12 Dec 2026 (issue #1942): row 3 of f. 144v carries the groups for "ni ces lieux sans les ordres expres" (35 | 52 32 | xxvij 13 [u] 37 | 72 | xxvj 32 | 43 | 13 37 29 5-grave 57 32), so Lasry's text follows the cipher and the clerk's interlinear is shortened ("ce poste sans des ordres expres"). The small stroke over a figure changes its value (grave stroke: 3 4 = ne; 1 3 = de; 5 2 = que, as read by the reporter); a faint stroke over 34 of "terminer" in row 5 is also noted.
 
 ## Verification 5, 23 Oct 2026
 

@@ -1,4 +1,4 @@
-# Józef Mniszech to Jakub Dunin, Dukla, 18 March 1714 (DECODE R7524)
+# Józef Mniszech to Jakub Dunin, Dukla, 16 March 1714 (DECODE R7524)
 
 Status: **read**. The key maps all 232 cipher figures and 77 distinct signs. The reading covers **52 of 53 cipher words (98.1%)** without supplying letters. One word, `wysł{+a}no`, contains a supplied letter. The key was recovered from ciphertext alone and forms a non-homophonic, strictly alphabetical two-part numerical table (`12–39` single letters, `42–157` syllables with separate plain `L` and slashed `Ł`).
 
@@ -7,7 +7,7 @@ filed with Barbara Potocka's nine letters to the same recipient; it uses another
 alphabet recovered from her Polish postscript, are [`targets/potocka1714/`](../potocka1714/NOTES.md) (a different
 cipher, with its own page). The earlier work below (items 1–7) was done in the `potocka1714` sessions of 23 Sept and 5 Oct 2026 and carried over on 14 Oct 2026; the ciphertext-only solution (items 8–11) was contributed on 29 Nov 2026 by Marcin Ś. (`@nylonW`) using Gemini 4 Neon (Antigravity) and OpenAI Codex (`gpt-6.2-astra`).
 
-Work dates: 2026-09-23, 2026-10-05, 2026-10-14, 2026-11-29. Catalogue item 280, class `read`.
+Work dates: 2026-09-23, 2026-10-05, 2026-10-14, 2026-11-29, 2026-12-12 (date corrected). Catalogue item 280, class `read`.
 
 ## The document
 
@@ -15,7 +15,7 @@ Archiwum Narodowe w Krakowie, Archiwum Sanguszków, ASang_teka_290/6; DECODE R75
 (https://de-crypt.org/decrypt-web/RecordsView/7524), metadata in `R7524.json`. The record lists three images
 (`IMG_R7524_I33989_P1/P2/P3.jpg`) available through a signed-in DECODE session. Sender on DECODE:
 "Mniszech J[ózef] - m[arszałek] w[ielki] k[oronny]", Grand Marshal of the Crown; receiver
-"Dunin Jakub - regent koronny". The heading on P1 reads *18 marty 1714, w Dukli*; DECODE has 16 March 1714 and
+"Dunin Jakub - regent koronny". The heading on P1 reads *16 marty 1714, w Dukli* (first read as 18; corrected 12 Dec 2026 after issue #1949, and DECODE has 16 March 1714 too) and
 cleartext language Polish. The letter opens with eight lines of clear Polish, then
 alternates cipher words with clear Polish and Latin ones (*spraktykowawszy*, *praetextu consilii*, *congressow*,
 *generaliter*, *unanimi voto*, *Rempublicam*, *czyni*, *niemogl*, *Consilii*, *iest plus quam certum*, *correspondencye*, *tractantur*).
@@ -58,7 +58,7 @@ The cipher is a **non-homophonic, strictly alphabetical two-part numerical table
 
 Full Polish–Latin reading in [`reading_r7524.md`](reading_r7524.md) and English translation with historical notes in [`translation_r7524.md`](translation_r7524.md).
 
-Mniszech (Grand Marshal of the Crown, loyal to King Augustus II) reports to Crown Regent Jakub Dunin that agents (*subiecta*) of **Pan Krakowski** (**Adam Mikołaj Sieniawski**, Castellan of Kraków and Grand Hetman of the Crown) have been covertly arranging dietine adjournments (*limity*) and resolutions for gentry musters (*popisy szlachty*) under the pretext of a council against Saxon exactions (*od saskich aggrawacyi*), so that unanimous envoys from all voivodeships will appeal to Sieniawski to take up arms (*ut succurrat oppressae patriae et defendat arma tenens Rempublicam*). Mniszech notes that while Sieniawski's ultimate aim is unclear, it is beyond doubt that the scheme came from his Privy Council (*Consilii privati*). Finally, he warns that correspondence with the **Voivode of Kyiv** (**Józef Potocki**, whose wife Barbara wrote the companion `potocka1714` letters) has intensified, and that secret marriage negotiations (*connubialia*) are reportedly underway between their sole heirs: Sieniawski's only daughter **Maria Zofia Sieniawska** (born 15 April 1699) and Potocki's only son **Stanisław Potocki** (born 14 March 1698, who turned 16 four days before this letter).
+Mniszech (Grand Marshal of the Crown, loyal to King Augustus II) reports to Crown Regent Jakub Dunin that agents (*subiecta*) of **Pan Krakowski** (**Adam Mikołaj Sieniawski**, Castellan of Kraków and Grand Hetman of the Crown) have been covertly arranging dietine adjournments (*limity*) and resolutions for gentry musters (*popisy szlachty*) under the pretext of a council against Saxon exactions (*od saskich aggrawacyi*), so that unanimous envoys from all voivodeships will appeal to Sieniawski to take up arms (*ut succurrat oppressae patriae et defendat arma tenens Rempublicam*). Mniszech notes that while Sieniawski's ultimate aim is unclear, it is beyond doubt that the scheme came from his Privy Council (*Consilii privati*). Finally, he warns that correspondence with the **Voivode of Kyiv** (**Józef Potocki**, whose wife Barbara wrote the companion `potocka1714` letters) has intensified, and that secret marriage negotiations (*connubialia*) are reportedly underway between their sole heirs: Sieniawski's only daughter **Maria Zofia Sieniawska** (born 15 April 1699) and Potocki's only son **Stanisław Potocki** (born 14 March 1698, who turned 16 two days before this letter).
 
 ## Method and work log
 

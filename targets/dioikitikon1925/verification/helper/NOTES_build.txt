@@ -1,0 +1,90 @@
+Blind transcription notes - Venizelos archive telegrams 1928-1929 (helper_blind, 11 Dec 2026)
+
+Scope kept: only the seven named images were opened. No other project files, no web, no decoding.
+Glosses are given as letters seen; candidate words after "/" or "alt" are readings of the
+pencil letters only, not decodes of the groups.
+
+1. Proof that each image was loaded (one physical detail per image)
+- A p1 (173.104.18-1.jpg): pencil fraction "10/13" written just after "LTD," in the printed
+  company name, and the number "167" stamped above "Clerk's Name".
+- A p2 (173.104.18-2.jpg): in the Date field a pencil "305" over "2"; at the bottom left a large
+  pencil oval enclosing "+ Καλεζαμις"; a folded strip of another form shows at the top.
+- B (23160_173.104.19.jpg): printed "173" with pencil "19" beneath at top left, and a red pencil
+  mark beside it; date line at foot "Ἀθ.(?) 10.12.1928.-" over a long rule.
+- C p1 (23669_173.105.60-1.jpg): "291" stamped left of the printed "Date", a huge blue-pencil "6"
+  across the header, "173/60" top right, Words field "205/204".
+- C p2 (23669_173.105.60-2.jpg): black ink blot (two linked circles) at the start of line 3,
+  before "καὶ"; a crossed-out diagonal arrow at bottom right.
+- C p3 (23669_173.105.60-3.jpg): after the last line "κατὰ ψηφοφορίας" a long pencil stroke runs
+  down toward the printer's line "Waterlow & Sons Limited, London, Dunstable & Watford."
+- C p4 (23669_173.105.60-4.jpg): last line "Υπουργὸς Διοικητὴς Κρήτης Καλεγάκης(?)", ending
+  just left of the round grey archive monogram.
+
+2. Method
+- /usr/bin/python3 + Pillow, script crop.py (in this folder). Every page cut into overlapping
+  tiles of about two ruled lines x one third of the width, upscaled 2.6x, greyscale with
+  autocontrast; glosses then re-cut at 3-4x where needed. Crops are in crops/ (~150 files).
+- Above about 3x the 1500-px JPEGs give no more detail (block artefacts); many glosses are
+  1-2 mm pencil and stay at the limit of the scan. That is why most gloss readings are "low".
+- TSVs built by build_tsv.py (all readings are in that file, one row per token).
+  Columns: page, line, token_index (running in the item), token, gloss, token_conf, gloss_conf, note.
+  A digit replaced by "?" is doubtful; the note gives the best reading and alternatives.
+  Header fields are on "# HEADER" lines at the top of each TSV.
+
+3. Counts
+- A (1928, 2 pp.): 75 body tokens = 49 numeric groups + 25 clear words + 1 word hidden under the
+  archive stamp. 29 groups carry a gloss; gloss confidence: 0 high, 4 medium, 25 low.
+  Words field says 88: 74 body tokens + 8 address words + 6 signature words = 88, which fits if
+  the word under the stamp does not exist (or the count is made differently).
+- C (1929, 4 pp.): 197 rows = 102 numeric groups + 94 clear words + 1 ink blot row.
+  61 groups carry a gloss (counting the doubtful "ια" by 5156 on p1); gloss confidence: 1 high
+  ("σαν" over 65136), 12 medium, 48 low. Words field says 205/204 (my count of body + address +
+  signature comes to about 207-209 depending on whether "ια'", "Διαυγη" and "Διαρκου" are words
+  or glosses).
+- B: 10 lines of text + header and date; 2 deletions; 1 insertion above the line; 1 pencil
+  addition between lines 2 and 3.
+
+4. Main uncertainties
+- A p1 line 1 and C p1 line 1: the number after "Διοικητικον" has a flourished last digit; read
+  1925, could be 1928.
+- A short clear word recurs in both telegrams (A "ειαθ" x2, C "εισθ" x4); its letters are unclear.
+- A p1 line 9/10: the round archive stamp hides part of a word (or a gloss) and the second digit
+  of the group 5?888.
+- A p1 line 7: a pencil word above 3588 is struck through; the long gloss over 72226 is illegible.
+- C p2 top: glosses over 5156 21196 07818 47248 are cut by the top edge of the image.
+- C p4: "Διαυγη" and "Διαρκου" are written larger, at line level; each may be a clear word of
+  the text or a gloss over the group below it (7306, 35848).
+- C p2 528598 is six digits with no gap; its gloss "δε'" is written after it at line level.
+- Glosses repeat with the same group in several places (65136 = σαν in A and C; 5156 = δια in C
+  pp. 2 and 4; 04868 same gloss on A pp. 1 and 2; 25744/25746 similar glosses; 11558/11556
+  similar). These repeats raised my confidence in the readings; nothing was looked up.
+- Name in both signatures: letters K-a-λ/τ-ε-ζ/γ/χ-α-μ/κ-η-ς; candidate Κατεχάκης not checked.
+
+==== Second job (same day): D = Chania 4 Jan 1929 page 1; E = Ioannina 23 Aug 1928 ====
+Opened only: folders/173.104/173.104.24-1.jpg (D p1) and folders/173.104/173.104.06.jpg (E).
+Same method (crop.py keys D1 and E; tiles 2.6x greyscale, glosses re-cut at 3-5x); readings in
+build_tsv_DE.py, which writes D_1929jan_cipher.tsv and E_1928aug_ioannina.tsv.
+
+5. Image-proof details
+- D p1 (173.104.24-1.jpg): blue pencil "4" over "16" written just after "LTD,"; "269" stamped left of
+  "Date"; "173" over "24" at right under the date "4 - I - 29"; three black punched binder holes
+  down the left margin.
+- E (173.104.06.jpg): printed top line advertising the Ταχ. Ταμιευτήριον; the word "copie" in Latin
+  pencil script under "Ἐλήφθη ἐκ"; "173/6" top right; blue "6" in the "Ἀρ. ἀρ." field.
+
+6. Counts
+- D page 1: 68 tokens = 30 numeric groups + 38 clear words (incl. 3 "stop" in Latin letters).
+  17 groups glossed: 0 high, 4 medium, 13 low. Words field says 93; page 1 body 68 + address 8 = 76,
+  so about 17 words should be on page 2 (not yet seen).
+- E: 70 tokens = 54 numeric groups + 16 clear words/marks (incl. "Δ", "τηλ/μα", 3-word signature).
+  41 groups glossed: 3 high (the numerals 50, 200, 100), 21 medium, 17 low. Words field says 89.
+
+7. Uncertainties D/E
+- D: the archive monogram stamp hides the ends of "προβά[λλει]" (line 9) and "ἐπικαλο[ῦμαι]" (line 10).
+- E: the stamp hides the middle digits of the last group on line 7 ("79??18", 5 or 6 digits) and part
+  of its gloss. "06?0" on line 3 is smudged. The group read ?0171 (x3) has a first stroke like 4 or 1.
+- E glosses are larger and clearer than in A-D; several are numerals (50, 200, 100) or short words
+  (ανα, εις, δια, ινα, η, οτι, ησαν, κου).
+- Repeats again consistent (no look-ups): 0604 = εις in D and E; 5156 = δια in C and E; 57596 has a
+  similar faint gloss in D and E; within E 38654, 1239, 6479, 9447, ?0171, 09371/09313, 6801 repeat
+  with the same glosses.
