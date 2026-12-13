@@ -487733,6 +487733,658 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9244,
+   "counted": true,
+   "year": 1920,
+   "date": "19 February 1920",
+   "title": "Polish military cipher telegram Ew/9 7762/II to Polish military missions, 19 February 1920",
+   "correspondents": "Polish Supreme Command to Polish military missions",
+   "place": "Warsaw → multiple destinations",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II",
+   "folio_note": "Polish outgoing telegram, PDF 43–46, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1199 0718 6664. Circular including Paris, London, Riga and Constantinople. London starts 2256 6853, Riga 3965 6984 and Constantinople 2054 3458.",
+   "cls": "C",
+   "status": "Opening 1199 0718 6664. Circular including Paris, London, Riga and Constantinople. London starts 2256 6853, Riga 3965 6984 and Constantinople 2054 3458. No reading for Ew/9 7762/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for Ew/9 7762/II with 11990718, 07186664. PDF 43–46 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 43",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=43"
+    },
+    {
+     "label": "Related sheet, p. 44",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=44"
+    },
+    {
+     "label": "Related sheet, p. 45",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=45"
+    },
+    {
+     "label": "Related sheet, p. 46",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=46"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=43",
+     "extent": "Polish outgoing telegram, PDF 43–46, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1199 0718 6664. Circular including Paris, London, Riga and Constantinople. London starts 2256 6853, Riga 3965 6984 and Constantinople 2054 3458.",
+     "cipher": "Opening 1199 0718 6664. Circular including Paris, London, Riga and Constantinople. London starts 2256 6853, Riga 3965 6984 and Constantinople 2054 3458."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II.",
+     "edition": "Grajek describes the archive, without an identified reading for Ew/9 7762/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for Ew/9 7762/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 reconstructs Kod St I on related sheets. No corresponding sheet or indicator 1199 in sheet_keys.tsv at f1173c6. Digit permutations vary by sheet even with shared indicators. No substitution verified here. Code values not tested.",
+    "duplicates": "No catalogue or lead match for Ew/9 7762/II with 11990718, 07186664. PDF 43–46 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II",
+      "result": "Opening 1199 0718 6664. Circular including Paris, London, Riga and Constantinople. London starts 2256 6853, Riga 3965 6984 and Constantinople 2054 3458."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Rozwadowski Myszkowski, Ew/9 7762/II, 11990718, 07186664",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Rozwadowski Myszkowski, Ew/9 7762/II, 11990718, 07186664",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II. No Lasry key match identified for I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 43–46, dispatch Ew/9 7762/II",
+      "result": "Grajek describes the archive, without an identified reading for Ew/9 7762/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"Ew/9 7762/II\" \"1199 0718\" deciphered szyfr odczytany",
+      "result": "No reading for Ew/9 7762/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Rozwadowski Myszkowski, Ew/9 7762/II, 11990718, 07186664",
+      "result": "No catalogue or lead match for Ew/9 7762/II with 11990718, 07186664. PDF 43–46 counted as one dispatch."
+     },
+     {
+      "query": "\"19 lutego 1920\" Rozwadowski Myszkowski \"Ew/9 7762/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for Ew/9 7762/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"7762/II\" February 1920 Rozwadowski Myszkowski dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for Ew/9 7762/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9245,
+   "counted": true,
+   "year": 1920,
+   "date": "26 February 1920",
+   "title": "Polish military cipher telegram Ew/6 7908/II to Captain Myszkowski in Riga, 26 February 1920",
+   "correspondents": "Polish Supreme Command to Captain Myszkowski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II",
+   "folio_note": "Polish outgoing telegram, PDF 47–48, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 3956 1944 7190. Riga via Dźwińsk. The urgent sheet on p. 48 carries the same number but begins 1394 5334.",
+   "cls": "C",
+   "status": "Opening 3956 1944 7190. Riga via Dźwińsk. The urgent sheet on p. 48 carries the same number but begins 1394 5334. No reading for Ew/6 7908/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for Ew/6 7908/II with 39561944, 19447190. PDF 47–48 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 47",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=47"
+    },
+    {
+     "label": "Related sheet, p. 48",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=48"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=47",
+     "extent": "Polish outgoing telegram, PDF 47–48, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 3956 1944 7190. Riga via Dźwińsk. The urgent sheet on p. 48 carries the same number but begins 1394 5334.",
+     "cipher": "Opening 3956 1944 7190. Riga via Dźwińsk. The urgent sheet on p. 48 carries the same number but begins 1394 5334."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II.",
+     "edition": "Grajek describes the archive, without an identified reading for Ew/6 7908/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for Ew/6 7908/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 reconstructs Kod St I on related sheets. No corresponding sheet or indicator 3956 in sheet_keys.tsv at f1173c6. Digit permutations vary by sheet even with shared indicators. No substitution verified here. Code values not tested.",
+    "duplicates": "No catalogue or lead match for Ew/6 7908/II with 39561944, 19447190. PDF 47–48 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II",
+      "result": "Opening 3956 1944 7190. Riga via Dźwińsk. The urgent sheet on p. 48 carries the same number but begins 1394 5334."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Myszkowski Ryga, Ew/6 7908/II, 39561944, 19447190",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Myszkowski Ryga, Ew/6 7908/II, 39561944, 19447190",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II. No Lasry key match identified for I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 47–48, dispatch Ew/6 7908/II",
+      "result": "Grajek describes the archive, without an identified reading for Ew/6 7908/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"Ew/6 7908/II\" \"3956 1944\" deciphered szyfr odczytany",
+      "result": "No reading for Ew/6 7908/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Myszkowski Ryga, Ew/6 7908/II, 39561944, 19447190",
+      "result": "No catalogue or lead match for Ew/6 7908/II with 39561944, 19447190. PDF 47–48 counted as one dispatch."
+     },
+     {
+      "query": "\"26 lutego 1920\" Myszkowski Ryga \"Ew/6 7908/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for Ew/6 7908/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"7908/II\" February 1920 Myszkowski Ryga dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for Ew/6 7908/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9246,
+   "counted": true,
+   "year": 1920,
+   "date": "25 February 1920",
+   "title": "Polish military cipher telegram Ew/2 8076/II to General Rozwadowski in Paris, 25 February 1920",
+   "correspondents": "Polish Supreme Command to General Rozwadowski in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II",
+   "folio_note": "Polish outgoing telegram, PDF 49–50, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 2485 8112 4396. Hôtel Wagram, Paris. Warsaw number 3446. Fourth group 8803.",
+   "cls": "C",
+   "status": "Opening 2485 8112 4396. Hôtel Wagram, Paris. Warsaw number 3446. Fourth group 8803. No reading for Ew/2 8076/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for Ew/2 8076/II with 24858112, 81124396. PDF 49–50 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 49",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=49"
+    },
+    {
+     "label": "Related sheet, p. 50",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=50"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=49",
+     "extent": "Polish outgoing telegram, PDF 49–50, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 2485 8112 4396. Hôtel Wagram, Paris. Warsaw number 3446. Fourth group 8803.",
+     "cipher": "Opening 2485 8112 4396. Hôtel Wagram, Paris. Warsaw number 3446. Fourth group 8803."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II.",
+     "edition": "Grajek describes the archive, without an identified reading for Ew/2 8076/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for Ew/2 8076/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 reconstructs Kod St I on related sheets. No corresponding sheet or indicator 2485 in sheet_keys.tsv at f1173c6. Digit permutations vary by sheet even with shared indicators. No substitution verified here. Code values not tested.",
+    "duplicates": "No catalogue or lead match for Ew/2 8076/II with 24858112, 81124396. PDF 49–50 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II",
+      "result": "Opening 2485 8112 4396. Hôtel Wagram, Paris. Warsaw number 3446. Fourth group 8803."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Rozwadowski Paryż, Ew/2 8076/II, 24858112, 81124396",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Rozwadowski Paryż, Ew/2 8076/II, 24858112, 81124396",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II. No Lasry key match identified for I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 49–50, dispatch Ew/2 8076/II",
+      "result": "Grajek describes the archive, without an identified reading for Ew/2 8076/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"Ew/2 8076/II\" \"2485 8112\" deciphered szyfr odczytany",
+      "result": "No reading for Ew/2 8076/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Rozwadowski Paryż, Ew/2 8076/II, 24858112, 81124396",
+      "result": "No catalogue or lead match for Ew/2 8076/II with 24858112, 81124396. PDF 49–50 counted as one dispatch."
+     },
+     {
+      "query": "\"25 lutego 1920\" Rozwadowski Paryż \"Ew/2 8076/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for Ew/2 8076/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"8076/II\" February 1920 Rozwadowski Paryż dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for Ew/2 8076/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9247,
+   "counted": true,
+   "year": 1920,
+   "date": "23 February 1920",
+   "title": "Polish military cipher telegram 8081/II to Polish military missions, 23 February 1920",
+   "correspondents": "Polish Supreme Command to Polish military missions",
+   "place": "Warsaw → multiple destinations",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 51–54, dispatch 8081/II",
+   "folio_note": "Polish outgoing telegram, PDF 51–54, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1157 6528 4592. Twelve addresses on p. 51. Riga begins 3918 0182 and Constantinople 2070 1759.",
+   "cls": "C",
+   "status": "Opening 1157 6528 4592. Twelve addresses on p. 51. Riga begins 3918 0182 and Constantinople 2070 1759. No reading for 8081/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for 8081/II with 11576528, 65284592. PDF 51–54 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 51–54, dispatch 8081/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 51–54, dispatch 8081/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 51",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=51"
+    },
+    {
+     "label": "Related sheet, p. 52",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=52"
+    },
+    {
+     "label": "Related sheet, p. 53",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=53"
+    },
+    {
+     "label": "Related sheet, p. 54",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=54"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=51",
+     "extent": "Polish outgoing telegram, PDF 51–54, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1157 6528 4592. Twelve addresses on p. 51. Riga begins 3918 0182 and Constantinople 2070 1759.",
+     "cipher": "Opening 1157 6528 4592. Twelve addresses on p. 51. Riga begins 3918 0182 and Constantinople 2070 1759."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II.",
+     "edition": "Grajek describes the archive, without an identified reading for 8081/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for 8081/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 reconstructs Kod St I on related sheets. No corresponding sheet or indicator 1157 in sheet_keys.tsv at f1173c6. Digit permutations vary by sheet even with shared indicators. No substitution verified here. Code values not tested.",
+    "duplicates": "No catalogue or lead match for 8081/II with 11576528, 65284592. PDF 51–54 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 51–54, dispatch 8081/II",
+      "result": "Opening 1157 6528 4592. Twelve addresses on p. 51. Riga begins 3918 0182 and Constantinople 2070 1759."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Rozwadowski Myszkowski, 8081/II, 11576528, 65284592",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Rozwadowski Myszkowski, 8081/II, 11576528, 65284592",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II. No Lasry key match identified for I.301.8.652, part 2, PDF 51–54, dispatch 8081/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 51–54, dispatch 8081/II",
+      "result": "Grajek describes the archive, without an identified reading for 8081/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"8081/II\" \"1157 6528\" deciphered szyfr odczytany",
+      "result": "No reading for 8081/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Rozwadowski Myszkowski, 8081/II, 11576528, 65284592",
+      "result": "No catalogue or lead match for 8081/II with 11576528, 65284592. PDF 51–54 counted as one dispatch."
+     },
+     {
+      "query": "\"23 lutego 1920\" Rozwadowski Myszkowski \"8081/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for 8081/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"8081/II\" February 1920 Rozwadowski Myszkowski dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for 8081/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9248,
+   "counted": true,
+   "year": 1920,
+   "date": "1 March 1920",
+   "title": "Polish military cipher telegram Ew. 9157/II to Polish military missions, 1 March 1920",
+   "correspondents": "Polish Supreme Command to Polish military missions",
+   "place": "Warsaw → multiple destinations",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II",
+   "folio_note": "Polish outgoing telegram, PDF 81–88, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1174 0681 4767. Ten addresses on p. 81. Includes related sheets dated 2 March, with Riga 3975 0216 and Karnicki via Constantinople 34382 51315.",
+   "cls": "C",
+   "status": "Opening 1174 0681 4767. Ten addresses on p. 81. Includes related sheets dated 2 March, with Riga 3975 0216 and Karnicki via Constantinople 34382 51315. No reading for Ew. 9157/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for Ew. 9157/II with 11740681, 06814767. PDF 81–88 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 81",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=81"
+    },
+    {
+     "label": "Related sheet, p. 82",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=82"
+    },
+    {
+     "label": "Related sheet, p. 83",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=83"
+    },
+    {
+     "label": "Related sheet, p. 84",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=84"
+    },
+    {
+     "label": "Related sheet, p. 85",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=85"
+    },
+    {
+     "label": "Related sheet, p. 86",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=86"
+    },
+    {
+     "label": "Related sheet, p. 87",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=87"
+    },
+    {
+     "label": "Related sheet, p. 88",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=88"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=81",
+     "extent": "Polish outgoing telegram, PDF 81–88, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1174 0681 4767. Ten addresses on p. 81. Includes related sheets dated 2 March, with Riga 3975 0216 and Karnicki via Constantinople 34382 51315.",
+     "cipher": "Opening 1174 0681 4767. Ten addresses on p. 81. Includes related sheets dated 2 March, with Riga 3975 0216 and Karnicki via Constantinople 34382 51315."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II.",
+     "edition": "Grajek describes the archive, without an identified reading for Ew. 9157/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for Ew. 9157/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926, sheet_keys.tsv at f1173c6, lists 1174 on different document 6796. Shared indicators can have different permutations (6744 and 6747). No key for this particular sheet identified or tried. Compare also 3975 on 6844, a different Riga sheet.",
+    "duplicates": "No catalogue or lead match for Ew. 9157/II with 11740681, 06814767. PDF 81–88 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II",
+      "result": "Opening 1174 0681 4767. Ten addresses on p. 81. Includes related sheets dated 2 March, with Riga 3975 0216 and Karnicki via Constantinople 34382 51315."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew. 9157/II, 11740681, 06814767",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew. 9157/II, 11740681, 06814767",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II. No Lasry key match identified for I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 81–88, dispatch Ew. 9157/II",
+      "result": "Grajek describes the archive, without an identified reading for Ew. 9157/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"Ew. 9157/II\" \"1174 0681\" deciphered szyfr odczytany",
+      "result": "No reading for Ew. 9157/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew. 9157/II, 11740681, 06814767",
+      "result": "No catalogue or lead match for Ew. 9157/II with 11740681, 06814767. PDF 81–88 counted as one dispatch."
+     },
+     {
+      "query": "\"1 marca 1920\" Rozwadowski Myszkowski Karnicki \"Ew. 9157/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for Ew. 9157/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"9157/II\" March 1920 Rozwadowski Myszkowski Karnicki dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for Ew. 9157/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9249,
+   "counted": true,
+   "year": 1920,
+   "date": "4 March 1920",
+   "title": "Polish military cipher telegram Ew/9 9986/II to Polish military missions, 4 March 1920",
+   "correspondents": "Polish Supreme Command to Polish military missions",
+   "place": "Warsaw → multiple destinations",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II",
+   "folio_note": "Polish outgoing telegram, PDF 89–93, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1174 3271 0626. Main sheet and telegram tape followed by variants dated 5 March for Riga (3946 9178) and Karnicki (36203 13030).",
+   "cls": "C",
+   "status": "Opening 1174 3271 0626. Main sheet and telegram tape followed by variants dated 5 March for Riga (3946 9178) and Karnicki (36203 13030). No reading for Ew/9 9986/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "No catalogue or lead match for Ew/9 9986/II with 11743271, 32710626. PDF 89–93 counted as one dispatch.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. The substitution for this sheet remains unverified.",
+   "verify": "Consult I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II. Check for attached readings. Compare the recipient file and test for a sheet-specific digit substitution.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II",
+   "links": [
+    {
+     "label": "WBH scan, p. 89",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=89"
+    },
+    {
+     "label": "Related sheet, p. 90",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=90"
+    },
+    {
+     "label": "Related sheet, p. 91",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=91"
+    },
+    {
+     "label": "Related sheet, p. 92",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=92"
+    },
+    {
+     "label": "Related sheet, p. 93",
+     "href": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=93"
+    },
+    {
+     "label": "Grajek, WBH survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200706015906id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_652_2.pdf#page=89",
+     "extent": "Polish outgoing telegram, PDF 89–93, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Opening 1174 3271 0626. Main sheet and telegram tape followed by variants dated 5 March for Riga (3946 9178) and Karnicki (36203 13030).",
+     "cipher": "Opening 1174 3271 0626. Main sheet and telegram tape followed by variants dated 5 March for Riga (3946 9178) and Karnicki (36203 13030)."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II.",
+     "lasry": "No Lasry key match identified for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II.",
+     "edition": "Grajek describes the archive, without an identified reading for Ew/9 9986/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket.",
+     "literature": "No reading for Ew/9 9986/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926, sheet_keys.tsv at f1173c6, lists 1174 on different document 6796. Shared indicators can have different permutations (6744 and 6747). No key for this particular sheet identified or tried.",
+    "duplicates": "No catalogue or lead match for Ew/9 9986/II with 11743271, 32710626. PDF 89–93 counted as one dispatch.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II",
+      "result": "Opening 1174 3271 0626. Main sheet and telegram tape followed by variants dated 5 March for Riga (3946 9178) and Karnicki (36203 13030)."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew/9 9986/II, 11743271, 32710626",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew/9 9986/II, 11743271, 32710626",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II. No Lasry key match identified for I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II."
+     },
+     {
+      "query": "WBH, Grajek and Kod St I records | I.301.8.652, part 2, PDF 89–93, dispatch Ew/9 9986/II",
+      "result": "Grajek describes the archive, without an identified reading for Ew/9 9986/II. PISM lists its 1920 diplomatic volume in preparation. No matching published text found by date, recipient and docket."
+     },
+     {
+      "query": "\"I.301.8.652\" \"Ew/9 9986/II\" \"1174 3271\" deciphered szyfr odczytany",
+      "result": "No reading for Ew/9 9986/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.652, Rozwadowski Myszkowski Karnicki, Ew/9 9986/II, 11743271, 32710626",
+      "result": "No catalogue or lead match for Ew/9 9986/II with 11743271, 32710626. PDF 89–93 counted as one dispatch."
+     },
+     {
+      "query": "\"4 marca 1920\" Rozwadowski Myszkowski Karnicki \"Ew/9 9986/II\" Naczelne Dowództwo depesza szyfrowa",
+      "result": "No reading for Ew/9 9986/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"9986/II\" March 1920 Rozwadowski Myszkowski Karnicki dokumenty wydanie korespondencja Polish military telegram cipher decrypted",
+      "result": "No reading for Ew/9 9986/II found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
