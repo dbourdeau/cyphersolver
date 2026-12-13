@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "figaro1893eg",
+ "title": "Le Figaro, E. G.",
+ "documents": [
+  {
+   "id": "5999",
+   "shelfmark": "Le Figaro, Paris, 1893-03-17, personal notices, 18930317-EG, catalogue 5999.",
+   "year": 1893,
+   "date": "1893-03-17",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), dated reading linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 13,
+    "distinct": 9,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5999/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930317-EG.jpg",
+    "image_quality": "fair",
+    "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Thirteen numbers use nine distinct values.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 9,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Reinhard (aureleindicia), Le Figaro catalogue and key tables. Dated links in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), comparison with scans, scripts, counts and translations",
+   "Gemini 4 Neon, blind transcription and review"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "Cyphersolver repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Matched the published solution to the dated crop identifiers listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Compared the cipher groups on the scans with the published transcriptions. See Transcription doubts in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published key on the marked groups in line order. Checked each reading against the result and counted bracketed words as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 13 tokens, 9 types, fr-modern order 4: reading -1.308 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 13,
+   "types": 9,
+   "tokens_per_type": 1.44,
+   "score": -1.308,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.308; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Prior published readings and tables are linked by date in NOTES.md. The cipher spans were checked against the newspaper and replayed here.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "3 of 3 cipher words. Count each bracketed word as one hole. Exclude clear text.",
+  "key_file": "key.tsv",
+  "key_evidence": "All nine signs have values under the published reading. Only three words occur. There is no independent confirmation of the key.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted verification against the print, letter replay and translation."
+   },
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+    "note": "Published the transcription, key and reading used here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5999",
+    "label": "5999 · 1893-03-17",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5999/transcription.txt",
+    "decryption": "notices/5999/decryption.tsv",
+    "reading": "notices/5999/reading.txt",
+    "translation": "notices/5999/english.txt",
+    "summary": "Thank you for your precious letter. Agreed. A friend is coming to see you. Tomorrow. Address letters to Mr Gaston Calmette at Le Figaro.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "3/3 cipher words, 0 holes. No allowance needed for this notice. The series is assessed under the short-text rule.",
+    "floor_used": true
+   }
+  ],
+  "gaps": []
+ }
+}

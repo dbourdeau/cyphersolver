@@ -1,0 +1,251 @@
+{
+ "schema_version": 1,
+ "target": "figaro1894no25",
+ "title": "Le Figaro, No. 25",
+ "documents": [
+  {
+   "id": "6161",
+   "shelfmark": "Le Figaro, Paris, 1894-09-20, personal notices, 18940920-25, catalogue 6161.",
+   "year": 1894,
+   "date": "1894-09-20",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), dated reading linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/6161/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940920-25.jpg",
+    "image_quality": "fair",
+    "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
+   },
+   "read": "read"
+  },
+  {
+   "id": "6162",
+   "shelfmark": "Le Figaro, Paris, 1894-10-03, personal notices, 18941003-25, catalogue 6162.",
+   "year": 1894,
+   "date": "1894-10-03",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), dated reading linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 23,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/6162/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18941003-25.jpg",
+    "image_quality": "fair",
+    "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Subtract two, then three places alternately on the alphabet without W, ignoring spaces and punctuation.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Reinhard (aureleindicia), Le Figaro catalogue and key tables. Dated links in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), comparison with scans, scripts, counts and translations",
+   "Gemini 4 Neon, blind transcription and review"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "Cyphersolver repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Matched the published solution to the dated crop identifiers listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Compared the cipher groups on the scans with the published transcriptions. See Transcription doubts in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published key on the marked groups in line order. Checked each reading against the result and counted bracketed words as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 70 tokens, 27 types, fr-modern order 4: reading -2.259 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 70,
+   "types": 27,
+   "tokens_per_type": 2.59,
+   "score": -2.259,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.259; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Prior published readings and tables are linked by date in NOTES.md. The cipher spans were checked against the newspaper and replayed here.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.8,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "12 of 15 cipher words. Count each bracketed word as one hole. Exclude clear text.",
+  "key_file": "key.tsv",
+  "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "prior solution",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/tree/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro",
+    "note": "Parallel solutions where linked in NOTES.md."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted verification against the print, letter replay and translation."
+   },
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+    "note": "Published the transcription, key and reading used here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6161",
+    "label": "6161 · 1894-09-20",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/6161/transcription.txt",
+    "decryption": "notices/6161/decryption.tsv",
+    "reading": "notices/6161/reading.txt",
+    "translation": "notices/6161/english.txt",
+    "summary": "[Hope] to dine with you, or I’ll be very upset.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 8,
+    "holes": 1,
+    "read_share": 0.875,
+    "note": "7/8 cipher words, 1 hole. Short-text floor used.",
+    "floor_used": true
+   },
+   {
+    "doc": "6162",
+    "label": "6162 · 1894-10-03",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/6162/transcription.txt",
+    "decryption": "notices/6162/decryption.tsv",
+    "reading": "notices/6162/reading.txt",
+    "translation": "notices/6162/english.txt",
+    "summary": "As you like. I’m staying in [Paris] [Friday].",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 7,
+    "holes": 2,
+    "read_share": 0.714286,
+    "note": "5/7 cipher words, 2 holes. Short-text floor used.",
+    "floor_used": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "6161 espcre → [Espère].",
+    "blocker": "too-short"
+   },
+   {
+    "item": "6162 parcs → [Paris], vendreni → [vendredi].",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}
