@@ -43,6 +43,16 @@ Daniel Bourdeau catalogued 11115 and 313. Andrew Beling with AI agents identifie
 - Restorations in the political argument, personal names, continuation formulas and several group joins remain uncertain. Stronger fixed-rank placements do not settle the ink.
 - No period key sheet has been identified. The 11115 projection is partial, the 313 reading depends on a retrospectively selected layout, and the matching 7295 fit depends on aligning two intercepts. The original 467 and 468 layouts and wording remain provisional.
 
+## Escalation
+
+- [x] siblings — the 467 order reads Chicherin 11115 unchanged and is applied to Kopp 313. The 468 order was recovered again, rank for rank, from the two copies of Chicherin 7295 (see Evidence from three other dispatches).
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic were applied unchanged to both literal tapes. No other order read them (best −0.656). Applied to the other tapes, the 468 order reads the 7295 copy (0.895) and nothing else.
+- [x] print — searched the editions named in PRIOR_ART.md (Soviet diplomatic documents, *Moskva–Berlin*, Nowak); no same-text edition.
+- [x] key-rebuild — ciphertext-only fits: 467 at width 25 on 999 cells, 468 at width 27 on 729 cells, each against shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+
 ## Attribution
 
 Polish intercept personnel preserved the sheet. Daniel Bourdeau’s catalogue identified and vetted both items. **GPT-6.3 Astra (high)** coordinated the work and ran the key searches and original controls. **GPT-6.2 Sol (high)** produced the independent cold transcription and adjudication, interpreted the assigned projections, reviewed the associated source evidence, and packaged and replayed the work. Andrew Beling directed the project with AI agents. [Earlier related readings and method sources](PRIOR_ART.md)
