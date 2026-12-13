@@ -1,0 +1,7 @@
+# Chicherin’s urgent radiogram to Berlin, 8 December 1920
+
+Two Polish intercept copies preserve Soviet foreign commissar Georgy Chicherin’s dispatch no. 10453 to Viktor Kopp in Berlin. The main copy marks it urgent in German. Both copies carry the original date and serial, but the five-digit groups at their ends differ. File 4075 has 89438 and file 5068 has 79438. Daniel Bourdeau identified the dispatch in catalogue 6677. [Warsaw file 4075](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=139) · [Warsaw file 5068](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=84)
+
+A tentative 22-column transposition exposes fragments of an urgent instruction to notify someone and a reference to a draft agreement. Broken passages appear to concern trade and changes in German policy. The notifyee and the agreement's parties remain unresolved. [Russian fragments](reading-ru.md) · [English fragments](translation.md)
+
+The related order from Kopp’s dispatch 551 missed the recorded language-score threshold. An order already fitted to 10453 gives similar fragments and a slightly higher score. Both fitted projections use 438 positions with 79 masks, including 55 hypothetical missing cells. The copies leave their locations open. The package retains the literal projection and the full fitted output so that readers can examine the difference. [Evidence and controls](RECOVERY.md) · [Source notes](NOTES.md)
