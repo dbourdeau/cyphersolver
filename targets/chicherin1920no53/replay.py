@@ -8,7 +8,9 @@ import re
 
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
-SOURCES = {'key': 'key.json', 'transcription': 'ciphertext.txt', 'reading': 'alignment.tsv'}
+DOCUMENTS = {'6242': '', '10616': '_k1'}
+SOURCES = {'key': 'key.json', 'transcription': ['ciphertext.txt', 'ciphertext_k1.txt'],
+           'reading': ['alignment.tsv', 'alignment_k1.tsv']}
 
 def read(name):
     return (HERE / name).read_text(encoding='utf-8')
@@ -36,52 +38,96 @@ def decrypt(ciphertext, order):
 
 def stream(framing):
     source = [group for page in framing['pages'] for group in groups(page)]
+    block = framing['block']
+    first = source.copy()
     for i, original, replacement in framing.get('edits', []):
         assert source[i - 1] == original, (i, original)
         source[i - 1] = replacement
+    seen = set()
+    for row in entries('sample_collation.tsv'):
+        if row['block'] == block:
+            i = int(row['group']) - 1
+            assert first[i] == row['earlier'] and source[i] == row['sample']
+            seen.add(i)
+    assert len(seen) == 27
+    for row in entries(framing['second_pass']):
+        if row['block'] == block:
+            i = int(row['group']) - 1
+            assert i not in seen and first[i] == source[i] == row['first']
+            source[i] = row['adopted']
+            seen.add(i)
+    assert seen == set(range(len(source)))
     ciphertext = ''.join(source)
     assert len(ciphertext) == framing['length'] and re.fullmatch('[a-z?]+', ciphertext)
     return ciphertext
 
-def replay():
-    key = json_file('key.json')
-    blocks = [stream(block) for block in key['blocks']]
-    ciphertext = ''.join(blocks)
-    assert ciphertext == ''.join(groups('ciphertext.txt'))
-    primary = ''.join(decrypt(s, key['order']) for s in blocks)
-    assert primary == ''.join(groups('decryption.txt'))
-    if 'second_copy' in key:
-        other = stream(key['second_copy'])
-        assert len(other) == len(ciphertext) and other == ''.join(groups('ciphertext_manuscript.txt'))
-        secondary = decrypt(other, key['order'])
-        assert secondary == ''.join(groups('decryption_manuscript.txt'))
-    else:
-        secondary = '?' * len(primary)
-    return ciphertext, primary, secondary
+def continuation(page, right=False):
+    """Preserve ten-letter runs. Erase unmatched fields unless testing alignment."""
+    fields = groups(page)
+    assert len(fields) == 161
+    for i in (7, 17, 137):
+        pair = fields[i] + fields[i + 1]
+        assert len(pair) == 10
+        fields[i:i + 2] = [pair[:5], pair[5:]]
+    assert [i + 1 for i, f in enumerate(fields) if len(f) not in (5, 10)] == [42, 45, 61, 135, 142]
+    def field(f):
+        if len(f) in (5, 10):
+            return f
+        return f.rjust(5, '?')[-5:] if right else '?????'
+    text = ''.join(map(field, fields))
+    assert len(text) == 810 and text.count('?') == (6 if right else 25)
+    return text
 
-def measure():
-    ciphertext, primary, secondary = replay()
-    alignment = entries('alignment.tsv')
-    body = read('reading_ru.md').split('## Cipher body\n\n', 1)[1].split('\n## ', 1)[0]
+def replay(suffix):
+    key = json_file('key.json')
+    blocks = ([continuation('page121.txt')] if suffix == '_k1' else
+              [stream(block) for block in key['blocks']])
+    ciphertext = ''.join(blocks)
+    assert ciphertext == ''.join(groups(f'ciphertext{suffix}.txt'))
+    primary = ''.join(decrypt(s, key['order']) for s in blocks)
+    assert primary == ''.join(groups(f'decryption{suffix}.txt'))
+    return ciphertext, primary
+
+def agreement(right):
+    order = json_file('key.json')['order']
+    left, tape = (decrypt(continuation(p, right), order) for p in ('page121.txt', 'page091_092.txt'))
+    common = ''.join(a if a == b else '?' for a, b in zip(left, tape, strict=True))
+    return sum(row['status'] in ('exact', 'corrected')
+               and common[int(row['start']):int(row['end'])] == row['latin']
+               for row in entries('alignment_k1.tsv'))
+
+def measure(suffix):
+    ciphertext, primary = replay(suffix)
+    alignment = entries(f'alignment{suffix}.tsv')
+    if suffix == '_k1':
+        relay = decrypt(continuation('page091_092.txt'), json_file('key.json')['order'])
+        assert all(row['relay'] == relay[int(row['start']):int(row['end'])] for row in alignment)
+    else:
+        assert all(row['raw_b'] == '?' * len(row['raw']) for row in alignment)
+    body = read(f'reading_ru{suffix}.md').split('## Cipher body\n\n', 1)[1].split('\n## ', 1)[0]
+    if suffix == '_k1':
+        body = body.replace('Из-за', 'Из- за')
     tokens = re.findall(r'\[[^\]]*\]|\S+', body)
     assert tokens == [row['edition'] for row in alignment if row['edition']]
     cursor = 0
     count = Counter()
     for row in alignment:
         start, end = int(row['start']), int(row['end'])
-        raw, alt = primary[start:end], secondary[start:end]
-        assert start == cursor and end > start and raw == row['raw'] and alt == row['raw_b'], row
+        raw = primary[start:end]
+        assert start == cursor and end > start and raw == row['raw'], row
         cursor = end
         status = row['status']
         latin = row['latin']
         if status == 'marker':
-            assert not row['edition'] and raw == latin == 'x'
+            # B13 ends at a presumed name marker whose shape is unresolved.
+            marker = '?' if not suffix and start == 804 else 'x'
+            assert not row['edition'] and raw == latin == marker
             continue
         if status == 'unread':
             assert not latin and row['edition'].startswith('[…')
             count['holes'] += int(row['edition'][2:-1].strip() or 1)
             continue
-        supported = len(latin) == len(raw) and all(c in (a, b) for c, a, b in zip(latin, raw, alt))
+        supported = raw == latin
         if status == 'exact':
             assert supported and not row['edition'].startswith('['), row
             count['read'] += 1
@@ -93,50 +139,50 @@ def measure():
     return ciphertext, count['read'], count['holes']
 
 def mechanical():
-    document, = json_file('profile.json')['outcome']['texts']
-    _, primary, secondary = replay()
-    words = []
-    for row in entries('alignment.tsv'):
-        a, b = int(row['start']), int(row['end'])
-        words.append([(str(i + 1), primary[i] if primary[i] != '?' else
-                       secondary[i] if secondary[i] != '?' else None) for i in range(a, b)])
-    return [(document['doc'], words)]
-
-def alternatives():
-    key = json_file('key.json')
-    if 'second_copy' not in key:
-        return {}
-    _, primary, secondary = replay()
-    return {str(i): [b] for i, (a, b) in enumerate(zip(primary, secondary), 1)
-            if a != '?' and b not in ('?', a)}
-
-POLYPHONY = alternatives()
+    for doc, suffix in DOCUMENTS.items():
+        _, primary = replay(suffix)
+        prefix = 'K1/' if suffix else ''
+        words = []
+        for row in entries(f'alignment{suffix}.tsv'):
+            a, b = int(row['start']), int(row['end'])
+            words.append([(prefix + str(i + 1), primary[i] if primary[i] != '?' else None)
+                          for i in range(a, b)])
+        yield doc, words
 
 def reading():
-    document, = json_file('profile.json')['outcome']['texts']
-    words = []
-    for row in entries('alignment.tsv'):
-        latin, raw, alt = row['latin'], row['raw'], row['raw_b']
-        if row['status'] == 'unread':
-            words.append('#' * len(raw))
-        elif row['status'] == 'exact':
-            words.append(latin)
-        else:
-            # A whole-word bracket also marks changed word lengths and conjectures.
-            words.append('[' + latin + ']')
-    return {document['doc']: ' '.join(words)}
+    result = {}
+    for doc, suffix in DOCUMENTS.items():
+        words = []
+        for row in entries(f'alignment{suffix}.tsv'):
+            if row['status'] == 'unread' or row['latin'] == '?':
+                words.append('#' * len(row['raw']))
+            elif row['status'] in ('exact', 'marker'):
+                words.append(row['latin'])
+            else:
+                words.append('[' + row['latin'] + ']')
+        result[doc] = ' '.join(words)
+    return result
 
 def main():
     for line in read('SHA256SUMS.txt').splitlines():
         digest, filename = line.split('  ', 1)
         blob = (HERE / filename).read_bytes().replace(b'\r', b'')
         assert hashlib.sha256(blob).hexdigest() == digest, filename
-    ciphertext, exact, holes = measure()
     outcome = json_file('profile.json')['outcome']
-    entry, = outcome['texts']
-    assert (entry['cipher_words'], entry['holes']) == (exact + holes, holes)
-    assert entry['read_share'] == outcome['fraction_read'] == round(exact / (exact + holes), 6)
-    print(f"{entry['doc']}: {len(ciphertext)} cells, {exact} of {exact + holes} cipher words exact, {holes} holes")
+    total = read_words = 0
+    assert [row['doc'] for row in outcome['texts']] == list(DOCUMENTS)
+    for entry in outcome['texts']:
+        doc = entry['doc']
+        ciphertext, exact, holes = measure(DOCUMENTS[doc])
+        assert (entry['cipher_words'], entry['holes']) == (exact + holes, holes)
+        assert entry['read_share'] == round(exact / (exact + holes), 6)
+        total += exact + holes
+        read_words += exact
+        print(f"{doc}: {len(ciphertext)} cells, {exact} of {exact + holes} cipher words exact, {holes} holes")
+    assert outcome['fraction_read'] == round(read_words / total, 6)
+    erased, right = agreement(False), agreement(True)
+    assert (erased, right) == (56, 62)
+    print(f"10616: Lwów and Hughes relay agree on {erased} words with erasures, {right} right-aligned")
 
 if __name__ == '__main__':
     main()

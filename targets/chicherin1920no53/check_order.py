@@ -6,7 +6,7 @@ import sys
 
 import numpy as np
 
-from replay import decrypt, json_file, stream
+from replay import continuation, decrypt, json_file, stream
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'stomoniakov1921'))
 from verify_stomoniakov import build_kn_probs, load_frozen_wikipedia, translit_1921
@@ -35,8 +35,8 @@ def main():
         return total / count
 
     rng = random.Random(6242)
-    for block, indicator in zip(key['blocks'], key['indicators'], strict=True):
-        ciphertext = stream(block)
+    blocks = [stream(block) for block in key['blocks']] + [continuation('page121.txt')]
+    for ciphertext, indicator in zip(blocks, [*key['indicators'], '75810 K1'], strict=True):
         fitted = score(decrypt(ciphertext, order))
         best_random = max(score(decrypt(ciphertext, rng.sample(order, len(order)))) for _ in range(2000))
         swaps = []
@@ -44,7 +44,7 @@ def main():
             alternative = order[:]
             alternative[i], alternative[j] = alternative[j], alternative[i]
             swaps.append(score(decrypt(ciphertext, alternative)))
-        assert fitted > best_random
+        assert fitted > max(best_random, max(swaps))
         print(f'{indicator}: {len(ciphertext)} cells, fitted {fitted:.5f}, best of 2000 random '
               f'{best_random:.5f}, best of {len(swaps)} single swaps {max(swaps):.5f}')
 

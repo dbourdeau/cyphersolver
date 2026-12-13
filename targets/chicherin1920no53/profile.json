@@ -1,7 +1,7 @@
 {
   "target": "chicherin1920no53",
   "schema_version": 1,
-  "title": "Chicherin to Litvinov, dispatch 53 (7 January 1920)",
+  "title": "Dispatch 53 and Petrograd to Copenhagen, first continuation of 75810 (January 1920)",
   "documents": [
     {
       "id": "6242",
@@ -30,7 +30,37 @@
       "transcription": {
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=50",
-        "notes": "Full body and witness transcriptions are linked in outcome.texts."
+        "notes": "The four page files preserve the first transcription. Apply the blind sample and second_pass.tsv to reproduce the revised ciphertext."
+      }
+    },
+    {
+      "id": "10616",
+      "read": "read in part",
+      "date": "1920-01-26",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/1 p. 121, first continuation only. Hughes relay in 653/2 pp. 91–92, report footer on p. 22.",
+      "country": "Soviet Russia",
+      "route": "Petrograd → Copenhagen (OXE de PTG), personal addressee uncertain",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear station header and first continuation notice. No clear copy on the forms."
+      },
+      "length": {
+        "tokens": 810,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext_k1.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=121",
+        "notes": "K1 only. One Lwów sheet, with the two relay pages transcribed separately. Five irregular fields erased."
       }
     }
   ],
@@ -38,7 +68,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "Single 27-column transposition of Latin-script Russian. The indicators 69540 and 69494 delimit two blocks of one report.",
+    "summary": "Single 27-column transposition of Latin-script Russian. The indicators 69540 and 69494 delimit two blocks of one report. The first continuation marked 75810 uses the same order on 30 rows.",
     "symbol_kind": "letters",
     "distinct_symbols": 24,
     "key_order": "not applicable",
@@ -72,13 +102,14 @@
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Fable 5.2",
-      "OpenAI Codex"
+      "OpenAI Codex",
+      "Google Gemini (internal transcription and review)"
     ],
     "tools": [
       "Column search derived from the Stomoniakov columnar solver by tttzqw with Gemini 4 Carbon."
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -102,38 +133,55 @@
       "kind": "reading",
       "what": "Replayed the full text and aligned a Russian reading and English translation with open words marked.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Rechecked the 153 groups outside the blind sample on pp. 50–52, including kvrsa and mitaa flagged by Daniel Bourdeau. With the same order and boundaries the exact count on dispatch 53 rose from 57 to 68 of 159.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Applied the dispatch 53 order to the first continuation of 75810. Replaced a pale first transcription with a blind transcription of the Lwów typescript. Counted the original word divisions with unmatched fields erased. Compared the Hughes relay separately.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width.",
+    "method_basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width. Applied that order unchanged to 75810, first continuation only.",
     "key_file": "key.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.358491,
+    "fraction_read": 0.457447,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "57 of 159 cipher words exact. An aligned word counts if all its letters stand in the received text. Corrected and uncertain words are holes. Name markers and clear service text are excluded. The second reader checked 54 groups; 153 remain provisional. Larger holes are estimated from the run-on decode.",
+    "fraction_read_source": "129 of 282 cipher words exact across dispatch 53 (68/159) and the first continuation of 75810 (61/123). Counted uncorrected, non-doubtful words at fixed boundaries. Excludes name markers and clear service text. Gap lengths are estimates.",
     "verification": [
       "key confirms",
       "matched control"
     ],
-    "key_evidence": "The same 27-column order reads both blocks and gives a sentence across their join. A blind sample of 54 groups supports the key and supplies nine of eleven masked letters.",
+    "key_evidence": "The same 27-column order reads both blocks and gives a sentence across their join. The original blind sample covers 54 groups. A directed recheck covers the remaining 153. The first continuation of 75810 gives connected diplomatic phrases under the same order.",
     "validation": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "verdict": "not applicable",
-      "notes": "These keys permute positions. The substitution-pairs validator cannot score them. The full-grid replay rebuilds and reverses every position."
+      "notes": "A columnar transposition permutes positions. The substitution-pairs test does not apply. replay.py reverses every cell and check_order.py tests each full block against random orders and all single swaps."
     },
     "provenance": "contributed",
     "gaps": [
       {
         "item": "Unresolved phrases, weak place names and the first digit of the railway mission’s strength",
         "blocker": "illegible",
-        "detail": "Pencil strokes are ambiguous. 153 groups have one transcription and are provisional. A contemporary decipherment or sending copy would help."
+        "detail": "After a second pass on all 207 groups, 26 pencil signs remain uncertain. A contemporary decipherment or sending copy would help."
+      },
+      {
+        "item": "75810, irregular groups, damaged phrases and incomplete final word",
+        "blocker": "needs-physical-access",
+        "detail": "The Hughes copy repeats the defective grouping. No separate reception of this continuation or sending copy was located."
       }
     ],
     "credits": [
@@ -147,6 +195,12 @@
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "Identified the three Kraków forms as Lwów report 86 and catalogued them as 10616."
       }
     ],
     "texts": [
@@ -162,6 +216,7 @@
           "page051b.txt",
           "page052.txt",
           "blind_sample.txt",
+          "second_pass.tsv",
           "ciphertext.txt"
         ],
         "decryption": "decryption.txt",
@@ -169,9 +224,45 @@
         "translation": "translation_en.md",
         "summary": "The report describes the withdrawal from Dvinsk, fighting in Ukraine and a British railway mission near Taiga.",
         "cipher_words": 159,
-        "holes": 102,
-        "read_share": 0.358491,
-        "note": "57 of 159 cipher words exact. An aligned word counts if all its letters stand in the received text. Corrected and uncertain words are holes. Name markers and clear service text are excluded. The second reader checked 54 groups; 153 remain provisional. Larger holes are estimated from the run-on decode."
+        "holes": 91,
+        "read_share": 0.427673,
+        "note": "68 of 159 cipher words exact. The original 54-group blind sample and the directed second pass on 153 more groups cover the whole manuscript. Count only exact, non-doubtful words. Clear service text and name markers are excluded. Larger gaps are estimated."
+      },
+      {
+        "doc": "10616",
+        "label": "Catalogue 10616 · 1920-01-26 · 75810, first continuation only · Petrograd → Copenhagen",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "page121.txt",
+          "page091_092.txt",
+          "ciphertext_k1.txt"
+        ],
+        "decryption": "decryption_k1.txt",
+        "reading": "reading_ru_k1.md",
+        "translation": "translation_en_k1.md",
+        "summary": "Krasin and the forwarding of cargo, followed by the replies from the Caucasus on Denikin, non-intervention and good-neighbourly relations.",
+        "cipher_words": 123,
+        "holes": 62,
+        "read_share": 0.495935,
+        "note": "61 of 123 word positions exact on Lwów alone. Unmatched irregular fields are erased. Each gap counts once in this division of the unspaced text, with extent unknown. Excludes all other parts of the dispatch."
+      }
+    ],
+    "parts": [
+      {
+        "label": "Dispatch 53, 7 January",
+        "records": "6242",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width."
+      },
+      {
+        "label": "75810, first continuation only, 26 January",
+        "records": "10616",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "Applied the 27-column order recovered on dispatch 53 without refitting."
       }
     ]
   }
