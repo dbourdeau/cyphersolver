@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kopp1920no467",
-  "title": "Kopp’s SALAMBO dispatches 467 and 468 to Chicherin, 11 November 1920",
+  "title": "Kopp’s SALAMBO dispatch 467 to Chicherin, 11 November 1920",
   "documents": [
     {
       "id": "6695",
@@ -36,41 +36,6 @@
         "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=107",
         "image_quality": "fair",
         "notes": "Reviewed image stream has 1003 letter or mask slots including 19 masks. The measured token count gives the visible alphabetic letters. Model input and post-collation branches are separate."
-      }
-    },
-    {
-      "id": "6696",
-      "read": "not read",
-      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 807, PDF p. 107 lower",
-      "date": "11 November 1920",
-      "year": 1920,
-      "country": "Soviet Russia",
-      "route": "Viktor Kopp, Berlin to Georgy Chicherin, Moscow",
-      "places": {
-        "from": "Berlin",
-        "to": "Moscow"
-      },
-      "language": "Russian in Latin transliteration",
-      "pages": 1,
-      "cleartext_in_document": "separate passages",
-      "plaintext": {
-        "location": [
-          "none"
-        ],
-        "source": "The routing text and signature are clear protocol fields. No earlier matching clear text for the body was identified."
-      },
-      "length": {
-        "tokens": 719,
-        "distinct": 26,
-        "unit": "letters",
-        "measured": true,
-        "file": "wires/468-ink.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=107",
-        "image_quality": "fair",
-        "notes": "Reviewed image stream has 730 letter or mask slots including 11 masks. The measured token count gives the visible alphabetic letters. Model input and post-collation branches are separate."
       }
     },
     {
@@ -109,41 +74,6 @@
       }
     },
     {
-      "id": "dispatch-7295",
-      "read": "not read",
-      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish Army High Command, Division II, I.301.8.660 part 6, ff. 711 and 713, PDF pp. 11 and 13",
-      "date": "31 October 1920",
-      "year": 1920,
-      "country": "Soviet Russia",
-      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin",
-      "places": {
-        "from": "Moscow",
-        "to": "Berlin"
-      },
-      "language": "Russian in Latin transliteration",
-      "pages": 2,
-      "cleartext_in_document": "separate passages",
-      "plaintext": {
-        "location": [
-          "none"
-        ],
-        "source": "Clear routing, figures and dispatch closure in both Polish intercept copies. No adjacent reading of the cipher was found."
-      },
-      "length": {
-        "tokens": 189,
-        "distinct": 25,
-        "unit": "letters",
-        "measured": true,
-        "file": "evidence-7295/ciphertext.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=13",
-        "image_quality": "fair",
-        "notes": "Two 210-position stocks with 42 groups each. The manuscript has ten masks, while the typed copy has one mask and retains groups of four and six letters. The displayed 210-position conditionally aligned tape has 189 visible letters and 21 masks."
-      }
-    },
-    {
       "id": "6818",
       "read": "not read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 805–806, PDF pp. 105–106 upper",
@@ -179,7 +109,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "Separate provisional columnar orders at widths 25 and 27, conditioned on fitted lengths 999 and 729.",
+    "summary": "Provisional columnar order at width 25, conditioned on the fitted length 999.",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
     "diacritics": {
@@ -214,7 +144,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "Catalogue vetting and bounded searches located no exact reading of 467 or 468. Craig Vander Galien previously read the separate December report 673 with the same author and continuation pattern."
+      "where": "Catalogue vetting and bounded searches located no exact reading of 467. Craig Vander Galien previously read the separate December report 673 with the same author and continuation pattern."
     },
     "tools": [
       "Seeded simulated annealing for ragged-column transposition",
@@ -276,26 +206,25 @@
     {
       "date": "2026-12-13",
       "kind": "control",
-      "result": "worked",
-      "what": "The separately fitted order on the aligned 7295 copies matches all 27 ranks of 468."
+      "result": "partial",
+      "what": "The literal 313 transfer failed. The 467 order yields a partial reading after retrospective reconstruction at 990 positions."
     },
     {
       "date": "2026-12-13",
-      "kind": "control",
-      "result": "partial",
-      "what": "The literal 313 transfer failed. The 467 order yields a partial reading after retrospective reconstruction at 990 positions."
+      "kind": "verification",
+      "result": "worked",
+      "what": "Split the joint folder: dispatch 467 now has its own target. Its archived trial rows were re-scored and its full fixed-rank collation grid recomputed from the split files with the frozen model (hash unchanged); the preferred search was rerun and reproduced row for row."
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Separate candidate column orders were fitted from transcribed wire groups under explicit framing hypotheses and a general reference corpus.",
+    "method_basis": "A candidate column order was fitted from the transcribed wire groups under explicit framing hypotheses and a general reference corpus.",
     "key_file": [
-      "wires/467-key.json",
-      "wires/468-key.json"
+      "wires/467-key.json"
     ],
-    "key_evidence": "Both primary orders invert to their archived framed inputs and exceed the 39 shuffles of their respective fitting test. Alternate layouts and the absence of a fully matched period clear witness limit the inference.",
+    "key_evidence": "The primary order inverts to its archived framed input and exceeds the 39 shuffles of its fitting test (0.89995680 against −0.27594653). Applied unchanged, it gives Russian fragments on both 275-position transcriptions of Chicherin 11115 (0.368696 against −0.253139 for the strongest randomized order), and a partial reading of Kopp 313 after a retrospectively selected 990-cell layout. Alternate layouts and the absence of a period clear witness limit the inference.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -308,7 +237,7 @@
       "verdict": "weak",
       "model": "Russian transliteration four-gram log likelihood with separately fitted selected-layout shuffles",
       "file": "RECOVERY.md",
-      "notes": "Two different searches and keys. Each 39-shuffle comparison conditions on the observed width and frame. Preserve the higher-scoring 728-cell rival for 468 and both fixed-rank collation grids."
+      "notes": "The 39-shuffle comparison conditions on the observed width and frame. The fixed-rank collation grid is preserved. 2026-12-13: split from the joint 467/468 folder so that each folder holds one key (maintainer review of PR 2143). The frozen ink and reading records stay whole in both folders."
     },
     "provenance": "contributed",
     "credits": [
@@ -316,7 +245,7 @@
         "who": "bourdeau",
         "role": "identification",
         "date": "2026-12-08",
-        "note": "Catalogue survey identified and vetted the two signed Warsaw wires.",
+        "note": "Catalogue survey identified and vetted the signed Warsaw wire 467.",
         "source": "https://cyphersolver.com/solve/6695.html"
       },
       {
@@ -335,15 +264,15 @@
         "who": "ajbeling",
         "role": "transcription",
         "date": "2026-12-12",
-        "note": "With AI agents, made a complete diplomatic transcription and comparison of both Warsaw bodies.",
+        "note": "With AI agents, made a complete diplomatic transcription of the 467 body and its comparison with the earlier rows.",
         "source": "NOTES.md"
       },
       {
         "who": "ajbeling",
         "role": "solution",
         "date": "2026-12-12",
-        "note": "With AI agents, fitted the two provisional column orders and compared alternative body framings and readings.",
-        "covers": "provisional column ranks for dispatches 467 and 468",
+        "note": "With AI agents, fitted the provisional column order for 467 and compared alternative body framings and readings.",
+        "covers": "provisional column rank for dispatch 467",
         "source": "RECOVERY.md"
       },
       {
@@ -356,18 +285,10 @@
       },
       {
         "who": "ajbeling",
-        "role": "identification",
-        "date": "2026-12-13",
-        "covers": "dispatch 7295",
-        "note": "With AI agents, identified and collated the two copies of 7295.",
-        "source": "evidence-7295/NOTES.md"
-      },
-      {
-        "who": "ajbeling",
         "role": "transcription",
         "date": "2026-12-13",
-        "covers": "11115, 313 and 7295",
-        "note": "With AI agents, contributed image readings and comparisons for the three additional dispatches.",
+        "covers": "11115 and 313",
+        "note": "With AI agents, contributed image readings and comparisons for the two related dispatches.",
         "source": "NOTES.md"
       }
     ],
@@ -375,7 +296,7 @@
       {
         "item": "Antecedent and later continuation",
         "blocker": "workable",
-        "detail": "The projected no. 466 and any wire after 468 have no securely identified Warsaw or recipient witness."
+        "detail": "The projected no. 466 has no securely identified Warsaw or recipient witness. Dispatch 468 (kopp1920no468) refers back to 467."
       },
       {
         "item": "Overtyped groups, joined spans and uncertain literal readings",
@@ -385,7 +306,7 @@
       {
         "item": "Period key confirmation and transfer limits",
         "blocker": "workable",
-        "detail": "No period key sheet has been identified. The 11115 projection is partial, the 313 reading depends on a retrospectively selected layout, and the matching 7295 fit depends on aligning two intercepts. The original 467 and 468 layouts and wording remain provisional."
+        "detail": "No period key sheet has been identified. The 11115 projection is partial and the 313 reading depends on a retrospectively selected layout. The 467 layout and wording remain provisional."
       }
     ],
     "texts": [
@@ -402,18 +323,6 @@
         "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate."
       },
       {
-        "doc": "6696",
-        "label": "Kopp’s radiogram 468, War and peace in Poland",
-        "language": "ru",
-        "state": "decoded, not read",
-        "transcription": "wires/468-ink.txt",
-        "decryption": "wires/468-projection.txt",
-        "reading": "wires/468-reading-ru.md",
-        "translation": "wires/468-translation.md",
-        "summary": "A projected continuation of 467 recommending care in publicity and prompt peace negotiations.",
-        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate."
-      },
-      {
         "doc": "6718",
         "label": "Chicherin’s SALAMBO dispatch 11115",
         "language": "ru",
@@ -426,16 +335,6 @@
         "holes": 23,
         "summary": "Provisional fragments concern inviting specialists for a first group and issuing an allowance before departure for Russia. The twenty-percent clause is incomplete.",
         "note": "Conservative editorial segmentation of the cold projection: 13 exact spans, 19 proposed repairs and 4 unresolved spans, excluding eight protocol and ten separator spans. Unresolved spans can contain more than one word. This is a replay inventory, not a share read as sense."
-      },
-      {
-        "doc": "dispatch-7295",
-        "label": "Moscow dispatch 7295 to Viktor Kopp",
-        "language": "ru",
-        "state": "decoded, not read",
-        "transcription": "evidence-7295/ciphertext.txt",
-        "decryption": "evidence-7295/decryption.txt",
-        "summary": "The literal projection preserves words relating to procurement and a remittance. The reported quantities twenty and forty have no securely read unit.",
-        "note": "Editorial restorations in evidence-7295/EXCERPTS.md remain distinct from the literal output and the four shared words checked by the adapter."
       },
       {
         "doc": "6818",

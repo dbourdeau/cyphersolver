@@ -1,8 +1,7 @@
-# Files for the two wires
+# Files for wire 467
 
 | Dispatch | Reviewed ink | Provisional key | Primary projection | Marked reading |
 | --- | --- | --- | --- | --- |
 | 467 | [Ink](467-ink.txt) | [Key](467-key.json) | [Projection](467-projection.txt) | [Russian](467-reading-ru.md) · [English](467-translation.md) |
-| 468 | [Ink](468-ink.txt) | [Key](468-key.json) | [Projection](468-projection.txt) | [Russian](468-reading-ru.md) · [English](468-translation.md) |
 
-Both keys have separate inputs and independent search records. The [recovery notes](../RECOVERY.md) locate the after-collation projections and describe the evidence behind each frame.
+The other wire on the same sheet, 468, has a separate key and search record in [kopp1920no468](../../kopp1920no468/wires/INDEX.md). The [recovery notes](../RECOVERY.md) locate the after-collation projection and describe the evidence behind the frame.

@@ -1,0 +1,74 @@
+from pathlib import Path as P
+import itertools,hashlib,re,collections
+from check import *
+for n,slug,tgt,expected,orig in [('467','6695','6695.revised',999,'6695g0to999'),('468','6696','6696',729,'6696g4')]:
+ d=P('../solve_cold467pair_2026-12-12')
+ gs=[re.sub('[^A-Z?]','',s) for s in get(d/(n+'.reviewed.rows')).split()]
+ raw=get(slug+'.rows').upper().split()
+ assert list(map(len,raw))==list(map(len,gs))
+ rankk=rank(tgt)
+ order=sorted(range(expected),key=lambda i:(rankk[i%len(rankk)],i))
+ opts=[];offs=[];trace=[];start=0
+ for j,g in enumerate(gs):
+  parts=[g]
+  if j!=len(gs)-1:
+   if len(g)==7:parts=['']
+   if len(g)==4:parts=[g[:k]+'?'+g[k:] for k in range(5)]
+   if len(g) in [6,11]:parts=[g[:k]+g[k+1:] for k in range(len(g))]
+  if len(parts)>1:
+   offs.append((j,start,len(parts[0]),len(opts)))
+   trace.append((j+1,g,start+1,len(parts)))
+  opts.append(parts);start+=len(parts[0])
+ assert start==expected
+ trial=''.join(p[0 if n=='467' else -1] for p in opts)
+ early=baseline(orig)
+ if n=='467':early=early[:295]+early[300:]
+ print(n,'old vs reviewed same edits',sum(x==y for x,y in zip(early,trial)),len(early),'score',score(reorder(trial,rankk)))
+ P(n+'.compared.txt').write_text(reorder(trial,rankk)+'\n')
+ # Variable glyphs in raw cipher group g affect four-gram windows starting in [p-3,p].
+ # Enumerate the individual score changes for each window, then sum the tables for each possible layout.
+ import numpy as np
+ grid=tuple(len(opts[i]) for i,_,_,_ in offs)
+ values=np.zeros(grid,dtype=np.float64)
+ inverse={}
+ for z,(j,begin,width,_) in enumerate(offs):
+  for h in range(width):inverse[order[begin+h]]=(z,h)
+ p=reorder(trial,rankk)
+ tab=np.frombuffer(weights,dtype=np.float32)
+ def code(c):return 26 if c=='?' else ord(c)-65
+ for end in range(len(p)):
+  inds=list(range(end-3,end+1))
+  mask=sorted(set(inverse[i][0] for i in inds if i in inverse))
+  if not mask:
+   acc=0
+   for i in inds:acc=acc*27+(code(p[i]) if i>=0 else 26)
+   continue
+  ix=0
+  ix0=0
+  for i in inds:
+   origc=code(p[i]) if i>=0 else 26
+   ix0=ix0*27+origc
+   if i in inverse:
+    z,h=inverse[i];v=np.array([code(g[h]) for g in opts[offs[z][0]]],dtype=np.int32)
+    sh=[1]*len(grid);sh[z]=len(v)
+    ix=ix*27+v.reshape(sh)
+   else:ix=ix*27+origc
+  values+=tab[ix].astype(np.float64)-float(tab[ix0])
+ values/=expected
+ values+=score(p)
+ flat=values.flatten();top=np.argsort(-flat,kind='stable')[:60];alts=[]
+ for place,a in enumerate(top):
+  spec=tuple(int(g) for g in np.unravel_index(a,grid))
+  groups=[o[0] for o in opts]
+  for z,l in enumerate(spec):groups[offs[z][0]]=opts[offs[z][0]][l]
+  ct=''.join(groups);txt=reorder(ct,rankk)
+  assert abs(flat[a]-score(txt))<1e-7
+  alts.append(txt)
+  if place==0:
+   print('best',flat[a],spec,'n',len(flat),'trace',trace)
+   P(n+'.best.txt').write_text(txt+'\n')
+   P(n+'.fit.txt').write_text(ct+'\n')
+   P(n+'.trace.tsv').write_text(''.join(f'{j+1}\t{g}\t{b}\n' for j,(g,b) in enumerate(zip(gs,groups))))
+ P(n+'.variants.tsv').write_text(''.join(f'{i+1}\t{float(flat[a]):.8f}\t{str(np.unravel_index(a,grid))}\t{alts[i]}\n' for i,a in enumerate(top)))
+ P(n+'.scores.bin').write_bytes(flat.astype('<f8').tobytes())
+ print('top60 stable',stable(alts))

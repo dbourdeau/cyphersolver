@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no468",
+  "title": "Kopp’s SALAMBO dispatch 468 to Chicherin, 11 November 1920",
+  "documents": [
+    {
+      "id": "6696",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 807, PDF p. 107 lower",
+      "date": "11 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin to Georgy Chicherin, Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing text and signature are clear protocol fields. No earlier matching clear text for the body was identified."
+      },
+      "length": {
+        "tokens": 719,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "wires/468-ink.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=107",
+        "image_quality": "fair",
+        "notes": "Reviewed image stream has 730 letter or mask slots including 11 masks. The measured token count gives the visible alphabetic letters. Model input and post-collation branches are separate."
+      }
+    },
+    {
+      "id": "dispatch-7295",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish Army High Command, Division II, I.301.8.660 part 6, ff. 711 and 713, PDF pp. 11 and 13",
+      "date": "31 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing, figures and dispatch closure in both Polish intercept copies. No adjacent reading of the cipher was found."
+      },
+      "length": {
+        "tokens": 189,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "evidence-7295/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=13",
+        "image_quality": "fair",
+        "notes": "Two 210-position stocks with 42 groups each. The manuscript has ten masks, while the typed copy has one mask and retains groups of four and six letters. The displayed 210-position conditionally aligned tape has 189 visible letters and 21 masks."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional columnar order at width 27, conditioned on the fitted length 729.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-13",
+    "human_role": "Andrew Beling directed the research. GPT-6.3 Astra (high) coordinated the work and ran the key searches and original controls. GPT-6.2 Sol (high) independently transcribed and adjudicated the ink, interpreted the supplied projections, checked context, and prepared and replayed the dossier.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue vetting and bounded searches located no exact reading of 468. Craig Vander Galien previously read the separate December report 673 with the same author and continuation pattern."
+    },
+    "tools": [
+      "Seeded simulated annealing for ragged-column transposition",
+      "Marginalized Russian four-gram model",
+      "Fixed-order exhaustive layout scoring"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Preserved 21 and 15 physical rows and the intervening eight-line cancellation. Collated the independent ink pass with the earlier project rows and recorded 45 comparison spans."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "failed",
+      "what": "Initial literal and forced-length searches yielded weaker matches. Preserve the earlier 1004-cell upper fit and its rank and the 728-cell lower competitor."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "partial",
+      "what": "Fitted the preferred 999-cell, width-25 order for 467 and the 729-cell, width-27 order for 468. Their fitted lengths agree with the separate indicator suffixes."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "For 467 the observed score 0.89995680 exceeds the maximum shuffled refit −0.27594653. For 468 the corresponding values are 0.91079648 and −0.16832186. Each has 39 selected-setting shuffles."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "result": "partial",
+      "what": "Recomputed the two reviewed-ink layout grids at fixed order. The maximum values are 1.18570953 and 1.05235108. The two leading projections differ at 52 and 32 cells from the primary projections. They remain alternative layouts."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "A projection-first interpretation and later contextual review identify a probable 466 to 467 to 468 chain on Polish peace politics, with damaged clauses and unsecured continuation after 468."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "result": "worked",
+      "what": "The separately fitted order on the aligned 7295 copies matches all 27 ranks of 468."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "result": "worked",
+      "what": "Split the joint folder: dispatch 468 now has its own target. Its archived trial rows were re-scored and its full fixed-rank collation grid recomputed from the split files with the frozen model (hash unchanged); the preferred search was rerun and reproduced row for row."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A candidate column order was fitted from the transcribed wire groups under explicit framing hypotheses and a general reference corpus.",
+    "key_file": [
+      "wires/468-key.json"
+    ],
+    "key_evidence": "The primary order inverts to its archived framed input and exceeds the 39 shuffles of its fitting test (0.91079648 against −0.16832186). A separate fit on the two aligned Warsaw copies of Chicherin 7295 recovered the same 27 ranks; that fit depends on aligning the two intercepts. Alternate layouts, the higher-scoring 728-cell rival and the absence of a period clear witness limit the inference.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood with separately fitted selected-layout shuffles",
+      "file": "RECOVERY.md",
+      "notes": "The 39-shuffle comparison conditions on the observed width and frame. Preserve the higher-scoring 728-cell rival and the fixed-rank collation grid. 2026-12-13: split from the joint 467/468 folder so that each folder holds one key (maintainer review of PR 2143). The frozen ink and reading records stay whole in both folders."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue survey identified and vetted the signed Warsaw wire 468.",
+        "source": "https://cyphersolver.com/solve/6696.html"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon supplied the frozen corpus, script and precedent for the reference model and shuffled controls.",
+        "source": "https://cyphersolver.com/stomoniakov1921.html"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "Earlier Berlin readings contribute training material. The separate December radiogram 673 previously attested the Łapiński reporting pattern.",
+        "source": "https://cyphersolver.com/kopp1920.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, made a complete diplomatic transcription of the 468 body and its comparison with the earlier rows.",
+        "source": "NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, fitted the provisional column order for 468 and compared alternative body framings and readings.",
+        "covers": "provisional column rank for dispatch 468",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "identification",
+        "date": "2026-12-13",
+        "covers": "dispatch 7295",
+        "note": "With AI agents, identified and collated the two copies of 7295.",
+        "source": "evidence-7295/NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-13",
+        "covers": "7295",
+        "note": "With AI agents, contributed image readings and the comparison of the two 7295 copies.",
+        "source": "NOTES.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Antecedent and later continuation",
+        "blocker": "workable",
+        "detail": "Any wire after 468 has no securely identified Warsaw or recipient witness. 468 refers back to 467 (kopp1920no467)."
+      },
+      {
+        "item": "Overtyped groups, joined spans and uncertain literal readings",
+        "blocker": "workable",
+        "detail": "Competition over framing and the continuation formulas remains open. The intervening cancelled block is unresolved."
+      },
+      {
+        "item": "Period key confirmation and transfer limits",
+        "blocker": "workable",
+        "detail": "No period key sheet has been identified. The matching 7295 fit depends on aligning two intercepts. The 468 layout and wording remain provisional."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6696",
+        "label": "Kopp’s radiogram 468, War and peace in Poland",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "wires/468-ink.txt",
+        "decryption": "wires/468-projection.txt",
+        "reading": "wires/468-reading-ru.md",
+        "translation": "wires/468-translation.md",
+        "summary": "A projected continuation of 467 recommending care in publicity and prompt peace negotiations.",
+        "note": "Marked Russian interpretation and English rendering from the primary projection. Other letter repairs are recorded in the comparison ledger. The later collation is a separate candidate."
+      },
+      {
+        "doc": "dispatch-7295",
+        "label": "Moscow dispatch 7295 to Viktor Kopp",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "evidence-7295/ciphertext.txt",
+        "decryption": "evidence-7295/decryption.txt",
+        "summary": "The literal projection preserves words relating to procurement and a remittance. The reported quantities twenty and forty have no securely read unit.",
+        "note": "Editorial restorations in evidence-7295/EXCERPTS.md remain distinct from the literal output and the four shared words checked by the adapter."
+      }
+    ]
+  }
+}

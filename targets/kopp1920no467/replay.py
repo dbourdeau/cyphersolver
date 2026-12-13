@@ -1,4 +1,7 @@
-"""Replay the two independent fitted orders and distinguish ink, framing and collation."""
+"""Replay the fitted order for dispatch 467 and distinguish ink, framing and collation.
+
+Dispatch 468 (its own order) is in ../kopp1920no468. The frozen ink and reading records are joint
+records of both wires and are kept whole in both folders."""
 import argparse
 import csv
 from functools import lru_cache
@@ -18,12 +21,10 @@ SOURCES = {"key": "wires/INDEX.md", "transcription": "wires/INDEX.md",
            "reading": "evidence/anchors.tsv"}
 SPECS = {
     "467": ("6695", "6695.revised", "6695g0to999", 999, 25, (0, 3, 5, 4, 1, 0, 5)),
-    "468": ("6696", "6696", "6696g4", 729, 27, (0, 4, 3, 0, 5, 2, 2)),
 }
 ANCHORS = {
     "467": ("LAPINSKOGO", "PARTII", "PRIHODITSIA", "PILSUDSKIM", "PILSUDSKOGO", "OTKRYTO", "MINISTR",
             "MASSE", "DEMUBILIZACII"),
-    "468": ("LAPISNKOGO", "PODCHERKIVAO", "PILSUDIKOGO", "PEREGOVORAH", "PARTIISTOP"),
 }
 
 
@@ -171,7 +172,7 @@ def derived():
             f"evidence/{wire}-projection-changes.tsv": encode_tsv(projection_changes),
         })
     reading = text(f"{READ}/READING.md.txt")
-    for wire, suffix in (("467", "The missing clause"), ("468", "The grammar")):
+    for wire, suffix in (("467", "The missing clause"),):
         head = f"## {SPECS[wire][0]}, radiogram {wire}\n"
         section = reading.split(head, 1)[1].split("\n## ", 1)[0]
         russian, english = section.split("**Russian**\n", 1)[1].split("**English**\n", 1)

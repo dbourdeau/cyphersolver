@@ -1,4 +1,4 @@
-"""Regenerate the corpus model and the archived two-wire search jobs."""
+"""Regenerate the corpus model and the archived search jobs for dispatch 467."""
 import argparse
 from hashlib import sha256
 from pathlib import Path
@@ -8,11 +8,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 RUNS = (
-    ("fv", "variable", 40), ("deep", "fit", 80),
-    ("a", "fit", 52), ("av", "variable", 42),
+    ("fv", "variable", 40), ("deep", "fit", 40),
     ("b", "fit", 52), ("bv", "variable", 42),
-    ("c", "fit", 138), ("d", "variable", 82),
+    ("c", "fit", 66), ("d", "variable", 70),
 )
+PREFERRED = 2  # fv and the older 467 comparison in deep
 
 
 def check_hashes(base, manifest):
@@ -41,7 +41,7 @@ def main():
         subprocess.run(["clang++", "-O3", "-std=c++17", "-march=native",
                         str(HERE / f"{program}.cpp"), "-o", str(work / program)], check=True)
 
-    for name, program, expected in (RUNS[:2] if args.preferred_only else RUNS):
+    for name, program, expected in (RUNS[:PREFERRED] if args.preferred_only else RUNS):
         path = work / f"{name}.tsv"
         with (HERE / f"{name}.jobs").open("rb") as jobs, path.open("wb") as output:
             subprocess.run([str(work / program), str(args.workers), str(model)], cwd=work,

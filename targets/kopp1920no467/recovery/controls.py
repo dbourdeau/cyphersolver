@@ -1,4 +1,4 @@
-"""Rescore the archived trials and recompute both fixed-key collation grids."""
+"""Rescore the archived trials and recompute the fixed-key collation grid for dispatch 467."""
 import argparse
 from array import array
 from collections import Counter
@@ -66,7 +66,7 @@ def archive_trials(weights):
             assert abs(score(projection, weights) - float(recorded)) < 6e-6, triad
         assert len(trials) == row_count and seen == set(jobs)
         print(f"{name}: reversed and rescored {row_count} archived trials.")
-    for name, wire in (("fv", "467"), ("deep", "468")):
+    for name, wire in (("fv", "467"),):
         _, stem, job, _, width, _ = SPECS[wire]
         relevant = [r for r in records(f"recovery/{name}.tsv") if r[0] == job]
         assert sorted(int(r[1]) for r in relevant) == list(range(40))
