@@ -207,6 +207,8 @@ The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if t
 
 ## Transcription doubts
 
+- Steep stroke before the divider (158r.23.4) - read: separate v, proposed z. Compared the [hooks on lines 6 and 23](hooks.md#the-hook-before-the-divider) and checked the literal and proposed replays. The resulting *estastz* still needs correction to give *Estatz*. Keep the word conjectural.
+
 - 161v.9.35 has a [faint diagonal](four_stroke.md) supporting 4 in *avoir*. The [two occurrences of fauxbourz](fauxbourz.md) give the same noun with two signs for u. The [triangular f](triangle_f.md) gives *fere fere*. Two pronouns on 161v still need emendation.
 
 - f. 160v ll. 16–23 and f. 161r ll. 15–26: the [middle-leaf edition](middle-leaves.md#key-evidence-and-remaining-doubts) records the repeated m-shaped value, the star as distinct from a cancellation, code 18, the first-hand lozenge and the uncertain penultimate sign of Laficte’s surname. Each was checked in the image against independent sign passes and the key.

@@ -14,7 +14,7 @@ the steep form ends *seulz*. Eight positions later it appears in
 opens with 33 and *parti*. With the earlier proposals for the two
 codes I read *[?Monsieur] [?Ruzé] [?est] parti*. The writer reports
 a possible summons by the king. Within five lines a boast concerns
-a *compaignie* and *les gens des Estast* (probably *Estats*).
+a *compaignie* and *les gens des Estastz* (probably *Estats*).
 
 **François Ruzé** is a plausible candidate. A [letter catalogued by
 Projet Gordes](https://www.projetgordes.fr/displayLettres%5B1359%5D%5BlettresGordes%5D)
@@ -61,11 +61,36 @@ is tried on every occurrence, including the difficult ones.
   161r.3 the sign after *veu* is heavy. I see no separate divider before it.
   The [slope comparison](f161r/README.md#the-end-of-veuz) supports *veuz*.
 - Two steep forms once taken as dividers end [*promectz* and *extraictz*](f158-enclosure.md#the-endings-of-promectz-and-extraictz).
-- The three remaining steep forms are on 158r. The literal
+- The four remaining steep forms are on 158r. The proposed
   *neantmintz* on line 6 still needs emendation. Line 17 gives
-  *seulz* and the proposed name. The plural readings support the
+  *seulz* and the proposed name. See the [extra hook on line 23](#the-hook-before-the-divider). The plural readings support the
   steep sign’s function more strongly than the exact choice of
   z over s. The name is the only word-internal example in this set.
+
+## The hook before the divider
+
+At the [start of 158r.23](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/4800,4770,970,360/max/0/default.jpg)
+I previously counted only K between S and the divider. A separate
+diagonal descends to the right and curls up, just as it does after K
+in [line 6](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item).
+Compare the unaccompanied K in *tant* at 21.28. The following divider
+on line 23 slopes the other way. Above 4 S K I can make out three
+marks consistent with a s t, including a small cross also seen above
+the last q on line 22. I see no clear gloss over the extra stroke.
+
+The two lines now give literal *estasti*, proposed *estastz*. The
+sequence *estastz* has an extra s compared with *estatz*. Keep
+*[?Estats]* as an editorial reading. The hook in *promectz* moves to
+23.17. The key and word count are unchanged.
+
+For a check with OpenCV, run `python f158r/ending.py "$d"` from this
+directory with the half-size 164.jpg downloaded by hooks.py. Search
+the writing area for each rectangular sample by normalized correlation.
+After removing the self-match, the two closest peaks for the new sign
+are the line 6 hook and the hook ending *promectz* in all three crop
+sizes. The line 6 sample returns this sign among its first two hits.
+The reverse search from *promectz* misses it in the first three.
+These tests reuse the same image and hand-picked centres.
 
 ## Reproduction
 
@@ -80,7 +105,7 @@ python targets/hautefort1584/f161v/replay.py --folio f158r --proposed
 The first command checks all eight literal replays, the editorial
 word counts and the two proposed forms. Its text output changes
 only the hook values, skipping dividers. Omit the directory to skip
-image downloads. In hooks.png the first 33 tiles give the
+image downloads. In hooks.png the first 34 tiles give the
 first-hand signs in page order, labelled by folio, line and sign
 position including dividers. The next four tiles show the second-hand examples. The last strip shows the end of 158r.17. Coordinates are
 centres in the half-size BnF views. Source gallica.bnf.fr /

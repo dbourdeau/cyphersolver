@@ -142,7 +142,7 @@ The script lists all eight y and Z sites and runs the word tests even without a 
 
 On [158r.23](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6120,4660,1420,420/1420,/0/default.jpg)
 a short diagonal after *promect* descends to the right and turns
-back up. Compare the divider after *Estast* on the same line.
+back up. Compare the divider after *Estastz* on the same line.
 It slopes the other way. On [158v.9](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/2150,2120,1720,337/1500,/0/default.jpg)
 the same hooked diagonal follows *extraict*. I had counted both marks
 as dividers. The [steep hook](hooks.md) already supplies z after t
@@ -167,7 +167,7 @@ from [the aimons comparison](#the-m-in-aimons), run
 across each row. The last two tiles show the hooks. The script uses
 the [same direction measurement](plurals.md#measuring-the-diagonal)
 as on 207r. At cutoffs 175, 185 and 195, the correlation between x
-and y is .94–.99 at 158r.23.16 and .92–.93 at 158v.9.24 across two
+and y is .94–.99 at 158r.23.17 and .92–.93 at 158v.9.24 across two
 JPEG renderings. All fourteen other marks give negative values. The
 component at 158r.9.28 includes adjacent ink at the higher cutoffs.
 This is a visual comparison with hand-picked centres. The readings

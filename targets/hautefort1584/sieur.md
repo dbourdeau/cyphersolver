@@ -54,8 +54,12 @@ addresses and the spelled titles before the repeated names.
 
 Read ten first-hand titles as *sieur* and D 5 f 17 on 158r.17 as
 *Monsieur*. In the other address, on [158r.23](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item),
-the final sign of the prefix is X, giving *mou*. Keep that entire
-word conjectural. The identity of Ruzé and the interrupted name on
+the final sign of the prefix is X, giving *mou*. With the
+[additional hook](hooks.md#the-hook-before-the-divider) included,
+positions 18–26 read `D P X 17 B 3 P X O`. The pair P X at 19–20
+recurs at 24–25 in *pour*. Compare P X at 18.12–13 in *ouïr*.
+Changing X uniformly to n to recover *mon* would also give *ponr*.
+The proposal *[?Monsieur]* requires a local correction to the prefix. The identity of Ruzé and the interrupted name on
 161r.8 are separate questions. The second-hand edition already uses
 this expansion. The French and English changes concern only the first
 hand. The literal replay, original keys and masked trials are unchanged.

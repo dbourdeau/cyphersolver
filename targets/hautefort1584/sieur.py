@@ -1,4 +1,6 @@
 """Compare the sign 17 with spelled passages in the two Hautefort hands."""
+import csv
+from pathlib import Path
 from collections import defaultdict
 from itertools import combinations
 from code_context import literal, streams
@@ -14,6 +16,10 @@ def pages():
 
 
 def main():
+    with (Path(__file__).resolve().parent / "f158r/lines.tsv").open() as f:
+        lines = {r["line"]: r["signs"].split() for r in csv.DictReader(f, delimiter="\t")}
+    assert lines["23"][17:26] == "D P X 17 B 3 P X O".split()
+    assert lines["18"][11:13] == lines["23"][18:20] == lines["23"][23:25]
     texts = list(pages())
     frames = set()
     for places, signs, text in texts:
