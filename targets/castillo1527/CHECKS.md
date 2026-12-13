@@ -3193,3 +3193,61 @@ pdfimages -f 33 -l 33 -png mena.pdf "$work/print"
 pdfimages -f 60 -l 60 -j catalogue.pdf "$work/plate"
 python freight_spacing.py "$work/print-000.png" "$work/plate-006.jpg" "$work/check"
 ~~~
+
+### How closely can the two reported durations agree?
+
+A year discrepancy matters here. [Clemente Guido Martínez, section 13](https://nicaraguaeduca.mined.gob.ni/wp-content/uploads/2023/04/No-11-Pedrarias-Davila-primer-gobernador-de-Nicaragua-1527-1530.pdf#page=116)
+places Castillo’s departure on 8 September 1525 and his arrival in
+1526. [Castillo’s memorial, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1)
+gives 8 September **1526** for the departure. His
+[commission and endorsements](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+date the appointment to 28 April 1526, its registration in Seville
+to 25 August and an advance to 16 September. The 1525 departure
+predates the appointment. The March arrival year used below follows
+from the reported order of events and the record at Trujillo.
+The cipher date under test supplies a day and month only.
+
+1. [Albítez](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2)
+   says Salcedo was there when he arrived, that he was detained for
+   four months and that they left together. Allow detention to begin
+   as early as [Salcedo’s landing on 26 October 1526](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=6).
+   Starting later would increase the discrepancy.
+2. [Salcedo’s report from Chequilta](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
+   recalls writing from Trujillo in January. By [26 February](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=5)
+   he was inland. Try all 56 departures from 1 January to 25 February
+   inclusive, allowing no time for the inland journey beyond a change
+   of date.
+3. In the working reading Castillo heard upon arrival that the
+   governor had been gone two months. Allow arrival on any subsequent
+   date through his appearance at Trujillo on 20 March 1527.
+
+Run `python landing_intervals.py` here. For each departure, measure
+the shortfall from four months after 26 October and the absolute
+difference between arrival and two months after departure, both in
+days. Take the larger discrepancy and minimize it over departures.
+For example, with arrival on 5 March, a departure on 31 January
+falls 26 days short of 26 February. Two months after departure is
+31 March, also 26 days away. Moving the departure either way makes
+one discrepancy larger.
+
+For each face separately use words marked read wholly on that face,
+excluding positions 37–96 and 343–350. With the reviewed sign labels,
+the masks at 60–73 are `?n?in?odemar?o` and `?n?incodema??o`.
+Score the entire clause with [the existing spellings](calendar_check.py)
+and unit edit costs. Both faces must meet the stated limit. They share
+the transcription and the same working decipherment.
+
+| Edits allowed per face | Eligible arrivals | Smallest possible larger discrepancy | Arrival attaining it |
+|---|---:|---:|---|
+| 0 or 1 | 1 | 26 days | 5 March |
+| 2 | 4 | 21 days | 15 March |
+| 3 | 11 | 19 days | 20 March |
+| No cipher constraint | 78 | 19 days | 19 or 20 March |
+
+Even allowing detention to start [at anchorage on 24 October](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=2)
+and treating months as thirty days reduces the 5 March bound only
+to 24 days. These are sensitivity checks, with no assumed distribution
+of reporting errors. No date in the window makes both durations exact.
+The later dates improve the duration fit at a cost in cipher edits.
+Keep *cinco* and *março* probable. The calculations cannot tell
+which account is less accurate.
