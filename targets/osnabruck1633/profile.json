@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "osnabruck1633",
+ "title": "Besieged Osnabrück ('C. L.') to Prince-Bishop Franz Wilhelm von Wartenberg, 13 August 1633: bare Latin monoalphabetic cipher with four code words (BSB Munich Clm 10415 fol. 161r, catalogue #2184)",
+ "documents": [
+  {
+   "id": "clm10415_n58_f161r",
+   "read": "read",
+   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10415 (Collectio Camerariana vol. 65), n. 58, fol. 161r (MDZ bsb00116463 scan 329)",
+   "date": "13 August 1633",
+   "year": 1633,
+   "country": "Holy Roman Empire",
+   "route": "C. L. (besieged Osnabrück) -> Prince-Bishop Franz Wilhelm von Wartenberg (Münster / Cologne); intercepted into Ludwig Camerarius's Swedish archive",
+   "places": {
+    "from": "Osnabrück",
+    "to": "Cologne"
+   },
+   "language": "Latin",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none (bare ciphertext; only two faint later pencil scratches 'hoste' appear above L02/L22)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 785,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind visual readers on MDZ bsb00116463 scan 329 at 2400 px (1,001/1,011 chars = 99.01% raw agreement, 135/135 words aligned; 6 single-glyph diffs adjudicated at 6x zoom)",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Word-spaced Latin monoalphabetic cipher (20 letters + 1 variant glyph u=p): vowels 1-5 = a,e,i,o,u; two-digit consonant multiples of 10 (10=b, 20=c, 30=d, 50=l, 60=m, 70=n, 90=x); single-digit 7=g; Greek/Latin signs L=f, P(pi)=h, a/u=p, B(beta)=q, g(gamma)=r, d(delta)=s, e(epsilon)=t; plus 4 standalone code groups (110, 120, 170 for function words; 250100 for the imperial commandant).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 1,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "notes": "Vowels 1-5 (a,e,i,o,u) and tens-column consonants 10-70 (b,c,d,l,m,n) are alphabetically ordered; remaining consonants use Greek/Latin signs. One variant glyph (u=p) appears twice in L17/L19."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #2184 (unread); also highlighted as undeciphered on Osnabrücker Geschichtsblog (Historischer Verein Osnabrück)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Viktor Kvant selected catalogue #2184 from the bare 1600s Swedish-war leads and reviewed the transcription, blind solve, and historical context; AI agents performed dual blind visual transcription, automatic SA solving, RFC 3161 holdout testing, and validation.",
+  "tools": [
+   "Simulated annealing ciphertext-only solver with lang/la-letters",
+   "tools/holdout/freeze.py",
+   "tools/holdout/measure.py",
+   "docs/_validate.py",
+   "verify_replay.py"
+  ],
+  "models": [
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Downloaded MDZ bsb00116463 scan 329 (Clm 10415 fol. 161r) at 2400 px. Two independent blind readers transcribed all 27 cipher lines (135 words, 785 segmented tokens) with 1,001/1,011 (99.01%) raw character agreement; 6 diffs resolved visually at 6x zoom.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "100% blind ciphertext-only simulated annealing (lang/la-letters, 24 restarts, 0 human seeds) run strictly on the first half L01-L13 (380 letter tokens, 20 distinct symbols) recovered all 20/20 letter mappings (1-5=a,e,i,o,u; 10-90=b,c,d,l,m,n,x; 7=g; L=f, P=h, a=p, B=q, g=r, d=s, e=t).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Pre-registered DigiCert RFC 3161 split-half holdout (PROTOCOL_v1, commit b04cb11d386, 2026-12-13T19:23:22Z) applying the blind L01-L13 key to the held-out second half L14-L27 (402 tokens) against lang/lexicons/la.json.gz: coverage 0.9851 (396/402), lex score 0.8056 vs 200 controls best 0.1515, mean 0.0501 (z = +22.05, 0/200, p <= 0.005, bar 0.45) -> VALIDATED.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Full Latin reading and English translation completed (778/785 = 99.11% tokens mechanically decoded): reports from besieged Osnabrück on 13 Aug 1633 to Prince-Bishop Franz Wilhelm von Wartenberg on the encirclement, former commandant Berghun, threats by commandant [250100] (prob. Col. St. Eloy) over 1,500 thalers for the Petersburg fortress (arcis Petrinae), a request for safe-conduct to Cologne, and an explicit explanation of the inked border frame ('circumduxi signo literam ne possit alius literas addere').",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 778 tokens, 21 types, la-letters order 4: reading -2.234 per letter; random keys -6.871 (z 8.9); key annealed onto shuffled ciphertext best -4.161 (mean -4.227, z 27.7); annealer on the real text -2.234. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 778,
+   "types": 21,
+   "tokens_per_type": 37.05,
+   "score": -2.234,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.871,
+     "sd": 0.519,
+     "max": -5.474,
+     "z": 8.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.227,
+     "sd": 0.072,
+     "max": -4.161,
+     "z": 27.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.234,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.234; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.234"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Bare 1633 ciphertext with no contemporary decipherment; all 20 letter symbols were recovered 100% blindly via simulated annealing on L01-L13, RFC 3161 validated on held-out L14-L27 (lex 0.8056, z = +22.05, 0/200), and independently verified by docs/_validate.py.",
+  "key_evidence": "Pre-registered DigiCert RFC 3161 split-half holdout (verification/RESULT_v1.json): blind L01-L13 SA key on L14-L27 achieves coverage 0.9851, lex 0.8056 vs 200 controls best 0.1515 (z = +22.05, 0/200) -> VALIDATED; full 778-token reading passes docs/_validate.py.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "first break of catalogue #2184 (BSB Clm 10415 fol. 161r, besieged Osnabrück 13 Aug 1633): dual blind transcription, automatic ciphertext-only SA solve, RFC 3161 split-half validation, Latin reading and English translation",
+    "date": "2026-12-13"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "exact lexical expansion of 4 standalone code groups (110, 120, 170, 250100) and identity of signatory 'C. L.'",
+    "blocker": "workable",
+    "detail": "Grammatical/historical roles are clear from context (110=ab/a, 120=et/ac/vel, 170=si/an, 250100=commandant St. Eloy); sibling Clm 10406 n. 206 or Wartenberg correspondence may confirm 'C. L.'"
+   }
+  ],
+  "key_file": [
+   "key_osnabruck_1633.tsv",
+   "verification/key_v1.tsv"
+  ],
+  "notes": "Catalogue #2184. Intercepted Catholic dispatch from besieged Osnabrück (13 Aug 1633) preserved in Ludwig Camerarius's archive (BSB Clm 10415).",
+  "texts": [
+   {
+    "doc": "clm10415_n58_f161r",
+    "label": "Besieged Osnabrück ('C. L.') to Prince-Bishop Franz Wilhelm von Wartenberg, 13 August 1633",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_en.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.991,
+    "note": "778/785 (99.11%) tokens mechanically decoded; RFC 3161 split-half blind holdout VALIDATED (lex 0.8056, z = +22.05, 0/200); docs/_validate.py PASS.",
+    "summary": "From besieged Osnabrück on 13 August 1633, 'C. L.' reports to Prince-Bishop Franz Wilhelm von Wartenberg that the city is surrounded by the enemy, citizens bound by oath to former commandant Berghun hesitate to obey the harsh new commandant [250100] (prob. Col. St. Eloy) who has threatened canons, councillors, and citizens and forced out 1,500 imperial thalers paid for provisioning the Petersburg fortress (arcis Petrinae); the writer asks permission to seek enemy safe-conduct to Cologne and notes that he drew an ink frame around the ciphertext to prevent tampering."
+   }
+  ]
+ }
+}
