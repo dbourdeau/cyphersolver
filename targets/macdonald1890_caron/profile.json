@@ -144,7 +144,13 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 9 tokens, 9 types, en-modern order 4: reading -1.642 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+   {
+    "date": "2026-12-12",
+    "kind": "verification",
+    "what": "Write-up for the site: cropped the cipher snip from the LAC image e008465999 (greyscale, 815 x 330 px), built the word-by-word reveal from key.tsv and the transcription, and re-read every figure on the page against NOTES.md and this profile. No new reading or key change; the Brown source row for the two 1891 Caron wires was not rechecked.",
+    "result": "worked"
+   }
  ],
  "outcome": {
   "class": "read",
