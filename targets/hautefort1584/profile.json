@@ -278,6 +278,16 @@
    ],
    "what": "minimumnz with OpenAI Codex GPT-6. Tested both values of 1 on 207r.5 against the French lexicon. La Huguerye pairs gems and money on the same mission. Retained bagues as conjectural. See f207r/escus.md.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Read 32 as mais six times across both hands. Tested the 209v.5 construction in five volumes of Henri IV correspondence. See mais.md.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -361,7 +371,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 931/972 (95.8%) pending review.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 934/972 (96.1%) pending review.",
   "texts": [
    {
     "doc": "f158-161",
@@ -426,10 +436,10 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.958,
+    "read_share": 0.961,
     "cipher_words": 972,
-    "holes": 41,
-    "note": "Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "holes": 38,
+    "note": "Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -483,10 +493,10 @@
     "summary": "Lesdiguières asked about the king of Navarre’s role. His insistence on the king’s knowledge and consent ended the exchange. Calignon said he later regretted speaking so soon and alerted the king at once.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.974,
-    "note": "Read entendre at the 207v/208r join. Read X-flat as p. Read 15 as dict. Earlier B review archived in f208r/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.979,
+    "note": "Read 32 as mais. Read entendre at the 207v/208r join. Read X-flat as p. Read 15 as dict. Earlier B review archived in f208r/earlier-review.json. Revised text awaits review.",
     "cipher_words": 191,
-    "holes": 5
+    "holes": 4
    },
    {
     "doc": "fr15568-f207-209",
@@ -502,10 +512,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.957,
-    "note": "Read Majesté, mieulx and m’en on 208v. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "read_share": 0.962,
+    "note": "Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 184,
-    "holes": 8
+    "holes": 7
    },
    {
     "doc": "fr15568-f207-209",
@@ -540,15 +550,9 @@
     "summary": "The writer hopes a young prince will act more prudently. Someone could profit by his ruin to France’s detriment.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.952,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209v/decryption.tsv; 60 of 63 French words unmarked in the recount. Labelled read in part, not read: the closing page of a letter read in part; code 13 and the sign after avons are open; ll. 4, 5, 9 checked on view 218; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.968,
+    "note": "Read 32 as mais. Earlier B review archived in f209v/earlier-review.json. Revised text awaits review.",
+    "holes": 2
    },
    {
     "doc": "fr15568-f207-209",
@@ -683,11 +687,11 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.845,
+    "read_share": 0.854,
     "state": "read in part",
     "cipher_words": 213,
-    "holes": 33,
-    "note": "Sign 13 of line 25 corrected to 2 for n in done. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
+    "holes": 31,
+    "note": "Read 32 as mais. Sign 13 of line 25 corrected to 2 for n in done. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
    },
    {
     "doc": "f158-161",
@@ -702,11 +706,11 @@
     "translation": "f158v/reading_en.txt",
     "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
     "language": "fr",
-    "read_share": 0.857,
+    "read_share": 0.871,
     "state": "read in part",
-    "note": "Diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
+    "note": "Read 32 as mais. Diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
     "cipher_words": 70,
-    "holes": 10
+    "holes": 9
    }
   ],
   "key_file": [

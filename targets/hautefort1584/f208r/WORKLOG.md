@@ -1,3 +1,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read code 15 as dict after comparing two spelled-out contexts. Updated both languages. See ../dict_code.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read X-flat as p in capitaine after measuring the lower arm. See ../x_arms.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read entendre across the gutter after checking the final lambda against 26 signs and two parallel passages. See ../entendre.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 32 as mais after testing the construction on 209v against five volumes of period letters. See ../mais.md. Literal replay unchanged.

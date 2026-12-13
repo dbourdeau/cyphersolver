@@ -12,7 +12,7 @@ args = parser.parse_args()
 key = json.loads((folder.parent / 'key_hand2.json').read_text())
 key['DEL'] = '{del}'
 if args.proposed:
-    key.update({'13': '[bonne?]', '20': '[nous]', '32': '[mais?]', 'gamma': '[m]', 'Lv': '[rr]'})
+    key.update({'13': '[bonne?]', '20': '[nous]', '32': '[mais]', 'gamma': '[m]', 'Lv': '[rr]'})
 
     if args.folio in ('f207r', 'f207v', 'f208r', 'f208v', 'f209r'):
         key.update({'1': '[b]', '14': '[faict]', '15': '[dict]', '16': '[re]',
