@@ -14,6 +14,7 @@ is cryptanalysis, and where it stops. Method: archival research, historical crib
 purpose-built solvers, always run against matched controls so that a negative result says something. The results
 are being written up with George Lasry as a paper on how LLMs perform against historical ciphers.
 
+- **[For historians](https://cyphersolver.com/historians.html)** · Explore deciphered manuscripts, help establish their historical context and collaborate on publications.
 - **Contributing:** the ledger takes contributions from anyone: a solution to a listed cipher, a new unsolved cipher,
   a new cipher with its solution, or an independent check of a reading. See [CONTRIBUTING.md](CONTRIBUTING.md) and the
   site's [How to contribute](https://cyphersolver.com/contribute.html); everyone credited is on
