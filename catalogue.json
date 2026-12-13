@@ -553459,6 +553459,98 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 9904,
+   "counted": true,
+   "year": 1913,
+   "date": "1913-11-29",
+   "title": "Gil Blas, 23u personal notice, 1913-11-29",
+   "correspondents": "Unidentified correspondents (23u, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Gil Blas (Paris), 1913-11-29, classified notices, 23u (bpt6k7530766m)",
+   "folio_note": "gallica_presse_161.parquet, row 4695, complete_text[177262:177425]. OCR landmarks: 237rv8e36 … eb5568d.",
+   "cls": "C",
+   "status": "Four lines between the correspondence and property headings. Check the escaped sign near 5C and whether QQ is part of the message. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 23u notice containing 237rv8e36 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for 23u on 1913-11-29. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Gil Blas (Paris), 1913-11-29, classified notices, 23u (bpt6k7530766m), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7530766m"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_161.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_161.parquet",
+     "extent": "gallica_presse_161.parquet, row 4695, complete_text[177262:177425]. OCR landmarks: 237rv8e36 … eb5568d.",
+     "cipher": "Four lines between the correspondence and property headings. Check the escaped sign near 5C and whether QQ is part of the message. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7530766m 237rv8e36 eb5568d.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7530766m 237rv8e36 eb5568d.",
+     "lasry": "No Lasry key match found for bpt6k7530766m 237rv8e36 eb5568d.",
+     "edition": "Inspected gallica_presse_161.parquet, row 4695, complete_text[177262:177425]. The surrounding notices supply no explicit decipherment of 237rv8e36. This check covers the text export only.",
+     "literature": "No reading of the 23u notice containing 237rv8e36 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside 237rv8e36 in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for 23u on 1913-11-29. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Gil Blas (Paris), 1913-11-29, classified notices, 23u (bpt6k7530766m)",
+      "result": "Four lines between the correspondence and property headings. Check the escaped sign near 5C and whether QQ is part of the message. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7530766m 237rv8e36 eb5568d",
+      "result": "No matching DECODE or portal record for bpt6k7530766m 237rv8e36 eb5568d."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7530766m 237rv8e36 eb5568d",
+      "result": "No corresponding Cryptiana listing for bpt6k7530766m 237rv8e36 eb5568d. No Lasry key match found for bpt6k7530766m 237rv8e36 eb5568d."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_161.parquet, row 4695, complete_text[177262:177425]",
+      "result": "Inspected gallica_presse_161.parquet, row 4695, complete_text[177262:177425]. The surrounding notices supply no explicit decipherment of 237rv8e36. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7530766m 237rv8e36 eb5568d",
+      "result": "No issue or project match by identifier and distinctive groups for 23u on 1913-11-29. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Gil Blas\" \"29 novembre 1913\" petite correspondance chiffre cryptogramme déchiffré",
+      "result": "No matching published reading located for 23u in the results."
+     },
+     {
+      "query": "\"237rv8e36\" \"eb5568d\" Gil Blas cipher solution 1913",
+      "result": "No matching published reading located for 23u in the results."
+     },
+     {
+      "query": "\"Gil Blas\" \"29 novembre 1913\" \"4ue87u4\" journal édition transcription annonce",
+      "result": "No matching published reading located for 23u in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
