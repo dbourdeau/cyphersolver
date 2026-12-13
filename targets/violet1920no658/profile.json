@@ -174,6 +174,14 @@
         "cipher_words": 29,
         "holes": 11,
         "read_share": 0.62069,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2069 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-13",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Key recovered from ciphertext alone (17-column order, indicator 96215, z 10.7 against 2,000 random orders, best random -4.96 against the key -3.84); replay.py re-enciphers 215 cells with matching checksums; the first four lines of groups on the scan (CAW-WBH I.301.8.660/7, p. 7) match page007.txt and the header reads 658. B: coherent Russian with marked single-letter corrections. A person's review is still required."
+        },
         "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
       }
     ]
