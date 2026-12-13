@@ -1,0 +1,12 @@
+# Vetting, dbourdeau (2026-12-13)
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 38](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_38.parquet). All 4 notices remain open. Spellings and notice boundaries require checking against the page. The May El Biar entry has a longer text and a different opening than the [30 March Biar 31 notice](https://gallica.bnf.fr/ark:/12148/bpt6k76252687). Parts of the ending recur. The numeric headings alone do not establish who wrote either notice. The damaged C.10 line in the 26 January 1902 issue resembles the 24 January message, so it is excluded. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9695 | [1900-05-13](https://gallica.bnf.fr/ark:/12148/bpt6k7625313m) | 11 (Qbt) | 7136 | 213104:213295 | fb90edbb39f682128daacb2507ff9ecd92b4a5b04276b8060fd87858a197fd99 | Two lines of groups framed by 11. The numerals 16, 17 and 13 occur among the letters. Distinct from the 7 March text. |
+| 9696 | [1900-05-13](https://gallica.bnf.fr/ark:/12148/bpt6k7625313m) | D. N. | 7136 | 213297:213747 | a85a7e2a26d57bb3b06ff52a23055500d431b376c9eb5a7828ba388d018cc42d | Three OCR lines mix dense letter groups with clear directions about a letter. The last line begins with a dash and is retained with the first two. |
+| 9697 | [1900-05-13](https://gallica.bnf.fr/ark:/12148/bpt6k7625313m) | El Biar 31 | 7136 | 213749:214302 | 688295135dcfe5623723cc523cd6579222771007c6b0406a4823b87229aebb48 | Six OCR lines of small numbers separated by dots and spaces. Check H, S, the dollar sign and commas against the page. End before the Desbrousse succession announcement. |
+| 9698 | [1901-09-17](https://gallica.bnf.fr/ark:/12148/bpt6k7624193n) | B.G.7 | 7381 | 220128:220180 | cf61d030d7e173f667cbc88560758ba5015e2426c14e9e78a2680553ef60a246 | Short groups and isolated letters ending near lalx. The opening repeats in January 1902 with different groups. |
