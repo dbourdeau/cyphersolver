@@ -127,6 +127,20 @@
         "note": "With AI agents. Transcribed and collated the Polish copy, with the disputed cells and terminal variants visible.",
         "date": "2026-12-12",
         "source": "ink-rechecked.txt"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver, frozen Russian Wikipedia material and transliteration model that served as the solver precedent. The 22-column order for this telegram was fitted separately.",
+        "date": "2026-12-12",
+        "source": "PRIOR_ART.md"
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Craig Vander Galien and collaborators read separate Kopp witnesses (6208, 6644, 6645); their published orders were tested as comparison orders on four versions of 551 and missed.",
+        "date": "2026-12-12",
+        "source": "PRIOR_ART.md"
       }
     ],
     "gaps": [
@@ -154,6 +168,14 @@
         "reading": "reading-ru.md",
         "translation": "translation.md",
         "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2113 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Read reading-ru.md as Russian: the clauses about a cipher clerk working only temporarily, now acting as the writer's personal secretary and deserving full trust are coherent, 20 of 58 slots restored and 5 unresolved. replay.py reproduces 376 cells, the 22-column inverse and 33/58 (docs/_replay.py counts 33/57). The loss-cell location and the 19 shuffle control are conditional on the chosen layout. Scan and annealing not rerun. B."
+        },
         "language": "ru",
         "summary": "Kopp discusses a cipher worker serving as his personal secretary, recommends trusting her and draws attention to her party status. He has no information about the French fleet.",
         "cipher_words": 58,
