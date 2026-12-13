@@ -1,0 +1,56 @@
+{
+ "9738": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_38.parquet",
+   "extent": "gallica_presse_38.parquet, row 7117, complete_text[219417:219519]. OCR landmarks: offwksf … asfqfsrw.",
+   "cipher": "Two lines of groups beginning with Ksgczs. Several words end in sf or sg. Check the stray numerals and accents against the scan. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k76286978 offwksf asfqfsrw.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k76286978 offwksf asfqfsrw.",
+   "lasry": "No Lasry key match found for bpt6k76286978 offwksf asfqfsrw.",
+   "edition": "Inspected gallica_presse_38.parquet, row 7117, complete_text[219417:219519]. The surrounding notices supply no explicit decipherment of offwksf. This check covers the text export only.",
+   "literature": "No reading of the 26. A.L. notice containing offwksf identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside offwksf in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 26. A.L. on 1901-01-28. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Journal (Paris), 1901-01-28, Petite correspondance, 26. A.L. (bpt6k76286978)",
+    "result": "Two lines of groups beginning with Ksgczs. Several words end in sf or sg. Check the stray numerals and accents against the scan. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k76286978 offwksf asfqfsrw",
+    "result": "No matching DECODE or portal record for bpt6k76286978 offwksf asfqfsrw."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k76286978 offwksf asfqfsrw",
+    "result": "No corresponding Cryptiana listing for bpt6k76286978 offwksf asfqfsrw. No Lasry key match found for bpt6k76286978 offwksf asfqfsrw."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_38.parquet, row 7117, complete_text[219417:219519]",
+    "result": "Inspected gallica_presse_38.parquet, row 7117, complete_text[219417:219519]. The surrounding notices supply no explicit decipherment of offwksf. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k76286978 offwksf asfqfsrw",
+    "result": "No issue or project match by identifier and distinctive groups for 26. A.L. on 1901-01-28. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Journal\" \"28 janvier 1901\" \"26. A.L.\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for 26. A.L. in the results."
+   },
+   {
+    "query": "\"offwksf\" \"asfqfsrw\" Le Journal Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for 26. A.L. in the results."
+   },
+   {
+    "query": "\"Le Journal\" \"28 janvier 1901\" \"offwksf\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for 26. A.L. in the results."
+   }
+  ]
+ }
+}
