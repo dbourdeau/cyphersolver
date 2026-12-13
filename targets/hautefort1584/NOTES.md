@@ -2,6 +2,8 @@
 
 Status: in progress
 
+The [title comparison](sieur.md) supports *sieur* for 17 in the first hand. Eleven words lose uncertainty marks. The prefix *mou* on 158r.23 remains unresolved.
+
 The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). The PR review of #1831 recounted 896 unmarked words in 972 minimum positions. The [currency ending](f207r/escus.md), [two closed forms of G](closed_g.md) and [code 15](dict_code.md) brought the reading to 919/972. The [three arches](arches.md) and [five p signs](x_arms.md) brought it to 927/972. The [join in entendre](entendre.md) brought it to 928/972. The [three m readings on 208v](m_forms.md) brought it to 931/972. Reading [32 as mais](mais.md) brought it to 934/972. [Pouvoit and parmi](f207v/pouvoit.md) brought it to 936/972. Reading [atendu](f208v/atendu.md) brought it to 937/972. [Both instances of quoy](quoy.md) bring it to 939/972 pending review. The document is read in part. The figures below also cover separate letters and earlier stages of work.
 
 **Read in part** (16 Nov 2026). Reading review of ff. 161r, 160v and 207v: integration review of PR #711 (AI agent for the

@@ -55,7 +55,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. Including *fois*, 180 of 213 space-separated words are unbracketed. The automatic French check accepts eight of nineteen segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. With [code 17](sieur.md), 187 of 213 space-separated words are unbracketed. The automatic French check accepts ten of nineteen segments. A fresh review is pending.
 
 ## The initial of bourrera
 

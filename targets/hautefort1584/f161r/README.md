@@ -18,8 +18,8 @@ measurement and [review](earlier-review.json) stand separately.
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 84 unbracketed words in 100 minimum
-cipher positions. The other 16 comprise 15 conjectures and one gap of
+The [French](reading_fr.txt) has 86 unbracketed words in 100 minimum
+cipher positions. The other 14 comprise 13 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -60,7 +60,7 @@ appear to describe the same meeting. The meaning or location of
   in *fort* and *fere*.
 - Line 4 gives *lauoinctement*. The [open arm of the thick X](../tall_j.md) supports p, as in
   the other hand's proposed *apoincter*. Line 5 has a crossbar on
-  the e of Gouvernet. Codes 15 and 17 as *dit* and *sieur* remain tentative.
+  the e of Gouvernet. Read [17 as *sieur*](../sieur.md). Code 15 remains tentative here.
 - Line 7 has a crossed 17 and *co* for proposed *ce*.
   [Line 8](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/6540,1630,1700,750/max/0/default.jpg)
   interrupts `15 17 9 8` with clear *Je vous diray*, followed by F

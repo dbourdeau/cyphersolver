@@ -2,3 +2,4 @@
 - 2026-12-13. Compared 23.17 with all five S2 forms on lines 15–26. Corrected 6 to S2 for trauailer. Compared the fork at 22.23 to three proposed tt signs and retained brackets around Lafitte. 67/78 unbracketed.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all twelve J signs and the open and returning X arms in tall_j.md. Revised [?aux] to aux. Literal replay unchanged.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 17 as sieur after matching the spelled titles before Montpensier, Maugiron and Ségur. See ../sieur.md.
