@@ -1,0 +1,30 @@
+# Kain 1915 grid key: cell (row 1-3, column 1-9, written row first) -> letter.
+# Recovered from the ciphertext alone by the frozen solver of verification/PLAN_kain1915_v2.md (12 Dec 2026), then two
+# weakly fixed cells changed by reading (15 and 18; see NOTES.md) and cell 36 set to unknown (its one occurrence is the
+# figure the red ink corrects): the solver's own value is in column 4.
+# grade: C = fixed by two or more occurrences in clear words; M = one or few occurrences, or changed by reading.
+# cell	letter	grade	solver_value	occurrences	evidence
+11	A	C	A	15	SANDTE, ANGEBLICH, ALLES, KAIN
+12	C	C	C	7	ANGEBLICH, ACHTZIG, NACH, ICH
+13	D	C	D	7	UND, SANDTE, ERKUNDIGUNGEN, ORDNUNG
+14	E	C	E	24	OHNE, ZIEHE, ERKUNDIGUNGEN
+15	F	M	M	3	changed by reading after the run: EINGETROFEN (eingetroffen), FISCHER (the signature, named also by British telegrams of 28 Jul, 4 Aug and 21 Aug 1915); row 1 then runs A C D E F K L M; the solver's M gives DJEMAL- at the third place
+16	K	C	K	6	KOSAKEN, KANONEN, KAIN
+17	L	C	L	6	ANGEBLICH, ALLES
+18	M	M	P	1	TELEGRAM (Telegramm)
+21	R	C	R	8	ERKUNDIGUNGEN, ORDNUNG, HIER
+22	U	C	U	6	UND, TURBAT, ERKUNDIGUNGEN
+23	V	M	V	1	VORGERUCKT
+24	W	C	W	2	ZWEI; ZWISCH- (a probable word)
+25	B	C	B	2	ANGEBLICH, TURBAT
+26	G	C	G	7	ANGEBLICH, ERKUNDIGUNGEN, ORDNUNG; also the red-ink correction of cell 36 (ACHTZIG)
+27	H	C	H	14	NACH, ICH, ZIEHE, HIER
+28	I	C	I	13	ZWEI, KAIN, HIER, ICH
+29	J	M	J	1	DJE-, in an unread name
+31	N	C	N	20	UND, KANONEN, ORDNUNG
+32	O	C	O	6	OHNE, KOSAKEN, KANONEN, ORDNUNG
+34	S	C	S	6	SANDTE, KOSAKEN, ALLES
+35	T	C	T	7	SANDTE, ACHTZIG, TURBAT
+36	?	M	F	1	occurs only in the typed 83616, which the red-ink correction makes 82616 (cell 26, G)
+38	Z	C	Z	4	ZWEI, ZIEHE, ACHTZIG
+# not seen in the text: cells 19, 33, 37, 39

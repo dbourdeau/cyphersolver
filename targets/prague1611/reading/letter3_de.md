@@ -23,7 +23,10 @@ auf [künftigen?] [landtag] [differirt?].
 Notes.
 - `[Herrn?]`: the cipher has three signs that give "scr"; the decipherer struck a short word and wrote a word read as
   "Herrn" (probable). Open.
-- `[Malart?]`: the code 15, rendered by the decipherer as a name read Malart or Malors. The person is not identified. Open.
+- `[Malart?]`: the code 15, rendered by the decipherer as a name read Malart or Malors. Probably Ernst von Mollart
+  (Molart), from two printed reports of June-July 1611 (Chroust, *Briefe und Akten* vol. 9, nos. 251 and 268; NOTES).
+  Still a hole.
+- "final": the marquisate of Finale, which Leuchtenberg sought (same reports), not the adverb.
 - "hott" is what the key gives (a dialect form of "hat"); the decipherer's word there is "hatt" or "soll".
 - "wie man sagt" is written in clear German current hand inside the cipher block (line 6), not in cipher; the
   decipherer copies it. The key output for these three words (zkft mkmm ialys) is meaningless and is not counted.
