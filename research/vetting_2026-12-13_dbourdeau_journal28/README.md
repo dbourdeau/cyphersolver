@@ -1,0 +1,12 @@
+# Vetting, dbourdeau (2026-12-13)
+
+Codex (GPT-6) inspected the machine transcriptions in [PleIAs French-PD-Newspapers, file 28](https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_28.parquet). All 4 notices remain open. Spellings and notice boundaries require checking against the page. On 7 March the newspaper announces daily publication at the former Wednesday and Saturday rates. The same issue also contains elaoin sdrétu in the notice headed 21. This is a known [French Linotype sequence](https://www.septentrion.com/html/WYSIWYGfiles/files/CONTENEUR2108_Bardiot_Dehoux_Ruiz.pdf#page=22), so that notice was excluded. Two column headings in the extraction refer to the same passage under 11. Labels are retrieval aids, not identifications. No solution was attempted.
+
+Use zero-based rows and Python character slices on the original complete_text field, before newline conversion or normalization. SHA-256 covers the UTF-8 bytes of that slice. Each slice is a locator within the column. Check the OCR against the issue before making any claim about a single letter, numeral or signature.
+
+| ID | Issue | Label | Row | Slice | SHA-256 | Observation |
+|---|---|---|---|---|---|---|
+| 9679 | [1900-03-07](https://gallica.bnf.fr/ark:/12148/bpt6k76252457) | 11 (Upvkpyst) | 1792 | 239964:240075 | ab7480874f1e86ac12516dbda267a49465d09b64fd2778c350efc7d3ba84ea84 | Three lines under 11 include a numeral 5 and a closing Jisbn. The groups differ from the December 1899 notice under 11. |
+| 9680 | [1900-06-12](https://gallica.bnf.fr/ark:/12148/bpt6k7625343r) | 25 C. | 6679 | 211117:211170 | f8c3790a4308568422d74bff38edba4e5044de23db3cbb20b6b38a2d2d0ce9de | After Vincent a short sequence of groups includes an apostrophe, doubled consonants and a final sjpt. Check the transition to the next plain sentence. |
+| 9681 | [1901-09-26](https://gallica.bnf.fr/ark:/12148/bpt6k76242025) | L. Y. 350 | 2711 | 187947:188272 | f6bf3678a50aff70e438077fd45f9b50599797474e86098bc0a1f6905d3aced4 | Two long lines shift from abbreviated French to clusters of consonants separated by short punctuated groups. Check the initials and spacing. |
+| 9682 | [1901-12-05](https://gallica.bnf.fr/ark:/12148/bpt6k7624272t) | A.R.L. | 1160 | 175041:175453 | 9e3008168c060d57fd30a44782cf29179a7042e0bd29e990d6c8c6624e82935d | An extended passage with two numerals 5 ends just before the auction announcement. Compare the distinct A.R.L. message of 16 December. |
