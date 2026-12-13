@@ -417,6 +417,25 @@
    ],
    "what": "26 June 1775 and 1758 re-decoded with key_v3 (decryption/decode_by_line_v3.txt, decode_1758_by_line_v3.txt) and re-read (reading_fr_v3.md, reading_en_lines_v3.md, reading_1758_v3.md; substitutions listed in scripts/fill_reading*_v3.py). Strict counts (probable-value words as holes): 26 June 1,683 of 1,858 (90.6%) -> 1,708 of 1,854 (92.1%); 1758 357 of 528 (67.6%) -> 365 of 526 (69.4%), the faded f. 75r lines counted as holes. scripts/run_1762.sh rebuilds and checks every file.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Collated the 26 June 1775 reading against key v3. Restored code spellings, marked editorial supply, and listed prior forms and contextual readings. The strict count is 1,693 of 1,845 words (91.8%), with 152 holes. The replay has no unmarked differences.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2972 tokens, 352 types, fr-1750-nospace order 4: reading -1.975 per letter; random keys -3.092 (z 12.5); key annealed onto shuffled ciphertext best -2.214 (mean -2.234, z 16.4); annealer on the real text -2.158. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -462,9 +481,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_fr_v3.md",
+  "fraction_read_source": "reading_fr_diplomatic.md",
   "fraction_read_unit": "words",
-  "fraction_read": 0.921,
+  "fraction_read": 0.918,
   "codes_open": {
    "open": 75,
    "total": 478,
@@ -505,7 +524,7 @@
     "who": "vandergalien",
     "role": "key corrected",
     "date": "2026-12-11",
-    "note": "Craig Vander Galien (with AI tools under his direction; issue #1877, PR #1889): transcribed Choiseul's 1762 cipher and its period decipherment in 22PO/A/5, showed it is the same code, gave 387 = im (not peu) and about twenty values new to the key, and tested key_v2 on the pair."
+    "note": "Craig Vander Galien (with AI tools under his direction; issue #1877, PR #1889): transcribed Choiseul's 1762 cipher and its period decipherment in 22PO/A/5, showed it is the same code, gave 387 = im (not peu) and about twenty values new to the key, and tested key_v2 on the pair. He also directed the collation of the 26 June 1775 French reading against key v3 and the revision of the English translation with Codex (12 Dec 2026)."
    }
   ],
   "key_file": "key/key_v3.tsv",
@@ -518,20 +537,12 @@
     "state": "read in part",
     "language": "fr",
     "summary": "Madrid has told Ossun nothing of the Carthagena armament (400 transports, 40 warships, 20,000 infantry, 2,000 cavalry, 4,000 mules; O'Reilly commanding the landing troops); Spain is probably aiming at Morocco or a foothold near Algiers; two armed tartanes are put at La Vallée's orders, and he is to keep wholly clear of the Spaniards.",
-    "read_share": 0.921,
-    "note": "Key v3 (12 Dec 2026, key/key_v3.tsv with the 1762 values): 2,972 of 3,078 groups (96.6%) have a value; 106 groups (75 distinct) unread. Words, reading_fr_v3.md, counted by scripts/count_words.py with the words resting on the 11 groups graded probable as holes: 1,708 of 1,854 read (92.1%). Before (key v2, reading_fr_v2.md, 10 Dec 2026): Groups with a value: 2,734 (88.8%) witnessed by both period decipherments; 2,913 (94.6%) with the 42 values inferred on 9 Dec; 2,936 (95.4%) with key/key_v2.tsv (16 values added after the 1758 test). 142 groups (95 distinct) unread. Words, reading_fr_v2.md (10 Dec 2026), counted by scripts/count_words.py: 1,683 of 1,858 read (90.6%), holes = unread groups, shortened values, restored letters, doubt-marked words and the 14 words resting on a value graded probable (marked (p)). The review count of 9 Dec (1,694 of 1,871, 90.5%) is reproduced by the same script on reading_fr.md; with the probable-value words as holes it is 1,676 of 1,871 (89.6%). The reading review below (12 Dec 2026, PR review of #1974) was made on reading_fr_v3.md; the earlier review of 9 Dec was of reading_fr.md. Caveat on the count: `reading_fr_v3.md` modernises or supplies 309 words against the key output without a mark (276 modernised or supplied, 33 omitted; Andrew Beling's comment of 12 Dec 2026), so the 92.1% is an upper bound until PR #2014 (a diplomatic reading, 91.8%) is merged; merge this PR before #2014.",
-    "reading": "reading_fr_v3.md",
-    "translation": "reading_en_lines_v3.md",
-    "cipher_words": 1854,
-    "holes": 146,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1974 (AI agent, for the maintainers); not a person",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-12",
-     "note": "Scope: reading_fr_v3.md and reading_en_lines_v3.md, paragraphs read against decryption/decode_by_line_v3.txt, sense only. Continuous French sentences join the clear opening and close; the 12 Dec changes (387 im, 530 ois, 125 vent, 567 u, 237 as) give 'impénétrable', 'j’étois', 'éventer', 'peuvent' in place; key v3 reproduces with run_1762.sh. Caveat: 309 words differ from the code output without a mark until #2014, so the strict count is an upper bound. Grade B. Supersedes the review of 9 Dec 2026 (round 31) of the earlier reading_fr.md, which stays recorded in NOTES.md."
-    }
+    "read_share": 0.918,
+    "note": "Strict diplomatic count with key v3: 1,693 of 1,845 cipher words read (91.8%), with 152 holes for unread groups, editorial supply, doubt or probable values. The earlier normalised v3 edition counted 1,708 of 1,854 (92.1%). The key gives values for 2,972 of 3,078 groups. The 9 December review covered reading_fr.md. The 12 December grade B review covered reading_fr_v3.md and reading_en_lines_v3.md. The diplomatic edition awaits review.",
+    "reading": "reading_fr_diplomatic.md",
+    "translation": "reading_en_diplomatic.md",
+    "cipher_words": 1845,
+    "holes": 152
    }
   ],
   "gaps": [
