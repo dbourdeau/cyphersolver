@@ -407,16 +407,16 @@
    {
     "label": "f. 161r ll. 1-14",
     "records": "BnF fr. 15567 f. 161r",
-    "method": "read with known key",
+    "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "key_hand1.json, preregistered measurement MESURE-B-f161r.json. The current edition uses key_hand1_v3.json and restores the glossed passages from the image."
+    "basis": "Unmasked edition: read with the interlinear glosses visible, so the key is Tomokiyo's table corrected on the glosses; not blind. The masked pre-registered test is the only unaided figure. key_hand1.json, preregistered measurement MESURE-B-f161r.json. The current edition uses key_hand1_v3.json and restores the glossed passages from the image."
    },
    {
     "label": "f. 160v ll. 1-15",
     "records": "BnF fr. 15567 f. 160v",
-    "method": "read with known key",
+    "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar). The current edition restores the glossed passages from the image and compares both passes."
+    "basis": "Unmasked edition: read with the interlinear glosses visible, so the key is Tomokiyo's table corrected on the glosses; not blind. The masked pre-registered test is the only unaided figure. key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar). The current edition restores the glossed passages from the image and compares both passes."
    },
    {
     "label": "f. 207v ll. 1-11",
@@ -481,7 +481,7 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 949/971 (97.7%) pending review.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 949/971 (97.7%); the joined edition, f. 161r, f. 160v and f. 158r carry a maintainers' review by an AI agent (PR #2046, grade B, 14 Dec 2026), no person has checked the work.",
   "texts": [
    {
     "doc": "f158-161",
@@ -498,10 +498,18 @@
     "translation": "f161r/reading_en.txt",
     "read_share": 0.96,
     "state": "read in part",
-    "note": "Read qu’en directly from B L at 10.2–3. Read 20 as nous after the deletion on line 7. Read occasion across lines 12–13 (occasion.md). Read Glandaige by comparison with 208v.11. Read veuz after comparing the slope with all ten b signs. Read 15 as dit. Read 17 as sieur. Read the spelling feniere under the unchanged key. Its referent is uncertain. Earlier blind reading and review preserved separately. New edition awaits review.",
+    "note": "Read qu’en directly from B L at 10.2–3. Read 20 as nous after the deletion on line 7. Read occasion across lines 12–13 (occasion.md). Read Glandaige by comparison with 208v.11. Read veuz after comparing the slope with all ten b signs. Read 15 as dit. Read 17 as sieur. Read the spelling feniere under the unchanged key. Its referent is uncertain. Earlier blind reading and review preserved separately. Reviewed in the PR #2046 check (grade B).",
     "clear_markup": "⟨⟩",
     "cipher_words": 100,
-    "holes": 4
+    "holes": 4,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 100 cipher words, 4 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; unmasked f160v/161r are read with glosses visible, not blind; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "f158-161",
@@ -520,7 +528,15 @@
     "state": "read in part",
     "cipher_words": 92,
     "holes": 7,
-    "note": "Read dire at 2.16–19 after comparing all 36 descenders labelled q or 9. Read frequente and Revol after comparing line 14 with lines 8 and 11. The identity remains tentative. Read S for four short returns on lines 3, 5 and 8. Also read ses and son after comparing seven sites with other lines. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json."
+    "note": "Read dire at 2.16–19 after comparing all 36 descenders labelled q or 9. Read frequente and Revol after comparing line 14 with lines 8 and 11. The identity remains tentative. Read S for four short returns on lines 3, 5 and 8. Also read ses and son after comparing seven sites with other lines. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 92 cipher words, 7 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; unmasked f160v/161r are read with glosses visible, not blind; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "fr15568-f207-209",
@@ -549,7 +565,15 @@
     "read_share": 0.977,
     "cipher_words": 971,
     "holes": 22,
-    "note": "Read the arch as q at 207r.14.1 and D at 207r.7.23 in m’a. Read Beck’s préfaces after comparing the two triangular signs in triangle_f.md. Read et on 207v.19. Read Toutesfois, il on 209r. Read ilz, qu’ilz and gentilzhommes with plural z. Read estoient after comparing 208r.8–9. Read feniere on 208v. Read DD as quoy on 207r. Read atendu on 208v. Read pouvoit and parmi on 207v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Revised text awaits review."
+    "note": "Read the arch as q at 207r.14.1 and D at 207r.7.23 in m’a. Read Beck’s préfaces after comparing the two triangular signs in triangle_f.md. Read et on 207v.19. Read Toutesfois, il on 209r. Read ilz, qu’ilz and gentilzhommes with plural z. Read estoient after comparing 208r.8–9. Read feniere on 208v. Read DD as quoy on 207r. Read atendu on 208v. Read pouvoit and parmi on 207v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 971 cipher words, 22 holes = profile; join_reading.py reproduces the joined French and English editions from the six folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "fr15568-f207-209",
@@ -801,7 +825,15 @@
     "state": "read in part",
     "cipher_words": 213,
     "holes": 14,
-    "note": "Read the star as roi. Read 14 as fait. Read 33 as est. Read 15 as dit. Read 17 as sieur. Read 32 as mais. The pointed loop at 13.24 gives m in mon dit sieur de Montpensier. Restored the earlier 9 at 15.23 in vouldra. Read the steep hooks at 23.4 and 23.17 as proposed z in estastz and promectz. Read bourrera at 21.12–19. The English sense remains tentative. The word Estats remains conjectural. Sign 13 of line 25 corrected to 2 for n in done. The n in the opening Monsieur is supplied. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Revised passage awaits review."
+    "note": "Read the star as roi. Read 14 as fait. Read 33 as est. Read 15 as dit. Read 17 as sieur. Read 32 as mais. The pointed loop at 13.24 gives m in mon dit sieur de Montpensier. Restored the earlier 9 at 15.23 in vouldra. Read the steep hooks at 23.4 and 23.17 as proposed z in estastz and promectz. Read bourrera at 21.12–19. The English sense remains tentative. The word Estats remains conjectural. Sign 13 of line 25 corrected to 2 for n in done. The n in the opening Monsieur is supplied. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 213 cipher words, 14 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "f158-161",

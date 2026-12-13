@@ -256,6 +256,8 @@ The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passage
 
 The [comparison of all ten b signs with the three steep hooks](f161r/README.md#the-end-of-veuz) supports *veuz* on 161r.3. The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. The [rising strokes](f161r/README.md#comparing-the-same-words-in-both-hands) support g in *charge* and *Glandaige*. The [faint upright in *Carmaignole*](f161r/README.md#the-upright-in-carmaignole) gives a third g on 161r.24. The literal output retains the earlier key.
 
+The unmasked shares (f. 160v ll. 1-15 85/92 = 0.924, f. 161r ll. 1-14 96/100 = 0.96, the profile counts of 14 Dec 2026, recounted from reading_fr.txt) are not blind: the interlinear glosses were visible, and the count is not on the strict rule (sure words only) used for the 0.649 and 0.711 above. Only the masked, pre-registered tests are unaided figures. These two passages are labelled "key recovered based on adjacent plaintext" in the profile. All the read shares in the profile count words that rest on proposed values (key_proposals.json: codes 15, 14, 17, 13, 32, 33, x, J) as read, not as holes; no separate count of those words is given. On Windows the scripts in this folder need `PYTHONUTF8=1` (several call `read_text()` without an encoding and fail under `python -I`).
+
 ## Crescents and barred signs, 13 December 2026
 
 The [seven crescent sites](crescents.md) support c for l and C2 for f in proposed replay. A check of all 19 q and Q signs on 161r.1–6 corrects three barred Q signs in the literal transcription.
