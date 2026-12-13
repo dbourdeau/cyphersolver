@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "funck_perman1711",
+ "title": "Thomas Funck, Hans Perman & H. G. von Müllern (Constantinople <-> Bender, Aug-Sept 1711): a boustrophedon Swedish Chancery nomenclator during the Pruth crisis (Riksarkivet 40006064/65/68/70)",
+ "documents": [
+  {
+   "id": "funck_1711_40006065_0070",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, Thomas Funck, SE/RA/2119/2119.1/I/6/10 (1711-1713), IIIF 40006065, images 0070L-0070R (shared key with 40006064, 40006068, 40006070)",
+   "date": "August-September 1711",
+   "year": 1711,
+   "country": "Ottoman Empire",
+   "route": "Thomas Funck (Swedish envoy, Constantinople) -> Charles XII / H. G. von Müllern (Bender)",
+   "places": {
+    "from": "Constantinople",
+    "to": "Bender"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary Swedish interlinear decipherment written above the cipher runs on 40006065 images 0070L-0070R (strictly held out during key recovery; used only as reference in verification/RESULT_v1.json)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 305,
+    "distinct": 119,
+    "unit": "code groups",
+    "measured": true,
+    "file": "verification/holdout_0070.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind readers on 40006065 0070L-0070R (301/305 = 98.69% exact token agreement; 4 diffs adjudicated visually at 4x zoom)",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator",
+   "code"
+  ],
+  "summary": "Dot-separated 2-3 digit Swedish Chancery boustrophedon nomenclator shared across Funck, Perman, and Müllern in 1711: reversed letters (16-52: w->a), forward homophonic letters (53-91: a->y), reversed syllables (96-146: ne->ba), forward syllables (147-180: pa->wo), numerals (182-195), reversed/forward endings (197-261), alternating boustrophedon Swedish vocabulary (266-762), and Ottoman/Bender names (867=turk, 884=Bender, 889=Sultan, 891=StorVizier).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 119,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Distinct from targets/bender1712 (where 366=at, 764=och; here 290=at, 664=och, 746=till, 891=StorVizier). All sections follow strict alternating reverse/forward alphabetical (boustrophedon) ordering."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary Swedish interlinear decipherments across Riksarkivet 40006064, 40006065, 40006068, 40006070 (Aug-Sept 1711)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant selected the 1711 Bender-Constantinople correspondence across four Riksarkivet volumes and directed the cross-volume blind holdout; AI agents transcribed, ran Soft Forward-Backward Semi-Markov EM, and executed the RFC 3161 verification.",
+  "tools": [
+   "Soft Forward-Backward Semi-Markov EM (Python)",
+   "tools/holdout/freeze.py",
+   "tools/holdout/measure.py",
+   "verify_replay.py"
+  ],
+  "models": [
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "key from source",
+   "what": "Transcribed 72 clean glossed training blocks (1,159 tokens) across Perman 40006070, Funck 40006064/65 (0058/0066), and Müllern 40006068 (0070R), strictly excluding Funck 40006065 0070L-0070R. Soft Forward-Backward Semi-Markov EM recovered 242 entries and revealed full alternating boustrophedon ordering across letters (16-52 rev, 53-91 fwd), syllables (96-146 rev, 147-180 fwd), endings (197-261), and vocabulary (266-762), plus Ottoman/Bender names (867-891).",
+   "technique": [
+    "plaintext matching",
+    "EM alignment"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, commit 6bc9ac05e88, 2026-12-13T18:58:41Z) applying frozen 242-entry key_v1.tsv to untouched Funck 40006065 0070L-0070R (dual blind 301/305 = 98.69%, 305 tokens): coverage 0.9016 (275/305), char score 0.6845 vs 200 controls best 0.2797, mean 0.1689 (z = +12.52, 0/200, p <= 0.005); below the pre-registered 0.75 bar -> NOT VALIDATED (preserved honestly; 26 unseen vocabulary codes in 0070). Blind decode resolved obscure gloss on L12a ('utan åtalan falla'), caught a chancery substitution on L13b ('de swenske' vs gloss 'de Provinser'), and read blotted 'detta alt' on L14-15a.",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Training pages across four 1711 Diplomatica Turcica volumes and the held-out Funck 0070 dispatch carry contemporary Swedish interlinear decipherments; Soft Forward-Backward Semi-Markov EM recovered 242 entries revealing a full boustrophedon key that covers 90.16% of untouched Funck 0070 at char 0.6845 (z = +12.52, 0/200 controls; honestly recorded as NOT VALIDATED against the pre-registered 0.75 bar).",
+  "key_evidence": "Pre-registered DigiCert RFC 3161 blind holdout (verification/RESULT_v1.json) of 242-entry key_v1.tsv on untouched Funck 40006065 0070L-0070R (305 tokens): coverage 0.9016, char score 0.6845 vs 200 controls best 0.2797 (z = +12.52, 0/200; NOT VALIDATED vs 0.75 bar due to 26 unseen vocabulary codes).",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "cross-volume linkage of 40006064/65/68/70, boustrophedon key reconstruction, dual blind 0070 transcription, and RFC 3161 holdout test",
+    "date": "2026-12-13"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "contemporary Swedish interlinear decipherments in Riksarkivet 40006064, 40006065, 40006068, 40006070 (1711)",
+    "date": "1711",
+    "source": "https://lbiiif.riksarkivet.se/arkis!40006065/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "remaining 26 unseen vocabulary/name codes on Funck 0070 (e.g. 823=Muscovit, 808=Pommern, 742=Troupper, 604=march, 588=land, 589=länder, 446=Eders, 668=några, 539=intet) and additional pages in 40006064/65/68/70",
+    "blocker": "workable",
+    "detail": "Expanding training beyond the 12 sampled pages across 40006064/65/68/70 will fill out the remaining boustrophedon vocabulary rows and push blind holdout char score well past 0.80"
+   }
+  ],
+  "key_file": [
+   "key_funck_perman_1711.tsv",
+   "verification/key_v1.tsv"
+  ],
+  "notes": "Shared 1711 Constantinople-Bender boustrophedon Swedish Chancery cipher linking Funck (40006064/65), Müllern (40006068), and Perman (40006070).",
+  "texts": [
+   {
+    "doc": "funck_1711_40006065_0070",
+    "label": "Thomas Funck (Constantinople, Aug-Sept 1711, 40006065 0070L-0070R): blind holdout decode with frozen 242-entry boustrophedon key",
+    "transcription": "verification/holdout_0070.txt",
+    "decryption": "decryption_0070.txt",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.902,
+    "note": "Pre-registered DigiCert RFC 3161 blind holdout: coverage 0.9016, char 0.6845 vs 200 controls best 0.2797 (z=+12.52, 0/200; NOT VALIDATED vs 0.75 bar). Resolved L12a 'utan åtalan falla', L13b 'de swenske' (vs gloss 'de Provinser'), and L14-15a 'detta alt'.",
+    "summary": "Thomas Funck reports from Constantinople on warnings delivered to the Grand Vizier regarding Muscovite troops marching into Pomerania through Poland, the security of Charles XII's proposed Ottoman/Tatar escort back through Poland, and representations made via Achmet Aga to both the Sultan and the Grand Vizier."
+   }
+  ]
+ }
+}
