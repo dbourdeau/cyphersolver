@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read fait twice after comparing Hautefort’s two uses of fait ouyr in 1574. See ../fait.md. Updated French and English.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # 11 December 2026
 

@@ -34,7 +34,7 @@ hand's inventory calls the comparable sign [7o](f207-209/GLYPHS-hand2.md).
 [Issue 1162](https://github.com/dbourdeau/cyphersolver/issues/1162)
 reported *tout* four times under the label 40. The [209r edition](f209r/README.md)
 identified the four joined signs. Applying that reading to this first
-hand with the two low hooks expanded gives *qu’il [?fait] [?tout] ce qu’il peut*. Maugiron fears
+hand with the two low hooks expanded gives *qu’il fait [?tout] ce qu’il peut*. Maugiron fears
 Montpensier's arrival and is doing everything he can to bring about
 the surrender of Château-Dauphin and Quirieu. The interpretation
 of 14 also has the [parallel after Servain](f160r/README.md#what-servain-said).
@@ -55,7 +55,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. After the comparisons of [17](sieur.md), [15](dict_code.md) and [33](est_context.md), 193 of 213 space-separated words on the recto and 63 of 70 on the verso are unbracketed. The automatic French check accepts eleven of nineteen recto segments and three of six verso segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md) and [33](est_context.md), 195 of 213 space-separated words on the recto and 63 of 70 on the verso are unbracketed. The automatic French check accepts twelve of nineteen recto segments and three of six verso segments. A fresh review is pending.
 
 ## The initial of bourrera
 

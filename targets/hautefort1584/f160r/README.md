@@ -8,7 +8,7 @@ Hautefort tells Villeroy that Espiart's cousin could clear up a doubt about a wa
 
 All eighteen cipher lines on the recto are included. The clear salutation and the reference to another enclosed cipher precede line 1. The first enciphered group reads `40`. The last word on the page is *entendement*. The earlier edition supplies *du [personnaige] joinct …* on the verso. The image confirms the first twelve signs as `9 X 3 8 O S P 2 4 H + Q`, giving *dupersonaige* (single n). The `3` under a small interlinear mark is missing from the earlier masked transcription. The English includes these first two words to finish the phrase. [Verso detail](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/680,790,3620,1330/1300,/0/default.jpg) We inspected the high-resolution BnF scans and used Brice Dudout’s first-hand key derived from Satoshi Tomokiyo’s chart. This recto was part of Dudout’s key-development material. Its complete cipher text and reading did not appear in the target at revision `a613365d6`. [Earlier verso reading](../f160/reading_en.md) · [Tomokiyo’s chart](https://cryptiana.web.fc2.com/code/henryiii.htm#Hautefort)
 
-The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 113 of 127 words are unbracketed (89.0%). No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
+The editorial column assigns each word to the line where it starts, except *n’estoit*, placed together on line 13. Manuscript dividers are `/`. Conjectures appear in brackets, including expansions of codes still under review. Contractions count as one word. Count a word with any bracket, including the contraction in line 13, as a hole. In this revision 115 of 127 words are unbracketed (90.6%). No document-wide percentage follows from this count. The [short diamond](../diamonds.md) gives i or y in *luy*. The label `g` remains unassigned.
 
 ## Historical cross-checks
 
@@ -18,7 +18,7 @@ The editorial column assigns each word to the line where it starts, except *n’
 
 ## Code 14 and names preceded by 17
 
-On line 8, `W P L + S Q H 5 r O v W 4 14 S2` followed by `D 5 L q 3 8 k H Q O` gives *long sejour il a [14] à Montpelier*. **Fait** fits the participle. There are two comparison instances in the other hand, on f. 209r of Français 15568. We checked both written numerals against the image and Fable's sign transcription. Lines 2–3 have *penetrer ce [14] si d'adventure …*, fitting the noun *fait*. Lines 9–10 have *eust [14] l'ouverture*, fitting the participle *fait*. A verb such as *donné* fits the last phrase alone. The three uses together support *fait* or *faict*, with no way to distinguish their spellings from the number. The partially read occurrence on f. 158r line 18 still needs checking. [Comparative manuscript, f. 209r, right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item) · [Second-hand transcription](../f207-209/transcription_fable.txt)
+On line 8, `W P L + S Q H 5 r O v W 4 14 S2` followed by `D 5 L q 3 8 k H Q O` gives *long sejour il a [14] à Montpelier*. **Fait** fits the participle. There are two comparison instances in the other hand, on f. 209r of Français 15568. We checked both written numerals against the image and Fable's sign transcription. Lines 2–3 have *penetrer ce [14] si d'adventure …*, fitting the noun *fait*. Lines 9–10 have *eust [14] l'ouverture*, fitting the participle *fait*. A verb such as *donné* fits the last phrase alone. The three uses together support *fait* or *faict*, with no way to distinguish their spellings from the number. See [the comparison with Hautefort’s earlier letter](../fait.md) for 158r.18. [Comparative manuscript, f. 209r, right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item) · [Second-hand transcription](../f207-209/transcription_fable.txt)
 
 [The comparison with spelled titles](../sieur.md) supports Larry Beck’s reading of `17` for three distinct names here, *le [17] de Plesis*, *le [17] de Servain*, and *le [17] de Chastilon*. The text uses `15` before the second mention of Servain, supporting *ledit*. [Beck’s code comparison](../beck/README.md) · [Further first-hand evidence for 15](../f161v/README.md#readings-to-check-against-the-images)
 
@@ -46,14 +46,14 @@ signs. Q and 8 both give e. The frozen key thus gives *se … ouir*
 twice. [158r.18](../f158r/lines.tsv) continues *que le roi l’a
 mandé*. Here the hook and barred loop give literal *il*. Reading
 the hook as *qui* before l, as in [161r.12](../f161r/README.md),
-gives *qu’il*. I propose *le dit Servain se [fait] ouïr qu’il
+gives *qu’il*. I propose *le dit Servain se fait ouïr qu’il
 avoit grand conversation avec luy*. The English takes this as
 Servain making it known that he associated closely with the man
 under discussion. Who exactly the pronouns denote, the force of
 the preceding negative and the idiom remain uncertain.
 
-This comparison supports grouping the digits. The expansion *fait*
-remains a conjecture in both sentences. The earlier reading of 14
+This comparison supports grouping the digits. Read *fait* in both sentences
+following [the two uses of *fait ouyr* in 1574](../fait.md). The earlier reading of 14
 in *du long sejour qu’il a [fait] à Montpelier* supplies a separate
 grammatical check. Two other adjacent 1 and 4 pairs in the first
 hand do not have the same frame. On line 16 the proposed *combatte*
@@ -63,11 +63,11 @@ The literal output and sign columns stay unchanged.
 
 The [earlier review](earlier-review.json) covered the text with
 a two-word gap. The new reading awaits review. The automatic French
-check flags nine of eleven segments, including ones with conjectures.
+check flags eight of eleven segments, including ones with conjectures.
 
 ## Replay
 
-Run from the repository root. The proposed mode displays tentative code values, including 14. The first command reproduces the unedited decryption.
+Run from the repository root. The proposed mode displays editorial expansions, including 14. The first command reproduces the unedited decryption.
 
 ```sh
 python targets/hautefort1584/f161v/replay.py --folio f160r | diff - targets/hautefort1584/f160r/decryption.tsv

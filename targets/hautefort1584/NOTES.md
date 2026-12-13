@@ -2,6 +2,8 @@
 
 Status: in progress
 
+[Hautefort uses *fait ouyr* twice in 1574](fait.md). This supports *fait* at four first-hand sites, including the separate figures on 160r.14.
+
 [Two comparisons across hands](est_context.md) support 33 as *est* in four first-hand passages. The same note compares the three groups labelled 13.
 
 [Testing code 15 against earlier names](dict_code.md#testing-15-in-the-first-hand) supports *dit* in twelve places. The title before Revol remains tentative.
