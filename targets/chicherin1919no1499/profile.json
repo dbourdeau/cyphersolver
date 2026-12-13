@@ -1,7 +1,7 @@
 {
   "target": "chicherin1919no1499",
   "schema_version": 1,
-  "title": "Chicherin to Litvinov, Moscow to Copenhagen, dispatch 1499 (1919-12-07)",
+  "title": "Moscow to Litvinov in Copenhagen, dispatch 1499 and the opening of 1577 (December 1919)",
   "documents": [
     {
       "id": "6238",
@@ -32,13 +32,43 @@
         "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=63",
         "notes": "The page files give the whole body. ciphertext.txt gives the fixed-length grid input with alignments in key.json."
       }
+    },
+    {
+      "id": "9475",
+      "read": "read in part",
+      "date": "1919-12-15",
+      "year": 1919,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 78–79, dispatch 1577, series 77, opening through sstog.",
+      "country": "Soviet Russia",
+      "route": "Soviet radio service (possibly Chicherin) → Maxim Litvinov, Copenhagen",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear addressing and service words. Station 16 supplies the date and number on p. 121."
+      },
+      "length": {
+        "tokens": 660,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "9475/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=78",
+        "notes": "Station 11 manuscript F only. All 132 groups through sstog. The following vtbbt and continuation notice are clear service material. Compare pp. 19, 67–68, 75 and 120–121."
+      }
     }
   ],
   "system": {
     "types": [
       "transposition"
     ],
-    "summary": "Single columnar transposition of Latin-script Russian. Indicator 22550 gives the cell count in its final three digits.",
+    "summary": "Single columnar transposition of Russian in Latin letters. The indicators 22550 and 40660 end in the lengths of the two grids.",
     "symbol_kind": "letters",
     "distinct_symbols": 25,
     "key_order": "not applicable",
@@ -65,20 +95,22 @@
     },
     "inputs": [
       "images",
-      "transcription"
+      "transcription",
+      "sibling key"
     ],
     "attack": "ciphertext-only",
     "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
     "models": [
       "Anthropic Claude Fable 5.2",
       "OpenAI GPT-6.3 Astra",
-      "OpenAI GPT-6.2 Sol"
+      "OpenAI GPT-6.2 Sol",
+      "Google Gemini (internal review of 1577)"
     ],
     "tools": [
       "Gap-aware columnar search derived from the Stomoniakov solver by tttzqw with Gemini 4 Carbon"
     ],
     "first_date": "2026-12-11",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -114,30 +146,66 @@
       "kind": "verification",
       "what": "Maintainer review for the write-up: reran replay.py and check_order.py on the committed files and compared the page 63 transcription with the original scan (PDF p. 63). Page 64 was not compared. Result: 53 exact, 28 corrected, 8 unread of 89 words; key z 16.45 against 2,000 random orders, best of 231 swaps below the key; sampled rows match the scan.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "The 22-column order recovered for dispatch 1499 (6238) also reads the first part of 1577 (9475) without changing a column or inserting a cell.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Compared the station 11 relay with its manuscript and the fragments at stations 6 and 16. A second look changed 17 manuscript groups, including xczup and sstog.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "A trial of the continuation failed its separate control. The reading ends at the 660th cell.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "The 40660 block gives 65 exact words, 16 repairs and 16 doubtful words. The last i of pariesi belongs to the proposed place name Паричи.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Re-encrypted the complete 660-cell grid. At this boundary the order outscored all 2,000 random permutations and 231 single swaps. Shortening or extending the block by a group lowers the score.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Searched the directive collections, diplomatic and Lenin volumes, journal and Polish indexes, the six parts of file 653 and the cipher catalogues. No matching earlier reading located.",
+      "result": "failed"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Searched column widths and readout orders using ciphertext-only gap-aware simulated annealing of the handwritten groups.",
+    "method_basis": "The ciphertext-only search recovered the order on 1499. The first part of 1577 uses that order unchanged.",
     "key_file": "key.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.595506,
+    "fraction_read": 0.634409,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "53 of 89 cipher words as received, measured with replay.py. Each corrected, conjectured or unread word counts as one hole. Name markers, fillers and routing text are outside the count.",
+    "fraction_read_source": "118 exact words out of 186 in the two cipher blocks (53/89 in 6238 and 65/97 in 9475). replay.py charges each repaired or doubtful word once. It excludes delimiters, padding and clear service text.",
     "verification": [
       "key confirms",
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "verdict": "not applicable",
-      "notes": "Single columnar transposition permutes positions. The substitution-pairs test cannot score it. check_order.py tests the whole key on the complete ciphertext, and replay.py checks every cell."
+      "notes": "The key permutes positions, so substitution pairs cannot test it. check_order.py compares the complete 550- and 660-cell grids against random keys and all single swaps. replay.py re-enciphers both."
     },
     "provenance": "contributed",
     "gaps": [
@@ -155,6 +223,16 @@
         "item": "Letter differences in the 28 bracketed words, the supplied name delimiter, and the uncertain group placements",
         "blocker": "needs-physical-access",
         "detail": "A parallel reception, Soviet file copy or contemporary decrypt could resolve them."
+      },
+      {
+        "item": "1577. Belarusian place names, the distance from Bobruisk, the Kiev fighting, the unit after twenty, Biriuch, Shkuro and the repaired words in the alignment.",
+        "blocker": "needs-physical-access",
+        "detail": "The other receptions cover only some positions or repeat the doubtful signs. Check a complete Soviet copy or a contemporary decrypt."
+      },
+      {
+        "item": "1577. Final star",
+        "blocker": "too-short",
+        "detail": "The first block breaks off after four letters of the next word. Its completion is outside the reading."
       }
     ],
     "credits": [
@@ -162,12 +240,24 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-12",
-        "note": "AI-assisted recovery of the column order and partial reading."
+        "note": "AI-assisted recovery of the 1499 order and partial readings of 1499 and 1577."
       },
       {
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "With Codex, grouped the receptions of series 77 as catalogue 9475."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "Dispatch 1499, catalogue 6238, PR #2006. The order was applied unchanged to 9475."
       }
     ],
     "texts": [
@@ -198,7 +288,44 @@
         "holes": 36,
         "read_share": 0.595506,
         "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
+      },
+      {
+        "doc": "9475",
+        "label": "Catalogue 9475 · 1919-12-15 · Series 77 to Litvinov · opening only",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "9475/page078.txt",
+          "9475/page079.txt",
+          "9475/ciphertext.txt"
+        ],
+        "decryption": "9475/decryption.txt",
+        "reading": "9475/reading_ru.md",
+        "translation": "9475/translation_en.md",
+        "summary": "A report for 14–15 December describes fighting near Narva and Kiev, railway stock taken in the Poltava and Kharkov districts and a raid on the headquarters of Mamontov’s cavalry corps and a combined group, possibly Shkuro’s.",
+        "cipher_words": 97,
+        "holes": 32,
+        "read_share": 0.670103,
+        "note": "The complete 40660 block. Excludes the later continuation. Of 97 cipher words, 65 read exactly, 16 require repairs and 16 remain doubtful. The sender is unsigned."
       }
-    ]
+    ],
+    "parts": [
+      {
+        "label": "Dispatch 1499",
+        "records": "6238",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "Searched column widths and readout orders using ciphertext-only gap-aware simulated annealing of the handwritten groups."
+      },
+      {
+        "label": "Opening of dispatch 1577",
+        "records": "9475",
+        "method": "read after matching with key from external sources",
+        "extent": "partial",
+        "basis": "The 22-column order recovered for dispatch 1499 (6238) also reads the first part of 1577 (9475) without changing a column or inserting a cell."
+      }
+    ],
+    "key_evidence": "The 22-column order recovered for dispatch 1499 (6238) also reads the first part of 1577 (9475) without changing a column or inserting a cell."
   }
 }
