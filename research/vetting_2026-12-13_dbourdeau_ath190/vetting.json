@@ -1,0 +1,67 @@
+{
+ "9609": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=31",
+   "extent": "PDF 31,32, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Numeric groups include 011 900 758 906 290 250 038 556 832. Two handwritten forms, folios 308 and 309. The operator notes brak początku (beginning missing). Nine lines of groups continue for four more lines on sheet II, ending 431 900 290 201 855 276, then nr 186 awa and bak iz ath. The station gives 03:20 on 8 February and the incoming stamp reads 9 February.",
+   "cipher": "Numeric groups include 011 900 758 906 290 250 038 556 832. Two handwritten forms, folios 308 and 309. The operator notes brak początku (beginning missing). Nine lines of groups continue for four more lines on sheet II, ending 431 900 290 201 855 276, then nr 186 awa and bak iz ath. The station gives 03:20 on 8 February and the incoming stamp reads 9 February."
+  },
+  "prior_art": {
+   "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191.",
+   "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191.",
+   "lasry": "No Lasry key match identified for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191.",
+   "edition": "No edition identified for ATH to BAK, intercepted by Polish field station 24 on 8 February 1921 in Polish or Russian searches for the radio traffic. Checked the neighbouring intercepts and compared numeric runs against WBH OCR. Handwriting and weak impressions limit the comparison.",
+   "literature": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+  },
+  "key_check": "The beginning is missing, so the system is uncertain. Other three-digit messages have handwritten readings, notably radio 17 in part 2 p. 125. No matching key table found on these forms, in DECODE, print or the project. The Ali Fuad letter key uses another format. No key tested.",
+  "duplicates": "Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 011 900 758 906 290 250 038 556 832. The worked 100-group radio 186 on p. 12 is dated 11 February and opens 310 481 864 426. The four groups 254 363 303 925 at the end of sheet I also open radio 194 on p. 20, but here they continue 359 840 instead of 618. The repeated number and short shared run do not identify a second copy.",
+  "searches": [
+   {
+    "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191",
+    "result": "Numeric groups include 011 900 758 906 290 250 038 556 832. Two handwritten forms, folios 308 and 309. The operator notes brak początku (beginning missing). Nine lines of groups continue for four more lines on sheet II, ending 431 900 290 201 855 276, then nr 186 awa and bak iz ath. The station gives 03:20 on 8 February and the incoming stamp reads 9 February."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | I.301.8.658 140-group fragment, incoming stamp 190, field log 191 ATH to BAK, intercepted by Polish field station 24 011 900 758 906 290 250 038 556 832",
+    "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191. No matching portal record found."
+   },
+   {
+    "query": "Cryptiana and Lasry | I.301.8.658 140-group fragment, incoming stamp 190, field log 191 ATH to BAK, intercepted by Polish field station 24 011 900 758 906 290 250 038 556 832",
+    "result": "No Cryptiana unsolved listing identified for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191. No Lasry key match identified for I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191."
+   },
+   {
+    "query": "WBH and radio traffic sources | I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191",
+    "result": "No edition identified for ATH to BAK, intercepted by Polish field station 24 on 8 February 1921 in Polish or Russian searches for the radio traffic. Checked the neighbouring intercepts and compared numeric runs against WBH OCR. Handwriting and weak impressions limit the comparison."
+   },
+   {
+    "query": "\"I.301.8.658\" \"190\" deszyfracja depesza 8 lutego 1921 Polowa 24",
+    "result": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+   },
+   {
+    "query": "Project registers and issues | I.301.8.658 140-group fragment, incoming stamp 190, field log 191 ATH to BAK, intercepted by Polish field station 24 011 900 758 906 290 250 038 556 832",
+    "result": "Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 011 900 758 906 290 250 038 556 832. The worked 100-group radio 186 on p. 12 is dated 11 February and opens 310 481 864 426. The four groups 254 363 303 925 at the end of sheet I also open radio 194 on p. 20, but here they continue 359 840 instead of 618. The repeated number and short shared run do not identify a second copy."
+   },
+   {
+    "query": "\"ATH\" \"BAK\" cipher 140 groups 8 February 1921 radio Astrakhan Baku",
+    "result": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+   },
+   {
+    "query": "\"8 февраля 1921\" \"Баку\" \"Астрахань\" радиограмма № 186 Каспийский флот документы сборник",
+    "result": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+   },
+   {
+    "query": "\"011 900 758 906 290\" шифр",
+    "result": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+   },
+   {
+    "query": "\"8 февраля 1921\" телеграмма шифр Каспийского флота \"186\" документы издание архив",
+    "result": "No matching reading for 140-group fragment, incoming stamp 190, field log 191 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+   }
+  ],
+  "lead_updates": {
+   "access": "image"
+  }
+ }
+}
