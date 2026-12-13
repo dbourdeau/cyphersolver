@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1920",
+  "title": "Kaspij, November 1920. Supplies on the Caspian and a report of new call signs (catalogue 9553 Part 2 and 8537)",
+  "documents": [
+    {
+      "id": "61-II",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 57–58, Catalogue 9553 · radio 61, Part 2 · Lwów 1508",
+      "date": "24 November [1920], relay on the 29th at 22.01",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Fort Alexandrovsky to Astrakhan according to the Bureau’s heading on Part 1",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The Polish Cipher Bureau’s reading in 665/3 pp. 124–127 stops before Part 2. See 61-I.txt for context."
+      },
+      "length": {
+        "tokens": 100,
+        "distinct": 96,
+        "unit": "code groups",
+        "measured": true,
+        "file": "61-II.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=57",
+        "image_quality": "fair",
+        "notes": "All 100 fields on p. 57. The two parts total 286 against 284 stated. Two typed dots and one faint digit left open."
+      }
+    },
+    {
+      "id": "109",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 41, Catalogue 8537 · radio 109 · Równe 293",
+      "date": "28 November 1920, 16.00, reception from 19.30",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "AZA and ASA in the header. Addressed to the communications commissar, Kaspmorya.",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary reading of 109 located. The worked radio on 665/3 p. 90 is 110."
+      },
+      "length": {
+        "tokens": 48,
+        "distinct": 47,
+        "unit": "code groups",
+        "measured": true,
+        "file": "109.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=41",
+        "image_quality": "fair",
+        "notes": "All 48 numeric fields including the repeated closing, against 56 announced. The two clear references delimit three cipher runs. See NOTES on field 35."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij. Read successive digit pairs across five-digit groups. Break at clear references and treat 14 20 as punctuation.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 44,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "Count distinct complete numeric pairs in the two claimed passages. The vote gives duplicate values at 71/72, 84/85 and 92/99. They may reflect errors in the copies. No systematic use of homophones established."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "For the two claimed passages. The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2 or 109. The Baku 1971 collection remains unchecked."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "Google Gemini (transcription, readings and internal review of the gloss table)",
+      "OpenAI Codex (table reconstruction, collation, internal review, translation and tests)"
+    ],
+    "tools": [
+      "Python, pikepdf, Pillow and Tesseract",
+      "Cyphersolver replay and validator with the Russian Wikipedia corpus from stomoniakov1921"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Counted the interlinear letters on other messages in the same file. Removed the tentative ф at 14 after checking both instances before 20. Compared the table with the pencil on radio 110.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Matched Part 1 of 61 with the Bureau’s translation and pencil. Checked the remaining forms, neighbouring files, print and catalogue records for Part 2 and 109.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Compared two internal transcriptions against the scans. Kept 2?939 on p. 57 and read 52274 on p. 41. Retained 94066 in the closing.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Joined напра to вления. Marked the restorations of the place, quantity and last clause. Separated the radio chief’s title and surname in 109. Rejected a count that treated contextual repairs as sure words.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Ran the Russian validator on each whole passage separately. Both passed, also with the suspected figures masked. The body of 109 alone was too short. The alternative 59274 gave an underdetermined result.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on both texts.",
+    "key_evidence": "I.301.8.665/2 p. 13, /3 pp. 113–114 and 119, /4 p. 1. Comparison on /3 p. 90.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "decipherment with ambiguous key"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-13",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "tokens": 223,
+      "types": 24,
+      "tokens_per_type": 9.29,
+      "score": -2.88,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.657,
+          "sd": 0.331,
+          "max": -4.766,
+          "z": 8.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.739,
+          "sd": 0.124,
+          "max": -3.557,
+          "z": 6.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.323,
+      "verdict": "pass",
+      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. Both tests are retrospective."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Polish Cipher Bureau, Division II. Interlinear Russian on the related traffic and the reading of radio 61 Part 1."
+      }
+    ],
+    "fraction_read": 0.387097,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py compares 61-II-words.tsv and 109-words.tsv with every cipher passage in the Russian readings and the unedited output. Count each changed word, the join, each unknown number and the unresolved predicate as a hole. Word boundaries are editorial.",
+    "texts": [
+      {
+        "doc": "61-II",
+        "label": "Catalogue 9553 · radio 61, Part 2 · Lwów 1508",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "61-II.txt",
+        "decryption": "61-II-raw.tsv",
+        "reading": "61-II-ru.md",
+        "translation": "61-II-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The continuation completes the word for direction. The place is probably Astrakhan. Horse transport has broken down. How are the troops and population to be supplied?",
+        "note": "Only Part 2 counted. The join and two unread numbers are holes.",
+        "cipher_words": 42,
+        "holes": 27,
+        "read_share": 0.357143
+      },
+      {
+        "doc": "109",
+        "label": "Catalogue 8537 · radio 109 · Równe 293",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "109.txt",
+        "decryption": "109-raw.tsv",
+        "reading": "109-ru.md",
+        "translation": "109-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The sender reports receiving what appear to be new call signs in November and putting them into effect immediately. The day is uncertain.",
+        "note": "Closing included. Title and surname count separately. The day is a hole. The body alone is too short for the refit test.",
+        "cipher_words": 20,
+        "holes": 11,
+        "read_share": 0.45
+      }
+    ],
+    "gaps": [
+      {
+        "item": "61, course, place and bread stock",
+        "blocker": "no-key-material",
+        "detail": "The glosses do not resolve the endings of the names, the amount or the unit. No second copy found for Part 2."
+      },
+      {
+        "item": "61, population, navigation and time interval",
+        "blocker": "illegible",
+        "detail": "Fields 26 and 38 are defective. The two number sequences lack an established figure table."
+      },
+      {
+        "item": "61, supply question and final request",
+        "blocker": "too-short",
+        "detail": "The missing values and conflicting letters in the last clause have no parallel wording. The end mark is damaged."
+      },
+      {
+        "item": "109, receipt and effective date",
+        "blocker": "no-key-material",
+        "detail": "The call-sign wording needs repairs. Copies of 110 do not establish the day in 109."
+      },
+      {
+        "item": "109, field 35, references and closing",
+        "blocker": "needs-physical-access",
+        "detail": "A ruling crosses 52274 and the final digit of 101/op lacks the usual crossbar of 7. The closing differs from 110. No other reception of 109 found."
+      },
+      {
+        "item": "Group counts and service marks",
+        "blocker": "needs-physical-access",
+        "detail": "The surviving counts disagree with both headings. A sender copy or separate reception is needed to settle the difference."
+      }
+    ]
+  }
+}

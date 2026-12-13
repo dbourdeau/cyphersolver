@@ -1,0 +1,102 @@
+# Kaspij, two Soviet Caspian radio telegrams of November 1920
+
+**Read in part.** The Polish Cipher Bureau’s translation breaks off just as a vessel leaves with barges laden with bread. The next form completes the word for “direction” and probably names Astrakhan. It describes disrupted horse transport and asks how to supply troops and civilians. A second telegram reports that what appear to be new call signs went into use as soon as they arrived.
+
+The documents are Polish intercepts in the Central Military Archive, Warsaw (CAW-WBH), Division II NDWP, I.301.8.665. Page numbers refer to the PDF files. The contemporary glosses on [radio 1564, part 3 p. 119](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=119) mention the Astrakhan base of the Caspian fleet. Radio 109 itself addresses the communications commissar of Каспморя. The label Kaspij covers naval and associated shipping traffic.
+
+## Catalogue 9553, radio 61, 24 November [1920]
+
+The [Bureau’s Polish translation and Russian pencil, part 3 pp. 124–127](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=124), identify the route as Fort Alexandrovsky to Astrakhan. The seizure was already known to the Bureau. Its translation stops at *w kierunku … (brak końca)* and the interlinear at *курс напра*. See [the Part 1 catalogue report](https://github.com/dbourdeau/cyphersolver/issues/2215). The [first form, part 4 pp. 55–56](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=55), is included as [context](61-I.txt) with its [mechanical output](61-I-raw.tsv). Neither contributes to the reading score or validation.
+
+The first form requests acknowledgement before continuing. Both forms bear the Lwów station’s no. 1508, the 29th and the same operator, at 21.35 and 22.01. The last two groups on p. 56 are 50991 97199. The [continuation, pp. 57–58](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=57), begins 74785 95040 47998. The same table gives the join without any change.
+
+~~~
+50 99 19 71 99 | 74 78 59 50 40 47
+ н  а  п  р  а |  в  л  е  н  и  я
+~~~
+
+The next letters are астраха·. The reading Астраха[нь?] supplies the ending. The passage гур··в имеет в··га жапаса хлеба сор·к тися· пу·а· suggests Guryev and possibly forty thousand poods of bread or grain. Neither the amount nor the unit is secure. The two apparent numbers кгкз and кх remain unread. The clearest question follows гужевои транспорт разлажен. The close reads виясинт ·аконно ли пступило то лицо н· которого бло рзлж·но риполнен·е задании. It appears to ask whether someone acted lawfully. The initial р of рзлж·но conflicts with the tempting возложено. The reading leaves that word open.
+
+[Transcription](61-II.txt) · [Raw output](61-II-raw.tsv) · [Word alignment](61-II-words.tsv) · [Russian](61-II-ru.md) · [English](61-II-en.md)
+
+## Catalogue 8537, radio 109, 28 November 1920
+
+[Part 4 p. 41](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=41) opens Równe log 293. The header gives 16.00. The 19.30 time is Polish reception. The two clear references divide the cipher into runs of 11, 25 and 12 groups. The middle run gives новие ·озивние полу·ени кжкц ноября | и с того моментц введени в деиствие. Reading позывные requires an initial п and two changes from и to ы. No actual call signs appear in the message.
+
+The closing is на·радио волинец воеиком яблонски. The [Bureau’s readings of 110 and 108, part 3 pp. 89–92](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=89), separate the title *Szef Radio* from *Wołyniec*. Hence the proposed division into radio chief Volynets and military commissar Yablonsky.
+
+[Transcription](109.txt) · [Raw output](109-raw.tsv) · [Word alignment](109-words.tsv) · [Russian](109-ru.md) · [English](109-en.md)
+
+## Key recovered based on adjacent plaintext
+
+The Polish Cipher Bureau supplied the interlinear Russian. [Gloss samples](gloss.txt) are indexed by part, page and strip. They come from [part 2 p. 13](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=13), [part 3 pp. 113–114](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=113), part 3 p. 119 and [part 4 p. 1](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=1). A letter needs two or more votes and a strict majority of legible votes. The initial 26 values included two doubtful ф marks at 14, both before 20 on p. 113. The same sequence recurs at clause boundaries. Treat 14 20 as punctuation, leave other 14 open and retain lone 20 as х. This leaves 25 letter assignments of grade C in [the table](key.tsv). Duplicate outputs may reflect copying or alignment difficulties. A question mark denotes an unassigned value. No letter was fitted to these two texts.
+
+Concatenate digits within each cipher run and take pairs across group and line breaks. The raw tables list a pair under the field where it starts. A middle dot marks a break or unknown. Keep both single zeros before the references in 109 as breaks. There are no internal skips. The [comparison passage](control.txt) from [radio 110, part 3 p. 90](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=90) contributed no votes. The table agrees at 42 of 47 positions there. All tests are retrospective.
+
+## Transcription doubts
+
+- Heading and dots (part 4 pp. 55–56) - read: 3ch?, 99?52, 78??5, 1408?; checked: image, decode, transcription. The call is uncertain. The dots occupy digit positions. The stray figures before the header partly repeat later traffic and remain outside the body.
+- Overprint (p. 56, Part 1 field 180) - read: 57748; checked: image, decode, transcription. The [worked copy on p. 127](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=127) supports the first digit. The final pairs 77 48 still give у·.
+- Call and closing service words (p. 57) - read: ala v ava and zapp dk op; checked: image, decode, transcription. One pass read awa. The middle character resembles the preceding v. These words are outside the cipher.
+- Overtype and crowding (p. 57, fields 11 and 85) - read: 59227 and 93507; checked: image, decode, transcription. The fourth digit of 59227 is overtyped. The 5 and 0 of 93507 touch. Both transcriptions agree and the table gives етв and он·.
+- 8595. and 0.420 (p. 57, fields 26 and 100) - read: 8595? and 0?420; checked: image, decode, transcription. Both dots are on the typescript. The final ?4 20 gives ·х literally. It may be damaged punctuation and is outside the word count.
+- 40487 or 40467 (p. 57, field 27) - read: 40467; checked: image, decode, transcription. The lower loop favours 6. Either version leaves a hole in населе·и·.
+- 22939 or 29939 (p. 57, field 38) - read: 2?939; checked: image, decode, transcription. The faint second digit cannot settle the two transcriptions. Keep новиг·ции.
+- Form rules (p. 41, fields 4, 22 and 34) - read: 17777, 50934 and 59408; checked: image, decode, transcription. The 7 is crossed, the final 4 agrees with 59504 and the loop of 8 remains visible. Both transcriptions agree.
+- 52274 or 59274 (p. 41, field 35) - read: 52274; checked: image, decode, transcription. The ruling crosses the second digit. Compare the rightward foot into the next 2 with 22938 and 95022 immediately above, and the descending 9 of 59408 immediately left. The two readings give деиствие and деисавие. The alternative matters to validation.
+- References (p. 41, after fields 11 and 36) - read: 141/op and 101/op; checked: image, decode, transcription. The catalogue has 107/op. Both transcriptions read 101/op. The last digit lacks the usual crossbar of 7. Both references are clear text.
+- 94066 (p. 41, field 44) - read: 94066; checked: image, decode, transcription. It gives воеиком across the surrounding fields. Radio 110 has 95066 at this point. The reading marks the repair.
+- Heading and tail (p. 41) - read: 293[?] and dlą gą; checked: image, decode, transcription. The trailing docket mark and service words are uncertain. No cipher groups from the next telegram are included.
+
+## Measurement and validation
+
+Only unchanged cipher words count. Double brackets delimit cipher passages. A bracketed repair, an unread word or an unresolved number counts as a hole. The join counts as a hole on Part 2 even though both halves are clear across the two forms. The word divisions are editorial. The unknown predicate counts as one word, an estimate. Clear routing, reference numbers and probable punctuation are excluded.
+
+| Text | Exact lexical count | Whole text used in profile | Holes |
+|---|---|---|---|
+| 61 Part 2 | 15/40 | 15/42 including both numbers | 27 |
+| 109 | 9/15 before the closing, 9/18 with the title and name joined | 9/20 with the title and name separate and the day included | 11 |
+
+The profile counts 24 of 62 words. The generic replay counts 24 of 61 because it treats the unresolved word at 61-II.40 as a sign without a value. The complete span рзлж·но remains a hole here. No contextual restoration enters either numerator.
+
+Run from the repository root with Python 3.12 and the repository requirements.
+
+~~~sh
+python targets/kaspij1920/replay.py
+python docs/_replay.py kaspij1920 --check
+python targets/kaspij1920/validate_ru.py --json --sensitivity
+python targets/kaspij1920/validate_ru.py --control
+~~~
+
+The two inputs are separate. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
+
+| Input | Assigned | Four-letter windows | Score | Best random | Best refit | Verdict | Fake control |
+|---|---:|---:|---:|---:|---:|---|---|
+| 61 Part 2 | 223 | 161 | −2.880 | −4.766 | −3.557 | pass | fail |
+| 109 with closing | 114 | 94 | −3.236 | −4.794 | −3.496 | pass | underdetermined |
+
+Masking the probable figures and the damaged final separator still gives a pass on 151 and 87 windows respectively. The body of 109 alone gives 70 windows, below the required 80. Its pass depends on including the recurring closing. At field 35 the alternative 59274 is underdetermined. Leaving the digit open as 5?274 passes, but becomes weak if the date is masked too.
+
+## Remaining gaps
+
+- 61, course, place and bread stock - blocker: no-key-material. The glosses leave the names, quantity and unit incomplete. No parallel supplies the missing letters.
+- 61, population, navigation and time interval - blocker: illegible. The type is defective at fields 26 and 38. No reliable figure table resolves the district total or interval.
+- 61, supply question and final request - blocker: too-short. The remaining forms include удовл·тво·ят, виясинт, рзлж·но and риполнен·е. There is no matching clause to settle the repairs.
+- 109, receipt and effective date - blocker: no-key-material. The glosses leave the first letter of ·озивние open and do not establish the number before ноября. The copies of 110 disagree.
+- 109, field 35, references and closing - blocker: needs-physical-access. The ruling and the variant ending require another witness to decide the disputed figures and signature.
+- Group counts and service marks - blocker: needs-physical-access. Radio 61 has 186 plus 100 fields against 284 stated. Radio 109 has 48 against 56. No groups have been supplied from these counts.
+
+## Escalation
+
+- [x] siblings — Checked the glossed messages, the ending of 61 Part 1, and the address, date and signatures on 108, 110 and 112. The [other form on part 4 p. 69](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=69) is 108, dated 26 November with 96/op.
+- [x] clear-pages — Screened all four parts of 665, including detached Polish translations. Sampled 663, 664 and 666. Neither the images nor the digit searches exclude an unrecognised copy.
+- [x] known-keys — No matching table located in the catalogue entries for 665, the files screened or the [Bureau key book index, 631/1 p. 5](https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf#page=5).
+- [x] print — Checked Polish and Russian print and the sources in [PRIOR_ART](PRIOR_ART.md). The 1971 Baku collection lacked searchable pages.
+- [x] key-rebuild — Rebuilt the votes, rechecked the doubtful 14 and compared the result with the pencil on 110. The proposed numbers never entered the key.
+- [x] retry — Replayed all fields. Tested both readings of field 35 and an unresolved digit. Masked suspected numbers. These comparisons do not settle the wording.
+
+## Credit
+
+Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earlier decipherment of 61 Part 1. Daniel Bourdeau’s catalogue surveys identified the two entries. The replay uses the Cyrillic escapes from trud1920 via kwadrat1921. Credit to tttzqw / Gemini 4 Carbon for the Russian corpus in stomoniakov1921 and to Wikipedia contributors for its text.
+
+AI disclosure. Google Gemini assisted with transcription, the first readings and internal review of the gloss table. OpenAI Codex assisted with the table, scan comparisons, internal review of the readings, translation, testing and packaging. All model reviews were internal.
