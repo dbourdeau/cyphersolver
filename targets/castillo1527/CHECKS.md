@@ -3081,3 +3081,54 @@ This comparison disfavors a third ordinary, separately written group.
 It cannot exclude a compressed ligature, lost ink or a scribal omission.
 The two scans reproduce the same manuscript. Keep *gobrnador* as the
 mechanical result and *[?gobernador]* as the proposed reading.
+
+### What if the mark after the founding verb is a letter?
+
+At 460–464 both reviewed faces give `po?lo` independently of the
+town passage. The break could give *por lo*. Counting the apparent
+cancellation at 465 as an extra unknown also lets in *por los*.
+I tested these alternatives with and without the three signs before
+the verb. The proposed name and the earlier Cereceda match were known
+before this exploratory test.
+
+Run `python founder_split.py "$sample"/??.txt` with the seventeen
+Somoza layout files from the [port test](#does-the-port-clause-imply-a-second-landfall).
+Use the four masks from `founder_words.py`, excluding 417–498 and
+592 onward. Keep every sequence of whole words on one page that
+matches the known letters exactly, without internal word boundaries.
+Ignore punctuation and join hyphenated line endings as in
+`founder_frames.py`. The four lengths give 850,078, 786,765,
+905,461 and 953,777 windows respectively. Skip one token of any
+length for the handwriting at 466. Require the next token to have
+nine letters. Count disagreements with observed letters at 467–475
+only. The second surname does not enter the score.
+
+| Positions included | Exact starts, reviewed recto / verso | With nine-letter continuation | Best cost, recto / verso |
+|---|---:|---:|---:|
+| 460–464 | 1,564 / 1,564 | 25 / 25 | 3 / 2 |
+| 460–465 | 1,730 / 1,730 | 65 / 65 | 5 / 4 |
+| 457–464 | 93 / 115 | 0 / 0 | no match |
+| 457–465 | 97 / 120 | 5 / 7 | 6 / 5 |
+
+For 460–464, *por lo* outnumbers *poblo* 1,440 to 121. After the
+continuation check the best *por lo* costs 7 / 6, against 3 / 2 for
+[Cereceda’s *poblo Francisco Fernandez*](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=470).
+Omitting volume I removes that advantage. The best survivor is
+[*por lo de Teçuatega*](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo04.pdf#page=511).
+For 457–464 the reviewed recto gives 88 *que por lo* and five *que
+poblo*. Three of the latter repeat the Cartago allegation in
+[VII, PDF p. 11](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo07.pdf#page=11)
+and [pp. 90–91](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo07.pdf#page=90).
+The longer recto search at 457–465 gives only *que por los*. Its
+best continuation concerns [judges appointed in a lawsuit](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo08.pdf#page=580).
+
+The old recto and independent verso masks lose the l at 463.
+For them 460–465 ties 460–464 at 3 / 2. Both admit *por don Martín
+Fernández*. The two hits credit Martín Fernández de Navarrete in
+the source notes for [I, PDF p. 83](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=83)
+and [p. 116](https://www.enriquebolanos.org/media/publicacion/coleccionsomoza_tomo01.pdf#page=116).
+The original recto also admits other ties. Those credits illustrate
+how a nine-letter surname can match by accident. No reviewed search
+recovers the full clause with its opening *que* and the proposed
+name. The shorter reading rests on one familiar parallel. Keep
+*[?pobló]*, the handwritten name and first surname provisional.
