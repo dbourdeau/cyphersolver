@@ -32,7 +32,7 @@ if args.proposed:
 
     if args.folio == 'f209r':
         key.update({'33': '[est]', '7o': '[tout]', 'hookfoot': '[cc?]',
-                    'flourished-f': '[fois?]', 'X-overwritten': '[u?]'})
+                    'flourished-f': '[fois]', 'X-overwritten': '{del}'})
 
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):

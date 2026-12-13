@@ -38,10 +38,55 @@ The inventory on p. 83 identifies the chest holding the coins as *David* and beg
 ## What remains open
 
 - On l. 4 the signs after *chose* give *que i peult*. The edition supplies *[?qui] y peult*. On l. 5 it expands [15 as *dict*](../dict_code.md). At ll. 16–17 the manuscript yields *volo|té*. The n of *volonté* is supplied.
-- On l. 21 the flourish matches [fois in two other contexts](../fois.md). The first part still depends on 7o. The reading *[?Toutesfois]* fits the turn of thought. The letters after it give i, a heavily overwritten X, then l. The reading *[?il]* treats X as canceled.
+- On l. 21 the flourish matches [fois in two other contexts](../fois.md). The [context and ink checks](#toutesfois-il) support *Toutesfois, il*.
 - On l. 24 the looped lambda supplies rr in *l’ousteront de cest erreur*. The word starts with the e formerly attached to *ceste*. The e at the end of the line joins t at the start of l. 25. Beck’s proposed noun is supported by the same sign in *guerres*, *guerre* and *s’arresta*. These comparisons also give the conditional *pourrois* on l. 3. [Recto, last lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/pct:58,66,32,7/1550,/0/default.jpg) · [The seven occurrences](../f207v/rr.tsv) · [Littré, with the construction in Calvin](https://www.dictionnairelelittre.com/mot/erreur/)
 
 The c of the opening *ci-devant* is the final sign of f. 208v. The *pl* of the closing *plus* is completed by *us* on f. 209v. The French counts both words once on this page when reporting its own coverage. The sign rows preserve the physical page boundaries.
+
+## Toutesfois, il
+
+In the [detail of line 21](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg)
+the four groups after *persuadé* are 7o, 8, S and the flourished f.
+Can we supply the first group without using the proposed compound?
+Search the five volumes of Henri IV’s correspondence for every word
+immediately before *son parti* or *son party* and every word immediately
+before *au long*. These frames come from 207r.17 and 209r.6. The
+only common word is *tout*. See [II, OCR line 24460](https://archive.org/details/recueildeslettr02henr)
+and [III, lines 2576 and 4862](https://archive.org/details/recueildeslettre03henr).
+One of the latter examples concerns duration. The other is about
+considering memoranda in detail. The third frame *le … semble* on
+209r.10 yields only *récit* and *seigneur* in the sample.
+
+Applying *tout* to 21.16 gives *toutes* before the [sign for fois](../fois.md).
+The search finds 380 instances of *toutesfois* or *toutesfoys* and
+18 of *toutesfois il*, allowing punctuation. The counts include OCR
+errors and editorial matter. The full *il n’est pas que* is absent
+from this search. [Littré, être](https://www.littre.org/definition/%C3%AAtre)
+records that construction with a following *ne* and subjunctive,
+including an example from d’Aubigné. Here *le temps ne face naistre*
+fits the construction.
+
+The earlier [Fable transcription](../f207-209/transcription_fable.txt)
+gave H X W, or *iul*. I read the heavy diagonal across X as a
+cancellation, leaving H W, *il*. At 50% scale take the greatest
+distance from a dark pixel to the nearest light pixel within each
+64 × 70 crop. This measures the thickest part of the ink. The
+comparison includes every X on 209r.19–25.
+
+| Grey cutoff | 80 | 120 | 160 | 180 |
+|---|---:|---:|---:|---:|
+| 21.21, pixels | 5.39 | 5.79 | 6.40 | 7.19 |
+| Largest of the nine others | 3.20 | 4.00 | 4.39 | 5.00 |
+
+The unusual thickness alone could be a blot. The diagonal extends
+below the crossing and the two surviving letters fit the grammar.
+The literal replay keeps the sign. The proposed replay marks a deletion.
+
+From the target directory, with Pillow, NumPy and OpenCV, run
+`python f209r/toutesfois.py "$folder" "$d"` with the [OCR folder](../mais.md#reproduction)
+and [image folder from arches.py](../arches.md#compare-the-shapes).
+The script writes toutesfois.png with all ten details in reading order.
+It uses OpenCV’s approximate Euclidean distance with a five-pixel mask.
 
 ## Reproduce the reading
 
@@ -52,4 +97,4 @@ python targets/hautefort1584/f209v/replay.py --folio f209r
 python targets/hautefort1584/f209v/replay.py --folio f209r --proposed
 ```
 
-Brice Dudout and Claude Fable supplied the earlier transcription and key. Larry Beck and ChatGPT supplied the preceding continuous French and English. Impossiblebearclaw reported the letter-wide code list. The present collation, comparisons and translation are by minimumnz with OpenAI Codex. Two AI readers recorded the upper and lower sign rows independently of Fable’s transcription before comparison. The [previous PR review](earlier-review.json) assigned grade B. With the rr comparison, code 15 and *aprendre*, 168 of 172 positions (97.7%) are unmarked and four remain conjectural, pending review. The automatic sentence check rates 14 of 18 segments clean (0.778, readable). Source gallica.bnf.fr / Bibliothèque nationale de France.
+Brice Dudout and Claude Fable supplied the earlier transcription and key. Larry Beck and ChatGPT supplied the preceding continuous French and English. Impossiblebearclaw reported the letter-wide code list. The present collation, comparisons and translation are by minimumnz with OpenAI Codex. Two AI readers recorded the upper and lower sign rows independently of Fable’s transcription before comparison. The [previous PR review](earlier-review.json) assigned grade B. With the rr comparison, code 15, *aprendre* and *Toutesfois, il*, 170 of 172 positions (98.8%) are unmarked and two remain conjectural, pending review. The automatic sentence check rates 15 of 18 segments clean (0.833, readable). Source gallica.bnf.fr / Bibliothèque nationale de France.

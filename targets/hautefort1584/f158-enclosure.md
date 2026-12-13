@@ -44,7 +44,7 @@ of 14 also has the [parallel after Servain](f160r/README.md#what-servain-said).
 | [207r.17.24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f215/7710,4380,980,345/max/0/default.jpg) | de **tout** son parti |
 | [209r.6.20](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/7000,1610,1110,345/max/0/default.jpg) | discours **tout** au long |
 | [209r.10.14](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6580,2240,1290,345/max/0/default.jpg) | le **tout** semble |
-| [209r.21.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg) | **tout** followed by es, then [fois](fois.md), giving conjectural *toutesfois* |
+| [209r.21.16](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg) | **tout** followed by es, then [fois](fois.md), giving [*toutesfois*](f209r/README.md#toutesfois-il) |
 
 A control matters here. The [November pass](f158/read1.txt)
 also called the mark after *bon* on [158r.11](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f164/6780,2530,1600,560/max/0/default.jpg)

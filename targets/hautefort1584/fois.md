@@ -11,7 +11,7 @@ in the other hand calls the same distinctive form flourished-f.
 | --- | --- | --- |
 | [158r.2.20](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item) | pour ceste _ il | pour ceste fois |
 | [161r.2.22](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item) | à la derniere _ que | à la derniere fois que |
-| [209r.21.19](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item) | 7o + es + _ | conjectural toutesfois |
+| [209r.21.19](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item) | 7o + es + _ | toutesfois |
 
 The first two frames could each take *fois* or another feminine noun.
 The third favours *fois* specifically if [7o gives tout](f158-enclosure.md).
@@ -20,8 +20,8 @@ The other hand spells out *fois* as b P ^ S after *autres* on
 sign does not encode a recoverable spelling by itself.
 
 The earlier editions already suggested these words. The comparison supports
-accepting both standalone occurrences in the edited text. The compound
-remains bracketed because it also depends on 7o. Only 158r.2 changes
+accepting both standalone occurrences in the edited text. The [test of the other 7o contexts](f209r/README.md#toutesfois-il)
+now supports the compound too. Only 158r.2 changes
 label in the literal replay, from F to f2. The frozen key still leaves
 f2 unknown. Use f161v/replay.py with --proposed to see the expansion.
 
