@@ -1,15 +1,20 @@
-# Two Soviet TRUD field radiograms, 30 June and 3 July 1920
+# Soviet TRUD field radiograms, June–July 1920
 
 Status: read in part.
 
-Pairs of digits stand for Russian letters. TRUD was a Red Army field cipher of the South-Western Front in the summer of 1920; two of the sheets name it in clear ("kawycki trud kawycki" on 6964, "trud" on 6965). The table comes from the Polish cipher office's pencil decipherment of another TRUD radiogram, catalogue 6986 (relay 324 of 12 July 1920). The two telegrams here, nine to twelve days older, write every number one higher than 6986 does: a written pair p is read as the table letter at p + 99 (mod 100), "shift 99". The pairs restart after every figure or word sent in clear and after zero padding. A third telegram of the same days, 6964, reads the same way but is not included (its directive number and surnames are not settled). The NATISK table of [natisk1920](../natisk1920/NOTES.md) is a different table, so TRUD has its own folder.
+Pairs of digits stand for Russian letters. TRUD was a Red Army field cipher of the South-Western Front in the summer of 1920; two of the sheets name it in clear ("kawycki trud kawycki" on 6964, "trud" on 6965). The table comes from the Polish cipher office's pencil decipherment of another TRUD radiogram, catalogue 6986 (relay 324 of 12 July 1920). The original entries 6957 and 6965 write every number one higher than 6986 does. At this setting, a written pair p is read as the table letter at p + 99 (mod 100), "shift 99". The pairs restart after every figure or word sent in clear and after zero padding. Another telegram of the same days, 6964, reads the same way but is not included (its directive number and surnames are not settled). The NATISK table of [natisk1920](../natisk1920/NOTES.md) is a different table, so TRUD has its own folder.
 
-| Catalogue | Date | Correspondents | Cipher words read | State | Contents |
+The p-numbers below refer to the first PDF page in I.301.8.667 part 2. The additional messages use the known TRUD table at shift 0. Only the surviving parts are counted. [Evidence for printed priority and unchecked pages](PRIOR_ART.md#the-additional-intercepts-in-i3018667-part-2).
+
+| Item | Date | Correspondents | Cipher words read | State | Contents |
 |---|---|---|---:|---|---|
 | [6957](https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=122) | 30 Jun 1920 | staff of the 12th Army (OVU) → 8 NQ, 3 GA, 8 DA | 21 of 25 | read in part | By order of the army commander, report by 12 o'clock on 1 July the returns of trophies for 1–30 June; signed Sedachev, chief of staff of the 12th Army, and Krauklis. |
 | [6965](https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=33) | 3 Jul 1920 | field staff of the 1st Cavalry Army (PRIMA) → KWINTA, no. 90, part 1 | 13 of 24 | read in part | From Novograd-Volynsk: a unit reached and occupied the district of Gorodishche, Andruseev and Sinev; after a gap in reception, Goshcha and Simonovo, and contact with the 44th Rifle Division. |
+| [p020](https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=20) | 3 Jul 1920 (received) | 3ga → Ovu, part 3 | 34 of 76 | read in part | Part of a divisional order mentioning Olevsk, Perga, Sushchany and Begun. [Russian](telegrams/p020/reading.md) · [English](telegrams/p020/translation.md) |
+| [p045](https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=45) | 1 Jul 1920 | Ovu → 8dn / 8da, no. 98 | 24 of 33 | read in part | Army headquarters rebukes a division for radio silence and calls for urgent action. Signed Sedachev and Krauklis, enciphered by Vanin. [Russian](telegrams/p045/reading.md) · [English](telegrams/p045/translation.md) |
+| [p094](https://web.archive.org/web/20200703191912id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_2.pdf#page=94) | Jul 1920 (undated) | Ovu → 8da, part 1 (corrected form) | 17 of 41 | read in part | A conference of political departments is announced for 8 July, probably at Korosten. The agenda breaks off. [Russian](telegrams/p094/reading.md) · [English](telegrams/p094/translation.md) |
 
-In all, 34 of 49 cipher words are read (69.4%). Each exact word of the cipher segments (`strict_words.tsv`) is one read word; the other letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the rule of natisk1920). In 6965 the 13 exact words include the one-letter words *и* and *с*. We also count *к* and *о* as words in 6957. For 6957, which survives in two copies, a letter counts as received when it stands in either copy. `replay.py` measures these figures and checks them against profile.json. [6957 Russian](telegrams/6957/reading.md) · [English](telegrams/6957/translation.md) · [6965 Russian](telegrams/6965/reading.md) · [English](telegrams/6965/translation.md).
+In all, 109 of 199 cipher words are read (54.8%). Each exact word of the cipher segments (`strict_words.tsv`) is one read word; the other letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words (the rule of natisk1920). In 6965 the 13 exact words include the one-letter words *и* and *с*. We also count *к* and *о* as words in 6957. For 6957 and p045, each received twice, a letter counts as received when it stands in either copy. A remaining span counts as at least one hole. A single figure left before pairing restarts counts as an unread position. Exact-word offsets are zero-based, end excluded. The edit lists number pairs from one. `replay.py` measures these figures and checks them against profile.json. [6957 Russian](telegrams/6957/reading.md) · [English](telegrams/6957/translation.md) · [6965 Russian](telegrams/6965/reading.md) · [English](telegrams/6965/translation.md).
 
 Grzegorz Nowik (2004) quotes the trophy-return order in 6957 and passages of the 3 July operational report matching 6965 in Polish. He also records the Cipher Bureau's distribution of the TRUD key on 7 July. *Bitwa o Ukrainę*, part 3/2 (Nowik and Tym, eds., 2020), prints the Bureau's Polish translation of the 10 July report used here as source 6986. This edition contributes the digit transcriptions (with two copies collated for 6957), the partial Russian readings, and the pair-table reconstruction, corrections and shift evidence from the archive. The printed excerpts were found after the readings. [Publication evidence](PRIOR_ART.md#polish-editions).
 
@@ -20,20 +25,36 @@ Grzegorz Nowik (2004) quotes the trophy-return order in 6957 and passages of the
 - **corrected**: 85 is л, not т. The gloss has т for 85 once, in пять; 44 places need л (июля, полк, Малынская, Новоград-Волынск, занял…).
 - **added**: nine values found from contexts: 37 с, 29 к, 59 ш, 67 м, 73 ю, 43 у, 65 щ, 27 и, 23 е. `evidence/table_values.txt` lists every occurrence in 6986 and in the three telegrams of 30 June–3 July. Most of them occur in 6986 many times (с 33, к 25, м 13, ю 8, ш 7). The weakest are 27 и and 23 е (three and four occurrences, one of them in 6965) and 65 щ (two in 6986).
 
-The counts use the full table. The values added from contexts that include these telegrams make some of their exact words partly self-supporting (for example сообщите, which needs 65 щ). The shift test below uses the gloss layer alone, which owes nothing to 6957 or 6965.
+The supplement [key_667.json](frozen/key_667.json) adds **87 = ф** and **83 = ц** to the final layer without changing the original gloss, key or manifest. The signature of no. 98 suggested ф. The copy of 6986 on p. 113 has 87 in both зашифровал and Ванифатов. In the first position the Hughes relay (.671/1 p. 48) has a single 89, apparently a slip. We keep the written 89 and give it no value. Written 88 in 6957 now gives ф in трофея[х]. The last pair remains unresolved. In 6965 the two newly assigned signs fall in unread stretches.
+
+The number words and a name on pp. 9 and 12 suggested ц. The contemporary Polish pencil on p. 17 gives ц directly over 83, even where the verb calls for л. [Table evidence](evidence/table_values.txt) gives the figures, page offsets and counterexamples. The first pass also used a revised reconstruction of 6986 with 77 = ж and 19 = к. Those additional changes are outside this supplement. The published base reads 77 as с and leaves 19 open, so this edition brackets the affected letters even in likely words such as продол[ж]ая and Олевс[к].
+
+The counts use the full table. The values added from contexts that include these telegrams make some of their exact words partly self-supporting (for example сообщите, which needs 65 щ). The shift comparisons use the original gloss layer alone. The segmentation and readings were already known when these controls ran. They are internal checks, with no public held-out claim.
 
 ## Verification
 
 Run `python3 targets/trud1920/replay.py` from the repository root. It checks the frozen files against `frozen/SHA256SUMS`, rebuilds the gloss layer from p. 45 and tests it on the separate gloss of p. 47 (27 of the 29 letters whose pair it has). It then checks every tape's segments against its transcription, decodes them and the exact words, measures the counts, and scores the text with a Russian letter-trigram model (the Wikipedia corpus of stomoniakov1921, reduced to 30 letters as in natisk1920/check_blind.py):
 
-| Catalogue | Gloss table alone: gain at shift 99 | Best other shift | Full table: gain | Best of 1,000 pair shuffles |
-|---|---:|---:|---:|---:|
-| 6957 | 39.2 bits | 5.4 | 99.2 | −26.2 |
-| 6965 | 32.1 bits | 3.2 | 27.6 | −29.7 |
+| Item | Shift | Gloss alone (bits) | Best other shift | Extended table (bits) | Best of 1,000 shuffles |
+|---|---:|---:|---:|---:|---:|
+| 6957 | 99 | 39.2 | 5.4 | 98.9 | -30.4 |
+| 6965 | 99 | 32.1 | 3.2 | 25.0 | -35.1 |
+| p020 | 0 | 89.1 | 2.3 | 161.1 | -163.9 |
+| p045 | 0 | 61.5 | 3.9 | 125.6 | -73.0 |
+| p074 | 0 | 58.5 | 3.6 | 116.6 | -63.6 |
+| p094 | 0 | 51.1 | 4.3 | 95.3 | -87.8 |
 
 The shared replay checks the displayed words and marked gaps. For 6957 it uses the primary reception except for the second cipher run, where the other copy preserves *командарма*. The profile uses the standalone count, which estimates how many words each gap represents.
 
-Two more checks come from outside the reading:
+The Russian controls score the receptions of no. 98 separately. After excluding the second 75372 on p. 45 and the repeated seven groups on p. 75, the two copies align throughout. Segment D records both repeats. A C line starts a fresh run except across D. In a damaged group the last unmatched digit stays visible as # in the literal output. A proposed restart is an editorial decision.
+
+**No. 98 collation.** Entries below are segment.pair, first / second. All other aligned positions agree. The shared replay takes 2.40 and 2.59 from p074 for радио and бездеиствует. Only the latter changes the decoded letter under the published table.
+
+- 1.6 52/54, 2.6 47/57, 2.40 54/55, 2.59 18/13.
+- 3.1 29/19, 3.11 55/5?, 3.12 47/?7, 3.55 25/23, 3.62 54/55.
+- 6.3 59/79, 6.46 55/54. See the [second reception](telegrams/p045/second_copy/transcription.txt) and [literal decryption](telegrams/p045/second_copy/decryption.tsv).
+
+Other checks on the original entries:
 - **The primary copy of 6957.** The reading was made on the second copy of 6957 (.667/2 pp. 72–73, read by the reading lane). It emended nine pairs from the sense. The catalogue's primary copy (.667/1 pp. 122–123, station no. 7, operator Fabia) was not reachable for that lane; it was read for this edition and collated (`telegrams/6957/primary_copy`). It has the emended number itself in seven of the nine pairs: 68 (часа[м]), 22 (сведени[я]), 26 ([о]), 56 (т[р]офеях, two digits not received in the second copy), 76 (о[т]), 34 (о[д]ин), 48 (краукл[и]с). In the other two (п[р]иказанию, и[ю]ля) it agrees with the second copy or has another wrong number. It writes 80216 where the second copy has 30266, so the first group of командарма stands only in the second copy.
 - **The names.** Sedachev was chief of staff of the 12th Army; he also signs natisk1920's 6980. Krauklis signs as military commissar beside Sedachev in a 1920 document printed in *Гражданская война на Украине* (1967), as a Google Books snippet shows; the deputy title in 6957 is not checked. The places of 6965 are neighbouring villages on the Goryn (none was given to the decoder).
 
@@ -45,12 +66,22 @@ Two more checks come from outside the reading:
 - 6965, p. 34 - read: 6568? with the last figure written over; checked: image, decode, transcription; the pair stays unread (котор[а]я).
 - 6965, p. 33 - read: three groups marked not received ("- - - 46"); checked: image, decode, transcription; the cipher restarts after them and its first word lacks its opening ([…]оща).
 
+- p020, pp. 20–22 - read: 13759 75513, 93585 and 17591 as written. checked: image, decode. The ambiguous 79{2/1}53 is read 79253 for по. Four question marks, ?2?98, 13?47 and ??336 remain uncertain. Preserve 92 5285 and the six figures 381179. Pairing restarts after the unmatched figures in 252 and 179.
+- p045, pp. 45–46 - read: 772555, 54813 and the overwritten 37255. checked: image, decode, transcription. The second copy confirms the extra 5 in the first group, but gives 55813 for 54813. Both have a damaged opening and a short ending in следствия.
+- p074, pp. 74–75 - read: 37253 at the right edge and 772555 on the next line. checked: image, decode, transcription. Keep 5??72. The repeat has 65672 and 54734 where the previous line has 55672 and 54737.
+- p094, p. 94, line 5 - read: 76347 and 73347. checked: image, decode, transcription. Before tok, 25 47 57 47 63 47 47 yields оивизии, hence [д]ивизии. After tok, 33 47 57 47 63 47 47 gives дивизии exactly.
+- p094, p. 95 - read: 71733, ?7925 and 94747. checked: image, decode, transcription. The beginning of ?7925 is the operator’s question mark. The marks in 2529?, 25?72, 7476? and ?133 remain unresolved.
+
 ## Remaining gaps
 
-- Pairs with no value in the table (ф and х in трофеях, 6957; the pairs of the unread stretches of 6965) - blocker: too-short; these numbers occur in no gloss and in too few places in four short telegrams to fix a value; the letters the sense needs are bracketed and counted as holes.
+- 6957 трофея[х] and unread stretches in 6965 - blocker: too-short. Both copies give 54 for the final letter of трофея[х]. The additional values do not settle it or the broken passages of 6965.
 - 6965, three groups not received, one figure written over, and the unit named before the cipher - blocker: illegible; the operator marked the groups as not received; no second copy of radiogram 90 is known in the volume.
 - 6965, part 2 of radiogram 90 - blocker: needs-physical-access; it is not on these sheets or the neighbouring pages of .667/2.
 - 6957, приказанию and июля, where neither copy gives the needed number - blocker: needs-physical-access; both copies were read from the scans; only another reception could give the transmitted pair.
+
+- p020 (PDF pp. 20–22) - blocker: illegible. Missing figures on pp. 20–22, irregular groups and the broken ending. No other reception of this part was identified.
+- p045 (PDF pp. 45–46 and 74–75) - blocker: too-short. Both receptions leave the opening and the end of следствия defective. Neither preserves the missing letters.
+- p094 (PDF pp. 94–95) - blocker: illegible. Unreceived figures, a damaged line on p. 95 and a break in the agenda. No parallel of this part was identified.
 
 ## Escalation
 
@@ -58,11 +89,14 @@ Two more checks come from outside the reading:
 - [x] clear-pages — The clear words of each tape (stations, numbers, hour, the cipher name TRUD) are kept in the readings and agree with them (6957: 12 before часам, zpt between the signatures; 6965: Novograd-Volynsk in the heading and in the cipher).
 - [x] known-keys — The NATISK table of natisk1920 does not read these tapes at any shift: its best trigram gain over all 100 shifts is 4.4 bits on 6957 and 2.9 on 6965, against 39.2 and 32.1 for the TRUD gloss table at shift 99.
 - [x] print — Searched the Google Books feed in Russian and Polish, Zenodo, GitHub and Cyphersolver. Nowik (2004) and *Bitwa o Ukrainę*, part 3/2, yielded the excerpts in PRIOR_ART.md. Full pages of those volumes and *Bitwa o Ukrainę*, part 3/1, Nowik's 2010 annex, *Krasnyi arkhiv* (1941) and the 12th Army document collections remain unchecked.
-- [x] key-rebuild — The gloss layer is rebuilt by replay.py and tested on p. 47; the changes are listed with every context.
+- [x] key-rebuild — The gloss layer is rebuilt by replay.py and tested on p. 47; the old table and the two additional values are documented in evidence/table_values.txt.
 - [x] retry — The catalogue's primary copy of 6957 was read and collated (12 December 2026). 6986 itself is not edited here: with the full table it decodes much further than the nine exact words of its earlier reading, but that edition has not been made.
+
+- [x] parallels — Compared pp. 45–46 with pp. 74–75, the pencil on p. 17 and the two endings of 6986. Other parts of the division order discussed by Nowik do not supply the broken text of p020. No parallel in the material checked restores the agenda on p. 95.
+- [x] editions — Searched the indexed text of Nowik (2004), *Bitwa o Ukrainę* cz. 3/2 and its combined indexes. Cz. 3/1 was not accessible. See PRIOR_ART.md for the pages requiring inspection.
 
 ## Sources and credit
 
-The intercepts are held by the Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, records of Division II of the Polish Supreme Command, I.301.8.667 and I.301.8.671. The links lead to public archived WBH PDFs; [sources.tsv](sources.tsv) gives the pages and PDF digests. The Polish radio-intelligence staff took the intercepts and the Polish cipher office pencilled the decipherment on 6986 that gives the table. Daniel Bourdeau catalogued and vetted the intercepts; Marek Grajek described the collection ([Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57)).
+The intercepts are held by the Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, records of Division II of the Polish Supreme Command, I.301.8.667 and I.301.8.671. The links lead to public archived WBH PDFs; [sources.tsv](sources.tsv) gives the pages and PDF digests. The Polish radio-intelligence staff took the intercepts and the Polish Cipher Bureau pencilled the decipherment on 6986 that gives the table. Daniel Bourdeau catalogued and vetted the intercepts; Marek Grajek described the collection ([Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57)).
 
-AI tools were used under Craig Vander Galien's direction. Codex (GPT-6.2 Sol) read the 6986 gloss into the first table. Claude Fable 5.2 found the shift, corrected and extended the table, and read 6957 and 6965 from the scans. An OpenAI GPT-6.2 Sol review replayed every segment, re-read the disputed groups and recounted (our own toolchain, not independent verification). Claude Opus 5.5 read and collated the primary copy of 6957, wrote the replay and packaged the folder. Responsibility rests with Craig Vander Galien.
+AI tools were used under Craig Vander Galien's direction. Codex (GPT-6.2 Sol) read the 6986 gloss into the first table. Claude Fable 5.2 found the shift, corrected and extended the table, and read 6957 and 6965 from the scans. An internal OpenAI GPT-6.2 Sol review replayed every segment, re-read the disputed groups and recounted. Claude Opus 5.5 read and collated the primary copy of 6957, wrote the replay and packaged the folder. For the additional dispatches, Claude Opus 5.5 transcribed and read the sheets and drafted the translations. Gemini reviewed the scans, readings and printed sources. Codex supplied earlier partial transcriptions, collated the two receptions and prepared this edition and replay. All these model checks are internal. Responsibility rests with Craig Vander Galien.
