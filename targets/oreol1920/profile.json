@@ -360,6 +360,22 @@
     },
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
+    "parts": [
+      {
+        "label": "Five documents of May 1920 (B37, no1, A103b, no16, OCA no4 R and Q)",
+        "records": "targets/oreol1920",
+        "method": "key recovered based on adjacent plaintext",
+        "extent": "partial",
+        "basis": "Syllable table rebuilt from the Polish decipherer's pencil glosses in CAW I.301.8.666/2 (p. 39 checked in review); 122 of 310 words secure."
+      },
+      {
+        "label": "OCA no4, run P (brigade tasks for 30 May)",
+        "records": "targets/oreol1920/no4",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "Already summarised in Polish by Nowik (2004) p. 810 n. 173 from the Cipher Bureau telegram of 30 May (CAW 626, Nr 846/II); the Russian wording and the continuation are new here."
+      }
+    ],
     "method_basis": "The Polish Cipher Bureau wrote Russian glosses between the lines of other telegrams in the same file. They supply the letter values.",
     "key_evidence": "The evidence includes glossed telegrams 93, 11 and 12. Five receptions of no. 11 represent one transmission. The check on p. 49 uses another sender. A111 was reserved for an internal comparison before its glosses supplied te. The Bureau’s summary documents the brigade tasks in P.",
     "contribution": [
@@ -423,7 +439,15 @@
         "note": "21 of 37 cipher words sure. See B37/words.tsv for the full count. Word boundaries inside gaps are estimates.",
         "cipher_words": 37,
         "holes": 16,
-        "read_share": 0.56757
+        "read_share": 0.56757,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2172 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Short telegram of May 1920 read as Russian fragments (reading.txt + translation.txt), about half the words secure; replay.py and _replay.py --check reproduced; table grounded in the Polish interlinear glosses (p. 39 checked). Not an independent key."
+        }
       },
       {
         "doc": "no1",
@@ -442,7 +466,15 @@
         "note": "16 of 33 cipher words sure. See no1/words.tsv for the full count. Word boundaries inside gaps are estimates.",
         "cipher_words": 33,
         "holes": 17,
-        "read_share": 0.48485
+        "read_share": 0.48485,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2172 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Short telegram of May 1920 read as Russian fragments (reading.txt + translation.txt), about half the words secure; replay.py and _replay.py --check reproduced; table grounded in the Polish interlinear glosses (p. 39 checked). Not an independent key."
+        }
       },
       {
         "doc": "A103b",
@@ -458,7 +490,15 @@
         "note": "11 of 21 cipher words sure. See A103b/words.tsv for the full count. Word boundaries inside gaps are estimates.",
         "cipher_words": 21,
         "holes": 10,
-        "read_share": 0.52381
+        "read_share": 0.52381,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2172 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Short telegram of May 1920 read as Russian fragments (reading.txt + translation.txt), about half the words secure; replay.py and _replay.py --check reproduced; table grounded in the Polish interlinear glosses (p. 39 checked). Not an independent key."
+        }
       },
       {
         "doc": "no16",
@@ -474,12 +514,20 @@
         "note": "28 of 55 cipher words sure. See no16/words.tsv for the full count. Word boundaries inside gaps are estimates.",
         "cipher_words": 55,
         "holes": 27,
-        "read_share": 0.50909
+        "read_share": 0.50909,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2172 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Short telegram of May 1920 read as Russian fragments (reading.txt + translation.txt), about half the words secure; replay.py and _replay.py --check reproduced; table grounded in the Polish interlinear glosses (p. 39 checked). Not an independent key."
+        }
       },
       {
         "doc": "no4",
         "label": "OCA · 29 May 1920 · no. 4 and associated appeal (R, P, Q)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "transcription": [
           "no4/transcription.txt",
