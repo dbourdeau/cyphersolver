@@ -1,7 +1,7 @@
 {
   "target": "rossia1920",
   "schema_version": 1,
-  "title": "Twenty-eight ROSSIA telegrams to Litvinov (Moscow to Copenhagen), February–May 1920, in Polish intercepts",
+  "title": "Twenty-nine ROSSIA telegrams to Litvinov (Moscow to Copenhagen), February–May 1920, in Polish intercepts",
   "documents": [
     {
       "id": "6245",
@@ -863,6 +863,36 @@
         "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=87",
         "notes": "Both complete surviving bodies. The crossed t of thihr and ovcki at the two page turns support the alignment. Keep ?riie masked before srjae. The r/m at 133 and the second letter in o?lsi at 134 remain uncertain."
       }
+    },
+    {
+      "id": "caw-653-3-p95",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.653/3, PDF pp. 95–96, station 6, dispatch 530. No separate catalogue entry located.",
+      "date": "1920-03-06",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "DVP II nos. 94 and 101 give earlier context. No parallel text of this wire was identified."
+      },
+      "length": {
+        "tokens": 969,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "caw-653-3-p95/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=95",
+        "notes": "One typescript. Plugged e/o, an interruption and two overlong runs. Cell 858 lies in a dashed group. The number before thousand remains unread."
+      }
     }
   ],
   "system": {
@@ -892,7 +922,7 @@
       "exists": "unknown",
       "found": "during attempt",
       "used": true,
-      "where": "PRIOR_ART.md records the searches by dispatch. For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open. Printed diplomatic notes and Karjalan Aamulehti (30 March 1920, p. 2) corroborate the April installments. Searches found no earlier reading of either intercept. The first paragraph of 6277 condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages. The printed appeal was found after decryption. No earlier reading of 6282 or 6611 was located in the documented searches. Complete Izvestia issues, the Nowik annex and the relevant British decrypts remain open. For 338 the published Daily Express interview informed the reading. For 382 the Admiralty printed the opening. Rakovsky’s printed appeal informs 382–383. Вопросы истории КПСС (1969, probably F. I. Firsov, no. 4, pp. 56–67) prints the Longuet part of 392 and all of 393. The print was used for two corrections in 392. Other prior readings remain unknown. DVP II documents 245, 257, 286 and 287 give context for 464, 486, 531 and 946. No complete edition of 384, 464, 486, 531 or 946 was located. Dispatch 549 summarizes DVP II, docs. 260, 261 and 263. The transmission itself has no identified earlier reading."
+      "where": "PRIOR_ART.md records the searches by dispatch. For 6243 an English summary of three clauses was printed in 1920 from an Admiralty release; for 6244 the first paragraph is printed from the Soviet archive in Dokumenty vneshnei politiki SSSR II (1958), document 239, which marks an omission where the Radek paragraph follows. Both were found after the Russian had been read and serve only as checks. British decrypts in GC&CS HW 12 at The National Archives may hold fuller texts and remain unchecked, so the question stays open. Printed diplomatic notes and Karjalan Aamulehti (30 March 1920, p. 2) corroborate the April installments. Searches found no earlier reading of either intercept. The first paragraph of 6277 condenses the Ukrainian Soviet Government’s appeal of 19 February 1920, published in Izvestia on 21 February and reprinted in DVP II. The instruction line and Far East paragraph are the new passages. The printed appeal was found after decryption. No earlier reading of 6282 or 6611 was located in the documented searches. Complete Izvestia issues, the Nowik annex and the relevant British decrypts remain open. For 338 the published Daily Express interview informed the reading. For 382 the Admiralty printed the opening. Rakovsky’s printed appeal informs 382–383. Вопросы истории КПСС (1969, probably F. I. Firsov, no. 4, pp. 56–67) prints the Longuet part of 392 and all of 393. The print was used for two corrections in 392. Other prior readings remain unknown. DVP II documents 245, 257, 286 and 287 give context for 464, 486, 531 and 946. No complete edition of 384, 464, 486, 531 or 946 was located. Dispatch 549 summarizes DVP II, docs. 260, 261 and 263. The transmission itself has no identified earlier reading. No earlier reading of 530 was identified. DVP II documents 94 and 101 are context only."
     },
     "inputs": [
       "images",
@@ -1099,22 +1129,28 @@
       "kind": "reading",
       "what": "Read 549 with known key W29 (6607). Repositioned srjae and atbia, recovered thihr and aligned ovcki across two page turns. DVP II explains the repeated January date error.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Applied the known 6244 order to both pages of dispatch 530. Rechecked the overlong groups against the typescript. The disputed passage was already known when the groups were respaced. The missing sign at cell 858 prevents a secure numeral.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib. 6282 and 6611 were read with the known orders from 6244 and 6217, respectively. Dispatches 338, 382, 383, 392, 393, 464, 486, 531 and 549 use known orders. Dispatches 384 and 946 use separately recovered orders.",
+    "method_basis": "Each order was fitted on the transcribed telegram without plaintext cribs: the first five with the published Stomoniakov method, 6244, 6276, 6283 and 6246 with the lanes' column annealers. 6219, 6603 and 6608 are read with orders recovered from other telegrams of this folder (6219's order was also found again on its own ciphertext). For 6243 the 1920 press summary, and for 6244 the 1958 edition of the first paragraph, were found after the Russian had been read; they are checks, not sources of the reading. The 6606 and 6607 orders were recovered from the ciphertext alone. The Finnish editorial and the diplomatic editions were consulted afterwards. 6277 uses the order from 6607, also recovered on the 6277 collation without a crib. 6282 and 6611 were read with the known orders from 6244 and 6217, respectively. Dispatches 338, 382, 383, 392, 393, 464, 486, 530, 531 and 549 use known orders. Dispatches 384 and 946 use separately recovered orders.",
     "key_file": "keys.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.543379,
+    "fraction_read": 0.529202,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "1904 of 3504 cipher words read across the twenty-eight editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes. The unread stretches of 6282 and 6611 each count as one hole of unknown word extent. For the eleven follow-up dispatches each bare stretch of unknown extent counts as one hole. All supplied and doubtful words and the fragments sem in 383 and …olknovenii in 464 count as holes. Separators and padding are excluded.",
+    "fraction_read_source": "1930 of 3647 cipher words read across the twenty-nine editions. A word is read only when the received letters give it with nothing supplied or corrected (for 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, kept in two copies, when each letter stands in one of the copies); a word with any corrected, supplied or masked letter is a hole. Unread stretches, and letters outside the word alignment (6244, 6284, 6604), count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. The final eight unassigned cells of 6607 count as two estimated holes. The unread stretches of 6282 and 6611 each count as one hole of unknown word extent. For the twelve follow-up dispatches each bare stretch of unknown extent counts as one hole. All supplied and doubtful words and the fragments sem in 383 and …olknovenii in 464 count as holes. Separators and padding are excluded.",
     "verification": [
       "key confirms",
       "matched control",
@@ -1154,8 +1190,8 @@
         "who": "dvp-ii-1958",
         "role": "key or decipherment used",
         "source": "https://dvp.sssr.su/II.pdf",
-        "covers": "6244, 6277 and dispatches 464, 486, 531, 549 and 946",
-        "note": "DVP II (1958), document 239, pp. 369–371, prints the first paragraph of 6244. It was found after decryption and omits the Radek passage. Documents 245, 257, 260, 261, 263, 286 and 287 supply parallels and context."
+        "covers": "6244, 6277 and dispatches 464, 486, 530, 531, 549 and 946",
+        "note": "DVP II (1958), document 239, pp. 369–371, prints the first paragraph of 6244. It was found after decryption and omits the Radek passage. Documents 245, 257, 260, 261, 263, 286 and 287 supply parallels and context. Documents 94 and 101 give historical context for 530."
       },
       {
         "who": "vi-kpss-1969",
@@ -1850,6 +1886,25 @@
         "holes": 94,
         "read_share": 0.385621,
         "note": "Read with known key W29 (6607). 59 exact, 87 corrected and 7 unread. The gaps of 11, 6, 6 and 11 cells each count as one estimated hole of unknown word extent."
+      },
+      {
+        "doc": "caw-653-3-p95",
+        "label": "530 · 1920-03-06 · Chicherin → Litvinov",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "caw-653-3-p95/transcription.txt",
+          "caw-653-3-p95/ciphertext.txt"
+        ],
+        "decryption": "caw-653-3-p95/decryption.txt",
+        "reading": "caw-653-3-p95/reading_ru.md",
+        "translation": "caw-653-3-p95/translation_en.md",
+        "summary": "Chicherin reports a Ukrainian Soviet appeal to the Entente about Petliura’s Directory. The wire attributes allegations of pogroms to the Ukrainian government. The number before “thousand” is unread.",
+        "cipher_words": 143,
+        "holes": 117,
+        "read_share": 0.181818,
+        "note": "Read with known key K29 (6244). 26 exact, 93 corrected and 24 unread or doubtful units. The 131 cells in those 24 units include the damaged number. No casualty figure is claimed."
       }
     ],
     "gaps": [
@@ -1977,6 +2032,11 @@
         "item": "Dispatch 549, CAW-WBH I.301.8.653/3 p. 87",
         "blocker": "needs-physical-access",
         "detail": "The lost runs, especially cells 650–660 before tak na russkom fronte, and e/o/c, r/m and u/n ambiguities at damaged fields need another reception or the outgoing copy. Neither the other station nor the published notes settle the missing verb or its polarity."
+      },
+      {
+        "item": "Dispatch 530, the reported pogroms, missing groups and plugged type",
+        "blocker": "needs-physical-access",
+        "detail": "One station copy. The fourth sign of field 60 was never received. Only another reception, a file copy or a parallel text could establish the missing words and number."
       }
     ],
     "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Each of the original editions beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps. The additions use full round trips and per-document checks. The English interview and the 1969 quotation supply external parallels. The 383 and 384 grids share kooych before the same receipt formula under different orders. Both R24 and R21 differ from every other order in this target. Both receptions of 549 use the order of 6607. DVP II documents 260 and 261 preserve the date error in their editorial notes.",
@@ -2036,10 +2096,10 @@
         "basis": "Separate orders R21 and R24 fitted without a plaintext crib on full rectangles."
       },
       {
-        "label": "464, 486, 531 and 549",
+        "label": "464, 486, 530, 531 and 549",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "464 uses K26 from 6283 and 6219. Dispatches 486, 531 and 549 use W29 from 6607."
+        "basis": "464 uses K26 from 6283 and 6219. Dispatch 530 uses K29 from 6244. Dispatches 486, 531 and 549 use W29 from 6607."
       }
     ]
   }

@@ -105,6 +105,12 @@ The telegram summarizes three notes in *Документы внешней пол
 
 No complete text of 549 surfaced in DVP II, the Soviet–Polish collection, Google Books searches for “поляки начали энергичное наступление”, “путем местных контратак” and “за подписью моей и Раковского”, or Zenodo metadata for Chicherin with Kalinkovichi or Mozyr and March 1920. Searches on 12 December 2026 included the public DECODE and HCPortal indexes, GitHub and the Cyphersolver catalogue, research, issues and pull requests for I.301.8.653, Litvinov, Chicherin and 549. The Cryptiana and Lasry lists were unavailable (HTTP 503). The Nowik annex, *Bitwa o Ukrainę* and British HW 12 decrypts remain unchecked. Prior solution unknown.
 
-### Follow-up search for all eleven dispatches, 13 December 2026 UTC
+### Follow-up search for the first eleven additions, 13 December 2026 UTC
 
 The [WWI Cipher Repository](https://www.ww1ciphers.com/code/soviet-transposition) does include Soviet material. A site search for Chicherin, Litvinov, ROSSIA, Soviet 1920 and the indicators 14792, 24928, 84998, 48494 and 70378 led to the Soviet transposition list. It covers German courier letters of 1919–1920 and Moscow–Berlin radiograms of 1921. Neither group contains these Copenhagen messages. Searches restricted to Tomokiyo’s Cryptiana for “Chicherin Litvinov ROSSIA Copenhagen Soviet 1920 transposition ciphers” and “Russian Soviet 1920 Chicherin Litvinov” returned no indexed hits. A site search of Zenodo for “ROSSIA Chicherin Litvinov Soviet radiograms 1920 6609 I.301.8.653” returned unrelated records. These index searches cannot rule out an earlier reading.
+
+## Dispatch 530
+
+[Документы внешней политики СССР, II (1958)](https://dvp.sssr.su/II.pdf), no. 94 (Red Cross, 28 April 1919) and no. 101 (Chicherin to Nansen, 7 May 1919), give earlier allegations concerning pogroms. Neither supplies the wording or a number for this telegram. No. 261 of 6 March 1920 addresses Poland about peace. The present wire describes a note to the Entente.
+
+On 12–13 December 2026 searches in DVP II–III, Lenin’s collected works and Google Books included “не считая изувеченных” with евреев, “без клочка земли” with Директория, “бандитские налеты” with Петлюра and погромами, and “петлюровской Директории” with “украинское правительство” and Антанты. No matching text was identified. DECODE, HCPortal, JOPPA5 and Cyphersolver targets, issues and pull requests were checked for the shelfmark, correspondents, 8969 and ktrte cutau. No second reading was identified. The specialist lists and Zenodo searches above cover the correspondence. The March Ukrainian press, Nowik, *Bitwa o Ukrainę*, the Soviet outgoing files and British HW 12 remain open. Priority is unknown.

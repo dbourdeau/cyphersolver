@@ -1,10 +1,10 @@
-# Twenty-eight ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920
+# Twenty-nine ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920
 
 Status: read in part.
 
-These 28 telegrams went from Moscow to Maxim Litvinov in Copenhagen between 13 February and 2 May 1920. Polish stations intercepted the messages, which use single columnar transposition. Dispatch 338 carries an English version of Lenin’s interview with the *Daily Express*. The other 27 are in transliterated Russian. On 13 February Chicherin asks how much to give the *Daily Herald* and whether paper bought in Sweden would cost less than money; three clauses of this passage were printed in English from an Admiralty release in August 1920. On 17 and 18 February he describes General Niessel's recruiting in Germany, the Bermondt affair and the Kleinmichel faction of the German Foreign Ministry. Kopp's Berlin telegrams under other indicators are in [kopp1920](../kopp1920/NOTES.md) (SALAMBO) and [violet1920](../violet1920/NOTES.md) (VIOLET).
+These 29 telegrams went from Moscow to Maxim Litvinov in Copenhagen between 13 February and 2 May 1920. Polish stations intercepted the messages, which use single columnar transposition. Dispatch 338 carries an English version of Lenin’s interview with the *Daily Express*. The other 28 are in transliterated Russian. On 13 February Chicherin asks how much to give the *Daily Herald* and whether paper bought in Sweden would cost less than money; three clauses of this passage were printed in English from an Admiralty release in August 1920. On 17 and 18 February he describes General Niessel's recruiting in Germany, the Bermondt affair and the Kleinmichel faction of the German Foreign Ministry. Kopp's Berlin telegrams under other indicators are in [kopp1920](../kopp1920/NOTES.md) (SALAMBO) and [violet1920](../violet1920/NOTES.md) (VIOLET).
 
-The table lists 18 telegrams by Cyphersolver catalogue number and 10 by the page of a witness in CAW-WBH I.301.8.653, part 3. The three parts of the 23 February message (382–384) use three different column orders. Dispatches 392 and 393 continue one argument about Longuet and the Comintern across two orders.
+The table lists 18 telegrams by Cyphersolver catalogue number and 11 by the page of a witness in CAW-WBH I.301.8.653, part 3. The three parts of the 23 February message (382–384) use three different column orders. Dispatches 392 and 393 continue one argument about Longuet and the Comintern across two orders.
 
 | Catalogue | Date (1920) | Dispatch · indicator | Correspondents | Cipher words read |
 |---|---|---|---|---:|
@@ -33,13 +33,16 @@ The table lists 18 telegrams by Cyphersolver catalogue number and 10 by the page
 | [p. 28](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=28) | 02-23 | 384 · [7]0378 | Georgy Chicherin → Maxim Litvinov | 36 of 60 |
 | [p. 62](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=62) | 02-29 | 464 · 48494 | Georgy Chicherin → Maxim Litvinov | 49 of 80 |
 | [p. 76](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=76) | 03-02 | 486 · 24928 | Georgy Chicherin → Maxim Litvinov | 73 of 144 |
+| [p. 95](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=95) | 03-06 | 530 · 8969 | Georgy Chicherin → Maxim Litvinov | 26 of 143 |
 | [p. 85](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=85) | 03-06 | 531 · 84998 | Georgy Chicherin → Maxim Litvinov | 96 of 155 |
 | [p. 87](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=87) | 03-07 | 549 · 4499 / 6499 | Georgy Chicherin → Maxim Litvinov | 59 of 153 |
 | [6609](https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=105) | 04-02 | 946 · 14792 | Georgy Chicherin → Maxim Litvinov | 65 of 113 |
 
-In all, 1,904 of 3,504 cipher words are read (54.3%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected wording in both languages. For 6282 and 6611 each bare unread stretch has unknown word extent and counts as one hole on the read bar. Their editions assign 113 and 115 words, respectively.
+In all, 1,930 of 3,647 cipher words are read (52.9%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected wording in both languages. For 6282 and 6611 each bare unread stretch has unknown word extent and counts as one hole on the read bar. Their editions assign 113 and 115 words, respectively.
 
 ## Documents
+
+- **530** · [Russian](caw-653-3-p95/reading_ru.md) · [English](caw-653-3-p95/translation_en.md) · [witness](caw-653-3-p95/witness.md) · [alignment](caw-653-3-p95/alignment.tsv). Chicherin reports a Ukrainian Soviet appeal to the Entente about Petliura’s Directory. The wire attributes allegations of pogroms to the Ukrainian government. The number before “thousand” is unread. The 26 exact, 93 corrected and 24 unread or doubtful words come from one station 6 typescript.
 
 - **549** · [Russian](caw-653-3-p87/reading_ru.md) · [English](caw-653-3-p87/translation_en.md) · [witness](caw-653-3-p87/witness.md) · [alignment](caw-653-3-p87/alignment.tsv). Chicherin describes the Polish offensive, local counter-attacks, a note with Rakovsky and a proposed declaration to the Entente. The damaged 30 January date matches an error in the texts behind two printed notes.
 
@@ -87,7 +90,7 @@ In all, 1,904 of 3,504 cipher words are read (54.3%). A word counts as read only
 
 One order per telegram follows the existing ROSSIA arrangement. **Key recovered from ciphertext-only** for 384 (R21) and 946 (R24). The search fitted complete rectangles using a four-letter model of transliterated Russian with the final five and nine rows respectively concealed. A separate column-adjacency search recovered three blocks in 384 and the order of 946 up to rotation. **Read with known key** for 464 (K26 of 6283 and 6219), 486 and 531 (W29 of 6607). The replay checks the final orders on all cells, including the cells of each separate witness. The scan changes followed the first readings. The recalculated scores are descriptive checks. No publicly registered holdout is claimed for these five.
 
-The order from 6607 reads 338, 382 and 393. The order from 6244 reads 383 and the one from 6276 reads 392. The replay rebuilds every received stream and checks the complete decryption, inverse, word ranges, apparatus, displayed text, counts and CRLF-normalized hashes. These orders permute positions. The substitution-pair validator cannot test them.
+The order from 6607 reads 338, 382 and 393. The order from 6244 reads 383 and 530 and the one from 6276 reads 392. The replay rebuilds every received stream and checks the complete decryption, inverse, word ranges, apparatus, displayed text, counts and CRLF-normalized hashes. These orders permute positions. The substitution-pair validator cannot test them.
 
 Transliterated Russian or English was written across a grid and transmitted by columns. [keys.json](keys.json) gives the zero-based column readout orders (widths 21 to 29). Seven orders recur in the earlier set, including these pairs: 6245 and 6604 (eleven weeks apart), 6276 and 6603, 6283 and 6219, 6246 and 6608, 6277 and 6607, 6244 and 6282, 6217 and 6611. The indicator endings agree with the number of slots. The orders of the first five were fitted on the first transcription with the Stomoniakov solver; those of 6244, 6276, 6283 and 6246 with the lanes' column annealers (4-letter model in the telegrams' own spelling, built without solved telegrams), in every case without plaintext cribs. 6219, 6603 and 6608 were read by replaying the known orders of the link on the unread rows with a search over lost and repeated groups; the order of 6219 was also found on its own ciphertext by a joint search over order and lost groups, without being given.
 
@@ -135,6 +138,8 @@ For the December telegrams: 6276 and 6219 were read again from enlarged crops of
 The quoted opening **MIJK KSEVA** comes from the garbled station 22 typescript on p. 107. The true opening is **MTHEI VRJLC KSEVA** on the station 9 manuscript, p. 105. The first two groups supply the first ten cells of plain column eight, including the m of peredaem and the t of ot. The indicator repeated after xp is 14792. See [both transcriptions](6609/transcription.txt).
 
 ## Transcription doubts
+
+- Plugged e/o, umnp megpeo and tilslp ysloo (530, pp. 95–96) - read: uncertain e/o and two runs with lost signs. Checked: image, decode, transcription. The two alignments agree on only part of each run. The sheet has dashes at field 60. [Collation](caw-653-3-p95/collation.tsv).
 
 - 549 (CAW-WBH I.301.8.653/3, pp. 87–88 upper, 93–94) - read: The crossed t of thihr and ovcki at the two page turns support the alignment. Keep ?riie masked before srjae. The r/m at 133 and the second letter in o?lsi at 134 remain uncertain. Checked: image, decode, second reception.
 
@@ -192,6 +197,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 
 ## Remaining gaps
 
+- 530 - blocker: needs-physical-access. The loss at field 60 includes cell 858. Neither the preceding word nor the number can be read securely. A second reception or the outgoing text could resolve the loss, the plugged letters and the damaged closing formula.
+
 - 549 - blocker: needs-physical-access. The lost runs, especially cells 650–660 before tak na russkom fronte, and e/o/c, r/m and u/n ambiguities at damaged fields need another reception or the outgoing copy. Neither the other station nor the published notes settle the missing verb or its polarity.
 
 - 384 - blocker: needs-physical-access. The lone station 9 copy leaves a quantity, a condition of exchange and the words around kooych unresolved. The Omsk original or a second reception could settle the join.
@@ -227,6 +234,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 
 ## Escalation
 
+- [x] 530. Checked both pages and the join to 531. A comparison of the surviving groups with the other station sheets found no further reception. Replayed K29 from 6244 and varied the long runs and the positions of losses. DVP II nos. 94 and 101 are earlier allegations, while no. 261 addresses Poland. None supplies the missing text.
+
 - [x] 549. Compared both stations across the page turns and all multi-repair fields. W29 beats every single swap on station 6 and the composite. Station 10 alone is too sparse. DVP II docs. 260 and 261 explain the wrong 30 January. Doc. 263 supports the Entente statement. The missing verb remains open.
 
 - [x] Compared the members of the three-part telegram of 23 February. The orders are W29 on 382, K29 on 383 and R21 on 384. The end of 382 joins 383. Series 259 and 260 and the Omsk machinery list connect 383 and 384. In the [383 grid](caw-653-3-p41/decryption.txt) and [384 grid](caw-653-3-p28/decryption.txt), kooych precedes a damaged telegramma poluchena. Different letters intervene in each copy. The shared six letters support the orders but do not identify a name. The quantities across the break and Obdorsk remain uncertain.
@@ -255,6 +264,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 - [x] 6282 and 6611. Checked nearby CAW sheets, matched and aligned both receptions of each wire, compared recovered orders, and searched diplomatic editions and dated press. The indexed CAW surveys give catalogue pointers. The remaining checks are the original Soviet outgoing files, British decrypts in HW 12, complete newspaper issues and the documentary annex to Nowik. The readings arose from the known order and the intercepts.
 
 ## Sources and credit
+
+For 530, OpenAI Codex transcribed station 6 and tested the damaged groups. Claude Opus 5.5 checked the scan, placement and printed context in an internal review. The [source note](caw-653-3-p95/witness.md) separates the allegations from the received wording.
 
 For 549, Codex GPT-6.3 Astra transcribed, collated and read the two receptions with W29. Claude Opus 5.5 checked the scans, the order and DVP II. The Polish station operators, CAW-WBH, Daniel Bourdeau and the Cyphersolver contributors supplied the documentary and catalogue evidence. The analysis used the Stomoniakov tools and corpus by tttzqw with Gemini 4 Carbon.
 

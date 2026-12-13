@@ -452,7 +452,7 @@ def run_two_receptions():
 
 
 
-MORE = {'caw-653-3-p87': '6607', 'caw-653-3-p28': None, 'caw-653-3-p62': '6283', 'caw-653-3-p76': '6607', 'caw-653-3-p85': '6607', '6609': None}
+MORE = {'caw-653-3-p95': '6244', 'caw-653-3-p87': '6607', 'caw-653-3-p28': None, 'caw-653-3-p62': '6283', 'caw-653-3-p76': '6607', 'caw-653-3-p85': '6607', '6609': None}
 FOLLOWUP = {**MORE, 'caw-653-3-p3': '6607', 'caw-653-3-p44': '6607', 'caw-653-3-p41': '6244',
             'caw-653-3-p47': '6276', 'caw-653-3-p46': '6607'}
 
@@ -500,6 +500,19 @@ def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
     ident = folder.name
+    if ident == 'caw-653-3-p95':
+        groups = fields['s6'] + fields['s6b']
+        for row in rows(folder / 'collation.tsv'):
+            i = int(row['index_1']) - 1
+            assert groups[i] == row['first'] != row['closer']
+            groups[i] = row['closer']
+        assert groups[151:153] == ['hpaop', 'hpaop'] and groups[-1] == 'etuxx'
+        del groups[152]
+        # Mask the first letter of each overlong run where the two placements differ.
+        assert groups[4:6] == ['umnp', 'megpeo'] and groups[67:69] == ['tilslp', 'ysloo']
+        groups[67:69] = ['?????', 'ilslp', 'ysloo']
+        groups[4:6] = ['?????', '?mnpm', 'egpeo']
+        return [aligned(groups, 969, {44, 57, 58, 125, 126, 127, 128})]
     if ident == '6609':
         assert fields['s22'][84:86] == ['eicck', 'nnme']
         assert fields['s9'][:3] == ['mthei', 'vrjlc', 'kseva']
@@ -659,6 +672,12 @@ def run_followup():
     total = exact = 0
     for ident in FOLLOWUP:
         grid, *copies = followup_cells(ident)
+        if ident == 'caw-653-3-p95':
+            assert grid[852:868] == 'dipia?noltysiach'
+            audit = rows(HERE / ident / 'alignment.tsv')
+            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [26, 93, 24]
+            assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 131
+            assert [r['reading'] for r in audit if r['start'] in ('852', '854')] == ['[…]', '[…]']
         if ident in ('caw-653-3-p28', 'caw-653-3-p41'):
             assert 'kooych' in grid
         end = words = read = 0
@@ -697,7 +716,7 @@ def run_followup():
 
 
 # Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (including the
-# eleven follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
+# twelve follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
 # cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
 # declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.
