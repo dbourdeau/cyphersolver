@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "siguenza1554",
- "title": "Pedro Pacheco, cardinal of Sigüenza and viceroy of Naples, to Antoine Perrenot de Granvelle, bishop of Arras: cipher passages of five letters, Naples, April-June 1554 (BNE MSS/20214/61/1-6)",
+ "title": "Sigüenza cipher, 1554 · Pedro Pacheco to Granvelle, Naples, April–June (BNE MSS/20214/61), and Juan Manrique de Lara to Ferrante Gonzaga, Rome, 6 January (Estense, Campori, M)",
  "documents": [
   {
    "id": "d1",
@@ -154,6 +154,36 @@
     "notes": "Signs 12-15 px high. Look-alikes separated on side-by-side crops: ʒ yo / ɀ do, ∂ꝶ la / ∃ꝶ sa, ꝗ̶ ve / ꝗ vo, aꝶ̶ ll / aꝶ ra. Not separated: ꝺ̶ (te/de/re), ụ (c with an unseen vowel), ꝸ (re/co), ꝺ̵ (se/si)."
    },
    "read": "read"
+  },
+  {
+   "id": "m1563",
+   "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera M, Manrique, Juan, cc. 16–17",
+   "date": "6 Jan 1554",
+   "year": 1554,
+   "country": "Spain",
+   "route": "Don Juan Manrique de Lara (Rome) -> Ferrante Gonzaga",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "17v has an Italian subject docket only."
+   },
+   "length": {
+    "tokens": 264,
+    "distinct": 76,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/m1563_transcription.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF fd98f7be-fe33-4a4c-a087-bdb8928f6e0e, native regions of 16r",
+    "image_quality": "fair",
+    "notes": "The distinct count uses local shape labels before table matching and drops uncertainty suffixes. See transcription/m1563_signs.tsv for tentative assignments, marks and coordinates."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -193,28 +223,34 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Decipherments written at the time on the letters themselves (interlinear and margin). No edition or study of the cipher found: Martín Aizpuru (Onomázein 2025) studies other Pacheco letters to Granvelle (Real Biblioteca) linguistically; Van Durme 1956 (cited by the BNE record) not seen; Tomokiyo's list has no Pacheco key. Sibling letters with the same key in the Real Biblioteca (II/2251), transcribed (with their decipherments, not the cipher) by H15Corpus.",
+   "where": "Pacheco only. Decipherments written at the time on the letters themselves (interlinear and margin). No edition or study of the cipher found: Martín Aizpuru (Onomázein 2025) studies other Pacheco letters to Granvelle (Real Biblioteca) linguistically; Van Durme 1956 (cited by the BNE record) not seen; The 2 November search found no Pacheco key on Tomokiyo’s list. By 13 December Tomokiyo cited Brackx’s reconstruction. Sibling letters with the same key in the Real Biblioteca (II/2251), transcribed (with their decipherments, not the cipher) by H15Corpus. Manrique (1563) has a subject docket only. No prior connected reading located in the sources searched in PRIOR_ART.md. WAINUT reported a negative test.",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
    "cleartext context",
    "images",
-   "sibling key"
+   "sibling key",
+   "published key"
   ],
   "attack": "archive decipherment",
-  "human_role": "Outside contribution: Michael Brackx chose the target, set the rounds (locate the cipher and its decipherments, transcribe, align by letters then by syllables, recheck look-alike signs side by side, recheck letter 1 at full size, review) and approved each step. Transcription, key, decoder and reading were done by Claude Code under his direction.",
+  "human_role": "Pacheco (855). Outside contribution: Michael Brackx chose the target, set the rounds (locate the cipher and its decipherments, transcribe, align by letters then by syllables, recheck look-alike signs side by side, recheck letter 1 at full size, review) and approved each step. Transcription, key, decoder and reading were done by Claude Code under his direction. Manrique (1563). AI-assisted contribution from Craig Vander Galien. Gemini suggested the match, Codex transcribed and read the letter and Claude reviewed it internally. No human image check claimed for Manrique.",
   "tools": [
    "BNE Digital viewer in a browser (JPEGs taken out of the PDF and cropped)",
    "Real Biblioteca IIIF image server",
-   "python (dec1554.py)"
+   "python (dec1554.py)",
+   "Estense IIIF",
+   "m1563_controls.py",
+   "replay.py",
+   "docs/_validate.py"
   ],
   "models": [
-   "Claude Opus 5.5"
+   "Claude Opus 5.5",
+   "Gemini",
+   "OpenAI Codex"
   ],
-  "sessions": 1,
   "first_date": "2026-11-02",
-  "last_date": "2026-11-02"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -358,40 +394,125 @@
    ],
    "what": "dec1554.py decodes all 62 lines with the rebuilt key without hand corrections; the decode gives the decipherment's syllables in full, in most of the passage, or in part, as graded in NOTES.md.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "verification",
+   "what": "Pacheco only. The original check was inapplicable to a syllabary with homophones and look-alike signs: 138 sign types over 887 tokens (about 6 per type), and several signs keep two values; the letter model cannot separate the reading from a fitted key on so few tokens per type. The reading rests on the decipherments written at the time.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "sibling key",
+   "what": "WAINUT, PR 242. A test on Manrique by reference sign names without Pacheco scans yielded a negative result. No reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "what": "Manrique. Gemini suggested Brackx’s table. Codex compared shapes with the II/2251 images, using A to set correspondences. B had been seen during transcription.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "All Manrique cipher lines on 16r indexed by position and shape. Slit at A3, joined signs in B1, damage at B3 and unclear final line left marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Exploratory B trigrams, 38/9,999 ties or better. Preserving both frequency bands and vowel class gives p+ 0.2395. No registered freeze.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Internal review against the image and glossed letters. Exact H44f and H32f sequences support sería and al. Probables count as holes and the end after B3.08 is withheld.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Manrique. Previous test and key identified. No earlier reading located in the sources listed in PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): Manrique 16r only, first printed values, 240 tokens, 52 types, es-golden-age order 4: reading -2.262 per letter; random keys -3.347 (z 6.0); key annealed onto shuffled ciphertext best -2.151 (mean -2.21, z -0.8); annealer on the real text -2.026. Verdict: underdetermined.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-11-02",
-   "verdict": "not applicable",
-   "notes": "syllabary with homophones and look-alike signs: 138 sign types over 887 tokens (about 6 per type), and several signs keep two values; the letter model cannot separate the reading from a fitted key on so few tokens per type. The reading rests on the decipherments written at the time."
+   "date": "2026-12-13",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 240,
+   "types": 52,
+   "tokens_per_type": 4.62,
+   "score": -2.262,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.347,
+     "sd": 0.18,
+     "max": -2.823,
+     "z": 6.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.21,
+     "sd": 0.063,
+     "max": -2.151,
+     "z": -0.8,
+     "p": 0.8571
+    }
+   },
+   "power": -2.026,
+   "verdict": "underdetermined",
+   "notes": "Manrique 16r only, both paragraphs, original first values. claimed per-occurrence score -2.262; polyphony 0.0; 24 unread tokens left out; annealer on the real text from random keys reached -2.026"
   },
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The reading is the decipherment written at the time on the same letters, transcribed (two words of the d4 interlinear notes unread); the key was rebuilt by aligning the cipher with it.",
+  "method_basis": "Brackx rebuilt the key from adjacent Pacheco decipherments. The Manrique letter uses that external table, with the sibling readings detailed in key_m1563.tsv.",
   "parts": [
    {
-    "label": "reading of the cipher passages",
+    "label": "Pacheco (855), cipher passages",
     "method": "read from existing decipherment",
     "extent": "partial",
     "basis": "The decipherments of the time, transcribed in full except two words in the interlinear notes of d4 (N5, L1)."
    },
    {
-    "label": "key",
+    "label": "Pacheco (855), key",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
     "basis": "Syllabary rebuilt from the alignment and checked on sibling letters; 98% of cipher tokens have a value; 85 tokens print two values, and four more signs (ꝺ, ꝺꝶ, ꝯ, x) are ambiguous but decoded with one value."
+   },
+   {
+    "label": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "Michael Brackx’s 855 table, including its Real Biblioteca extensions, was not established for this document. See H44f, H32f and the pointed R in H32e and H44k."
    }
   ],
   "contribution": [
    "transcription",
    "key recovered",
-   "catalogue correction"
+   "catalogue correction",
+   "decipherment with ambiguous key",
+   "key extended or corrected"
   ],
-  "fraction_read": 0.98,
+  "fraction_read": 0.884,
   "fraction_read_method": "measured",
-  "fraction_read_source": "transcription/*: 887 cipher tokens (dots and clear words excluded), 873 with a value in dec1554.py; 85 of these print two values, and four more signs (ꝺ, ꝺꝶ, ꝯ, x) are ambiguous but decoded with one value (key_1554.md).",
+  "fraction_read_source": "replay.py measures decryption/*_reading.md with v10_relabel.measure_text, 425/481 cipher words across six documents. Pacheco excludes parenthesized clear passages and bare clear omissions. Manrique counts only ⟦ ⟧ and treats probable words as holes. Its last two gap sizes are estimates. The earlier 873/887 figure measures Pacheco signs with a value only.",
   "verification": [
    "contemporary decipherment",
    "key confirms"
@@ -408,6 +529,37 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Interlinear and marginal decipherments on MSS/20214/61/1-4 and /6."
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-10-29",
+    "note": "Estense lead, 29 October. See issue 969.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "brackx",
+    "role": "key or decipherment used",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-11-02",
+    "note": "Reconstructed the catalogue 855 key, including the Pacheco sibling extensions.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/214"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-11-03",
+    "note": "Earlier negative test of this table on this document. No reading or verification.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/242"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-12-13",
+    "note": "Partial key match, transcription and reading with Gemini, Codex and internal Claude review."
    }
   ],
   "gaps": [
@@ -435,6 +587,41 @@
     "item": "code groups seen once (gua armada, troꝶ guerra, si amigos, ros su Mag.d; siblings: iz cardenal, ꝗz Ingalaterra, 5ı españoles, ge alemanes, 25 (ca)vallos)",
     "blocker": "too-short",
     "detail": "each valued from the decipherment at its one place"
+   },
+   {
+    "item": "Manrique A1.01–05, A2.21–27, A3.09–14 and A4.09–20",
+    "blocker": "open-codes",
+    "detail": "The docket supplies a subject only. No gloss for z 9, ct, the raised figure or the lower-point arrow. Loop forms and the value of the bar remain ambiguous."
+   },
+   {
+    "item": "Manrique A1.10–A2.02, A2.10–14, A2.18–20, A3.04–08 and A3.16–19",
+    "blocker": "too-short",
+    "detail": "Crossed 8 recurs in one stem. The putative di and final vowel after the square lack separate confirmation."
+   },
+   {
+    "item": "Manrique A3.21 and B3.26, B3.28–31, B4.02, B4.13–16",
+    "blocker": "illegible",
+    "detail": "The slit crosses A3.21. B3 has a pale point and overwritten right edge. Faint strokes and a clear-text ascender obscure B4."
+   },
+   {
+    "item": "Manrique A5.01, A5.10–18, A5.21–A6.03, A6.07–09, A6.23–25, A7.01–07 and A7.09–13",
+    "blocker": "no-key-material",
+    "detail": "No aligned gloss for the ambiguous bars and isolated forms tt³, β, cſ, x³ and ƒ. The possible clear ora has uncertain boundaries."
+   },
+   {
+    "item": "Manrique B1.06–09, B1.15–19, B2.01–06, B2.11–13, B2.17–22 and B2.24–B3.02",
+    "blocker": "too-short",
+    "detail": "The expected pro, to, vi, ci, di and ta lack secure contrasts. B2.11 could be 5 or an f-like form."
+   },
+   {
+    "item": "Manrique B1.24–26 and B3.09–B4.22",
+    "blocker": "open-codes",
+    "detail": "Tight ligature tu s qp, unvalued m, -8, p and χ, and uncertain group boundaries. No key sheet or parallel text settles the continuous passage."
+   },
+   {
+    "item": "Manrique 17v address and final docket line",
+    "blocker": "illegible",
+    "detail": "The forename and last endorsement remain partly indistinct. Outside the count."
    }
   ],
   "texts": [
@@ -447,9 +634,17 @@
     "translation": "decryption/d1_en.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "B", "by": "Claude Code (maintainer session; a model reading, not a person)", "date": "2026-11-02", "note": "Read as sentences 2 Nov 2026: coherent period Spanish (donative, foreign troops, no money); the opening sentence has several holes (the decipherment of the time is cut short in the gutter), so B."},
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Code (maintainer session; a model reading, not a person)",
+     "date": "2026-11-02",
+     "note": "Read as sentences 2 Nov 2026: coherent period Spanish (donative, foreign troops, no money); the opening sentence has several holes (the decipherment of the time is cut short in the gutter), so B."
+    },
     "summary": "The viceroy reports on the donative, on whether the enemy fleet will come and bring war, on the need for foreign troops because the people of the kingdom cannot be trusted, and that there is no money left for the demands made on him.",
-    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read)."
+    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read).",
+    "cipher_words": 84,
+    "holes": 0,
+    "read_share": 1.0
    },
    {
     "doc": "d2",
@@ -460,9 +655,17 @@
     "translation": "decryption/d2_en.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "Claude Code (maintainer session; a model reading, not a person)", "date": "2026-11-02", "note": "Read as sentences 2 Nov 2026: one complete sentence, no hole."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Code (maintainer session; a model reading, not a person)",
+     "date": "2026-11-02",
+     "note": "Read as sentences 2 Nov 2026: one complete sentence, no hole."
+    },
     "summary": "He is at a loss, so short of money, and above all without foreign troops.",
-    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read)."
+    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read).",
+    "cipher_words": 17,
+    "holes": 0,
+    "read_share": 1.0
    },
    {
     "doc": "d3",
@@ -473,9 +676,17 @@
     "translation": "decryption/d3_en.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "Claude Code (maintainer session; a model reading, not a person)", "date": "2026-11-02", "note": "Read as sentences 2 Nov 2026: coherent Spanish on the lack of money, the Prince of Salerno at Castro and the unsold annuities; scattered gaps only."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Code (maintainer session; a model reading, not a person)",
+     "date": "2026-11-02",
+     "note": "Read as sentences 2 Nov 2026: coherent Spanish on the lack of money, the Prince of Salerno at Castro and the unsold annuities; scattered gaps only."
+    },
     "summary": "The Prince of Salerno is still at Castro and wants to come to Sermoneta to pursue his plots. Only 2,500 ducats of annuities on the fiscal revenues have been sold at ten per cent redeemable; he would sell up to 25,000 at that price if buyers could be found, but sees no way to raise the money.",
-    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read)."
+    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read).",
+    "cipher_words": 134,
+    "holes": 0,
+    "read_share": 1.0
    },
    {
     "doc": "d4",
@@ -486,9 +697,17 @@
     "translation": "decryption/d4_en.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "A", "by": "Claude Code (maintainer session; a model reading, not a person)", "date": "2026-11-02", "note": "Read as sentences 2 Nov 2026: coherent Spanish (the Venetian ambassador's news, 70,000 ducats a month); two marked holes in the second paragraph and one at the end."},
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Code (maintainer session; a model reading, not a person)",
+     "date": "2026-11-02",
+     "note": "Read as sentences 2 Nov 2026: coherent Spanish (the Venetian ambassador's news, 70,000 ducats a month); two marked holes in the second paragraph and one at the end."
+    },
     "summary": "Things in Naples are getting tighter if the Venetian ambassador's news is true; 70,000 ducats a month will now go on the war of Siena and the kingdom; the excesses of the troops should be reduced; the matter of England.",
-    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read)."
+    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read).",
+    "cipher_words": 129,
+    "holes": 2,
+    "read_share": 0.984
    },
    {
     "doc": "d6",
@@ -499,19 +718,48 @@
     "translation": "decryption/d6_en.md",
     "language": "es",
     "state": "read",
-    "reading_review": {"grade": "B", "by": "Claude Code (maintainer session; a model reading, not a person)", "date": "2026-11-02", "note": "Read as sentences 2 Nov 2026: one sentence, coherent but a fragment that opens in a parenthesis; the reading check scores it 0 on a single sentence because of period spellings."},
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Code (maintainer session; a model reading, not a person)",
+     "date": "2026-11-02",
+     "note": "Read as sentences 2 Nov 2026: one sentence, coherent but a fragment that opens in a parenthesis; the reading check scores it 0 on a single sentence because of period spellings."
+    },
     "summary": "It is an impossible thing to bear unless the emperor provides.",
-    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read)."
+    "note": "The reading is the decipherment written at the time on the letter, transcribed; the state 'read' rests on it. How far the decode with the rebuilt key gives the same syllables is graded passage by passage in NOTES.md (How it was read).",
+    "cipher_words": 12,
+    "holes": 0,
+    "read_share": 1.0
+   },
+   {
+    "doc": "m1563",
+    "label": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "transcription": "transcription/m1563_transcription.md",
+    "decryption": "decryption/m1563_decode.txt",
+    "reading": "decryption/m1563_reading.md",
+    "translation": "decryption/m1563_en.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "summary": "Manrique writes about a need for leadership and appears to propose bringing someone from Massa into royal service. The Italian docket mentions the Marquis of Massa. The cipher does not yield the title.",
+    "note": "Read after matching with key from external sources. Paragraph A supplied sign correspondences. B1–B3 contains the clearest run. Probable words and both final stretches count as unread. Sized holes are estimates.",
+    "cipher_words": 105,
+    "holes": 54,
+    "read_share": 0.486
    }
   ],
-  "key_file": "key_1554.md",
-  "notes": "Contributed; reading_review to be recorded by the reviewer. The catalogue row's 'No decipherment mentioned' should say that every cipher passage is deciphered on the letters, and the recipient was then bishop of Arras (cardinal from 1561).",
+  "key_file": [
+   "key_1554.md",
+   "key_m1563.tsv"
+  ],
+  "notes": "The contemporary decipherments and Michael Brackx’s human check concern Pacheco only. The validation and replay files concern Manrique only. Model reviews of Manrique are internal. Its final two gaps have estimated word counts.",
   "human_check": {
    "date": "2026-11-02",
    "by": "Michael Brackx (brackx)",
    "passage": "d2, BNE MSS/20214/61/2, cipher lines C1-C3 (yo me hallo confuso en hallarme en este tiempo tan falto de dinero) and their margin decipherment",
    "result": "confirmed",
    "note": "Signs counted on crops of the BNE image, strip by strip, against the transcription: 5, 10, 10 and 7, as transcribed. The repeated signs have the same shapes: ∇ꝶ aꝶ̶ (ha-ll) in hallo and hallarme, and ꝺ+ (me). ꝺ̶ (te) is crossed through and ─ꝺ (ti) has its bar in front. The margin read as far as dinero matches. One remark on notation, with no change of value: the tail of ∇ꝶ (ha) is f-like (ſ), not p-like; aꝶ̶ (ll) is a struck p. The image crops were prepared with Claude Code; the reading of the signs and of the margin was the checker's own."
-  }
+  },
+  "key_evidence": "MSS/20214/61 interlinear and margin decipherments, and the contemporary glosses on Real Biblioteca II/2251. Manrique B1 shares ∃ ─a ꝸ with H44f and ꝸ 6 with H32f.",
+  "fraction_read_unit": "words"
  }
 }
