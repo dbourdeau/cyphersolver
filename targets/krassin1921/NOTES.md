@@ -2,8 +2,9 @@
 
 Status: read in part (16 Nov 2026, recounted over cipher words: both messages 87.2%; was read at 0.978 of digit pairs). First written 10 Nov 2026. Contributed by Harumi-Matsuba (issue #370; repository `Harumi-Matsuba/soviet1921-public`,
 commit 5aac683, documents and data CC BY 4.0 per its licence file), who worked with Anthropic Claude (Claude Fable 5.2)
-and used OpenAI Codex as a blind second transcriber and Claude Sonnet as a second judge. **No human has compared the
-transcription with the images**, and the project has not seen the images (the NARA catalogue is refused by this
+and used OpenAI Codex as a blind second transcriber and Claude Sonnet as a second judge. **No person has compared the
+transcription with the images**; an AI reader has, for all of Nr 523 and the first 285 digits of Nr 451 (see Transcription below),
+and the project itself has not seen the images (the NARA catalogue is refused by this
 machine's network proxy on 10 Nov 2026); what the project checked is the key against the contributor's transcription
 (`verify.py`, `VERIFICATION.md`).
 
@@ -28,6 +29,9 @@ Transcription: the contributor's, from the NARA catalogue OCR, one digit changed
 group 2: an I typed above the first digit, read 1). A blind second transcription by OpenAI Codex from the images agrees
 on 1,598 of 1,600 digits and 575 of 575 (his figures); one of the two differences is an overstruck digit (digit 182
 of Nr 451, kept as 5, the plaintext wants 7).
+An AI check against the NARA frames (ajbeling, issue #1919: all 575 digits of Nr 523 and the first 285 of Nr 451, read before
+opening the files) agrees with every digit; the last digit of Nr 523 group 5 (00606) can be read 6 or 8 on the film, 6 kept
+(it gives в of "вашэ"). No person has checked the images.
 
 ## The cipher
 
@@ -64,8 +68,8 @@ none as good as the real table in either message (mean 4-gram score real -11.127
 the contributor's ciphertext files it gives both texts identical, pair for pair, to the contributor's reading
 (`decryption_451.txt`, `decryption_523.txt`; compare `reading_*.tsv`). The pair counts in `reading_*.tsv`: Nr 451 764
 pairs, 750 marked read; Nr 523 288 pairs, 279 marked read; together 1,029 of 1,052 (97.8%). The Russian reads as
-sentences in both messages (read through here; see the reading below). The images were not compared: the NARA catalogue
-could not be reached.
+sentences in both messages (read through here; see the reading below). The project did not compare the images (the NARA catalogue
+could not be reached); an outside AI reader did for part (see Transcription).
 
 The project's n-gram validation (`docs/_validate.py`) has no Russian model in `lang/`, so it was not run; the
 contributor's shuffled-table control and the fact that Nr 523, not used to build the table, reads with it, are the
@@ -127,14 +131,14 @@ because the comment cites no commit; the change is two additions, the note on [1
   Perepiska 1912-1927* (1996): catalogue record only; *Sovetsko-germanskie otnosheniia* (1971): no holding found. Lenin's
   letter to Lutovinov of 30 May 1921 ("Kopp was removed, Stomonyakov has remained") and his note of June 1921 fit the
   persons and the dispute of both messages, but they are not the plaintext.
-- Human check of the images: not done; it needs a human.
+- Human check of the images: not done; it needs a person. An AI reader checked Nr 523 in full and 285 digits of Nr 451 (issue #1919).
 
 ## Remaining gaps
 
 - Pairs 16 (Nr 523, the day of the letter) and 76 53 18 (Nr 523, a number of hours) - blocker: too-short; numbers occur once each in two messages, no way to fix how digits are written (the contributor, 11 Nov 2026: 1x = digit x would give "letter of 6 June", which fits the heading of 14 June, but no second pair can test it)
 - Pairs 28 (three times, read комисс from context), 77 (twice, раб), 91 (once, ц) and 14 (once, taken as an error for 94 д) in Nr 451 - blocker: too-short; outside the 5 x 6 table, values from context only, no further message in this table to confirm them
 - Eleven single wrong letters (Nr 451: то[ф]гого, все[м], бога[]ыи, ревизионо[з], ревизионо[н], высл[50]ть, до[54]лада; Nr 523: опре[о]эленоэ, п[д]ложениэ, окон[ю]ания, ко[у]у) - blocker: illegible; sending or interception errors on the typed sheet, two readers agree on the digits, one (высл[50]ть) is overstruck
-- A human check of the transcription against the NARA frame images - blocker: needs-physical-access; the NARA catalogue is not reachable from the project
+- A human check of the transcription against the NARA frame images (the remaining 1,315 digits of Nr 451; Nr 523 and the first 285 digits of Nr 451 were checked by an AI reader, no person) - blocker: needs-physical-access; the NARA catalogue is not reachable from the project
 - Printed Soviet editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV) and HW 12 / RG 457 for a calibration text - blocker: needs-physical-access; not online (DVP SSSR vol. 4 on paper at the National Diet Library, no digitised copy found by the contributor, 11 Nov 2026)
 
 ## Escalation

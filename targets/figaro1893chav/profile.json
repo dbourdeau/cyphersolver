@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "target": "figaro1893chav",
+  "title": "Chav in Le Figaro, 30 May and 2 June 1893 (6005 and 6006)",
+  "documents": [
+    {
+      "id": "6005",
+      "read": "read in part",
+      "date": "1893-05-30",
+      "year": 1893,
+      "country": "France",
+      "language": "French",
+      "shelfmark": "Le Figaro, Paris, Correspondances personnelles, Chav, 1893-05-30",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 42,
+        "distinct": 18,
+        "unit": "symbols",
+        "measured": true,
+        "file": "6005_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930530-Chav.jpg",
+        "notes": "BnF Gallica, clipping by Didier Müller. Raised m appears as ^m, multiplication crosses as ×. Only text in double brackets is cipher."
+      }
+    },
+    {
+      "id": "6006",
+      "read": "not read",
+      "date": "1893-06-02",
+      "year": 1893,
+      "country": "France",
+      "language": "French",
+      "shelfmark": "Le Figaro, Paris, Correspondances personnelles, Chav, 1893-06-02",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 29,
+        "distinct": 13,
+        "unit": "symbols",
+        "measured": true,
+        "file": "6006_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930602-Chav.jpg",
+        "notes": "BnF Gallica, clipping by Didier Müller. Raised m appears as ^m, multiplication crosses as ×. Only text in double brackets is cipher."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Reverse each half separately after dropping J, K, W and Y. Figure 2 is unresolved. The mechanical text retains the May J in both notices.",
+    "symbol_kind": "digits and letters",
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "partly alphabetical",
+    "distinct_symbols": 19,
+    "word_division": "kept",
+    "homophones": {
+      "used": false
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "nomenclator": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No matching reading in the sources listed in PRIOR_ART.md. Published comparison transcriptions and a general half-Atbash device are known."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "tools": [
+      "French letter models and newspaper text",
+      "Cyphersolver French lexicon",
+      "trial.py",
+      "replay.py"
+    ],
+    "human_role": "Craig Vander Galien directed the work. The image readings and checks were made by AI.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Claude Opus 5.5"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied May and consulted the 6 June notice. Fragments of 2 June were in the catalogue. Its image was reserved.",
+      "result": "worked"
+    },
+    {
+      "kind": "statistics",
+      "what": "Compared French substitution fits. Choosing V in REVI VITE and VEUX and Q between PL and JAM completed a reversed run. The initial table left 3 open.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "The locally frozen table failed on 2 June. Only two of ten groups were dictionary words. 5332 of 10000 key shuffles did as well or better. No public freeze.",
+      "result": "failed"
+    },
+    {
+      "kind": "reading",
+      "what": "After opening June, identified two reversed halves and compared all four-letter omissions. Rechecked l versus 1 in May. Kept the three June changes of 2 to N editorial.",
+      "result": "partial"
+    },
+    {
+      "kind": "literature search",
+      "what": "Checked the live Müller index, solution repositories, issues and pull requests. Earlier work describes the general device.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 71 tokens, 19 types, fr-modern order 4: reading -4.214 per letter; Verdict: too short.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 71,
+      "types": 19,
+      "tokens_per_type": 3.74,
+      "score": -4.214,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "claimed per-occurrence score -4.214; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+    },
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The May substitution fit yielded 13 letter assignments. After June was seen the two reversed halves explained all 13 with J K W Y omitted. The earlier Étoile table has a different alphabet.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "AI-assisted Chav key reconstruction and partial readings."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+        "note": "Cropped and indexed the notices. His register documents an earlier half-Atbash device."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "transcription",
+        "source": "https://github.com/Dani-Navarr0/Ciphers",
+        "note": "Published comparison transcriptions."
+      }
+    ],
+    "class": "read in part",
+    "fraction_read": 0.227273,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts the cipher words inside ⟦⟧. Every abbreviation expanded or word marked uncertain counts as a hole, including all three proposed June changes of J to N.",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "6005",
+        "label": "Le Figaro, Paris, Correspondances personnelles, Chav, 1893-05-30",
+        "state": "read in part",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "transcription": "6005_transcription.txt",
+        "decryption": "6005_decryption.txt",
+        "reading": "6005_reading.txt",
+        "summary": "Asks for a speedy return and says the writer loves the recipient more than ever. The last abbreviated words remain uncertain.",
+        "cipher_words": 12,
+        "holes": 8,
+        "read_share": 0.333333,
+        "translation": "6005_english.txt"
+      },
+      {
+        "doc": "6006",
+        "label": "Le Figaro, Paris, Correspondances personnelles, Chav, 1893-06-02",
+        "state": "decoded, not read",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "transcription": "6006_transcription.txt",
+        "decryption": "6006_decryption.txt",
+        "reading": "6006_reading.txt",
+        "summary": "Probably laments the separation and thinks of kisses. Three proposed n endings conflict with the May value of 2.",
+        "cipher_words": 10,
+        "holes": 9,
+        "read_share": 0.1,
+        "translation": "6006_english.txt",
+        "note": "The expansion is probable. All three occurrences of 2 need an editorial change, and nine words require a supply. The French and English files give the conjecture for comparison."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "May REVI, PL, Q, JAM and the closing TOU PEN VEUX BAIS CARE",
+        "blocker": "too-short",
+        "detail": "The abbreviations omit their endings. The last clause admits more than one expansion."
+      },
+      {
+        "item": "Figure 2 in JAM, ELOIJ, PEJ and BIEJ",
+        "blocker": "no-key-material",
+        "detail": "No contemporary table settles J versus N or the proposed error."
+      },
+      {
+        "item": "June COM SOM, the word with ELOI, PE, S, CES, BIE, DOU and BAI",
+        "blocker": "too-short",
+        "detail": "The clear echo on 6 June is itself abbreviated. It supplies no complete parallel."
+      }
+    ],
+    "notes": "Didier Müller supplied the clipping index. Daniel Navarro Leiva and Eppie published comparison transcriptions. Craig Vander Galien directed the work. OpenAI GPT-6.3 Astra copied the notices, compared French fits, ran the failed test and identified the half-alphabet rule afterwards. Claude Opus 5.5 compared the print and checked the letter values and conflicting figure. GPT-6.3 Astra rechecked the clippings and prepared the replay. All image checks were by models."
+  }
+}

@@ -11,8 +11,8 @@
    "country": "Germany",
    "route": "Kain (Qaen) -> Isfahan",
    "places": {
-    "from": "Kain (Qaen), Persia",
-    "to": "Isfahan (German consulate, inferred)"
+    "from": "Qaen",
+    "to": "Isfahan"
    },
    "language": "German",
    "pages": 1,
@@ -179,6 +179,13 @@
     "plaintext matching"
    ],
    "what": "The decrypt's signature FISCHER and its 'achtzig Kosaken', read before the India Office papers and NAI pp. 62-71 were seen, match the telegrams of 28 Jul, 4 Aug and 21 Aug 1915 and the report of 21 Aug 1915; this supports cell 15 = F, which was changed by reading after the run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": ["plaintext matching"],
+   "what": "Write-up pass: key replay (docs/_replay.py, replay.py): key.tsv applied to transcription.txt with the two red-ink corrections, against reading.md with the three unread words sized to their letters. 147 of 167 cells and 21 of 27 words are the key output exactly; ZWISCHAL, EINGETROFEN and TELEGRAM differ only inside marked brackets; 20 cells (EDE, HAHHAH, DJEFALSADEH) are unread; no unmarked difference.",
    "result": "worked"
   }
  ],
