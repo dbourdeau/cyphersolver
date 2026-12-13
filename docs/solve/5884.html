@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5884 · class C · priority 3.4 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5884 · class C · priority 3.4 · read, key from an existing table (targets/figaro1889po; write-up not yet written)</p>
   <h1>Le Figaro personal advertisement headed PO, 1889-10-23</h1>
   <p class="sub">Distinct dated notice in the PO sequence.</p>
   <dl class="facts">
@@ -92,19 +92,22 @@ THE CIPHER
     - HistoCrypt discussion: https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6
 
 WHAT IS KNOWN
-  Status: The live 1889 Müller index listed this original under Non décryptées. The 133 solved entries returned no same-heading reading for PO, and exact phrase and heading searches returned no key.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 13 Dec 2026): Read, all 32 coded signs (targets/figaro1889po): Müller's POYA table of 16 Oct 1889 (credited to dm) matched to this notice by Anxo (@jgs) with OpenAI Codex (issue #2053): R TES LET MERCI RECEVR LET SAM POST REST (Reçu tes lettres. Merci. Recevr[ai/as] lettre samedi poste restante). Four of the nine groups recur on 16 Oct.
+  Still open: Müller's own table page was not seen here (the table is taken from the issue): the contributor was asked for the exact link, and whether Müller lists a reading for 23 Oct (reported credited to jgs). The continuation of recevr (ai or as) is editorial. The write-up page is still to be written (cipher snip, claims review).
+  History and prior art: The live 1889 Müller index listed this original under Non décryptées. The 133 solved entries returned no same-heading reading for PO, and exact phrase and heading searches returned no key.
+  Outcome so far: read, key from an existing table (targets/figaro1889po; write-up not yet written)
   Check first: Compare the full issue on Gallica and other dated notices in this series.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1889po/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1889po/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1889po/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1889po/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5884&amp;target=catalogue+5884
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Mixed digits and letters after Po, including repeated 450 and t5813, 8515q8 and 7fmo. (https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891023-PO.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891023-PO.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 13 Dec 2026</span> Read, all 32 coded signs (targets/figaro1889po): Müller's POYA table of 16 Oct 1889 (credited to dm) matched to this notice by Anxo (@jgs) with OpenAI Codex (issue #2053): R TES LET MERCI RECEVR LET SAM POST REST (Reçu tes lettres. Merci. Recevr[ai/as] lettre samedi poste restante). Four of the nine groups recur on 16 Oct.</p><p class="ko"><i class="o">open</i> Müller's own table page was not seen here (the table is taken from the issue): the contributor was asked for the exact link, and whether Müller lists a reading for 23 Oct (reported credited to jgs). The continuation of recevr (ai or as) is editorial. The write-up page is still to be written (cipher snip, claims review).</p>
 
-
-<p><b>Status and prior art.</b> The live 1889 Müller index listed this original under Non décryptées. The 133 solved entries returned no same-heading reading for PO, and exact phrase and heading searches returned no key.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> The live 1889 Müller index listed this original under Non décryptées. The 133 solved entries returned no same-heading reading for PO, and exact phrase and heading searches returned no key.</p>
+<p><b>Outcome so far.</b> read, key from an existing table (targets/figaro1889po; write-up not yet written)</p>
 <p><b>Check first.</b> Compare the full issue on Gallica and other dated notices in this series.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1889po/NOTES.md" rel="noopener">targets/figaro1889po/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1889po" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=0f6f06ad"></script>
+<script src="catalogue-data.js?v=1a45c27a"></script>
 <script src="site.js?v=a7dd3bb1"></script>
 </body>
 </html>
