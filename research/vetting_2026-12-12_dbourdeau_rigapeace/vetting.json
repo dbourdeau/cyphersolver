@@ -285,60 +285,6 @@
   }
  },
  "9312": {
-  "date": "2026-12-12",
-  "by": "dbourdeau with Codex (GPT-6)",
-  "verdict": "open",
-  "seen": {
-   "kind": "scan",
-   "where": "https://web.archive.org/web/20200703134704id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_7.pdf#page=89",
-   "extent": "Polish outgoing telegram, PDF 89, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 6777 7884 7116. Day precedes the number on this form. The first digit of the third group is overtyped. Next groups 4718 3321. Thirteen lines ending 5739.",
-   "cipher": "Four-digit groups 6777 7884 7116. Day precedes the number on this form. The first digit of the third group is overtyped. Next groups 4718 3321. Thirteen lines ending 5739."
-  },
-  "prior_art": {
-   "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 7, PDF 89, dispatch 44044.",
-   "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 7, PDF 89, dispatch 44044.",
-   "lasry": "No Lasry key match identified for I.301.8.640, part 7, PDF 89, dispatch 44044.",
-   "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44044 or 43083/II to General Kuliński in Riga. The Archiwum Akt Nowych Riga exhibition includes conference records from 24 September but no matching Warsaw telegram to this recipient.",
-   "literature": "No reading for 44044 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
-  },
-  "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 6777 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
-  "duplicates": "Header 44044, docket 43083/II. No catalogue or lead match by either number with these groups. PDF 89 counted once.",
-  "searches": [
-   {
-    "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 7, PDF 89, dispatch 44044",
-    "result": "Four-digit groups 6777 7884 7116. Day precedes the number on this form. The first digit of the third group is overtyped. Next groups 4718 3321. Thirteen lines ending 5739."
-   },
-   {
-    "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Ryga delegacja pokojowa, General Kuliński in Riga, 44044, 43083, 6777 7884 7116",
-    "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 7, PDF 89, dispatch 44044. No matching portal record found."
-   },
-   {
-    "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Ryga delegacja pokojowa, General Kuliński in Riga, 44044, 43083, 6777 7884 7116",
-    "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 7, PDF 89, dispatch 44044. No Lasry key match identified for I.301.8.640, part 7, PDF 89, dispatch 44044."
-   },
-   {
-    "query": "WBH, PISM and Grajek | I.301.8.640, part 7, PDF 89, dispatch 44044",
-    "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44044 or 43083/II to General Kuliński in Riga. The Archiwum Akt Nowych Riga exhibition includes conference records from 24 September but no matching Warsaw telegram to this recipient."
-   },
-   {
-    "query": "\"I.301.8.640\" \"44044\" \"6777 7884\" deciphered odczytany",
-    "result": "No reading for 44044 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
-   },
-   {
-    "query": "Project registers and issues | I.301.8.640, Kuliński Ryga delegacja pokojowa, General Kuliński in Riga, 44044, 43083, 6777 7884 7116",
-    "result": "Header 44044, docket 43083/II. No catalogue or lead match by either number with these groups. PDF 89 counted once."
-   },
-   {
-    "query": "\"44044\" Kuliński Ryga delegacja pokojowa szyfr rzymdwa Naczelne Dowództwo telegram September 1920 cipher",
-    "result": "No reading for 44044 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
-   },
-   {
-    "query": "\"25 września 1920\" \"43083/II\" Kuliński Ryga delegacja pokojowa depesza dokumenty wydanie",
-    "result": "No reading for 44044 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
-   }
-  ],
-  "lead_updates": {
-   "access": "image"
-  }
+  "unvetted": "Borzęcki p. 209 n. 43 quotes staff instructions dated 25 and 29 September via Polakiewicz to Kuliński, 6 October (AGND, attachment to 5279/T1). Compare the 25 September text with 44044/II before promotion. The citation does not give its serial."
  }
 }
