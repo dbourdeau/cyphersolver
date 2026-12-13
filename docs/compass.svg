@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <title>Compass rose</title>
+  <defs>
+    <linearGradient id="rim" x2=".35" y2="1">
+      <stop stop-color="#ffedb5"/><stop offset=".42" stop-color="#bf7833"/><stop offset=".72" stop-color="#ffe39c"/><stop offset="1" stop-color="#ae6925"/>
+    </linearGradient>
+    <radialGradient id="ruby" cx=".32" cy=".28">
+      <stop stop-color="#fff5de"/><stop offset=".24" stop-color="#ff6860"/><stop offset=".61" stop-color="#db233a"/><stop offset="1" stop-color="#850d23"/>
+    </radialGradient>
+    <g id="point" stroke="#21150a" stroke-width="1" stroke-linejoin="round">
+      <path fill="#fff1bf" d="M0 -49 -9 -9 0 0Z"/>
+      <path fill="#d39039" d="M0 -49 9 -9 0 0Z"/>
+    </g>
+    <g id="pair"><use href="#point" transform="rotate(45) scale(.79 .69)"/><use href="#point"/></g>
+  </defs>
+  <g fill="none" stroke="url(#rim)">
+    <circle r="40" fill="#0b1826" stroke-width="3"/>
+    <circle r="33.5" stroke-width="5" stroke-dasharray="1.4 2.985"/>
+    <circle r="28" stroke-width="1.6"/>
+  </g>
+  <g stroke="#f2bf62" stroke-width="2" fill="#101c28">
+    <path d="M0-49 9-9 49 0 9 9 0 49 -9 9 -49 0 -9-9Z"/>
+  </g>
+  <use href="#pair"/><use href="#pair" transform="rotate(90)"/>
+  <use href="#pair" transform="rotate(180)"/><use href="#pair" transform="rotate(270)"/>
+  <circle r="10.2" stroke="#221305" stroke-width="1.6" fill="url(#rim)"/>
+  <circle r="6.9" fill="url(#ruby)"/>
+</svg>

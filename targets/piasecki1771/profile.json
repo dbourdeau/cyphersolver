@@ -99,8 +99,8 @@
     "attack": "ciphertext-only",
     "human_role": "Operator set up the pre-registered holdout quarantine and rules; AI agents transcribed, recovered the grille, and validated on the unseen holdout.",
     "tools": [
-      "Python 100-orbit 90-degree C4 & Klein-4 V4 physical turning-grille SA solver trained strictly on #4980 alone (stage22_true_c4_turning_grille.py)",
-      "200-trial shuffled-#4980 refit holdout control scored blindly on real #4938 (stage22_shuffled_4980_refit_control.py)",
+      "Python 100-orbit 90-degree C4 & Klein-4 V4 physical turning-grille SA solver trained strictly on #4980 alone (verification/stage22_true_c4_turning_grille.py)",
+      "200-trial shuffled-#4980 refit holdout control scored blindly on real #4938 (verification/stage22_shuffled_4980_refit_control.py)",
       "Purged super-linear (L^1.8) 18th-century Polish Viterbi/DP syllable segmenter (48,094 clean forms) and verification/measure_grille_holdout.py"
     ],
     "models": [
@@ -182,7 +182,7 @@
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; a true 100-orbit 90-deg C4 turning grille trained strictly on #4980 alone achieves blind #4938 o5=-2.7711, but the decoded streams do not yet pass sentence-level reading checks (decoded, not read).",
-    "key_evidence": "Matched control (200 shuffled-#4980 refits scored on real #4938): P=3 o5 p=0.0099/0.030, C4 m5_spaced p=0.040 (C4 o5 not significant, p=0.10/0.12); the fitter and control scripts are not in the repository. Earlier pre-registered cross-document holdout #4980 -> #4938 against random grids (9,999 controls, p=0.00010, z=+5.76, tools/holdout/check.py valid) plus shared physical Row-9 grille cut-outs [c01, c03, c08, c10, c12].",
+    "key_evidence": "Matched control (200 shuffled-#4980 refits scored on real #4938): P=3 o5 p=0.0099/0.030, C4 m5_spaced p=0.040 (C4 o5 not significant, p=0.10/0.12); the self-contained fitter and control scripts are bundled in verification/stage22_true_c4_turning_grille.py and verification/stage22_shuffled_4980_refit_control.py. Earlier pre-registered cross-document holdout #4980 -> #4938 against random grids (9,999 controls, p=0.00010, z=+5.76, tools/holdout/check.py valid) plus shared physical Row-9 grille cut-outs [c01, c03, c08, c10, c12].",
     "contribution": [
       "transcription",
       "key recovered"
