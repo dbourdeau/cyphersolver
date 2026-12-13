@@ -31857,66 +31857,6 @@
    ]
   },
   {
-   "id": 1040,
-   "counted": true,
-   "year": 1608,
-   "date": "7 Apr 1608 (as printed; context is the Earl's flight, so the year may be 1607, to confirm)",
-   "title": "Sir Arthur Chichester (Lord Deputy) to the Earl of Salisbury: short numerical cipher passage printed in the calendar, 'to be expounded by the cipher your Lordship sent unto me'",
-   "correspondents": "Sir Arthur Chichester → Robert Cecil, Earl of Salisbury",
-   "place": "Howth, near Dublin",
-   "language": "English",
-   "region": "England",
-   "period": "1598-1610",
-   "shelfmark": "TNA, State Papers Ireland, SP 63/223, no. 69; Calendar of the State Papers relating to Ireland, James I, 1606-1608 (ed. Russell & Prendergast, 1874), entry 634, p. 464",
-   "folio_note": "About 55 number groups interleaved with plain words ('the partie named ... to have had the Lord ... Chancellors mony ... his weife'); Pp. 5, holograph",
-   "cls": "B",
-   "status": "Calendar prints the numbers unread and says only that Salisbury's cipher is to be used. Salisbury-Chichester cipher letters elsewhere in the same volumes are deciphered or printed in clear.",
-   "why": "Chichester's report on the Earl of Tyrone's flight and Sir Garret Moore; the cipher names who had the Lord Chancellor's money.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored from the printed calendar/edition text during the Oct 2026 Internet Archive pass-2b sweep (research/ia_pass2_b/); not viewed against the original",
-   "verify": "Read calendar p. 464; view SP 63/223 f. 69; look for the Salisbury-Chichester cipher among the other numerical passages of 1607-08.",
-   "links": [
-    {
-     "label": "CSP Ireland James I 1606-08 (full text, search)",
-     "href": "https://archive.org/details/calendarofstatep02grea_0?q=To+be+expounded+by+the+cipher"
-    },
-    {
-     "label": "Plain-text OCR",
-     "href": "https://archive.org/download/calendarofstatep02grea_0/calendarofstatep02grea_0_djvu.txt"
-    }
-   ],
-   "seen": "image",
-   "source": "Internet Archive full-text sweep, pass 2b",
-   "prior_art": "open (checked 28 Oct 2026: printed calendar only; cryptiana/HistoCrypt not searched)",
-   "ark": "",
-   "scored": "vetted",
-   "access": "archive",
-   "access_note": "TNA SP original: imaged only in Gale State Papers Online (subscription), not on Discovery (checked 28 Oct 2026)",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch 16",
-    "seen": {
-     "kind": "transcription",
-     "where": "Calendar of State Papers Ireland 1606-08 (Russell and Prendergast), archive.org calendarofstatep02grea_0 OCR read 29 Oct 2026: p. 464, no. 634, SP 63/223 no. 69, Howth 7 April 1608.",
-     "extent": "56 numbers in four runs (14, 16, 18, 8 numbers), values 6 to 60, interleaved with plain words.",
-     "cipher": "Calendar prints: 'In cipher. - The partie named [14 numbers] to have had the Lord [16] Chancellors mony was [18] his weife. [8]', closing 'To be expounded by the cipher your Lordship sent unto me.' The numbers are not read in print."
-    },
-    "prior_art": {
-     "decode": "Repo DECODE dumps searched via known.py on Chichester, SP 63/223: no record.",
-     "tomokiyo": "No Tomokiyo page on Salisbury-Chichester ciphers found.",
-     "lasry": "No Lasry paper on this letter known to the repo or found.",
-     "edition": "The calendar prints the figures unread; HMC Salisbury (Hatfield) was not searched for a copy.",
-     "literature": "Web searches (Chichester Salisbury cipher 1608; Howth, Moore and the Lord Chancellor) found only background on Tyrone's flight and Howth's accusation of Moore."
-    },
-    "key_check": "Salisbury's own cipher ('the cipher your Lordship sent unto me') is not held in the repo or print; the numbers stop at 60, so it is a small alphabet-type table. Not applied.",
-    "duplicates": "known.py on Chichester, SP 63/223, Salisbury: only the ia_pass2_b lead; no catalogue duplicate. The date (7 April 1608 or 1607) is unconfirmed.",
-    "verdict": "open"
-   },
-   "repository": "tna"
-  },
-  {
    "id": 1041,
    "counted": true,
    "year": 1472,
@@ -41746,73 +41686,6 @@
     "verdict": "open"
    },
    "repository": "ambrosiana"
-  },
-  {
-   "id": 1347,
-   "counted": true,
-   "year": 1450,
-   "date": "medieval (codex A 118 inf.)",
-   "title": "Ciphered Latin poem on a flyleaf (\"Carmina edita per mfnpflrfp ...\")",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "Latin",
-   "region": "Italy",
-   "period": "unknown",
-   "shelfmark": "Milan, Biblioteca Ambrosiana, A 118 inf., unit 1, n. 6 (f. 154r, flyleaf insert)",
-   "folio_note": "A few lines; the incipit shows a vowel-shift cipher (vowels replaced by the next consonant: \"mfnpflrfp\").",
-   "cls": "C",
-   "status": "Attempted 9 Nov 2026: only the heading word is enciphered (vowel shift, a>b e>f i>l o>p u>x); the poem is plain Latin. The word did not decode to a name; see targets/ambrosiana118/.",
-   "why": "Minor: a monastic vowel-shift cipher; quick to read and an example of the type.",
-   "importance": 1,
-   "solvability": 5,
-   "difficulty": 1,
-   "score_note": "Scored from the archive description during the Oct 2026 Milan archives sweep (research/milan_archives/); not viewed; codex is in the Ambrosiana digital library",
-   "verify": "Open A 118 inf. in the digital library at f. 154r and read it.",
-   "links": [
-    {
-     "label": "OPAC record",
-     "href": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:25605"
-    },
-    {
-     "label": "A 118 inf. codex record (digitised)",
-     "href": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:25598"
-    }
-   ],
-   "seen": "image",
-   "source": "Milan archives sweep (Biblioteca Ambrosiana)",
-   "prior_art": "open: transcribed and called undeciphered in Annali Fac. Lettere Macerata 22-23 (1989) p. 872 (snippet); checked 9 Nov 2026",
-   "decode_ids": [],
-   "needs_archive_scan": "unknown",
-   "access_note": "A 118 inf. may be in the Ambrosiana digital library (not checked at f. 154r)",
-   "ark": "",
-   "scored": "vetted",
-   "access": "online",
-   "vetting_note": "Access is 'online' (codex said to be digitised) but I could not open the Ambrosiana digital images at f. 154r; only the OPAC record (ambro:catalog:25605: 'Carme cifrato', 154r, guard-leaf insert, no decipherment) was read. Searches for the incipit found nothing, but the leaf itself was not seen, so it stays a lead.",
-   "vetting": {
-    "date": "2026-10-29",
-    "by": "claude vetting batch c10",
-    "seen": {
-     "kind": "scan",
-     "where": "Chrome, 29 Oct 2026: digitallibrary.unicatt.it/veneranda/0b02da828014a1a6 (Mirador, A 118 inf., 328 canvases), canvas 319 = f. 154r",
-     "extent": "f. 154r (flyleaf insert, parchment): a poem of about 15 lines at the head headed 'Carmina edita per ...' whose words are largely written with shifted vowels (the OPAC incipit 'mfnpflrfp' is one such word), the rest of the page vernacular verse in a different layout; the vowel-for-next-consonant substitution is visible on the page, which is a simple monoalphabetic shift of the five vowels. The codex (1376-1425, with Petrarch material) is a separate text.",
-     "cipher": "OPAC: 'Carme cifrato, inc. Carmina edita per mfnpflrfp. Altisono similis credit regnare tirampnus ...'; seen: about 15 lines of Latin verse in vowel-shifted spelling, readable by undoing the shift"
-    },
-    "prior_art": {
-     "decode": "Not on DECODE: known.py and the DECODE view dumps hold no record for this item",
-     "tomokiyo": "No Tomokiyo cryptiana page found for this correspondence (web searches on the shelfmark, the correspondents and 'cifra'); none in repo ledgers",
-     "lasry": "No Lasry paper or GL.htm entry found by the web searches or in the repo",
-     "edition": "No edition or study found: searches for the incipit ('Altisono similis credit regnare tirampnus'), 'Carmina edita per cifrato vowel substitution Ambrosiana A 118 inf Petrarca' and 'vowel shift cipher next consonant medieval poem' returned nothing on this leaf (only general Voynich-forum remarks and the Fontana cipher)",
-     "literature": "Same searches as the edition line: No edition or study found: searches for the incipit ('Altisono similis credit regnare tirampnus'), 'Carmina edita per cifrato vowel substitution Ambrosiana A 11 (no study of this item found)"
-    },
-    "key_check": "No key needed in principle: the vowel to next-consonant shift looks self-evident; not transcribed or tested here (the page was read at screen resolution only)",
-    "duplicates": "known.py on 29 Oct 2026 for the shelfmark(s) and correspondents: hits only in research/leads.json and the research/milan_archives sweep that produced this lead; none in catalogue.json targets, DECODE dumps or decode_updates; known.py 'A 118 inf' and the incipit gave no hit",
-    "verdict": "open"
-   },
-   "repository": "ambrosiana",
-   "outcome": "attempted, open",
-   "known": "targets/ambrosiana118 (9 Nov 2026, ambrosiana118.html; not read): only the heading word 'mfnpflrfp' is enciphered, by a vowel shift (a>b, e>f, i>l, o>p, u>x); the 16-line poem below is plain Latin. Undone, the word reads ?-e-n-o-e-i-?-e-o (seventh glyph r or x); no Latin or Italian name results; a full-alphabet Caesar shift gives no word either.",
-   "open": "The heading word: first and seventh glyphs and the word itself. Blocker: illegible (minim-ambiguous glyphs; the 1513-px IIIF image is the only copy). The poem and its author not identified in other manuscripts.",
-   "as_of": "2026-11-27"
   },
   {
    "id": 1348,
@@ -65809,7 +65682,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25 (Brev till kanslipresidenten, 1740 - )",
    "folio_note": "463 images (R0003628). Image 8 shows a heavily underlined interlinear opening; images 53, 99 and 329 carry rows of numbers (thumbnail size).",
    "cls": "A",
-   "status": "Catalogue: plain letters; cipher seen at thumbnail size only. Same hand and same four-digit code as the sibling volumes 9/20-9/23, 9/28 and 9/29; the numbers are glossed between the lines.",
+   "status": "Catalogue: plain letters; cipher seen at thumbnail size only. Same hand and same four-digit code as the sibling volumes 9/20-9/23, 9/28 and 9/29; the numbers are glossed between the lines. 13 Dec 2026 (issue #2048, shimakaze-maker): two dispatches exist both glossed and bare: 29 Jan/9 Feb 1740 (image 50 glossed, 53 bare, four-digit code) and 9 April 1740 (images 93-95 glossed, 97-99 bare, three-digit code); both pairs checked against the scans.",
    "why": "Sweden-Ottoman diplomacy in the run-up to the 1741 Russo-Swedish war; one more slice of the same code with plaintext cribs.",
    "importance": 3,
    "solvability": 4,
@@ -65850,7 +65723,7 @@
      "kind": "scan",
      "where": "Riksarkivet IIIF R0003628 (Diplomatica Turcica SE/RA/2119/2119.1/I/9/25, Brev till kanslipresidenten 1740-): every 12th image of 463 at 360 px; 97 at 2200 px with crops; 96 and 98 at 1200 px; viewed 6 Nov 2026",
      "extent": "463 images. Images 97-98 (and the letter's continuation): a Swedish letter of 1740 with long bare runs of a three-digit code, about 25 lines of groups on the two openings seen (Erzurum, Nadir Shah's envoy, Bonneval, the Neapolitan treaty envoy Sinochetti). Glossed four-digit passages on 37, 49, 61, 73, 85, 109, 193. Images 8, 53, 99, 329 named by the sweep were not opened at full size.",
-     "cipher": "Three-digit code (values about 100-880, some groups with a superscript mark) inside clear Swedish: \"Dett är 404 568 660 170 177 308 230 682 552 128 som man ...\" (97). At 2200 px no interlinear writing, no gloss and no key on the leaf. The four-digit code passages elsewhere in the volume carry decipherments between the lines."
+     "cipher": "Three-digit code (values about 100-880, some groups with a superscript mark) inside clear Swedish: \"Dett är 404 568 660 170 177 308 230 682 552 128 som man ...\" (97). At 2200 px no interlinear writing, no gloss and no key on the leaf (97-98; the gloss is on 93-95, issue #2048). The four-digit code passages elsewhere in the volume carry decipherments between the lines."
     },
     "prior_art": {
      "decode": "known.py (harvested DECODE dump, repo ledgers) on \"I/9/25\", \"R0003628\", \"Lillienberg\", \"Troilius\": only this lead and sweep D's row; no DECODE record of a Swedish three-digit or four-digit code of 1740.",
@@ -65860,7 +65733,7 @@
      "literature": "Searches in Swedish and English (1740, three-digit code, subsidies, SU historical-cipher project) found Bodensten on subsidies and the DECODE project page; nothing on this code."
     },
     "key_check": "No key known for the three-digit code of 97-98; targets/hopken1739/key.tsv: 184 groups of the four-digit code (values 1000-1749) rebuilt from the glossed passages of vol. 9/21 (85 confirmed values) does not apply to it (different group length). The four-digit glossed passages of this volume were not used.",
-    "key_in_volume": "Partial for the four-digit code only (glossed passages 37, 49, 61, 73, 85, 109, 193); none seen for the three-digit code.",
+    "key_in_volume": "Partial for the four-digit code (glossed passages 37, 49, 61, 73, 85, 109, 193; image 50 glosses the bare image 53). For the three-digit code: images 93-95 are the glossed copy of the bare images 97-99 (found by shimakaze-maker, issue #2048; the 6 Nov 2026 vetting did not see it).",
     "key_held": "targets/hopken1739/key.tsv: 184 groups of the four-digit code (values 1000-1749) rebuilt from the glossed passages of vol. 9/21 (85 confirmed values) (targets/hopken1739), for the four-digit code only; not applicable to the bare three-digit letter.",
     "duplicates": "known.py as above; targets/hopken1739 (in progress, another session) covers vol. I/9/21 only (R0003582, images 255-263; NOTES.md and every script name R0003582 and no other image series); vol. 9/25 is not part of it. No catalogue entry or lead covers vol. 9/25; siblings 1771, 2244, 1770, 2240-2248 are other volumes.",
     "verdict": "open",
@@ -65879,7 +65752,10 @@
      }
     ]
    },
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "Pairing of glossed and bare copies, checked 13 Dec 2026 against the scans (issue #2048, shimakaze-maker; targets/hopken1740, section Glossed and bare pairs in I/9/25): 29 Jan/9 Feb 1740, image 50 (glossed) = image 53 (bare), four-digit code, line for line; 9 April 1740, images 93-95 (glossed, Pera 9 April 1740) = images 97-99 (bare), three-digit code, same groups and line breaks (two digits differ at the Bonneval line, read as handwriting). The chancery's gloss is the existing decipherment; nothing has been rebuilt or read here.",
+   "open": "Rebuild the three-digit code from images 93-95, read 97-99 and the continuation with it, and test it on another bare page; use image 53 as a held-out page for the second-code key of targets/hopken1740. Outcome method for such work: read from existing decipherment unless a key is rebuilt and tested.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 2247,
@@ -79298,84 +79174,6 @@
      {
       "query": "de-crypt.org RecordsList?search=Ferrari / Forli (Ferrara-area records)",
       "result": "Milan Sforza-Hungary 1491-92 records and ÖNB CVP 2398 only; no Florentine 1482 letter"
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "asf"
-  },
-  {
-   "id": 2563,
-   "counted": true,
-   "year": 1493,
-   "date": "1 Aug 1493",
-   "title": "Francesco Cappelli (?) to Piero de' Medici, 1 August 1493: three and a half lines of word-spaced sign cipher in a clear letter, bare (MAP XLIX doc. 223)",
-   "correspondents": "Francesco Cappelli (? signature doubtful) -> Piero de' Medici",
-   "place": "Naples (?)",
-   "language": "Italian (sign cipher)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIX, doc. 223",
-   "folio_note": "Image position(s) 693 (viewer id 61106). pos 693 (c. 362): clear letter of about 25 lines; about 3.5 lines of word-spaced sign cipher, about 90 signs in 15 words, with the clear words \"che no bisogna\" inside.",
-   "cls": "C",
-   "status": "Bare on the image viewed 13 Nov 2026. Found by the Code Breaking project's MAP paging (sweep5, 11 Nov 2026); filza XLIX was not paged by the repo's ASF passes (research/sweep_2026-11_asf_map_paging covers LXXII-LXXV, XLVIII, CXXXVII). Hold before promotion to catalogue.json (R4 check, 12 Nov 2026): the notes of the printed Lettere di Lorenzo VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), which cite incoming MAP letters, were not reachable, so the edition and prior-art claim is not complete until they are checked.",
-   "why": "A short secret passage to Piero de' Medici in 1493, the year before the French invasion; low weight unless the writer is confirmed.",
-   "importance": 1,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Scored from the images viewed during the b169 backfill pass, 13 Nov 2026",
-   "verify": "Transcribe at 1272 px; look for a glossed letter by the same writer in the filza; compare with the LXXII 178-188 key sheets.",
-   "links": [
-    {
-     "label": "MAP filza XLIX doc. 223 (viewer)",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61106"
-    },
-    {
-     "label": "IIIF image pos 693",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100049/A0000693.ptif/full/1272,/0/default.jpg"
-    },
-    {
-     "label": "filza search",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=49&d=223&c="
-    }
-   ],
-   "seen": "image",
-   "source": "ASF Mediceo avanti il Principato images (MAP filza paging), b169 backfill, Nov 2026",
-   "prior_art": "open as far as checked (13 Nov 2026): DECODE live search 0 for 'Cappelli' and 'Mediceo avanti'; Tomokiyo italian.htm nothing; no edition prints letters to Lorenzo/Piero.",
-   "needs_archive_scan": "no",
-   "access_note": "scans public on the ASF MAP site, no login, curl works; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1272 px max)",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza XLIX pos 693 via IIIF (https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100049/A0000693.ptif), viewed at 450-600 px on 13 Nov 2026",
-     "extent": "pos 693 (c. 362): clear letter of about 25 lines; about 3.5 lines of word-spaced sign cipher, about 90 signs in 15 words, with the clear words \"che no bisogna\" inside",
-     "cipher": "Word-spaced sign cipher (b, y, sigma, omega, theta, crossed q, L, 3); a struck-through clear line stands before it; no decipherment on the leaf."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org/decrypt-web/RecordsList?search=Cappelli returned no MAP record; search='Mediceo avanti' 0 and search='Firenze' only ASFi Cifrari serie II vol. 9 keys (17th-18th c.), 13 Nov 2026. [Checked for filza XLIX, doc. 223, 1 Aug 1493.]",
-     "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm fetched 13 Nov 2026 (50,193 bytes) and grepped: no 'Cappelli'; its 1480s Italian items are Ferrara-Hungary letters (Sadoleto, Beatrice) and the Forlì 1428 informant, nothing from MAP filza XLIX. Repo copy unsolved.htm: no 'Cappelli'. [Checked for filza XLIX, doc. 223, 1 Aug 1493.]",
-     "lasry": "Repo docs/lasry/ (56 folders) has no Florentine 15th-c. item; web search 'George Lasry Medici cipher letters 1480s ... Archivio di Stato di Firenze' returned the Mary Stuart papers and HistoCrypt items, nothing on MAP filza XLIX. [Checked for filza XLIX, doc. 223, 1 Aug 1493.]",
-     "edition": "No edition of letters to the Medici for this item: Lettere di Lorenzo prints Lorenzo's own letters (incoming ones only cited in notes; the volume for 1493 is not online and its notes were not opened). The Warwick 'Italian elites' companion (opened 13 Nov 2026) is a prosopography of names in the correspondence 1480-86, with no texts or decipherments. [Checked for filza XLIX, doc. 223, 1 Aug 1493.]",
-     "literature": "Web searches naming Francesco Cappelli (? signature doubtful), 1 Aug 1493 and MAP XLIX (below) returned Warwick prosopography pages and general studies; no transcription or decipherment of this document. [Checked for filza XLIX, doc. 223, 1 Aug 1493.]"
-    },
-    "key_check": "Sign set does not match key sheet LXXII 183 by eye (trackB b2_map, 12 Nov 2026). No other key held. Short.",
-    "duplicates": "Searched catalogue.json, research/leads.json, SOLVED_CATALOGUE.md, targets/*/NOTES.md and research/ for 'filza XLIX', 'f=49&d=', '00100049' and the writer: no row, target or sweep holds filza XLIX.",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "Francesco Cappelli Napoli agosto 1493 lettera a Piero de' Medici cifra",
-      "result": "Warwick pages, Cesura volume on Aragonese Naples, Guicciardini; nothing on this letter"
-     },
-     {
-      "query": "\"MAP, XLIX\" Napoli oratori fiorentini 1485 1489 Lorenzo lettere cifra duca di Calabria Lanfredini Lettere IX",
-      "result": "no citation of XLIX doc. 223"
-     },
-     {
-      "query": "de-crypt.org RecordsList?search=Medici",
-      "result": "20 records: Naples 1823 and Niccolini 1538-39; nothing from MAP"
      }
     ]
    },
@@ -148334,141 +148132,6 @@
    "repository": "bl"
   },
   {
-   "id": 4507,
-   "counted": true,
-   "year": 1939,
-   "date": "Undated (1939 is a sorting estimate based on nearby papers)",
-   "title": "Partly enciphered Arabic letter in the Nabih Al-Azmah papers",
-   "correspondents": "Unidentified; from the papers of Nabih Al-Azmah",
-   "place": "Palestine-related correspondence; origin unverified",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "University of Exeter Special Collections, EUL MS 215/12/11, no. 75",
-   "folio_note": "The opening leaf carries no. 75 on PDF p. 136. The cipher is on PDF p. 137.",
-   "cls": "C",
-   "status": "Open. No published reading located.",
-   "why": "Handwritten Arabic prose switches into numeric cipher and back.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Surrounding Arabic prose gives context. The numeric runs still require transcription.",
-   "verify": "Compare the two leaves against the donation records in Box 12 (viii), no. 522, and the index in Box 12 (xiii).",
-   "links": [
-    {
-     "label": "Exeter catalogue",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/2633"
-    },
-    {
-     "label": "Cipher leaf",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=137"
-    },
-    {
-     "label": "Letter opening",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=136"
-    }
-   ],
-   "seen": "image",
-   "source": "University of Exeter Digital Archive of the Middle East, Nabih Al-Azmah, Box 12 (xi).",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-06",
-    "by": "Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=137",
-     "extent": "Inspected p. 137 through the closing lines, the numbered opening on p. 136 and the press clipping on p. 138.",
-     "cipher": "Several runs of handwritten Eastern Arabic digits appear within continuous Arabic prose, including one run occupying most of a line."
-    },
-    "prior_art": {
-     "decode": "DECODE-targeted public searches for Al-Azmah and Palestine cipher found no matching record.",
-     "tomokiyo": "Cryptiana-targeted public searches for Al-Azmah cipher found no matching reading.",
-     "lasry": "Public searches for Al-Azmah cipher with Lasry and HistoCrypt found no matching reading.",
-     "edition": "Exeter describes no. 75 as possibly coded. No reading of the digit strings appears on the inspected leaf.",
-     "literature": "Exact call-number and English and Arabic description searches found the Exeter catalogue without an independent reading."
-    },
-    "key_check": "No key is visible on the cipher leaf or listed in its catalogue record, and no held key was identified for this correspondence.",
-    "duplicates": "Checked both local registers for the shelfmark and item and scan URLs. Text searches for the shelfmark and description surfaced no matching entry.",
-    "searches": [
-     {
-      "query": "EUL MS 215/12/11 coded donations; Al-Azmah cipher Palestine with DECODE, Cryptiana, Lasry and HistoCrypt",
-      "result": "Exeter records identify no. 75; independent readings did not surface."
-     }
-    ]
-   }
-  },
-  {
-   "id": 4508,
-   "cls": "C",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The adjacent draft supplies partial known text. The final 62 groups have no verified alignment or known key.",
-   "counted": true,
-   "year": 1947,
-   "date": "1947 (box date; handwritten docket appears to read 2 August 1947)",
-   "title": "Cipher letter to the Syrian Ministry of the Interior in the Adil Al-Azmah papers",
-   "correspondents": "Unverified sender to the Syrian Ministry of the Interior",
-   "place": "Syria",
-   "language": "Arabic",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "University of Exeter Special Collections, EUL MS 215/1/6, no. 155",
-   "folio_note": "Cipher p. 12. Related Arabic drafts pp. 10-11 and 13.",
-   "seen": "image",
-   "scored": "vetted",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "status": "Open. Page 13 supplies partial Arabic known text. No reading verified for the final passage of 62 visible numeric groups.",
-   "links": [
-    {
-     "label": "Exeter item record",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/s/en/item/1836"
-    },
-    {
-     "label": "Cipher letter",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/files/original/614c0e9b866bee0d4f37e43127e26b7338196296.pdf#page=12"
-    },
-    {
-     "label": "Adjacent draft",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/files/original/614c0e9b866bee0d4f37e43127e26b7338196296.pdf#page=13"
-    },
-    {
-     "label": "Earlier draft marked 155",
-     "href": "https://humanities-collections.exeter.ac.uk/dame/files/original/614c0e9b866bee0d4f37e43127e26b7338196296.pdf#page=10"
-    }
-   ],
-   "why": "A Syrian Interior Ministry letter alternates readable Arabic and mostly five-digit cipher groups.",
-   "verify": "Transcribe the numeric groups and compare both drafts, testing repeated groups before accepting a mapping.",
-   "source": "University of Exeter Digital Archive of the Middle East, Adil Al-Azmah, Box 1 (vi).",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-07",
-    "by": "Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://humanities-collections.exeter.ac.uk/dame/files/original/614c0e9b866bee0d4f37e43127e26b7338196296.pdf#page=12",
-     "extent": "One cipher leaf on PDF p. 12. Inspected pp. 9-14, including 62 visible numeric groups after the row containing the last shared clear phrase.",
-     "cipher": "Mostly five-digit Eastern Arabic groups within Arabic prose. No interlinear decipherment. Page 13 breaks off and the related draft on pp. 10-11 has no verified alignment to the final passage."
-    },
-    "prior_art": {
-     "decode": "Indexed exact-reference searches including DECODE surfaced no match.",
-     "tomokiyo": "Indexed exact-reference searches including Cryptiana surfaced no reading.",
-     "lasry": "Indexed exact-reference searches including Lasry surfaced no reading.",
-     "edition": "Exeter describes the letter as encrypted. Its adjacent Arabic draft covers part of the letter. Coverage in the Qasimiyah documentary edition could not be verified.",
-     "literature": "Arabic and English searches by shelfmark, ministry, probable date and clear anchor surfaced no independent published reading."
-    },
-    "key_check": "No key identified on the pages inspected or located in searches. Neither Arabic draft has yielded a verified mapping for the final passage.",
-    "duplicates": "Checked catalogue and leads by exact Exeter shelfmark. The only candidate was lead 4508. Nabih letter 4507 is a separate item."
-   }
-  },
-  {
    "id": 4509,
    "counted": true,
    "year": 1913,
@@ -202741,75 +202404,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 5299,
-   "counted": true,
-   "year": 1890,
-   "date": "21 July 1890",
-   "title": "John A. Macdonald to Mackenzie Bowell, McGee cipher telegram of 21 July 1890",
-   "correspondents": "John A. Macdonald → Mackenzie Bowell",
-   "place": "Ottawa to Victoria, Canada",
-   "language": "English around the code",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Library and Archives Canada, John A. Macdonald fonds, LAC 559036, original image e008466002, letterbook p. 85",
-   "folio_note": "One handwritten telegram copy on letterbook p. 85, with two lines of encoded words and short clear instructions around them.",
-   "cls": "C",
-   "status": "Public facsimile checked. The Macdonald–Bowell wire’s exact text remains unread in the work consulted.",
-   "why": "The preserved official copy identifies the McGee cipher in the clear after the coded content.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The published facsimile is sufficiently legible to transcribe. The wartime context and archive reference are explicit, with exact date and settings still to be established.",
-   "verify": "Compare Bowell’s incoming correspondence and the McGee cipher reference. Check the code words against a contemporary deciphered copy if found.",
-   "source": "Library and Archives Canada, John A. Macdonald fonds, digital archive LAC 559036, image e008466002.",
-   "links": [
-    {
-     "label": "Original LAC letterbook scan",
-     "href": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466002"
-    },
-    {
-     "label": "Public archive record",
-     "href": "https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?app=fonandcol&IdNumber=559036"
-    },
-    {
-     "label": "Exact-message codebook comparison",
-     "href": "https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008466002",
-     "extent": "One handwritten telegram copy on letterbook p. 85, with two lines of encoded words and short clear instructions around them.",
-     "cipher": "The copy opens with clear prose, then shows several unfamiliar code words, including apparent oxy… and capit… forms, and ends with a McGee cipher instruction before the signature."
-    },
-    "prior_art": {
-     "decode": "No exact indexed match found under the date, correspondents and archive reference.",
-     "tomokiyo": "No corresponding Cryptiana reading found in exact-witness searches.",
-     "lasry": "No corresponding published Lasry or HistoCrypt reading found in exact-witness searches.",
-     "edition": "The scanned-witness comparison on Undeciphered.ca tested Slater’s published methods without matching this telegram. Its separate 21 March 1891 telegram LAC 559790 has a reading and is excluded.",
-     "literature": "The scanned-witness comparison on Undeciphered.ca tested Slater’s published methods without matching this telegram. Its separate 21 March 1891 telegram LAC 559790 has a reading and is excluded."
-    },
-    "key_check": "McGee is visible as the cipher reference. No matching key or successful published Slater comparison for this wire was identified.",
-    "duplicates": "Searched the exact record ID and image identifier and both correspondents. Distinct from the separately solved Pope–Tupper telegram.",
-    "searches": [
-     {
-      "query": "Macdonald Bowell July 21 1890 559036 e008466002 McGee cipher deciphered",
-      "result": "The scanned-witness comparison on Undeciphered.ca tested Slater’s published methods without matching this telegram. Its separate 21 March 1891 telegram LAC 559790 has a reading and is excluded."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5300,
    "counted": true,
    "year": 1824,
@@ -203296,162 +202890,6 @@
     "searches": [
      {
       "query": "cpc_1900-03-28_DE_Mitterfels_DE_Mitterfels_ HCPortal 911 Josef Bauer postcard cipher",
-      "result": "HCPortal’s live entry marks the exact card Not solved. The full HCPortal AI Decipherment Register was checked by both record ID and exact named ciphertext dataset identifier. No registered complete or partial reading matched."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5310,
-   "counted": true,
-   "year": 1908,
-   "date": "3 January 1908",
-   "title": "Cipher postcard to Emmy Kr. (surname partly legible), 3 January 1908 (HCPortal 919)",
-   "correspondents": "Unknown sender → Emmy Kr. (surname partly legible)",
-   "place": "Bensberg → Upper Lusatia, German Empire",
-   "language": "German",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Tobias Schrödel historical cryptographic postcard collection, HCPortal cryptogram 919, cpc_1908-01-03_DE_Bensberg_DE_Oberlausitz_",
-   "folio_note": "About twenty finely pencilled rows of mixed letters and marks fill the left column on the address side. The right column is clear postal writing and the picture side is a printed animal cartoon. The current repository labels the expected language German and abbreviates the surname.",
-   "cls": "C",
-   "status": "The initial salutation, thank-you and isolated words have been read. The target is the substantial unread text in lines 4–22.",
-   "why": "About twenty finely pencilled rows of mixed letters and marks fill the left column on the address side. The right column is clear postal writing and the picture side is a printed animal cartoon. The current repository labels the expected language German and abbreviates the surname.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "The pictured text is clear enough to begin transcription, with some crossings with the print or faint strokes.",
-   "verify": "Transcribe only the cipher writing and retain rotation, line order and uncertain signs. Compare any newly registered results by exact HCPortal ID before publication.",
-   "source": "HCPortal cryptogram 919, Tobias Schrödel collection, original postcard scans.",
-   "links": [
-    {
-     "label": "HCPortal record and scans",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/919"
-    },
-    {
-     "label": "Cipher-bearing side",
-     "href": "https://api.hcportal.eu/media/2818/conversions/cpc_1908-01-03_DE_Bensberg_DE_Oberlausitz__adr-large.jpg"
-    },
-    {
-     "label": "Other side of the postcard",
-     "href": "https://api.hcportal.eu/media/2817/conversions/cpc_1908-01-03_DE_Bensberg_DE_Oberlausitz__pic-large.jpg"
-    },
-    {
-     "label": "HCPortal AI Decipherment Register",
-     "href": "https://ai.hcportal.eu/register/"
-    },
-    {
-     "label": "Independent scan and cipher analysis",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-919/SOLUTION.md"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/2818/conversions/cpc_1908-01-03_DE_Bensberg_DE_Oberlausitz__adr-large.jpg",
-     "extent": "About twenty finely pencilled rows of mixed letters and marks fill the left column on the address side. The right column is clear postal writing and the picture side is a printed animal cartoon. The current repository labels the expected language German and abbreviates the surname.",
-     "cipher": "About twenty finely pencilled rows of mixed letters and marks fill the left column on the address side. The right column is clear postal writing and the picture side is a printed animal cartoon. The current repository labels the expected language German and abbreviates the surname."
-    },
-    "prior_art": {
-     "decode": "No exact case from the catalogue and repository ID cross-check.",
-     "tomokiyo": "Cryptoole may index HCPortal as a source. Its metadata index is not a running reading.",
-     "lasry": "No running reading in the checked exact case records.",
-     "edition": "HCPortal’s live entry marks the exact card Not solved. The full HCPortal AI Decipherment Register was checked by both record ID and exact named ciphertext dataset identifier. No registered complete or partial reading matched.",
-     "literature": "The initial salutation, thank-you and isolated words have been read. The target is the substantial unread text in lines 4–22."
-    },
-    "key_check": "HCPortal supplies no matched key ID for this record.",
-    "duplicates": "Checked exact HCPortal ID, indexed filename and corresponding place/recipient against the active Cyphersolver catalogue. Counted the two photographs as one card.",
-    "searches": [
-     {
-      "query": "cpc_1908-01-03_DE_Bensberg_DE_Oberlausitz_ HCPortal 919 Emmy Kr. (surname partly legible) postcard cipher",
-      "result": "HCPortal’s live entry marks the exact card Not solved. The full HCPortal AI Decipherment Register was checked by both record ID and exact named ciphertext dataset identifier. No registered complete or partial reading matched."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5311,
-   "counted": true,
-   "year": 1903,
-   "date": "26 March 1903",
-   "title": "Cipher postcard to August Dederding, 26 March 1903 (HCPortal 1030)",
-   "correspondents": "Unknown sender → August Dederding",
-   "place": "Neunkirchen → Neunkirchen, German Empire",
-   "language": "Unknown, postal address in German",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Tobias Schrödel historical cryptographic postcard collection, HCPortal cryptogram 1030, cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen_",
-   "folio_note": "Dense small cipher numbers surround the printed violet bouquet on the picture side, with runs oriented to fit the sides of the illustration. The address side has Neunkirchen postal marks and a clear addressee.",
-   "cls": "C",
-   "status": "A sister key reads the first four lines of block B. The target is the untranscribed left column, B5–8, and the curved and marginal cipher.",
-   "why": "Dense small cipher numbers surround the printed violet bouquet on the picture side, with runs oriented to fit the sides of the illustration. The address side has Neunkirchen postal marks and a clear addressee.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "The pictured text is clear enough to begin transcription, with some crossings with the print or faint strokes.",
-   "verify": "Transcribe only the cipher writing and retain rotation, line order and uncertain signs. Compare any newly registered results by exact HCPortal ID before publication.",
-   "source": "HCPortal cryptogram 1030, Tobias Schrödel collection, original postcard scans.",
-   "links": [
-    {
-     "label": "HCPortal record and scans",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1030"
-    },
-    {
-     "label": "Cipher-bearing side",
-     "href": "https://api.hcportal.eu/media/3150/conversions/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__pic-large.jpg"
-    },
-    {
-     "label": "Other side of the postcard",
-     "href": "https://api.hcportal.eu/media/3151/conversions/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__adr-large.jpg"
-    },
-    {
-     "label": "HCPortal AI Decipherment Register",
-     "href": "https://ai.hcportal.eu/register/"
-    },
-    {
-     "label": "Independent scan and cipher analysis",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-1030/SOLUTION.md"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/3150/conversions/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__pic-large.jpg",
-     "extent": "Dense small cipher numbers surround the printed violet bouquet on the picture side, with runs oriented to fit the sides of the illustration. The address side has Neunkirchen postal marks and a clear addressee.",
-     "cipher": "Dense small cipher numbers surround the printed violet bouquet on the picture side, with runs oriented to fit the sides of the illustration. The address side has Neunkirchen postal marks and a clear addressee."
-    },
-    "prior_art": {
-     "decode": "No exact case from the catalogue and repository ID cross-check.",
-     "tomokiyo": "Cryptoole may index HCPortal as a source. Its metadata index is not a running reading.",
-     "lasry": "No running reading in the checked exact case records.",
-     "edition": "HCPortal’s live entry marks the exact card Not solved. The full HCPortal AI Decipherment Register was checked by both record ID and exact named ciphertext dataset identifier. No registered complete or partial reading matched.",
-     "literature": "A sister key reads the first four lines of block B. The target is the untranscribed left column, B5–8, and the curved and marginal cipher."
-    },
-    "key_check": "HCPortal supplies no matched key ID for this record.",
-    "duplicates": "Checked exact HCPortal ID, indexed filename and corresponding place/recipient against the active Cyphersolver catalogue. Counted the two photographs as one card.",
-    "searches": [
-     {
-      "query": "cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen_ HCPortal 1030 August Dederding postcard cipher",
       "result": "HCPortal’s live entry marks the exact card Not solved. The full HCPortal AI Decipherment Register was checked by both record ID and exact named ciphertext dataset identifier. No registered complete or partial reading matched."
      }
     ]
@@ -213302,76 +212740,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 5473,
-   "counted": true,
-   "year": 1902,
-   "date": "2 June 1902",
-   "title": "Hans to Grethe Färber, Schnaitheim postcard with ciphered numbers",
-   "correspondents": "Hans → Grethe Färber",
-   "place": "Schnaitheim → Herbrechtingen",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Historic Ciphers Portal 1029, Tobias Schrödel cryptographic postcard collection",
-   "folio_note": "Picture side. Digit groups arc around the town-hall vignette and continue in the school frame on the picture side. The remaining handwritten text is ordinary German Kurrent signed Hans.",
-   "cls": "C",
-   "status": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown.",
-   "why": "Digit groups arc around the town-hall vignette and continue in the school frame on the picture side. The remaining handwritten text is ordinary German Kurrent signed Hans.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown.",
-   "verify": "Check the original scan against the linked exact prior attempt.",
-   "source": "Tobias Schrödel cryptographic postcard collection via Historic Ciphers Portal.",
-   "links": [
-    {
-     "label": "HCPortal record",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1029"
-    },
-    {
-     "label": "Original cipher facsimile",
-     "href": "https://api.hcportal.eu/media/3147/conversions/cpc_1902-06-02_DE_Schnaitheim_DE_Herbrechtingen__pic-large.jpg"
-    },
-    {
-     "label": "Exact partial attempt",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-1029/SOLUTION.md"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/3147/conversions/cpc_1902-06-02_DE_Schnaitheim_DE_Herbrechtingen__pic-large.jpg",
-     "extent": "Digit groups arc around the town-hall vignette and continue in the school frame on the picture side. The remaining handwritten text is ordinary German Kurrent signed Hans.",
-     "cipher": "Digit groups arc around the town-hall vignette and continue in the school frame on the picture side. The remaining handwritten text is ordinary German Kurrent signed Hans."
-    },
-    "prior_art": {
-     "decode": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown.",
-     "tomokiyo": "Exact HCP identifier, recipient and route produced no existing title or scan match in the current Cyphersolver catalogue. No separate running reading found in the HCPortal AI Decipherment Register or exact-source searches.",
-     "lasry": "Exact HCP identifier, recipient and route produced no existing title or scan match in the current Cyphersolver catalogue. No separate running reading found in the HCPortal AI Decipherment Register or exact-source searches.",
-     "edition": "Exact HCP identifier, recipient and route produced no existing title or scan match in the current Cyphersolver catalogue. No separate running reading found in the HCPortal AI Decipherment Register or exact-source searches.",
-     "literature": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown."
-    },
-    "key_check": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown.",
-    "duplicates": "Exact HCP identifier, recipient and route produced no existing title or scan match in the current Cyphersolver catalogue. No separate running reading found in the HCPortal AI Decipherment Register or exact-source searches.",
-    "searches": [
-     {
-      "query": "Historic Ciphers Portal 1029 Hans → Grethe Färber Schnaitheim → Herbrechtingen cipher decipherment",
-      "result": "The exact public attempt transcribes parts of the two numeric areas and reports no decipherment. It tested shifted and affine A1Z26 mappings with both reading directions. The number substitution key remains unknown. Exact HCP identifier, recipient and route produced no existing title or scan match in the current Cyphersolver catalogue. No separate running reading found in the HCPortal AI Decipherment Register or exact-source searches."
-     }
-    ]
-   },
-   "language": "German (expected)",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5474,
    "counted": true,
    "year": 1918,
@@ -215064,80 +214432,6 @@
    "repository": "rigsarkivet"
   },
   {
-   "id": 5503,
-   "counted": true,
-   "year": 1900,
-   "date": "Undated, circa 1900",
-   "title": "Encrypted Hungarian postcard to Mariska Jessze",
-   "correspondents": "Unidentified sender → Mariska Jessze",
-   "place": "Destination Inaszó, near Salgótarján, Hungary",
-   "region": "Central Europe",
-   "period": "1801-1900",
-   "shelfmark": "Historic Ciphers Portal 917, Tobias Schrödel cryptographic postcard collection",
-   "folio_note": "Five compact lines of distinct digit-like, alphabet-like and crossed signs appear beside the illustrated angels. The cover addresses Jessze Mariska at the Inaszó mining settlement, via Salgótarján. The date is uncertain.",
-   "cls": "C",
-   "status": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal.",
-   "why": "Five compact lines of distinct digit-like, alphabet-like and crossed signs appear beside the illustrated angels. The cover addresses Jessze Mariska at the Inaszó mining settlement, via Salgótarján. The date is uncertain.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal.",
-   "verify": "Verify the sign classes against the original before attempting to read the cipher.",
-   "source": "Tobias Schrödel cryptographic postcard collection via Historic Ciphers Portal.",
-   "links": [
-    {
-     "label": "HCPortal record",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/917"
-    },
-    {
-     "label": "Original cipher facsimile",
-     "href": "https://api.hcportal.eu/media/2811/conversions/cpc_--__Kop_HU___pic-large.jpg"
-    },
-    {
-     "label": "Original addressed face",
-     "href": "https://api.hcportal.eu/media/2812/conversions/cpc_--__Kop_HU___adr-large.jpg"
-    },
-    {
-     "label": "Exact prior analysis",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-917/SOLUTION.md"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/2811/conversions/cpc_--__Kop_HU___pic-large.jpg",
-     "extent": "Five compact lines of distinct digit-like, alphabet-like and crossed signs appear beside the illustrated angels. The cover addresses Jessze Mariska at the Inaszó mining settlement, via Salgótarján. The date is uncertain.",
-     "cipher": "Five compact lines of distinct digit-like, alphabet-like and crossed signs appear beside the illustrated angels. The cover addresses Jessze Mariska at the Inaszó mining settlement, via Salgótarján. The date is uncertain."
-    },
-    "prior_art": {
-     "decode": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal.",
-     "tomokiyo": "Checked the exact HCP ID, current Cyphersolver catalogue, AI Decipherment Register, and exact recipient/subject searches. No separate running reading surfaced.",
-     "lasry": "Checked the exact HCP ID, current Cyphersolver catalogue, AI Decipherment Register, and exact recipient/subject searches. No separate running reading surfaced.",
-     "edition": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal.",
-     "literature": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal."
-    },
-    "key_check": "No verified key found. The tentative substitution attempts give no supported running reading.",
-    "duplicates": "Checked the exact HCP ID, current Cyphersolver catalogue, AI Decipherment Register, and exact recipient/subject searches. No separate running reading surfaced.",
-    "searches": [
-     {
-      "query": "HCP 917 Mariska Jessze Jessze Mariska Inaszó Salgótarján cipher postcard",
-      "result": "The exact public analysis makes a tentative transcription of 196 signs and reports no coherent reading or key. A Hungarian greeting was tested as a crib without yielding a consistent body. The postcard is undated in the portal. Checked the exact HCP ID, current Cyphersolver catalogue, AI Decipherment Register, and exact recipient/subject searches. No separate running reading surfaced."
-     }
-    ]
-   },
-   "language": "Hungarian",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5504,
    "counted": true,
    "year": 1914,
@@ -215618,72 +214912,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
-  },
-  {
-   "id": 5516,
-   "counted": true,
-   "year": 1730,
-   "date": "Circa 1730 (portal dating)",
-   "title": "Ciphered French note headed as a recipe in the Hessian State Archives",
-   "correspondents": "Unidentified writer and recipient",
-   "place": "Held at Marburg, original place uncertain",
-   "region": "Central Europe",
-   "period": "1701-1800",
-   "shelfmark": "Hessisches Staatsarchiv Marburg, HStAM 40 a Rubr. 17 Nr. 125, scan 0002 (Historic Ciphers Portal 514)",
-   "folio_note": "One sheet with a coded heading, two numbered sections and approximately ten lines of cipher using distinct letter-like symbols and aboveline marks. The last paragraphs are interspersed with ordinary French about entering by other routes and obtaining copies once a design is finished.",
-   "cls": "C",
-   "status": "Historic Ciphers Portal catalogs the exact image as not solved and tentatively calls the document an encrypted recipe. The clear material establishes French but leaves the genre uncertain. The file identifier, image name and visible clear phrases returned no existing solution, parallel plaintext or assigned key.",
-   "why": "One sheet with a coded heading, two numbered sections and approximately ten lines of cipher using distinct letter-like symbols and aboveline marks. The last paragraphs are interspersed with ordinary French about entering by other routes and obtaining copies once a design is finished.",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Historic Ciphers Portal catalogs the exact image as not solved and tentatively calls the document an encrypted recipe. The clear material establishes French but leaves the genre uncertain. The file identifier, image name and visible clear phrases returned no existing solution, parallel plaintext or assigned key.",
-   "verify": "Transcribe the glyphs including diacritics and the clear French phrases. Check the adjacent archive pages for a matching alphabet or another version.",
-   "source": "Hessisches Staatsarchiv Marburg original scan through the Historic Ciphers Portal.",
-   "links": [
-    {
-     "label": "Exact HCPortal record",
-     "href": "https://crypto.hcportal.eu/cryptogram/514"
-    },
-    {
-     "label": "Original cipher photograph",
-     "href": "https://api.hcportal.eu/media/1441/53831677521838.jpg"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/1441/53831677521838.jpg",
-     "extent": "One sheet with a coded heading, two numbered sections and approximately ten lines of cipher using distinct letter-like symbols and aboveline marks. The last paragraphs are interspersed with ordinary French about entering by other routes and obtaining copies once a design is finished.",
-     "cipher": "One sheet with a coded heading, two numbered sections and approximately ten lines of cipher using distinct letter-like symbols and aboveline marks. The last paragraphs are interspersed with ordinary French about entering by other routes and obtaining copies once a design is finished."
-    },
-    "prior_art": {
-     "decode": "The exact HStAM shelfmark and media filename returned no current catalogue match. No exact downloaded path from the JOPPA5 hcsolve public index or a published reading under the exact reported source names.",
-     "tomokiyo": "The exact HStAM shelfmark and media filename returned no current catalogue match. No exact downloaded path from the JOPPA5 hcsolve public index or a published reading under the exact reported source names.",
-     "lasry": "The exact HStAM shelfmark and media filename returned no current catalogue match. No exact downloaded path from the JOPPA5 hcsolve public index or a published reading under the exact reported source names.",
-     "edition": "Historic Ciphers Portal catalogs the exact image as not solved and tentatively calls the document an encrypted recipe. The clear material establishes French but leaves the genre uncertain. The file identifier, image name and visible clear phrases returned no existing solution, parallel plaintext or assigned key.",
-     "literature": "Historic Ciphers Portal catalogs the exact image as not solved and tentatively calls the document an encrypted recipe. The clear material establishes French but leaves the genre uncertain. The file identifier, image name and visible clear phrases returned no existing solution, parallel plaintext or assigned key."
-    },
-    "key_check": "Transcribe the glyphs including diacritics and the clear French phrases. Check the adjacent archive pages for a matching alphabet or another version.",
-    "duplicates": "The exact HStAM shelfmark and media filename returned no current catalogue match. No exact downloaded path from the JOPPA5 hcsolve public index or a published reading under the exact reported source names.",
-    "searches": [
-     {
-      "query": "Ciphered French note headed as a recipe in the Hessian State Archives",
-      "result": "Historic Ciphers Portal catalogs the exact image as not solved and tentatively calls the document an encrypted recipe. The clear material establishes French but leaves the genre uncertain. The file identifier, image name and visible clear phrases returned no existing solution, parallel plaintext or assigned key."
-     }
-    ]
-   },
-   "language": "French",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "hstam"
   },
   {
    "id": 5520,
@@ -222098,76 +221326,6 @@
    "repository": "bnf"
   },
   {
-   "id": 5614,
-   "counted": true,
-   "year": 1876,
-   "date": "1876-09-02",
-   "title": "436 cipher notice in Le Figaro, 1876-09-02",
-   "correspondents": "Anonymous advertiser under 436, intended correspondent unidentified",
-   "place": "Paris, France (publication)",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Figaro, Paris, 1876-09-02, classified notices, 436; Müller crop 18760902-436.jpg",
-   "folio_note": "Three dense lines of variable-width digit groups after heading 436. Earliest groups 1 90 30 910 280 671 20 806.",
-   "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Independent of the Jean notice printed in the same issue.",
-   "why": "Three dense lines of variable-width digit groups after heading 436. Earliest groups 1 90 30 910 280 671 20 806.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
-   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
-   "links": [
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-436.jpg",
-     "label": "Visually verified newspaper facsimile crop"
-    },
-    {
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18760902",
-     "label": "Corresponding Gallica issue by publication date"
-    },
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
-     "label": "Müller's current cipher-advertisement index"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "cipher": "Three dense lines of variable-width digit groups after heading 436. Earliest groups 1 90 30 910 280 671 20 806.",
-     "extent": "Three dense lines of variable-width digit groups after heading 436. Earliest groups 1 90 30 910 280 671 20 806.",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-436.jpg",
-     "kind": "scan"
-    },
-    "prior_art": {
-     "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
-     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
-     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-     "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
-     "lasry": "No exact corresponding reading identified in the published notices and literature checked for this date."
-    },
-    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. Independent of the Jean notice printed in the same issue.",
-    "searches": [
-     {
-      "query": "Le Figaro 1876-09-02 436 18760902-436.jpg",
-      "result": "Unresolved in the current source; original ciphertext visually confirmed."
-     }
-    ]
-   },
-   "language": "Plaintext language unconfirmed; printed in a French newspaper",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf"
-  },
-  {
    "id": 5615,
    "counted": true,
    "year": 1876,
@@ -222180,7 +221338,7 @@
    "shelfmark": "Le Figaro, Paris, 1876-09-02, classified notices, Jean X. Z.; Müller crop 18760902-Jean.jpg",
    "folio_note": "One instruction line refers to replacing accents. The ciphertext has two lines of mixed letters and digits beginning Zaev 7q m46qn m646mvqvafv.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The nearby typographic hint supplies substitutions for accents only. The independently encrypted 436 notice is different.",
+   "status": "DIX PAUL table (Müller, credited to v) matched; the first 11 signs read VOUS AI ECRIT; proposed Vous ai écrit [mercredi]. [Soldat] a-t-il écrit? [Soignez-vous]; 5 of 7 cipher groups are the key's output (targets/figaro1876jean, in progress).",
    "why": "One instruction line refers to replacing accents. The ciphertext has two lines of mixed letters and digits beginning Zaev 7q m46qn m646mvqvafv.",
    "importance": 1,
    "solvability": 3,
@@ -222235,7 +221393,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: read in part, key from external sources (targets/figaro1876jean)",
+   "known": "DIX PAUL table (Müller, credited to v) matched; the first 11 signs read VOUS AI ECRIT; proposed Vous ai écrit [mercredi]. [Soldat] a-t-il écrit? [Soignez-vous]; 5 of 7 cipher groups are the key's output (targets/figaro1876jean, in progress).",
+   "open": "Signs s and 5 have no value (G, Z conjectural); M and the final T are not printed; v is read as D twice (u/v slip?); siblings in the DIX system to search.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5616,
@@ -222534,7 +221696,7 @@
    "shelfmark": "Le Figaro, Paris, 1876-11-14, classified notices, D. E. F. G.; Müller crop 18761114-DEFG.jpg",
    "folio_note": "Four substantial dotted-number groups precede an abbreviated French request, from 19.14.2.4 through 24.7.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Müller's table 777 with 12 = h and 15 = j (figaro1877opq) reads 5620 as 'puis je chaser le' (aureleindicia published the table reading 'PUIS ?E C?ASER LE' on 29 Nov 2026).",
    "why": "Four substantial dotted-number groups precede an abbreviated French request, from 19.14.2.4 through 24.7.",
    "importance": 1,
    "solvability": 3,
@@ -222589,7 +221751,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: one word read under table 777 (targets/figaro1877opq)",
+   "known": "Müller's table 777 with 12 = h and 15 = j (figaro1877opq) reads 5620 as 'puis je chaser le' (aureleindicia published the table reading 'PUIS ?E C?ASER LE' on 29 Nov 2026).",
+   "open": "The clear continuation '20 et 21 sans rien perdre de toi...' and the rest of the notice unread. Blocker: too short.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5621,
@@ -222652,76 +221818,6 @@
     "searches": [
      {
       "query": "Le Figaro 1876-12-02 P 5P5 18761202-P5P5.jpg",
-      "result": "Unresolved in the current source; original ciphertext visually confirmed."
-     }
-    ]
-   },
-   "language": "Plaintext language unconfirmed; printed in a French newspaper",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf"
-  },
-  {
-   "id": 5622,
-   "counted": true,
-   "year": 1877,
-   "date": "1877-04-12",
-   "title": "O. P. Q. cipher notice in Le Figaro, 1877-04-12",
-   "correspondents": "Anonymous advertiser under O. P. Q., intended correspondent unidentified",
-   "place": "Paris, France (publication)",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Figaro, Paris, 1877-04-12, classified notices, O. P. Q.; Müller crop 18770412-OPQ.jpg",
-   "folio_note": "Two lines of dotted numbers divided into seven groups; begins 20.7.3.5.2.1 and closes with French pardon.",
-   "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
-   "why": "Two lines of dotted numbers divided into seven groups; begins 20.7.3.5.2.1 and closes with French pardon.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
-   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
-   "links": [
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770412-OPQ.jpg",
-     "label": "Visually verified newspaper facsimile crop"
-    },
-    {
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18770412",
-     "label": "Corresponding Gallica issue by publication date"
-    },
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
-     "label": "Müller's current cipher-advertisement index"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "cipher": "Two lines of dotted numbers divided into seven groups; begins 20.7.3.5.2.1 and closes with French pardon.",
-     "extent": "Two lines of dotted numbers divided into seven groups; begins 20.7.3.5.2.1 and closes with French pardon.",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770412-OPQ.jpg",
-     "kind": "scan"
-    },
-    "prior_art": {
-     "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
-     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
-     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-     "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
-     "lasry": "No exact corresponding reading identified in the published notices and literature checked for this date."
-    },
-    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses.",
-    "searches": [
-     {
-      "query": "Le Figaro 1877-04-12 O. P. Q. 18770412-OPQ.jpg",
       "result": "Unresolved in the current source; original ciphertext visually confirmed."
      }
     ]
@@ -223432,76 +222528,6 @@
    "repository": "bnf"
   },
   {
-   "id": 5633,
-   "counted": true,
-   "year": 1877,
-   "date": "1877-10-06",
-   "title": "O. P. Q. cipher notice in Le Figaro, 1877-10-06",
-   "correspondents": "Anonymous advertiser under O. P. Q., intended correspondent unidentified",
-   "place": "Paris, France (publication)",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Figaro, Paris, 1877-10-06, classified notices, O. P. Q.; Müller crop 18771006-OPQ.jpg",
-   "folio_note": "Three dotted numeric sequences embedded in an abbreviated note with French and German, including 19.24.7.4.2.7.8 and 6.13.7.3.6.1.",
-   "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Compare separate O. P. Q. dates 12 April and 9 October.",
-   "why": "Three dotted numeric sequences embedded in an abbreviated note with French and German, including 19.24.7.4.2.7.8 and 6.13.7.3.6.1.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
-   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
-   "links": [
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771006-OPQ.jpg",
-     "label": "Visually verified newspaper facsimile crop"
-    },
-    {
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18771006",
-     "label": "Corresponding Gallica issue by publication date"
-    },
-    {
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
-     "label": "Müller's current cipher-advertisement index"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "cipher": "Three dotted numeric sequences embedded in an abbreviated note with French and German, including 19.24.7.4.2.7.8 and 6.13.7.3.6.1.",
-     "extent": "Three dotted numeric sequences embedded in an abbreviated note with French and German, including 19.24.7.4.2.7.8 and 6.13.7.3.6.1.",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771006-OPQ.jpg",
-     "kind": "scan"
-    },
-    "prior_art": {
-     "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
-     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
-     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-     "tomokiyo": "No exact corresponding reading identified in the published notices and literature checked for this date.",
-     "lasry": "No exact corresponding reading identified in the published notices and literature checked for this date."
-    },
-    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. Compare separate O. P. Q. dates 12 April and 9 October.",
-    "searches": [
-     {
-      "query": "Le Figaro 1877-10-06 O. P. Q. 18771006-OPQ.jpg",
-      "result": "Unresolved in the current source; original ciphertext visually confirmed."
-     }
-    ]
-   },
-   "language": "Plaintext language unconfirmed; printed in a French newspaper",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf"
-  },
-  {
    "id": 5634,
    "counted": true,
    "year": 1877,
@@ -223514,7 +222540,7 @@
    "shelfmark": "Le Figaro, Paris, 1877-10-09, classified notices, O. P. Q.; Müller crop 18771009-OPQ.jpg",
    "folio_note": "Two dotted numeric sequences follow clear abbreviated French, including 23.5.9.14 and 15.7.14.20.2.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Independent of the V. T. A. notice printed in the same issue.",
+   "status": "The second group of 5634 reads 'jeudi' under Müller's table 777 with 12 = h and 15 = j (figaro1877opq).",
    "why": "Two dotted numeric sequences follow clear abbreviated French, including 23.5.9.14 and 15.7.14.20.2.",
    "importance": 1,
    "solvability": 3,
@@ -223569,7 +222595,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: one word of two read under table 777 (targets/figaro1877opq)",
+   "known": "The second group of 5634 reads 'jeudi' under Müller's table 777 with 12 = h and 15 = j (figaro1877opq).",
+   "open": "The first group 23.5.9.14 reads '?atu' (23 is blank in the table; q'as-tu or vas-tu). One word of two is not a reading. Blocker: too short.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5635,
@@ -227007,7 +226037,7 @@
    "shelfmark": "Le Figaro, Paris, 1881-08-16, classified notices, L. C. 15; Müller crop 18810816-LC15.jpg",
    "folio_note": "One full mixed-character cipher line opening rianvmgitmrv4w3, ending rtiuik; ao.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output SAMEDIPARISDEUJOURSRAGAZ;MB, read by the contributor as 'samedi Paris, deux jours, Ragaz. M. B.'",
    "why": "One full mixed-character cipher line opening rianvmgitmrv4w3, ending rtiuik; ao.",
    "importance": 1,
    "solvability": 3,
@@ -227062,7 +226092,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output SAMEDIPARISDEUJOURSRAGAZ;MB, read by the contributor as 'samedi Paris, deux jours, Ragaz. M. B.'",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; Ragaz (RAGAZ here, RAPAZ in 5691) and the abbreviations.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5690,
@@ -227147,7 +226181,7 @@
    "shelfmark": "Le Figaro, Paris, 1881-08-30, classified notices, L. C. 15; Müller crop 18810830-LC15.jpg",
    "folio_note": "One full line of mixed letters and digits starting Tigik? etmrec2peivghwia, then ac9vo.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output RAPAZ?TRISTLOINTADPQJAM;MLENDB; 11 of 26 signs interpreted (the contributor's count); h = Q rests on PQJAM.",
    "why": "One full line of mixed letters and digits starting Tigik? etmrec2peivghwia, then ac9vo.",
    "importance": 1,
    "solvability": 3,
@@ -227202,7 +226236,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output RAPAZ?TRISTLOINTADPQJAM;MLENDB; 11 of 26 signs interpreted (the contributor's count); h = Q rests on PQJAM.",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; MLENDB, RAPAZ against RAGAZ in 5689 (tigik against tiuik), and PQJAM as plus que jamais.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5692,
@@ -227217,7 +226255,7 @@
    "shelfmark": "Le Figaro, Paris, 1881-09-18, classified notices, L. C. 15; Müller crop 18810918-LC15.jpg",
    "folio_note": "One mixed-character line beginning Ont pn; zsq8eear9e25dw2, ending ndtmeei vao.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output BERNE;VOYINTTMSENTOIAUCJOI?AIECRITTADMB: Berne is read; the text resumes at EN TOI; the notice is thin.",
    "why": "One mixed-character line beginning Ont pn; zsq8eear9e25dw2, ending ndtmeei vao.",
    "importance": 1,
    "solvability": 3,
@@ -227272,7 +226310,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output BERNE;VOYINTTMSENTOIAUCJOI?AIECRITTADMB: Berne is read; the text resumes at EN TOI; the notice is thin.",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; VOY and the signs that follow (IN T T M S), the provisional q = Y, and the abbreviations.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5693,
@@ -227287,7 +226329,7 @@
    "shelfmark": "Le Figaro, Paris, 1881-09-28, classified notices, L. C. 15; Müller crop 18810928-LC15.jpg",
    "folio_note": "One full cipher line of mixed characters, opening unpnz; tnzgitrianv and ending antdeivead4tao.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output GENEV;REVPARSAMED?MERCTADTMCEURMB, read by the contributor as 'Genève ... par samedi, merci, t'ad(ore)'.",
    "why": "One full cipher line of mixed characters, opening unpnz; tnzgitrianv and ending antdeivead4tao.",
    "importance": 1,
    "solvability": 3,
@@ -227342,7 +226384,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output GENEV;REVPARSAMED?MERCTADTMCEURMB, read by the contributor as 'Genève ... par samedi, merci, t'ad(ore)'.",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; the abbreviations (TAD, TM CEUR) and the sign printed as ? before MERC.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5694,
@@ -227707,7 +226753,7 @@
    "shelfmark": "Le Figaro, Paris, 1881-10-18, classified notices, L. C. 15; Müller crop 18811018-LC15.jpg",
    "folio_note": "One uninterrupted alphanumeric line beginning w2o7l4t9b8eiv9o and ending btnte9vo.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The same date's 38 notice uses different numerically encoded content.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output JOIBONHEURENFINTADENBRJEUNMOCCTONFRERTENDB, read by the contributor as 'joie, bonheur enfin, t'ad(ore) ... ton frère'.",
    "why": "One uninterrupted alphanumeric line beginning w2o7l4t9b8eiv9o and ending btnte9vo.",
    "importance": 1,
    "solvability": 3,
@@ -227762,7 +226808,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output JOIBONHEURENFINTADENBRJEUNMOCCTONFRERTENDB, read by the contributor as 'joie, bonheur enfin, t'ad(ore) ... ton frère'.",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; the abbreviations (OCC, TEND B) and the middle of the line.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5702,
@@ -230157,7 +229207,7 @@
    "shelfmark": "Le Figaro, Paris, 1882-07-02, classified notices, L. C. 15; Müller crop 18820702-LC15.jpg",
    "folio_note": "One continuous alphanumeric line opening 5uadliutdtync8 and ending 6ivste3w3t.",
    "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
+   "status": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output AUGMCHAGRCRUELINJUSTICJURJAMAIADORTOUJOUR, read by the contributor as 'cruel, injustice, jur(e), jamais, adore toujours'.",
    "why": "One continuous alphanumeric line opening 5uadliutdtync8 and ending 6ivste3w3t.",
    "importance": 1,
    "solvability": 3,
@@ -230212,7 +229262,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key recovered, partial reading (targets/figaro1881lc15b)",
+   "known": "Second L. C. 15 key of Le Figaro (a 31-sign monoalphabetic table; the digits 2 to 9 stand for the digraphs OI, OU, EU, ON, IN, EN), recovered by Anxo (@jgs) in issue 2039 from these six notices (5689, 5691, 5692, 5693, 5701, 5738), with a replay that reproduces all 180 signs; targets/figaro1881lc15b (in progress). Literal output AUGMCHAGRCRUELINJUSTICJURJAMAIADORTOUJOUR, read by the contributor as 'cruel, injustice, jur(e), jamais, adore toujours'.",
+   "open": "An independent test on other L. C. 15 notices of Aug 1881 - Jul 1882 that use the same table; the first words (AUGMCHAGR) and the abbreviations.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5739,
@@ -238908,7 +237962,11 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read, key from an existing table (targets/figaro1889po; write-up not yet written)",
+   "known": "Read, all 32 coded signs (targets/figaro1889po): Müller's POYA table of 16 Oct 1889 (credited to dm) matched to this notice by Anxo (@jgs) with OpenAI Codex (issue #2053): R TES LET MERCI RECEVR LET SAM POST REST (Reçu tes lettres. Merci. Recevr[ai/as] lettre samedi poste restante). Four of the nine groups recur on 16 Oct.",
+   "open": "Müller's own table page was not seen here (the table is taken from the issue): the contributor was asked for the exact link, and whether Müller lists a reading for 23 Oct (reported credited to jgs). The continuation of recevr (ai or as) is editorial. The write-up page is still to be written (cipher snip, claims review).",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5885,
@@ -241302,7 +240360,11 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read, key recovered from ciphertext-only (targets/figaro1885ksv; write-up not yet written)",
+   "known": "Read, 49 of 50 body letters (targets/figaro1885ksv): the fourth letter set aside, the other 49 reversed in pairs and shifted back by 1, 2, 1, 2, 1 in blocks of ten; Mon coeur suit partout le cher objet de ses tendres pensées. By Anxo (@jgs) with OpenAI Codex (issue #2052); Müller's index is reported by the contributor to credit it to jgs (not seen here).",
+   "open": "Letter 4 (b) is unexplained (null, printing error or part of the schedule; needs another exemplar of the issue). No second notice is known to use the schedule, so no held-out test exists. The write-up page is still to be written (cipher snip, claims review).",
+   "as_of": "2026-12-13"
   },
   {
    "id": 5919,
@@ -246959,79 +246021,6 @@
    "repository": "bnf"
   },
   {
-   "id": 6005,
-   "counted": true,
-   "year": 1893,
-   "date": "1893-05-30",
-   "title": "Le Figaro personal advertisement (Chav), 1893-05-30",
-   "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1893-05-30, unique Chav notice, facsimile 18930530-Chav",
-   "correspondents": "Unidentified correspondent using Chav",
-   "place": "Paris, France",
-   "language": "French framing and coded groups",
-   "region": "France",
-   "period": "1801-1900",
-   "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
-   "folio_note": "Two lines mix clear ‘Deux ans’ with groups including smzrg, tgpc, rxq and pgq4.",
-   "cls": "C",
-   "status": "The live Müller index returned this exact notice under Non décryptées for 1893. No matching continuous reading or usable key was found for Chav.",
-   "why": "Distinct dated notice in the Chav sequence.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Compare repeated headings and digit groups across different issues.",
-   "verify": "Compare the full issue on Gallica and other dated notices in this series.",
-   "links": [
-    {
-     "label": "Exact original newspaper facsimile crop",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930530-Chav.jpg"
-    },
-    {
-     "label": "Müller’s searchable notice index",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
-    },
-    {
-     "label": "BnF Gallica newspaper run",
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date"
-    },
-    {
-     "label": "HistoCrypt discussion",
-     "href": "https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930530-Chav.jpg",
-     "extent": "The complete individual notice is visible between its printed rules.",
-     "cipher": "Two lines mix clear ‘Deux ans’ with groups including smzrg, tgpc, rxq and pgq4."
-    },
-    "prior_art": {
-     "decode": "No existing catalogue match on date, heading or image filename.",
-     "tomokiyo": "No exact reading in the date and series searches.",
-     "lasry": "No exact reading in the date and series searches.",
-     "edition": "The live Müller index returned this exact notice under Non décryptées for 1893. No matching continuous reading or usable key was found for Chav.",
-     "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
-    },
-    "key_check": "No published series key located.",
-    "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
-    "searches": [
-     {
-      "query": "Le Figaro 1893-05-30 Chav cipher Didier Müller",
-      "result": "The live Müller index returned this exact notice under Non décryptées for 1893. No matching continuous reading or usable key was found for Chav."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf"
-  },
-  {
    "id": 6006,
    "counted": true,
    "year": 1893,
@@ -247046,7 +246035,7 @@
    "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
    "folio_note": "One dense alphanumeric line includes 3×1, s×1, gb×c2, vg2 and lcg2.",
    "cls": "C",
-   "status": "The live Müller index returned this exact notice under Non décryptées for 1893. No matching continuous reading or usable key was found for Chav.",
+   "status": "Key of two reversed alphabet halves (J, K, W, Y dropped; 1 = M, 3 = C, 4 = X) recovered from the May notice 6005 (figaro1893chav.html); it decodes this notice to COM SOM ELOIJ PEJ S CES A BIEJ DOU BAI.",
    "why": "Distinct dated notice in the Chav sequence.",
    "importance": 2,
    "solvability": 3,
@@ -247102,7 +246091,11 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "attempted, open: key decoded, reading unbuilt (targets/figaro1893chav)",
+   "known": "Key of two reversed alphabet halves (J, K, W, Y dropped; 1 = M, 3 = C, 4 = X) recovered from the May notice 6005 (figaro1893chav.html); it decodes this notice to COM SOM ELOIJ PEJ S CES A BIEJ DOU BAI.",
+   "open": "Reading unbuilt: the printed figure 2 stands where N is needed in ELOIJ, PEJ, BIEJ (no contemporary table settles it) and the abbreviated words need expansions. Blocker: no key material / too short.",
+   "as_of": "2026-12-13"
   },
   {
    "id": 6007,
@@ -250185,7 +249178,7 @@
    "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
    "folio_note": "Six dense lines of long alphabetic strings and separated small integers, beginning 1 and Agdtpkeonlpw.",
    "cls": "C",
-   "status": "The live Müller index returned this exact notice under Non décryptées for 1896. No matching continuous reading or usable key was found for CRAD.",
+   "status": "Read in full (167 letters): a 37-shift cycle, plaintext = cipher + shift (targets/figaro1896crad); an independent re-solution by Anxo (@jgs), with Mikael Hammarlind (mh) credited first in Müller's index.",
    "why": "Distinct dated notice in the CRAD sequence.",
    "importance": 2,
    "solvability": 3,
@@ -250241,7 +249234,11 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "outcome": "read, key recovered from ciphertext-only (targets/figaro1896crad; write-up not yet written)",
+   "known": "Read in full (167 letters): a 37-shift cycle, plaintext = cipher + shift (targets/figaro1896crad); an independent re-solution by Anxo (@jgs), with Mikael Hammarlind (mh) credited first in Müller's index.",
+   "open": "The last printed marker 17 against 16 predicted (needs another exemplar of the issue). The write-up page is still to be written (cipher snip).",
+   "as_of": "2026-12-13"
   },
   {
    "id": 6052,
@@ -260662,7 +259659,7 @@
    "shelfmark": "CAW-WBH I.301.8.660 part 1, folio 22, PDF p. 23, Funkspruch 577",
    "folio_note": "Complete typed interception sheet, folio 22, with dispatch heading, five-letter groups and end of message. Nauen reception on 3 December 1920 at 09:10. The German header dates the dispatch 25 November.",
    "cls": "B",
-   "status": "The service heading and cipher body survive on the Polish intercept. No matching plaintext was located in the sources checked.",
+   "status": "The service heading and cipher body survive on the Polish intercept. Read in part (68.57% of cipher words exact as transcribed; 33 of 35 read as sense; closing clause conjectural) in targets/kopp1920no577, PR 2071, under review.",
    "why": "A distinct dispatch to the Soviet foreign commissar with a legible body of five-letter groups and the marker Dalambo.",
    "importance": 3,
    "solvability": 3,
@@ -262842,7 +261839,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
+   "status": "The contemporary intercept preserves the enciphered body. Read in part (62.75% of cipher words exact as collated; 98 of 102 read as sense) in targets/chicherin1919no1576, PR 2072, under review.",
    "why": "Indicator 37650 precedes five-letter groups including KIKSS BITEZ OISOI. The copies at pp. 73 and 76 repeat individual sections and retain the same indicator.",
    "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
    "links": [
@@ -262890,95 +261887,6 @@
     "searches": [
      {
       "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 1576, 15 December 1919",
-      "result": "No matching open catalogue target or exact public reading traced in the checked sources."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6241,
-   "counted": true,
-   "year": 1919,
-   "date": "17 December 1919",
-   "title": "Chicherin to Litvinov in Copenhagen, urgent cipher dispatch for series no. 82",
-   "correspondents": "Georgy Chicherin to Maxim Litvinov",
-   "place": "Petrograd radio circuit and Copenhagen",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Scandinavia",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.653, part 2, PDF p. 20",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 20, 21. Nowoświęciany relay no. 1314, received 18 December 1919. Radio no. 228 and Copenhagen series no. 82. Kołomyja witness p. 70 supplies Chicherin's name and 17 December dispatch date.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "The English service preface refers to messages 529 and 432. Indicator 41675 precedes NCIVI LAOSI ONNHT REIDA. The multi-part body and duplicate transcripts are all one dispatch.",
-   "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 2 PDF p. 20",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=20"
-    },
-    {
-     "label": "WBH original scan, part 2 PDF p. 21",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=21"
-    },
-    {
-     "label": "WBH same-message witness, PDF p. 69",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=69"
-    },
-    {
-     "label": "WBH same-message witness, PDF p. 70",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=70"
-    },
-    {
-     "label": "WBH same-message witness, PDF p. 114",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=114"
-    },
-    {
-     "label": "WBH same-message witness, PDF p. 115",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=115"
-    },
-    {
-     "label": "WBH same-message witness, PDF p. 116",
-     "href": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=116"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.11",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=3"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=20",
-     "extent": "Nowoświęciany relay no. 1314, received 18 December 1919. Radio no. 228 and Copenhagen series no. 82. Kołomyja witness p. 70 supplies Chicherin's name and 17 December dispatch date.",
-     "cipher": "The English service preface refers to messages 529 and 432. Indicator 41675 precedes NCIVI LAOSI ONNHT REIDA. The multi-part body and duplicate transcripts are all one dispatch."
-    },
-    "prior_art": {
-     "edition": "Targeted searches in the Russian historical documents index and Soviet foreign-policy collections surfaced contextual records and other dates, with no matching plaintext.",
-     "literature": "Grajek describes the file. Published Polish or British intelligence literature checked for the route and cipher, without locating a reading of this dispatch.",
-     "decode": "Targeted DECODE searches for correspondent and route found no exact matching record.",
-     "tomokiyo": "Targeted Cryptiana searches for correspondent and route failed to locate an exact transcription or reading.",
-     "lasry": "Searches for an identified reading credited to Lasry on the route found no matching dispatch."
-    },
-    "key_check": "Historical research documents later Marta use on the Copenhagen circuit, but no exact key match or contemporary plaintext was found. The numeric indicator in this intercept is retained as comparison evidence.",
-    "duplicates": "All 130 pages of part 2 reviewed and compared against part 1 catalogue and exact group openings. Listed intercept copies are grouped with this single dispatch.",
-    "searches": [
-     {
-      "query": "Chicherin to Litvinov in Copenhagen, urgent cipher dispatch for series no. 82, 17 December 1919",
       "result": "No matching open catalogue target or exact public reading traced in the checked sources."
      }
     ]
@@ -295131,22 +294039,22 @@
    "counted": true,
    "year": 1920,
    "date": "1920-12-06",
-   "title": "Soviet cipher radiogram no. 653, Berlin to Moscow, 6 December 1920",
+   "title": "Soviet cipher radiogram no. 658, Berlin to Moscow, 6 December 1920",
    "correspondents": "Viktor Kopp, Soviet mission in Berlin → Georgy Chicherin, Soviet People’s Commissariat for Foreign Affairs, Moscow",
    "place": "Berlin → Moscow",
    "language": "Russian expected, alphabetic ciphertext with multilingual radio headers",
    "region": "Germany",
    "period": "1901-1950",
-   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, original radiogram 653, Berlin relay 46 W63, station 165, WBH f. 847 upper portion",
-   "folio_note": "PDF p. 7. The surviving copy says Wiederholung vom Funkspruch 653 and ends at the repeated 96215 before the subsequent 21 December header.",
+   "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.660, part 7, original radiogram 658, Berlin relay 46 W63, station 165, WBH f. 847 upper portion",
+   "folio_note": "PDF p. 7. The surviving copy says Wiederholung vom Funkspruch 658 and ends at the repeated 96215 before the subsequent 21 December header.",
    "cls": "B",
-   "status": "Original archival intercept visually verified. No exact reading located in the sources checked.",
+   "status": "Original archival intercept visually verified. Read in part (62.07% of cipher words exact as transcribed; all 29 words read as sense) in targets/violet1920no658, PR 2069, under review.",
    "why": "An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
    "score_note": "The intercept preserves a substantial cipher body with a distinct header, date, and witness. Some groups can have copyist garbles.",
-   "verify": "Locate original serial 653 under Berlin relay 46 W63, station 165, WBH f. 847 upper portion, with VIOLET preamble and 96215, TNSRV UINOK PSETT. The surviving copy says Wiederholung vom Funkspruch 653 and ends at the repeated 96215 before the subsequent 21 December header.",
+   "verify": "Locate original serial 658 under Berlin relay 46 W63, station 165, WBH f. 847 upper portion, with VIOLET preamble and 96215, TNSRV UINOK PSETT. The surviving copy says Wiederholung vom Funkspruch 658 and ends at the repeated 96215 before the subsequent 21 December header.",
    "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921. Polish military radio intercept files.",
    "links": [
     {
@@ -324671,73 +323579,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 7176,
-   "counted": true,
-   "year": 1901,
-   "date": "1901-02-08",
-   "title": "Fritz Salmen cipher postcard, Dortmund Betenstraße",
-   "region": "Germany",
-   "period": "1901-1950",
-   "language": "German",
-   "correspondents": "Unidentified writer → Fritz Salmen",
-   "place": "Dortmund → Dortmund",
-   "shelfmark": "Tobias Schrödel collection, HCPortal 1085, cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16",
-   "source": "Historical Cryptology Portal, photographs of both faces",
-   "folio_note": "A dense right-side numerical body and additional groups across the top, left and bottom edges. Watermark overlaps the lower right.",
-   "cls": "C",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "The greeting, a question and isolated phrases are read. The dense lower body and margins remain unresolved.",
-   "why": "The photograph preserves substantial numerical writing beyond the published partial reading.",
-   "score_note": "A dense right-side numerical body and additional groups across the top, left and bottom edges. Watermark overlaps the lower right.",
-   "verify": "Work from the individual physical fields using the published Salmen alphabet and mark uncertain reading order.",
-   "links": [
-    {
-     "label": "HCPortal record",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1085"
-    },
-    {
-     "label": "Cipher face",
-     "href": "https://api.hcportal.eu/media/3315/conversions/cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16_pic-large.jpg"
-    },
-    {
-     "label": "Address face",
-     "href": "https://api.hcportal.eu/media/3316/conversions/cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16_adr-large.jpg"
-    },
-    {
-     "label": "Published partial decipherment",
-     "href": "https://crackciphers.com/problem/134/solution/1"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex archival research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/3315/conversions/cpc_1901-02-08_DE_Dortmund_DE_Dortmund_fritzsalmen-16_pic-large.jpg",
-     "extent": "A dense right-side numerical body and additional groups across the top, left and bottom edges. Watermark overlaps the lower right.",
-     "cipher": "Handwritten variable-length numeric groups across the illustrated side. Both sides visually checked."
-    },
-    "prior_art": {
-     "edition": "HCPortal lists this exact object as Partially solved. The Crackciphers exact-object table confirms an unresolved passage.",
-     "literature": "The greeting, a question and isolated phrases are read. The dense lower body and margins remain unresolved.",
-     "decode": "No duplicate or exact full reading surfaced in the working catalogue or the exact-object sources checked.",
-     "tomokiyo": "The indexed postcard material provides no separate running reading of the unresolved span.",
-     "lasry": "No full reading attributed to Lasry was identified in the exact-object sources checked."
-    },
-    "key_check": "A shared public numerical alphabet exists for the Salmen correspondence. The published application leaves this object's substantial span unresolved.",
-    "duplicates": "Distinct HCPortal object and illustration. The illustrated and address sides are one card."
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 7177,
    "counted": true,
    "year": 1902,
@@ -327664,7 +326505,7 @@
    "importance": 1,
    "solvability": 2,
    "difficulty": 3,
-   "status": "Printed facsimile inspected and indexed as unresolved. No exact published reading located.",
+   "status": "Already read: the reading is published by aureleindicia (figaro-cryptogrammes) and by Daniel Navarro Leiva. Independently verified from the facsimile in PR #2080 (aymeloglu): 89 letters, vowel key a>b e>f i>k o>p u>x.",
    "why": "A visible coded passage in the historical personal column.",
    "score_note": "Three printed rows of alphabetic ciphertext include repeated ppxr and retain word spacing.",
    "verify": "Preserve the printed groups and punctuation. Compare other notices with the same heading before assigning a key.",
