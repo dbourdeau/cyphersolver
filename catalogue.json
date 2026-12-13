@@ -500089,6 +500089,930 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9363,
+   "counted": true,
+   "year": 1920,
+   "date": "24 July 1920",
+   "title": "Polish military cipher telegram 31807 to Polish military mission in Paris, 24 July 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 53, dispatch 31807",
+   "folio_note": "Polish outgoing telegram, PDF 53, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4085 7802 1894. Eight lines on a copy for Hotel Wagram. Header reads vingtquatr. Ends 4936 8252 0772.",
+   "cls": "C",
+   "status": "Four-digit groups 4085 7802 1894. Eight lines on a copy for Hotel Wagram. Header reads vingtquatr. Ends 4936 8252 0772. No reading for 31807 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 31807, docket 31737/II. No catalogue or lead match by either number with these groups. PDF 53 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 53, dispatch 31807. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 53, dispatch 31807",
+   "links": [
+    {
+     "label": "WBH scan, p. 53",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=53"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=53",
+     "extent": "Polish outgoing telegram, PDF 53, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4085 7802 1894. Eight lines on a copy for Hotel Wagram. Header reads vingtquatr. Ends 4936 8252 0772.",
+     "cipher": "Four-digit groups 4085 7802 1894. Eight lines on a copy for Hotel Wagram. Header reads vingtquatr. Ends 4936 8252 0772."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 53, dispatch 31807.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 53, dispatch 31807.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 53, dispatch 31807.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31807 or 31737/II to Polish military mission in Paris. No 31807 in searchable Dwa bratanki text.",
+     "literature": "No reading for 31807 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4085 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 31807, docket 31737/II. No catalogue or lead match by either number with these groups. PDF 53 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 53, dispatch 31807",
+      "result": "Four-digit groups 4085 7802 1894. Eight lines on a copy for Hotel Wagram. Header reads vingtquatr. Ends 4936 8252 0772."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31807, 31737, 4085 7802 1894",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 53, dispatch 31807. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31807, 31737, 4085 7802 1894",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 53, dispatch 31807. No Lasry key match identified for I.301.8.640, part 5, PDF 53, dispatch 31807."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 53, dispatch 31807",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31807 or 31737/II to Polish military mission in Paris. No 31807 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"31807\" \"4085 7802\" deciphered odczytany",
+      "result": "No reading for 31807 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Misja Wojskowa Paryż, Polish military mission in Paris, 31807, 31737, 4085 7802 1894",
+      "result": "Header 31807, docket 31737/II. No catalogue or lead match by either number with these groups. PDF 53 counted once."
+     },
+     {
+      "query": "\"31807\" Misja Wojskowa Paryż szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 31807 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"24 lipca 1920\" \"31737/II\" Misja Wojskowa Paryż depesza dokumenty wydanie",
+      "result": "No reading for 31807 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9364,
+   "counted": true,
+   "year": 1920,
+   "date": "28 July 1920",
+   "title": "Polish military cipher telegram 32380a to military attaché in Bucharest, 28 July 1920",
+   "correspondents": "Polish General Staff to military attaché in Bucharest",
+   "place": "Warsaw → Bucharest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 68, dispatch 32380a",
+   "folio_note": "Polish outgoing telegram, PDF 68, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 5676 1283 6350. Eleven groups over two lines ending 3542 4649 2596. A large X crosses the form. Transmission is uncertain.",
+   "cls": "C",
+   "status": "Four-digit groups 5676 1283 6350. Eleven groups over two lines ending 3542 4649 2596. A large X crosses the form. Transmission is uncertain. No reading for 32380a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 32380a, docket 31793/II. No catalogue or lead match by either number with these groups. PDF 68 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 68, dispatch 32380a. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 68, dispatch 32380a",
+   "links": [
+    {
+     "label": "WBH scan, p. 68",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=68"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=68",
+     "extent": "Polish outgoing telegram, PDF 68, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 5676 1283 6350. Eleven groups over two lines ending 3542 4649 2596. A large X crosses the form. Transmission is uncertain.",
+     "cipher": "Four-digit groups 5676 1283 6350. Eleven groups over two lines ending 3542 4649 2596. A large X crosses the form. Transmission is uncertain."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 68, dispatch 32380a.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 68, dispatch 32380a.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 68, dispatch 32380a.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 32380a or 31793/II to military attaché in Bucharest. No 32380 in searchable Dwa bratanki text.",
+     "literature": "No reading for 32380a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 5676 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 32380a, docket 31793/II. No catalogue or lead match by either number with these groups. PDF 68 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 68, dispatch 32380a",
+      "result": "Four-digit groups 5676 1283 6350. Eleven groups over two lines ending 3542 4649 2596. A large X crosses the form. Transmission is uncertain."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Bukareszt Rumunia, military attaché in Bucharest, 32380a, 31793, 5676 1283 6350",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 68, dispatch 32380a. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Bukareszt Rumunia, military attaché in Bucharest, 32380a, 31793, 5676 1283 6350",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 68, dispatch 32380a. No Lasry key match identified for I.301.8.640, part 5, PDF 68, dispatch 32380a."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 68, dispatch 32380a",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 32380a or 31793/II to military attaché in Bucharest. No 32380 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"32380a\" \"5676 1283\" deciphered odczytany",
+      "result": "No reading for 32380a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Bukareszt Rumunia, military attaché in Bucharest, 32380a, 31793, 5676 1283 6350",
+      "result": "Header 32380a, docket 31793/II. No catalogue or lead match by either number with these groups. PDF 68 counted once."
+     },
+     {
+      "query": "\"32380a\" Bukareszt Rumunia szyfr rzymdwa Naczelne Dowództwo telegram July 1920 cipher",
+      "result": "No reading for 32380a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"28 lipca 1920\" \"31793/II\" Bukareszt Rumunia depesza dokumenty wydanie",
+      "result": "No reading for 32380a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9365,
+   "counted": true,
+   "year": 1920,
+   "date": "3 August 1920",
+   "title": "Polish military cipher telegram 31832 to Polish military mission in Paris, 3 August 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 88, dispatch 31832",
+   "folio_note": "Polish outgoing telegram, PDF 88, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4086 2234 5645. Five lines. Morstin crossed out above address. Punch hole in line three. Ends 7167 7945 8970.",
+   "cls": "C",
+   "status": "Four-digit groups 4086 2234 5645. Five lines. Morstin crossed out above address. Punch hole in line three. Ends 7167 7945 8970. No reading for 31832 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 31832, docket 33520/II. No catalogue or lead match by either number with these groups. PDF 88 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 88, dispatch 31832. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 88, dispatch 31832",
+   "links": [
+    {
+     "label": "WBH scan, p. 88",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=88"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=88",
+     "extent": "Polish outgoing telegram, PDF 88, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4086 2234 5645. Five lines. Morstin crossed out above address. Punch hole in line three. Ends 7167 7945 8970.",
+     "cipher": "Four-digit groups 4086 2234 5645. Five lines. Morstin crossed out above address. Punch hole in line three. Ends 7167 7945 8970."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 88, dispatch 31832.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 88, dispatch 31832.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 88, dispatch 31832.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31832 or 33520/II to Polish military mission in Paris.",
+     "literature": "No reading for 31832 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4086 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 31832, docket 33520/II. No catalogue or lead match by either number with these groups. PDF 88 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 88, dispatch 31832",
+      "result": "Four-digit groups 4086 2234 5645. Five lines. Morstin crossed out above address. Punch hole in line three. Ends 7167 7945 8970."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż, Polish military mission in Paris, 31832, 33520, 4086 2234 5645",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 88, dispatch 31832. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż, Polish military mission in Paris, 31832, 33520, 4086 2234 5645",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 88, dispatch 31832. No Lasry key match identified for I.301.8.640, part 5, PDF 88, dispatch 31832."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 88, dispatch 31832",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 31832 or 33520/II to Polish military mission in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"31832\" \"4086 2234\" deciphered odczytany",
+      "result": "No reading for 31832 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż, Polish military mission in Paris, 31832, 33520, 4086 2234 5645",
+      "result": "Header 31832, docket 33520/II. No catalogue or lead match by either number with these groups. PDF 88 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski."
+     },
+     {
+      "query": "\"31832\" Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 31832 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"3 sierpnia 1920\" \"33520/II\" Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 31832 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9366,
+   "counted": true,
+   "year": 1920,
+   "date": "3 August 1920",
+   "title": "Polish military cipher telegram 32576 to Captain Morstin in Paris, 3 August 1920",
+   "correspondents": "Polish General Staff to Captain Morstin in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 94, dispatch 32576",
+   "folio_note": "Polish outgoing telegram, PDF 94, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4069 2234 4730. Four lines. Left edge and punch hole obscure some digits. Ends 9486 5830. Compare p. 88, also dated 3 August but with a different header, opening and closing.",
+   "cls": "C",
+   "status": "Four-digit groups 4069 2234 4730. Four lines. Left edge and punch hole obscure some digits. Ends 9486 5830. Compare p. 88, also dated 3 August but with a different header, opening and closing. No reading for 32576 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 32576, docket 32576/II. No catalogue or lead match by either number with these groups. PDF 94 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 94, dispatch 32576. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 94, dispatch 32576",
+   "links": [
+    {
+     "label": "WBH scan, p. 94",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=94"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=94",
+     "extent": "Polish outgoing telegram, PDF 94, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4069 2234 4730. Four lines. Left edge and punch hole obscure some digits. Ends 9486 5830. Compare p. 88, also dated 3 August but with a different header, opening and closing.",
+     "cipher": "Four-digit groups 4069 2234 4730. Four lines. Left edge and punch hole obscure some digits. Ends 9486 5830. Compare p. 88, also dated 3 August but with a different header, opening and closing."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 94, dispatch 32576.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 94, dispatch 32576.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 94, dispatch 32576.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 32576 or 32576/II to Captain Morstin in Paris.",
+     "literature": "No reading for 32576 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4069 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 32576, docket 32576/II. No catalogue or lead match by either number with these groups. PDF 94 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 94, dispatch 32576",
+      "result": "Four-digit groups 4069 2234 4730. Four lines. Left edge and punch hole obscure some digits. Ends 9486 5830. Compare p. 88, also dated 3 August but with a different header, opening and closing."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 32576, 32576, 4069 2234 4730",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 94, dispatch 32576. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 32576, 32576, 4069 2234 4730",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 94, dispatch 32576. No Lasry key match identified for I.301.8.640, part 5, PDF 94, dispatch 32576."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 94, dispatch 32576",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 32576 or 32576/II to Captain Morstin in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"32576\" \"4069 2234\" deciphered odczytany",
+      "result": "No reading for 32576 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 32576, 32576, 4069 2234 4730",
+      "result": "Header 32576, docket 32576/II. No catalogue or lead match by either number with these groups. PDF 94 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski."
+     },
+     {
+      "query": "\"32576\" Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 32576 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"3 sierpnia 1920\" \"32576/II\" Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 32576 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9367,
+   "counted": true,
+   "year": 1920,
+   "date": "9 August 1920",
+   "title": "Polish military cipher telegram 34456 to Captain Morstin in Paris, 9 August 1920",
+   "correspondents": "Polish General Staff to Captain Morstin in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 107, dispatch 34456",
+   "folio_note": "Polish outgoing telegram, PDF 107, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4076 8445 4165. Six lines ending 3447 5549 6159. Docket appears below the signatures.",
+   "cls": "C",
+   "status": "Four-digit groups 4076 8445 4165. Six lines ending 3447 5549 6159. Docket appears below the signatures. No reading for 34456 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 34456, docket 34456/II. No catalogue or lead match by either number with these groups. PDF 107 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Mazovian library search hit is a 1921 publication with database ID 34456.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 107, dispatch 34456. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 107, dispatch 34456",
+   "links": [
+    {
+     "label": "WBH scan, p. 107",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=107"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=107",
+     "extent": "Polish outgoing telegram, PDF 107, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4076 8445 4165. Six lines ending 3447 5549 6159. Docket appears below the signatures.",
+     "cipher": "Four-digit groups 4076 8445 4165. Six lines ending 3447 5549 6159. Docket appears below the signatures."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 107, dispatch 34456.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 107, dispatch 34456.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 107, dispatch 34456.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 34456 or 34456/II to Captain Morstin in Paris.",
+     "literature": "No reading for 34456 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4076 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 34456, docket 34456/II. No catalogue or lead match by either number with these groups. PDF 107 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Mazovian library search hit is a 1921 publication with database ID 34456.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 107, dispatch 34456",
+      "result": "Four-digit groups 4076 8445 4165. Six lines ending 3447 5549 6159. Docket appears below the signatures."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 34456, 34456, 4076 8445 4165",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 107, dispatch 34456. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 34456, 34456, 4076 8445 4165",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 107, dispatch 34456. No Lasry key match identified for I.301.8.640, part 5, PDF 107, dispatch 34456."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 107, dispatch 34456",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 34456 or 34456/II to Captain Morstin in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"34456\" \"4076 8445\" deciphered odczytany",
+      "result": "No reading for 34456 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 34456, 34456, 4076 8445 4165",
+      "result": "Header 34456, docket 34456/II. No catalogue or lead match by either number with these groups. PDF 107 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Mazovian library search hit is a 1921 publication with database ID 34456."
+     },
+     {
+      "query": "\"34456\" Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 34456 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"9 sierpnia 1920\" \"34456/II\" Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 34456 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9368,
+   "counted": true,
+   "year": 1920,
+   "date": "11 August 1920",
+   "title": "Polish military cipher telegram 34298 to Captain Morstin in Paris and the military attaché in Stockholm, 11 August 1920",
+   "correspondents": "Polish General Staff to Captain Morstin in Paris and the military attaché in Stockholm",
+   "place": "Warsaw → Paris and Stockholm",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 122–123, dispatch 34298",
+   "folio_note": "Polish outgoing telegram, PDF 122–123, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4075 9286 8110. Three lines each. Paris ends 4456 5748. Stockholm starts 6084 2196 9550 and ends 8836 1716. One dispatch number and docket across both destinations.",
+   "cls": "C",
+   "status": "Four-digit groups 4075 9286 8110. Three lines each. Paris ends 4456 5748. Stockholm starts 6084 2196 9550 and ends 8836 1716. One dispatch number and docket across both destinations. No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 34298, docket 35293/II. No catalogue or lead match by either number with these groups. PDF 122–123 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Ludendorff search hit is German traffic to Stockholm from 1918.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 122–123, dispatch 34298. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 122–123, dispatch 34298",
+   "links": [
+    {
+     "label": "WBH scan, p. 122",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=122"
+    },
+    {
+     "label": "Related sheet, p. 123",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=123"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=122",
+     "extent": "Polish outgoing telegram, PDF 122–123, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4075 9286 8110. Three lines each. Paris ends 4456 5748. Stockholm starts 6084 2196 9550 and ends 8836 1716. One dispatch number and docket across both destinations.",
+     "cipher": "Four-digit groups 4075 9286 8110. Three lines each. Paris ends 4456 5748. Stockholm starts 6084 2196 9550 and ends 8836 1716. One dispatch number and docket across both destinations."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 122–123, dispatch 34298.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 122–123, dispatch 34298.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 122–123, dispatch 34298.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 34298 or 35293/II to Captain Morstin in Paris and the military attaché in Stockholm.",
+     "literature": "No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4075 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested. PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 6084 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 34298, docket 35293/II. No catalogue or lead match by either number with these groups. PDF 122–123 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Ludendorff search hit is German traffic to Stockholm from 1918.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 122–123, dispatch 34298",
+      "result": "Four-digit groups 4075 9286 8110. Three lines each. Paris ends 4456 5748. Stockholm starts 6084 2196 9550 and ends 8836 1716. One dispatch number and docket across both destinations."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż Sztokholm, Captain Morstin in Paris and the military attaché in Stockholm, 34298, 35293, 4075 9286 8110",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 122–123, dispatch 34298. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż Sztokholm, Captain Morstin in Paris and the military attaché in Stockholm, 34298, 35293, 4075 9286 8110",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 122–123, dispatch 34298. No Lasry key match identified for I.301.8.640, part 5, PDF 122–123, dispatch 34298."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 122–123, dispatch 34298",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 34298 or 35293/II to Captain Morstin in Paris and the military attaché in Stockholm."
+     },
+     {
+      "query": "\"I.301.8.640\" \"34298\" \"4075 9286\" deciphered odczytany",
+      "result": "No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż Sztokholm, Captain Morstin in Paris and the military attaché in Stockholm, 34298, 35293, 4075 9286 8110",
+      "result": "Header 34298, docket 35293/II. No catalogue or lead match by either number with these groups. PDF 122–123 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski. The Ludendorff search hit is German traffic to Stockholm from 1918."
+     },
+     {
+      "query": "\"34298\" Morstin Paryż Sztokholm szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"11 sierpnia 1920\" \"35293/II\" Morstin Paryż Sztokholm depesza dokumenty wydanie",
+      "result": "No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"6084 2196 9550\" 34298 Stockholm cipher telegram 1920",
+      "result": "No reading for 34298 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9369,
+   "counted": true,
+   "year": 1920,
+   "date": "12 August 1920",
+   "title": "Polish military cipher telegram 35529a to Captain Morstin in Paris, 12 August 1920",
+   "correspondents": "Polish General Staff to Captain Morstin in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 126, dispatch 35529a",
+   "folio_note": "Polish outgoing telegram, PDF 126, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4036 0982 4521. Three lines at 4 rue Chanaleilles. Header includes suffix a. Ends 6443 0951 2014.",
+   "cls": "C",
+   "status": "Four-digit groups 4036 0982 4521. Three lines at 4 rue Chanaleilles. Header includes suffix a. Ends 6443 0951 2014. No reading for 35529a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 35529a, docket 35333/II. No catalogue or lead match by either number with these groups. PDF 126 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 126, dispatch 35529a. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 126, dispatch 35529a",
+   "links": [
+    {
+     "label": "WBH scan, p. 126",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=126"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=126",
+     "extent": "Polish outgoing telegram, PDF 126, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4036 0982 4521. Three lines at 4 rue Chanaleilles. Header includes suffix a. Ends 6443 0951 2014.",
+     "cipher": "Four-digit groups 4036 0982 4521. Three lines at 4 rue Chanaleilles. Header includes suffix a. Ends 6443 0951 2014."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 126, dispatch 35529a.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 126, dispatch 35529a.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 126, dispatch 35529a.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 35529a or 35333/II to Captain Morstin in Paris.",
+     "literature": "No reading for 35529a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4036 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 35529a, docket 35333/II. No catalogue or lead match by either number with these groups. PDF 126 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 126, dispatch 35529a",
+      "result": "Four-digit groups 4036 0982 4521. Three lines at 4 rue Chanaleilles. Header includes suffix a. Ends 6443 0951 2014."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35529a, 35333, 4036 0982 4521",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 126, dispatch 35529a. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35529a, 35333, 4036 0982 4521",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 126, dispatch 35529a. No Lasry key match identified for I.301.8.640, part 5, PDF 126, dispatch 35529a."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 126, dispatch 35529a",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 35529a or 35333/II to Captain Morstin in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"35529a\" \"4036 0982\" deciphered odczytany",
+      "result": "No reading for 35529a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35529a, 35333, 4036 0982 4521",
+      "result": "Header 35529a, docket 35333/II. No catalogue or lead match by either number with these groups. PDF 126 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski."
+     },
+     {
+      "query": "\"35529a\" Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 35529a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"12 sierpnia 1920\" \"35333/II\" Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 35529a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9370,
+   "counted": true,
+   "year": 1920,
+   "date": "14 August 1920",
+   "title": "Polish military cipher telegram 35963 to Captain Morstin in Paris, 14 August 1920",
+   "correspondents": "Polish General Staff to Captain Morstin in Paris",
+   "place": "Warsaw → Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 128, dispatch 35963",
+   "folio_note": "Polish outgoing telegram, PDF 128, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4035 2949 3299. Thirteen lines ending 6891 5613. Handwritten 35335 beside the date, no division suffix visible there.",
+   "cls": "C",
+   "status": "Four-digit groups 4035 2949 3299. Thirteen lines ending 6891 5613. Handwritten 35335 beside the date, no division suffix visible there. No reading for 35963 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 35963, docket 35335. No catalogue or lead match by either number with these groups. PDF 128 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 128, dispatch 35963. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 128, dispatch 35963",
+   "links": [
+    {
+     "label": "WBH scan, p. 128",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=128"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=128",
+     "extent": "Polish outgoing telegram, PDF 128, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4035 2949 3299. Thirteen lines ending 6891 5613. Handwritten 35335 beside the date, no division suffix visible there.",
+     "cipher": "Four-digit groups 4035 2949 3299. Thirteen lines ending 6891 5613. Handwritten 35335 beside the date, no division suffix visible there."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 128, dispatch 35963.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 128, dispatch 35963.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 128, dispatch 35963.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 35963 or 35335 to Captain Morstin in Paris.",
+     "literature": "No reading for 35963 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4035 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 35963, docket 35335. No catalogue or lead match by either number with these groups. PDF 128 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 128, dispatch 35963",
+      "result": "Four-digit groups 4035 2949 3299. Thirteen lines ending 6891 5613. Handwritten 35335 beside the date, no division suffix visible there."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35963, 35335, 4035 2949 3299",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 128, dispatch 35963. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35963, 35335, 4035 2949 3299",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 128, dispatch 35963. No Lasry key match identified for I.301.8.640, part 5, PDF 128, dispatch 35963."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 128, dispatch 35963",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 35963 or 35335 to Captain Morstin in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"35963\" \"4035 2949\" deciphered odczytany",
+      "result": "No reading for 35963 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Morstin Paryż, Captain Morstin in Paris, 35963, 35335, 4035 2949 3299",
+      "result": "Header 35963, docket 35335. No catalogue or lead match by either number with these groups. PDF 128 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski."
+     },
+     {
+      "query": "\"35963\" Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 35963 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"14 sierpnia 1920\" \"35335\" Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 35963 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9371,
+   "counted": true,
+   "year": 1920,
+   "date": "14 August 1920",
+   "title": "Polish military cipher telegram 36113a to military plenipotentiary in London and Captain Morstin in Paris, 14 August 1920",
+   "correspondents": "Polish General Staff to military plenipotentiary in London and Captain Morstin in Paris",
+   "place": "Warsaw → London and Paris",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 129–130, dispatch 36113a",
+   "folio_note": "Polish outgoing telegram, PDF 129–130, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4729 7983 6908. Four lines each. London ends 7003 0808. Paris starts 4076 0453 6235 and ends 9117 3238. Shared header including suffix a, date and docket.",
+   "cls": "C",
+   "status": "Four-digit groups 4729 7983 6908. Four lines each. London ends 7003 0808. Paris starts 4076 0453 6235 and ends 9117 3238. Shared header including suffix a, date and docket. No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 36113a, docket 35336/II. No catalogue or lead match by either number with these groups. PDF 129–130 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 5, PDF 129–130, dispatch 36113a. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 129–130, dispatch 36113a",
+   "links": [
+    {
+     "label": "WBH scan, p. 129",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=129"
+    },
+    {
+     "label": "Related sheet, p. 130",
+     "href": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=130"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=129",
+     "extent": "Polish outgoing telegram, PDF 129–130, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 4729 7983 6908. Four lines each. London ends 7003 0808. Paris starts 4076 0453 6235 and ends 9117 3238. Shared header including suffix a, date and docket.",
+     "cipher": "Four-digit groups 4729 7983 6908. Four lines each. London ends 7003 0808. Paris starts 4076 0453 6235 and ends 9117 3238. Shared header including suffix a, date and docket."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 129–130, dispatch 36113a.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 129–130, dispatch 36113a.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 5, PDF 129–130, dispatch 36113a.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36113a or 35336/II to military plenipotentiary in London and Captain Morstin in Paris.",
+     "literature": "No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4729 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested. PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 4076 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 36113a, docket 35336/II. No catalogue or lead match by either number with these groups. PDF 129–130 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF 129–130, dispatch 36113a",
+      "result": "Four-digit groups 4729 7983 6908. Four lines each. London ends 7003 0808. Paris starts 4076 0453 6235 and ends 9117 3238. Shared header including suffix a, date and docket."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Londyn Morstin Paryż, military plenipotentiary in London and Captain Morstin in Paris, 36113a, 35336, 4729 7983 6908",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 5, PDF 129–130, dispatch 36113a. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Londyn Morstin Paryż, military plenipotentiary in London and Captain Morstin in Paris, 36113a, 35336, 4729 7983 6908",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 5, PDF 129–130, dispatch 36113a. No Lasry key match identified for I.301.8.640, part 5, PDF 129–130, dispatch 36113a."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 5, PDF 129–130, dispatch 36113a",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 36113a or 35336/II to military plenipotentiary in London and Captain Morstin in Paris."
+     },
+     {
+      "query": "\"I.301.8.640\" \"36113a\" \"4729 7983\" deciphered odczytany",
+      "result": "No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Londyn Morstin Paryż, military plenipotentiary in London and Captain Morstin in Paris, 36113a, 35336, 4729 7983 6908",
+      "result": "Header 36113a, docket 35336/II. No catalogue or lead match by either number with these groups. PDF 129–130 counted once. The DECODE Morstin items concern Jan Morstin writing to Jerzy Lubomirski."
+     },
+     {
+      "query": "\"36113a\" Londyn Morstin Paryż szyfr rzymdwa Naczelne Dowództwo telegram August 1920 cipher",
+      "result": "No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"14 sierpnia 1920\" \"35336/II\" Londyn Morstin Paryż depesza dokumenty wydanie",
+      "result": "No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"4076 0453 6235\" 36113 Morstin Paris cipher telegram 1920",
+      "result": "No reading for 36113a found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
