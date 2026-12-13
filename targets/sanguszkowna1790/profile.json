@@ -192,6 +192,14 @@
     "translation": "reading/READING.en.md",
     "language": "pl",
     "state": "read in part",
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #1967 (AI agent, for the maintainers); not a person",
+      "reader_kind": "model",
+      "independent": true,
+      "date": "2026-12-13",
+      "note": "Read the decryption as Polish sentences (przyiechałam dzisiay ... dotrzymac słowa moiego tobie iuz tak dawno danego); reran reading446.py (106 of 141 sure), the key test, the tall-sign prediction (40 of 43), the R7523 held-out miss and docs/_validate.py (z 9.1 vs random keys). Scan not opened (DECODE refuses anonymous access); transcription not independently checked. Partial reading only."
+    },
     "read_share": 0.752,
     "cipher_words": 141,
     "holes": 35,
@@ -213,11 +221,11 @@
     "blocker": "workable"
    },
    {
-    "item": "Writer, recipient and date not settled; proper names not checked against an outside source.",
+    "item": "Writer, recipient and date not settled. The names have plausible matches in outside sources (Kraków inventory, IPSB, Popiołek); no independent evidence places these people together at Dubno.",
     "blocker": "workable"
    },
    {
-    "item": "No held-out test of the post-test key: needs another letter in the same alphabet; none in DECODE's Kraków block (R7460-R7536); the archive's own inventory not searched.",
+    "item": "No held-out test of the post-test key: needs another letter in the same alphabet; none in DECODE's Kraków block (R7460-R7536); the rest of the Sanguszko papers have not been searched (the archive inventory confirms the shelfmark).",
     "blocker": "workable"
    }
   ]
