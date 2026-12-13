@@ -7,7 +7,7 @@
 <meta name="description" content="How each reading on Cyphersolver is transcribed, deciphered, tested and graded, who does each step, and what the checks do not cover. The figures are counted from the records at each build.">
 <link rel="alternate" hreflang="en" href="https://cyphersolver.com/method.html">
 <link rel="alternate" hreflang="fr" href="https://cyphersolver.com/method-fr.html">
-<link rel="stylesheet" href="style.css?v=6a717953">
+<link rel="stylesheet" href="style.css?v=a7dd3bb1">
 <meta name="date" content="2026-11-24">
 <meta name="last-modified" content="2026-12-12">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -106,7 +106,7 @@
 <p>Every image on the site is to be credited to its source: holder, shelfmark, folio, and the route to it (Gallica, DECODE, an archive&rsquo;s viewer, IIIF, an edition). That is the README&rsquo;s rule. It is not checked page by page.</p>
 <p>Images remain under their holders&rsquo; terms. Text is under CC BY 4.0, code under MIT.</p>
 <p>Since 28 October 2026, a document enters the <a href="catalogue.html">catalogue</a> only when its record shows two things. The ciphertext was seen on an image. The usual places for an earlier decipherment were searched: DECODE, Satoshi Tomokiyo&rsquo;s lists, the printed calendar or edition, and the literature. Older entries did not go through this list.</p>
-<p>A record can say whether a reading existed before the project&rsquo;s. 1,146 of 1,236 records answer. 674 record an earlier reading, complete or partial. In 107 of these it came to light only after the project&rsquo;s reading.</p>
+<p>A record can say whether a reading existed before the project&rsquo;s. 1,147 of 1,236 records answer. 675 record an earlier reading, complete or partial. In 107 of these it came to light only after the project&rsquo;s reading.</p>
 <p>The write-up checker asks that an earlier reading in print, online, unpublished or partial be credited in the record. 338 of the 390 records concerned do so. An earlier solution that was never published is shown in full only with its author&rsquo;s agreement.</p>
 
 <h2 id="transcription"><span class="num">04</span> Transcription</h2>
@@ -180,11 +180,11 @@
 <tr><td><code translate="no">underdetermined</code></td><td>the search does better than the reading on the real ciphertext: the test cannot decide</td><td>44</td></tr>
 <tr><td><code translate="no">too short</code></td><td>under 40 symbols read, or under 80 letters</td><td>27</td></tr>
 <tr><td><code translate="no">fail</code></td><td>a key fitted to the shuffled text does as well</td><td>12</td></tr>
-<tr><td><code translate="no">not applicable</code></td><td>a transposition, a non-alphabetic plaintext, or symbols with several values (over 10%)</td><td>156</td></tr>
-<tr><td><b>All verdicts</b></td><td></td><td><b>543</b></td></tr>
+<tr><td><code translate="no">not applicable</code></td><td>a transposition, a non-alphabetic plaintext, or symbols with several values (over 10%)</td><td>159</td></tr>
+<tr><td><b>All verdicts</b></td><td></td><td><b>546</b></td></tr>
 </tbody>
 </table>
-<p>The automated checks do not require the test. Of the 497 records whose key was recovered here and whose text was obtained in full or in part, 91 carry no verdict: 82 are results contributed from outside (43 George Lasry, 12 WAINUT, 4 Brice Dudout, 4 Viktor Kvant, 4 Craig Vander Galien, 3 Andrew Beling, 3 Andrew Aymeloglu, 2 Prabal Gupta, 2 Youngwoo Yoon, 1 minimumnz, 1 SeldomPhooey and 1 Malcolm McBratney), 5 are mixed and 4 are the project&rsquo;s own.</p>
+<p>The automated checks do not require the test. Of the 497 records whose key was recovered here and whose text was obtained in full or in part, 88 carry no verdict: 79 are results contributed from outside (43 George Lasry, 12 WAINUT, 4 Brice Dudout, 4 Viktor Kvant, 3 Andrew Beling, 3 Andrew Aymeloglu, 2 Prabal Gupta, 2 Youngwoo Yoon, 1 Craig Vander Galien, 1 minimumnz, 1 SeldomPhooey and 1 Malcolm McBratney), 5 are mixed and 4 are the project&rsquo;s own.</p>
 <p>What the test does not show:</p>
 <ul>
 <li>it scores letters, so it checks neither the sense nor a code value proposed from context;</li>
@@ -205,20 +205,20 @@
 <table>
 <thead><tr><th>Who signed the grade</th><th>Entries</th></tr></thead>
 <tbody>
-<tr><td>an AI model</td><td>2,206 (95%)</td></tr>
+<tr><td>an AI model</td><td>2,207 (95%)</td></tr>
 <tr><td>a person assisted by an AI model</td><td>58</td></tr>
 <tr><td>a person, no AI model named</td><td>13</td></tr>
 <tr><td>cannot tell</td><td>39 (2 of them name a published edition, not a reviewer)</td></tr>
-<tr><td><b>All graded entries</b></td><td><b>2,316, in 836 records</b></td></tr>
+<tr><td><b>All graded entries</b></td><td><b>2,317, in 837 records</b></td></tr>
 </tbody>
 </table>
 <p>In at least 123 entries the record itself says the reader was not independent of the work (for example, the same session). At least 138 more are signed by an agent working for the author of the reading. These entries do not meet, or do not clearly meet, the rule of CONTRIBUTING.</p>
-<p>229 <code translate="no">read</code> or <code translate="no">read in part</code> documents have no grade of their own. For 214 of them, the check uses the grade of the reading audit of 22 October 2026, which an AI model gave. 1 have an audit grade that is neither A nor B, and 14 have no grade at all. They are not counted in the table.</p>
+<p>228 <code translate="no">read</code> or <code translate="no">read in part</code> documents have no grade of their own. For 214 of them, the check uses the grade of the reading audit of 22 October 2026, which an AI model gave. 1 have an audit grade that is neither A nor B, and 13 have no grade at all. They are not counted in the table.</p>
 <p><b>The second review of a reading is therefore an AI model reader together with the automated checks. It is not a human review.</b></p>
 <p>The <b>human check</b> (<code translate="no">human_check</code>) is something else. A person compares a passage with the image, without AI help, and records the result: confirmed, corrected or disagreed. It is declared in the record. It covers 14 records (6 confirmed and 8 corrected).</p>
 <p>When a character or an alphabet is doubtful, a contributor can make <b>targeted blind re-readings</b>. A person sees only the doubtful sign, cut out of the image, next to two or three candidate shapes. They do not see the expected reading, the gloss or the context. They choose the shape they see. This confirms or refutes one value, one reading or a whole alphabet without the bias of knowing the answer. It is a check of sign shapes, not a re-reading of the text, and it is recorded as such.</p>
 <p>124 records also declare an &ldquo;independent verification&rdquo;: someone outside the project checked the reading against the images or with their own key. The field does not say whether that person used an AI model.</p>
-<p>305 readings whose key was recovered or matched here are <a href="contributors.html#verify">waiting for an independent check</a>.</p>
+<p>296 readings whose key was recovered or matched here are <a href="contributors.html#verify">waiting for an independent check</a>.</p>
 <p class="cmuted"><b>How these figures are counted.</b> One graded entry is one item of <code translate="no">outcome.texts</code> in a target&rsquo;s <code translate="no">profile.json</code> that carries a <code translate="no">reading_review</code>, whatever its state. Only the <code translate="no">targets/&lt;folder&gt;/profile.json</code> files are counted. The signer is classed from the <code translate="no">by</code> field: <i>model</i> when it names an AI model, an agent or an AI session and no person comes first; <i>person assisted by an AI model</i> when a person comes first and says an AI model assisted; <i>person</i> when no model is named; <i>cannot tell</i> when it names neither (&ldquo;project verification pass&rdquo;). &ldquo;Not independent&rdquo; and &ldquo;an agent working for the author&rdquo; are found by a word search in <code translate="no">by</code> and <code translate="no">note</code>, so they are lower bounds. Counting per document or per target gives other totals. The rule is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/docs/_method_page.py" rel="noopener"><code translate="no">docs/_method_page.py</code></a>.</p>
 
 <h3 id="sign-check">A verification level: AI decipherment, human-checked on a sample of signs</h3>
@@ -243,7 +243,7 @@
 </tbody>
 </table>
 <p>The other rules (the statistical test, the credit for earlier readings, the human check, the catalogue vetting list) are checked by scripts run by hand. They do not block a merge.</p>
-<p>Today 4 of the 951 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
+<p>Today 3 of the 951 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
 <p><b>Merging.</b> A change to a result enters the repository through a pull request approved by a maintainer who is not its author (CONTRIBUTING, &ldquo;Review and merging&rdquo;). A ruleset on <code translate="no">main</code> enforces part of this: it requires a pull request and a code owner&rsquo;s review (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/.github/CODEOWNERS" rel="noopener"><code translate="no">CODEOWNERS</code></a>), but not that the two checks pass, which CONTRIBUTING also asks. The repository&rsquo;s administrator and the site&rsquo;s rebuild job (through a deploy key) can push to <code translate="no">main</code> without a pull request, and the owner has pushed directly, so the rule does not bind every change.</p>
 
 <h2 id="ai"><span class="num">10</span> The part played by AI</h2>
@@ -274,6 +274,6 @@
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="site.js?v=6a717953"></script>
+<script src="site.js?v=a7dd3bb1"></script>
 </body>
 </html>
