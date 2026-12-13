@@ -46,8 +46,8 @@ of 57 is a normalization of a French loanword.
 | 2 Dec, line 2 | `13,7,52: 48,63,11,31:` | dat Rijck |
 | 2 Dec, line 3 | `39,55,57,17,49,52,58,49,15: {soude by} 134:` | ouverture {soude by} Sweden |
 | 18 Oct, image 0041 | `37,27,15,52: 16,17,37: 9,17,46,55,6,18,36: {tot} 5,20,21,7,29,48,17,50` | niet een bequaem {tot} affaires |
-| 16 Dec, image 0063 (manuscript) | `144 ... 50,15,17,49: 46,59,7,34,63,11,32: 52,17: 22,7,17,38:` | Polen ... seer qwalijck te gaen |
-| 16 Dec (1725 edition) | same with 54 for 59 | Polen ... seer qvalijck te gaen |
+| 16 Dec, image 0063 (manuscript) | `144 ... 50,15,17,49: 46,54,7,34,63,11,32: 52,17: 22,7,17,38:` | Polen ... seer qvalijck te gaen |
+| 16 Dec (1725 edition) | the same, 54 as in the manuscript | Polen ... seer qvalijck te gaen |
 
 Contributor's reading (his spelling, lightly regularized): "De handelinge van eenige [alliancie met Polen] is seer
 bedenkelyck, sonderlinge in desen tydt. [Dat Rijck] is in quaedt postuur tegenwoordigh, ende de minste [?ouverture]
@@ -61,9 +61,9 @@ cipher words: *alliancie, met, Polen, dat, Rijck, ouverture, Sweden*. Under the 
 a gloss or a word code); *alliancie* (4) and *ouverture* (55, 57, 58) contain proposed values and count as probable.
 5 of 7 = 71.4%, so the class is **read in part**, below the 95% bar. The comparison passages are not counted.
 
-**Spelling of qualijck.** The manuscript's second group is read 59 (w) and the edition prints 54 (v); with the table
-the two literal forms are *qw-* and *qv-*. The contributor takes both for *qu-* (55/58 = u); the last group is read 32
-in the manuscript with 82 possible. Not decided here.
+**Spelling of qualijck.** The manuscript's second group is 54 (v), as in the edition, on the full-size scan (issue #1907,
+two AI readers; the contributor first read it as 59 (w)); with the table the literal form is *qv-*. The contributor takes
+it for *qu-* (55/58 = u); the last group is read 32 in the manuscript with 82 possible. Not decided here.
 
 ## Prior art
 
@@ -75,7 +75,7 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 ## Remaining gaps
 
 - alliancie and ouverture: the proposed values 4, 55, 57, 58 (and 5, 20, 21 on 18 Oct) - blocker: no-key-material; each is fixed by the word it stands in, only a gloss of these groups in a sibling letter would anchor it
-- 16 Dec qualijck: 59 against 54 and the last group 32 or 82 - blocker: illegible; needs the manuscript image, which was not seen here
+- 16 Dec qualijck: the last group 32 or 82 - blocker: illegible; 59/54 settled as 54 (issue #1907)
 - The rest of inv. 2011 and the fourth run of dots on p. 277 of the edition: any further cipher beyond the three lines was not transcribed - blocker: no-key-material; the contributor claims only the passages listed
 
 ## Escalation
@@ -89,11 +89,11 @@ not searched in the review. The letter is in no catalogue entry or lead of this 
 
 ## Transcription doubts
 
-Source of the checks: the contributor only (issue #1206); no image was seen in the review.
+Source of the checks: the contributor only (issue #1206); no image was seen in the review. Issue #1907 read the three passages on the full-size scans (AI agents; no person checked the images).
 
 - 34 (2 Dec, line 1, second group) - read: 34 (l); checked: image (contributor, by the crop alone), decode; the first reading differed, the contributor settled it on the crop
 - 39 (2 Dec, line 3, first group) - read: 39 (o); checked: image (contributor), decode; settled on the crop alone
-- 59 or 54 (16 Dec, second word) - read: 59 in the manuscript, 54 in print; checked: image (contributor), decode; the two give qw- and qv-
+- 54 (16 Dec, second word) - read: 54; checked: image (issue #1907, two AI readers), print, decode; the contributor read 59. In this hand a closed bowl on 4 looks like 9 (the reporter misread 34 as 39 and 134 as 139 for that reason)
 - 32 or 82 (16 Dec, last group of the second word) - read: 32; checked: image (contributor), decode; the handwritten shape may be 82, the print has 32
 - 57 (2 Dec, line 3) - read: v (u/v); checked: image (contributor), decode; the value is a normalization of ouverture and not a settled homophone
 
