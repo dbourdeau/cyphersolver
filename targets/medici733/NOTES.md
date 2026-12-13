@@ -2162,3 +2162,66 @@ python -B inspect_signs.py "$SCANS" "$d/arm-check.png" --context r18.30 r7.22 r8
 The optional sixth trial brings the combined alternative to **895 of
 1,104 positions in 99 families**. Only row 542 changes from the
 five-trial export. The main transcription remains at 886.
+
+### A triangle under the reflected bracket at r2.6
+
+The [opposite-face comparison](mutual_shapes.py) picks **r2.6 and
+v5.18** across five patch heights and three reverse weights.
+Both show a sloping left side and a nearly vertical right side on
+a projecting baseline. The apparent extra bend above r2.6 coincides
+with the bracket at **v2.20**. In the reflected image that bracket
+opens to the right. It accounts for the upper and middle horizontal
+strokes. Compare the [earlier inspection](FOLIO-CHECK.md) of the
+triangle against the barred cup at r11.1.
+
+For each of the 1,104 positions find the best matching position
+on the opposite face, including all 218 unclassified positions in
+the search. Require a unique first choice in both directions. Count
+each pair once. No family labels enter the matching. The table gives
+the pairs that persist across reverse weights .25, .50 and .75
+at each height. Width is 32 pixels throughout.
+
+| Height | Pairs | Both classified | Same family | Same base |
+|---:|---:|---:|---:|---:|
+| 32 | 24 | 20 | 14 | 19 |
+| 40 | 38 | 33 | 24 | 29 |
+| 52 | 44 | 38 | 31 | 35 |
+| 64 | 47 | 38 | 33 | 35 |
+| 76 | 44 | 38 | 33 | 35 |
+| All five | 5 | 4 | 4 | 4 |
+
+The fifth surviving pair is r2.6 and v5.18. The height comparison
+followed inspection of the 52-pixel results. Four classified pairs
+give little calibration. Requiring weights 0 and 1 as well at height
+52 drops this triangle and retains just one pair involving an open
+position, r20.19 with v2.16. The reverse loop at r20.19 and the
+change of match at height 32 still give reason to leave that one open.
+
+**Stroke ownership.** Use recto coordinates in the original scan.
+Count a pixel for the indicated face when it is more than ten grayscale
+levels darker than its counterpart. Shift the registered reverse by up
+to two pixels in each direction. The boxes were chosen on the image.
+
+| Trace | Top left, width × height | Face | Aligned | Range in 25 alignments |
+|---|---|---|---:|---:|
+| Upper horizontal | 361,250 · 15 × 3 | verso | 45/45 | 5–45 |
+| Bend | 362,254 · 3 × 6 | verso | 18/18 | 6–18 |
+| Middle horizontal | 372,265 · 8 × 3 | verso | 24/24 | 6–24 |
+| Baseline | 354,276 · 22 × 3 | recto | 61/66 | 53–63 |
+| Right leg | 368,268 · 2 × 7 | recto | 14/14 | 9–14 |
+
+The baseline and leg remain darker on the recto at a majority of
+pixels throughout. Ownership of the upper strokes is less robust.
+The v5.18 ledger also mentions two dots below right. This test uses
+its existing unmarked classification without deciding those dots.
+
+The optional trial assigns r2.6 to r13.11, the triangle family
+containing v5.18. Applied alone it classifies 887 positions and adds
+no repeated pair even at base level. The working transcription stays
+at 886. No plaintext value follows.
+
+~~~sh
+d=$(mktemp -d)
+OPENBLAS_NUM_THREADS=1 python mutual_shapes.py "$SCANS" --trial "$d/triangle.tsv"
+python inspect_signs.py "$SCANS" "$d/triangles.png" --context r2.6 v2.20 v5.18 r13.11 r20.19 v2.16
+~~~
