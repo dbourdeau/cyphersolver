@@ -15,3 +15,4 @@
 
 - 2026-12-13. OpenAI Codex for minimumnz. Checked the two occurrences of fauxbourz against Mestral’s spelling and the steep hooks. Updated both languages. See ../fauxbourz.md.
 - 2026-12-13. OpenAI Codex for minimumnz. Compared 44 signs on views 167–168. Changed + to 4 at 9.35 and replayed the key. Read avoir in both languages, bringing the edited passage to 78/81, still partial. See ../four_stroke.md.
+- 2026-12-13. OpenAI Codex for minimumnz. Matched 161v.9.29 with 207v.9.21, checked the stem and lexical frames, and read f in the second fere and in Beck’s préfaces. See ../triangle_f.md.

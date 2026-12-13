@@ -6,3 +6,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 3 in pouvoit and gamma as m in parmi. Compared adjacent verbs, seven 3 and z signs and five loops. See pouvoit.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 7.21 as plain q by comparison with barred 7.19. Retained eux as conjectural.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the cancellation at 19.20 against the Q and q signs on lines 18–20. Read et. Checked the spelled-out volonté on 208r against the short form on 209r and kept the latter conjectural.
+- 2026-12-13. OpenAI Codex for minimumnz. Matched 161v.9.29 with 207v.9.21, checked the stem and lexical frames, and read f in the second fere and in Beck’s préfaces. See ../triangle_f.md.
