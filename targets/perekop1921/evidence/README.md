@@ -5,3 +5,16 @@
 - `re_solve.md`: the re-solve by a second model inside the project.
 
 The masked-cell check is retrospective: the full text and the likely width had been seen before it was run, so it is not a held-out witness.
+
+The width search used the working transcription before the six corrections. The score uses the Russian Wikipedia extract distributed with Stomoniakov, credited to Wikipedia contributors and the Cyphersolver contributors. From this evidence directory, with Python 3, NumPy and a C++17 compiler, run the following in Bash.
+
+```bash
+set -eu
+scratch=$(mktemp -d)
+python3 -B riga.py prepare "$scratch"
+cp riga.cpp riga.sh "$scratch/"
+(cd "$scratch" && c++ -std=c++17 -O3 -o riga riga.cpp && ./riga scan.in 12 36 18 54000 6784 > scan.out)
+awk '$1=="scan" {sub(/^scan /,""); print}' width_search.txt | diff -u - "$scratch/scan.out"
+```
+
+For all inputs, run `(cd "$scratch" && bash riga.sh)`. Each output file corresponds to the rows with that input name in `width_search.txt`, without the name column. The longer fixed-width run uses `./riga scan.in 26 26 160 90000 587026` in the scratch directory. The separate reviewer’s re-solve used a different program that was not retained.
