@@ -251,6 +251,12 @@
    "kind": "reading",
    "what": "PR #1841 (Viktor Kvant): C4 = a / P4 = g split in contributor_tydverk/key.tsv and the transcription (three 4s of f. 24 l. 1 checked at the Gallica image in review: ung plain, beaucoup crossed, gens plain); f. 24 aligned word by word with its period decipherment: 93 of 114 as written, 106 of 114 (93.0%) with the clear text; decodes of f. 151v (170 of 270) and f. 152r (45 of 65), decoded, not read; key_comparison.tsv. verify_replay 0 mismatches; holdout check valid. Counts recomputed from the word tables.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "PR #2033 (minimumnz, Matignon issue #2840, ff. 151-152): Comiac en Quercy read on both faces (R03.22-33 already decodes comiacenquercy under the filed key), looped q distinguished, an unscored working reading in texts/working_reading.md (70 lines, 2,998 positions, 369 local changes, 52 omissions; consistency check only, chosen with the French in view, not a held-out test); the endorsement placed on f. 152v with the date 'probably June 1584'. The 0.541 and the readings of Dudout and Kvant stay as the baseline.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -289,6 +295,13 @@
     "note": "f. 151v and f. 152r transcribed and decoded, the C4/P4 split, f. 24 aligned with its period decipherment, with AI agents; PR #1841",
     "date": "2026-12-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1841"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "Comiac en Quercy on both faces, looped q, unscored working reading, docket placed on f. 152v; PR #2033",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2033"
    }
   ],
   "contribution": [
