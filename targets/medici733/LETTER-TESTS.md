@@ -1643,3 +1643,70 @@ on the verso. The effect is weaker going the other way and with the
 earlier mask. The tests share data, use several representations and
 were chosen after examining both faces. The apparent alternation
 does not yet justify assigning vowel values to either group.
+
+### Does the partition need the marks?
+
+The [previous test](#does-alternation-extend-to-new-neighbours) shuffles
+the signs on a page and reconstructs its pairs. Here I keep the pairs
+fixed and change the two group labels assigned by the fit. This tests
+whether the particular assignment transfers better than alternatives
+that preserve either the base or the mark. Run
+`python mark_partition.py` in this directory. No additional data or
+packages are needed beyond the two target directories.
+
+Fit on one face using full families from last_line.py. On the other
+face take adjacent distinct families in the fit, within physical lines.
+Keep gaps in place. Separate pairs seen in either order on the fitting
+face from new pairs. To hold bases fixed, group families by base and
+shuffle the binary labels within each group. To hold marks fixed,
+group by mark instead, including unmarked signs as one group. Only
+families present on both faces enter a shuffle. Count a pair if at
+least one member belongs to a group with both labels. Each occurrence
+counts. For example, holding bases fixed after fitting the recto gives
+11 variable groups covering 40 families and 148 verso positions.
+
+Each cell below gives observed crossings / eligible pairs, then the
+mean count over 9,999 shuffles of family labels (seed 733), then the
+number of shuffles at least as high. All instances of a family keep
+the same label in a shuffle. Different groups can have very different
+numbers of occurrences, so this preserves the label counts by family
+within a group but can change them by position.
+
+| Fit | Hold fixed | Seen | New |
+|---|---|---|---|
+| Recto | Base | 47/62, 37.70, 72 | 57/109, 59.66, 7242 |
+| Verso | Base | 35/54, 29.25, 1223 | 91/166, 89.47, 4267 |
+| Recto | Mark | 73/96, 49.19, 1 | 73/145, 73.41, 5609 |
+| Verso | Mark | 83/110, 55.73, 0 | 145/270, 136.33, 1913 |
+
+The script also separates new full pairs whose corresponding base
+or mark pair occurred in training from those where neither occurred.
+With bases held fixed, the former give 41/73 and 36/70 against
+means of 43.71 and 37.46. A second shuffle exchanges labels among
+individual positions within groups. This allows the same family
+to take different labels and preserves the counts by position.
+For new pairs with bases fixed the means become 59.17 and 89.49.
+There is little evidence here for the particular split of differently
+marked versions of a base on new pairs. This does not invalidate
+the [association of marks with specific neighbours](NOTES.md#what-can-a-mark-tell-us-about-the-next-sign-13-december-2026),
+which tests a different property.
+
+#### Control with no grouping restriction
+
+Put every shared family in one pool. Repeat the family shuffle on
+734 after removing the known nulls, first with the fitted partition
+and then with the known vowel grouping on the same supported signs.
+For 734 the two halves are the first and last six lines.
+
+| New pairs | First → second | Second → first |
+|---|---|---|
+| 733 fitted | 74/146, 72.83, 4628 | 145/270, 135.50, 1690 |
+| 734 fitted | 14/29, 11.47, 2518 | 25/42, 20.15, 2371 |
+| 734 known | 19/29, 11.50, 241 | 30/42, 16.65, 157 |
+
+The observed counts reproduce the previous test. Its lower shuffle
+baseline in the reverse direction for 733 depends on rebuilding
+the pairs after moving signs. Even on 734 the fitted partition
+loses much of the separation visible with known classes. The test
+has limited power to reject a vowel hypothesis, and gives no basis
+for collapsing the mark variants in 733.
