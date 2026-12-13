@@ -92,6 +92,7 @@ Malcolm McBratney from the full-resolution Estense images (one reader, not blind
 - Open in 14 Jun: codes 59, 9, 236, 62, 85, 301 (no gloss, no value) and three writer's slips (servi[r]ò, Sap[o]orin, d[e]l).
 - Full scale also settles: the `#` of 1r.L12 is a cross, `+`; 1r.L16:4 is 21; 1r.L18:13 is 22 (retraced); 1r.L19:10 is 2
   (a slip, not 21); 1v.L2:8 is 63; 1v.L4:14 is 62; 1v.L1:11 is 236.
+- The first-pass transcription and units.tsv still carry `21?` at 1r.L16 (transcription doubt); the second pass settled it as a clear 21 (writer's doubled r in *permissione*), counted read. ajbeling's AI check (issue #1923, 11 Dec 2026, c. 1r L14-21, 78 of 426 groups, read blind) agrees: the second 21 is clear and L19 "servi 2? 4" is as transcribed. The first-pass layers are left as they are; no person checked the images.
 - The 15 Jan 1721 letter of the same file (cc. 15-16, record 325f68c5-9581-4362-ba67-dde5b6e268aa) was looked at on the
   1,036-px images: clear text only, no cipher.
 

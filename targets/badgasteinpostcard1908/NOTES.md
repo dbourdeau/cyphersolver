@@ -19,7 +19,11 @@ OpenAI GPT-6.3 Astra transcribed and recovered the key. Anthropic Claude Opus 5.
 
 - A/J checks (rows 1–10) - read: e/n as separately labelled in the first copy; checked: image, decode, transcription; the second copy could not split these marks. The n in sein is marked.
 - Row 2 and row 3 (anders and ich) - read: frozen signs; checked: image, decode, transcription; the overwritten group and the loop giving l leave the repairs visible.
+
+  The clear word after *Ich bin* was transcribed as *sehr?*. The seller read *hier*, which we give tentatively as *[hier?]* and translate as *[here?]*. The photograph leaves the opening sentence unresolved. In the next line the key gives *aededrs*. Reading *[anders]* requires dropping a sign and changing one check sign. It counts as a hole.
+
 - Row 9 arch - read: ö; checked: image, decode, transcription; two upper dots distinguish it from o in Antwort and bekommen.
+- Row 1 clear word after bin - read: transcription.txt has sehr?, reading.md and translation.md have [hier?]; checked: image, decode, transcription; the Kurrent opening is ambiguous in the available photograph and the two files were not reconciled. Unresolved: both carry a question mark and the sentence does not build clear sense.
 - Row 10 angular sign - read: unknown; checked: image, decode, transcription; confined to the signature.
 
 ## Remaining gaps

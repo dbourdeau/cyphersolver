@@ -73,14 +73,16 @@ All differences between mechanical key output and diplomatic Spanish are explici
 
 ## Transcription doubts
 
-- `fol. 42, line 1`, second digit of `35` (`h`, `han`): doubtful, faint. Reviewed at 400 dpi on UNM 499 p. 42 (PR #1857 review, 11 Dec 2026): an open-left bowl like the `5` of `95` beside it, so `35` is the better reading, but the digit is faint.
-- otherwise none: dual independent blind transcription agreed on 809/809 tokens for `#5527` and 171/171 tokens for `#5653` (100.0%), 12.5x pre-decode audit plates (`reports/pre_decode_audit_5527.png` and `reports/pre_decode_audit_5653.png`) locked all frozen files prior to cryptanalysis and holdout evaluation, and a 20x high-contrast re-check (`reports/review_recheck_f42_f43.png`) confirmed `45` (`preciso`), `35` (`han`), and the marginal overtype `99` (`e`) in `transcription.txt`.
+- second digit of `35` (fol. 42 line 1, `no se han`) - read: `35` = h, giving `han`; checked: image, decode, transcription; doubtful, faint. At 400 dpi on UNM 499 p. 42 (PR #1857 review, 11 Dec 2026) the digit is an open-left bowl like the `5` of `95` beside it, not a closed-left `6`; the first reading, `36` (i), would give `ian`, not `han`; the Colmex copy of the same received telegram shows the same digit.
+- `45` (fol. 43 line 7, `es preciso`) - read: `45` = r; checked: image, decode, transcription; flat top bar of the `5` at 20x, the decode gives `preciso`, and the Colmex copy agrees.
+- marginal `99` (fol. 43 lines 17-18, typed below `06`) - read: `99` = e, a spurious overtype, deleted with the adjacent `[a]`; checked: image, decode, transcription; seen at 20x on UNM and on the Colmex copy; the sentence reads without it.
+- none: otherwise, because the dual independent blind transcription agreed on 809 of 809 tokens for `#5527` and 171 of 171 for `#5653`, and 12.5x pre-decode audit plates (`reports/pre_decode_audit_5527.png`, `reports/pre_decode_audit_5653.png`) locked the frozen files before any cryptanalysis.
 
 ## Escalation
 
 - [x] siblings: adjacent folios `fols. 39-41, 45-47` in UNM item 499 and `fols. 33-34, 37-38` in UNM item 501 checked visually; no contemporary decipherment found. El Colegio de Mexico parallel copy (`fce_0011_0073.pdf`) inspected at 20x and confirmed to be an unwatermarked scan of the same received copy.
 - [x] clear-pages: clear Spanish telegram headers, framing, and signatures transcribed verbatim alongside all 21 coded runs.
 - [x] known-keys: existing Mexican 1911-1917 repository keys tested on `#5527` (none matched verbatim; `carranza1915` identified the 4-band shifted-alphabet family).
-- [x] print: catalogue `#5527` and `#5653` vetting records no prior decipherment in print or online.
+- [x] print: catalogue `#5527` and `#5653` vetting records no prior decipherment in print or online. Write-up check, 11 Dec 2026: a web search for a clear text of the 2 May telegram (15-day period, *acta*, Amador, Belden) found general accounts only; the Libro Rojo instructions the catalogue names are dated 6 May, not 2 May.
 - [x] key-rebuild: 4-band shifts `(B, Z, B, K)` recovered from `#5527` alone and verified one-shot on quarantined `#5653`.
 - [x] retry: pure algebraic 4-band key verified with `docs/_replay.py --check`, `docs/_validate.py`, `tools/holdout/check.py`, and exhaustive 456,976-key matched controls.
