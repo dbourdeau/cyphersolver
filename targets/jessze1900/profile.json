@@ -153,7 +153,7 @@
       },
       {
         "who": "pavuk",
-        "role": "transcription",
+        "role": "pointer",
         "note": "12 October 2026. Tried Kedves and flagged virág and hófehér as possible fragments without accepting a connected reading.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-917/NOTES.md"
       }
@@ -188,7 +188,13 @@
         "read_share": 0.9722222222222222,
         "cipher_words": 36,
         "holes": 1,
-        "translation": "translation.md"
+        "translation": "translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2041 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-13",
+          "note": "Source image hash matches the transcription header; replay.py (202 signs, 35 of 36 words) and docs/_replay.py --check reproduce; docs/_validate.py passes (random-key z 11.4). The refrain 'hofeher viragok' repeats identically in the cipher and in the image. Natural Hungarian verse, 97% of words read. Limits: the shuffled-refit null has n=6 only, and DECODE was not checked (login needed)."
+        }
       }
     ]
   }
