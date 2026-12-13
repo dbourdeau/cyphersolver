@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ariosto1559",
- "title": "Ercole II d’Este to Claudio Ariosto, 23 April 1559, and Claudio Ariosto from Milan, 15 July 1559 (Estense, Campori E, cc. 39–41 and A, c. 1), both read in part",
+ "title": "Ercole II d’Este to Claudio Ariosto, 23 April 1559, and Claudio Ariosto from Milan, 15 July 1559 (Estense, Campori E, cc. 39–41 and A, c. 1), April read in part, July decoded, not read",
  "documents": [
   {
    "id": "campori-e-39-41",
@@ -40,7 +40,7 @@
   },
   {
    "id": "campori-a-1",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera A, Ariosto, Claudio, c. 1 (IIIF manifest f3fe3e9c-fffd-4baf-87d9-d5e2d4160635)",
    "date": "15 July 1559",
    "year": 1559,
@@ -210,15 +210,15 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Dudout recovered the April key by annealing on the cipher with clear words as context and tested it once on held-out April lines. The July passage is read with that known key. The April code groups {22}, {24} and {25}{27} remain open.",
+  "method_basis": "Dudout recovered the April key by annealing on the cipher with clear words as context and tested it once on held-out April lines. The July decode uses that known key, with the proposed sentence in view. The April code groups {22}, {24} and {25}{27} remain open.",
   "contribution": [
    "transcription",
    "key recovered",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.6262,
+  "fraction_read": 0.6275,
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.py word_counts() on the April cipher word list plus code occurrences and the bold July passage. See NOTES.md for the strict count alongside the original April measure.",
+  "fraction_read_source": "April only, 256 of 408 cipher words. replay.py word_counts() includes the six code occurrences as holes. The July draft is excluded.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -302,7 +302,7 @@
     "who": "vandergalien",
     "role": "transcription",
     "covers": "15 July 1559",
-    "note": "Revised transcription and proposed partial reading with Dudout’s key, AI-assisted",
+    "note": "AI-assisted revised transcription and tentative decode with Dudout’s key",
     "date": "2026-12-13"
    }
   ],
@@ -366,17 +366,17 @@
     "reading": "july_reading.md",
     "translation": "july_translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_markup": "**",
-    "summary": "Ariosto reports what a man apparently named Alesandro Gon[z]aga told the ambassador of Mantua. The following words in clear concern the application of the peace to the next king.",
-    "note": "Read with known key. All five words bearing brackets count as holes, including the expanded title and the possible extra l.",
+    "summary": "The tentative decode suggests a report about an ambassador. The clause about the peace and the next king is in clear.",
+    "note": "Method: read with known key. The word count describes the draft only. Five words have marked doubts. No July word was independently verified.",
     "cipher_words": 12,
     "holes": 5,
     "read_share": 0.5833
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Brice Dudout’s April key is unchanged. The July reading is partial and uses that known key with marked proposals. The internal reviews do not establish priority or verify the July reading independently.",
+  "notes": "Brice Dudout’s April key is unchanged. July is decoded, not read. Both earlier tests failed and the proposed sentence informed the final shape choices. No July word has independent confirmation.",
   "parts": [
    {
     "label": "23 April 1559, Ercole II to Claudio Ariosto",
@@ -389,8 +389,8 @@
     "label": "15 July 1559, Claudio Ariosto from Milan",
     "records": "1566 (Campori A, c. 1 only)",
     "method": "read with known key",
-    "extent": "partial",
-    "basis": "Revised transcription with Dudout’s published table for this correspondence. The July passage alone is too short for statistical validation."
+    "extent": "none",
+    "basis": "Decoded, not read. The unchanged April table fits a transcription settled with the sentence in view. Both earlier July tests failed."
    }
   ],
   "key_evidence": "For July, Brice Dudout’s April key (catalogue 2159, key.tsv, CC BY 4.0) and his original April test in validation.txt.",

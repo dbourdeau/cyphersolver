@@ -1,4 +1,6 @@
-# Claudio Ariosto, Milano, 15 luglio 1559 · c. 1r
+# Claudio Ariosto, Milano, 15 luglio 1559 · c. 1r · decoded, not read
+
+Tentative Italian. The proposed sentence informed the transcription.
 
 … et per quanto **ha detto il S[ignor] Alesandro Gon[z]aga all[l?]'ambassator di Manto[u]a m[i?] dice che** la cap[itulatione] della pace non si intende haver luogo col Re futuro, il che non voglia Iddio.
 

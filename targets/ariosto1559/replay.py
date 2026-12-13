@@ -3,6 +3,7 @@ Run directly to regenerate the validation pairs and report word counts.
 """
 import csv
 import hashlib
+import json
 from pathlib import Path
 import re
 
@@ -107,5 +108,11 @@ if __name__ == '__main__':
         (HERE / name).write_text(header + body, encoding='utf-8')
     print('July cipher tokens', len(mechanical()[0][1][0]))
     counts = word_counts()
-    for name, (sure, total) in zip(['April', 'July', 'Both'], counts + [tuple(map(sum, zip(*counts)))]):
-        print(f'{name}: {sure}/{total} sure, {total - sure} holes, {sure / total:.4f}')
+    outcome = json.loads((HERE / 'profile.json').read_text(encoding='utf-8'))['outcome']
+    for entry, (sure, total) in zip(outcome['texts'], counts, strict=True):
+        assert (entry['cipher_words'], entry['holes']) == (total, total - sure)
+        assert entry['read_share'] == round(sure / total, 4)
+        print(f"{entry['doc']}: {sure}/{total} unmarked, {total - sure} holes ({entry['state']})")
+    april, july = outcome['texts']
+    assert july['state'] == 'decoded, not read'
+    assert outcome['fraction_read'] == april['read_share']

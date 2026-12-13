@@ -1,6 +1,6 @@
 # Ercole II to Claudio Ariosto, 23 April 1559, and Ariosto from Milan, 15 July 1559
 
-Status: read in part. [The July addition](#claudio-ariosto-milan-15-july-1559-catalogue-1566-c-1-only) uses Brice Dudout’s April key.
+April is read in part. [July](#claudio-ariosto-milan-15-july-1559-catalogue-1566-c-1-only) is decoded, not read.
 
 ## April edition (catalogue 2159)
 
@@ -90,16 +90,16 @@ not counted and not checked. Four web searches found nothing decisive.
 
 ## Claudio Ariosto, Milan, 15 July 1559 (catalogue 1566, c. 1 only)
 
-**Read in part with a known key.** The [Estense images](https://edl-jarvis.cultura.gov.it/meta/iiif/f3fe3e9c-fffd-4baf-87d9-d5e2d4160635/manifest)
+**Decoded, not read.** The method is “read with known key”. The [Estense images](https://edl-jarvis.cultura.gov.it/meta/iiif/f3fe3e9c-fffd-4baf-87d9-d5e2d4160635/manifest)
 show one cipher passage on Campori A, Ariosto, Claudio, c. 1r. The recipient is unnamed.
 The verso has no visible decipherment. The May letter in the same catalogue entry belongs to
 [ercole1559](../ercole1559/) and uses a different system.
 
 > … et per quanto **ha detto il S[ignor] Alesandro Gon[z]aga all[l?]'ambassator di Manto[u]a m[i?] dice che** la cap[itulatione] della pace non si intende haver luogo col Re futuro, il che non voglia Iddio.
 
-The report concerns a conversation with the ambassador of Mantua. The clause about the peace
+The proposed wording suggests a conversation with the ambassador of Mantua. The clause about the peace
 and the next king is in clear. Who is speaking at *dice* remains uncertain.
-See the [reading](july_reading.md) and [translation](july_translation.md).
+See the [tentative Italian](july_reading.md) and [English gloss](july_translation.md).
 
 Brice Dudout (Europe chiffrée) found the July item and recovered the [April key](key.tsv)
 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). His [two July tests](validation.txt)
@@ -112,7 +112,7 @@ individually and distinguishes theta from 8. Both published value columns give t
 Craig Vander Galien directed the AI-assisted July transcription and proposed reading.
 OpenAI Codex checked the images, compared the readings and prepared the replay and notes.
 These reviews were internal. The proposed sentence was known during the final shape check.
-There was no blind July test or human palaeographic review.
+There was no blind July test or human palaeographic review. No July word has been checked independently of that sentence.
 
 ## Transcription doubts
 
@@ -147,7 +147,7 @@ unexpanded codes remain gaps. The generic TSV reader in `_reading_verdict.py` gu
 when it sees this older header. The replay uses the named value column directly
 and compares the July reading only. It finds four
 changed words. The possible extra l matches the output literally but still counts as a
-fifth doubtful word, leaving **7 of 12** sure. The July sample is too short for the
+fifth doubtful word, leaving **7 of 12** unmarked in the draft. The July sample is too short for the
 statistical test. The complete same-key target passes, dominated by April. This cannot
 validate July separately.
 
@@ -156,7 +156,7 @@ word count, `word_counts()` uses the April list’s bare words, joins split word
 counts the six occurrences of codes separately as holes of at least one word each.
 It withholds *satisfare* as flagged above, and *se* (39r:08), *consorte* (39r:14),
 *ch’ella* (40r:11 and 40vB:02) and *i* (40v:04) where the mechanical text differs.
-This gives 256 of 408 for April and 263 of 420 across both letters. The April edition
+Only April counts toward the reading total, **256 of 408** cipher words. The April edition
 and its original review are unchanged.
 
 ## Remaining gaps
