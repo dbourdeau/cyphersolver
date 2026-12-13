@@ -1406,11 +1406,11 @@
      "where": "[`targets/sabran1633/`](targets/sabran1633/) · [write-up](https://cyphersolver.com/sabran1633.html)"
     },
     {
-     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, \"partially decrypted\"; catalogue 153, class B)",
+     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, \"partially decrypted\"; catalogue 153, class B), cipher lines 8–14",
      "date": "undated (volume 1635–52)",
      "landed": "22 Sept 2026",
      "extent": "partial",
-     "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): read in part, 280 of 538 signs (0.52). Cipher lines 8–14 read; lines 1–7 are decoded, not read. Digit-and-sign letter substitution (12 = r, θ4 = ch, a few homophones), no sibling key in the volume's ~120 key sheets; annealed on de-1500s, confirmed by the contemporary gloss on lines 1–4. ~97 % read (report to the Emperor and the Elector of Bavaria, \"damit ich aus allen fall entschuldigt sein\"); nine signs at the end of line 1 open, under the faded gloss",
+     "result": "The homophonic key rebuilt from R4500 reads cipher lines 8–14 (46 words), reporting the needs of the fortress to the Emperor and the Elector of Bavaria. The period gloss over lines 1–4 checked the reconstruction and fixed M = w and 8 = o. See the separate entry for the reading of lines 1–7 from R4536.",
      "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     },
     {
@@ -8279,6 +8279,14 @@
      "extent": "complete",
      "result": "**The Foreign Ministry's decipherment of the time**, bound beside the cipher (scans 0370-0371, exhibited 28 July 1803), transcribed; all 287 groups aligned with it (group 12, *hier*, missing from the clerk's copy, restored). The code is S. E. Croiset's six-series *Correspondentiecijffer* (NA 2.21.045 inv. 34313), not the codebook R1035 (5 Aug 1803, matches at chance). All letters are opened in St Petersburg; a channel to Alexander I through General van Suchtelen for the treaty of commerce; Hogendorp distrusts 'ons Cyffer' (the Prussian minister's was had by bribing a valet) and asks for another. Sillem (1890) had paraphrased two paragraphs. Reading review A (1 Dec 2026).",
      "where": "[`targets/R1942/`](targets/R1942/) · [write-up](https://cyphersolver.com/r1942.html)"
+    },
+    {
+     "target": "**Unknown writer → Hesse-Kassel**, Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218 no. 49 (DECODE R4500, catalogue 153, class B), cipher lines 1–7 from the parallel decipherment on image 0248 (DECODE R4536)",
+     "date": "undated (volume 1635–52)",
+     "landed": "12 Dec 2026",
+     "extent": "partial",
+     "result": "Andrew Beling, with AI agents, matched the second copy by a frozen comparison (0.960 and 0.944 identity against a shuffled maximum of 0.450). The period decipherment supports 29 of 46 words in lines 1–7. Four visible emendations lacking support from the signs are among 17 holes. R4536 also preserves the alphabet and a note explaining nulls. Overall, 75 of 92 cipher words read.",
+     "where": "[`targets/marburg1635/`](targets/marburg1635/) · [write-up](https://cyphersolver.com/marburg1635.html)"
     }
    ]
   },

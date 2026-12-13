@@ -37,11 +37,12 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Letter substitution written mostly in digits (0-9) plus a few signs (theta, triangle, d-shaped sign, w-sign, crossed t, crossed 4); '12' written together is r; a few homophones (a: 5, A; s: 2, F).",
+  "summary": "Letter substitution in digits and graphic signs. The alphabet and decipherment on R4536 show that 1 often serves as a null, 2 gives r, and marked 9 gives b or k.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 22,
   "diacritics": {
-   "used": false
+   "used": true,
+   "note": "Marks distinguish values such as z (marked 0) and b/k (marked 9)."
   },
   "homophones": {
    "used": true
@@ -50,18 +51,18 @@
    "present": false
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "unknown",
   "word_division": "kept",
   "doubled_letters": "written out",
-  "sibling_key": "none found; four sign alphabets of the same volume (R4467, R4491, R4520, R4525) do not fit",
-  "notes": "Key rebuilt from the text."
+  "sibling_key": "Period alphabet on the second copy, DECODE R4536, HStAM 4 d Nr. 1218 image 0248.",
+  "notes": "Original key rebuilt from R4500. R4536 supplies the period values and explains the nulls."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "interlinear contemporary decipherment on lines 1-4 of the letter itself",
+   "where": "R4500 has a period gloss on lines 1-4. R4536 has a period decipherment throughout the second copy and its alphabet.",
    "found": "during attempt",
    "used": true
   },
@@ -280,6 +281,21 @@
    ],
    "what": "Lines 1-3: the CTTS readings at the two theta/d-shaped-s places of l. 2 (T->?F after 6 0 0 8, F->T after 6 0 1) score worse than the old readings (-3.115 vs -2.691 for ll. 1-3; -2.861 with T restored at the first). No reading of ll. 1-3 found; both places stay doubtful.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Image 0248 of HStAM 4 d Nr. 1218 (DECODE R4536) found to be a second copy of the cipher with a period decipherment over every sign and the alphabet (blind transcriptions by two AI readers align with cipher_tokens.txt at 0.960 and 0.944 against shuffled max 0.450; frozen and time-stamped). Period values differing from the rebuilt key: A = l, 2 = r (once f), 1 often a null, marked 9 = b or k, t-shaped sign = p.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Lines 1-7 read from the period decipherment, 29 of 46 cipher words. The four unsupported emendations zur, zeit, der and kan count among the 17 holes.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -314,16 +330,17 @@
    "notes": "claimed per-occurrence score -2.204; polyphony 0.002; 14 unread tokens left out; annealer on the real text from random keys reached -2.179"
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The substitution was rebuilt by homophonic annealing against a 1500s German model, seeded with repeated 'und'/'under' patterns; the contemporary interlinear gloss on cipher lines 1-4 of R4500 served as the control and fixed two values (M = w, 8 = o).",
+  "method_basis": "Lines 8-14 were read using a substitution rebuilt by homophonic annealing from R4500, then checked against its period gloss, which fixed M = w and 8 = o. Lines 1-7 are read in part from the period decipherment on the second copy, R4536.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.52,
+  "fraction_read": 0.815,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Reading audit 22 Oct 2026: signs in the cipher lines that read as sentences, ll. 8-14 = 280 of 538 (reading_tokens.txt); ll. 1-7 (258) are decoded, not read. Withdrawn as a reading figure: 0.974 = reading_tokens.txt: 538 cipher signs (12 joined = one), 14 marked ? unread.",
+  "fraction_read_source": "r4536/reading_l01-07_strict.txt: 29 of 46 cipher words, 17 holes. texts/R4500_l08-14_reading.md: 46 cipher words read in the earlier reading. Total 75 of 92.",
   "verification": [
    "contemporary decipherment",
    "historical consistency",
@@ -331,19 +348,19 @@
   ],
   "gaps": [
    {
-    "item": "end of cipher line 1 (~9 signs)",
+    "item": "17 holes in cipher lines 1-7",
     "blocker": "illegible",
-    "detail": "cramped under a faded gloss on the only scan; CTTS 20 Nov 2026 reads all nine signs (one doubtful) but the decode does not build"
+    "detail": "The R4536 decipherer emends zur, zeit, der and kan over signs that give other letters. The other 13 holes involve doubtful word divisions and spellings, blots, differing signs, or disagreement between the two glosses at observiren. See r4536/reading_l01-07_strict.txt."
    },
    {
-    "item": "cipher lines 2-3 (decoded, not read)",
+    "item": "end of cipher line 1 (~9 signs)",
     "blocker": "illegible",
-    "detail": "the contemporary gloss, the only control, is faded and cramped and does not align with the signs at insonderheit/observiren; re-read 23 Oct 2026"
+    "detail": "The original R4500 gloss is cramped and faded. The November sign transcription preserves one doubtful sign in this stretch. The R4536 gloss reads Landts Hand; the compound Landtstand remains conjectural."
    },
    {
     "item": "two signs of cipher line 2 (theta vs d-shaped s)",
     "blocker": "illegible",
-    "detail": "written alike in this hand; the CTTS re-transcription and cipher_tokens.txt disagree and the LM prefers the older readings (20 Nov 2026)"
+    "detail": "The signs look alike on R4500. The November sign transcription and cipher_tokens.txt differ at both places, and their cross-copy sign correspondences remain unsettled."
    }
   ],
   "notes": "Report to Hesse-Kassel from a fortress: its needs ('die notturft dieser Vestung') set out to the Emperor and the Elector of Bavaria; writer asks to be held excused.",
@@ -352,6 +369,21 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear gloss on cipher lines 1-4 used as control; fixed two values"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "a second copy of the cipher with a full letter-by-letter decipherment, the alphabet and a French note on the nulls, HStAM 4 d Nr. 1218 image 0248 (DECODE R4536); lines 1-7 read from it, 12 Dec 2026"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "note": "matched image 0248 (DECODE R4536) to this letter by a frozen, time-stamped comparison (identity 0.960/0.944 against shuffled max 0.450), two blind transcriptions, recount of lines 1-7 and the key comparison; with AI agents (Claude Opus 5.5), 12 Dec 2026"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "note": "A = l (not a), 2 = r or f (not s), marked 9 = b or k, crossed t = p, 1 often a null: values of the rebuilt key corrected from the period alphabet, margin note and decipherment on HStAM 4 d Nr. 1218 image 0248 (NOTES, r4536/key_comparison.tsv); with AI agents (Claude Opus 5.5), 12 Dec 2026"
    }
   ],
   "texts": [
@@ -373,7 +405,9 @@
     },
     "reading": "texts/R4500_l08-14_reading.md",
     "translation": "texts/R4500_l08-14_en.md",
-    "read_share": 1.0
+    "read_share": 1.0,
+    "cipher_words": 46,
+    "holes": 0
    },
    {
     "doc": "R4500",
@@ -381,13 +415,38 @@
     "transcription": "cipher_tokens.txt",
     "decryption": [
      "reading_tokens.txt",
-     "texts/R4500_l01-07_reading.md"
+     "texts/R4500_l01-07_reading.md",
+     "r4536/reading_l01-07_strict.txt",
+     "r4536/gloss_reading.txt"
     ],
     "language": "de",
-    "state": "decoded, not read",
-    "note": "Re-read 23 Oct 2026 (b30), still decoded, not read: the one DECODE image and the record re-opened (no attachment or decipherment), the volume's 126 records already searched for a key or clear copy (none); the interlinear gloss of ll. 1-4 re-read on native crops: it matches the signs at 'dieses orts halber', 'dagegen denselben', 'etwas tentiert werden solte', 'zumahl nicht unbewandt' but not at 'insonderheit' or 'observiren', and is faded and cramped. Partial reading texts/R4500_l01-07_reading.md (ll. 4-7 build a clause; ll. 1-3 do not): 0.00 clean sentences (0/5), explicit holes 0.20. Blocker: illegible (end of l. 1, l. 7 blots, the l. 2-3 gloss on the only scan). Revised 20 Nov 2026 on the CTTS re-transcription (texts/R4500_ctts_tokens.txt, texts/R4500_ctts_test.md): ll. 4-7 build a clause with six supplied letters ('… etwas tentiert werden solte, zumahl nicht unbewandt … bei diesen conjuncturn gelegen'); ll. 1-3 still do not; reader review pending."
+    "state": "read in part",
+    "note": "R4536 carries the period decipherment over a second copy (image 0248). The frozen comparison gave 0.960 and 0.944 identity against a shuffled maximum of 0.450. The strict word table counts four visible emendations as holes because their changed letters lack sign support.",
+    "cipher_words": 46,
+    "holes": 17,
+    "read_share": 0.63,
+    "reading": "r4536/l01-07_de.md",
+    "translation": "r4536/l01-07_en.md",
+    "summary": "The text mentions persisting, complaints, a possible action against others, and maintenance of the Imperial Majesty and the Empire. The period decipherment leaves 17 of 46 cipher words unresolved under the strict count."
    }
   ],
-  "key_file": "texts/key.md"
+  "key_file": "texts/key.md",
+  "parts": [
+   {
+    "label": "R4500 cipher lines 1-7",
+    "records": "R4500 and R4536",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "Period decipherment on R4536, image 0248. 29 of 46 cipher words, 17 holes."
+   },
+   {
+    "label": "R4500 cipher lines 8-14",
+    "records": "R4500",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Earlier homophonic annealing and hand fixes, checked with the R4500 gloss."
+   }
+  ],
+  "fraction_read_unit": "words"
  }
 }
