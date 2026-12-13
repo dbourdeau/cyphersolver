@@ -509989,6 +509989,1066 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9456,
+   "counted": true,
+   "year": 1920,
+   "date": "30 November 1920",
+   "title": "Polish military cipher telegram 54396 to Polish military mission in Budapest, 30 November 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Budapest",
+   "place": "Warsaw → Budapest",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 35, dispatch 54396",
+   "folio_note": "Polish outgoing telegram, PDF 35, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 55876 78525 36081. Two lines ending 55486 08754.",
+   "cls": "C",
+   "status": "Five-digit groups 55876 78525 36081. Two lines ending 55486 08754. No reading for 54396 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 54396, docket 55146/II. No catalogue or lead match by either number with these groups. PDF 35 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 35, dispatch 54396. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 35, dispatch 54396",
+   "links": [
+    {
+     "label": "WBH scan, p. 35",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=35"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=35",
+     "extent": "Polish outgoing telegram, PDF 35, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 55876 78525 36081. Two lines ending 55486 08754.",
+     "cipher": "Five-digit groups 55876 78525 36081. Two lines ending 55486 08754."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 35, dispatch 54396.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 35, dispatch 54396.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 35, dispatch 54396.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54396 or 55146/II to Polish military mission in Budapest. No 54396 in searchable Dwa bratanki text.",
+     "literature": "No reading for 54396 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 55876 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 54396, docket 55146/II. No catalogue or lead match by either number with these groups. PDF 35 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 35, dispatch 54396",
+      "result": "Five-digit groups 55876 78525 36081. Two lines ending 55486 08754."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Budapeszt, Polish military mission in Budapest, 54396, 55146, 55876 78525 36081",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 35, dispatch 54396. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Budapeszt, Polish military mission in Budapest, 54396, 55146, 55876 78525 36081",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 35, dispatch 54396. No Lasry key match identified for I.301.8.640, part 1, PDF 35, dispatch 54396."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 35, dispatch 54396",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54396 or 55146/II to Polish military mission in Budapest. No 54396 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"54396\" \"55876 78525\" deciphered odczytany",
+      "result": "No reading for 54396 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Budapeszt, Polish military mission in Budapest, 54396, 55146, 55876 78525 36081",
+      "result": "Header 54396, docket 55146/II. No catalogue or lead match by either number with these groups. PDF 35 counted once."
+     },
+     {
+      "query": "\"54396\" Kuliński Budapeszt szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 54396 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"30 listopada 1920\" \"55146/II\" Kuliński Budapeszt depesza dokumenty wydanie",
+      "result": "No reading for 54396 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9457,
+   "counted": true,
+   "year": 1920,
+   "date": "28 November 1920",
+   "title": "Polish military cipher telegram 53999 to Matuszewski in Riga, 28 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 60, dispatch 53999",
+   "folio_note": "Polish outgoing telegram, PDF 60, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69422 95801 20685. Sloping strip with a small n before 49286 in the second line.",
+   "cls": "C",
+   "status": "Five-digit groups 69422 95801 20685. Sloping strip with a small n before 49286 in the second line. No reading for 53999 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 53999, docket 54108/II. No catalogue or lead match by either number with these groups. PDF 60 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 60, dispatch 53999. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 60, dispatch 53999",
+   "links": [
+    {
+     "label": "WBH scan, p. 60",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=60"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=60",
+     "extent": "Polish outgoing telegram, PDF 60, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69422 95801 20685. Sloping strip with a small n before 49286 in the second line.",
+     "cipher": "Five-digit groups 69422 95801 20685. Sloping strip with a small n before 49286 in the second line."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 60, dispatch 53999.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 60, dispatch 53999.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 60, dispatch 53999.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53999 or 54108/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 53999 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69422 also occurs on catalogue 6412 (60038), catalogue 6290 (53380), a different dispatch. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 53999, docket 54108/II. No catalogue or lead match by either number with these groups. PDF 60 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 60, dispatch 53999",
+      "result": "Five-digit groups 69422 95801 20685. Sloping strip with a small n before 49286 in the second line."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 53999, 54108, 69422 95801 20685",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 60, dispatch 53999. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 53999, 54108, 69422 95801 20685",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 60, dispatch 53999. No Lasry key match identified for I.301.8.640, part 1, PDF 60, dispatch 53999."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 60, dispatch 53999",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53999 or 54108/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"53999\" \"69422 95801\" deciphered odczytany",
+      "result": "No reading for 53999 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 53999, 54108, 69422 95801 20685",
+      "result": "Header 53999, docket 54108/II. No catalogue or lead match by either number with these groups. PDF 60 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"53999\" Rozwadowski Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 53999 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"28 listopada 1920\" \"54108/II\" Rozwadowski Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 53999 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9458,
+   "counted": true,
+   "year": 1920,
+   "date": "27 November 1920",
+   "title": "Polish military cipher telegram 54600 to Matuszewski in Riga, 27 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 61, dispatch 54600",
+   "folio_note": "Polish outgoing telegram, PDF 61, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69745 34076 57373. The day is spelled vingtsept and the footer month bears a handwritten mark.",
+   "cls": "C",
+   "status": "Five-digit groups 69745 34076 57373. The day is spelled vingtsept and the footer month bears a handwritten mark. No reading for 54600 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54600 as a group within an exercise.",
+   "why": "Header 54600, docket 54101/II. No catalogue or lead match by either number with these groups. PDF 61 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 61, dispatch 54600. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 61, dispatch 54600",
+   "links": [
+    {
+     "label": "WBH scan, p. 61",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=61"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=61",
+     "extent": "Polish outgoing telegram, PDF 61, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69745 34076 57373. The day is spelled vingtsept and the footer month bears a handwritten mark.",
+     "cipher": "Five-digit groups 69745 34076 57373. The day is spelled vingtsept and the footer month bears a handwritten mark."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 61, dispatch 54600.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 61, dispatch 54600.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 61, dispatch 54600.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54600 or 54101/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 54600 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54600 as a group within an exercise."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69745 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 54600, docket 54101/II. No catalogue or lead match by either number with these groups. PDF 61 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 61, dispatch 54600",
+      "result": "Five-digit groups 69745 34076 57373. The day is spelled vingtsept and the footer month bears a handwritten mark."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54600, 54101, 69745 34076 57373",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 61, dispatch 54600. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54600, 54101, 69745 34076 57373",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 61, dispatch 54600. No Lasry key match identified for I.301.8.640, part 1, PDF 61, dispatch 54600."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 61, dispatch 54600",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54600 or 54101/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"54600\" \"69745 34076\" deciphered odczytany",
+      "result": "No reading for 54600 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54600 as a group within an exercise."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54600, 54101, 69745 34076 57373",
+      "result": "Header 54600, docket 54101/II. No catalogue or lead match by either number with these groups. PDF 61 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"54600\" Rozwadowski Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 54600 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54600 as a group within an exercise."
+     },
+     {
+      "query": "\"27 listopada 1920\" \"54101/II\" Rozwadowski Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 54600 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54600 as a group within an exercise."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9459,
+   "counted": true,
+   "year": 1920,
+   "date": "25 November 1920",
+   "title": "Polish military cipher telegram 54583 to Matuszewski in Riga, 25 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 62, dispatch 54583",
+   "folio_note": "Polish outgoing telegram, PDF 62, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69846 92735 14530. Polmission header with two punched holes at left.",
+   "cls": "C",
+   "status": "Five-digit groups 69846 92735 14530. Polmission header with two punched holes at left. No reading for 54583 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54583 as a group within an exercise.",
+   "why": "Header 54583, docket 53993/II. No catalogue or lead match by either number with these groups. PDF 62 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 62, dispatch 54583. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 62, dispatch 54583",
+   "links": [
+    {
+     "label": "WBH scan, p. 62",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=62"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=62",
+     "extent": "Polish outgoing telegram, PDF 62, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69846 92735 14530. Polmission header with two punched holes at left.",
+     "cipher": "Five-digit groups 69846 92735 14530. Polmission header with two punched holes at left."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 62, dispatch 54583.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 62, dispatch 54583.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 62, dispatch 54583.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54583 or 53993/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 54583 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54583 as a group within an exercise."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69846 also occurs on catalogue 6425 (55460), a different dispatch. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 54583, docket 53993/II. No catalogue or lead match by either number with these groups. PDF 62 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 62, dispatch 54583",
+      "result": "Five-digit groups 69846 92735 14530. Polmission header with two punched holes at left."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54583, 53993, 69846 92735 14530",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 62, dispatch 54583. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54583, 53993, 69846 92735 14530",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 62, dispatch 54583. No Lasry key match identified for I.301.8.640, part 1, PDF 62, dispatch 54583."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 62, dispatch 54583",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54583 or 53993/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"54583\" \"69846 92735\" deciphered odczytany",
+      "result": "No reading for 54583 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54583 as a group within an exercise."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Matuszewski Ryga, Matuszewski in Riga, 54583, 53993, 69846 92735 14530",
+      "result": "Header 54583, docket 53993/II. No catalogue or lead match by either number with these groups. PDF 62 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"54583\" Rozwadowski Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 54583 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54583 as a group within an exercise."
+     },
+     {
+      "query": "\"25 listopada 1920\" \"53993/II\" Rozwadowski Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 54583 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams. The S.I. Course search hit uses 54583 as a group within an exercise."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9460,
+   "counted": true,
+   "year": 1920,
+   "date": "22 November 1920",
+   "title": "Polish military cipher telegram 54230 to Matuszewski in Riga, 22 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 65, dispatch 54230",
+   "folio_note": "Polish outgoing telegram, PDF 65, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69734 97710 65954. Very long composite scan with several joins. The fourth group is 41232.",
+   "cls": "C",
+   "status": "Five-digit groups 69734 97710 65954. Very long composite scan with several joins. The fourth group is 41232. No reading for 54230 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 54230, docket 53349/II. No catalogue or lead match by either number with these groups. PDF 65 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 65, dispatch 54230. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 65, dispatch 54230",
+   "links": [
+    {
+     "label": "WBH scan, p. 65",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=65"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=65",
+     "extent": "Polish outgoing telegram, PDF 65, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69734 97710 65954. Very long composite scan with several joins. The fourth group is 41232.",
+     "cipher": "Five-digit groups 69734 97710 65954. Very long composite scan with several joins. The fourth group is 41232."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 65, dispatch 54230.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 65, dispatch 54230.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 65, dispatch 54230.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54230 or 53349/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 54230 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69734 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 54230, docket 53349/II. No catalogue or lead match by either number with these groups. PDF 65 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 65, dispatch 54230",
+      "result": "Five-digit groups 69734 97710 65954. Very long composite scan with several joins. The fourth group is 41232."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 54230, 53349, 69734 97710 65954",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 65, dispatch 54230. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 54230, 53349, 69734 97710 65954",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 65, dispatch 54230. No Lasry key match identified for I.301.8.640, part 1, PDF 65, dispatch 54230."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 65, dispatch 54230",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 54230 or 53349/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"54230\" \"69734 97710\" deciphered odczytany",
+      "result": "No reading for 54230 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 54230, 53349, 69734 97710 65954",
+      "result": "Header 54230, docket 53349/II. No catalogue or lead match by either number with these groups. PDF 65 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"54230\" Kuliński Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 54230 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"22 listopada 1920\" \"53349/II\" Kuliński Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 54230 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9461,
+   "counted": true,
+   "year": 1920,
+   "date": "21 November 1920",
+   "title": "Polish military cipher telegram 53652 to Matuszewski in Riga, 21 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 66, dispatch 53652",
+   "folio_note": "Polish outgoing telegram, PDF 66, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69845 00383 29903. The final group 51854 carries a trailing a.",
+   "cls": "C",
+   "status": "Five-digit groups 69845 00383 29903. The final group 51854 carries a trailing a. No reading for 53652 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 53652, docket 53399/II. No catalogue or lead match by either number with these groups. PDF 66 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 66, dispatch 53652. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 66, dispatch 53652",
+   "links": [
+    {
+     "label": "WBH scan, p. 66",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=66"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=66",
+     "extent": "Polish outgoing telegram, PDF 66, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69845 00383 29903. The final group 51854 carries a trailing a.",
+     "cipher": "Five-digit groups 69845 00383 29903. The final group 51854 carries a trailing a."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 66, dispatch 53652.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 66, dispatch 53652.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 66, dispatch 53652.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53652 or 53399/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 53652 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69845 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 53652, docket 53399/II. No catalogue or lead match by either number with these groups. PDF 66 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 66, dispatch 53652",
+      "result": "Five-digit groups 69845 00383 29903. The final group 51854 carries a trailing a."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53652, 53399, 69845 00383 29903",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 66, dispatch 53652. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53652, 53399, 69845 00383 29903",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 66, dispatch 53652. No Lasry key match identified for I.301.8.640, part 1, PDF 66, dispatch 53652."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 66, dispatch 53652",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53652 or 53399/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"53652\" \"69845 00383\" deciphered odczytany",
+      "result": "No reading for 53652 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53652, 53399, 69845 00383 29903",
+      "result": "Header 53652, docket 53399/II. No catalogue or lead match by either number with these groups. PDF 66 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"53652\" Kuliński Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 53652 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"21 listopada 1920\" \"53399/II\" Kuliński Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 53652 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9462,
+   "counted": true,
+   "year": 1920,
+   "date": "19 November 1920",
+   "title": "Polish military cipher telegram 53024 to Matuszewski in Riga, 19 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 69, dispatch 53024",
+   "folio_note": "Polish outgoing telegram, PDF 69, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69387 82714 279265. The third cluster has six digits as typed. The next line starts 51660 98274.",
+   "cls": "C",
+   "status": "Five-digit groups 69387 82714 279265. The third cluster has six digits as typed. The next line starts 51660 98274. No reading for 53024 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 53024, docket 53386/II. No catalogue or lead match by either number with these groups. PDF 69 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 69, dispatch 53024. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 69, dispatch 53024",
+   "links": [
+    {
+     "label": "WBH scan, p. 69",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=69"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=69",
+     "extent": "Polish outgoing telegram, PDF 69, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69387 82714 279265. The third cluster has six digits as typed. The next line starts 51660 98274.",
+     "cipher": "Five-digit groups 69387 82714 279265. The third cluster has six digits as typed. The next line starts 51660 98274."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 69, dispatch 53024.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 69, dispatch 53024.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 69, dispatch 53024.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53024 or 53386/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 53024 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69387 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 53024, docket 53386/II. No catalogue or lead match by either number with these groups. PDF 69 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 69, dispatch 53024",
+      "result": "Five-digit groups 69387 82714 279265. The third cluster has six digits as typed. The next line starts 51660 98274."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53024, 53386, 69387 82714 279265",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 69, dispatch 53024. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53024, 53386, 69387 82714 279265",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 69, dispatch 53024. No Lasry key match identified for I.301.8.640, part 1, PDF 69, dispatch 53024."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 69, dispatch 53024",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53024 or 53386/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"53024\" \"69387 82714\" deciphered odczytany",
+      "result": "No reading for 53024 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 53024, 53386, 69387 82714 279265",
+      "result": "Header 53024, docket 53386/II. No catalogue or lead match by either number with these groups. PDF 69 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"53024\" Kuliński Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 53024 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"19 listopada 1920\" \"53386/II\" Kuliński Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 53024 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9463,
+   "counted": true,
+   "year": 1920,
+   "date": "17 November 1920",
+   "title": "Polish military cipher telegram 52849 to Matuszewski in Riga, 17 November 1920",
+   "correspondents": "Polish General Staff to Matuszewski in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 73, dispatch 52849",
+   "folio_note": "Polish outgoing telegram, PDF 73, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69264 17987 09081. No spaces around the header number. Fourth group 97027.",
+   "cls": "C",
+   "status": "Five-digit groups 69264 17987 09081. No spaces around the header number. Fourth group 97027. No reading for 52849 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 52849, docket 53362/II. No catalogue or lead match by either number with these groups. PDF 73 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 73, dispatch 52849. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 73, dispatch 52849",
+   "links": [
+    {
+     "label": "WBH scan, p. 73",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=73"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "AAN, Riga talks",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, Pokój ryski",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=73",
+     "extent": "Polish outgoing telegram, PDF 73, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 69264 17987 09081. No spaces around the header number. Fourth group 97027.",
+     "cipher": "Five-digit groups 69264 17987 09081. No spaces around the header number. Fourth group 97027."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 73, dispatch 52849.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 73, dispatch 52849.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 73, dispatch 52849.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 52849 or 53362/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction.",
+     "literature": "No reading for 52849 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 69264 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 52849, docket 53362/II. No catalogue or lead match by either number with these groups. PDF 73 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 73, dispatch 52849",
+      "result": "Five-digit groups 69264 17987 09081. No spaces around the header number. Fourth group 97027."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 52849, 53362, 69264 17987 09081",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 73, dispatch 52849. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 52849, 53362, 69264 17987 09081",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 73, dispatch 52849. No Lasry key match identified for I.301.8.640, part 1, PDF 73, dispatch 52849."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 73, dispatch 52849",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 52849 or 53362/II to Matuszewski in Riga. Neither number occurs in the searchable Borzęcki text. The AAN exhibition lists a 22 December delegation telegram in the reverse direction."
+     },
+     {
+      "query": "\"I.301.8.640\" \"52849\" \"69264 17987\" deciphered odczytany",
+      "result": "No reading for 52849 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Matuszewski Ryga, Matuszewski in Riga, 52849, 53362, 69264 17987 09081",
+      "result": "Header 52849, docket 53362/II. No catalogue or lead match by either number with these groups. PDF 73 counted once. The partial readings for Matuszewski in project issues include December dispatches 57352 and 57553, distinct from this November sheet."
+     },
+     {
+      "query": "\"52849\" Kuliński Matuszewski Ryga szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 52849 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"17 listopada 1920\" \"53362/II\" Kuliński Matuszewski Ryga depesza dokumenty wydanie",
+      "result": "No reading for 52849 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9464,
+   "counted": true,
+   "year": 1920,
+   "date": "10 November 1920",
+   "title": "Polish military cipher telegram 51187 to Polish military mission in Constantinople, 10 November 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Constantinople",
+   "place": "Warsaw → Constantinople",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 79, dispatch 51187",
+   "folio_note": "Polish outgoing telegram, PDF 79, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 57488 60671 15339. Long joined strip addressed to Militpologne. Fourth group 61379.",
+   "cls": "C",
+   "status": "Five-digit groups 57488 60671 15339. Long joined strip addressed to Militpologne. Fourth group 61379. No reading for 51187 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 51187, docket 51275/II. No catalogue or lead match by either number with these groups. PDF 79 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 79, dispatch 51187. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 79, dispatch 51187",
+   "links": [
+    {
+     "label": "WBH scan, p. 79",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=79"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=79",
+     "extent": "Polish outgoing telegram, PDF 79, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 57488 60671 15339. Long joined strip addressed to Militpologne. Fourth group 61379.",
+     "cipher": "Five-digit groups 57488 60671 15339. Long joined strip addressed to Militpologne. Fourth group 61379."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 79, dispatch 51187.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 79, dispatch 51187.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 79, dispatch 51187.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 51187 or 51275/II to Polish military mission in Constantinople.",
+     "literature": "No reading for 51187 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 57488 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 51187, docket 51275/II. No catalogue or lead match by either number with these groups. PDF 79 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 79, dispatch 51187",
+      "result": "Five-digit groups 57488 60671 15339. Long joined strip addressed to Militpologne. Fourth group 61379."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Rozwadowski Konstantynopol, Polish military mission in Constantinople, 51187, 51275, 57488 60671 15339",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 79, dispatch 51187. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Rozwadowski Konstantynopol, Polish military mission in Constantinople, 51187, 51275, 57488 60671 15339",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 79, dispatch 51187. No Lasry key match identified for I.301.8.640, part 1, PDF 79, dispatch 51187."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 79, dispatch 51187",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 51187 or 51275/II to Polish military mission in Constantinople."
+     },
+     {
+      "query": "\"I.301.8.640\" \"51187\" \"57488 60671\" deciphered odczytany",
+      "result": "No reading for 51187 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Rozwadowski Konstantynopol, Polish military mission in Constantinople, 51187, 51275, 57488 60671 15339",
+      "result": "Header 51187, docket 51275/II. No catalogue or lead match by either number with these groups. PDF 79 counted once."
+     },
+     {
+      "query": "\"51187\" Rozwadowski Konstantynopol szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 51187 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"10 listopada 1920\" \"51275/II\" Rozwadowski Konstantynopol depesza dokumenty wydanie",
+      "result": "No reading for 51187 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9465,
+   "counted": true,
+   "year": 1920,
+   "date": "21 November 1920",
+   "title": "Polish military cipher telegram 53644 to Polish military mission in Gdańsk, 21 November 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Gdańsk",
+   "place": "Warsaw → Gdańsk",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 85, dispatch 53644",
+   "folio_note": "Polish outgoing telegram, PDF 85, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50748 32119 12388. Rennerstiftsgasse 11 in the address and Hughes below the docket.",
+   "cls": "C",
+   "status": "Five-digit groups 50748 32119 12388. Rennerstiftsgasse 11 in the address and Hughes below the docket. No reading for 53644 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 53644, docket 53344/II. No catalogue or lead match by either number with these groups. PDF 85 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 1, PDF 85, dispatch 53644. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 85, dispatch 53644",
+   "links": [
+    {
+     "label": "WBH scan, p. 85",
+     "href": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=85"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=85",
+     "extent": "Polish outgoing telegram, PDF 85, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 50748 32119 12388. Rennerstiftsgasse 11 in the address and Hughes below the docket.",
+     "cipher": "Five-digit groups 50748 32119 12388. Rennerstiftsgasse 11 in the address and Hughes below the docket."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 85, dispatch 53644.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 85, dispatch 53644.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 1, PDF 85, dispatch 53644.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53644 or 53344/II to Polish military mission in Gdańsk.",
+     "literature": "No reading for 53644 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 50748 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 53644, docket 53344/II. No catalogue or lead match by either number with these groups. PDF 85 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 1, PDF 85, dispatch 53644",
+      "result": "Five-digit groups 50748 32119 12388. Rennerstiftsgasse 11 in the address and Hughes below the docket."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kuliński Gdańsk, Polish military mission in Gdańsk, 53644, 53344, 50748 32119 12388",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 1, PDF 85, dispatch 53644. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kuliński Gdańsk, Polish military mission in Gdańsk, 53644, 53344, 50748 32119 12388",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 1, PDF 85, dispatch 53644. No Lasry key match identified for I.301.8.640, part 1, PDF 85, dispatch 53644."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 1, PDF 85, dispatch 53644",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 53644 or 53344/II to Polish military mission in Gdańsk."
+     },
+     {
+      "query": "\"I.301.8.640\" \"53644\" \"50748 32119\" deciphered odczytany",
+      "result": "No reading for 53644 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kuliński Gdańsk, Polish military mission in Gdańsk, 53644, 53344, 50748 32119 12388",
+      "result": "Header 53644, docket 53344/II. No catalogue or lead match by either number with these groups. PDF 85 counted once."
+     },
+     {
+      "query": "\"53644\" Kuliński Gdańsk szyfr rzymdwa Naczelne Dowództwo telegram November 1920 cipher",
+      "result": "No reading for 53644 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"21 listopada 1920\" \"53344/II\" Kuliński Gdańsk depesza dokumenty wydanie",
+      "result": "No reading for 53644 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
