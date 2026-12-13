@@ -43,6 +43,24 @@ The inventory on p. 83 identifies the chest holding the coins as *David* and beg
 
 The c of the opening *ci-devant* is the final sign of f. 208v. The *pl* of the closing *plus* is completed by *us* on f. 209v. The French counts both words once on this page when reporting its own coverage. The sign rows preserve the physical page boundaries.
 
+## The missing n
+
+Compare [208r.18, right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)
+and [209r.16–17, right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item).
+The first reads *du sceu et volonté d’icelui*. The second gives
+*fole opinion et voloté* before *car il est fort à craindre*.
+
+| Site | Signs | Key output |
+|---|---|---|
+| 208r.18.7 | Q q r 5 W w L q Q | etuolonte |
+| 209r.16.23 | 8 q X w W P then K 8 | etuolote |
+
+In the second passage P ends the line and K begins the next. I see
+no separate sign for n at the turn. The [comparison script](../f207v/cavalier.py)
+finds no *uolote* in the project French lexicon. Of all entries obtainable
+by inserting one letter, only *uolonte* occurs (count 1058). This
+supports the intended word. The supplied n keeps it conjectural.
+
 ## Toutesfois, il
 
 In the [detail of line 21](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/6940,4020,1140,350/max/0/default.jpg)

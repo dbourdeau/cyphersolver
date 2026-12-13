@@ -41,6 +41,43 @@ The small lambda with a loop at the foot of its left leg appears between two e s
 
 The first edition of the closing leaf followed the frozen key’s u for Lv. Its comparison used three forms of *pouvoir*, each of which could also be read as a conditional. The four other words resolve the ambiguity. This restores impossiblebearclaw’s earlier *pou[rr]oit* on the closing leaf and confirms Beck’s conjectured *erreur*, with the word division *cest erreur*. Historical examples of *cest erreur* include Calvin. The unchanged mechanical replay still gives u. The proposed replay brackets the revised value. [Original closing-leaf reading](https://github.com/dbourdeau/cyphersolver/issues/1162) · [Recto, last lines](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/pct:58,66,32,7/1550,/0/default.jpg) · [Littré, historical examples](https://www.dictionnairelelittre.com/mot/erreur/)
 
+## The correction after cavalier
+
+On [207v.19, left page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)
+the sequence after *cavalier* is a divider followed by Q, a crossed-out
+sign, then q. The middle sign looks like another barred Q under a heavy
+diagonal. [Beck](../beck/transcription.tsv) had *caualierentpersonaige*.
+Omitting just the struck sign gives *caualier et personaige*. Compare
+Q q on this page at 3.7–8 in *rien et l’aiant* and 9.26–27 before
+*adjurations*. The second noun also occurs at 1.14. The literal
+replay already retains the deletion between e and t.
+
+For every Q and q on lines 18–20 and the intervening mark, take a
+50 × 75 pixel tile at half scale. The bar measurement is the maximum
+number of dark pixels in a row in the central 40 columns, 6–32 pixels
+below the marked centre. The second measurement is the largest
+distance of any ink pixel from the nearest light pixel in the tile
+(OpenCV L2, mask size 5). At grey cutoff 150 the results are
+
+| Signs | Peak count | Maximum distance in pixels |
+|---|---:|---:|
+| Eight other Q | 9–29 | 3.2–4.2 |
+| Two other q | 6–7 | 3.6 |
+| 19.19 Q | 31 | 4.2 |
+| 19.20 struck | 25 | 6.2 |
+| 19.21 q | 5 | 3.0 |
+
+The middle mark also has the thickest ink at cutoffs 120 and 180.
+That could happen with an ink blot. The slanting stroke through
+the entire sign and the intact pair on either side support deletion.
+The underlying letter remains uncertain.
+
+From the target directory, run `python f207v/cavalier.py "$d"` with the
+[arches.py image folder](../arches.md#compare-the-shapes), Pillow,
+NumPy and OpenCV. See cavalier.png for the 13 details in reading order.
+The text check lists all ten adjacent Q q pairs, including pairs
+inside words, and the [other conjunction before volonté](../f209r/README.md#the-missing-n).
+
 ## Other readings and limits
 
 - On l. 16 a small open loop between the par sign and the i diamond gives *par-m-i cela*. Read *parmi cela*. The [hook and loop comparisons](pouvoit.md) give p at the beginning of *pouvoit* on both ll. 15 and 16. On l. 19 a divider and an ink correction intervene between *cavalier* and *personaige*. On l. 18 the ending of *sadite* is an e after the 15 code. See the [two spelled-out parallels](../dict_code.md).
@@ -60,4 +97,4 @@ First lower-page transcription and bilingual reading by Larry Beck with ChatGPT.
 
 An independent AI reviewer checked the manuscript, both languages and the seven rr examples. At that review 83 of 90 French word positions on lines 12–25 were unmarked (92.2%). Both languages marked seven conjectures. The reviewer assigned grade B, read in part. The automatic French checker rates 5 of 8 segments clean (0.625, marginal).
 
-The revised page has 159 unmarked words, 5 conjectures and one gap in 165 minimum positions (96.4% unmarked), pending review. For the full 25-line page the [earlier independent AI review](earlier-review.json) counted 148 unmarked words (89.7%), 16 conjectures and one minimum unread position, 165 in all. It assigned grade B to that edition. The automatic checker rates 7 of 14 French segments clean (0.500, marginal). The uncertain sign group has unknown extent. The [whole-letter edition](../f207-209/README.md) joins the divided words on both sides of this page.
+The revised page has 160 unmarked words, 4 conjectures and one gap in 165 minimum positions (97.0% unmarked), pending review. For the full 25-line page the [earlier independent AI review](earlier-review.json) counted 148 unmarked words (89.7%), 16 conjectures and one minimum unread position, 165 in all. It assigned grade B to that edition. The automatic checker rates 7 of 14 French segments clean (0.500, marginal). The uncertain sign group has unknown extent. The [whole-letter edition](../f207-209/README.md) joins the divided words on both sides of this page.
