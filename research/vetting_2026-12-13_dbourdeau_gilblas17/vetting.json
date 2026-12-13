@@ -1,0 +1,56 @@
+{
+ "10219": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_192.parquet",
+   "extent": "gallica_presse_192.parquet, row 5060, complete_text[184998:185089]. OCR landmarks: eb9du876 … 186e3u9.",
+   "cipher": "Two lines ending m3ud86d. Check the euro sign and punctuation in the opening groups and the slash after 4um. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75373650 eb9du876 186e3u9.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75373650 eb9du876 186e3u9.",
+   "lasry": "No Lasry key match found for bpt6k75373650 eb9du876 186e3u9.",
+   "edition": "Inspected gallica_presse_192.parquet, row 5060, complete_text[184998:185089]. The surrounding notices supply no explicit decipherment of eb9du876. This check covers the text export only.",
+   "literature": "No reading of the t639r8 notice containing eb9du876 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside eb9du876 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for t639r8 on 1914-05-09. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1914-05-09, classified notices, t639r8 (bpt6k75373650)",
+    "result": "Two lines ending m3ud86d. Check the euro sign and punctuation in the opening groups and the slash after 4um. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75373650 eb9du876 186e3u9",
+    "result": "No matching DECODE or portal record for bpt6k75373650 eb9du876 186e3u9."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75373650 eb9du876 186e3u9",
+    "result": "No corresponding Cryptiana listing for bpt6k75373650 eb9du876 186e3u9. No Lasry key match found for bpt6k75373650 eb9du876 186e3u9."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_192.parquet, row 5060, complete_text[184998:185089]",
+    "result": "Inspected gallica_presse_192.parquet, row 5060, complete_text[184998:185089]. The surrounding notices supply no explicit decipherment of eb9du876. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k75373650 eb9du876 186e3u9",
+    "result": "No issue or project match by identifier and distinctive groups for t639r8 on 1914-05-09. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"9 mai 1914\" petite correspondance cryptogramme déchiffré",
+    "result": "No matching published reading located for t639r8 in the results."
+   },
+   {
+    "query": "\"eb9du876\" \"186e3u9\" Gil Blas cipher solution 1914",
+    "result": "No matching published reading located for t639r8 in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"9 mai 1914\" \"t639r8\" édition transcription annonce",
+    "result": "No matching published reading located for t639r8 in the results."
+   }
+  ]
+ }
+}
