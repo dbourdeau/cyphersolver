@@ -210,7 +210,8 @@
    "what": "Jal, Abraham Du Quesne et la marine de son temps (1873), read in full text (Internet Archive: tome I abrahamduquesne02jalgoog and 01jalgoog, tome II 00jalgoog, via archive.org's text view): Courtin's letter of 29 June 1657 and its plan are not printed or deciphered (Courtin appears only in 1665). Jal quotes Du Quesne's letters to Wrangel of 5 April 1657 ('quelques expédients' proposed to Tott; 'Nous n'avons pu savoir en quoi consistaient ces expédients') and 5 May 1657 (the Danish armament, Danish forces on the Elbe), tome I pp. 214-215, which fit the plan; that the expédients are this plan is an inference. Contamination question answered for this book; OCR text only, scans not seen as images.",
    "result": "worked"
   },
-  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 547 tokens, 86 types, fr-1600-letters order 4: reading -2.008 per letter; random keys -3.802 (z 10.2); key annealed onto shuffled ciphertext best -2.465 (mean -2.503, z 22.8); annealer on the real text -2.222. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-05", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 547 tokens, 86 types, fr-1600-letters order 4: reading -2.008 per letter; random keys -3.802 (z 10.2); key annealed onto shuffled ciphertext best -2.465 (mean -2.503, z 22.8); annealer on the real text -2.222. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-11", "kind": "verification", "what": "Verification report (issue #1914, ajbeling with AI agents, 11 Dec 2026): v069g L2-L4 (38 tokens, portion A, in the key's build set) transcribed from the Riksarkivet image before the repository transcription; every token and mark agrees, including the faint double dots over 69 in L3 (already transcribed as 69:). No correction. Portion B (image 070) not covered; tests the transcription only; no person checked the images.", "result": "worked"}
  ],
  "outcome": {
   "class": "read",
@@ -298,7 +299,8 @@
     "role": "new cipher with solution",
     "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): found the letter in the volume sweep, transcription, key, pre-registered measure (failed), reading and blind sign plate, with Claude Opus 5.5 agents",
     "date": "2026-12-02"
-   }
+   },
+    {"who": "ajbeling", "role": "verification", "note": "with AI agents (no person checked the images), transcribed v069g lines L2-L4 (38 tokens, portion A, in the key's build set) from the Riksarkivet image before seeing the transcription; every token and mark agrees; held-out portion B not covered", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1914"}
   ],
   "provenance": "contributed",
   "validation": {"date": "2026-12-05", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 547, "types": 86, "tokens_per_type": 6.36, "score": -2.008, "nulls": {"random keys": {"n": 200, "mean": -3.802, "sd": 0.176, "max": -3.376, "z": 10.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.503, "sd": 0.022, "max": -2.465, "z": 22.8, "p": 0.1429}}, "power": -2.222, "verdict": "pass", "notes": "claimed per-occurrence score -2.008; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.222"}

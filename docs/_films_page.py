@@ -97,7 +97,7 @@ def shelf():
     cards.append(f'<li><a class="filmcard fc-all" href="films.html"><span class="fc-img"><span class="fc-n">{len(FILMS)}</span>'
                  f'<span class="fc-nl">films</span></span><span class="fc-t">All films &rarr;</span></a></li>')
     return ('<!-- films:start -->\n<nav class="filmshelf" aria-label="Films">\n'
-            f'  <p class="fs-h">Films</p>\n  <ul>{"".join(cards)}</ul>\n</nav>\n<!-- films:end -->')
+            f'  <h2 id="short-films" class="fs-h">Short films</h2>\n  <ul>{"".join(cards)}</ul>\n</nav>\n<!-- films:end -->')
 
 
 def page(version):
