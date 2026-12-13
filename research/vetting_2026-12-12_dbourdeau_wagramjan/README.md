@@ -1,0 +1,11 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). Each dispatch is counted once across surviving copies. Opening groups identify the ciphertext. The related Kod St I reconstruction is a lead only.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9233 | I.301.8.652, part 1, PDF 3–4, dispatch Ew/2 14/II | Open. Polish outgoing telegram, PDF 3–4, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Faint typescript 2496 5568 5686 7567 corroborated by hyphenated tape on p. 4. No catalogue or lead match for Ew/2 14/II to Hôtel Wagram with 24965568, 55685686. Pages 3–4 count once. |
+| 9234 | I.301.8.652, part 1, PDF 11–12, dispatch Ew/2 27/II | Open. Polish outgoing telegram, PDF 11–12, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Groups 2415 3492 9585 2527 repeated with punctuation on p. 12. No catalogue or lead match for Ew/2 27/II to Hôtel Wagram with 24153492, 34929585. Pages 11–12 count once. |
+| 9235 | I.301.8.652, part 1, PDF 13–14, dispatch Ew/7 30/II | Open. Polish outgoing telegram, PDF 13–14, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Four-digit groups 2486 7747 3813 4307, also on p. 14. The second group distinguishes 61/II. No catalogue or lead match for Ew/7 30/II to Hôtel Wagram with 24867747, 77473813. Pages 13–14 count once. |
+| 9236 | I.301.8.652, part 1, PDF 16–17, dispatch Ew/8 61/II | Open. Polish outgoing telegram, PDF 16–17, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Groups 2486 0597 1945 0423. Tape repeats 9527 2690 5589 on p. 17. No catalogue or lead match for Ew/8 61/II to Hôtel Wagram with 24860597, 05971945. Pages 16–17 count once. |
+| 9237 | I.301.8.652, part 1, PDF 22–23, dispatch Ew/7 63/II | Open. Polish outgoing telegram, PDF 22–23, checked via overviews and details at 1500 pixels across. No interlinear decipherment or associated reading identified. Groups 1128 4659 0489 4219 confirmed by the Warsaw tape on p. 23. No catalogue or lead match for Ew/7 63/II to Hôtel Wagram with 11284659, 46590489. Pages 22–23 count once. |
