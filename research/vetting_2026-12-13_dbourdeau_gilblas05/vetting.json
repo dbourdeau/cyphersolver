@@ -1,0 +1,56 @@
+{
+ "9756": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_86.parquet",
+   "extent": "gallica_presse_86.parquet, row 2037, complete_text[176111:176293]. OCR landmarks: 56brv3u9 … d8748d.",
+   "cipher": "Four lines end before a rule and the DIVERS section. The first two lines contain repeated 2 groups. Check the escaped ampersand and the case of cS66. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7530771x 56brv3u9 d8748d.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7530771x 56brv3u9 d8748d.",
+   "lasry": "No Lasry key match found for bpt6k7530771x 56brv3u9 d8748d.",
+   "edition": "Inspected gallica_presse_86.parquet, row 2037, complete_text[176111:176293]. The surrounding notices supply no explicit decipherment of 56brv3u9. This check covers the text export only.",
+   "literature": "No reading of the 23 e3 notice containing 56brv3u9 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside 56brv3u9 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 23 e3 on 1913-12-04. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1913-12-04, classified notices, 23 e3 (bpt6k7530771x)",
+    "result": "Four lines end before a rule and the DIVERS section. The first two lines contain repeated 2 groups. Check the escaped ampersand and the case of cS66. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7530771x 56brv3u9 d8748d",
+    "result": "No matching DECODE or portal record for bpt6k7530771x 56brv3u9 d8748d."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7530771x 56brv3u9 d8748d",
+    "result": "No corresponding Cryptiana listing for bpt6k7530771x 56brv3u9 d8748d. No Lasry key match found for bpt6k7530771x 56brv3u9 d8748d."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_86.parquet, row 2037, complete_text[176111:176293]",
+    "result": "Inspected gallica_presse_86.parquet, row 2037, complete_text[176111:176293]. The surrounding notices supply no explicit decipherment of 56brv3u9. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k7530771x 56brv3u9 d8748d",
+    "result": "No issue or project match by identifier and distinctive groups for 23 e3 on 1913-12-04. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"4 décembre 1913\" petite correspondance cryptogramme message déchiffré",
+    "result": "No matching published reading located for 23 e3 in the results."
+   },
+   {
+    "query": "\"56brv3u9\" \"d8748d\" Gil Blas 1913 cipher solution newspaper",
+    "result": "No matching published reading located for 23 e3 in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"4 décembre 1913\" \"p3ue8\" annonces Paris édition transcription",
+    "result": "No matching published reading located for 23 e3 in the results."
+   }
+  ]
+ }
+}
