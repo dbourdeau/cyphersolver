@@ -9,7 +9,7 @@ For the original control set the script
      applies the edition edits and checks the edition stream (ciphertext.txt);
   3. decrypts both streams with the frozen key (keys.json), re-encrypts them, and compares decryption.txt;
   4. replays the saved controls on the fitted stream: 2,000 and 200 random keys, the matched plant and the optimised
-     shuffle (saved in controls.json), and the independent sample transcription (blind_groups.txt) where there is one;
+     shuffle (saved in controls.json), and the internal sample transcription (blind_groups.txt) where there is one;
   5. audits the word alignment of the edition (alignment.tsv, or revised_alignment.tsv) and measures cipher words
      and holes with the rule in measure(); the counts must equal those in profile.json. Where the alignment has a
      latin column (the telegrams added in December 2026), every word counted as read must equal its cells;
@@ -452,7 +452,7 @@ def run_two_receptions():
 
 
 
-MORE = {'caw-653-3-p95': '6244', 'caw-653-3-p87': '6607', 'caw-653-3-p28': None, 'caw-653-3-p62': '6283', 'caw-653-3-p76': '6607', 'caw-653-3-p85': '6607', '6609': None}
+MORE = {'caw-653-3-p31': '6246', 'caw-653-3-p95': '6244', 'caw-653-3-p87': '6607', 'caw-653-3-p28': None, 'caw-653-3-p62': '6283', 'caw-653-3-p76': '6607', 'caw-653-3-p85': '6607', '6609': None}
 FOLLOWUP = {**MORE, 'caw-653-3-p3': '6607', 'caw-653-3-p44': '6607', 'caw-653-3-p41': '6244',
             'caw-653-3-p47': '6276', 'caw-653-3-p46': '6607'}
 
@@ -500,6 +500,16 @@ def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
     ident = folder.name
+    if ident == 'caw-653-3-p31':
+        groups = fields['s10']
+        audit = rows(folder / 'collation.tsv')
+        assert len(groups) == len(audit) == 116
+        for i, row in enumerate(audit, 1):
+            assert int(row['source']) == i and row['adopted'] == groups[i - 1]
+        # Source boxes 69–71 move across the plausible splits of the four missing groups.
+        assert groups[68:71] == ['igzsr', '?llov', 'reoye']
+        groups[68:71] = ['?????'] * 3
+        return [aligned(groups, 600, {70, 71, 72, 73})]
     if ident == 'caw-653-3-p95':
         groups = fields['s6'] + fields['s6b']
         for row in rows(folder / 'collation.tsv'):
@@ -672,6 +682,13 @@ def run_followup():
     total = exact = 0
     for ident in FOLLOWUP:
         grid, *copies = followup_cells(ident)
+        if ident == 'caw-653-3-p31':
+            assert grid[283:290] == '??budet'
+            assert grid[452:493] == 'formaobme?atovarovnato?arynaoiotricaetsia'
+            audit = rows(HERE / ident / 'alignment.tsv')
+            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [36, 50, 12]
+            assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 74
+            assert [r['reading'] for r in audit if r['start'] == '283'] == ['[?не]']
         if ident == 'caw-653-3-p95':
             assert grid[852:868] == 'dipia?noltysiach'
             audit = rows(HERE / ident / 'alignment.tsv')
@@ -716,7 +733,7 @@ def run_followup():
 
 
 # Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (including the
-# twelve follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
+# thirteen follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
 # cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
 # declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.

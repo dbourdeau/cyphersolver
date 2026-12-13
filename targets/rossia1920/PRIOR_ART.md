@@ -114,3 +114,11 @@ The [WWI Cipher Repository](https://www.ww1ciphers.com/code/soviet-transposition
 [Документы внешней политики СССР, II (1958)](https://dvp.sssr.su/II.pdf), no. 94 (Red Cross, 28 April 1919) and no. 101 (Chicherin to Nansen, 7 May 1919), give earlier allegations concerning pogroms. Neither supplies the wording or a number for this telegram. No. 261 of 6 March 1920 addresses Poland about peace. The present wire describes a note to the Entente.
 
 On 12–13 December 2026 searches in DVP II–III, Lenin’s collected works and Google Books included “не считая изувеченных” with евреев, “без клочка земли” with Директория, “бандитские налеты” with Петлюра and погромами, and “петлюровской Директории” with “украинское правительство” and Антанты. No matching text was identified. DECODE, HCPortal, JOPPA5 and Cyphersolver targets, issues and pull requests were checked for the shelfmark, correspondents, 8969 and ktrte cutau. No second reading was identified. The specialist lists and Zenodo searches above cover the correspondence. The March Ukrainian press, Nowik, *Bitwa o Ukrainę*, the Soviet outgoing files and British HW 12 remain open. Priority is unknown.
+
+## Dispatch 432
+
+The station survey compared sequences of five-letter groups across CAW-WBH I.301.8.653, parts 1–6, and I.301.8.660, parts 1–8. The short match on 660/3 p. 41 is a numerical sheet from 1921. No second reception was identified. The survey can miss handwriting.
+
+The December 2026 searches of DECODE, HCPortal, the JOPPA5 file list and Cyphersolver records, issues and pull requests used the correspondents, shelfmark, 56600 and *tolxi xioyk*. Zenodo searches for “Chicherin” AND “Litvinov” AND “cipher” and “301.8.653” OR “rossia1920” returned no records. The correspondence searches above cover the WWI Cipher Repository and Cryptiana.
+
+Searches of [DVP II](https://dvp.sssr.su/II.pdf), [III](https://dvp.sssr.su/III.pdf), Lenin’s collected works (vols. 39, 40 and 51) and Google Books included “наша внешняя торговля”, “не будет базироваться на товарообмене”, “форма обмена товаров на товары” with “отрицается” and “Карл Нильсен” with “пропал без вести”. The hit for “за бумажные деньги” in Lenin, vol. 40, PDF p. 93, is unrelated. No parallel text emerged. The Soviet outgoing files, British HW 12, the full Polish literature and unindexed periodicals remain unchecked. Priority is unknown.
