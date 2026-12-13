@@ -451,7 +451,7 @@ stamp and the text of the telegram as drafted.
 | 6324 | [640 part 1, PDF p. 130](https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=130) | No draft found | 56743 | 270 |
 | 6418 | [640 part 2, PDF p. 56](https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=56) | No draft found | 69743 | 353 |
 | 6423 | [640 part 2, PDF p. 62](https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=62) | No draft found | 69847 | 290 |
-| 6442 | [640 part 3, PDF pp. 77-78](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=77) | Printed text, 1964, pp. 489–490 | 4?645 | 484 |
+| 6442 | [640 part 3, PDF pp. 77-78](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=77) | Printed text, 1964, pp. 489–490 | 40645 | 484 |
 | 7162 | [640 part 4, PDF pp. 103-104](https://web.archive.org/web/20200703135132id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_4.pdf#page=103) | No draft found | 4853 | 385 |
 | 6400 | [640 part 3, PDF p. 56](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=56) | No draft found | 56348 | 73 |
 | 6406 | [640 part 3, PDF p. 66](https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=66) | No draft found | 42855 | 33 |
@@ -1615,7 +1615,7 @@ In 6474, 6660, 6681, 6682, the parts are two transmissions with separate indicat
 - 6324 — 6324 (indicator 56743, units 1–180), 6324.2 (change 44444, units 181–270).
 - 6418 — 6418 (indicator 69743, units 1–185), 6418.2 (change 44444, units 186–353, residue 475).
 - 6423 — 6423 (indicator 69847, units 1–123, residue 731), 6423.2 (change 44444, units 124–290, residue 59).
-- 6442 — 6442 (indicator 4?645, units 1–125), 6442.2 (change 66666, units 126–250), 6442.3 (change 66666, units 251–371, residue 4), 6442.4 (change 33333, units 372–484, residue 719).
+- 6442 — 6442 (indicator 40645, units 1–125), 6442.2 (change 66666, units 126–250), 6442.3 (change 66666, units 251–371, residue 4), 6442.4 (change 33333, units 372–484, residue 719).
 - 7162 — 7162 (indicator 4853, units 1–122), 7162.2 (change 2222, units 123–262), 7162.3 (change 8888, units 263–385).
 
 - `texts/<doc>_sheet.txt`: the complete cipher body with clear text in place; clear text in braces, cipher groups bare, handwriting
@@ -1893,6 +1893,23 @@ in I.301.8.630 part 1 and 647 parts 2-3 whose sheets are not yet transcribed (do
 12125, 12589, 12839, 13112, 14466, 17911A, 17911B, 17924, 18406A, 19263, 19308A, 21670, 22617): each would add values
 and a second key test. (4) More sheets in the key of 6841 (list 20, 8 February), for a firmer substitution.
 
+## Check of the typed digits
+
+On 13 December 2026 Craig Vander Galien compared the typed transcription with the archive scans rendered at 170 dpi.
+He marked each group “agree” or “differ”, including indicators and change markers. The sample came from the 212
+telegrams at PR head `f1173c676d75578f9ee41e5f005dec73ae737672`. With one Python generator seeded by
+`random.Random(20261212)`, we called `sample` on each volume’s sorted catalogue numbers, drawing five sheets
+from volume 640 first and then five from volume 652.
+
+- CAW-WBH I.301.8.640 — 6360, 6390, 6435, 6442, 6465
+- CAW-WBH I.301.8.652 — 6725, 6736, 6744, 6841, 6846
+
+The [original check record](review/results_2026-12-13.tsv) has 1,047 of 1,048 rows marked “agree”.
+The form included 16 annotation tokens from 6435 and 6841. Of the 1,032 digit groups, 1,031 agreed,
+including four that retain question marks.
+The only difference resolved a marked doubt on 6442. The scan shows `40645` where the transcription had
+`4?645`. This confirms key list 40 for 15 October and leaves the substitutions and reading unchanged.
+
 ## Transcription doubts
 
 Where an entry is read as "unresolved as marked", the reviewed transcription leaves the positions open and no digit is inferred from the vocabulary fit.
@@ -1936,7 +1953,7 @@ Where an entry is read as "unresolved as marked", the reviewed transcription lea
 - 83?57 (group 47) (6418, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
 - 2142? (group 8) (6418.2, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
 - 446?5 (group 106), 510?2 (group 113) (6423.2, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
-- 4?645 (indicator), ?0916 (group 32), ??165 (group 41), 4?263 (group 58) (6442, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
+- ?0916 (group 32), ??165 (group 41), 4?263 (group 58) (6442, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
 - 9857? (group 81) (6442.3, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
 - ?505 (group 18), 052? (group 49), 298? (group 69) (7162, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
 - 75?4 (group 108), 6?57 (group 116) (7162.3, groups counted after the indicator or change marker) - read: unresolved as marked; checked: image, decode, transcription.
