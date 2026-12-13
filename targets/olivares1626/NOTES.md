@@ -68,6 +68,14 @@ It settled hol = Su Majestad (f14r.25, f14v.09, with the reference form f14v.19 
 5 Nov 2026, and it is a reading decision only: the three words are counted probable, and the key and the measurement are unchanged.
 Without them the count is 950/1,001 = 94.9%.
 
+## Transcription doubts
+
+- f13r.04 q after od (sosrino / sobrino) - read: q (hook sign, s) as transcribed; checked: DECODE image I5938 at up to 4x by two AI readers (issue #1950, 12 Dec 2026): a closed round bowl with a crossed descender, unlike the six open-topped hook signs in l.1-2; confidence 75-80%, signs 15-25 px tall; not decided; the reading keeps {sobrino} as probable. Neither transcription.txt nor key.tsv is changed; the image is 120 dpi and a sharper one (the BNE original) would settle it.
+
+## Verification 12 Dec 2026 (ajbeling, issue #1950)
+
+AI agents compared f. 13r lines 1-4 (93 tokens) with the DECODE image, transcribed before the transcription was opened: every token agrees after five first-pass differences were settled on enlargement; a second AI reader transcribed l.4 blind and agrees. One query remains (the q after od in l.4, see Transcription doubts). No person checked the images.
+
 ## Remaining gaps
 
 - About 54 line ends lost in the gutter of ff. 13v and 14v (not counted) - blocker: needs-physical-access; an image of the volume opened flat, or the original.

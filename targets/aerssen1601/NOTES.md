@@ -120,6 +120,12 @@ The controls test structure, not grammatical correctness: free-gap word segmenta
 and key permutations vary decoded length. Further sensitivity checks are recorded in the initial review.
 Both reviews assess the transcriptions and corrections; the reviews themselves are not independent image inspections.
 
+## Transcription doubts
+- 25 May, the Queen code before 24 18 (issue #1908, ajbeling with AI agents): plain 42 in our transcription (recorded visual correction, CONVENTIONS.md), 42' (grave tick) in two blind AI readings of the full-size scan 0057. The 11 May 42 is plain. Not decided: the tick has not been re-examined on scan 0057 here, so no token was changed and no 42' row was added to key.tsv; the value (la Royne d'Angleterre) is the same either way and the reading is not affected. If a maintainer confirms the tick on the scan: tokens file and 25may1601.md 42 -> 42', CONVENTIONS.md and this file, a key.tsv row 42', and the grade counts shift by one.
+- 25 May line 2, the mark above 22: one AI reader was unsure whether it belongs to "doibz" above; flagged, not changed.
+- 25 May, the po-sign labelled qF (before 36): both readers see a bar above and the foot bar; labelled qF, not relabelled (relabels affect seeded runs, see Measurement and validation). Both readers read it as po.
+- Other tokens of the 25 May cipher (61) agree sign for sign between the two AI readers and the token list, including the ticks 47' and 45'.
+
 ## Remaining gaps
 - 25 May code 47' - blocker: no-key-material; no attested name value in the sibling letters
 - 25 May code 45' - blocker: no-key-material; Essex is grade I from context only, retained as a gap
