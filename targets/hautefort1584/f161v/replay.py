@@ -19,7 +19,7 @@ if args.proposed:
     key.update({'J': '[a?]', 'x': '[p?]'})
     key.update({'c': '[l?]', 'C2': '[f?]', 'f2': '[fois?]', '15': '[dit?]' if args.folio == 'f160v' else '[dit]'})
     key.update({'14': '[fait?]', '17': '[sieur]', 'y': '[m?]', '*': '[roi?]',
-                '33': '[est?]', '32': '[mais]', '◊': '[i/y]'})
+                '33': '[est]', '32': '[mais]', '◊': '[i/y]'})
 
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):

@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 33 as est after comparing ce qu’en est and car il 33 across both hands. See ../est_context.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all nine ◊ sites with short ^ forms and the clear diray. Updated the French, English and counts as documented in ../diamonds.md. No changes to the frozen key or literal output.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
