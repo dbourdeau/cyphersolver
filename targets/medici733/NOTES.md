@@ -106,13 +106,14 @@ On 15 May 1522, the day after Giulio's letter, Schiner sought 1,000 ducats from 
 
 ## Comparing three signs with document 734
 
-The reconstructed [key for 734](../medici1521/KEY.tsv) assigns plain diagonal X to *t*, an ordinary short 3 to *e*, and an open round-bottomed cup to *c*. The first cipher line on [734, folio 742r](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001673.ptif/full/full/0/default.jpg) shows all three. In the coordinate transcription of 733, each proposed match requires overlooking a stroke or mark.
+The reconstructed [key for 734](../medici1521/KEY.tsv) assigns plain diagonal X to *t*, an ordinary short 3 to *e*, and an open round-bottomed cup to *c*. The first cipher line on [734, folio 742r](https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A0001673.ptif/full/full/0/default.jpg) shows all three. The current export for 733 includes two plain cups. The earlier comparison omitted both. The cross and three still differ from their proposed counterparts.
 
 | 734 sign | Related forms in 733 | Count | Example in 733 |
 | --- | --- | ---: | --- |
-| Diagonal X | Upright cross, plain or overbarred | 4 + 3 | r1.3 and r2.23 |
-| Short 3 | 3 with upper ticks or an overbar, or a crossed 3 | 16 + 4 + 10 | r2.29, v6.28 and r5.2 |
-| Open cup | Cup with upper ticks, lower ticks, an overbar, or an adjacent seven-shaped mark | 17 + 8 + 17 + 2 | r7.21, r1.2, r1.18 and r5.19 |
+| Diagonal X | Upright cross, plain or overbarred | 6 + 4 | r1.3 and r2.23 |
+| Short 3 | 3 with upper ticks or an overbar, or a crossed 3 | 16 + 5 + 11 | r2.29, v6.28 and r5.2 |
+| Open cup | Plain cup | 2 | r20.2 and v9.3 |
+| Open cup | Cup with upper ticks, lower ticks, an overbar, or an adjacent seven-shaped mark | 19 + 8 + 17 + 2 | r7.21, r1.2, r1.18 and r5.19 |
 
 This comparison leaves all three letter values unassigned in 733. Counts cover the classified positions in the coordinate export. The unclassified positions were outside this test.
 
@@ -121,6 +122,55 @@ Replay from this directory:
 ```sh
 python last_line.py | awk -F '\t' '$7 ~ /^(cross|three|crossed_three|cup)$/ {print $7, $8}' | sort | uniq -c
 ```
+
+### Testing a third plain cup on 741r
+
+In [734’s token alignment](../medici1521/decryption-tokens.tsv),
+the nine active C signs are read as c. Two unmarked cups are now
+classified on 741, one on each side. The ambiguous body at r17.12
+has a dark rounded bottom. The tall oblique above its left side
+is stronger on the reverse. Another upright on the right overlaps
+r17.13. The neighboring letter suggests a shape to compare, but
+there is no key linking the two letters.
+
+Run the [image test](plain_cup.py) from this directory with NumPy,
+OpenCV and Pillow. Use a fresh directory for the trial export.
+
+~~~sh
+d=$(mktemp -d)
+OPENBLAS_NUM_THREADS=1 python plain_cup.py "$SCANS" --trial "$d/cup.tsv"
+python inspect_signs.py "$SCANS" "$d/cups.png" --context r17.12 r20.2 v9.3 r17.13 v9.17 v2.28
+~~~
+
+The [existing comparison](crossing_controls.py) subtracts a fraction
+of the reflected reverse’s local contrast from each face and compares
+32-pixel-wide patches under small shifts. Rank classified signs on
+the opposite face. A mutual match requires that each also ranks the
+other first when unclassified positions are admitted. The lead below
+is over the next classified sign, measured from r17.12. For the
+52-pixel-high patches the result depends on the weight.
+
+| Reverse weight | Rank of v9.3 | First choice | Score of first | Lead | Mutual with v9.3 |
+|---:|---:|---|---:|---:|---|
+| 0 | 1 | v9.3 | .8513 | .0462 | no |
+| .25 | 1 | v9.3 | .9296 | .1323 | yes |
+| .50 | 1 | v9.3 | .9630 | .1167 | yes |
+| .75 | 1 | v9.3 | .8824 | .0213 | yes |
+| 1 | 30 | v2.28 | .7918 | .0151 | no |
+
+At half weight, r17.12 and v9.3 also select each other at heights
+24 and 40. At height 52, 236 of the 886 classified positions have
+a mutual classified match. Of these 184 agree on the full family.
+Requiring a lead of .09, chosen after inspection, leaves 32 positions.
+Of these 28 agree on the base and 25 on the family. These are
+directional checks against the working labels. Some are the two ends
+of the same pair. The seven disagreements and sensitivity to reverse
+weight warrant caution.
+
+The separate trial gives r17.12 the family of v9.3 (r20.2), bringing
+the classified count to 887 if applied alone. It adds no repeated
+sequence of two or more signs even when marks are ignored. Keep the
+main export at 886 and leave the letter value open.
 
 ### April dispatches with filed decipherments
 
