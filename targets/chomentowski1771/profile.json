@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "target": "chomentowski1771",
+  "title": "Chomentowski to Teodor Wessel, Biała, early April 1771 (catalogue 4680)",
+  "documents": [
+    {
+      "id": "aplodz-4680",
+      "read": "not read",
+      "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/144, scans 18–19, pencilled pp. 17–18",
+      "date": "Early April 1771, probably 2 April",
+      "year": 1771,
+      "country": "Poland (Bar Confederation)",
+      "route": "Chomentowski, Biała, to Teodor Wessel",
+      "language": "Polish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 800,
+        "distinct": 341,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4680.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Łódź State Archives unit 6537291, original scans 18–19",
+        "image_quality": "fair",
+        "notes": "Each page has two 400-cell transcriptions. The literal output uses the primary transcriptions. The two sets of image and projection disagreements remain in verification/."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "A 20×20 syllable-level turning-grille projection using the previously published Piasecki shape and order 3, 0, 2, 1.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 341,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "none",
+    "sibling_key": "Piasecki to Wessel, catalogue 4980 and 4938, targets/piasecki1771/key.tsv"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the investigation. Image transcription and replay were done by AI agents.",
+    "models": [
+      "Sol high"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ],
+      "what": "Choose Piasecki stencil orientation and first-row alignment using 4679 rows 1–6. Apply that frozen orientation to the Biała opening before extending it over the two pages. Keep the weaker 4681 layout comparison and the earlier failed 14-route inventory.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Image checks support a Sunday-night halt and a report from spies on scan 18. Scan 19 missed the original six-word criterion and yielded further excerpts after targeted rereading. The clear valediction falls outside the cipher grid.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The published Piasecki stencil was matched to this dispatch through the 5 February letter; it projects both grids, but joins and much of the text remain unresolved.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "key or decipherment used",
+        "note": "Piasecki 20×20 four-position stencil and published chronological order, #1842 and #2021.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1842"
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-07",
+        "note": "Repository survey identified the exact dated Chomentowski dispatches and related grouped layout.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/38aa14a56e518a0501160fff90044ae2aa6cbfe7/research/sweep_2026-12-07_500_wessel"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "AI-assisted transcription and independent second readings of both 400-cell grids."
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Andrew Beling, with AI agents: matched the published Piasecki stencil to the Biała dispatch and recovered excerpts.",
+        "covers": "stencil application and excerpts for scans 18–19"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Continuous text of scan 18",
+        "blocker": "workable",
+        "detail": "Unresolved cell forms, word boundaries, and joins between passes."
+      },
+      {
+        "item": "Continuous text of scan 19",
+        "blocker": "workable",
+        "detail": "Unresolved cell forms, verb and place-name context, and joins between passes."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "aplodz-4680",
+        "transcription": "transcription_4680.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "pl",
+        "state": "decoded, not read",
+        "summary": "Excerpts mention intelligence from spies, a Sunday-night halt, troops being led back, and Skawina, Lanckorona and Kraków.",
+        "note": "Local reading grade N (excerpts only). The 800 groups are physical grid positions. The cipher-word denominator remains undetermined.",
+        "decryption": "decryption_4680.txt"
+      }
+    ],
+    "key": "partial",
+    "key_evidence": "The published stencil for Piasecki catalogue 4980 and 4938, with the physical registration chosen on six rows of Chomentowski catalogue 4679.",
+    "key_file": "https://github.com/dbourdeau/cyphersolver/blob/1d0ed0dfa31aa314d57d61db0b7a77d195520db2/targets/piasecki1771/key.tsv"
+  }
+}
