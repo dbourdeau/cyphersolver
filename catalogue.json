@@ -505369,6 +505369,834 @@
    },
    "repository": "print",
    "scored": "vetted"
+  },
+  {
+   "id": 9411,
+   "counted": true,
+   "year": 1920,
+   "date": "20 October 1920",
+   "title": "Polish military cipher telegram 48233 to Polish military mission in Sevastopol, 20 October 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Sevastopol",
+   "place": "Warsaw → Sevastopol",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 7, dispatch 48233",
+   "folio_note": "Polish outgoing telegram, PDF 7, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785.",
+   "cls": "C",
+   "status": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785. No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 7, dispatch 48233. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 7, dispatch 48233",
+   "links": [
+    {
+     "label": "WBH scan, p. 7",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=7"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=7",
+     "extent": "Polish outgoing telegram, PDF 7, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785.",
+     "cipher": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7, dispatch 48233.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7, dispatch 48233.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 7, dispatch 48233.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military mission in Sevastopol.",
+     "literature": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 30749 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 7, dispatch 48233",
+      "result": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7, dispatch 48233. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7, dispatch 48233. No Lasry key match identified for I.301.8.640, part 3, PDF 7, dispatch 48233."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 7, dispatch 48233",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military mission in Sevastopol."
+     },
+     {
+      "query": "\"I.301.8.640\" \"48233\" \"30749 77371\" deciphered odczytany",
+      "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
+      "result": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7 counted once."
+     },
+     {
+      "query": "\"48233\" Starzewski Sewastopol szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"20 października 1920\" \"46984/II\" Starzewski Sewastopol depesza dokumenty wydanie",
+      "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9412,
+   "counted": true,
+   "year": 1920,
+   "date": "21 October 1920",
+   "title": "Polish military cipher telegram 48798 to Polish military mission in Copenhagen, 21 October 1920",
+   "correspondents": "Polish General Staff to Polish military mission in Copenhagen",
+   "place": "Warsaw → Copenhagen",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 11, dispatch 48798",
+   "folio_note": "Polish outgoing telegram, PDF 11, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 59377 38348 68287. Two faint lines under Kopenhague. A crossed group on the second line before 92007 27493 59518.",
+   "cls": "C",
+   "status": "Five-digit groups 59377 38348 68287. Two faint lines under Kopenhague. A crossed group on the second line before 92007 27493 59518. No reading for 48798 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 48798, docket 46991/II. No catalogue or lead match by either number with these groups. PDF 11 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 11, dispatch 48798. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 11, dispatch 48798",
+   "links": [
+    {
+     "label": "WBH scan, p. 11",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=11"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=11",
+     "extent": "Polish outgoing telegram, PDF 11, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 59377 38348 68287. Two faint lines under Kopenhague. A crossed group on the second line before 92007 27493 59518.",
+     "cipher": "Five-digit groups 59377 38348 68287. Two faint lines under Kopenhague. A crossed group on the second line before 92007 27493 59518."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 11, dispatch 48798.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 11, dispatch 48798.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 11, dispatch 48798.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48798 or 46991/II to Polish military mission in Copenhagen.",
+     "literature": "No reading for 48798 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 59377 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 48798, docket 46991/II. No catalogue or lead match by either number with these groups. PDF 11 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 11, dispatch 48798",
+      "result": "Five-digit groups 59377 38348 68287. Two faint lines under Kopenhague. A crossed group on the second line before 92007 27493 59518."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kopenhaga Copenhague, Polish military mission in Copenhagen, 48798, 46991, 59377 38348 68287",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 11, dispatch 48798. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kopenhaga Copenhague, Polish military mission in Copenhagen, 48798, 46991, 59377 38348 68287",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 11, dispatch 48798. No Lasry key match identified for I.301.8.640, part 3, PDF 11, dispatch 48798."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 11, dispatch 48798",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48798 or 46991/II to Polish military mission in Copenhagen."
+     },
+     {
+      "query": "\"I.301.8.640\" \"48798\" \"59377 38348\" deciphered odczytany",
+      "result": "No reading for 48798 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kopenhaga Copenhague, Polish military mission in Copenhagen, 48798, 46991, 59377 38348 68287",
+      "result": "Header 48798, docket 46991/II. No catalogue or lead match by either number with these groups. PDF 11 counted once."
+     },
+     {
+      "query": "\"48798\" Kopenhaga Copenhague szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 48798 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"21 października 1920\" \"46991/II\" Kopenhaga Copenhague depesza dokumenty wydanie",
+      "result": "No reading for 48798 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9413,
+   "counted": true,
+   "year": 1920,
+   "date": "16 October 1920",
+   "title": "Polish military cipher telegram 44486 to Polish military attaché in Belgrade, 16 October 1920",
+   "correspondents": "Polish General Staff to Polish military attaché in Belgrade",
+   "place": "Warsaw → Belgrade",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 20, dispatch 44486",
+   "folio_note": "Polish outgoing telegram, PDF 20, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 54738 87155 25442. Seven lines under Matuszewski ending 25129 35628.",
+   "cls": "C",
+   "status": "Five-digit groups 54738 87155 25442. Seven lines under Matuszewski ending 25129 35628. No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 44486, docket 46945/II. No catalogue or lead match by either number with these groups. PDF 20 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 20, dispatch 44486. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 20, dispatch 44486",
+   "links": [
+    {
+     "label": "WBH scan, p. 20",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=20"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=20",
+     "extent": "Polish outgoing telegram, PDF 20, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 54738 87155 25442. Seven lines under Matuszewski ending 25129 35628.",
+     "cipher": "Five-digit groups 54738 87155 25442. Seven lines under Matuszewski ending 25129 35628."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 20, dispatch 44486.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 20, dispatch 44486.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 20, dispatch 44486.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44486 or 46945/II to Polish military attaché in Belgrade. No 44486 in searchable Dwa bratanki text.",
+     "literature": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 54738 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 44486, docket 46945/II. No catalogue or lead match by either number with these groups. PDF 20 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 20, dispatch 44486",
+      "result": "Five-digit groups 54738 87155 25442. Seven lines under Matuszewski ending 25129 35628."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Matuszewski Belgrad, Polish military attaché in Belgrade, 44486, 46945, 54738 87155 25442",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 20, dispatch 44486. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Matuszewski Belgrad, Polish military attaché in Belgrade, 44486, 46945, 54738 87155 25442",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 20, dispatch 44486. No Lasry key match identified for I.301.8.640, part 3, PDF 20, dispatch 44486."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 20, dispatch 44486",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44486 or 46945/II to Polish military attaché in Belgrade. No 44486 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"44486\" \"54738 87155\" deciphered odczytany",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Matuszewski Belgrad, Polish military attaché in Belgrade, 44486, 46945, 54738 87155 25442",
+      "result": "Header 44486, docket 46945/II. No catalogue or lead match by either number with these groups. PDF 20 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski."
+     },
+     {
+      "query": "\"44486\" Matuszewski Belgrad szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"16 października 1920\" \"46945/II\" Matuszewski Belgrad depesza dokumenty wydanie",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9414,
+   "counted": true,
+   "year": 1920,
+   "date": "5 October 1920",
+   "title": "Polish military cipher telegram 44486 to Polish military attaché in Belgrade, 5 October 1920",
+   "correspondents": "Polish General Staff to Polish military attaché in Belgrade",
+   "place": "Warsaw → Belgrade",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 22, dispatch 44486",
+   "folio_note": "Polish outgoing telegram, PDF 22, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 54988 64067 58911. Eleven lines ending 55054 79010.",
+   "cls": "C",
+   "status": "Five-digit groups 54988 64067 58911. Eleven lines ending 55054 79010. No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 44486, docket 45492/II. No catalogue or lead match by either number with these groups. PDF 22 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 22, dispatch 44486. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 22, dispatch 44486",
+   "links": [
+    {
+     "label": "WBH scan, p. 22",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=22"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=22",
+     "extent": "Polish outgoing telegram, PDF 22, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 54988 64067 58911. Eleven lines ending 55054 79010.",
+     "cipher": "Five-digit groups 54988 64067 58911. Eleven lines ending 55054 79010."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 22, dispatch 44486.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 22, dispatch 44486.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 22, dispatch 44486.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44486 or 45492/II to Polish military attaché in Belgrade. No 44486 in searchable Dwa bratanki text.",
+     "literature": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 54988 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 44486, docket 45492/II. No catalogue or lead match by either number with these groups. PDF 22 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 22, dispatch 44486",
+      "result": "Five-digit groups 54988 64067 58911. Eleven lines ending 55054 79010."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Belgrad, Polish military attaché in Belgrade, 44486, 45492, 54988 64067 58911",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 22, dispatch 44486. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Belgrad, Polish military attaché in Belgrade, 44486, 45492, 54988 64067 58911",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 22, dispatch 44486. No Lasry key match identified for I.301.8.640, part 3, PDF 22, dispatch 44486."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 22, dispatch 44486",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 44486 or 45492/II to Polish military attaché in Belgrade. No 44486 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"44486\" \"54988 64067\" deciphered odczytany",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Belgrad, Polish military attaché in Belgrade, 44486, 45492, 54988 64067 58911",
+      "result": "Header 44486, docket 45492/II. No catalogue or lead match by either number with these groups. PDF 22 counted once. Pages 20 and 22 use the same number but have different dates, office dockets, openings, lengths and endings. Only p. 20 names Matuszewski."
+     },
+     {
+      "query": "\"44486\" Belgrad szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"5 października 1920\" \"45492/II\" Belgrad depesza dokumenty wydanie",
+      "result": "No reading for 44486 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9415,
+   "counted": true,
+   "year": 1920,
+   "date": "6 October 1920",
+   "title": "Polish military cipher telegram 45936 to Polish military plenipotentiary in Washington, 6 October 1920",
+   "correspondents": "Polish General Staff to Polish military plenipotentiary in Washington",
+   "place": "Warsaw → Washington",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 33, dispatch 45936",
+   "folio_note": "Polish outgoing telegram, PDF 33, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 51422 61674 62785. Two lines ending 13628 69241.",
+   "cls": "C",
+   "status": "Five-digit groups 51422 61674 62785. Two lines ending 13628 69241. No reading for 45936 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 45936, docket 45500/II. No catalogue or lead match by either number with these groups. PDF 33 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 33, dispatch 45936. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 33, dispatch 45936",
+   "links": [
+    {
+     "label": "WBH scan, p. 33",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=33"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=33",
+     "extent": "Polish outgoing telegram, PDF 33, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 51422 61674 62785. Two lines ending 13628 69241.",
+     "cipher": "Five-digit groups 51422 61674 62785. Two lines ending 13628 69241."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 33, dispatch 45936.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 33, dispatch 45936.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 33, dispatch 45936.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45936 or 45500/II to Polish military plenipotentiary in Washington. No 45936 in searchable Dwa bratanki text.",
+     "literature": "No reading for 45936 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 51422 also occurs on catalogue 6396 (46977/II), a different dispatch. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 45936, docket 45500/II. No catalogue or lead match by either number with these groups. PDF 33 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 33, dispatch 45936",
+      "result": "Five-digit groups 51422 61674 62785. Two lines ending 13628 69241."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Waszyngton Washington, Polish military plenipotentiary in Washington, 45936, 45500, 51422 61674 62785",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 33, dispatch 45936. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Waszyngton Washington, Polish military plenipotentiary in Washington, 45936, 45500, 51422 61674 62785",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 33, dispatch 45936. No Lasry key match identified for I.301.8.640, part 3, PDF 33, dispatch 45936."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 33, dispatch 45936",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45936 or 45500/II to Polish military plenipotentiary in Washington. No 45936 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"45936\" \"51422 61674\" deciphered odczytany",
+      "result": "No reading for 45936 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Waszyngton Washington, Polish military plenipotentiary in Washington, 45936, 45500, 51422 61674 62785",
+      "result": "Header 45936, docket 45500/II. No catalogue or lead match by either number with these groups. PDF 33 counted once."
+     },
+     {
+      "query": "\"45936\" Waszyngton Washington szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 45936 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"6 października 1920\" \"45500/II\" Waszyngton Washington depesza dokumenty wydanie",
+      "result": "No reading for 45936 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9416,
+   "counted": true,
+   "year": 1920,
+   "date": "2 October 1920",
+   "title": "Polish military cipher telegram 45238 to Polish military attaché in Vienna, 2 October 1920",
+   "correspondents": "Polish General Staff to Polish military attaché in Vienna",
+   "place": "Warsaw → Vienna",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 41, dispatch 45238",
+   "folio_note": "Polish outgoing telegram, PDF 41, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 41522 46863 00903. Five lines with an overtyped group in the fourth. Ends 97329 03813. Docket 45238 struck through. Handwritten replacement appears to read 44494.",
+   "cls": "C",
+   "status": "Five-digit groups 41522 46863 00903. Five lines with an overtyped group in the fourth. Ends 97329 03813. Docket 45238 struck through. Handwritten replacement appears to read 44494. No reading for 45238 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 45238, docket 44494/II. No catalogue or lead match by either number with these groups. PDF 41 counted once. The Vienna copy has an indistinct correction, so use 45238 in the text for identification.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 41, dispatch 45238. Check for attached readings. Compare the recipient file and check five-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 41, dispatch 45238",
+   "links": [
+    {
+     "label": "WBH scan, p. 41",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=41"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Dwa bratanki",
+     "href": "https://archiwa.gov.pl/wp-content/uploads/2022/03/dwa_bratanki.pdf"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=41",
+     "extent": "Polish outgoing telegram, PDF 41, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 41522 46863 00903. Five lines with an overtyped group in the fourth. Ends 97329 03813. Docket 45238 struck through. Handwritten replacement appears to read 44494.",
+     "cipher": "Five-digit groups 41522 46863 00903. Five lines with an overtyped group in the fourth. Ends 97329 03813. Docket 45238 struck through. Handwritten replacement appears to read 44494."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 41, dispatch 45238.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 41, dispatch 45238.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 41, dispatch 45238.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45238 or 44494/II to Polish military attaché in Vienna. No 45238 in searchable Dwa bratanki text.",
+     "literature": "No reading for 45238 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 41522 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 45238, docket 44494/II. No catalogue or lead match by either number with these groups. PDF 41 counted once. The Vienna copy has an indistinct correction, so use 45238 in the text for identification.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 41, dispatch 45238",
+      "result": "Five-digit groups 41522 46863 00903. Five lines with an overtyped group in the fourth. Ends 97329 03813. Docket 45238 struck through. Handwritten replacement appears to read 44494."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Wiedeń Vienne, Polish military attaché in Vienna, 45238, 44494, 41522 46863 00903",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 41, dispatch 45238. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Wiedeń Vienne, Polish military attaché in Vienna, 45238, 44494, 41522 46863 00903",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 41, dispatch 45238. No Lasry key match identified for I.301.8.640, part 3, PDF 41, dispatch 45238."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 41, dispatch 45238",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45238 or 44494/II to Polish military attaché in Vienna. No 45238 in searchable Dwa bratanki text."
+     },
+     {
+      "query": "\"I.301.8.640\" \"45238\" \"41522 46863\" deciphered odczytany",
+      "result": "No reading for 45238 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Wiedeń Vienne, Polish military attaché in Vienna, 45238, 44494, 41522 46863 00903",
+      "result": "Header 45238, docket 44494/II. No catalogue or lead match by either number with these groups. PDF 41 counted once. The Vienna copy has an indistinct correction, so use 45238 in the text for identification."
+     },
+     {
+      "query": "\"45238\" Wiedeń Vienne szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 45238 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"2 października 1920\" \"44494/II\" Wiedeń Vienne depesza dokumenty wydanie",
+      "result": "No reading for 45238 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9417,
+   "counted": true,
+   "year": 1920,
+   "date": "7 October 1920",
+   "title": "Polish military cipher telegram 4597 to Captain Kniaziołucki, liaison to Petliura, 7 October 1920",
+   "correspondents": "Polish General Staff to Captain Kniaziołucki, liaison to Petliura",
+   "place": "Warsaw → liaison to Petliura",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 35–37, dispatch 4597",
+   "folio_note": "Polish outgoing telegram, PDF 35–37, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 3288 6231 5185. Two versions under 4597 ending 3832 4735 8790. Faint reverse on p. 36.",
+   "cls": "C",
+   "status": "Four-digit groups 3288 6231 5185. Two versions under 4597 ending 3832 4735 8790. Faint reverse on p. 36. No reading for 4597 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 4597, docket 45497/X-20. No catalogue or lead match by either number with these groups. PDF 35–37 counted once. The search hit for catalogue 4597 concerns Biffoli in 1879. The office number is transcribed with its printed suffix.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 35–37, dispatch 4597. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 35–37, dispatch 4597",
+   "links": [
+    {
+     "label": "WBH scan, p. 35",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=35"
+    },
+    {
+     "label": "Related sheet, p. 36",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=36"
+    },
+    {
+     "label": "Related sheet, p. 37",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=37"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=35",
+     "extent": "Polish outgoing telegram, PDF 35–37, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 3288 6231 5185. Two versions under 4597 ending 3832 4735 8790. Faint reverse on p. 36.",
+     "cipher": "Four-digit groups 3288 6231 5185. Two versions under 4597 ending 3832 4735 8790. Faint reverse on p. 36."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 35–37, dispatch 4597.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 35–37, dispatch 4597.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 35–37, dispatch 4597.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 4597 or 45497/X-20 to Captain Kniaziołucki, liaison to Petliura.",
+     "literature": "No reading for 4597 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 3288 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 4597, docket 45497/X-20. No catalogue or lead match by either number with these groups. PDF 35–37 counted once. The search hit for catalogue 4597 concerns Biffoli in 1879. The office number is transcribed with its printed suffix.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 35–37, dispatch 4597",
+      "result": "Four-digit groups 3288 6231 5185. Two versions under 4597 ending 3832 4735 8790. Faint reverse on p. 36."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 4597, 45497, 3288 6231 5185",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 35–37, dispatch 4597. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 4597, 45497, 3288 6231 5185",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 35–37, dispatch 4597. No Lasry key match identified for I.301.8.640, part 3, PDF 35–37, dispatch 4597."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 35–37, dispatch 4597",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 4597 or 45497/X-20 to Captain Kniaziołucki, liaison to Petliura."
+     },
+     {
+      "query": "\"I.301.8.640\" \"4597\" \"3288 6231\" deciphered odczytany",
+      "result": "No reading for 4597 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 4597, 45497, 3288 6231 5185",
+      "result": "Header 4597, docket 45497/X-20. No catalogue or lead match by either number with these groups. PDF 35–37 counted once. The search hit for catalogue 4597 concerns Biffoli in 1879. The office number is transcribed with its printed suffix."
+     },
+     {
+      "query": "\"4597\" Kniaziołucki Petlura szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 4597 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"7 października 1920\" \"45497/X-20\" Kniaziołucki Petlura depesza dokumenty wydanie",
+      "result": "No reading for 4597 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
+  },
+  {
+   "id": 9418,
+   "counted": true,
+   "year": 1920,
+   "date": "5 October 1920",
+   "title": "Polish military cipher telegram 45945 to Captain Kniaziołucki, liaison to Petliura, 5 October 1920",
+   "correspondents": "Polish General Staff to Captain Kniaziołucki, liaison to Petliura",
+   "place": "Warsaw → liaison to Petliura",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 38–39, dispatch 45945",
+   "folio_note": "Polish outgoing telegram, PDF 38–39, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 3265 8368 1351. Two urgent versions ending 3771 2248 8713 4292. Numeric pencil marks on p. 38.",
+   "cls": "C",
+   "status": "Four-digit groups 3265 8368 1351. Two urgent versions ending 3771 2248 8713 4292. Numeric pencil marks on p. 38. No reading for 45945 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 45945, docket 45460/II. No catalogue or lead match by either number with these groups. PDF 38–39 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Numeric series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 3, PDF 38–39, dispatch 45945. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 38–39, dispatch 45945",
+   "links": [
+    {
+     "label": "WBH scan, p. 38",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=38"
+    },
+    {
+     "label": "Related sheet, p. 39",
+     "href": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=39"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=38",
+     "extent": "Polish outgoing telegram, PDF 38–39, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 3265 8368 1351. Two urgent versions ending 3771 2248 8713 4292. Numeric pencil marks on p. 38.",
+     "cipher": "Four-digit groups 3265 8368 1351. Two urgent versions ending 3771 2248 8713 4292. Numeric pencil marks on p. 38."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 38–39, dispatch 45945.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 38–39, dispatch 45945.",
+     "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 38–39, dispatch 45945.",
+     "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45945 or 45460/II to Captain Kniaziołucki, liaison to Petliura.",
+     "literature": "No reading for 45945 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+    },
+    "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 3265 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
+    "duplicates": "Header 45945, docket 45460/II. No catalogue or lead match by either number with these groups. PDF 38–39 counted once.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 38–39, dispatch 45945",
+      "result": "Four-digit groups 3265 8368 1351. Two urgent versions ending 3771 2248 8713 4292. Numeric pencil marks on p. 38."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 45945, 45460, 3265 8368 1351",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 38–39, dispatch 45945. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 45945, 45460, 3265 8368 1351",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 38–39, dispatch 45945. No Lasry key match identified for I.301.8.640, part 3, PDF 38–39, dispatch 45945."
+     },
+     {
+      "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 38–39, dispatch 45945",
+      "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 45945 or 45460/II to Captain Kniaziołucki, liaison to Petliura."
+     },
+     {
+      "query": "\"I.301.8.640\" \"45945\" \"3265 8368\" deciphered odczytany",
+      "result": "No reading for 45945 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.640, Kniaziołucki Petlura, Captain Kniaziołucki, liaison to Petliura, 45945, 45460, 3265 8368 1351",
+      "result": "Header 45945, docket 45460/II. No catalogue or lead match by either number with these groups. PDF 38–39 counted once."
+     },
+     {
+      "query": "\"45945\" Kniaziołucki Petlura szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+      "result": "No reading for 45945 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     },
+     {
+      "query": "\"5 października 1920\" \"45460/II\" Kniaziołucki Petlura depesza dokumenty wydanie",
+      "result": "No reading for 45945 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+     }
+    ]
+   },
+   "repository": "print",
+   "scored": "vetted"
   }
  ]
 }
