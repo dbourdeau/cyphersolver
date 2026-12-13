@@ -55,7 +55,7 @@
   "nomenclator": {
    "present": false
   },
-  "summary": "Robert Slater’s Telegraphic Code (1888). The sender adds -970 to the printed plain row modulo 25,000."
+  "summary": "Robert Slater’s Telegraphic Code (1888). The proposed sender’s offset is −970, applied to the printed plain row modulo 25,000."
  },
  "conditions": {
   "prior_solution": {
@@ -114,6 +114,15 @@
     "language-model scoring"
    ],
    "what": "Statistical validation (docs/_validate.py): 7 tokens, 7 types, en-modern order 4: reading -2.182 per letter; Verdict: too short.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Rechecked the press copy and both doubtful groups. The April offsets extrapolate to +970 on day 6. No evidence explains a reversal. The additional log-count score fixed before this rerun puts −970 first, with 159 of 499 control maxima at least as high. The same groups and samples were reused.",
    "result": "partial"
   }
  ],
