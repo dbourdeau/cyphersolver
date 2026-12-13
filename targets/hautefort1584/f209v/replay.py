@@ -16,7 +16,7 @@ if args.proposed:
 
     if args.folio in ('f207r', 'f207v', 'f208r', 'f208v', 'f209r'):
         key.update({'1': '[b]', '14': '[faict]', '15': '[dict]', '16': '[re]',
-                    '40': '[tout?]', 'bowl': '[f?]', 'fork': '[t]', 'X-flat': '[p]', 'arch': '[q]'})
+                    '40': '[tout?]', 'bowl': '[f]', 'fork': '[t]', 'X-flat': '[p]', 'arch': '[q]'})
 
     if args.folio in ('f207r', 'f207v'):
         key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy]', 'hookfoot': '[c?]'})

@@ -74,7 +74,7 @@ appear to describe the same meeting. The meaning or location of
 I read *feniere* on 161r.3. The [unchanged first-hand key](../key_hand1_v3.json)
 gives all seven letters directly. The English retains *fenière* because
 [the regional usage](../f208v/README.md) allows both a hayloft and a
-place name. The initial on 208v is a different sign and stays tentative.
+place name. The initial on 208v is a different sign, now [read as f](../bowl.md).
 The parallel supports the spelling but the two accounts concern the
 same dispute.
 
