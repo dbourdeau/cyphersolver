@@ -1,0 +1,13 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Codex (GPT-6) reviewed the WBH images at page render widths of at least 1,500 pixels, including the continuation sheets. No full reading was identified. Open means that the checks recorded in vetting.json did not locate one. Separate solution files may survive.
+
+For 8528 and 8529 the preliminary trials used the orders in targets/chicherin1919no1499/key.json and targets/chicherin1919no1586/key.json. Fill down columns in the recorded order, with the final row left justified. The rough prefixes omit spaces and leave the rest of the grid blank. A few short runs such as GLAVV on 8528 under 1499 warrant a better transcript. The tests do not establish either permutation. The [German courier texts](https://www.ww1ciphers.com/code/soviet-transposition) are separate material.
+
+| ID | PDF pages | Verdict | Evidence |
+| --- | --- | --- | --- |
+| 8525 | [30–31](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=30) | Open | Równe K2 intercept 256, radio no. 431. Handwritten six-digit groups end 029964 476300 before the 1036/o reference. The receiver marks the beginning missing (brak początku). |
+| 8526 | [32–33](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=32) | Open | Równe K2 intercept 257 at 10:25. The opening is missing. A parenthesized 909801 precedes the same group again. The final line includes 178237 126021 236651 above the dated receipt. |
+| 8527 | [48–52](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=48) | Open | Station 14, radiogram 158 with the closing word Klub. Four manuscript sheets record six-digit groups with clear punctuation. The first form gives 03:14 and docket 1734. A typed fragment on p. 52 gives the year and repeats the ending. |
+| 8528 | [94](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94) | Open | Dispatch 1540, Nowoświęciany relay 1135. A typewritten five-letter stream follows a doubtful 28419. The close repeats the uncertainty and supplies 28418, numer 1540 and onze dezember 1919. Relay dated 14 December. |
+| 8529 | [99–100](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99) | Open | Dispatch 1545 to Krassin at the Russian delegation, series 25. Minsk relay of 14 December. The typed address names Yourieff. The next side closes the letter groups with 11441, mir, serial 1545 and a 12 December 1919 date. The operator reports interference. |
