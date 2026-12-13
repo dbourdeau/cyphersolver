@@ -2,3 +2,4 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read code 15 as dict after comparing two spelled-out contexts. Updated both languages. See ../dict_code.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Separated the arch in esquartés from the short diamonds. Compared all five before u, regenerated the literal row and revised both languages. See ../arches.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read entendre across the gutter after checking the final lambda against 26 signs and two parallel passages. See ../entendre.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 3 in pouvoit and gamma as m in parmi. Compared adjacent verbs, seven 3 and z signs and five loops. See pouvoit.md.
