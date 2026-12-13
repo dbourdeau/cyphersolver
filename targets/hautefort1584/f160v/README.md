@@ -65,7 +65,7 @@ when the loop itself does not close.
 | Upper, already S | 1.6, 1.25, 1.32, 2.6, 2.29, 3.3, 3.19 | s |
 | Upper, revised to S | 2.21, 5.6, 5.24, 6.16, 7.3, 7.7, 8.15, 9.12, 9.22, 10.5, 11.21, 12.6, 12.13, 12.22, 13.14, 13.22, 15.17 | s |
 | Lower, retained D | 1.23, 6.4, 7.9, 7.16, 10.20, 14.12, 15.3, 15.10 | m |
-| Indistinct, retained D provisionally | 3.7, 5.2, 5.15, 8.22 | m in literal output only |
+| Short return, revised to S below | 3.7, 5.2, 5.15, 8.22 | s |
 
 The most useful check is line 7. The two upper returns and two
 lower loops in sequence give *fasche semblablement*. On lines 11
@@ -74,12 +74,12 @@ upper return. The first is faint. [Pass 2](../f160/read2.txt) already
 had S on line 11 before [arbitration](../f160/read_final.txt).
 The two occurrences of *plus* agree with one another. The upper
 loop of 12.13 gives *son Altese*, contrasting with *mon* before
-15 on line 14. Both possessives are possible French. I retain
-brackets there, and also on *ses parens* where 2.21 resembles the
+15 on line 14. The earlier edition left both possessives
+bracketed. In *ses parens*, 2.21 resembles the
 initial s of *souvent* at 2.6. The older *mes parens* would change
 whose relatives are speaking.
 
-Eleven tokens now read directly with the existing key. They are
+Eleven tokens in that first comparison read directly with the existing key. They are
 *escrit*, *fasche*, *semblablement*, *tasche*, *esperance*,
 *d’estre*, *bientost*, *plus* twice, *estat* and *sonder*.
 The project lexicon contains each form (testing *estre* without
@@ -101,6 +101,59 @@ The script downloads nine BnF details and makes curls.png with all
 classify them before consulting the table. Omit the directory for
 the sign inventory and word counts alone.
 
+### Testing the short returns
+
+The four D readings left open above have a short return or a faint
+one. I now read S at all four. Three more positions already labelled
+S were in conjectural words. The comparison uses the same 36 images
+as above, withholding all seven sites from the examples.
+
+| Position | Reading | Nearest at 80 pixels | Best S | Best D |
+|---|---|---|---:|---:|
+| 2.21 | ses parens | 5.6 | .905 | .653 |
+| 3.7 | faschoit | 2.6 | .752 | .686 |
+| 5.2 | response | 15.17 | .912 | .669 |
+| 5.15 | Savoye | 8.15 | .854 | .714 |
+| 8.22 | se retirer | 1.6 | .899 | .775 |
+| 12.13 | son Altese | 5.24 | .789 | .699 |
+| 12.22 | s’ in [?s’attendent] | 8.15 | .901 | .790 |
+
+Run the following after curls.py above, with NumPy and OpenCV.
+
+~~~sh
+python targets/hautefort1584/f160v/curl_matches.py "$d/curls.png"
+~~~
+
+Each 108 by 114 pixel image is taken above its caption. Match a
+centred square of side 68, 80 or 92 against each eligible tile from
+a different line. Keep the best normalized correlation over all
+translations that fit. All seven queries have S in the first three
+places at every size. A half-size rendering of the same scan
+helped select this test. It is a retrospective comparison.
+
+Of the remaining 29 labels the nearest image agrees on 29 at 68
+pixels and 27 at each larger size. In the latter two tests 2.29
+at the end of *parens* favours D and 6.4 in *présentement* favours
+S. I keep their existing labels. The upper return at 2.29 and lower
+one at 6.4 are visible on the sheet. Requiring three S neighbours
+at all sizes recovers 20 of the 21 reference S forms and none of
+the eight D forms. The reference labels are editorial judgments.
+
+The revised signs give *fascho-* before the deletion on line 3,
+matching *fasche* on line 7. The r of *response* ends line 4.
+The [diamond](../diamonds.md) in *Savoye* corresponds to the i
+in *Savoie* on [161r.14](../f161r/decryption.tsv). In *se retirer*
+the reflexive agrees with the third-person subject of *tasche*.
+The earlier *me retirer* would change who hopes to leave.
+
+On 12.13–21 the sequence `S 5 L S2 W q Q A 8` spells *son altese*.
+The [other hand on 207v.11](../f207v/lines.tsv) writes
+`S w L 4 W q Q A 8`. Both give *son altese* under their respective
+keys. On line 2, *ses parens* means his relatives. The identity of
+the man remains uncertain. At 12.22 the initial s is supported,
+but the following [fork](../f158-enclosure.md#the-word-across-lines-24-and-25)
+still leaves the spelling of *s’attendent* open.
+
 ## From the masked passages to sentences
 
 Brice Dudout’s [second pass](../f160/read2.txt) preserves 59 marked
@@ -121,9 +174,7 @@ This is a retrospective reading.
   The reading *il leur escrit* uses the [second hand’s l for c](../crescents.md). I treat the thin oblique at the hook as a
   divider, previously +. The pronoun’s referent is uncertain.
 * Lines 7–9. The six omitted groups give *cour et*. The following
-  T X H W writes *qu’il* in full. In *qu’a me retirer* both *me*
-  and *se* deserve consideration. The translation follows *se*,
-  which keeps the same man as the one expecting to return.
+  T X H W writes *qu’il* in full. Read *qu’à se retirer* following the curl comparison above.
 * Lines 10–12. [After retour](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/2380,2810,1850,320/max/0/default.jpg)
   a barred pair of small loops, a box and two groups resembling a and b
   interrupt the sentence. The earlier passes omit the barred pair.
@@ -131,8 +182,7 @@ This is a retrospective reading.
   The next eight signs give *mande en o-* and line 11 begins *-utre*.
   At the [next turn](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/950,3150,1650,330/max/0/default.jpg)
   I read a diamond-like ^ after P, where both passes used r. This
-  gives *auoint estat de son altese*. Read *avoint estat de son
-  Altese* provisionally. *Estat* could also refer to pay or standing.
+  gives *auoint estat de son altese*. The ending of *avoint* remains provisional. *Estat* could also refer to pay or standing.
 * Lines 12–15. The working output *sapendent* needs one change
   for *s’attendent*. The [comparison of the forked signs](../f158-enclosure.md#the-word-across-lines-24-and-25)
   suggests tt for Z. The upper loop at 12.22 supplies the initial s. The next
@@ -166,9 +216,9 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **76 of 92**
+reading. Words can cross lines. **82 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 16 include the gap of unknown extent.
+and u/v or i/j. The other 10 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check accepts one of six sentences. The new reading awaits review.
 

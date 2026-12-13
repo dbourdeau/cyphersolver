@@ -25,7 +25,7 @@ The following output substitutes i for ◊ alone in the v3 key.
 | 158v.9.6 | cienclos | *cy enclos*, compare *d’icy* with ^ at 158v.8.3 |
 | [160r.15.19](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item) | auecluiet | *avec luy et*, compare *avec lui* at [207r.14](f207r/lines.tsv) |
 | 160v.4.15 | nauoitpoinct | *n’avoit poinct*, compare *avoit* with ^ at 160r.14 |
-| 160v.5.19 | ducdemauoie | Compare *duc de Savoie* with ^ at 161r.14. Keep *Savoye* bracketed because the initial [curl](f160v/README.md#which-end-curls-inward) is uncertain. |
+| 160v.5.19 | ducdesauoie | Compare *duc de Savoie* with ^ at 161r.14. The [curl comparison](f160v/README.md#testing-the-short-returns) supports S at 5.15. |
 | 160v.13.25 | iescai | *je scay*, with the revised S |
 | 160v.15.12 | moien | *moyen*, compare [207v.25](f207v/decryption.tsv) |
 | 160v.17.21 | ietascheraidesca | *je tascheray de scavoir*, compare *tasche* at 160v.8 and the future below |

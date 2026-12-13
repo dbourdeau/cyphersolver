@@ -25,7 +25,7 @@ CENTRES = [
  [(206,1490),(596,1483),(976,1483)]
 ]
 
-# Sites with an indistinct or short return. Leave the earlier D in place.
+# Short returns formerly left as D. See curl_matches.py for the S comparison.
 OPEN = {(3, 7), (5, 2), (5, 15), (8, 22)}
 LOWER = {(1, 23), (6, 4), (7, 9), (7, 16), (10, 20), (14, 12), (15, 3), (15, 10)}
 # (line, position of first sign, length) for each word, excluding d’ in d’estre.
@@ -49,7 +49,7 @@ def inventory():
         for (n, i, sign), (x, y) in zip(curls, points, strict=True):
             kind = "open" if (n, i) in OPEN else "lower" if (n, i) in LOWER else "upper"
             print(n, i, kind, sign)
-            assert sign == ("S" if kind == "upper" else "D")
+            assert sign == ("D" if kind == "lower" else "S")
             sites.append((n, i, x, y))
     assert len(sites) == 36
     with gzip.open(HERE.parents[2] / "lang/lexicons/fr.json.gz") as source:

@@ -54,7 +54,7 @@ def check():
     second = (BASE / "f208v/decryption.tsv").read_text().splitlines()[7]
     assert "bienvousdiraiie" in first and "bienvousdiraiie" in second
     assert "clear-Je clear-vous clear-diray" in (BASE / "f161r/lines.tsv").read_text()
-    assert "ducdemauoie" in text["f160v", 5] and "ducdesauoie" in text["f161r", 14]
+    assert "ducdesauoie" in text["f160v", 5] and "ducdesauoie" in text["f161r", 14]
     assert "auecluiet" in text["f160r", 15]
     assert "moien" in text["f160v", 15] and "moien" in (BASE / "f207v/decryption.tsv").read_text()
 
