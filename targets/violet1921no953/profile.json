@@ -175,6 +175,14 @@
         "summary": "The writer reports a transfer of five hundred dollars, says he insisted on delaying the dispatch of material and asks for instructions by cipher telegram to Kopp. The body ends with Ansky. Kopp signs the separate clear request for repeats.",
         "cipher_words": 99,
         "holes": 53,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2068 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-13",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Key verified by check_order.py (z 19.4 against 2,000 random orders) and by replay.py (640 cells, checksums match). The heading and first ten groups on the part 7 scan (I_301_8_660_7.pdf p. 2) match page1.txt; the middle sheet (part 6 p. 140) and the Russian wording were not independently read. B: coherent Russian in Latin letters (soglashenie, naited telegraf, srokom na tri mesiaca, piatsot dollarov, oskara kona), with the agency name and a legal clause restored by conjecture and marked as such. A person has still to review the reading."
+        },
         "read_share": 0.464646,
         "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
       }
