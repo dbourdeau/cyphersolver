@@ -21,6 +21,37 @@ On l. 12 a short descending sign curves back up on the right. It follows the sig
 
 On 207r.5 the tentative reading is *les [bagues] du roy de Navarre [qu’ilz] y […] portées*. The next diamond gives i/y. Two z-shaped signs before *portées* still lack an established reading. We leave the auxiliary open. The French and English mark the plural as conjectural. The later receipt from Bremen records the deposit of jewels. [Opening page](../f207r/README.md)
 
+## A cancellation in estoient
+
+On [line 12](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f216/4480,3810,1220,260/max/0/default.jpg)
+a dense diagonal stroke covers the seventh position. [Beck](../beck/transcription.tsv)
+read J there, giving a, and [the other pass](../f207-209/transcription_fable.txt)
+read O, giving r. I take the stroke as a cancellation. The original
+sign under it remains uncertain. The sequence across lines 8–9 supplies
+an unusually close comparison in the same hand.
+
+| Site | Signs | Frozen letters |
+| --- | --- | --- |
+| 8.32–9.5 | 8 S q P ^ K | estoit |
+| 12.4–12 | 8 S q overwritten P ^ 8 f K | est…oient |
+
+Omitting the struck position recovers the same five signs for *estoi*
+and leaves *ent* in full. The plural fits *ceux de leur parti* and
+*menacés*. Neither *estaoient* nor *estroient* fits the construction.
+The exact spelling of the preceding pronoun remains tentative. The
+transcription and literal replay retain the interruption.
+
+From the target directory run `python f208r/estoient.py` to compare
+both runs and test every single-letter insertion at that point in
+the project lexicon. Only the uninterrupted spelling occurs. Supplying
+the [arches.py image folder](../arches.md#compare-the-shapes) as an
+argument produces estoient.png with the end of line 8, start of line
+9 and start of line 12. As a separate spelling check,
+`grep -hiowE 'est[a-z]?oient' "$folder"/*henr_djvu.txt | sort | uniq -ci`
+on the [five OCR files](../mais.md#reproduction) gives 348 matches,
+all *estoient*. The OCR includes editorial text and can miss variants.
+The spelling checks alone cannot establish a cancellation.
+
 ## Captain Beauregard
 
 At ll. 24–26 the cipher describes Beauregard as a captain who had formerly been *mareschal de sa compaignie*. The narrator has been describing Lesdiguières. The translation retains *his company*. The account continues across the page boundary with the same information Villeroy had heard from Beauregard. The earlier references to Lesdiguières sending word and the later advice to Beauregard to do likewise are distinct acts. [View 216, lower right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item) · [Following verso](../f208v/reading_en.txt)
@@ -40,4 +71,4 @@ python targets/hautefort1584/f209v/replay.py --folio f208r --proposed
 
 Earlier work by Brice Dudout with Claude Fable (sign rows and second-hand key), Larry Beck with ChatGPT (independent rows and bilingual reading) and impossiblebearclaw (code comparisons). Present collation, historical work and translation by minimumnz with OpenAI Codex. Two AI readers separately transcribed the upper and lower halves of the page before comparing their rows with the earlier transcriptions. Source gallica.bnf.fr / Bibliothèque nationale de France.
 
-An independent AI reviewer compared the French and English to all 26 manuscript lines and assigned the [previous text](earlier-review.json) grade B. With the [expansion of 15](../dict_code.md), [p in capitaine](../x_arms.md) and the [join in entendre](../entendre.md), 187 of 191 word positions (97.9%) are unmarked and four are conjectural, pending review. The French sentence checker rates 14 of 17 segments clean (0.824, readable). The two words that cross page boundaries each count once in this page’s report.
+An independent AI reviewer compared the French and English to all 26 manuscript lines and assigned the [previous text](earlier-review.json) grade B. With the [expansion of 15](../dict_code.md), [p in capitaine](../x_arms.md) the [join in entendre](../entendre.md) and the [cancellation in estoient](#a-cancellation-in-estoient), 188 of 191 word positions (98.4%) are unmarked and three are conjectural, pending review. The French sentence checker rates 14 of 17 segments clean (0.824, readable). The two words that cross page boundaries each count once in this page’s report.
