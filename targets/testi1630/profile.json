@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "testi1630",
- "title": "Francesco I d'Este, countersigned Fulvio Testi, to Ottavio Bolognesi, 1630-1636 (catalogue 1567): cipher of seven letters read, c. 13r in part, five letters unread",
+ "title": "Francesco I d’Este correspondence, catalogue 1567. Bolognesi, Forni and Ottonelli cipher passages, 1630–1647",
  "documents": [
   {
    "id": "c7r",
@@ -411,7 +411,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution of Italian: 20 signs for the 20 letters a b c d e f g h i l m n o p q r s t u/v z. No word breaks, nulls, homophones or code groups in any page read. The same table in 1630 and 1636; the letters to Forni use another. Ottonelli uses numerical groups with homophones and possible padding, see ottonelli/key.tsv.",
+  "summary": "The Bolognesi letters use a simple substitution with 20 signs in 1630 and 1636. The Forni letters have a separate homophonic key. The two Ottonelli letters use numerical groups with homophones and possible padding.",
   "symbol_kind": "symbols",
   "distinct_symbols": 20,
   "diacritics": {
@@ -576,7 +576,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "first_break": false,
-  "method_basis": "Key built by aligning the cipher of c. 23r with c. 22, a later clear copy in the same file; not by cryptanalysis. Tested on held-out c. 13r against c. 15r.",
+  "method_basis": "Bolognesi only, c. 23r aligned to the later clear copy c. 22 and tested on c. 13r against c. 15r. Forni uses the rendering on c. 54r with a separate test on c. 53r. The partial Ottonelli numerical key comes from Italian cribs suggested by adjoining clear text and repetitions within the same two letters. Both letters informed the key. Neither was held out.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -584,7 +584,7 @@
   ],
   "fraction_read": 0.7,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "The historical target-wide estimate covers seven Bolognesi letters and eight lines of c. 13r (4,860 sign positions) and predates the Forni work. It is retained provisionally because the unread material lacks a full count. The three Forni leaves separately contain 243 secure words of 271 (89.7%).",
+  "fraction_read_source": "0.7 is the original November estimate for the folder before the Forni and Ottonelli readings. Its basis was seven Bolognesi letters and eight lines of c. 13r (4,860 sign positions). A revised overall share is unknown because some passages lack full counts. Separate secure word counts are 243/271 for Forni, 19/35 for Ottonelli 1642 and 9/14 for Ottonelli 1647 (ottonelli/words.txt, one word per opaque group). These word counts cannot be pooled with the sign estimate.",
   "verification": [
    "independent clear copy",
    "independent verification",
@@ -914,11 +914,11 @@
     "note": "Conservative estimate counting each opaque group as a word. Cipher only. Separate key in ottonelli/key.tsv."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": ["key.tsv", "dudout/forni/key_forni.tsv", "ottonelli/key.tsv"],
   "validation": {
    "date": "2026-11-03",
    "verdict": "not applicable",
-   "notes": "The key was tested in the target's own held-out test (c. 13r, 289 sign positions, against the clear copy c. 15r: 286/289 visual, 232/289 machine with no language; 100-200 shuffled tables at best 43.6%). The n-gram validator was not run."
+   "notes": "The Bolognesi key alone was tested in this held-out test (c. 13r, 289 sign positions, against the clear copy c. 15r: 286/289 visual, 232/289 machine with no language; 100-200 shuffled tables at best 43.6%). The n-gram validator was not run."
   }
  }
 }

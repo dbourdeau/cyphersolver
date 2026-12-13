@@ -2,7 +2,7 @@
 
 Status: in progress. Not yet written up: no site page or README row. Read in part, or not read, with escalation steps still open (see its status below, Remaining gaps and Escalation). The status below is the contributor's.
 
-Status: read in part (3 Nov 2026). Of the 13 letters in entry 1567, 7 are read, c. 13r is read in part (8 lines), 5 are
+Original Bolognesi report (3 Nov 2026, before the Forni and Ottonelli work). Of the 13 letters in entry 1567, 7 are read, c. 13r is read in part (8 lines), 5 are
 unread. "Read" means the cipher of that letter. cc. 20 rests on a one-word margin. cc. 73-74 is read, provisional. The key
 was got from a later clear copy, c. 22, not by cryptanalysis. Prior art is open: we do not claim that any of this is new.
 
@@ -223,13 +223,20 @@ Italian. A control on 573 letters of known Italian with a shuffled key and the s
 readable. So either the copy is too rough or c. 53 is not a plain substitution. The copy has a flat frequency profile, hardly any
 doubled signs and small marks over the signs that were ignored. The 2 November attempt on c. 53 was unsuccessful. See the 17 November update below.
 
-**Update 17 Nov 2026 (Brice Dudout, `dudout/forni/`): the Forni letters are read in part.** WAINUT's diagnosis that the letters use a separate key holds. The way in was c. 54r, Forni's own reply (Florence, 25 July 1634). It has clear words between its cipher passages and, at the head of the page, a period clear rendering of the cipher. Aligning the two gave `dudout/forni/key_forni.tsv`, a homophonic table of about 37 signs. Two dots (in 1636 a caret) over a sign double the letter, and one tau-like sign serves for both f and z. The marks WAINUT ignored are therefore meaningful, and the homophones explain the flat profile. The key was frozen before c. 53 was opened. A preregistered test on all of c. 53r (566 signs, two blind passes) gave lexical coverage of 0.884 against 0.422 for the best of 200 permuted keys, so it passes. The secure word counts are 115/125 for c. 53r, 116/130 for c. 54r (the training leaf) and 12/16 for c. 72r, a three-line postscript of 1 Feb 1636. Including probable readings gives 123/125, 128/130 and 16/16, respectively. The subject is the "Cioli business": Andrea Cioli, the Tuscan secretary of state, sounded Forni and the duke told him to refer everything to Modena. Ottonelli c. 4 and cc. 5-6 remain open.
+**Update 17 Nov 2026 (Brice Dudout, `dudout/forni/`): the Forni letters are read in part.** WAINUT's diagnosis that the letters use a separate key holds. The way in was c. 54r, Forni's own reply (Florence, 25 July 1634). It has clear words between its cipher passages and, at the head of the page, a period clear rendering of the cipher. Aligning the two gave `dudout/forni/key_forni.tsv`, a homophonic table of about 37 signs. Two dots (in 1636 a caret) over a sign double the letter, and one tau-like sign serves for both f and z. The marks WAINUT ignored are therefore meaningful, and the homophones explain the flat profile. The key was frozen before c. 53 was opened. A preregistered test on all of c. 53r (566 signs, two blind passes) gave lexical coverage of 0.884 against 0.422 for the best of 200 permuted keys, so it passes. The secure word counts are 115/125 for c. 53r, 116/130 for c. 54r (the training leaf) and 12/16 for c. 72r, a three-line postscript of 1 Feb 1636. Including probable readings gives 123/125, 128/130 and 16/16, respectively. The subject is the "Cioli business": Andrea Cioli, the Tuscan secretary of state, sounded Forni and the duke told him to refer everything to Modena. For the subsequent Ottonelli work see below.
 
 Other leaves checked, no cipher: Lettera T cc. 5-6, 8, 10, 12, 17, 18-19, 21, 24, 27-28. Marks on c. 7v and c. 11v are show-through.
 Lettera F cc. 5-6 is a different item from Lettera T cc. 5-6. The catalogue's vetting note needs correcting: the versos are not blank,
 and c. 9 alone has 1275 signs.
 
 ## Ottonelli, cc. 4–6
+
+I recommend a separate catalogue entry and folder for these two letters.
+They share a numerical key distinct from the Bolognesi and Forni tables.
+The files remain together under `ottonelli/` pending the maintainers’ decision.
+Both letters supplied cribs. Neither serves as a held-out test. The historical
+0.7 estimate predates both later keys. The Ottonelli estimates count secure
+words separately for 1642 (19/35) and 1647 (9/14).
 
 The [numerical key and replay](ottonelli/README.md) cover the cipher passages on cc. 4r and 5r. The earlier tests of the Bolognesi and Forni keys do not measure these readings. The 1647 dateline and docket both give May.
 
