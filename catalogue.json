@@ -538279,6 +538279,98 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 9739,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-12-11",
+   "title": "Le Journal, D. 11. personal notice, 1901-12-11",
+   "correspondents": "Unidentified correspondents (D. 11., OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-12-11, Petite correspondance, D. 11. (bpt6k76242789)",
+   "folio_note": "gallica_presse_4.parquet, row 5617, complete_text[304144:304274]. OCR landmarks: qpvmfuui … qgpgipoefuifou.",
+   "cls": "C",
+   "status": "The long group after qpvmfuui and the closing Dbsfttft-9 distinguish this from the D. 11. notice of August 1902, which also starts with Nb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the D. 11. notice containing qpvmfuui identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for D. 11. on 1901-12-11. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-12-11, Petite correspondance, D. 11. (bpt6k76242789), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76242789"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_4.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_4.parquet",
+     "extent": "gallica_presse_4.parquet, row 5617, complete_text[304144:304274]. OCR landmarks: qpvmfuui … qgpgipoefuifou.",
+     "cipher": "The long group after qpvmfuui and the closing Dbsfttft-9 distinguish this from the D. 11. notice of August 1902, which also starts with Nb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76242789 qpvmfuui qgpgipoefuifou.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76242789 qpvmfuui qgpgipoefuifou.",
+     "lasry": "No Lasry key match found for bpt6k76242789 qpvmfuui qgpgipoefuifou.",
+     "edition": "Inspected gallica_presse_4.parquet, row 5617, complete_text[304144:304274]. The surrounding notices supply no explicit decipherment of qpvmfuui. This check covers the text export only.",
+     "literature": "No reading of the D. 11. notice containing qpvmfuui identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside qpvmfuui in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for D. 11. on 1901-12-11. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-12-11, Petite correspondance, D. 11. (bpt6k76242789)",
+      "result": "The long group after qpvmfuui and the closing Dbsfttft-9 distinguish this from the D. 11. notice of August 1902, which also starts with Nb. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76242789 qpvmfuui qgpgipoefuifou",
+      "result": "No matching DECODE or portal record for bpt6k76242789 qpvmfuui qgpgipoefuifou."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76242789 qpvmfuui qgpgipoefuifou",
+      "result": "No corresponding Cryptiana listing for bpt6k76242789 qpvmfuui qgpgipoefuifou. No Lasry key match found for bpt6k76242789 qpvmfuui qgpgipoefuifou."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_4.parquet, row 5617, complete_text[304144:304274]",
+      "result": "Inspected gallica_presse_4.parquet, row 5617, complete_text[304144:304274]. The surrounding notices supply no explicit decipherment of qpvmfuui. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76242789 qpvmfuui qgpgipoefuifou",
+      "result": "No issue or project match by identifier and distinctive groups for D. 11. on 1901-12-11. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"11 décembre 1901\" \"D. 11.\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for D. 11. in the results."
+     },
+     {
+      "query": "\"qpvmfuui\" \"qgpgipoefuifou\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for D. 11. in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"11 décembre 1901\" \"qpvmfuui\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for D. 11. in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
