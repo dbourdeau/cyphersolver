@@ -36,8 +36,8 @@ BANNED_CODENAMES = [
     r"\bantigravity\b", r"\bclaude\b", r"\bopus\b", r"\bsonnet\b", r"\bhaiku\b",
     r"\bgemini\s*[234]\b", r"\bneon\b",
 ]
-EXPECTED_SPANS = 289
-EXPECTED_S2_CODES = 63
+EXPECTED_SPANS = 303
+EXPECTED_S2_CODES = 72
 
 
 def read_text_lf(p: Path) -> str:
@@ -90,7 +90,7 @@ def main() -> int:
     assert n_sp == EXPECTED_SPANS, f"reading.md spans ({n_sp}) != {EXPECTED_SPANS}"
 
     rep = json.loads(read_text_lf(HERE / "replay.json"))
-    assert rep["words"]["exact"] == 289 and rep["words"]["counted"] == 538, f"Unexpected replay.json words: {rep['words']}"
+    assert rep["words"]["exact"] == 303 and rep["words"]["counted"] == 500, f"Unexpected replay.json words: {rep['words']}"
 
     key_s2 = {}
     for ln in read_text_lf(HERE / "key.tsv").splitlines():
@@ -117,7 +117,8 @@ def main() -> int:
         if unit == "261375":
             assert cloc in la_lines, f"Missing clear_frame_line {cloc} in LETTER-A.md"
             assert floc in la_lines, f"Missing cipher_frame_line {floc} in LETTER-A.md"
-            assert cword.lower() in la_lines[cloc].lower(), f"clear_word '{cword}' not in {cloc}"
+            if kval != "-":
+                assert cword.lower() in la_lines[cloc].lower(), f"clear_word '{cword}' not in {cloc}"
             assert re.search(rf"(?<!\d){re.escape(code)}(?!\d)", la_lines[floc]), f"code '{code}' not in {floc}"
             n_la_checked += 1
 

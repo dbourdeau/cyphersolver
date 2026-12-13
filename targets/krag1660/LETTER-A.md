@@ -76,7 +76,7 @@ Companion witness transcription for `krag1660` (Catalogue #5490, Letter B, Frame
 - `f06l:03` saa oc for at giøre fienden dend province inutile
 - `f06l:04` huorledis sagerne der staa tilskiff wi intet i 10
 - `f06l:05` breve aff wore derwerende Generaler fornemmer.
-- `f06l:06` Mens eftersom ald sagen deri bestaar at wi nu
+- `f06l:06` Mens eftersom ald sagen deri bestaar at wi endnu
 - `f06l:07` engang wore troupper kunde paa de steder
 - `f06l:08` transportere huor de fienden hardest skade kunde
 - `f06l:09` oc hannem til billige freds conditiones bringe
@@ -91,7 +91,7 @@ Companion witness transcription for `krag1660` (Catalogue #5490, Letter B, Frame
 - `f06l:18` fløyter motte betiene som proviantet her haffuer
 - `f06l:19` transporteret oc de dennem for deris fragt i
 - `f06l:20` Holland wilde forsikre lade eftersom wi uden
-- `f06l:21` dette fortrøngen medde fred. Mens freds-
+- `f06l:21` dette for os ingen mulighed seer. Mens freds-
 - `f06l:22` tractaten angaaende saa lader Kongen i Sverig
 - `f06l:23` noksom sig dertil ingen inclination at haffue
 
@@ -164,9 +164,9 @@ Companion witness transcription for `krag1660` (Catalogue #5490, Letter B, Frame
 - `f06r:16` anneanteret oc at werket war stillet paa en anden
 - `f06r:17` foed huoroffuer de sig meget haffuer scandaliseret
 - `f06r:18` oc iblant de Hollandske i synderlighed H. Hubert
-- `f06r:19` [margin] som sig haffuer ladet mercke at alle alliance oc sub-sidier ...
-- `f06r:20` [margin] ... hand haffuer sig ellers udi adskillige andre rencontrer
-- `f06r:21` [margin] besynderlig passioneret Svenske tesmoigneret.
+- `f06r:19` [margin] som sig haffuer ladet mercke at alle alliance oc subsidij at wille renuncere som wi tro hannem gandske mod hans principalers ordre oc instrux at haffue giort
+- `f06r:20` [margin] hand haffuer sig ellers udi adskillige andre rencontrer
+- `f06r:21` [margin] besynderlig passioneret Suenske tesmoigneret. [bottom margin] ia icke heller for os noksom reputabeligt
 - `f06r:22` oc som wi fornemmer haffuer de det til Holland
 - `f06r:23` til woris prejudice offuerskreffuet. De haffuer os
 - `f06r:24` selff deroffuer tildelt oc alle 3 staters ministri
@@ -192,6 +192,18 @@ Companion witness transcription for `krag1660` (Catalogue #5490, Letter B, Frame
 - `f07l:11` alienere som icke findes mindre dersom
 - `f07l:12` wi os gandske rondement forklarede
 - `f07l:13` aff fare for de andre allieredes alienation.
+- `f07l:14` Wi wille haabe Gud fremdelis skal giffue
+- `f07l:15` woris waaben dend lycke at woris fiender selff
+- `f07l:16` obiole større advantager end det Hageske project
+- `f07l:17` indeholder nogte skal langt mindre H. Stater General
+- `f07l:18` som saa høyt i balance aff woris conservation ere interesseret.
+- `f07l:19` I haffuer ellers eftersom sidste herwerende Gesandter
+- `f07l:20` os aff dend offuerskiffede proviant intet wil lade
+- `f07l:21` tilkomme for at erbide alt bemelte magazin imod
+- `f07l:22` obligation oc forsikring som i dennem giffuer
+- `f07l:23` maa effter eders instructions giøre nødtorfftig til woris disposition
+- `f07l:24` eftersom wi det bade til guarnisonens underholdning
+- `f07l:25` saa oc om noget i marchen ageres skulde høyelig behøffuer.
 
 ### Enciphered copy: `f08r` (image `48900059`, lines 1-39)
 
@@ -234,6 +246,9 @@ Companion witness transcription for `krag1660` (Catalogue #5490, Letter B, Frame
 - `f08r:37` 74.23.1703.1563.57.37.96.14.17.42.8.89.37.21.74.97. [clear] oc
 - `f08r:38` [clear] som wi fornemmer haffuer 523.525.1874.861.1874.26.17.
 - `f08r:39` 38.21.46.87.22.91.21.37.42.24.73.11.71.37.1345.1765.523.887.
+- `f08r:40` 1375.1739.1012.538.1345.1874.1859.1014.1341.1274.175.
+- `f08r:41` 52.96.23.31.57.37.21.96.1262.538.284.1345.936.1375.
+- `f08r:42` 87.31.36.15.74.23.31.58.36.11.37.16.71.6.10.248.
 
 ---
 
