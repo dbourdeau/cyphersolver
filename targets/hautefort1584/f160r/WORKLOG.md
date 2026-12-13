@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # 11 December 2026
 
 1. Checked the catalogue brief, existing target, closed and open contributions. The first hand on f. 160r is named as key-development material. The target included the salutation but lacked the cipher lines on this recto. Work continued under [claim 1828](https://github.com/dbourdeau/cyphersolver/issues/1828).

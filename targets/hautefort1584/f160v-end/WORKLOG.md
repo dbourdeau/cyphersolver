@@ -1,1 +1,2 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all nine ◊ sites with short ^ forms and the clear diray. Updated the French, English and counts as documented in ../diamonds.md. No changes to the frozen key or literal output.

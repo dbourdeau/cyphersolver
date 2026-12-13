@@ -37,7 +37,7 @@ letters. The program reads no editorial French.
   usable surroundings.
 * The first hand supplies one more *dict* match at 161r.6.3 and an
   empty match at 161v.2.32 before *bastilon*. An optional epithet
-  can disappear when the name recurs. No first-hand text is changed.
+  can disappear when the name recurs. See the first-hand test below.
 * Shortening the right side to six signs admits one additional match,
   16 against *re* at 207v.12.5. Extending it to ten removes the empty
   match. All five second-hand *dict* matches persist.
@@ -57,3 +57,57 @@ spelling is editorial. The reading assumes one value throughout this
 hand. The [literal replay](f209v/replay.py) still gives the original l,
 and its `--proposed` option prints [dict]. This change concerns the
 twenty glosses, with no new letters credited to the frozen key.
+
+## Testing 15 in the first hand
+
+Does the text after 15 refer back to something already named? Run
+`python dit_repeats.py` here. The [script](dit_repeats.py) joins the
+first-hand sign tables in folio order, dropping dividers and masking
+grouped numbers and unknown signs. For each two-digit code it finds
+the longest run of literal letters immediately following it that
+appears anywhere before the code. It prints the last earlier occurrence.
+Neither French readings nor word breaks enter the search.
+
+| Minimum letters | After 15 | After other groups |
+|---|---:|---:|
+| 6 | 7/13 | 5/37 |
+| 7 | 7/13 | 4/37 |
+| 8 | 5/13 | 2/37 |
+
+At seven letters the matches after 15 are as follows. Locations count
+dividers in the original sign column.
+
+| Earlier | After 15 at | Repeated letters |
+|---|---|---|
+| 158r.5.23 | 158r.8.2 | quirieu |
+| 158r.9.3 | 158r.12.8 | chasteaudaulphin |
+| 160r.6.22 | 160r.13.25 | seruain |
+| 160v.17.1 | 160v.20.10 | gouuernet |
+| 160v.20.11 | 161r.5.1 | gouuernetet |
+| 160v.16.11 | 161r.6.3 | esdiguieres |
+| 161r.26.23 | 161v.2.32 | bastilon |
+
+The two Gouvernet rows are related, and the second includes *et*.
+These are descriptive counts. Repetition alone also fits an epithet
+like *mesme*. The stronger evidence for *dit* is the exact parallel
+*le dict Esdiguières* above, together with the following cases.
+
+* On [158r.11](f158r/lines.tsv), *le sieur de Chastel 15 que vous
+  trouvés bon* requires a verb. The two keys both give *que* for B.
+  Compare `15 B` here with the spelled verb in `a H z K B` (*dict que*)
+  on [208r.20](f208r/lines.tsv). Neither *mesme* nor a title like *sieur* can do both jobs.
+* The script separately tries skipping a following 17 or literal e.
+  This recovers *de Montpensier* after 15 17 on 158r.13. Compare
+  [the first occurrence](sieur.md). On [161r.8](f161r/lines.tsv)
+  *le 15 17 de* matches the sequence before Lesdiguières on 207r.18.
+  The interrupted name stays open.
+* On 158r.24 the skip gives only *compa*. The two readings are
+  *compaignie* and *compagnie*. Here Q supplies e after 15, as in
+  *sa dicte Altesse* on 207v.18. On 161r.9 the other e sign, 8,
+  gives *la dite inteligence*.
+
+Use the editorial spelling *dit* in these twelve places, following
+the first-hand draft. The code cannot settle the spelling. On
+[160v.14](f160v/README.md), *mon 15 de Revol* lacks both an earlier
+literal *Revol* and the 17 of the Montpensier example. Keep the
+title conjectural. The literal replay is unchanged.

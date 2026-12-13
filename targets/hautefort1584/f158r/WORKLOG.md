@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # F. 158r
 
 The [earlier log](../f160r/WORKLOG.md) records the original transcription and review.

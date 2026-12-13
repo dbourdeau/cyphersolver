@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # F. 161r, lines 1–14 · minimumnz with OpenAI Codex GPT-6
 
 - 2026-12-13. Compared the November transcriptions with the right page of Gallica view 167 and enlarged details. Restored the masked signs and kept the interruption in clear script.

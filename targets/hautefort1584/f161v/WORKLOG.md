@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # 11 December 2026, catalogue 2839
 
 1. Checked the catalogue brief, Tomokiyo's table and the target at `a613365d6`. Claimed the closing leaves in [issue 1828](https://github.com/dbourdeau/cyphersolver/issues/1828). The November work mentions one transcription of f. 161v, kept by its contributor. The repository supplied a testable first-hand key.
