@@ -36,7 +36,7 @@ A 15th-century Florentine homophonic sign cipher over the 20-letter Renaissance 
 - **Nulls (*nulle*):** `ac` (9×, appearing both mid-word in *c[ac]omo* and at clause boundaries), plus framing/padding nulls `sic` (2×: `L01`, `L19`) and `X` (2×: `L01`, `L19`).
 - **Deliberately excluded from `key.tsv` (`10` symbols, `12 / 695` tokens = `1.7%`):**
   - 8 single-occurrence hapax signs: `G` (`L01 d[G]sse`), `B` (`L01 bo[B]a`), `4` (`L02 [4]ono`), `H` (`L06 [H]ia`), `pp` (`L09 que[pp]o`), `F` (`L11 e[F]etto`), `ao` (`L11 comodi[ao]a`), `hbar` (`L15 [hbar]odo`).
-  - 2 two-occurrence special/nomenclator signs: `Eu` (rounded uncial `Є` at `L01` and `L16`, contextually Cosimo de' Medici) and `E` (angular capital `E` at `L11` in `[E]pare [E] laltro`).
+  - 2 two-occurrence special/nomenclator signs: `Eu` (rounded uncial `Є` at `L01` and `L16`; unidentified third-party lord whom the writer wishes to have as *"patre et signore"* with Cosimo asked to mediate — **not** Cosimo) and `E` (angular capital `E` at `L11` in `[E]pare [E] laltro`).
 
 ---
 
@@ -50,16 +50,17 @@ Permuting the 47 key values randomly across the 47 mapped symbols (`seed = 2353`
 - **4-gram cross-entropy (`it15_dipl`):** real **`2.9181 bpt`** vs. null **`6.0870 ± 0.1500 bpt`** — **`z = -21.13`**, `0 / 1,000` shuffles better (`p <= 0.001`).
 - **Independent Italian lexicon DP coverage (`lang/lexicons/it.json.gz`, `>= 4` chars, `v→u`):** real **`87.06%`** vs. null **`19.20% ± 5.28%`** — **`z = +12.84`**, `0 / 1,000` shuffles better (`p <= 0.001`).
 
-### 3. Independent Blind Cross-Reader Check & Pre-Registered `tools/holdout` Run (`RFC 3161`)
-Because the key was initially recovered on the full 19-line leaf, we ran two isolated **blind** transcribers (`blind_pass1_reader_a_L12_L19.txt` and `blind_pass1_reader_b_L12_L19.txt`) on lines `L12–L19` (`259–260` tokens) using ONLY neutral shape labels from `L02, L04, L05, L07, L08` (no plaintext, no key, no language hint), achieving **`91.5%` (`238 / 260`)** raw inter-reader agreement.
+### 3. Independent Blind Cross-Reader Check & Pre-Registered `tools/holdout` Runs (`RFC 3161`)
+Because the initial 47-entry key (`key_v1.tsv`) was recovered on the full 19-line leaf, we ran two isolated **blind** transcribers (`blind_pass1_reader_a_L12_L19.txt` and `blind_pass1_reader_b_L12_L19.txt`) on lines `L12–L19` (`259–260` tokens) using ONLY neutral shape labels from `L02, L04, L05, L07, L08` (no plaintext, no key, no language hint), achieving **`91.5%` (`238 / 260`)** raw inter-reader agreement.
 
-We then froze the 47-entry strict key (all 47 entries are attested in `L01–L11`) against **untouched Blind Reader A (`L12–L19`)** using `tools/holdout/freeze.py`, stamped `MANIFEST_v1.sha256` with DigiCert RFC 3161 (`2026-12-10T18:33:29Z`), committed before measurement, measured once with `tools/holdout/measure.py` (200 controls, `seed = 12345`), and verified with `python3 tools/holdout/check.py medici1460_2353` (`1 result(s) checked. result: valid`):
+To provide genuine **out-of-sample key evidence** (as requested in Round 34 review on PR #1746), we ran a deterministic, zero-leakage ciphertext-only solver (`verification/refit_L01_L11.py`) that reads **only** `L01–L11` (`437` tokens; never opens `L12–L19` or `key.tsv`) and fits the 44 symbols occurring `>= 2×` in `L01–L11` purely against the repository's Renaissance Italian 4-gram corpus (`lang/corpora/it-renaissance.txt` + `it-nunziature.txt`), froze `key_v2_L01_L11_only.tsv` with `tools/holdout/freeze.py` + DigiCert RFC 3161 (`2026-12-11T06:25:01Z`, committed before measurement), and measured it once on untouched Blind Reader A (`L12–L19`):
 
 | Run | Key | Held-out passage | Metric | Groups | Coverage | Score | Controls best / mean | $z$ | $\ge$ real | Bar | Verdict |
 |---|---|---|---|---:|---:|---:|---|---:|---:|---:|---|
-| **H1** (`RESULT_v1.json`) | 47 strict entries (attested in `L01–L11`) | Untouched Blind Reader A (`L12–L19`) | `lex` (`it.json.gz`, `min_word=4, min_groups=3`) | 259 | 0.9807 | **0.7529** | 0.3440 / 0.1575 | **10.59** | 0 / 200 | 0.594 | **VALIDATED** |
+| **H1** (`RESULT_v1.json`) | 47 strict entries (fitted on L01–L19, attested in L01–L11) | Untouched Blind Reader A (`L12–L19`) | `lex` (`it.json.gz`, `min_word=4, min_groups=3`) | 259 | 0.9807 | **0.7529** | 0.3440 / 0.1575 | **10.59** | 0 / 200 | 0.594 | **VALIDATED** |
+| **H2** (`RESULT_v2.json`) | **44 entries refitted strictly on `L01–L11` alone** (`refit_L01_L11.py`, zero access to `L12–L19` or `key.tsv`) | Untouched Blind Reader A (`L12–L19`) | `lex` (`it.json.gz`, `min_word=4, min_groups=3`) | 259 | 0.9691 | **0.7364** | 0.4298 / 0.2231 | **7.32** | 0 / 200 | 0.6798 | **VALIDATED** |
 
-*(Honest scope note: while `L12–L19` was transcribed strictly blind by an independent reader with no key/plaintext access, the key itself was recovered ciphertext-only from the single 19-line leaf before that blind transcription was run; H1 therefore specifically verifies that the key decodes an independent, unadjusted transcription of the second half of the leaf without transcription circularity.)*
+`python3 tools/holdout/check.py medici1460_2353` → **`2 result(s) checked. result: valid`**. *(H1 tests an independent blind transcription of `L12–L19` against the full-leaf key; **H2** tests a key fitted strictly on `L01–L11` alone — with zero leakage from `L12–L19` — on that untouched blind transcription of `L12–L19`, passing both the `0.45` floor and the `+0.25` margin above the best shuffled control.)*
 
 ---
 

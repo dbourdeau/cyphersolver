@@ -4833,7 +4833,7 @@
   },
   {
    "id": "88v.10",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 88v, f. 89r (OPenn image 0084_0181)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
@@ -4845,7 +4845,7 @@
     "location": [
      "separate paragraph"
     ],
-    "partial": true,
+    "partial": false,
     "source": "The compiler's plaintext after the cipher: as enciphered, from the by-eye key in keys_eye/88v.10.json; written copy 89r l.1-2"
    },
    "length": {
@@ -5480,7 +5480,7 @@
   },
   {
    "id": "98v.10",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "University of Pennsylvania, Kislak Center, LJS 51, f. 98v, f. 99r (OPenn image 0084_0201)",
    "date": "text c. 1330-1361 (this project: f. 62r is after Safar 760/1359; the compiler died in 762/1361); copy 15th century (Penn: \"14--\")",
    "year": 1350,
@@ -7470,6 +7470,34 @@
    "kind": "reading",
    "what": "98v.10: the proposal, its evidence and Dudout's check recorded in reading_98v.10.md and keys_eye/98v.10.json (proposed_reading), with the status proposed, not adopted. Class and method of the target unchanged (the read bar is not met: two unresolved shapes, five singletons, no written solution).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "hypothesis",
+   "what": "1r.2 verse 2, four routes: (1) position/drift test of second signs over 207 solved chains (14,815 signs); (2, 4) sign-only constrained decode of verse 2 with verse 1's letters locked, per-group lexicon search and bigram beam over poetry, prose and all Mamluk corpora (solve_1r2/signonly.py); (5) line 10 plaintext copy under the repair tissue re-filtered (grey high-pass, black-hat).",
+   "result": "ruled out",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "repeat/pattern analysis",
+    "plaintext matching"
+   ],
+   "what": "88v.10, issue #2070 (cameronswendt, with ChatGPT, as stated by him): the repeat pattern of the 44 signs, with the three cups regrouped (sign 3 plain, signs 27 and 42 the same dotted cup), matches exactly one of 2,854,852 44-letter windows of the OpenITI text of al-Durr al-farid (entry 13,732): مشعوفة بخلافي لو أقول لها يوم الغدير لقالت ليلة الغار. The four other groupings give no match. Rerun here by an AI agent for the maintainers: both pinned inputs hash as stated, one hit at offset 2201290. The match uses the pattern only; 41 of the 44 letters agree with the by-eye key built from the compiler's clear copy, and the three that differ are the dotted cup (ع to غ at sign 27, no value to غ at sign 42) and sign 28 (ذ to د). The anthology was chosen after the verse was found, so the p-value is not interpretable.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "88v.10: dots checked by eye on the 1,800-px derivative of image 0181 at the contributor's boxes (given on the 2339 x 2959 master): sign 27 a cup with a dot above it, sign 42 a cup with a dot inside it, sign 3 a plain cup. The master TIFF was not opened. keys_eye/88v.10.json rewritten (S3 = ع once; S16 = the dotted cup = غ, twice; S13 = د), unresolved_positions emptied, texts and keys.tsv rebuilt with build_texts.py. The damaged clear copy on 89r l.2 is filled from the anthology, not read from the page.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -7506,17 +7534,18 @@
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826). 30v.7 was read on 2 Dec 2026 from a line in clear on the same page, and the compiler's solution was then found on f. 4r.",
+  "method_basis": "The compiler's own decipherment stands after nearly every cipher and was transcribed from the master TIFFs; for the chains keyed so far the project also rebuilt each alphabet from that adjacent plaintext (by-eye keys, checked against the red glosses where there are any), and decoded the tree script by its branch-count rule. Two ciphers whose solution the compiler did not write down (12v.8, 12v.11) were read on 1 Dec 2026 from an external plaintext, the two verses of Abd al-Samad ibn al-Muadhdhal found by isomorph search in the classical Arabic poetry corpus (aldiwan.net via the Ashaar dataset; also poetry.dctabudhabi.ae poem 53826). 30v.7 was read on 2 Dec 2026 from a line in clear on the same page, and the compiler's solution was then found on f. 4r. 88v.10 was read on 13 Dec 2026 differently: its repeat pattern, with the cups regrouped, matches one verse of al-Durr al-farid (a key recovered from an external plaintext, issue #2070), and 41 of 44 letters agree with the by-eye key from the compiler's own clear copy.",
   "contribution": [
    "transcription",
    "key recovered",
    "sender or date identified",
-   "catalogue correction"
+   "catalogue correction",
+   "key extended or corrected"
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
   "fraction_read_source": "texts/stats.json, from chains_all.json and keys_eye/*.json: signs of the ciphers answered in full (by the compiler, or for 12v.8/12v.11 by an external text; 30v.7 by the key from its clear line and then the compiler) over all signs of the documents (by-eye counts); ciphers answered in part counted as unread",
-  "fraction_read": 0.9888,
+  "fraction_read": 0.9916,
   "verification": [
    "contemporary decipherment",
    "key confirms",
@@ -7543,6 +7572,14 @@
     "date": "2026-12-03",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1184",
     "published": false
+   },
+   {
+    "who": "cameronswendt",
+    "role": "solution",
+    "covers": "88v.10",
+    "note": "Found the parallel verse in al-Durr al-farid (entry 13,732) by a repeat-pattern check, reclassified the three cups (signs 3, 27, 42) and corrected signs 27, 28 and 42 (ghayn, dal, ghayn); worked with ChatGPT (named by him as Astra 6.3 Ultra). Credited by name and GitHub login as he asked in the issue thread.",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2070"
    }
   ],
   "gaps": [
@@ -7550,11 +7587,6 @@
     "item": "1r.2 verse 2 (f. 1r l.4-7, signs 4.12-7.9, 36 of 76 signs)",
     "blocker": "illegible",
     "detail": "Verse 1 is read. Verse 2 has no written plaintext, the red letters over about a quarter of its signs are gone or reduced to dots on the only online image, and nine of its signs are shapes verse 1 does not use. Catalogue 3938."
-   },
-   {
-    "item": "88v.10 (f. 88v, 44 signs)",
-    "blocker": "illegible",
-    "detail": "The by-eye key assigns 43 of 44 signs. At 88v l.12 position 9 a dotted cup occurs once, in ليلة الـ؟ـار. A hole at 89r l.2 removes its clear counterpart. Reading غ by analogy with the undotted cup for ع is conjectural."
    },
    {
     "item": "98v.10 (f. 98v, 51 signs)",
@@ -7892,8 +7924,8 @@
      "translation_0174_0197.md"
     ],
     "language": "ar",
-    "state": "read in part",
-    "read_share": 0.9764,
+    "state": "read",
+    "read_share": 1.0,
     "reading_review": {
      "grade": "B",
      "by": "Claude (model), translation pass over every chain",

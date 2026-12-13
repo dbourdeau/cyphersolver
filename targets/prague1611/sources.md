@@ -49,5 +49,14 @@ bub_gb_6M4FAAAAQAAJ, bub_gb__s4FAAAAQAAJ, among them the volume for 1607-1609), 
 (briefeundaktenz00duchgoog) and Stieve, *Der Ursprung des dreißigjährigen Krieges* (1875, bub_gb_XWgIAAAAQAAJ), for the
 Latin phrases, Malart/Malort/Molart, and Savoy with fief, scudi or Leuchtenberg: not found (an Ernst and a Johann von
 Molart appear as imperial commissioners in one volume; nothing ties them to code 15). OCR of Fraktur can miss a phrase,
-and a summary without the letter's wording would not show up. Not searched: Chroust's volumes for 1611-1613 as such
-(not identified on the Internet Archive), the archive's own calendars.
+and a summary without the letter's wording would not show up. Not searched: the archive's own calendars.
+
+## Print that bears on letter 3 (11 Dec 2026)
+The 1611 volumes searched above include Anton Chroust's two: vol. 9, *Vom Einfall des Passauer Kriegsvolks bis zum
+Nürnberger Kurfürstentag* (Munich: Rieger, 1903; Internet Archive `briefeundactenz00mayrgoog`), and vol. 10, *Der
+Ausgang der Regierung Rudolfs II. und die Anfänge des Kaisers Matthias* (1906; `briefeundactenz00altmgoog`). Neither
+prints letter 3. Vol. 9 prints two reports that carry its news (NOTES, "Code 15 and Finale in print"): no. 251, Peter
+de Vischere to Archduke Albert, Prague, 25 June 1611, pp. 587-588 (Mollart given a fief in Savoy worth over 100,000
+Gulden, p. 588), and no. 268, Reichard Brömser to the Elector of Mainz, 7 July 1611, p. 619 (Mollart and the Duke of
+Brunswick solicit the marquisate of Finale for Leuchtenberg, who helps Mollart to a fief in Italy worth 100,000
+crowns). Both passages checked on the scan.

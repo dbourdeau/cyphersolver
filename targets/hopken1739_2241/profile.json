@@ -115,6 +115,12 @@
    "kind": "verification",
    "what": "Round 34 (PR #1733, Viktor Kvant): word table for image 37 (reading_img037_words.tsv), replayed with 0 mismatches: 86 of 115 cipher words decode as written (74.8%), 6 emended, 23 holes; per-code source volumes in key_sys1.tsv; contributor's answer that I/9/20, I/9/21 and I/9/23 share one 1735-39 code (not checked: the pooled key is built from those volumes).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "PR #1841 (Viktor Kvant): reading_img037.txt and translation_img037_en.txt for image 37. Review: the 115 cipher words match reading_img037_words.tsv (86 W, 6 W_typo, 23 HOLE = 74.8%); 8 of 9 sentences have holes, so the entry is 'decoded, not read' and the target stays 'not read'.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -142,9 +148,9 @@
   ],
   "gaps": [
    {
-    "item": "word-level count of image 37",
+    "item": "image 37 as sentences (86 of 115 words read, 74.8%)",
     "blocker": "workable",
-    "detail": "decoded in groups (282 of 308); no reading file by cipher word"
+    "detail": "reading file and translation added in PR #1841, but 8 of 9 sentences have holes: decoded, not read; 23 HOLE words (unattested groups) and 6 emended words open"
    },
    {
     "item": "source volume of each key value; key state of 1738",
@@ -158,6 +164,22 @@
    {
     "item": "rest of volume I/9/23 (bare and glossed passages)",
     "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003592_00037",
+    "label": "Image 37 (037L-037R), bare four-digit passage, 1738",
+    "transcription": "transcription_img037.txt",
+    "decryption": "decryption_img037.txt",
+    "reading": "reading_img037.txt",
+    "translation": "translation_img037_en.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "cipher_words": 115,
+    "holes": 29,
+    "clear_markup": "⟨⟩",
+    "note": "Word table reading_img037_words.tsv: 86 W, 6 W_typo, 23 HOLE (86 of 115 = 74.8%). The sense is clear (the Grand Vizier's terms for peace with the Emperor, couriers from France and England, the Queen of England's death), but 8 of 9 sentences have holes, so it is not counted as a reading (review of PR #1841, 11 Dec 2026)."
    }
   ],
   "validation": {

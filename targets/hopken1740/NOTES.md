@@ -120,7 +120,8 @@ original letter, and the reply as received, may survive in clear in the Nantes s
   confirmed values; image 40 is a held-out page for it, and 139 is bare text for it.
 - **I/9/25 (R0003628, 1740, catalogue 2246).** Image 8: Swedish gloss over groups up to 1898 (second code). Image 53:
   two pages of mostly bare four-digit groups (second code range). Image 99: a **three-digit** number code (groups
-  about 100-900) in a Swedish letter, a different system again, not matched here. Image 329: a letter received 7 Nov
+  about 100-900) in a Swedish letter, a different system again. It was first noted here as not matched; its glossed
+  copy is images 93-95 (see "Glossed and bare pairs in I/9/25", below). Image 329: a letter received 7 Nov
   1740 with a short glossed run. Not worked.
 - **I/9/26 (R0003635, Jan-Jun 1741, catalogue 2247).** Images 8, 54, 100, 240, 286: Swedish despatches with glossed
   runs (second code). Image 147: Lit. A, worked (Lit. A, below).
@@ -575,6 +576,31 @@ Maintainer session, from the issue #1589 close-out list (items N7, N8). Files in
 - **Profile and page.** The dispatch (90L-95L, 1,825 groups) is a document and a text in `profile.json`; the headline share
   of the bare documents is now 1,750 of 2,014 words (86.9%). `docs/hopken1740.html`: glance box, readings, counts, open
   items and sources updated, the page title says four bare documents (manifest title changed with it).
+
+## Glossed and bare pairs in I/9/25 (issue #2048, shimakaze-maker, 12-13 Dec 2026)
+
+Two dispatches of volume I/9/25 (R0003628) exist twice, once bare and once with the chancery's interlinear Swedish gloss.
+The pairing is the contributor's (with Codex); both pairs were checked against the scans on 13 Dec 2026 (images fetched
+from lbiiif.riksarkivet.se at 1600 px and viewed).
+
+- **29 Jan / 9 Feb 1740, four-digit code (the second code):** image 50 (glossed, groups 1156 ... 1869 struck through with
+  the Swedish above: rebellion, Wischnakow, Petersbourg) and image 53 (bare) carry the same run of groups line for line
+  (1404 1759 1633 1155 1154 1329 1384 1825 ...). Image 53 could serve as a held-out page for this folder's `key.tsv`; not done.
+- **9 April 1740, three-digit code:** image 95 (glossed, "Pera i Constantinople 9 April 1740", signed Höpken and Carlson)
+  and image 99 (bare; the dispatch runs over 97-99, glossed 93-95): the same run of groups with the same line breaks and the
+  same clear Swedish around it. "Grefven Bonneval" stands over `117 500 611 202 877 734` on image 95; image 99 reads
+  `117 500 511 202 877 754` at that line (611 against 511 and 734 against 754 are read as handwriting differences, not
+  checked at higher magnification). The contributor reports 54 of 55 sampled groups agreeing; about 25 groups across the
+  April pair were compared here (all agree except those two), the 54 of 55 was not recounted. The Petersbourg digit is left
+  open by the contributor, correctly.
+
+Effect on earlier statements: the survey above, and catalogue 2246's vetting of 6 Nov 2026 (no gloss and no key on 97-98),
+were wrong that the three-digit code has no gloss in the volume. Method for any later work on it: read from the existing
+decipherment (the chancery's gloss), not a recovered key, unless a key is rebuilt from the gloss and tested on a held-out page.
+
+Open avenues (workable): rebuild the three-digit code of April 1740 from images 93-95; read images 97-99 and the continuation of
+the letter with it; test the rebuilt key on another bare page of the volume (image 53 for the four-digit pair, for the
+second code). Nothing of this is transcribed or counted in the figures above.
 
 ## Remaining gaps
 

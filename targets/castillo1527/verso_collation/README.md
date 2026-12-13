@@ -51,3 +51,28 @@ Castillo reports that the towns were left “sin” someone. The nine cipher sig
 Withhold both office titles together, at r.22.5–14 and v.11.10–12.1. Take each sign value only from uniquely agreeing letters in other words marked read. The recto yields *?ouernador* (unknown initial, normalized v/u). All nine letters of the verso *gobrnador* are supplied elsewhere. Its *g* has one witness in *Granada*, and its *b* one in *poblados*. In the project’s 30,440 normalized Spanish word forms, *gobernador* alone lies within one edit of *gobrnador*. Removing both one-witness words weakens the verso to *?o?rnador*. The same search then returns four equally close forms, *bernador*, *borrador*, *cobrador* and *gobernador*. These are entries in the comparison vocabulary. The edition keeps its supplied vowel and the status of the word as probable. [Cipher verso](https://journals.openedition.org/caravelle/docannexe/image/672/img-2.png) · [Sign-to-word alignment](../word_alignment.tsv).
 
 Run `python targets/castillo1527/town_check.py` from the repository root. With `--corpus` set to the [corrected regional text](../regional_trial.md#reproduce), the 9,016 normalized forms again give *gobernador* alone within one edit of the nine resolved letters. This vocabulary comes from text layers of printed editions and includes transcription noise. The comparisons test spelling and internal agreement. They cannot determine why the vowel is missing.
+
+## Native PDF comparison of v.14.4
+
+The native bitonal plate preserves the hooked lower stroke
+of v.14.4. In the nine-crop comparison above,
+the clear 45 forms A, B, D and G have a bar projecting
+distinctly to the left through the body of the sign. The
+contested form C has a low returning stroke, and its central
+junction is much less clearly barred. Its upper stroke is
+less tidy than those of the accepted 15 forms E, F, H and I.
+The higher sampling favors the existing 15 assignment,
+while the ink immediately around the junction prevents a
+definitive graphic identification. This leaves the
+independent reader's 45 as a recorded alternative.
+[Mena García, printed p. 252, PDF p. 34](https://carmenmena.es/wp-content/uploads/2024/11/ARTICULO-CARTAS-PRIVADAS-DE-CONQUISTADORES.pdf#page=34)
+
+Use the extraction described in the
+[main notes](../NOTES.md#native-image-extraction-for-the-two-barred-stems).
+For each center below, crop from (x−19, y−25) to
+(x+19, y+21) on the 1100 × 1700 upright image.
+These coordinates refer to the PDF image, not the HTML plate.
+
+| Panel | A | B | C | D | E | F | G | H | I |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Center | 612,581 | 612,445 | 406,766 | 327,667 | 577,584 | 787,644 | 441,343 | 491,312 | 491,377 |

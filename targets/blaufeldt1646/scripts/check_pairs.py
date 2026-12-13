@@ -111,4 +111,13 @@ print(f'held-out 24853: {same + len(diff)} words, {same} letter for letter with 
 print(f'held-out 24853, groups: {g_ok} give the gloss letter, {g_bad} give a wrong letter, {g_unk} have no value in '
       f'the key built from 24852 ({" ".join(sorted(unk))}); groups with a value: {g_ok}/{g_ok + g_bad} = '
       f'{100 * g_ok / max(1, g_ok + g_bad):.1f}%')
+working_key = load_key(ROOT / 'key.tsv')
+for frame, box, signs, gloss in rows(ROOT / 'glosses-24853.tsv'):
+    if frame == 'frame':
+        continue
+    got, _ = dec(signs, working_key)
+    if norm(got) != norm(gloss):
+        print(f'FAIL {frame} at {box}: {signs} gives {got!r}, gloss {gloss!r}')
+        ok = False
+print(f'Gloss checks including the additional 24853 passages: {ok}')
 sys.exit(0 if ok else 1)

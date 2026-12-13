@@ -241,6 +241,11 @@ Maintainer session, from the issue #1313 and #1594 close-out list (items N28 and
   other 149 places (91L-93L) were not read; the 90R-93L count is not re-run (621 of 742 by his marked reading, 641 sure of
   about 858 with key_c02, unchanged). Even at full IIIF size the shapes leave about two places in five undecided on 90R,
   so a third reading of the rest is unlikely to settle the count without a better image or a reader at the original.
+- **PR #1851 (minimumnz, 11-12 Dec 2026): a further reading of disputed groups on all six pages** (`sysA_1616/letter90/*-third-reading.tsv`,
+  `replay_third_reading.py`): 69 groups changed in 46 lines of D, 14 rows of D's reading now replay with witnessed values only
+  (`witnessed-reading-gains.tsv`). On 90R it agrees with the round 37 reading at 4 places, decides 6 left open there and
+  differs at 3 (90R05 g2, 90R13 g5, 90R17 g10; see the comparison note at the end of `sysA_1616/letter90/README.md`).
+  The word count is not re-run.
 
 ## Remaining gaps
 
@@ -836,3 +841,58 @@ marked reading, README, SHA256SUMS).
   next step before either count can be firm.
 
 State: unchanged (read in part, open-codes).
+
+## 12 December 2026 · Three disputed final or middle figures on 90R
+
+The [comparison of 1 and 7](sysA_1616/letter90/README.md#12-december-2026--distinguishing-1-and-7-on-90r)
+favors 367 at 90R17 g10, supporting Kvant's reading of *s'intéresser*.
+Neither 90R05 g2 nor 90R13 g5 is stable across contrast settings.
+The test uses the earlier transcriptions for control labels and the
+public Riksarkivet photograph. The proposed French was known before
+the test. Counts and keys are unchanged.
+
+### 12 December 2026 · 367 in four contemporary decipherments
+
+[Four alignments](sysA_1616/letter90/README.md#12-december-2026--what-does-367-supply-at-90r17)
+leave *interets*, *interet*, *interes*, *interets* under fixed r31
+neighbors. The June stem accounts for both s's in the proposed
+*s'intéresser* at 90R17. The other two D occurrences remain unresolved.
+
+### 12 December 2026 · Proposed 369 at 92R15 g10
+
+The [image test](sysA_1616/letter90/height92.py) favors 369 at a
+position both editions give as 367. C02 now yields *conioncture*
+with merged g11. The value of g11 rests on sense, so *conjoncture*
+remains probable. See the 92R15 comparison at the end of the letter90 README.
+
+### 12 December 2026 · A possible end to the first sentence of 90R
+
+[Replay](sysA_1616/letter90/days90.py) of D with g11 = 368 and g13 = 578?
+gives *je viens de recevoir ces jours passés. En effet…* at 90R03.
+The 101R.01 cipher and 102R.01 clear support *jours*. The first digit
+of g13 is uncertain. See letter90 README for the 1766 usage parallel
+and image comparisons.
+
+### 12 December 2026 · Correction to the date notes
+
+The earlier claim that 732 is absent from a clear overlooked the
+112L13/116.09 alignment cited by Kvant and Vander Galien. The
+[replay](sysA_1616/letter90/date732.py) isolates *cent vingt un* for
+740 732 720. This supports 732 = 20 conditional on the number-word
+boundaries. The May letter complicates the month series. See the
+letter90 README for image coordinates and assumptions.
+
+### 12 December 2026 · Reading order of the additions on 91L
+
+The braces point after 91L03 g19 and 91L13 g17. The
+[replay](sysA_1616/letter90/insertions91.py) restores *laquelle* and
+places *et tout ce que je* after *idées*. Reading 415 as replaced
+gives *on les crut*. Two French words and Swedish *bandet* support
+Vander Galien's *combattre*, conditional on 182 at 91L14 g5.
+
+### 12 December 2026 · 91R16 g17, ministry or public?
+
+[Replay of 439](sysA_1616/letter90/ministry91.py) gives *que le
+ministère se règle* for the merged sequence across lines 16–17.
+Checked the March and June cipher and clear windows. The conflicting
+*op* in letter 96 remains unresolved. No general key change.

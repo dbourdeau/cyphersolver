@@ -1,4 +1,4 @@
-# Translation of inv. 25071 (to Ottavio Piccolomini, camp at Ilenstatt [?], 12 August 1646)
+# Translation of inv. 25071 (Johann Behr von Lahr to Ottavio Piccolomini, camp at Ilbenstadt, 12 August 1646)
 
 English of `reading_25071.md`. Cipher passages in normal type, plain-script passages in italics. The marked places
 of the reading are kept: "that" in "that Prince of Darmstadt" rests on a sign under an ink blot; "categorical" has

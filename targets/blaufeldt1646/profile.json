@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "blaufeldt1646",
- "title": "Writer signing in cipher \"Blaufeldt\" to Ottavio Piccolomini, Giessen, [February?] 1646 (catalogue 2355): key rebuilt from the glosses of a sibling letter, tested on held-out cipher; inv. 24854 read in part and the cipher signature read",
+ "title": "Writer signing in cipher \"Blaufeldt\" to Ottavio Piccolomini, Giessen, February [1646] (catalogue 2355): key rebuilt from the glosses of a sibling letter, tested on held-out cipher; inv. 24854 read in part and the cipher signature read",
  "documents": [
   {
    "id": "24854",
    "read": "read in part",
    "shelfmark": "SOA Zámrsk, Rodinný archiv Piccolominiů (Náchod), inv. č. 24854 (microfilm frame labelled \"31/2\")",
-   "date": "[February?] 1646 (siblings dated 5 and 9 February 1646; the date line of 24854 is in cipher and only partly read)",
+   "date": "February, probably 1646; 15 is written over the blotted opening of the date line. Inv. 24852 explicitly gives 1646.",
    "year": 1646,
    "country": "Germany",
    "route": "writer signing \"Devotissimo Servidore\" + cipher signature (read Blaufeldt), Giessen -> Ottavio Piccolomini",
@@ -22,11 +22,11 @@
     "location": [
      "none"
     ],
-    "source": "Bare cipher: no gloss on the photograph. The same writer's letters inv. 24852 and 24853 (same cipher signature, February 1646) carry a contemporary interlinear decipherment; they gave the key and the held-out test."
+    "source": "The target has no interlinear decipherment. Letters 24852 and 24853 carry contemporary glosses used to recover and test the key."
    },
    "length": {
-    "tokens": 123,
-    "distinct": 26,
+    "tokens": 121,
+    "distinct": 27,
     "unit": "symbols",
     "measured": true,
     "file": "transcription_24854.txt"
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Vlnas 2017, appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb), frame 24854.jpg: a photograph of the microfilm frame, rotated and soft",
     "image_quality": "poor",
-    "notes": "Two passes by shape from separate crops before the key was applied to this frame, reconciled on 3x-4x crops; not blind to the alphabet, which was being built from 24852 at the same time. Unsettled groups are '?'. Independent blind check of 68 groups on 7 runs: 63 agree, 1 differs (L4, 30? or 80, already marked doubtful), 4 not settled by the reviewer. After the review the plain words 'ogni fatica' (L5) are marked [?ogni] [?fatica]."
+    "notes": "Two passes by shape from separate crops before the key was applied to this frame, reconciled on 3x-4x crops; not blind to the alphabet, which was being built from 24852 at the same time. Unsettled groups are '?'. Independent blind check of 68 groups on 7 runs: 63 agree, 1 differs (L4, 30? or 80, already marked doubtful), 4 not settled by the reviewer. After the review the plain words 'ogni fatica' (L5) are marked [?ogni] [?fatica]. December collation corrects the month to seven groups and reads the ordinary phrase dificoltà grande from same-hand comparisons."
    }
   }
  ],
@@ -44,9 +44,9 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Substitution in two-figure groups, one letter each, main alphabet 10-33 (a30 b31 c32 d33 e15 f16 g17 h18 i25 l27 m28 n29 o20 p21 q22 r23 s24 t19 u10 z14), homophones in the 40-80 range (40 a, 44 n, 46 f, 52 c, 63 l, 64 m, 74 s attested), a bar over a group doubles the letter; code groups written apart (77 gente, 88 S.A.). The signature is in the same cipher.",
+  "summary": "Substitution in two-figure groups, one letter each, main alphabet 10-33 (a30 b31 c32 d33 e15 f16 g17 h18 i25 l27 m28 n29 o20 p21 q22 r23 s24 t19 u10 z14), homophones in the 40-80 range (40 a, 44 n, 46 f, 52 c, 63 l, 64 m, 74 s and additional 50 e, 60 i, 66 p, 73 r, 80 u attested), a bar over a group doubles the letter; code groups written apart (77 gente, 88 S.A.). The signature is in the same cipher.",
   "symbol_kind": "digits",
-  "distinct_symbols": 29,
+  "distinct_symbols": 34,
   "diacritics": {
    "used": false
   },
@@ -60,14 +60,14 @@
     "titles",
     "common words"
    ],
-   "unread_groups": 6
+   "unread_groups": 2
   },
   "nulls": {
    "present": false
   },
   "key_order": "alphabetical",
   "word_division": "none",
-  "notes": "distinct_symbols counts the 29 tokens of key_frozen.tsv (27 letter groups, 2 code groups). unread_groups: six groups on 24854 (50, 60, 70, 73, 80, 86) have no glossed value; the reading gives them values from sense as marked repairs. length counts the two-figure groups of the cipher lines ('?' included, plain script not counted)."
+  "notes": "The working key has 32 letter groups and two code groups. On 24854 only 70 and 86 have proposed values supplied from sense. Length counts all written two-figure groups, including unread positions. The raised 15 is outside the counted cipher line."
  },
  "conditions": {
   "prior_solution": {
@@ -153,56 +153,39 @@
    "kind": "verification",
    "what": "Integration check (13 Nov 2026): check_marks.py (decryption rebuilt identical; 24 cipher words, 15 verbatim, 6 repaired, 3 holes) and check_pairs.py (72 of 72 held-out groups) re-run; own decoder written from key_frozen.tsv reproduces decryption_24854.txt line by line. Strict count confirmed: 15 of 24 cipher words (62.5%), the contributor's own figure; read in part. The key shares no value with frankenthal1646 (1 of 23 shared group numbers agree), piccolomini1646 or claudiamedici1646. Transcription compared with the photograph for the first time by the integrating session: the appendix zip of Vlnas 2017 was fetched from theses.cz with a cookie jar (first request, wait, second request passes the proof-of-work page); about 45 groups of lines 1-5 agree, the end of difficolta (30?/80/15) and one 86/56 look-alike stay unsettled; the date line and the foot line were not compared. Order of the freeze rests on the contributor's record (one commit).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Applied five further values attested on 24853, four present in 24854, and checked the ordinary ending and month against the photographs. Separate model readers checked the readings; 19/24 now read without repair.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 113 tokens, 31 types, it-cinquecento order 4: reading -2.075 per letter; random keys -4.352 (z 4.4); key annealed onto shuffled ciphertext best -2.408 (mean -2.515, z 7.9); annealer on the real text -2.339. Verdict: weak.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-11-13",
-   "model": "it-cinquecento",
-   "file": "validation.tsv",
-   "tokens": 109,
-   "types": 30,
-   "tokens_per_type": 3.63,
-   "score": -2.082,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.386,
-     "sd": 0.474,
-     "max": -3.327,
-     "z": 4.9,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -2.463,
-     "sd": 0.065,
-     "max": -2.361,
-     "z": 5.9,
-     "p": 0.1429
-    }
-   },
-   "power": -2.264,
-   "verdict": "weak",
-   "notes": "claimed per-occurrence score -2.014; polyphony 0.009; 14 unread tokens left out; annealer on the real text from random keys reached -2.264"
-  },
+  "validation": {"date": "2026-12-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 113, "types": 31, "tokens_per_type": 3.65, "score": -2.075, "nulls": {"random keys": {"n": 200, "mean": -4.352, "sd": 0.513, "max": -3.358, "z": 4.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.515, "sd": 0.056, "max": -2.408, "z": 7.9, "p": 0.1429}}, "power": -2.339, "verdict": "weak", "notes": "claimed per-occurrence score -2.012; polyphony 0.009; 8 unread tokens left out; annealer on the real text from random keys reached -2.339"},
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key built from the contemporary interlinear decipherment of the sibling letter 24852 (same writer and cipher signature, February 1646), frozen and tested on the held-out glossed sibling 24853, then applied unchanged to the bare letter 24854. The key is partial for this letter: six groups (50, 60, 70, 73, 80, 86) have no value in the glosses and carry the letter the sense needs.",
+  "method_basis": "WAINUT recovered the key from the contemporary glosses of 24852 and tested it on 24853. A December comparison of further glosses of 24853 established five additional groups; four occur on 24854. The November holdout uses key_frozen.tsv.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.625,
+  "fraction_read": 0.792,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/reading.py check: 15 of 24 cipher words read verbatim from the signs with glossed values; repaired words and holes not counted.",
-  "verification": [
-   "independent verification",
-   "contemporary decipherment",
-   "matched control",
-   "historical consistency"
-  ],
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/reading.py check: 19 of the 24 cipher words follow attested sign values, three require repairs and two remain holes. Ordinary writing is excluded.",
+  "verification": ["independent verification", "contemporary decipherment", "matched control", "historical consistency"],
   "provenance": "contributed",
   "credits": [
    {
@@ -229,12 +212,18 @@
     "role": "verification",
     "note": "one independent AI reader: blind sign check of 68 groups on 7 runs and a reading of the text as sentences against the translation; no human palaeographer",
     "date": "2026-11-12"
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "With OpenAI Codex, further gloss alignments on inv. 24853, date-line collation and updated reading of inv. 24854."
    }
   ],
   "texts": [
    {
     "doc": "24854",
-    "label": "inv. 24854, Giessen, [February?] 1646",
+    "label": "inv. 24854, Giessen, February [1646]",
     "state": "read in part",
     "language": "it",
     "summary": "The writer reports that he [?left] Giessen that night (the verb is a guess over unsettled signs) with a good resolution; he was delayed by high waters and by the difficulty of settling the business, and hopes to see the addressee (Piccolomini, by the archive) soon. Signed in cipher: Blaufeldt.",
@@ -242,27 +231,29 @@
     "decryption": "decryption_24854.txt",
     "reading": "reading_24854.md",
     "translation": "translation_24854.md",
-    "read_share": 0.625,
-    "note": "Cipher words 24 (no code groups on this letter): 15 verbatim from the signs with glossed values (62.5%); 6 with a marked repair (six unglossed groups 50, 60, 70, 73, 80, 86 given the value the sense needs, one word also with 23 read where c is needed); 0 doubtful only; 3 holes ([?partito], the day and [?febraro] of the date line). The plain words 'ogni fatica' (L5) are doubtful and marked; plain script is not counted.",
+    "read_share": 0.792,
+    "note": "scripts/reading.py check: 19 of the 24 cipher words follow attested sign values, three require repairs and two remain holes. Ordinary writing is excluded.",
     "reading_review": {
      "grade": "B",
-     "by": "independent AI language-model agent (blind review)",
-     "date": "2026-11-12",
-     "note": "Read as Italian sentences against the English translation; a blind sign check of 68 groups on 7 runs agreed on 63, differed on 1 already marked doubtful (L4, 30? or 80) and left 4 unsettled, and check_marks.py passes. Grade B, not A: six unglossed groups carry values from sense, one 23 (r) stands where 'difficolta' needs c, there are three holes, and the plain words 'ogni fatica' (L5) are doubtful, now marked, which lowers the clean share from 0.714 to 0.571 (4 of 7 sentences)."
+     "by": "PR review of #1835 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Checked the six new gloss alignments of glossed-sibling 24853/24853_1 on the Vlnas photographs (per, fiandra, francesi, Reno, qua, la diversione): 50 e, 60 i, 66 p, 73 r, 80 u/v as stated. Date line recounted on 24854: 33 25 16 15 31 23 40 23 20 25 29 17 25 15 24^ 15 29 = di febraro in Giessen, raised 15 above the blot. check_marks.py reproduces 19 of 24 cipher words verbatim (79.2%), validate.py reproduces the weak verdict. Italian sentences (lm: it first). B, not A: 70 and 86 still from sense, 23 where c is needed, the L1 verb and the day are holes."
     }
    }
   ],
-  "key_file": "key_frozen.tsv",
+  "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "24854 L1 group 50 ('notte') and '[?partito]'",
+    "item": "24854 L1 possible partito",
     "blocker": "illegible",
-    "detail": "50 is unglossed (read e from sense); of the seven groups of the verb only a, r and the final o are settled; 'partito' is a guess counted as a hole."
+    "detail": "Only a, r and the final o are securely identified in the verb."
    },
    {
-    "item": "Unglossed groups 50, 60, 70, 73, 80, 86",
+    "item": "Unglossed groups 70 and 86",
     "blocker": "too-short",
-    "detail": "No gloss on 24852 or 24853 attests them; the reading gives each the value the sense needs (marked repairs). Further homophones of the 40-80 range or misread figures of a soft photograph."
+    "detail": "The proposed i and b still depend on sense. The first digit of 86 may be 5."
    },
    {
     "item": "24854 L4 'difficolta'",
@@ -270,14 +261,14 @@
     "detail": "The 5th group reads 23 (r) where c is needed (slip or misread figure, marked repair); the last group is 30? (a) in the transcription and 80 to the reviewer."
    },
    {
-    "item": "24854 L5 plain words 'ogni fatica'",
+    "item": "24854 L5 ordinary words before et dificoltà",
     "blocker": "illegible",
-    "detail": "Not certain on the photograph; the reviewer saw perhaps '[d]ifficolta'. Marked [?ogni] [?fatica]."
+    "detail": "The last noun and following adjective are supported by the same hand. The two words before the conjunction remain unclear."
    },
    {
     "item": "24854 L8 date line",
     "blocker": "illegible",
-    "detail": "First group under an ink blot; the groups after 'feb' not settled; 'febraro' a guess from the siblings."
+    "detail": "The month and place read directly. A raised 15 may give the day; the underlying cipher group remains blotted."
    },
    {
     "item": "Key rows from 24853",

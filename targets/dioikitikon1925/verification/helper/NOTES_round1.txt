@@ -1,0 +1,43 @@
+Held-out blind transcription - H1 and H2 (11 Dec 2026)
+
+Rules kept: only the four named images were opened (173.104.24-2.jpg; 173.106.03-1/-2/-3.jpg);
+local only; no decoding, no look-ups; written only inside heldout/ (scripts and crops in heldout/helper/).
+I did not open heldout/PLAN.md or heldout/predict.py (present in the folder, not mine).
+
+Output
+- heldout/groups.tsv : every token in reading order + # HEADER lines; contains no glosses.
+- heldout/glosses.tsv: one row per digit group with a gloss; token_index matches groups.tsv.
+- built by heldout/helper/build.py (all readings live there); crops by crop.py into crops/.
+
+Image-proof details (one per image)
+- H1 173.104.24-2.jpg: a folded strip at the top shows reversed printing of another form with blue
+  pencil "Χανιων", "401." and "12/18"-like times; a black punched hole at lower left.
+- H2 p1 173.106.03-1.jpg: large blue "46z" with "CT" beneath it in the left margin; postmark
+  "ΑΘΗΝΑΙ ... 13 ΔΕΚ 29" at right; "233" stamped next to a pencil "11/13".
+- H2 p2 173.106.03-2.jpg: the whole sheet is a faint carbon/offset copy of page 1 (same header
+  "46", "12.46", "311", "46", and body lines), with a printed-style "173" at top right.
+- H2 p3 173.106.03-3.jpg: three short rows of figures ending "07736." followed by the two-line
+  signature; a black punched hole at left by the second row.
+
+Method
+- Tiles about two ruled lines x one third width, upscaled 2.6x, greyscale autocontrast; small
+  writing re-cut at 3-5x. The scans run out of detail beyond about 3x.
+
+Counts
+- H1: 17 tokens = 12 digit groups + 5 signature words. 7 groups have glosses (0 high, 2 medium, 5 low).
+- H2: 41 original tokens (pages 1 and 3) = 28 digit groups + 13 clear words (one of them struck
+  through). Page 2 adds 26 rows that only repeat page 1 as a carbon; they are flagged
+  "carbon of p1" and should not be counted. 20 groups have glosses (1 high, 10 medium, 9 low).
+- H2 word check: address 6 + page-1 body 25 (struck word not counted) + page-3 body 11 +
+  signature 4 = 46, matching the Words field.
+
+Uncertainties
+- H1 is written over a faint offset of page-1 text; stray dots/commas inside 97528, 77973 and
+  before 23348 are probably offset marks. 1738 has its first digits written over (alt 11738).
+- H1 has small writing both above row 1 (in the address space) and between rows 1 and 2; I
+  assigned the between-row writing to the row-2 group beneath it, alternatives given.
+- H2 p1 last group: the archive stamp hides the last two digits (best 7358; alt 7355/7356); the
+  carbon on p2 is also under a stamp there and does not help.
+- H2 p1 line 2: a clear word is struck through and rewritten (letters read as a παγκρητ- stem).
+- The short recurring clear word (εισθ) appears again in H2 p1 line 1.
+- Signature surname on both items: letters K-a-λ-ε-γ/ζ/χ-α-κ-η-ς; not looked up.

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "target": "landmann1913",
+  "title": "Cipher postcard to Else Landmann, 13 June 1913 (catalogue 5458)",
+  "documents": [
+    {
+      "id": "5458",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 929, cpc_1913-06-13_DE__DE_hier_",
+      "date": "13 June 1913",
+      "year": 1913,
+      "country": "Germany",
+      "language": "German",
+      "route": "Glauchau, Germany, local delivery to Else Landmann",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The exact HCPortal record, CPC 36, DECODE 3136 and the public decipherment register yielded no matching reading."
+      },
+      "length": {
+        "tokens": 438,
+        "distinct": 18,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2848/conversions/cpc_1913-06-13_DE__DE_hier__adr-large.jpg",
+        "notes": "Original image transcribed and independently checked, with corrections recorded in NOTES.md. The symbol count excludes punctuation, spaces and wholly clear insertions."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyphonic"
+    ],
+    "summary": "Mixed German writing with clear vowels and j. Most digits have several possible consonant values.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 10,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "used": false,
+      "where": "HCPortal AI Decipherment Register entry 2057 (https://ai.hcportal.eu/register/): Eugen Antal with OpenAI GPT, extent Complete, submitted 10 Dec 2026, report https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf. Found on 11 Dec 2026 during the write-up, after this reading was made and not used. Both readings date from 10 Dec 2026 as far as the records show; the order is not established."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the AI-assisted work and takes responsibility for it.",
+    "models": [
+      "Google Gemini (transcription and proposed reading)",
+      "OpenAI Codex Astra (independent manuscript and priority review)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the inscribed face of the postcard with its line divisions.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Fitted repeated digit groups to German vocabulary, then chose readings in sentence context.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared an independent image transcription, revisited disagreements on the image and checked the full reading against the key.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Write-up pass 11 Dec 2026: re-ran verify.py (99 of 100 spellings re-encode; Sonntach the one misfit; 20 positions with documented alternatives); compared the address-side scan (HCPortal, 3410 x 2265 original) with the line and word layout and the dateline, the salutation Liebe Mieze, the 16./6. and 4 h. insertions and the L14W08 and L09W01 readings: consistent. HCPortal's API record for this card (checked 11 Dec 2026) gives solution status Solved, tag Shorthand and a link to Schrödel's HistoCrypt 2021 survey of the collection, which a reviewer read and which does not mention this card. The same day the HCPortal AI Decipherment Register was found to list entry 2057, a complete reading of this card by Eugen Antal with OpenAI GPT (submitted 10 Dec 2026), made after this reading and not used; the Solved status matches it, which is an inference. No crop published: HCPortal states no reuse terms and the scan carries its watermark.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Polyphonic key (each digit stands for one to three consonant values) on 100 words: the letter n-gram test does not apply; verify.py re-encodes every group (99 of 100) and lists the alternative words."}, 
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The digit key was fitted to the card's repeated groups and German vocabulary, then checked by re-encoding all 100 groups; no earlier key or reading was used. A parallel reading by Eugen Antal (register entry 2057) was found afterwards.",
+    "first_break": "unknown",
+    "key_file": "key.tsv",
+    "verification": [
+      "independent verification",
+      "historical consistency"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read": 0.99,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "verify.py compares every written group against the proposed spelling under the key. One word needs an editorial reading.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "AI-assisted card-specific reading."
+      },
+      {
+        "who": "antal_eugen",
+        "role": "prior solution",
+        "date": "2026-12-10",
+        "note": "A complete AI-assisted reading of the same card (OpenAI GPT), submitted to the HCPortal AI Decipherment Register on 10 Dec 2026; found after this reading was made and not used. The two differ at Sonntag (Antal reads the loop as g).",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_929_report.pdf"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5458",
+        "state": "read",
+        "language": "de",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Fliege thanks Else for her letter, describes the crowded table at the König-Georg-Stift, and expects to visit on the sixteenth for coffee.",
+        "cipher_words": 100,
+        "holes": 1,
+        "read_share": 0.99,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1863 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-11",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reviewer reran verify.py (99/100 spellings re-encode; Sonntach is the one literal misfit) and read the German as continuous sentences; holes are only the Sonntach spelling and the conjectural expansion of s. g. w. Line 1 (0ie6e / 3ie0e = Liebe Mieze) checked on the HCPortal address-side scan (1024 px only). Earlier self-review by OpenAI Codex (submission text reviewer) replaced."
+        },
+        "clear_markup": "*"
+      }
+    ],
+    "class": "read"
+  }
+}

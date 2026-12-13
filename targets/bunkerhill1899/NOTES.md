@@ -69,15 +69,14 @@ The five catalogue items have 48 of 59 code words read (81.4%). Round 33 counted
 
 - the eight garbled code words listed in `relabel_checks.md` - read: as typed on the forms; checked: decode,
   transcription (two blind readers); not seen on the images here.
-- the protest filing date in bunkerhill94 - read: "Nov. 3/98" (Kvant) or 21 November 1898 (minimumnz); checked: neither seen here.
+- the protest filing date in bunkerhill94 - read: "Nov. 21/98" (21 November 1898); checked: on the image, p. 1 last line, at review of PR #1841 (11 Dec 2026). Kvant's earlier "Nov. 3/98" came from the PDF's OCR layer ("Our protest files Nov. 3/98"), as he says in `relabel_checks.md`; minimumnz's reading stands.
 
 ## Remaining gaps
 
 - Unglossed private addenda words (Annatestic; Hannibal, Judah, consolations, Edward, dumah) - blocker: no-key-material; the company's addenda list does not survive in the digitised collection as far as the contributors searched; the letters of 2, 7 and 11 August suggest referents (Carlin, McBride, Heyburn, the Shoshone/Summit and Miles claims) but do not gloss the words
 - Code words one or two letters off the codebook (supiness, hauteuer, despasajas) - blocker: workable; holes by the read bar unless a period source gives the word at that position (as bunkerhill93 does for Naimonetes and bunkerhill284 for erkundigem)
 - 5470 at 10 of 18 (55.6%), under the 60% floor of the open-avenues tier - blocker: no-key-material for its seven addenda words; workable for hauteuer
-- Forms, glosses, clear letters and codebook pages against the images, from this repository - blocker: workable; minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026), but objects.lib.uidaho.edu and the Internet Archive's data servers are still refused by this session's network proxy, so no image was seen at integration
-- Filing date of the protest (Kvant quoted bunkerhill94 as "Nov. 3/98"; minimumnz reads the 7 August manuscript as 21 November 1898) - blocker: workable; one of the two AI readings is wrong, needs a look at bunkerhill94
+- Forms, glosses, clear letters and codebook pages against the images, from this repository - blocker: workable; minimumnz compared the August wires, bunkerhill93, the cited letters and the five disputed printed forms (11 Dec 2026), but objects.lib.uidaho.edu and the Internet Archive's data servers are still refused by this session's network proxy, so no image was seen at integration (bunkerhill94 p. 1 was opened at objects.lib.uidaho.edu by plain curl on 11 Dec 2026, review of PR #1841: the host answers now)
 
 ## Escalation
 
