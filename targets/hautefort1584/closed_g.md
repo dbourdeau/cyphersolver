@@ -25,8 +25,7 @@ The existing [key](key_hand2.json) now gives the following sequences.
 | [208v.8.1–6](f208v/lines.tsv) | 12 G 3 W Q X | vousapleu |
 
 The repeated name provides a check independent of the grammar of *ce
-qu’il vous a pleu*. The next three signs still give *een*. The proposed
-*m’en* remains marked.
+qu’il vous a pleu*. The next three signs were first read as *een*. The [comparison of the m forms](m_forms.md) now gives *m’en*.
 
 Run `python closed_g.py` here to verify both spellings and the full
 inventory of G and b on 208v. With Pillow, `python closed_g.py /tmp/hautefort`
