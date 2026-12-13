@@ -49,6 +49,25 @@ dates his use of the particle *de* to 1590. The reading here is someone
 else’s wording, with an uncertain title and two revised sign readings.
 I leave the identification conjectural.
 
+## Line 14 at native resolution
+
+Run `python targets/hautefort1584/f160v/revol.py "$d"` after curls.py.
+In revol.png, compare the curved stem at 14.3 with 11.12 and the single
+central leg beneath the long top at 14.6 with 8.7. The faint stroke on
+the left at 14.6 runs into the writing above. The two P examples have
+legs at opposite ends. Of the four readings from b or 6 and T or P,
+only *frequente* occurs in the project French lexicon.
+
+Both 14.8 and 14.17 have a stroke crossing the head. For the next
+disputed sign, 14.19, compare all four q/Q tails on this line. In an
+88-pixel strip 39–84 pixels below each marked centre, the largest
+number of dark pixels in one row at grey levels below 170 is 58, 14,
+52 and 34 in order. The last bar is weaker but still separates from
+the plain tail at 14.10 at thresholds 150 and 190 too. These are
+manually placed windows on one line. I now read *frequente* and the
+spelling *Revol* with the unchanged key. The title and the proposed
+identification with Louis Revol remain open.
+
 ## Which end curls inward?
 
 The previous edition transcribed 29 signs as D and seven as S. In the
@@ -216,9 +235,9 @@ The check compares every line with pass 2, allowing for the two
 segmentation changes. Of 58 aligned positions previously marked with
 !, 48 keep the same label. It checks the count of 387 groups excluding
 dividers and the cancellation, the literal output and the connected
-reading. Words can cross lines. **82 of 92**
+reading. Words can cross lines. **84 of 92**
 space-separated words have no brackets, including normalized accents
-and u/v or i/j. The other 10 include the gap of unknown extent.
+and u/v or i/j. The other 8 include the gap of unknown extent.
 This is a count for the passage only. The earlier review assessed the
 masked text. The automatic French reading check accepts one of six sentences. The new reading awaits review.
 
