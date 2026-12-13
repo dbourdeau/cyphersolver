@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "figaro1878gand",
+ "title": "Le Figaro, The numbered alphabet and the 47 signature",
+ "documents": [
+  {
+   "id": "5725",
+   "shelfmark": "Le Figaro, Paris, 1878-12-14, personal notices, 18781214, catalogue 5725.",
+   "year": 1878,
+   "date": "1878-12-14",
+   "country": "France",
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), dated reading linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 23,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5725/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781214.jpg",
+    "image_quality": "fair",
+    "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Number A to Z from 7, omitting W. Read the final four figures singly under table 47.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Reinhard (aureleindicia), Le Figaro catalogue and key tables. Dated links in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), comparison with scans, scripts, counts and translations",
+   "Gemini 4 Neon, blind transcription and review"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "Cyphersolver repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Matched the published solution to the dated crop identifiers listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Compared the cipher groups on the scans with the published transcriptions. See Transcription doubts in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published key on the marked groups in line order. Checked each reading against the result and counted bracketed words as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 23 tokens, 14 types, en-modern order 4: reading -2.16 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 23,
+   "types": 14,
+   "tokens_per_type": 1.64,
+   "score": -2.16,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.16; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Prior published readings and tables are linked by date in NOTES.md. The cipher spans were checked against the newspaper and replayed here.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "7 of 7 cipher words. Count each bracketed word as one hole. Exclude clear text.",
+  "key_file": "key.tsv",
+  "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "prior solution",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/tree/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro",
+    "note": "Parallel solutions where linked in NOTES.md."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted verification against the print, letter replay and translation."
+   },
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+    "note": "Published the transcription, key and reading used here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5725",
+    "label": "5725 · 1878-12-14",
+    "state": "read",
+    "language": "en",
+    "transcription": "notices/5725/transcription.txt",
+    "decryption": "notices/5725/decryption.tsv",
+    "reading": "notices/5725/reading.txt",
+    "translation": "notices/5725/english.txt",
+    "summary": "All my heart, all my love. I.A.S.M.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "7/7 cipher words, 0 holes. No allowance needed for this notice. The series is assessed under the short-text rule.",
+    "floor_used": true
+   }
+  ],
+  "gaps": []
+ }
+}
