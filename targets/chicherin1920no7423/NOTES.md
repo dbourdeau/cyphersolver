@@ -22,6 +22,16 @@ The first language pass saw the projection alone. Its 79 frozen spans include 33
 - The predecessor, Lapinsky’s full name, the destination and several damaged words would benefit from a matching clear witness. Dispatch 7422 on the preceding sheets gives no secure textual join. Dispatch 7424 lacks a usable reading for comparison.
 - The order has been demonstrated against this dispatch and its shuffled refits. Reuse on independent cipher traffic remains to be tested.
 
+## Escalation
+
+- [x] siblings — dispatches 7422 and 7424 of the same day are on the neighbouring sheets. 7422 gives no secure join and 7424 has no usable reading. The installment that 7423 probably continues is unidentified.
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.659 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.127).
+- [x] print — searched the Soviet diplomatic, Soviet–Polish and Soviet–German volumes and Nowak's study; no same-text edition (PRIOR_ART.md).
+- [x] key-rebuild — ciphertext-only fit, width 25: 1.218 per position against −0.001 for the best of 39 shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+
 ## Credits
 
 Polish radio intercept staff made the surviving copy. Daniel Bourdeau’s catalogue identified the witness and its signed close. Andrew Beling directed the research and contributed the transcription, provisional order and editorial reading with AI agents. Craig Vander Galien and collaborators’ SALAMBO work and tttzqw with Gemini 4 Carbon’s Stomoniakov study supplied precedents for scoring, transliteration and analysis. The latter study contributed to the shared corpus recipe. [Catalogue 6888](https://cyphersolver.com/solve/6888.html) · [Kopp telegrams](https://cyphersolver.com/kopp1920.html) · [Stomoniakov](https://cyphersolver.com/stomoniakov1921.html)
