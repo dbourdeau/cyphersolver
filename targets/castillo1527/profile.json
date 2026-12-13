@@ -549,6 +549,30 @@
       "kind": "verification",
       "what": "Tested single and paired letter assignments across faces for 59 shared labels. With separate context keys neither verso fit for 24 supplies p at 202. Retained probable por and pueblos.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Tested por at 202 and pueblos at 431 without fixed word divisions in word_paths.py. The town result depends on hiding the sign at 435.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Checked barto and pueb against printed Somoza pages. Both were OCR errors. Repeated the search with adjacent word counts in word_pairs.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Predicted the letter at 434 from the two other occurrences in bullseye.py. Only Somoza with singletons returns b, and changing one historical spelling removes that result.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Checked two printed por su flete passages. In freight_articles.py the possessive costs at least two edits on either face. Singular and plural without a determiner remain possible.",
+      "result": "partial"
     }
   ],
   "outcome": {
