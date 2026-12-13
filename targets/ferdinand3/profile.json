@@ -296,7 +296,13 @@
   },
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1244 tokens, 112 types, la order 4: reading -2.023 per letter; random keys -4.505 (z 12.6); key annealed onto shuffled ciphertext best -2.969 (mean -3.007, z 31.5); annealer on the real text -2.883. Verdict: pass.", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): DECODE and own transcriptions of R1887/R1889/R1890; decryptions copied from NOTES.md to texts/ beside the alignments and literal decode; keys work/key1889.json, key1890_extra.json, key1887.json", "result": "worked"},
-  {"date": "2026-11-19", "kind": "control", "what": "Transcription benchmark, letters (research/transcription_benchmark, 19 Nov 2026): three independent blind passes at reading the cipher lines of R1889 and R1890 from page images (rotated 270 degrees clockwise; a first attempt cut at 90 degrees was upside down and was discarded), scored on the lower-cased letter-and-digit stream against DECODE D3605 and D3604 (human, single reference). Error rate R1889 3.7%, 2.9%, 2.9% (684 signs), R1890 2.3%, 3.0%, 2.7% (1,443 signs); vote 2.9% and 2.5%. R1889 page 2 is mostly show-through and only 3 cipher lines were read there.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "control", "what": "Transcription benchmark, letters (research/transcription_benchmark, 19 Nov 2026): three independent blind passes at reading the cipher lines of R1889 and R1890 from page images (rotated 270 degrees clockwise; a first attempt cut at 90 degrees was upside down and was discarded), scored on the lower-cased letter-and-digit stream against DECODE D3605 and D3604 (human, single reference). Error rate R1889 3.7%, 2.9%, 2.9% (684 signs), R1890 2.3%, 3.0%, 2.7% (1,443 signs); vote 2.9% and 2.5%. R1889 page 2 is mostly show-through and only 3 cipher lines were read there.", "result": "partial"},
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Lines P1.05-P1.08 of R1887 (73 tokens, photograph of a photocopy) compared with the image by AI agents: all agree; the \"?\" on sed is kept; 4^v and f^x look like one small crossed mark on the image (the decoder gives each its own value), g in P1.05 is not 9. No key value changes.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "la", "file": "validation.tsv", "tokens": 1244, "types": 112, "tokens_per_type": 11.11, "score": -2.023, "nulls": {"random keys": {"n": 200, "mean": -4.505, "sd": 0.196, "max": -4.031, "z": 12.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.007, "sd": 0.031, "max": -2.969, "z": 31.5, "p": 0.1429}}, "power": -2.883, "verdict": "pass", "notes": "claimed per-occurrence score -1.993; polyphony 0.009; 1 unread tokens left out; annealer on the real text from random keys reached -2.883"}, 
   "class": "read in part",
@@ -371,7 +377,14 @@
   "notes": "R1889 and R1890 complete (copy slips igitua, materi, expredse in R1890); R1887 partial. Independent of the Aymeloglu reading except that his README (1640 additions mostly syllables) and SOURCES.md (pointer to R954) were read before the R1889/R1890 work; see conditions.prior_solution.notes. The research/top50 claim that Ernst 2017 solved these letters was wrong and is corrected.",
   "credits": [
     {"who": "aymeloglu", "role": "prior solution", "note": "R1889, R1890 read and R1887 partial, github.com/aaymeloglu/unsolved-ciphers", "date": "2026-09-18", "source": "https://github.com/aaymeloglu/unsolved-ciphers"},
-    {"who": "aymeloglu", "role": "pointer", "note": "README: the 1640 additions are mostly syllables (read before the R1890 recovery)", "date": "2026-10-09"}
+    {"who": "aymeloglu", "role": "pointer", "note": "README: the 1640 additions are mostly syllables (read before the R1890 recovery)", "date": "2026-10-09"},
+    {
+     "who": "ajbeling",
+     "role": "verification",
+     "date": "2026-12-12",
+     "source": "https://github.com/dbourdeau/cyphersolver/issues/1943",
+     "note": "AI agents compared the passage with the images; no person checked the images. Lines P1.05-P1.08 of R1887, 73 tokens (photograph of a photocopy)."
+    }
   ],
   "texts": [
    {
