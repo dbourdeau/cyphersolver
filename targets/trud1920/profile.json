@@ -98,7 +98,7 @@
     {
       "date": "2026-12-13",
       "kind": "sibling key",
-      "what": "Read p020, p045 (also p074) and p094 at shift 0. The first readings used a revision of the 6986 table. This edition brackets letters requiring further changes to 77 and 19.",
+      "what": "Decoded p020, p045 (also p074) and p094 at shift 0. The first readings used a revision of the 6986 table. This edition brackets letters requiring further changes to 77 and 19.",
       "result": "worked"
     },
     {
@@ -181,7 +181,7 @@
     },
     {
       "id": "p020",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive (CAW-WBH), Division II NDWP, I.301.8.667, part 2, PDF pp. 20–22",
       "date": "3 Jul 1920 (received)",
       "year": 1920,
@@ -241,7 +241,7 @@
     },
     {
       "id": "p094",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive (CAW-WBH), Division II NDWP, I.301.8.667, part 2, PDF pp. 94–95",
       "date": "Jul 1920 (undated)",
       "year": 1920,
@@ -278,7 +278,7 @@
       "frozen/key_667.json"
     ],
     "method": "read after matching with key from external sources",
-    "method_basis": "The original table comes from the Polish Cipher Bureau’s gloss on 6986. The additional texts were read with the known TRUD key. The two additions apply to both shifts. See evidence/table_values.txt and the per-document controls in replay.py.",
+    "method_basis": "The original table comes from the Polish Cipher Bureau’s gloss on 6986. The known TRUD key decodes the additional texts. Only p045 counts as a reading among them. The two additions apply to both shifts. See evidence/table_values.txt and the per-document controls in replay.py.",
     "contribution": [
       "transcription",
       "key extended or corrected"
@@ -311,10 +311,10 @@
         "note": "The Polish Cipher Bureau pencilled the decipherment on 6986 and ц over 83 on .667/2 p. 17. Grzegorz Nowik (2004) quotes earlier translations. Grzegorz Nowik and Juliusz S. Tym edited Bitwa o Ukrainę, including the Polish text of 6986."
       }
     ],
-    "fraction_read": 0.547739,
+    "fraction_read": 0.707317,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "109 of 199 cipher words. Count exact words in strict_words.tsv once per dispatch, allowing either collated copy at each position. In each segment, divide the length of each remaining span by that document’s mean exact word length and round, with a minimum of one hole per span. Count a lone figure at a break as one unread position. See replay.py.",
+    "fraction_read_source": "58 of 82 cipher words in 6957, 6965 and p045. The draft counts for p020 and p094 are excluded. Count exact words in strict_words.tsv once per dispatch, allowing either collated copy at each position. In each segment, divide the length of each remaining span by that document’s mean exact word length and round, with a minimum of one hole per span. Count a lone figure at a break as one unread position. See replay.py.",
     "parts": [
       {
         "label": "6957 and 6965: Russian text of the cipher segments",
@@ -323,10 +323,10 @@
         "basis": "Table from the Polish gloss on 6986 at shift 99, with one value corrected and nine added."
       },
       {
-        "label": "Uncatalogued .667/2 radiograms, identified by first PDF page",
+        "label": "No. 98 (p045 and p074)",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "TRUD from 6986 at shift 0. The two copies of no. 98 count once."
+        "basis": "TRUD from 6986 at shift 0. The two receptions count once. The tentative decodes p020 and p094 are excluded."
       }
     ],
     "texts": [
@@ -379,14 +379,14 @@
       {
         "doc": "p020",
         "label": "p020 · 3 Jul 1920 (received) · 3ga → Ovu, part 3",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "transcription": "telegrams/p020/transcription.txt",
         "decryption": "telegrams/p020/decryption.tsv",
         "reading": "telegrams/p020/reading.md",
         "translation": "telegrams/p020/translation.md",
-        "summary": "Part of a divisional order mentioning Olevsk, Perga, Sushchany and Begun.",
-        "note": "The sheet warns of possible errors. The surviving part begins and ends mid-text.",
+        "summary": "Tentative interpretation only. Part of a divisional order mentioning Olevsk, Perga, Sushchany and Begun.",
+        "note": "Exact matches in the draft are excluded from the target reading total. The sheet warns of possible errors. The surviving part begins and ends mid-text.",
         "cipher_words": 76,
         "holes": 42,
         "read_share": 0.447
@@ -415,14 +415,14 @@
       {
         "doc": "p094",
         "label": "p094 · Jul 1920 (undated) · Ovu → 8da, part 1 (corrected form)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "transcription": "telegrams/p094/transcription.txt",
         "decryption": "telegrams/p094/decryption.tsv",
         "reading": "telegrams/p094/reading.md",
         "translation": "telegrams/p094/translation.md",
-        "summary": "A conference of political departments is announced for 8 July, probably at Korosten. The agenda breaks off.",
-        "note": "The corrected station fields and the clear address give this direction. The date of reception is blank. The second дивизии reads exactly.",
+        "summary": "Tentative interpretation only. A conference of political departments is announced for 8 July, probably at Korosten. The agenda breaks off.",
+        "note": "Exact matches in the draft are excluded from the target reading total. The corrected station fields and the clear address give this direction. The date of reception is blank. The second дивизии reads exactly.",
         "cipher_words": 41,
         "holes": 24,
         "read_share": 0.415

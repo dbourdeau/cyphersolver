@@ -42,3 +42,7 @@ Other checks on 13 December 2026:
 - DECODE (DECRYPT-WEB RecordsList), holder `I.301.8.667`, sender `Krauklis`, additional information `TRUD`. No matching record returned. The project's DECODE update queue describes the CAW series separately.
 - [Tomokiyo's list](https://cryptiana.web.fc2.com/code/unsolved.htm), [Lasry at Cryptiana](https://cryptiana.web.fc2.com/code/GL.htm), [WWI Cipher Repository, Soviet Russia](https://www.ww1ciphers.com/family/non-german-soviet-russia) and the project's Lasry source lists. The web lists had no match for `TRUD`, `I.301.8.667`, `Krauklis`, `Sedachev` or `02329`. The local source lists had no match for the first three.
 - Zenodo records API. A first attempt returned HTTP 403. A later search returned zero records for `"I.301.8.667"`, `"Krauklis" AND "TRUD"`, and `creators.name:<name> AND TRUD` with Prizmic, Shobrook and Lasry in turn.
+
+## Check for parallel wording, 13 December 2026
+
+The Polish and Russian Google Books index searches for “Suszczany” “Perga” “Bieguń”, “Korosteń” “wydziałów politycznych” “8 lipca”, “участок Перга” “Сущаны” “Словечно” and “совещание политотделов” “Коростень” “8 июля” yielded no matching passage. The Polish searches included Nowik, *Bitwa o Ukrainę*, *Bitwa warszawska* and Pepłoński. This leaves the unchecked print pages above open.

@@ -291,8 +291,9 @@ def main():
         entry = texts[str(doc)]
         assert (entry['cipher_words'], entry['holes']) == (n, h), (doc, n, h)
         assert entry['read_share'] == round((n - h) / n, 3), doc
-        total += n
-        read += n - h
+        if entry['state'] in ('read', 'read in part'):
+            total += n
+            read += n - h
         got = controls(doc, sources, shift, gloss, final, score)
         assert got == SUPPLEMENT['controls'][str(doc)], (doc, got)
         if doc == 'p045':
@@ -301,7 +302,7 @@ def main():
             print('p074: second reception of p045, same shift. Controls:', check)
         print(f'{doc}: shift {shift}; gloss table alone, trigram gain {got[0]} bits against {got[1]} at the best other '
               f'shift; reading table {got[2]} bits against {got[3]} for the best of 1,000 pair shuffles; '
-              f'{len(words)} exact words, {n - h}/{n} cipher words read')
+              f"{n - h}/{n} exact words ({entry['state']})")
     out = profile['outcome']
     assert out['fraction_read_unit'] == 'words' and out['fraction_read'] == round(read / total, 6)
     print(f'{read} of {total} cipher words read ({read / total:.1%}).')
