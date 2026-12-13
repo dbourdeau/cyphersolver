@@ -200,7 +200,7 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read_unit": "words",
+    "fraction_read_unit": "tokens",
     "fraction_read_method": "measured",
     "fraction_read_source": "COUNTS.tsv and group-doubts.tsv. 28/35, 175/215 and 61/67. Exact received groups without recorded doubts or differences from the draft. The wire-only ARBITRAL is legible but excluded from this agreement count.",
     "fraction_read": 0.832807570977918,
@@ -267,6 +267,14 @@
         "summary": "The next telegram will summarize instructions issued by the United States. The numbered topics can be referred to separately.",
         "cipher_words": 35,
         "holes": 7,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
         "read_share": 0.8,
         "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
       },
@@ -282,6 +290,14 @@
         "summary": "The eleven points include a permanent arbitral tribunal. The received wire adds arbitral to the text of the published draft.",
         "cipher_words": 215,
         "holes": 40,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
         "read_share": 0.813953488372093,
         "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
       },
@@ -297,6 +313,14 @@
         "summary": "Rio Branco relays the Chilean government's views, including limits on arbitration and support for reducing the costs of armed peace.",
         "cipher_words": 67,
         "holes": 6,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
         "read_share": 0.9104477611940298,
         "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
       }
