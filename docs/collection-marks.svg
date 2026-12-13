@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+  <title>Dial, quill and archive</title>
+  <g stroke="#000" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="40" cy="40" r="30"/><circle cx="40" cy="40" r="24" stroke-width="4" stroke-dasharray="1 4.0265"/>
+    <circle cx="40" cy="40" r="18"/><circle cx="40" cy="40" r="4"/>
+    <path d="M40 5v10m0 50v10M5 40h10m50 0h10M29 51l5-17 17-5-5 17zM29 51l8-8m6-6 8-8"/>
+    <g transform="translate(80)">
+      <path d="M8 73Q26 49 60 19M17 62Q14 24 71 7Q68 21 62 30L48 35 58 36Q48 56 17 62ZM24 53l3-14m4 8 15-4m-8-3 2-11"/>
+      <path d="M26 70h33m4 0h9"/>
+    </g>
+    <g transform="translate(160)">
+      <path d="M6 26 40 7l34 19ZM20 25 40 14l20 11M11 31h58M11 64h58M6 69h68M16 59h48"/>
+      <path id="column" d="M16 35h8m-7 0v20h6V35m-7 20h8"/>
+      <use href="#column" x="13"/><use href="#column" x="26"/><use href="#column" x="39"/>
+    </g>
+  </g>
+</svg>
