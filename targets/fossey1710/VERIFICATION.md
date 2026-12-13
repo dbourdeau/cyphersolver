@@ -1,8 +1,8 @@
 # Check of the contributor's key and reading (8 Nov 2026)
 
 What an AI model (Claude) checked of the submission by Harumi-Matsuba (issue #204, repository `fossey1710-public`, commit 4197d83).
-The Beinecke images are not reachable from the project's environment (collections.library.yale.edu is refused by the network
-policy), so **no transcription was compared with an image by the project**, and the spot check of the 9-or-g and 1-or-long-s places
+The Beinecke images were not reachable from the project's environment on 8 Nov 2026 (collections.library.yale.edu was refused by the network
+policy; reachable again on 12 Dec 2026, see NOTES), so **no transcription was compared with an image by the project**, and the spot check of the 9-or-g and 1-or-long-s places
 promised on the issue could not be made. No human has checked the transcription, as the contributor says.
 
 ## 1. The reading is the key applied to the transcription

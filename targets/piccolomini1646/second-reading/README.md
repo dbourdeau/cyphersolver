@@ -2,6 +2,8 @@
 
 The writer of 24874 asks for information on the **Paesi Bassi**, the Low Countries, and discusses military and civil government. He refers back to his letter of the thirteenth. In 24876 the writer complains that the only orders from Bavaria are to fight, accompanied by letters of complaint. He then passes on a report that the duke of Bavaria wants peace. Both reports use the vowel table published by Václav Vlnas. WAINUT previously established that the table applies to these frames and recovered substantial portions of both. [Earlier reading and counts](../NOTES.md) · [Vlnas's photographs, appendix B21 and B22](https://theses.cz/id/p3p2kb/P_lohy_A_a_B.zip)
 
+The [six-line postscript of 13 November](postscript-24873_2.md) may contain the earlier request. The proposed place name *Fiandra* depends on a blotted initial.
+
 ## Who wrote them?
 
 On the neighboring signed letter, 24873_2, the subscription reads **Camillo Boccamaggiore**. The dateline gives the thirteenth and the scribal abbreviation for November. The independently catalogued letter from the same correspondent, 24880, supplies a comparison signature on its last frame. The long entry into the capital C, compressed *Camillo*, looped B, paired descending strokes in *maggiore* and long final flourish agree. The archive's record for 24880 names Boccamaggiore. In the original unrotated 2200 × 1650 JPEGs, compare rectangles (1940,55)–(2187,1025) in 24873_2 and (1925,1)–(2160,676) in 24880_2. The signature on the latter is fainter. The hands of the letter bodies alone do not establish personal authorship. [Archive record for 24880](https://www.portafontium.eu/cbguide/soaz/267/871?language=de)
