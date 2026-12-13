@@ -6,42 +6,42 @@
   "seen": {
    "kind": "scan",
    "where": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=7",
-   "extent": "Polish outgoing telegram, PDF 7, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785.",
-   "cipher": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785."
+   "extent": "Polish outgoing telegram, PDF 7,58, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785 on p. 7. The three-line Bucarest version starts 56734 84155 89504 and ends 10584. Same date, header and office number. Counted together without assuming identical text.",
+   "cipher": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785 on p. 7. The three-line Bucarest version starts 56734 84155 89504 and ends 10584. Same date, header and office number. Counted together without assuming identical text."
   },
   "prior_art": {
-   "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7, dispatch 48233.",
-   "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7, dispatch 48233.",
-   "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 7, dispatch 48233.",
-   "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military mission in Sevastopol.",
+   "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7,58, dispatch 48233.",
+   "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7,58, dispatch 48233.",
+   "lasry": "No Lasry key match identified for I.301.8.640, part 3, PDF 7,58, dispatch 48233.",
+   "edition": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military posts in Sevastopol and Bucharest. No 48233 in searchable Dwa bratanki text.",
    "literature": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
   },
-  "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 30749 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested.",
-  "duplicates": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7 counted once.",
+  "key_check": "PR #1926 covers five-digit 640 traffic as well as four-digit sheets. The opening 30749 is absent from the indicator column. Checked sheet_keys.tsv at f1173c6. Digit permutations vary even for repeated indicators (6360 and 6361). No reading identified for this sheet. Key not tested. The Bucharest opening 56734 is absent from that column too.",
+  "duplicates": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7,58 counted once.",
   "searches": [
    {
-    "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 7, dispatch 48233",
-    "result": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785."
+    "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 3, PDF 7,58, dispatch 48233",
+    "result": "Five-digit groups 30749 77371 85092. Seven lines under Starzewski ending 65749 33785 on p. 7. The three-line Bucarest version starts 56734 84155 89504 and ends 10584. Same date, header and office number. Counted together without assuming identical text."
    },
    {
-    "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
-    "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7, dispatch 48233. No matching portal record found."
+    "query": "DECODE, HCPortal and Cryptoole | I.301.8.640, Starzewski Sewastopol Bukareszt, Polish military posts in Sevastopol and Bucharest, 48233, 46984, 30749 77371 85092",
+    "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.640, part 3, PDF 7,58, dispatch 48233. No matching portal record found."
    },
    {
-    "query": "Cryptiana and Lasry | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
-    "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7, dispatch 48233. No Lasry key match identified for I.301.8.640, part 3, PDF 7, dispatch 48233."
+    "query": "Cryptiana and Lasry | I.301.8.640, Starzewski Sewastopol Bukareszt, Polish military posts in Sevastopol and Bucharest, 48233, 46984, 30749 77371 85092",
+    "result": "No Cryptiana unsolved listing identified for I.301.8.640, part 3, PDF 7,58, dispatch 48233. No Lasry key match identified for I.301.8.640, part 3, PDF 7,58, dispatch 48233."
    },
    {
-    "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 7, dispatch 48233",
-    "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military mission in Sevastopol."
+    "query": "WBH, PISM and Grajek | I.301.8.640, part 3, PDF 7,58, dispatch 48233",
+    "result": "PISM lists the July–December 1920 diplomatic volume in preparation. Grajek §4.27 describes this collection. No matching text located for 48233 or 46984/II to Polish military posts in Sevastopol and Bucharest. No 48233 in searchable Dwa bratanki text."
    },
    {
     "query": "\"I.301.8.640\" \"48233\" \"30749 77371\" deciphered odczytany",
     "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
    },
    {
-    "query": "Project registers and issues | I.301.8.640, Starzewski Sewastopol, Polish military mission in Sevastopol, 48233, 46984, 30749 77371 85092",
-    "result": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7 counted once."
+    "query": "Project registers and issues | I.301.8.640, Starzewski Sewastopol Bukareszt, Polish military posts in Sevastopol and Bucharest, 48233, 46984, 30749 77371 85092",
+    "result": "Header 48233, docket 46984/II. No catalogue or lead match by either number with these groups. PDF 7,58 counted once."
    },
    {
     "query": "\"48233\" Starzewski Sewastopol szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
@@ -49,6 +49,18 @@
    },
    {
     "query": "\"20 października 1920\" \"46984/II\" Starzewski Sewastopol depesza dokumenty wydanie",
+    "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+   },
+   {
+    "query": "\"I.301.8.640\" \"48233\" \"56734 84155\" deciphered odczytany",
+    "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+   },
+   {
+    "query": "\"48233\" Starzewski Bukareszt szyfr rzymdwa Naczelne Dowództwo telegram October 1920 cipher",
+    "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
+   },
+   {
+    "query": "\"20 października 1920\" \"46984/II\" Starzewski Bukareszt depesza dokumenty wydanie",
     "result": "No reading for 48233 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams."
    }
   ],
