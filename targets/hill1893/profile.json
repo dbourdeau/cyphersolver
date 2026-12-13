@@ -499,7 +499,15 @@
     "cipher_words": 7,
     "holes": 0,
     "read_share": 1.0,
-    "summary": "A lame shoulder delays Hill’s trip west. He promises to aid and co-operate in any thing Daly does. The message does not identify the undertaking."
+    "summary": "A lame shoulder delays Hill’s trip west. He promises to aid and co-operate in any thing Daly does. The message does not identify the undertaking.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2077 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Re-read as sentences against decryption_6108.txt / decryption_6564.txt and the MNHS sheets (hashes match SOURCES.md). Every code value checked in the Slater 1890 OCR columns. Coherent English, 0 holes; very short texts, so the statistical test is too short."
+    }
    },
    {
     "doc": "hill-daly-1893-02-09",
@@ -513,7 +521,15 @@
     "cipher_words": 3,
     "holes": 0,
     "read_share": 1.0,
-    "summary": "Hill writes “Election comes off” before the clear words “to-morrow matter will have our attention.” The punctuation and the election are uncertain."
+    "summary": "Hill writes “Election comes off” before the clear words “to-morrow matter will have our attention.” The punctuation and the election are uncertain.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2077 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Re-read as sentences against decryption_6108.txt / decryption_6564.txt and the MNHS sheets (hashes match SOURCES.md). Every code value checked in the Slater 1890 OCR columns. Coherent English, 0 holes; very short texts, so the statistical test is too short."
+    }
    }
   ],
   "notes": "Held-out test in the contributor's own format (verification/): pre-registered, DigiCert RFC 3161 timestamp 2026-12-08 22:58:25 GMT, single run on 6206, S = 0.895 vs best of 200 random offsets 0.347 (pass); it is not a tools/holdout freeze on issue #1023. The original registration preceded the transcription for the test, although the earlier vetting had tried excerpts of 6206 at 200. The tests of the two settings are separate. The Stephen validation is underdetermined. The three Daly texts are too short for the statistical test. See NOTES for the page checks, the repeated eldest and Andrew Beling’s OCR check of 6202 (#1938).",
