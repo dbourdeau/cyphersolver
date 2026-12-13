@@ -604,6 +604,9 @@ second code). Nothing of this is transcribed or counted in the figures above.
 
 ## Remaining gaps
 
+- I/9/25 image 53, 24 unmatched base groups and unresolved names - blocker: open-codes.
+- I/9/25 image 53, R06 doubled stroke and function of supralinear 1825 - blocker: illegible.
+
 - 7 words with a value conflict (322 r15 i, 324 l01 Ryska gränsen, 325 l14 bewijs, 326 l01 slutande, 328 r08 försäkra, 328 l09 aldrahögstes, 328 l18 allernådigst) - blocker: open-codes; both copies agree on the digits, the word reads from the gloss, probably slips of the encipherer or a homophone not separated
 - 3 words where the split between groups is unknown (327 r06 "1500", 330 l08 willkor, 331 l14 pröfwas) - blocker: open-codes; 1640, 1689, 1771 not fixed
 - 1 gloss unread (323 l08, a name over 1313, looks like "v: Haren") - blocker: open-codes; single occurrence, clear in both copies
@@ -837,3 +840,24 @@ words; README, SHA256SUMS).
 - **Not done this round:** the dispatch is not yet in `profile.json` texts or on the page; the readings of 90L-92R need a
   running text and a translation, and the headline share a recount with the whole dispatch. The page is unchanged and
   still describes 93L-95L as in round 29.
+
+## Catalogue 2246, I/9/25, R0003628 image 53 (12 Dec 2026)
+
+Addendum by Andrew Beling (ajbeling), with AI agents. The known second
+code gives a partial Swedish reading of this previously surveyed opening.
+The two frozen image transcriptions agree on 404 of 405 groups. The
+image-backed correction **1034 → 1834** at L03 group 7 yields *uppenbar
+rebelion* with the existing table. The 405 baseline groups include 345
+confirmed, 36 other mapped and 24 unmatched occurrences. The reading
+reports a fear of open rebellion and complaints to the Porte over runaway
+slaves. Both edges continue, and the exact dispatch date is open. The
+published extensions are compared separately, with repairs marked in the
+Swedish and English. See the [image 53 addendum](addendum_image53/README.md)
+for transcriptions, figures, limitations, prior credits and replay.
+
+### Transcription doubts on image 53
+
+The image-backed 1834 at L03 group 7 replaces the first witness's 1034.
+The raised 1825 at L01 is legible. Its insertion remains tentative.
+The R06 doubled stroke is nonnumeric and its meaning is open. See the
+[adjudication](addendum_image53/adjudication.tsv) and [mark ledger](addendum_image53/marks_B.tsv).

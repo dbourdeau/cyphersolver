@@ -276,6 +276,37 @@
     "image_quality": "good",
     "notes": "Contributed by Viktor Kvant (Precatio), with AI agents (issue #1589, PR #1636): transcription D of the ten pages, 1,825 groups (count from count_r31.py's replay). Here lines 1-2 of 90L were compared with the image (round 32); nothing else."
    }
+  },
+  {
+   "id": "opening_I9_25_image53",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25, R0003628 image 53 (both pages), catalogue 2246",
+   "date": "Undated on the opening. The volume begins in 1740.",
+   "year": "unknown",
+   "country": "Sweden",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No running decipherment on the opening. The base key comes from contemporary glosses in other material of the correspondence."
+   },
+   "length": {
+    "tokens": 405,
+    "distinct": 148,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_image53/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://sok.riksarkivet.se/bildvisning/R0003628_00053",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "Two separately frozen transcriptions of one image agree on 404 of 405 baseline groups. L03 group 7 reads 1834 by comparison with 1833 of the same line. A supralinear 1825 stays outside the baseline count."
+   }
   }
  ],
  "system": {
@@ -722,6 +753,15 @@
    "kind": "verification",
    "what": "Issue #2048 (shimakaze-maker, with Codex): two dispatches of I/9/25 exist bare and glossed (29 Jan/9 Feb 1740: images 53 bare, 50 glossed; 9 April 1740: images 97-99 bare, 93-95 glossed). Both pairs checked against the scans here: same groups line for line; about 25 groups of the April pair compared, all agree except 611/511 and 734/754 at the Bonneval line (handwriting). Not worked: no key rebuilt, no text read, nothing counted. Corrects the survey, which said image 99 had no gloss and was not matched.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial",
+   "what": "Catalogue 2246, I/9/25 image 53. Two frozen transcriptions and an image-backed correction read with the existing base second-code key unchanged, 345 of 405 confirmed groups. Separate published comparisons and marked Swedish and English readings are in addendum_image53/."
   }
  ],
  "outcome": {
@@ -922,6 +962,38 @@
     "note": "Found that two dispatches of I/9/25 exist both bare and glossed (images 53/50 and 97-99/93-95); the glossed April copy is the key source for the three-digit code (issue #2048, with Codex). Not worked here yet.",
     "date": "2026-12-13",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2048"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key or decipherment used",
+    "note": "Base second-code key from the January 1740 contemporary Swedish gloss.",
+    "date": "2026-11-10",
+    "source": "PR #379",
+    "covers": "catalogue 2246, R0003628 image 53"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "note": "Volume survey identified the two mostly bare pages at image 53.",
+    "date": "2026-11-12",
+    "source": "PRs #458 and #459, dossier NOTES.md",
+    "covers": "catalogue 2246, R0003628 image 53"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Two image passes with AI agents, collation and correction of 1834 at L03 group 7.",
+    "date": "2026-12-12",
+    "source": "https://sok.riksarkivet.se/bildvisning/R0003628_00053",
+    "covers": "catalogue 2246, R0003628 image 53"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Partial Swedish reading and English translation with the existing second code, with AI agents.",
+    "date": "2026-12-12",
+    "source": "addendum_image53/README.md",
+    "covers": "catalogue 2246, R0003628 image 53"
    }
   ],
   "key_file": [
@@ -1050,6 +1122,16 @@
     "item": "1741 dispatch: his digits compared with the images only on 90L L01-L02, his glossed transcription on 8L and 135L L01-L02 (135L L01 g10 1318 or 1013 not settled)",
     "blocker": "needs-physical-access",
     "detail": "a second reader of the digits; every reader so far is an AI agent"
+   },
+   {
+    "item": "Image 53 of I/9/25: 24 unmatched groups in the base replay, including the apparent name Wi[…]kow and the short letter's recipient.",
+    "blocker": "open-codes",
+    "detail": "The comparisons add values from related gloss witnesses at ten occurrences. They leave the date, signature and exact clear duplicate open."
+   },
+   {
+    "item": "Image 53 of I/9/25: supralinear 1825 and doubled tall stroke on R06",
+    "blocker": "illegible",
+    "detail": "The digits of 1825 are visible. Its possible insertion and the function of the R06 mark are unresolved."
    }
   ],
   "texts": [
@@ -1193,6 +1275,19 @@
      "date": "2026-12-10",
      "note": "The Swedish running text of 90L-92R (reading_00090L-00092R.txt) read as sentences from the opening to the break at the foot of 92R, and translated; it runs on into 93L-93R and the 94R-95L text read in round 29. The bracketed words are the contributor's context and probable readings; the sentences hold around them. Not an independent reader of the images."
     }
+   },
+   {
+    "doc": "opening_I9_25_image53",
+    "label": "Catalogue 2246, I/9/25 image 53, both pages",
+    "transcription": "addendum_image53/transcription.txt",
+    "decryption": "addendum_image53/decryption.txt",
+    "reading": "addendum_image53/reading_sv.txt",
+    "translation": "addendum_image53/translation_en.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "clear_markup": "⟨⟩",
+    "summary": "The dispatch fears an outbreak of open rebellion and describes complaints to the Ottoman Porte over runaway slaves. It says the minister has little time beyond hearing the complainants.",
+    "note": "Known-key application of the published second-code base. There are 345 confirmed groups of 405 baseline groups. Weak values, supplied passages and later witnesses are marked. Pending an independent word-level audit, the opening is outside the existing dossier aggregate."
    }
   ],
   "notes": "Not part of this target and not worked: other glossed or first-code pages of the volumes, a three-digit code, catalogue 2241 and the rest of 2244 (volume I/9/28 beyond images 227-229; image 482 is in another code) (see NOTES). The Khan of Crimea's letter (images 227-229 of I/9/28) is a glossed page read from its contemporary gloss and tested on the frozen key (487 of 602 groups); like Lit. A it is not counted in fraction_read. The rest of the Castellane exchange (image 50 right page, images 51-54, 1,961 groups) was contributed on 16 Nov 2026 as reply_oct1741_cont and is not counted in fraction_read.",
