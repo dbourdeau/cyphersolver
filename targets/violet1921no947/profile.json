@@ -203,14 +203,22 @@
         "note": "66 of 110 proposed lexical occurrences are exact. This is the reading of the fitted trial; supplied words and unresolved phrases remain marked.",
         "cipher_words": 110,
         "holes": 44,
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #2112 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Read reading-ru.md and strict-latin.txt as Russian: the four paragraphs (Polish postponement of the Entente decision, Paris agenda, Riga negotiations, Soviet victory over Wrangel) are coherent with 44 of 110 spans restored or conjectured; replay.py reproduces 66/110, the masked trials and the archived scores (1.17249 vs best shuffle -0.19064). The 907-position stream is a constructed trial and the shuffles are retrospective. Scans and the annealing search not rerun. B."
+        },
         "read_share": 0.6
       }
     ],
     "gaps": [
       {
         "item": "Original cipher body, length and closing check",
-        "blocker": "needs-physical-access",
-        "detail": "The 864-position typescript and Toruń station sheets leave the p. 16 extra slot, p. 17 repeated group and closing 4[2/7]907 unresolved. An independent reception or sender copy could settle them."
+        "blocker": "workable",
+        "detail": "The 864-position typescript and Toruń station sheets leave the p. 16 extra slot, p. 17 repeated group and closing 4[2/7]907 unresolved. Settled only by an independent reception or sender copy, or by a further witness of the same wire; a search of other archive copies is still open."
       },
       {
         "item": "Masked cells, overwritten clusters and several nonmatching groups",
@@ -219,8 +227,8 @@
       },
       {
         "item": "Opening wording, the Entente qualifier, the French treaties clause and other edited spans",
-        "blocker": "needs-physical-access",
-        "detail": "Several readings tie under the fixed fit. A cleaner parallel text or contemporary decipherment could distinguish the alternatives and test the remaining restorations."
+        "blocker": "workable",
+        "detail": "Several readings tie under the fixed fit. These are restorations, not missing material: a cleaner parallel text, a contemporary decipherment, or a further blind test of the tied readings could distinguish the alternatives and test the remaining restorations."
       }
     ]
   }

@@ -104,9 +104,9 @@ two edits to its first word. The name Wrangel requires three.
 
 ## Remaining gaps
 
-- Original cipher body, length and closing check - blocker: needs-physical-access; the 864-position typescript and Toruń station sheets leave the p. 16 extra slot, p. 17 repeated group and closing 4[2/7]907 unresolved. An independent reception or sender copy could settle them.
+- Original cipher body, length and closing check - blocker: workable; the 864-position typescript and Toruń station sheets leave the p. 16 extra slot, p. 17 repeated group and closing 4[2/7]907 unresolved. Settled only by an independent reception or sender copy, or by a further witness of the same wire; a search of other archive copies is still open.
 - Masked cells, overwritten clusters and several nonmatching groups - blocker: illegible; the photographs and parallel witness were collated. Preserve 16 question marks, the 19 unassigned X cells and the stray T. Their presence in the fitted stream does not establish their transmitted function.
-- Opening wording, the Entente qualifier, the French treaties clause and other edited spans - blocker: needs-physical-access; several readings tie under the fixed fit. A cleaner parallel text or contemporary decipherment could distinguish the alternatives and test the remaining restorations.
+- Opening wording, the Entente qualifier, the French treaties clause and other edited spans - blocker: workable; several readings tie under the fixed fit. These are restorations, not missing material: a cleaner parallel text, a contemporary decipherment, or a further blind test of the tied readings could distinguish the alternatives and test the remaining restorations.
 
 ## Escalation
 
