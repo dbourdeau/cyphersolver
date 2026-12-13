@@ -293,6 +293,12 @@
       "kind": "control",
       "what": "Withheld two recto passages from image matching. A trial at v8.18 extends a five-sign repeat to six. The image match fails at higher reverse weights. Kept the position open.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tested alternation on new neighbours in both directions and checked against known vowel classes in 734. Current 733 results depend on the training face and representation.",
+      "result": "partial"
     }
   ],
   "outcome": {

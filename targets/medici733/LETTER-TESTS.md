@@ -1592,3 +1592,54 @@ and the same book, compiler and Python environment as above.
 ~~~sh
 python -B letter_trial/face_test.py /tmp/medici733-pg56498.txt "$d/six.tsv"
 ~~~
+
+### Does alternation extend to new neighbours?
+
+The [earlier test](#a-simpler-two-class-test) held out a face but
+allowed pairs already seen on the training face. Its partition was
+chosen to put neighbours in opposite groups. A familiar pair in
+either order can therefore earn credit again. With the original
+mask, 27 of 32 familiar pairs cross groups in the forward test and
+37 of 42 in reverse. Adding the new pairs below reproduces the
+earlier totals of 78/133 and 145/248.
+
+Run `python novel_edges.py` here. Fit the two groups on the first
+side with [the existing routine](test_alternation.py). Count adjacent
+pairs on the other side within each line. Both signs must occur in
+the fitted partition. Separate identical signs, then pairs seen in
+the same order, then those seen only in reverse. All remaining pairs
+are new. Each occurrence counts. The following table concerns only
+new pairs. For 733 the sides are recto and verso. For 734 they are
+the first six and last six lines.
+
+| Test | First → second | Shuffled mean | Upper tail | Second → first | Shuffled mean | Upper tail |
+|---|---:|---:|---:|---:|---:|---:|
+| 733 earlier mask | 51/101 | .478 | .2655 | 108/205 | .482 | .0770 |
+| 733 current full signs | 74/146 | .486 | .2895 | 145/270 | .474 | .0100 |
+| 733 current bases | 29/68 | .398 | .2630 | 92/196 | .438 | .1450 |
+| 734 including nulls | 19/32 | .355 | .0005 | 28/54 | .425 | .0525 |
+| 734 nulls removed | 14/29 | .315 | .0020 | 25/42 | .414 | .0055 |
+| 734 nulls removed, known classes | 19/29 | .371 | .0005 | 30/42 | .373 | .0005 |
+
+The script shuffles supported signs within each test line 1,999 times
+(seed 1522), leaving unsupported positions and holes in place. It
+recomputes which pairs are new each time. Their number can change.
+The upper tail counts crossing fractions at least as high as observed,
+adding one to numerator and denominator. Restricting the comparison
+to new pairs can depress the baseline well below half because the fit
+already favours crossings among familiar neighbours.
+
+For the final two rows remove all 21 nulls identified in the
+[734 token table](../medici1521/decryption-tokens.tsv), closing the
+gaps within lines. The final row uses the same eligible positions
+but assigns groups directly from the decipherment, taking a, e, i,
+o and u as vowels. After allowing a global exchange of groups the
+first fit differs from that assignment on T and U among 22 signs.
+The second differs on I and X among 23. These are sign identifiers.
+Even two disagreements can appreciably reduce the crossing count.
+
+For 733 the current full signs give a stronger result when training
+on the verso. The effect is weaker going the other way and with the
+earlier mask. The tests share data, use several representations and
+were chosen after examining both faces. The apparent alternation
+does not yet justify assigning vowel values to either group.
