@@ -18,8 +18,8 @@ measurement and [review](earlier-review.json) stand separately.
 [Literal output](decryption.tsv) uses key_hand1_v3.json unchanged.
 For *la derniere fois* see the [two other double-barred signs](../fois.md).
 
-The [French](reading_fr.txt) has 91 unbracketed words in 100 minimum
-cipher positions. The other 9 comprise 8 conjectures and one gap of
+The [French](reading_fr.txt) has 92 unbracketed words in 100 minimum
+cipher positions. The other 8 comprise 7 conjectures and one gap of
 unknown length. Angle brackets mark clear script. See the [English](reading_en.txt).
 
 ## Why spare the Huguenots suspicion?
@@ -41,6 +41,38 @@ on line 14 starts the word counted in [the continuation](../f161r-end/).
 At the opening *duquel* refers back to Marquet, and the [crescent comparison](../crescents.md) supports f
 across *chi|[C2]re*. The same comparison shows the bars in *derniere*,
 *querele* and *le* before 15.
+
+## The end of veuz
+
+The [first](../f161/read1.txt) and [second](../f161/read2.txt) November passes have !b at 3.13, just after
+a divider. The first eleven signs give *les auons ueu*. Adding b
+would give *les avons veuf*. The [dark stroke](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/4850,1040,1900,540/max/0/default.jpg)
+has a small loop at its foot, but its stem slopes down towards the right.
+Compare the b four signs later at the beginning of *feniere*.
+
+The comparison covers every b in the revised rows of 161r and all
+three [steep hooks](../hooks.md) on this page. Measure the change in
+the left edge of the ink between two strips 18 pixels apart, positive
+to the right. At grey cutoffs 190, 195 and 200 the ten b examples
+move **5 to 13 pixels left**. The disputed sign moves **9 pixels right**.
+The endings in *Huguenotz* and *fauxbourz* move 11 pixels right.
+At 165, 180 and 185 some light strokes break up. The script reports
+missing measurements for 9.22 at 165 and for 22.5 at all three.
+No measured sign changes direction. The comparison is retrospective.
+
+In the [third volume of Henri IV’s letters](https://archive.org/details/recueildeslettre03henr)
+a letter to Rennes has *nous les avons veus* (OCR line 28441).
+This supports a plural participle. I print *veuz* following the
+[plural convention](../plurals.md). The spelling with s is also
+possible. The final sign at the page edge of line 2 still gives e in the
+transcription, so *nous* remains conjectural.
+
+Run `python f161r/veuz.py "$d"` here with the [hooks.py image folder](../hooks.md#reproduction),
+Pillow, NumPy and OpenCV. The script writes veuz.png. In each 66-pixel
+square on the half-size scan, take the ink component with over 50
+pixels whose centre of mass is closest to the crop centre. Compare
+the median leftmost column on occupied rows 18–26 and 36–44,
+counting from zero. A blank strip gives no measurement.
 
 ## Two accounts of the same dispute
 

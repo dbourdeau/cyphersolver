@@ -56,7 +56,7 @@ is tried on every occurrence, including the difficult ones.
   *fauxbourz* (161r.24 and across 161v.1–2). I leave the modernized
   *fauxbourgs* bracketed because the g is absent both times. On
   161r.3 the sign after *veu* is heavy and follows a divider.
-  *Veuz* stays tentative.
+  The [slope comparison](f161r/README.md#the-end-of-veuz) supports *veuz*.
 - The three remaining steep forms are on 158r. The literal
   *neantmintz* on line 6 still needs emendation. Line 17 gives
   *seulz* and the proposed name. The plural readings support the

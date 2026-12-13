@@ -247,7 +247,7 @@ The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passage
 
 ## F. 161r, lines 1–14, 13 December 2026
 
-The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. A rising stroke on three diamonds may distinguish g from i. The literal output retains the earlier key.
+The [comparison of all ten b signs with the three steep hooks](f161r/README.md#the-end-of-veuz) supports *veuz* on 161r.3. The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. A rising stroke on three diamonds may distinguish g from i. The literal output retains the earlier key.
 
 ## Crescents and barred signs, 13 December 2026
 
