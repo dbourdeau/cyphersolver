@@ -18,7 +18,7 @@ Method class: key recovered based on adjacent plaintext (the plaintext is a cont
 
 ## Reading
 
-`reading.md` (Italian and English); `replayed.tsv` is the key output of `replay.py` on `august.tsv` (re-run at review, same output). In English: "as of 29 (Dionigi), so of 31 (Maestrino), I hear strange things from day to day. Get the whole matter clear now from 30, for there is no need to have so many scruples." Dionisio Pucci is a plausible identification. Alfonso II wrote to his widow on 31 July from the same camp ([MAP XCVI 265](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=100965)). The condolence supplies the full name. The May gloss supplies only the given name.
+`reading.md` (Italian and English); `replayed.tsv` is the key output of `replay.py` on `august.tsv` (re-run at review, same output). In English: "as of 29 (Dionigi), so of 31 (Maestrino), I hear strange things from day to day. Get the whole matter clear now from 30, for there is no need to have so many scruples." Dionisio Pucci is a plausible identification. Alfonso II wrote to his widow on 31 July from the same camp ([MAP XCVI 265](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=100965)). The condolence supplies the full name. The May gloss supplies only the given name. The widow letter of 31 July implies that Pucci had already died, so the identification leaves it open how a dead man is the subject of the reports; this is not resolved here.
 
 Counts: 20 cipher words; holes 4 (the opening pair, *[l]a*, *c[h]iaritevi*, code 30); 16 read of 20 total cipher words (80.0%).
 
@@ -38,6 +38,7 @@ A GPT-6 image screen, independently checked by GPT-6.2 Sol, compared the survivi
 - The opening pair after the two cancellations - blocker: illegible; the second stroke is shorter than the cipher i, and the cancellations cover the context at 1272 px
 - *[l]a* and *c[h]iaritevi* (the l indistinct, the h group retouched) - blocker: illegible; 1272 px is the archive's largest image
 - *che non bisogna* against *ché mi bisogna* (clear words, outside the cipher-word count) - blocker: workable; three AI readers compared the original hand and preferred different readings. A palaeographic comparison with more examples from the same hand could settle it.
+- No person has checked the signs; all readers are AI agents - blocker: workable; a person who reads Italian hands of the 1490s could check the sign readings against the image
 
 ## Escalation
 

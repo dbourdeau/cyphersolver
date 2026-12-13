@@ -114,6 +114,12 @@
    "kind": "verification",
    "what": "Review round 29: image A0000693 fetched (SHA-256 as in sources.tsv); dateline MCCCCLXXXXIIII and Morandini II p. 488 (ago. 1, n. 223) confirm 1 Aug 1494 and Cappelli; word divisions and sign counts of the three cipher lines agree with august.tsv; scripts re-run with identical output. 16 read of 20 total cipher words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Targeted sibling image screen for code 30: a GPT-6 image screen, independently checked by GPT-6.2 Sol, compared the numbers on August no. 223 c. 362r with the cipher-bearing scans of no. 232 c. 380v (A0000732) and the slip filed with no. 234, c. 391bis recto (A0000747). In no. 232 the gloss del regalo di Dionigi falls over a phrase ending in 29. No securely aligned 30 and plaintext were found on either image. No screen output or alignment table was filed with the pull request, so this step cannot be reproduced from the repository.",
+   "result": "failed"
   }
  ],
  "outcome": {
