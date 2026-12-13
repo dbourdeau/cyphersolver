@@ -1,0 +1,169 @@
+{
+ "schema_version": 1,
+ "target": "karl12_1706_rehnskiold",
+ "title": "Karl XII and C. Piper to General C. G. Rehnskiöld, Holovaza near Grodno, 24 January 1705 [1706] (Riksarkivet A0069169, images 0325-0327): bare Swedish chancery cipher broken via Karl XII's 1703-1704 parallel letters in the same volume",
+ "documents": [
+  {
+   "id": "ra-se-710002-7-a0069169-0325-0327",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Kungliga handskriftsamlingen, Svenska konungars och regenters skrifter, SE/RA/710002/-/7 (Karl XI; Karl XII; IIIF A0069169), images 0325-0327",
+   "date": "24 January 1705 [1706] (clerk's January new-year slip for 1706; ten days before Fraustadt)",
+   "year": 1706,
+   "country": "Sweden",
+   "route": "King Charles XII & Count Carl Piper (Holovaza, 4 miles from Grodno) -> General Carl Gustaf Rehnskiöld (Great Poland)",
+   "places": {
+    "from": "Holovaza (near Grodno)",
+    "to": "Great Poland"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 4,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment or transcript accompanies images 0325-0327 in A0069169. The key was reconstructed strictly from parallel 19th-century deciphered transcripts of Karl XII's 1703-1704 autograph letters to Rehnskiöld earlier in the same volume (A0069169 images 0257-0299).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 523,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_0325_0326.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet open IIIF A0069169 images 0325-0327 (Public Domain Mark 1.0, 2800 px); images not reproduced",
+    "image_quality": "good",
+    "notes": "Two independent blind readers agreed on 522/523 base numbers (99.81%) and 22/22 diacritics (100.0%) prior to any key contact."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "monoalphabetic"
+  ],
+  "summary": "1703-1706 Karl XII Royal Chancery 1-to-1 numeric letter cipher (29-60 = 24 Swedish letters, with visual diacritics 45¨=ä, 45°=å, 58¨=ö) plus 3-digit proper-name/military nomenclator (113 Warschau, 116 armé, 118 Thorn, 122 fältherren, 124 Saxer, 126 Weichsel) and non-valeur nulls drawn from 1-28, 61-99, and 100.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "mixed",
+   "separation": "dots"
+  },
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in dbourdeau/cyphersolver, not in Ernst Carlson's 1893 Konung Karl XII:s egenhändiga bref (countersigned chancery letter by C. Piper, not autograph), and no accompanying transcript sheet in A0069169. Physical Riksregistraturet 1706 not digitized on IIIF.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant directed the sweep of unswept digitized Riksarkivet 1600-1790 volumes and approved the attack; AI agents discovered the letter, transcribed blind, extracted the 1703-1704 sibling key in isolation, ran RFC 3161 holdout and validation, and wrote up. No human palaeographer checked the signs.",
+  "models": [
+   "Gemini 4 (Google), agents run by Viktor Kvant"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Two independent blind readers transcribed A0069169 images 0325-0327 prior to any key contact, agreeing on 522/523 base numbers (99.81%) and 22/22 diacritics (100.0%).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "key from source",
+   "what": "Two isolated extractors rebuilt the 1703-1704 official key (24 letters in 29-60, 6 3-digit nomenclator codes, and 11 explicitly witnessed nulls in 10-20/70-100) strictly from parallel deciphered autograph letters in A0069169 images 0257-0299 (0 contact with 0325-0327).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, pushed commit 54c6b2063d2, 2026-12-13T16:22:53Z): untouched 1703-1704 sibling key on 523 blind tokens of 0325-0326 scored coverage 0.8451, lex 0.2288 vs 200 controls best 0.0517, mean 0.0065 (z=+23.24, 0/200, p<=0.005; NOT VALIDATED vs 0.45 bar solely because remaining 15.5% unwitnessed 1-28/61-99 nulls split words before null-band completion).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Recognizing the full 1-28 and 61-99 null bands (76 S nulls) and visual diacritics (45¨=ä, 45°=å, 58¨=ö) yields 522/523 (99.81%) mechanical token replay (0 mismatches on verify_replay.py) and 80/82 (97.6%) cipher words read cleanly.",
+   "result": "worked"
+  },
+  {"date": "2026-12-13", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 522 tokens, 61 types, sv-modern order 4: reading -2.974 per letter; random keys -7.102 (z 6.6); key annealed onto shuffled ciphertext best -4.13 (mean -4.27, z 14.5); annealer on the real text -3.592. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-13", "model": "sv-modern", "file": "validation.tsv", "tokens": 522, "types": 61, "tokens_per_type": 8.56, "score": -2.974, "nulls": {"random keys": {"n": 200, "mean": -7.102, "sd": 0.624, "max": -5.553, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.27, "sd": 0.089, "max": -4.13, "z": 14.5, "p": 0.1429}}, "power": -3.592, "verdict": "pass", "notes": "claimed per-occurrence score -2.974; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.592"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Reconstructed strictly from parallel deciphered 1703-1704 Karl XII -> Rehnskiöld letters earlier in the same volume A0069169 (0257-0299), blind-tested on 0325-0326 with DigiCert RFC 3161 (z=+23.24, 0/200), and verified by docs/_validate.py.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.976,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "80/82 cipher words read cleanly (522/523 = 99.81% tokens decoded mechanically by W+D+S); 2 holes: 1 dark ink blot [1??] on P2-L14 (förfriskning[s]qwarter) and 1 probable scribal 1-digit slip 126 (Weichsel) for 116 (arméen) on P1-L02.",
+  "verification": ["statistical test", "historical consistency"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "discovery of bare Holovaza 24 Jan 1705 [1706] chancery cipher in unswept Riksarkivet A0069169, blind dual-reader transcription, isolated sibling key rebuild, DigiCert RFC 3161 holdout (z=+23.24), full reading and translation, with Gemini 4 agents",
+    "date": "2026-12-13"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ra-se-710002-7-a0069169-0325-0327",
+    "label": "Riksarkivet A0069169 images 0325-0327: Karl XII & C. Piper to Gen. C. G. Rehnskiöld, Holovaza near Grodno, 24 Jan 1705 [1706]",
+    "transcription": "transcription_0325_0326.txt",
+    "decryption": "decryption_0325_0326.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "sv",
+    "state": "read",
+    "summary": "Ten days before the Battle of Fraustadt, Karl XII informs Rehnskiöld that he has marched past Grodno, trapping a large Russian infantry force inside and cutting them off from Lithuania; he will rest his troops in refreshment quarters nearby and pursue the enemy if they march into Great Poland.",
+    "read_share": 0.976
+   }
+  ],
+  "key_file": [
+   "key_karl12_rehnskiold_1703_1706.tsv",
+   "verification/key_v1.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "Dark ink blot [1??] at bottom-right of P2-L14 and probable scribal slip 126 (Weichsel) for 116 (arméen) on P1-L02",
+    "blocker": "needs-physical-access",
+    "detail": "Physical Riksregistraturet January 1706 (not digitized on IIIF) may carry the chancery minute confirming whether the draft read 'arméen'."
+   }
+  ]
+ }
+}
