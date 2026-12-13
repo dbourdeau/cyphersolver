@@ -1,5 +1,7 @@
 # Pierre in Le Figaro, 19 December 1896 (catalogue 7224)
 
+Status: no write-up
+
 The writer asks for a meeting for the third time. The [notice](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961219-Pierre.jpg) has a clear heading, PIERRE, and three lines of cipher in the personal column of [Le Figaro, 19 December 1896](https://gallica.bnf.fr/ark:/12148/bpt6k283865k). Nothing in the notice identifies either correspondent.
 
 ## Reading
