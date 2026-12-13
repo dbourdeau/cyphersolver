@@ -1,0 +1,56 @@
+{
+ "9732": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_62.parquet",
+   "extent": "gallica_presse_62.parquet, row 3735, complete_text[166112:166367]. OCR landmarks: 784. vfb 66 … 2366 uc.",
+   "cipher": "Three lines mix numbers and letters with irregular spacing. Compare the two v 876 groups on the last line. The leading characters may be misread. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75307567 784. vfb 66 2366 uc.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75307567 784. vfb 66 2366 uc.",
+   "lasry": "No Lasry key match found for bpt6k75307567 784. vfb 66 2366 uc.",
+   "edition": "Inspected gallica_presse_62.parquet, row 3735, complete_text[166112:166367]. The surrounding notices supply no explicit decipherment of 784. vfb 66. This check covers the text export only.",
+   "literature": "No reading of the 0Q e. notice containing 784. vfb 66 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key printed alongside 784. vfb 66 in the OCR or located in the checked project and key indexes. No key tested.",
+  "duplicates": "No issue or project match by identifier and distinctive groups for 0Q e. on 1913-11-19. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Gil Blas (Paris), 1913-11-19, classified notices, 0Q e. (bpt6k75307567)",
+    "result": "Three lines mix numbers and letters with irregular spacing. Compare the two v 876 groups on the last line. The leading characters may be misread. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75307567 784. vfb 66 2366 uc",
+    "result": "No matching DECODE or portal record for bpt6k75307567 784. vfb 66 2366 uc."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75307567 784. vfb 66 2366 uc",
+    "result": "No corresponding Cryptiana listing for bpt6k75307567 784. vfb 66 2366 uc. No Lasry key match found for bpt6k75307567 784. vfb 66 2366 uc."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_62.parquet, row 3735, complete_text[166112:166367]",
+    "result": "Inspected gallica_presse_62.parquet, row 3735, complete_text[166112:166367]. The surrounding notices supply no explicit decipherment of 784. vfb 66. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k75307567 784. vfb 66 2366 uc",
+    "result": "No issue or project match by identifier and distinctive groups for 0Q e. on 1913-11-19. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Gil Blas\" \"19 novembre 1913\" Paris petite correspondance chiffrée cryptogramme déchiffrement",
+    "result": "No matching published reading located for 0Q e. in the results."
+   },
+   {
+    "query": "\"784. vfb 66\" \"2366 uc\" Gil Blas cipher solution 1913 newspaper",
+    "result": "No matching published reading located for 0Q e. in the results."
+   },
+   {
+    "query": "\"Gil Blas\" \"19 novembre 1913\" \"Yvonne Fredeau\" transcription annonce édition Paris",
+    "result": "No matching published reading located for 0Q e. in the results."
+   }
+  ]
+ }
+}
