@@ -95,8 +95,9 @@ appear to describe the same meeting. The meaning or location of
   the e of Gouvernet. Read [17 as *sieur*](../sieur.md). Read [15 as *dit*](../dict_code.md#testing-15-in-the-first-hand).
 - Line 7 has a crossed 17 and *co* for proposed *ce*.
   [Line 8](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/6540,1630,1700,750/max/0/default.jpg)
-  interrupts `15 17 9 8` with clear *Je vous diray*, followed by F
-  (s) and *de la ... intelligence*. Compare the same intrusion after
+  interrupts `15 17 9 8` with clear *Je vous diray*, followed by a
+  [double shaft with a returning foot](../hooked_ff.md) and *de la ...
+  intelligence*. Compare the same intrusion after
   *Monsieur de* on [207v.5](../f207v/README.md)
   ([left page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)).
   Neither the function of this phrase nor the missing name is secure.

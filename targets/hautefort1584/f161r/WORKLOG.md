@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Distinguished 8.21 from plain F by the lower return. Replayed the unchanged key. The gap remains. See ../hooked_ff.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
 # F. 161r, lines 1–14 · minimumnz with OpenAI Codex GPT-6
 
