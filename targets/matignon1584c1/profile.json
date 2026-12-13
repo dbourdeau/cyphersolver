@@ -251,6 +251,12 @@
    "kind": "reading",
    "what": "PR #1841 (Viktor Kvant): C4 = a / P4 = g split in contributor_tydverk/key.tsv and the transcription (three 4s of f. 24 l. 1 checked at the Gallica image in review: ung plain, beaucoup crossed, gens plain); f. 24 aligned word by word with its period decipherment: 93 of 114 as written, 106 of 114 (93.0%) with the clear text; decodes of f. 151v (170 of 270) and f. 152r (45 of 65), decoded, not read; key_comparison.tsv. verify_replay 0 mismatches; holdout check valid. Counts recomputed from the word tables.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "PR #2031 (minimumnz, Matignon issue #2838, f. 24r): the royal sign of item 19 checked (Q9 OVB proposed, 'que le Roy' for 'que l'on'), D6 proposed for SIG6 at Kvant L08.17 (prudence acoustumee), and [?vous] proposed at 5.32 and 8.4. Proposals in NOTES only: key.tsv, transcriptions, the 106 of 114 count and the gaps are unchanged; chosen after inspection, not a held-out test. Scripts f24/check_roy.py, check_prudence.py, check_vous.py reproduce the strings.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -289,6 +295,13 @@
     "note": "f. 151v and f. 152r transcribed and decoded, the C4/P4 split, f. 24 aligned with its period decipherment, with AI agents; PR #1841",
     "date": "2026-12-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1841"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "f. 24r: royal sign (Q9 OVB), prudence (D6) and [?vous] proposals, three check scripts; proposals only, no count changed; PR #2031",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2031"
    }
   ],
   "contribution": [
