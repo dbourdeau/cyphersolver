@@ -4,9 +4,9 @@
   "title": "Kawalerja, December 1920 · Caucasus Front order on indefinite leave",
   "documents": [
     {
-      "id": "311-3549",
+      "id": "8532",
       "read": "read in part",
-      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/1, PDF pp. 55–56, 108–111 (copy pp. 36–38) and 57–58. Relay serial 311, no. 3549/моб",
+      "shelfmark": "CAW/WBH, Division II NDWP, I.301.8.664/1, PDF pp. 55–56, 108–111 (copy pp. 36–38) and 57–58. Relay serial 311, no. 3549/моб (catalogue 8532, station 14 receipt 1020, I.301.8.665/1, PDF pp. 74–75).",
       "date": "23 December 1920 (transmitted 24 December)",
       "year": 1920,
       "country": "Soviet Russia",
@@ -18,7 +18,7 @@
           "interlinear"
         ],
         "partial": true,
-        "source": "Polish Cipher Bureau pencil on the closing lines of pp. 55–56."
+        "source": "Polish Cipher Bureau pencil on the closing lines of I.301.8.664/1, pp. 55–56 (station 5)."
       },
       "length": {
         "tokens": 396,
@@ -31,7 +31,7 @@
         "by": "llm from images",
         "source": "https://web.archive.org/web/20200703173143id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_1.pdf#page=55",
         "image_quality": "fair",
-        "notes": "Counted pairs after subtraction in all 132 collated groups, including four unassigned pairs. Each reception has a separate transcription."
+        "notes": "Counted pairs after subtraction in all 132 collated groups, including four unassigned pairs. Each reception has a separate transcription. Station 14 received this on 27 December at 21:10. https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=74"
       }
     }
   ],
@@ -118,6 +118,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py) with the Russian scorer in validate_ru.py. All pairs scored before editorial changes. The negative control scored weak.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated the 25 address and 107 message groups of station 14 in order against the existing edition. 119 groups agree, eight differ and five contain an uncertain digit. The selected groups and reading are unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -191,18 +197,25 @@
         "role": "solution",
         "date": "2026-12-13",
         "note": "Directed the AI-assisted transcription, reconstruction of the Bureau’s table and reading of the unannotated address and order."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "source": "https://cyphersolver.com/solve/8532.html",
+        "note": "Catalogued station 14 receipt 1020 and located its two sheets."
       }
     ],
     "texts": [
       {
-        "doc": "311-3549",
-        "label": "No. 3549/моб, relay 311 · 23 December 1920",
+        "doc": "8532",
+        "label": "Catalogue 8532 · No. 3549/моб, relay 311 · 23 December 1920",
         "state": "read in part",
         "language": "ru",
         "transcription": [
           "transcription.txt",
           "station11.txt",
-          "station6.txt"
+          "station6.txt",
+          "station14.txt"
         ],
         "decryption": "decryption.tsv",
         "reading": "reading.md",
@@ -217,22 +230,22 @@
       {
         "item": "Те[р]области, Прими[т]е and ру[к]оводствуясь",
         "blocker": "needs-physical-access",
-        "detail": "Both long receptions give the same three slips. A clear outgoing copy could confirm the emendations."
+        "detail": "Stations 5, 11 and 14 share all three slips. A clear outgoing copy could confirm the emendations."
       },
       {
         "item": "Кавтрудово[…]",
         "blocker": "needs-physical-access",
-        "detail": "Both give 232222. The fragment lacks this group."
+        "detail": "Stations 5, 11 and 14 give 232222. The fragment lacks this group."
       },
       {
         "item": "наштакавказфронт[а]",
         "blocker": "needs-physical-access",
-        "detail": "The two longer copies disagree before Бузников. The outgoing sheet could distinguish an ending from an initial."
+        "detail": "Stations 11 and 14 give 136363 against 336363 at station 5. Only a full signature could distinguish an ending from an initial."
       },
       {
         "item": "Final sign",
         "blocker": "too-short",
-        "detail": "Neither final group establishes a value for the last pair or whether it is padding."
+        "detail": "Station 5 gives во· against в·· at stations 6, 11 and 14. Neither establishes the final sign or whether it is padding."
       }
     ]
   }

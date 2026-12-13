@@ -9,7 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = dict(key='key.json', transcription='transcription.txt, station11.txt, station6.txt',
+SOURCES = dict(key='key.json', transcription='transcription.txt, station11.txt, station6.txt, station14.txt',
                reading='reading.md')
 
 
@@ -67,17 +67,22 @@ def witnesses():
     six = ['-'] * 107
     six[8:48] = g[:23] + g[24:]
     six[56:68], six[90:] = h, k
+    # Receipt 1020 is a check on the existing edition. No shifts or substitutions.
+    addr, body = [part.split() for part in stream('station14.txt').split(' = ')]
+    assert (len(addr), len(body)) == (25, 107)
+    assert all(re.fullmatch(r'[0-9?]{6}', group) for group in addr + body)
+    assert addr[11:13] == ['226653', '056671'] and body[-2:] == ['329763', '284322']
     # Choose complete attested fields only. Explicit exceptions to station 5.
-    for part, primary, ms, fragment, take_ms in (
-        ('A', a[:11]+a[17:], c, f+['-']*24, {5, 13, 16, 23}),
-        ('B', b, d, six, {3, 22, 38, 41, 46, 52, 60, 61, 91, 98, 105, 106})):
-        for i, (s5, s11, s6) in enumerate(zip(primary, ms, fragment, strict=True), 1):
-            yield part+str(i), (i-1) % 2, s5, s11, s6, 11 if i in take_ms else 5
+    for part, primary, ms, fragment, check, take_ms in (
+        ('A', a[:11]+a[17:], c, f+['-']*24, addr, {5, 13, 16, 23}),
+        ('B', b, d, six, body, {3, 22, 38, 41, 46, 52, 60, 61, 91, 98, 105, 106})):
+        for i, (s5, s11, s6, s14) in enumerate(zip(primary, ms, fragment, check, strict=True), 1):
+            yield part+str(i), (i-1) % 2, s5, s11, s6, s14, 11 if i in take_ms else 5
             if part == 'A' and i == 11:
                 for j in range(6):
-                    yield 'repeat'+str(j+1), (j+1) % 2, a[11+j], '-', '-', 0
+                    yield 'repeat'+str(j+1), (j+1) % 2, a[11+j], '-', '-', '-', 0
             if part == 'B' and i == 31:
-                yield 'B31alt', 0, '-', '-', g[23], 0
+                yield 'B31alt', 0, '-', '-', g[23], '-', 0
 
 
 def decode(pairs):
@@ -86,15 +91,20 @@ def decode(pairs):
 
 def collate(write=False):
     check_key()
-    lines = ['slot\tS5\tS5_raw\tS11\tS11_raw\tS6\tS6_raw\tuse\tgroup\tsubtract\tpairs\traw']
+    lines = ['slot\tS5\tS5_raw\tS11\tS11_raw\tS6\tS6_raw\tS14\tS14_raw\tuse\tgroup\tsubtract\tpairs\traw']
     val = ['# model: ru-kawalerja', '# source: decryption.tsv, all pairs after subtraction, no emendations']
     pairs = {'address': [], 'message': []}
-    for label, phase, x, y, z, take in witnesses():
+    variants, doubtful = [], []
+    for label, phase, x, y, z, s14, take in witnesses():
         row = [label]
-        for group in (x, y, z):
+        for group in (x, y, z, s14):
             row.extend([group, decode(subtract(group, phase)) if group != '-' else '-'])
         if take:
             group = x if take == 5 else y
+            if '?' in s14:
+                doubtful.append(label)
+            elif s14 != group:
+                variants.append(label)
             codes = subtract(group, phase)
             raw = decode(codes)
             assert '??' not in codes and f"{int(''.join(codes)) + adds[phase]:06d}" == group
@@ -107,6 +117,11 @@ def collate(write=False):
             row.extend(['-'] * 5)
         lines.append('\t'.join(row))
     assert [len(x) for x in pairs.values()] == [75, 321]
+    assert variants == ['B33', 'B51', 'B59', 'B71', 'B75', 'B77', 'B95', 'B107']
+    assert doubtful == ['A5', 'A17', 'B3', 'B57', 'B100']
+    if __name__ == '__main__':
+        print('Station 14 vs edition:', 132 - len(variants) - len(doubtful), 'identical,',
+              len(variants), 'different,', len(doubtful), 'doubtful')
     for name, values in [('decryption.tsv', lines), ('validation.tsv', val)]:
         text = '\n'.join(values)+'\n'
         if write:
