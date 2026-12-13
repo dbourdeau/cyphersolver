@@ -30,7 +30,7 @@ Run `python targets/chicherin1919no1499/replay.py` to reconstruct the stream fro
 
 ## Escalation
 
-- [x] siblings — Compared the catalogue of I.301.8.653 (no sibling target of the Copenhagen link is in the repository yet). The sibling readings preserve the broad cipher technique and supply no matching order or clear copy for this telegram.
+- [x] siblings — Compared the catalogue of I.301.8.653. The later Moscow–Copenhagen [dispatch 1586](../chicherin1919no1586/NOTES.md) uses a 20-column order. Dispatch 1499 uses 22 columns. The later dispatch supplies neither a matching order nor a clear copy of this telegram.
 - [x] clear-pages — Checked both sheets, the heading and closing, and the handwritten alternative on the continuation. No key table or gloss for this telegram is transcribed with either sheet.
 - [x] known-keys — Compared the reconstructed key against the accepted and pending ROSSIA orders. Every one has a different width.
 - [x] print — Searched the editions and indexes listed in [PRIOR_ART.md](PRIOR_ART.md). The December file in British series HW 12 is catalogued by British serial and requires the decrypts themselves for comparison.

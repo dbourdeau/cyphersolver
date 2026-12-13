@@ -78,7 +78,7 @@ deciphered passages 0.889. His status: Transcribed; Deciphered. Outcome: read in
 
 ## Remaining gaps
 
-- f103r: 3 of 49 cipher elements unread (2 ?, 1 unidentified), several named opponents uncertain - blocker: too-short; 49 elements in all; the interlinear does not resolve them.
+- f103r: 3 of 49 cipher elements unread (2 ?, 1 unidentified), several named opponents uncertain; last group "suscitez par [dotted box]": Lasry reads Navarre, the interlinear word over it may be Espernon (open, needs a better image of the gloss or an edition on the Barricades of May 1588; Beling, issue #1900, AI readers) - blocker: too-short; 49 elements in all; the interlinear does not resolve them.
 
 ## Escalation
 
@@ -88,3 +88,7 @@ deciphered passages 0.889. His status: Transcribed; Deciphered. Outcome: read in
 - [x] print: no edition of the deciphered passages known to this project (24 Oct 2026)
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## Verification of 11 Dec 2026 (issue #1900, ajbeling)
+
+One AI reader blind plus a second AI reader on crops of the interlinear words; no person checked the images. Compared all seven cipher groups of f. 103r (the 49 elements) with the interlinear above: everything agrees, including "si forte" with the key's e (interlinear "fort"), the null between r and t, "du Laurens" and "mr d'O" (which supports d'O). Not a correction but an open question: the last group "suscitez par [dotted box]" is Navarre in Lasry's reading, yet the small gloss over it may be Espernon (the same name as over line 1), the dotted box then being a variant of the line-1 code. On the IIIF crops the gloss over line 1 reads Espernon; the small gloss over the last group is "par" plus a word in the same small hand that could not be read as Navarre either, and could not be settled as Espernon at this scan scale. The historical sense (May 1588, Barricades; d'O and La Guiche as the King's men, "suscitez par" Epernon) supports the guess, but that is inference. The page keeps "Navarre (Lasry)"; the dating (20 May 1588) is the reader's inference, as before.
