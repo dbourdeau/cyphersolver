@@ -1,5 +1,7 @@
 # VIOLETT dispatch 1332, Berlin to Chicherin
 
+Status: in progress
+
 **Provisional key recovery in progress.** A ciphertext-only fit found the same 24-column order on two transcriptions of the probable 510-position message. The projection preserves recognizable Russian phrases and the surname `MIHALQSKII`. The syntax, several names and passages of diplomatic substance require significant repairs. The document is classified as decoded, not read. [Literal output](decryption.txt) · [Tentative excerpts](EXCERPTS.md)
 
 ## Witness and transcription
