@@ -1,0 +1,110 @@
+{
+ "10741": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/1/84/1/DLI.1.84.1.0001.jpg",
+   "extent": "Single handwritten leaf. Two lines of fourteen number groups in three runs of 3, 5 and 6. The names and year are supplied in brackets by CEHM.",
+   "cipher": "The passage starts “237. 166. 161.” and the value 219 ends two runs. The adjacent crossed-out prose has no explicit mapping. No decipher on the leaf. CEHM reports “Sin traducción.”"
+  },
+  "prior_art": {
+   "decode": "No match by reference or names in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No corresponding letter by shelfmark or names in the Cryptiana material checked.",
+   "lasry": "No matching solution by shelfmark or names in the GL index.",
+   "edition": "The CEHM description gives no translation. No published reading of these runs located by shelfmark, correspondents, date and numbers.",
+   "literature": "No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
+  },
+  "key_check": "No matching 1884 table found. A direct lookup of all fourteen groups against targets/reyes1886/key.tsv returned no matches. The later table uses two-digit groups. No splitting of the longer groups was assumed.",
+  "duplicates": "No 112361 or DLI.1.84.1 match. Records 112360 and 112362 are separate correspondence dated 4 and 9 July. The 1885–86 Reyes letters to Díaz and Revueltas have different addressees.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, Archivo del General Bernardo Reyes, DLI.1.84.1, record 112361",
+    "result": "The passage starts “237. 166. 161.” and the value 219 ends two runs. The adjacent crossed-out prose has no explicit mapping. No decipher on the leaf. CEHM reports “Sin traducción.”"
+   },
+   {
+    "query": "known.py Bernardo Reyes, Manuel González, DLI.1.84.1, 112361, 6 July 1884, 237 166 161",
+    "result": "No 112361 or DLI.1.84.1 match. Records 112360 and 112362 are separate correspondence dated 4 and 9 July. The 1885–86 Reyes letters to Díaz and Revueltas have different addressees."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia Bernardo Reyes, Manuel González, DLI.1.84.1, 112361, 6 July 1884, 237 166 161",
+    "result": "No match by reference or names in DECODE, HCPortal or Cryptoole. No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
+   },
+   {
+    "query": "targets/reyes1886/key.tsv",
+    "result": "No matching 1884 table found. A direct lookup of all fourteen groups against targets/reyes1886/key.tsv returned no matches. The later table uses two-digit groups. No splitting of the longer groups was assumed."
+   },
+   {
+    "query": "\"DLI.1.84.1\" \"Reyes\" González carta en clave 1884 descifrada",
+    "result": "No full reading of DLI.1.84.1 located."
+   },
+   {
+    "query": "\"Bernardo Reyes\" \"Manuel González\" \"6 de julio\" 1884 telegrama clave criptografía descifrado México cifra",
+    "result": "No full reading of DLI.1.84.1 located."
+   },
+   {
+    "query": "\"Bernardo Reyes\" \"1884\" \"clave\" Narváez código cifrado cartas González Reyes criptografía Monterrey",
+    "result": "No full reading of DLI.1.84.1 located."
+   },
+   {
+    "query": "\"237 166 161\" \"220 163\" Bernardo Reyes cifra telegrama 1884 cryptogram HistoCrypt Cryptologia",
+    "result": "No full reading of DLI.1.84.1 located."
+   }
+  ]
+ },
+ "10742": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg",
+   "extent": "Both typewritten pages inspected. Hyphenated number and letter groups interrupt the Spanish prose on each page. Count the letter once, including repeated sequences.",
+   "cipher": "Page two includes “35-Z-14-33” and “37-1-5-33”. No aligned decipher accompanies the runs. CEHM flags unresolved codes, though it identifies some names."
+  },
+  "prior_art": {
+   "decode": "No Mina or shelfmark match in DECODE, HCPortal or Cryptoole. HCPortal identifies an October 1921 Argumedo letter separately.",
+   "tomokiyo": "No corresponding letter by shelfmark or names in the Cryptiana material checked.",
+   "lasry": "No matching solution by shelfmark or names in the GL index.",
+   "edition": "Narváez (2015) discusses DCXXI.3.244.1 and 3.250.2. His article does not identify this January letter. The Greer and Mina identifications in the catalogue are not a running translation.",
+   "literature": "No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
+  },
+  "key_check": "No matching Mina table found. The Argumedo table in targets/argumedo1921/key.tsv lacks Z and 33 as inputs in the first four tokens on page two. The published Wellington example does not establish a key for this letter.",
+  "duplicates": "The two Mina letters listed in item 1445 are from November 1921. Its shelfmark list excludes 3.328.1. The mixed runs here are separate from the October Argumedo letters and the Sánchez letter.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, Archivo de Félix Díaz, DCXXI.3.328.1, record 91132",
+    "result": "Page two includes “35-Z-14-33” and “37-1-5-33”. No aligned decipher accompanies the runs. CEHM flags unresolved codes, though it identifies some names."
+   },
+   {
+    "query": "known.py Pablo Ariza, José Mina, R.W. Greer, DCXXI.3.328.1, 91132, 16 January 1922",
+    "result": "The two Mina letters listed in item 1445 are from November 1921. Its shelfmark list excludes 3.328.1. The mixed runs here are separate from the October Argumedo letters and the Sánchez letter."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia Pablo Ariza, José Mina, R.W. Greer, DCXXI.3.328.1, 91132, 16 January 1922",
+    "result": "No Mina or shelfmark match in DECODE, HCPortal or Cryptoole. HCPortal identifies an October 1921 Argumedo letter separately. No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
+   },
+   {
+    "query": "https://revistas.ucm.es/index.php/DOCU/article/download/49742/46239",
+    "result": "No matching Mina table found. The Argumedo table in targets/argumedo1921/key.tsv lacks Z and 33 as inputs in the first four tokens on page two. The published Wellington example does not establish a key for this letter."
+   },
+   {
+    "query": "\"Mina\" \"Pablo Ariza\" \"Narváez\" clave 1922 criptografía Félix Díaz \"Greer\" 1922 clave",
+    "result": "No full reading of DCXXI.3.328.1 located."
+   },
+   {
+    "query": "\"DCXXI.3.328.1\" OR \"91132\" \"Félix Díaz\" criptografía 1922 Mina enero",
+    "result": "No full reading of DCXXI.3.328.1 located."
+   },
+   {
+    "query": "\"Félix Díaz\" \"16 de enero de 1922\" \"Mina\" cifrado mensajes criptogramas clave Moneglia",
+    "result": "No full reading of DCXXI.3.328.1 located."
+   },
+   {
+    "query": "\"José Mina\" Félix Díaz criptografía sistemas Narváez \"clave\" Pablo Ariza cifra 1922",
+    "result": "No full reading of DCXXI.3.328.1 located."
+   }
+  ]
+ }
+}

@@ -14,20 +14,20 @@ REGISTRY = ROOT / 'contributors.json'
 import _methods as M
 
 ROLES = ['solution', 'new cipher', 'new cipher with solution', 'verification', 'key or decipherment used',
-         'prior solution', 'key corrected', 'transcription', 'identification', 'pointer']
+         'prior solution', 'key corrected', 'transcription', 'identification', 'historical research', 'pointer']
 # Direct contributions to the ledger (George Lasry's four kinds, plus the smaller ones) and the scholarship it builds on.
 DIRECT = ['solution', 'new cipher with solution', 'new cipher', 'verification', 'key corrected', 'transcription',
-          'identification', 'pointer']
+          'identification', 'historical research', 'pointer']
 BUILDS_ON = ['key or decipherment used', 'prior solution']
 ROLE_LABEL = {
     'solution': 'solution', 'new cipher': 'new cipher', 'new cipher with solution': 'new cipher with solution',
     'verification': 'verification', 'key or decipherment used': 'key or decipherment used',
     'prior solution': 'earlier solution', 'key corrected': 'key corrected', 'transcription': 'transcription',
-    'identification': 'identification', 'pointer': 'pointer to a source'}
+    'identification': 'identification', 'historical research': 'historical research', 'pointer': 'pointer to a source'}
 ROLE_SHORT = {
     'solution': 'solutions', 'new cipher': 'new ciphers', 'new cipher with solution': 'new ciphers solved',
     'verification': 'verifications', 'key or decipherment used': 'keys used', 'prior solution': 'earlier solutions',
-    'key corrected': 'key corrections', 'transcription': 'transcriptions', 'identification': 'identifications',
+    'key corrected': 'key corrections', 'transcription': 'transcriptions', 'identification': 'identifications', 'historical research': 'historical studies',
     'pointer': 'pointers'}
 PROVENANCE = ('project', 'contributed', 'mixed')
 RANKED_KINDS = ('person',)            # who appears in "top contributors"; historical, archive, database are listed apart
