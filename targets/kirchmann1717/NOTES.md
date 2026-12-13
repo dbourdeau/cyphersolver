@@ -27,13 +27,13 @@ The ground-truth score is the share of decoded letters in matching blocks of thr
 time; the language score is the strict French word cover used in `flemming1716`. With struck numbers dropped as nulls,
 the same pages score 0.21-0.61 against their clears. Details, receipts and limits: `README.md`.
 
-No image is included. Credit: Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden. The key table is not included either
-(it is DECODE material; `verify.py --key <table>` rebuilds every decode and test from a local copy).
+No image is included. Credit: Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden. The key table is included in `keys/` since 11 Dec 2026
+(see "Key table" below); `verify.py --key keys/R5075_key.tsv` rebuilds every decode and test.
 
 ## Review (round 31, 9 Dec 2026)
 
 - `python3 -I verify.py` (no key): every merged settled file is rebuilt from its two readings. The decodes and scores need
-  the R5075 table and were not rerun here; the contributor's cold check reports them reproduced.
+  the R5075 table, now in `keys/` (see "Key table" below).
 - RFC 3161 receipts checked with `openssl ts -reply -text`: the message imprints of `manifest.tsr` (10:10:23),
   `addendum.tsr` (10:17:11), `addendum2b.tsr` (11:33:04) and `addendum3.tsr` (11:38:14 GMT, 9 Dec 2026) are the SHA-256
   of `MANIFEST.sha256`, `MANIFEST_addendum.sha256`, `MANIFEST_addendum2.sha256` and `MANIFEST_addendum3.sha256` as
@@ -49,6 +49,22 @@ No image is included. Credit: Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresd
   and 65 doubtful groups of 0060L-0062R and 13 of 0059R were left unsettled. The read-bar count (cipher words read of
   cipher words in all) has not been made: the reading files do not yet give every cipher word. Owed before a write-up.
 - Not a held-out test of a recovered key: the key was identified, not fitted, and the pass marks were fixed first.
+
+## Key table (added 11 Dec 2026)
+- `keys/R5075_key.tsv` is our settled transcription of the key on DECODE record R5075 (images 29251, the letter table,
+  and 29252, *Chiffres raiez*; title page 29250), made on 9 Dec 2026. `keys/R5075_readingA.tsv` is the first reading
+  and `blindB/R5075_readingB.tsv` the second, by a reader who had not decoded anything; every letter value agrees. The
+  larger table on images 29253-29254 (codes to about 800) is not transcribed.
+- DECODE's director, Beáta Megyesi, wrote on 10 Dec 2026 that our transcription may be shared and that DECODE's
+  transcriptions are open access. No image is included. Credit the DECODE record R5075 and the Sächsisches
+  Staatsarchiv, Hauptstaatsarchiv Dresden (10026 Loc. 03233/02, about f. 135).
+- The three files are byte-identical to those hashed in the freeze: `MANIFEST.sha256` (reading A, 243ca2ce...) and
+  `MANIFEST_addendum.sha256` (settled key e73d8e3c..., reading B dcd6a2a3...), whose RFC 3161 receipts are in `freeze/`.
+  The manifests name them by the same relative paths.
+- `python3 -I verify.py --key keys/R5075_key.tsv`, run on 11 Dec 2026 on main 60df7c7: every settled file is rebuilt,
+  every decode in `decode/` is identical, and the five ground-truth scores are as recorded above (G1 0.842, G2 0.658,
+  G3 0.806, G4 0.805, G5 0.821; null maxima 0.069, 0.127, 0.101, 0.083, 0.128). The language tests need the lexicon
+  and were not rerun here.
 
 ## Escalation
 

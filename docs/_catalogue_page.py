@@ -20,6 +20,9 @@ import _repositories as RP
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 DATA = json.loads((ROOT / 'catalogue.json').read_text(encoding='utf-8'))
+# Newly promoted entries may omit the ranking flag. Show them as noted until explicitly counted.
+for entry in DATA['entries']:
+    entry.setdefault('counted', False)
 W = DATA['weights_default']
 GALLICA = 'https://gallica.bnf.fr/ark:/12148/'
 CONTRIB = {c['id']: c for c in json.loads((ROOT / 'contributors.json').read_text(encoding='utf-8'))['contributors']}

@@ -4,7 +4,7 @@ Running text of `reading.txt` (verified transcription `ct_f22.tsv` read with `ke
 (translation wave v7): the manuscript lines are joined and words broken at a line end rejoined and punctuation
 added; letters and capitals as there. The clear text is plain; the cipher runs, lower
 case there, are in ⟨ ⟩. Its marks: `<Santibal>` a word code read by sense (Saint-Ibal), `[..]` letters lost at the
-trimmed edge and restored by sense, `?` and `[?]` no value, `…` the writer's own break. Spanish of 1648.
+trimmed edge and restored by sense, `?` and `[?]` no value, `…` the writer's own break, `[x]` a letter corrected or supplied (co[n]rad for the cipher's copurad, [v]on for lon, c[a]marero for cmarero). Spanish of 1648.
 
 ## Reading
 
@@ -15,7 +15,7 @@ campagna⟩; y asi Holgare me digais lo que en esta razon saueis entendido ⟨de
 Respuesta Cathegorica en la materia, y ⟨que el <Santibal> uenga con uos para que nos informe della y sepamos⟩ Con
 fundamento lo que nos podemos prometer. Y Caso de no estar en estado, y que es necesario esperar algun tiempo para
 poder dezir determinadamente el que tiene esta negociacion y lo que se puede confiar della, ⟨pasareis a cleues a ueros
-con el elector de brandenburg y con copurad lon burgstorf su cmarero mayor, para quien se os embian cartas de creencia
+con el elector de brandenburg y con co[n]rad [v]on burgstorf su c[a]marero mayor, para quien se os embian cartas de creencia
 que uan con esta, y les propondreis que si se permitir a se leuanten en aquel pais tres mil hombres de infanteria en
 dos o tres regimientos, y con que condiciones; y al camare[ro] mayor si querra encarga[r]se della y que corra por su
 [ma]no; la dire ?t non, y si iu ?[?]a sera mas conuenient [?]ar otra tanta gente de [?] que a a leuantada, pag[an]dola,

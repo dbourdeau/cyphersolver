@@ -87,7 +87,7 @@
     {
       "date": "2026-10-13",
       "kind": "verification",
-      "what": "Spot-check against the Gallica image (https://gallica.bnf.fr/ark:/12148/btv1b103164206/f525.item): f258r all-numeric letter \"A Monsieur de la Verriere\" with contemporary interlinear decipherment: \"Monsieur je ne scay ce que vous pensez de l attendre si long temps a faire partir ceux qui doivent aller a Rome. On s abuze si on pense de pouvoir faire autrement ... longueurs prejudicient infiniment\" = his excerpt; numbers not re-decoded by me from his key Verdict: confirmed.",
+      "what": "Spot-check against the Gallica image (https://gallica.bnf.fr/ark:/12148/btv1b103164206/f525.item): f258r all-numeric letter \"A Monsieur de la Verriere\" with contemporary interlinear decipherment: \"Monsieur je ne scay ce que vous pensez faire d'attendre si long temps a faire partir (corrected 12 Dec 2026, issue #1939: an abbreviated word stands before d'attendre in the interlinear; the figures 60 90 50 107 77 44 94 give \"faire d'atten-\") ceux qui doivent aller a Rome. On s abuze si on pense de pouvoir faire autrement ... longueurs prejudicient infiniment\" = his excerpt; numbers not re-decoded by me from his key Verdict: confirmed.",
       "result": "worked"
     },
     {
@@ -107,7 +107,13 @@
       "kind": "reading",
       "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.991 (whole), 0.994 (deciphered passages); state read.",
       "result": "worked"
-    }
+    },
+   {
+    "date": "2026-12-12",
+    "kind": "verification",
+    "what": "Heading and first two lines of figures on f. 258r (106 figures) compared with Gallica f525 and the key picture by AI agents: the interlinear before d'attendre is an abbreviated word (faire from the figures), not \"de l\"; the key picture is a period manuscript key sheet, not a table by Lasry (image credit corrected on the page); breves on 10 and 23, nulls 131 127 172, 52 in faire, caret 51 over 111 recorded. Method label left unchanged.",
+    "result": "worked"
+   }
   ],
   "outcome": {
     "class": "read",
@@ -139,7 +145,14 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
-      }
+      },
+     {
+      "who": "ajbeling",
+      "role": "verification",
+      "date": "2026-12-12",
+      "source": "https://github.com/dbourdeau/cyphersolver/issues/1939",
+      "note": "AI agents compared the passage with the images; no person checked the images. Heading and first two lines of figures on f. 258r (106 figures)."
+     }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Foot note \"Du chiffre de Monsieur de La Verriere\"; docket \"Depesche de M. de Villeroy a M. de Verriere\". Reading essentially exists interlinearly (could be counted as read from existing decipherment).",
     "texts": [

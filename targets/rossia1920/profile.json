@@ -11,6 +11,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 3,
       "cleartext_in_document": "separate passages",
@@ -41,6 +45,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -71,6 +79,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov (sections signed Sereda and Sheinman, postscript for Milanova signed Jochel)",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -101,6 +113,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -131,6 +147,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Georgy Chicherin → Maxim Litvinov",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -139,7 +159,7 @@
           "printed edition"
         ],
         "partial": true,
-        "source": "An English summary of three clauses (the Daily Herald financing passage) was printed in The Press, Christchurch, 23 August 1920, p. 7, from an Admiralty release. It dates the message to 29 February."
+        "source": "An English summary of three clauses (the Daily Herald financing passage) was printed in The Press, Christchurch, 23 August 1920, p. 7, from an Admiralty release. It dates the message to 29 February. The newspaper page was not re-opened in the 11 December 2026 review round (Papers Past is behind a CAPTCHA); the clauses are as shipped in 6243/parallel.tsv and unchecked against the newspaper here."
       },
       "length": {
         "tokens": 805,
@@ -696,6 +716,12 @@
       ],
       "what": "Collated both receptions of 6282 and 6611 and applied the unchanged keys from 6244 and 6217. Replayed the full grids and tested the constrained readings against the second reception and a separately transcribed text.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Write-up round: the Daily Herald parallel of 6243 could not be re-checked against the newspaper. The Papers Past page of The Press (23 August 1920) is behind a CAPTCHA that only Daniel can clear, so it was not re-read; the three clauses stay as shipped in parallel.tsv.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -1285,7 +1311,7 @@
         "detail": "The 6 April preamble and 7 April close disagree. A Soviet outgoing register or fuller intercept could resolve the date and passages."
       }
     ],
-    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps.",
+    "key_evidence": "For 6243 the order puts the three clauses of a 1920 English release (The Press, 23 August 1920, as shipped in parallel.tsv and not re-checked against the newspaper on 11 December 2026) in the same order in the Russian; for 6244 the order gives the first paragraph as printed from the Soviet archive in 1958. Four orders each read two telegrams weeks apart (6245/6604, 6276/6603, 6283/6219, 6246/6608). Every edition beats 2,000 random keys of its width on the held-out Russian corpus model, and the first five also beat an optimised shuffle. The 6607 and 6606 orders also read their earlier transcriptions under the fitted frames. The 6607 report identifies the historical newspaper editorial. The 6607 order reads both receptions. The blind review found 454 of 490 comparable letters in agreement; the later alignment gives 466 of 511. The printed appeal matches the first paragraph in substance and sequence. The orders of 6244 and 6217 also read both receptions of 6282 and 6611, respectively. Each full grid with the known order scores above the same-grid random orders and all single swaps.",
     "parts": [
       {
         "label": "Original Russian ciphertext-only readings",
@@ -1297,7 +1323,7 @@
         "label": "6243: English summary of the Daily Herald financing passage (The Press, 23 August 1920)",
         "method": "read from existing decipherment",
         "extent": "partial",
-        "basis": "Three clauses printed from an Admiralty release with a different date (29 February). Found after the Russian reading; used as a check."
+        "basis": "Three clauses printed from an Admiralty release with a different date (29 February). Found after the Russian reading; used as a check. Not re-checked against the newspaper on 11 December 2026 (CAPTCHA); the clauses are as shipped in parallel.tsv."
       },
       {
         "label": "6219, 6603 and 6608: Russian text read with orders from this folder",
