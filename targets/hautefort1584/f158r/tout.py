@@ -63,7 +63,7 @@ def check():
     plain = subprocess.check_output(replay, text=True)
     assert plain == (BASE / "f158r/decryption.tsv").read_text()
     assert "eril[14][P2]ceilpeut" in plain
-    assert "er[qui?]l[fait?][tout?]ce[qui?]lpeut" in subprocess.check_output(replay+["--proposed"], text=True)
+    assert "er[qui?]l[fait][tout?]ce[qui?]lpeut" in subprocess.check_output(replay+["--proposed"], text=True)
 
 
 if __name__ == "__main__":

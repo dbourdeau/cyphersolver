@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Divided roiden as roi de N. and proposed Navarre. Compared ten forms in ../navarre.md. Updated the replay checks for fait in servain.py and ../f158r/tout.py.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read the star as roi after comparing the spelled groups on 160r and 207r. See ../star.md. Updated both languages.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read fait twice after comparing Hautefort’s two uses of fait ouyr in 1574. See ../fait.md. Updated French and English.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.

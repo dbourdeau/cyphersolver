@@ -38,7 +38,8 @@ for path in sorted(BASE.glob("f1*/lines.tsv")):
 assert len(sites) == 6 and matches == ["f158r.18.11", "f160r.14.10"]
 proposal = subprocess.check_output([sys.executable, BASE / "f161v/replay.py",
                                     "--folio", "f160r", "--proposed"], text=True)
-assert "seruainse[fait?]ouir[qui?]lauoitgrand" in proposal
+assert "queleroidendonoit" in proposal and "au[roi]parle[sieur]deplesis" in proposal
+assert "seruainse[fait]ouir[qui?]lauoitgrand" in proposal
 assert "[qui?]coeba[tt?]e" in proposal  # 1 and 4 still give ba here
 with (HERE / "lines.tsv").open(encoding="utf8") as src:
     words = " ".join(row["reading"] for row in csv.DictReader(src, delimiter="\t")).split()

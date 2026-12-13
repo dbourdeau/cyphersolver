@@ -2,6 +2,8 @@
 
 Status: in progress
 
+[The warning on 160r](navarre.md) now reads *le roi de [Navarre] donoit au roi*. The literal n can stand as an initial. The expansion remains conjectural.
+
 [The eleven stars](star.md) support *roi* in four first-hand passages. On 160r.5 the warning goes *au roi par le sieur de Plesis*.
 
 [Hautefort uses *fait ouyr* twice in 1574](fait.md). This supports *fait* at four first-hand sites, including the separate figures on 160r.14.
