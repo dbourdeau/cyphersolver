@@ -1,3 +1,4 @@
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read the star as roi after comparing the spelled groups on 160r and 207r. See ../star.md. Updated both languages.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
 - 2026-12-13. Compared 23.17 with all five S2 forms on lines 15–26. Corrected 6 to S2 for trauailer. Compared the fork at 22.23 to three proposed tt signs and retained brackets around Lafitte. 67/78 unbracketed.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.

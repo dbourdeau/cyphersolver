@@ -55,7 +55,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md) and [33](est_context.md), 195 of 213 space-separated words on the recto and 63 of 70 on the verso are unbracketed. The automatic French check accepts twelve of nineteen recto segments and three of six verso segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 197 of 213 space-separated words on the recto and 63 of 70 on the verso are unbracketed. The automatic French check accepts twelve of nineteen recto segments and three of six verso segments. A fresh review is pending.
 
 ## The initial of bourrera
 

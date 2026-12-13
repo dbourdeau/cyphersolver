@@ -2,6 +2,8 @@
 
 Status: in progress
 
+[The eleven stars](star.md) support *roi* in four first-hand passages. On 160r.5 the warning goes *au roi par le sieur de Plesis*.
+
 [Hautefort uses *fait ouyr* twice in 1574](fait.md). This supports *fait* at four first-hand sites, including the separate figures on 160r.14.
 
 [Two comparisons across hands](est_context.md) support 33 as *est* in four first-hand passages. The same note compares the three groups labelled 13.
