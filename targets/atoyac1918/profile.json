@@ -1,0 +1,277 @@
+{
+  "target": "atoyac1918",
+  "schema_version": 1,
+  "title": "Clave Atoyac, two telegrams from Mexico City to Guerrero, 22 January 1918",
+  "documents": [
+    {
+      "id": "gatica",
+      "read": "read",
+      "shelfmark": "Centro de Estudios de Historia de México, Fondo DLXXIII, DLXXIII.2.41.41-41",
+      "date": "1918-01-22",
+      "year": 1918,
+      "country": "Mexico",
+      "route": "México → Iguala, El General [S. G. Mariscal?] → Mayor Leopoldo N. Gatica",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the form. The heading, address and closing are clear."
+      },
+      "length": {
+        "tokens": 162,
+        "distinct": 26,
+        "unit": "code groups",
+        "measured": true,
+        "file": "gatica-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/41-41/DLXXIII.2.41.41-41.0001.jpg",
+        "image_quality": "fair",
+        "notes": "The uncertain 10? is counted once among the groups, withheld from scoring."
+      }
+    },
+    {
+      "id": "rodriguez",
+      "read": "read",
+      "shelfmark": "Centro de Estudios de Historia de México, Fondo DLXXIII, DLXXIII.2.41.40-41",
+      "date": "1918-01-22",
+      "year": 1918,
+      "country": "Mexico",
+      "route": "México → C. Bravos, El General [S. G. Mariscal?] → Coronel Enrique Rodríguez",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the form. The heading, address and closing are clear."
+      },
+      "length": {
+        "tokens": 109,
+        "distinct": 23,
+        "unit": "code groups",
+        "measured": true,
+        "file": "rodriguez-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/40-41/DLXXIII.2.41.40-41.0001.jpg",
+        "image_quality": "good",
+        "notes": "All figures agree with the initial input."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "A cyclic alphabet with 18 = a and additional values 34 = a, 38 = e, 48 = o. Only attested signs are in the key.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 2
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No matching reading in the sources searched. HathiTrust denied access. The full Fabela series, Narváez (2019) and Mariscal memoir remain unchecked. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "tools": [
+      "Cyphersolver es-modern four-gram model",
+      "Simulated annealing",
+      "Exhaustive rotation and homophone search (recover.py)"
+    ],
+    "models": [
+      "Google Gemini (transcription, reconstruction and readings)",
+      "OpenAI Codex (internal review, checks against images, exhaustive search and preparation)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Transcribed the full cipher bodies and checked the clear addresses and closings against the CEHM scans.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Simulated annealing on the Gatica message suggested a shifted alphabet with three extra vowel signs. An early 16 at the end of line 3 gave Eliyeo.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Checked the damaged figure again. Its surviving top could belong to 10, so the group stays uncertain and is omitted from the fit.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Scored all 26 rotations and all letter assignments to the three high signs on Gatica alone. The unique best fit recovers the posted table.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "prediction",
+      "what": "Applied the table without additions to the unchanged Rodríguez input. The wording overlaps, but cifrado and proceda con energía contra also emerge.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Separated words and supplied punctuation and accents. Kept extricta as transmitted. Both copies end with a rank alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 270,
+      "types": 26,
+      "tokens_per_type": 10.38,
+      "score": -2.163,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.029,
+          "sd": 0.698,
+          "max": -4.987,
+          "z": 7.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.702,
+          "sd": 0.099,
+          "max": -3.506,
+          "z": 15.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.67,
+      "verdict": "pass",
+      "notes": "The damaged group and an artificial separator between telegrams are the two unscored rows. No four-gram crosses either gap. All other groups have a single reading."
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The Gatica telegram alone gives the rotation and extra vowel signs. No supplied plaintext enters the fit.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts the words inside ⟦⟧ in each reading. A word containing a supplied letter counts as one hole. Word boundaries are editorial.",
+    "verification": [
+      "statistical test"
+    ],
+    "key_evidence": "The same assignments read the entire Rodríguez reply without altering the input or adding a sign. Some phrases recur. This is a cross-message check with no prospective freeze.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Craig Vander Galien, with Gemini and Codex. The source was identified in the Cyphersolver Mexico survey, catalogue 1468."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "gatica",
+        "label": "DLXXIII.2.41.41-41 · Mayor Leopoldo N. Gatica, Iguala",
+        "state": "read",
+        "language": "es",
+        "transcription": "gatica-transcription.txt",
+        "decryption": "gatica-decryption.tsv",
+        "reading": "gatica-reading.txt",
+        "translation": "gatica-translation.txt",
+        "cipher_markup": "⟦⟧",
+        "summary": "The general acknowledges the reported defection of Captain Eli[s]eo Pacheco and urges vigilance to prevent a recurrence.",
+        "cipher_words": 27,
+        "holes": 1,
+        "read_share": 0.963,
+        "note": "Eli[s]eo counts as one hole."
+      },
+      {
+        "doc": "rodriguez",
+        "label": "DLXXIII.2.41.40-41 · Coronel Enrique Rodríguez, C. Bravos",
+        "state": "read",
+        "language": "es",
+        "transcription": "rodriguez-transcription.txt",
+        "decryption": "rodriguez-decryption.tsv",
+        "reading": "rodriguez-reading.txt",
+        "translation": "rodriguez-translation.txt",
+        "cipher_markup": "⟦⟧",
+        "summary": "The general acknowledges a cipher telegram and urges Rodríguez to keep close watch and act forcefully against the enemies of order.",
+        "cipher_words": 19,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "No added values or supplies."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Gatica, last group of line 3, Eli[s]eo",
+        "blocker": "illegible",
+        "detail": "The second figure is partly lost. The proposed 10 would give s. No clear duplicate was located."
+      }
+    ],
+    "fraction_read": 0.9783
+  }
+}
