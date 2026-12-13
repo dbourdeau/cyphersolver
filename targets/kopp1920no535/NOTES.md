@@ -21,3 +21,13 @@ Central Military Archive of the Military Historical Bureau, Warsaw, Polish High 
 - **Covering wire and possible continuation.** Searches localized the surviving repeat and a distinct neighboring no. 534. No matching clear wire or exact continuation was found in the inspected material. The ending `PR?DSLEDX` plausibly signals continuation. [Witness search](evidence/witnesses.tsv) · [Earlier publications](PRIOR_ART.md)
 
 GPT-6.3 Astra (high) ran the ciphertext-only key searches, controls and overlap screen. GPT-6.2 Sol (high) handled the primary and cold image passes, projection-first interpretation and documentary collation in separate runs, and assembled and tested this package. Andrew Beling directed the project. Earlier source and method contributions are listed in [PRIOR_ART.md](PRIOR_ART.md).
+
+## Escalation
+
+- [x] siblings — the neighbouring no. 534 was located and is a distinct dispatch. No covering clear wire or continuation was found (evidence/witnesses.tsv).
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.618 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.085).
+- [x] print — the convention of 18 November 1920 is printed by Margolin (1922) and discussed by Chemakin. The decryption gives the signatories Stempkowski, Mikhailov, Kovalevsky, Zelinsky, Ulianitsky and Odinets and the first article's terms, which a wrong order would not produce. This is a parallel for the key, not for the wording of Kopp's summary (evidence/documentary-collation.tsv).
+- [x] key-rebuild — ciphertext-only fit: three separate short-group pads select the same width-29 order and the same offsets (0.920–0.929 per position, 955/960 positions agree), against one or two shuffles per pad (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
