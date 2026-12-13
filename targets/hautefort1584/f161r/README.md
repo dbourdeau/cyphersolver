@@ -191,7 +191,7 @@ only *charge* and *Glandaige* have all 21 rows occupied at every setting.
 Both parallels in the second hand also give 21 / 21 / 21. Inspect the
 tiles too. Ink from above enters the windows at *hier* and *Moyrenc*,
 where the diamond itself stays short. *Carmaignole* gives 21 / 18 / 3
-and remains conjectural. These windows were chosen after inspection.
+and is inconclusive by this test alone. These windows were chosen after inspection.
 The comparison supports these individual readings and leaves both
 original keys and literal outputs unchanged.
 
@@ -208,6 +208,41 @@ do
 done
 python rising.py /tmp/hautefort-strokes
 ```
+
+## The upright in Carmaignole
+
+Read *de Carmaignole* on [161r.24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f167/6860,4840,500,380/max/0/default.jpg).
+The thin upright rises from the top of the diamond between H and L.
+The descender from the previous line ends separately to its right.
+The proposed replay now gives `carmai[g]nole`. Compare the spelling
+*Carmagnol* on [Laficte’s letter three days earlier](../middle-leaves.md#captain-hercule-and-the-officer-at-carmagnola).
+
+Run `python upright.py /tmp/hautefort-strokes` on the six views above.
+Use the same 62 tiles as rising.py. Add the similar sequence H ^ f
+on 207r.24.7–9 in the proposed *acompaigné*. There the descending
+stroke above the diamond stops short of it.
+
+For each 49 × 88 tile find the darkest cutoff at which a path of
+ink pixels joins the central 21 × 21 square to the row 36 pixels
+above centre. Allow contact at edges and corners. Express the cutoff
+as a fraction of the way from the brightest pixel to the darkest.
+A larger value means the path survives a darker cutoff.
+
+| Sample | Count | Fraction at 36 pixels |
+|---|---:|---:|
+| Second hand, ordinary ^ including 207r.24.8 | 31 | at most .152 |
+| Second hand, ^! read as g | 8 | .173–.936 |
+| First hand, *charge* and *Glandaige* | 2 | .508 and .498 |
+| First hand, *Carmaignole* | 1 | .340 |
+| Remaining first-hand diamonds in this sample | 21 | at most .137 |
+
+At 30 and 42 pixels the value for *Carmaignole* stays .340. Moving
+the crop by three pixels either way on each axis gives .340–.349 at
+36 pixels, even with edge contact alone. The nearby *acompaigné*
+comparison gives .077 and remains conjectural. This is a comparison
+of selected signs after reading the passages. It does not establish
+a universal cutoff or alter the frozen key. The earlier review of
+[lines 15–26](../f161r-end/earlier-review.json) predates this reading.
 
 ## A spelled-out counterpart of code 33
 

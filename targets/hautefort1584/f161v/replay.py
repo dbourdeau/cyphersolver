@@ -28,6 +28,11 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
         # Resolve by original sign number before any grouping of figures.
         if args.proposed:
             for i, sign in enumerate(signs):
+                if (args.folio, row['line'], i+1) in {
+                        ('f158v', '05', 27), ('f161r', '05', 26), ('f161r-end', '24', 21)}:
+                    assert sign == '^'
+                    signs[i] = 'diamond-upright'
+                    key['diamond-upright'] = '[g]'
                 if sign == 'v':
                     form = HOOKS[args.folio, row['line'], i+1]['form']
                     signs[i] = 'hook-' + form

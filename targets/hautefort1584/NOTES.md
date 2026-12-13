@@ -76,7 +76,6 @@ The f. 158r decode is in f158/decryption.txt (training material, single pass, me
 f. 160v ll. 1-15: "il n'avoit poinct de responce du duc de Savoye … ne tasche qu'a me retirer donnant esperance d'estre bientost
 de retour" (f160/reading_en.md); strict read share 0.649 (sure + probable 0.88). Most probables are ∂ read m where sense wants s.
 
-
 ## Second hand (fr. 15568 ff. 207-209, catalogue 2841) — blind test passed at the pre-registered bar
 * Opus failed on this hand (18 lines, degenerate annealing). One run of Claude Fable 5.2 (API, 16 Nov 2026) received the Gallica
   crops of ff. 207r, 208r, 208v, 209r — **never f. 207v** — and returned a sign-by-sign transcription (≈ 3,000 signs,
@@ -200,7 +199,7 @@ The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Se
 
 ## Closing passage of the first hand (11 Dec 2026)
 
-The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and probably Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
+The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
 
 ## Transcription doubts
 
@@ -247,7 +246,7 @@ The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passage
 
 ## F. 161r, lines 1–14, 13 December 2026
 
-The [comparison of all ten b signs with the three steep hooks](f161r/README.md#the-end-of-veuz) supports *veuz* on 161r.3. The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. The [rising strokes](f161r/README.md#comparing-the-same-words-in-both-hands) support g in *charge* and *Glandaige*. The stroke in *Carmaignole* is faint. The literal output retains the earlier key.
+The [comparison of all ten b signs with the three steep hooks](f161r/README.md#the-end-of-veuz) supports *veuz* on 161r.3. The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. The [rising strokes](f161r/README.md#comparing-the-same-words-in-both-hands) support g in *charge* and *Glandaige*. The [faint upright in *Carmaignole*](f161r/README.md#the-upright-in-carmaignole) gives a third g on 161r.24. The literal output retains the earlier key.
 
 ## Crescents and barred signs, 13 December 2026
 
@@ -255,27 +254,25 @@ The [seven crescent sites](crescents.md) support c for l and C2 for f in propose
 
 ## Remaining gaps
 
-- F. 161r line 8 after *sieur de*, compare the clear interruption on 207v.5. Codes 15 and 17 and the role of the isolated s remain uncertain. See [the comparison](f161r/README.md). - blocker: open-codes
+- F. 161r line 8 after *sieur de*, compare the clear interruption on 207v.5. The missing name and the role of the isolated s remain uncertain. See [the comparison](f161r/README.md). - blocker: open-codes
 
 - F. 160v lines 1–15, especially the group after *retour* on line 10 and the title on line 14 — blocker: open-codes. See [the comparison](f160v/README.md). Check the reference to Revol against BnF fr. 16911.
 
-- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
 - ff. 207r–209v have a continuous reading. Six gaps and 19 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md) - blocker: illegible; the f. 207v interruption (exceptional signs of unknown extent) and the nine structurally different groups at f. 208v l. 24 are not read; the conjectural words rest on proposed codes 13, 14, 15, 16, 32, 33
 - f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md). - blocker: open-codes; code 13 and the sign after avons have too few occurrences to fix a value
-- ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
+
 - First hand: the 26 cipher lines on f. 158r and the 11 on f. 158v now have sign transcriptions and partial readings. The [comparison of P2 with the other hand](f158-enclosure.md#maugiron-does-everything-he-can) suggests *tout* after 14 on line 4. A [forked sign](f158-enclosure.md#the-word-across-lines-24-and-25) suggests *nette* across lines 24–25. On 158v.8 the [diamond comparison](diamonds.md) supports *Moyrenc*, probably Moirans. The keeper of Château-Dauphin, the identity of [Ruzé](hooks.md) on f. 158r l. 17 and the company clause at ll. 24–25 remain open. With the four blocks on ff. 160r–161v and the earlier measured material, there is a public transcription for every physical cipher line of catalogue 2839. See [the addressed letter](f158-enclosure.md). - blocker: open-codes; the open names and the company clause rest on codes 14, 15, 17, 32, 33 and uncertain signs, still workable against the interlined glosses
-- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
-- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
+
 - ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date). - blocker: not-attempted; to be settled on the images, the clear passages and the other leaves of the volume
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
-- Codes 14, 15, 17 (first hand); 14, 16, 7o, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
+- The title before Revol on 160v.14 and the head-of-letter groups on 207r remain open. Compare [15](dict_code.md), [17](sieur.md) and [the star](star.md) in their other contexts. - blocker: open-codes
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
 - The cross + in the second hand (g, sometimes e/m by sense) - blocker: not-attempted; may be two or three shapes, to be sorted on larger crops
 
 ## Escalation
 
 - [x] siblings: Tomokiyo assigns f. 207 of fr. 15568 to this cipher; ff. 207-209 worked as the second hand (same cipher, test passed); f. 162 / f. 194 are Maygnieulx's Cipher, not this one
-- [ ] clear-pages: the interlined glosses on ff. 158, 160, 161 are masked, not yet transcribed
+- [ ] clear-pages: the restored passages on 160v and 161r use visible glosses. A complete separate transcription of the interlinear glosses is still missing.
 - [x] known-keys: Tomokiyo's partial table (cryptiana henryiii.htm) used as the starting key and credited
 - [n/a] print: no printed edition or decipherment of these letters found (Omont's catalogue lists them; Tomokiyo gives no reading)
 - [x] key-rebuild: key corrected on f. 158r and f. 160r (first hand) and rebuilt for the second hand; tested blind on f. 161r, f. 160v, f. 207v
