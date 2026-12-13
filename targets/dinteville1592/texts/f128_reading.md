@@ -6,4 +6,4 @@
 
 ⟨…[un gentilhomme de M. de Gondy venant de Florence]⟩ m'a dit auoir veu dessendre a Gennes deus millions d'or
 d'Espaigne. Il y a laissé a Besançon quarante cinq mulets chargés qui doiuent partir dans trois jours et prendre le
-chemin de Vesou[l], n'ayans que cent chevaux d'escort[e] [blot]
+chemin de Vesou[l], n'ayans que cent chevaux d'escorte [blot]
