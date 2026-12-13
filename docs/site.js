@@ -1,4 +1,5 @@
 // shared behaviour: theme, menu, active link, contents strip, card glow, interlinear tiles, queue filter
+import('./exhibit/main.js').catch(error=>console.warn('Exhibition enhancements unavailable',error));
 (function(){
   // theme: stored choice wins, otherwise dark (the site's own look, whatever the OS asks for)
   const root=document.documentElement;
@@ -106,8 +107,14 @@ function renderTiles(el, items){
     if(folds.length>=3){ const t=document.createElement('div'); t.className='sectools'; t.appendChild(makeToggle()); list.appendChild(t); }
     box.append(list,btn); document.body.appendChild(box); document.body.classList.add('has-secnav');
     // a page with a table or a figure wider than the text column keeps the rail off it until the window has room for both
-    const mainEl=toc.closest('main'), mw=mainEl.getBoundingClientRect().width;
-    if([...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.getBoundingClientRect().width>mw+60)) document.body.classList.add('has-wide');
+    const mainEl=toc.closest('main');
+    const railSpace=()=>{
+      const wide=mainEl.offsetWidth>980 || document.querySelector('.khero') ||
+        [...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.offsetWidth>1040);
+      document.body.classList.toggle('has-wide',!!wide);
+    };
+    railSpace();
+    new ResizeObserver(railSpace).observe(document.documentElement);
     // the button gets out of the way while the reader scrolls down, and returns on the way up or at rest
     let lastY=scrollY, rest=0;
     addEventListener('scroll',()=>{ const y=scrollY; if(Math.abs(y-lastY)<8) return; box.classList.toggle('away',y>lastY&&!box.classList.contains('open')); lastY=y;
@@ -357,14 +364,17 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     if(!idx) return;
     const ts=terms(q); res.innerHTML=''; items=[]; sel=-1; input.removeAttribute('aria-activedescendant');
     nHits='';
-    if(!ts.length){ sn.textContent=''; msg(idx.length+' pages, sections and catalogue entries. Try a name, a place, a shelfmark, a year or a word of the cipher.'); return; }
+    if(!ts.length&&!box.acceptEntry){ sn.textContent=''; msg(idx.length+' pages, sections and catalogue entries. Try a name, a place, a shelfmark, a year or a word of the cipher.'); return; }
     const whole=fold(q.replace(/"/g,'')).trim();
-    const hits=[]; for(const r of idx){ const s=score(r,ts,whole); if(s) hits.push([s,r]); }
+    const hits=[]; for(const r of idx){
+      if(box.acceptEntry && !box.acceptEntry(r.e)) continue;
+      const s=ts.length?score(r,ts,whole):Number(!r.e.h); if(s) hits.push([s,r]);
+    }
     hits.sort((a,b)=>b[0]-a[0]);
     const per={}, out=[];
     for(const [s,r] of hits){ const k=r.e.u.split('#')[0]; per[k]=(per[k]||0)+1; if(per[k]>3) continue; out.push(r); if(out.length>=40) break; }
     nHits=hits.length?hits.length+(hits.length===1?' match':' matches'):''; progress();
-    if(!out.length&&bodiesDone()){ msg('Nothing found for “'+q.trim()+'”.'); return; }
+    if(!out.length&&(!ts.length||bodiesDone())){ msg('No matching results. Try fewer filters or a different search.'); return; }
     if(!out.length&&!slowNet()){ msg('Nothing in the titles; still searching the full text…'); return; }
     if(slowNet()&&!fullAsked&&!bodiesDone()){ const b=document.createElement('button'); b.type='button'; b.className='sfull'; b.textContent='Also search the full text (about 8 MB)';
       b.addEventListener('click',()=>{ fullAsked=true; b.remove(); loadBodies(); }); if(!out.length) msg('Nothing in the titles.'); res.appendChild(b); }
@@ -379,6 +389,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
       a.appendChild(m);
       const sp=snippet(r,ts); if(sp){ const p=document.createElement('p'); p.className='srs'; p.appendChild(sp); a.appendChild(p); }
       a.addEventListener('click',()=>close());      // then the browser follows the link
+      box.decorateResult?.(a,e);
       res.appendChild(a); items.push(a);
     });
   }
@@ -399,6 +410,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     sel=(sel+d+items.length)%items.length;
     items[sel].classList.add('on'); items[sel].scrollIntoView({block:'nearest'}); input.setAttribute('aria-activedescendant',items[sel].id);
   }
+  box.refreshResults=()=>render(input.value);
   btns.forEach(b=>b.addEventListener('click',open));
   closeBtn.addEventListener('click',close);
   box.addEventListener('click',e=>{ if(e.target===box) close(); });

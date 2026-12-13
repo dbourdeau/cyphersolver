@@ -145,7 +145,13 @@
   {"date": "2026-10-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3300 tokens, 218 types, fr-1600-letters order 4: reading -1.882 per letter; random keys -4.1 (z 9.9); key annealed onto shuffled ciphertext best -2.687 (mean -2.701, z 89.4); annealer on the real text -2.496. Verdict: pass.", "result": "worked"},
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): no. 43 linked: transcription n43/opening_c245.txt + n43/pairs_c245-c251.txt, edition READING43.md, key n43/key43.txt.", "result": "worked"},
   {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026) on the edition in READING43.md: clear words from n43/body_assembled.txt (<angle>) and the opening's roman words masked (research/reading_audit/r23_angle_split.py laigue1649), 47 words of unplaced clear runs removed by count; holes by words with the v2_score rules. About 1,058 cipher words, 19 holes, 4 doubtful: 0.991 (measured on the commentary) -> 0.978; stays read, class unchanged. fraction_read (groups) unchanged.", "result": "worked"},
-  {"date": "2026-11-16", "kind": "verification", "what": "Coordinator's decision (16 Nov 2026): words resting on inferred values count as holes. In the opening, the ten context values never glossed elsewhere (277, 314, 321, 358, 390, 398, 400, 407, 439, 442) fall in 13 words (opening_c245.txt: Legue 321; que 398 x5; donne 277; ses 439; actions 442; sujet 314; mesmes 358; puisse 400; paroles 407; 390 does not occur). No. 43: 0.978 -> 0.966 (about 1,022 of 1,058); stays read, class unchanged.", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Coordinator's decision (16 Nov 2026): words resting on inferred values count as holes. In the opening, the ten context values never glossed elsewhere (277, 314, 321, 358, 390, 398, 400, 407, 439, 442) fall in 13 words (opening_c245.txt: Legue 321; que 398 x5; donne 277; ses 439; actions 442; sujet 314; mesmes 358; puisse 400; paroles 407; 390 does not occur). No. 43: 0.978 -> 0.966 (about 1,022 of 1,058); stays read, class unchanged.", "result": "worked"},
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verification report (issue #1911, ajbeling with AI agents, 11 Dec 2026): opening L0-L2 of f. 117r (71 groups) transcribed from the Gallica image before the repository text; all 71 agree. The reporter saw group 442 written over another figure (perhaps a 7); the underlying figure is unreadable, so 442 = ti is kept and noted in NOTES. No correction. Lines 4-12 of the opening, the body and the 67 glossless groups not covered; no person checked the images.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-10-14", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 3300, "types": 218, "tokens_per_type": 15.14, "score": -1.882, "nulls": {"random keys": {"n": 200, "mean": -4.1, "sd": 0.223, "max": -3.622, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.701, "sd": 0.009, "max": -2.687, "z": 89.4, "p": 0.1429}}, "power": -2.496, "verdict": "pass", "notes": "claimed per-occurrence score -1.904; polyphony 0.026; 67 unread tokens left out; annealer on the real text from random keys reached -2.496"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -183,6 +189,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear decipherment of no. 43, used to rebuild its code and as the text of the body"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents (no person checked the images), transcribed the first three lines of f. 117r (71 groups, the unglossed opening, canvas 245) from the Gallica image before seeing the repository text; all 71 groups agree; values that rest on context only were not tested",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1911"
    }
   ],
   "texts": [

@@ -25,11 +25,12 @@ for fol, n, cur in lines():
         elif i in g: unres += 1
 solo = sum(re.sub(r'\[[^\]]*\]|\([^)]*\)', '', l).split().count('~') for l in open('transcription.txt', encoding='utf8') if not l.startswith('#') and not l.startswith('@'))
 print('number groups seen complete or partly:', tot, '| clear words:', clear)
-print('three digits visible at the gutter (counted read):', full3, '| restored from 1-2 visible digits + context (counted read):', rest)
+print('three digits visible at the gutter (counted read):', full3, '| restored from 1-2 visible digits + context:', rest)
 print('partly visible at the gutter, not restored:', part, '| groups wholly lost at the gutter (standalone ~):', solo)
 allg = tot + solo
 print('all groups (seen + wholly lost):', allg)
 read = tot - part - unres
-print('read (complete groups giving sense):', read, f'= {100*read/allg:.1f}% of all groups, {100*read/(tot-part):.1f}% of the complete groups')
+print('including restorations:', read, f'= {100*read/allg:.1f}% of all groups')
+print('read as written (profile):', read - rest, f'= {100*(read-rest)/allg:.1f}% of all groups')
 print('legible but unread:', unres, f'= {100*unres/allg:.1f}%')
 print('gutter-lost (partial + wholly lost):', part + solo, f'= {100*(part+solo)/allg:.1f}%')

@@ -114,6 +114,12 @@
    "kind": "verification",
    "what": "Review round 29: image A0000693 fetched (SHA-256 as in sources.tsv); dateline MCCCCLXXXXIIII and Morandini II p. 488 (ago. 1, n. 223) confirm 1 Aug 1494 and Cappelli; word divisions and sign counts of the three cipher lines agree with august.tsv; scripts re-run with identical output. 16 read of 20 total cipher words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Targeted sibling image screen for code 30: a GPT-6 image screen, independently checked by GPT-6.2 Sol, compared the numbers on August no. 223 c. 362r with the cipher-bearing scans of no. 232 c. 380v (A0000732) and the slip filed with no. 234, c. 391bis recto (A0000747). In no. 232 the gloss del regalo di Dionigi falls over a phrase ending in 29. No securely aligned 30 and plaintext were found on either image. No screen output or alignment table was filed with the pull request, so this step cannot be reproduced from the repository.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -168,14 +174,16 @@
      "by": "project (maintainer session for Daniel Bourdeau, review round 29), not the author of the reading",
      "date": "2026-12-09",
      "note": "Read the key output and reading.md as Italian: 'intendere a la giornata cose strane' and 'chiaritevi ora di tucto da 30, che non bisogna avere tanti rispecti' are idiomatic and join the clear words on the leaf; the code numbers fit the May gloss. Grade B: four of twenty cipher words are holes (the opening pair, la, chiaritevi's h, code 30) and the clear 'non' / 'mi' is disputed. 16 read of 20 total cipher words."
-    }
+    },
+    "cipher_words": 20,
+    "holes": 4
    }
   ],
   "key_file": "key.tsv",
   "gaps": [
    {
     "item": "code 30 (no value)",
-    "blocker": "not-attempted"
+    "blocker": "workable"
    },
    {
     "item": "the opening pair after two cancellations",
@@ -184,7 +192,12 @@
    {
     "item": "[l]a and c[h]iaritevi",
     "blocker": "illegible"
+   },
+   {
+    "item": "non or mi in the ordinary-script phrase",
+    "blocker": "workable"
    }
-  ]
+  ],
+  "key_evidence": "The contemporary interlinear decipherment on Cappelli's 5 May letter (MAP XLIX no. 228, cc. 375r-v) supplies matching signs for the alphabet and labels 29 and 31 as Dionigi and Maestrino. The August cipher is on a separate leaf."
  }
 }
