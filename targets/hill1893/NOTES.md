@@ -155,6 +155,10 @@ though the vetting had already tried short excerpts of it at 200 (`slater_1893_t
   once from the facsimile at 200 dpi before decoding (pre-registration) and no reading of the handwriting was changed
   after the decode; page 1 compared again with the facsimile in the maintainer review (9 Dec 2026), no difference.
 
+## Verification 12 Dec 2026 (ajbeling, issue #1938)
+
+AI agents compared the whole telegram 6202 (20 words, 13 code words) with the MNHS PDF and recomputed seven code values from the Slater OCR (K = 400): 3502 capaciously -> 3102 brother; 15839 paillasse -> 15439 of (the word "of" is in the patch file, not the index); 17962 purveyance -> 17562 promises; 7745 eldest -> 7345 done; 3830 centenarian -> 3430 can; 2535 biter -> 2135 be; 24435 bosphorus -> 24035 conrad. All agree with `alignment_6202.tsv` (not independent of the index). One difference: the typed copy has *pailasse* (one l), where our transcription has *paillasse*. The value does not change; we keep the spelling the scripts look up and record the typist's spelling in the transcription header. No person checked the images.
+
 ## Remaining gaps
 
 - 6186: `render` (→ *regeneracy*) in "Sir [...] Cameron"; `outbidding`, `approximately` (not Slater words) in

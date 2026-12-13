@@ -306,6 +306,12 @@
    "kind": "verification",
    "what": "Claims review of docs/hill1893.html (separate read-only agent): nine findings applied (nine context values, not five; 50/12/1 split of the 63 index corrections; the vetting had already tried excerpts of 6206 at 200; content paraphrase; credit wording; source of the book identification; 'was told' for the half-million stock; editorial omissions marked (...); gap note aligned with NOTES).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Telegram 6202 compared with the MNHS PDF by AI agents and seven code values recomputed from the Slater OCR (K = 400): all agree with alignment_6202.tsv (not independent of the index). The typed copy reads pailasse (one l), not paillasse; the value (Slater 15839 - 400 = 15439, of) is unchanged; the typist's spelling is recorded in the transcription header and NOTES.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -363,6 +369,13 @@
     "role": "new cipher",
     "date": "2026-12-07",
     "note": "Leads 4699-4702 (MNHS 00698 sweep, with Codex)."
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1938",
+    "note": "AI agents compared the passage with the images; no person checked the images. The whole telegram 6202 (20 words, 13 code words) and seven code values recomputed from the Slater OCR."
    }
   ],
   "key_file": [

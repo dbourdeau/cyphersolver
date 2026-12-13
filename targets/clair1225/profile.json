@@ -86,7 +86,7 @@
     {
       "date": "2026-10-13",
       "kind": "verification",
-      "what": "Spot-check against the Gallica image (https://gallica.bnf.fr/ark:/12148/btv1b9001034d/f60.item): f53r \"Monseigneur\", \"Excellence ... le 19 du mois dernier\"; codes with interlinear: \"145.31.67.148.186.147.176\" = Labbe Lomelini, \"244.176.221\" = Venise, \"147.46.146.87 / 232.66.45.204\" = l Isle de Tabarque, consistent with his Tabarka contents; f58v excerpt (princess of Parma) not compared; his key table not applied Verdict: partly confirmed.",
+      "what": "Spot-check against the Gallica image (https://gallica.bnf.fr/ark:/12148/btv1b9001034d/f60.item): f53r \"Monseigneur\", \"Excellence ... le 19 du mois dernier\"; codes with interlinear: \"145.31.67.148.186.147.176\" = Labbe Lomelini (the fifth group is 156, not 186: slip corrected on 12 Dec 2026, issue #1937), \"244.176.221\" = Venise, \"147.46.146.87 / 232.66.45.204\" = l Isle de Tabarque, consistent with his Tabarka contents; f58v excerpt (princess of Parma) not compared; his key table not applied Verdict: partly confirmed.",
       "result": "partial"
     },
     {
@@ -118,7 +118,13 @@
       "kind": "verification",
       "what": "outcome.texts: George Lasry's Readable text by folio from his report PDF of 24 Oct 2026 (lasry/report/readable.md, extracted unedited; attribution in lasry/report/ATTRIBUTION.md) is now listed as the entry's decryption as well as its reading; it was listed only as the reading, so the full-texts check reported no decryption file. No text changed, nothing re-deciphered. His report status: 13/13 pages transcribed; 7/7 cipher pages deciphered. The transcription of the cipher is not in the PDF or the folder (requested from him, research/reading_audit/TRANSCRIPTIONS_WANTED.md); that message stays open.",
       "result": "partial"
-    }
+    },
+   {
+    "date": "2026-12-12",
+    "kind": "verification",
+    "what": "f. 53r (view 60) and f. 53v (view 61), 57 groups in nine runs, compared with the Gallica images by AI agents: the fifth group of Lomelini is 156, not 186 (our spot-check slip, corrected in NOTES and page); recorded as the reporter's observations on Lasry's reading: pourveue emended from 244 244, a blotted group before Genes supported by the margin, 232 = ta supported by Tabarque. No key value changes.",
+    "result": "worked"
+   }
   ],
   "outcome": {
     "class": "read",
@@ -150,7 +156,14 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
-      }
+      },
+     {
+      "who": "ajbeling",
+      "role": "verification",
+      "date": "2026-12-12",
+      "source": "https://github.com/dbourdeau/cyphersolver/issues/1937",
+      "note": "AI agents compared the passage with the images; no person checked the images. f. 53r view 60 and f. 53v view 61, 57 groups in nine runs (Tabarka passage)."
+     }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): partly confirmed. Interlinear decipherments on ff53r-54r, 57v, 58r-59r give most of the plaintext. Princess of Parma = Elisabeth Farnese (born Oct 1692, married Philip V 1714) - excerpt facts are historically right.",
     "texts": [

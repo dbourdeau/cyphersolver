@@ -127,6 +127,15 @@
    "kind": "verification",
    "what": "Integration (maintainers, AI agent): the owner applied the sure-words rule of 19 Nov 2026: 875 of 1,001 cipher words sure = 87.4%, so the letter is read in part (953 = 95.2% only with the 78 probable words). Class, read share and every surface changed; the reading is unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "f13r.01-04 (93 tokens) transcribed from the DECODE image before opening the transcription by AI agents; all tokens agree after five first-pass differences were settled on enlargement; a second AI reader transcribed l.4 blind and agrees. Query: the q after od in l.4 may be a different sign from the hook (75-80%); recorded as an open doubt, transcription and key unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -165,6 +174,13 @@
     "date": "2019",
     "source": "https://de-crypt.org/decrypt-web/RecordsView/1190",
     "published": false
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1950",
+    "note": "AI agents compared the passage with the images; no person checked the images. f. 13r lines 1-4 (93 tokens); every token agrees after settling; one sign shape in l.4 queried."
    }
   ],
   "gaps": [
