@@ -558519,6 +558519,98 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 9959,
+   "counted": true,
+   "year": 1914,
+   "date": "1914-03-22",
+   "title": "Gil Blas, y78 personal notice, 1914-03-22",
+   "correspondents": "Unidentified correspondents (y78, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Gil Blas (Paris), 1914-03-22, classified notices, y78 (bpt6k7537316h)",
+   "folio_note": "gallica_presse_208.parquet, row 2141, complete_text[141198:141453]. OCR landmarks: 3ttibGp … 568dd.",
+   "cls": "C",
+   "status": "Six OCR lines before the hygiene section. Two y78 groups and rb876 are visible among the damaged strings. Keep the punctuation line within the selection. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the y78 notice containing 3ttibGp identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for y78 on 1914-03-22. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Gil Blas (Paris), 1914-03-22, classified notices, y78 (bpt6k7537316h), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7537316h"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_208.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_208.parquet",
+     "extent": "gallica_presse_208.parquet, row 2141, complete_text[141198:141453]. OCR landmarks: 3ttibGp … 568dd.",
+     "cipher": "Six OCR lines before the hygiene section. Two y78 groups and rb876 are visible among the damaged strings. Keep the punctuation line within the selection. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7537316h 3ttibGp 568dd.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7537316h 3ttibGp 568dd.",
+     "lasry": "No Lasry key match found for bpt6k7537316h 3ttibGp 568dd.",
+     "edition": "Inspected gallica_presse_208.parquet, row 2141, complete_text[141198:141453]. The surrounding notices supply no explicit decipherment of 3ttibGp. This check covers the text export only.",
+     "literature": "No reading of the y78 notice containing 3ttibGp identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside 3ttibGp in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for y78 on 1914-03-22. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Gil Blas (Paris), 1914-03-22, classified notices, y78 (bpt6k7537316h)",
+      "result": "Six OCR lines before the hygiene section. Two y78 groups and rb876 are visible among the damaged strings. Keep the punctuation line within the selection. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7537316h 3ttibGp 568dd",
+      "result": "No matching DECODE or portal record for bpt6k7537316h 3ttibGp 568dd."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7537316h 3ttibGp 568dd",
+      "result": "No corresponding Cryptiana listing for bpt6k7537316h 3ttibGp 568dd. No Lasry key match found for bpt6k7537316h 3ttibGp 568dd."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_208.parquet, row 2141, complete_text[141198:141453]",
+      "result": "Inspected gallica_presse_208.parquet, row 2141, complete_text[141198:141453]. The surrounding notices supply no explicit decipherment of 3ttibGp. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7537316h 3ttibGp 568dd",
+      "result": "No issue or project match by identifier and distinctive groups for y78 on 1914-03-22. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Gil Blas\" \"22 mars 1914\" petite correspondance cryptogramme déchiffré",
+      "result": "No matching published reading located for y78 in the results."
+     },
+     {
+      "query": "\"3ttibGp\" \"568dd\" Gil Blas cipher solution March 1914",
+      "result": "No matching published reading located for y78 in the results."
+     },
+     {
+      "query": "\"Gil Blas\" \"22 mars 1914\" \"rb876\" édition transcription annonce",
+      "result": "No matching published reading located for y78 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
