@@ -103,3 +103,45 @@ preserves that initial. This test assumes the word boundaries and a
 limited vocabulary. A missing spelling could change the outcome.
 The [diamond comparison](../arches.md) still favours i at 5.10.
 Keep *[?bagues]* and leave the key unchanged.
+
+## Did the writer group the two z shapes?
+
+On 207r.5 the gap between signs 26 and 27 is smaller than either
+neighbouring gap. Code 12 on the same page also has this feature.
+But in code 33 the gap on the right is even smaller, and a single z
+for c in *escrite* has neighbours about as close as our two signs.
+
+| Site | Before | Inside | After |
+|---|---:|---:|---:|
+| 2.19, code 12 | 15–19 | 10–13 | 15–23 |
+| 5.26–27, z z | 22–24 | 14–17 | 22–27 |
+| 13.13, code 33 | 18–21 | 13–16 | 10–12 |
+| 2.37, c | 12–16 | | 11–16 |
+
+The figures count blank pixel columns in hand-selected horizontal strips
+at half size. For each gap [pair.py](pair.py) starts at a chosen blank
+column and searches both ways for ink. The ranges cover grey cutoffs
+140, 160, 180 and 200. These few examples allow 22 but cannot establish
+it. Different sign widths and the slope of the line affect the gaps.
+
+If the preceding signs give *qu’ilz y*, which verb might follow?
+In five volumes of Henri IV's letters, *ont* follows the corresponding
+phrase in 10 of 53 OCR matches and *avoient* in two. Both occur with a
+preceding feminine noun and an agreeing participle. Compare *une grande
+armée qu’ils y avoient assemblée* and *barbaries qu’ils y ont exercées*
+in [volume IV](https://archive.org/details/recueildeslettre04henr)
+(OCR lines 20341–42 and 34988). Neither example concerns this journey.
+
+The search allows s or z, i or y, ignores accents and accepts punctuation
+between words. It requires two words after y. No match has *portées* as
+the second word. The count includes editorial matter, OCR errors and
+uses of *ont* as a main verb. It gives no reliable odds for the tense.
+Keep the two signs separate in the transcription and the verb open.
+
+From this directory, with Pillow and the [five OCR files](../mais.md#reproduction)
+in the same temporary folder used for the scan, run
+
+```sh
+python escus.py "$folder"
+python pair.py "$folder/215.jpg" "$folder"
+```
