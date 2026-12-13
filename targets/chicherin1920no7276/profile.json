@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no7276",
+  "title": "Georgy Chicherin to Viktor Kopp, SALAMBO dispatch 7276, 1 November 1920",
+  "documents": [
+    {
+      "id": "6889",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Division II, I.301.8.660 part 6, f. 712, PDF p. 12 upper",
+      "date": "1 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow → Viktor Kopp, Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing, service digits, date, serial and signature."
+      },
+      "length": {
+        "tokens": 260,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ink.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=12",
+        "image_quality": "fair",
+        "notes": "Two image transcriptions of a single typescript. The first has 268 visible positions including eight masks and a terminal O-like glyph. The second has 268 visible positions and separately records a measured blank."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional single ragged columnar transposition of width 21 on a reconstructed 266-position input.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the research with AI agents.",
+    "models": [
+      "OpenAI GPT-6.2 Sol (high)", "OpenAI GPT-6.3 Astra (high)"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The catalogue and later documentary comparison found no exact previously read wire. Separately deciphered Russian telegrams contribute to the four-gram corpus."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Masked Russian four-gram scoring",
+      "Conditional layout sweep"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Preserved the full visible input, alternate terminal boundary, and independent image reading with a measured internal blank."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "The width-21 order fits two reduced 266-position constructions, with 256/266 projection agreement. Literal-length runs give no comparable text."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "Archive all 264 initial fit rows, 3,750 fixed-order layout variants, and 80 selected-width fits. Both larger shuffle sets assume their selected inputs."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Both fitted versions suggest instructions about sending Trotsky's library to Moscow. The edition preserves the early reading, disputed marks and the documentary limits."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The order was fitted on a 266-position model of the typescript. The best placement of the masks and one omission were selected from the same ciphertext at that order. The unchanged order also gives connected fragments on the second transcription under the same edits.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the exact Warsaw intercept and identified its wrapper.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6889.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "With AI agents. Two image readings and collation preserve every type position, masks and alternative boundaries.",
+        "date": "2026-12-12",
+        "source": "evidence/adjudication.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "With AI agents. Recovered the conditional order and recorded competing layout trials and linguistic evidence.",
+        "date": "2026-12-12",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Intended 266-position layout",
+        "blocker": "illegible",
+        "detail": "The historical roles of the repeated group, extra-looking letter, four short chunks and terminal round impression remain open."
+      },
+      {
+        "item": "Exact person, destination, timing and sign-off",
+        "blocker": "illegible",
+        "detail": "Transcription differences, model masks and proposed spelling repairs remain, including the courier's identity and the closing surname."
+      },
+      {
+        "item": "Period clear copy or same-order independent message",
+        "blocker": "needs-physical-access",
+        "detail": "No such witness was found. The second transcription is of the same Warsaw sheet. The date, execution and route of any shipment need documentary evidence."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6889",
+        "transcription": [
+          "ink.txt",
+          "cold-visible.txt"
+        ],
+        "decryption": "decryption.txt",
+        "state": "decoded, not read",
+        "language": "ru",
+        "note": "Literal projection of the preferred 266-position candidate. See PROVISIONAL.md for the marked restoration and English interpretation."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
