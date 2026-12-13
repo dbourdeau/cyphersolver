@@ -4,6 +4,14 @@ Maugiron fears Montpensier’s arrival. The writer says that the sieur de Sainct
 
 This piece occupies 26 cipher lines on f. 158r and 11 on f. 158v. Its address to Villeroy is on f. 159v. The signature and date of 16 March belong to the next piece, which begins with a fresh salutation on f. 160r. Whether the present letter was the enclosure mentioned there remains open. [Address and following salutation](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f166.item)
 
+## Spelling on the recto
+
+French spelling in the reading regularizes some consonants. Compare *tienent*, *veuilent*, *deia*, *paser*, *imposible* and *compainie* in the literal output with *tiennent*, *veuillent*, *desjà*, *passer*, *impossible* and *compaignie*. The [comparison of A](double_s.md) tests the double s without changing the literal key. The missing n in the title is marked separately.
+
+## The opening title
+
+On [158r.1](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item), the opening title gives `D P S H 8 X O`, or *Mosieur*. Compare [158v.7](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f165.item), where `D 5 L S H 8 X O` gives *Monsieur* before the same name. The opening P resembles the P in *porte* on the same line. I see no clear separate bar above it. The earlier *Mõsieur* in NOTES.md suggests the intended expansion. Count the supplied n as a hole, as in [volonté](f209r/README.md#the-missing-n).
+
 ## Readings that can be checked on the page
 
 - On f. 158r ll. 5 and 8 seven cipher signs spell Quirieu twice. The letter uses different signs for the two u’s. The looped i sign in that place also supplies the initial J in the adjacent name, Sainct Julin. An account of a later incident links La Poype de Saint-Jullin to the same château on the Rhône. The duke who asked for it on that occasion was Nemours. [Morestel history, PDF p. 94](https://brionnais.fr/pm/doc/Morestel_Auvergne.pdf#page=94)
@@ -56,7 +64,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. The [pointed loop in the second title](pointed_m.md#the-second-title-of-montpensier) gives *mon* on line 13. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 199 of 213 space-separated words on the recto and 68 of 71 on the verso are unbracketed. The automatic French check accepts thirteen of nineteen recto segments and four of six verso segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. The [pointed loop in the second title](pointed_m.md#the-second-title-of-montpensier) gives *mon* on line 13. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 198 of 213 space-separated words on the recto and 68 of 71 on the verso are unbracketed. The automatic French check accepts thirteen of nineteen recto segments and four of six verso segments. A fresh review is pending.
 
 ## The initial of bourrera
 

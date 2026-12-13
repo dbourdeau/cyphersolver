@@ -71,6 +71,17 @@ allows both jewellery and goods more generally for the plural. The parallel
 with *pierreries* makes “jewels” plausible alongside the cash. The letter
 does not identify particular pieces or say where they ended up.
 
+### Why the party went via England
+
+Friedrich von Bezold prints German summaries in *Briefe des Pfalzgrafen Johann Casimir*, II (Munich, 1884). Neither summary states an amount.
+
+- [No. 184, p. 145, Nérac, 15 July 1583](https://archive.org/download/briefedespfalzgr02joha/briefedespfalzgr02joha.pdf#page=153). In the instructions concerning Johann Casimir, Navarre explains the safer route through England by the royal jewels and money in Ségur's charge. He offers help in the Cologne conflict. A separate passage directs Ségur to deposit the valuables in Germany as a reserve for the defence of the French churches.
+- [No. 252, p. 186, Kassel, 12 January 1584](https://archive.org/download/briefedespfalzgr02joha/briefedespfalzgr02joha.pdf#page=194). Ségur himself explains to Johann Casimir why he did not visit him first. The summary again mentions jewels and money, giving the route via England, Holland, Bremen and Brunswick. It does not specify what remained in Bremen.
+
+Bezold cites Ma. 545/3, f. 2 (copy) and f. 170 (original) respectively. His [abbreviations](https://archive.org/download/briefedespfalzgr02joha/briefedespfalzgr02joha.pdf#page=7) identify Ma. as the Munich state archive, black division. These are historical references. I checked only the printed summaries. The present shelfmarks are unknown to me. Ségur's explanation repeats the rationale of his instructions, so these accounts are related.
+
+These reports support the distinction between jewels and cash. They cannot resolve the short diamond in *[?bagues]* or establish what arrived in Bremen. The sum of 50,000 écus remains the letter writer’s report.
+
 ### Test of the proposed spelling
 
 Run from the target directory. The test fixes the six signs between

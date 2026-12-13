@@ -2,6 +2,8 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read fait twice after comparing Hautefort’s two uses of fait ouyr in 1574. See ../fait.md. Updated French and English.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read 33 as est after comparing ce qu’en est and car il 33 across both hands. See ../est_context.md.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Marked the supplied n in the opening title after comparing 158v.7. Recounted 198 of 213. Compared A across both hands and collected the proposed replay values in key_proposals.json.
+
 # F. 158r
 
 The [earlier log](../f160r/WORKLOG.md) records the original transcription and review.

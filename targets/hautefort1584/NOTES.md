@@ -2,6 +2,10 @@
 
 Status: in progress
 
+The [supplementary key](key_proposals.json) lists the existing proposed replay values for each hand. Run `python f161v/replay.py --folio f158r --proposed` or `python f209v/replay.py --folio f207r --proposed` for examples. Each script applies the common values before the folio overrides. The second hand also has a shared group for 207r through 209r. The scripts still locate shape variants, corrections and exceptions by position. Brackets in these proposed outputs show expansions. The readings mark conjectures with [?word]. Without the option the scripts reproduce the original literal outputs.
+
+The first title on 158r now reads *[?Monsieur]* because the n is [supplied](f158-enclosure.md#the-opening-title). Compare the [spelling of s and ss](double_s.md) in both hands. The new [evidence for the journey](f207r/escus.md#why-the-party-went-via-england) supports the distinction between jewels and cash but gives no amount.
+
 [The warning on 160r](navarre.md) now reads *le roi de [Navarre] donoit au roi*. The literal n can stand as an initial. The expansion remains conjectural.
 
 [The eleven stars](star.md) support *roi* in four first-hand passages. On 160r.5 the warning goes *au roi par le sieur de Plesis*.

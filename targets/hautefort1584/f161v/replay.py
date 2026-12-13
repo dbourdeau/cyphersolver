@@ -14,15 +14,9 @@ if args.proposed:
     import sys
     sys.path.insert(0, str(folder.parent))
     from hooks import HOOKS, VALUES
-    if args.folio == 'f161v':
-        key['triangle-loop'] = '[f]'
-        key['O2'] = '[m]'  # Only occurrence in this hand, co|mence.
-    if args.folio == 'f158r':
-        key['P2'] = '[tout?]'
-    key.update({'hookfoot': '[cc?]', 'J': '[a?]', 'x': '[p?]'})
-    key.update({'c': '[l?]', 'C2': '[f?]', 'f2': '[fois?]', '15': '[dit?]' if args.folio == 'f160v' else '[dit]'})
-    key.update({'14': '[fait]', '17': '[sieur]', 'y': '[m]', '*': '[roi]',
-                '33': '[est]', '32': '[mais]', '◊': '[i/y]'})
+    proposals = json.loads((folder.parent / "key_proposals.json").read_text())["first"]
+    key.update(proposals["common"])
+    key.update(proposals.get(args.folio, {}))
 
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):
@@ -35,11 +29,10 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
                         ('f158v', '05', 27), ('f161r', '05', 26), ('f161r-end', '24', 21)}:
                     assert sign == '^'
                     signs[i] = 'diamond-upright'
-                    key['diamond-upright'] = '[g]'
                 if sign == 'v':
                     form = HOOKS[args.folio, row['line'], i+1]['form']
                     signs[i] = 'hook-' + form
-                    key[signs[i]] = '[' + VALUES[form] + '?]'
+                    assert key[signs[i]] == '[' + VALUES[form] + '?]'
         if args.proposed and args.folio == 'f160r' and row['line'] == '14':
             # Compare 158r.18. Keep both figures separate in the literal replay.
             assert signs[7:17] == 'S 8 1 4 P X ^ O hook-low W'.split()
@@ -55,10 +48,10 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
             if args.proposed and (args.folio, row['line'], index) in {
                     ('f158r', '02', 8), ('f161r', '04', 3), ('f161r-end', '15', 2)}:
                 assert sign == 'X'
-                output.append('[p?]')
+                output.append(key['open-X'])
                 continue
             if tail == (index, sign):
-                output.append('[tt?]')
+                output.append(key['fork-tail'])
                 continue
             if sign.startswith('clear-'):
                 output.append('⟨' + sign[6:] + '⟩')

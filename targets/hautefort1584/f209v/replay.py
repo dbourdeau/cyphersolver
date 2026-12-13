@@ -12,27 +12,11 @@ args = parser.parse_args()
 key = json.loads((folder.parent / 'key_hand2.json').read_text())
 key['DEL'] = '{del}'
 if args.proposed:
-    key.update({'13': '[bonne?]', '20': '[nous]', '32': '[mais]', 'gamma': '[m]', 'Lv': '[rr]'})
-
-    if args.folio in ('f207r', 'f207v', 'f208r', 'f208v', 'f209r'):
-        key.update({'1': '[b]', '14': '[faict]', '15': '[dict]', '16': '[re]',
-                    '40': '[tout?]', 'bowl': '[f]', 'fork': '[t]', 'X-flat': '[p]', 'arch': '[q]'})
-
-    if args.folio in ('f207r', 'f207v'):
-        key.update({'33': '[est]', '7o': '[tout]', 'DD': '[quoy]', 'hookfoot': '[c?]'})
-
-    if args.folio == 'f207v':
-        key.update({'triangle-loop': '[f]'})
-
-    if args.folio in ('f207r', 'f208r'):
-        key.update({'bs': '[z]', 'small-v': '[z]'})
-
-    if args.folio == 'f208r':
-        key['33'] = '[est]'
-
-    if args.folio == 'f209r':
-        key.update({'33': '[est]', '7o': '[tout]', 'hookfoot': '[cc?]',
-                    'flourished-f': '[fois]', 'X-overwritten': '{del}'})
+    proposals = json.loads((folder.parent / "key_proposals.json").read_text())["second"]
+    key.update(proposals["common"])
+    if args.folio != "f209v":
+        key.update(proposals["through_209r"])
+    key.update(proposals.get(args.folio, {}))
 
 with (folder.parent / args.folio / 'lines.tsv').open() as source:
     for row in csv.DictReader(source, delimiter='\t'):
@@ -41,8 +25,8 @@ with (folder.parent / args.folio / 'lines.tsv').open() as source:
         if args.proposed and args.folio == 'f207v' and row['line'] == '07':
             # Only this plain q needs an editorial e in the proposed eux.
             assert signs[20:23] == ['q', 'r', '7']
-            values[20] = '[e?]'
+            values[20] = key['q-at-07.21']
         if args.proposed and args.folio == 'f208v' and row['line'] == '17':
             assert signs[20:25] == ['1', 'W', 'OVER', 'H', 'W']
-            values[22] = '[e?]'
+            values[22] = key['OVER-at-17.23']
         print(row['line'], ''.join(values), sep='\t')
