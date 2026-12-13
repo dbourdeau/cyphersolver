@@ -3310,3 +3310,70 @@ gains in both directions in the Golden Age model. Only 26 did in
 the regional model, with e/o. In particular, neither model recovers
 a stable two-letter assignment for 24 under that test. Keep the
 working s and the contextual exceptions bracketed.
+
+### Which word breaks return por and pueblos?
+
+I tried recovering the words on both sides of sign 24 together.
+The price gives *por* in each of three samples when singletons are
+included. The first town noun depends on what we allow at position
+435. The test misses at least half the accepted s readings of 24
+in every sample. I keep the exceptions conjectural.
+
+From this directory set d to the output directory of review_sources.sh.
+Apply the [two corrections checked against the printed pages](NOTES.md#2026-12-12--checking-the-printed-sources-behind-the-town-vocabulary)
+to a temporary copy. The original corrected.txt already repairs some
+*basta* readings, so its support for *hasta* depends on that choice.
+
+~~~sh
+town=$(mktemp)
+sed 's/\bpuebio\b/pueblo/g' "$d/corrected.txt" > "$town"
+python word_paths.py 1 "$d/corrected.txt"
+for n in 1 2
+do
+    python word_paths.py "$n" "$town"
+    python word_paths.py "$n" "$d/pg56452.txt"
+    python word_paths.py "$n" "$d/acts1.txt" "$d/acts2.txt"
+done
+~~~
+
+[word_paths.py](word_paths.py) excludes every word containing the
+tested labels from the accepted words used to build the key. Remaining
+unknowns can take any letter independently. Only clear writing and
+editorial marks interrupt the stream. The procedure uses the existing
+sign divisions and the editorial spans for training and checking.
+It supplies no cipher word boundaries to the search.
+
+Each run of a–z after the usual normalization counts as one word,
+including fragments and editorial matter. A match scores the natural
+log of its count divided by the original token total. The minimum
+count is 1 or 2. A single unmatched position costs the same as a
+word seen once and leaves an unknown unresolved. For each possible
+word placement add the best scores before and after it, computed
+by forward and backward passes. At each test position report the
+two best distinct letters with a word, its start and the difference
+from the best total. A tie for first receives no control credit.
+
+| Sample, minimum 1 | Accepted s recovered with 24 hidden | 153 | 202 | 431 with 24 hidden | 431 with 24 and V hidden |
+|---|---:|---|---|---|---|
+| Somoza I–XXV with both repairs | 4/10 | hasta | por | pueb | pueblos |
+| Gutenberg 56452 | 5/10 | hasta | por | que | pueblos |
+| Justiniano I and II | 4/10 | hasta | por | que | puestos |
+
+The first Somoza result at 431 before repairing *puebio* was that
+exact OCR error, ahead of *que* by 8.06 log units. After repair the
+fragment *pueb* leads by only 1.66. Excluding singletons gives *que*
+in all three samples. With V hidden too, the last column stays the
+same at both thresholds. In the first two samples *puertos* competes
+at 435, trailing *pueblos* by 1.06 and 0.64 respectively. Hiding V
+also removes evidence elsewhere in the letter. This experiment cannot
+justify changing the sign to l.
+
+At minimum 2 the Gutenberg result at 202 switches to the last letter
+of *asi* starting at 200, just 0.03 ahead of *por*. At 153 the lead
+for *hasta* is only 0.34, 0.06 and 0.13 respectively at minimum 1.
+In the separate run withholding oHash and kinkTwo, all three samples
+give *como* at 525 at both thresholds. At minimum 1 only Justiniano
+returns *barco* at 179–183. The others give *barto* and *baru*.
+These comparisons reuse the same manuscript and previously explored
+texts. The scores describe the chosen vocabulary and segmentation
+rule and do not measure confidence in the readings.
