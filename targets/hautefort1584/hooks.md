@@ -57,8 +57,7 @@ is tried on every occurrence, including the difficult ones.
   The word is a useful check because it uses the syllable inside
   a noun. The adjacent *tant est qu’il* has a [parallel on 208r](f161r/README.md#a-spelled-out-counterpart-of-code-33).
 - Two steep hooks end *Huguenotz* (161r.11, 161v.5) and two end
-  *fauxbourz* (161r.24 and across 161v.1–2). I leave the modernized
-  *fauxbourgs* bracketed because the g is absent both times. On
+  *fauxbourz* (161r.24 and across 161v.1–2). The [regional parallel](fauxbourz.md) has *fauxbours* without g. On
   161r.3 the sign after *veu* is heavy and follows a divider.
   The [slope comparison](f161r/README.md#the-end-of-veuz) supports *veuz*.
 - The three remaining steep forms are on 158r. The literal

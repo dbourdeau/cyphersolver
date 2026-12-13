@@ -203,6 +203,8 @@ The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if t
 
 ## Transcription doubts
 
+- 161v.9.35 has a [faint diagonal](four_stroke.md) supporting 4 in *avoir*. The [two occurrences of fauxbourz](fauxbourz.md) give the same noun with two signs for u. Three words on 161v still need emendation.
+
 - f. 160v ll. 16–23 and f. 161r ll. 15–26: the [middle-leaf edition](middle-leaves.md#key-evidence-and-remaining-doubts) records the repeated m-shaped value, the star as distinct from a cancellation, code 18, the first-hand lozenge and the uncertain penultimate sign of Laficte’s surname. Each was checked in the image against independent sign passes and the key.
 
 - f. 160r: s/m (multiple lines), surplus d after *roi* (l. 4), [14] (l. 8), a stamp over the opening of l. 10, *n’esoit* across ll. 12–13, and *sebaouir* (l. 14) were compared with the images, frozen key and separate transcription passes. The [parallel after Servain](f160r/README.md#what-servain-said) now suggests *se [?fait] ouïr [?qu’il]* from the same four following signs as on 158r.18. See [all retained uncertainties](f160r/README.md#difficult-readings).

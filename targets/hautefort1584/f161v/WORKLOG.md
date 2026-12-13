@@ -12,3 +12,6 @@
 6. Completed f. 160v lines 16–23 and f. 161r lines 15–26. Reconciled independent sign readings. Tested the tail-shaped m in three positions, the star in two matching phrases, and C2 in a third word. Historical checks include Laficte’s signature and dateline, the 9 March report by Duplessis, and sources for Captain Hercule and Councillor Marquet. See [the middle-leaf edition](../middle-leaves.md).
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all 30 v sites with four examples from 208r. Updated French, English and counts using the low and steep forms in hooks.md. The literal replay stays unchanged.
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared all seven crescent sites and nineteen stems on 161r.1–6. Updated French, English and counts as recorded in crescents.md. The three q to Q changes on 161r are the only literal revisions.
+
+- 2026-12-13. OpenAI Codex for minimumnz. Checked the two occurrences of fauxbourz against Mestral’s spelling and the steep hooks. Updated both languages. See ../fauxbourz.md.
+- 2026-12-13. OpenAI Codex for minimumnz. Compared 44 signs on views 167–168. Changed + to 4 at 9.35 and replayed the key. Read avoir in both languages, bringing the edited passage to 78/81, still partial. See ../four_stroke.md.
