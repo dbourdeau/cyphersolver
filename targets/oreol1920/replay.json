@@ -7,6 +7,7 @@
    "no1/transcription.txt",
    "A103b/transcription.txt",
    "no16/transcription.txt",
+   "no4/transcription.txt",
    "no15/transcription.txt",
    "no17/transcription.txt"
   ],
@@ -15,41 +16,42 @@
    "no1/reading.txt",
    "A103b/reading.txt",
    "no16/reading.txt",
+   "no4/reading.txt",
    "no15/reading.txt",
    "no17/reading.txt"
   ]
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 135,
+  "exact": 187,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 51,
+  "marked": 84,
   "silent": 0,
   "dropped": 0,
-  "unread": 22,
-  "no-value": 2,
+  "unread": 29,
+  "no-value": 7,
   "added": 0,
-  "counted": 208,
-  "exact_pct": 64.9,
-  "exact_iy_pct": 64.9,
-  "exact_iy_polyphony_pct": 64.9,
+  "counted": 300,
+  "exact_pct": 62.3,
+  "exact_iy_pct": 62.3,
+  "exact_iy_polyphony_pct": 62.3,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 978,
+  "exact": 1489,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 33,
+  "marked": 48,
   "silent": 0,
   "dropped": 0,
-  "unread": 218,
-  "no-value": 44,
+  "unread": 402,
+  "no-value": 139,
   "added": 0,
-  "counted": 1229,
-  "exact_pct": 79.6,
-  "exact_iy_pct": 79.6,
-  "exact_iy_polyphony_pct": 79.6,
+  "counted": 1939,
+  "exact_pct": 76.8,
+  "exact_iy_pct": 76.8,
+  "exact_iy_polyphony_pct": 76.8,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -61,72 +63,83 @@
  },
  "values_read_per_sign": {
   "sä": {
-   "s": 26,
+   "s": 47,
    "o": 1
   },
   "re": {
-   "a": 49,
+   "a": 56,
    "k": 2
   },
   "ma": {
-   "r": 28,
+   "r": 54,
+   "a": 2,
    "n": 1,
+   "g": 1,
    "w": 1
   },
   "mo": {
-   "a": 32,
-   "p": 1
+   "a": 49,
+   "p": 1,
+   "r": 1
   },
   "bi": {
-   "o": 26,
+   "o": 33,
    "d": 1
   },
   "go": {
-   "p": 16,
+   "p": 32,
    "o": 1
   },
   "hi": {
-   "t": 36,
+   "t": 64,
    "d": 1
   },
+  "vu": {
+   "e": 96,
+   "k": 2,
+   "d": 1,
+   "u": 1
+  },
   "ka": {
-   "w": 20,
-   "c": 1
+   "w": 32,
+   "c": 2
   },
   "ga": {
    "p": 5,
-   "t": 1
+   "t": 1,
+   "h": 1
   },
   "sa": {
-   "p": 25,
+   "p": 27,
    "c": 3,
    "t": 1
   },
   "de": {
-   "c": 4,
+   "c": 6,
    "d": 1
   },
   "pa": {
-   "o": 51,
+   "o": 87,
    "k": 1
   },
   "lu": {
-   "w": 29,
+   "w": 34,
    "a": 1
   },
   "po": {
-   "e": 38,
-   "o": 1
+   "e": 48,
+   "o": 2,
+   "d": 1
   },
   "so": {
    "b": 2,
    "k": 1
   }
  },
- "most_values_on_one_sign": 3,
+ "most_values_on_one_sign": 5,
  "values_read_per_sign_3_times_or_more": {
   "sa": {
-   "p": 25,
+   "p": 27,
    "c": 3
   }
  },

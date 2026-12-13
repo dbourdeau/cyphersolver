@@ -1,4 +1,4 @@
-"""Replay the six complete cipher bodies. Run directly or via docs/_replay.py oreol1920 --check."""
+"""Replay seven sets of Oreol letter groups. Run directly or via docs/_replay.py oreol1920 --check."""
 import csv
 import hashlib
 import json
@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-DOCS = ('B37', 'no1', 'A103b', 'no16', 'no15', 'no17')
+DOCS = ('B37', 'no1', 'A103b', 'no16', 'no4', 'no15', 'no17')
 DIVIDED = False
 SOURCES = {'key': 'key.tsv', 'transcription': [d+'/transcription.txt' for d in DOCS],
            'reading': [d+'/reading.txt' for d in DOCS]}
@@ -33,21 +33,17 @@ def key():
         for unit, letter in zip(line['units'].split(), line['gloss'], strict=True):
             if letter != '?':
                 counts[unit][letter] += 1
-    unresolved = {'ra', 'la', 'wa', 'mi', 'bo'}
+    excluded = {'vo', 'fi', 'gi', 'ra', 'la', 'wa', 'mi', 'bo', 'me', 'se', 'ta'}
     values = {}
     for row in table('key.tsv'):
         u = row['unit']
-        assert u not in values and u not in {'vo', 'fi', 'gi', 'me', 'se'}
+        assert u not in values and u not in excluded
         votes = counts[u]
         assert row['gloss_votes'] == (' '.join(f'{c}{n}' for c, n in sorted(votes.items())) or '-')
-        if u in unresolved:
-            assert row['primary'] == '?' and row['grade'] == 'M'
-            assert row['alternatives'] == ('/'.join(sorted(votes)) or '-')
-        else:
-            assert row['grade'] == 'C'
-            assert [c for c, n in votes.items() if n == max(votes.values())] == [row['primary']]
+        assert row['grade'] == 'C'
+        assert [c for c, n in votes.items() if n == max(votes.values())] == [row['primary']]
         values[u] = row['primary']
-    assert len(values) == 63 and unresolved == {u for u, c in values.items() if c == '?'}
+    assert len(values) == 58 and values['te'] == 'ж'
     return values
 
 
@@ -69,7 +65,7 @@ def decode(doc):
         for group in re.findall(r'\[[^]]*\]|\S+', line):
             if group.startswith('['):
                 decoded.append(group)
-                tokens.append(('CLEAR', '?'))
+                tokens.append(('CODE' if group.startswith('[code ') else 'CLEAR', '?'))
                 continue
             cipher.append(group)
             chunk = [(u, '-' if u == 'oo' else values.get(u, '?')) for u in units(group)]
@@ -77,7 +73,7 @@ def decode(doc):
             decoded.append(''.join(v for u, v in chunk).replace('-', '_'))
         output.append(' '.join(decoded))
     assert '\n'.join(output)+'\n' == read(doc+'/decryption.txt'), doc
-    if doc in DOCS[:4]:
+    if doc in DOCS[:5]:
         assert cipher == read(doc+'/groups.txt').split()
     if doc in ('no15', 'no1'):
         copies = table(doc+'/copies.tsv')
@@ -88,12 +84,50 @@ def decode(doc):
     return tokens
 
 
+def check_no4():
+    # Source numbers count letter groups on each page. Repeated receptions
+    # are evidence for one position, never extra plaintext.
+    sources = {}
+    for line in read('no4/receptions.txt').splitlines():
+        if line.startswith('# B'):
+            page, index = line[2:], 0
+            continue
+        for g in re.sub(r'\[[^]]*\]', '', line).split():
+            if g != '.....':
+                index += 1
+                sources[f'{page}.{index}'] = g.replace('ą', 'ä').replace('ŭ', 'u').replace('.', '')
+    copies = table('no4/copies.tsv')
+    assert [row['edition'] for row in copies] == read('no4/groups.txt').split()
+    sizes = Counter()
+    for n, row in enumerate(copies, 1):
+        assert int(row['group']) == n and int(row['first']) == sum(sizes.values()) + 1
+        g = row['edition']
+        witnesses = [sources[ref] for ref in row['source'].split('+')]
+        if len(witnesses) == 1:
+            assert g == witnesses[0]
+        else:
+            # Two composites. Every syllable has a witness at that position.
+            assert g in ('säzaöi', 'chachubu')
+            for u, alternatives in zip(units(g), zip(*(units(v) for v in witnesses)), strict=True):
+                assert u in alternatives
+        sizes[row['run']] += sum(u != 'oo' for u in units(g))
+    assert sizes == {'R': 240, 'P': 378, 'Q': 187}
+    codes = table('no4/codes.tsv')
+    for file in ('transcription', 'reading', 'translation'):
+        assert re.findall(r'\[code ([RPQ]\d+)\]', read('no4/'+file+'.txt')) == [r['block'] for r in codes]
+    assert all(row['minimum_holes'] == '1' for row in codes)
+    return len(codes)
+
+
 def spans(doc):
     # The clear service words and oo fill take no position in the letter ledger.
-    seq = [(u, v) for u, v in decode(doc) if u != 'CLEAR' and v != '-']
+    seq = [(u, v) for u, v in decode(doc) if u not in ('CLEAR', 'CODE') and v != '-']
     pos = 0
     words = table(doc+'/words.tsv')
-    body = next(line for line in read(doc+'/reading.txt').splitlines() if line.startswith(('*', '<')))
+    body = ' '.join(line for line in read(doc+'/reading.txt').splitlines() if line.startswith(('*', '<')))
+    if doc == 'no4':
+        body = re.sub(r'\[code [RPQ]\d+\]', '', body)
+        body = ' '.join(body.replace('*', '').split())
     assert ' '.join(w['reading'] for w in words) == re.sub(r'<[^>]+>|\*', '', body).strip().replace('  ', ' ')
     for row in words:
         a, b = int(row['first'])-1, int(row['last'])
@@ -154,6 +188,8 @@ def check():
         counts = Counter()
         for row, _ in spans(doc):
             counts[row['class']] += int(row['words'])
+        if doc == 'no4':
+            counts['hole'] += check_no4()
         n = counts['sure'] + counts['hole']
         print(f"{doc}: {counts['sure']}/{n} sure, {counts['hole']} holes")
         if doc in texts:
@@ -162,10 +198,10 @@ def check():
             total += n
             sure += counts['sure']
     assert pairs == [tuple(line.split('\t')) for line in read('validation.tsv').splitlines() if not line.startswith('#')]
-    assert read('four.tsv') == read('validation.tsv').split('# no15\n')[0]
-    assert set(texts) == set(DOCS[:4])
+    assert read('five.tsv') == read('validation.tsv').split('# no15\n')[0]
+    assert set(texts) == set(DOCS[:5])
     assert outcome['fraction_read'] == round(sure/total, 5)
-    print(f'Four texts: {sure}/{total} sure. Two historical checks excluded.')
+    print(f'Five texts: {sure}/{total} sure. Two historical checks excluded.')
 
 
 if __name__ == '__main__':

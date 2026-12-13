@@ -21,7 +21,9 @@ def check():
         start = gloss.index(word, end)
         end = start + len(word)
         spans.append((start, end))
-    values = {u: v for u, v in key().items() if v != '?' and u != 'so'}
+    values = {u: v for u, v in key().items() if u not in ('so', 'te')}
+    # Restore the earlier inventory in sorted order for the historical shuffle.
+    values = dict(sorted({**values, 'ta': 'щ'}.items()))
     n = len(gloss) - gloss.count('?')
     letters, words = score(values, units, gloss, spans)
     assert (letters, n, words, len(spans)) == (202, 221, 23, 33)

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "oreol1920",
-  "title": "Oreol in Polish radio intercepts of May 1920, four Red Army telegrams on the Western Front",
+  "title": "Oreol in Polish radio intercepts of May 1920, five partially read Red Army documents",
   "documents": [
     {
       "id": "B37",
@@ -126,6 +126,38 @@
         "image_quality": "fair",
         "notes": "Single reception. The 109 announced groups include the clear indicator oroile. The 108 cipher groups are transcribed in full."
       }
+    },
+    {
+      "id": "no4",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.666/2, PDF pp. 66, 75, 104–106, 108–110, 118–128 and 131–136",
+      "date": "1920-05-29",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "OCA → 5DC, 9ZL, 3TN (no. 4 and associated appeal, nine receptions)",
+      "language": "Russian",
+      "pages": 25,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "partial": true,
+        "source": "Polish summary of brigade tasks only. G. Nowik (2004), p. 810, note 173, citing CAW sygn. 626."
+      },
+      "length": {
+        "tokens": 284,
+        "distinct": 269,
+        "unit": "code groups",
+        "measured": true,
+        "file": "no4/groups.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=120",
+        "image_quality": "fair",
+        "notes": "Length counts collated Oreol groups once. Separate figure blocks are in codes.tsv. All nine receptions are transcribed in receptions.txt. The link of Q to the order is provisional."
+      }
     }
   ],
   "system": {
@@ -133,9 +165,9 @@
       "homophonic",
       "polyphonic"
     ],
-    "summary": "Two Morse signs stand for a Russian letter. Three such syllables normally form a group. Word ends may be filled out with oo.",
+    "summary": "Two Morse signs stand for a Russian letter. Three such syllables normally form a group. Word ends may be filled out with oo. OCA interleaves these groups with a separate unresolved numerical code.",
     "symbol_kind": "letters",
-    "distinct_symbols": 63,
+    "distinct_symbols": 58,
     "diacritics": {
       "used": true,
       "note": "ä, ö, ü and the digraph ch each count as one sign."
@@ -163,10 +195,10 @@
       "OpenAI Codex"
     ],
     "prior_solution": {
-      "exists": "unknown",
-      "found": "not found",
-      "used": false,
-      "where": "For the four texts only. The two previously read comparison reports are excluded. Nowik (2004) supplied call signs and summaries. Full print volumes, Polish translation files and Russian copies remain unchecked."
+      "exists": "partial",
+      "found": "during attempt",
+      "used": true,
+      "where": "ALREADY-READ in Polish summary for the brigade tasks of P. Nowik (2004), p. 810 n. 173, citing the Cipher Bureau telegram of 30 May, CAW sygn. 626, Nr 846/II. Used for comparison of places and dates. Prior publication of the Russian wording, continuation, R, Q and the four other dispatches remains unknown. Reports 02923 and 02946 are separate historical checks."
     },
     "inputs": [
       "images",
@@ -253,12 +285,45 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated nine receptions of 29 May. The end of R overlaps P. Docket 200 continues 199, but Q could be a separate message. Internal image review gives hidaka, vŭmäme, horebŭ and mavŭbŭ.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "In an internal comparison on A111, each research table matched 45/53 eligible multi-unit groups (84.9%). Both excluded A111. See check_a111.py for the original test, distinct from the published key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "crib",
+      "what": "After the comparison, admitted te as ж from two glossed words confirmed by a parallel copy. Withdrew the single-gloss ta from the primary key. Neither ta nor se is settled.",
+      "result": "partial",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Read the appeal in Q and parts of the order in R and P. The four-figure passages remain unread.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Nowik summarizes the brigade tasks through Glukhoi Tok. His note 173 cites the outgoing telegram of 30 May. The raw receptions are dated 29 May. No matching Russian text appeared in the excerpts checked.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 1247 tokens, 58 types, ru-stomoniakov1921 order 4: reading -3.418 per letter; random keys -6.022 (z 13.1); key annealed onto shuffled ciphertext best -4.295 (mean -4.349, z 22.1); annealer on the real text -3.779. Verdict: pass.",
+      "what": "Statistical validation (docs/_validate.py): 2005 tokens, 59 types, ru-stomoniakov1921 order 4: reading -3.228 per letter; random keys -6.055 (z 13.9); key annealed onto shuffled ciphertext best -4.361 (mean -4.397, z 45.5); annealer on the real text -3.875. Verdict: pass.",
       "result": "worked"
     }
   ],
@@ -267,36 +332,36 @@
       "date": "2026-12-13",
       "model": "ru-stomoniakov1921",
       "file": "validation.tsv",
-      "tokens": 1247,
-      "types": 58,
-      "tokens_per_type": 21.5,
-      "score": -3.418,
+      "tokens": 2005,
+      "types": 59,
+      "tokens_per_type": 33.98,
+      "score": -3.228,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.022,
-          "sd": 0.199,
-          "max": -5.526,
-          "z": 13.1,
+          "mean": -6.055,
+          "sd": 0.204,
+          "max": -5.433,
+          "z": 13.9,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.349,
-          "sd": 0.042,
-          "max": -4.295,
-          "z": 22.1,
+          "mean": -4.397,
+          "sd": 0.026,
+          "max": -4.361,
+          "z": 45.5,
           "p": 0.1429
         }
       },
-      "power": -3.779,
+      "power": -3.875,
       "verdict": "pass",
-      "notes": "claimed per-occurrence score -3.418; polyphony 0.0; 50 unread tokens left out; annealer on the real text from random keys reached -3.779"
+      "notes": "claimed per-occurrence score -3.228; polyphony 0.0; 178 unread tokens left out; annealer on the real text from random keys reached -3.875"
     },
     "class": "read in part",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The Polish Cipher Bureau wrote Russian glosses between the lines of other telegrams in the same file. They supply the letter values.",
-    "key_evidence": "The evidence includes glossed telegrams 93, 11 and 12. Five receptions of no. 11 represent one transmission. The check on p. 49 uses another sender.",
+    "key_evidence": "The evidence includes glossed telegrams 93, 11 and 12. Five receptions of no. 11 represent one transmission. The check on p. 49 uses another sender. A111 was reserved for an internal comparison before its glosses supplied te. The Bureau’s summary documents the brigade tasks in P.",
     "contribution": [
       "transcription",
       "key recovered",
@@ -317,7 +382,7 @@
         "who": "vandergalien",
         "role": "new cipher with solution",
         "date": "2026-12-13",
-        "note": "AI-assisted transcription, reconstruction of the Oreol table from Polish glosses, partial readings and translations."
+        "note": "AI-assisted transcription, collation, reconstruction from Polish glosses, partial Russian readings, translations and identification of the 29 May receptions. The Polish summary of the brigade tasks is earlier work."
       },
       {
         "who": "contemporary",
@@ -329,9 +394,9 @@
         "who": "contemporary",
         "role": "prior solution",
         "date": "1920",
-        "covers": "53rd Division reports 02923 and 02946 only",
-        "note": "Polish decipherers. Nowik names Lt. Suryn for 02923.",
-        "source": "G. Nowik, Zanim złamano „Enigmę”… (2004), section on reports of 53 DS, notes 196–198."
+        "covers": "Reports 02923 and 02946 and the brigade tasks in OCA, run P",
+        "note": "Polish Cipher Bureau. Nowik names Lt. Suryn for 02923 and prints a Polish summary of the tasks for the 23rd and 24th Brigades.",
+        "source": "G. Nowik, Zanim złamano „Enigmę”… (2004), notes 196–198 and p. 810 n. 173, citing CAW, NDWP, O. II, BS, sygn. 626, telegram of 30 May 1920, Nr 846/II."
       },
       {
         "who": "gemini4carbon",
@@ -339,10 +404,10 @@
         "note": "tttzqw with Gemini 4 Carbon supplied the Russian Wikipedia corpus in stomoniakov1921 used for validation."
       }
     ],
-    "fraction_read": 0.52055,
+    "fraction_read": 0.39355,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "76/146 cipher words in B37, no1, A103b and no16, counted from words.tsv by replay.py. Brackets count as holes. The size of unread spans is estimated. Clear matter, punctuation and the two previously read examples are excluded.",
+    "fraction_read_source": "122/310 cipher words in B37, no1, A103b, no16 and no4, from words.tsv and no4/codes.tsv. Count each reading once, including the previously summarized brigade tasks. Brackets are holes. Unread stretches are estimated, with one hole per opaque number block. Excludes clear matter, punctuation and two comparison reports.",
     "texts": [
       {
         "doc": "B37",
@@ -410,6 +475,28 @@
         "cipher_words": 55,
         "holes": 27,
         "read_share": 0.50909
+      },
+      {
+        "doc": "no4",
+        "label": "OCA · 29 May 1920 · no. 4 and associated appeal (R, P, Q)",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": [
+          "no4/transcription.txt",
+          "no4/receptions.txt",
+          "no4/copies.tsv",
+          "no4/codes.tsv",
+          "no4/services.txt"
+        ],
+        "decryption": "no4/decryption.txt",
+        "reading": "no4/reading.txt",
+        "translation": "no4/translation.txt",
+        "summary": "An order for 30 May names the Borisov sector and assigns tasks to two brigades. P is ALREADY-READ in Polish summary (Nowik, 2004, p. 810 n. 173). The Russian continuation names Mikulichi and Negonichi and calls for energetic support. Q urges a simultaneous advance.",
+        "cipher_markup": "*",
+        "note": "46 of 164 cipher words sure. See no4/words.tsv and no4/codes.tsv. Gap sizes are estimates. Each unresolved number block counts as one hole of unknown extent.",
+        "cipher_words": 164,
+        "holes": 118,
+        "read_share": 0.28049
       }
     ],
     "gaps": [
@@ -457,6 +544,36 @@
         "item": "No. 16, later passage and closing, 199–275 and 300–321",
         "blocker": "illegible",
         "detail": "Several groups are doubtful, including vöcko?, poroöo?, koöva? and refcäd?. Neither the division of the digits before May nor the continuation after Мосягин is secure."
+      },
+      {
+        "item": "OCA, R, positions 1–66, 86–130 and 209–240",
+        "blocker": "illegible",
+        "detail": "The opening has missed groups. Neither copy completes the line after ронять or the clause around тивник. The end of the artillery passage survives only in the damaged Station 22 copy."
+      },
+      {
+        "item": "OCA, R, positions 131–208",
+        "blocker": "no-key-material",
+        "detail": "Both copies leave the values of hä, me, mä, la and no insecure. P supports the two later names but cannot resolve the variant spellings or the ending of район."
+      },
+      {
+        "item": "OCA, P, positions 241–355, 375–422 and 442–528",
+        "blocker": "illegible",
+        "detail": "The beginning survives mainly in the rough Station 14 hand. The hour depends on two imperfect copies. The place spellings conflict and the Polish summary cannot restore the Russian letters."
+      },
+      {
+        "item": "OCA, P, positions 532–562 and 579–618",
+        "blocker": "no-key-material",
+        "detail": "The last two copies disagree before Микуличи and after поддер[ж]ку. No aligned gloss identifies the missing words or confirms the proposed ending."
+      },
+      {
+        "item": "OCA, Q, positions 630–705 and 718–773",
+        "blocker": "no-key-material",
+        "detail": "The appeal has two missing vowels, several conflicting groups and one gloss for ta. Only docket 202 preserves the end of the word for the enemy."
+      },
+      {
+        "item": "OCA, numerical passages R0–R9, P1–P16 and Q1–Q6",
+        "blocker": "no-key-material",
+        "detail": "No aligned numerical key or parallel full text was located. A comparison of B122 with six other openings gave no transferable phrase. The boundaries of the missing material and the relationship of the appeal to the order remain uncertain."
       },
       {
         "item": "Table, ra, la, wa, mi, bo, excluded units and the alternate ц for üv",

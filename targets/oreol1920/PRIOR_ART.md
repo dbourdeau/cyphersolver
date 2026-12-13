@@ -1,10 +1,10 @@
 # Earlier work on Oreol
 
-The Polish Cipher Bureau deciphered messages in this system in 1920. Grzegorz Nowik summarized two of the reports used here to check the reconstruction. For the four other dispatches, the searches below found no matching text. Their prior publication status remains unknown.
+The Polish Cipher Bureau deciphered messages in this system in 1920. Grzegorz Nowik summarized two of the reports used here to check the reconstruction. He also summarizes the brigade tasks in OCA. No matching edition of the other four dispatches appeared in the sources checked. Their prior publication status remains unknown.
 
 ## Polish and Russian print
 
-On 13 December 2026 I compared dates, call signs, wording, orders and archive locations with a 217-entry index of printed intercepts, then checked Google Books snippets in Polish and Russian. Only one index entry, PI-027, points to this volume. It identifies report 2121/op, no. 93, [part 1, pp. 134–138](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=134), with Nowik’s note 58. Its typed counterpart supplies glosses on part 2 p. 39. That report is a source for the table. The four dispatches have different serials, dates and text.
+On 13 December 2026 I compared dates, call signs, wording, orders and archive locations with a 217-entry index of printed intercepts, then checked Google Books snippets in Polish and Russian. Only one index entry, PI-027, points to this volume. It identifies report 2121/op, no. 93, [part 1, pp. 134–138](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=134), with Nowik’s note 58. Its typed counterpart supplies glosses on part 2 p. 39. That report is a source for the table. The five documents here have different serials, dates and text.
 
 Grzegorz Nowik, [*Zanim złamano „Enigmę”… Polski radiowywiad podczas wojny z bolszewicką Rosją 1918–1920*](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=02923+02946) (Warsaw, 2004), discussion of 53 DS around notes 196–198 and [call-sign list](https://books.google.com/books?id=3yhBAQAAIAAJ&dq=Siebie%C5%BC+4+gk). The two Google Books records describe the same book. The snippets do not consistently expose page numbers.
 
@@ -24,6 +24,18 @@ The additional Polish and Russian searches used Google Books excerpts and the pr
 - **A103b.** `drezyn Ziabki` and `Зябки дрезины 1920` supplied no parallel for the proposed station. The clause remains unresolved.
 
 Additional web queries `"Мосягин" "Чеизичи" радиостанции "1920" 53 дивизия`, `"Mosiagin" "01062" radiostacja "53 DS" Nowik maj 1920`, `"Боревич" "Студенице" "проволока" 1920 Зайцев 29 мая 15 кавалерийская` and `"Borewicz" "Studzienica" "Zajcew" 29 maja 1920 radiogram "15 DK"` returned no matching result. Gaps in book previews and unindexed archival translations leave earlier readings possible.
+
+## The order of 29 May and the appeal
+
+**P is ALREADY-READ in Polish summary.** Grzegorz Nowik (2004), [p. 810, note 173](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=8+DS+30+V+1920+sygn+626), describes an order from XVI Army to the 8th Rifle Division. Brigade 23 is to take a crossroads between Ugliczyn and Logi. The tasks for Brigade 24 include Żarnówka, Połonina [Położyn], Trościanka and Głuchoj Tok. The sequence and brigade numbers identify the passage. The forms Marjówka, Ugliczyn and Żarnówka differ from the transmitted [Ж]орновка, Уеличаны and Жобновка (?). The summary cannot settle those spellings.
+
+Nowik reports interception at 10 a.m. on 30 May. His note cites **CAW, NDWP, O. II, BS, sygn. 626**, an unnumbered outgoing Cipher Bureau telegram of 30 May, registered by the First Army as [Nr 846/II](https://books.google.com/books?id=-NIaAQAAIAAJ&dq=846%2FII+30+V+1920). It was forwarded to Fourth Army at 15:15. The radio forms in **I.301.8.666/2** record receipt on 29 May, including B104 at 08:26, B108 at 08:35 and B131 at 14:10. The order itself specifies ten o’clock on 30 May. The outgoing date and the date in the instruction account for the later date in print. The reception slips establish the earlier interception.
+
+The matching excerpts stop short of Микуличи, Негоничи and [э]нергичн[у]ю поддер[ж]ку. They give no Russian text. The claim for P is confined to the wording, that continuation and the date of reception. R and Q have no matching printed passage in the searches below. A reference to the Borisov sector in Nowik describes artillery at Bóbr. His mention of radio stations 630 and 517 concerns the comparison wire A111.
+
+**Searches on 13 December 2026.** Google Books excerpts for both records of Nowik were compared using `"8 DS" "30 V 1920"`, `"wysłany do szefa Oddz" "1 i 4 armii"`, `"11.50 po rozszyfrowaniu"`, `"miasteczka (dolna) Berezyna"`, `"odcinka borysowskiego"`, `"sił i energii"`, `"bić nas"` and `"zdecydowane natarcie"`. The Polish and Russian searches for the appeal included `"дружным одновременным порывом"`, `"не дадут противнику сосредоточить"`, `"сосредоточить силы" "бить нас по частям"` and both наивысшего and наивысшаго with напряжения сил и энергии.
+
+The [front directives, vol. 3](https://books.google.com/books?id=VBAIAQAAIAAJ&dq=8+дивизия+Березины+23+бригада) mention the 8th Division and the Berezina. The orders of 29 and 30 May in the excerpts address other tasks. [Kakurin and Melikov](https://books.google.com/books?id=waTOEAAAQBAJ&dq=Жорновка+Березине) give geographical parallels. The available passages from Shilovsky’s *На Березине* supplied no edition of these runs. This comparison used excerpts. The full volumes, sygn. 626 itself and Russian archival copies were unavailable for direct comparison. Prior publication outside the sources checked remains possible.
 
 ## Other checks on 13 December 2026
 

@@ -22,7 +22,7 @@ if __name__=='__main__':
     # The stock registry has no Russian alphabet. Supply only its language interface.
     v.Scorer = Russian
     v.default_model = lambda lang, year: 'ru-stomoniakov1921'
-    pairs = here/'four.tsv' if '--four' in sys.argv else None
+    pairs = here/'five.tsv' if '--five' in sys.argv else None
     result = v.validate(here.name,pairs=pairs,control='--control' in sys.argv)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     if '--write' in sys.argv and '--control' not in sys.argv and pairs is None:
