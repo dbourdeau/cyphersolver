@@ -3,14 +3,14 @@
 [Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera M, Manrique, Juan, cc. 16–17](https://edl-jarvis.cultura.gov.it/meta/iiif/fd98f7be-fe33-4a4c-a087-bdb8928f6e0e/manifest).
 
 All cipher on 16r. Each row gives the physical line, a dash for the absent contemporary decipherment,
-and the sign names of [the Pacheco table](../key_1554.md). A leading `?` reserves a local form with no
+and the sign names of [the Pacheco table](../../siguenza1554/key_1554.md). A leading `?` reserves a local form with no
 table assignment. A detached point, comma and slash are separate. `[V.Exª]` is clear script.
 
 [Sign index](m1563_signs.tsv) gives the image reading before normalization, approximate native pixel
 centre and baseline from the top left of 16r, table label, literal values and comparison. An ordinal
 counts cipher units only. A final ? on an image shape records doubt, also preserved when the row has a
 tentative key match. A bar is a dash, ſ a tail and o3 a joined sign. H references follow Brackx's
-[II/2251 transcriptions](../siblings/rb2251/readme.md). Word divisions are editorial.
+[II/2251 transcriptions](../../siguenza1554/siblings/rb2251/readme.md). Word divisions are editorial.
 
 ```
 A1	—	∇ h ꝗ ꝺ̶ ꝗ ꝸ 4 ⁊ oʒ ─e ?-8- ─ı

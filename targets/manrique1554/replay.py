@@ -1,5 +1,5 @@
-"""Replay the Manrique addition only. The five BNE readings are contemporary glosses.
-From the root: python targets/siguenza1554/replay.py && python docs/_replay.py siguenza1554 --check
+"""Replay Manrique 16r against Michael Brackx’s external Pacheco table.
+From the root: python targets/manrique1554/replay.py && python docs/_replay.py manrique1554 --check
 """
 import csv
 import hashlib
@@ -112,7 +112,7 @@ def checks():
     assert [KEY[k]['literal'] if k in KEY else '?' for k in seq] == [r['decoder'] for r in idx]
     pairs = [l for l in text('validation.tsv').splitlines() if not l.startswith('#')]
     assert pairs == [k + '\t' + r['decoder'].split('/')[0] for k,r in zip(seq,idx)]
-    actual = subprocess.check_output([sys.executable, '-X', 'utf8', 'dec1554.py', SOURCES['transcription']],
+    actual = subprocess.check_output([sys.executable, '-X', 'utf8', '../siguenza1554/dec1554.py', SOURCES['transcription']],
                                      cwd=BASE, encoding='utf-8')
     assert actual == text('decryption/m1563_decode.txt')
     # Check the shared sequences against the two published glossed witnesses.
@@ -121,8 +121,8 @@ def checks():
                 text(path).splitlines() if line.count('\t') == 2)}
 
     ct = streams(SOURCES['transcription'])
-    sib = {**streams('siblings/rb2251/h32_transcription.md'),
-           **streams('siblings/rb2251/h44_transcription.md')}
+    sib = {**streams('../siguenza1554/siblings/rb2251/h32_transcription.md'),
+           **streams('../siguenza1554/siblings/rb2251/h44_transcription.md')}
     for a, b, phrase, n in [('B1', 'H44f', '∃ ─a ꝸ', 1), ('B1', 'H32f', 'ꝸ 6', 3),
                              ('B1', 'H44g', '∇ q . ιos', 1), ('B3', 'H32e', 'R .', 1),
                              ('B3', 'H44k', 'R .', 1)]:
@@ -137,29 +137,23 @@ def checks():
         assert literal == words[label].strip('.')
     print('H44f, H32f, H44g and the pointed R agree with the sibling transcriptions.')
     print('Manrique: all signs, literal decode, validation pairs and hashes agree.')
-    # Brackx uses parentheses for clear text, and bare ellipses for skipped clear text.
     sys.path.insert(0, str(BASE.parents[1] / 'research/reading_audit'))
     from v10_relabel import measure_text
-    outcome = json.loads(text('profile.json'))['outcome']
-    total = missing = 0
-    for entry in outcome['texts']:
-        body = text(entry['reading'])
-        if entry['doc'] == 'm1563':
-            parts = re.findall('⟦([^⟧]+)⟧', body.split('## 17v')[0])
-            for name, segment in [('A', ' '.join(parts[:3])), ('B to slash', parts[3]), ('B rest', parts[4])]:
-                piece = measure_text(segment)
-                print(name, piece['words'] - piece['doubtful'], 'of', piece['words'] + piece['holes'])
-        else:
-            body = re.sub(r'\([^)]*\)', ' ', body).replace(' …', ' ')
-        m = measure_text(body, entry)
-        n = m['words'] + m['holes']
-        h = m['holes'] + m['doubtful']
-        print(entry['doc'], n-h, 'of', n, 'cipher words,', h, 'holes')
-        assert (n,h,m['share']) == (entry['cipher_words'],entry['holes'],entry['read_share'])
-        total += n
-        missing += h
-    print('All documents:', total-missing, 'of', total, 'cipher words')
-    assert round(1-missing/total, 3) == outcome['fraction_read']
+    profile = json.loads(text('profile.json'))
+    assert sum(len(r['local']) > 1 for r in KEY.values()) == profile['system']['nomenclator']['entries']
+    outcome = profile['outcome']
+    entry, = outcome['texts']
+    body = text(entry['reading'])
+    parts = re.findall('⟦([^⟧]+)⟧', body.split('## 17v')[0])
+    for name, segment in [('A', ' '.join(parts[:3])), ('B to slash', parts[3]), ('B rest', parts[4])]:
+        piece = measure_text(segment)
+        print(name, piece['words'] - piece['doubtful'], 'of', piece['words'] + piece['holes'])
+    m = measure_text(body, entry)
+    n = m['words'] + m['holes']
+    h = m['holes'] + m['doubtful']
+    print(entry['doc'], n-h, 'of', n, 'cipher words,', h, 'holes')
+    assert (n,h,m['share']) == (entry['cipher_words'],entry['holes'],entry['read_share'])
+    assert round(1-h/n, 3) == outcome['fraction_read']
 
 
 if __name__ == '__main__':

@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "target": "manrique1554",
+ "title": "Juan Manrique de Lara to Ferrante Gonzaga, Rome, 6 January 1554 (Estense, Autografoteca Campori, M, cc. 16–17, catalogue 1563)",
+ "documents": [
+  {
+   "id": "m1563",
+   "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera M, Manrique, Juan, cc. 16–17",
+   "date": "6 Jan 1554",
+   "year": 1554,
+   "country": "Spain",
+   "route": "Don Juan Manrique de Lara (Rome) -> Ferrante Gonzaga",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "17v has an Italian subject docket only."
+   },
+   "length": {
+    "tokens": 264,
+    "distinct": 76,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/m1563_transcription.md"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF fd98f7be-fe33-4a4c-a087-bdb8928f6e0e, native regions of 16r",
+    "image_quality": "fair",
+    "notes": "The distinct count uses local shape labels before table matching and drops uncertainty suffixes. See transcription/m1563_signs.tsv for tentative assignments, marks and coordinates."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Spanish syllabary with marked consonant bases, homophonic letters, word signs such as que and no, and a code for su Magd. The full nomenclator is unestablished.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 76,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 38,
+   "kinds": [
+    "syllables",
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false,
+   "count": 0
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "Count 52 matched signs in key_m1563.tsv. The 38 entries with more than one letter in the local column include syllables and word codes. The distinct count uses the 16r shapes before matching. No sign is used as a null. No ordered code series can be inferred from these scattered forms.",
+  "sibling_key": "Michael Brackx’s Pacheco table (855) and II/2251 extensions, matched as an external key. The full tables may differ."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No connected reading located in the sources checked in PRIOR_ART.md. The 17v docket names the subject. WAINUT’s earlier test was negative.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "cleartext context",
+   "images",
+   "sibling key",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the AI-assisted edition. Gemini proposed the match, Codex transcribed and read the letter and Claude reviewed it internally.",
+  "tools": [
+   "Estense IIIF",
+   "Real Biblioteca IIIF",
+   "Michael Brackx’s dec1554.py",
+   "m1563_controls.py",
+   "replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.5",
+   "Gemini",
+   "OpenAI Codex"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-11-03",
+   "kind": "sibling key",
+   "what": "WAINUT, PR 242. A test on Manrique by reference sign names without Pacheco scans yielded a negative result. No reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "what": "Manrique. Gemini suggested Brackx’s table. Codex compared shapes with the II/2251 images, using A to set correspondences. B had been seen during transcription.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "All Manrique cipher lines on 16r indexed by position and shape. Slit at A3, joined signs in B1, damage at B3 and unclear final line left marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Exploratory B trigrams, 38/9,999 ties or better. Preserving both frequency bands and vowel class gives p+ 0.2395. No registered freeze.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Internal review against the image and glossed letters. Exact H44f and H32f sequences support sería and al. Probables count as holes and the end after B3.08 is withheld.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Manrique. Previous test and key identified. No earlier reading located in the sources listed in PRIOR_ART.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): Manrique 16r only, first printed values, 240 tokens, 52 types, es-golden-age order 4: reading -2.262 per letter; random keys -3.347 (z 6.0); key annealed onto shuffled ciphertext best -2.151 (mean -2.21, z -0.8); annealer on the real text -2.026. Verdict: underdetermined.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "es-golden-age",
+   "file": "validation.tsv",
+   "tokens": 240,
+   "types": 52,
+   "tokens_per_type": 4.62,
+   "score": -2.262,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.347,
+     "sd": 0.18,
+     "max": -2.823,
+     "z": 6.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.21,
+     "sd": 0.063,
+     "max": -2.151,
+     "z": -0.8,
+     "p": 0.8571
+    }
+   },
+   "power": -2.026,
+   "verdict": "underdetermined",
+   "notes": "Manrique 16r only, both paragraphs, original first values. claimed per-occurrence score -2.262; polyphony 0.0; 24 unread tokens left out; annealer on the real text from random keys reached -2.026"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Read after matching with an external key. Michael Brackx reconstructed the Pacheco key (855) from glossed letters and extended it with Real Biblioteca II/2251. The local matches are in key_m1563.tsv.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "fraction_read": 0.486,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.py counts only the cipher spans in decryption/m1563_reading.md with v10_relabel.measure_text. 51 of 105 words are sure. Probables count as holes. The two final gaps have estimated minimum lengths.",
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-10-29",
+    "note": "Estense lead, 29 October. See issue 969.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "brackx",
+    "role": "key or decipherment used",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-11-02",
+    "note": "Reconstructed the catalogue 855 key, including the Pacheco sibling extensions.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/214"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-11-03",
+    "note": "Earlier negative test of this table on this document. No reading or verification.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/242"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "date": "2026-12-13",
+    "note": "Partial key match, transcription and reading with Gemini, Codex and internal Claude review."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Manrique A1.01–05, A2.21–27, A3.09–14 and A4.09–20",
+    "blocker": "open-codes",
+    "detail": "The docket supplies a subject only. No gloss for z 9, ct, the raised figure or the lower-point arrow. Loop forms and the value of the bar remain ambiguous."
+   },
+   {
+    "item": "Manrique A1.10–A2.02, A2.10–14, A2.18–20, A3.04–08 and A3.16–19",
+    "blocker": "too-short",
+    "detail": "Crossed 8 recurs in one stem. The putative di and final vowel after the square lack separate confirmation."
+   },
+   {
+    "item": "Manrique A3.21 and B3.26, B3.28–31, B4.02, B4.13–16",
+    "blocker": "illegible",
+    "detail": "The slit crosses A3.21. B3 has a pale point and overwritten right edge. Faint strokes and a clear-text ascender obscure B4."
+   },
+   {
+    "item": "Manrique A5.01, A5.10–18, A5.21–A6.03, A6.07–09, A6.23–25, A7.01–07 and A7.09–13",
+    "blocker": "no-key-material",
+    "detail": "No aligned gloss for the ambiguous bars and isolated forms tt³, β, cſ, x³ and ƒ. The possible clear ora has uncertain boundaries."
+   },
+   {
+    "item": "Manrique B1.06–09, B1.15–19, B2.01–06, B2.11–13, B2.17–22 and B2.24–B3.02",
+    "blocker": "too-short",
+    "detail": "The expected pro, to, vi, ci, di and ta lack secure contrasts. B2.11 could be 5 or an f-like form."
+   },
+   {
+    "item": "Manrique B1.24–26 and B3.09–B4.22",
+    "blocker": "open-codes",
+    "detail": "Tight ligature tu s qp, unvalued m, -8, p and χ, and uncertain group boundaries. No key sheet or parallel text settles the continuous passage."
+   },
+   {
+    "item": "Manrique 17v address and final docket line",
+    "blocker": "illegible",
+    "detail": "The forename and last endorsement remain partly indistinct. Outside the count."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "m1563",
+    "label": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
+    "transcription": "transcription/m1563_transcription.md",
+    "decryption": "decryption/m1563_decode.txt",
+    "reading": "decryption/m1563_reading.md",
+    "translation": "decryption/m1563_en.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "summary": "Manrique writes about a need for leadership and appears to propose bringing someone from Massa into royal service. The Italian docket mentions the Marquis of Massa. The cipher does not yield the title.",
+    "note": "Read after matching with key from external sources. Paragraph A supplied sign correspondences. B1–B3 contains the clearest run. Probable words and both final stretches count as unread. Sized holes are estimates.",
+    "cipher_words": 105,
+    "holes": 54,
+    "read_share": 0.486
+   }
+  ],
+  "key_file": "key_m1563.tsv",
+  "notes": "The docket supports the subject only. Internal model reviews. B was visible during transcription and the controls are exploratory.",
+  "key_evidence": "MSS/20214/61 interlinear and margin decipherments, and the contemporary glosses on Real Biblioteca II/2251. Manrique B1 shares ∃ ─a ꝸ with H44f and ꝸ 6 with H32f.",
+  "fraction_read_unit": "words"
+ }
+}

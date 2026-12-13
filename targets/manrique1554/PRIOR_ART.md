@@ -1,6 +1,6 @@
 # Catalogue 1563, Manrique only · checked 13 December 2026
 
-WAINUT tested this key on this letter before us. I found no earlier connected reading of the Manrique cipher in the sources below. The Pacheco letters in this folder have contemporary decipherments. Their own prior work is recorded in NOTES.
+WAINUT tested this key on this letter before us. I found no earlier connected reading of the Manrique cipher in the sources below. The [Pacheco letters](../siguenza1554/NOTES.md) have contemporary decipherments.
 
 ## Record, lead and earlier test
 
