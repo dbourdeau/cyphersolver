@@ -3251,3 +3251,62 @@ of reporting errors. No date in the window makes both durations exact.
 The later dates improve the duration fit at a cost in cipher edits.
 Keep *cinco* and *março* probable. The calculations cannot tell
 which account is less accurate.
+
+### Can the town passage predict the initial of the fare connector?
+
+The earlier [two-letter test for sign 24](NOTES.md#the-preposition-before-the-price)
+allowed each occurrence to choose its better letter when fitting the
+pair. Here the choice of letters is fixed on one face before looking at
+the score on the other. This tests whether *p* transfers between the
+proposed *por* and *pueblos*. The test was designed with these proposals
+already known.
+
+Run the following here with NumPy and the
+[regional sample](regional_trial.md#reproduce) or the corrected.txt
+produced by review_sources.sh.
+
+~~~sh
+python pair_transfer.py
+python pair_transfer.py "$sample/corrected.txt"
+~~~
+
+For every reviewed sign label present on both faces, exclude every word
+containing it. Infer the surrounding letters from the remaining accepted
+words. Run once with both faces supplying surrounding letters and again
+with only the training face supplying them. Take five-letter windows
+wholly on one face with just the target position masked. Omit sites
+with no such windows. Neither the date nor any word break is supplied
+to the scoring function.
+
+For each site and candidate letter add the model log scores of the
+windows. For a pair with site scores x and y use
+`log((exp(x) + exp(y))/2)`. Thus a pair pays for retaining an alternative
+even when only one letter fits. Sum across sites. On the training face
+select the best single letter of 24 and best pair of 276 separately.
+Report their score difference on the opposite face, pair minus single.
+The overlapping windows make these descriptive scores. The comparison
+does not estimate the probability of a copying error.
+
+| Context key | Model | Recto pair | Gain on verso | Verso pair | Gain on recto |
+|---|---|---|---:|---|---:|
+| Both | Golden Age | p/s | 1.564 | q/s | −4.175 |
+| Both | Regional | p/s | 6.388 | p/s | 19.374 |
+| Training face | Golden Age | p/s | 2.337 | q/s | −3.256 |
+| Training face | Regional | p/s | 5.217 | n/s | 11.410 |
+
+For 24 the best single is always s. With separate keys, both recto
+pairs prefer p at 431 on the verso. Going the other way, neither
+verso pair even includes p. At 202 the five windows are `adas_`,
+`das_o`, `as_or`, `s_orq` and `_orqu`. Among all letters the best
+is p in both models. Restricted to the transferred pair the Golden
+Age model picks s and the regional one picks n. The latter gains
+5.983 units there despite producing *nor*. A score gain alone would
+give a misleading impression of support for *por*.
+
+Of 59 shared labels, 58 had usable sites and unique fits in both
+directions with pooled context keys and 52 with separate keys.
+With separate keys no label had the same winning pair and positive
+gains in both directions in the Golden Age model. Only 26 did in
+the regional model, with e/o. In particular, neither model recovers
+a stable two-letter assignment for 24 under that test. Keep the
+working s and the contextual exceptions bracketed.
