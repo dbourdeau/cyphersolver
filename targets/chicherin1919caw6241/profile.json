@@ -176,6 +176,11 @@
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "note": "the Stomoniakov tools and frozen ru-wiki corpus (stomoniakov1921) imported for the language model (Gemini 4 Carbon)"
       }
     ],
     "texts": [
@@ -197,7 +202,15 @@
         "cipher_words": 221,
         "holes": 108,
         "read_share": 0.511312,
-        "note": "Both continuations read in part. Only the opening is entirely fragmentary. Count unsegmented losses once each where the word extent is unknown."
+        "note": "Both continuations read in part. Only the opening is entirely fragmentary. Count unsegmented losses once each where the word extent is unknown.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2079 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Replay (113/221 exact), check_order.py (beam returns D27; 0/351 swaps beat it on composite) and check_layout.py (12+1+3 layout first) reproduced. Re-read reading_ru.md as Russian sentences: the first continuation gives coherent clauses (transfers via Osipov and Rotkegel, Independents, Kagan), the second a coherent English technical passage; about half the words are brackets or holes, as stated. Sampled p. 107 of the WBH scan against the transcription: agrees. Letters supplied in brackets not independently checked."
+        }
       }
     ]
   }
