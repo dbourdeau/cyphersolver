@@ -27,8 +27,18 @@ The freeze called `AGENTAMI` an exact anchor. The literal projection reads `AOGE
 ## Remaining gaps
 
 - Missing cells, their placement and the interpretation of 00846 require independent evidence. The supplied normalization makes no ink correction to the 837-position transcription.
-- The opaque opening and closing, the optional Berlin imperative and other repairs need a parallel of dispatch 7422 or a reliable clear text. The 2005 Vatican correspondence publication is an outstanding prior-publication check.
+- The opaque opening and closing, the optional Berlin imperative and other repairs need a parallel of dispatch 7422 or a reliable clear text. The 2005 Vatican correspondence publication (*Istoricheskii arkhiv* 2005, no. 1, pp. 56–104) has not been checked: no accessible copy was found on 13 December 2026.
 - The selected-width controls use this one wire. The 7423 and 7424 texts have separate headers and closes. Neither provides a verified continuation or an unchanged-key confirmation.
+
+## Escalation
+
+- [x] siblings — dispatches 7423 and 7424 of the same day are on the neighbouring sheets. They use other orders and give no textual join (PRIOR_ART.md).
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.673 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.104).
+- [x] print — searched the Soviet diplomatic and Soviet–German editions named in PRIOR_ART.md; no same-text edition. Not checked: Odintsov and Chernobaev, *Istoricheskii arkhiv* 2005, no. 1, pp. 56–104 (Chicherin's Vatican correspondence); no accessible copy was found on 13 December 2026.
+- [x] key-rebuild — ciphertext-only fit, width 28 on 846 cells: 0.879 per cell against −0.179 for the best of 39 shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
 
 ## Attribution
 
