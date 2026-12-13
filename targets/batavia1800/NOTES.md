@@ -95,6 +95,10 @@ letters: ver[ster]king (was ver[ste]rking); no letter changed. Its count note no
 same two corrections were made on the page (the quoted reading and "What remains uncertain"). The counts (54 certain,
 3 probable, 3 restored) are unchanged. Nothing left unmarked.
 
+## Verification 12 Dec 2026 (ajbeling, issue #1940)
+
+AI agents transcribed lines L01-L03 and the held-out lines L13-L14 (about 160 digit columns) blind from the scan and compared them with `transcription.txt`; every column agrees, including the slip 42 (k) for s in *secretesse* (three times) recorded above. Two columns struck through before *doorveele* in L02 (a cancelled false start) are left out without a mention, as are longer cancelled groups later: the transcription header now says so (the frozen files are untouched). No letter changes. The small word gap voor / indie is cosmetic. No person checked the images.
+
 ## Remaining gaps
 
 - The clear of the minute is transcribed here only where it pairs with the cipher and for the letter's opening; the

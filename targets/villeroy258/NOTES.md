@@ -65,9 +65,18 @@ appear that there is no desire to carry out […]
 
 - Batch A. Image checked: https://gallica.bnf.fr/ark:/12148/btv1b103164206/f525.item
 - Folio matches the report: yes; cipher present: yes
-- What we checked: f258r all-numeric letter "A Monsieur de la Verriere" with contemporary interlinear decipherment: "Monsieur je ne scay ce que vous pensez de l attendre si long temps a faire partir ceux qui doivent aller a Rome. On s abuze si on pense de pouvoir faire autrement ... longueurs prejudicient infiniment" = his excerpt; numbers not re-decoded by me from his key
+- What we checked: f258r all-numeric letter "A Monsieur de la Verriere" with contemporary interlinear decipherment: "Monsieur je ne scay ce que vous pensez faire d'attendre si long temps a faire partir (corrected 12 Dec 2026, issue #1939: an abbreviated word stands before d'attendre in the interlinear; the figures 60 90 50 107 77 44 94 give "faire d'atten-") ceux qui doivent aller a Rome. On s abuze si on pense de pouvoir faire autrement ... longueurs prejudicient infiniment" = his excerpt; numbers not re-decoded by me from his key
 - Verdict: **confirmed** (method key recovered based on adjacent plaintext, extent complete). The check is a sample, not a re-solution.
 - Notes: Foot note "Du chiffre de Monsieur de La Verriere"; docket "Depesche de M. de Villeroy a M. de Verriere". Reading essentially exists interlinearly (could be counted as read from existing decipherment).
+
+## Verification 12 Dec 2026 (ajbeling, issue #1939)
+
+AI agents compared the heading and the first two lines of figures on f. 258r (106 figures) with the Gallica image (f525) and the key picture; no person checked the images. Recorded:
+
+- The key picture in Lasry's report is a period manuscript key sheet (red Bibliotheque nationale stamp; alphabet with homophones, lists of names, towns and provinces, "Nulles 121 ... et tous les autres nombres au dessus", doubled letters marked with breves), not a table drawn up by Lasry; our image credit is changed accordingly (the report's own caption is his and stays). Where the sheet comes from is not settled (his report: "original key image in the local Nevers archive", volume unknown).
+- The interlinear above line 1 reads "pensez [abbreviated word] d'attendre", not "pensez de l attendre": our spot-check quote was a misreading (corrected above).
+- Heading and line 1 carry a breve on 10 and 23 (doubled letters rr, tt); 131, 127 and 172 are nulls by the sheet's rule (>= 121); one figure first misread as 82 is 52 in "faire"; the clerk added a caret with 51 (i) over 111 in "Monsieur".
+- The outcome.method label is not changed here (maintainer decision, with Lasry).
 
 ## George Lasry's report PDF (24 Oct 2026)
 

@@ -62,6 +62,7 @@ Across both cables there are 56 secure words of 65 (86.2%).
 ## Remaining gaps
 
 - Nine words in the reply rely on restored letters (blocker: illegible). The final OK and 17527 are uninterpreted and outside the word count.
+- Group 10 letter 7 (cable 2) (blocker: illegible; readers disagree on the overstrike) - doubt from the 11 Dec 2026 check (issue #1916): the transcription reads an overstruck h -> u; the AI readers read a u struck with an i (not an h). Vigenere FEBRUARY (key letter F) gives h -> C, u -> P, i -> D, n -> I, so only u gives "period"; the decryption keeps the printed letter and the word stays a hole. Not changed: frame 0114 has not been looked at by a person or at all here (the NARA catalogue needs an API key). Group 28 letter 10 stays an unidentified second letter, and group 6 letter 1 may be overstruck too (b with a notch; the key needs A); no reading or count changes.
 
 ## Escalation
 

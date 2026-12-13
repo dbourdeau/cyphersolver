@@ -1,6 +1,6 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. Read in part: 1,708 of 1,854 cipher words read (92.1%) in `reading_fr_v3.md` (12 Dec 2026), counted by the review's rule with the words resting on probable values also counted as holes (`scripts/count_words.py`); 96.6% of the 3,078 groups have a value with `key/key_v3.tsv`, which adds the values of Choiseul's 1762 cipher and its period decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889; see "Choiseul's 1762 cipher and key v3"). Before it: 1,683 of 1,858 (90.6%) in `reading_fr_v2.md` with `key/key_v2.tsv` (95.4% of groups). The key as merged passed a pre-registered, time-stamped held-out test on the 1758 letters of the same consulate, narrowly against a pass mark set by judgment and well clear of every control (22PO/A/4, catalogue 7109, 7110; `verification/heldout_1758/`). Not written up: the read bar is not met; for the "read in part, open avenues" tier the known-keys step is still open, and the reading review and the write-up are the maintainers'. Earlier counts: review count of 9 Dec 2026, 1,694 of 1,871 (90.5%, an upper bound); the same reading with the probable-value words as holes, 1,676 of 1,871 (89.6%).
+Status: in progress. Read in part: 1,693 of 1,845 cipher words read (91.8%) in `reading_fr_diplomatic.md` (12 Dec 2026), with 152 holes under the strict count (`scripts/count_words.py`); 96.6% of the 3,078 groups have a value with `key/key_v3.tsv`, which adds the values of Choiseul's 1762 cipher and its period decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889; see "Choiseul's 1762 cipher and key v3"). Before it: 1,683 of 1,858 (90.6%) in `reading_fr_v2.md` with `key/key_v2.tsv` (95.4% of groups). The key as merged passed a pre-registered, time-stamped held-out test on the 1758 letters of the same consulate, narrowly against a pass mark set by judgment and well clear of every control (22PO/A/4, catalogue 7109, 7110; `verification/heldout_1758/`). Not written up: the read bar is not met; for the "read in part, open avenues" tier the known-keys step is still open, and the reading review and the write-up are the maintainers'. Earlier counts: review count of 9 Dec 2026, 1,694 of 1,871 (90.5%, an upper bound); the same reading with the probable-value words as holes, 1,676 of 1,871 (89.6%).
 
 Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v. Image links
 by folio: `sources.md`. Work of 9 Dec 2026 by AI agents of ours (Claude Opus 5.5): one agent built the reading; a second
@@ -136,7 +136,55 @@ agent, which built none of it, re-checked it and made the corrections recorded b
   after it, so neither the v3 values nor the improved 1758 decode are evidence for it; the 1758 letters are now
   in-sample for key_v3 (387, 530, 543, 345, 159, 119 and 91 were checked against them).
 - What stays open from the pair: see "Remaining gaps" (the groups whose places disagree with their value).
-- Caveat on the count: `reading_fr_v3.md` modernises or supplies 309 words against the key output without a mark (276 modernised or supplied, 33 omitted; Andrew Beling's comment of 12 Dec 2026), so the 92.1% is an upper bound until PR #2014 (a diplomatic reading, 91.8%) is merged; merge this PR before #2014.
+- Caveat on the count: `reading_fr_v3.md` modernises or supplies 309 words against the key output without a mark (276 modernised or supplied, 33 omitted; Andrew Beling's comment of 12 Dec 2026), so the 92.1% is an upper bound for that edition. The diplomatic reading below supersedes that count.
+
+## Diplomatic reading of 26 June 1775
+
+The [French text](reading_fr_diplomatic.md) keeps the spellings and contractions of the code, with genuinely
+supplied letters in brackets. The [reading notes](june1775_reading_notes.md) explain the less transparent forms.
+The [English translation](reading_en_diplomatic.md) incorporates the changes of sense and the newly exposed gaps.
+The earlier v3 reading counted 1,708 of 1,854 as read. The diplomatic count includes 152 holes for unread groups,
+supplied text, doubtful readings or probable values. Word divisions and the treatment of supplied articles account
+for the change in the total.
+
+Here “read” means equal to the key output, with the sense of forms such as *baaze*, *rucendanst*
+and *convenves* still unconfirmed. The 9 December review covered the original French reading.
+The grade B review of 12 December covered the earlier v3 files. This edition awaits a fresh review.
+
+`python3 -B scripts/collate_june1775.py --check` reproduces the [309-entry collation](june1775_collation.tsv) against
+Andrew Beling’s v3 key and checks that the new edition has no silent differences or unmarked additions. From the
+repository root, `python3 -B docs/_replay.py sartine1775 --check` runs the shared replay. The earlier reading,
+1762 witnesses and the five documented shortenings in the June transcription underpin the comparison. Craig
+Vander Galien directed this collation, carried out with Codex. See [prior readings and searches](PRIOR_ART.md).
+
+Run the strict count with `python3 scripts/count_words.py reading_fr_diplomatic.md validation_v3.tsv --holes "$H"`,
+where `H` is the comma-separated list of `inferred-probable` groups in `key/key_v3.tsv`. The same command with
+`reading_fr_v3.md` gives the earlier count. Verify file hashes with `shasum -a 256 -c SHA256SUMS.txt`.
+The full statistical test on `validation_v3.tsv` passed and is recorded as a solution step. The profile’s
+`outcome.validation` continues to describe the original `validation.tsv` that the repository verdict checks.
+
+### Changes to the English translation
+
+The 15 changed lines include two introductory lines and a note on *jouteray*. Line numbers
+refer to the source files, counting blank lines.
+
+| [Earlier line](reading_en_lines_v3.md) | [Revised line](reading_en_diplomatic.md) | Earlier wording | Revised wording or addition |
+|---:|---:|---|---|
+| 3 | 3 | A literal translation of reading_fr_v3.md | The English translation accompanies reading_fr_diplomatic.md |
+| — | 11 | — | Added a note on changes of sense and gaps |
+| 21 | 22 | princip[…] | princip[al] |
+| 57 | 58 | You will even add (?) | [I shall even add] (?) |
+| 62 | 63 | — | Added a note on the first-person ending of jouteray |
+| 69 | 70 | to punish | to [punish] |
+| 71 | 72 | the letter | the [letter] |
+| 110 | 111 | back to France | back to France (?) |
+| 112 | 113 | if need be | if need be (?) |
+| 123 | 124 | according to | [according to] |
+| 124 | 125 | exactly (831 = ex?) | [831]actly |
+| 135 | 136 | will not be able to take any mistrust of it | cannot become suspicious of it |
+| 157 | 158 | [450]dre | terdre (?) |
+| 163 | 164 | that France | that France (?) |
+| 171 | 172 | might practise | might [carry out] |
 
 ## How the key was built
 1. Each cipher was transcribed twice blind and settled on the image: 1774 222/226 agree; 14 Aug 1165/1187 (0.981);

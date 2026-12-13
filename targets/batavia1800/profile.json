@@ -121,6 +121,12 @@
    "kind": "verification",
    "what": "Mark corrected in reading.md after the decrypt audit: ver[ste]rking to ver[ster]king, so that the four letters the key does not give (s, t, e, r) are inside the bracket; the note 'omitting three letters' corrected to four, in reading.md and on the page. No letter changed; counts unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Lines L01-L03 and L13-L14 (about 160 digit columns) transcribed blind from the scan by AI agents: every column agrees with transcription.txt, including the recorded 42 = k slip in secretesse. Two struck columns before doorveele in L02 were omitted without a mention; the transcription header now says cancelled false starts are omitted (frozen files untouched). No letter changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -158,6 +164,13 @@
     "role": "transcription",
     "note": "cipher of scan 0002 transcribed; letter key rebuilt from the minute and validated on a held-out passage (key.tsv, validation.txt); pair identified",
     "date": "2026-11-09"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1940",
+    "note": "AI agents compared the passage with the images; no person checked the images. Lines L01-L03 and the held-out lines L13-L14 (about 160 digit columns)."
    }
   ],
   "gaps": [
