@@ -212,6 +212,7 @@ it needs an archive visit.
 ## Sources
 
 - [ww1ciphers.com](https://www.ww1ciphers.com): message records and codebook pages (linked in the table above); George Lasry's decryptions.
+  Permission to republish this material here under the repository licence (key_ww1ciphers.tsv, readings, translations, decryptions): permission confirmed to Daniel Bourdeau by George Lasry (relayed 13 Dec 2026).
 - Tools: the decryption files were generated with Python from the ww1ciphers.com records and aligned to this transcription; written with Claude (AI agent). The readings were not re-checked against the images in this pass.
 
 - NARA RG 59, M367: [roll 141](https://catalog.archives.gov/id/27158076) ff. 1255–1266, [roll 114](https://catalog.archives.gov/id/27133946)
