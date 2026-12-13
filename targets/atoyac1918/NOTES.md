@@ -60,4 +60,4 @@ The word audit counts each word inside the cipher marks once and excludes any wo
 
 The statistical check covers both whole bodies under the same key. Its two skipped rows are the damaged group and an artificial BREAK between documents, which prevents scoring a four-letter sequence across them. There is only one damaged cipher group. The test measures how well the letters fit Spanish, without establishing a name or attribution.
 
-Craig Vander Galien directed the work. Google Gemini made the initial transcriptions and reconstructed the key. OpenAI Codex checked the scans, repeated the fit within the proposed family and prepared the texts and scripts. The model reviews were internal. The language model is Cyphersolver’s Spanish four-gram model trained on its Project Gutenberg corpus.
+**AI disclosure.** Craig Vander Galien directed the work. Google Gemini made the initial transcriptions and reconstructed the key. OpenAI Codex checked the scans, repeated the fit within the proposed family and prepared the texts and scripts. The model reviews were internal. The language model is Cyphersolver’s Spanish four-gram model trained on its Project Gutenberg corpus.
