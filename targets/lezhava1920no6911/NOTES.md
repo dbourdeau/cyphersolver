@@ -1,5 +1,7 @@
 # SALAMBO 6911 and Lezhava’s message 821
 
+Status: in progress. Class: decoded, not read. Measured on the frozen annotation (lexical spans, protocol markers excluded, restored spans counted as holes): 23 exact of 38 spans (60.5%), 14 restored, 1 open; counting the restorations as read would give a higher figure and is not the measured share.
+
 **Provisional key recovery.** A 26-column order on 309 manuscript letters gives Lezhava’s inquiry about raw rubber available in Germany. The body asks to wire prices, quantities, payment terms and delivery time. Several grade names require editorial repairs, and one cluster remains open. The profile records **decoded, not read**. [Literal projection](decryption.txt) · [Russian edition](reading-ru.md) · [English rendering](translation.md)
 
 ## Routing, body and witnesses
