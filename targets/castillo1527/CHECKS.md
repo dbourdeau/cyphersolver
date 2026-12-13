@@ -3443,3 +3443,62 @@ The tests recover just 3–5 of the 10 accepted s readings of 24,
 kinkTwo. Even the consistent *como* at 525 needs c where the
 accepted controls give e. These runs reuse the same texts and
 manuscript. They leave the disputed words marked.
+
+### Can the two other bullseyes decide between pueblos and puertos?
+
+The fourth letter of the proposed *pueblos* at 431–437 is a
+`bullseye`. Both accepted examples of this sign occur next to V,
+in *aribados* at 282 and *sabiendo* at 502. Withholding words
+containing V therefore removes all the evidence for b at 434.
+*Puertos* needs r in that position, and *puestos* needs s.
+
+Use the three samples and temporary repaired Somoza text from the
+previous section. Run from the target directory.
+
+~~~sh
+python bullseye.py "$fixed"
+python bullseye.py "$d/pg56452.txt"
+python bullseye.py "$d/acts1.txt" "$d/acts2.txt"
+variant=$(mktemp)
+sed 's/\baribados\b/arribados/g' "$fixed" > "$variant"
+python bullseye.py "$variant"
+~~~
+
+[The script](bullseye.py) splits the sign stream at marks and clear
+writing. Each of the three occurrences lies in a separate block.
+For each possible letter, take the best paired word score covering
+that position, relative to the best unrestricted division of its
+block. The unmatched single character is available to every letter.
+Add these scores over two blocks to predict the third, or over all
+three to check the effect of including the town. This assumes one
+value for the three bullseyes. Other unknown positions remain free.
+The scores use the earlier word pairs and omit transitions across
+block boundaries. Each training mask drops whole words before
+estimating sign values. No reading for 434 enters the training key.
+
+With 24 and V hidden, the following are the winning letters with
+the town excluded (output line `omit 434`). Each triplet gives the
+results for weights .25, .50 and .75 in order.
+
+| Sample | Minimum count 1 | Minimum count 2 |
+| --- | --- | --- |
+| Somoza I–XXV | b b b | l l l |
+| Gutenberg 56452 | l l l | s s s |
+| Justiniano I–II | r r l | r r l |
+| Somoza with one spelling changed | l l l | l l l |
+
+Only Somoza with singletons predicts b. It uses *aribados* and
+*habiendo*, missing the initial s in *sabiendo*. The printed
+[Somoza I, VII, p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2007.pdf#page=1)
+has *sereys aribados a castilla del oro*. The second r in the
+temporary variant is a deliberate change to the sole example.
+The first three rows also give b only in Somoza with singletons
+when hiding just the bullseye, or the bullseye and 24 together.
+
+Including the town in the score with 24 and V hidden favors b
+in 6/6 Somoza and 5/6 Gutenberg settings. Justiniano gives r in
+6/6, but its supporting words at the two accepted positions are
+*arados* and *arrendo*. These settings reuse the same three texts.
+The Justiniano fit for *puertos* contradicts both accepted b readings.
+Neither the individual word matches nor the joint scores establish
+the p and l needed at 431 and 435. Keep *pueblos* probable.
