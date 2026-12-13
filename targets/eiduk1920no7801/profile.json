@@ -76,7 +76,9 @@
     "credits": [
       {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "The catalogue project identified and vetted both Warsaw leaves of dispatch 7801.", "source": "https://cyphersolver.com/solve/6702.html"},
       {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the provisional 26-column order on the 531-position hypothesis from the manuscript ciphertext. The key credit applies to this dispatch.", "source": "RECOVERY.md"},
-      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and independently collated all 526 visible letters.", "source": "evidence/manuscript-groups.tsv"}
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and independently collated all 526 visible letters.", "source": "evidence/manuscript-groups.tsv"},
+      {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.", "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"},
+      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"}
     ],
     "gaps": [
       {"item": "Location and characters of the putative losses", "blocker": "workable", "detail": "The manuscript shows normal spacing. Offset 260 leads among group boundaries, and 258 leads across all fixed-rank offsets. The five unknown original letters remain open."},

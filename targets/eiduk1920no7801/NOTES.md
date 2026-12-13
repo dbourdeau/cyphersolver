@@ -32,6 +32,16 @@ The stock replay uses the 83 editorial lexical spans in the frozen division. It 
 
 Daniel Bourdeau’s catalogue project identified the exact leaves and clear routing. Polish interception staff preserved the cipher copy. Andrew Beling with AI agents contributed the provisional ciphertext-only rank, both manuscript transcriptions and the draft bilingual reading. [Earlier work](PRIOR_ART.md)
 
+## Escalation
+
+- [x] siblings — dispatch 7796 on the lower half of p. 133 and dispatch 6911 are separate messages under other indicators. Their indicators end in their literal lengths (155 and 309), which motivated the 531 model. No second copy of 7801 has been identified.
+- [x] clear-pages — read the headings, wrappers, indicators, closes and service numbers on the leaves; they set the modelled length (see the witness section above).
+- [x] known-keys — on 13 December 2026 the 53 column orders known in this traffic (SALAMBO, ROSSIA, VIOLET, Stomoniakov, Voikov, Lejava and the other Warsaw fits) were applied unchanged to the literal tape. None read it (best −0.637 per cell). This order, applied to the other 109 Warsaw tapes, read none of them (best −0.067).
+- [x] print — searched the published diplomatic material and Nowak's study of the Kopp reports; no same-text edition (PRIOR_ART.md).
+- [x] key-rebuild — ciphertext-only fit, width 26 on 531 positions: 0.978 per position against −0.045 for the best of 39 shuffled refits (RECOVERY.md).
+- [x] retry — two independent image transcriptions, enlarged rereads of the disputed groups, and the fixed order replayed on both transcriptions (see Transcription doubts).
+- [ ] independent witness — a second reception, the Soviet outgoing copy (Archive of Foreign Policy of the Russian Federation) or a GC&CS decrypt (The National Archives, HW 12) would test the layout and the key. Not yet available.
+
 ## Model attribution
 
 GPT-6.2 Sol (high) handled transcription, independent reading and evidence checks. GPT-6.3 Astra (high) coordinated the research, ran the column searches and checked the proposed key and submission.
