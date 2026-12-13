@@ -550331,6 +550331,374 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 9870,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-11-30",
+   "title": "Le Journal, Pw 33 personal notice, 1901-11-30",
+   "correspondents": "Unidentified correspondents (Pw 33, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-11-30, Petite correspondance, Pw 33 (bpt6k7624267h)",
+   "folio_note": "gallica_presse_148.parquet, row 1942, complete_text[324544:324696]. OCR landmarks: r2t45n2r … d2til31s.",
+   "cls": "C",
+   "status": "Digits appear inside words in both lines, followed by a reference to a system. Stop before the account balance. Check the first two letters of the label. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Pw 33 notice containing r2t45n2r identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for Pw 33 on 1901-11-30. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-11-30, Petite correspondance, Pw 33 (bpt6k7624267h), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7624267h"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet",
+     "extent": "gallica_presse_148.parquet, row 1942, complete_text[324544:324696]. OCR landmarks: r2t45n2r … d2til31s.",
+     "cipher": "Digits appear inside words in both lines, followed by a reference to a system. Stop before the account balance. Check the first two letters of the label. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7624267h r2t45n2r d2til31s.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7624267h r2t45n2r d2til31s.",
+     "lasry": "No Lasry key match found for bpt6k7624267h r2t45n2r d2til31s.",
+     "edition": "Inspected gallica_presse_148.parquet, row 1942, complete_text[324544:324696]. The surrounding notices supply no explicit decipherment of r2t45n2r. This check covers the text export only.",
+     "literature": "No reading of the Pw 33 notice containing r2t45n2r identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside r2t45n2r in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for Pw 33 on 1901-11-30. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-11-30, Petite correspondance, Pw 33 (bpt6k7624267h)",
+      "result": "Digits appear inside words in both lines, followed by a reference to a system. Stop before the account balance. Check the first two letters of the label. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7624267h r2t45n2r d2til31s",
+      "result": "No matching DECODE or portal record for bpt6k7624267h r2t45n2r d2til31s."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7624267h r2t45n2r d2til31s",
+      "result": "No corresponding Cryptiana listing for bpt6k7624267h r2t45n2r d2til31s. No Lasry key match found for bpt6k7624267h r2t45n2r d2til31s."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_148.parquet, row 1942, complete_text[324544:324696]",
+      "result": "Inspected gallica_presse_148.parquet, row 1942, complete_text[324544:324696]. The surrounding notices supply no explicit decipherment of r2t45n2r. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7624267h r2t45n2r d2til31s",
+      "result": "No issue or project match by identifier and distinctive groups for Pw 33 on 1901-11-30. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"30 novembre 1901\" \"Pw 33\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for Pw 33 in the results."
+     },
+     {
+      "query": "\"r2t45n2r\" \"d2til31s\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for Pw 33 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"30 novembre 1901\" \"r2t45n2r\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for Pw 33 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 9871,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-06-01",
+   "title": "Le Journal, Nid personal notice, 1901-06-01",
+   "correspondents": "Unidentified correspondents (Nid, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-06-01, Petite correspondance, Nid (bpt6k7628821t)",
+   "folio_note": "gallica_presse_148.parquet, row 3573, complete_text[333033:333084]. OCR landmarks: tfvmf … ujfo.",
+   "cls": "C",
+   "status": "Short groups appear between French phrases and again at the end. The pair nb mjb also occurs under Nid in February but the surrounding text differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Nid notice containing tfvmf identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for Nid on 1901-06-01. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-06-01, Petite correspondance, Nid (bpt6k7628821t), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7628821t"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet",
+     "extent": "gallica_presse_148.parquet, row 3573, complete_text[333033:333084]. OCR landmarks: tfvmf … ujfo.",
+     "cipher": "Short groups appear between French phrases and again at the end. The pair nb mjb also occurs under Nid in February but the surrounding text differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7628821t tfvmf ujfo.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7628821t tfvmf ujfo.",
+     "lasry": "No Lasry key match found for bpt6k7628821t tfvmf ujfo.",
+     "edition": "Inspected gallica_presse_148.parquet, row 3573, complete_text[333033:333084]. The surrounding notices supply no explicit decipherment of tfvmf. This check covers the text export only.",
+     "literature": "No reading of the Nid notice containing tfvmf identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside tfvmf in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for Nid on 1901-06-01. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-06-01, Petite correspondance, Nid (bpt6k7628821t)",
+      "result": "Short groups appear between French phrases and again at the end. The pair nb mjb also occurs under Nid in February but the surrounding text differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7628821t tfvmf ujfo",
+      "result": "No matching DECODE or portal record for bpt6k7628821t tfvmf ujfo."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7628821t tfvmf ujfo",
+      "result": "No corresponding Cryptiana listing for bpt6k7628821t tfvmf ujfo. No Lasry key match found for bpt6k7628821t tfvmf ujfo."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_148.parquet, row 3573, complete_text[333033:333084]",
+      "result": "Inspected gallica_presse_148.parquet, row 3573, complete_text[333033:333084]. The surrounding notices supply no explicit decipherment of tfvmf. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7628821t tfvmf ujfo",
+      "result": "No issue or project match by identifier and distinctive groups for Nid on 1901-06-01. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"1 juin 1901\" \"Nid\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for Nid in the results."
+     },
+     {
+      "query": "\"tfvmf\" \"ujfo\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for Nid in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"1 juin 1901\" \"tfvmf\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for Nid in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 9872,
+   "counted": true,
+   "year": 1901,
+   "date": "1901-06-01",
+   "title": "Le Journal, H. Fqku personal notice, 1901-06-01",
+   "correspondents": "Unidentified correspondents (H. Fqku, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "Le Journal (Paris), 1901-06-01, Petite correspondance, H. Fqku (bpt6k7628821t)",
+   "folio_note": "gallica_presse_148.parquet, row 3573, complete_text[333329:333422]. OCR landmarks: fkocp … Rqwtt.",
+   "cls": "C",
+   "status": "Two lines include two instances of eu in the first and a numeral in each. The next notice starts with a French abbreviation. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the H. Fqku notice containing fkocp identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for H. Fqku on 1901-06-01. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1901-06-01, Petite correspondance, H. Fqku (bpt6k7628821t), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k7628821t"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet",
+     "extent": "gallica_presse_148.parquet, row 3573, complete_text[333329:333422]. OCR landmarks: fkocp … Rqwtt.",
+     "cipher": "Two lines include two instances of eu in the first and a numeral in each. The next notice starts with a French abbreviation. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k7628821t fkocp Rqwtt.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k7628821t fkocp Rqwtt.",
+     "lasry": "No Lasry key match found for bpt6k7628821t fkocp Rqwtt.",
+     "edition": "Inspected gallica_presse_148.parquet, row 3573, complete_text[333329:333422]. The surrounding notices supply no explicit decipherment of fkocp. This check covers the text export only.",
+     "literature": "No reading of the H. Fqku notice containing fkocp identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside fkocp in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for H. Fqku on 1901-06-01. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1901-06-01, Petite correspondance, H. Fqku (bpt6k7628821t)",
+      "result": "Two lines include two instances of eu in the first and a numeral in each. The next notice starts with a French abbreviation. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k7628821t fkocp Rqwtt",
+      "result": "No matching DECODE or portal record for bpt6k7628821t fkocp Rqwtt."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k7628821t fkocp Rqwtt",
+      "result": "No corresponding Cryptiana listing for bpt6k7628821t fkocp Rqwtt. No Lasry key match found for bpt6k7628821t fkocp Rqwtt."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_148.parquet, row 3573, complete_text[333329:333422]",
+      "result": "Inspected gallica_presse_148.parquet, row 3573, complete_text[333329:333422]. The surrounding notices supply no explicit decipherment of fkocp. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k7628821t fkocp Rqwtt",
+      "result": "No issue or project match by identifier and distinctive groups for H. Fqku on 1901-06-01. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"1 juin 1901\" \"H. Fqku\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for H. Fqku in the results."
+     },
+     {
+      "query": "\"fkocp\" \"Rqwtt\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for H. Fqku in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"1 juin 1901\" \"fkocp\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for H. Fqku in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
+  },
+  {
+   "id": 9873,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-11-16",
+   "title": "Le Journal, L. V.350 personal notice, 1900-11-16",
+   "correspondents": "Unidentified correspondents (L. V.350, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), 1900-11-16, Petite correspondance, L. V.350 (bpt6k76233271)",
+   "folio_note": "gallica_presse_148.parquet, row 3884, complete_text[222212:222312]. OCR landmarks: lhgzx … mxgvfm.",
+   "cls": "C",
+   "status": "The single line includes isolated letters among longer clusters, then a 1 before fsevbx. Compare the different groups under 350 in October. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the L. V.350 notice containing lhgzx identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for L. V.350 on 1900-11-16. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1900-11-16, Petite correspondance, L. V.350 (bpt6k76233271), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76233271"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_148.parquet",
+     "extent": "gallica_presse_148.parquet, row 3884, complete_text[222212:222312]. OCR landmarks: lhgzx … mxgvfm.",
+     "cipher": "The single line includes isolated letters among longer clusters, then a 1 before fsevbx. Compare the different groups under 350 in October. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76233271 lhgzx mxgvfm.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76233271 lhgzx mxgvfm.",
+     "lasry": "No Lasry key match found for bpt6k76233271 lhgzx mxgvfm.",
+     "edition": "Inspected gallica_presse_148.parquet, row 3884, complete_text[222212:222312]. The surrounding notices supply no explicit decipherment of lhgzx. This check covers the text export only.",
+     "literature": "No reading of the L. V.350 notice containing lhgzx identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside lhgzx in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for L. V.350 on 1900-11-16. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1900-11-16, Petite correspondance, L. V.350 (bpt6k76233271)",
+      "result": "The single line includes isolated letters among longer clusters, then a 1 before fsevbx. Compare the different groups under 350 in October. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76233271 lhgzx mxgvfm",
+      "result": "No matching DECODE or portal record for bpt6k76233271 lhgzx mxgvfm."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76233271 lhgzx mxgvfm",
+      "result": "No corresponding Cryptiana listing for bpt6k76233271 lhgzx mxgvfm. No Lasry key match found for bpt6k76233271 lhgzx mxgvfm."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_148.parquet, row 3884, complete_text[222212:222312]",
+      "result": "Inspected gallica_presse_148.parquet, row 3884, complete_text[222212:222312]. The surrounding notices supply no explicit decipherment of lhgzx. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76233271 lhgzx mxgvfm",
+      "result": "No issue or project match by identifier and distinctive groups for L. V.350 on 1900-11-16. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"16 novembre 1900\" \"L. V.350\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for L. V.350 in the results."
+     },
+     {
+      "query": "\"lhgzx\" \"mxgvfm\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for L. V.350 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"16 novembre 1900\" \"lhgzx\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for L. V.350 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
