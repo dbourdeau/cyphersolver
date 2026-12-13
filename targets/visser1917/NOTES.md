@@ -1,9 +1,10 @@
 # Kolbeck and Olga de Visser's symbol message for San Antonio, seized at Laredo, February 1917 (BI case OG 2889)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Contributed by WAINUT (27 Oct 2026). Located, not deciphered; open work is listed under
-Remaining gaps and Escalation. The ciphertext and a key strip survive as
-photostats in the Bureau of Investigation file. Jacob Houtrouw made blind transcriptions and sealed solver runs in November 2026 (houtrouw2026/); no decryption was
-obtained. Written up 7 Dec 2026.
+**Read in part.** The [Spanish reading](minimumnz/reading_es.txt) covers
+13 of 16 words on eight lines. ACETO, FRONTE and HOROTSWISCHKA remain
+tentative. WAINUT located the message and strip in October 2026. Jacob
+Houtrouw's November blind attempt is preserved in houtrouw2026/.
+The December reconstruction by minimumnz used the Bureau's known clue.
 
 Catalogue 698. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents.
 The frames were downloaded twice, the second time independently, and the message and key strip were looked at on the
@@ -89,8 +90,9 @@ From the BI reports (NARA OCR, M1085 rolls 301, 302 and 308):
   too faint to read. Frame 59 is a poorer photostat of the same strip.
 - **LL has its own cell.** That points to a Spanish alphabet (ch, ll, ñ, rr), which fits the language of the message
   (section 4).
-- **Not shown:** that this strip is the key of this message. The signs of the strip and of the message overlap only in
-  part (†/T, 9, X, perhaps ✓). No key was applied.
+- The October examination left the relationship of the strip to the
+  message open. The December reconstruction below uses the right end
+  of the strip alongside Spanish context.
 
 ## 4. Earlier reading (prior art)
 
@@ -143,17 +145,11 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 
 ## Remaining gaps
 
-- The whole message - not attempted yet. The frames (about 1000x1300 pixels) are small and no larger copy is online,
-  but a careful double transcription from these frames was not attempted, so no illegible blocker is claimed. With
-  about 170-200 signs, a likely simple substitution over Spanish, about five legible key pairs and the crib
-  "avasteceran", it is a workable target: next step.
+- ACETO on L2, FRONTE across the damaged edge and HOROTSWISCHKA on L8 - blocker: illegible. Check the L2 wedge, the end of L5 and the uncertain W and K in the signature against a clearer copy.
 - The left half of the key strip - blocker: needs-physical-access. Too faint on the film; the photostats in RG 65 or
   a new scan would settle it.
 - The 1917 Bureau reading in MID 9140-103 / 4131-44 - blocker: needs-physical-access (RG 165, not digitised).
-- The 1917 Bureau reading on badly OCR'd pages of OG 2889 / OG 3410 - not attempted yet beyond frames 30 to 70 of
-  roll 302, which Jacob Houtrouw read by eye on 18 Nov 2026 with no typed plaintext found
-  (`houtrouw2026/notes/NOTE_roll302_typed_text_search_v1M_2026-11-18_0121Z.md`). No outside blocker: the rest of the
-  case (roll 302 to about frame 250, the end of roll 301) and OG 3410 (roll 308) can be looked through page by page.
+- Full Bureau plaintext in OG 2889 and OG 3410 - blocker: not-attempted. Houtrouw read roll 302 frames 30–70 by eye. The new OCR and selected frame checks below leave the page-by-page search unfinished.
 - Authenticity - open. Kolbeck's confession says he wrote it himself; the agent in charge still thought it genuine.
 
 ## Escalation
@@ -161,12 +157,10 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
 - [x] siblings: OG 2889, OG 3410 and OG 2864 searched (OCR); no second copy of the message beyond frames 39 and 58
 - [x] clear-pages: the Bureau reports give the language (Spanish), one word (abastecerán, written avastecerán); the
   rest of the content is not given (the "men and guns" passage of 2 April 1917 is about a different, planned letter)
-- [ ] known-keys: the key strip on frames 42 and 59 is not applied; only about five pairs are legible
-- [ ] print: one web search only; Tuchman and Boghardt (2012, German agents on the Mexican border) not yet checked
-- [ ] key-rebuild: with about 200 signs and simple substitution likely, a transcription plus the legible key pairs
-  and the crib "avasteceran" could break it; first a better image or a careful double transcription is needed
-- [ ] retry: look through the rest of OG 2889 and OG 3410 page by page for a typed plaintext the OCR missed (frames
-  30-70 of roll 302 read by Houtrouw, 18 Nov 2026: none)
+- [x] known-keys: compared frames 42 and 59 with the two photostats of the message. The left side of the strip remains faint.
+- [ ] print: the initial search did not locate a full text. Tuchman and Boghardt remain unchecked.
+- [x] key-rebuild: used the Spanish clue, alphabet order and repeated shapes to propose 23 values for 121 positions.
+- [x] retry: checked fresh OCR of roll 301 frames 2794–2893 and roll 302 frames 1–252 and inspected selected frames by eye. A complete visual search remains open.
 
 ## Files
 
@@ -184,7 +178,7 @@ classes and the position anchors used below. His time-stamped files
 are unchanged. The Bureau had already read the message in 1917.
 
 [Spanish](minimumnz/reading_es.txt) · [English](minimumnz/translation_en.txt) ·
-[signs](minimumnz/transcription.txt) · [strip values](minimumnz/key.tsv) ·
+[signs](minimumnz/transcription.txt) · [proposed values](minimumnz/key.tsv) ·
 [literal output](minimumnz/decryption.txt) · [position comparison](minimumnz/positions.tsv)
 
 > Al delegado alemán.
@@ -227,9 +221,9 @@ foot of a copy cannot authenticate its sender.
 
 ### Applying the strip
 
-Method: read with known key. The surviving strip was filed with the
-case and identified in the project before this attempt. I used the
-strip and contextual reconstruction together. Rotate [frame 42](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0042.jpg)
+The Bureau spelling *avasteceran* was known before transcription.
+The table combines the right end of the filed strip with alphabetical
+order, repeated signs and Spanish context. Rotate [frame 42](https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0042.jpg)
 about 6° clockwise. The upper register has letters above signs.
 K, L and LL anchor the right portion. Moving left, the coil at I,
 the angle and detached slash at H and the jagged form at E help

@@ -64,13 +64,13 @@
    "what": "Applied the filed strip from 42 and 59 with context and the reported Spanish spelling avasteceran. The opening reads Al delegado alemán.",
    "result": "worked"
   },
-  {"date": "2026-12-13", "kind": "verification", "what": "Read roll 308 frames 2005, 2039 and 2040 and the MID cards. Tested compatibility with unchanged v3 classes. No independent full plaintext.", "result": "partial"}
+  {"date": "2026-12-13", "kind": "verification", "what": "Read roll 308 frames 2005, 2039 and 2040 and the MID cards. Across lines, Houtrouw’s unchanged v3 classes agree on 89 of 112 assignments. Even the best fixed assignment differs at 18 of 118 classified positions. This comparison uses the same images and a known clue. It is not a blind test.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
-  "method": "read with known key",
-  "method_basis": "Applied the key strip filed with the message in OG 2889, with contextual readings and a word quoted in the Bureau report.",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The Bureau spelling avastecerán was a known clue. K, L and LL anchor the right end of the strip on frame 42. The other assignments rely on alphabet order, repeated signs and Spanish context, including E, H and I to the left and R, T, U and X below. The left half cannot be read directly.",
   "contribution": ["transcription", "key extended or corrected", "catalogue correction", "sender or date identified"],
   "fraction_read": 0.8125,
   "fraction_read_method": "measured",
