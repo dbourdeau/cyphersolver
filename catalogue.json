@@ -534599,6 +534599,98 @@
    },
    "repository": "bnf",
    "scored": "vetted"
+  },
+  {
+   "id": 9699,
+   "counted": true,
+   "year": 1900,
+   "date": "1900-03-30",
+   "title": "Le Journal, Biar, 31 personal notice, 1900-03-30",
+   "correspondents": "Unidentified correspondents (Biar, 31, OCR label)",
+   "place": "Paris, France (publication)",
+   "language": "French context",
+   "region": "France",
+   "period": "1801-1900",
+   "shelfmark": "Le Journal (Paris), 1900-03-30, Petite correspondance, Biar, 31 (bpt6k76252687)",
+   "folio_note": "gallica_presse_46.parquet, row 2126, complete_text[260760:261111]. OCR landmarks: 14.17.12.7.12 … 7.11.3.12.14.21.",
+   "cls": "C",
+   "status": "Four OCR lines of small numbers with periods and long dashes. Some positions have letters, including W. The opening differs from 13 May, though parts of the closing sequence recur. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Biar, 31 notice containing 14.17.12.7.12 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
+   "why": "No issue or project match by identifier and distinctive groups for Biar, 31 on 1900-03-30. Count this notice once, including any clear portions.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 2,
+   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
+   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
+   "source": "Le Journal (Paris), 1900-03-30, Petite correspondance, Biar, 31 (bpt6k76252687), BnF via PleIAs French-PD-Newspapers",
+   "links": [
+    {
+     "label": "Gallica issue",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k76252687"
+    },
+    {
+     "label": "OCR source file",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_46.parquet"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "open",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_46.parquet",
+     "extent": "gallica_presse_46.parquet, row 2126, complete_text[260760:261111]. OCR landmarks: 14.17.12.7.12 … 7.11.3.12.14.21.",
+     "cipher": "Four OCR lines of small numbers with periods and long dashes. Some positions have letters, including W. The opening differs from 13 May, though parts of the closing sequence recur. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+    },
+    "prior_art": {
+     "decode": "No matching DECODE or portal record for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21.",
+     "tomokiyo": "No corresponding Cryptiana listing for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21.",
+     "lasry": "No Lasry key match found for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21.",
+     "edition": "Inspected gallica_presse_46.parquet, row 2126, complete_text[260760:261111]. The surrounding notices supply no explicit decipherment of 14.17.12.7.12. This check covers the text export only.",
+     "literature": "No reading of the Biar, 31 notice containing 14.17.12.7.12 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+    },
+    "key_check": "No key printed alongside 14.17.12.7.12 in the OCR or located in the checked project and key indexes. No key tested.",
+    "duplicates": "No issue or project match by identifier and distinctive groups for Biar, 31 on 1900-03-30. Count this notice once, including any clear portions.",
+    "searches": [
+     {
+      "query": "Le Journal (Paris), 1900-03-30, Petite correspondance, Biar, 31 (bpt6k76252687)",
+      "result": "Four OCR lines of small numbers with periods and long dashes. Some positions have letters, including W. The opening differs from 13 May, though parts of the closing sequence recur. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21",
+      "result": "No matching DECODE or portal record for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21."
+     },
+     {
+      "query": "Cryptiana and Lasry | bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21",
+      "result": "No corresponding Cryptiana listing for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21. No Lasry key match found for bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21."
+     },
+     {
+      "query": "PleIAs French-PD-Newspapers | gallica_presse_46.parquet, row 2126, complete_text[260760:261111]",
+      "result": "Inspected gallica_presse_46.parquet, row 2126, complete_text[260760:261111]. The surrounding notices supply no explicit decipherment of 14.17.12.7.12. This check covers the text export only."
+     },
+     {
+      "query": "Registers and issues | bpt6k76252687 14.17.12.7.12 7.11.3.12.14.21",
+      "result": "No issue or project match by identifier and distinctive groups for Biar, 31 on 1900-03-30. Count this notice once, including any clear portions."
+     },
+     {
+      "query": "\"Le Journal\" \"30 mars 1900\" \"Biar, 31\" petite correspondance déchiffré cryptogramme",
+      "result": "No matching published reading located for Biar, 31 in the results."
+     },
+     {
+      "query": "\"14.17.12.7.12\" \"7.11.3.12.14.21\" Le Journal Paris cipher solution déchiffrement",
+      "result": "No matching published reading located for Biar, 31 in the results."
+     },
+     {
+      "query": "\"Le Journal\" \"30 mars 1900\" \"14.17.12.7.12\" petite correspondance annonces transcription messages chiffrés édition Paris",
+      "result": "No matching published reading located for Biar, 31 in the results."
+     }
+    ]
+   },
+   "repository": "bnf",
+   "scored": "vetted"
   }
  ]
 }
