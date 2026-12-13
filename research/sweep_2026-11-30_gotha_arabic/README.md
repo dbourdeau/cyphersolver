@@ -1,44 +1,6 @@
 # Gotha Arabic manuscripts: secret scripts in Pertsch's catalogue (30 Nov 2026)
 
-> [Liquid storax on Paris view 50](storax.md) · Comparing two repeated signs with the gloss and ordinary Arabic on view 96.
-
-> [Sandarac gloss on Paris view 50](sandarac.md) · Eight Arabic letters compared with view 62 and a plain occurrence on view 96.
-
-> [The missing middle row on Paris view 76](middle.md) · A likely line break and a revised count of the looped stems in D.
-
-> [The triangle before the third writing](triangle.md) · Completing Paris E and comparing the short row below with Gotha 106v.
-
-> [The Raven Well and seven measures of dinars](raven_well.md) · Two separate entries and another copy of the last three panels on Paris view 63.
-
-> [The fifth sherd panel](fifth.md) · One crowded Gotha line corresponds to two Paris rows.
-
-> [Paris view 71 and two Gotha lists](seeds.md) · Eggshell, two possible spices and a second candidate for the seeds on view 67.
-
-> [Gotha 34v gives a plain Arabic parallel for 32 Paris signs](gotha_list.md) · The two middle ingredients exchange places.
-
-> [Two incomplete phrases on views 67 and 69](kernels.md) · A possible tree name and tests of two hook shapes.
-
-> [Combined table for 342 signs on twelve views](concordance.md) · Revised readings on views 69 and 72, including sandarac at E4.
-
-> [A five-sign word and a partial reading](nushadir.md) · Paris views 47 and 73, with a check on the nun and qaf ambiguity.
-
-> [Labdanum beside the storax group](ladan.md) · Two more bands on Paris view 24 and checks on views 46, 62 and 72.
-
-> [A proposed reading of the last four signs in the bird list](raven.md) · Paris view 46, with a counterexample on view 67.
-
-> [Water, wealth and the six sherd panels](water.md) · Gotha 106r–v and 117r–v compared with Paris views 76 and 63.
-
-> [Plain Arabic parallels for two proposed qafs](witnesses.md) · Views 12 and 95, and two gaps revisited on view 67.
-
-> [Cross-checks on views 22, 33 and 44](parallels.md) · Repeated words across line breaks and two unresolved letter distinctions.
-
-> [Further Paris comparisons](resins.md) · A glossed list of birds, two parallel incense lists and five proposed occurrences of blue bdellium.
-
-> [Paris incense passages, views 67 and 69](incense.md). A tentative reading of the repeated frankincense group with a local sign comparison.
-
-> [Follow-up on the Arabic at 36r and 106r–v and the third writing in Paris](sherds.md). The original readings below are preserved for comparison.
-
-## Status at a glance (end of 30 Nov; the sections below are the working log, in the order things happened)
+## Status at a glance (end of 30 Nov, plus a follow-up paragraph added 13 Dec; the sections below are the working log, in the order things happened)
 
 **What the sweep found.** Pertsch's Gotha catalogue (1878-92) names about a dozen manuscripts with secret scripts. Five are online
 (A 26, 1299, 2095, 2507, 2758); 1373, 1303, 1261 and the other magic numbers are not. Looked at: A 26 fol. 225r (a cipher alphabet with the
@@ -83,6 +45,48 @@ curl (Anubis proof-of-work; 429 on bursts). In Chrome both open. HathiTrust in-v
 3 s; bursts of about 20 give 429. Terms run: Geheimschrift(en), Geheimalphabet, Zauberalphabet, Zauberschrift, Chiffre,
 Geheimsprache, Zahlenschrift, Räthselschrift, Chiffern on Bd. 1-5. Not run (429): Zahlenschrift, Räthselschrift on Bd. 5.
 (The Gotha viewer was reached later the same day: see "Gotha viewer reached" below.)
+
+**Follow-ups, 12-13 Dec 2026 (minimumnz with OpenAI Codex GPT-6; one-reader proposals, not checked by an Arabic reader).** Eighteen notes below compare Paris and Gotha rows, extend the sign concordance (342 signs, 12 views) and propose readings of some Arabic prose and sign runs; none gives a key or a plaintext for a sign line, and "No sign line has been read" above still holds. The Gotha images (dhb.thulb.uni-jena.de) refuse scripts: save them from a browser; the Paris images come by curl from openapi.bnf.fr.
+
+## Follow-ups (12-13 Dec 2026, minimumnz)
+
+> [Liquid storax on Paris view 50](storax.md) · Comparing two repeated signs with the gloss and ordinary Arabic on view 96.
+
+> [Sandarac gloss on Paris view 50](sandarac.md) · Eight Arabic letters compared with view 62 and a plain occurrence on view 96.
+
+> [The missing middle row on Paris view 76](middle.md) · A likely line break and a revised count of the looped stems in D.
+
+> [The triangle before the third writing](triangle.md) · Completing Paris E and comparing the short row below with Gotha 106v.
+
+> [The Raven Well and seven measures of dinars](raven_well.md) · Two separate entries and another copy of the last three panels on Paris view 63.
+
+> [The fifth sherd panel](fifth.md) · One crowded Gotha line corresponds to two Paris rows.
+
+> [Paris view 71 and two Gotha lists](seeds.md) · Eggshell, two possible spices and a second candidate for the seeds on view 67.
+
+> [Gotha 34v gives a plain Arabic parallel for 32 Paris signs](gotha_list.md) · The two middle ingredients exchange places.
+
+> [Two incomplete phrases on views 67 and 69](kernels.md) · A possible tree name and tests of two hook shapes.
+
+> [Combined table for 342 signs on twelve views](concordance.md) · Revised readings on views 69 and 72, including sandarac at E4.
+
+> [A five-sign word and a partial reading](nushadir.md) · Paris views 47 and 73, with a check on the nun and qaf ambiguity.
+
+> [Labdanum beside the storax group](ladan.md) · Two more bands on Paris view 24 and checks on views 46, 62 and 72.
+
+> [A proposed reading of the last four signs in the bird list](raven.md) · Paris view 46, with a counterexample on view 67.
+
+> [Water, wealth and the six sherd panels](water.md) · Gotha 106r–v and 117r–v compared with Paris views 76 and 63.
+
+> [Plain Arabic parallels for two proposed qafs](witnesses.md) · Views 12 and 95, and two gaps revisited on view 67.
+
+> [Cross-checks on views 22, 33 and 44](parallels.md) · Repeated words across line breaks and two unresolved letter distinctions.
+
+> [Further Paris comparisons](resins.md) · A glossed list of birds, two parallel incense lists and five proposed occurrences of blue bdellium.
+
+> [Paris incense passages, views 67 and 69](incense.md). A tentative reading of the repeated frankincense group with a local sign comparison.
+
+> [Follow-up on the Arabic at 36r and 106r–v and the third writing in Paris](sherds.md). The original readings below are preserved for comparison.
 
 ## Hits (Geheimschrift in the entry text)
 

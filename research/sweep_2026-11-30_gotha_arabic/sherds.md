@@ -73,6 +73,8 @@ editorial. It cannot distinguish copied talismans from enciphered words.
 
 ## Reproduce the comparison
 
+The Gotha host (dhb.thulb.uni-jena.de) answers scripts with a bot-check page (HTTP 200, no image), so the Gotha curl lines below fail from a script: save those images from a browser (Chrome route) into the same folder names. The Paris (openapi.bnf.fr) line works with curl.
+
 Download the three [Forschungsbibliothek Gotha, Ms. orient. A 1299](https://dhb.thulb.uni-jena.de/receive/ufb_cbu_00005027)
 images and the [BnF, Arabe 2764, Gallica view 76](https://gallica.bnf.fr/ark:/12148/btv1b110024829/f76.item)
 spread locally. Run from this directory with Pillow installed.
