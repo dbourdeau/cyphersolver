@@ -14,6 +14,8 @@ if args.proposed:
     import sys
     sys.path.insert(0, str(folder.parent))
     from hooks import HOOKS, VALUES
+    if args.folio == 'f161v':
+        key['O2'] = '[m]'  # Only occurrence in this hand, co|mence.
     if args.folio == 'f158r':
         key['P2'] = '[tout?]'
     key.update({'J': '[a?]', 'x': '[p?]'})

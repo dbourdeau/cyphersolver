@@ -1,4 +1,6 @@
 - 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Applied 15 as dit following the repetition test in ../dict_code.md. Updated both languages.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the dotted oval across the two hands. Corrected sign 26 in line 2 from q to Q after inspecting the crossbar beside the one in *estre*. The unchanged key gives *prese*. This supersedes *prise* below. At 9.2 the horizontal entry and low turn match v in *et qu’il* twice on the recto. Corrected U to v. At 6.34 the surviving curve matches S in *vous* below. Retained D at 7.24 after checking *moings* and *moins* on 208r and 208v. The revised reading has five bracketed words out of 81.
+
 # 11 December 2026, catalogue 2839
 
 1. Checked the catalogue brief, Tomokiyo's table and the target at `a613365d6`. Claimed the closing leaves in [issue 1828](https://github.com/dbourdeau/cyphersolver/issues/1828). The November work mentions one transcription of f. 161v, kept by its contributor. The repository supplied a testable first-hand key.

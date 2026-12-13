@@ -3,8 +3,8 @@
 The first-hand tables use v for two shapes. The v3 key gives i throughout.
 I propose **qui** for a low hook with a horizontal lead and **z** for
 a long diagonal turning back at its foot. The [inventory](hooks.tsv)
-covers every v in the eight first-hand tables. It preserves the
-original labels. Only the proposed replay applies these readings.
+covers every v in the eight first-hand tables. The revised inventory includes the hook at 161v.9
+previously transcribed as U. Only the proposed replay applies these readings.
 
 ## A name and a dispute
 
@@ -42,10 +42,14 @@ The [second hand’s table](f207-209/SIGN-MAP.tsv) already has v for
 suggested *Inquisition* and a possible plural z. Here the same rule
 is tried on every occurrence, including the difficult ones.
 
-- Fifteen low hooks precede W, giving *qu’il*. In *si grant peur …
+- Sixteen low hooks precede W, giving *qu’il*. In *si grant peur …
   qu’il [fait] [tout] ce qu’il peut* on 158r.4 the two occurrences
   play different grammatical roles. Compare *long sejour qu’il a
   [fait]* on 160r.8 and *et qu’il fust* on 161r.22.
+  The same four signs `Q q v W` occur at 161r.9 (16–19), 161r.22
+  (1–4) and across [161v.8–9](f161v/lines.tsv). At 161v.9 the
+  level entry and low turn are particularly clear. This gives
+  *et qu’il* before *[?leur] soit defendu*.
 - Six precede verbs beginning with a, t, c or o. They give *ceux qui
   tiennent*, *qui a la garde*, *rien qui [combatte]*, *ceux qui
   [avoint]*, *qui aura*, and *les raisons qui ont esté remonstrées*.
@@ -76,10 +80,9 @@ python targets/hautefort1584/f161v/replay.py --folio f158r --proposed
 The first command checks all eight literal replays, the editorial
 word counts and the two proposed forms. Its text output changes
 only the hook values, skipping dividers. Omit the directory to skip
-image downloads. In hooks.png the first five rows give all thirty
+image downloads. In hooks.png the first 31 tiles give the
 first-hand signs in page order, labelled by folio, line and sign
-position including dividers. The sixth row gives the four second-hand
-examples. The last strip shows the end of 158r.17. Coordinates are
+position including dividers. The next four tiles show the second-hand examples. The last strip shows the end of 158r.17. Coordinates are
 centres in the half-size BnF views. Source gallica.bnf.fr /
 Bibliothèque nationale de France, Français 15567 and 15568.
 

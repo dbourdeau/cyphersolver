@@ -53,14 +53,18 @@ def check():
                 print(f, line, texts[f, line])
         assert proposal.count("[qui?]") == sum(k[0] == f and v["form"] == "low" for k, v in HOOKS.items())
         assert proposal.count("[z?]") == sum(k[0] == f and v["form"] == "steep" for k, v in HOOKS.items())
-    assert found == set(HOOKS) and len(found) == 30
+    assert found == set(HOOKS) and len(found) == 31
+    assert texts["f161v", "06"].endswith("souuenes")
+    assert "aumoings" in texts["f161v", "07"]
     assert "seulzmon?ruze" in texts["f158r", "17"]
     assert "huguenotz" in texts["f161r", "10"] + texts["f161r", "11"]
     assert "huguenotz" in texts["f161v", "05"]
     assert "linquisition" in texts["f161r", "11"] + texts["f161r", "12"]
     assert "fauxbourz" in texts["f161r-end", "24"]
     assert "fauxbourz" in texts["f161v", "01"] + texts["f161v", "02"]
-    assert counts["low", "W"] == 15 and counts["steep", ""] == 8
+    assert texts["f161v", "08"].endswith("e") and texts["f161v", "09"].startswith("tquiloeur")
+    assert "etquil" in texts["f161r", "09"] and "etquil" in texts["f161r-end", "22"]
+    assert counts["low", "W"] == 16 and counts["steep", ""] == 8
     print(counts)
 
 
