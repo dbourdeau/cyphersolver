@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "target": "figaro1896crad",
+ "title": "CRAD in Le Figaro, 10 September 1896",
+ "documents": [
+  {
+   "id": "6051",
+   "shelfmark": "Le Figaro, Paris, 1896-09-10, Correspondances personnelles, 18960910-CRAD. Catalogue 6051.",
+   "year": 1896,
+   "date": "1896-09-10",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Didier Müller's index (apprendre-en-ligne.net/crypto/Figaro) lists a reading credited to Mikael Hammarlind (mh); seen on 13 Dec 2026, after this work."
+   },
+   "length": {
+    "tokens": 167,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "notices/6051/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960910-CRAD.jpg",
+    "image_quality": "good",
+    "notes": "Didier Müller's crop of the Gallica scan. The six lines were transcribed by the contributor (OpenAI Codex) and compared letter by letter with the crop in the maintainer review. Double brackets mark the 12 cipher groups; the heading, the printed numbers and the final stop are outside them."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "A cycle of 37 Caesar shifts running over the 167 body letters: plain = cipher + shift (A = 0, modulo 26). The printed numbers give the position in the cycle at which each group starts.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  },
+  "notes": "Eleven of the twelve printed numbers follow the cycle; the last is printed 17 where the rule gives 16."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "after reading",
+   "used": false,
+   "where": "Didier Müller's index of the Figaro notices credits a reading of this notice to Mikael Hammarlind (mh). The contributor learned of it on 13 Dec 2026 and reports that Müller received the two solutions a day apart. Not seen by this project before the reading was reproduced."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Anxo (@jgs) submitted the reconstruction (issue #2037) and later posted the solver script and its log. The maintainer review (an AI agent) reproduced the decryption, the marker rule and the solver run. No human sign check is claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), research, cryptanalysis, code, translation and drafting (contributor)",
+   "AI agent for the maintainers, review and reproduction"
+  ],
+  "tools": [
+   "Python 3.11 and NumPy (contributor's solver)",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed the six printed lines from Müller's crop, with the 12 printed numbers and 12 cipher groups (167 body letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Added each group's length to its printed number and subtracted the next printed number: 0 0 0 37 0 37 0 37 0 0 36, so the numbers count positions in a cycle of 37.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "A French character-frequency search that followed the printed numbers suggested the opening; reconstructing it through 'Si êtes à' fixed all 37 shifts and the other 130 letters read as continuous French (contributor's account; no log kept for this step).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Retrospective ciphertext-only run (contributor): period 37 taken from the marker differences, markers then ignored; all 26 shifts tested at each position by 2- to 4-letter scores with decaying noise, 30 sweeps, 96 starts, French reference corpus (Project Gutenberg 17989-17992, 13951). Eight of 96 starts finished on the winning key; a second reference text gave 35 of 37 values.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "Positive control (contributor): a different French text enciphered with 37 random shifts (seed 6051) and solved with the same routine; all 37 shifts and 167 letters recovered.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review: added the 37 shifts to the 167 body letters of the crop transcription; the output is the contributor's plaintext, no nulls (docs/_replay.py: 167 of 167 signs exact).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Maintainer review: the contributor's posted routine run unchanged but for the language model, the repository's fr-gutenberg corpus (rerun_local.py), seeds 1909 and 1: both recovered all 37 shifts and the same 167 letters (22 and 20 of 96 starts on the winning key).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Marker check: each printed number after the first equals the one before it plus the group length, modulo 37, in 10 of 11 cases. The last is printed 17; the rule gives 16. Following 17 would turn KPER into MTGV; the continuous cycle gives ESPRIT.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Müller's index and contributor list credit this notice to Mikael Hammarlind (mh) and list the contributor (jgs) separately; the contributor reports that Müller received Hammarlind's solution a day earlier. Daniel Navarro Leiva's repository lists the notice as unsolved. No other prior reading found.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "The pairs test (docs/_validate.py) permutes one value per sign; a cycle of shifts has 37 keyed positions, each used four or five times, and no sign-to-value table."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": false,
+  "method_basis": "The contributor's routine, run here with a different French corpus and two seeds, recovers all 37 shifts from the 167 ciphertext letters with the period taken from the printed numbers and no plaintext supplied. The contributor's own account says the first reconstruction followed the printed numbers with a frequency search; the retrospective run is the one reproduced.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "167 of 167 body letters in notices/6051/decryption.tsv; one expansion marked (vs to v[ou]s).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "anxo-jgs",
+    "role": "solution",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2037",
+    "note": "Found the period from the printed numbers, the 37 shifts and the reading; posted the solver and its log on 13 Dec 2026."
+   },
+   {
+    "who": "hammarlind",
+    "role": "prior solution",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Credited by Müller's index with a reading of this notice, received a day before the contributor's (per the contributor's report of Müller's reply). Identification with the GitHub contributor of the same name is not checked."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimile."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "transcription",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Jeudi%2010.9.1896%20-%2018960910-CRAD.md",
+    "note": "Published a transcription of the notice (listed as unsolved there)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "The 37 shifts give continuous French over all 167 letters, each used four or five times, and 10 of 11 printed numbers follow the cycle without having been used to find the key.",
+  "texts": [
+   {
+    "doc": "6051",
+    "label": "6051 · 1896-09-10 · CRAD",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/6051/transcription.txt",
+    "decryption": "notices/6051/decryption.tsv",
+    "reading": "notices/6051/reading.txt",
+    "translation": "notices/6051/english.txt",
+    "summary": "A letter of love to someone in Paris, prompted by news of a grave event reported in Figaro: come at once if you are in Paris, tell me.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2037 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Reproduced from the crop: the 37 shifts added to the 167 transcribed letters give 167 letters of continuous French, and the contributor's routine with a different corpus finds the same key. One abbreviation (VS) expanded. Not read by a second person; the last printed number (17 against 16) is unexplained."
+    },
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 41,
+    "holes": 1,
+    "read_share": 0.97561,
+    "note": "40 of 41 words of the reading are the key's output; v[ou]s expands one abbreviation. All 167 letters read."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The last printed number reads 17; the cycle gives 16 (no letter unread).",
+    "blocker": "needs-physical-access",
+    "detail": "Müller's crop is cut from the Gallica scan, so only another exemplar of the issue could show whether the compositor erred."
+   }
+  ]
+ }
+}

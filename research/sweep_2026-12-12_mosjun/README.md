@@ -1,0 +1,9 @@
+# Moscow to Berlin, June 1921
+
+Reviewed with Codex (GPT-6). Three messages from the Grudziądz file. Repeat designations on 257 and 258 identify the original numbers. The dates of the relay and original can differ.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9029 | I.301.8.660, part 5, PDF 54–55, Funkspruch 258 | Open. Polish intercept, PDF 54–55, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Grudziądz reception sheet dated 18 June. Header indicates a repeat of 258, w130, with 16/6 on the relay line. Five-digit groups start 31718 32760 and finish 19061 09635 10000. Closing line gives Chicherin, 3594 and 17/6. Date follows the closing line. Counted once under 258. No earlier catalogue witness found by route, dispatch number or groups. The four-digit 257 begins after the operator credit. |
+| 9030 | I.301.8.660, part 5, PDF 55–56, Funkspruch 257 | Open. Polish intercept, PDF 55–56, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 260 w148, dated 17/6, identifies a repeat of 257 to Berlin. Four-digit groups include 2468 7089 and 3011 6783. Closing reference 3593 with a suffix. Date is the relay date. No matching original found by groups and route. The Równe interception 8526 has an unrelated 257. Receptions of this message should be grouped under 257. |
+| 9031 | I.301.8.660, part 5, PDF 58–59, Funkspruch 273 | Open. Polish intercept, PDF 58–59, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin Polpred address, w119, SWET. Opens with groups including 20123 30905 98053 and ends 00100 62452 11000. Closing line dated 17 June 1921 with reference 3598 and apparent Litvinov signature. The header follows an unrelated message ending with 3596. No group match or parallel 273 on this route located. |
