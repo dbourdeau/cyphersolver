@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Deterministic decoder and verifier for DECODE R7524
-(Józef Wandalin Mniszech to Jakub Dunin, Dukla, 18 March 1714).
+(Józef Wandalin Mniszech to Jakub Dunin, Dukla, 16 March 1714).
 
 Reads r7524-words.txt and key_r7524.tsv, checks 232/232 figures, 53/53 words,
 77/77 non-homophonic signs, and 0 alphabetical order inversions across both
@@ -55,7 +55,7 @@ def main() -> None:
         lines = [l.strip() for l in f if l.strip() and not l.strip().startswith("#")]
 
     dec_lines = [
-        "# R7524 Mniszech 18 March 1714: unedited mechanical decryption of r7524-words.txt using key_r7524.tsv",
+        "# R7524 Mniszech 16 March 1714: unedited mechanical decryption of r7524-words.txt using key_r7524.tsv",
         "# Clear words from the manuscript are kept in [brackets].",
     ]
     val_lines = [

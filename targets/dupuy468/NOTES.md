@@ -79,7 +79,7 @@ deciphered passages 0.982. His status: 2/3 pages transcribed; 1 more in part; 2/
 
 ## Remaining gaps
 
-- f28r-f28v: 3 unread groups and 24 unidentified elements (660 of 684 identified); f29r transcribed in part - blocker: no-key-material; the interlinear covers most runs, not these; one sign unidentified in his key.
+- f28r-f28v: 3 unread groups and 24 unidentified elements (660 of 684 identified); f29r transcribed in part - blocker: no-key-material; the interlinear covers most runs, not these; one sign unidentified in his key. The key image shows four "?" signs (3 probable nulls, 1 unidentified) and does not say which; the 8-with-a-small-circle sign after "in opidum" (f28r) is passed over in the readable text, so presumably a null, to be confirmed with George Lasry (question raised by Beling, issue #1901; an inference, not a fact).
 
 ## Escalation
 
@@ -89,3 +89,7 @@ deciphered passages 0.982. His status: 2/3 pages transcribed; 1 more in part; 2/
 - [x] print: no edition of the deciphered passages known to this project (24 Oct 2026)
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## Verification of 11 Dec 2026 (issue #1901, ajbeling)
+
+One AI reader, blind, no person checked the images. Compared the first three cipher passages of f. 28r (about 60 of the 684 elements; the rest of f. 28r and f. 28v not checked) with Lasry's key: all letters and the name codes (Saxo, marchio, Luneburg, Meklenburg, Maurit(us)?) agree with the key and the interlinear; "opidum" has one p and "Cerbest" ends s + t as in the reading. Question only, no text change: our key line reads "3 nulls?, 1 unidentified" and key_1.png shows four unlabeled "?" signs without saying which are the nulls. The 8-with-a-small-circle sign after "in opidum" gets no [?] in the readable text, while another "?" sign does ("multi alii [?] ego"); so the first is presumably a null and the second the unidentified one. To confirm with George Lasry; update this note if he answers.
