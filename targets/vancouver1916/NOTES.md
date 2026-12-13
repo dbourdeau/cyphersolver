@@ -12,7 +12,8 @@ The [Academia Sinica day table](https://archives.sinica.edu.tw/freePage/150/32) 
 
 ## Transcription doubts
 
-Scan 31, character 47, starts at digit 185. The last digit of 66394 and the first three of 33758 make 4337, 磺. In 交通磺行 the expected name is 交通銀行. The table gives 6892 for 銀. All four digits differ. The translation marks the candidate and the count excludes it. Scan 22 reads 29 of 29 including the seal. Scan 31 reads 62 of 63.
+- Scan 31, character 47, starts at digit 185. The last digit of 66394 and the first three of 33758 make 4337, 磺. In 交通磺行 the expected name is 交通銀行. The table gives 6892 for 銀. All four digits differ. The translation marks the candidate and the count excludes it. Scan 31 reads 62 of 63.
+- Scan 22: none. It reads 29 of 29 including the seal.
 
 ## Remaining gaps
 

@@ -159,7 +159,15 @@
     "holes": 1,
     "language": "zh",
     "read_share": 0.9841,
-    "summary": "The Bureau asks for reissued bond certificates to be returned and the total telegraphed first."
+    "summary": "The Bureau asks for reissued bond certificates to be returned and the total telegraphed first.",
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #2073 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-13",
+      "note": "Re-ran decode.py: 63 and 29 codes, 48 and 29 distinct; decryptions read as coherent Classical Chinese (address, bureau signature, 印). Scan 31 position 47 (4337) is the one unresolved code (gap 1/63). Digit transcription not re-checked against the scans (Abhilekh Patal login).",
+      "reader_kind": "model",
+      "independent": true
+    }
    },
    {
     "doc": "scan22",
@@ -173,7 +181,15 @@
     "holes": 0,
     "language": "zh",
     "read_share": 1.0,
-    "summary": "The Bureau asks for action on its earlier wire of the fourth."
+    "summary": "The Bureau asks for action on its earlier wire of the fourth.",
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #2073 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-13",
+      "note": "Re-ran decode.py: 63 and 29 codes, 48 and 29 distinct; decryptions read as coherent Classical Chinese (address, bureau signature, 印). Scan 22 reads 29 of 29 codes with none unresolved. Digit transcription not re-checked against the scans (Abhilekh Patal login).",
+      "reader_kind": "model",
+      "independent": true
+    }
    }
   ],
   "credits": [
