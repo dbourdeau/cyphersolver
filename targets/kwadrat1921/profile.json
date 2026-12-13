@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "target": "kwadrat1921",
+  "title": "Kiev Military District radio 681 on demobilisation at Kremenchug, 16 December 1921",
+  "documents": [
+    {
+      "id": "681",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664/3, PDF pp. 72–73, 70–71 and 86 then 85, radio 681, Lwów 1647, 1696/ch",
+      "date": "16 December 1921, 06.00",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Kiev Military District staff, RAK to 6 PB (Kharkov? in pencil)",
+      "language": "Russian",
+      "pages": 6,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No aligned plaintext or separate translation of 681 located in 664/3 or 664/4. The note on p. 86 identifies a station."
+      },
+      "length": {
+        "tokens": 134,
+        "distinct": 124,
+        "unit": "code groups",
+        "measured": true,
+        "file": "681.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703162619id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_3.pdf#page=72",
+        "image_quality": "fair",
+        "notes": "One wire, with 16 four-figure address groups and 118 six-figure fields. All three surviving receptions collated. The heading says 141. The totals use the groups actually present."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Kwadrat. In each six-figure field subtract the outside figures from the two inner pairs without borrowing. The resulting pairs give Russian letters or digits. The preceding four-figure address has a separate code.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 40,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The Polish Cipher Bureau worked other Kwadrat traffic and left a partial square. No previous reading of 681 located. Print and other archive coverage are incomplete. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "known plaintext",
+      "key from archive"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex (transcription, table, collation, reading and tests)",
+      "Google Gemini (internal blind transcription and review)"
+    ],
+    "tools": [
+      "Python, pikepdf, Pillow",
+      "Cyphersolver replay, validation and language model tools"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Searched the catalogue, earlier surveys and print for matching text. No prior reading of 681 located.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "what": "Read the subtraction rule on 664/3 p. 53 and tallied pair values from the Bureau’s Cyrillic interlinears on five other pages. The initial table misread 19 from one repeated pair.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Compared the pen copy on pp. 72–73 with a second internal transcription and the two other receptions. Corrected seven figures or groups and retained unresolved digits.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Replaced 19 with ц and added six entries from the Bureau square including a number marker. Checked against the annotations on 664/4 p. 9.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Divided the output into a dateline, a list of groups for boarding, station and dates, a serial and signatures. All restorations count as holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Inspected both volumes for period work, including long sheets. A worked parallel disqualifies 607. No such reading of 681 found.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Ran the complete pair stream against random keys and refits to shuffled text with a Russian four-letter model. A fake reading fitted to a shuffle failed the same test.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The table was reconstructed from the Polish Cipher Bureau’s interlinear glosses on other telegrams in the same file, with its subtraction rule and partial square on 664/3 p. 53.",
+    "key_evidence": "Bureau interlinears on 664/4 pp. 7, 8, 14, 25 and 29. The square supplies seven values including the correction. The check on p. 9 is retrospective.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "decipherment with ambiguous key"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-13",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "tokens": 188,
+      "types": 28,
+      "tokens_per_type": 6.71,
+      "score": -2.762,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.745,
+          "sd": 0.322,
+          "max": -4.839,
+          "z": 9.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.552,
+          "sd": 0.116,
+          "max": -3.351,
+          "z": 6.8,
+          "p": 0.1429
+        }
+      },
+      "power": -3.173,
+      "verdict": "pass",
+      "notes": "Full edited radio, with every nonletter a break. validate_ru.py supplies the Cyrillic alphabet and Russian Wikipedia corpus from stomoniakov1921 to docs/_validate.py. Selection and collation were retrospective."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-13",
+        "note": "AI-assisted collation and partial reading of radio 681."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Polish Cipher Bureau, Division II, 1921. Arithmetic, partial square and interlinear Russian on other intercepts."
+      }
+    ],
+    "fraction_read": 0.352941,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py aligns words.tsv to the full stream in 681.txt and checks 681-ru.md. Count each address group as one hole, each date or range as one word, and every bracketed or repaired word as a hole. Address word extent is estimated.",
+    "texts": [
+      {
+        "doc": "681",
+        "label": "681 · RAK to 6 PB · 16 December 1921",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "681.txt",
+        "decryption": "681-raw.tsv",
+        "reading": "681-ru.md",
+        "translation": "681-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The Kiev Military District staff lists men being demobilised for boarding at Kremenchug station in December. The birth years and boarding dates remain uncertain. Sedachev and Samodurov sign.",
+        "note": "The strict count includes the entire address as 16 holes. Word extent in that code is uncertain. The three receptions count once.",
+        "cipher_words": 51,
+        "holes": 33,
+        "read_share": 0.352941
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Four-figure address",
+        "blocker": "no-key-material",
+        "detail": "Only fragments of this separate address code have marginal equivalents on other telegrams. No complete address table or clear duplicate found."
+      },
+      {
+        "item": "Place, dateline and boarding clause",
+        "blocker": "needs-physical-access",
+        "detail": "All three copies give киав and the same defective boarding clause. The square allows two letters for 44. The words require a choice, transposition or missing letters. An original or a clear file copy could decide them."
+      },
+      {
+        "item": "Cohorts, ranges, dates and serial",
+        "blocker": "open-codes",
+        "detail": "00 and 43 have incomplete numerical glosses. The table leaves 34, 98, 62, 20, 97, 96 and 75 open. The second day ends in a letter. No dated clear copy settles the figures."
+      },
+      {
+        "item": "Occupations and closing",
+        "blocker": "too-short",
+        "detail": "No parallel resolves спетиалистов or the extra и in the cavalry word. Pair 01 in дро·ь is open. Two copies disagree in the title before Samodurov. Too few instances and no clear parallel resolve these places."
+      }
+    ]
+  }
+}
