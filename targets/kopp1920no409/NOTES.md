@@ -1,0 +1,39 @@
+# Kopp’s SALAMBO dispatch 409
+
+Status: in progress
+
+The provisional reading reports a notice from Solomon about a transfer of ten million German marks in Kopp’s name, then asks for a weekly transfer of ten million, probably marks. The last clause probably refers to forty million previously requested for purchases already made. It appears to exclude the earlier request from the proposed weekly amount. Some letters underlying that distinction remain uncertain. [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+
+## Witness and transcription doubts
+
+Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 801, PDF p. 101. The header names Chicherin in Moscow and identifies a repeat of Kopp’s dispatch **409 of 29 October 1920**. The separate stamp gives Toruń receipt **5 January 1921 at 20:46** and blue office number **134**. The service sequence says SALAMBO and begins with 36284 across a line break. The number repeats before the Kopp sign-off. A separately headed Moscow radio no. 310 on p. 136, dated 6 November 1920, requests repetition of 409 among other traffic that could not be deciphered. The surviving cipher body is the January repeat of the October dispatch. [Repeat](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=101) · [Repeat request](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=136) · [Source record](sources.tsv)
+
+The first complete transcription records **284 positions in 57 groups**, with 281 visible letters and three masks. The interior `CCC 50 CCC` after group 33 is retained in the group ledger as a service-like mark outside the cipher stream. Terminal LNXE has four letters. The cold image reader initially counted 283 positions, reading row 2 group 7 as SDIS. Enlarged review found two joined initial S strokes and read SSDIS. The reviewed 284-position stream agrees with the earlier stream at 277 visible positions, has one unmasked conflict at wire 171 (M/N), and has six positions masked in at least one transcription. Its projection preserves the main subject but retains damaged words. The package keeps the two equal-length streams and the 283-position failed projection. OCR did not return usable text. [Full group ledger](evidence/groups.tsv) · [Cold and reviewed groups](evidence/cold-proof/groups.tsv) · [Inked alternatives](evidence/cold-proof/variants.tsv)
+
+The fitter used the first complete transcript and retained masks at wire 6, 184 and 246. A language-first sight review favors N, M and R respectively. The image-first rereading favors N, with the other two masks retained. These map to projection 122, 252 and 249. The alternative stream and both glyph reports preserve disagreements at other coordinates. In particular, the pristine-looking ink group SOROK is a ciphertext group. Projected SO?OK comes from different groups. [Position trace](evidence/TRACE.tsv) · [Projection comparison](evidence/cold-proof/projection.tsv) · [Earlier glyph alternatives](evidence/INK_VARIANTS.tsv)
+
+## Recovery and exact forms
+
+Width 23 scored 1.051361582 with the 284-position stream. The highest of 39 fixed-width shuffled refits scored 0.236658450. An unpadded 283-position repeat check gave −0.144132, and the reviewed 284-position stream gives 1.046248 under the same order. The frozen segmentation gives 26 exact lexical spans, 15 requiring repair and three unresolved across 44 non-marker spans in the preferred projection. The original and reviewed streams preserve uncertainty in the first name, weekly transfer wording and closing amount. Both the candidate key and the text remain provisional. The profile class is `not read`, with the display marked `decoded, not read`. [Recovery and controls](RECOVERY.md) · [Frozen spans](evidence/reading-freeze/FROZEN_SPANS.tsv)
+
+## Two further intercepts under the 409 order
+
+The unchanged order has also been proposed for [6953](https://github.com/dbourdeau/cyphersolver/pull/2128). On two additional Warsaw leaves it gives the following provisional readings. Neither enters a reading count. The 409 transcription, key and recovery evidence are unchanged.
+
+- [SALAMBO 36171](related/READING.md), 19 November 1920, probably no. 9018. A request for assistance for Vasilyev. The 170 grouped positions failed and remain in the evidence. An independent transcription included the detached H, giving the length 171 indicated by the service number. A mask in place of H also works. The language score alone prefers T by a narrow margin.
+- [Folio 838](related/cold-reading.md), second sheet. The sender seems to request money for internees. Each transcription favors a 273-cell layout with an inferred opening gap of 20. The gap and apparent amount remain conjectural. There is no basis to identify it with the payment in 409.
+
+[Sources, ink and sensitivity tests](related/README.md) · Run `python3 -IB related/replay.py` from this folder. The Polish radio staff copied the messages. Andrew Beling with AI agents compared the witnesses. These are related applications of one order.
+
+## Remaining gaps
+
+- SALAMBO 36171, number and final letter - blocker: workable. The closing number appears to be 9018. Retain 9013 as an alternative. The detached H may belong to the service matter. A mask in this position still gives a partial reading.
+- Folio 838, missing opening and amount - blocker: workable. No opening sheet was located. The 20 leading slots are fitted. The proposed sum and unit require repairs and do not identify a payment in 409.
+
+- **Ink.** SDIS in the blind first pass gives a failing 283-slot projection. Enlarged examination supports SSDIS. The M/N conflict and all ink masks are still visible in the alternate transcriptions, and the fitted wire retains three masks.
+- **Language.** LEJOVE suggests a message for Lezhava and CTTO could give Otto with a correction. Both stay qualified. The body reports a transfer notice. The precise weekly wording and the relation of the last clause to the previously requested sum are still uncertain. The visible first amount’s denomination does not supply an independently established denomination for the final forty.
+- **External witness.** The Soviet outgoing file and British decrypts remain uninspected at dispatch level. The Moscow repeat request, Solomon’s later memoir and the two contemporary context dispatches supply separate evidence. Those sources leave the wording of 409 open. [Prior reading](PRIOR_ART.md) · [Context](CONTEXT.md)
+
+## Credits
+
+The Polish receiving staff made the surviving intercept. Daniel Bourdeau’s catalogue identified the dated dispatch and earlier repeat request. Andrew Beling directed the contribution. GPT-6.3 Astra (high) ran the original key searches and selected-width shuffle refits. GPT-6.2 Sol (high) made the ink transcriptions and image checks, froze the bilingual interpretation, checked the documentary context, and replayed the controls. The two ink passes are separate evidence records by the same model. The reference language model inherits corpus and transliteration from tttzqw with Gemini 4 Carbon and includes related readings by Craig Vander Galien and collaborators. The memoir gives its own participant account and receives separate credit. [Sources and contribution scope](PRIOR_ART.md)
