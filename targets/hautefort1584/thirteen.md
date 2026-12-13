@@ -63,5 +63,23 @@ establishes it. Keep the existing alternatives bracketed. The proposed
 *bonne* on 209v comes from [issue 1162](https://github.com/dbourdeau/cyphersolver/issues/1162).
 The two hands could also use different values. No key change.
 
+## A president’s “our company”
+
+On [24 July 1572, lines 45 and 81–86](https://www.projetgordes.fr/displayLettres%5B158%5D%5BlettresGordes%5D),
+Jean de Bellièvre uses *sa compagnie* when mentioning a lieutenant
+and *leur compagnie* for members of the Parlement of Toulouse.
+Jean Truchon, his predecessor as first president in Grenoble, writes
+*notre compaignie* when discussing complaints against the court and
+instructions signed by its clerk. See [15 August 1571, lines 19–21](https://www.projetgordes.fr/displayLettres%5B1169%5D%5BlettresGordes%5D)
+and compare [24 August, line 6](https://www.projetgordes.fr/displayLettres%5B1181%5D%5BlettresGordes%5D).
+
+If the writer on 158r is Bellièvre and the company is his court,
+*notre* deserves consideration alongside *sa*. On 209v *en nostre
+amitié* would also make sense after repeated *nous*. [Charles IX,
+7 March 1571, p. 194](https://www.gutenberg.org/files/42432/42432-h/42432-h.htm#Page_194)
+uses that phrase with *persévérer* in reporting Elizabeth’s wishes.
+These examples supply neither *notre dite compagnie* nor the whole
+phrase with *retenir*. Leave 13 open.
+
 Source gallica.bnf.fr / Bibliothèque nationale de France, Français
 15567 and 15568. Comparison by minimumnz with OpenAI Codex GPT-6.

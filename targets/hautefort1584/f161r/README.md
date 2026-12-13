@@ -105,6 +105,35 @@ appear to describe the same meeting. The meaning or location of
   ([left page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f216.item)).
   Neither the function of this phrase nor the missing name is secure.
 
+## A report naming both men
+
+[Laurent Dupuy to Gordes, 17 March 1574, lines 3–9](https://www.projetgordes.fr/displayLettres%5B1676%5D%5BlettresGordes%5D)
+lists *Glandage, Gouvernett* together near Mirmande. The order agrees
+with [208v.11–12](../f208v/lines.tsv) and reverses that on 161r.5.
+The report concerns an earlier occasion. It does not describe the
+dispute or identify the suspect on 161r.8. A [Châtillon obligation
+of 1587, Drôme, CC 45, inventory p. 44](https://archives.ladrome.fr/media/d7ab242b-f3b8-47d7-b486-2663efe4822b.pdf#page=44)
+names René de La Tour as seigneur de Gouvernet et La Charce. His
+identification in the cipher remains tentative.
+
+## The spelling Glandaige
+
+The second hand gives *Glandaige* directly on [208v.11](../f208v/lines.tsv).
+Two earlier letters to Gordes have *sieur de Glandaige* across a
+line break. See [Barbier, 11 November 1573, lines 18–19](https://www.projetgordes.fr/displayLettres%5B1128%5D%5BlettresGordes%5D)
+and [Urre, 19 March 1574, lines 13–14](https://www.projetgordes.fr/displayLettres%5B1694%5D%5BlettresGordes%5D).
+These support the proposed g in *glandai[g]e* on 161r.5.
+
+Hugues de Lhère is a possible identification. Barbier’s lines 4–8
+place Glandaige at Die and discuss reducing his company to a hundred
+men. A [letter from Die, 11 February 1574, lines 46–50 and 79](https://www.projetgordes.fr/displayLettres%5B1478%5D%5BlettresGordes%5D)
+recalls the same figure in connection with the previous November.
+It is signed *glandage*. The editors supply Hugues’s name.
+Grenoble catalogues a signed document from Die under [Hugues de
+Guiffroy de Lhère, November 1582](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004D57B11460)
+and an earlier one under [Claude de Lhère, June 1570](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004D57B11461).
+Both bear the title. Neither cipher supplies a first name.
+
 ## The spelling at the meeting
 
 I read *feniere* on 161r.3. The [unchanged first-hand key](../key_hand1_v3.json)

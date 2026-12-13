@@ -26,6 +26,15 @@ source of the difference remains open.
 
 The *Dictionnaire du Moyen Français* records *fenière* for a hayloft in southeastern France, with fifteenth-century examples. Regional records use the spelling *feniere* in the sixteenth century as well. A 1632 description at Le Buis in the Drôme pairs a *feniere* with a stable. “At the hayloft” and “at La Fenière” both fit the passage. The edition leaves the word in French in the translation. The separate slip on f. 204r names Nyons in a proposal about Gouvernet’s arrears. It gives no link between Nyons and this meeting. [Dictionnaire du Moyen Français](https://www.cnrtl.fr/definition/dmf/feni%C3%A8re) · [Regional documentary glossary, entry FENIERE](https://compoix.univ-montp3.fr/sites/default/files/recueil-lexicographique-20161.pdf#page=87) · [1632 record at Le Buis](https://cartepatrimoine.ladrome.fr/notice-4448) · [f. 204r, right page](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f212.item)
 
+A closer regional example comes from [Guillaume Corrier to Gordes,
+26 August 1571, lines 7–11 and 14](https://www.projetgordes.fr/displayLettres%5B1183%5D%5BlettresGordes%5D).
+Writing from Valence, Corrier describes a fire in *la fenière et
+estable* belonging to the Desgranges heirs. This supports a common
+noun in Hautefort’s phrase. A place name remains possible. The
+[Ardèche topographical dictionary, p. 163](https://github.com/chartes/dico-topo/blob/82ef7ccfbf89cd593bff153fadd0c56fb6d34e0e/data/DT07/DT07.xml)
+lists *La Fenière* at Banne, but cites only an eighteenth-century
+form, *La Fenerie*. Neither record locates the meeting.
+
 ## Why Hautefort hesitated to report the conversation
 
 On ll. 15–23 Hautefort says he had little basis for judging what he heard. Given the importance of the affair and the people implicated, reporting it seemed even less advisable. He also lacked the opportunity to ask Lesdiguières in private what he meant. On ll. 24–25 he explains why he is writing anyway. Villeroy had previously instructed him to pursue the matter. That instruction continues on the facing page. [Manuscript, view 217](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f217.item)

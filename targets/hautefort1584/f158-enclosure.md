@@ -16,16 +16,18 @@ On [158r.1](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f164.item), the open
 
 - On f. 158r ll. 5 and 8 seven cipher signs spell Quirieu twice. The letter uses different signs for the two u’s. The looped i sign in that place also supplies the initial J in the adjacent name, Sainct Julin. An account of a later incident links La Poype de Saint-Jullin to the same château on the Rhône. The duke who asked for it on that occasion was Nemours. [Morestel history, PDF p. 94](https://brionnais.fr/pm/doc/Morestel_Auvergne.pdf#page=94)
 - A letter of April 1583 from Jean de Bellièvre to Villeroy also names the sieur de Chastel. Here Chastel reports what the recipient thinks about releasing Château-Dauphin. The preceding keeper’s name gives only *daliuee*. The holder of the fortress, his withdrawal and his intention never to return are more legible than his name. [Sale catalogue, lot 234](https://www.bibliorare.com/wp-content/uploads/catalogue/pdf/FLA-autographe-23042014-Complet.pdf#page=60)
+- [Grenoble BM, R. 80 (16), f. 80](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004D13A14948) catalogues a commission of 7 October 1580 appointing Captain Buisson governor of Château-Dauphin. It does not say who guarded the fortress in 1584. None of the seven letters of *Buisson* matches the literal *daliuee* on 158r.8.
 - At the page turn, the end of *bie-* on the recto joins *-n aise à descouv[r]ir de quel esprit il [33] poulsé* on the verso. [158v.1.11–15](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/2280,728,680,216/max/0/default.jpg) has `P X r H n`, giving *ouuir*. Compare [209r.23.19–24](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063927n/f217/7380,4310,1060,250/max/0/default.jpg), where `P X r O H n` gives *ouurir* in *ouvrir les ieux*. Both keys read the small r sign as u/v. The first r of *descouvrir* is supplied. Two lines later, *il [33] chargé* gives a second participial construction for **33 = est**. The writer questions an unnamed man's integrity. Which of the men on the recto he has in mind remains uncertain.
 - On 158v.5 read *de sa charge*. Compare *chargé* written with + just above it and [the rising stroke](f161r/README.md#comparing-the-same-words-in-both-hands) in the other hand’s *charge* on 207v.11.
 - On f. 158v ll. 7–9 *partist hier d’icy et est tumbé malade* reads directly. The same small diamond-shaped sign, shown as ◊ in the transcription, occurs in *Mo◊renc* and *c◊ enclos*. Contemporary interlining suggests y in both places. Compare [the nine short diamonds](diamonds.md) for *cy*. A letter written in Grenoble in 1574 calls the place both Moyrenc and Moirenc, and the *Regeste dauphinois* identifies the spelling with Moirans. I print *Moyrenc* following the interlinear y. Identifying the place as modern Moirans remains tentative. They do not independently date Maugiron’s journey. [Detail of the original](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90639282/f165/1160,1430,3240,1030/max/0/default.jpg) · [Projet Gordes, Grenoble letter of 30 January 1574](https://www.projetgordes.fr/displayLettres%5B1350%5D%5BlettresGordes%5D) · [Regeste dauphinois](https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=143)
+- Which *Moyrenc*? [Gratet, 31 January 1574, lines 3–5 and 10](https://www.projetgordes.fr/displayLettres%5B1355%5D%5BlettresGordes%5D) calls it a town. [Dorgeoise, 13 February 1574, lines 23, 31–34 and 45–46](https://www.projetgordes.fr/displayLettres%5B1501%5D%5BlettresGordes%5D) pairs it with Tullin and describes gathering boats on the Isère from Montmélian to Grenoble and on to Moyrenc. This supports Moirans in Isère. The [Drôme dictionary, p. 352, entry P75134780](https://github.com/chartes/dico-topo/blob/82ef7ccfbf89cd593bff153fadd0c56fb6d34e0e/data/DT26/DT26.xml#L59408-L59413) records a different hamlet as *Sainct Moyrenc* in 1540 and *Sainct Moyreng* in 1574. There is no *Sainct* between *à* and *Mo◊renc* on 158v.8. The cipher gives no starting town for Maugiron’s journey.
 - In f. 158v l. 9, the [steep hook](#the-endings-of-promectz-and-extraictz) completes *les extraictz*, “the extracts”. In the last two lines *Langued|oc* reads across the break. The text of the news itself is absent from this leaf.
 
 ## Difficult passages and proposed values
 
 On the recto the older transcription read the numerical pairs in ll. 4, 8 and 11 as separate figures. Grouping them gives *il [14] [P2] ce …*, *pour le [15] Quirieu* and *[15] que [12] trouvés bon*. The first suggests *fait* for 14 and *tout* for P2, as discussed below. In the next two contexts *dit* fits code 15 respectively as adjective and verb, and 12 already has the value *vous*. The two leading marks (# and a box) have unknown functions. Each is provisionally counted as one unknown word. For the spelling *eschapée* see [the X comparison](tall_j.md). The opening *pour ceste fois* has a [parallel on 161r](fois.md).
 
-The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The [small crescent](crescents.md) gives *clair* on line 15 and *Il* after *parti* on line 18. The verb after *mandé* needs emendation. The [comparison of the two initials](#the-initial-of-bourrera) suggests *bourrera* on line 21. [Code 13](thirteen.md) could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below.
+The clearest words on ll. 17–19 are *parti*, *ouïr*, *mandé* and *je m’aseure*. The [steep hook](hooks.md) changes literal *Ruie* to *Ruze*, possibly François Ruzé of the Parlement of Dauphiné. The [small crescent](crescents.md) gives *clair* on line 15 and *Il* after *parti* on line 18. The verb after *mandé* needs emendation. The [comparison of the two initials](#the-initial-of-bourrera) gives *bourrera* on line 21. [Code 13](thirteen.md) could represent *sa* or *la* before *compagnie* and *dite compagnie*. The last letters in *taus seuli* are normalized to *tous seuls*. For *done* see the [comparison of 2 and K](#the-n-in-done-on-line-25). The word at the line break is provisionally read as *nette* below.
 
 The figures 3 and z (2), grouped as 32, stand where *mais* gives sense three times in this piece. On f. 208v l. 14 of the other hand, Larry Beck’s French already supplies *mais* at the corresponding join in the *discours* sentence. The edition follows the [comparison of all six uses of 32](mais.md). On the verso, the [loop in *aimons*](#the-m-in-aimons) gives m. The [crescent](crescents.md) gives *le* before *scache*. [Earlier second-hand edition](beck/reading.md)
 
@@ -64,7 +66,7 @@ line 4 expansion provisional because the revised first-hand rows
 have only one P2. The separate figures labeled 40 stay unchanged.
 
 The [previous review](f158r/earlier-review.json) covered a gap here.
-The conjecture *tout* stays bracketed. The [pointed loop in the second title](pointed_m.md#the-second-title-of-montpensier) gives *mon* on line 13. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 198 of 213 space-separated words on the recto and 68 of 71 on the verso are unbracketed. The automatic French check accepts thirteen of nineteen recto segments and four of six verso segments. A fresh review is pending.
+The conjecture *tout* stays bracketed. The [pointed loop in the second title](pointed_m.md#the-second-title-of-montpensier) gives *mon* on line 13. After the comparisons of [14](fait.md), [17](sieur.md), [15](dict_code.md), [33](est_context.md) and [the star](star.md), 199 of 213 space-separated words on the recto and 68 of 71 on the verso are unbracketed. The automatic French check accepts thirteen of nineteen recto segments and four of six verso segments. A fresh review is pending.
 
 ## The initial of bourrera
 
@@ -82,13 +84,27 @@ the key reads **6 as b** and **b as f**.
 | 158r.21.24 | b P n q | fort |
 | 161r.23.13 | q O 4 X S2 H k Q O | trauailer |
 
-The boast now reads *il se vente qu’il [?bourrera] bien fort tant
+The boast now reads *il se vente qu’il bourrera bien fort tant
 sur …*. [Cotgrave (1611), Bourrer](https://en.wikisource.org/wiki/Page:A_dictionarie_of_the_French_and_English_tongues_-_Cotgrave_-_1611.djvu/132)
 includes the sense of beating someone. The [Académie’s etymology](https://www.dictionnaire-academie.fr/article/A9B1856?history=0)
 dates the broader sense of ill-treatment to the fourteenth century.
-I suggest “come down very hard on”. I have no close parallel for the
-construction with *sur*. The form of the letter is clearer than the
-intended action. The earlier suggestion of plundering depended on f.
+Two letters to Gordes give political contexts for the verb.
+
+* [Soffrey de Boczosel, 31 August 1571, lines 86–94](https://www.projetgordes.fr/displayLettres%5B1202%5D%5BlettresGordes%5D)
+  discusses who supplied information. Someone trying to clear himself
+  *peut bien avoir bourre sur moy*. The edition prints no accent.
+  The end of *bourre* is crowded against the inner edge of [47v, lines 2–3](https://www.projetgordes.fr/static/catalogueImagesGordes/FR751142302_K17_047_004.jpg).
+  With *avoir*, this looks like a participle followed by *sur*.
+* [Jean de Bellièvre, 10 February 1574, lines 69–79](https://www.projetgordes.fr/displayLettres%5B1461%5D%5BlettresGordes%5D)
+  advises Gordes about representations to the king. He writes
+  *contre lequel vous avés aussi beau bourrer si vous volés*.
+  Here the infinitive is explicit and the preposition is *contre*.
+  I used the Projet Gordes transcription for this letter.
+
+To repeat the comparison, [search Projet Gordes for bourr](https://www.projetgordes.fr/consult%5BlettresGordes%5D?q=bourr).
+The other two hits, *bourreau* and *bourrasque*, are nouns.
+Read *bourrera* as the key gives it. Keep “come down very hard on”
+tentative. The comparison leaves open what he threatened to do.
 
 A second correction follows from the same comparison. The shape on
 [161r.23, sign 17](https://gallica.bnf.fr/ark:/12148/btv1b90639282/f167.item)
