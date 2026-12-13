@@ -861,3 +861,5 @@ The image-backed 1834 at L03 group 7 replaces the first witness's 1034.
 The raised 1825 at L01 is legible. Its insertion remains tentative.
 The R06 doubled stroke is nonnumeric and its meaning is open. See the
 [adjudication](addendum_image53/adjudication.tsv) and [mark ledger](addendum_image53/marks_B.tsv).
+
+Checked on 13 Dec 2026 against the glossed copy of the same dispatch on image 50 (issue #2048): 346 of 405 groups agree letter for letter, 375 of the 381 read groups give the same word, and the gloss supplies 23 of the 24 unread groups; R06 group 1 of image 53 reads 1603 on the image. Four conflicts with the base key (1240 twice, 1882, 1659) are recorded, not corrected. See `addendum_image53/gloss50/README.md`.
