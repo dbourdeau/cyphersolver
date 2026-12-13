@@ -2089,4 +2089,6 @@ if __name__ == '__main__':
     (atfiles, attexts), (atopen, atopenall), atstories, atpeople = AD.build(PAGES, PROFILES, IMAGES)
     print(f'atlas: {atfiles} write-ups with panel data, {attexts} letters with a text, {atopen} of {atopenall} open letters placed, {atstories} chapters, {atpeople} letters with their own people')
     print('key web: %d keys, %d links, %d tried' % check_keys(meta))
+    import _exhibit
+    _exhibit.build(HERE)
     print('built', ', '.join(done))

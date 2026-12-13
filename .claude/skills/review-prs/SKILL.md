@@ -284,3 +284,16 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - digital.tcl.sc.edu (USC) has answered no route; say so instead of promising an image check.
 - Windows worktrees deep under Temp need `git -c core.longpaths=true`.
 - Parallel write-up agents can share one worktree only with disjoint files and no commits; the coordinator commits.
+- The `reading` check hard-fails a text with no `reading_review`, even on a "read in part" target: add the block
+  before the integration PR, not after.
+- Frozen hash manifests (castillo1527, tupper SHA256SUMS) fail `gate`/`holdout` when a maintainer later edits a
+  covered file: add an entry to `tools/hash_exceptions.json` (kind, matches_commit, reason).
+- `contributors.json` and `.gitattributes` conflict when landing several PRs: use `bin/mergecontrib.py`-style
+  handlers; generated pages and `_dates.json` take ours (`res.py`), then `python docs/_results.py`.
+- A fix branch goes stale when the contributor pushes after you built it: re-check the PR head before landing.
+- `gate` in a sparse or partial worktree is meaningless: run it in the full integration worktree.
+- Before a build, `git clean -fdq -- docs` only in the scratch worktree; leftover untracked build output blocks the
+  next merge of main. Commit, and check the commit succeeded, before `git checkout -- docs`.
+- A fast-forward push of an integration PR closes its `Closes #N` issues with no comment: post the landing comments.
+- Claims reviews found real errors in 4 of 17 new pages (a cross-reference, a "same key" claim, unsourced scores):
+  always run them, and write corrected wording into the ledger lines too.
