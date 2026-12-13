@@ -1,0 +1,8 @@
+# December 1920 radio relays
+
+Reviewed with Codex (GPT-6). The sheets marked 3176 form one message. The worksheets contain paired numbers and tallies. The following Third Army report has a separate reception date and group count.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9589 | I.301.8.655, part 5, PDF 58–60, relay 3176 | Open. PDF 58–60 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Six-digit groups follow circled Zara. The final strip on p. 60 reads 685197 166235 155733 878000 before the number ending 4291. Pencil brackets and circles mark groups on the first sheet. Opening groups 657346 657326 335736. Dated by the 24 December relay requesting a reading and key. Year inferred from the surrounding December 1920 traffic, including p. 61. Checked catalogue, leads, target notes and issues by relay and groups. No matching text for 657346 657326 335736. The pages marked 1/3176 through 3/3176 form one relay. The two worksheets are evidence for that same message. |
+| 9590 | I.301.8.655, part 5, PDF 61, relay 706 | Open. PDF 61 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Five-digit groups on four teleprinter strips. The last line has 61136 60279 71140 26388 before the interference report and operator Wroblewski. Opening groups 46050 94604 46027 36090. The reception footer gives 8 December at 20:35. The receiving form is dated 9 December 1920. Checked catalogue, leads, target notes and issues by relay and groups. No matching text for 46050 94604 46027 36090. The new Third Army form, five-digit format and 28-group tally distinguish this from Sixth Army relay 3176. |

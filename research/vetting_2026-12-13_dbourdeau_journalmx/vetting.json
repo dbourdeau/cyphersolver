@@ -1,0 +1,76 @@
+{
+ "10577": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_140.parquet",
+   "extent": "gallica_presse_140.parquet, row 2649, complete_text[313039:313136]. OCR landmarks: 16, 14, 27, 18 … 1, 15, 16, 5.",
+   "cipher": "Probable private number code after the abbreviation for a missed rendezvous. The OCR gives 16, 14, 27, 18, 1, 15, 16, 5 between French clauses. No plaintext is supplied. The leading initial and the 27 need a facsimile check."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5.",
+   "lasry": "No Lasry key match found for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5.",
+   "edition": "Inspected gallica_presse_140.parquet, row 2649, complete_text[313039:313136]. The surrounding notices supply no explicit decipherment of 16, 14, 27, 18. This check covers the text export only.",
+   "literature": "No reading of the M.X. notice containing 16, 14, 27, 18 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key located in the checked sources. Tests of 1,004 affine number alphabets yielded no supported reading. A private reference system remains possible. Eight positions are too few to infer a unique substitution.",
+  "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for M.X. on 1901-11-27. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Journal (Paris), 1901-11-27, Petite correspondance, M.X. (bpt6k76242648)",
+    "result": "One sequence of eight numbers embedded in French after rdv. Verify the apparent 27 between 14 and 18 and the initial before M.X. The continuation ends before L.N.22. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5",
+    "result": "No matching DECODE or portal record for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5",
+    "result": "No corresponding Cryptiana listing for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5. No Lasry key match found for bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_140.parquet, row 2649, complete_text[313039:313136]",
+    "result": "Inspected gallica_presse_140.parquet, row 2649, complete_text[313039:313136]. The surrounding notices supply no explicit decipherment of 16, 14, 27, 18. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k76242648 16, 14, 27, 18 1, 15, 16, 5",
+    "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for M.X. on 1901-11-27. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Journal\" \"27 novembre 1901\" \"M.X.\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for M.X. in the results."
+   },
+   {
+    "query": "\"16, 14, 27, 18\" \"1, 15, 16, 5\" Le Journal Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for M.X. in the results."
+   },
+   {
+    "query": "\"Le Journal\" \"27 novembre 1901\" \"16, 14, 27, 18\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for M.X. in the results."
+   },
+   {
+    "query": "https://gallica.bnf.fr/ark:/12148/bpt6k76242574",
+    "result": "Notices headed A. M. X. on 20 November and 7 December give meeting details in ordinary French. The similar headings suggest a correspondence but establish neither identity nor a key."
+   },
+   {
+    "query": "https://gallica.bnf.fr/ark:/12148/bpt6k7624274n",
+    "result": "Notices headed A. M. X. on 20 November and 7 December give meeting details in ordinary French. The similar headings suggest a correspondence but establish neither identity nor a key."
+   },
+   {
+    "query": "\"16, 14, 27, 18, 1, 15, 16, 5\" \"Le Journal\" déchiffré Paris M.X.",
+    "result": "No published decipherment of the 27 November number sequence identified."
+   },
+   {
+    "query": "\"A. M. X.\" \"Ai manq.\" \"Le Journal\" novembre 1901 chiffre petite correspondance rendez-vous déchiffrement",
+    "result": "No published decipherment of the 27 November number sequence identified."
+   },
+   {
+    "query": "\"bpt6k76242648\" rendez vous correspondance personnelle chiffres M.X.",
+    "result": "No published decipherment of the 27 November number sequence identified."
+   }
+  ]
+ }
+}
