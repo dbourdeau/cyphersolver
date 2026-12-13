@@ -78,7 +78,7 @@
     "prior_solution": {
       "exists": "no",
       "found": "not found",
-      "where": "Canestrini's 1853 edition of Serristori's legations prints the Barcelona dispatches only to 2 March 1538; Caglioti (2012) prints figure strings from the October 1537 dispatch, not from this letter. No reading of this dispatch was found in print, on Cyphersolver, Zenodo, DataCite or GitHub. The copies of the mission's letters in ASF, Mediceo del Principato 4296 were not examined."
+      "where": "Canestrini's 1853 edition of Serristori's legations prints the Barcelona dispatches only to 2 March 1538; Bertomeu Masià (Estudios Románicos 34, 2025, pp. 27-45) names Serristori once, in its opening paragraph (p. 29), and reads none of his dispatches; Caglioti (2012) prints figure strings from the October 1537 dispatch, not from this letter. No reading of this dispatch was found in print, on Cyphersolver, Zenodo, DataCite or GitHub. The copies of the mission's letters in ASF, Mediceo del Principato 4296 were not examined."
     },
     "inputs": [
       "images",
@@ -196,6 +196,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 422 tokens, 23 types, it-cinquecento order 4: reading -1.954 per letter; random keys -4.208 (z 6.9); key annealed onto shuffled ciphertext best -2.918 (mean -2.963, z 31.1); annealer on the real text -1.954. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Write-up pass: read Bertomeu Masià, Estudios Románicos 34 (2025) pp. 27-45, the one article a web search tied to Serristori and Charles V's ciphers. It reconstructs four imperial ciphers around Florence in 1537-1538 and names Serristori once, in its opening paragraph (p. 29), as a Medici envoy who argued for Filippo Strozzi's death; no reading of this dispatch or of his key.",
+      "result": "ruled out"
     }
   ],
   "outcome": {

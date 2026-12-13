@@ -87,7 +87,7 @@
   {
    "date": "2026-12-11",
    "kind": "transcription",
-   "what": "Transcribed the 112 signs from the museum's IIIF image before decoding, keeping the Kurrent letters g, ch, t and k apart (earlier attempts had merged them).",
+   "what": "Transcribed the 116 signs from the museum's IIIF image before decoding, keeping the Kurrent letters g, ch, t and k apart (earlier attempts had merged them).",
    "result": "worked"
   },
   {
@@ -111,6 +111,12 @@
    "kind": "verification",
    "what": "An OpenAI GPT-6.2 Sol review reran the decode and the control, read the disputed signs on the full IIIF image (k 4 8 8 2; d 2 8 7 2 5 7 5 h 9 z 5 g; the last line) and recounted: 25 words, 23 read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Write-up pass: checked the museum record's image credit (CC BY SA 4.0, Museumsstiftung Post und Telekommunikation), which allows a crop of the message panel on the site with attribution; looked at the full IIIF image again and cut the crop. Removed first_break: the museum solved sibling card inv. 4.2019.873 and a prior reading of other cards of the series is possible, so the project does not claim a first break.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -122,7 +128,6 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "first_break": true,
   "contribution": [
    "transcription",
    "key recovered"

@@ -144,7 +144,13 @@
       "what": "Prior-art and claim check: Cyphersolver issues, PRs (35 open), code and targets; GitHub code and repository search; Zenodo and DataCite; Google Books feed; the local-history gallery. No earlier reading; printed local history not searched.",
       "result": "worked"
     },
-    {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 142 tokens, 20 types, de-modern order 4: reading -2.042 per letter; random keys -7.035 (z 9.2); key annealed onto shuffled ciphertext best -3.584 (mean -3.897, z 10.5); annealer on the real text -2.786. Verdict: pass.", "result": "worked"}
+    {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 142 tokens, 20 types, de-modern order 4: reading -2.042 per letter; random keys -7.035 (z 9.2); key annealed onto shuffled ciphertext best -3.584 (mean -3.897, z 10.5); annealer on the real text -2.786. Verdict: pass.", "result": "worked"},
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Write-up pass: kept the method label from the profile (key recovered from ciphertext-only) and described on the page that the first key came from a crib on the printed place name and that the crib-free search of 2,441,880 keys confirmed it; no crop of the card published because the collection's reuse terms are not recorded; the picture is linked.",
+      "result": "worked"
+    }
    ],
   "outcome": {"validation": {"date": "2026-12-11", "model": "de-modern", "file": "validation.tsv", "tokens": 142, "types": 20, "tokens_per_type": 7.1, "score": -2.042, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.541, "max": -5.734, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.897, "sd": 0.177, "max": -3.584, "z": 10.5, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.042; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.786"}, 
     "class": "read in part",

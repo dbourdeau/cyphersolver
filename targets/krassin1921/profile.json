@@ -202,6 +202,15 @@
    "kind": "literature search",
    "what": "Harumi-Matsuba (issue #370, comment after close): Dokumenty vneshnei politiki SSSR vol. 4 found only on paper at the National Diet Library (no digitised copy), Bol'shevistskoe rukovodstvo (1996) a catalogue record only, Sovetsko-germanskie otnosheniia (1971) no holding; whether the texts are printed is not known. Lenin's letter to Lutovinov of 30 May 1921 and his note of June 1921 fit the persons and dispute but are not the plaintext. No new material on the off-table pairs.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1919 (ajbeling): AI agents compared Nr 523 (all 575 digits) and the first 285 digits of Nr 451 with the NARA frames 0432 and 0427, read blind before the repository files; agree on every digit; the last digit of Nr 523 group 5 (00606) reads 6 or 8 on the film, 6 kept (gives в). No person checked the images. Transcription and counts unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -231,6 +240,13 @@
     "note": "system, table, transcriptions and reading of Krassin's Nr 451 and Lutowinoff's Nr 523; issue #370; repository Harumi-Matsuba/soviet1921-public",
     "date": "2026-11-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/370"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. AI-assisted image check of the NARA M316 roll 43 frames (0432: all 575 digits of Nr 523; 0427: the first 285 of 1,600 digits of Nr 451), read blind before the repository files, with a second AI reader on 190 digits; agrees on every digit, one digit of Nr 523 group 5 doubtful (6 kept)",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1919"
    }
   ],
   "gaps": [
