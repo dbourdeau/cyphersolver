@@ -1,0 +1,23 @@
+import csv
+from pathlib import Path
+
+folder = Path(__file__).resolve().parent
+with (folder / "reading_spec.tsv").open(encoding="utf-8") as source:
+    readings = list(csv.DictReader(source, delimiter="\t"))
+
+writer = csv.writer(__import__("sys").stdout, delimiter="\t", lineterminator="\n")
+writer.writerow(("document", "start", "end", "literal", "status", "restored_translit", "ru", "en", "note"))
+for document in ("6695", "6696"):
+    raw = (folder / f"{document}.input.txt").read_text(encoding="utf-8").strip()
+    end = 0
+    for reading in readings:
+        if reading["document"] != document:
+            continue
+        start = end + 1
+        end = int(reading["end"])
+        assert start <= end
+        literal = raw[start-1:end]
+        if reading["status"] == "exact":
+            assert literal == reading["expected"], (document, start, end, literal, reading["expected"])
+        writer.writerow((document, start, end, literal, reading["status"], reading["expected"], reading["ru"], reading["en"], reading["note"]))
+    assert end == len(raw)

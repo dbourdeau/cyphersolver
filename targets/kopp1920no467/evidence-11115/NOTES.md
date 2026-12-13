@@ -1,0 +1,23 @@
+# Chicherin radiogram 11115, catalogue 6718
+
+**Decoded, with an editorial reading still under review.** Two independent image transcriptions of the same Warsaw intercept replay under the unchanged order proposed for Kopp radiogram 467 in Andrew Beling’s PR #2143. The unassisted width screen on 11115 had been inconclusive. Overlapping fragments concern inviting specialists for a first group and providing an allowance before departure for Russia. The twenty-percent clause has an unresolved object or denominator. [Wire and reading](WRITEUP.md) · [Replay and controls](RECOVERY.md) · [Prior work](PRIOR_ART.md)
+
+## Source and boundary
+
+Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, **I.301.8.660 part 6, ff. 719–720**. The opening at the bottom of PDF p. 19 comes after dispatch 11116. It carries relay **259 W74**, radio number **496**, and the address for Viktor Kopp, Lützowufer, Berlin. The closing at the top of p. 20 gives **41275, 18 December 1920, 11115**, signed Chicherin. It ends before the wrapper for radio 495. The written-out opening digits also give 41275. Folio 718 gives the Toruń receipt **19 December 1920 at 19:10**, packet number **5319**. The second reader’s original note provisionally read the red digits as 5809. Reviewing the receipt leaf supports 5319. The two body pages have 17 and 38 groups, giving 85 and 190 positions. Original number 11115, radio number 496, packet number 5319, the repeated 41275 and the inferred internal 291 identify different things. The meaning of 41275 remains open. [Receipt, p. 18](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=18) · [Opening, p. 19](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=19) · [Close, p. 20](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=20) · [Service marks](evidence/first/MARKS.tsv)
+
+## Transcription doubts
+
+The first freeze has 16 masks and the cold freeze has four. The two agree at **228 of 275 positions**, including three shared masks. Of **258 jointly called letters**, 225 agree. Thirteen first-pass masks gain a named letter in the second pass, one first-pass letter becomes a mask and 33 positions have competing named letters. Reduced masking reflects the second reader’s confidence in the ink. Both sets of letters, including competing calls, remain available. The disputed K/X at wire position 24, red pencil at 115 and overtyped 221–222 remain in the original ledger. [First freeze and doubts](evidence/first/DOUBTS.tsv) · [Second freeze and doubts](evidence/cold/doubts.tsv) · [Complete physical alignment](evidence/cold/delta.tsv)
+
+The cold projection gives `RADIO`, `VPERVUWPARTIW`, `DVADCATI`, `ROSSIW`, `NOMER` and the terminal `ANIKST`. The first one gives `OT` at the beginning of “of the sixth”, the O needed for `DO` immediately before “twenty” and `DEVIATQ` in the probable serial **291**. Fedorovsky’s surname, the internal sender in the opening, the qualifications phrase and “one thousand marks” require repairs. The two projections are presented independently. [Phrases, positions and repairs](evidence/cold/phrases.tsv) · [Cold word ledger](evidence/editorial.tsv)
+
+## Remaining gaps
+
+- Workable. All 47 varying slots are listed for collation with another reception, should one turn up. The masked cells and alternate ink calls remain open.
+- Workable. The reference after `RADIO`, the denominator or object of “twenty percent”, the words around “we issue” and parts of the amount or allowance conditions remain uncertain. Anikst is internal to the message and Chicherin signs its wrapper.
+- Unverified. No exact clear copy or contemporary decipherment has been identified. The indicator’s historical role and the extent of the order’s use across this traffic remain open.
+
+## Credits
+
+The Polish radio station created the intercepted witness. Daniel Bourdeau’s catalogue entry records the identification and December 8 scan vetting. Andrew Beling’s separate proposal for Kopp 467 is the source of the rank. The new contribution covers the distinct 11115 dispatch only. **GPT-6.3 Astra (high)** ran the searches, identified the fixed-rank transfer, generated the diagnostic trials and coordinated the work. **GPT-6.2 Sol (high)** workers transcribed and independently checked the ink and interpreted the tentative Russian. The package uses the named model for each role. [Catalogue 6718](https://cyphersolver.com/solve/6718.html) · [Prior proposal, PR #2143](https://github.com/dbourdeau/cyphersolver/pull/2143)
