@@ -1,4 +1,4 @@
-# Kaspij, Soviet Caspian radio traffic, November–December 1920
+# Kaspij, Soviet Caspian radio traffic, November 1920–January 1921
 
 **Read in part.** The Polish Cipher Bureau’s translation breaks off just as a vessel leaves with barges laden with bread. The next form completes the word for “direction” and probably names Astrakhan. It describes disrupted horse transport and asks how to supply troops and civilians. A second telegram reports that what appear to be new call signs went into use as soon as they arrived.
 
@@ -37,15 +37,37 @@ The closing gives `островскии ко·исср усуцов`. The Bureau
 
 [Transcription](162.txt) · [Raw output](162-raw.tsv) · [Word alignment](162-words.tsv) · [Russian draft](162-ru.md) · [English draft](162-en.md)
 
+## Catalogue 8533, Nizhny Novgorod to Baku, 28 December 1920
+
+**Decoded, not read.** [Station 14, 665/1 p. 128](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=128) and [station 5, 665/2 p. 106](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=106) give radio 159, 78 groups, 17.00 and the closing 141. The surviving cipher fields number 61 and 60. Both give заказе, и, нижегородская, связи, каспморя and якорная. Only station 5 gives радиостанция unchanged. The apparent request for a seal needs repairs even in the word for seal. Neither copy establishes the inscription or whether the old seal was invalid.
+
+Keep the two receptions apart. Align the extra 03857 at field 5 of station 14 with a gap. The remaining differences, in station 5 numbering, are 4 (85982/75982), 6 (19308/19408), 17 (58459/58259), 36 (50399/50394), 57 (54022/44022) and 58 (58786/59786). The replay compares every field. The variants do not identify which operator, if either, made a mistake.
+
+## Catalogue 9559, Astrakhan port report, 14 January [1921]
+
+**Read in part only for the signature and the clause about three houses.** The rest is **decoded, not read**. [Station 11, 665/4 pp. 35–39](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=35) gives 159/I–V, opening 37 and closing 34. The date is the station’s. The year is inferred from the file.
+
+The last nine fields on [p. 39](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=39) give `команпорт бжезинскии` before 14 20 and padding. The [December 20 report no. 16](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=123) lacks 22 at the end of the title. Every surname pair agrees. The Bureau’s [Polish translation, pp. 117–118](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=117) identifies Brzeziński as acting port commander at Astrakhan. Only p. 119 of that different report supplied key material. The final й of Бжезински[й] costs a hole.
+
+[Page 36](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=36), run 4, positions 90–140 including the separators, gives `согласно полу·еннои инструкции оставляу за портом три дома`. The six exact words survive rebuilding the table without any one source page. There is no shift inside the clause. “Received” and “I retain” need repairs. The December report does not attest this sentence. No matching plaintext or frozen test confirms the rest. In particular the fate of the other buildings, staff totals, transport arrangements and proposed appointments remain open.
+
+The 933 fields contain 4,640 digits or placeholders. Fit each run separately using only pair membership. Score a known pair (including 14) +1, another pair −0.3 and a single digit −2.5. Prefer a pair on ties. This leaves 14 single digits and 2,313 pairs. Apply the same 25 letter values as on the November texts. Keep the seven breaks, unknowns and single digits visible. Count the broken cluster around 14 20 near the end of run 3 as one hole after removing punctuation. Both receptions of 8533 use the same procedure. All these tests are retrospective.
+
 ## Key recovered based on adjacent plaintext
 
-The Polish Cipher Bureau supplied the interlinear Russian. [Gloss samples](gloss.txt) are indexed by part, page and strip. They come from [part 2 p. 13](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=13), [part 3 pp. 113–114](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=113), part 3 p. 119 and [part 4 p. 1](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=1). A letter needs two or more votes and a strict majority of legible votes. The initial 26 values included two doubtful ф marks at 14, both before 20 on p. 113. The same sequence recurs at clause boundaries. Treat 14 20 as punctuation, leave other 14 open and retain lone 20 as х. This leaves 25 letter assignments of grade C in [the table](key.tsv). Duplicate outputs may reflect copying or alignment difficulties. A question mark denotes an unassigned value. None of the three texts supplied a letter value.
+The Polish Cipher Bureau supplied the interlinear Russian. [Gloss samples](gloss.txt) are indexed by part, page and strip. They come from [part 2 p. 13](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=13), [part 3 pp. 113–114](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=113), part 3 p. 119 and [part 4 p. 1](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=1). A letter needs two or more votes and a strict majority of legible votes. The initial 26 values included two doubtful ф marks at 14, both before 20 on p. 113. The same sequence recurs at clause boundaries. Treat 14 20 as punctuation, leave other 14 open and retain lone 20 as х. This leaves 25 letter assignments of grade C in [the table](key.tsv). Duplicate outputs may reflect copying or alignment difficulties. A question mark denotes an unassigned value. None of the submitted texts supplied a letter value.
 
 Concatenate digits within each cipher run and take pairs across group and line breaks. The raw tables list a pair under the field where it starts. A middle dot marks a break or unknown. Keep both single zeros before the references in 109 as breaks. In 61 and 109 there are no internal skips. The [comparison passage](control.txt) from [radio 110, part 3 p. 90](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=90) contributed no votes. The table agrees at 42 of 47 positions there. All tests are retrospective.
 
 In 162/op, leave digits 3 and 176 of run 1 and digit 1 of runs 3 and 4 as unpaired breaks. Given budgets of 2, 0, 1, 1 and 0, those positions maximize the number of pairs in the initial 26-value table, counting 14 for alignment only. The budgets are assumptions. The straight pairing also passes the language test but loses much of the opening. Preserve single digits and all dots in the raw table. In the last field the literal 20 gives х. The whole field is a possible end mark, outside the word count.
 
 ## Transcription doubts
+
+- 8533, station 14 field 18 - read: 58459, with 58259 in the first transcription and station 5 field 17. Checked: image, decode, transcription. The open angle resembles 4 in 15948. This gives сербовуу against гербовуу. Neither counts. The red stroke through 99477 and overwritten last 2 in 54022 leave those readings less certain.
+- 8533, station 5 field 5 - read: 93857. Checked: image, decode, transcription. The initial loop appears overwritten. Station 14 has both 03857 and 93857. Retain the latter in station 5 without adding the former.
+- 9559, p. 35 - read: 31933, 74984, 78319, 36678 and 98140 provisionally. Checked: image, decode, transcription. Another pass gave 31533, 54984, 78519, 36478 and 98740. Descenders cross the writing. The alternative affects the report opening and доклад. It does not affect делал.
+- 9559, p. 37 - read: 95?50 and 984?2. Checked: image, decode. A dot stands in each field. Retain both holes. Exclude the crossed group after 50405. The last digits of the cancellation are uncertain.
+- 9559, p. 39, run 8 - read: 99229, 52299, 70937 and 48559 provisionally. Checked: image, decode, transcription. Another pass gave 99929, 52099, 71937 and 9?559. The overstruck figure before 559 remains doubtful. Neither transcription changes the closing from 66931.
 
 - Heading and dots (part 4 pp. 55–56) - read: 3ch?, 99?52, 78??5, 1408?; checked: image, decode, transcription. The call is uncertain. The dots occupy digit positions. The stray figures before the header partly repeat later traffic and remain outside the body.
 - Overprint (p. 56, Part 1 field 180) - read: 57748; checked: image, decode, transcription. The [worked copy on p. 127](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=127) supports the first digit. The final pairs 77 48 still give у·.
@@ -73,9 +95,9 @@ Only unchanged cipher words count. Double brackets delimit cipher passages. A br
 | 61 Part 2 | 15/40 | 15/42 including both numbers | 27 |
 | 109 | 9/15 before the closing, 9/18 with the title and name joined | 9/20 with the title and name separate and the day included | 11 |
 
-The profile counts 24 of 62 words across the two November readings. The separate draft of 162/op has **18 exact words in 71 estimated slots** (25.4%). The 67 proposed slots include the supplied с. Charge one additional hole at each break of unknown extent, for 53 holes in all. Even и changed to й costs a hole. The draft is excluded from the target reading total.
+The two November texts give 24 of 62 words. The full January report contributes 92 of 377 estimated cipher words, including seven extra holes at interruptions of unknown extent. This gives 116/439 in the profile. The total measures exact words, including isolated words outside the supported passages. The two 8533 drafts (6/21 and 7/21) are excluded. The separate draft of 162/op has **18 exact words in 71 estimated slots** (25.4%). The 67 proposed slots include the supplied с. Charge one additional hole at each break of unknown extent, for 53 holes in all. Even и changed to й costs a hole. The draft is excluded from the target reading total.
 
-The target replay checks every slot against the raw output. The generic replay checks for unmarked changes across all three, including the draft. Its ASCII adapter expands each unread span of 162/op to one `#` per encoded position within a word. A single placeholder otherwise drops letters separated by unknown pairs. The generic score omits slots without values, and treats the two bracketed but mechanically matching words полевая and Усуцов as exact. The strict count retains both as holes.
+The target replay checks every slot against the raw output. The generic replay checks for unmarked changes across all receptions, including the drafts. Its ASCII adapter expands each unread span to one `#` per encoded position within a word. A single placeholder otherwise drops letters separated by unknown pairs. The generic score omits slots without values, and treats the two bracketed but mechanically matching words полевая and Усуцов as exact. The strict count retains both as holes.
 
 Run from the repository root with Python 3.12 and the repository requirements.
 
@@ -86,11 +108,14 @@ python targets/kaspij1920/validate_ru.py --json --sensitivity
 python targets/kaspij1920/validate_ru.py --control
 ~~~
 
-Each input is tested separately. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
+Each input is tested separately. The extra validation tables for 9559 and the two copies of 8533 are rebuilt in a temporary directory. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
 
 | Input | Assigned | Four-letter windows | Score | Best random | Best refit | Verdict | Fake control |
 |---|---:|---:|---:|---:|---:|---|---|
 | 61 Part 2 | 223 | 161 | −2.880 | −4.766 | −3.557 | pass | fail |
+| 9559 | 1969 | 1246 | −2.673 | −4.806 | −4.272 | pass | fail |
+| 8533, station 14 | 128 | 75 | −2.950 | — | — | too short | underdetermined |
+| 8533, station 5 | 130 | 89 | −2.917 | −4.872 | −3.455 | pass | underdetermined |
 | 109 with closing | 114 | 94 | −3.236 | −4.794 | −3.496 | pass | underdetermined |
 | 162/op | 349 | 230 | −2.785 | −4.744 | −3.859 | pass | fail |
 | 162/op, figures, possible calls and closing masked | 283 | 194 | −2.618 | −4.461 | −3.635 | pass | fail |
@@ -100,6 +125,9 @@ For 162/op the alternate digits give −2.793 against −3.652 and, with the sam
 Masking probable figures and the damaged final separator in the November texts still gives a pass on 151 and 87 windows respectively. The body of 109 alone gives 70 windows, below the required 80. Its pass depends on including the recurring closing. At field 35 the alternative 59274 is underdetermined. Leaving the digit open as 5?274 passes, but becomes weak if the date is masked too.
 
 ## Remaining gaps
+
+- 9559, figures, narrative and service numbers - blocker: illegible. The interruptions, dots and crossing strokes leave parts of the report unresolved. No duplicate found.
+- 8533, request and seal - blocker: no-key-material. Both copies leave the same missing values. No plaintext or complete contemporary table found.
 
 - 61, course, place and bread stock - blocker: no-key-material. The glosses leave the names, quantity and unit incomplete. No parallel supplies the missing letters.
 - 61, population, navigation and time interval - blocker: illegible. The type is defective at fields 26 and 38. No reliable figure table resolves the district total or interval.
@@ -112,6 +140,8 @@ Masking probable figures and the damaged final separator in the November texts s
 
 ## Escalation
 
+- [x] Compared the December report and Bureau translation with 9559, collated both copies of 8533 and repeated the test with 58259 (still 75 windows). Searches of 665 and the print sources below left no matching clear copy. The original naval logs were unavailable.
+
 - [x] siblings — Compared 162/op with 8/op and the Ostrowski address. Checked the glossed messages, the ending of 61 Part 1, and the address, date and signatures on 108, 110 and 112. The [other form on part 4 p. 69](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=69) is 108, dated 26 November with 96/op.
 - [x] clear-pages — Screened all four parts of 665, including detached Polish translations. Sampled 663, 664 and 666. Neither the images nor the digit searches exclude an unrecognised copy.
 - [x] known-keys — No matching table located in the catalogue entries for 665, the files screened or the [Bureau key book index, 631/1 p. 5](https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf#page=5).
@@ -121,6 +151,6 @@ Masking probable figures and the damaged final separator in the November texts s
 
 ## Credit
 
-Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earlier decipherment of 61 Part 1. Daniel Bourdeau’s catalogue surveys identified the three entries. The replay uses the Cyrillic escapes from trud1920 via kwadrat1921. Credit to tttzqw / Gemini 4 Carbon for the Russian corpus in stomoniakov1921 and to Wikipedia contributors for its text.
+Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earlier decipherment of 61 Part 1. Daniel Bourdeau’s catalogue surveys identified the catalogue entries. The replay uses the Cyrillic escapes from trud1920 via kwadrat1921. Credit to tttzqw / Gemini 4 Carbon for the Russian corpus in stomoniakov1921 and to Wikipedia contributors for its text.
 
 AI disclosure. Google Gemini assisted with transcription, the first readings and internal review of the gloss table. OpenAI Codex assisted with the table, scan comparisons, internal review of the readings, translation, testing and packaging. All model reviews were internal.

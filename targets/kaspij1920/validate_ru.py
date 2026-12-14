@@ -4,6 +4,8 @@ No changes to its per-character scoring, permutations, refits, thresholds or see
 import gzip
 import json
 import sys
+from tempfile import TemporaryDirectory
+from pathlib import Path
 
 import replay
 sys.path.insert(0, str(replay.HERE.parents[1]/'docs'))
@@ -36,17 +38,25 @@ if __name__ == '__main__':
     validator.default_model = lambda language, year: MODEL
     control = '--control' in sys.argv
     for doc, filename in replay.DOCS.items():
-        result = validator.validate(replay.HERE.name, pairs=replay.HERE/filename, control=control)
+        with TemporaryDirectory() as tmp:
+            if filename:
+                path = replay.HERE/filename
+            else:
+                path = Path(tmp)/(doc+'-validation.tsv')
+                path.write_text('\n'.join(replay.validation(doc))+'\n', encoding='utf-8')
+            result = validator.validate(replay.HERE.name, pairs=path, control=control)
         validator.show(doc, result)
         if '--json' in sys.argv:
             print(json.dumps(result, ensure_ascii=False))
-        assert 'error' not in result and (result['verdict'] == 'pass') != control
+        assert 'error' not in result
+        if doc == '8533-14' and not control:
+            assert result['verdict'] == 'too short'
+        else:
+            assert (result['verdict'] == 'pass') != control
 
     if '--sensitivity' in sys.argv:
-        from tempfile import TemporaryDirectory
-        from pathlib import Path
         with TemporaryDirectory() as tmp:
-            for doc, opts in [('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
+            for doc, opts in [('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
                               ('109', dict(body=True)), ('109', dict(variant='59274')),
                               ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True)),
                               ('162', dict(variant='straight')), ('162', dict(variant='alternate')),

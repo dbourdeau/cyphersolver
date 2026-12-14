@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 DOCS = {'61-II': 'validation.tsv', '109': '109-validation.tsv', '162': '162-validation.tsv'}
+# Whole-wire validation files for these are generated on demand.
+ADDED = {'9559', '8533-14', '8533-5'}
+DOCS.update({d: None for d in sorted(ADDED)})
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = dict(key='key.tsv', transcription=', '.join(d+'.txt' for d in DOCS),
@@ -61,15 +64,19 @@ def groups(doc):
             refs.append(line[2:])
             parts.append([])
         elif line.startswith('# break:'):
-            assert doc == '162'
+            assert doc in ('162', '9559')
             parts.append([])
         elif line and not line.startswith('#'):
             parts[-1].extend(line.split())
     assert refs == (['nr 141/op', 'nr 101/op'] if doc == '109' else [])
-    assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12], '162':[108,24,5,6,25]}[doc]
+    assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12], '162':[108,24,5,6,25],
+        '9559':[9,15,162,291,160,38,208,50], '8533-14':[61], '8533-5':[60]}[doc]
     fields = [g for part in parts for g in part]
     short = {i:g for i,g in enumerate(fields,1) if len(g) != 5}
-    assert short == ({1:'8532', 132:'82'} if doc == '162' else {})
+    if doc == '9559':
+        assert sum(map(len, fields)) == 4640
+    else:
+        assert short == ({1:'8532', 132:'82'} if doc == '162' else {})
     assert all(re.fullmatch('[0-9?]+', g) for g in fields)
     return parts
 
@@ -82,12 +89,31 @@ MASK_162 = {1: [(119,120),(141,144),(149,156),(213,220),(247,250),(263,271)],
             2: [(22,25),(35,42)], 4: [(1,3)], 5: [(1,5),(16,63)]}
 
 
+def unpaired(digits, known):
+    # Fit boundaries only. 14 participates in alignment, never as a letter.
+    best, widths = [0.0], [0]
+    for end in range(1, len(digits)+1):
+        single = best[-1] - 2.5
+        pair = best[-2] + (1.0 if digits[end-2:end] in known else -0.3) if end >= 2 else -float('inf')
+        best.append(max(single, pair))
+        widths.append(2 if pair >= single else 1)
+    end = len(digits)
+    singles = set()
+    while end:
+        if widths[end] == 1:
+            singles.add(end)
+        end -= widths[end]
+    return singles
+
+
 def units(doc, variant=None):
     """Yield source field, pair, literal value and function. No pairing across clear matter."""
     k = key()
     field = 0
     for seg, part in enumerate(groups(doc)):
-        if seg and doc == '162':
+        if seg and doc == '9559':
+            yield field, 'boundary', None, 'break'
+        elif seg and doc == '162':
             yield field, '2????' if seg == 4 else 'break', None, 'break'
         elif seg:
             yield field, ('141/op', '101/op')[seg-1], None, 'clear'
@@ -105,8 +131,13 @@ def units(doc, variant=None):
             if seg == 4:
                 assert part[10] == '50144'
                 part[10] = '50444'
+        if doc == '8533-14' and variant:
+            assert part[17] == '58459'
+            part[17] = variant
         digits = ''.join(part)
         singles = SINGLES.get(seg, ()) if doc == '162' and variant != 'straight' else ()
+        if doc in ADDED:
+            singles = unpaired(digits, set(k) | {'14'})
         origin = [field+j for j,g in enumerate(part,1) for _ in g]
         ps, starts = [], []
         j = 0
@@ -119,11 +150,15 @@ def units(doc, variant=None):
             role = 'text'
             if i in stops:
                 role = 'separator'
+            elif doc in ADDED and i > max(stops, default=len(ps)) and (
+                    doc.startswith('8533') or seg == 7):
+                assert not p.strip('0')
+                role = 'padding'
             elif doc == '162' and seg == 4 and i >= len(ps)-3:
                 assert ps[-3:] == ['??','20','0']
                 role = 'end?'
             elif len(p) == 1:
-                assert doc == '162' or p == '0'
+                assert doc in ADDED or doc == '162' or p == '0'
                 role = 'single'
             elif doc == '61-II' and i >= len(ps)-2:
                 assert ps[-2:] == ['?4','20']
@@ -139,6 +174,9 @@ def raw(doc):
     yield '# Pairs belong to the field where they start. · = unresolved or break. See the transcription for service text.'
     yield '# field\tgroup\tpairs\toutput\tbreaks'
     for i, g in enumerate((g for part in groups(doc) for g in part), 1):
+        if not by_field[i]:
+            yield f'{i}\t{g}\t-\t-\tpaired with preceding digit'
+            continue
         ps, vs, roles = zip(*by_field[i])
         marks = [f'{p}={role}' for p, role in zip(ps,roles) if role != 'text']
         yield '\t'.join([str(i), g, ' '.join(ps), ''.join(vs), ' '.join(marks) or '-'])
@@ -184,7 +222,7 @@ def files(build=False):
     assert (len(k),score,len(control)) == (25,42,47)
     for doc in ['61-I', *DOCS]:
         check(doc+'-raw.tsv', raw(doc))
-        if doc in DOCS:
+        if DOCS.get(doc):
             check(DOCS[doc], validation(doc))
     def plain(doc):
         return ''.join(v or '·' for _,_,v,_ in units(doc))
@@ -201,6 +239,31 @@ def files(build=False):
     for label, pairs in [('8/op',other), ('162/op',closing)]:
         print(label, ' '.join(pairs), ''.join(k.get(p,'·') for p in pairs))
     print('Closing matches', matches, '/', len(other))
+    # 665/3 p. 123, December report no. 16, from 66931 to the separator.
+    december = '669315995019937111335923405085664040'
+    jan = [(p,v) for _,p,v,r in units('9559') if r == 'text'][-19:]
+    assert ''.join(v for p,v in jan) == 'команпортбжезинскии'
+    assert jan[8][0] == '22' and ''.join(p for p,v in jan[:8]+jan[9:]) == december
+    # Run 4, slots 90–140. Check all six unaltered words after removing
+    # each source page, without moving the word or pair boundaries.
+    run = [p for f,p,v,r in units('9559') if 187 <= f <= 477][89:140]
+    assert ''.join(k.get(p,'·') for p in run) == 'согласнополу·енноиинструкцииоставляузапортомтридома'
+    samples = list(rows('gloss.txt'))
+    for page in {row[0].rsplit('.',1)[0] for row in samples}:
+        counts = defaultdict(Counter)
+        for loc, *pairs, eq, letters in samples:
+            if not loc.startswith(page + '.'):
+                for pair, value in zip(pairs, letters, strict=True):
+                    if value != '?':
+                        counts[pair][value] += 1
+        for pair in set(run[:8] + run[18:28] + run[36:]):
+            c = counts[pair]
+            assert c[k[pair]] >= 2 and 2*c[k[pair]] > sum(c.values())
+    a, b = groups('8533-14')[0], groups('8533-5')[0]
+    assert a[4] == '03857'
+    assert [(i,x,y) for i,(x,y) in enumerate(zip(a[:4]+a[5:], b, strict=True),1) if x!=y] == [
+        (4,'85982','75982'), (6,'19308','19408'), (17,'58459','58259'),
+        (36,'50399','50394'), (57,'54022','44022'), (58,'58786','59786')]
 
 
 def segments():
@@ -211,12 +274,12 @@ def segments():
         if doc == '109':
             assert [len(c.split()) for c in chunks] == [4,12,4]
             assert re.findall(r'\bnr [0-9]+/op', reading_file) == ['nr 141/op','nr 101/op']
-        roles = ('text','single','break') if doc == '162' else ('text',)
+        roles = ('text','single','break') if doc == '162' or doc in ADDED else ('text',)
         stream = [(p,v) for _,p,v,r in units(doc) if r in roles]
         pos = 0
         for i, ((raw_word, edited), word) in enumerate(zip(rows(doc+'-words.tsv'),words,strict=True),1):
             if raw_word == '-':
-                assert (doc,i,word) == ('162',8,'[с?]')
+                assert (doc,i,word) == ('162',8,'[с?]') or (doc == '9559' and word == '[…]')
                 raw_word = ''  # supplied preposition, no cipher position
             span = stream[pos:pos+len(raw_word)]
             assert raw_word == ''.join(v or '·' for _,v in span), (doc,i,raw_word,span)
@@ -236,7 +299,7 @@ def mechanical():
 def reading():
     out = {}
     for doc, i, span, word in segments():
-        if doc == '162' and word == '[…]':
+        if word == '[…]':
             # One unread word can cover several known and unknown units.
             # Give each position its own replay hole, keeping one word.
             value = '#' * sum(len(LATIN[v]) if v else 1 for _,v in span)
