@@ -1,0 +1,72 @@
+{
+ "10580": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_25.parquet",
+   "extent": "gallica_presse_25.parquet, row 5388, complete_text[262963:263374]. OCR landmarks: 11,8.9. 3. 10 suivants … 5. 11, 19. 12. 10, 12.",
+   "cipher": "The November 25 notice alternates ordinary French with numerical runs. The writer asks who wrote, requests secrecy and signs V. B. The opening initials are uncertain in OCR."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12.",
+   "lasry": "No Lasry key match found for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12.",
+   "edition": "Inspected gallica_presse_25.parquet, row 5388, complete_text[262963:263374]. The surrounding notices supply no explicit decipherment of 11,8.9. 3. 10 suivants. This check covers the text export only.",
+   "literature": "No reading of the V. B. notice containing 11,8.9. 3. 10 suivants identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "No key located. Screened 1,004 affine mappings on three alphabets and tried French four-letter frequency fits with and without fixed surrounding text. No coherent reading identified. Check the printed digits and line breaks.",
+  "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for V. B. on 1899-11-25. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Journal (Paris), 1899-11-25, Petite correspondance, V. B. (bpt6k7622690h)",
+    "result": "Seven lines alternate numbers and French. A question about the writer precedes a request for secrecy. Check the opening 0. R. against the closing V. B. before Espoir. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12",
+    "result": "No matching DECODE or portal record for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12",
+    "result": "No corresponding Cryptiana listing for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12. No Lasry key match found for bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_25.parquet, row 5388, complete_text[262963:263374]",
+    "result": "Inspected gallica_presse_25.parquet, row 5388, complete_text[262963:263374]. The surrounding notices supply no explicit decipherment of 11,8.9. 3. 10 suivants. This check covers the text export only."
+   },
+   {
+    "query": "Registers and issues | bpt6k7622690h 11,8.9. 3. 10 suivants 5. 11, 19. 12. 10, 12",
+    "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for V. B. on 1899-11-25. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Journal\" \"25 novembre 1899\" \"V. B.\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for V. B. in the results."
+   },
+   {
+    "query": "\"11,8.9. 3. 10 suivants\" \"5. 11, 19. 12. 10, 12\" Le Journal Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for V. B. in the results."
+   },
+   {
+    "query": "\"Le Journal\" \"25 novembre 1899\" \"11,8.9. 3. 10 suivants\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for V. B. in the results."
+   },
+   {
+    "query": "https://gallica.bnf.fr/ark:/12148/bpt6k76226730",
+    "result": "The November 8 notice signed V. B. also mentions letters but supplies no numerical key. The common initials are insufficient to identify the writer."
+   },
+   {
+    "query": "\"Le Journal\" \"25 novembre 1899\" \"suivants\" \"V. B.\" correspondance chiffrée déchiffrement",
+    "result": "No published decipherment of the November 25 notice identified."
+   },
+   {
+    "query": "\"bpt6k7622690h\" \"V. B.\" chiffres cryptogramme \"11,8.9\"",
+    "result": "No published decipherment of the November 25 notice identified."
+   },
+   {
+    "query": "\"Le Journal\" \"petite correspondance\" chiffres 1899 code secret V.B. amitiés décryptage",
+    "result": "No published decipherment of the November 25 notice identified."
+   }
+  ]
+ }
+}
