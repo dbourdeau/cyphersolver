@@ -1,0 +1,7 @@
+# Transfer test plan
+
+Freeze the corrected page-specific maps and a consensus view before inspecting any third cipher body or published key chart. Derive each local assignment from literal, clear interlinear glosses. List ambiguous occurrences independently of the clear assignments. Keep both readings of 85 and leave it out of any single-value shared map.
+
+Prefer an additional original on the Baghdad–Mosul circuit from the same archival dossier. A target needs visible transmitted numeric groups. For an original with glosses or separate clear text, freeze the digit transcription before comparison and score every covered clear position, with disagreements and absent values reported. For a body with bare groups, publish covered predictions only after confirming the circuit, format and enough independent words or anchors to distinguish a shared code. A clear telegram has zero groups and cannot enter this test.
+
+As a separate falsification, compare the independently published 1887 geographically relevant chart and the general 1877 chart. Inspect the fixed anchor numbers 13, 28, 29, 37, 49, 63, 73, 86 and 99, using the complete visible chart for each anchor. Unknown or illegible values are unscored. An incompatible legible value rules out an unchanged shared assignment. Regional proximity or matching number width does not count as evidence of key identity. No third-wire score is claimed if the search yields only prose, a catalogue reference or a different format.

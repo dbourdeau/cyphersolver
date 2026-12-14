@@ -1,0 +1,108 @@
+{
+ "name": "5649",
+ "method": "OCR screen",
+ "item": 500,
+ "pages": "31-32",
+ "source_pdf_sha256": "152a601adda10cb97784b0b4e42ec3282628f1f4d22da36314feac1511412ad8",
+ "signs": 242,
+ "train": 150,
+ "reserve": 92,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.06255678097407,
+   -4.127384674289952
+  ],
+  "BZBK": [
+   -2.218075865805149,
+   -2.0373981991863768
+  ],
+  "UTLH": [
+   -4.236153906186422,
+   -4.165965673716172
+  ],
+  "ZFLH": [
+   -4.352553797562917,
+   -4.075890670651975
+  ],
+  "JKGM": [
+   -4.347694742282232,
+   -4.285478122856306
+  ],
+  "CEED": [
+   -4.362002054055532,
+   -4.396503794452419
+  ],
+  "RBHD": [
+   -4.256959131161372,
+   -4.302342732315478
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 3.004518985748291,
+ "target": {
+  "observed": [
+   -2.0373981991863768,
+   -2.0373981991863768
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.146902073336684,
+  "null_mean": -3.5711900485308767,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "QYQQ",
+  "zero": false,
+  "margin": 67.91181789338577,
+  "correct": 91,
+  "legible": 92,
+  "null": {
+   "observed": [
+    -1.9649551148759532
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.1828839071854556,
+   "null_mean": -3.5180192470670364,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "paralaretiradadelashuerzasamericanasparacontestarausted",
+   "juzgoindispen",
+   "sablequesilosgralesgutierrezypercinsnohanrendidqau",
+   "dyal",
+   "uninformesobrelasoporaciones",
+   "quecadaunollevoacaboperslguiendoavll",
+   "aquelfuebatidoporunasyotrasfuerzas",
+   "contestarelcontenidode"
+  ],
+  "BZBK-": [
+   "paralaretiradadelashuerzasamericanasparacontestarausted",
+   "juzgoindispen",
+   "sablequesilosgralesgutierrezypercinsnohanrendidqau",
+   "dyal",
+   "uninformesobrelasoporaciones",
+   "quecadaunollevoacaboperslguiendoavll",
+   "aquelfuebatidoporunasyotrasfuerzas",
+   "contestarelcontenidode"
+  ]
+ }
+}
