@@ -10,6 +10,9 @@ import re
 import unicodedata
 
 HERE = Path(__file__).resolve().parent
+import sys
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 RECORDS = ("R7532", "R7533")
 DIVIDED = True
 POLYPHONY = {}
@@ -23,7 +26,7 @@ def cipher_words(record, base=HERE):
 
 
 def load_key():
-    return dict(line.split() for line in (HERE / "key.tsv").read_text().splitlines())
+    return dict(line.split() for line in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines())
 
 
 def decisions(record):
