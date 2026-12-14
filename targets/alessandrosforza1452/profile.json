@@ -223,7 +223,15 @@
     "cipher_words": 213,
     "holes": 2,
     "reading": "reading_r5447.md",
-    "translation": "translation_en.md"
+    "translation": "translation_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2297 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Reproduced the frozen test (measure2.py, 1000 shuffles, both arms: z 3.4 and 3.3, 0 shuffled keys at or above); replay 211 of 213 words and 769 of 773 digraphs exact; read the 21 lines as Italian sentences. 14 words rest on two post-test value choices (strict 197/213 = 92.5%). Not compared with the DECODE image (login refused for the reviewer)."
+    }
    }
   ]
  }
