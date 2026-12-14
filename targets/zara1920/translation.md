@@ -9,12 +9,12 @@ chtarm 6- [pcleskcj?] [oe - leniue?] - delegacji swiezi 12.- sow armyi tow krauk
 
 ⟦By [order] of the army chief of staff I transmit [a copy?] [of a telegram?]⟧ dwe toeki ⟦[quote] “To the chief of staff of Army one two. Minsk, one nine December, year two zero.⟧
 
-toek ⟦Concerning the protest [forwarded] to me by [your] liaison delegates attached to the [Sixth?] [Polish?] [Army?], I ask you to […] the [aforementioned?] [delegates?]. The latter, being a purely military [body], has no right to make [such] purely [political] [representations] [without] special [authority] from ПРУВСК for that purpose.⟧
+toek ⟦Concerning the protest [forwarded] to me by [your] liaison delegates attached to the [Sixth?] [Polish?] [Army?], I ask you to […] the [aforementioned?] [delegates?]. The latter, being a purely military [body], has no right to make [such] purely [political] [representations] [without] special [authority] from ПРУВСК for that purpose,⟧
 
-⟦[Restrict?] [their own?] [functions?] to those⟧ zpt ⟦which are [specified] in [the instruction?] [for?] [liaison?] [delegates?] [and?] my telegrams [sent?] to them [in good time?].⟧
+⟦restricting [their own?] [functions?] to those⟧ zpt ⟦which are [specified] in [the instruction?] for [liaison?] [delegates?] [and?] my telegrams [sent?] to them [in good time?].⟧
 
 toek ⟦[Number?] [eight?] five three. [Chair?] of the [Russian–Ukrainian?] [military] delegation.”⟧ [1?] toek ⟦[End quote]⟧
 
 nr 04291 = lwo de rak + kk
 
-The quotation is dated 19 December 1920. The lost verb may mean “tell”. The singular “has” reflects имеет. The stop after ПРУВСК and the attachment of the following infinitive are uncertain. The commission is the Polish–Russian–Ukrainian military conciliation commission. The closing may refer to [Iordansky?] and no. [8?]53. Only the last two digits are secure. No personal name is enciphered in the recovered closing.
+The quotation is dated 19 December 1920. The request is incomplete. The letters то may end [что?] (“that”). The singular “has” reflects имеет. The comma after ПРУВСК is editorial. It is unclear who is to restrict the functions. The commission is the Polish–Russian–Ukrainian military conciliation commission. The closing may refer to [Iordansky?] and no. [8?]53. Only the last two digits are secure. No personal name is enciphered in the recovered closing.

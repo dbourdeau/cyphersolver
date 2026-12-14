@@ -70,14 +70,15 @@ if __name__ == '__main__':
     counts = Counter(p for i,j,h,p in replay.units() if i <= 18)
     robust = {p:v for p,v in replay.KEY.items() if counts[p] >= 2}
     with TemporaryDirectory() as tmp:
-        for index, (label,key) in enumerate([('auto',replay.AUTO), ('curated',replay.KEY),
-                                              ('no-singletons',robust)],1):
-            if index != 3:
+        runs = [('auto', replay.AUTO, [19, 1]), ('curated', replay.KEY, [19, 1]),
+                ('no-singletons', robust, [19]), ('collated', replay.KEY, [1])]
+        for index, (label, key, starts) in enumerate(runs, 1):
+            if index <= 2:
                 prediction(corpus,key,index)
-            for start in ([19,1] if index != 3 else [19]):
+            for start in starts:
                 name = label + ('-tail' if start == 19 else '-full')
                 path = Path(tmp)/(name+'.tsv')
-                if index == 2 and start == 1:
+                if label == 'collated':
                     path = HERE/'validation.tsv'
                 else:
                     path.write_text(replay.pairs(key,start), encoding='utf-8')
