@@ -1,0 +1,23 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "name": "horn1630 held-out test: Field Marshal Gustaf Horn bare letter to Gustav II Adolf (9 Oct 1630, Riksarkivet R0000795_00079, 195 groups)",
+ "target": "horn1630",
+ "ciphertext": "holdout_079.txt",
+ "key": "key_v1.tsv",
+ "metric": "lex",
+ "lexicon": "../../../lang/lexicons/sv.json.gz",
+ "controls": {
+  "n": 200,
+  "seed": 16301009
+ },
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2
+ },
+ "extra_frozen": [
+  "../transcription_079.txt",
+  "../transcription_079_pass1.txt",
+  "../transcription_079_pass2.txt",
+  "../transcription_training_078_122.txt"
+ ]
+}
