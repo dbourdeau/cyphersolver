@@ -1,0 +1,45 @@
+{
+ "10645": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "partly_read",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/tree/b1ce8d95cb66432879a34cdedfda9a0dad478204",
+   "extent": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
+   "cipher": "Page 15 starts 1/2 1/5 1/14 2/3 3/5. Page 20 starts 2/7 1/2 4/1 1/2 1/31 before the damaged run. Both retain clear location text."
+  },
+  "prior_art": {
+   "decode": "No matching Gallica identifiers or first coordinate run in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No corresponding Cryptiana entry by identifier or sequence.",
+   "lasry": "No corresponding Lasry listing by identifier or sequence.",
+   "edition": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
+   "literature": "No independent reading identified in searches for the author, article, date and Nantes or Brest context, or by identifiers in HistoCrypt and Cryptologia metadata."
+  },
+  "key_check": "Carré describes the method without identifying the book. Applied a ship-name crib within page 20. Page 15 uses a different page and cannot reuse the resulting table.",
+  "duplicates": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups.",
+  "closed": "The page 20 vessel pattern fits JEANNE D’ARC, giving RENE J??RDA?N in the preceding name. Tentative partial reading only. The book is unknown and the page 15 block remains unresolved.",
+  "searches": [
+   {
+    "query": "\"René Jourdan\" \"Jeanne d’Arc\" Brest 1928 matelot chauffeur communiste",
+    "result": "No independent complete reading established."
+   },
+   {
+    "query": "\"René Jourdan\" \"Carré\" \"Ouest-Éclair\" PCF code chiffré 1928",
+    "result": "No independent complete reading established."
+   },
+   {
+    "query": "\"G. Carré\" \"Le code chiffré\" communiste 1928 Nantes correspondance Brest secret",
+    "result": "No independent complete reading established."
+   },
+   {
+    "query": "\"L’Ouest-Éclair\" \"Jeanne d’Arc\" déchiffrer 1928 antimilitariste chiffrement nom Nantes 5 septembre 1928",
+    "result": "No independent complete reading established."
+   },
+   {
+    "query": "Project, DECODE, HCPortal, Cryptoole, Cryptiana, Lasry, HistoCrypt, Cryptologia and claims by bpt6k498018j, bpt6k612554s, bpt6k6576833 and 1/2 1/5 1/14 2/3 3/5",
+    "result": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups."
+   }
+  ]
+ }
+}
