@@ -1043,7 +1043,7 @@ def agent_text(e):
             lines.append(f'    - {t}' + (f': {h}' if h else '') + (f'  (IIIF manifest: https://gallica.bnf.fr/iiif/ark:/12148/{t}/manifest.json)' if is_ark(t) else ''))
     lines += ['', 'WHAT IS KNOWN']
     if e.get('known'):
-        lines += [f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}', f'  Still open: {e["open"]}']
+        lines += [f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}'] + ([f'  Still open: {e["open"]}'] if e.get('open') else [])
     lines += [f'  {"History and prior art" if e.get("known") else "Status"}: {e["status"]}',
               f'  Outcome so far: {outcome_text(e) or "not yet attempted by the project"}']
     if e.get('prior_art'): lines.append(f'  Prior-art check: {e["prior_art"]}')
@@ -1274,7 +1274,7 @@ def solve_page(e, shell):
 <div class="agentbox"><span class="sticker{STK[help_kind(e)]}" aria-hidden="true"><span><b>{HELP[help_kind(e)][0].replace(" ", "<br>")}!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">{html.escape(agent_text(e), quote=False)}</pre></div>
 
 {frame_html(e)}{help_note(e)}<h2>What is known</h2>
-{(f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p><p class="ko"><i class="o">open</i> {esc(e["open"])}</p>') if e.get("known") else ''}
+{(f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p>' + (f'<p class="ko"><i class="o">open</i> {esc(e["open"])}</p>' if e.get("open") else '')) if e.get("known") else ''}
 {f'<p>{parts_html(e)}</p>' if parts_html(e) else ''}
 <p><b>{"History and prior art" if e.get("known") else "Status and prior art"}.</b> {esc(e["status"])}</p>
 <p><b>Outcome so far.</b> {esc(outcome_text(e) or "Not yet attempted by the project.")}{(" Prior-art check: " + esc(e["prior_art"]) + ".") if e.get("prior_art") else ""}</p>
