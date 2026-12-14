@@ -10,7 +10,7 @@ Both transcriptions have eight lines and 72 written groups. They agree at 358 of
 
 ## Fixed-order tests
 
-The rank is the primary width-24 order fitted at offset 12 on Chicherin’s **separate** dispatch 360, catalogue 6908. The complete key file matches saved PR #2125 head `1afc9c845b0b0a2f2398d14394a1203313fd7883` byte for byte. The script uses its primary rank field for 711. The five-digit indicators of 360 and 711 begin with 12. The suffix of 12364 motivated the 364-slot trial length. These figures do not locate missing signs. [Unchanged key file](evidence/key-360.json) · [Catalogue 6908](https://cyphersolver.com/solve/6908.html)
+The rank is the primary width-24 order fitted at offset 12 on Chicherin’s **separate** dispatch 360, catalogue 6908. The complete key file is byte for byte the folder’s [`key.json`](../key.json), SHA-256 `95d3fdd229596b1805676276b6a2dab5dcfb66cc67cd117ca5b9b7897ed32698` (also in `evidence/key-360.sha256`). The script uses its primary rank field for 711. The five-digit indicators of 360 and 711 begin with 12. The suffix of 12364 motivated the 364-slot trial length. These figures do not locate missing signs. [Unchanged key file](evidence/key-360.json) · [Catalogue 6908](https://cyphersolver.com/solve/6908.html)
 
 | Stage | Result, score per projected slot |
 | --- | --- |
