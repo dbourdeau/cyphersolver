@@ -374,11 +374,11 @@ def main() -> int:
     lex = build_v18_clean_lex(repo_root)
     syn = SyntaxScorer(repo_root, lm)
 
-    def eval_full(g, pkeys):
-        o5 = eval_o5(g, pkeys)
+    def eval_full(g, pkeys, raw_map=raw, nrm_map=norms):
+        o5 = eval_o5(g, pkeys, nrm_map)
         sp_lp = sp_n = sup_tc = tc = 0.0
         for k in pkeys:
-            blk = raw[k]
+            blk = raw_map[k]
             toks = [blk[r][c] for pid in CHRON for r in range(len(blk)) for c in range(20) if g[r][c] == pid and blk[r][c]]
             tci = sum(len(t.strip(PUNCT_STRIP_OUTER + "-")) for t in toks)
             sup_m, _, joined = dp_superlinear(toks, lex)
@@ -406,10 +406,17 @@ def main() -> int:
     g_b, orb_b, adj_b = run_fit(PALL, 2499)
 
     rows_out = []
+    v16p = TARGET_DIR / "transcription_v16.txt"
+    if v16p.is_file():
+        raw16 = load_pages(v16p)
+        n16 = {k: [[lm.norm(c, "modern", spaces=False) if c else "" for c in row] for row in blk] for k, blk in raw16.items()}
+        o80_16, m80_16, s80_16 = eval_full(g_key, P4980, raw16, n16)
+        o38_16, m38_16, s38_16 = eval_full(g_key, P4938, raw16, n16)
+        rows_out.append(("Bundled `key.tsv` on unedited `v16`", "Post-holdout 41-orbit", hadj, 100, o80_16, m80_16, s80_16, o38_16, m38_16, s38_16))
     for label, train_s, g, orb_s, adj_v in [
-        ("Bundled `key.tsv` (`C4_CCW`, 41-orbit pin)", "Post-holdout 41-orbit", g_key, key_orbits, hadj),
-        ("Fit A (`C4_CCW`, 41-orbit pin)", "`#4980` only", g_a, orb_a, adj_a),
-        ("Fit B (`C4_CCW`, 41-orbit pin)", "Joint 6-page", g_b, orb_b, adj_b),
+        ("Bundled `key.tsv` on `v26d`", "Post-holdout 41-orbit", g_key, key_orbits, hadj),
+        ("Fit A (`C4_CCW`, 41-orbit pin, `v26d`)", "`#4980` only", g_a, orb_a, adj_a),
+        ("Fit B (`C4_CCW`, 41-orbit pin, `v26d`)", "Joint 6-page", g_b, orb_b, adj_b),
     ]:
         o80, m80, s80 = eval_full(g, P4980)
         o38, m38, s38 = eval_full(g, P4938)
