@@ -1,0 +1,1 @@
+To the chief of staff of the Third Army. Urgent. Secret. Operational. F[olwark] Stodolishche, 3 July, *57955*. Army order no. *01909 10143* was received at the staff of the Sixth Division at four o'clock. Stop. No. *02435* *op*. Chief of staff of the division Keppen, military commissar Chernov.

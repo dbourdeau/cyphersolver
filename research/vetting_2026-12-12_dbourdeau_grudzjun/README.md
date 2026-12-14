@@ -1,0 +1,9 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). Three SWET messages. The first two share a date and a page. The third is a repeat with a poorly formed final digit in the original number.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9051 | I.301.8.660, part 3, PDF 61–62, Funkspruch 300 | Open. Polish intercept, PDF 61–62, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Grudziądz, Berlin 300 w124. The opening line includes 40561 59469. A repeated 94795 appears on p. 62. Final group 46262, then 29 June, 3889/s and Litwinow. Moscow origin inferred from the signature and series. Distinct signed closing above relay 419. No match by body. The DECODE number 3889 found in an index refers to sixteenth-century material. |
+| 9052 | I.301.8.660, part 3, PDF 62–63, Funkspruch 301 | Open. Polish intercept, PDF 62–63, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Moscow relay 419 w91, to Polpred Kopp, Berlin. SWET. A 00025 marker precedes 21105 15191. The short concluding line above the operator credit on p. 63 has a gap. Date from relay header. A new address after the signature of 300 distinguishes the messages. Relay 419 here differs from the August SWET dispatch numbered 419 (9039). |
+| 9053 | I.301.8.660, part 3, PDF 63, Funkspruch relay 426 (3900) | Open. Polish intercept, PDF 63, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Moscow to Berlin, w77. Repeat addressed to Lutovinov. SWET groups include 15706 07781. Closing 34162 55000 before 21 June, 3900 and Litwinow. The handwritten serial could read 283 or 282. Counted once under the relay and signed reference. No parallel witness located by either serial or groups. The 3900 index hits concern unrelated materials. |
