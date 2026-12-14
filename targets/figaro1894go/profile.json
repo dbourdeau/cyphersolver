@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "figaro1894go",
+ "title": "Le Figaro, G. O.",
+ "documents": [
+  {
+   "id": "6176",
+   "shelfmark": "Le Figaro, Paris, 1894-08-02, personal notices, 18940802-GO, catalogue 6176.",
+   "year": 1894,
+   "date": "1894-08-02",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), dated reading linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 12,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/6176/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940802-GO.jpg",
+    "image_quality": "fair",
+    "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Number letters from zero and subtract the sign from 23 modulo 26, with z read as A.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 12,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Reinhard (aureleindicia), Le Figaro catalogue and key tables. Dated links in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), comparison with scans, scripts, counts and translations",
+   "Gemini 4 Neon, blind transcription and review"
+  ],
+  "tools": [
+   "Python 3",
+   "replay.py",
+   "Cyphersolver repository checks"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Matched the published solution to the dated crop identifiers listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Compared the cipher groups on the scans with the published transcriptions. See Transcription doubts in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the published key on the marked groups in line order. Checked each reading against the result and counted bracketed words as holes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 34 tokens, 12 types, fr-modern order 4: reading -1.594 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 34,
+   "types": 12,
+   "tokens_per_type": 2.83,
+   "score": -1.594,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -1.594; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Prior published readings and tables are linked by date in NOTES.md. The cipher spans were checked against the newspaper and replayed here.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 of 8 cipher words. Count each bracketed word as one hole. Exclude clear text.",
+  "key_file": "key.tsv",
+  "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "prior solution",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/tree/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro",
+    "note": "Parallel solutions where linked in NOTES.md."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "verification",
+    "date": "2026-12-12",
+    "note": "AI-assisted verification against the print, letter replay and translation."
+   },
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
+    "note": "Published the transcription, key and reading used here."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "6176",
+    "label": "6176 · 1894-08-02",
+    "state": "read",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2137 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Recounted 8/8 words, replay reproduces (34 units, all exact). One short notice; reading of the published key. B."
+    },
+    "language": "fr",
+    "transcription": "notices/6176/transcription.txt",
+    "decryption": "notices/6176/decryption.tsv",
+    "reading": "notices/6176/reading.txt",
+    "translation": "notices/6176/english.txt",
+    "summary": "Love me, I’m suffering, but I’m yours forever.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 8,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "8/8 cipher words, 0 holes. No allowance needed for this notice. The series is assessed under the short-text rule.",
+    "floor_used": true
+   }
+  ],
+  "gaps": []
+ }
+}
