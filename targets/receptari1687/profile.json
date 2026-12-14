@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "target": "receptari1687",
+  "title": "Digit cipher in the Receptari xifrat, Barcelona Ms 40 (1687)",
+  "documents": [
+    {
+      "id": "ub-ms40",
+      "read": "read in part",
+      "shelfmark": "Universitat de Barcelona, CRAI Biblioteca de Fons Antic, Ms 40, BiPaDi item 89503, selected passages on pp. 97, 132, 169, 351 and 503–505",
+      "date": "1687 (manuscript date)",
+      "year": 1687,
+      "country": "Spain",
+      "language": "Catalan, Spanish and Latin in the selected passages. The codex also contains some Italian.",
+      "pages": 7,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Luanco and Font i Sagué print samples elsewhere in Ms 40. The MCEM catalogue reads part of the p. 503 heading. Kircher's earlier printed Latin gives the antecedent of no. 992."
+      },
+      "length": {
+        "tokens": 204,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public BiPaDi scans identified in leaves.tsv. The original project transcription and cold comparison are preserved as text under evidence/.",
+        "image_quality": "good",
+        "notes": "The file measures selected cipher word slots only. Obvious carried fragments share a slot; possible ordinary script is recorded in scope.tsv outside this denominator."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Partial letter substitution. Nine digits represent a, e, i, o, u, l, m, n and s, with ordinary letters in the same words and unenciphered words alongside.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 9,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept",
+    "notes": "Nine published digit values. Checked runs in no. 992 exchange 7 and 8. The extension does not establish the boundary of that local pattern. The occasional historical x convention did not enter this test."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Luanco (1889), Font i Sagué (1908), and the MCEM catalogue give earlier readings or examples from this codex. The Latin of no. 992 was printed in 1646.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "cleartext context",
+      "published reading"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the archival and cipher research and limited the scope to one manuscript.",
+    "tools": [
+      "Literal image transcription",
+      "Python digit substitution and scope replay"
+    ],
+    "models": [
+      "Sol at high effort for image transcription, cold image checks, and collation"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Compared the Luanco and Font i Sagué extracts, later catalogues, and Kircher's printed Latin. Marked the p. 503 heading as prior catalogue coverage.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Preserved the original 208-occurrence selection and collated the two cold checks with the images. Corrected the p. 97 heading to gosos and recorded the 7/8 glyph comparison in no. 992.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Applied Luanco’s nine published digit values. The two directions of a 7/8 exchange fit fifteen selected glyph runs in no. 992. The checked earlier controls favour the published values.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Exact readings in 167 of 204 scoped word positions. Earlier printed or identified text stays separately marked.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Replayed the published table and local pair, compared independent image readings and retained doubtful and unverified interpretations as gaps.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read with known key",
+    "first_break": false,
+    "method_basis": "Luanco’s published digit values read the earlier passages. In entry 992 the two sign forms for 7 and 8 exchange values. Separate image checks identify the local readings and remaining uncertainty.",
+    "key_evidence": "Luanco 1889, vol. I, pp. 26–27; the digit table is restated in Font i Sagué 1908, p. 138, and the MCEM 1112 catalogue.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Selected passages only. Of 204 word slots in scope.tsv, 167 are read without repairs. These comprise 142 from the published table and 25 with the local exchange. The other 37 are holes. See counts.json.",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.818627,
+    "verification": [
+      "key confirms",
+      "independent verification"
+    ],
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "luanco",
+        "role": "key or decipherment used",
+        "note": "José Ramón de Luanco, La alquimia en España, vol. I (1889), pp. 26–27, digit values; pp. 25–47 include earlier readings of selected passages elsewhere in the manuscript.",
+        "source": "https://archive.org/details/b24852077",
+        "published": true
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents. Collated the cipher groups from seven digitized pages of University of Barcelona Ms 40."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key corrected",
+        "date": "2026-12-12",
+        "note": "With AI agents. Extended Luanco's key to further passages of the manuscript and found the local exchange of two digit values (7 and 8) in the Spanish body of no. 992. Published examples, the MCEM heading and the earlier Latin account are credited separately."
+      }
+    ],
+    "key_file": [
+      "digit-key.tsv",
+      "local-key.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Ambiguous or incomplete cipher runs within the sample",
+        "blocker": "illegible",
+        "detail": "Overwritten or ambiguous strokes, words broken across lines, and possible editorial completions in the sample. The uncertainty ledger is scope.tsv."
+      },
+      {
+        "item": "Edition or intermediate source for no. 992",
+        "blocker": "workable",
+        "detail": "Order and phrasing fit Kircher's printed Latin account; the edition or intermediary used by the writer remains uncertain."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ub-ms40",
+        "label": "University of Barcelona Ms 40, selected cipher passages on seven manuscript pages",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "reading.md",
+        "state": "read in part",
+        "summary": "The selections include Catalan headings, two Spanish references to musk, and the partly enciphered Spanish version of Kircher's account of marbled paper. The manuscript closes that account by naming Kircher and referring to experience.",
+        "read_share": 0.818627,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2110 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read reading.md as Spanish/Catalan: the no. 992 sentences (Kircher's remark, jasper paper) and the Catalan recipe headings are coherent; replay.py gives 167/204 exact slots (142 published key, 25 local 7/8 exchange). BiPaDi image of p. 503: 'de otra 8172r1' reads manera only with 8=m, 7=n, as claimed. Most hits are one printed-antecedent passage. Other images not opened. B."
+        },
+        "cipher_words": 204,
+        "holes": 37
+      }
+    ],
+    "notes": "One historical manuscript selection. The MCEM p. 503 heading and earlier published terms are flagged separately in scope.tsv and carry no new-reading claim."
+  }
+}
