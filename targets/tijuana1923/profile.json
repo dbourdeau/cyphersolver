@@ -60,7 +60,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "unknown",
-      "where": "The unidentified pencil hand on p. 36 reaches actividad. No complete clear copy located. No earlier complete reading found. Unindexed sources remain unchecked.",
+      "where": "The unidentified pencil hand on p. 36 reaches actividad. No complete clear copy located. No earlier complete reading found. Unindexed sources remain unchecked. The pencil gloss was visible on the p. 36 image from the start (found before attempt); the 160 letters under it were excluded from the key fit, and the key was fitted on lines 4-10 only (385 letters), so the gloss was seen but not used in fitting. It does agree with the key's output on lines 1-3.",
       "found": "before attempt",
       "used": false
     },
@@ -211,7 +211,15 @@
         "cipher_words": 250,
         "holes": 59,
         "read_share": 0.764,
-        "note": "Estimate from the segmentation in words.tsv. Five damaged spans cost two words each. The initial incomplete fit gives 175 firm words."
+        "note": "Estimate from the segmentation in words.tsv. Five damaged spans cost two words each. The initial incomplete fit gives 175 firm words.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2276 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-14",
+          "note": "Read reading.md as Spanish against decryption.tsv; replay reproduces 195/250; image p.36 sampled and the pencil gloss agrees; holes are marked. Grade B: 76% read, completion of S/U not checkable."
+        }
       }
     ],
     "gaps": [
