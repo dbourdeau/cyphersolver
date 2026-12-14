@@ -582,7 +582,7 @@ main .duo .listhead {margin:1.9rem 0 0}
   font:.88rem/1.4 var(--ui);color:var(--muted);margin:0;
 }
 .project .seen a.haslogo {border:0;display:flex}
-.project .seen .lg {height:1.7rem;width:auto;max-width:10rem}
+.project .seen .lg {height:2.6rem;width:auto;max-width:15rem}
 :root:not([data-theme="light"]) .project .seen .lg.mono {filter:brightness(0) invert(.93) sepia(.2)}
 .project .spband {
   padding:0;margin:0;gap:.35rem 1.25rem;border:0;background:none;color:var(--muted);
@@ -596,7 +596,7 @@ main .duo .listhead {margin:1.9rem 0 0}
 @media(min-width:761px) and (max-width:1120px){
   .project .seen span {flex-basis:100%}
   .project .seen {gap:.7rem .55rem}
-  .project .seen .lg {height:1.38rem}
+  .project .seen .lg {height:2.1rem}
 }
 .project .spband .sp.empty {border:0;border-radius:0;padding:0;color:var(--gold2)}
 .project .spband a:hover {text-decoration:underline;text-underline-offset:.2em;background:none}
@@ -677,7 +677,7 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
   .project .joinline code {font-size:.83rem}
   .project .seen {gap:.65rem;font-size:.85rem}
   .project .seen span {flex-basis:100%}
-  .project .seen .lg {height:1.4rem}
+  .project .seen .lg {height:2.2rem}
   footer {padding-bottom:6rem}
 }
 @media(max-width:365px){

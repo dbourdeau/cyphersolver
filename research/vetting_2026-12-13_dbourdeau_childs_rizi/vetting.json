@@ -1,0 +1,57 @@
+{
+ "10706": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "facsimile",
+   "where": "https://raw.githubusercontent.com/icekylinx/adfgvx-cipher/main/experiments/open_source_records/sources/p127_B2.png",
+   "cipher": "Checked the printed crop from AXAAD VVFGG through XDFFA and the final erasures. No plaintext on the crop. Both electronic transcriptions agree on the second body.",
+   "extent": "Part two only. Four rows, 152 slots, 104 observed ADFGVX coordinates and 48 erasures. Page heading 4 November, receipt 5 November at 9.45 p.m."
+  },
+  "prior_art": {
+   "decode": "No match by the part label, header or opening groups in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No corresponding part label or ciphertext prefix in the Cryptiana index.",
+   "lasry": "No RIZI-152 reading found in the GL index or the Lasry material checked. The period key is public.",
+   "ww1ciphers": "The repository classifies B as decrypted. Its German reading follows RIZI-160. The second part has a separate coordinate display with gaps and no coherent text.",
+   "edition": "The icekylinx source edition of Childs p. 127 marks B2 OPEN, independently of the partial reading of B1.",
+   "literature": "No further reading located under the header and initial groups in web searches or HistoCrypt and Cryptologia metadata."
+  },
+  "key_check": "Tested the WWI Cipher Repository 4–6 November key separately on each body with erasures in place. It reproduces the German in part one. In part two only 34 of 76 pairs are complete and those give no sustained reading.",
+  "duplicates": "No matching RIZI-152, Childs page identifier or ciphertext prefix in known.py or the branch. NKJ records 3099 and 3100 are October intercepts. The November 5 date hit 4103 is a separate Foreign Office file.",
+  "searches": [
+   {
+    "query": "\"AXAAD VVFGG\" \"RIZI\" ADFGVX solved 127 1918 NKJ",
+    "result": "No further reading located under the header and initial groups in web searches or HistoCrypt and Cryptologia metadata."
+   },
+   {
+    "query": "\"127 B2\" RIZI ADFGVX Childs solution solved icekylinx",
+    "result": "The icekylinx source edition of Childs p. 127 marks B2 OPEN, independently of the partial reading of B1."
+   },
+   {
+    "query": "site:ww1ciphers.com \"RIZI\" \"NKJ\" Childs November 5 p127 B2",
+    "result": "The repository classifies B as decrypted. Its German reading follows RIZI-160. The second part has a separate coordinate display with gaps and no coherent text."
+   },
+   {
+    "query": "ADFGVX RIZI 5 November 1918 127 B2 Histocrypt Cryptologia Lasry NKJ key published plaintext",
+    "result": "No RIZI-152 reading found in the GL index or the Lasry material checked. The period key is public."
+   },
+   {
+    "query": "Childs 1918 Eastern Front German ADFGVX volume II pdf 127 German radio NSA messages intercepts pages",
+    "result": "Checked the printed crop from AXAAD VVFGG through XDFFA and the final erasures. No plaintext on the crop. Both electronic transcriptions agree on the second body."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Cryptiana RIZI-152 LP v NKJ AXAAD VVFGG",
+    "result": "No match by the part label, header or opening groups in DECODE, HCPortal or Cryptoole. No corresponding part label or ciphertext prefix in the Cryptiana index."
+   },
+   {
+    "query": "known.py Childs 2000 Appendix B p. 127, LP v NKJ, 5 November 1918, RIZI-152",
+    "result": "No matching RIZI-152, Childs page identifier or ciphertext prefix in known.py or the branch. NKJ records 3099 and 3100 are October intercepts. The November 5 date hit 4103 is a separate Foreign Office file."
+   },
+   {
+    "query": "https://www.ww1ciphers.com/message/childs-ef-p127b-adfgvx",
+    "result": "Tested the WWI Cipher Repository 4–6 November key separately on each body with erasures in place. It reproduces the German in part one. In part two only 34 of 76 pairs are complete and those give no sustained reading."
+   }
+  ]
+ }
+}

@@ -2,8 +2,8 @@
 
 The sentence of cipher lines 8-14 (from "dahero"), as normalised in `texts/R4500_decryption.md` (copied from NOTES.md,
 corrected 30 Sept 2026) from the sign-by-sign decryption `reading_tokens.txt` (L08-L14), written out alone 23 Oct 2026
-(translation wave v7) so that this entry is scored without lines 1-7, which are a separate entry (decoded, not read).
-Normalised as in that file (word division, capitals, punctuation, abbreviations expanded in brackets). German.
+(translation wave v7) so that this entry is scored without lines 1-7, which now have a separate reading from the period decipherment on R4536.
+Normalised as in that file (word division, capitals, punctuation, abbreviations expanded in brackets). The period decipherment on R4536 has `auf` where this earlier reading has `aus` in `damit ich aus allen fall`. German.
 
 ## Reading
 

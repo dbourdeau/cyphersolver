@@ -1,0 +1,87 @@
+0 25 20
+[(10, 3, 'fwaxfozzyx', 'movematthe', 1, 0), (10, 2, 'zzyxomsvfz', 'tthewfromt', 7, 6), (9, 2, 'waxfozzyx', 'ovematthe', 2, 1), (9, 2, 'fwaxfozzy', 'movematth', 1, 0), (8, 2, 'fwaxfozz', 'movematt', 1, 0), (8, 2, 'axfozzyx', 'vematthe', 3, 2)]
+1 50 46
+[(18, 9, 'wnwdlwgvvdnzxdnjdl', 'odongolaandsending', 16, 15), (17, 8, 'wnwdlwgvvdnzxdnjd', 'odongolaandsendin', 16, 15), (17, 8, 'nwdlwgvvdnzxdnjdl', 'dongolaandsending', 17, 16), (16, 7, 'wnwdlwgvvdnzxdnj', 'odongolaandsendi', 16, 15), (16, 7, 'wdlwgvvdnzxdnjdl', 'ongolaandsending', 18, 17), (16, 7, 'nwdlwgvvdnzxdnjd', 'dongolaandsendin', 17, 16), (16, 6, 'xdnjdlrvlvszwsxn', 'endingsagartored', 28, 27)]
+2 45 45
+[(44, 25, 'wzvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqxs', 'otalodiunderwilsoninplaceofsagarnextdecember', 1, 1), (43, 24, 'zvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqxs', 'talodiunderwilsoninplaceofsagarnextdecember', 2, 2), (43, 24, 'wzvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqx', 'otalodiunderwilsoninplaceofsagarnextdecembe', 1, 1), (42, 23, 'zvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqx', 'talodiunderwilsoninplaceofsagarnextdecembe', 2, 2), (42, 23, 'wzvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfq', 'otalodiunderwilsoninplaceofsagarnextdecemb', 1, 1), (42, 23, 'vgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqxs', 'alodiunderwilsoninplaceofsagarnextdecember', 3, 3), (41, 23, 'wzvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxf', 'otalodiunderwilsoninplaceofsagarnextdecem', 1, 1)]
+3 49 49
+[(17, 6, 'wuythutnixtgxnsxo', 'vernmentlandatbag', 25, 25), (16, 6, 'wuythutnixtgxnsx', 'vernmentlandatba', 25, 25), (16, 6, 'uythutnixtgxnsxo', 'ernmentlandatbag', 26, 26), (15, 6, 'uythutnixtgxnsx', 'ernmentlandatba', 26, 26), (15, 5, 'ythutnixtgxnsxo', 'rnmentlandatbag', 27, 27), (15, 5, 'wuythutnixtgxns', 'vernmentlandatb', 25, 25), (14, 5, 'ythutnixtgxnsx', 'rnmentlandatba', 27, 27)]
+{
+  "training12": {
+    "cipher": "wzvgwnjkdnxsojgrwdjdcgvpxwmrvlvsdxeznxpxfqxs",
+    "plain": "otalodiunderwilsoninplaceofsagarnextdecember",
+    "key_pairs": "av bq cp dn ex fm gl ij ku ow rs tz",
+    "direct_matches": 44,
+    "length": 44,
+    "held_out": [
+      {
+        "decoded": "zmovemwtt?ewframtokarwp?z",
+        "clear_copy": "movematthewfromtokar"
+      },
+      {
+        "decoded": "promotingrmilistodongolaandtendingsagartoredreaqrs",
+        "clear_copy": "promotionwillstodongolaandsendingsagartoredsea"
+      }
+    ],
+    "holdout_LCS_control_no_hy": {
+      "matched": 58,
+      "possible": 66,
+      "random_best": 31,
+      "random_median": 17,
+      "at_least_observed": 0,
+      "control_trials": 2000
+    },
+    "full_table": "av bq cp dn ex fm gl hy ij ku ow rs tz"
+  },
+  "training16": {
+    "cipher_suffix": "wuythutnixtgxnsxomlybngf",
+    "clear_suffix": "vernmentlandatbagtirstop",
+    "key_pairs": "ax bs eu fp go hm il nt ry vw",
+    "decoded_suffix": "vernmentlanoatbaghirstop",
+    "direct_matches": 22,
+    "length": 24,
+    "held_out": {
+      "cipher": "muvlbgtmxblebnlt",
+      "decoding": "hewisonhasiustin",
+      "clear": "hewnsonhasjustin"
+    },
+    "holdout_LCS_control": {
+      "matched": 14,
+      "possible": 16,
+      "random_best": 9,
+      "random_median": 4,
+      "at_least_observed": 0,
+      "control_trials": 2000
+    },
+    "full_table_as_attested": "ax bs cz eu fp go hm il nt ry vw",
+    "partial_decoding": "zhewisonhasiustinpecteobovernmentlanoatbaghirstop",
+    "unknown_cipher_letters": [
+      "d",
+      "j",
+      "k",
+      "q"
+    ]
+  },
+  "target_apply_frozen_keys": [
+    {
+      "cipher": "wftzkccuqkknpbyxpoytxuota",
+      "key12": "omztuppkbuudcqhecwhzekwzv",
+      "key16": "vpnc?zze???tfsrafgrnaegnx"
+    },
+    {
+      "cipher": "wftzkccugkknpbyxpoytxuota",
+      "key12": "omztuppkluudcqhecwhzekwzv",
+      "key16": "vpnc?zzeo??tfsrafgrnaegnx"
+    },
+    {
+      "cipher": "wftzkccuqkkupbyxpoytxuota",
+      "key12": "omztuppkbuukcqhecwhzekwzv",
+      "key16": "vpnc?zze???efsrafgrnaegnx"
+    },
+    {
+      "cipher": "wftzkccugkkupbyxpoytxuota",
+      "key12": "omztuppkluukcqhecwhzekwzv",
+      "key16": "vpnc?zzeo??efsrafgrnaegnx"
+    }
+  ]
+}
