@@ -1,48 +1,74 @@
-# Le Matin, Petite correspondance, the L. 13 notices of 13 December 1895 and 13 January 1896 (catalogue 9659, 9660)
+# Le Matin, Petite correspondance, the "L. 13" notices of 13 December 1895 and 13 January 1896 (catalogue 9659-9660)
 
-Status: read (2026-12-14). Key: reversed alphabet (Atbash): a<->z, b<->y, ... m<->n; word division kept. Origin of the key: recovered here from the ciphertext (see How the key was found).
+Status: read (14 Dec 2026): 35 of 37 cipher words read from the key unchanged (0.946), 2 holes (one-letter slips of the print, marked); read under the short-text floor of the read bar (under 40 cipher words, at most 2 holes). Key recovered from ciphertext-only; key state: recovered (Atbash).
 
-Source: *Le Matin* (Paris), page 4, *Petite correspondance* column, Gallica facsimiles (views f4 fetched from
-openapi.bnf.fr IIIF). Images: Source gallica.bnf.fr / BnF (not included here).
+Two notices headed "L. 13." in the *Petite correspondance* column of *Le Matin* (Paris), page 4: 13 December 1895
+(catalogue 9659) and 13 January 1896 (catalogue 9660, OCR label "Ll3"). Both are wholly in cipher after the label,
+with the same key, so they are one target. The notices are addressed to a man (*mon aimé*, itself read after a
+one-letter correction); nothing in the text shows the writer's sex (*soucieuse* agrees with *tendresse*).
 
-| catalogue | date | Gallica | cipher words | sure | probable | unresolved |
-|---|---|---|---|---|---|---|
-| 9659 | 1895-12-13 | [bpt6k556518s](https://gallica.bnf.fr/ark:/12148/bpt6k556518s) f4 | 18 | 17 | 1 | 0 |
-| 9660 | 1896-01-13 | [bpt6k556560g](https://gallica.bnf.fr/ark:/12148/bpt6k556560g) f4 | 19 | 18 | 1 | 0 |
+## Sources
 
-Total: 37 cipher words; 35 sure + 2 probable of 37 cipher words, 0 unresolved; share read 1.0.
+BnF Europeana OCR export (`.archive850/le_matin.zip`, `<year>/<date>/<date>.metadata.fulltext.json`,
+`contentAsText[3]`) to find the notices; Gallica facsimiles, page 4 (`f4`), through `openapi.bnf.fr` IIIF for the
+transcription: 13 Dec 1895 `bpt6k556518s` (column 2 of the left third, about 76% down), 13 Jan 1896 `bpt6k556560g`
+(crop `pct:81,60,19,5`). Crops in `img/` (git-ignored).
 
-## Notices
+## Text and reading
 
-### 9659, 1895-12-13
+`transcription.txt`, `cipher_words.txt`, `texts/<date>.cipher.txt`, `decryption.txt`, `reading.md`, `translation.md`.
 
-As printed: L. 13. [[Elfh]] [[zeva]] [[ov]] [[nvroo]] [[wv]] [[nlm]] [[xlvfi]], [[nlm]] / [[zrnw]] ; [[vg]] [[glfgv]] [[nz]] [[qlrv]] [[vhg]] [[wzmh]] [[elgiv]] [[xsviv]] / [[gvmwi]].
+- 13 Dec 1895: *L. 13. Vous avez le meill. de mon coeur, mon aim[é] ; et toute ma joie est dans votre chère tendr.*
+  ("You have the best of my heart, my beloved; and all my joy is in your dear tenderness.")
+- 13 Jan 1896: *L. 13. Je ne sais si nos deux vies seront touj. sépar. ; [m]ais tu as ma plus intime et soucieuse
+  tendr.* ("I do not know whether our two lives will always be kept apart; but you have my most intimate and anxious
+  tenderness.")
 
-Reading: L. 13. **Vous avez le meill[eur] de mon cœur, mon {aimé} ; et toute ma joie est dans votre chère tendr[esse].**
+Counts (measured): 37 cipher groups (18 + 19), 139 letters (67 + 72); 35 read from the key as printed, 2 after a
+one-letter correction of the print. Key replay: reproduces, every difference marked; 137 of 139 letters are the
+key's output. The column heading of 13 Jan 1896 gives the rate, 1 fr. 25.
 
-English: L. 13. You have the best of my heart, my beloved; and all my joy is in your dear tenderness.
+## System and key
 
-### 9660, 1896-01-13
+Atbash: each letter is replaced by its mirror in the alphabet (a z, b y, c x, ..., m n); the same table enciphers and
+deciphers. Whole words, word division kept. Four words are cut short by the writer and read as
+abbreviations: *nvroo* meill. (meilleur), *glfq* touj. (toujours, printed with its full stop), *hvkzi* sépar.
+(séparées), *gvmwi* tendr. (tendresse, in both notices).
 
-As printed: L. 13. [[qv]] [[mv]] [[hzrh]] [[hr]] [[mlh]] [[wvfc]] [[ervh]] / [[hvilmg]] [[glfq]]. [[hvkzi]] ; [[mzrh]] [[gf]] [[zh]] [[nz]] / [[kofh]] [[rmgrnv]] [[vg]]·[[hlfxrvfhv]] [[gvmwi]].
+## How the key was found
 
-Reading: L. 13. **Je ne sais si nos deux vies seront touj[ours] sépar[ées] ; {mais} tu as ma plus intime et soucieuse tendr[esse].**
-
-English: L. 13. I do not know whether our two lives will always be kept apart; but you have my most intimate and anxious tenderness.
-
-## Notes
-
-- How the key was found: in the 13 Dec notice the group nlm occurs twice, and the five-letter xlvfi follows the two-letter wv; trying the reversed alphabet on the short groups gave ov = le, wv = de, nlm = mon, Elfh = Vous, and the rest of both notices then read with no change. No plaintext and no existing key was used.
-- Abbreviations, not cipher faults: meill (meilleur), touj (toujours), separ (séparées) and tendr (tendresse, in both notices) are cut in the cipher itself, as telegraphic French in this column often is; the cut endings are shown as [restored] letters and the words counted as sure.
-- Probable: mzrh gives nais; mais would be nzrh (m for n, the neighbouring letter of the reversed alphabet). zrnw gives aimd; aimé (with é rendered by the plain e = cipher v) would be zrnv; one letter differs (w for v), counted probable.
+Atbash was among the first systems tried on the OCR text of the 13 Dec notice (the groups looked like whole French
+words under a simple substitution); *Elfh zeva ov* gave *Vous avez le* and the rest followed, two words after a one-letter correction. The second notice
+(13 Jan 1896) was already catalogued as 9660; a sweep of all Petite correspondance sections of the BnF OCR text of
+Le Matin, 1893-1897, with Atbash flagged it and found no other.
 
 ## Checks
 
-- Two independent transcriptions from the facsimile (this session; a second agent working blind from the same images), compared letter by letter. Doubts: h/b in vhg, c/e in wvfc, i/l in hvilmg and glfq, fi ligature in xlvfi; the dot after the drop cap L on 13 Jan 1896 is the full stop of 'L.'. None changes a reading.
-- `python decrypt.py`: the key reproduces every key-output column (no mismatch).
-- Witness (lexique_fr without inflected or elided forms): the cipher words under all 26 Caesar shifts give at most 8 % lexicon words, against 65 % for the reversed alphabet.
-- Hostile re-read: separate agent, 14 Dec 2026: no transcription or decryption error in 37 words; {aimé} and {mais} (one letter each) accepted; drop-cap 'L.' and target-specific witness asked for, both applied.
+- Key replay: reproduces, every difference marked (`replay.tsv`).
+- `docs/_validate.py`: 139 letters, fr-modern, reading -2.184 per letter, random keys -7.019 (z 7.7); verdict pass.
+
+## Transcription doubts
+
+- zrnw (13 Dec) - read: aim[é]; checked: image, decode; Atbash gives *aimd*; w (d) printed for v (e).
+- mzrh (13 Jan) - read: [m]ais; checked: image, decode; Atbash gives *nais*; m (n) printed where n (m) belongs.
+
+The OCR export reads *wv* as "\vv", *Elfh* as "El fh", and garbles the end of the 1896 notice
+("vfihll'xryl'hv grrowi"); the facsimiles are clear.
 
 ## Prior art
 
-Catalogue vetting (Dec 2026) found no reading in DECODE, Cryptiana, Lasry's keys, HistoCrypt or Cryptologia. HistoCrypt 2024 (Müller and co-authors) covers *Le Figaro*, not *Le Matin*. No open PR or issue on these notices (checked 14 Dec 2026).
+Catalogue vetting (13 Dec 2026): no DECODE, Cryptiana, Lasry, HistoCrypt or Cryptologia match. Web searches (14 Dec
+2026) for *hlfxrvfhv*, *glfgv nz qlrv* and for ciphered notices in Le Matin found nothing. No earlier reading known.
+
+## Remaining gaps
+
+Not cipher: the correspondents (L. 13) are not identified.
+
+## Escalation
+
+- [x] siblings: catalogue 9660 (13 Jan 1896) read with 9659; every Petite correspondance section of Le Matin 1893-1897 in the OCR export decoded with Atbash: no other notice
+- [n/a] clear-pages: the notices have no clear text beyond the label
+- [x] known-keys: Atbash
+- [x] print: both notices checked against their facsimiles
+- [n/a] key-rebuild: Atbash is complete
+- [n/a] retry: no group is unread

@@ -1,48 +1,73 @@
-# Le Matin, Petite correspondance, the JULES notices of 21 and 23 May 1897 (catalogue 9661, 9662)
+# Le Matin, Petite correspondance, the "JULES" notices of 21 and 23 May 1897 (catalogue 9661-9662)
 
-Status: read (2026-12-14). Key: Caesar shift of 1 (plain a = cipher b); decipher by moving each letter 1 back. Origin of the key: recovered here from the ciphertext (see How the key was found).
+Status: read (14 Dec 2026): 17 of 17 cipher words read from the key unchanged (1.0), no holes. Key recovered from ciphertext-only; key state: recovered (Caesar shift of one).
 
-Source: *Le Matin* (Paris), page 4, *Petite correspondance* column, Gallica facsimiles (views f4 fetched from
-openapi.bnf.fr IIIF). Images: Source gallica.bnf.fr / BnF (not included here).
+Two notices headed "JULES." in the *Petite correspondance* column of *Le Matin* (Paris), page 4: 21 May 1897
+(catalogue 9661, OCR label "T TJLES") and 23 May 1897 (catalogue 9662). Both mix clear French with single words in
+cipher, the same key in both, so they are one target. The cipher words address a woman (*ma grande aimée*, *ma
+chérie*). Whether JULES is the writer, the addressee or a code name is not shown by the text.
 
-| catalogue | date | Gallica | cipher words | sure | probable | unresolved |
-|---|---|---|---|---|---|---|
-| 9661 | 1897-05-21 | [bpt6k5570564](https://gallica.bnf.fr/ark:/12148/bpt6k5570564) f4 | 8 | 8 | 0 | 0 |
-| 9662 | 1897-05-23 | [bpt6k557058w](https://gallica.bnf.fr/ark:/12148/bpt6k557058w) f4 | 9 | 9 | 0 | 0 |
+## Sources
 
-Total: 17 cipher words; 17 sure + 0 probable of 17 cipher words, 0 unresolved; share read 1.0.
+BnF Europeana OCR export (`.archive850/le_matin.zip`, `1897/<date>/<date>.metadata.fulltext.json`,
+`contentAsText[3]`, at the offsets the catalogue gives) to find the notices; Gallica facsimiles, page 4 (`f4`),
+through `openapi.bnf.fr` IIIF for the transcription: 21 May `bpt6k5570564` (crop `pct:19.5,94.6,17,3.2`),
+23 May `bpt6k557058w` (crop `pct:2,91.4,17,2.6`). The OCR export reads the displaced initials of 21 May as the label
+"T TJLES" and the group *bjnff* as "ijnff", and misreads *efnbjo* (21 May), *ejnbodif* and *ubjnfs* (23 May); every
+group was transcribed again from the facsimiles, which are clear.
 
-## Notices
+## Text and reading
 
-### 9661, 1897-05-21
+`transcription.txt`, `cipher_words.txt`, `texts/<date>.cipher.txt`, `decryption.txt`, `reading.md`, `translation.md`.
 
-As printed: JULES. — Reçu télégrammes, merci [[nb]] [[hsboef]] / [[(b)jnff]]. Je ferai mon possible pour [[efnbjo]], mais / (r)edoute fort empêchement. Dans tous les cas, / [s]erai [[mjcsf]] [[tbnfej]], [[ejnbodif]] et [[mvoej]].
+- 21 May 1897 (a Friday): *JULES. — Reçu télégrammes, merci ma grande aimée. Je ferai mon possible pour demain, mais
+  redoute fort empêchement. Dans tous les cas, [s]erai libre samedi, dimanche et lundi.* ("Telegrams received, thank
+  you, my great beloved. I will do my best for tomorrow, but greatly fear a hindrance. In any case, [I] shall be free
+  Saturday, Sunday and Monday.")
+- 23 May 1897 (a Sunday): *JULES. Ma chérie bien entendu pour demain dimanche deux et demie et dîner. Lundi dîner et
+  toujours t'aimer.* ("My darling, agreed of course for tomorrow, Sunday, half past two, and dinner. Monday dinner,
+  and always to love you.")
 
-Reading: JULES. — Reçu télégrammes, merci **ma grande aimée**. Je ferai mon possible pour **demain**, mais redoute fort empêchement. Dans tous les cas, [s]erai **libre samedi, dimanche** et **lundi**.
+The issue of 23 May is a Sunday, so *demain dimanche* was written the day before the issue date.
 
-English: JULES. — Received telegrams, thank you my great beloved. I shall do my best for tomorrow, but much fear a hindrance. In any case [I] shall be free Saturday, Sunday and Monday.
+Counts (measured): 17 cipher groups (8 + 9), 94 letters (43 + 51), all read from the key unchanged; 28 clear words.
+Key replay: reproduces, 94 of 94 letters the key's output, no difference.
 
-### 9662, 1897-05-23
+## System and key
 
-As printed: JULES. [[Nb]] [[difsjf]] bien entendu pour [[efnbjo]] / [[ejnbodif]] deux et demie et [[ejofs]]. [[Mvoej]] [[ejofs]] / et [[upvkpvst]] [[ubjnfs]].
+Caesar shift of one: each plain letter is written as the next letter of the alphabet (a b, b c, ... z a). Only
+single words are enciphered, inside clear sentences: the endearments, the days and times, *libre*, *dîner*, *toujours
+t'aimer*. Accents and the apostrophe are dropped (*difsjf* cherie, *ejofs* diner, *ubjnfs* taimer), word division
+kept.
 
-Reading: JULES. **Ma chérie**, bien entendu pour **demain dimanche** deux et demie et **dîner**. **Lundi dîner** et **toujours t'aimer**.
+## How the key was found
 
-English: JULES. My darling, agreed for tomorrow Sunday, half past two and dinner. Monday dinner, and always love you.
-
-## Notes
-
-- How the key was found: the 23 May notice has ejofs twice and the 8-letter ejnbodif after efnbjo next to 'bien entendu pour'; moving every letter one back gives diner, dimanche, demain, and the whole of both notices then reads with no change. No plaintext and no existing key was used.
-- Dates: 23 May 1897 was a Sunday, yet the notice says demain dimanche: it was written on Saturday 22 May and printed on the Sunday.
-- Margin letters on 21 May: the drop cap J of JULES is missing and three small letters stand in the left margin (J, b, r). They are the first letters of lines 1-3 displaced by the compositor: b completes bjnff (aimée) and r completes (r)edoute; the s of (s)erai on line 4 is lost (a dot remains). These are shown in round brackets in the transcription; [s] is restored clear text, not cipher.
+From the catalogue's OCR landmarks: *hsboef* and *tbnfej* step back one letter to *grande* and *samedi*; the shift
+then reads every group of both notices.
 
 ## Checks
 
-- Two independent transcriptions from the facsimile (this session; a second agent working blind from the same images), compared letter by letter. Doubts: h/b in hsboef, c/e in mjcsf, the displaced margin letters of 21 May (see Notes). None changes a reading.
-- `python decrypt.py`: the key reproduces every key-output column (no mismatch).
-- Witness (lexique_fr without inflected or elided forms): the cipher words under the 25 other Caesar shifts and under Atbash give 0 % lexicon words, against 94 % for shift 1.
-- Hostile re-read: separate agent, 14 Dec 2026: no transcription or decryption error in 17 words; reading accepted; only target-specific check lines asked for, applied.
+- Key replay: reproduces, no difference (`replay.tsv`).
+- `docs/_validate.py`: 94 letters, fr-modern, reading -2.213 per letter, random keys -6.551 (z 5.7); verdict pass.
+
+## Transcription doubts
+
+- erai (21 May) - read: [s]erai; checked: image, decode; a clear word, so the decode does not bear on it: the first letter of line 4 is lost from the print (the first letters of lines 1-3 stand in the margin a line low, J, b, r, and were put back).
 
 ## Prior art
 
-Catalogue vetting (Dec 2026) found no reading in DECODE, Cryptiana, Lasry's keys, HistoCrypt or Cryptologia. HistoCrypt 2024 (Müller and co-authors) covers *Le Figaro*, not *Le Matin*. No open PR or issue on these notices (checked 14 Dec 2026).
+Catalogue vetting (13 Dec 2026): no DECODE, Cryptiana, Lasry, HistoCrypt or Cryptologia match. A web search (14 Dec
+2026) for *hsboef*, *difsjf* and *upvkpvst* with Le Matin 1897 found nothing. No earlier reading known.
+
+## Remaining gaps
+
+Not cipher: the correspondents (JULES) are not identified.
+
+## Escalation
+
+- [x] siblings: every Petite correspondance section of Le Matin 1884-1942 in the OCR export decoded with all 25 Caesar shifts (14 Dec 2026): the shift of one flags these two notices and no other; the only other shift with real hits is 15, the B. B. notices of 1895 (lematin1895auffay)
+- [n/a] clear-pages: the clear words are printed with the cipher and are read
+- [x] known-keys: Caesar shift of one
+- [x] print: both notices checked against their facsimiles
+- [n/a] key-rebuild: the shift is complete
+- [n/a] retry: no group is unread

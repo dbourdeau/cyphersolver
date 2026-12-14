@@ -1,16 +1,23 @@
-"""Apply key.tsv to every <id>_decryption.txt cipher word and check the key output column.
-Run: python decrypt.py   (prints one line per notice; exits 1 on any mismatch)"""
-import pathlib, sys
+"""Le Matin, Petite correspondance, the JULES notices of 21 and 23 May 1897: Caesar shift of one.
+Each plain letter is written as the next letter of the alphabet (a -> b, ..., z -> a); deciphering steps back one.
+Run: python decrypt.py  (reads cipher_words.txt; writes decryption.txt and validation.tsv)."""
+import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-key = dict(l.split("\t") for l in (HERE / "key.tsv").read_text(encoding="utf-8").splitlines()[1:] if l)
-bad = 0
-for f in sorted(HERE.glob("*_decryption.txt")):
-    n = 0
-    for line in f.read_text(encoding="utf-8").splitlines()[1:]:
-        w, out, reading, state = line.split("\t")
-        got = "".join(key.get(c.lower(), c) for c in w.replace("(", "").replace(")", ""))
-        n += 1
-        if got != out:
-            bad += 1; print("MISMATCH", f.name, w, got, out)
-    print(f.name, n, "words")
-sys.exit(1 if bad else 0)
+
+
+def dec(w):
+    return ''.join(chr((ord(c.lower()) - 98) % 26 + 97) for c in w if c.isascii() and c.isalpha())
+
+
+rows, val = ['# date\tcipher group\tshift -1'], []
+for line in (HERE / 'cipher_words.txt').read_text(encoding='utf-8').splitlines():
+    if not line.strip() or line.startswith('#'):
+        continue
+    date, groups = line.split('\t')
+    for g in groups.split():
+        rows.append(f'{date}\t{g}\t{dec(g)}')
+        val += [f'{c}\t{p}' for c, p in zip((c.lower() for c in g if c.isalpha()), dec(g))]
+(HERE / 'decryption.txt').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
+(HERE / 'validation.tsv').write_text('# model: fr-modern\n# source: decrypt.py on cipher_words.txt (transcription.txt)\n' + '\n'.join(val) + '\n', encoding='utf-8', newline='\n')
+print('\n'.join(rows))
+print(len(rows) - 1, 'groups,', len(val), 'letters')

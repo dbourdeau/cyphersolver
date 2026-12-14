@@ -1,197 +1,254 @@
 {
-  "schema_version": 1,
-  "target": "lematin1897jules",
-  "title": "Le Matin, Petite correspondance, the JULES notices of 21 and 23 May 1897 (catalogue 9661, 9662)",
-  "documents": [
-    {
-      "id": "9661",
-      "shelfmark": "Le Matin (Paris), 1897-05-21, p. 4, col. 2, under Fonds de commerce et industrie (Gallica bpt6k5570564, view f4)",
-      "date": "1897-05-21",
-      "year": 1897,
-      "country": "France",
-      "language": "French",
-      "pages": 1,
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "none"
-        ]
-      },
-      "length": {
-        "tokens": 43,
-        "unit": "letters",
-        "measured": true,
-        "file": "9661_transcription.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5570564 (view f4), fetched from openapi.bnf.fr IIIF",
-        "image_quality": "good",
-        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
-      },
-      "read": "read"
-    },
-    {
-      "id": "9662",
-      "shelfmark": "Le Matin (Paris), 1897-05-23, p. 4, col. 1, above Vente d'immeubles (Gallica bpt6k557058w, view f4)",
-      "date": "1897-05-23",
-      "year": 1897,
-      "country": "France",
-      "language": "French",
-      "pages": 1,
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "none"
-        ]
-      },
-      "length": {
-        "tokens": 51,
-        "unit": "letters",
-        "measured": true,
-        "file": "9662_transcription.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k557058w (view f4), fetched from openapi.bnf.fr IIIF",
-        "image_quality": "good",
-        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
-      },
-      "read": "read"
-    }
-  ],
-  "system": {
-    "types": [
-      "monoalphabetic"
-    ],
-    "summary": "Caesar shift of 1 (plain a = cipher b); decipher by moving each letter 1 back, applied to single French words inside clear notices.",
-    "symbol_kind": "letters",
-    "distinct_symbols": 26,
-    "diacritics": {
-      "used": false
-    },
-    "homophones": {
-      "used": false
-    },
-    "nomenclator": {
-      "present": false
-    },
-    "nulls": {
-      "present": false
-    },
-    "key_order": "alphabetical",
-    "word_division": "kept"
-  },
-  "conditions": {
-    "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false,
-      "where": "Catalogue vetting (Dec 2026) found no reading; our searches of open PRs/issues and of HistoCrypt 2024 (Müller et al., Le Figaro only) found none. "
-    },
-    "inputs": [
-      "images",
-      "transcription",
-      "cleartext context"
-    ],
-    "attack": "ciphertext-only",
-    "human_role": "None during the work. Brice Dudout set the goal.",
-    "models": [
-      "Anthropic Claude Opus 5.5"
+ "schema_version": 1,
+ "target": "lematin1897jules",
+ "title": "Le Matin, Petite correspondance, the \"JULES\" notices of 21 and 23 May 1897 (catalogue 9661-9662)",
+ "documents": [
+  {
+   "id": "1897-05-21",
+   "shelfmark": "Le Matin (Paris), 21 May 1897, p. 4, Petite correspondance (Gallica bpt6k5570564, view f4); catalogue 9661",
+   "date": "1897-05-21",
+   "year": 1897,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
     ]
+   },
+   "length": {
+    "tokens": 43,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/1897-05-21.cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5570564 (view f4), fetched from openapi.bnf.fr IIIF",
+    "image_quality": "good",
+    "notes": "JULES notice: 8 cipher words (43 letters) among clear words. The first letter of lines 1-3 is printed in the margin a line low (hence the OCR label \"T TJLES\" and the OCR group ijnff for bjnff); the first letter of line 4 is lost ([s]erai, a clear word). The OCR also reads efnbjo as efabjo; the facsimile is clear."
+   },
+   "read": "read"
   },
-  "solution": [
-    {
-      "date": "2026-12-14",
-      "kind": "access",
-      "what": "Page 4 of each issue from Gallica IIIF (openapi.bnf.fr), one request per 8 s.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "transcription",
-      "what": "Two independent transcriptions (session + blind agent), compared.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "reading",
-      "what": "Key recovered here from the ciphertext (see How the key was found); decrypt.py applied it once to the frozen cipher words.",
-      "result": "worked"
-    }
-  ],
-  "outcome": {
-    "class": "read",
-    "method": "key recovered from ciphertext-only",
-    "key": "recovered",
-    "verification": [
-      "key confirms",
-      "historical consistency"
-    ],
-    "key_file": "key.tsv",
-    "fraction_read": 1.0,
-    "fraction_read_method": "measured",
-    "fraction_read_unit": "words",
-    "fraction_read_source": "<id>_decryption.txt: 17 sure + 0 probable of 17 cipher words, 0 unresolved",
-    "codes_open": {
-      "open": 0,
-      "total": 0,
-      "tokens_open": 0
-    },
-    "texts": [
-      {
-        "doc": "9661",
-        "label": "Le Matin, 1897-05-21",
-        "transcription": "9661_transcription.txt",
-        "decryption": "9661_decryption.txt",
-        "reading": "9661_reading.md",
-        "translation": "9661_translation.md",
-        "language": "fr",
-        "state": "read",
-        "summary": "JULES. — Received telegrams, thank you my great beloved. I shall do my best for tomorrow, but much fear a hindrance. In any case [I] shall be free Saturday, Sunday and Monday.",
-        "read_share": 1.0,
-        "cipher_words": 8,
-        "holes": 0,
-        "reading_review": {
-          "grade": "A",
-          "by": "PR review of #2289 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
-          "reader_kind": "model",
-          "independent": true,
-          "note": "Re-applied Caesar -1 (9661, 9662): French sentences, 17 cipher words across the two notices, the key and decrypt.py reproduce. The 9661 notice was not opened in the facsimile (only 9662 was)."
-        }
-      },
-      {
-        "doc": "9662",
-        "label": "Le Matin, 1897-05-23",
-        "transcription": "9662_transcription.txt",
-        "decryption": "9662_decryption.txt",
-        "reading": "9662_reading.md",
-        "translation": "9662_translation.md",
-        "language": "fr",
-        "state": "read",
-        "summary": "JULES. My darling, agreed for tomorrow Sunday, half past two and dinner. Monday dinner, and always love you.",
-        "read_share": 1.0,
-        "cipher_words": 9,
-        "holes": 0,
-        "reading_review": {
-          "grade": "A",
-          "by": "PR review of #2289 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
-          "reader_kind": "model",
-          "independent": true,
-          "note": "Re-applied Caesar -1 (9661, 9662): French sentences, 17 cipher words across the two notices, the key and decrypt.py reproduce. The 9662 notice compared with the Gallica facsimile bpt6k557058w f4: transcription identical."
-        }
-      }
-    ],
-    "credits": [
-      {
-        "who": "dudout",
-        "role": "new cipher with solution",
-        "note": "Brice Dudout set the goal and chose the Le Matin personal notices; the transcription and reading were done with Claude (Anthropic) agents",
-        "date": "2026-12-14"
-      }
+  {
+   "id": "1897-05-23",
+   "shelfmark": "Le Matin (Paris), 23 May 1897, p. 4, Petite correspondance (Gallica bpt6k557058w, view f4); catalogue 9662",
+   "date": "1897-05-23",
+   "year": 1897,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
     ]
+   },
+   "length": {
+    "tokens": 51,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/1897-05-23.cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k557058w (view f4), fetched from openapi.bnf.fr IIIF",
+    "image_quality": "good",
+    "notes": "JULES notice: 9 cipher words (51 letters) among clear words. The OCR reads ejnbodif as cjnbodif and ubjnfs as a damaged group; the facsimile is clear."
+   },
+   "read": "read"
   }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Caesar shift of one: each plain letter written as the next in the alphabet (a = b, ... z = a); single French words enciphered inside clear sentences; accents and the apostrophe dropped (ubjnfs = taimer, t'aimer).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue vetting (13 Dec 2026): no DECODE, Cryptiana, Lasry, HistoCrypt or Cryptologia match. A web search for the groups hsboef, difsjf and upvkpvst with Le Matin 1897, 14 Dec 2026, returned nothing. The Figaro Petite Correspondance database covers another newspaper and was not checked for Le Matin."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None during the attack. Anthropic Claude Opus 5.5 recovered the key, read the notices and checked them against the facsimiles, after the maintainer agreed to take on catalogue 9661-9662.",
+  "models": [
+   "Anthropic Claude Opus 5.5"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Took both notices from the BnF Europeana OCR export (.archive850/le_matin.zip, 1897/18970521 and 18970523, contentAsText[3]) at the offsets the catalogue gives.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "what": "Shift of one on the OCR groups: hsboef = grande, tbnfej = samedi, difsjf = chérie, ejofs = dîner; every cipher group of both notices reads.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Located both notices on page 4 of the Gallica facsimiles (openapi.bnf.fr IIIF) by OCR-matching strips of the page (easyocr); the first locator pass on 21 May matched another 'correspondance' and the notice was found in a second pass over the lower page.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Transcribed both notices from the facsimile crops: on 21 May the first letter of lines 1-3 is printed in the margin a line low (J, b, r) and was put back; the first letter of line 4 is lost ([s]erai); OCR errors efabjo, cjnbodif, ijnff corrected from the print.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Read both notices: 17 cipher words, all from the key unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Decoded every Petite correspondance section of Le Matin 1884-1942 in the OCR export with all 25 Caesar shifts: the shift of one flags only these two notices; shift 15 flags the B. B. notices of 1895 (lematin1895auffay); nothing else.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "other"
+   ],
+   "what": "Key replay (docs/_replay.py): reproduces; 45 words (17 cipher, 28 clear), 94 of 94 cipher letters the key's output, no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 94 tokens, 17 types, fr-modern order 4: reading -2.213 per letter; random keys -6.551 (z 5.7); key annealed onto shuffled ciphertext best -3.352 (mean -3.469, z 12.8); annealer on the real text -2.744. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-14",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 94,
+   "types": 17,
+   "tokens_per_type": 5.53,
+   "score": -2.213,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.551,
+     "sd": 0.766,
+     "max": -4.808,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.469,
+     "sd": 0.098,
+     "max": -3.352,
+     "z": 12.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.744,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.213; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.744"
+  },
+  "class": "read",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The shift was recognised from the cipher groups alone (hsboef = grande, tbnfej = samedi under a shift of one); no plaintext or existing key was used. The clear words around the groups gave context.",
+  "key": "recovered",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, strict count of the read bar: 17 cipher groups in 2 notices, all read from the key unchanged; 0 holes",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "texts": [
+   {
+    "doc": [
+     "1897-05-21",
+     "1897-05-23"
+    ],
+    "label": "Le Matin, the two JULES notices, 21 and 23 May 1897 (a section per notice)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 17,
+    "holes": 0,
+    "summary": "Two notices under the heading JULES to a woman the writer calls ma grande aimée and ma chérie, arranging meetings: Saturday, Sunday and Monday free; Sunday at half past two and dinner; Monday dinner.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Anthropic Claude Opus 5.5, the session that recovered the key; not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Both notices read as French sentences against the facsimiles, every cipher word from the key unchanged. The writer drops accents and the apostrophe (taimer = t'aimer)."
+    }
+   }
+  ],
+  "gaps": [],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher with solution",
+    "note": "Brice Dudout set the goal and chose the Le Matin personal notices (PR #2289, which reads the same notices independently with the same key)",
+    "date": "2026-12-14"
+   }
+  ]
+ }
 }
-
