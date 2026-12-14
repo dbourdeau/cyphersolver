@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "celsing1763 H1 (clean 420-code FB-EM key rebuilt from 22 training pages -> untouched blind N:o 3 dispatch 0016-0017R, 540+ codes)",
+ "measured_at": "2026-12-13T17:56:09Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "4abd648148d91fa3616189c27995b84b96b4114c6e6fd74fc59b1577af44e6c1",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "02648aa7828831b9406904ef9446af89e4dfac46038daadccd3c9af1c3ba4c4f",
+  "key_v1.tsv": "39950d8751c579ed61b928b3d585c75111c1ce102a7122d6cefd18ee004bce09",
+  "holdout_0016_0017.txt": "972c6eb48059df9dffb186ae55d72be7feed1e5c2aac354d8216064232858da2",
+  "holdout_reference_0016_0017.txt": "93a8c9a2dac863ccca40d674013aa986009e86cb814f168ac4c082360e9e271e"
+ },
+ "git": {
+  "manifest_commit": "1a53edb4b62d63ac918569e6a8fe19752fcd02cc",
+  "manifest_commit_on_remote": [
+   "fork/celsing1763-rebuild"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T17:55:56Z"
+  },
+  "head_at_measure": "1a53edb4b62d63ac918569e6a8fe19752fcd02cc"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 566,
+ "coverage": 0.9187,
+ "score": 0.8571,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.2708,
+  "p95": 0.228,
+  "mean": 0.1649,
+  "sd": 0.0397,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 17.42,
+ "criterion": {
+  "threshold": 0.8,
+  "margin": 0.3,
+  "bar": 0.8
+ },
+ "verdict": "VALIDATED"
+}

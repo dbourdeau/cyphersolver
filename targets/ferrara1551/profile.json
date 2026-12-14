@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "target": "ferrara1551",
+  "title": "Anonymous memorandum and letter to Cosimo I on a Florence–Ferrara marriage, June 1551 (2328)",
+  "documents": [
+    {
+      "id": "2328",
+      "read": "read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 407, cc. 86-87",
+      "date": "June 1551 (editorial date); filed with January 1552 correspondence",
+      "year": 1551,
+      "country": "Italy",
+      "route": "Anonymous memorandum and covering letter to Cosimo I",
+      "language": "Italian",
+      "pages": 4,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Canestrini and Desjardins (1865), III, doc. X, pp. 275–277."
+      },
+      "length": {
+        "tokens": 5450,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=548437&ua=998",
+        "notes": "Four sides, 86r–87v, copied by one reader. A caret marks a dot and ? an uncertain figure. The underlying extent of overwriting can be uncertain."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Unspaced letter homophones and multi-letter values. Dotted figures and unassigned codes are retained.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 115,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in print",
+      "found": "after reading",
+      "used": true,
+      "where": "Canestrini and Desjardins, Négociations diplomatiques de la France avec la Toscane, vol. III (1865), document X, pp. 275–277."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published reading"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex (figure transcription, ciphertext-only fit, edition comparison and translation)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Recorded 84 physical lines on the four sides, preserving dots and disputed figures.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "what": "Fitted the figure table on 86r, used 86v for replication and reserved 87r–87v.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "literature search",
+      "what": "Identified the complete memorandum and cover letter in document X of the 1865 edition.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Located 90 exact words in grammatical spans. Both the manuscript and the edition change from memorandum to covering letter at the same place.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 2616 tokens, 44 types, it-cinquecento order 4: reading -1.953 per letter; random keys -4.356 (z 10.0); key annealed onto shuffled ciphertext best -3.081 (mean -3.102, z 67.5); annealer on the real text -1.953. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 2616,
+      "types": 44,
+      "tokens_per_type": 59.45,
+      "score": -1.953,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.356,
+          "sd": 0.239,
+          "max": -3.787,
+          "z": 10.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.102,
+          "sd": 0.017,
+          "max": -3.081,
+          "z": 67.5,
+          "p": 0.1429
+        }
+      },
+      "power": -1.953,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.953; polyphony 0.0; 282 unread tokens left out; annealer on the real text from random keys reached -1.953"
+    },
+    "class": "already solved",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "verification": [
+      "independent clear copy",
+      "matched control",
+      "key confirms",
+      "statistical test"
+    ],
+    "provenance": "mixed",
+    "fraction_read": 0.13177159590043924,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Ciphertext-only evidence: 90 strict words among 683 words in the reference OCR tokenization, including 23 in wholly reserved passages. The whole running text is already available in print.",
+    "fraction_read_unit": "words",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "2328",
+        "state": "read",
+        "language": "it",
+        "summary": "The anonymous writer urges France to broker a marriage between the ruling houses of Florence and Ferrara. He reports the cardinal of Lorraine’s response to Cosimo I.",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "edition_it.md",
+        "translation": "translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1875 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "The running Italian is Canestrini and Desjardins III, doc. X (pp. 275-277), checked against the archive.org text; it makes sense throughout. verify.py reruns (84 lines replay; 90 words in 21 ordered matches, 23 in wholly reserved spans). Lines 1-2 of 86r checked on the ASF image: the figures agree with transcription.tsv. Neighbouring cc. 85r-v and 88r carry no decipherment slip. Earlier review: OpenAI Codex (edition review), the submitter's own tool, grade B."
+        },
+        "note": "Complete through the published text. The independent figure key yields 90 secure words in 21 matched passages."
+      }
+    ],
+    "credits": [
+      {
+        "who": "canestrini-desjardins",
+        "role": "prior solution",
+        "date": "1865",
+        "source": "https://archive.org/details/ngociationsdiplo03desj/page/275/mode/1up",
+        "note": "First printed source identified here for the full text of both parts."
+      },
+      {
+        "who": "vandergalien",
+        "role": "identification",
+        "date": "2026-12-11",
+        "note": "Identified catalogue 2328 with document X and recovered a partial figure key independently."
+      }
+    ],
+    "first_break": false,
+    "method_basis": "Identified with the complete published decipherment of 1865 after an independent fit on 86r. The date June 1551 comes from the editors.",
+    "parts": [
+      {
+        "label": "Complete running Italian",
+        "method": "read from existing decipherment",
+        "extent": "complete"
+      },
+      {
+        "label": "Independent manuscript figure key",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial"
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ]
+  }
+}

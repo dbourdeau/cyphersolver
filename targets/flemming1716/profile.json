@@ -679,6 +679,16 @@
     "key matching",
     "statistical test"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Andrew Beling, with AI agents (batch 3, manteuffel-aug1716b/): five more papers of Loc. 00695/03 (the rest of the 20 Aug 1716 Duplicat, the 29 Aug letter no. 37 with its P.S., the copies of a letter to Werthern and of a billet of 29 Aug, and a copy of Loss to Manteuffel of 18 Aug) transcribed twice (the second reader key-blind), settled on the image and decoded once with key v1 unchanged under a protocol stamped by DigiCert RFC 3161 before transcription (11 Dec 2026 18:49:00 GMT), the transcriptions stamped again before decoding (19:16:15 GMT; that the work followed each stamp rests on local file times). Strict word cover 0.923, 0.958, 0.967, 0.898, 0.924 against shuffled maxima 0.655-0.736 (pass mark 0.85 and above all 1,000 shuffled keys); strict word count 326 of 436 cipher words. Collations: first copy of 20 Aug (493/499 body groups agree), 03-0377 against 03-0399 and the P.S. of 03-0356 against 03-0390 (separate encipherments, same French). Applications of the known key, not held-out tests.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -777,9 +787,9 @@
     "detail": "key v1 reads every item tried; transcription is the only cost"
    },
    {
-    "item": "the rest of the 7 June 1716 enclosures (files 0146 and 0148-0149) and of the 29 Aug 1716 letter (files 0387-0389, 0392-0396)",
+    "item": "the rest of the 7 June 1716 enclosures (files 0146 and 0148-0149) and files 0392-0396 after the 29 Aug 1716 Duplicat",
     "blocker": "not-attempted",
-    "detail": "same key"
+    "detail": "same key; the Duplicat files 0387-0389 hold the body of the 29 Aug letter read from the original (manteuffel-aug1716b/03-0356), not transcribed"
    },
    {
     "item": "Name codes still needing identification or a full expansion, including 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722",
@@ -802,9 +812,14 @@
     "detail": "not compared with key v1: the images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive"
    },
    {
-    "item": "the rest of the 20 Aug 1716 Duplicat (ff. 255v-258) and its first copy (files 0295-0302)",
-    "blocker": "not-attempted",
-    "detail": "same key"
+    "item": "two groups of the 20 Aug Duplicat left open (manteuffel-aug1716b run 4 {107|102}, run 8 {87|82}) that the first copy (files 0295-0302) gives as 107 and 87",
+    "blocker": "illegible",
+    "detail": "listed, not applied: the settled file was frozen before the collation"
+   },
+   {
+    "item": "26 groups of the five papers of manteuffel-aug1716b left open after settlement (23 where the two readers disagreed, 3 that both marked doubtful) and 2 illegible under later strokes",
+    "blocker": "illegible",
+    "detail": "transcription/settlement/decisions.tsv; most under the later pen strokes and bars, or overwritten"
    }
   ],
   "texts": [
@@ -1412,6 +1427,130 @@
      "reader_kind": "model",
      "note": "Read the 18 runs in the table of loss-25aug1716/README.md against decryption/04-0035.txt: each run fills its clear sentence ('s'il étoit [b]esoin pou[r] empêcher [154 les confédérés] d'envahir la Sa[96 x]e', 'en Pologne la nouvelle de la déroute des Turcs'); name codes as glossed, departures marked. B: glosses, clear copy and clear French rest on one AI reader; images not seen by this reviewer."
     }
+   },
+   {
+    "doc": "03-0321",
+    "label": "20 Aug 1716, Manteuffel to Flemming, Berlin, Duplicat, the rest (with P.S.), Loc. 00695/03 files 0321R-0324L",
+    "transcription": [
+     "manteuffel-aug1716b/transcription/03-0321_settled.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0321_A.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0321_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716b/decryption/03-0321.txt",
+    "reading": "manteuffel-aug1716b/reading/03-0321.md",
+    "translation": "manteuffel-aug1716b/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.809,
+    "cipher_words": 157,
+    "holes": 30,
+    "cipher_markup": "⟦⟧",
+    "summary": "Rönne's corps is to pass through Poland to Mecklenburg on the pretext of the Polish troubles; few signs of the peace said to be made; Count Golovkin; [177] would rather send Hungarian regiments than give good words to [196]. The last cipher run of the P.S. calls the clear sentence before it a decoy for interceptors.",
+    "note": "Key v1 unchanged; strict word cover 0.923 (574/622) against a shuffled maximum of 0.660. The first copy (files 0295-0302) has the same groups in the body: 493 of 499 agree.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1933 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "157 cipher words, 0.81 read: sentences about Rönne, Golovkin and Virmond, with name-code holes. Read in part, not read."
+    }
+   },
+   {
+    "doc": "03-0356",
+    "label": "29 Aug 1716, Manteuffel to Flemming, Berlin, no. 37, with P.S., Loc. 00695/03 files 0356R-0360L",
+    "transcription": [
+     "manteuffel-aug1716b/transcription/03-0356_settled.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0356_A.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0356_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716b/decryption/03-0356.txt",
+    "reading": "manteuffel-aug1716b/reading/03-0356.md",
+    "translation": "manteuffel-aug1716b/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.733,
+    "cipher_words": 131,
+    "holes": 35,
+    "cipher_markup": "⟦⟧",
+    "summary": "Fears that the project fails if [196] meddles openly against the Confederates; [195] suspected of a secret negotiation; Ilgen's sudden aversion to Polish affairs. The P.S. (the passage of 03-0390, enciphered afresh) tells of the stormy interview and Manteuffel's composure.",
+    "note": "Key v1 unchanged; strict word cover 0.958 (522/545) against a shuffled maximum of 0.655. Runs 16-32 are a second encipherment of the passage read as 03-0390 and decode to the same wording; six inked blots left out.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1933 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "0.73 read: the P.S. part reads as clear French sentences, the body has more holes. Read in part, not read."
+    }
+   },
+   {
+    "doc": "03-0363",
+    "label": "29 Aug 1716, copy of Manteuffel's letter to Count Werthern [?], Loc. 00695/03 file 0363R",
+    "transcription": [
+     "manteuffel-aug1716b/transcription/03-0363_settled.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0363_A.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0363_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716b/decryption/03-0363.txt",
+    "reading": "manteuffel-aug1716b/reading/03-0363.md",
+    "translation": "manteuffel-aug1716b/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.771,
+    "cipher_words": 48,
+    "holes": 11,
+    "cipher_markup": "⟦⟧",
+    "summary": "Orders to obtain cavalry regiments from [196], who may ask hard conditions; the plan to ask the court of Hanover for [480] or [481] cavalry regiments in case of need.",
+    "note": "Key v1 unchanged; strict word cover 0.967 (207/214) against a shuffled maximum of 0.736.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1933 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "Short text, 0.77 read; sentences with holes. Read in part, not read."
+    }
+   },
+   {
+    "doc": "03-0368",
+    "label": "29 Aug 1716, copy of a billet, Loc. 00695/03 file 0368R",
+    "transcription": [
+     "manteuffel-aug1716b/transcription/03-0368_settled.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0368_A.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0368_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716b/decryption/03-0368.txt",
+    "reading": "manteuffel-aug1716b/reading/03-0368.md",
+    "translation": "manteuffel-aug1716b/README.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.718,
+    "cipher_words": 39,
+    "holes": 11,
+    "cipher_markup": "⟦⟧",
+    "summary": "Points to press on the court of Hanover: write to [196] and [279]; have [480] or [481] cavalry regiments ready to march to Saxony if needed.",
+    "note": "Key v1 unchanged; strict word cover 0.898 (132/147) against a shuffled maximum of 0.693.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1933 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "note": "39 cipher words, 0.72 read; B only as 'read in part'."
+    }
+   },
+   {
+    "doc": "03-0377",
+    "label": "18 Aug 1716, copy of Loss to Manteuffel, Copenhagen, Loc. 00695/03 files 0377R-0378L",
+    "transcription": [
+     "manteuffel-aug1716b/transcription/03-0377_settled.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0377_A.tsv",
+     "manteuffel-aug1716b/transcription/raw/03-0377_B.tsv"
+    ],
+    "decryption": "manteuffel-aug1716b/decryption/03-0377.txt",
+    "reading": "manteuffel-aug1716b/reading/03-0377.md",
+    "translation": "manteuffel-aug1716b/README.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "read_share": 0.623,
+    "cipher_words": 61,
+    "holes": 23,
+    "cipher_markup": "⟦⟧",
+    "summary": "Hope of an accommodation at Lublin; discontent among the ministers [288] against [196]; little to build on [196]'s friendship.",
+    "note": "Key v1 unchanged; strict word cover 0.924 (207/224) against a shuffled maximum of 0.671. A separately enciphered copy of the letter read as 03-0399 (loss-aug1716/); the decodes agree."
    }
   ],
   "key_file": [

@@ -7,7 +7,7 @@
 On a voulu tenter un evenement dans [l'esper]ance qu'il pourroit estre heureux, qu'il feroit changer la face des affaires
 presentes. Soit prudence, ce soit impossibilite, on n'a rien fait; mais il y a grande apparence ce que ce qu'on n'a pas
 tente volontairement deviendra force, et que l'action qu'on n'a pas hazardee dans ces premiers [23] [559] temps deviendra
-necessaire [et] [?t] inevitable. Peu de semaines feront connoistre ce qui [229] en arrivera. C'est cependant la raison
+necessaire et inevitable. Peu de semaines feront connoistre ce qui [229] en arrivera. C'est cependant la raison
 qui a fait diffe[?rer] de renvoyer [65] vostre [147] courier. La depesche qu'il vous porte vous fera connoistre qu'on
 s'approche et qu'on se dispose a a[?plan]ir la difficulte la plus essentielle. Le pouvoir qu'on vous [559] envoie est
 assez estendu, et on ne s'y tiendra pas absolument, si vous pouvez venir a bout d'avoir des suretes et des

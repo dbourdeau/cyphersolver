@@ -1,0 +1,67 @@
+# Sign-by-sign comparison of Matignon's Cipher-1 keys:
+#   1. S. Tomokiyo's published chart (henryiii_Matignon1.png, cryptiana.web.fc2.com/code/henryiii.htm)
+#   2. Brice Dudout's targets/matignon1584c1/key.tsv (17 Nov 2026)
+#   3. Viktor Kvant's contributor_tydverk/key.tsv (updated 11 Dec 2026 with C4/P4 split) & frozen verification/key_v2.tsv
+glyph_description	tomokiyo_val	dudout_sign	dudout_val	kvant_token	kvant_val	key_v2_val	agreement	notes
+Crossed 4 (Jupiter sign)	a	4	a	C4	a	a	agree	Confirmed on f.24 (beaucoup, scandalisez, faire) and f.151-152
+Caret / circumflex (^)	a	-	-	CAR	a	a	tomokiyo_kvant	Tomokiyo col a row 2; attested f.24 la marque, chasteau
+Double-barred vertical stem (⫯)	a	±	s	DBL	a	a	disagree	Tomokiyo col a row 3 = a; Dudout read ±=s (causing isy for iay on f.152r L3); ink confirms habitans, iay, trauailer
+Capital A	a	A	a	CAPA	a	a	agree	Tomokiyo col a row 4
+Crossed Z / 7	a	-	-	CZ	a	a	tomokiyo_kvant	Tomokiyo col a row 5; attested f.151 autres, au
+Double-crossed # / ast	-	hs / ast	a	-	-	-	dudout_only	Dudout dev entries on f.151r-v
+9-stem (ꝗ / 9)	b	Q	b	D9	b	b	agree	Tomokiyo col b row 1; f.24 bruit/Belieure, f.152r bastir/Boucault/Bayonne/bon
+Delta / triangle (Δ)	b	tri	b	TRI	b	b	agree	Tomokiyo col b row 2; f.24 beaucoup/bien/bon
+Hooked c / tau (τ)	c	c	c	SC	c	c	agree	Tomokiyo col c row 1
+Boxy serifed c	c	c	c	RI	c	c	agree	Allograph of c1 on f.24/f.151 (prouinces, chasteau, places)
+Curly g (circled in Tomokiyo)	c / z	g3	z	CG	c	c	partial	Tomokiyo puts circled g in col c row 2 AND col z row 4; f.24 scandalisez/bruictz & f.151-152 ilz/trouuez/soubz use g3=z while f.151 car uses c
+Diamond / lozenge (◇)	d	D	d	DIA	d	d	agree	Tomokiyo col d row 1
+Capital T	d	T	d	CAPT	d	d	agree	Tomokiyo col d row 2
+Uncial delta / sigma (σ)	-	-	-	SIG6	d	d	kvant_only	f.151-152 scribe allograph of d (prendre, pied, de, dict)
+Epsilon (ε)	e	e	e	EPS	e	e	agree	Tomokiyo col e row 1
+Small s (s)	e	s	e	SMS	e	e	agree	Tomokiyo col e row 2
+Numeral 40	e	-	-	N40	e	e	tomokiyo_kvant	Tomokiyo col e row 4
+Capital Y	f	Y	f	CY	f	f	agree	Tomokiyo col f row 1 (faire, faict, fault, faudra)
+Rounded E (∈)	f	-	-	EUR	f	f	tomokiyo_kvant	Tomokiyo col f row 2 (f.24 L06 fault)
+Plain uncrossed 4	g	4	a	P4	g	a	resolved_r35	Tomokiyo col g row 1 = g! Previously conflated with C4=a in key_v2 and Dudout's key.tsv; splitting fixes ung, gens (x2), regiment, besoing
+Plus (+)	h	+	h	PLS	h	h	agree	Tomokiyo col h row 1 (chasteau, ha, honneur, habitans, empeschement)
+Cursive y	i	y	i	LY	i	i	agree	Tomokiyo col i row 1
+Numeral 7	i	7	i	D7	i	i	agree	Tomokiyo col i row 2
+Inverted T (⊥)	i	L	i	INVT	i	i	agree	Tomokiyo col i row 3
+Angular Z / 2	i	Z	i	SZ	i	i	agree	Tomokiyo col i row 4
+Lowercase omega (ω)	l	w	l	OM	l	l	agree	Tomokiyo col l row 1
+Double-crossed #	l	tt	l	HSH	l	l	agree	Tomokiyo col l row 2
+Tall looped rho (ρ)	l	rho	b	RHO	l	l	disagree	Tomokiyo col l row 4 = l (f.24 uoleries, uoullu, uille, Belieure); Dudout assigned rho=b on f.151 (semble), likely confusable with looped 9 (D9=b)
+Integral + plus (∫+)	l	ft	l	INTP	l	l	agree	Tomokiyo col l row 5; confirmed on f.152r L05 trauailer
+Square I / H	m	-	-	-	-	-	tomokiyo_only	Tomokiyo col m row 1; appears in f.24 L03 la marque
+Numeral 8	m	8	m	D8	m	m	agree	Tomokiyo col m row 2; f.24/f.151-152 (regiment, meschans, semblant)
+Lambda (λ)	m	lam	l	LAM	u	u	disagree	Tomokiyo col m row 3 = λ; Kvant mapped lambda-u variant on f.24, Dudout mapped lam=l
+Triangle 3 dots (∴)	n	n	n	DOT3 / VDOT	n	n	agree	Tomokiyo col n row 1
+Crossed //	n	//	null	SLH	n	n	disagree	Tomokiyo col n row 2 = n (confirmed f.24 bon, honneur; f.151 tiennent, continue; f.152r Bayonne); Dudout treated // as null/separator
+Curly 3 / h-tail (ʒ)	o	3h	o	C3	o	o	agree	Tomokiyo col o row 1
+Spiral (@)	o	circ / o	o	SPI	o	o	agree	Tomokiyo col o row 2
+Plain open-stem 6	p (f.24) / m (f.151-152)	6	p	D6	p (f.24)	p	partial	Tomokiyo col p row 1 = 6; on f.151-152 plain 6 systematically reads m (m'a dict, me semblant, empeschement, metre) while capped 6^ reads p (paine, plus, empeschement, puisse)
+Capped / roofed 6 (6^)	p	6^	p	D6C	p	p	agree	Tomokiyo col p row 2 (flat top roof/bar); unambiguously p across f.151r-152r
+Tall integral (∫)	p	P	p	INT	p	p	agree	Tomokiyo col p row 3 (f.152r L02 pretends)
+Gamma / loop q	q	-	-	GAM	q	q	tomokiyo_kvant	Tomokiyo col q row 1 (f.24 L02 qui)
+Long-stemmed 4 (4|)	-	4|	q	U4	-	-	disagree	Not in Tomokiyo; Dudout guessed q on f.151r L01, but f.152r L03 trouuez confirms u/v (as Dudout noted in NOTES.md)
+Italic f	r	f	r	IF	r	r	agree	Tomokiyo col r row 1
+Linked twin loops (ꝏ)	r	R	r	R2	r	-	agree	Tomokiyo col r row 2; added to contributor_tydverk/key.tsv (f.152r estre, terres, trauailer, soliciter)
+Hatted crossed 7	r	-	-	C7H	r	r	tomokiyo_kvant	Tomokiyo col r row 5
+Twin circles (oo)	s	oo	s	OO	s	s	agree	Tomokiyo col s row 1
+Capital Omega (Ω)	s	W	s	CAPOM	s	s	agree	Tomokiyo col s row 2
+Square W / Sha (Ш)	t	M	t	SH	t	t	agree	Tomokiyo col t row 1
+Tall arch	t	-	-	ARC	t	t	tomokiyo_kvant	Tomokiyo col t row 2 (f.24 chasteau)
+Underlined m	t	M	t	UM	t	t	agree	Tomokiyo col t row 3
+Double f-hooks (ff)	t	PP	t	FF	t	t	agree	Tomokiyo col t row 5 (f.24 bruit, est, regiment, fault; f.151 promptement)
+Hourglass X	u	X	u	HG	u	u	agree	Tomokiyo col u row 1
+Twin waves (≈)	u	z	u	WAV2	u	u	agree	Tomokiyo col u row 2
+Numeral 3	u	3	u	N3	u	u	agree	Tomokiyo col u row 3
+Cursive a	y	a	y	LA	y	y	agree	Tomokiyo col y row 1 (moy, payement, ny, iay, luy, Bayonne, faudray, y)
+Barred oval (⊖)	le roy	th	leroy	OVB	leroy	leroy	agree	Tomokiyo nomenclator 'le roy'
+Curled 9 (ꝗ)	que	Dp	=que	Q9	que	que	agree	Tomokiyo nomenclator 'que'
+Cup-X	que	-	-	QC	que	que	tomokiyo_kvant	Tomokiyo second 'que' sign
+Triple wave (≋)	null	zz	null	WAV3	null	null	agree	Tomokiyo null row 1
+Vertical word divider (/)	null	/ / sl	null	SEP	null	null	agree	Word-boundary slash on f.24 and f.151
+Group + 4 / + # after ⊖	-	+ tt	[de Navarre]	-	[HOLE]	-	agree	Unattested nomenclator modifier after 'le roy' (contextually 'de Navarre'); kept as HOLE
+Square box (□)	-	sq	[HOLE]	-	[HOLE]	-	agree	Open sign (f.151r ll.3,17; f.151v ll.2,13); kept as HOLE
+Looped f (Pr)	-	Pr	[HOLE]	-	[HOLE]	-	agree	Open sign (f.152r L03 uo[Pr]onte); kept as HOLE

@@ -144,6 +144,12 @@
    ],
    "what": "Maintainer review (round 34): replay 0 mismatches, holdout check valid; read-bar count 140 of 161 cipher words (87.0%), the 7 emended words counted as holes. H1 scored a blind transcription of lines 12-19 with a key fitted on all 19 lines, so it is a transcription check, not a test of the key on unseen text; no outside evidence for the key yet. Eu is not Cosimo (corrected). Images not opened (ASF host refused by the session proxy). Status: in progress.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "H2 (PR #1841, Viktor Kvant): refit_L01_L11.py fitted 44 sign values on lines 1-11 alone (437 tokens; never key.tsv or lines 12-19), frozen with PROTOCOL_v2.json and an RFC 3161 token (06:25:01 UTC), measured once on Blind Reader A's lines 12-19 (259 groups): lex 0.7364, best of 200 controls 0.4298, VALIDATED. Review of PR #1841: RESULT_v2 recomputed exactly; the refit re-run with this checkout's corpora gave a key agreeing on 39 of 44 signs, scoring 0.746 against best control 0.389 on the same held-out (not a registered test). The refit's design was written after the full decode was seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -207,6 +213,13 @@
     "note": "ciphertext-only break, visual verification, blind cross-reader check, RFC 3161 holdout test, diplomatic reading and historical re-dating (pre-August 1464, Cosimo de' Medici era), with Tydwerk",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1746"
+   },
+   {
+    "who": "kvant",
+    "role": "verification",
+    "note": "H2: key refitted from lines 1-11 alone, frozen and validated on the blind transcription of lines 12-19, with AI agents; PR #1841",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1841"
    }
   ],
   "gaps": [
@@ -218,7 +231,7 @@
    {
     "item": "outside evidence for the key",
     "blocker": "workable",
-    "detail": "Key fitted on all 19 lines, so H1 on a blind transcription of lines 12-19 does not test it on unseen text; needs a sibling letter in the same cipher or a key refitted from lines 1-11 alone and frozen before measurement."
+    "detail": "Partly met 11 Dec 2026: H2 (PR #1841), a key refitted from lines 1-11 alone and frozen, VALIDATED on the blind transcription of lines 12-19 (0.736 against best control 0.430). A sibling letter in the same cipher is still the stronger test."
    },
    {
     "item": "connector rt o read ab (L03)",

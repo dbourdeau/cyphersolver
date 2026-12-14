@@ -1,0 +1,33 @@
+# Hautefort to Villeroy on the Savoyard approach to Lesdiguières
+
+[Read the full English translation](reading_en.txt) · [Read the full French text](reading_fr.txt) · [Manuscript, beginning on the right](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f215.item)
+
+At Remollon near Gap, Seigneur Alexandre offered Lesdiguières a command on behalf of the duke of Savoy, or the means to make war independently. Lesdiguières wanted to know whether the king of Navarre had been consulted. When he said he could consider nothing without the king’s knowledge and consent, Alexandre stopped. Calignon later told Hautefort that Lesdiguières regretted speaking so soon, since he might have learned more. Hautefort relays this account to Villeroy and explains why the duke’s hopes of marrying a Spanish infanta worried him. The letter opens with a separate report on the king of Navarre’s jewels and 50,000 écus in cash.
+
+The continuous edition covers all 136 physical lines of Français 15568, ff. 207r–209v, Cyphersolver no. 2841. The address to Villeroy is on f. 210v. The six pages belong to the 1584 correspondence. A precise date for the letter and its reported meeting remains open. [Catalogue brief](https://cyphersolver.com/solve/2841.html) · [Address leaf](https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f219.item)
+
+| Manuscript page | Lines | Contents and checks |
+|---|---:|---|
+| [207r](../f207r/README.md) | 26 | Ségur and Calignon’s journey, the money, the governor of Villeneuve d’Asti, the appointment at Remollon |
+| [207v](../f207v/README.md) | 25 | The encounter, an interruption in clear French, Alexandre’s offer |
+| [208r](../f208r/README.md) | 26 | Lesdiguières’s two questions, his answer, his regret, the report to Navarre |
+| [208v](../f208v/README.md) | 25 | Captain Beauregard, the meeting with Maugiron, and Hautefort’s reservations about the evidence |
+| [209r](../f209r/README.md) | 25 | Calignon’s initiative and Hautefort’s assessment of the young prince |
+| [209v](../f209v/README.md) | 9 | Why Hautefort wanted to preserve the prince’s friendship and position |
+
+The five words split across physical page turns are *l’ébat*, *entendre*, *avés*, *ci-devant* and *plus*, in that order. Each appears once in the continuous edition. The folio directories contain the manuscript sign rows, frozen-key output and editorial readings. A question mark inside brackets marks a conjecture. Each bare gap stands for at least one unread position. The number of words concealed by an unassigned sign group can be greater.
+
+Six gaps remain. Four are on f. 207r: the signs after the salutation, the missing verb before *portées*, and the two names or designations after *Monsieur de*. One on f. 207v spans the interruption at *Je vous diray* and the unusual signs before *prié*. The three words in ordinary French are fully transcribed on the page and discussed there. Their place in the surrounding sentence remains open. The sixth gap is the group after *particulièrement* on f. 208v. The local site called *la fenière* on that page also remains conjectural.
+
+The sign rows build on work by Brice Dudout with Claude Fable, Larry Beck with ChatGPT and impossiblebearclaw. Beck supplied the first continuous draft through f. 209r. Impossiblebearclaw reported the concluding page and the address. The present collation, continuous bilingual edition and historical comparisons are by minimumnz with OpenAI Codex. The page notes distinguish earlier readings from corrections and document the sources for the identifications. Source gallica.bnf.fr / Bibliothèque nationale de France.
+
+## Reproduce the joined edition
+
+From the repository root:
+
+```sh
+python targets/hautefort1584/f207-209/join_reading.py fr
+python targets/hautefort1584/f207-209/join_reading.py en
+```
+
+An independent AI reviewer checked the individual readings, both continuous texts and the five joins. The French has **896 unmarked words, 70 conjectural words and six gaps** in 972 minimum positions (92.2% unmarked). The groups of unknown extent make that share an upper estimate. The three visible clear words at the interruption on f. 207v and the struck material are outside the running-text count. The reviewer assigned grade B, read in part. The automatic French sentence checker rates 48 of 84 segments clean (0.571, marginal).

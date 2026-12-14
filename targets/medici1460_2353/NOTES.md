@@ -68,7 +68,7 @@ test with an RFC 3161 token).
 ## Remaining gaps
 
 - the seven emended words (eosa L03, conoseco L04, faeesse L06, colo L12, quusta L15, noo L17, i L18) - blocker: workable; a second reader at the ASF image (refused by this session's proxy, not an outside block)
-- outside evidence for the key - blocker: workable; a sibling letter in the same cipher (Medici correspondence before 1464, MAP filze of letters to Piero and Giovanni di Cosimo) or a key refitted from lines 1-11 alone and frozen before it is measured on lines 12-19
+- outside evidence for the key: partly met by H2 (lines 1-11 refit, VALIDATED; section "H2" below); a sibling letter in the same cipher is still the stronger test - blocker: workable; Medici correspondence before 1464, MAP filze of letters to Piero and Giovanni di Cosimo
 - the connector `rt o` read ab (L03, before seruidore, where L17 has et) - blocker: workable; check at the image
 - eight signs that occur once (G, B, 4, H, pp, F, ao, hbar) - blocker: no-key-material; single occurrences, no key sheet
 - the nomenclator signs Eu (L01, L16) and E (L11 twice) - blocker: no-key-material; no key sheet, two occurrences each
@@ -101,3 +101,29 @@ checked by a second reader at the image.
 
 - `NOTES.md` (this file). `profile.json`: `outcome.texts` entry with `reading_review`, gaps, corrected `system.summary`,
   `key_evidence`, review step.
+
+## H2: key refitted from lines 1-11 alone (PR #1841, 11 Dec 2026; review of PR #1841)
+
+The contributor (Viktor Kvant, with AI agents) answered the round-34 ask with `verification/refit_L01_L11.py`: a
+simulated-annealing refit that reads only lines 1-11 of `transcription.txt` (437 tokens), never `key.tsv`, and values the
+44 signs that occur twice or more there, scored on 4-grams of `lang/corpora` it-renaissance + it-nunziature. The key
+(`verification/key_v2_L01_L11_only.tsv`) was frozen with `PROTOCOL_v2.json` (lex metric, threshold 0.45, margin 0.25,
+200 controls) in commit 5ead731ef7 with an RFC 3161 token of 2026-12-11 06:25:01 UTC, then measured once on Blind Reader
+A's transcription of lines 12-19 (259 groups): coverage 0.969, score 0.7364 against best control 0.4298 (mean 0.223),
+0 of 200 at or above: **VALIDATED** (`RESULT_v2.json`).
+
+- Checked in review: `tools/holdout/check.py medici1460_2353` valid (2 results); the score, coverage and controls of
+  `RESULT_v2.json` recomputed exactly from the frozen files with `tools/holdout/measure.py`'s functions.
+- The refit itself was re-run here: it does not reproduce the frozen key byte for byte (best score -2.890 here against
+  -2.982), because `lang/corpora` is fetched, not tracked, and the contributor's corpus copies were not hashed. The key
+  it gave here agrees with the frozen one on 39 of 44 signs, and with `key.tsv` on 36 of 44 (the frozen one: 33). Measured
+  on the same held-out with the same protocol (not a registered test), it scores 0.746 against best control 0.389. So the
+  result does not depend on the corpus copy.
+- What H2 shows: values fitted on lines 1-11 alone read the unseen transcription of lines 12-19 as Italian words far
+  above chance. Limits: the script's design (digraph set et/qu/ss/tt/ll/ch, null limits, 20-letter alphabet) was written
+  by someone who had seen the full decode, and the sign labels of lines 1-11 come from the same transcriber. A sibling
+  letter in the same cipher would be a cleaner test.
+- Also in PR #1841: `[Eu]` no longer called Cosimo in `key.tsv`, `reading_words.tsv`, `reading.md` and `README.md` (the
+  round-34 correction), and `relabel_checks.md` records zoomed re-checks of L16 sign 23, L17 sign 22 and L03 signs 5-6;
+  these are the contributor's own checks with the decode in view, so the doubts in "Transcription doubts" stay open.
+  The count stays 140 of 161 (87.0%); with the two overrides as holes, 138 of 161 (85.7%).
