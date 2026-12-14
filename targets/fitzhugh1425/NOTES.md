@@ -109,7 +109,7 @@ vowels. The struck signs here are that system: 1-5 strokes = a, e, i, o, u. This
 
 ## Session log
 
-### 13 Dec 2026 (Claude Opus 5.5)
+### 13 Dec 2026 (Claude Opus 5.5, second pass Claude Fable 5.2)
 
 Goal set by Daniel Bourdeau: solve catalogue 3805. Transcribed from the Parker IIIF image, identified the system
 from Bischoff's survey, ran the tests above; no reading. Closed as attempted, open.
