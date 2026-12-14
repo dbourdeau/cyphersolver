@@ -19,7 +19,7 @@ Source submission and review: https://github.com/dbourdeau/cyphersolver/issues/8
 
 ## Remaining gaps
 
-- opening and closing groups - blocker: open-codes; The different complete copies preserve edge groups with no settled framing value.
+- opening and closing groups - blocker: open-codes; The different complete copies preserve edge groups with no settled framing value. Added 14 Dec 2026: by the rule G.H.Q. Intelligence gave its brigades in January 1921, the first three and last three letters of a police letter cipher are dummies (section below); if that rule held in May 1920, these are not text and leave the count.
 - day of the month - blocker: illegible; Both complete copies give OENTH. Context suggests tenth.
 
 ## Escalation
@@ -68,3 +68,14 @@ The reading stays [?tenth], and the count stays 42 of 45. What has changed is th
 - Dropping a repeated letter is attested for this police and district: IE-MA-CP-05-02-33, PDF p. 51 (28 April 1921), "Letter cipher for here is "maxwel" = MAXWEL, the name of the D.I. here." So Archer's rule that no letter was repeated may describe the row and not the word, and a name or a phrase cannot be shut out by a word list.
 - INTERVAL is the only ordinary word that fits. That the police issued it is still an inference from the table, not a record.
 
+## 14 Dec 2026: the edge letters are dummies by the period rule (Andrew Beling, with AI agents)
+
+The three letters at each end of the message (BYO / ALG at the opening, YSO at the close) fit the rule that I.R.A. G.H.Q. Intelligence gave its brigades for this police cipher. Nothing in the reading changes; only the status of the edge letters.
+
+- **G.H.Q. Intelligence to O/C Tipperary No. 1 Brigade, 22 Jan 1921** (Collins Papers IE-MA-CP-05-02-18, PDF p. 6, typed): "In these letter ciphers, the first three letters and the last three letters are invariably dummies, and the divisions in the words make no difference. These divisions exist for Post Office purposes of charging." The same letter gives the keyword of the month (PORTSAID) and how to set the alphabet out. [link](https://www.militaryarchives.ie/uploads/MAC-002/IE_MA_CP_05_02_18.pdf#page=6)
+- **The same rule, again, in G.H.Q.'s letter of 26 Feb 1921** to the same brigade (keyword PERSIAN GULF, PDF p. 14): "the first three letters and the last three letters are always dummies".
+- **Patrick Mulcahy** (Clare, 1920-21; Bureau of Military History WS 1468, p. 8) describes a stock R.I.C. train-warning message read "after crossing out the first three letters (which were always 'dead')".
+- **A worked case in the same system:** `targets/nenagh1921` (R.I.C., 16 May 1921), where the solved key gives the opening and closing triples as pzp and xpz, no words, and the 102 letters between them read straight through.
+- **What this does not show:** the rule is stated for 1921, and Gowna is May 1920. The Granard and Longford forms open differently (BYO, ALG) and close alike (YSO). That fits letters chosen at random by whoever enciphered each sending, but it does not prove it. G.H.Q.'s 9 Mar 1921 layout table (PDF p. 18: PERSIANGULFBC over ZYXWVTQOMKHDC, the thirteenth letter standing for itself) is the construction already used here for INTERVAL.
+
+If the rule is accepted, the two edge units leave the count: 42 of 43 words, with the day word the only hole. The count is left to the maintainers.
