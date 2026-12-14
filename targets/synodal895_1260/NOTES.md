@@ -56,6 +56,18 @@ Earlier tests on the whole line (with sign 9 as Ж), all negative:
 - Reversed reading; the heading ("оуспение пречистыя владычица"), "канонъ", "помози", the month "августа", and the scribe's names
   (Леоукыи; Левонтии from the f. 92v note) as cribs: none fits the repeated А and Н positions (2, 7, 11 and 3, 6, 10, 12).
 
+### Candidate frame for the whole note (13 Dec 2026, not verified)
+
+"[ч]а(?) познати на н[…] п(омо)щь б(огоро)ца нашея", "…to know … the help of our Mother of God".
+- Signs 3-9 "познати": sign 3 as Ⱂ (the P-shapes are close in this hand), sign 9 as Ⰹ.
+- Signs 13 + 14 as "п(омо)щь" under the titlo strokes that stand over 14-15, then 15-17 "бца" (б, Ⱌ, А): this explains the щ that
+  "бца нашея" alone leaves over, and "помощь б(огоро)ца нашея" (genitive) is grammatical.
+- Signs 10-12 "на н…": "намъ" would fit the sense but sign 12 has the shape of Ⱀ, not Ⰿ.
+- Sign 1 is three strokes: a short vertical joined at its foot to a bar with a leg hanging from its right end (Cyrillic ч-like),
+  and a separate vertical below left. A Cyrillic Д ("да(и) познати", "grant to know") was tested and does not fit; "ча…" gives no
+  word. The two superscripts over signs 2-3 (т-like, з-like) are unexplained.
+This frame uses 20 of 23 signs but needs two abbreviations the copy marks only loosely, so it is a candidate, not a reading.
+
 ## Remaining gaps
 
 - Line 1: signs 3-9 probably "(по)знати"; signs 1-2 and 10-13 not read. Blocker: needs-physical-access. Only the 1917 drawn copy is available, and the copyist may have
