@@ -1,0 +1,5 @@
+# Initial Newcastle blind inventory
+
+Only the back JPEG was opened for this inventory. The downstroke common to each sign is implicit. Compass labels describe the visible spokes from the central joint on the page. `NW+N` is a northwest spoke and an extension above the joint. The order of the two spoke labels has no meaning. Row groupings follow clear gaps and the dots. The five- and six-line boundary is marked by an underline. The printed address and date are visible on the same side, so any use of them is contextual evidence. The other JPEG and the earlier report were unopened when the inventory was saved.
+
+Test the system by deriving a repeatable mapping from the sign structure or a reading of the upper rows, then require a coherent complete English body under the same mapping. Preserve any geometric alternatives and show whether they also read. Test the three initials and the underlined four signs without supplying a name. Treat any meaningful but terse suffix as unconfirmed unless the same rule gives it. This is a private blind review of a known research case.
