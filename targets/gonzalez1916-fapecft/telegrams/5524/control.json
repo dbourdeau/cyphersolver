@@ -1,0 +1,97 @@
+{
+ "name": "5524",
+ "method": "visual",
+ "item": 499,
+ "pages": "5-6",
+ "source_pdf_sha256": "c8e9f35ad8088885e2c0e1f147b03f9d22a8dcc0e1c4885ed771a00dd7b14610",
+ "signs": 184,
+ "train": 109,
+ "reserve": 75,
+ "choice_models": [
+  [
+   "QJSV",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -2.2294982583518634,
+   -2.236031632423401
+  ],
+  "BZBK": [
+   -4.0432406758864206,
+   -4.2053219509124755
+  ],
+  "UTLH": [
+   -4.04042868623342,
+   -4.21406189362208
+  ],
+  "ZFLH": [
+   -4.079248422530397,
+   -4.329594586690267
+  ],
+  "JKGM": [
+   -4.1311204282336496,
+   -4.248837164243063
+  ],
+  "CEED": [
+   -4.338640808713129,
+   -4.215378820896149
+  ],
+  "RBHD": [
+   -4.221723842712302,
+   -4.46450519879659
+  ]
+ },
+ "native_heads": "QJSV",
+ "native_zero": false,
+ "runner_margin_nats": 36.39559671282771,
+ "target": {
+  "observed": [
+   -2.236031632423401
+  ],
+  "exceedances": [
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.0509656647841137,
+  "null_mean": -3.416345712847047,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "WUPQ",
+  "zero": true,
+  "margin": 41.30082196603507,
+  "correct": 75,
+  "legible": 75,
+  "null": {
+   "observed": [
+    -2.0082014669974644
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.1146999963124595,
+   "null_mean": -3.4603602799798177,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "QJSV-": [
+   "resfrva",
+   "hatenidoaltratar",
+   "laectualidad",
+   "estadosunidoslo",
+   "metieneenlaignorancia",
+   "?elasituaciln",
+   "nonicias",
+   "bocaenbova",
+   "dfunden",
+   "criteeriosobre",
+   "udvioleelsecreto",
+   "seiuarda",
+   "conocersukpinionpersonalsobreelasunto"
+  ]
+ }
+}

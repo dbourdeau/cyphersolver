@@ -1,0 +1,5 @@
+# 6324 (disp. 52413/Int, 1 Nov 1920): reading
+
+## Reading
+
+Ze względu na […]ą sytuac[j]ę […] […] […] zwraca się Naczdow do […][…] z […]iem […] [najpilniejszej] współpracy w sprawie [związańej] z […]ą […]i z Rumunji do Polsk[i] [według] zawarte[j] umowy między [obydwoma] rządami. W szczególni […]e poleca się: 1) […]l [nowy] nie, by transporty […]owe dla Polsk[i] od[…]y i biegną […]ie […] 2) polsk[…] […] […] […]ych […][iło] na cele powyższe 25 […] z […]ą […]ną i do […]j lo[…] […]y wy po 30 [wagonów] [ciężarowych]. Należy [do][…][ować], […] nasz materiał kolejow[y] nie był […] […]ty na […] cele. Rząd rumuński sam […] […] staranie, […] […] w […][ch] przez umowę […][onych] była skoncentrowana. Lotos // [Polskiego] […]u kolejowego na […] cel używać nie wolno. Nasze pociągi […] […] z […]ów […][yjnych] do Polsk[i]. [4]) […]e przez polsk[…] MS […] […]y są w […][m] stanie. Należy zwrócić uwagę by […]y te nie zostaną wymienione. Naczdow jest […]e że […] w Bukareszt[…] […]y […][ch] staran […] akcja tak ważna dla wy[…]ie […] żołnierza […]a […] i […] [skutek]
