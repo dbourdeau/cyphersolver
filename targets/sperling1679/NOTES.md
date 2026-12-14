@@ -217,3 +217,14 @@ From his file, settled between his two readers or on his enlarged crops; none ch
 Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts): transcription, the syllabary from the volume's
 glossed dispatches, the held-out test, the decode, readings and translations. The Swedish chancery's interlinear decipherments
 of other System 3 dispatches are the plaintext the key rests on.
+
+## 14 Dec 2026: two dropped digits and two reading marks
+
+William L. L. Williams V (with Google Gemini and Claude). Gemini proposed fixes from the Riksarkivet images (`lbiiif.riksarkivet.se`, R0003391). Applied as an overlay read by `replay/replay_malmo.py` from `transcription_fixes_image_only.tsv`; `contributor_kvant/` is left as deposited. Column `human_blind_check` says how each row was checked.
+
+- #5873 00120R L01: the last group is `300` (så), transcribed `3`. A reader copying the boxed number without seeing the proposal wrote "300".
+- #5873 00120R L03: the last group is `190` (ko; with 255 on L04, *koos*), transcribed `19`. Blind copy "190".
+- #5873 00121L L24: `måge{+n}` -> `måge`. The codes give må-ge with no n; the plural subjunctive *måge* needs none. Reviewer please confirm.
+- #5974 00212R L04: `dher{+u}ti` -> `dheruti`. Code 39 is u in the key, so the u is not supplied.
+
+Replay: 454 -> 458 of 480 cipher words (94.6% -> 95.4%); no other line changes. Not applied: Gemini's four key changes from glosses on other folios (`key_updates_proposed_unapplied.tsv`, not human-checked) and the candidates in `candidate_fixes_unapplied.tsv`. `profile.json` (read share, credits) is left to the reviewer. Answers and the key written before them: `williams_blindcheck_20261214/`.
