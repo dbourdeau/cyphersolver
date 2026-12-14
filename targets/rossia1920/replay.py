@@ -453,7 +453,7 @@ def run_two_receptions():
 
 
 MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None,
-        '10618': '6283'}
+        '10618': '6283', '9484': None}
 FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
             '9498': '6276', '9497': '6607'}
 
@@ -567,10 +567,81 @@ def check_series618(grid):
         print(f'10618 [0,{end}): beats 2,000 random orders and all 325 single swaps')
 
 
+def check_335():
+    """Compare the April order with its 276 neighbours on each full wire."""
+    folder = HERE / '9484'
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    base = keys['6609']['readout_order_zero_based']
+    variant = keys['9484']['readout_order_zero_based']
+    assert base[-2:] == [3, 5] and variant == base[:-2] + [5, 3]
+    orders = [base]
+    for i, j in combinations(range(24), 2):
+        order = base.copy()
+        order[i], order[j] = order[j], order[i]
+        orders.append(order)
+    _, model = score_model()
+
+    def compare(label, cipher, expected):
+        scores = [lp4(dec_col(cipher, order), model) for order in orders]
+        winner = orders[scores.index(max(scores))]
+        assert winner == expected and scores.count(max(scores)) == 1, label
+        print(f'{label}: 6609 {scores[0]:.4f}, 335 {scores[-1]:.4f}, best suffix {winner[-2:]}')
+
+    other = read_fields(folder / 'comparison.txt')['body']
+    assert len(other) == 194 and other[41:44] == ['?????', 'yiite', 'yised']
+    for keep in range(41, 44):
+        fields = other[:41] + [other[keep]] + other[44:]
+        compare(f'1502 keep {keep+1}', ''.join(g if len(g) == 5 else '?????' for g in fields), variant)
+    for i, copy in enumerate(followup_streams(HERE / '6609'), 1):
+        compare(f'6609 copy {i}', copy, base)
+    compare('6609', stream(HERE / '6609' / 'ciphertext.txt'), base)
+    wire = stream(folder / 'ciphertext.txt')
+    common = ''.join(r['common'] for r in rows(folder / 'collation.tsv'))
+    compare('335', wire, variant)
+    compare('335 agreements only', common, variant)
+    grid = dec_col(wire, variant)
+    assert lp4(grid, model) > random_baseline(wire, variant, 9484, 2000, model)[2]
+    exact = [r for r in rows(folder / 'alignment.tsv') if r['strict'] == '1']
+    for tape, order, missed in [(wire, base, [235, 314]), (common, variant, [84])]:
+        plain = dec_col(tape, order)
+        assert [int(r['start']) + 1 for r in exact
+                if plain[int(r['start']):int(r['end'])] != r['latin']] == missed
+
+    # Map each saved winning layout back to the positions it scored.
+    reserve = {i for i in range(len(wire)) if i % 17 >= 11}
+    seen = set()
+    layouts = rows(folder / 'widths.tsv')
+    assert [int(r['width']) for r in layouts] == list(range(14, 35))
+    for row in layouts:
+        width, n = int(row['width']), int(row['rows_scored'])
+        order = [int(v) for v in row['send_order_zero_based'].split()]
+        assert sorted(order) == list(range(width))
+        cells = dec_col(''.join(map(chr, range(len(wire)))), order)
+        used = set(map(ord, cells[:width*n]))
+        if width == 24:
+            assert order == variant and not used & reserve
+        else:
+            seen.update(used)
+    assert len(reserve) == 144 and len(reserve & seen) == 140
+    print('335: other widths exposed 140/144 reserve cells. Retrospective only.')
+
+
 def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
     ident = folder.name
+    if ident == '9484':
+        groups = fields['body']
+        assert len(groups) == 82 and groups[:2] == ['?????'] * 2 and groups[-1] == 'obu'
+        audit = rows(folder / 'collation.tsv')
+        for i, (g, row) in enumerate(zip(groups, audit, strict=True), 1):
+            assert int(row['field']) == i and row['adopted'] == g
+            other = row['other_pass']
+            common = ''.join(c if c == d else '?' for c, d in zip(g, other)) if len(g) == len(other) else '???'
+            assert common == row['common']
+        wire = ''.join(groups)
+        assert len(wire) == 408 and wire.count('?') == 11
+        return [wire]
     if ident == '10618':
         groups = fields['body']
         audit = rows(folder / 'collation.tsv')
@@ -763,6 +834,8 @@ def run_followup():
     total = exact = 0
     for ident in FOLLOWUP:
         grid, *copies = followup_cells(ident)
+        if ident == '9484':
+            check_335()
         if ident == '10618':
             check_series618(grid)
         if ident == '9493':
@@ -810,13 +883,15 @@ def run_followup():
         assert ' '.join(' '.join(l for l in prose if not l.startswith(('#', '>'))).split()) == ' '.join(displayed).replace('-] [', '-][')
         assert (t['cipher_words'], t['holes'], t['read_share']) == (words, words - read, round(read / words, 6))
         print(f'{ident}: {end} cells, {len(copies)} reception(s), {read}/{words} cipher words')
+        if t['state'] == 'decoded, not read':
+            continue
         total += words
         exact += read
     return exact, total
 
 
 # Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (including the
-# fourteen follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
+# follow-up intercepts and the uncounted fragment): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
 # cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
 # declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.

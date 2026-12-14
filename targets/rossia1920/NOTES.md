@@ -44,6 +44,8 @@ In all, 2,025 of 3,878 cipher words are read (52.2%). A word counts as read only
 
 ## Documents
 
+- **9484 · dispatch 335 · decoded, not read.** [Station 9, 653/1 pp. 40–41](https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=40) records OXE de PTG. The continuation gives Chicherin and 18 February 1920. The recipient is unknown. This related fragment is separate from the 31 counted telegrams. [Russian fragments](9484/reading_ru.md) · [English glosses](9484/translation_en.md) · [order comparison](9484/witness.md) · [all 408 positions](9484/alignment.tsv).
+
 - **10618** · [Russian](10618/reading_ru.md) · [English](10618/translation_en.md) · [witness](10618/witness.md). Chicherin appears to advise against a [Swedish] Red Cross evacuation plan. The proposed rejection needs one changed letter. Only Passage 1 is proposed as new, with 39 of 81 words exact. The full count includes the published decision on Centrosoyuz and the continuation notice.
 
 - **9493 · dispatch 432** · [Russian](9493/reading_ru.md) · [English](9493/translation_en.md) · [witness](9493/witness.md) · [alignment](9493/alignment.tsv). The earlier prediction that foreign trade will [not?] be based on barter has a conjectural negative. The later sentence reads “The form of exchanging goods for goods is rejected [by us].” The verb *otricaetsia* is exact. The station 10 manuscript gives 36 exact, 50 corrected and 12 unread or doubtful words.
@@ -91,6 +93,8 @@ In all, 2,025 of 3,878 cipher words are read (52.2%). A word counts as read only
 - **6611** · [Russian](6611/reading_ru.md) · [English](6611/translation_en.md) · [witness](6611/witness.md). Chicherin reports a prohibition on Krasin entering Copenhagen and that Harrison has been released. The German Communists and Danish strike passages are fragments with a candidate connection. The Japanese programme of hegemony and Siberian insurgents passages are fragments. The Bullitt comparison reads. The Martens request remains candidate. The station 13 close has 7 April and the typescript preamble has 6 April.
 
 ## Keys and verification
+
+**Dispatch 335.** A ciphertext-only search found the order of 6609 with sending slots 23 and 24 exchanged. The last two entries are now 5, 3 in zero-based notation. Radio 1502 of 26 February selects that same exchange among the original and all 276 single swaps. The saved layouts at other widths scored 140 of the 144 positions set aside at width 24. Treat the tests as retrospective. The [comparison](9484/witness.md) explains the limits of the evidence.
 
 **618 repeated.** Read with known key K26 from 6283 and 6219. Both internal transcriptions give the 39 exact words on the adopted grid. Of these only *etoi* and *oblasti* have any letters in the local reserve. None was wholly withheld. The [printed comparison](10618/decree.tsv) in the second passage agrees in 149 of 159 comparable letters across all 26 columns. It checks the order only. See the [word evidence and placement alternatives](10618/witness.md#what-supports-the-words).
 
@@ -155,6 +159,10 @@ The readings and counts use the sheets in [sources.tsv](sources.tsv). The catalo
 The quoted opening **MIJK KSEVA** comes from the garbled station 22 typescript on p. 107. The true opening is **MTHEI VRJLC KSEVA** on the station 9 manuscript, p. 105. The first two groups supply the first ten cells of plain column eight, including the m of peredaem and the t of ot. The indicator repeated after xp is 14792. See [both transcriptions](6609/transcription.txt).
 
 ## Transcription doubts
+
+- 335, p. 40 - read: two dashed groups, tsavn tpvov and esur? at field 48. Checked: image, decode, transcription. Both passes support the opening over the catalogue sample TSARN TPROV. The dot remains unknown. The [field comparisons](9484/collation.tsv) record all alternatives and mask each disagreement in the sensitivity test.
+- 335, fields 18 and 22 - read: ektev and oubko provisionally. Checked: image, decode, transcription. The loops also admit ektcv and vnbko. The word segodnia loses two letters on the intersection.
+- 335, p. 41 - read: obu provisionally, possibly obiu. Checked: image, decode, transcription. No clear dot over an extra i. The indicator ends in 408. Masking the whole group leaves the same preferred exchange.
 
 - iyeno iYeno, stray 1, clipped initial stroke and irregular fields (10618, pp. 95–97) - read: apparent repeat, isolated marks outside the grid, short and long groups masked. Checked: image, decode, transcription. The [collation](10618/collation.tsv) keeps all 194 fields. The second y lies under a stain. The lost positions remain uncertain.
 - g or q (10618, fields 23, 58, 69 and 191) - read: hyeuq, qdrrv, doqes, qkhtd. Checked: image, decode, transcription. The straight descender matches qsl on p. 97. Three changes to q leave three damaged words.
@@ -222,6 +230,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 
 ## Remaining gaps
 
+- 335, two missing groups, recipient, ambiguous letters and conclusion - blocker: needs-physical-access. No fuller copy found in 653. The lost wording and the ambiguous cursive require another reception or the outgoing text.
+
 - 10618, overlapping tapes, missing cells, the first negative, head count, places and proposed rejection - blocker: needs-physical-access. A fuller reception or outgoing copy is needed to resolve the gaps and conflicting letters listed in the [alignment](10618/alignment.tsv).
 
 - 432 - blocker: needs-physical-access. One manuscript leaves the names, the possible negative before *budet*, the terms involving gold and four missing groups unresolved. Another reception or the outgoing text could settle them.
@@ -263,6 +273,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 
 ## Escalation
 
+- [x] For 335, searched all six parts of 653 and checked numerical hits for 335 against the scans. Compared DVP and print sources, the known R24 order, its single swaps, the two April receptions and the February cancellation. Repeated the order test on agreeing letters alone. No matching plaintext located.
+
 - [x] 10618. Compared both transcriptions, inspected the doubtful letters and tested the apparent repeat and alternative omissions. The catalogue lists no key for this wire. The order shared by 6283 and 6219 reads both passages. No fuller copy or gloss appeared in the six parts of I.301.8.653. The [print searches](PRIOR_ART.md#series-618--catalogue-10618--13-december-2026) support only the decision. The Soviet file copy and HW 12 remain outside the accessible scans.
 
 - [x] 432. Rechecked both pages box by box. Tested the order of 6246 and varied the location of the four missing groups. Searches of the other station sheets and [printed sources](PRIOR_ART.md#dispatch-432) found no parallel text.
@@ -297,6 +309,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 - [x] 6282 and 6611. Checked nearby CAW sheets, matched and aligned both receptions of each wire, compared recovered orders, and searched diplomatic editions and dated press. The indexed CAW surveys give catalogue pointers. The remaining checks are the original Soviet outgoing files, British decrypts in HW 12, complete newspaper issues and the documentary annex to Nowik. The readings arose from the known order and the intercepts.
 
 ## Sources and credit
+
+AI disclosure for 335. Google Gemini transcribed the wire and found the variant. OpenAI Codex compared the scans and orders, checked the search and prepared the edition. These reviews were internal. Credit Craig Vander Galien, the Polish station operators, CAW-WBH, Daniel Bourdeau for the catalogue, and tttzqw with Gemini 4 Carbon for the Stomoniakov solver and Russian Wikipedia corpus.
 
 For 10618, OpenAI Codex transcribed the relay and solved it with the existing order. Google Gemini made a second transcription and reviewed the order, word counts and printed evidence in an internal review. Credit the Polish operators, CAW-WBH, Daniel Bourdeau for identifying the item, the editors of Декреты Советской власти VIII, and tttzqw with Gemini 4 Carbon for the Stomoniakov solver and corpus. The linked public scans are excluded from this contribution.
 
