@@ -488,6 +488,14 @@
    "kind": "edited-after",
    "matches_commit": "a2333a29246069c105c80a8b5cc2b8b268dfbebc",
    "reason": "Maintainer fix for PR #2164 (13 Dec 2026): the line 'Status: in progress' was added to NOTES.md. The frozen digest matches the file before that edit."
+  },
+  {
+   "manifest": "targets/jaff1883/SHA256SUMS",
+   "file": "targets/jaff1883/profile.json",
+   "sha256": "62f85d0caa8e5dfd1fe9aed6f89af399d7df4adb6902ed46778a16fe4f2a11dd",
+   "kind": "edited-after",
+   "matches_commit": "20b601b95d08eed436a652cf695f7a0d122f03ab",
+   "reason": "Maintainer edit 6d74cdd290 (PR #2265) changed method, method_basis, key_order and word_division. The recorded digest matches the original profile."
   }
  ]
 }
