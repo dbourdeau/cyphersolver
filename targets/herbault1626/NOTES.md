@@ -144,3 +144,14 @@ inventory and the cuts between tokens cannot be fixed by eye on this hand, and t
 transcription against (section 4: the key is not tabulated). So no transcription was written; the profile records
 `transcription_missing` with this reason. What unblocks it: build the sign table from the glossed runs of no. 26
 (group against glossed word), then transcribe no. 25 in that table's names and decode it as the check.
+
+## 14 Dec 2026: gloss readings checked against the BnF images
+
+William L. L. Williams V (with Google Gemini and Claude). Gemini proposed readings of the interlinear gloss of no. 26 from the BnF images (`openapi.bnf.fr` IIIF v3, `btv1b9060205q`, canvases f77-f79). Before anything was applied, a human reader copied each boxed gloss word without seeing the proposal (`williams_blindcheck_20261214/`). Applied (`transcription_fixes_image_only.tsv`, column `human_blind_check` says how each row was checked):
+
+- `de Santriny ⟨?⟩` -> `de Santiny` (f77): blind copy "Santi?y", no r. The weakest of the blind-confirmed rows.
+- `l'admiral Soubise ⟨?⟩` -> `l'admiral Soutin` (f78): blind copy "Soutin".
+- `et nous serons [chiffre: … plustost` -> `et nous [chiffre: servir plustost` (f79): blind copy "Et noui feruir" (long s, u for v). The word was misread as clear `serons`.
+- `C'est pourquoy [chiffre: à ce que] ... jusques [chiffre: (les) affaires` -> `jusques [chiffre: à ce que les affaires` (f79), and `extraordinaires … (quand les) affaires` -> `extraordinaires si les affaires` (f79): **not fully blind-confirmed.** "a", "que" and "Si" were copied as proposed; "ce" was copied "Ci/Cu"; both "Les" were copied "Ly". The reader then accepted "Les" (a final s written as one loop) after seeing the proposal. Applied at the contributor's request; please judge from the image.
+
+Not applied (`candidate_fixes_unapplied.tsv`, FC rows): the null padding after *exprez* and the 40-word gloss after *les Anglois et les autres* (not put to a reader), `Nortombelan` (the blind copy read "Mertombelan"), and `requierent` (spelling only). `profile.json` (holes, read share, credits) is left to the reviewer. By the count of the earlier note, the applied rows remove 7 of the 12 holes and leave about 175 of 180 cipher words read (the gloss *servir* joins the run, the two ellipses and `(quand les)` leave it); without the two not-blind rows it would be about 172 of 181.
