@@ -120,7 +120,8 @@ original letter, and the reply as received, may survive in clear in the Nantes s
   confirmed values; image 40 is a held-out page for it, and 139 is bare text for it.
 - **I/9/25 (R0003628, 1740, catalogue 2246).** Image 8: Swedish gloss over groups up to 1898 (second code). Image 53:
   two pages of mostly bare four-digit groups (second code range). Image 99: a **three-digit** number code (groups
-  about 100-900) in a Swedish letter, a different system again, not matched here. Image 329: a letter received 7 Nov
+  about 100-900) in a Swedish letter, a different system again. It was first noted here as not matched; its glossed
+  copy is images 93-95 (see "Glossed and bare pairs in I/9/25", below). Image 329: a letter received 7 Nov
   1740 with a short glossed run. Not worked.
 - **I/9/26 (R0003635, Jan-Jun 1741, catalogue 2247).** Images 8, 54, 100, 240, 286: Swedish despatches with glossed
   runs (second code). Image 147: Lit. A, worked (Lit. A, below).
@@ -576,7 +577,35 @@ Maintainer session, from the issue #1589 close-out list (items N7, N8). Files in
   of the bare documents is now 1,750 of 2,014 words (86.9%). `docs/hopken1740.html`: glance box, readings, counts, open
   items and sources updated, the page title says four bare documents (manifest title changed with it).
 
+## Glossed and bare pairs in I/9/25 (issue #2048, shimakaze-maker, 12-13 Dec 2026)
+
+Two dispatches of volume I/9/25 (R0003628) exist twice, once bare and once with the chancery's interlinear Swedish gloss.
+The pairing is the contributor's (with Codex); both pairs were checked against the scans on 13 Dec 2026 (images fetched
+from lbiiif.riksarkivet.se at 1600 px and viewed).
+
+- **29 Jan / 9 Feb 1740, four-digit code (the second code):** image 50 (glossed, groups 1156 ... 1869 struck through with
+  the Swedish above: rebellion, Wischnakow, Petersbourg) and image 53 (bare) carry the same run of groups line for line
+  (1404 1759 1633 1155 1154 1329 1384 1825 ...). Image 53 could serve as a held-out page for this folder's `key.tsv`; not done.
+- **9 April 1740, three-digit code:** image 95 (glossed, "Pera i Constantinople 9 April 1740", signed Höpken and Carlson)
+  and image 99 (bare; the dispatch runs over 97-99, glossed 93-95): the same run of groups with the same line breaks and the
+  same clear Swedish around it. "Grefven Bonneval" stands over `117 500 611 202 877 734` on image 95; image 99 reads
+  `117 500 511 202 877 754` at that line (611 against 511 and 734 against 754 are read as handwriting differences, not
+  checked at higher magnification). The contributor reports 54 of 55 sampled groups agreeing; about 25 groups across the
+  April pair were compared here (all agree except those two), the 54 of 55 was not recounted. The Petersbourg digit is left
+  open by the contributor, correctly.
+
+Effect on earlier statements: the survey above, and catalogue 2246's vetting of 6 Nov 2026 (no gloss and no key on 97-98),
+were wrong that the three-digit code has no gloss in the volume. Method for any later work on it: read from the existing
+decipherment (the chancery's gloss), not a recovered key, unless a key is rebuilt from the gloss and tested on a held-out page.
+
+Open avenues (workable): rebuild the three-digit code of April 1740 from images 93-95; read images 97-99 and the continuation of
+the letter with it; test the rebuilt key on another bare page of the volume (image 53 for the four-digit pair, for the
+second code). Nothing of this is transcribed or counted in the figures above.
+
 ## Remaining gaps
+
+- I/9/25 image 53, 24 unmatched base groups and unresolved names - blocker: open-codes.
+- I/9/25 image 53, R06 doubled stroke and function of supralinear 1825 - blocker: illegible.
 
 - 7 words with a value conflict (322 r15 i, 324 l01 Ryska gränsen, 325 l14 bewijs, 326 l01 slutande, 328 r08 försäkra, 328 l09 aldrahögstes, 328 l18 allernådigst) - blocker: open-codes; both copies agree on the digits, the word reads from the gloss, probably slips of the encipherer or a homophone not separated
 - 3 words where the split between groups is unknown (327 r06 "1500", 330 l08 willkor, 331 l14 pröfwas) - blocker: open-codes; 1640, 1689, 1771 not fixed
@@ -811,3 +840,26 @@ words; README, SHA256SUMS).
 - **Not done this round:** the dispatch is not yet in `profile.json` texts or on the page; the readings of 90L-92R need a
   running text and a translation, and the headline share a recount with the whole dispatch. The page is unchanged and
   still describes 93L-95L as in round 29.
+
+## Catalogue 2246, I/9/25, R0003628 image 53 (12 Dec 2026)
+
+Addendum by Andrew Beling (ajbeling), with AI agents. The known second
+code gives a partial Swedish reading of this previously surveyed opening.
+The two frozen image transcriptions agree on 404 of 405 groups. The
+image-backed correction **1034 → 1834** at L03 group 7 yields *uppenbar
+rebelion* with the existing table. The 405 baseline groups include 345
+confirmed, 36 other mapped and 24 unmatched occurrences. The reading
+reports a fear of open rebellion and complaints to the Porte over runaway
+slaves. Both edges continue, and the exact dispatch date is open. The
+published extensions are compared separately, with repairs marked in the
+Swedish and English. See the [image 53 addendum](addendum_image53/README.md)
+for transcriptions, figures, limitations, prior credits and replay.
+
+### Transcription doubts on image 53
+
+The image-backed 1834 at L03 group 7 replaces the first witness's 1034.
+The raised 1825 at L01 is legible. Its insertion remains tentative.
+The R06 doubled stroke is nonnumeric and its meaning is open. See the
+[adjudication](addendum_image53/adjudication.tsv) and [mark ledger](addendum_image53/marks_B.tsv).
+
+Checked on 13 Dec 2026 against the glossed copy of the same dispatch on image 50 (issue #2048): 346 of 405 groups agree letter for letter, 375 of the 381 read groups give the same word, and the gloss supplies 23 of the 24 unread groups; R06 group 1 of image 53 reads 1603 on the image. Four conflicts with the base key (1240 twice, 1882, 1659) are recorded, not corrected. See `addendum_image53/gloss50/README.md`.
