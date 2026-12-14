@@ -81,7 +81,7 @@
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Viktor Kvant selected catalogue #2184 from the bare 1600s Swedish-war leads and reviewed the transcription, blind solve, and historical context; AI agents performed dual blind visual transcription, automatic SA solving, RFC 3161 holdout testing, and validation.",
+  "human_role": "Viktor Kvant selected catalogue #2184 from the bare 1600s Swedish-war leads and reviewed the overall reading and historical context; AI agents performed both blind visual transcriptions, 6x zoom adjudication, automatic SA solving, RFC 3161 holdout testing, and validation. No person compared individual cipher signs directly against the MDZ scan.",
   "tools": [
    "Simulated annealing ciphertext-only solver with lang/la-letters",
    "tools/holdout/freeze.py",
@@ -200,7 +200,7 @@
    {
     "item": "exact lexical expansion of 4 standalone code groups (110, 120, 170, 250100) and identity of signatory 'C. L.'",
     "blocker": "workable",
-    "detail": "Grammatical/historical roles are clear from context (110=ab/a, 120=et/ac/vel, 170=si/an, 250100=commandant St. Eloy); sibling Clm 10406 n. 206 or Wartenberg correspondence may confirm 'C. L.'"
+    "detail": "Grammatical roles are clear from context (110=ab/a, 120=et/ac/vel, 170=si/an); identifying 250100 with imperial commandant Col. Du Mont St. Eloy is a historical conjecture (see NOTES.md)."
    }
   ],
   "key_file": [
@@ -219,7 +219,8 @@
     "state": "read",
     "read_share": 0.991,
     "note": "778/785 (99.11%) tokens mechanically decoded; RFC 3161 split-half blind holdout VALIDATED (lex 0.8056, z = +22.05, 0/200); docs/_validate.py PASS.",
-    "summary": "From besieged Osnabrück on 13 August 1633, 'C. L.' reports to Prince-Bishop Franz Wilhelm von Wartenberg that the city is surrounded by the enemy, citizens bound by oath to former commandant Berghun hesitate to obey the harsh new commandant [250100] (prob. Col. St. Eloy) who has threatened canons, councillors, and citizens and forced out 1,500 imperial thalers paid for provisioning the Petersburg fortress (arcis Petrinae); the writer asks permission to seek enemy safe-conduct to Cologne and notes that he drew an ink frame around the ciphertext to prevent tampering."
+    "summary": "From besieged Osnabrück on 13 August 1633, 'C. L.' reports to Prince-Bishop Franz Wilhelm von Wartenberg that the city is surrounded by the enemy, citizens bound by oath to former commandant Berghun hesitate to obey the harsh new commandant [250100] (conjectured to be Col. Du Mont St. Eloy) who has threatened canons, councillors, and citizens and forced out 1,500 imperial thalers paid for provisioning the Petersburg fortress (arcis Petrinae); the writer asks permission to seek enemy safe-conduct to Cologne and notes that he drew an ink frame around the ciphertext to prevent tampering.",
+    "translation": "reading_en.md"
    }
   ]
  }

@@ -32,11 +32,11 @@ The 27 framed cipher lines preserve exact word spaces (135 words, 785 segmented 
 
 ## 3. Verification (Dual Blind Transcription + RFC 3161 Split-Half + `docs/_validate.py`)
 
-1. **Dual blind visual transcription** (`blind_reader_A.txt`, `blind_reader_B.txt`): two independent readers transcribed all 27 lines purely visually (`1,001 / 1,011` characters = **99.01%** raw agreement, 135/135 word alignment; the 6 single-character discrepancies were adjudicated visually at 6× zoom).
+1. **Dual blind visual transcription (AI sessions)** (`blind_reader_A.txt`, `blind_reader_B.txt`): two independent AI vision sessions transcribed all 27 lines purely visually (`1,001 / 1,011` characters = **99.01%** raw agreement, 135/135 word alignment; the 6 single-character discrepancies were adjudicated visually at 6× zoom by AI; no human has yet compared individual signs against the MDZ scan — see `NOTES.md`).
 2. **100% blind ciphertext-only split-half RFC 3161 holdout (`verification/RESULT_v1.json`):**
    - A fully automatic simulated-annealing solver using Cyphersolver's `lang/la-letters` model ran **strictly on the first half (`L01–L13`, 380 letter tokens, 20 distinct symbols)** with **zero human seeds**, recovering all **20 / 20** letter mappings automatically (`score = -834.08`).
    - That machine-recovered `verification/key_v1.tsv` was frozen together with the untouched second half (`verification/holdout_L14_L27.txt`, 402 tokens) and Cyphersolver's built-in Latin lexicon (`verification/lexicon_la_v1.txt` from `lang/lexicons/la.json.gz`), stamped with DigiCert RFC 3161 (`2026-12-13T19:23:22Z`), committed (`b04cb11d386`), and pushed before running `measure.py`.
-   - **Result (`RESULT_v1.json`):** **`coverage = 0.9851`** (`396 / 402`), **`lex score = 0.8056`** vs 200 shuffled controls (best `0.1515`, mean `0.0501 ± 0.0343`, **`z = +22.05`**, `0/200`, `p <= 0.005`, bar `0.45`) → **`VALIDATED`**.
+   - **Result (`RESULT_v1.json`):** **`coverage = 0.9851`** (`396 / 402`), **`lex score = 0.8056`** vs 200 shuffled controls (best `0.1515`, mean `0.0501 ± 0.0343`, **`z = +22.05`**, `0/200`, `p <= 0.005`, bar `0.45`) → **`VALIDATED`**. *(Note: the RFC 3161 stamp proves the frozen files existed unchanged before `measure.py` ran; it does not prove human visual verification of the scan.)*
 3. **Independent full-letter 4-gram & overfitting validation (`docs/_validate.py osnabruck1633`):** `PASS` on all 778 letter tokens (`0%` polyphony; see `profile.json`).
 
 See [`reading_en.md`](reading_en.md) for the full diplomatic Latin reading, English translation, and historical commentary.
