@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "luzhengxiang1907",
+ "title": "Lu Zhengxiang (The Hague) to the Qing Foreign Ministry, 15 November 1909: telegram 8572 in the Hong code book (晚清國際會議檔案 vol. 3, item 274)",
+ "documents": [
+  {
+   "id": "item274-8572",
+   "read": "read",
+   "shelfmark": "First Historical Archives of China, papers of the Hague Peace Conference; facsimile in 晚清國際會議檔案 (Guangling shushe, 2008), vol. 3, item 274 (docket and one telegraph form); Wikimedia Commons PDF vol. 3 part 14, PDF pages 37-38",
+   "date": "1909-11-15",
+   "year": 1909,
+   "country": "China",
+   "route": "Lu Zhengxiang, Chinese minister at The Hague -> Ministry of Foreign Affairs (Peking)",
+   "places": {
+    "from": "The Hague",
+    "to": "Beijing"
+   },
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The receiving docket of item 274 summarises the telegram: 駐和陸大臣電一件 批准本三件收到由 (received 宣統元年十月初四日).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 11,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two blind passes by separate Claude Opus 5.5 agents from the scan, merged by a fixed rule; re-read on the image by a hostile reviewer (fresh agent).",
+    "image_quality": "good",
+    "notes": "9 groups of five figures = 11 four-figure codes and one padding figure; first figure of 31631 looks like 8, read 3 (book marker)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "The Qing Foreign Ministry's Hong (洪) code book of 1902 (see targets/qing1909t331): four-figure codes, one character each, radical order proper to the book. Overseas telegrams send the four-figure codes as a continuous stream in five-figure groups ('5 -> 4'). Book marker 洪 in the public code.",
+  "symbol_kind": "digits",
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "5",
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decode found; catalogue 8572 open (sweep_2026-12-12_qing_lu, vetted 12 Dec 2026). The docket summary is printed in the edition but the telegram itself was not decoded.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "decode.py"
+  ],
+  "human_role": "Brice Dudout set the work; Claude Opus 5.5 agents transcribed, tested the book, read and reviewed. No person has checked the figures or the reading yet. The book was rebuilt by Daniel Bourdeau (t331) and Andrew Beling (hong7150).",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Two blind passes of the eight Lu forms (8567-8574); 8572 without disagreement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Pre-registered test (DigiCert 14 Dec 2026 11:00:28 GMT) of the Hong book on the eight Lu telegrams, with the PR #1873 strict table (218 values, none from Lu): adjacent decoded pairs attested in 清史稿 23/30 = 0.767 vs 99th percentile 0.633 of 1,000 shuffled keys, p = 0.001. The 午 book gives no pair.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "prediction",
+   "what": "An extension of 29 probable values drawn from 8570, 8572, 8573 (DigiCert 11:55:05 GMT) applied to held-out 8571: 5/9 pairs, p = 0.30. Not used as such for 8572.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "crib",
+   "what": "Docket of item 274 (批准本三件收到) aligned one for one with codes 1991 0664 2972 0004 0395 [1682] 2872 0299: fixes 批 and 件 and agrees with the five values already in the keys.",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Signature 祥 (4499, ends five other Lu telegrams) and day code 江 (3rd day; sent 宣統元年十月初三 = 15 Nov 1909) as probable values. 10 characters: 8 sure, 2 probable.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partly recovered",
+  "method": "known plaintext",
+  "method_basis": "Existing Hong key (t331, hong7150) plus the receiving docket summary; book tested on the Lu telegrams by a pre-registered statistical test.",
+  "contribution": [
+   "transcription",
+   "reading"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "statistical test",
+   "plaintext matching"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 10 characters, 8 sure, 2 probable, 0 restored, 0 unresolved (read by sense 10/10; sure 8/10).",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": [
+     "item274-8572"
+    ],
+    "label": "Telegram 8572, The Hague, 15 November 1909",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "zh",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 10,
+    "holes": 0,
+    "summary": "The three ratified copies have been received. [Lu Zheng]xiang. 3rd day.",
+    "note": "批 and 件 are fixed by the docket alone; 祥 and the day 江 are probable. Short telegram: the docket already gives 7 of its 10 characters.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (the thread's agent, which made the reading), for Brice Dudout",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-14",
+     "note": "Read as a sentence against the docket. Not independent: the reader made the reading. A hostile review by a fresh Claude Opus 5.5 agent re-read the figures on the scan and accepted the reading with reservations (sources, 江 probable), all applied. No person has read it. The other maintainer may regrade."
+    }
+   }
+  ]
+ }
+}
