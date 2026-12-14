@@ -59,7 +59,22 @@ def check_key():
             run = (abc*2)[j:j+10]
             assert rows[a] == run[-1]+run[:-1]
     assert key['map'] == {f'{j:02}': v for j, v in enumerate(''.join(rows))}
-    counts = Counter(p for i in key['training'] for p in clean(tape(i)))
+    training = {i:tape(i) for i in key['training']}
+    for file in D.glob('*_collation.tsv'):
+        i=file.name.split('_')[0]
+        pairs=tsv(file)
+        assert [int(r['slot']) for r in pairs]==list(range(1,len(tape(i))+1))
+        for row in pairs:
+            for witness in ['NARA','CAW']:
+                assert row[witness+'_letter']==decode(row[witness])
+        base=[r['NARA'] for r in pairs]
+        if '27?1' in base:
+            # The Warsaw reading entered the edition after the training counts froze.
+            assert base[31]=='27?1' and pairs[31]['CAW']=='2701'
+            training[i]=base.copy()
+            base[31]=pairs[31]['CAW']
+        assert base==tape(i)
+    counts = Counter(p for i in key['training'] for p in clean(training[i]))
     cells = tsv(D/'cells.tsv')
     assert {r['AB']:r['sealed'] for r in cells} == key['map']
     assert all(int(r['train_N']) == counts[r['AB']] for r in cells)

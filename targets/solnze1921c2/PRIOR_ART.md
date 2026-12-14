@@ -17,8 +17,33 @@ Searched Cyphersolver targets, profiles, catalogue, research sweeps, open GitHub
 - Web searches of DECODE (`site:de-crypt.org "Kopp" "1921" Berlin SOLNZE`), Tomokiyo’s Cryptiana (`site:cryptiana.web.fc2.com Kopp Russian 1921 cipher Berlin`), George Lasry’s lists (`"George Lasry" "Kopp" Berlin Moscow 1921 cipher site:ww1ciphers.com`) and Zenodo depositors (`site:zenodo.org "SOLNZE" cipher Kopp Berlin Moscow 1921`) gave no exact hit. The [Moscow–Berlin listing](https://www.ww1ciphers.com/messages/unidentified/x-moscow-berlin-radiograms-1921) identifies related traffic. These were public index searches with limited coverage.
 - [TNA Discovery](https://discovery.nationalarchives.gov.uk/details/r/C3086420), HW 12/20 through /25, March–August 1921, lists Soviet BJ decrypts. Queries `SOLNZE`, `SOLNTZE`, `Lutovinov`, `Kopp 1921 HW 12` gave no identification in the descriptions. Decrypts at Kew and Russian diplomatic originals remain unchecked. Catalogue silence cannot rule out a period reading.
 
-## Parallels
+## Follow-up searches
 
+Searched the GitHub issue, PR and comment records for 9226, 9227, 663/2, 041-0778, 041-0787, 041-0791, 044-0193, 044-0821 and 044-0826. The hits for 9227 in Mexican and Chinese material concern different documents. The [Lejava study](https://cyphersolver.com/lejava1921.html) covers the alphabetic item below the figure message on 041-0787. The Kopp catalogue records and the earlier SOLNZE contributions were checked separately. No competing reading of these additions was identified.
+
+The following searches returned no identifiable earlier reading. The engine
+found generic historical literature, diplomatic editions, unrelated names,
+or no results. Site-restricted web searches do not exhaust internal indexes.
+
+- `"kopp1921" "SOLNZE" Cyphersolver Berlin 1921 6482 M316 Kopp telegrams cypher`,
+  `site:github.com/dbourdeau/cyphersolver "SOLNZE" OR "SOLNTZE" OR "M316-041-0778"`,
+  `site:de-crypt.org OR site:cryptiana.web.fc2.com OR site:zenodo.org "SOLNZE" 1921 Berlin Kopp "cipher"`,
+- `site:books.google.com "Kopp" "Berlin" szyfr 1921 "Słońce" Nowik Pepłoński "Bitwa o Ukrainę"`,
+  `site:books.google.com Берзин Копп "шведских крон" "1921" Берлин шифровка`,
+  `site:docs.historyrussia.org Берзин Копп "украинского вопроса" 2 мая 1921 Берлин`.
+  The [documentary index](https://docs.historyrussia.org/ru/indexes/values/1635343?view=grid)
+  includes other dates. Neither Books query yielded an indexed match.
+- `"Копп" "шведских крон" Берзин телеграмма 1921 Берлин 29 апреля шифр`,
+  `"намечается частичная мобилизация" "Франции" Берзин Берлин апрель 1921`,
+  `"Берзин" "в Берлине" "оказался ненадежным" апрель 1921 агент разведупр`,
+  `"Копп" "Кведлинбурга" сестрами милосердия финляндской границе 1921 разведка Берлин`,
+  `"лагерь" "Кведлинбурга" русские военнопленные Германия Кведлинбург 1921`,
+  `"Копп" "двести тысяч" "кузенах" Берлин июль 1921 разведупр`,
+  `"мурманского побережья" "германской эскадрой" генерал 1921 Маннергейм`.
+  These include conjectural restorations for retrieval. They do not
+  validate those restorations or any named person's identity.
+
+## Parallels
 
 [Faizulin, pp. 264–265, note 41](https://history.org.ua/LiberUA/978-966-02-7562-1/978-966-02-7562-1.pdf#page=264) quotes a Prague report of 27 May on Andrukh and the Kyiv bookshop in C1. Prague gives Авраменко and Petliura, Berlin Абраменко and Konovalets. [DVP SSSR IV, pp. 222–223, doc. 153](https://dvp.sssr.su/IV.pdf) of 18 July connects Colonel Freiberg with Ataman Semenov, supporting the damaged name in C2. These are different texts. The reciprocal 409 exchange belongs to C2 and Berzin’s No. 189 to C3. Neither return was used to fit a key.
 
