@@ -81,6 +81,8 @@ letters from the decryption tables and checks the figures in `profile.json`.
 
 ## Checks
 
+The held-out comparisons in item 1 and the controls in item 2 cannot be reproduced from this repository. The JSON files record the outputs. The scripts, the model transcriptions of the clerk’s glosses and the intermediate number streams used for those tests are absent. The supplied replay checks the published readings and word counts separately.
+
 1. **Held-out test (21 June 1673).** The copy on 0073R-0076R was transcribed, merged and decoded and its token
    stream frozen (hash recorded) before the clerk's words on the second copy (0077R-0080L) were read. Two
    measurements, each with the clerk's decipherment as read by two different models:
@@ -95,7 +97,7 @@ letters from the decryption tables and checks the figures in `profile.json`.
    (with the final stream: 264 and 266 of 284). The rest are slips of the encipherer, spelling differences between
    the copies (c for k, y for ij) or places where the machine reading of the clerk's small hand fails. Results:
    `heldout_gloss_test.json`, `heldout_dup_vs_gloss.json` (final) and the `.run1` / `.FROZEN_run1` files (the frozen
-   run). The model readings of the clerk's hand are not committed.
+   run).
 2. **Controls on the three letters** (`controls.json`). Lexicon: only the words of minimumnz's seven sibling readings,
    so nothing from these letters feeds the score. Cipher words of four or more letters that are lexicon words: 175 of
    236, 325 of 512 and 131 of 173 with the published tables; 0 with every number shifted by 1 or 2 or with the tables
