@@ -1,0 +1,7 @@
+# A provisional column order for SALAMBO 416
+
+Viktor Kopp signed this Berlin radiogram to Georgy Chicherin in Moscow on 3 November 1920. The Polish intercept copy preserves 84 letter groups. Two successive stretches nearly repeat, and three internal groups are unusually short. The spoken service number is 01388. The handwritten footer looks like 01378, with the fourth digit uncertain. [Warsaw archive, PDF p. 28](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=28) · [Catalogue 6899](https://cyphersolver.com/solve/6899.html)
+
+One 388-position reconstruction gives a 26-column order and recognizable fragments of Latin-script Russian. It leaves out the first of the two near-repeated stretches, treats one margin stroke as outside the sequence, and supplies four unknown positions. The projection contains references to a search, labor unions, and Lozovsky. In a separate linguistic pass, a hotel search and difficulties negotiating with Berlin unions are plausible, and the proposed destination Amsterdam requires a letter change. Several names or expressions remain open. [Projection](decryption.txt) · [Provisional interpretation](PROVISIONAL.md)
+
+The column order gives the same relative order as dispatch 671 once plain column 19 is removed from both. The complete orders differ. The surviving Warsaw copy includes both stretches, and the 388-position model remains conditional. The file is classified as decoded, not read. [Evidence and replay](NOTES.md)
