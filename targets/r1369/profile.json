@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "r1369",
+  "title": "Undated Latin letter concerning French and German cavalry, HHStA Kt. 14, f. 100, matched to a key on f. 98",
+  "documents": [
+    {
+      "id": "R1369",
+      "read": "not read",
+      "shelfmark": "ÖStA HHStA Staatskanzlei Interiora, Chiffrenschlüssel Kt. 14, Fasc. 20, f. 100 (DECODE R1369)",
+      "date": "Undated. DECODE metadata gives 1600–1799. The suggested 1580s date depends on uncertain identifications.",
+      "year": "unknown",
+      "country": "Holy Roman Empire",
+      "route": "unknown writer -> unknown recipient (key endorsed 'Ziffra missa e Spira')",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the page; decoded here with key DECODE R1368.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 807,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription_R1369.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE images IMG_R1369_I6491 (letter) and IMG_R1368_I6489-6490 (key)",
+        "image_quality": "good",
+        "notes": "Letter read blind by an AI helper (reader B, with a later blind second look at listed positions) and in full by the building agent (not blind); 783 of 807 tokens agreed, 24 differing tokens in 22 blocks settled by shape before the final decode. Key read twice (A and B)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic substitution for 20 letters A-X: each letter has a number 1-19 and one to four small letters or graphic signs; nulls (∩, ++, ∞, a 7-like sign, any sign with two dots above); an apex stroke doubles a letter. No word division; clear Latin phrases interspersed.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 60,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "DECODE R1368 (f. 98, same Karton and fascicle)",
+    "notes": "Signs □, ϕ and ·50· in the letter are not in the key. Frequent d for t and e for i in the decode: the writer's spelling or misread signs, not settled. Graphic signs also occur (∞, ∩, ⊥, ⊢, Δ and others)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "DECODE marks the letter Non-decrypted; no transcription; nothing found in print.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Project-level: Andrew Beling's DECODE reader session. No target-specific intervention.",
+    "tools": [
+      "Pillow (crops)",
+      "Python scripts in this folder"
+    ],
+    "models": [
+      "claude-opus-5.5",
+      "one blind AI helper for the second transcription"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Fetched DECODE images of the undeciphered Vienna letters and of the keys of Kt. 14 around f. 100.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "key from source",
+      "what": "Found the key on f. 98 (R1368), two folios before the letter; its null list includes ∞, the letter's first sign.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Key read twice (builder and blind helper); letter read once, blind, by the helper; builder checked lines A1-A2.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Frozen test, time-stamped by DigiCert 22:38:04 GMT before decoding: Latin coverage 0.421 against 1,000 shuffled keys (max 0.139), pass mark 0.40.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Read the decode as Latin sentences; 60 of 136 cipher words read strictly, 11 more in non-classical spelling.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "After the test: sign names settled on crops (letter x = key V sign r, letter chi = key Q sign x); blind second look by reader B at about 140 listed positions, 15 changes applied (v3). Coverage 0.503 vs shuffled max 0.160.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Second full transcription of the letter by the building agent (not blind), compared with reader B: 783 of 807 tokens equal; 24 differing tokens in 22 blocks settled by shape on enlarged crops before decoding; decoded once with the frozen key: coverage 0.519 vs shuffled max 0.162; 63/135 words read strictly.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "method": "read after matching with key from external sources",
+    "method_basis": "A compatibility test links the contemporary key two folios earlier to this letter. The surviving key is applied unchanged. No specific archival attribution of the key to this letter was located.",
+    "contribution": [
+      "transcription"
+    ],
+    "class": "not read",
+    "fraction_read": 0.467,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words_R1369.tsv (round-2 settled transcription): 135 cipher words, 63 read (R); 10 decoded only in a non-classical spelling (S) and 62 holes (H) counted unread; 73/135 = 0.541 with the S words.",
+    "key": "not applicable",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "notes": "Frozen test passed (0.421 vs shuffled max 0.139, pass mark 0.40); after a second full transcription settled on the image the decode reaches 0.519 and 63/135 words. Decoded, not read: under 80% with workable gaps.",
+    "gaps": [
+      {
+        "item": "signs □ (2), ϕ (6), ·50· (1) not in key R1368",
+        "blocker": "no-key-material"
+      },
+      {
+        "item": "62 hole words whose signs both readers agree on but which do not decode to a word (probable writer's slips or unrecognised words)",
+        "blocker": "workable"
+      },
+      {
+        "item": "10 words in non-classical spelling (d for t, e for i or ae)",
+        "blocker": "workable"
+      },
+      {
+        "item": "doubtful settlements A1 sign 38 (b/h), A9 sign 12 (stroke above v)",
+        "blocker": "workable"
+      },
+      {
+        "item": "writer, recipient, date; reverse of f. 100 not photographed",
+        "blocker": "needs-physical-access"
+      }
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "key sheet DECODE R1368, HHStA Kt. 14 Fasc. 20 f. 98, endorsed 'Ziffra missa e Spira'"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "key transcription, frozen test and partial reading with AI agents (Claude Opus 5.5), 11 Dec 2026"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R1369",
+        "label": "Latin letter, HHStA Chiffrenschlüssel Kt. 14 Fasc. 20 f. 100 (DECODE R1369)",
+        "transcription": "transcription_R1369.txt",
+        "decryption": [
+          "decryption_R1369.txt",
+          "words_R1369.tsv"
+        ],
+        "summary": "The letter mentions French and German cavalry. Its references to two dukes may concern Mayenne and Mercœur. It mentions debt, but the proposed sale, sum and currency depend on conjectural repairs.",
+        "language": "la",
+        "state": "decoded, not read",
+        "cipher_words": 135,
+        "holes": 72,
+        "reading": "reading_R1369.md",
+        "translation": "R1369_en.md"
+      }
+    ],
+    "key_file": "key_R1368.tsv"
+  }
+}

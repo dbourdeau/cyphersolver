@@ -622,3 +622,12 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - [x] key-rebuild: reading 1 extended by hand to 277 sign names; reading 2 rebuilt from the contemporary decipherments and extended on 14 Nov
 - [ ] retry, 14 Nov 2026: the open differences and the unresolved lines of reading 1 are to be reread on the image with both tables in view; not done in the round of the fold
 - [x] retry: c.60r block 1 unread signs, c.60r block 2, c.30r and c.50r retried with the extended table; WAINUT reread ten lines at zoom after its independent check
+
+## Blind human check of Gemini's 95% push, 14 Dec 2026 (William L. L. Williams V)
+
+Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections from AI image checks of the public archive images. Each was cropped from the image (no image committed; crop coordinates in the fixes TSV), boxed in red and shown to blind human readers with no words, values or expected answers; the submitter states that the answer keys were written before the answers came back; this is claimed, not verifiable (the key files in keys/ are dated 07:42, 08:13 and 08:18 EST, answers 08:10 to 08:20, so two key files fall inside the answer window, and the keys were committed after the answers; there is no external timestamp). Reader 1 is the submitter, William L. L. Williams V, who also asked for the check. The answers file holds five answers, all from reader 1, all as keyed (control OC2 included); there are no answers from other readers and no disputes. Sheets built and keys kept by Claude (Anthropic).
+
+- All four corrections upheld by reader 1: 30 Sep 1549 line 58 the 3 carries two dots below (cancelled, null): *fuesse tanto*; line 75 L-bar without dots: *meter*; 4 Aug 1548 c.10r A1.26 and A4.14 ys with one dot (y^s = ua, new row in `wainut/key.tsv`; ys-1dot = va elsewhere): *Genoua* (A4.14 stays [?d'Alua]).
+- Count: 30 Sep 1549 first passage 33 of 35 to 34 of 34 (the cancelled sign is not a word; 34 of 35 = 0.971 on the old basis); Philip, 4 Aug 1548, c.10r 75 to 76 of 80 (**0.950, no margin**). The figure of record is not changed here.
+- hallarse / hallarnos is not touched here: see PR #2312.
+- 76/80 for c. 10r is proposed; the table above and the profile keep 75/80 as the figure of record until a maintainer accepts it and a second person reviews the reading.
