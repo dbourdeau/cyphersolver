@@ -1,0 +1,118 @@
+{
+ "name": "5898",
+ "method": "visual",
+ "item": 497,
+ "pages": "41",
+ "source_pdf_sha256": "b31d4f7bfb51e85259c0ca6511c5585300c5c3f428fa04a657903b2dfd53cdcc",
+ "signs": 231,
+ "train": 127,
+ "reserve": 104,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.366503643238638,
+   -4.174440466440641
+  ],
+  "BZBK": [
+   -2.43196076577104,
+   -2.149869684989636
+  ],
+  "UTLH": [
+   -4.295752018455445,
+   -4.368414850189136
+  ],
+  "ZFLH": [
+   -4.124945918406088,
+   -4.100013108780751
+  ],
+  "JKGM": [
+   -4.31427790154153,
+   -4.3515825151250915
+  ],
+  "CEED": [
+   -4.299121691486028,
+   -4.3310273957367125
+  ],
+  "RBHD": [
+   -4.171566738857059,
+   -4.269665478513791
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 58.383401170372906,
+ "target": {
+  "observed": [
+   -2.149869684989636,
+   -2.149869684989636
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.0869480901612687,
+  "null_mean": -3.442976299039717,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "KIKV",
+  "zero": false,
+  "margin": 66.67277078330522,
+  "correct": 103,
+  "legible": 104,
+  "null": {
+   "observed": [
+    -2.031875181723809
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -2.942054491987159,
+   "null_mean": -3.3741225791067064,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "nombradoalsradolfo",
+   "huertagobrdesonoray",
+   "ordensndome",
+   "sustitutoquerecibafuerzasgralcalles",
+   "meatompane",
+   "callesestuvoayer",
+   "migo",
+   "regresoasonora",
+   "silasdificultadesconeeuu",
+   "ngralcalleedebe",
+   "servarelmandodelasfuerzasde",
+   "salirelgralcalles",
+   "cuestioninternacional"
+  ],
+  "BZBK-": [
+   "nombradoalsradolfo",
+   "huertagobrdesonoray",
+   "ordensndome",
+   "sustitutoquerecibafuerzasgralcalles",
+   "meatompane",
+   "callesestuvoayer",
+   "migo",
+   "regresoasonora",
+   "silasdificultadesconeeuu",
+   "ngralcalleedebe",
+   "servarelmandodelasfuerzasde",
+   "salirelgralcalles",
+   "cuestioninternacional"
+  ]
+ }
+}
