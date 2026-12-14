@@ -254,6 +254,42 @@
         "image_quality": "good",
         "notes": "7 cipher lines, 119 groups, four of them (211.119.127.28) in the left margin beside line 3. Two AI passes of the cipher lines agree on the first reading of all 119 groups (2 carry a second reading one reader allowed); the text was frozen and hashed before decoding (work/transcription.txt). The marginal groups are placed after the 5th group of line 3, where both readers, each on their own, describe a hash sign above the line; the rule was fixed before the reading. Two independent AI reviews against the image, read-only. Gemini 4 Neon through Antigravity (all files): before opening any file it described the marginal groups, the bar and the hash sign between 157 and 215, and read 24 groups from the image, all agreeing with the frozen text; it recounts 50 of 50 and would mark no hole. A model through Codex (the sign only) described the same marks before opening any file. Both note that the hash is as dark as the numbers but finer in stroke and may be the writer's or the decipherer's, and both count 47 of 51 for the order of the page. Mike German's one-pass transcription agrees on 117 of 119 groups. Not compared with the image by a person. See VERIFY.md."
       }
+    },
+    {
+      "id": "1689-01-07-p416",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 416 right (cipher, 14 lines): the cipher passage of the despatch of Warsaw, 7 January 1689 (clear closing and dated signature on image 417 left); catalogue 1773",
+      "date": "1689-01-07",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above lines R01-R14. Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 224,
+        "distinct": 93,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p416/transcription_1689-01-07.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00416 (full size, 3870x2672), right-hand page",
+        "image_quality": "good",
+        "notes": "14 physical cipher lines (R01-R14), 224 code groups, unclipped. Transcribed blindly from two cropped strips before decoding, with 3x zooms verifying 295 (E. K. Mt.), 224 (one-digit slip for 124 in anhero), and the struck clear sprochen between 209 and 18 on R05. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl): agrees on 224 and R05 and corrects 6 one-pass errors. No person checked the scans."
+      }
     }
   ],
   "system": {
@@ -865,6 +901,21 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the decryption, the key and the translation: it construes throughout (Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk ... unter der Decke; Gros Wunder wird es seyn ...). Image R0003597_00017 viewed at full size (4036 px): the four groups 211.119.127.28 stand in the left margin before R03 with a bar after them, and a hash sign stands above R03 over the gap after 157; the interlinear hand has dem Woiwoden von Poßen und dem von Plotzk, the order of the placed text. The placement is accepted: without von Posen the sentence has a Woywoden of no place beside dem von Plotzk, and as written the groups split dem. The translation follows the German. Not a person's check."
         }
+      },
+      {
+        "doc": "1689-01-07-p416",
+        "label": "7 January 1689, cipher on image 416 right (14 lines)",
+        "transcription": "p416/transcription_1689-01-07.txt",
+        "decryption": "p416/decryption_1689-01-07.txt",
+        "reading": "p416/reading_1689-01-07.md",
+        "translation": "p416/translation_1689-01-07.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Dörffler reports that Abbot Michał Antoni Hacki of Oliwa (Sobieski chief cryptographer) is travelling from Danzig to Warsaw offering secret services to Sweden in expectation of a promised reward for himself and Sarnowski, while Commissioner Cuypercroon warns that French ambassador Béthune has summoned Hacki for his intrigues; Dörffler vows to watch Hacki closely to uncover the secrets of French machination at court, adding that he will accomplish little without gifts.",
+        "read_share": 0.987,
+        "cipher_words": 75,
+        "holes": 1,
+        "note": "75 cipher words (clear bridges excluded): 73 literal, 1 one-digit slip inside a multi-group word (R02 224 for 124 in anhe[ro], counted as read), and 1 hole (R05 ver[sprochen]e, where Dörffler wrote clear sprochen, crossed it out, and omitted its cipher groups): 74 of 75 (0.987). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
       }
     ],
     "key_file": [
