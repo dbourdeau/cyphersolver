@@ -399,10 +399,19 @@ if __name__ == '__main__':
             gs = [g for part in groups(doc) for g in part]
             assert d['length']['tokens'] == len(gs) and d['length']['distinct'] == len(set(gs))
             assert t['doc'] == doc and t.items() >= measure(doc).items()
-            if t['state'] == 'decoded, not read':
-                continue
-            total += t['cipher_words']
-            holes += t['holes']
+            if doc in ('61-II', '109'):
+                assert t['state'] == 'read in part'
+                total += t['cipher_words']
+                holes += t['holes']
+            else:
+                assert t['state'] == 'decoded, not read'
+        # The January report contributes only the clause checked in run 4.
+        clause = [w for doc,i,_,w in segments() if doc == '9559' and 93 <= i <= 100]
+        assert clause == 'согласно полу[ч]енно[й] инструкции оставля[ю] за портом три дома'.split()
+        repairs = sum('[' in w for w in clause)
+        print('9559 three houses', len(clause)-repairs, '/', len(clause))
+        total += len(clause)
+        holes += repairs
         assert prof['system']['distinct_symbols'] == len({
             p for doc in DOCS for _,p,_,_ in units(doc) if len(p) == 2 and p.isdigit()})
         assert out['fraction_read'] == round(1-holes/total,6)

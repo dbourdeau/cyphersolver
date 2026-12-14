@@ -160,7 +160,7 @@
     },
     {
       "id": "9559",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 35–39, Catalogue 9559 · station 11, 159/I–V · 14 January [1921]",
       "date": "14 January [1921]",
       "year": 1921,
@@ -500,10 +500,10 @@
         "note": "Polish Cipher Bureau, Division II. Interlinear Russian on the related traffic and the reading of radio 61 Part 1."
       }
     ],
-    "fraction_read": 0.264237,
+    "fraction_read": 0.428571,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py checks the marked Russian readings against each -words.tsv and the unedited output. Whole documents 61-II, 109 and 9559 contribute 116/439 unchanged cipher words. Count each repair, doubtful word, number, cross-page join and interruption as a hole. Divisions in damaged text are estimates. In 9559 only the three houses passage and signature are proposed as readings. The remaining exact words are isolated. Exclude 162/op and both receptions each of 8533 and 8530. Also exclude 88 and 126. The two additional copies of 139 and fragment of 140 are witnesses only.",
+    "fraction_read_source": "replay.py checks each word ledger against the Russian and the raw output. Count 61-II (15/42), 109 (9/20) and only the three-houses clause of 9559 (6/8, words 93–100), giving 30/70 exact cipher words. Repairs, doubts, unresolved numbers and the cross-page join are holes. Exclude the signature and all other words of 9559, the remaining drafts and the extra witnesses.",
     "texts": [
       {
         "doc": "61-II",
@@ -589,14 +589,14 @@
         "doc": "9559",
         "label": "Catalogue 9559 · station 11, 159/I–V · 14 January [1921]",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "9559.txt",
         "decryption": "9559-raw.tsv",
         "reading": "9559-ru.md",
         "translation": "9559-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "Only the phrase about three houses and the signature are read in part. All other runs are decoded, not read. The December report supports the signature only. The surname needs a change of final letter.",
-        "note": "Station date, year inferred. Opening 37, closing 34. Seven breaks. Title and surname compared with a different report in 665/3. The corrected surname costs a hole.",
+        "summary": "The three-houses clause is read in part. The December report supports the signature, which needs a change of final letter. Only the clause enters the reading total.",
+        "note": "The 92/377 count measures the whole decode, including isolated words and seven breaks. Only 6/8 words in run 4, positions 90–140, count toward the target fraction.",
         "cipher_words": 377,
         "holes": 285,
         "read_share": 0.244032
