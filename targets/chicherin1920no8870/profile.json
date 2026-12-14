@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no8870",
+  "title": "Chicherin’s SALAMBO dispatch 8870 to Kopp, 4 November 1920",
+  "documents": [
+    {
+      "id": "6699",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 826–827, PDF pp. 126–127",
+      "date": "4 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin.",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The wrapper, repeated indicator and signed close are clear. The July press account corroborates the opening references and subject sequence."
+      },
+      "length": {
+        "tokens": 984,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=126",
+        "image_quality": "fair",
+        "notes": "984 visible letters in 197 physical groups across ff. 826–827. The three irregular groups are NPVS (4), AEAAIX (6) and UEIC (4). No masks. Both leaf links and the held PDF hash are in sources.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional single ragged 33-column transposition on all 984 visible body letters.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the research. GPT-6.2 Sol (high) transcribed and read the dispatch in separate passes and verified the package. GPT-6.3 Astra (high) coordinated and ran the column searches.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6699, its cited editions, and exact-dispatch searches. The July 1920 interview predates the telegram and was consulted after the projection reading freeze."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram scoring for period Russian transliteration",
+      "Fixed-order positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Freeze all 984 visible letters in 197 physical groups across two folios."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screen widths 11–34 and fit a provisional width-33 order to the entire ciphertext."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "The fixed-width observed fit scores 1.007418981 per position. The maximum of 39 shuffled refits is −0.163248878."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Freeze a bilingual reading from the projection alone, recording 79 exact, 59 repair and 5 unresolved spans plus 22 markers. Identify the explicitly cited July newspaper afterward."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Width and order were fitted to the full observed text using an existing language score. The independent projection-first bilingual reading is editorial and provisional.",
+    "key_file": "key.json",
+    "key_evidence": "The order round-trips the whole observed body. The original fit exceeds all 39 selected-width shuffled refits. The July newspaper corroborates references and topic sequence in the opening after the reading freeze.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood ratio, with 39 selected-width shuffled refits",
+      "file": "recovery/large.tsv",
+      "tokens": 984,
+      "score": 1.007418981,
+      "notes": "Best shuffled refit −0.163248878. Width was selected on this dispatch. No transfer to an independent cipher message was established."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue 6699 identifies the Warsaw intercept and its marked continuation.",
+        "source": "https://cyphersolver.com/solve/6699.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed the complete Warsaw witness in written groups.",
+        "source": "evidence/groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered a provisional width-33 order from ciphertext and produced a separate editorial bilingual reading.",
+        "covers": "provisional key to dispatch 8870",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Local apparent corruptions, staff names and closure",
+        "blocker": "workable",
+        "detail": "Fifty-nine spans require repair and five are unresolved in the frozen ledger. Keep JIBEIKO, JENU, IOHELIA and CGOI visible. Their identities or readings remain open."
+      },
+      {
+        "item": "Exact outgoing clear copy",
+        "blocker": "needs-physical-access",
+        "detail": "The July press account corroborates the interview reference in positions 1–362. An outgoing or other clear copy of the dispatch could test the later parts."
+      },
+      {
+        "item": "Reuse of recovered order",
+        "blocker": "workable",
+        "detail": "The shuffled controls use this same transmission. The order has yet to be verified on a separate telegram."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6699",
+        "label": "Chicherin to Kopp on the Pinsker interview, cipher staff and the French fleet",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 143,
+        "holes": 64,
+        "summary": "The projected dispatch cites a report of Kopp’s conversation with Pinsker, asks for a public refutation, discusses cipher personnel and asks about French naval activity.",
+        "note": "Counts use frozen non-marker spans as units. Of 143, 79 are exact, 59 need repair and 5 remain unresolved. The 64 latter units are holes in the repository comparator. The editorial text proposes readings beside the literal ledger."
+      }
+    ]
+  }
+}
