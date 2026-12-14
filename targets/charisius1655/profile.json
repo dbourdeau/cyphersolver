@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "charisius1655",
- "title": "Peder Charisius (The Hague) to 'Monsieur', 7 June [filed 1655; prob. 1664-1665]: mixed graphic-sign and numerical nomenclator cracked via Paul von Klingenberg's 1666-1667 embassy journal (catalogue #2542)",
+ "title": "Peder Charisius (The Hague) to 'Monsieur', likely 7 June 1664 or 1665 (filed in 1655 folder): mixed graphic-sign and numerical nomenclator cracked via Paul von Klingenberg's 1666-1667 embassy journal (catalogue #2542)",
  "documents": [
   {
    "id": "tkua_261381_img441",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Rigsarkivet (Copenhagen), TKUA Speciel del, Nederlandene B.44 (1646-59), folder 'Relationer fra Resident Peder Charisius 1655', Arkivalieronline unit 261381, image 441 right (API 48902531)",
-   "date": "7 June [filed 1655; internal evidence points to 1664-1665]",
+   "date": "likely 7 June 1664 or 1665 (filed in 1655 folder; leaf gives '7 Junij' only)",
    "year": 1655,
    "country": "Denmark",
    "route": "Peder Charisius (Danish resident at The Hague) -> 'Monsieur' (Danish envoy at the French court?)",
@@ -80,7 +80,7 @@
    "sibling key"
   ],
   "attack": "sibling key",
-  "human_role": "Viktor Kvant selected Class A 1600s target #2542 and directed the cross-archive key verification; AI agents performed dual blind transcription of #2542, external key extraction from Klingenberg Journal A (unit 673416), RFC 3161 holdout validation, and historical dating analysis.",
+  "human_role": "Viktor Kvant selected Class A 1600s target #2542 and directed the cross-archive key verification; AI agents performed both blind transcriptions of #2542, 6x zoom adjudication, external key extraction from Klingenberg Journal A (unit 673416), RFC 3161 holdout validation, and historical dating analysis. No person compared individual signs directly against the Rigsarkivet scans.",
   "tools": [
    "tools/holdout/freeze.py",
    "tools/holdout/measure.py",
@@ -156,7 +156,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.198; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.226"
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The 21-sign graphic alphabet and 74 nomenclator entries were extracted strictly from marginally-glossed cipher dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 1666-1667) and applied without modification to bare #2542 (77/83 = 92.77% mechanically decoded; RFC 3161 holdout lex 0.8226, z = +5.59, 0/200 -> VALIDATED).",
@@ -193,19 +193,20 @@
    "verification/key_klingenberg_letters_v1.tsv",
    "verification/key_klingenberg_full_v1.tsv"
   ],
-  "notes": "Catalogue #2542. Probable archival misfiling: undated '7 Junij' leaf filed in 1655 folder names Comte d'Estrades as French Ambassador at The Hague (in office 1663-1668; Pierre Chanut held the post in June 1655) and matches Klingenberg's 1666-1667 Hague cipher.",
+  "notes": "Catalogue #2542. Likely 7 June 1664 or 1665 (leaf gives '7 Junij' without year and is filed in the 1655 folder, but names Comte d'Estrades as French Ambassador at The Hague, in office 1663-1668, whereas Pierre Chanut held the post in June 1655; matches Klingenberg's 1666-1667 Hague cipher). Maintainers decide on catalogue entry.",
   "texts": [
    {
     "doc": "tkua_261381_img441",
-    "label": "Peder Charisius (The Hague) to 'Monsieur', 7 June [filed 1655; prob. 1664-1665]",
+    "label": "Peder Charisius (The Hague) to 'Monsieur', likely 7 June 1664 or 1665 (filed in 1655 folder)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_en.md",
     "language": "de",
-    "state": "read",
+    "state": "read in part",
     "read_share": 0.928,
     "note": "77/83 (92.77%) non-deleted tokens mechanically decoded strictly from Klingenberg Journal A; RFC 3161 holdout VALIDATED (lex 0.8226, z = +5.59, 0/200).",
-    "summary": "From The Hague on 7 June, Danish resident Peder Charisius writes regarding English naval preparations rumored to target Denmark and the Sound; he has urged members of the Dutch government to have the extraordinary Assembly of Holland maintain and expand its naval equipage in defence of the Danish king and his realms, and has spoken with the French Ambassador Comte d'Estrades, who promised upon arrival at the French court to urge vigorous French assistance."
+    "summary": "From The Hague on 7 June, Danish resident Peder Charisius writes regarding English naval preparations rumored to target Denmark and the Sound; he has urged members of the Dutch government to have the extraordinary Assembly of Holland maintain and expand its naval equipage in defence of the Danish king and his realms, and has spoken with the French Ambassador Comte d'Estrades, who promised upon arrival at the French court to urge vigorous French assistance.",
+    "translation": "reading_en.md"
    }
   ]
  }
