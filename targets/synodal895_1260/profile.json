@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "target": "synodal895_1260",
+  "title": "Festal Menaion of 1260 (GIM, Synodal 895), f. 176v: two-line mixed Glagolitic-Cyrillic marginal note in the first scribe's hand",
+  "documents": [
+    {
+      "id": "f176v",
+      "shelfmark": "State Historical Museum (GIM), Moscow, Synodal collection 895, f. 176v, lower margin (Gorskii-Nevostruev no. 477; Svodnyi katalog 1984 no. 176)",
+      "date": "1260 (the first scribe's part of the codex; colophon f. 212v dated 27 April 6768)",
+      "year": 1260,
+      "country": "Russia",
+      "route": "unknown",
+      "language": "Old Russian (Church Slavonic formula); line 1 undetermined",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The Cyrillic service heading on the same page ('оуспение пр(е)ч(и)стыя вл(а)д(ы)чица нашея б(огороди)ца', Gorskii-Nevostruev 1917 p. 137) shares the word 'нашея' with line 2 of the note."
+      },
+      "length": {
+        "tokens": 23,
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Drawn copy printed in Gorskii and Nevostruev 1917, otd. III ch. 2, p. 138 (archive.org scan, 2484 x 3472 px); signs matched to the Glagolitic block of Segoe UI Historic (transcription.txt)",
+        "image_quality": "fair",
+        "notes": "13 signs in line 1 plus two superscripts, 10 signs in line 2 plus a closing :·:. Counted by hand from the printed copy. The original leaf was not seen; the 19th-century copyist may have regularised shapes. Second pass 13 Dec 2026: signs 1, 4, 9, 14 revalued."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Glagolitic letters mixed with Cyrillic ones (щ, б, possibly ч) in an unskilled hand; Speranskii counted it as Glagolitic used as secret writing. Line 2 reads as plain Glagolitic; line 1 does not.",
+    "symbol_kind": "letters",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "doubled_letters": "unknown",
+    "sibling_key": "none",
+    "notes": "Titlo-like strokes over line 2 signs 14-15 and two superscript signs over line 1 signs 2-3."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Gorskii-Nevostruev 1917 (no reading), Speranskii 1928-29 p. 534 n. 4 ('cannot be read'), Svodnyi katalog 1984 no. 176 (no reading), 2009 survey of Glagolitic insertions no. 48 ('unclear'); web searches of 13 Dec 2026 found none.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Project-level: set the goal with /goal ('SOLVE https://cyphersolver.com/solve/3737.html'); no target-specific intervention recorded.",
+    "tools": [
+      "PIL crops",
+      "Segoe UI Historic Glagolitic chart",
+      "lattice.py",
+      "TOROT treebank word forms"
+    ],
+    "models": [
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "access",
+      "what": "Fetched the 1917 printed copy (p. 138) and heading page (p. 137), Speranskii's Slavia 7 p. 534, the 2009 survey PDF and the 1984 catalogue pages 198-199 (djvu.online images by curl with a Referer; the page shell needed Chrome).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Checked the four printed descriptions and the web (Russian queries) for a reading or a digitisation of the leaf; GIM catalogue answered 403 in Chrome.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Sign-by-sign transcription at 4-5x against a Glagolitic chart rendered from the Unicode names: А (7), Н (6), О, З, Т, П, Ш, Е, И, Ѧ secure; sign 1 (Ч-like), 9 (Ж?), 14 (Cyrillic щ), 15 (Cyrillic б), 16 (Ц?) uncertain.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference"
+      ],
+      "what": "Service heading on the same page used as a crib: line 2 signs 17-23 give 'а нашея', and 15-16 with the titlo fit the abbreviation бц҃а: '[щ] б(огоро)ца нашея'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "Line 1 ('ЧАНОЗНАТЖНАНП') tested under Cyrillic look-alike values, simple litoreya, a Glagolitic-to-Cyrillic numeral swap, Glagolitic alphabet shifts of ±1 and reversal.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Line 1 cribs: the full heading, 'канонъ', 'помози', 'августа', the scribe's name Леоукыи and the name Левонтии from another note; none fits the repeated А and Н positions.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Compared the drawn copy of the Glagolitic note in Sin. 478 (Gorskii-Nevostruev otd. II ch. 2, 1859, p. 48; read 'спаси г(оспод)и пом...'): + is А there too, but it is a different copyist and hand, so it settles none of the doubtful line-1 signs.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "technique": [
+        "manual reconstruction",
+        "contextual inference"
+      ],
+      "what": "Sign 9 re-read as Glagolitic Ⰹ (izhe: crossbar with end loops drawn as dots, over a stem; cf. line-2 sign 22) instead of Ж: signs 5-9 give 'знати', and with sign 3 as П (the P-shapes are close in this hand) 3-9 give 'познати'. Signs 1-2 and 10-13 ('…на н/п п') and the join to line 2 stay unread; 'на помощь б(огоро)ца нашея' would fit line 2's щ but needs letters the copy does not show.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "technique": [
+        "manual reconstruction",
+        "contextual inference"
+      ],
+      "what": "Whole-note frame '[ч]а(?) познати на н[…] п(омо)щь б(огоро)ца нашея': signs 13-14 as п(омо)щь under the titlo, 15-17 бца; uses 20 of 23 signs. Sign 1 binarised (three strokes, ч-like plus a loose vertical): Cyrillic Д ('да(и) познати') ruled out; superscripts over 2-3 unexplained; sign 12 is Ⱀ, not Ⰿ, so 'намъ' does not fit the shape.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "lattice.py: all combinations of plausible values for the doubtful signs (up to 1.2 million strings) segmented against 41,555 word forms from 15 TOROT texts. 'знати' and 'нашеѧ' in every top candidate; 'бца' or 'црца нашеѧ' for line 2; no word for signs 12-14.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Second pass against large letter renderings: sign 1 = К (kako), sign 4 = И (Ⰻ, triangle over oval), sign 9 = И (Ⰹ), sign 14 = Ч or Щ, P-shaped signs sorted into three classes. The earlier 'познати' and 'п(омо)щь' proposals are withdrawn; line 1 reads '… ни знати на …'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Three frames for the whole note: a rubric 'кан(онъ) … изна(и)ти на пр(е)ч(истыя) б(огороди)ца нашея'; a scribe's aside 'ка(ко) ни знати на …'; the heading's 'влады|ч(ица) б(огороди)ца нашея'. Each needs sign values the drawn copy does not settle.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "method": "not solved",
+    "method_basis": "Line 1 reads '… ни знати на …' and line 2 '… б(огоро)ца нашея'; the opening, signs 12-14 and 16 and the superscripts are unsettled, and three sentence frames compete. Only a drawn 1917 copy is available.",
+    "contribution": [
+      "none"
+    ],
+    "class": "not read",
+    "key": "none",
+    "fraction_read": "unknown",
+    "verification": [
+      "none"
+    ],
+    "notes": "Next step: a photograph of f. 176v from GIM, and comparison with other Glagolitic notes of the Novgorod-Pskov milieu (2009 survey nos. 47-51)."
+  }
+}
