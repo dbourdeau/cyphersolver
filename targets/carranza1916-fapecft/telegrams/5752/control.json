@@ -1,0 +1,132 @@
+{
+ "name": "5752",
+ "method": "OCR screen",
+ "item": 503,
+ "pages": "30-32",
+ "source_pdf_sha256": "de92527070dd7fc8d8a5d136e858c20b23e50ef9165b3e60804979043ed24bdd",
+ "signs": 310,
+ "train": 175,
+ "reserve": 135,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.105920025621142,
+   -4.326751512068289
+  ],
+  "BZBK": [
+   -2.3866292308058057,
+   -2.472609598217187
+  ],
+  "UTLH": [
+   -4.2204420678956165,
+   -4.143287036154005
+  ],
+  "ZFLH": [
+   -4.165690786838532,
+   -4.113787081065001
+  ],
+  "JKGM": [
+   -4.282061873163496,
+   -4.212941699557835
+  ],
+  "CEED": [
+   -4.323483772277832,
+   -4.387427627598798
+  ],
+  "RBHD": [
+   -4.09600704567773,
+   -4.003671888731144
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 87.31127932667727,
+ "target": {
+  "observed": [
+   -2.472609598217187,
+   -2.472609598217187
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.229652488673175,
+  "null_mean": -3.4572973174227255,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "KMIG",
+  "zero": false,
+  "margin": 102.5756741464138,
+  "correct": 135,
+  "legible": 135,
+  "null": {
+   "observed": [
+    -1.9596490811418603
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.0713889949851567,
+   "null_mean": -3.388587248244366,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "debyhaberinspirydoecconte",
+   "dodylmemorandum",
+   "laescenciadeelqunesemplawoenquedeban",
+   "sumpenderiansuiet",
+   "iradasihubieraalgunmot",
+   "lasco",
+   "njeturasenq",
+   "tasebasabaeraninfundadas",
+   "hadezaberprtendidoqu",
+   "fijaraunplzoparalasali",
+   "dque",
+   "anteesesioxurriaaldssi",
+   "identenosnr",
+   "amotivodesuspelder",
+   "noconccd",
+   "imesl",
+   "quejuzgni",
+   "qpirdao",
+   "nlatribuyoaaninguna",
+   "tracausael"
+  ],
+  "BZBK-": [
+   "debyhaberinspirydoecconte",
+   "dodylmemorandum",
+   "laescenciadeelqunesemplawoenquedeban",
+   "sumpenderiansuiet",
+   "iradasihubieraalgunmot",
+   "lasco",
+   "njeturasenq",
+   "tasebasabaeraninfundadas",
+   "hadezaberprtendidoqu",
+   "fijaraunplzoparalasali",
+   "dque",
+   "anteesesioxurriaaldssi",
+   "identenosnr",
+   "amotivodesuspelder",
+   "noconccd",
+   "imesl",
+   "quejuzgni",
+   "qpirdao",
+   "nlatribuyoaaninguna",
+   "tracausael"
+  ]
+ }
+}
