@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "target": "krasnyj1920",
+  "title": "Krasnyj, a Red Army radio communications report of 11 November 1920",
+  "documents": [
+    {
+      "id": "790",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/4 PDF pp.127–128, fols. 546–547. Relay 665/1 PDF p.8, fol. 7.",
+      "date": "11 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "5ak to 5ad (last letter doubtful). Radio chief Zamkov to the apparent Sixteenth Army radio service.",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 57,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/790/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703144208id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_4.pdf#page=127",
+        "notes": "Count all cipher fields in the first stream including damage. Clear matter and comparison copies excluded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Subtract 164320 and 023461 alternately from whole six-digit groups and read the pairs with the alphabet derived from Красный.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No matching plaintext located. Period capability and incomplete holdings are documented in PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Separated the relay and its original. Initial tests used the relay only.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "Digitwise subtraction failed to produce the report.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "The clear indicator selects the alphabet by the Bureau’s rule, and the relay prefix selects the alternating additive from the period settings.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Compared same-length Russian keywords and random alphabets, including the weaker closing sections. See compare.py.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Rechecked doubtful digits on the scans. The ledger excludes uncertain names, expansions and repairs.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.json",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The clear indicator selects the alphabet by the Bureau’s rule, and the relay prefix selects the alternating additive from the period settings.",
+    "key_evidence": "CAW 631/1 pp.47 and 59 supply the route and the alternating numbers. Compare the title and name in 655/2 p.51.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, key matching, testing and partial reading."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf#page=47",
+        "note": "CAW 631/1 pp.47 and 59 supply the route and the alternating numbers. Compare the title and name in 655/2 p.51."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "790",
+        "label": "L. dz. 790 / nr 310 · 11 November 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/790/tape.txt",
+        "decryption": "texts/790/decode.tsv",
+        "reading": "texts/790/ru.txt",
+        "translation": "texts/790/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A radio communications report gives a time and a list of numbers. Their function and two damaged intervals remain open.",
+        "cipher_words": 38,
+        "holes": 12,
+        "read_share": 0.684211,
+        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv."
+      }
+    ],
+    "fraction_read": 0.684211,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "26 strict words of 38 estimated cipher words in words.tsv. No credit for clear text, punctuation, variants or supplied words.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 164,
+      "types": 22,
+      "tokens_per_type": 7.45,
+      "score": -3.365,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.838,
+          "sd": 0.306,
+          "max": -4.824,
+          "z": 8.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.109,
+          "sd": 0.08,
+          "max": -4.029,
+          "z": 9.3,
+          "p": 0.1429
+        }
+      },
+      "power": -3.54,
+      "verdict": "pass",
+      "notes": "All edition pairs in message order, including gaps. Russian model from the Stomoniakov corpus via ru_validate.py."
+    },
+    "gaps": [
+      {
+        "item": "Address, time and number labels",
+        "blocker": "too-short",
+        "detail": "The abbreviated forms and isolated figures lack a parallel expanding them."
+      },
+      {
+        "item": "Groups 24 and 36–37",
+        "blocker": "illegible",
+        "detail": "The manuscript marks missing digits. The same reception was forwarded with shortened groups."
+      },
+      {
+        "item": "Final dash and isolated в",
+        "blocker": "too-short",
+        "detail": "The text gives no expansion of the last item before the signature."
+      }
+    ]
+  }
+}
