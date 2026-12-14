@@ -299,7 +299,15 @@
         "cipher_words": 19,
         "holes": 3,
         "read_share": 0.8421052631578947,
-        "note": "All three repairs count as holes. The table is a reconstruction."
+        "note": "All three repairs count as holes. The table is a reconstruction.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2278 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-14",
+          "note": "Applied the published table to cajeme/transcription.txt: output matches reading.md; p.51 of UNM 7103 sampled (header, first runs, guion marks) and agrees; 16/19 words firm, three repairs marked. Grade A for the exact words, repairs not checkable."
+        }
       }
     ],
     "key_file": "KEY.tsv"
