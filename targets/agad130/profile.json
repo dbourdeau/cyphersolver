@@ -193,11 +193,11 @@
     "note": "Letters: 365 sure, 23 probable, 16 restored, 3 unresolved of 407 (0.953; 0.951 without the human sheet). Words: 50 of 81 with no marked letter (0.617). The link between recto and verso is not read.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (the thread's agent, which made the reading), for Brice Dudout",
+     "by": "PR review of #2310 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
-     "independent": false,
+     "independent": true,
      "date": "2026-12-14",
-     "note": "Read as sentences against the translation: coherent French with marked letters in many words. Not independent: the reader made the reading and knew the score. The two hostile reviews were made by fresh Claude Opus 5.5 agents that had not made the reading; they saw the files and the scans, not an outside transcription. No person has read the text as sentences. The other maintainer may regrade."
+     "note": "Reran decode_grille.py --check (matches); read the decryption as French sentences with the writer's slips; counts recomputed 50/81 and 388/407; scans not opened."
     }
    }
   ],

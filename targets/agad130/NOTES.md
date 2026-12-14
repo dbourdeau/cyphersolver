@@ -60,7 +60,7 @@ transposition of plain French letters, not a substitution; it does not depend on
 The pre-registration (PREREG, in French) was written before any systematic transcription and before any key was applied.
 Its SHA-256 manifest (PREREG.md `a7bcfc12…182a`, key446.tsv, the French bigram corpus, measure.py; manifest
 `b0a632eb…bc27`) was timestamped by DigiCert (RFC 3161) at 08:05:06 GMT, 14 Dec 2026. It was not posted on the freeze
-registry #1023. One run of measure.py, 14 Dec 2026:
+registry #1023. One run of measure.py, 14 Dec 2026. The PREREG, its manifest, the DigiCert .tsr/.tsq files and measure.py are not in this folder, so the p < 0.001 result below cannot be checked from the repository (maintainer note, 14 Dec 2026); only the decryption is reproducible (`decode_grille.py --check`):
 
 - **H1, key 446 unchanged** (French bigram score per letter, against 1,000 random 12-pair reciprocal keys, seed 1412):
   rejected on 130 v.2-3, 130 v.5, 130 v.6 and 143 v.3 (decrypted score below the raw text and below the 99th percentile
@@ -164,7 +164,7 @@ Every marked cell, with the reading kept and the ground. A = pass A, B = pass B,
 - [x] clear-pages: the clear text of 130 scans 2-3 and 129 used for letter shapes only; no page is a decipherment of this
   leaf.
 - [x] known-keys: key 446 (`targets/branicki1757`, `targets/agad131`) tested on all blocks, rejected.
-- [ ] print: not searched for this letter (diplomatic correspondence of the 1766 Sejm not checked).
+- [ ] print: not done, kept as an open avenue: the diplomatic correspondence of the 1766 Sejm (Repnin, the King's use of plurality) has not been searched for this letter.
 - [x] key-rebuild: the grille is rebuilt from the verso and corrected to G0 (81 holes, one per orbit).
 - [x] retry: third blind look at 67 cells; human shape sheet AG1 on the two cells the threshold depended on.
 

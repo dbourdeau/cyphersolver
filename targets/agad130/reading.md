@@ -23,7 +23,7 @@ letters are holes). The cell-by-cell list of marks and their grounds is in NOTES
 ### Recto (scan 5), positions 0, 2, 1, 3
 
 {L}es Cou{r}s de P[e]ter{s}b[o]ur[g] [e]t de Berlin, n'accordent la P{l}uralit{é} que p{o}u{r} les [c]as
-oeconomiques {et} les Declarations de {g}uerre, et tous les aut{r}es objèts po{l}itiques, doivent avoir
+oeconomiques; {et} les Declarations de {g}uerre, et tous les aut{r}es objèts po{l}itiques, doivent avoir
 l'unanimité. Malg{r}é ces {p}{r}e{s}{c}ription[s] le {R}oi persiste à e[x]e.rcer la Pluralité sans e{x}ce{p}tion,
 et ne veu{t} accepter aucu[n] anc‹X›iens Jmpots mais les nouvea‹e›ux, l'augmentation d{a}ns le militaj{r}e,
 les [t]raités, [l]es [a]lliances, le.
