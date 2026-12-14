@@ -610,3 +610,11 @@ Filed by the maintainers from issue #1752 by yyw0220-rgb, who signs Youngwoo Yoo
 - [x] key-rebuild: reading 1 extended by hand to 277 sign names; reading 2 rebuilt from the contemporary decipherments and extended on 14 Nov
 - [ ] retry, 14 Nov 2026: the open differences and the unresolved lines of reading 1 are to be reread on the image with both tables in view; not done in the round of the fold
 - [x] retry: c.60r block 1 unread signs, c.60r block 2, c.30r and c.50r retried with the extended table; WAINUT reread ten lines at zoom after its independent check
+
+## Blind human check of Gemini's 95% push, 14 Dec 2026 (William L. L. Williams V)
+
+Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections from AI image checks of the public archive images. Each was cropped from the image (no image committed; crop coordinates in the fixes TSV), boxed in red and shown to blind human readers with no words, values or expected answers; answer keys were written before the answers came back (keys/, files of 07:42, 08:13 and 08:18 EST; answers 08:10 to 08:20). Reader 1: William L. L. Williams V; readers 2 and 3: members of his family, unnamed, who saw nothing else. Disputes were settled 2 of 3 on A/B specimen sheets. Controls: all answered as expected. Sheets built and keys kept by Claude (Anthropic).
+
+- All four corrections upheld by reader 1: 30 Sep 1549 line 58 the 3 carries two dots below (cancelled, null): *fuesse tanto*; line 75 L-bar without dots: *meter*; 4 Aug 1548 c.10r A1.26 and A4.14 ys with one dot (y^s = ua, new row in `wainut/key.tsv`; ys-1dot = va elsewhere): *Genoua* (A4.14 stays [?d'Alua]).
+- Count: 30 Sep 1549 first passage 33 of 35 to 34 of 34 (the cancelled sign is not a word; 34 of 35 = 0.971 on the old basis); Philip, 4 Aug 1548, c.10r 75 to 76 of 80 (**0.950, no margin**). The figure of record is not changed here.
+- hallarse / hallarnos is not touched here: see PR #2312.
