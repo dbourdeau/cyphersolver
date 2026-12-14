@@ -56,3 +56,9 @@ python targets/orlyk1713/verify_replay.py
 python tools/holdout/check.py orlyk1713
 python docs/_check_profile.py orlyk1713
 ```
+
+
+## Scope & Human Check Disclosure
+
+- **Key recovery, not a new reading:** Both the 1713–1714 training letters and the 1723 Thessaloniki letter (`0141–0143`) carry contemporary interlinear Latin decipherments written above the cipher numbers in `R0000481`. Because the interlinear Latin is visible on `0141–0143` (and quoted in the reader logs), the transcribers saw the plaintext; this target is therefore classed `key recovered based on adjacent plaintext` (`already solved`), not a new reading.
+- **AI transcription & RFC 3161 scope:** All transcriptions were performed by AI vision sessions; no person has yet compared individual cipher digits against the Riksarkivet scans. The DigiCert RFC 3161 timestamp (`2026-12-13T18:30:29Z`) proves that the frozen files existed unchanged prior to `measure.py`, not human visual checking or blind invisibility of the glosses. See `NOTES.md` and `reading_1723_en.md`.

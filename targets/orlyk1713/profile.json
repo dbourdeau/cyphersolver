@@ -87,7 +87,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Viktor Kvant directed the 394-page visual sweep of R0000481, selected the 1713-1714 -> 1723 cross-decade blind holdout design, and reviewed the RFC 3161 validation; AI agents transcribed, aligned with Soft Forward-Backward Semi-Markov EM, and ran the verification.",
+  "human_role": "Viktor Kvant directed the R0000481 survey and reviewed the 1713-1723 key structure and historical context; AI vision agents performed all training and 1723 transcriptions, EM alignment, RFC 3161 holdout testing, and replay verification. No person compared individual cipher digits directly against the Riksarkivet scans.",
   "tools": [
    "Soft Forward-Backward Semi-Markov EM (Python)",
    "tools/holdout/freeze.py",
@@ -179,8 +179,10 @@
     "language": "la",
     "state": "read",
     "read_share": 0.96,
-    "note": "Pre-registered DigiCert RFC 3161 blind holdout VALIDATED (coverage 0.9604, char 0.8676 vs 200 controls max 0.2547, z=+19.87); continuous SequenceMatcher 0.9083.",
-    "summary": "From exile in Thessaloniki on 1/12 July 1723, exiled Cossack Hetman Pylyp Orlyk appeals to Stockholm after being moved from Serres to the Mediterranean coast, reporting via a letter from his eldest daughter transmitted through St. Saphorin and Constantinople that his wife and family are in extreme destitution, and pleading for royal Swedish and British diplomatic intervention through Ambassador Stanyan at the Porte."
+    "note": "Key recovered from 1713-1714 adjacent plaintext and tested via DigiCert RFC 3161 on the 1723 letter (0141-0143, which also carries contemporary Latin glosses): coverage 0.9604, char 0.8676 vs 200 controls max 0.2547 (z=+19.87) -> VALIDATED. Spaced Latin reading & English translation in reading_1723_en.md.",
+    "summary": "From exile in Thessaloniki on 1/12 July 1723, exiled Cossack Hetman Pylyp Orlyk appeals to Stockholm after being moved from Serres to the Mediterranean coast, reporting via a letter from his eldest daughter transmitted through St. Saphorin and Constantinople that his wife and family are in extreme destitution, and pleading for royal Swedish and British diplomatic intervention through Ambassador Stanyan at the Porte.",
+    "reading": "reading_1723_en.md",
+    "translation": "reading_1723_en.md"
    }
   ]
  }
