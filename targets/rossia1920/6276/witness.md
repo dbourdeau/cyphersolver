@@ -1,0 +1,8 @@
+# CAW 6276
+CAW I.301.8.653 part 3, PDF pp. 17–18 (sheets 276–277), handwritten grid of Polish field radio station no. 10, L.dz. 89. Heading on p. 17: "Dnia 26/2 1920. Z stacji msk na stacje oxe o godz. 17.25. nr 1441 le 23/2 14 55 = au representant russe Litvinoff Copenhague = numero 240 (deux cent quarante) = rossia piat dwa dewiat tri". Closing on p. 18: "…vyppi atdwa / deviat tri vingt fevrier 1920 numero 350 = Tchitcherin".
+
+The page files are the transcription made from enlarged crops of the scan before any decryption (lane fable-astra-retry); every group has five cells. The clear closing indicator begins inside the last cipher group (vyp|pi at dwa deviat tri), so the body is 198 groups and three letters: 993 letters. The spoken indicator on the copy (5-2-9-3) lacks a digit; with the length rule of this link the sent indicator was probably 52993. Edits: vyppi → vyp and atdwa left out (clear text).
+
+Second looks at the scan after the key (review, 11 December 2026), not used in the decryption: row 3 group 2 [o/a]vtok, row 15 group 3 kh[h/b/l]pc, row 19 group 1 hp[n/m/?]si, row 25 group 3 en[i/j]ge; at row 21 group 1 a z-like stroke before x. An independent column read reproduces decryption.txt letter for letter.
+
+Doubtful in the reading: the negative [не] before сможем (one cell n), the eight commissars, and the date figure один пять (15) April. Three unread stretches: before Петровского (the lane suggests ЦИК, the Central Executive Committee), after полномочия (ЦИК и?) and after Совнарком. Marguerite Harrison's own account of her arrival (Marooned in Moscow, 1921) names the Birukov letter to Bonch-Bruevich.
