@@ -1,0 +1,7 @@
+# Field station 24, incoming stamp 190
+
+Reviewed with Codex (GPT-6). Field station 24 recorded this incomplete intercept three days before the separate radio 186. The date used here is the reception date. The sending date is lost. The adjacent p. 33 is a cover marked Oddział II. Searches included Astrakhan and Baku as possible station locations. The Astrakhan Cheka telegram to Dzerzhinsky indexed for the same date has different routing. No edition of this radio exchange was identified.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9609 | I.301.8.658, part 3, PDF 31,32, 140-group fragment, incoming stamp 190, field log 191 | Open. PDF 31,32, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Numeric groups include 011 900 758 906 290 250 038 556 832. Two handwritten forms, folios 308 and 309. The operator notes brak początku (beginning missing). Nine lines of groups continue for four more lines on sheet II, ending 431 900 290 201 855 276, then nr 186 awa and bak iz ath. The station gives 03:20 on 8 February and the incoming stamp reads 9 February. Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 011 900 758 906 290 250 038 556 832. The worked 100-group radio 186 on p. 12 is dated 11 February and opens 310 481 864 426. The four groups 254 363 303 925 at the end of sheet I also open radio 194 on p. 20, but here they continue 359 840 instead of 618. The repeated number and short shared run do not identify a second copy. |
