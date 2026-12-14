@@ -129,7 +129,9 @@ def md_table(entries, outcome=False):
         shelf = e['shelfmark'] + (f' ({arks})' if arks else '') + (f'; {e["folio_note"]}' if e.get('folio_note') else '')
         seen = '●' if seen_image(e) else '◇'
         lead = f"**{e['outcome']}**" if outcome else ('—' if priority(e) < 0 else f"**{priority(e)}**")
-        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']} **Open:** {e.get('open') or 'not recorded'}" if e.get('known') else e['status']
+        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']}" if e.get('known') else e['status']
+        if e.get('known') and e.get('open'):
+            st += f" **Open:** {e['open']}"
         who = f": {e['correspondents']}" if e['correspondents'] else ''
         scores = ' | '.join(str(e.get(k) or '—') for k in ('importance', 'solvability', 'difficulty', 'cls'))
         rows.append(f"| {lead} | {e['id']} | {e['date']} | {e['title']}{who} | {shelf} | {st} | {e['why']} | {scores} | {seen} |")
@@ -1043,7 +1045,9 @@ def agent_text(e):
             lines.append(f'    - {t}' + (f': {h}' if h else '') + (f'  (IIIF manifest: https://gallica.bnf.fr/iiif/ark:/12148/{t}/manifest.json)' if is_ark(t) else ''))
     lines += ['', 'WHAT IS KNOWN']
     if e.get('known'):
-        lines += [f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}', f'  Still open: {e.get("open") or "not recorded"}']
+        lines.append(f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}')
+        if e.get('open'):
+            lines.append(f'  Still open: {e["open"]}')
     lines += [f'  {"History and prior art" if e.get("known") else "Status"}: {e["status"]}',
               f'  Outcome so far: {outcome_text(e) or "not yet attempted by the project"}']
     if e.get('prior_art'): lines.append(f'  Prior-art check: {e["prior_art"]}')
@@ -1192,6 +1196,11 @@ def ww1_case_html(e):
 
 
 def solve_page(e, shell):
+    known = ''
+    if e.get('known'):
+        known = f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p>'
+        if e.get('open'):
+            known += f'<p class="ko"><i class="o">open</i> {esc(e["open"])}</p>'
     facts = f'''<dl class="facts">
     <dt>Date</dt><dd>{esc(e["date"])}</dd>
     <dt>Correspondents</dt><dd>{people_html(e)}{esc(e["correspondents"] or "unknown")}</dd>
@@ -1274,7 +1283,7 @@ def solve_page(e, shell):
 <div class="agentbox"><span class="sticker{STK[help_kind(e)]}" aria-hidden="true"><span><b>{HELP[help_kind(e)][0].replace(" ", "<br>")}!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">{html.escape(agent_text(e), quote=False)}</pre></div>
 
 {frame_html(e)}{help_note(e)}<h2>What is known</h2>
-{(f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p><p class="ko"><i class="o">open</i> {esc(e.get("open") or "not recorded")}</p>') if e.get("known") else ''}
+{known}
 {f'<p>{parts_html(e)}</p>' if parts_html(e) else ''}
 <p><b>{"History and prior art" if e.get("known") else "Status and prior art"}.</b> {esc(e["status"])}</p>
 <p><b>Outcome so far.</b> {esc(outcome_text(e) or "Not yet attempted by the project.")}{(" Prior-art check: " + esc(e["prior_art"]) + ".") if e.get("prior_art") else ""}</p>
