@@ -56,7 +56,8 @@ if __name__ == '__main__':
 
     if '--sensitivity' in sys.argv:
         with TemporaryDirectory() as tmp:
-            for doc, opts in [('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
+            for doc, opts in [(d, opt) for d in replay.RADIO_139
+                              for opt in (dict(variant='straight'), dict(body=True))] + [('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
                               ('109', dict(body=True)), ('109', dict(variant='59274')),
                               ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True)),
                               ('162', dict(variant='straight')), ('162', dict(variant='alternate')),
@@ -65,6 +66,8 @@ if __name__ == '__main__':
                 path.write_text('\n'.join(replay.validation(doc, **opts))+'\n',encoding='utf-8')
                 result = validator.validate(replay.HERE.name, pairs=path)
                 validator.show(f'{doc} {opts}', result)
+                if doc in replay.RADIO_139:
+                    assert result['verdict'] == 'pass'
                 if doc == '162':
                     assert result['verdict'] == 'pass'
                     if opts.get('nofig'):

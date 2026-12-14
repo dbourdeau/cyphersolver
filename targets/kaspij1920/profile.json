@@ -188,6 +188,68 @@
         "image_quality": "fair",
         "notes": "Station date, year inferred. Opening 37, closing 34. Seven breaks. Title and surname compared with a different report in 665/3. The corrected surname costs a hole."
       }
+    },
+    {
+      "id": "8530-14",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/1 p. 118, station 14 receipt 966, Catalogue 8530 · no. 139 · station 14 · 13 December [1920]",
+      "date": "13 December [1920]",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "ASA to AJA or AZA, station 14",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching plaintext found."
+      },
+      "length": {
+        "tokens": 105,
+        "distinct": 103,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8530-14.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118",
+        "image_quality": "fair",
+        "notes": "Catalogue tentatively reads 189. The typescript gives 139. The handwriting and three obscured groups plus one at the edge are retained separately."
+      }
+    },
+    {
+      "id": "8530-lwow",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4 pp. 51 then 50, Lwów Hughes copy, Catalogue 8530 · no. 139 · Lwów · 13 December [1920]",
+      "date": "13 December [1920]",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "ASA to AZA, Lwów",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching plaintext found."
+      },
+      "length": {
+        "tokens": 105,
+        "distinct": 102,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8530-lwow.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=51",
+        "image_quality": "fair",
+        "notes": "The first 103 groups are on PDF 51. PDF 50 begins with the last two groups before the next heading."
+      }
     }
   ],
   "system": {
@@ -200,7 +262,7 @@
       "width": "5",
       "separation": "mixed"
     },
-    "distinct_symbols": 89,
+    "distinct_symbols": 93,
     "diacritics": {
       "used": false
     },
@@ -222,7 +284,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked. No matching plaintext located for the January report or the two copies of no. 141."
+      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked. No matching plaintext located for the January report or the two copies of no. 141. No matching reading located for either copy of 139."
     },
     "inputs": [
       "images",
@@ -297,6 +359,12 @@
       "kind": "reading",
       "what": "Applied the existing table without assigning new letters. Compared the port signature with the December Bureau report and checked the three houses clause. The proposed seal and most of the January narrative lack corroboration.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Collated the 105 groups of station 14 receipt 966 with the Lwów reception of 139. Applied the unchanged gloss table separately. Eight exact words shared. Neither draft enters the reading total.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -343,14 +411,14 @@
       },
       "power": -3.323,
       "verdict": "pass",
-      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. 162-validation.tsv also passes alone, including a separate test without figures or closing. All tests are retrospective. Separate whole-wire tests in validate_ru.py pass for 9559 and station 5 of 8533. Station 14 is too short."
+      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. 162-validation.tsv also passes alone, including a separate test without figures or closing. All tests are retrospective. Separate whole-wire tests in validate_ru.py pass for 9559 and station 5 of 8533. Station 14 is too short. Both copies of 8530 pass separately."
     },
     "credits": [
       {
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-13",
-        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533."
+        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded."
       },
       {
         "who": "contemporary",
@@ -361,7 +429,7 @@
     "fraction_read": 0.264237,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py checks the marked Russian readings against each -words.tsv and the unedited output. Whole documents 61-II, 109 and 9559 contribute 116/439 unchanged cipher words. Count each repair, doubtful word, number, cross-page join and interruption as a hole. Divisions in damaged text are estimates. In 9559 only the three houses passage and signature are proposed as readings. The remaining exact words are isolated. Exclude 162/op and both receptions of 8533.",
+    "fraction_read_source": "replay.py checks the marked Russian readings against each -words.tsv and the unedited output. Whole documents 61-II, 109 and 9559 contribute 116/439 unchanged cipher words. Count each repair, doubtful word, number, cross-page join and interruption as a hole. Divisions in damaged text are estimates. In 9559 only the three houses passage and signature are proposed as readings. The remaining exact words are isolated. Exclude 162/op and both receptions each of 8533 and 8530.",
     "texts": [
       {
         "doc": "61-II",
@@ -458,6 +526,38 @@
         "cipher_words": 377,
         "holes": 285,
         "read_share": 0.244032
+      },
+      {
+        "doc": "8530-14",
+        "label": "Catalogue 8530 · no. 139 · station 14 · 13 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "8530-14.txt",
+        "decryption": "8530-14-raw.tsv",
+        "reading": "8530-14-ru.md",
+        "translation": "8530-14-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "A radio station appears to ask where to apply for instructions. The place, offices and reporting arrangements require repairs. Two receptions of the same dispatch.",
+        "note": "Catalogue tentatively reads 189. The typescript gives 139. The handwriting and three obscured groups plus one at the edge are retained separately.",
+        "cipher_words": 37,
+        "holes": 28,
+        "read_share": 0.243243
+      },
+      {
+        "doc": "8530-lwow",
+        "label": "Catalogue 8530 · no. 139 · Lwów · 13 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "8530-lwow.txt",
+        "decryption": "8530-lwow-raw.tsv",
+        "reading": "8530-lwow-ru.md",
+        "translation": "8530-lwow-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "A radio station appears to ask where to apply for instructions. The place, offices and reporting arrangements require repairs. Two receptions of the same dispatch.",
+        "note": "The first 103 groups are on PDF 51. PDF 50 begins with the last two groups before the next heading.",
+        "cipher_words": 37,
+        "holes": 28,
+        "read_share": 0.243243
       }
     ],
     "gaps": [
@@ -510,6 +610,11 @@
         "item": "8533, seal and request",
         "blocker": "no-key-material",
         "detail": "The copies share missing values in the apparent seal wording. No matching plaintext or complete period table found."
+      },
+      {
+        "item": "139, names, figures and request",
+        "blocker": "no-key-material",
+        "detail": "Neither copy supplies the missing letter or number values. No clear parallel settles the repeated digits or the reporting clause."
       }
     ]
   }

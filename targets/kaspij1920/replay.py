@@ -9,7 +9,8 @@ import sys
 HERE = Path(__file__).resolve().parent
 DOCS = {'61-II': 'validation.tsv', '109': '109-validation.tsv', '162': '162-validation.tsv'}
 # Whole-wire validation files for these are generated on demand.
-ADDED = {'9559', '8533-14', '8533-5'}
+RADIO_139 = ('8530-14', '8530-lwow')
+ADDED = {'9559', '8533-14', '8533-5', *RADIO_139}
 DOCS.update({d: None for d in sorted(ADDED)})
 DIVIDED = False
 POLYPHONY = {}
@@ -70,7 +71,8 @@ def groups(doc):
             parts[-1].extend(line.split())
     assert refs == (['nr 141/op', 'nr 101/op'] if doc == '109' else [])
     assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12], '162':[108,24,5,6,25],
-        '9559':[9,15,162,291,160,38,208,50], '8533-14':[61], '8533-5':[60]}[doc]
+        '9559':[9,15,162,291,160,38,208,50], '8533-14':[61], '8533-5':[60],
+        '8530-14':[105], '8530-lwow':[105]}[doc]
     fields = [g for part in parts for g in part]
     short = {i:g for i,g in enumerate(fields,1) if len(g) != 5}
     if doc == '9559':
@@ -136,8 +138,10 @@ def units(doc, variant=None):
             part[17] = variant
         digits = ''.join(part)
         singles = SINGLES.get(seg, ()) if doc == '162' and variant != 'straight' else ()
-        if doc in ADDED:
+        if doc in ADDED and variant != 'straight':
             singles = unpaired(digits, set(k) | {'14'})
+        if doc in RADIO_139 and variant != 'straight':
+            assert singles == {353}
         origin = [field+j for j,g in enumerate(part,1) for _ in g]
         ps, starts = [], []
         j = 0
@@ -150,6 +154,11 @@ def units(doc, variant=None):
             role = 'text'
             if i in stops:
                 role = 'separator'
+            elif doc in RADIO_139 and variant != 'straight' and i in (200,201,221,222,262):
+                # Proposed punctuation (14 08 and station 14's 74 20) and terminal 00.
+                # Retain any letter values in raw output and statistical tests.
+                assert ps[200:202] == ['14','08'] and ps[222] == '20' and ps[262] == '00'
+                role = 'padding' if i == 262 else 'separator?'
             elif doc in ADDED and i > max(stops, default=len(ps)) and (
                     doc.startswith('8533') or seg == 7):
                 assert not p.strip('0')
@@ -163,7 +172,7 @@ def units(doc, variant=None):
             elif doc == '61-II' and i >= len(ps)-2:
                 assert ps[-2:] == ['?4','20']
                 role = 'end?'
-            yield starts[i], p, k.get(p) if role in ('text','end?') else None, role
+            yield starts[i], p, k.get(p) if role in ('text','end?','separator?') else None, role
         field += nfields
 
 
@@ -184,7 +193,9 @@ def raw(doc):
 
 def validation(doc, variant=None, nofig=False, body=False):
     stream = list(units(doc, variant))
-    if body:
+    if body and doc in RADIO_139:
+        stream = stream[:223]  # before нр and the closing
+    elif body:
         stream = stream[:next(i for i,u in enumerate(stream) if u[1] == '101/op')]
     ps = [u[1] for u in stream]
     mask = set()
@@ -249,6 +260,8 @@ def files(build=False):
     run = [p for f,p,v,r in units('9559') if 187 <= f <= 477][89:140]
     assert ''.join(k.get(p,'·') for p in run) == 'согласнополу·енноиинструкцииоставляузапортомтридома'
     samples = list(rows('gloss.txt'))
+    exact139 = {p for d, _, span, w in segments() if d in RADIO_139 and '[' not in w
+                for p, _ in span}
     for page in {row[0].rsplit('.',1)[0] for row in samples}:
         counts = defaultdict(Counter)
         for loc, *pairs, eq, letters in samples:
@@ -256,9 +269,15 @@ def files(build=False):
                 for pair, value in zip(pairs, letters, strict=True):
                     if value != '?':
                         counts[pair][value] += 1
-        for pair in set(run[:8] + run[18:28] + run[36:]):
+        for pair in set(run[:8] + run[18:28] + run[36:]) | exact139:
             c = counts[pair]
             assert c[k[pair]] >= 2 and 2*c[k[pair]] > sum(c.values())
+    a, b = (groups(d)[0] for d in RADIO_139)
+    assert a[-2:] == b[-2:] == ['85664', '04000']
+    diff = [(i,x,y) for i,(x,y) in enumerate(zip(a,b,strict=True),1) if x != y]
+    assert len(diff) == 28
+    assert sum(x == y for x,y in zip(''.join(a), ''.join(b), strict=True)) == 484
+    check('8530-variants.tsv', ['field\tstation14\tLwow'] + [f'{i}\t{x}\t{y}' for i,x,y in diff])
     a, b = groups('8533-14')[0], groups('8533-5')[0]
     assert a[4] == '03857'
     assert [(i,x,y) for i,(x,y) in enumerate(zip(a[:4]+a[5:], b, strict=True),1) if x!=y] == [

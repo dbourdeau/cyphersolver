@@ -27,6 +27,16 @@ The closing is на·радио волинец воеиком яблонски. 
 
 [Transcription](109.txt) · [Raw output](109-raw.tsv) · [Word alignment](109-words.tsv) · [Russian](109-ru.md) · [English](109-en.md)
 
+## Catalogue 8530, radio 139, 13 December [1920]
+
+**Decoded, not read.** A radio station appears to ask where to apply for instructions. Its name, the order, the offices, the reporting instructions and both surnames need repairs. No expansion of Помкомарси is established. The printed year is absent from both headings.
+
+[Station 14 receipt 966](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118) has a second reception. The Lwów typescript has 103 groups on [part 4 p. 51](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=51) and ends with 85664 04000 above the next heading on [p. 50](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=50). Both give 13 December at 20.00, 105 groups and the same last six groups. The two transcriptions agree at 484 of 525 digit positions and 77 of 105 groups. [All 28 variants](8530-variants.tsv) are retained. No composite text or assignment of blame follows from this comparison.
+
+Each copy gives **9 of 37** estimated cipher words without repair. Both give согласно, за, в, говорится, радиостанция, куда, за, и. Station 14 also gives военком, Lwów от. Holding the boundaries fixed, all these words survive removing each gloss page in turn. The division of the damaged order and closing into words is provisional. Each […] is one unresolved numeric field. Even приказ costs a hole as the proposed приказа needs an ending. Neither reception contributes to the reading total.
+
+Pair alignment as for 9559 isolates digit 353 (one-based) on both sheets. Skipping it gives спправками. Skipping digit 355 ties and gives спрравками. Removing an entire 719 would give справками, an editorial conjecture. The proposed stops at aligned slots 201–202 (14 08) and 222–223 (74 20 on station 14, 14 20 at Lwów) stay outside the word count, as does terminal 00. The raw output and tests retain letters from doubtful stops. Straight pairing and a separate test without the closing from slot 224 both pass on each copy. Neither test licenses the bracketed English.
+
 ## Catalogue 8540, circular 1307, 19 December [1920]
 
 **Decoded, not read.** The circular appears to announce new call signs for field radio stations of the [11th] Army. The table gives `новие позивние рации груапи одиннадцатои армии` and later `полевая рация при`. The Russian draft marks the changes to новые, позывные, группы and одиннадцатой. The first verb is damaged. Only the topic and the repeated structure of the list are clear. The time, month, places, assignments and titles are provisional. There is no separate witness to the wording of the announcement.
@@ -62,6 +72,11 @@ Concatenate digits within each cipher run and take pairs across group and line b
 In 162/op, leave digits 3 and 176 of run 1 and digit 1 of runs 3 and 4 as unpaired breaks. Given budgets of 2, 0, 1, 1 and 0, those positions maximize the number of pairs in the initial 26-value table, counting 14 for alignment only. The budgets are assumptions. The straight pairing also passes the language test but loses much of the opening. Preserve single digits and all dots in the raw table. In the last field the literal 20 gives х. The whole field is a possible end mark, outside the word count.
 
 ## Transcription doubts
+
+- 8530, station 14 heading - read: 1[3?]9. Checked: image, decode, transcription. The catalogue tentatively has 189 and AJA. Lwów reads 139, AZA. The handwriting alone does not settle the calls or the operator’s name.
+- 8530, station 14 fields 7 and 21 - read: 50824 and 2171?. Checked: image, decode, transcription. The last figure at the edge of 7 could be 7. Lwów has 50829 and 11713. Neither proposed word is exact.
+- 8530, station 14 fields 33, 61 and 75 - read: 9?318, 5?404, 0719?. Checked: image, decode, transcription. Blue pencil or overwriting obscures these digits. Lwów has 93318, 50454, 07199. Keep the holes in the place, clarification and instructions.
+- 8530, Lwów fields 84, 98 and 100 - read: 912?6, 50593, 59506. Checked: image, decode, transcription. The damaged fourth digit of 84 stays open against 99226. The faint 0 and 6 in the closing agree with station 14, giving нец and енк.
 
 - 8533, station 14 field 18 - read: 58459, with 58259 in the first transcription and station 5 field 17. Checked: image, decode, transcription. The open angle resembles 4 in 15948. This gives сербовуу against гербовуу. Neither counts. The red stroke through 99477 and overwritten last 2 in 54022 leave those readings less certain.
 - 8533, station 5 field 5 - read: 93857. Checked: image, decode, transcription. The initial loop appears overwritten. Station 14 has both 03857 and 93857. Retain the latter in station 5 without adding the former.
@@ -108,11 +123,13 @@ python targets/kaspij1920/validate_ru.py --json --sensitivity
 python targets/kaspij1920/validate_ru.py --control
 ~~~
 
-Each input is tested separately. The extra validation tables for 9559 and the two copies of 8533 are rebuilt in a temporary directory. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
+Each input is tested separately. The extra validation tables for 9559 and both receptions each of 8533 and 8530 are rebuilt in a temporary directory. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
 
 | Input | Assigned | Four-letter windows | Score | Best random | Best refit | Verdict | Fake control |
 |---|---:|---:|---:|---:|---:|---|---|
 | 61 Part 2 | 223 | 161 | −2.880 | −4.766 | −3.557 | pass | fail |
+| 8530, station 14 | 231 | 150 | −2.869 | −5.034 | −3.635 | pass | fail |
+| 8530, Lwów | 225 | 142 | −2.591 | −4.801 | −3.749 | pass | weak |
 | 9559 | 1969 | 1246 | −2.673 | −4.806 | −4.272 | pass | fail |
 | 8533, station 14 | 128 | 75 | −2.950 | — | — | too short | underdetermined |
 | 8533, station 5 | 130 | 89 | −2.917 | −4.872 | −3.455 | pass | underdetermined |
@@ -125,6 +142,8 @@ For 162/op the alternate digits give −2.793 against −3.652 and, with the sam
 Masking probable figures and the damaged final separator in the November texts still gives a pass on 151 and 87 windows respectively. The body of 109 alone gives 70 windows, below the required 80. Its pass depends on including the recurring closing. At field 35 the alternative 59274 is underdetermined. Leaving the digit open as 5?274 passes, but becomes weak if the date is masked too.
 
 ## Remaining gaps
+
+- 8530, station name, command, request and closing - blocker: no-key-material. The copies share unresolved values and an ambiguous repeated run. No figure table or clear version located.
 
 - 9559, figures, narrative and service numbers - blocker: illegible. The interruptions, dots and crossing strokes leave parts of the report unresolved. No duplicate found.
 - 8533, request and seal - blocker: no-key-material. Both copies leave the same missing values. No plaintext or complete contemporary table found.
@@ -140,6 +159,8 @@ Masking probable figures and the damaged final separator in the November texts s
 
 ## Escalation
 
+- [x] Collated both copies of 139, tested direct and aligned pairs and removed the closing. Checked related January no. 34 in 665/2, the Bureau papers in 665/3 and the print sources. The January order concerns a similar subject but has different dates and groups. No original station log available.
+
 - [x] Compared the December report and Bureau translation with 9559, collated both copies of 8533 and repeated the test with 58259 (still 75 windows). Searches of 665 and the print sources below left no matching clear copy. The original naval logs were unavailable.
 
 - [x] siblings — Compared 162/op with 8/op and the Ostrowski address. Checked the glossed messages, the ending of 61 Part 1, and the address, date and signatures on 108, 110 and 112. The [other form on part 4 p. 69](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=69) is 108, dated 26 November with 96/op.
@@ -154,3 +175,5 @@ Masking probable figures and the damaged final separator in the November texts s
 Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earlier decipherment of 61 Part 1. Daniel Bourdeau’s catalogue surveys identified the catalogue entries. The replay uses the Cyrillic escapes from trud1920 via kwadrat1921. Credit to tttzqw / Gemini 4 Carbon for the Russian corpus in stomoniakov1921 and to Wikipedia contributors for its text.
 
 AI disclosure. Google Gemini assisted with transcription, the first readings and internal review of the gloss table. OpenAI Codex assisted with the table, scan comparisons, internal review of the readings, translation, testing and packaging. All model reviews were internal.
+
+For 8530 Google Gemini found the Lwów copy and proposed the reading. OpenAI Codex reviewed it internally, collated the copies and prepared the edition.
