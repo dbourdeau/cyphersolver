@@ -2530,11 +2530,11 @@ PAGES = [
          blurb='Two cipher telegrams from It&ocirc; Miyoji to the Prime Minister, in the National Diet Library&rsquo;s It&ocirc; Hirobumi Papers (344-5 and 344-7), in a reciprocal substitution of katakana. The table was rebuilt from the clear and cipher copies of Sameshima&rsquo;s telegram of 23 August 1896 filed in the same folder; two entries (&#12501; and &#12511;) were fixed from the telegrams themselves. Both read as continuous Japanese: a draft ordinance on the costs of civil administration, and an opinion on an ordinance for occupied territory. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Lieutenant General Kawakami has asked me to obtain your views.&rdquo;',
          rights='National Diet Library, It&ocirc; Hirobumi Papers (public domain mark); transcription, key and reading by Craig Vander Galien with AI tools'),
-    dict(slug='lematin1895auffay', label='B. B. in Le Matin 1895', year='19 August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='solved', stt='key from the ciphertext',
-         title='B. B. in Le Matin, 19 August 1895',
-         blurb='A lovers&rsquo; notice in the personal column of Le Matin with five cipher words among clear French. Each letter is moved 15 places along the alphabet. The shift was recovered from pattern words in the other B. B. notices of 1895 (<em>toujours</em>, <em>je t&rsquo;aime</em>), and it gives all five words: <em>partir</em>, <em>Auffay</em>, <em>jusqu&rsquo;au</em>, <em>je t&rsquo;aime</em>.',
-         quote='&ldquo;T&acirc;chez partir bient&ocirc;t. Serons &agrave; Auffay jusqu&rsquo;au 26. Je t&rsquo;aime.&rdquo;',
-         rights='Le Matin, Paris, 19 August 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1895auffay', label='The B. B. notices in Le Matin 1895', year='February&ndash;August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='partial', stt='key from the ciphertext',
+         title='The B. B. notices in Le Matin, February&ndash;August 1895',
+         blurb='Twenty notices in the personal column of Le Matin, from a soldier and the young woman he is courting, with 90 words in cipher among clear French. Each letter is moved 15 places along the alphabet; the shift was recovered from two pattern words of the series, <em>toujours</em> and <em>je t&rsquo;aime</em>. It reads 73 of the 90 words as printed, and 15 more after correcting a printing slip: <em>consign&eacute;</em>, <em>permission</em>, <em>man&oelig;uvre</em>, <em>oncle</em>, <em>m&egrave;re</em>, <em>embrasser</em>, <em>Auffay</em>.',
+         quote='&ldquo;Venez dimanc[h]e minuit, [j]&rsquo;ai 2 jours. Voudrai embrasser BB avant d&eacute;part.&rdquo;',
+         rights='Le Matin, Paris, February&ndash;August 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
     dict(slug='nyconsulate1895', label='Key No. 381, New York consulate 1895&ndash;1902', year='1895&ndash;1902', y=1898, place='St Petersburg &rarr; New York', st='stuck', stt='key in part, not read',
          title='Russian Foreign Ministry circulars to the New York consulate in key No. 381, 1895&ndash;1902',
          blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
@@ -2560,6 +2560,10 @@ PAGES = [
          blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone and later confirmed by a period key sheet. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
          quote='&ldquo;Aplaudo resuelvas regresar. Embajador Wilson considera necesario vuelvas pronto ayudar&rdquo;',
          rights='Images: CEHM-Carso, Fondo X-1 (manuscritos de Francisco Le&oacute;n de la Barra), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
+    dict(slug='dresden1913', label='S.M.S. Dresden radio telegram 1913', year='10 April 1913', footer_date='December 2026', y=1913.27, place='S.M.S. Dresden &rarr; Admiralstab, Berlin', st='partial', stt='key from the ciphertext',
+         title='S.M.S. Dresden to the Admiralstab (&ldquo;Pugio&rdquo;), radio telegram of 10 April 1913',
+         blurb='Eight ten-letter code words radioed by the cruiser Dresden four days after she left Kiel for the Adriatic, sent under the Admiralstab&rsquo;s peacetime cover address Pugio. The slider setting 720 was recovered here by searching all 1,000 settings of the Default slider over the Verkehrsbuch: it is the only one that puts four groups on known entries. They read Dresden, Mittelländisches Meer and Mittelmeer-Division; four groups need the codebook itself.',
+         quote='&hellip; Dresden Mittelländisches Meer &hellip; Mittelmeer- Division &hellip;', rights='U.S. National Archives, RG 242, T1022 roll 1126, frames 40-41, via the National Archives Catalog'),
     dict(slug='landmann1913', label='Postcard to Else Landmann 1913', year='13 June 1913', footer_date='December 2026', y=1913.45, place='local delivery (probably Glauchau)', st='solved', stt='ciphertext-only break',
          title='Cipher postcard to Else Landmann, 13 June 1913',
          blurb='A German postcard signed &ldquo;Fliege&rdquo; to Else Landmann, headed K&ouml;nig-Georg-Stift, from the Tobias Schr&ouml;del collection (HCPortal 929, DECODE 3136), written with the digits 0 to 9 for the consonants and the vowels in clear. The key was fitted to the card&rsquo;s repeated groups and German vocabulary; 99 of its 100 cipher groups re-encode from the proposed words, and 20 positions admit another word and are fixed in context. A crowded table, a travelling basket, Sunday evening, and coffee at four on the sixteenth. Contributed by Craig Vander Galien with AI tools.',
@@ -5116,6 +5120,7 @@ IMAGES['pandolfini1482'] = None
 IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
 
+IMAGES['dresden1913'] = ('dresden1913_cipher.jpg', 'The eight code words of Dresden&rsquo;s radio telegram, typed copy', 'U.S. National Archives, RG 242, T1022 roll 1126, frame 41, via the National Archives Catalog')
 IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
 
 IMAGES['tsas187240'] = None
