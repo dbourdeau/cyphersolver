@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "target": "fraser1765",
+ "title": "Fraser to Gage, Illinois 1765: cipher postscript deciphered in part; tests missed, reading unfinished",
+ "documents": [
+  {
+   "id": "postscript",
+   "shelfmark": "William L. Clements Library, Thomas Gage Papers, American Series vol. 137 folder 4, images 29–30",
+   "date": "after 27 April 1765, about late April to mid-May",
+   "year": 1765,
+   "country": "Great Britain",
+   "route": "Alexander Fraser, Illinois -> Thomas Gage",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found in the bounded prior-work search; clear parallels exist in Fraser letters of 14 and 15 May."
+   },
+   "length": {
+    "tokens": 563,
+    "unit": "symbols",
+    "measured": true,
+    "file": "data/six_units.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Six blind AI readers; original files in readers/; all aligned positions retained.",
+    "image_quality": "fair",
+    "notes": "563 aligned units, including composite letter forms; 476 sure under the literal frozen rule. Six-reader script formerly counted 519 sure and 92/140 words under a looser rule; corrected count 75/140. This is an alignment-unit count, not a count of alternatives in the text file."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Letter substitution with twelve reciprocal pairs and retained word breaks; two pair directions are unattested in accepted words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 24,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "AQ and DX are attested one way only in accepted words; reciprocity is assumed for their other directions."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in sources listed in NOTES.md; Carter vol. 2, CO 5/83 itself, later Fraser hits and several correspondents papers unchecked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and method. AI agents made the transcriptions, tests, audit and package; no person has checked.",
+  "models": [
+   "claude-opus-5-5",
+   "GPT-6"
+  ],
+  "first_date": "2026-11-17",
+  "last_date": "2026-11-17"
+ },
+ "solution": [
+  {
+   "kind": "literature search",
+   "what": "Bounded prior-work search recorded source by source; no decipherment found; clear parallels found after key recovery.",
+   "result": "partial"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Plan 1 fitting gate 0.662 below 0.70: void.",
+   "result": "failed"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction",
+    "key-structure hypothesis"
+   ],
+   "what": "Twelve reciprocal letter pairs fitted on training lines after plan 1. Plan 2 held-out score 0.678 below 0.80; controls maximum 0.254.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Independent blind test 0.811 below 0.85; 1,000 random pairings maximum 0.197: miss.",
+   "result": "failed"
+  },
+  {
+   "kind": "transcription",
+   "what": "Six blind readings retained. Literal frozen-rule audit gives 75/140 cipher slots accepted; saved looser script gave 92/140, first choices 107/140.",
+   "result": "partial"
+  },
+  {
+   "kind": "control",
+   "what": "E/F consistency only: 0.797, shuffled maximum 0.195, no pre-set pass mark. Not another test.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The pair table was recovered from ciphertext before external clear parallels were found; planned tests did not meet their marks.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.5357142857142857,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "data/six_words.tsv: 75 READ of 140 cipher word slots under literal frozen rule; every marked word excluded.",
+  "verification": [
+   "historical consistency"
+  ],
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "22 cipher word slots the image does not settle and 11 with clear signs that are not the word, listed in NOTES.md (Transcription doubts)",
+    "blocker": "illegible",
+    "detail": "Blotted signs and letter forms the writer made alike (g/q, the K/R capital); an AI image check of 13-14 Dec 2026 settled 32 of the 65 slots excluded by the literal rule (107/140 with them; the measured share stays 75/140)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "postscript",
+    "transcription": "transcription.txt",
+    "decryption": "mechanical.txt",
+    "reading": "diplomatic.txt",
+    "language": "en",
+    "state": "decoded, not read",
+    "read_share": 0.5357142857142857,
+    "summary": "Fraser describes recovering his despatch, the capture of his men and his surrender to save them, then awaiting Croghan. Marked contextual reconstruction; no independent reading review.",
+    "note": "Package in progress. Do not present supplied words as mechanically read."
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: ciphertext-derived key and audited partial reading.",
+    "date": "2026-11-17"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Six blind AI transcriptions organised by Andrew Beling.",
+    "date": "2026-11-17"
+   }
+  ],
+  "notes": "No reading_review recorded. All three planned tests void or miss. Original 137/139 withdrawn; saved 92/140 uses looser rule than frozen plan. No new validation run."
+ }
+}
