@@ -63,7 +63,7 @@ Ten unfinished working leaves in this mixed dossier show no sustained solution. 
 ## Transcription doubts
 
 - Pencil slashes (6191 pp.30–31) - read: see all 18 differences in variants.tsv; checked: image, decode, transcription; compare p.32. Prefer the second reading for the edition, including 384231, 308299, 191983 and 114783. The last clause after армии remains obscure.
-- 334252 (6197 p.130) - read: 324252 in the second transcription; checked: image, decode, transcription; the change gives помделегата. The seven-figure field remains masked. On 6198 the contested leading 6/5 of 684291 is discarded either way. Field 36679 is short.
+- 334252 (6197 p.130) - read: 324252 in the second transcription; checked: image, decode, transcription; the change gives помделегата. The seven-figure field remains masked. On 6198 the contested leading 6/5 of 684291 is discarded either way. Field 86679 is short (both transcriptions had 36679; the scan, PDF 3.103, shows 8, corrected in the PR review of #2286; no word changes).
 - 938711, 171172, 133329 (6205 p.91) - read: alternate 938701, 177172, 183329; checked: image, decode, transcription; they give лько днеи and его. The 3/8 remains close. The extra word belongs only to the second count. Leave 50847? open.
 - 237245 and 07849?, 0293?1 (6203 pp.113, 122–123) - read: first copy in the count; checked: image, decode, transcription; p.113 lacks 237245. Retain all three versions.
 - Duplicate runs and short fields (6196, 6200, 6201, 6204, 10642) - read: splits above; checked: image, decode; preserve struck 815475 as a cancellation, the overlong and clipped fields as written and 75?261 unresolved.
