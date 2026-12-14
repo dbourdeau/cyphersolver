@@ -59524,13 +59524,13 @@
    "shelfmark": "HStAD, D 4, 245/1",
    "folio_note": "233 images; 220 letters; the cipher passages are on spreads 015-027, five letters of 1649",
    "cls": "C",
-   "status": "Finding aid: \"Enthält zum Teil chiffrierte Briefe\". Eight images sampled 3 Nov 2026 at low resolution; cipher pieces not located then. Located 11 Dec 2026 (PR #1846, targets/sophie1644): spreads 015-027, five letters of 1649, with person signs and an inline letter cipher (36 words), not read; the cobe1644 key does not fit.",
+   "status": "Finding aid: 'Enthält zum Teil chiffrierte Briefe'. Cipher located 11 Dec 2026 (PR #1846, targets/sophie1644): spreads 015-027, five letters of 1649, with 105 graphic person signs (16 types, unread) and an inline letter cipher. The inline letter cipher (37 words, four letters) was read 13 Dec 2026 with a one-to-one key rebuilt by Luca Müller with Claude (issue #2097); a person's check of the frames is owed. The person signs are open.",
    "why": "A mother and son writing privately over 26 years.",
    "importance": 2,
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from the finding-aid description during the Nov 2026 German portals sweep 2 (research/sweep_2026-11_german_portals_2/); not viewed",
-   "verify": "Cipher located 11 Dec 2026 (spreads 015-027, PR #1846); frames 081-233 not yet screened. Earlier (review 3 Nov 2026): Blocker: cipher not located. The finding aid says 'Enthät zum Teil chiffrierte Briefe', but contact sheets of images 0-159 and 160-233 and crops of 48, 51, 84, 133 and 186 showed only ordinary German script. Small sheets could hide short runs, so it is not ruled out.",
+   "verify": "Cipher located 11 Dec 2026 (spreads 015-027, PR #1846). Person signs unread; frames 081-233 not yet screened. Earlier (review 3 Nov 2026): Blocker: cipher not located. The finding aid says 'Enthät zum Teil chiffrierte Briefe', but contact sheets of images 0-159 and 160-233 and crops of 48, 51, 84, 133 and 186 showed only ordinary German script. Small sheets could hide short runs, so it is not ruled out.",
    "links": [
     {
      "label": "Arcinsys HStAD, D 4, 245/1",
@@ -59583,7 +59583,8 @@
     "duplicates": "known.py on 'D 4, 245/1', 'Sophie Eleonore', 'Ludwig VI': no catalogue entry or target covers these letters; catalogue 568 is Georg II's war correspondence (D 4 Nr. 7/6 etc.) and a different document group.",
     "verdict": "open"
    },
-   "repository": "hstad"
+   "repository": "hstad",
+   "outcome": "attempted, open"
   },
   {
    "id": 2030,
@@ -72583,6 +72584,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
+   "as_of": "2026-12-13",
+   "open": "Seven cipher lines on c. 736r, no reading on record. The letter of 10 January 1522 it answers (ASF, Otto di Pratica, Responsive 19, cc. 447-448, with a decipherment at c. 450) is a candidate crib source; not yet photographed or compared.",
+   "known": "Finding aid research/galeotto_1522 (PR #2099, inventory check only, no images, no sign values) lists 15 dispatch and decipherment pairs of early 1522 from the Otto di Pratica inventory (Strumenti CCVII). Whether the 728 cipher shares a key with them is untested.",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -72673,9 +72677,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-13",
    "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
-   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key.",
+   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key. Finding aid research/galeotto_1522 (PR #2099, inventory check only) lists early-1522 dispatch and decipherment pairs from the Otto di Pratica inventory, including 29 March and 1-3 April 1522 pairs to compare with 733; a shared key is untested.",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -94699,40 +94703,6 @@
    "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: the source lists 410 deciphered examples under Verkehrsbuch (VB), including 184 modern readings."
   },
   {
-   "id": 3145,
-   "counted": true,
-   "year": 1913,
-   "date": "April 12, 1913",
-   "title": "NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913",
-   "correspondents": "",
-   "place": "",
-   "language": "unknown",
-   "region": "Other",
-   "shelfmark": "NARA, RG 242, T1022, roll 1126, frame 0041, April 12, 1913",
-   "cls": "",
-   "seen": "catalogue",
-   "source": "WWI Cipher Repository",
-   "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
-   "why": "Tsingtau and ships abroad 1910–1914",
-   "repository": "nara",
-   "links": [
-    {
-     "label": "WWI Cipher Repository",
-     "href": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1126-0041-vb"
-    }
-   ],
-   "ww1": {
-    "listing": "undeciphered",
-    "checked": "2026-11-22"
-   },
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects documented diplomatic, military or intercepted traffic without a specific major event established for this case. Solvability and difficulty reflect the material listed: the source lists 410 deciphered examples under Verkehrsbuch (VB), including 184 modern readings."
-  },
-  {
    "id": 3147,
    "counted": true,
    "year": 1914,
@@ -113298,6 +113268,8 @@
   },
   {
    "id": 3737,
+   "outcome": "attempted, open",
+   "known": "Attempted 13 Dec 2026 (targets/synodal895_1260): line 1 reads '… ни знати на …' and line 2 '… б(огоро)ца нашея', echoing the page heading; the opening, signs 12-14 and 16 and two superscripts are unsettled. Only the 1917 drawn copy is available; a photograph of f. 176v is needed.",
    "title": "Mixed-script marginal note in the 1260 portion of the Synodal festal Menaion",
    "shelfmark": "State Historical Museum, Moscow, Synodal collection 895, f. 176v, lower margin",
    "date": "Circa 1260 by Speranskii’s assessment of the hand",
@@ -116733,7 +116705,7 @@
    "difficulty": 4,
    "folio_note": "One short cipher recorded on a rear leaf alongside Latin and Middle English verses and ownership inscriptions. The digital manifest labels rear images by letters and binding position.",
    "why": "The Parker image places the cipher between the Latin and Middle English verses described by James. His transcription and Bischoff’s marked-p comparison can be checked against the original.",
-   "status": "James transcribes the cipher. Bischoff compares it with a medieval vowel-substitution method and records it as unexplained. No later reading located.",
+   "status": "Attempted 13 Dec 2026 (targets/fitzhugh1425): the struck p signs are the Porta/Schwenter vowel system (p/q struck 1-5 times = a e i o u; Bischoff 1954 p. 27), giving i, e, e, o, i; the other 17 signs are neither plain letters nor a shift, and shifts, following-letter rules, numeral readings, cribs from the leaf and an isomorph search over Latin and English give no reading. James and Bischoff print the signs; no reading located.",
    "verify": "Distinguish the four g-like forms and their punctuation, particularly the figure-eight form before h. The conventional marked-p vowel values leave the line unread. The numerical forms immediately below may be a separate pen trial.",
    "score_note": "Provisional. Only a short published transcription has been verified. The date refers to the codex.",
    "links": [
@@ -116798,7 +116770,8 @@
    },
    "repository": "unidentified",
    "scored": "vetted",
-   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1417): stroke counts and the vowel replay re-checked against the Bischoff transcription quoted in the entry (i e l a e e d f f . o g . g g h g h a r a z y i a r, no sense); the Parker image and James p. 184 were not re-opened here"
+   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1417): stroke counts and the vowel replay re-checked against the Bischoff transcription quoted in the entry (i e l a e e d f f . o g . g g h g h a r a z y i a r, no sense); the Parker image and James p. 184 were not re-opened here",
+   "outcome": "attempted, open"
   },
   {
    "id": 3806,
@@ -157263,101 +157236,6 @@
    "repository": "bl"
   },
   {
-   "id": 4641,
-   "counted": true,
-   "year": 1895,
-   "date": "12 February 1895",
-   "title": "Cipher telegram from an unidentified sender to Prime Minister Itō Hirobumi, 12 February 1895",
-   "correspondents": "Unidentified sender → Itō Hirobumi (伊藤博文), Prime Minister",
-   "place": "Japan",
-   "language": "Japanese (katakana ciphertext)",
-   "region": "Other",
-   "period": "1801-1900",
-   "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-16; PID 11031791",
-   "folio_note": "Four printed Japanese Government telegraph delivery forms. Frames 1, 3, 5 and 7 carry consecutively numbered portions of one message. Frames 2, 4, 6 and 8 are versos with stamps or show-through.",
-   "cls": "C",
-   "status": "The eight scans preserve one continuous, unglossed katakana cryptogram. No corresponding plaintext, published decipherment or applicable key was located.",
-   "why": "The National Diet Library identifies a separate, substantially longer incoming cipher telegram to the prime minister during the Sino–Japanese War.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Roughly 300 ciphertext signs are visible across the four rectos, with sufficient scan quality to attempt a full transcription.",
-   "verify": "Transcribe the numbered forms in order and distinguish body signs from routing or clerk annotations. Compare contemporary Cabinet and government systems, and identify the sending station before linking the wire to parallel correspondence.",
-   "source": "National Diet Library, Itō Hirobumi Papers (1), image facsimiles and analytical inventory.",
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "access_note": "Open National Diet Library Digital Collections and IIIF. All eight scans were visually reviewed.",
-   "links": [
-    {
-     "label": "National Diet Library item",
-     "href": "https://dl.ndl.go.jp/pid/11031791"
-    },
-    {
-     "label": "IIIF manifest, all eight original scans",
-     "href": "https://dl.ndl.go.jp/api/iiif/11031791/manifest.json"
-    },
-    {
-     "label": "Official inventory, PDF p. 103",
-     "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=103"
-    },
-    {
-     "label": "Same-fonds 1896 deciphered comparison, 344-14",
-     "href": "https://dl.ndl.go.jp/pid/11031789"
-    },
-    {
-     "label": "Same-fonds 1896 paired ciphertext, 344-15",
-     "href": "https://dl.ndl.go.jp/pid/11031790"
-    },
-    {
-     "label": "Nagasaki Shōgo court comparison table, 233",
-     "href": "https://dl.ndl.go.jp/pid/10214320"
-    },
-    {
-     "label": "Nagasaki Shōgo paired court tables, 285 and 286",
-     "href": "https://dl.ndl.go.jp/pid/10214679"
-    },
-    {
-     "label": "Nagasaki Shōgo named court table, 286",
-     "href": "https://dl.ndl.go.jp/pid/10214680"
-    }
-   ],
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://dl.ndl.go.jp/api/iiif/11031791/R0000001/full/1300,/0/default.jpg",
-     "extent": "All eight original scans independently viewed by two researchers. Four consecutive ciphertext rectos on printed delivery forms, with clear routing on the initial recto and blank sender field. No interlinear gloss or attached plaintext.",
-     "cipher": "The official item row calls it 暗号電報, identifies the recipient as Prime Minister Itō Hirobumi, and describes four handwritten carbon leaves. The numbered scans have vertical strings of non-coherent Japanese kana. Roughly 300 body signs are visible. SHA-256 for rectos 1, 3, 5 and 7 at the 1300-pixel rendition, respectively: 65e4cc37fa6be43490b8f6523cbb230d05611dc1dcf96a524320bb43b867d3e9; 0b4d786c816d4cd77427922bc20d3ed70c756c06fc4dec2d63415a3a8d07a2c2; ae3288d6ec01436dd5343f0fd90f5456219dcec79fdbf1630c0281321a053739; d1c54f3bf632636bba5864f0b7e6a139bb62b88461985a858bbb1520bcbc36ae."
-    },
-    "prior_art": {
-     "decode": "No exact hit in the project catalogue, lead or target records or indexed DECODE references for the item or date.",
-     "tomokiyo": "No indexed entry for 344-16, 11031791 or a 12 February 1895 cipher telegram to Prime Minister Itō Hirobumi. An earlier Japanese Army key survey does not identify this message.",
-     "lasry": "No item-specific cryptanalytic reading located. The modern cryptologic study of this war treats Japan’s reading of Chinese codes and does not provide this plaintext.",
-     "edition": "The National Diet Library fonds scope separates the Documents series from the Hanawa edition’s published correspondence series. The documented 23 August 1896 Samejima ciphertext and its separate plaintext witness, 344-15 and 344-14, name a different date and sender. The JACAR exhibit about February 12 identifies Harada’s cable to Imperial General Headquarters and a Chinese letter to naval commander Itō Sukeyuki, with different routing. Full book volumes and every potential parallel witness were not compared.",
-     "literature": "Exact date, recipient and item searches in Japanese and English located the finding aid and references to different cables. The sender and subject of this ciphertext remain unidentified."
-    },
-    "key_check": "The 1895 court cipher tables in Nagasaki Shōgo Papers 233, 285 and 286 were transcribed from the public images. Item 233 reverses the 45-cell kana alphabet and items 285 and 286 give the same alternative alphabet. They accompany Prince Komatsu’s March 1895 court communication material. Direct lookups of 17, 19 and 14 positions at the beginning, middle and end of 344-16 did not produce connected Japanese under either alphabet. Stripping voiced marks where the table supplied no entry did not change that result. See court_key_checks.md for both full mappings, all six trial strings across 344-7 and 344-16, and the uncertain glyph convention. The visually similar known-plaintext Cabinet example 344-14/15 is from August 1896, and no shared alphabet or system was established.",
-    "duplicates": "The 14 February 1895 telegram at 344-7 is a distinct one-leaf wire with a named sender, different content, and separate digital record. The dated 344-14/15 ciphertext and plaintext represent another distinct telegram, 23 August 1896. Item 344-16 is grouped as one case with four consecutive leaves.",
-    "searches": [
-     {
-      "query": "\"明治28年2月12日\" \"伊藤博文\" 電報 日清 1895; \"明治二十八年二月十二日\" \"伊藤\" 電報",
-      "result": "Exact archival item and different army and naval communications of the date. No exact reading."
-     },
-     {
-      "query": "\"February 12, 1895\" \"Ito\" telegram Shimonoseki cipher; \"11031791\"; \"344-16\"",
-      "result": "National Diet Library document and original image references. No duplicate or decipherment."
-     }
-    ],
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 4642,
    "counted": true,
    "year": 1543,
@@ -157988,204 +157866,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
-  },
-  {
-   "id": 4650,
-   "counted": true,
-   "year": 1895,
-   "date": "14 November 1895",
-   "title": "Imperial General Headquarters cipher telegram to Prime Minister Itō Hirobumi, 14 November 1895",
-   "correspondents": "Imperial General Headquarters (大本営) → Itō Hirobumi (伊藤博文), Prime Minister",
-   "place": "Japan",
-   "language": "Japanese (katakana ciphertext)",
-   "region": "Other",
-   "period": "1801-1900",
-   "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-4; PID 11031779",
-   "folio_note": "Two printed telegraph forms with handwritten carbons, scanned recto and verso. Two complete columns grids of approximately 180 to 200 signs. The original arrival or docket mark is handwritten separately; the year is assigned in brackets by NDL.",
-   "cls": "C",
-   "status": "No interlinear or accompanying plaintext was visible on the four original scans. No exact decipherment or matched key was identified.",
-   "why": "A substantial handwritten kana cryptogram on government telegraph forms with clear archival identification and open original scans.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The complete archive witness is readable enough for a checked transcription. The tested court alphabets yield no connected text.",
-   "verify": "Transcribe the cipher columns in number order and compare alternative Cabinet, ministerial or military alphabets and exact correspondence witnesses.",
-   "source": "National Diet Library, Itō Hirobumi Papers (1), original and Documents inventory.",
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "access_note": "Public National Diet Library digitization, all 4 canvases inspected. Cipher forms face up on odd frames.",
-   "links": [
-    {
-     "label": "National Diet Library item",
-     "href": "https://dl.ndl.go.jp/pid/11031779"
-    },
-    {
-     "label": "All original scans",
-     "href": "https://dl.ndl.go.jp/api/iiif/11031779/manifest.json"
-    },
-    {
-     "label": "Exact inventory, PDF p. 101",
-     "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=101"
-    },
-    {
-     "label": "Official fonds and publication scope",
-     "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
-    },
-    {
-     "label": "Palace documents edition contents",
-     "href": "https://www.yumani.co.jp/np/isbn/9784843325193"
-    },
-    {
-     "label": "47-folder Imperial General Headquarters digital hierarchy",
-     "href": "https://www.jacar.archives.go.jp/das/meta/CA0127010300"
-    },
-    {
-     "label": "Same-date Itō–Mutsu letter, exact inventory",
-     "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/mutsumunemitsu/index_mutsumunemitsu.pdf#page=28"
-    },
-    {
-     "label": "15 November separate Saionji telegram, JACAR",
-     "href": "https://www.jacar.archives.go.jp/das/meta/B08090168300"
-    },
-    {
-     "label": "Japanese Diplomatic Documents, 1895",
-     "href": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archives/28-2.html"
-    }
-   ],
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://dl.ndl.go.jp/api/iiif/11031779/R0000001/full/1550,/0/default.jpg",
-     "extent": "4 scans inspected. Two complete columns grids of approximately 180 to 200 signs. The original arrival or docket mark is handwritten separately; the year is assigned in brackets by NDL.",
-     "cipher": "The Hiroshima sending office and Headquarters sender have separate clear routing fields. In contrast with the routing script, the body consists of long non-coherent vertical kana sequences with no continuous plain passage. The official row catalogs the exact telegram without labelling it as encrypted. Cipher recto SHA-256 at 1550 pixels, in reading order: 91ea9cc7bf4e328e87e799a7320b9913c13f6b966b81a94ea47863d00bfe5bca; 2958d99cbe75ead0a701cbfdaedb927ab109109793ad1416773cc79d18104ddd."
-    },
-    "prior_art": {
-     "decode": "No exact title, shelfmark, PID or correspondent-date match in the project’s catalogue and leads or in indexed DECODE references.",
-     "tomokiyo": "No exact project or Cryptiana match using the repository identifier and sender and date. The Japanese Army’s earlier tables were surveyed as related prior art without an identified link.",
-     "lasry": "No exact identified reading in indexed cryptanalytic literature. This corpus is different from the documented published Chinese code examples of the Sino–Japanese War.",
-     "edition": "The NDL guide distinguishes the documents series from Hanawa’s correspondence edition. Itō’s same-day letter to Mutsu (10-93, Mutsu Papers) is a letter from the cryptogram’s recipient to a third party. In the JACAR Korean Queen investigation B08090168300, a separate, clear Foreign Minister Saionji → Itō telegram is explicitly from 15 November. The JACAR Imperial General Headquarters Sino–Japanese War file calendar and the Ministry’s 1895 diplomatic edition were checked for scope, with no identically routed 14 November wire identified in accessible descriptions. The official date index is in DjVu and was not collated.",
-     "literature": "No exact plaintext or decipherment was identifiable in bounded Japanese and English date, title and correspondent searches. The payload subject remains unknown."
-    },
-    "key_check": "Direct lookup of three runs of 20, 20, 18 glyph positions under both Nagasaki Shōgo kana alphabets and the inverse lookup of 285/286 gave no connected Japanese. The checks allow unvoiced equivalents of marked kana. Both full mappings and exact sample outputs are in the court_key_checks.md file in the source sweep.",
-    "duplicates": "A distinct archival witness dated nine months after the two February 1895 ciphertexts. Other grouped items have different dates or named senders. The 1894 Kawakami archive pair has a different year and named sender.",
-    "searches": [
-     {
-      "query": "\"明治二十八年十一月十四日\" \"伊藤総理大臣\" \"大本営\" 電報; \"明治28年11月14日\" 伊藤博文 大本営",
-      "result": "Identified the source record and distinct related dated correspondence; no exact reading confirmed."
-     },
-     {
-      "query": "11031779; 344-4; Imperial General Headquarters Itō Hirobumi 14 November 1895 telegram cipher",
-      "result": "Exact original and index. No project or exact external duplicate."
-     }
-    ],
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "jacar"
-  },
-  {
-   "id": 4652,
-   "counted": true,
-   "year": 1896,
-   "date": "13 February 1896",
-   "title": "Saionji Kinmochi’s cipher telegram to Prime Minister Itō Hirobumi, 13 February 1896",
-   "correspondents": "Saionji Kinmochi (西園寺公望), acting foreign minister → Itō Hirobumi (伊藤博文), Prime Minister",
-   "place": "Japan",
-   "language": "Japanese (katakana ciphertext)",
-   "region": "Other",
-   "period": "1801-1900",
-   "shelfmark": "National Diet Library, Itō Hirobumi Papers (1), Documents (書類の部), 344-18; PID 11031793",
-   "folio_note": "Four printed telegraph forms with handwritten carbons, scanned recto and verso. Four numbered rectos, roughly 350 body signs, and four blank or stamp-only versos.",
-   "cls": "C",
-   "status": "The four ciphertext rectos lack any readable gloss, separate leaf with a translation, or inline plaintext message. No exact decipherment or matched key was identified.",
-   "why": "A substantial handwritten kana cryptogram on government telegraph forms with clear archival identification and open original scans.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The complete archive witness is readable enough for a checked transcription. The tested court alphabets yield no connected text.",
-   "verify": "Transcribe the cipher columns in number order and compare alternative Cabinet, ministerial or military alphabets and exact correspondence witnesses.",
-   "source": "National Diet Library, Itō Hirobumi Papers (1), original and Documents inventory.",
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "access_note": "Public National Diet Library digitization, all 8 canvases inspected. Cipher forms face up on odd frames.",
-   "links": [
-    {
-     "label": "National Diet Library item",
-     "href": "https://dl.ndl.go.jp/pid/11031793"
-    },
-    {
-     "label": "All original scans",
-     "href": "https://dl.ndl.go.jp/api/iiif/11031793/manifest.json"
-    },
-    {
-     "label": "Exact inventory, PDF p. 103",
-     "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/itouhirobumi1/index_itouhirobumi1_shorui.pdf#page=103"
-    },
-    {
-     "label": "Official fonds and publication scope",
-     "href": "https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1"
-    },
-    {
-     "label": "Palace documents edition contents",
-     "href": "https://www.yumani.co.jp/np/isbn/9784843325193"
-    },
-    {
-     "label": "1896 diplomatic archive, exact chapters and date index",
-     "href": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/archives/29.html"
-    },
-    {
-     "label": "Same-day Komura → Saionji report",
-     "href": "https://db.history.go.kr/common/compareViewer.do?levelId=jh_009_0030_0080&type=modern"
-    },
-    {
-     "label": "Tsuzuki archive's related Korea reports",
-     "href": "https://ndlsearch.ndl.go.jp/file/rnavi/kensei/tsudukikeiroku/index_tsudukikeiroku.pdf#page=88"
-    },
-    {
-     "label": "Saionji fonds and family edition scope",
-     "href": "https://ndlsearch.ndl.go.jp/en/rnavi/kensei/saionnjikinnmochi"
-    }
-   ],
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-07",
-    "by": "dbourdeau with Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://dl.ndl.go.jp/api/iiif/11031793/R0000001/full/1550,/0/default.jpg",
-     "extent": "8 scans inspected. Four numbered rectos, roughly 350 body signs, and four blank or stamp-only versos.",
-     "cipher": "Both names are in separate clear routing fields. The dispatch station box says ガイム, Foreign Ministry. In contrast with the routing script, the body consists of long non-coherent vertical kana sequences with no continuous plain passage. The official row catalogs the exact telegram without labelling it as encrypted. Cipher recto SHA-256 at 1550 pixels, in reading order: 266923939a020972a379a7927cfcd1fc94288be4ba921a86fcd0663e29f1e7a6; fa1c736c1ccf2dc34f04c04c5f10019fc846de3da2ac4b7827128a56246f6f09; 1acbfe002c0e4f497e6b03cba052b1418a368353c3d49b687336e5f58286b62c; babf119569b892822a5fca745547733361e1a73a7be094e6bc3fefde280e412c."
-    },
-    "prior_art": {
-     "decode": "No exact title, shelfmark, PID or correspondent-date match in the project’s catalogue and leads or in indexed DECODE references.",
-     "tomokiyo": "No exact project or Cryptiana match using the repository identifier and sender and date. The Japanese Army’s earlier tables were surveyed as related prior art without an identified link.",
-     "lasry": "No exact identified reading in indexed cryptanalytic literature. This corpus is different from the documented published Chinese code examples of the Sino–Japanese War.",
-     "edition": "The Ministry’s 1896 diplomatic collection chapter on the Korean king's refuge and the Tsuzuki Papers chronological Korean reports were compared by scope and exact dates. Komura Jutarō’s same-day Korean king report, confidentiality no. 11, is a substantially longer report to Saionji, separately identified and fully transcribed in the Korean National Institute database. Hara Takashi’s 13 February diary entry concerns that event but does not establish the subject of this wire. No exact date and sender-recipient decoding surfaced. The 2012 Saionji family papers edition includes letters and selected papers from a different holdings group. The full Hanawa and Saionji printed volumes and the Ministry’s DjVu date index were not collated.",
-     "literature": "No exact plaintext or decipherment was identifiable in bounded Japanese and English date, title and correspondent searches. The payload subject remains unknown."
-    },
-    "key_check": "Direct lookup of three runs of 20, 20, 16 glyph positions under both Nagasaki Shōgo kana alphabets and the inverse lookup of 285/286 gave no connected Japanese. The checks allow unvoiced equivalents of marked kana. Both full mappings and exact sample outputs are in the court_key_checks.md file in the source sweep.",
-    "duplicates": "Only Saionji original in item 344. The contemporary Komura report has different routing and document form, and the nearby Ito telegrams have other dates or senders. The 1895 JACAR Saionji → Itō plaintext has a different year and date.",
-    "searches": [
-     {
-      "query": "\"明治二十九年二月十三日\" \"西園寺公望\" \"伊藤博文\" 電報; \"西園寺外務大臣\" \"伊藤総理大臣\" \"明治二十九年二月十三日\" 電送",
-      "result": "Identified the source record and distinct related dated correspondence; no exact reading confirmed."
-     },
-     {
-      "query": "11031793; 344-18; Saionji Kinmochi Itō Hirobumi 13 February 1896 telegram cipher",
-      "result": "Exact original and index. No project or exact external duplicate."
-     }
-    ],
-    "verdict": "open"
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "print"
   },
   {
    "id": 4653,
@@ -312711,7 +312391,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Open as far as checked. The original preserves the numerical body.",
+   "status": "Decoded in part 13 Dec 2026 (issue #2170, Maksym Sniezhko, targets/natisk1920/telegrams/6979): the NATISK table with 97 subtracted from every pair (shift 3): 162 of 178 pairs have a table value, best other shift 91; 10 exact words of 42 with the frozen table (the contributor's eight extra cells not counted). The 17 four-digit opening groups and '688 0320 326241' are unread.",
    "why": "Two contiguous, largely unglossed original sheets. The substantive five-digit body follows shorter opening groups and includes `72480 63150 29591 58150 83097 80664 73295`. The second leaf starts `67484 00681 69068 15078 06310 61581 71097` and ends `06810 97249 09671 50680 06150`.",
    "verify": "Check the exact cipher groups against archival translation files and surviving cipher tables.",
    "links": [
@@ -312765,7 +312445,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open"
   },
   {
    "id": 6981,
@@ -319587,7 +319268,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "seen": "image",
-   "status": "Open as far as checked. The preserved intercept supplies scan-verifiable ciphertext.",
+   "status": "Key recovered and decoded in part 13 Dec 2026 (issue #2169, Maksym Sniezhko, targets/majkop1920): table rebuilt from the key word MAJKOP, additive 164320/023461; 11 of 25 cipher words read (шесть рация, три семь семь, прибыла, один три часов, нач радио, военком); opening, place name and names open.",
    "why": "The opening reads `MAJKOP`, with the first complete groups `237230 284489` and `065589 366526 205168 307030`. The second strip gives `285476 287027 295478 344434 195262 305247 223685 285327`. There is no continuous interlinear on the witness.",
    "verify": "Check the numbered radio heading and extended cipher groups against additional intercept copies, period readings and surviving cipher tables.",
    "links": [
@@ -319637,7 +319318,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open",
+   "known": "Key = key word MAJKOP + the book's construction (CAW I.301.8.631 part 1 p. 80), not found in the book's tables; additive 164320/023461.",
+   "open": "The opening, the place name and the names; 14 holes; two five-digit groups."
   },
   {
    "id": 7095,
@@ -320144,7 +319828,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 4,
-   "status": "Open as far as checked.",
+   "status": "Read in part with the same key (64 of 85 symbols have a value; names Andrés and Garza Galán tentative); same folder.",
    "why": "Several unglossed alphabetic groups interrupt clear Spanish prose. Readable anchors include JEFMP MJRKESIRO KRSISO and JMSLF MJOJL KOSOK BJOFM. Some groups are corrected or struck through.",
    "verify": "Collate the 29 May original with Carranza's 30 May relay, which repeats the ciphertext with transmission variants. Look for Madero's reply or the separate key used with Julio Madero.",
    "links": [
@@ -320205,7 +319889,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "outcome": "attempted, open"
   },
   {
    "id": 7105,
@@ -320363,7 +320048,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 4,
-   "status": "Open as far as checked.",
+   "status": "Read with five letters supplied (64 of 69 letters literal) with the Bonilla Gobernadores sheet (CEHM CMXV.16.1557.1 image 19); the clear 4 July letter Ms.M/2513 supports the proposal; targets/madero1911/contributor_yoon_7104_7107_7108 (issue #2196, Youngwoo Yoon; sheet identified by Brice Dudout). Not written up.",
    "why": "Two substantial alphabetic passages embedded in clear Spanish. Readable anchors are HMPEHR, PETEHRPEHMPETETI and PNHBPEHAPO. PETEHRPEHMPETETI recurs as part of a longer string on the first cipher line and independently in the second passage. There is no running reading.",
    "verify": "Compare repeated strings across the two passages and look for a parallel dispatch in Carranza's papers.",
    "links": [
@@ -320408,7 +320093,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "outcome": "attempted, open",
+   "known": "Key sheet v19 (Bonilla Gobernadores, CEHM image 19) held; the clear 4 July letter Ms.M/2513.",
+   "open": "The images against the five emendations; o/e shapes; the ninth column."
   },
   {
    "id": 7108,
@@ -320428,7 +320116,7 @@
    "importance": 3,
    "solvability": 3,
    "difficulty": 4,
-   "status": "Open as far as checked.",
+   "status": "Read in part with the same key (16 of 19 letters have a value; only VERACRUZ exact; PUEBLA open); same folder.",
    "why": "Three separate alphabetic passages interrupt Spanish prose. Clear anchors include PETIPAKOHM and TLHBKOASRPM. The last occurs after Cabrera's name, before the request to prepare work. None has a running reading on the sheet.",
    "verify": "Compare with same-period Madero telegrams and trace the private key Madero mentioned to González Garza on 13 August 1910.",
    "links": [
@@ -320481,7 +320169,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "outcome": "attempted, open"
   },
   {
    "id": 7109,
@@ -487390,1018 +487079,6 @@
      {
       "query": "\"Le Matin\" \"19 janvier 1895\" \"rsksne\" petite correspondance transcription correspondance chiffrée édition",
       "result": "No matching published reading located for M. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9648,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-05-11",
-   "title": "Le Matin, 8.8. personal notice, 1895-05-11",
-   "correspondents": "Unidentified correspondents (8.8., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-05-11, Petite correspondance, 8.8. (bpt6k556239x)",
-   "folio_note": "le_matin.zip, 1895/18950511/18950511.metadata.fulltext.json contentAsText[3][35379:35468]. OCR landmarks: rdChxvct … pkdjh.",
-   "cls": "C",
-   "status": "Several letter clusters interrupt French phrases. The heading repeats at the close. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 8.8. notice containing rdChxvct and pkdjh identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-11. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-05-11, Petite correspondance, 8.8. (bpt6k556239x), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556239x"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950511/18950511.metadata.fulltext.json contentAsText[3][35379:35468]. OCR landmarks: rdChxvct … pkdjh.",
-     "cipher": "Several letter clusters interrupt French phrases. The heading repeats at the close. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556239x rdChxvct pkdjh.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556239x rdChxvct pkdjh.",
-     "lasry": "No Lasry key match found for bpt6k556239x rdChxvct pkdjh.",
-     "edition": "Inspected le_matin.zip, 1895/18950511/18950511.metadata.fulltext.json contentAsText[3][35379:35468]. The surrounding notices supply no explicit decipherment of rdChxvct. Only the BnF text export was examined.",
-     "literature": "No reading of the 8.8. notice containing rdChxvct and pkdjh identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside rdChxvct in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-11. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-05-11, Petite correspondance, 8.8. (bpt6k556239x)",
-      "result": "Several letter clusters interrupt French phrases. The heading repeats at the close. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556239x rdChxvct pkdjh",
-      "result": "No matching DECODE or portal record for bpt6k556239x rdChxvct pkdjh."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556239x rdChxvct pkdjh",
-      "result": "No corresponding Cryptiana listing for bpt6k556239x rdChxvct pkdjh. No Lasry key match found for bpt6k556239x rdChxvct pkdjh."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950511/18950511.metadata.fulltext.json contentAsText[3][35379:35468]",
-      "result": "Inspected le_matin.zip, 1895/18950511/18950511.metadata.fulltext.json contentAsText[3][35379:35468]. The surrounding notices supply no explicit decipherment of rdChxvct. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556239x rdChxvct pkdjh",
-      "result": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-11. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"11 mai 1895\" \"8.8.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"rdChxvct\" \"pkdjh\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"11 mai 1895\" \"rdChxvct\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for 8.8. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9649,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-05-19",
-   "title": "Le Matin, 8.8. personal notice, 1895-05-19",
-   "correspondents": "Unidentified correspondents (8.8., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-05-19, Petite correspondance, 8.8. (bpt6k556247h)",
-   "folio_note": "le_matin.zip, 1895/18950519/18950519.metadata.fulltext.json contentAsText[3][36096:36186]. OCR landmarks: htjatidydjgh … Epgsde.",
-   "cls": "C",
-   "status": "Two groups follow a request for pardon. The second recurs on 17 August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 8.8. notice containing htjatidydjgh and Epgsde identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-19. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-05-19, Petite correspondance, 8.8. (bpt6k556247h), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556247h"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950519/18950519.metadata.fulltext.json contentAsText[3][36096:36186]. OCR landmarks: htjatidydjgh … Epgsde.",
-     "cipher": "Two groups follow a request for pardon. The second recurs on 17 August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556247h htjatidydjgh Epgsde.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556247h htjatidydjgh Epgsde.",
-     "lasry": "No Lasry key match found for bpt6k556247h htjatidydjgh Epgsde.",
-     "edition": "Inspected le_matin.zip, 1895/18950519/18950519.metadata.fulltext.json contentAsText[3][36096:36186]. The surrounding notices supply no explicit decipherment of htjatidydjgh. Only the BnF text export was examined.",
-     "literature": "No reading of the 8.8. notice containing htjatidydjgh and Epgsde identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside htjatidydjgh in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-19. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-05-19, Petite correspondance, 8.8. (bpt6k556247h)",
-      "result": "Two groups follow a request for pardon. The second recurs on 17 August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556247h htjatidydjgh Epgsde",
-      "result": "No matching DECODE or portal record for bpt6k556247h htjatidydjgh Epgsde."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556247h htjatidydjgh Epgsde",
-      "result": "No corresponding Cryptiana listing for bpt6k556247h htjatidydjgh Epgsde. No Lasry key match found for bpt6k556247h htjatidydjgh Epgsde."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950519/18950519.metadata.fulltext.json contentAsText[3][36096:36186]",
-      "result": "Inspected le_matin.zip, 1895/18950519/18950519.metadata.fulltext.json contentAsText[3][36096:36186]. The surrounding notices supply no explicit decipherment of htjatidydjgh. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556247h htjatidydjgh Epgsde",
-      "result": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-05-19. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"19 mai 1895\" \"8.8.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"htjatidydjgh\" \"Epgsde\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"19 mai 1895\" \"htjatidydjgh\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for 8.8. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9650,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-06-08",
-   "title": "Le Matin, Ai écrit personal notice, 1895-06-08",
-   "correspondents": "Unidentified correspondents (Ai écrit, OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-06-08, Petite correspondance, Ai écrit (bpt6k5562676)",
-   "folio_note": "le_matin.zip, 1895/18950608/18950608.metadata.fulltext.json contentAsText[3][29540:29635]. OCR landmarks: hteitbt … Utrispj.",
-   "cls": "C",
-   "status": "Four groups occur amid short French sentences before the property advertisements. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Ai écrit notice containing hteitbt and Utrispj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for Ai écrit on 1895-06-08. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-06-08, Petite correspondance, Ai écrit (bpt6k5562676), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k5562676"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950608/18950608.metadata.fulltext.json contentAsText[3][29540:29635]. OCR landmarks: hteitbt … Utrispj.",
-     "cipher": "Four groups occur amid short French sentences before the property advertisements. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k5562676 hteitbt Utrispj.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k5562676 hteitbt Utrispj.",
-     "lasry": "No Lasry key match found for bpt6k5562676 hteitbt Utrispj.",
-     "edition": "Inspected le_matin.zip, 1895/18950608/18950608.metadata.fulltext.json contentAsText[3][29540:29635]. The surrounding notices supply no explicit decipherment of hteitbt. Only the BnF text export was examined.",
-     "literature": "No reading of the Ai écrit notice containing hteitbt and Utrispj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside hteitbt in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for Ai écrit on 1895-06-08. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-06-08, Petite correspondance, Ai écrit (bpt6k5562676)",
-      "result": "Four groups occur amid short French sentences before the property advertisements. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k5562676 hteitbt Utrispj",
-      "result": "No matching DECODE or portal record for bpt6k5562676 hteitbt Utrispj."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k5562676 hteitbt Utrispj",
-      "result": "No corresponding Cryptiana listing for bpt6k5562676 hteitbt Utrispj. No Lasry key match found for bpt6k5562676 hteitbt Utrispj."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950608/18950608.metadata.fulltext.json contentAsText[3][29540:29635]",
-      "result": "Inspected le_matin.zip, 1895/18950608/18950608.metadata.fulltext.json contentAsText[3][29540:29635]. The surrounding notices supply no explicit decipherment of hteitbt. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k5562676 hteitbt Utrispj",
-      "result": "No issue or project match by identifier and distinctive groups for Ai écrit on 1895-06-08. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"8 juin 1895\" \"Ai écrit\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for Ai écrit in the results."
-     },
-     {
-      "query": "\"hteitbt\" \"Utrispj\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for Ai écrit in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"8 juin 1895\" \"hteitbt\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for Ai écrit in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9651,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-06-11",
-   "title": "Le Matin, B. B. personal notice, 1895-06-11",
-   "correspondents": "Unidentified correspondents (B. B., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-06-11, Petite correspondance, B. B. (bpt6k556270w)",
-   "folio_note": "le_matin.zip, 1895/18950611/18950611.metadata.fulltext.json contentAsText[3][33974:34066]. OCR landmarks: vtcixaat … pxbpqat.",
-   "cls": "C",
-   "status": "Unusual letter groups on both sides of ni and a longer one after Tout à vous. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the B. B. notice containing vtcixaat and pxbpqat identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for B. B. on 1895-06-11. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-06-11, Petite correspondance, B. B. (bpt6k556270w), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556270w"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950611/18950611.metadata.fulltext.json contentAsText[3][33974:34066]. OCR landmarks: vtcixaat … pxbpqat.",
-     "cipher": "Unusual letter groups on both sides of ni and a longer one after Tout à vous. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556270w vtcixaat pxbpqat.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556270w vtcixaat pxbpqat.",
-     "lasry": "No Lasry key match found for bpt6k556270w vtcixaat pxbpqat.",
-     "edition": "Inspected le_matin.zip, 1895/18950611/18950611.metadata.fulltext.json contentAsText[3][33974:34066]. The surrounding notices supply no explicit decipherment of vtcixaat. Only the BnF text export was examined.",
-     "literature": "No reading of the B. B. notice containing vtcixaat and pxbpqat identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside vtcixaat in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for B. B. on 1895-06-11. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-06-11, Petite correspondance, B. B. (bpt6k556270w)",
-      "result": "Unusual letter groups on both sides of ni and a longer one after Tout à vous. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556270w vtcixaat pxbpqat",
-      "result": "No matching DECODE or portal record for bpt6k556270w vtcixaat pxbpqat."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556270w vtcixaat pxbpqat",
-      "result": "No corresponding Cryptiana listing for bpt6k556270w vtcixaat pxbpqat. No Lasry key match found for bpt6k556270w vtcixaat pxbpqat."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950611/18950611.metadata.fulltext.json contentAsText[3][33974:34066]",
-      "result": "Inspected le_matin.zip, 1895/18950611/18950611.metadata.fulltext.json contentAsText[3][33974:34066]. The surrounding notices supply no explicit decipherment of vtcixaat. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556270w vtcixaat pxbpqat",
-      "result": "No issue or project match by identifier and distinctive groups for B. B. on 1895-06-11. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"11 juin 1895\" \"B. B.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for B. B. in the results."
-     },
-     {
-      "query": "\"vtcixaat\" \"pxbpqat\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for B. B. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"11 juin 1895\" \"vtcixaat\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for B. B. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9652,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-06-16",
-   "title": "Le Matin, Ktcto personal notice, 1895-06-16",
-   "correspondents": "Unidentified correspondents (Ktcto, OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-06-16, Petite correspondance, Ktcto (bpt6k556275s)",
-   "folio_note": "le_matin.zip, 1895/18950616/18950616.metadata.fulltext.json contentAsText[3][33753:33843]. OCR landmarks: sxbpcrut … tbqgpiilitg.",
-   "cls": "C",
-   "status": "Several groups precede Voudrai and alternate with French through the end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Ktcto notice containing sxbpcrut and tbqgpiilitg identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for Ktcto on 1895-06-16. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-06-16, Petite correspondance, Ktcto (bpt6k556275s), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556275s"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950616/18950616.metadata.fulltext.json contentAsText[3][33753:33843]. OCR landmarks: sxbpcrut … tbqgpiilitg.",
-     "cipher": "Several groups precede Voudrai and alternate with French through the end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556275s sxbpcrut tbqgpiilitg.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556275s sxbpcrut tbqgpiilitg.",
-     "lasry": "No Lasry key match found for bpt6k556275s sxbpcrut tbqgpiilitg.",
-     "edition": "Inspected le_matin.zip, 1895/18950616/18950616.metadata.fulltext.json contentAsText[3][33753:33843]. The surrounding notices supply no explicit decipherment of sxbpcrut. Only the BnF text export was examined.",
-     "literature": "No reading of the Ktcto notice containing sxbpcrut and tbqgpiilitg identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside sxbpcrut in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for Ktcto on 1895-06-16. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-06-16, Petite correspondance, Ktcto (bpt6k556275s)",
-      "result": "Several groups precede Voudrai and alternate with French through the end. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556275s sxbpcrut tbqgpiilitg",
-      "result": "No matching DECODE or portal record for bpt6k556275s sxbpcrut tbqgpiilitg."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556275s sxbpcrut tbqgpiilitg",
-      "result": "No corresponding Cryptiana listing for bpt6k556275s sxbpcrut tbqgpiilitg. No Lasry key match found for bpt6k556275s sxbpcrut tbqgpiilitg."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950616/18950616.metadata.fulltext.json contentAsText[3][33753:33843]",
-      "result": "Inspected le_matin.zip, 1895/18950616/18950616.metadata.fulltext.json contentAsText[3][33753:33843]. The surrounding notices supply no explicit decipherment of sxbpcrut. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556275s sxbpcrut tbqgpiilitg",
-      "result": "No issue or project match by identifier and distinctive groups for Ktcto on 1895-06-16. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"16 juin 1895\" \"Ktcto\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for Ktcto in the results."
-     },
-     {
-      "query": "\"sxbpcrut\" \"tbqgpiilitg\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for Ktcto in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"16 juin 1895\" \"sxbpcrut\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for Ktcto in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9653,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-07-01",
-   "title": "Le Matin, AVAIS personal notice, 1895-07-01",
-   "correspondents": "Unidentified correspondents (AVAIS, OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-07-01, Petite correspondance, AVAIS (bpt6k5563015)",
-   "folio_note": "le_matin.zip, 1895/18950701/18950701.metadata.fulltext.json contentAsText[3][30538:30627]. OCR landmarks: etgbxhhxdc … rdchxvct.",
-   "cls": "C",
-   "status": "The second group also occurs on 11 May. The rest of the notice differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the AVAIS notice containing etgbxhhxdc and rdchxvct identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for AVAIS on 1895-07-01. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-07-01, Petite correspondance, AVAIS (bpt6k5563015), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k5563015"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950701/18950701.metadata.fulltext.json contentAsText[3][30538:30627]. OCR landmarks: etgbxhhxdc … rdchxvct.",
-     "cipher": "The second group also occurs on 11 May. The rest of the notice differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k5563015 etgbxhhxdc rdchxvct.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k5563015 etgbxhhxdc rdchxvct.",
-     "lasry": "No Lasry key match found for bpt6k5563015 etgbxhhxdc rdchxvct.",
-     "edition": "Inspected le_matin.zip, 1895/18950701/18950701.metadata.fulltext.json contentAsText[3][30538:30627]. The surrounding notices supply no explicit decipherment of etgbxhhxdc. Only the BnF text export was examined.",
-     "literature": "No reading of the AVAIS notice containing etgbxhhxdc and rdchxvct identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside etgbxhhxdc in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for AVAIS on 1895-07-01. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-07-01, Petite correspondance, AVAIS (bpt6k5563015)",
-      "result": "The second group also occurs on 11 May. The rest of the notice differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k5563015 etgbxhhxdc rdchxvct",
-      "result": "No matching DECODE or portal record for bpt6k5563015 etgbxhhxdc rdchxvct."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k5563015 etgbxhhxdc rdchxvct",
-      "result": "No corresponding Cryptiana listing for bpt6k5563015 etgbxhhxdc rdchxvct. No Lasry key match found for bpt6k5563015 etgbxhhxdc rdchxvct."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950701/18950701.metadata.fulltext.json contentAsText[3][30538:30627]",
-      "result": "Inspected le_matin.zip, 1895/18950701/18950701.metadata.fulltext.json contentAsText[3][30538:30627]. The surrounding notices supply no explicit decipherment of etgbxhhxdc. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k5563015 etgbxhhxdc rdchxvct",
-      "result": "No issue or project match by identifier and distinctive groups for AVAIS on 1895-07-01. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"1 juillet 1895\" \"AVAIS\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for AVAIS in the results."
-     },
-     {
-      "query": "\"etgbxhhxdc\" \"rdchxvct\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for AVAIS in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"1 juillet 1895\" \"etgbxhhxdc\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for AVAIS in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9654,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-08-03",
-   "title": "Le Matin, T. F. 19 personal notice, 1895-08-03",
-   "correspondents": "Unidentified correspondents (T. F. 19, OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-08-03, Petite correspondance, T. F. 19 (bpt6k556355d)",
-   "folio_note": "le_matin.zip, 1895/18950803/18950803.metadata.fulltext.json contentAsText[3][38451:38552]. OCR landmarks: hpbtsx … qtctugt.",
-   "cls": "C",
-   "status": "Several groups interrupt a French question and instructions. The closing words are in clear. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the T. F. 19 notice containing hpbtsx and qtctugt identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for T. F. 19 on 1895-08-03. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-08-03, Petite correspondance, T. F. 19 (bpt6k556355d), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556355d"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950803/18950803.metadata.fulltext.json contentAsText[3][38451:38552]. OCR landmarks: hpbtsx … qtctugt.",
-     "cipher": "Several groups interrupt a French question and instructions. The closing words are in clear. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556355d hpbtsx qtctugt.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556355d hpbtsx qtctugt.",
-     "lasry": "No Lasry key match found for bpt6k556355d hpbtsx qtctugt.",
-     "edition": "Inspected le_matin.zip, 1895/18950803/18950803.metadata.fulltext.json contentAsText[3][38451:38552]. The surrounding notices supply no explicit decipherment of hpbtsx. Only the BnF text export was examined.",
-     "literature": "No reading of the T. F. 19 notice containing hpbtsx and qtctugt identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside hpbtsx in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for T. F. 19 on 1895-08-03. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-08-03, Petite correspondance, T. F. 19 (bpt6k556355d)",
-      "result": "Several groups interrupt a French question and instructions. The closing words are in clear. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556355d hpbtsx qtctugt",
-      "result": "No matching DECODE or portal record for bpt6k556355d hpbtsx qtctugt."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556355d hpbtsx qtctugt",
-      "result": "No corresponding Cryptiana listing for bpt6k556355d hpbtsx qtctugt. No Lasry key match found for bpt6k556355d hpbtsx qtctugt."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950803/18950803.metadata.fulltext.json contentAsText[3][38451:38552]",
-      "result": "Inspected le_matin.zip, 1895/18950803/18950803.metadata.fulltext.json contentAsText[3][38451:38552]. The surrounding notices supply no explicit decipherment of hpbtsx. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556355d hpbtsx qtctugt",
-      "result": "No issue or project match by identifier and distinctive groups for T. F. 19 on 1895-08-03. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"3 août 1895\" \"T. F. 19\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for T. F. 19 in the results."
-     },
-     {
-      "query": "\"hpbtsx\" \"qtctugt\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for T. F. 19 in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"3 août 1895\" \"hpbtsx\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for T. F. 19 in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9655,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-08-17",
-   "title": "Le Matin, 8.8. personal notice, 1895-08-17",
-   "correspondents": "Unidentified correspondents (8.8., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-08-17, Petite correspondance, 8.8. (bpt6k5563698)",
-   "folio_note": "le_matin.zip, 1895/18950817/18950817.metadata.fulltext.json contentAsText[3][37508:37605]. OCR landmarks: ipsdgt … trgxkto.",
-   "cls": "C",
-   "status": "Short clusters alternate with French. The last group also occurs in May, but the message differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 8.8. notice containing ipsdgt and trgxkto identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-08-17. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-08-17, Petite correspondance, 8.8. (bpt6k5563698), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k5563698"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950817/18950817.metadata.fulltext.json contentAsText[3][37508:37605]. OCR landmarks: ipsdgt … trgxkto.",
-     "cipher": "Short clusters alternate with French. The last group also occurs in May, but the message differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k5563698 ipsdgt trgxkto.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k5563698 ipsdgt trgxkto.",
-     "lasry": "No Lasry key match found for bpt6k5563698 ipsdgt trgxkto.",
-     "edition": "Inspected le_matin.zip, 1895/18950817/18950817.metadata.fulltext.json contentAsText[3][37508:37605]. The surrounding notices supply no explicit decipherment of ipsdgt. Only the BnF text export was examined.",
-     "literature": "No reading of the 8.8. notice containing ipsdgt and trgxkto identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside ipsdgt in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-08-17. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-08-17, Petite correspondance, 8.8. (bpt6k5563698)",
-      "result": "Short clusters alternate with French. The last group also occurs in May, but the message differs. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k5563698 ipsdgt trgxkto",
-      "result": "No matching DECODE or portal record for bpt6k5563698 ipsdgt trgxkto."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k5563698 ipsdgt trgxkto",
-      "result": "No corresponding Cryptiana listing for bpt6k5563698 ipsdgt trgxkto. No Lasry key match found for bpt6k5563698 ipsdgt trgxkto."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950817/18950817.metadata.fulltext.json contentAsText[3][37508:37605]",
-      "result": "Inspected le_matin.zip, 1895/18950817/18950817.metadata.fulltext.json contentAsText[3][37508:37605]. The surrounding notices supply no explicit decipherment of ipsdgt. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k5563698 ipsdgt trgxkto",
-      "result": "No issue or project match by identifier and distinctive groups for 8.8. on 1895-08-17. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"17 août 1895\" \"8.8.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"ipsdgt\" \"trgxkto\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for 8.8. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"17 août 1895\" \"ipsdgt\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for 8.8. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9656,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-03-23",
-   "title": "Le Matin, Bb. personal notice, 1895-03-23",
-   "correspondents": "Unidentified correspondents (Bb., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-03-23, Petite correspondance, Bb. (bpt6k556189b)",
-   "folio_note": "le_matin.zip, 1895/18950323/18950323.metadata.fulltext.json contentAsText[3][36667:36769]. OCR landmarks: htbpxct … ipsbt.",
-   "cls": "C",
-   "status": "Three isolated clusters interrupt otherwise ordinary sentences between two Bb. marks. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the Bb. notice containing htbpxct and ipsbt identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for Bb. on 1895-03-23. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-03-23, Petite correspondance, Bb. (bpt6k556189b), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556189b"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950323/18950323.metadata.fulltext.json contentAsText[3][36667:36769]. OCR landmarks: htbpxct … ipsbt.",
-     "cipher": "Three isolated clusters interrupt otherwise ordinary sentences between two Bb. marks. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556189b htbpxct ipsbt.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556189b htbpxct ipsbt.",
-     "lasry": "No Lasry key match found for bpt6k556189b htbpxct ipsbt.",
-     "edition": "Inspected le_matin.zip, 1895/18950323/18950323.metadata.fulltext.json contentAsText[3][36667:36769]. The surrounding notices supply no explicit decipherment of htbpxct. Only the BnF text export was examined.",
-     "literature": "No reading of the Bb. notice containing htbpxct and ipsbt identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside htbpxct in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for Bb. on 1895-03-23. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-03-23, Petite correspondance, Bb. (bpt6k556189b)",
-      "result": "Three isolated clusters interrupt otherwise ordinary sentences between two Bb. marks. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556189b htbpxct ipsbt",
-      "result": "No matching DECODE or portal record for bpt6k556189b htbpxct ipsbt."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556189b htbpxct ipsbt",
-      "result": "No corresponding Cryptiana listing for bpt6k556189b htbpxct ipsbt. No Lasry key match found for bpt6k556189b htbpxct ipsbt."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950323/18950323.metadata.fulltext.json contentAsText[3][36667:36769]",
-      "result": "Inspected le_matin.zip, 1895/18950323/18950323.metadata.fulltext.json contentAsText[3][36667:36769]. The surrounding notices supply no explicit decipherment of htbpxct. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556189b htbpxct ipsbt",
-      "result": "No issue or project match by identifier and distinctive groups for Bb. on 1895-03-23. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"23 mars 1895\" \"Bb.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for Bb. in the results."
-     },
-     {
-      "query": "\"htbpxct\" \"ipsbt\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for Bb. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"23 mars 1895\" \"htbpxct\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for Bb. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9657,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-05-04",
-   "title": "Le Matin, B. B. personal notice, 1895-05-04",
-   "correspondents": "Unidentified correspondents (B. B., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-05-04, Petite correspondance, B. B. (bpt6k5562328)",
-   "folio_note": "le_matin.zip, 1895/18950504/18950504.metadata.fulltext.json contentAsText[3][32636:32731]. OCR landmarks: ipxbt … igde.",
-   "cls": "C",
-   "status": "One short three-group insert after Ecrire. Two of its groups recur in August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the B. B. notice containing ipxbt and igde identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for B. B. on 1895-05-04. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-05-04, Petite correspondance, B. B. (bpt6k5562328), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k5562328"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950504/18950504.metadata.fulltext.json contentAsText[3][32636:32731]. OCR landmarks: ipxbt … igde.",
-     "cipher": "One short three-group insert after Ecrire. Two of its groups recur in August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k5562328 ipxbt igde.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k5562328 ipxbt igde.",
-     "lasry": "No Lasry key match found for bpt6k5562328 ipxbt igde.",
-     "edition": "Inspected le_matin.zip, 1895/18950504/18950504.metadata.fulltext.json contentAsText[3][32636:32731]. The surrounding notices supply no explicit decipherment of ipxbt. Only the BnF text export was examined.",
-     "literature": "No reading of the B. B. notice containing ipxbt and igde identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside ipxbt in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for B. B. on 1895-05-04. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-05-04, Petite correspondance, B. B. (bpt6k5562328)",
-      "result": "One short three-group insert after Ecrire. Two of its groups recur in August. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k5562328 ipxbt igde",
-      "result": "No matching DECODE or portal record for bpt6k5562328 ipxbt igde."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k5562328 ipxbt igde",
-      "result": "No corresponding Cryptiana listing for bpt6k5562328 ipxbt igde. No Lasry key match found for bpt6k5562328 ipxbt igde."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950504/18950504.metadata.fulltext.json contentAsText[3][32636:32731]",
-      "result": "Inspected le_matin.zip, 1895/18950504/18950504.metadata.fulltext.json contentAsText[3][32636:32731]. The surrounding notices supply no explicit decipherment of ipxbt. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k5562328 ipxbt igde",
-      "result": "No issue or project match by identifier and distinctive groups for B. B. on 1895-05-04. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"4 mai 1895\" \"B. B.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for B. B. in the results."
-     },
-     {
-      "query": "\"ipxbt\" \"igde\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for B. B. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"4 mai 1895\" \"ipxbt\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for B. B. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9658,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-08-19",
-   "title": "Le Matin, 88. personal notice, 1895-08-19",
-   "correspondents": "Unidentified correspondents (88., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k)",
-   "folio_note": "le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. OCR landmarks: epgixg … yjhijpj.",
-   "cls": "C",
-   "status": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 88. notice containing epgixg and yjhijpj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556371k"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. OCR landmarks: epgixg … yjhijpj.",
-     "cipher": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556371k epgixg yjhijpj.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556371k epgixg yjhijpj.",
-     "lasry": "No Lasry key match found for bpt6k556371k epgixg yjhijpj.",
-     "edition": "Inspected le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. The surrounding notices supply no explicit decipherment of epgixg. Only the BnF text export was examined.",
-     "literature": "No reading of the 88. notice containing epgixg and yjhijpj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside epgixg in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k)",
-      "result": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556371k epgixg yjhijpj",
-      "result": "No matching DECODE or portal record for bpt6k556371k epgixg yjhijpj."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556371k epgixg yjhijpj",
-      "result": "No corresponding Cryptiana listing for bpt6k556371k epgixg yjhijpj. No Lasry key match found for bpt6k556371k epgixg yjhijpj."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]",
-      "result": "Inspected le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. The surrounding notices supply no explicit decipherment of epgixg. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556371k epgixg yjhijpj",
-      "result": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"19 août 1895\" \"88.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for 88. in the results."
-     },
-     {
-      "query": "\"epgixg\" \"yjhijpj\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for 88. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"19 août 1895\" \"epgixg\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for 88. in the results."
      }
     ]
    },

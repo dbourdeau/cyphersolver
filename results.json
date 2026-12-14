@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "**S.M.S. Dresden → Admiralstab (\"Pugio Berlin\")**, Verkehrsbuch radio telegram, NARA RG 242 T1022 roll 1126 frame 41 (catalogue 3145)",
+     "date": "10 Apr 1913",
+     "landed": "13 Dec 2026",
+     "extent": "partial (4 of 8 code groups, 0.5)",
+     "result": "**Old Stamm/End table and Default slider (Schieber I), setting 720 recovered from the ciphertext alone**: the only one of 1,000 settings that puts four of the eight groups on VB entries known from decrypted messages; words 4 and 6 (stem aftat, ends 07/08) land on the consecutive entries Mittelländisches Meer and Mittelmeer Station. Word 3 is re-read on the scan as cnipsedeld (not onipsedeld), which gives Dresden. Reads \"... Dresden Mittelländisches Meer ... Mittelmeer- Division ...\"; the other four groups occur in no decrypted message and need the VB third edition (TNA ADM 137/4374). AI work; no person has checked the transcription, key or reading.",
+     "where": "[`targets/dresden1913/`](targets/dresden1913/) · [write-up](https://cyphersolver.com/dresden1913.html)"
+    },
+    {
+     "target": "**B. B. and the woman he courted**, twenty personal notices in Le Matin, Paris, 1 Feb - 19 Aug 1895, p. 4 (Gallica; catalogue #9648-9658, class C)",
+     "date": "Feb-Aug 1895",
+     "landed": "13 Dec 2026",
+     "extent": "partial (73 of 90 cipher words, 81.1%; 88 with marked corrections of the print)",
+     "result": "**Key recovered from the ciphertext alone**: a Caesar shift of 15 (plain a = cipher p), found from two pattern words of the series (*idjydjgh* = *toujours*, *yt ipxbt* = *je t'aime*). Read in part: 73 of 90 groups read directly; 15 more after a marked one- or two-letter correction of the print (counted as holes under the read bar; four are conjectures); 2 unread (*RVH*, *Ddx*). A courtship of a soldier (*semaine, consigné, permission, manœuvre*) and a young woman seeking family consent (*oncle, mère, parents*): *Venez dimanc[h]e minuit, [j]'ai 2 jours. Voudrai embrasser BB avant départ.* Every notice transcribed again from the facsimile (the BnF OCR misreads many). Statistical test: pass (479 letters, z 7.4). Open: RVH, Ddx; the people behind B. B.",
+     "where": "[`targets/lematin1895auffay/`](targets/lematin1895auffay/) · [write-up](https://cyphersolver.com/lematin1895auffay.html)"
+    },
+    {
      "target": "**Latin poem with vowel-shifted heading**, Milan, Biblioteca Ambrosiana, A 118 inf., f. 154r (catalogue #1347, class C; contributed by Luca Müller, issue #2088)",
      "date": "undated",
      "landed": "13 Dec 2026",
@@ -2028,6 +2044,22 @@
    ],
    "rows": [
     {
+     "target": "**Ten Soviet NATISK field radiograms (army and cavalry-corps staffs), copied by Polish radio intelligence**, CAW-WBH I.301.8.648 part 1, 669 part 1, 670 part 2, 671 parts 1 and 2, 672 part 3 (catalogue items 6978, 6979, 6980, 6991, 6993, 6999, 7000, 7001, 7077, 7078); transcriptions and readings by Craig Vander Galien with AI tools, PR #1890; 6979 by Maksym Sniezhko, issue #2170",
+     "date": "14 Jul – 12 Aug 1920",
+     "landed": "10 Dec 2026; 6979 added 13 Dec 2026",
+     "extent": "partial (128 of 330 cipher words, 38.8%, in seven counted telegrams: 17 of 38, 16 of 61, 43 of 117, 7 of 18, 16 of 23, 10 of 42, 19 of 31; three more decoded, not read)",
+     "result": "**Key recovered based on adjacent plaintext**: a table of 30 digit pairs for Russian letters, rebuilt from the Polish interlinear glosses on the start and end of no. 6978 (24 pairs from the opening predict 36 of 45 letters of the closing gloss, best of 1,000 shuffles 12) and tested on the gloss at the opening of 6980 (37 of 38 letters, best shuffle 15). It deciphers the unglossed middle of 6978 (196 of 214 pairs) and parts of 6980, 6991 and 7078; at shift 1 (every number one lower) it reads 7077 and 6999, and at shift 3 (97 subtracted from every pair; Maksym Sniezhko, issue #2170, read after matching with a key from outside) 6979: 162 of 178 pairs have a table value, 10 exact words of 42; 6993, 7000 and 7001 are decoded, not read. G. D. Gai's shorter printed text of 6978 (1928) was found afterwards. The 6978 frame (opening and signature) comes from the Polish decipherment. Open: pairs with no table value, damaged groups, the three decoded-not-read telegrams.",
+     "where": "[`targets/natisk1920/`](targets/natisk1920/) · [write-up](https://cyphersolver.com/natisk1920.html)"
+    },
+    {
+     "target": "**Itō Miyoji (secretary-general) → Itō Hirobumi (Prime Minister)**, two cipher telegrams, National Diet Library, Itō Hirobumi Papers (1), Documents 344-5 (PID 11031780) and 344-7 (PID 11031782) (catalogue 4651 and 4637, class C, removed; contributed by Craig Vander Galien); with three further telegrams of folder 344 added from issues #2168 and #2181: 344-16 (4641, Inoue, 12 Feb 1895), 344-18 (4652, Saionji, 13 Feb 1896) and 344-4 (4650, plain katakana; catalogue 4641, 4650, 4652, removed)",
+     "date": "20 Nov 1894; 14 Feb 1895 (and 14 Nov 1894; 12 Feb 1895; 13 Feb 1896)",
+     "landed": "11 Dec 2026; added 13 Dec 2026",
+     "extent": "complete (151 and 97 kana for 4651 and 4637; 4641 278 and 4652 343 cipher kana decoded, transcriptions checked against the scans only in part)",
+     "result": "**Key recovered based on adjacent plaintext**: a reciprocal kana table rebuilt from the clear and cipher copies of Sameshima's telegram of 23 Aug 1896 in the same folder (344-14, 344-15; 43 entries from 39 cipher kana by reciprocity), with two entries (フ and ミ) fixed from the telegrams themselves, then applied to both Miyoji telegrams. Both read as continuous Japanese (an AI transcription, an independent second transcription, a model review; segment audit 26 of 30 and 17 of 21 admitted unqualified). 4651: Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration costs; 4637: he asks whether his opinion on the occupied-territory ordinance is acceptable and for an answer, because Lieutenant General Kawakami asked for the prime minister's view. Added 13 Dec 2026: the table is one formula, f(I[i]) = I[(22 − i) mod 45] over the 45-kana iroha ring (Jason Yao, issue #2181; 45 of 45 cells), and the same table, **read with a known key**, deciphers 4641 (Inoue's account of the 130,000-yen Korean loan, 70,000 yen in silver) and 4652 (Saionji's report of Major Nakagawa's telegram from Wonsan on the insurgents); 4650 is plain katakana, read by shimakaze-maker (Fukuhara's report of 14 Nov 1894, the Second Army advancing on Port Arthur). Open: the surname Manabe, supplied honorific voicing, the table against Sasaki's or Tomokiyo's Table 13; 4641 and 4652 transcriptions compared with the scans only in part, their printed and clear parallels not compared, one doubtful sign each; the hour and numeral of 4650.",
+     "where": "[`targets/ito1894/`](targets/ito1894/) · [write-up](https://cyphersolver.com/ito1894.html)"
+    },
+    {
      "target": "**Shams al-Dīn Ibn al-Riḍā → Ibn al-Durayhim · cipher 1r.2**",
      "date": "text c. 1330–1361; copy 15th c.",
      "landed": "1 Dec 2026",
@@ -2082,22 +2114,6 @@
      "extent": "partial (337 of 814 cipher words, 41.4%)",
      "result": "**Key recovered based on adjacent plaintext**: a 30 × 30 digraph square (a three-digit number stands for two Russian letters) set from the Polish analysts' gloss on no. 32/ch of the same file, which reproduces 25 calibration values and eight separate letter pairs; the end of the alphabet partly inferred. Blind transcriptions of all four: the true square beats 500 permuted alphabets. 119 of 252, 38 of 117, 165 of 391 and 15 of 54 words exact. Shklyar asks for his division commander to be replaced; an order on guarding seed-grain trains; a Kyiv loss report. Open: damaged digits, the 6960 signatures, the missing opening of 6963, the end of the alphabet; the readings leave 78 words that differ from the key's output unmarked.",
      "where": "[`targets/seriesg1922/`](targets/seriesg1922/) · [write-up](https://cyphersolver.com/seriesg1922.html)"
-    },
-    {
-     "target": "**Seven Soviet NATISK field radiograms (army and cavalry-corps staffs), copied by Polish radio intelligence**, CAW-WBH I.301.8.648 part 1, 669 part 1, 670 part 2, 671 parts 1 and 2, 672 part 3 (catalogue items 6978, 6980, 6991, 6993, 7000, 7001, 7078); transcriptions and readings by Craig Vander Galien with AI tools, PR #1890",
-     "date": "14 Jul – 12 Aug 1920",
-     "landed": "10 Dec 2026",
-     "extent": "partial (83 of 234 cipher words, 35.5%, in four counted telegrams: 17 of 38, 16 of 61, 43 of 117, 7 of 18; three more decoded, not read)",
-     "result": "**Key recovered based on adjacent plaintext**: a table of 30 digit pairs for Russian letters, rebuilt from the Polish interlinear glosses on the start and end of no. 6978 (24 pairs from the opening predict 36 of 45 letters of the closing gloss, best of 1,000 shuffles 12) and tested on the gloss at the opening of 6980 (37 of 38 letters, best shuffle 15). It deciphers the unglossed middle of 6978 (196 of 214 pairs) and parts of 6980, 6991 and 7078; 6993, 7000 and 7001 are decoded, not read. G. D. Gai's shorter printed text of 6978 (1928) was found afterwards. The 6978 frame (opening and signature) comes from the Polish decipherment. Open: pairs with no table value, damaged groups, the three decoded-not-read telegrams.",
-     "where": "[`targets/natisk1920/`](targets/natisk1920/) · [write-up](https://cyphersolver.com/natisk1920.html)"
-    },
-    {
-     "target": "**Itō Miyoji (secretary-general) → Itō Hirobumi (Prime Minister)**, two cipher telegrams, National Diet Library, Itō Hirobumi Papers (1), Documents 344-5 (PID 11031780) and 344-7 (PID 11031782) (catalogue 4651 and 4637, class C, removed; contributed by Craig Vander Galien)",
-     "date": "20 Nov 1894; 14 Feb 1895",
-     "landed": "11 Dec 2026",
-     "extent": "complete (151 and 97 kana, both messages)",
-     "result": "**Key recovered based on adjacent plaintext**: a reciprocal kana table rebuilt from the clear and cipher copies of Sameshima's telegram of 23 Aug 1896 in the same folder (344-14, 344-15; 43 entries from 39 cipher kana by reciprocity), with two entries (フ and ミ) fixed from the telegrams themselves, then applied to both Miyoji telegrams. Both read as continuous Japanese (an AI transcription, an independent second transcription, a model review; segment audit 26 of 30 and 17 of 21 admitted unqualified). 4651: Miyoji asks the prime minister to press the Army Ministry to submit a draft ordinance on civil-administration costs; 4637: he asks whether his opinion on the occupied-territory ordinance is acceptable and for an answer, because Lieutenant General Kawakami asked for the prime minister's view. Open: the characters of the surname Manabe, supplied honorific voicing; the table was not compared with Sasaki's or Tomokiyo's Table 13.",
-     "where": "[`targets/ito1894/`](targets/ito1894/) · [write-up](https://cyphersolver.com/ito1894.html)"
     },
     {
      "target": "**Johann Jakob Kurtz von Senftenau (Constantinople) → Ferdinand II and → Hans Caspar von Stadion**, two letters with cipher passages in Kurtz's homophonic main cipher, HHStA Wien, Staatenabteilungen, Türkei I, Kt. 109, Kv. 1, fol. 166r–169v and Kv. 2, fol. 151r–152v (Hungaricana regests 59078, 59133; QhoD o:kuse.l.hbg.16231223a, o:kuse.l.hbg.16240427); part of catalogue item 1227, class A; contributed by Andreas Jäger, issue #1498",
@@ -9572,6 +9588,18 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Two Soviet radio-service messages**: Zvezda II no. 49 (21 Nov 1920) and Zurnal no. 2 (2 Dec 1920), CAW I.301.8.655 part 4 pp. 74, 85 and 51, 54 (not in the catalogue; contributed by Maksym Sniezhko, issues #2188 and #2189)",
+     "date": "21 Nov and 2 Dec 1920",
+     "state": "**Read from existing decipherment, in progress** (13 Dec 2026): the Polish analysts' 1920 worksheet (p. 87, Zvezda) and pencil plaintext (p. 52, Zurnal) are in the same file. Both decodes reproduce with the tables built from the key words ZVEZDA and ZHURNAL and the additive 245013/310542 (Zvezda 107 of 108 pairs in the table, Zurnal 162 of 162 once the additive halves are interchanged from group 16); the messages list radiogram numbers and the operators' names. Open: 20 Zvezda groups where the copies differ, a strict word count, the book of solved keys (not opened)",
+     "where": "[`targets/radioservice1920/`](targets/radioservice1920/)"
+    },
+    {
+     "target": "**Deputy chairman of a field commission for combating desertion → its chairman**, Bandit no. 11, CAW I.301.8.655 part 4 pp. 29-30, 29 Nov 1920 (226 groups; not in the catalogue; contributed by Maksym Sniezhko, issue #2187)",
+     "date": "29 Nov 1920",
+     "state": "**Read after matching with key from external sources, in progress** (13 Dec 2026): a two-digit-pair table built from the key word BANDIT plus the additive 164320/023461 (both from the Polish book of solved keys, CAW I.301.8.631 part 1, which the repository has not opened). 646 of 676 readable pairs fall in the table (29% expected by chance); the contributor's Russian reading is coherent (bands of deserters and Bałachowicz men near Zamostye and Zabinye, Petrikov district) but by his own marks only 62 of 115 words are unmarked, so it is recorded as decoded, not read. Open: the 30 outside-table pairs, a strict word count, the book's sheets",
+     "where": "[`targets/bandit1920/`](targets/bandit1920/)"
+    },
     {
      "target": "“Mr. Conleys Hand” (Abraham Cowley's hand), Paris → a royalist in Holland, 28 Dec 1652 and 3 May 1653, BL Harley MS 7003 ff. 314–315 (DECODE R7768–R7769; catalogue 137, C)",
      "date": "1652–53",
