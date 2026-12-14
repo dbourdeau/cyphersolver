@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "target": "ratisbona1532",
+ "title": "Charles V to Empress Isabel, Ratisbona, 11 June 1532",
+ "documents": [
+  {
+   "id": "AGS-E636-145",
+   "shelfmark": "Archivo General de Simancas, Estado, legajo 636, doc. 145; contemporary decipherment doc. 146",
+   "date": "11 June 1532",
+   "year": 1532,
+   "country": "Spain",
+   "route": "Ratisbona → Empress Isabel",
+   "language": "Spanish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "printed edition"
+    ],
+    "source": "Court decipherment, Archivo General de Simancas, Estado 636 doc. 146, images 0001–0008. Emilio Sola published the continuous reading."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Archivo de la Frontera, June letter PDF, pp. 9–21, embedding Simancas images",
+    "image_quality": "good",
+    "notes": "Complete working transcription of the eight-image court witness. Cipher original examined on all five images; eight sampled spans transcribed. The complete glyph count is unknown."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "The sampled signs fit the March 1532 homophonic alphabet and syllabary with raised vowel numerals.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Superscript digits select syllable vowels."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Archivo General de Simancas, Estado 636 doc. 146; Emilio Sola's edition at Archivo de la Frontera, pp. 3–8.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "published key"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the June archive comparison and requested evidence limits and recognition of earlier readers.",
+  "models": [
+   "Codex, assigned Sol high-effort sessions"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed the continuous eight-image court decipherment directly and compared the date and valediction to the original.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Frozen March chart checked across five June samples. Three reached the preset threshold. The Portugal and Alba samples gave 70.3% and 74.5% and missed. A further three samples gave 90.0–92.9% after adopting the visual distinction between two raised numerals.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The reading and translation are transcribed from the contemporary decipherment. The published March key is used only for selected cipher samples.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Anonymous imperial decipherer, Estado 636 doc. 146"
+   },
+   {
+    "who": "larragan",
+    "role": "key or decipherment used",
+    "note": "Partial alphabet and syllabary from the separate 7 March 1532 dispatch",
+    "date": "2026-01-31",
+    "source": "https://mikelgarcialarragan.blogspot.com/2026/01/criptografia-cccxxix-la-cifra-de-carlos.html"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Transcribed eight cipher samples and the contemporary reading. Compared the samples with García Larragan’s published March key. With AI agents.",
+    "date": "2026-12-12",
+    "source": "NOTES.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AGS-E636-145",
+    "contemporary": "decipherment_146.md",
+    "translation": "translation.md",
+    "language": "es",
+    "summary": "Charles V writes to Empress Isabel about preparations for Sultan Süleyman's reported advance, including forces promised at the Diet, delays in getting Spanish funds and galleys to Barcelona, and a loan secured by a redeemable annuity.",
+    "label": "June 1532 court decipherment with eight separate cipher samples",
+    "transcription": [
+     "samples_initial.tsv",
+     "samples_hook.tsv"
+    ],
+    "decryption": "sample_machine.txt",
+    "state": "read",
+    "note": "Read from the period clear manuscript, supplied separately. The sign and mechanical files are explicitly limited to selected spans."
+   }
+  ],
+  "provenance": "mixed"
+ }
+}
