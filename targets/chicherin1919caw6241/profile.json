@@ -38,7 +38,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "Single columnar transposition. Both continuations use the same 27 columns of 25 letters. The opening placement remains a trial.",
+    "summary": "Single columnar transposition. All three parts use the same 27 columns of 25 letters. The opening has a probable two-group restart.",
     "symbol_kind": "letters",
     "distinct_symbols": 25,
     "key_order": "not applicable",
@@ -61,7 +61,7 @@
       "exists": "unknown",
       "found": "unknown",
       "used": false,
-      "where": "No reading of this dispatch identified in the sources searched in PRIOR_ART.md. Three publications, Cryptiana, the Lasry list, British decrypts and the Soviet file copy remain unchecked. The December issue carrying the reported newspaper item has not been identified."
+      "where": "No reading of this dispatch identified in the sources searched in PRIOR_ART.md. Three publications, Cryptiana, the Lasry list, British decrypts and the Soviet file copy remain unchecked. The December issue carrying the reported newspaper item has not been identified. The later call book gives context for MSK only."
     },
     "inputs": [
       "images",
@@ -77,7 +77,7 @@
       "Columnar search, bigram and trigram beam search, Stomoniakov corpus by tttzqw with Gemini 4 Carbon"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -122,6 +122,12 @@
       "kind": "reading",
       "what": "Applied the same order to the second continuation. A bilingual likelihood comparison supports twelve losses at the start, one beside sifxa and three at the turn. Masked both disputed positions. The opening and the hours remain unread.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Compared one- and two-group omissions in the opening under D27 without scoring the last five rows. Masked both disputed landing fields. Cells 638–640 give MSK and 663–667 give tolko. The other opening fragments remain unconnected.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -134,10 +140,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.511312,
+    "fraction_read": 0.481013,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "113 of 221 cipher words across all three parts, including four isolated stops in the unread opening. Each corrected or doubtful word and each unsegmented loss of unknown word extent counts as one hole. Excludes clear text and separators.",
+    "fraction_read_source": "114 of 237 cipher words across all three parts, including three isolated stops, MSK and tolko in the opening. Each corrected or doubtful word and each unsegmented loss of unknown word extent counts as one hole. Excludes clear text and separators.",
     "verification": [
       "key confirms",
       "statistical test"
@@ -152,7 +158,7 @@
       {
         "item": "Opening, missing middle and insecure join",
         "blocker": "needs-physical-access",
-        "detail": "No secure overlap joins the two runs. A more complete copy is needed."
+        "detail": "The opening lacks forty groups between receptions. The exact pair of surplus groups, the wavelength and the words after tolko need another reception or the outgoing copy."
       },
       {
         "item": "First continuation, damaged words, names and amount",
@@ -198,11 +204,11 @@
         "decryption": "decryption.txt",
         "reading": "reading_ru.md",
         "translation": "translation_en.md",
-        "summary": "Two million was sent to Reich through Osipov and six hundred [thousand] through Rotkegel. Gruzenberg took one million in roubles and five hundred thousand each in Austrian crowns and valuables. The Swedes owe considerable sums, to be passed to the Dutch bureau. Money for France is to go via [Reich?], with notice to Holland. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but for now takes a waiting position for fear of complications among the German Communists, and will answer the Independents after their official declaration. Neither the party, the Romanian committee nor Rakovsky gave [Kibich?] and Kagan any authority. The second continuation permits food and medicines across the [Finnish?] border and cites the Helsingfors paper Rassvet on Danish volunteers [going] to Murman. In English it gives a wavelength of 5,000 m, antenna power of 70 to 100-odd kW, damped spark and a 100 m antenna. The hours for sending press news abroad in Middle European time are unread. It asks for books, journals and stationery.",
-        "cipher_words": 221,
-        "holes": 108,
-        "read_share": 0.511312,
-        "note": "Both continuations read in part. Only the opening is entirely fragmentary. Count unsegmented losses once each where the word extent is unknown.",
+        "summary": "The opening preserves the call sign MSK and tolko (“only”) in a damaged radio passage. Two million was sent to Reich through Osipov and six hundred [thousand] through Rotkegel. Gruzenberg took one million in roubles and five hundred thousand each in Austrian crowns and valuables. The Swedes owe considerable sums, to be passed to the Dutch bureau. Money for France is to go via [Reich?], with notice to Holland. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but for now takes a waiting position for fear of complications among the German Communists, and will answer the Independents after their official declaration. Neither the party, the Romanian committee nor Rakovsky gave [Kibich?] and Kagan any authority. The second continuation permits food and medicines across the [Finnish?] border and cites the Helsingfors paper Rassvet on Danish volunteers [going] to Murman. In English it gives a wavelength of 5,000 m, antenna power of 70 to 100-odd kW, damped spark and a 100 m antenna. The hours for sending press news abroad in Middle European time are unread. It asks for books, journals and stationery.",
+        "cipher_words": 237,
+        "holes": 123,
+        "read_share": 0.481013,
+        "note": "The maintainer review from #2079 applies to the earlier edition (113/221), before the opening was realigned. Both continuations are unchanged. The new radio fragment awaits review. Each gap of unknown extent counts once.",
         "reading_review": {
           "grade": "B",
           "by": "PR review of #2079 (AI agent, for the maintainers); not a person",

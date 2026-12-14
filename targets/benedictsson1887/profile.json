@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "benedictsson1887",
+ "title": "Victoria Benedictsson’s enciphered Danish newspaper notices, August 1887",
+ "documents": [
+  {
+   "id": "two-notices",
+   "read": "read in part",
+   "shelfmark": "Family site photograph Chiffer_01.jpg, upper and lower blocks. Manuscript call number unknown.",
+   "date": "23 August 1887 (upper headline); August 1887 (lower headline)",
+   "year": 1887,
+   "country": "Sweden",
+   "language": "Danish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The upper copy names Politiken, 23 August 1887, which was not inspected. The original Danish source of the lower copy is unverified. Contemporary Hamburg news items corroborate the lower story’s subject and the existence of the disputed rumour.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 495,
+    "unit": "symbols",
+    "measured": false,
+    "file": "signs.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Sol high, 12 December 2026. Family site photograph https://www.victoriabenedictsson.se/VB_chiffer/Chiffer_01.jpg",
+    "image_quality": "fair",
+    "notes": "Two independent image readings of twelve lines. The two headings and the number 27 are in clear. Five groups remain bracketed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Geometric letter substitution with alternate signs for D, K and T and two blind signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": true,
+   "note": "Dot placement distinguishes variants of crossed signs."
+  },
+  "homophones": {
+   "used": true,
+   "per_letter": {
+    "D": 2,
+    "K": 2,
+    "T": 2
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "The notices circulated in print. A prior published decipherment of this handwritten page has not been established.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the research. AI agents read the images, compared the texts and applied the published key.",
+  "models": [
+   "Sol high"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed all twelve cipher lines from the online photograph and marked doubtful sign shapes on reinspection.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Replayed the geometric key against both notices. After independent image review four gaps closed and two earlier readings became uncertain.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Checked the wedding details against Dansk Biografisk Leksikon and Wessely’s identity and the disputed rumour against the contemporary Hamburg press. Exact Danish clear texts remain unverified.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Benedictsson’s letter-to-sign key published with the cipher photograph on the family site.",
+  "key_evidence": "https://www.victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9479166666666666,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "91 of 96 sign groups in signs.tsv match the corresponding words in reading.tsv. The clear number 27 is excluded.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Victoria Benedictsson’s key, published with the cipher sample on the family site.",
+    "source": "https://www.victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg",
+    "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Transcribed the signs on the two news items and recorded doubtful readings. With AI agents.",
+    "date": "2026-12-12",
+    "source": "NOTES.md"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Applied the family’s published key to the two manuscript notices and compared their readings with contemporary accounts. With AI agents.",
+    "date": "2026-12-12",
+    "source": "NOTES.md"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "U03.3",
+    "blocker": "illegible",
+    "detail": "The initial looks like N. The interior dot that would make it F is unclear."
+   },
+   {
+    "item": "L04.2",
+    "blocker": "illegible",
+    "detail": "The last sign is uncertain in FORGÄGE[S?], probably Danish forgjæves, in vain."
+   },
+   {
+    "item": "L04.7",
+    "blocker": "illegible",
+    "detail": "The third sign is faded. The other signs and syntax favor HUSTRU, wife."
+   },
+   {
+    "item": "L05.4",
+    "blocker": "illegible",
+    "detail": "A narrow loop could be D or S in SKIL{D/S}MISSE, divorce."
+   },
+   {
+    "item": "L06.10",
+    "blocker": "illegible",
+    "detail": "The edge clips the last letter of DRÄBT[E]."
+   },
+   {
+    "item": "Exact newspaper pages",
+    "blocker": "workable",
+    "detail": "The upper heading dates the notice. The lower one gives the month only."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "two-notices",
+    "transcription": "signs.tsv",
+    "decryption": "machine-reading.tsv",
+    "reading": "reading.tsv",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "da",
+    "summary": "Two enciphered news items report a wedding in Lellinge and a disputed account of actress Josephine Wessely’s death.",
+    "cipher_words": 96,
+    "holes": 5,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2105 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "note": "Two Danish newspaper notices (a wedding at Lellinge, 23 Aug 1887; the disputed Wessely suicide report) build sentences in period Danish with an English translation; 91 of 96 groups read, 5 illegible groups bracketed; layout of the family-site photograph agrees. Known key, no first-break claim."
+    },
+    "read_share": 0.9479166666666666,
+    "note": "Upper 21 of 22, lower 70 of 74. Two independent image readings. The two newspaper originals remain to be collated."
+   }
+  ],
+  "provenance": "contributed"
+ }
+}
