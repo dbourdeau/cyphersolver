@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "pentz1630",
+  "title": "Christian von Pentz, Governor of Glueckstadt, to King Christian IV of Denmark (14/24 February, undated; catalogue 2565)",
+  "documents": [
+    {
+      "id": "rigsarkivet-shlk-a-iv-89-u274999-i2-i3",
+      "read": "read in part",
+      "shelfmark": "Rigsarkivet (Copenhagen), Christian rigsgreve Pentz, guvernoer i Glueckstadt: relationer til kongen 1629-45 (SHLK A IV 89), Arkivalieronline unit 274999, images 2-4 (52788770-52788772; catalogue 2565)",
+      "date": "14/24 February (undated; filed c. 1630, internal evidence 1644)",
+      "year": 1630,
+      "country": "Denmark",
+      "route": "Glueckstadt (Christian von Pentz) -> Copenhagen (King Christian IV of Denmark)",
+      "places": {
+        "from": "Glueckstadt",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary chancery decipherment or filed key sheet in margins, interlinear spaces, or adjacent frames 52788768-52788774.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 624,
+        "distinct": 108,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Rigsarkivet Arkivalieronline full-resolution scans 52788770 (3891x2805) and 52788771 (3891x2794), logged in frames.tsv",
+        "corrections": 40,
+        "image_quality": "fair",
+        "notes": "Dual-pass pre-decode transcription (transcription_v1.txt, 542 numeric tokens) frozen with DigiCert RFC 3161 before cryptanalysis; 40 bleed-subtracted 12x/24x ink-verified post-holdout revisions logged in post_holdout_revisions.tsv plus separation of later clerk docket p2_D01 (transcription_v1.txt and verification/ untouched)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Split-order 2-digit substitution (37..29 descending a..i; 14..26 ascending k..z with i/j and u/v merged; genuine 28=o homophone) plus 9 barred 3-digit salutation-padding nulls (182-767).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 31,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 2,
+      "max_per_consonant": 1
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 9
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "notes": "32 entries in key.tsv (23 two-digit alphabet entries including 28=o homophone + 9 confirmed barred 3-digit salutation-padding nulls); 0 open codes."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Catalogue #2565 notes an earlier partial trial with Pentz's 1636 table (36.8% of word units) and a failed preregistered verso test in Issue #540 (Brice Dudout, 13 Nov 2026); no reading on record.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and review; automated tools performed full-resolution bleed-through subtraction, dual-pass transcription, ciphertext-only SA key recovery, blind holdout verification, and gate checks.",
+    "tools": [
+      "Official tools/holdout freeze.py, measure.py (9,999 controls, DigiCert RFC 3161), and check.py",
+      "Official docs/_validate.py (de-1640s), docs/_replay.py, and docs/_check_reading.py",
+      "Bundled read-only reproduce_controls.py (20 matched de-1640s controls + Training SA recovery)",
+      "Standalone CRLF-tolerant verify_2565.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 5,
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Acquired Rigsarkivet frames 52788768-52788774, vetted zero chancery cleartext, completed dual-pass transcription (542 numeric tokens) with 12x audit plate, and froze Layer-1 PRE_HOLDOUT_SHA256SUMS.txt (72.1% Train / 27.9% Holdout) via DigiCert RFC 3161.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "frequency analysis",
+        "language-model scoring"
+      ],
+      "what": "Validated SA solver via bundled reproduce_controls.py (reproduce_controls.py (full, restarts=16, steps=3500, L=391): mono (10/10)=100.00%, homophonic+1 (10/10)=99.54%, overall (20/20)=99.77% | real Training (381 mapped tokens, 21 types)=85.30% vs key_v1 (o5.ns=-3.698) in 28.2s); recovered split-order 14..37 key (37..29=a..i, 14..26=k..z, 28=o) ciphertext-only from Training slice ONLY and froze protocol/key_v1.tsv via DigiCert RFC 3161.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "One-shot blind Holdout on p2_L08..p2_L21 (tools/holdout/measure.py, 9,999 shuffled controls, seed=2565): lex=0.5099 vs controls best 0.3444, mean 0.1004, z=7.51, p=0.0001 (0/9999 at or above), VALIDATED; tools/holdout/check.py -> result: valid.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Dual-side geometric bleed-through subtraction, sloped-baseline foreground-ink localization, and 40 ink-verified revisions plus 9 confirmed barred 3-digit nulls: docs/_validate.py improved from -3.137 (V1) to -2.746 (V2, z=7.0 random / z=26.9 shuffled refit -> pass; --control -> underdetermined); docs/_replay.py -> 97/110 (88.2%) exact words, 489/542 (90.2%) exact units, 0 unmarked, 0 dropped.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "de-1640s",
+      "file": "validation.tsv",
+      "tokens": 542,
+      "types": 31,
+      "tokens_per_type": 17.48,
+      "score": -2.746,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.459,
+          "sd": 0.532,
+          "max": -5.248,
+          "z": 7.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.204,
+          "sd": 0.054,
+          "max": -4.132,
+          "z": 26.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.744,
+      "verdict": "pass",
+      "notes": "Passes on both untouched pre-holdout transcription_v1.txt (-3.137, shuffled refit z=21.7) and bleed-subtracted v2 transcription.txt (-2.746, 0 unread, shuffled refit z=26.9); --control yields underdetermined (-4.362, z=-1.9)."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the complete 23-entry 2-digit split-order cipher alphabet (14..26 ascending k..z, 28=o homophone, 29..37 descending i..a) ciphertext-only from the Training slice, validated blindly on quarantined Holdout (z=7.51, p=0.0001, VALIDATED), and confirmed 9 barred 3-digit salutation-padding nulls.",
+    "key_evidence": "Pre-registered blind holdout RESULT_v1.json (lex=0.5099, z=7.51, 0/9999 controls, DigiCert RFC 3161 timestamped) and docs/_validate.py (verdict: pass on de-1640s, score -2.746, shuffled-refit z=26.9).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by canonical docs/_replay.py on reading.md (97 exact + 3 marked + 10 unread = 110 cipher words; exact share 97/110 = 88.2%, schema holes = 13; docs/_check_reading.py: marginal 0.562 on reading.md, marginal 0.733 on decryption.txt).",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.8818,
+    "codes_open": {
+      "open": 0,
+      "total": 31,
+      "tokens_open": 0
+    },
+    "verification": [
+      "matched control",
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-14"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-14"
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "SIGN-MAP.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Localized degraded or ambiguous spans on p1_L02 #13 (s), p1_L15 (wocogst), p1_L16-L17 (21-letter span, 4 holes), p1_L20 (ziur), p2_L05-L06 (hertoen), p2_L09 (ou), and p2_L14 (tospeea) remain unread on black-and-white microfilm.",
+        "blocker": "illegible"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "rigsarkivet-shlk-a-iv-89-u274999-i2-i3",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "de",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 110,
+        "holes": 13,
+        "summary": "Recto and verso of Christian von Pentz's 14/24 Feb Glueckstadt dispatch (97 exact + 3 marked + 10 unread = 110 cipher words; 88.2% exact words, 489/542 = 90.2% exact units, 13 schema holes).",
+        "note": "Full replay decomposition: 97 exact + 3 marked + 10 unread = 110 cipher words (holes=13 counts 10 unread [..] + 3 marked words; 4 bracketed tokens / 4 marked units including alfeld[t] dittography unit 15=l)."
+      }
+    ],
+    "notes": "Key recovered from ciphertext-only (23 two-digit alphabet entries including 28=o homophone + 9 barred 3-digit nulls); blind holdout VALIDATED (z=7.51, p=0.0001); docs/_validate.py pass (-2.746, z=26.9). Replay: 97/110 (88.2%) words exact, 489/542 (90.2%) units exact."
+  }
+}
