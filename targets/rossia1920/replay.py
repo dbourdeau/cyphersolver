@@ -452,7 +452,8 @@ def run_two_receptions():
 
 
 
-MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None}
+MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None,
+        '10618': '6283'}
 FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
             '9498': '6276', '9497': '6607'}
 
@@ -496,10 +497,90 @@ def aligned(groups, n, gaps=()):
     return ''.join(body)
 
 
+def series618_cells(groups, omit=5):
+    """Use physical five-slot fields. The suffix 967 leaves two missing cells."""
+    assert len(groups) == 194 and [s.lower() for s in groups[3:5]] == ['iyeno', 'iyeno']
+    return ''.join(re.sub('[^a-z]', '?', g) if len(g) == 5 else '?????'
+                   for i, g in enumerate(groups, 1) if i != omit) + '??'
+
+
+def check_series618(grid):
+    """Separate the evacuation reading, the published decision and the closing."""
+    folder = HERE / '10618'
+    order = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))['6283']['readout_order_zero_based']
+    audit = rows(folder / 'collation.tsv')
+    al = rows(folder / 'alignment.tsv')
+
+    def section(a, b):
+        return [r for r in al if a <= int(r['start']) < b and r['strict'] != 'marker']
+
+    exact = []
+    for a, b, count, words in [(0, 536, 39, 81), (536, 760, 10, 28), (760, 957, 8, 22), (957, 967, 2, 2)]:
+        part = section(a, b)
+        sure = [r for r in part if r['strict'] == '1']
+        assert (len(sure), len(part)) == (count, words)
+        if not a:
+            exact = sure
+        print(f'10618 [{a},{b}): {len(sure)}/{len(part)} exact')
+    # Two transcriptions of one sheet set. No pooling their letters.
+    for col in ('first', 'second'):
+        fields = [r[col] for r in audit]
+        other = dec_col(series618_cells(fields), order)
+        assert all(other[int(r['start']):int(r['end'])] == r['latin'] for r in exact)
+    fields = [r['adopted'] for r in audit]
+    variants = [dec_col(series618_cells(fields, omit), order) for omit in (4, 6, 7)]
+    assert [r['latin'] for r in exact if any(v[int(r['start']):int(r['end'])] != r['latin']
+                                            for v in variants)] == ['krasnyh']
+    # Project the local mask from physical positions before removing the repeat.
+    mask = ''.join(str(int(j % 37 >= 29)) for j in range(970) if not 20 <= j < 25) + '00'
+    mask = dec_col(mask, order)
+    assert all(mask[int(r['start']):int(r['end'])].count('1') == int(r['local_reserve']) for r in al)
+    assert [(r['latin'], r['local_reserve']) for r in exact if int(r['local_reserve'])] == [('etoi', '1'), ('oblasti', '2')]
+    observed = [i for i, flag in enumerate(mask) if flag == '1' and grid[i] != '?']
+    assert (len(observed), sum(i < 536 for i in observed)) == (195, 9)
+    # DSV VIII, no. 56b. Compare observed letters only, before editorial repair.
+    matches = []
+    compared = 0
+    for row, printed in zip(section(760, 957), rows(folder / 'decree.tsv'), strict=True):
+        assert (row['start'], row['end']) == (printed['start'], printed['end'])
+        if printed['kind'] != 'exact_lex':
+            continue
+        for i, (wire, ref) in enumerate(zip(row['raw'], printed['comparison'], strict=True), int(row['start'])):
+            if wire != '?':
+                compared += 1
+                if wire == ref:
+                    matches.append(i)
+    assert (len(matches), compared, len({i % len(order) for i in matches})) == (149, 159, 26)
+    print('10618: 149/159 comparable letters match the printed decree across all 26 columns')
+    # Retrospective checks on the edition, separately for Passage 1 and the full wire.
+    _, log_prob = score_model()
+    cipher = enc(grid, order)
+    rng = random.Random(10618)
+    trials = [rng.sample(order, len(order)) for _ in range(2000)]
+    for i, j in combinations(range(len(order)), 2):
+        swap = order.copy()
+        swap[i], swap[j] = swap[j], swap[i]
+        trials.append(swap)
+    for end in (536, len(grid)):
+        score = lp4(grid[:end], log_prob)
+        assert all(lp4(dec_col(cipher, k)[:end], log_prob) < score for k in trials)
+        print(f'10618 [0,{end}): beats 2,000 random orders and all 325 single swaps')
+
+
 def more_streams(folder, fields):
     """First listed copy takes precedence where legible. Field numbers start at one."""
     check_rescan(folder, fields)
     ident = folder.name
+    if ident == '10618':
+        groups = fields['body']
+        audit = rows(folder / 'collation.tsv')
+        for i, (g, row) in enumerate(zip(groups, audit, strict=True), 1):
+            assert int(row['field']) == i and row['adopted'] == g
+        assert [(r['first'], r['adopted']) for r in audit if r['first'] != r['adopted']] == [
+            ('gdrrv', 'qdrrv'), ('doges', 'doqes'), ('gkhtd', 'qkhtd')]
+        wire = series618_cells(groups)
+        assert wire == ''.join(r['used'] for r in audit if r['used'] != '<repeat>') + '??'
+        return [wire]
     if ident == '9493':
         groups = fields['s10']
         audit = rows(folder / 'collation.tsv')
@@ -682,6 +763,8 @@ def run_followup():
     total = exact = 0
     for ident in FOLLOWUP:
         grid, *copies = followup_cells(ident)
+        if ident == '10618':
+            check_series618(grid)
         if ident == '9493':
             assert grid[283:290] == '??budet'
             assert grid[452:493] == 'formaobme?atovarovnato?arynaoiotricaetsia'
@@ -733,7 +816,7 @@ def run_followup():
 
 
 # Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (including the
-# thirteen follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
+# fourteen follow-up intercepts): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
 # cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
 # declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.

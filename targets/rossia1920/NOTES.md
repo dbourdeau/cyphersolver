@@ -1,10 +1,10 @@
-# Thirty ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920
+# Thirty-one ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920
 
 Status: read in part.
 
-These 30 telegrams went from Moscow to Maxim Litvinov in Copenhagen between 13 February and 2 May 1920. Polish stations intercepted the messages, which use single columnar transposition. Dispatch 338 carries an English version of Lenin’s interview with the *Daily Express*. The other 29 are in transliterated Russian. On 13 February Chicherin asks how much to give the *Daily Herald* and whether paper bought in Sweden would cost less than money; three clauses of this passage were printed in English from an Admiralty release in August 1920. On 17 and 18 February he describes General Niessel's recruiting in Germany, the Bermondt affair and the Kleinmichel faction of the German Foreign Ministry. Kopp's Berlin telegrams under other indicators are in [kopp1920](../kopp1920/NOTES.md) (SALAMBO) and [violet1920](../violet1920/NOTES.md) (VIOLET).
+These 31 telegrams went from Moscow to Maxim Litvinov in Copenhagen between 13 February and 2 May 1920. Polish stations intercepted the messages, which use single columnar transposition. Dispatch 338 carries an English version of Lenin’s interview with the *Daily Express*. The other 30 are in transliterated Russian. On 13 February Chicherin asks how much to give the *Daily Herald* and whether paper bought in Sweden would cost less than money; three clauses of this passage were printed in English from an Admiralty release in August 1920. On 17 and 18 February he describes General Niessel's recruiting in Germany, the Bermondt affair and the Kleinmichel faction of the German Foreign Ministry. Kopp's Berlin telegrams under other indicators are in [kopp1920](../kopp1920/NOTES.md) (SALAMBO) and [violet1920](../violet1920/NOTES.md) (VIOLET).
 
-Catalogue items 9472, 9473, 9477, 9485, 9488, 9493, 9496, 9497, 9498, 9502, 9504, 9505 and 6609 identify the thirteen additional dispatches. The table links to the copies used for the readings. The three parts of the 23 February message (382–384) use three different column orders. Dispatches 392 and 393 continue one argument about Longuet and the Comintern across two orders.
+Catalogue items 9472, 9473, 9477, 9485, 9488, 9493, 9496, 9497, 9498, 9502, 9504, 9505 and 6609 identify the thirteen additional dispatches. Catalogue 10618 is the repeat of series 618. The table links to the copies used for the readings. The three parts of the 23 February message (382–384) use three different column orders. Dispatches 392 and 393 continue one argument about Longuet and the Comintern across two orders.
 
 | Catalogue | Date (1920) | Dispatch · indicator | Correspondents | Cipher words read |
 |---|---|---|---|---:|
@@ -38,10 +38,13 @@ Catalogue items 9472, 9473, 9477, 9485, 9488, 9493, 9496, 9497, 9498, 9502, 9504
 | [9477](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=85) | 03-06 | 531 · 84998 | Georgy Chicherin → Maxim Litvinov | 96 of 155 |
 | [9502](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=87) | 03-07 | 549 · 4499 / 6499 | Georgy Chicherin → Maxim Litvinov | 59 of 153 |
 | [6609](https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=105) | 04-02 | 946 · 14792 | Georgy Chicherin → Maxim Litvinov | 65 of 113 |
+| [10618](https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=95) | 04-29 | repeat of 618 · 08967 | Georgy Chicherin → Maxim Litvinov | 59 of 133 |
 
-In all, 1,966 of 3,745 cipher words are read (52.5%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected wording in both languages. For 6282 and 6611 each bare unread stretch has unknown word extent and counts as one hole on the read bar. Their editions assign 113 and 115 words, respectively. In the thirteen additions each bare gap of unknown extent counts as one estimated word.
+In all, 2,025 of 3,878 cipher words are read (52.2%). A word counts as read only when the received letters give it with nothing supplied or corrected; a word with any bracketed letter is a hole. For 6283, 6603, 6277, 6282, 6611, 382, 392, 393, 464, 486, 531, 549 and 946, which survive in two receptions, a letter counts as received when it stands in either copy. Unread stretches, and letters outside the word alignment of 6244, 6284 and 6604, count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. Masked cells (malformed groups, letters read two ways) make every word that needs them a hole. In the December readings a word read as it stands keeps the telegram's spelling where it has one letter fewer than modern Russian (расчитывают, послаником, Штетин). `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected wording in both languages. For 6282 and 6611 each bare unread stretch has unknown word extent and counts as one hole on the read bar. Their editions assign 113 and 115 words, respectively. In the fourteen additions each bare gap of unknown extent counts as one estimated word.
 
 ## Documents
+
+- **10618** · [Russian](10618/reading_ru.md) · [English](10618/translation_en.md) · [witness](10618/witness.md). Chicherin appears to advise against a [Swedish] Red Cross evacuation plan. The proposed rejection needs one changed letter. Only Passage 1 is proposed as new, with 39 of 81 words exact. The full count includes the published decision on Centrosoyuz and the continuation notice.
 
 - **9493 · dispatch 432** · [Russian](9493/reading_ru.md) · [English](9493/translation_en.md) · [witness](9493/witness.md) · [alignment](9493/alignment.tsv). The earlier prediction that foreign trade will [not?] be based on barter has a conjectural negative. The later sentence reads “The form of exchanging goods for goods is rejected [by us].” The verb *otricaetsia* is exact. The station 10 manuscript gives 36 exact, 50 corrected and 12 unread or doubtful words.
 
@@ -88,6 +91,8 @@ In all, 1,966 of 3,745 cipher words are read (52.5%). A word counts as read only
 - **6611** · [Russian](6611/reading_ru.md) · [English](6611/translation_en.md) · [witness](6611/witness.md). Chicherin reports a prohibition on Krasin entering Copenhagen and that Harrison has been released. The German Communists and Danish strike passages are fragments with a candidate connection. The Japanese programme of hegemony and Siberian insurgents passages are fragments. The Bullitt comparison reads. The Martens request remains candidate. The station 13 close has 7 April and the typescript preamble has 6 April.
 
 ## Keys and verification
+
+**618 repeated.** Read with known key K26 from 6283 and 6219. Both internal transcriptions give the 39 exact words on the adopted grid. Of these only *etoi* and *oblasti* have any letters in the local reserve. None was wholly withheld. The [printed comparison](10618/decree.tsv) in the second passage agrees in 149 of 159 comparable letters across all 26 columns. It checks the order only. See the [word evidence and placement alternatives](10618/witness.md#what-supports-the-words).
 
 **432.** Read with known key C25 from 6246. The preceding dispatch, 431, uses K28. On the full grid C25 beats all 300 single swaps and 2,000 shuffled orders, including with both disputed passages masked. The last six rows alone favor one swap. The [witness note](9493/witness.md) gives the placement tests and their limits.
 
@@ -151,6 +156,10 @@ The quoted opening **MIJK KSEVA** comes from the garbled station 22 typescript o
 
 ## Transcription doubts
 
+- iyeno iYeno, stray 1, clipped initial stroke and irregular fields (10618, pp. 95–97) - read: apparent repeat, isolated marks outside the grid, short and long groups masked. Checked: image, decode, transcription. The [collation](10618/collation.tsv) keeps all 194 fields. The second y lies under a stain. The lost positions remain uncertain.
+- g or q (10618, fields 23, 58, 69 and 191) - read: hyeuq, qdrrv, doqes, qkhtd. Checked: image, decode, transcription. The straight descender matches qsl on p. 97. Three changes to q leave three damaged words.
+- onamt or ooamt, ruaYv (10618, p. 96) - read: onamt provisionally, rua?v. Checked: image, decode, transcription. Overlapping tape leaves [шведского] a repair. Some catalogue sample groups were visible before transcription.
+
 - ??mla and e??cg (432, pp. 31–32, boxes 32 and 101) - read: the first two signs in 32 and the middle arches in 101 remain open. Checked: image, decode, transcription. The c in 101 resembles the open c in 50. Its final loop favors g. The [collation](9493/collation.tsv) lists all boxes, including eprhy at 14 and pvaie at 77.
 
 - Plugged e/o, umnp megpeo and tilslp ysloo (530, pp. 95–96) - read: uncertain e/o and two runs with lost signs. Checked: image, decode, transcription. The two alignments agree on only part of each run. The sheet has dashes at field 60. [Collation](9504/collation.tsv).
@@ -199,6 +208,8 @@ The quoted opening **MIJK KSEVA** comes from the garbled station 22 typescript o
 
 ## Prior readings
 
+The 27 April 1920 decision relayed in 10618 is [already published](https://docs.historyrussia.org/ru/nodes/10698). *Декреты Советской власти* VIII, pp. 109–110, summarizes 2A and prints the decree in 2B as no. 56б. The decree appeared in *Izvestiia* and *Pravda* on 28 April.
+
 The full argument in 393 and the Longuet part of 392 appear together in Вопросы истории КПСС (1969), probably in F. I. Firsov, no. 4, pp. 56–67. See [PRIOR_ART.md](PRIOR_ART.md) for the variants, Lenin’s published interview (338), the Admiralty release (382) and Rakovsky’s public note (382–383).
 
 Searches of *Dokumenty vneshnei politiki SSSR* II–III, *Sovetsko-germanskie otnosheniia*, Google Books, Zenodo and Cyphersolver located no earlier reading of the first five telegrams, and a search on 12 December 2026 (Cyphersolver issues and pull requests, GitHub code and repositories, Zenodo, HCPortal, the Google Books full-text feed) located no earlier reading of six of the seven telegrams 6244, 6276, 6283, 6219, 6608, 6603 and 6246 ([searches by document](PRIOR_ART.md)). The first paragraph of 6244 is printed from the Soviet archive in *Dokumenty vneshnei politiki SSSR* II (1958), document 239 (and in a 1990 Lenin collection on Poland); the edition marks an omission where the Radek paragraph follows, and that paragraph was found in no printed source. The edition was found after the key had been fixed and is used only as a check. For 6243, an English summary of three clauses (how much to give the *Herald*; Lansbury wants paper; Swedish paper or money) was printed in August 1920 from an Admiralty release; *The Press* (Christchurch) dates it 29 February, the intercept 13 February. It was found after the Russian had been read and is used only as a check. The newspaper page itself was not re-opened in the 11 December 2026 review round: Papers Past sits behind a CAPTCHA that Daniel must clear. The Daily Herald parallel is therefore as shipped in 6243/parallel.tsv and unchecked against the newspaper here. British decrypts in GC&CS HW 12 at The National Archives may hold fuller English texts of the telegrams and remain unchecked.
@@ -210,6 +221,8 @@ For 6277 the first paragraph condenses the Ukrainian Soviet Government’s appea
 The fresh searches for 6282 and 6611 found no prior reading for these intercepts. April Pravda already covered strikes in Copenhagen, unrest in Germany and Japanese action at Vladivostok. [Searches and remaining archive limits](PRIOR_ART.md#prior-art-for-caw-6282-and-6611).
 
 ## Remaining gaps
+
+- 10618, overlapping tapes, missing cells, the first negative, head count, places and proposed rejection - blocker: needs-physical-access. A fuller reception or outgoing copy is needed to resolve the gaps and conflicting letters listed in the [alignment](10618/alignment.tsv).
 
 - 432 - blocker: needs-physical-access. One manuscript leaves the names, the possible negative before *budet*, the terms involving gold and four missing groups unresolved. Another reception or the outgoing text could settle them.
 
@@ -250,6 +263,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 
 ## Escalation
 
+- [x] 10618. Compared both transcriptions, inspected the doubtful letters and tested the apparent repeat and alternative omissions. The catalogue lists no key for this wire. The order shared by 6283 and 6219 reads both passages. No fuller copy or gloss appeared in the six parts of I.301.8.653. The [print searches](PRIOR_ART.md#series-618--catalogue-10618--13-december-2026) support only the decision. The Soviet file copy and HW 12 remain outside the accessible scans.
+
 - [x] 432. Rechecked both pages box by box. Tested the order of 6246 and varied the location of the four missing groups. Searches of the other station sheets and [printed sources](PRIOR_ART.md#dispatch-432) found no parallel text.
 
 - [x] 530. Checked both pages and the join to 531. A comparison of the surviving groups with the other station sheets found no further reception. Replayed K29 from 6244 and varied the long runs and the positions of losses. DVP II nos. 94 and 101 are earlier allegations, while no. 261 addresses Poland. None supplies the missing text.
@@ -282,6 +297,8 @@ The fresh searches for 6282 and 6611 found no prior reading for these intercepts
 - [x] 6282 and 6611. Checked nearby CAW sheets, matched and aligned both receptions of each wire, compared recovered orders, and searched diplomatic editions and dated press. The indexed CAW surveys give catalogue pointers. The remaining checks are the original Soviet outgoing files, British decrypts in HW 12, complete newspaper issues and the documentary annex to Nowik. The readings arose from the known order and the intercepts.
 
 ## Sources and credit
+
+For 10618, OpenAI Codex transcribed the relay and solved it with the existing order. Google Gemini made a second transcription and reviewed the order, word counts and printed evidence in an internal review. Credit the Polish operators, CAW-WBH, Daniel Bourdeau for identifying the item, the editors of Декреты Советской власти VIII, and tttzqw with Gemini 4 Carbon for the Stomoniakov solver and corpus. The linked public scans are excluded from this contribution.
 
 For 432, OpenAI Codex transcribed the station 10 manuscript, checked the order and collated both pages again after an internal review by Claude Opus 5.5. That review flagged the earlier negative and disputed letters in the barter sentence. The proposed wording was known during the new collation.
 
