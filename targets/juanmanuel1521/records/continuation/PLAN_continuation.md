@@ -1,0 +1,7 @@
+# Continuation of the six fixes
+
+This continues PLAN_fixes.md (frozen before the original readers); no new test of the key. Independent helper H1 sees only the original value-free crop pack and its brief, not H2, key or decode. The original target-closure and word-count rules apply. Key corrections are checked on the saved thesis images. All existing positions are retained; g/r stays unresolved except in the third, cumulative dictionary column. Only S31=c is our addition.
+
+Departures: the old word-list paths include folders outside this handoff's read allowlist. Download Pulgar and Zurita anew into the permitted raw folder. Use the permitted model package's 1496 texts for the same-author supplement; omit the inaccessible 1497 text and disclose that limitation. Preserve 506 word spans for direct comparison, but audit positions omitted by the earlier segmentation; do not treat 506 as proved complete if positions were omitted. Code ambiguity remains open; do not collapse k/r or equate pak with a meaning because it fits. All word lists and corrected external key hashed before the count. No new p-value, shuffled test or fitted reading is claimed. The package's decoder accepts an external key path and verifies its hash; no published table values are committed. Check the full thesis text for a licence and distinguish it from the shorter repository deposit.
+
+AI agents did this work; no person has checked it.

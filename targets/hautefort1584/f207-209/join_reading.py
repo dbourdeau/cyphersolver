@@ -4,8 +4,8 @@ from pathlib import Path
 
 folios = ('f207r', 'f207v', 'f208r', 'f208v', 'f209r', 'f209v')
 overlaps = {
-    'fr': ('l’ébat', '[?entendre]', 'avés', 'ci-devant', 'plus'),
-    'en': ('recreation', '[?consider it]', 'have', 'previously', 'more'),
+    'fr': ('l’ébat', 'entendre', 'avés', 'ci-devant', 'plus'),
+    'en': ('recreation', 'consider it', 'have', 'previously', 'more'),
 }
 
 parser = argparse.ArgumentParser(description=__doc__)
