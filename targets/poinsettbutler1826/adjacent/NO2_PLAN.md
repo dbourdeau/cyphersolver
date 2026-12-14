@@ -1,0 +1,5 @@
+# February 1830 Butler test
+
+Use the image of M97 roll 6 frame 0107R and the existing M97 roll 13 WE028 table. The frozen 39 numeric positions and ten clerk glosses are fixed before applying the table. The older printed edition and NARA OCR were known when selecting the page. The clerk's writing is visible above the numbers, so the image reading is not blind to that independent historical evidence. The test examines an additional known-key witness. It is not a timed holdout.
+
+Compare each of ten coded units to its interlinear gloss by concatenating the letter values in order, preserving the lozenge as an added s. Equate I/J and U/V as spelled in the key and strip case and punctuation. An unresolved group fails that unit. Report exact normalized units out of ten, all group values, any editorially supplied characters, and the highest of 99 deterministic controls that shuffle the existing table among number groups. The known-key test passes at eight or more exact units and a score above every shuffle. The parallel with Bosch García's printed text is a separate comparison.
