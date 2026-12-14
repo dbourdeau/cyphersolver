@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress. R5464 read in part (13 Dec 2026, contributed: 622 of 864 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
+Status: in progress. R5464 read in part (13 Dec 2026, contributed: 621 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
 All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
@@ -270,17 +270,22 @@ s57 v, s59 e. Checked and written up with Claude:
   shapes (s37 gives *con* in *conclvsione*, b in *la bona*, *o-b-ligato*, nothing in *del vno*). They are read by
   context at each place, every other value bracketed in the reading and declared in `replay.py` (POLYPHONY). A
   re-split on the images would fix them; the DECODE images need a login and were not seen.
+- **s37 split by size.** The positions in `ctts_proj/R5464/positions/` give each mark's box: 13 of the 38 s37 marks
+  are no taller than 25 px (about 15 x 21 px), the other 25 about 35 x 50 px. The small ones, relabelled s37x in
+  `ctts/r5464_best/tokens_s37split.txt` and read as null, give *del vno*, *del altro*, *come*, *tirato non*, *daltro*,
+  *qve io so bene* with no bracket. The large ones still mix *con* and *b*.
 - **Files.** `r5464_key_v3.tsv` (the 60 values, source of each, the mixed clusters), `replay.py`,
   `r5464_decryption.txt` (unedited key output, one line per detected line), `r5464_reading.md` (reading with holes,
   English translation, summary, count). `r5464_reading_draft.md` (7 Nov) is superseded.
-- **Count** (`docs/_replay.py sforza1597`): 622 of 864 words read, 72 %, read in part; 485 words exact key output,
-  52 with bracketed letters, 241 unread. 72 words listed as unmarked are mostly alignment slips of the replay on a
+- **Count** (`docs/_replay.py sforza1597`): 621 of 862 words read, 72 %, read in part; 488 words exact key output,
+  49 with bracketed letters, 240 unread. 71 words listed as unmarked are mostly alignment slips of the replay on a
   text without word division (identical words among them).
 - **Content.** A Milanese envoy at the court of the king (Naples is named, L76) on Pier Felice's mission: sent
   without writing, a gracious audience, the king's offer of a league for the mutual defence of the two states, secret
   or public, and Pier Felice's return to Milan. Writer, date and addressee are not in the cipher read so far.
 
 ## Transcription doubts (R5464)
+- s37 small marks - read: s37x (13 marks no taller than 25 px), null; checked: mark sizes from the CTTS positions, decode; not seen on the image.
 - s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image.
 - s15 at L04 (scri-ere) - read: null; checked: decode; *scrivere* wants a v there. Open.
 - L50 and L83-L84 - read: as tokenised; checked: decode; no Italian: probably segmentation errors (closing lines, signature). Open.

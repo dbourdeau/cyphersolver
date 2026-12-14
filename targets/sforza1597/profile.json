@@ -425,13 +425,13 @@
   {
    "date": "2026-12-13",
    "kind": "reading",
-   "what": "R5464: 14 values of key_refined.txt changed by William L. L. Williams V with Google Gemini (checked here: the gain in dictionary coverage is the same on shuffled tokens, so the evidence is the sentences, not the score); s07, s29, s37, s55 declared mixed and read by context; reading in sentences with translation (r5464_reading.md), replay.py; 622 of 864 words, 72 %.",
+   "what": "R5464: 14 values of key_refined.txt changed by William L. L. Williams V with Google Gemini (checked here: the gain in dictionary coverage is the same on shuffled tokens, so the evidence is the sentences, not the score); s07, s29, s37, s55 declared mixed and read by context; reading in sentences with translation (r5464_reading.md), replay.py; 621 of 862 words; the 13 small s37 marks split off as a null by size, 72 %.",
    "result": "partial"
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 622 of 864 words of the reading, 72 %. The other letters of the box are not read.",
+  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 621 of 862 words of the reading, 72 %. The other letters of the box are not read.",
   "contribution": [
    "none"
   ],
@@ -489,7 +489,7 @@
     "records": "R5464 pp. 1-2",
     "method": "key recovered from ciphertext-only",
     "extent": "partial",
-    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 622 of 864 words read (72 %), measured by docs/_replay.py. Not checked against the image."
+    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py. Not checked against the image."
    }
   ],
   "provenance": "mixed",
@@ -648,7 +648,7 @@
     "doc": "R5464",
     "label": "R5464, ASMi Carteggio Sforzesco cart. 1597 no. 164, pp. 1-2",
     "transcription": [
-     "ctts/r5464_best/tokens.txt"
+     "ctts/r5464_best/tokens_s37split.txt"
     ],
     "decryption": [
      "r5464_decryption.txt"
@@ -658,8 +658,8 @@
     "language": "it",
     "summary": "A Milanese envoy at the king's court (Naples) reports on Pier Felice's mission: sent without writing for fear of intercepted letters, a gracious audience, the king's offer of a league and understanding for the mutual defence of both states; the envoy weighs keeping it secret against making it public and hesitates over Pier Felice's return to Milan.",
     "read_share": 0.72,
-    "cipher_words": 864,
-    "holes": 242,
+    "cipher_words": 862,
+    "holes": 241,
     "state": "read in part"
    }
   ]
