@@ -204,6 +204,22 @@
       "transcription",
       "key recovered"
     ],
+    "parts": [
+      {
+        "label": "8436, Obregon to Amaro, 1 November 1923",
+        "records": "8436",
+        "method": "key recovered from ciphertext-only",
+        "extent": "complete",
+        "basis": "OBK- selected uniquely by an unsupervised fit on the order alone (17,576 settings); 23 of 23 cipher words read."
+      },
+      {
+        "label": "8438, Amaro to Obregon, 2 November 1923",
+        "records": "8438",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "OBK- transfers blind (8 of 15 words); the fourth row X is fitted on the reply itself, which gives 10 of 15 firm."
+      }
+    ],
     "fraction_read": 0.8684,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
@@ -253,7 +269,15 @@
         "cipher_words": 23,
         "holes": 0,
         "read_share": 1.0,
-        "note": "All cipher words read directly."
+        "note": "All cipher words read directly.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2217 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Spanish order (reconcentrate the troops in the capital, Estado Coahuila and Aviso in clear) reads as continuous sense with no holes; fit.py picks OBK- uniquely over 17,576 settings; replay (23 of 23 words) and validation (score -2.283 vs random max -5.301) reproduce; page 44 of UNM 6695 agrees with the transcription; scan of 8438 not compared. B."
+        }
       },
       {
         "doc": "8438",
