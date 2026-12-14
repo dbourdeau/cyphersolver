@@ -283,7 +283,7 @@ other names on the sheet, Prizmic's paper, prior art for the sheet.
 
 ## Glückstadt letter, both faces, dated 14 February 1644 (contribution of 14 Dec 2026; files in `astra_glueckstadt1644/`)
 
-[Contributor's report, not checked here.] Contributed by `<credit line to be set by the submitter>`, working with AI
+[Contributor's report, not checked here.] Contributed by Dan Stinga (Peak AI, https://peak-ai.ai), working with AI
 models: GPT-6.3 Astra (transcription, reading, date research), Gemini 4 Neon (blind review), Claude Opus 5.5
 (corrections after the review). No person checked the figures against the image. The contributor's own notes are
 `astra_glueckstadt1644/README.md`; nothing in the earlier files of this target was changed. Tags: [sourced]

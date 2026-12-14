@@ -1,6 +1,6 @@
 # Glückstadt letter, both faces, dated 14 February 1644 (contribution of 14 Dec 2026)
 
-Contributed by `<credit line to be set by the submitter>`, working with AI models (named under "Method"). This
+Contributed by Dan Stinga (Peak AI, https://peak-ai.ai), working with AI models (named under "Method"). This
 folder is the contributor's own record, kept as submitted; nothing in the earlier files of `targets/pentz1636/`
 is changed. Tags: [sourced] [measured] [derived] [unverified].
 
