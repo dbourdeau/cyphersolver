@@ -120,7 +120,9 @@ async function reader(page){
       const marked=toks.filter(t=>t.w).length*12>=glyphs.length
       const vals=glyphs.filter(t=>t.cls!=='null'&&String(t.p??'').trim())
       const perGroup=!marked&&vals.reduce((a,t)=>a+[...String(t.p)].length,0)/Math.max(1,vals.length)>=3.5
-      const gap=toks.map((t,i)=>i>0&&!/\s$/.test(String(toks[i-1].p??''))&&!/^\s/.test(String(t.p??''))&&(phrase(t)||phrase(toks[i-1])||((marked||perGroup)&&(t.w||perGroup))))
+      // Where single clear letters sit inside cipher words (g-e-h-e), clear text is part of the word and only "w" breaks.
+      const mixed=toks.filter(t=>t.cls==='plain'&&!t.g&&!t.w&&/^\p{L}$/u.test(String(t.p??'').trim())).length>=3
+      const gap=toks.map((t,i)=>i>0&&!/\s$/.test(String(toks[i-1].p??''))&&!/^\s/.test(String(t.p??''))&&((!mixed&&(phrase(t)||phrase(toks[i-1])))||((marked||perGroup)&&(t.w||perGroup))))
       // Signs longer than one character (IV, 10, 108) are set apart, or a run of them cannot be told apart.
       const wide=glyphs.filter(t=>[...t.g].length>1).length*5>=glyphs.length
       passage.classList.toggle('x-wide',wide)
