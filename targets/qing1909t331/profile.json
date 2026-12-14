@@ -220,6 +220,25 @@
     "key-structure hypothesis"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Jason Yao (with Gemini, issues #2175, #2182, #2184) sent a reconciliation of the 118 groups (107 certain by his strict count), a 243-value key for 7143, 7144, 7145, 7148 and 7158, the five-figure groups of 2199 and 7154-7157 cut every four figures with 127 used values, and a scan audit of 13 slips. Kept apart in yao_2026-12-14/; key.tsv, decryption.txt and the read share are unchanged (89 of 118). Checked by data files only: his 'before' grades equal decryption.txt (89 C, 24 P, 5 U); the unpacking of 2199 and 7154-7157 reproduces and its counts follow (157 of 178, 88.2%); the 7143-7158 readings count to 295 of 441 (66.9%) as he says; his key is one-to-one. 17 values differ from key.tsv or the 7150 key (7831 馬, 7071 非, 2731 比, 6981 電, 1424 後, 0553 備, 2420 派 and seven print values). No scan was opened and his scripts were not run; the 15 regrades from probable to certain rest on dockets and are for the maintainers to rule on.",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Maintainers' agent: yao_2026-12-14/verify_yao.py reproduces the arithmetic of the three issues from the data files (transitions, unpackings, strict counts, one-to-one key) and lists the conflicts with key.tsv and the 7150 key in conflicts_with_main.tsv. No grade was changed.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -271,6 +290,18 @@
     "role": "verification",
     "note": "with AI agents: second key to the 洪 book from catalogue 7150 and its print (hong7150/), tests of the two keys against each other, five disagreements and four transcription differences listed for the maintainers' decision",
     "date": "2026-12-10"
+   },
+   {
+    "who": "yao",
+    "role": "verification",
+    "note": "with Gemini: reconciliation of the 118 groups, unpacking of the five-figure telegrams 2199 and 7154-7157, a 243-value key for 7143-7158 and a scan audit of 13 slips (issues #2175, #2182, #2184); held in yao_2026-12-14/ and not merged, counts not adopted",
+    "date": "2026-12-14"
+   },
+   {
+    "who": "luxia",
+    "role": "verification",
+    "note": "independent audit of the Hong readings: the 文 = 2291/2298 collision, 7135 against 7131, 4864 against 4868 and slips in 7152 (issues #2182, #2190); the audit is held in yao_2026-12-14/ and nothing was adopted",
+    "date": "2026-12-14"
    }
   ],
   "texts": [
@@ -321,6 +352,11 @@
    {
     "item": "group 4749 (closing group after 玉麟等)",
     "blocker": "open-codes"
+   },
+   {
+    "item": "contributor's values for the five open groups (1424, 6981, 2133/2933, 3720, 4749), the 15 probable groups he regrades certain, and his conflicts at 2731, 7831 and 7071 (yao_2026-12-14/)",
+    "blocker": "workable",
+    "detail": "a second reader at the scan for 2933, 6981, 4749, Item 141 col. 2 and the docket summary; a maintainers' ruling on whether dockets and the 2199 brush decode count as parallel texts"
    }
   ],
   "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. These values, added to the 7150 key, were tried on three of the delegation's other Hong telegrams (catalogue 7144, 7145 and 7148: items 106, 107 and 131 of vol. 7): the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were not tried. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; printed witness noted in the 7 Dec 2026 Shanghai sweep; aligned with the cipher by Andrew Beling, issue #1683 and PR #1682): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",

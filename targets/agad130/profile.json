@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "target": "agad130",
+ "title": "A turning-grille (Fleissner) letter on plurality and bought votes, 22 October 1766?, probably to Father Betański (AGAD 1/338/0/1/130, scans 5-6): grille recovered, read in part",
+ "documents": [
+  {
+   "id": "agad-1-338-130-s5-6",
+   "read": "read in part",
+   "shelfmark": "AGAD Warsaw, fonds 338, 1/338/0/1/130, scans 5-6 (one leaf, recto and verso)",
+   "date": "22 October 1766? (heading '22 me Octob. 17?2'; 1766 probable from the content, 1767 not excluded)",
+   "year": 1766,
+   "country": "Poland",
+   "route": "an unknown writer -> probably Father (abbé) Betański, the person of the unit (not stated on the leaf)",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf or in the unit; catalogue 1580 notes none for unit 130.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 405,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two blind passes by separate Claude Opus 5.5 agents from the scans (no key, no reading), merged by a mechanical rule fixed before the measurement (36 recto and 11 verso cells arbitrated); a third blind look by a fresh agent at 67 cells after the measurement; a blind shape sheet on 2 cells answered by Brice Dudout (2 controls correct). The third look and the sheet are marked in reading.md, not in transcription.txt.",
+    "image_quality": "fair",
+    "notes": "Damaged left edge of the recto; blotted cells (0,1), (17,10); the writer's round r is z-shaped; a two-letter cell (ae, te, et) counts as one cell. 405 cells = 324 recto + 81 verso holes."
+   },
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "Turning grille (Fleissner) of 18 x 18 cells with 81 holes, one per orbit under quarter turns; plain French letters, figures and punctuation in the cells. Recto filled through the four positions, read in the order 0, 2, 1, 3 (not a simple turning sequence); verso written through position 0 only, which shows the holes. Six verso marks outside the grille (a false start in position 3); one faint hole (15,15).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": true,
+   "note": "Ordinary French accents (é, è, à) written in the cells; not part of the cipher."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue 1580 notes no decipherment for unit 130; no issue, pull request or target of the project concerns 130 (checked 14 Dec 2026; only no. 131, issue #331 and targets/agad131). Print not searched.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout downloaded the scans from szukajwarchiwach.gov.pl, set the rules (pre-registration, blind passes, hostile reviews, images kept private) and answered the blind shape sheet AG1 (2 target cells, 2 controls, both correct). AI agents transcribed, measured, read and reviewed.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Pre-registration written before any systematic transcription or key, its SHA-256 manifest timestamped by DigiCert (RFC 3161) at 08:05:06 GMT (not posted on #1023): H1 key 446 unchanged on 130 scans 2-3, 5, 6 and 143 scan 3; H2 turning grille taken from the filled cells of the verso. The motive for H2 is declared: the verso had been seen to give French before the freeze.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Two blind passes by separate Claude Opus 5.5 agents, cell by cell on the 18 x 18 grid; merged by a mechanical rule (deviation: the PREREG planned a third look at the image before the measure).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "H1: key 446 (targets/agad131) applied unchanged; French bigram score below the raw text and below the 99th percentile of 1,000 random reciprocal keys on all four blocks. Not the 446 cipher.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "H2, single run of measure.py: the verso grille (86 marks), best of 8 orientations x 24 orders, scores -2.659 per letter against 1,000 random one-hole-per-orbit grilles (max -2.949, median -3.108): p < 0.001. Deviation: the controls had 81 holes, not 86.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Third blind look by a fresh Claude Opus 5.5 agent at 67 cells (A/B divergences and cells where the reading breaks; crop and the two readings, no plain text), after the measure.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "manual reconstruction",
+    "contextual inference"
+   ],
+   "what": "Grille corrected to G0: the 86 verso marks less six outside the grille (all in position 3; four of them the first four holes of position 3, a false start), plus the faint hole (15,15): 81 holes, one per orbit; each choice fixed by 3-4 recto cells. Recto order 0, 2, 1, 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading by sense by the thread's agent, who knew the score (deviation: the PREREG asked for a fresh agent), letter by letter sure / {probable} / [restored] / ‹unresolved›; then two hostile reviews by fresh Claude Opus 5.5 agents, which downgraded several letters (0.963 -> 0.946, then 0.951 after a comparison of letter shapes with the clear text of 129 and 130).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Blind shape sheet AG1 answered by Brice Dudout: 2 target cells chosen by a rule frozen before the answers, 2 controls ((5,13) P, (6,7) d), both correct. (2,8): cursive R picked, [R] -> {R} (no Q thumbnail was offered); (17,10): 'et' picked, {et} confirmed. Letters read 387 -> 388 of 407 (0.951 -> 0.953); words read unchanged (50 of 81). Fewer than 8 target signs: not a sign_check.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-14",
+   "verdict": "not applicable",
+   "notes": "Pre-registered bigram test against 1,000 random grilles (p < 0.001) instead of docs/_validate.py; the test used the uncorrected 86-mark grille and 81-hole controls (declared)."
+  },
+  "fraction_read": 0.617,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, counted by hand on 14 Dec 2026: 81 words, 50 sure, 14 with a probable letter, 17 with a restored or unresolved letter (probable words and supplied letters are holes). The pre-registered letter count is 388/407 = 0.953 (sure + probable letters; 0.951 without the human sheet AG1); it does not decide the class.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": [
+     "agad-1-338-130-s5-6"
+    ],
+    "label": "Turning-grille letter, 22 October 1766? (AGAD 1/338/0/1/130, scans 5-6)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.617,
+    "cipher_words": 81,
+    "holes": 31,
+    "summary": "The Courts of Petersburg and Berlin grant plurality (majority vote) only in economic cases and want unanimity for war and all other political matters; the King persists in using plurality without exception (a clause on old and new taxes, the army, treaties and alliances is not fully understood). Verso, after a gap: since the 15th many votes have been bought at the rate of 500 ducats.",
+    "note": "Letters: 365 sure, 23 probable, 16 restored, 3 unresolved of 407 (0.953; 0.951 without the human sheet). Words: 50 of 81 with no marked letter (0.617). The link between recto and verso is not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2310 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Reran decode_grille.py --check (matches); read the decryption as French sentences with the writer's slips; counts recomputed 50/81 and 388/407; scans not opened."
+    }
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, L'Europe chiffrée (https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents: scans downloaded, rules set, blind shape sheet AG1 answered; transcription, grille, measurement, reading and reviews by the agents",
+    "date": "2026-12-14"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 words with a probable letter and 17 with a restored or unresolved letter, of 81 (slips of the writer, damaged left edge, blotted cells)",
+    "blocker": "illegible",
+    "detail": "third blind look and human shape sheet used; reading.md and NOTES.md list each cell"
+   },
+   {
+    "item": "the link between the end of the recto ('le.') and the start of the verso ('restriction'), and the four false-start letters 'e u l e.' of the verso",
+    "blocker": "illegible",
+    "detail": "nothing on the leaf supplies it; a lost sheet is possible"
+   },
+   {
+    "item": "the order 0, 2, 1, 3 of the grille positions",
+    "blocker": "no-key-material",
+    "detail": "found by the score, not a simple turning sequence"
+   },
+   {
+    "item": "the year of the heading ('17?2') against a content of 1766-67",
+    "blocker": "illegible",
+    "detail": "third digit not legible, last digit a 2"
+   }
+  ],
+  "notes": "Grille recovered from the verso and confirmed by a pre-registered test on the uncorrected 86-mark grille (p < 0.001 against 1,000 random grilles). Read in part: 0.953 of letters by the pre-registered count, crossed narrowly (0.951 without the human sheet, 0.946 counting the two blank holes), but 0.617 of words by the read bar. Declared deviations from the pre-registration: mechanical arbitration of the two passes, third look at 67 cells after the measure, reading by sense by the thread's agent, 81-hole controls against an 86-mark grille, read share on the grille G0 corrected after the measure. Not the key of letter 446 (no. 131, Prabal Gupta, issue #331): rejected on all blocks. 130 scans 2-3 and 143 scan 3 stay unread."
+ }
+}
