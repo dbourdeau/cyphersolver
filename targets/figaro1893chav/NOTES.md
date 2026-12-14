@@ -1,6 +1,6 @@
 # Chav in Le Figaro, 30 May and 2 June 1893
 
-The writer on 30 May asks for a quick return. The secure part of 30 May reads **“Santé. Revi[ens] vite. T'aime pl[us] q[ue] jam[ais].”** The letter values follow a simple rule. The locally frozen held-out test on 2 June **failed, 2/10**. The full rule was recognized after opening June. Figure 2 remains unresolved.
+The writer on 30 May asks for a quick return. The secure part of 30 May reads **“Santé. Revi[ens] vite. T'aime pl[us] q[ue] jam[ais].”** The letter values follow a simple rule. The locally frozen held-out test on 2 June **failed, 2/10**. The full rule was recognized after opening the 2 June image. Figure 2 remains unresolved.
 
 | Source gallica.bnf.fr / Bibliothèque nationale de France | Print and proposed reading |
 | --- | --- |
@@ -9,7 +9,7 @@ The writer on 30 May asks for a quick return. The secure part of 30 May reads **
 
 ## Letter key
 
-Key recovered from ciphertext-only. Craig Vander Galien’s substitution search used French text including pre-1891 notices in the [aureleindicia corpus](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/audit/donnees/annonces.csv). The May groups gave competing French fits, including REDI DITE and REVI VITE. Choosing p = V also gives VEUX. Reading u = Q between PL and JAM completes a reversed run from P to V. The earlier table left 3 open and took the slender stem in the penultimate group as 1.
+Key recovered based on adjacent plaintext. We transcribed the clear phrase in the 6 June notice before fitting 30 May. Only the May cipher groups went into the substitution search. Craig Vander Galien’s substitution search used French text including pre-1891 notices in the [aureleindicia corpus](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/audit/donnees/annonces.csv). The May groups gave competing French fits, including REDI DITE and REVI VITE. Choosing p = V also gives VEUX. Reading u = Q between PL and JAM completes a reversed run from P to V. The earlier table left 3 open and took the slender stem in the penultimate group as 1.
 
 Drop J, K, W and Y. Reverse each half separately.
 
@@ -26,7 +26,7 @@ The proposed values 1 = M, 3 = C and 4 = X agree with replacing A, I and O by th
     2 June    COM SOM ELOIJ PEJ S CES A BIEJ DOU BAI
     proposed  COM SOM ELOI[N] PE[N] S CES A BIE[N] DOU BAI
 
-In May the final BAIS CARE probably means *bais[ers] care[sses]*. How TOU PEN connects to VEUX is unclear. A probable expansion of June is *Com[me] som[mes] éloi[g]n[és]. Pen[se] s[ans] ces[se] à bien dou[x] bai[sers].* This supplies the g of éloignés as well as changing the three endings. The [6 June clipping](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930606-Chav.jpg) has *pen. s. ces. à bi.* in clear before lmc bxz (BAI LON). This comparison was available during fitting.
+In May the final BAIS CARE probably means *bais[ers] care[sses]*. How TOU PEN connects to VEUX is unclear. A probable expansion of June is *Com[me] som[mes] éloi[g]n[és]. Pen[se] s[ans] ces[se] à bien dou[x] bai[sers].* This supplies the g of éloignés as well as changing the three endings. The [6 June clipping](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930606-Chav.jpg) has *pen. s. ces. à bi.* in clear before lmc bxz (BAI LON). The phrase echoes the proposed reading of 2 June.
 
 ## What failed
 

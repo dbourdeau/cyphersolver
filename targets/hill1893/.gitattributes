@@ -1,0 +1,9 @@
+# Preserve the bytes of the replay inputs and outputs listed in SHA256SUMS.txt.
+/slater1890_*.json -text
+/alignment_*.tsv -text
+/transcription_*.txt -text
+/decryption_*.txt -text
+/reading_*.md -text
+/validation*.tsv -text
+/replay.* -text
+/scripts/gen_decryption.py -text

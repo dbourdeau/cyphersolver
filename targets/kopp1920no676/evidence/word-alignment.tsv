@@ -1,0 +1,138 @@
+seq	word	scope	first	last	projection	russian	status	note	direct_cyrillic	mask_positions
+1		protocol	1	1	X		separator	Possible telegram separator at beginning.	{X}	
+2		routing	2	7	?EJAVE		hole	Possible address or routing text.	?ежаве	2
+3		protocol	8	8	X		separator	Possible separator.	{X}	
+4		routing	9	13	KOPIA	копия	restored	Direct parse копя. Russian copy formula supports копия.	копя	
+5		protocol	14	14	X		separator	Between the copy formula and apparent addressee.	{X}	
+6		routing	15	23	QRKOMZEMU	наркомзему	restored	Institutional dative. Opening НАР is a restoration.	ьркомзему	
+7		protocol	24	24	X		separator	Possible separator.	{X}	
+8		protocol	25	28	STO?	стоп	stop-restored	P is needed to complete STOP.	сто?	28
+9	1	message	29	35	ZAKAZAL	заказал	strict		заказал	
+10		protocol	36	36	X		separator	Between the verb and apparent supplier. Could encode an unresolved preposition.	{X}	
+11	2	message	37	42	LANCIY	Ланцу	restored	The apparent name Lanz is plausible. The terminal rendering and case are uncertain.	ланциы	
+12	3	message	43	45	STO	сто	strict	Quantity. Precedes a plural noun.	сто	
+13	4	message	46	54	MOLOTIHO?	молотилок	restored	Compare unmasked MOLOTILOK farther on.	молотихо?	54
+14	5	message	55	59	MARKI	марки	strict		марки	
+15		protocol	60	60	X		separator	Possible delimiter.	{X}	
+16	6	message	61	65	CLD?A		hole	Possible model designation. Exact expansion open.	цлд?а	64
+17		protocol	66	66	X		separator	Possible delimiter.	{X}	
+18	7	message	67	70	CENA	цена	strict		цена	
+19	8	message	71	74	OGNA	одна	restored	Compare ODNA in the next price.	огна	
+20	9	message	75	82	TYSIAOHA	тысяча	restored	Compare TYSIACHA in the next price.	тысяоха	
+21	10	message	83	89	SEMQSOT	семьсот	strict		семьсот	
+22	11	message	90	100	PIAOQDESIAT	пятьдесят	restored	One damaged tens word, length preserved in the apparent transliteration.	пяоьдесят	
+23	12	message	101	105	MAROK	марок	strict		марок	
+24		protocol	106	109	STOP	стоп	stop-strict		стоп	
+25	13	message	110	116	RIVODOV	приводов	restored	Opening P likely omitted per later PRIQO?OV.	риводов	
+26		protocol	117	117	X		separator	Possible delimiter.	{X}	
+27	14	message	118	125	NNLODIMY		hole	Possible modifier, type, or quantity of drives.	ннлодимы	
+28	15	message	126	129	CENA	цена	strict		цена	
+29	16	message	130	132	DVE	две	strict		две	
+30	17	message	133	140	TY?IACKY	тысячи	restored	Number syntax and the projected TY–IA sequence.	ты?яцкы	135
+31	18	message	141	148	PIATTSOT	пятьсот	restored	Compare PIATQSOT.	пяттсот	
+32	19	message	149	160	VOSEM?QSSIAT	восемьдесят	restored	VOSEM and tens context support 80. Exact mask alignment open.	восем?ьссят	154
+33	20	message	161	165	M?ROK	марок	restored	Compare MAROK.	м?рок	162
+34		protocol	166	169	SQOP	стоп	stop-restored	Between price and next order line. Q plausibly T.	сьоп	
+35	21	message	170	177	POAT?SOT	пятьсот	restored	Compare PIATQSOT.	поат?сот	174
+36	22	message	178	186	MOLOTILOK	молотилок	strict		молотилок	
+37		protocol	187	187	X		separator	Possible delimiter.	{X}	
+38	23	message	188	195	SNSEMTBE		hole	Possible make, model or a damaged qualifier.	снсемтбе	
+39		protocol	196	196	X		separator	Possible delimiter.	{X}	
+40	24	message	197	200	EENA	цена	restored	Compare recurring CENA.	еена	
+41	25	message	201	204	ODNA	одна	strict		одна	
+42	26	message	205	212	TYSIACHA	тысяча	strict		тысяча	
+43	27	message	213	221	SVESTQSOT	шестьсот	restored	Expected SHESTQSOT.	свестьсот	
+44	28	message	222	226	SVROK	сорок	restored	Expected SOROK.	сврок	
+45	29	message	227	231	PIATQ	пять	strict		пять	
+46	30	message	232	236	MAROK	марок	strict		марок	
+47		protocol	237	240	STOP	стоп	stop-strict		стоп	
+48	31	message	241	251	?VXHRI?DCGH		hole	Possible bearing descriptor or quantity. Compare provisional двухрядных, with extensive repair.	?в{X}хри?дцгх	241,247
+49	32	message	252	263	POD?HIPNIKOV	подшипников	restored	Expected PODSHIPNIKOV.	под?хипников	255
+50	33	message	264	264	K	к	strict		к	
+51	34	message	265	267	NIM	ним	strict		ним	
+52	35	message	268	271	CEUA	цена	restored	Compare CENA.	цеуа	
+53	36	message	272	274	STO	сто	strict	Number.	сто	
+54	37	message	275	282	NRIDCATQ	тридцать	restored	Initial T inferred from price formula.	нридцать	
+55	38	message	283	287	MAROK	марок	strict		марок	
+56		protocol	288	291	STAP	стоп	stop-restored		стап	
+57	39	message	292	299	PIATQSOT	пятьсот	strict		пятьсот	
+58	40	message	300	312	SALVMOTRIAS?V	соломотрясов	restored	Farming term for straw walkers or shakers. Several letters require repair.	салвмотряс?в	311
+59	41	message	313	316	EENO	цена	restored	Opening and ending disagree. V belongs to the next numeral under this split.	еено	
+60	42	message	317	325	VOCCMQSOT	восемьсот	restored	800 is favored by VO––MQSOT.	воццмьсот	
+61	43	message	326	332	DISSET?	десять	restored	Tens unit of the 810 price.	диссет?	332
+62	44	message	333	337	OAROK	марок	restored	Compare recurring MAROK.	оарок	
+63		protocol	338	341	STO?	стоп	stop-restored	P is needed to complete STOP.	сто?	341
+64	45	message	342	349	PIATOIOT	пятьсот	restored	PIAT and OT agree with PIATQSOT.	пятоиот	
+65	46	message	350	357	PRIQO?OV	приводов	restored	Damaged word with a long exact terminal. Compare RIVODOV.	приьо?ов	355
+66		protocol	358	358	X		separator	Possible delimiter.	{X}	
+67	47	message	359	362	NULQ	нуль	strict	Probable designation 03 with the next group.	нуль	
+68	48	message	363	365	TRI	три	strict		три	
+69	49	message	366	366	?		hole	One residual mask after TRI. Could be part of the designation or a separator.	?	366
+70	50	message	367	370	CENA	цена	strict		цена	
+71	51	message	371	373	FRI	три	restored	Thousand price numeral in context.	фри	
+72	52	message	374	381	TYSIATHI	тысячи	restored	CH is expected in this numeral.	тысятхи	
+73	53	message	382	384	STO	сто	strict	Number.	сто	
+74	54	message	385	389	MAROK	марок	strict		марок	
+75		protocol	390	393	STOP	стоп	stop-strict		стоп	
+76	55	message	394	401	PEATGSOT	пятьсот	restored	Compare PIATQSOT.	пеатгсот	
+77	56	message	402	412	TRASSMISSI?	трансмиссий	restored	Likely genitive plural, with S corresponding to N in first stem.	трассмисси?	412
+78	57	message	413	416	CENA	цена	strict		цена	
+79	58	message	417	423	SEMQSOT	семьсот	strict		семьсот	
+80	59	message	424	428	MAROK	марок	strict		марок	
+81		protocol	429	432	STEP	стоп	stop-restored		степ	
+82	60	message	433	440	POLAC?IL	получил	restored	Expected POLUCHIL.	полац?ил	438
+83	61	message	441	446	SKIDKU	скидку	strict		скидку	
+84	62	message	447	455	CHETVERTQ	четверть	strict		четверть	
+85	63	message	456	463	MTLLIPUA	миллиона	restored	Numeral context and initial MLL-like run. Compare MILLIONA.	мтллипуа	
+86		protocol	464	467	?TOP	стоп	stop-restored	Mask at beginning likely S.	?топ	464
+87	64	message	468	474	OBSCAIA	общая	restored	Expected OB SHCH A IA under the working conventions.	обсцая	
+88	65	message	475	483	STOIMOUTE	стоимость	restored	STOIMO plus damaged ending.	стоимоуте	
+89	66	message	484	489	ZAKAZA	заказа	strict		заказа	
+90	67	message	490	492	?RI	три	restored		?ри	490
+91	68	message	493	500	MILLIONA	миллиона	strict		миллиона	
+92	69	message	501	509	SHEST?SOD	шестьсот	restored	Expected SHESTQSOT.	шест?сод	506
+93	70	message	510	517	DVADCA?Q	двадцать	restored	Expected DVADCATQ.	двадца?ь	516
+94	71	message	518	522	PIAT?	пять	restored	Expected PIATQ.	пят?	522
+95	72	message	523	528	TYSIAC	тысяч	restored	Expected TYSIACH. Terminal H is absent under the working conventions.	тысяц	
+96	73	message	529	529	S		hole	Residual S. A conjunction would be editorial, and the position might be extraneous.	с	
+97	74	message	530	537	PIAT?SOT	пятьсот	restored	Expected PIATQSOT.	пят?сот	534
+98	75	message	538	542	MAROK	марок	strict		марок	
+99		protocol	543	546	STOP	стоп	stop-strict		стоп	
+100	76	message	547	554	DOSTAVKA	доставка	strict		доставка	
+101	77	message	555	564	NEMEDLQNNO	немедленно	restored	Q stands where E is expected.	немедльнно	
+102	78	message	565	565	V	в	strict		в	
+103	79	message	566	573	TECPEMIE	течение	restored	The prepositional phrase and December support expected TECHENIE.	тецпемие	
+104	80	message	574	581	DEKABRIA	декабря	strict		декабря	
+105		protocol	582	582	X		separator	Possible delimiter.	{X}	
+106	81	message	583	588	KVPPOP		hole	Possible name or routing.	квппоп	
+107		protocol	589	589	X		separator	Possible delimiter.	{X}	
+108	82	message	590	592	ZAC		hole	Three projected letters before the postscript. Function unclear.	зац	
+109	83	message	593	600	PRIPISKA	приписка	strict		приписка	
+110	84	message	601	603	DLX	для	restored	X may stand for the final sound here rather than be independent.	дл{X}	
+111	85	message	604	610	POLBWRO	Полбюро	restored	W may represent ю in this token. Abbreviated political recipient is plausible.	полб{W}ро	
+112		protocol	611	611	X		separator	Possible delimiter.	{X}	
+113		protocol	612	615	SUOP	стоп	stop-restored	Between postscript recipient and send instruction.	суоп	
+114	86	message	616	625	PEREAPLITE	перешлите	restored	Expected PERESHLITE. Middle pair uncertain.	переаплите	
+115	87	message	626	632	SROCHNO	срочно	strict		срочно	
+116	88	message	633	637	?ENEG	денег	restored	Initial D inferred from the request.	?енег	633
+117	89	message	638	654	ILLXLEEPOLO?SKOIX		hole	Possible abbreviation or connective and name. Word count unresolved.	илл{X}лееполо?скои{X}	649
+118	90	message	655	659	HEREZ	через	restored	Missing C before H under the working conventions.	херез	
+119		protocol	660	660	X		separator	Possible delimiter.	{X}	
+120	91	message	661	664	RIGU	Ригу	strict		ригу	
+121	92	message	665	667	KTO	кто	strict		кто	
+122	93	message	668	677	PP?ISHLITL	пришлёт	restored	Possible irregular пришлит. Noise before I and an extra final L remain visible.	пп?ишлитл	670
+123	94	message	678	678	V	в	strict		в	
+124	95	message	679	684	BERLIN	Берлин	strict		берлин	
+125	96	message	685	693	NESKOLPKO	несколько	restored	Expected NESKOLQKO.	несколпко	
+126	97	message	694	702	MELLIONOV	миллионов	restored	E for I in initial syllable.	меллионов	
+127	98	message	703	706	CLIA	для	restored	Expected DLIA.	цля	
+128	99	message	707	712	PAITEI	платежей	restored	Only enough evidence for a tentative payment context, not exact current spelling.	паитеи	
+129		protocol	713	716	STOP	стоп	stop-strict		стоп	
+130	100	message	717	722	?T?HET	отчёт	restored	Expected OTCHET.	?т?хет	717,719
+131	101	message	723	730	VYSYLAEM	высылаем	strict		высылаем	
+132	102	message	731	731	S	с	strict		с	
+133	103	message	732	741	BLIJATSLIM	ближайшим	restored	BLIJA and IM agree with the likely superlative.	ближатслим	
+134	104	message	742	749	K?RQEROM	курьером	restored	Expected KURQEROM.	к?рьером	743
+135		protocol	750	753	STOP	стоп	stop-strict		стоп	
+136		signature candidate	754	754	P	П.	restored	Possible signature initial. Archive service close separately names Kopp.	п	
+137		signature candidate	755	764	BRODOVSKUI	Бродовский	restored	Likely a surname or signature. U for Y. Retain projected P separately.	бродовскуи	
