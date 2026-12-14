@@ -15,6 +15,7 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Kiel': [54.323, 10.123],  # dresden1913: S.M.S. Dresden, sent from Kiel to the Adriatic, radios Berlin through Neumünster, 10 Apr 1913
     'Ankara': [39.93, 32.86],  # alifuad1921: Ali Fuad's report from Moscow to Ankara, 1921
     'New Orleans': [29.951, -90.072],  # hyde1818: Hyde de Neuville at Washington to the consul at New Orleans, 26 Jan 1820
     'Qaen': [33.726, 59.184], 'Isfahan': [32.655, 51.668],  # kain1915: telegram from Kain (Qaen) to the German consulate at Isfahan, about 27 Jul 1915
