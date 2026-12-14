@@ -1,0 +1,134 @@
+{
+ "10582": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_144.parquet",
+   "extent": "gallica_presse_144.parquet, row 1657, complete_text[106279:106659]. OCR landmarks: 15, 9, 17, 2, 22 … 19, 24, 10, 26.",
+   "cipher": "An instruction to number the letters of a first name, surname and street precedes three numeric runs. The combined name and address are absent. Check the apparent 30 and the signature Loupchic before PEINE. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26.",
+   "lasry": "No Lasry key match found for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26.",
+   "edition": "Inspected gallica_presse_144.parquet, row 1657, complete_text[106279:106659]. The surrounding notices supply no explicit decipherment of 15, 9, 17, 2, 22. This check covers the text export only. The medical correspondence address identifies Le Supplément at complete_text[83864:83874]. The export labels the issue La Lanterne.",
+   "literature": "No reading of the Ka (Loupchic) notice containing 15, 9, 17, 2, 22 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "The February 1 Ka notice (bpt6k7526033d) describes indexing a given name, surname and street. No full key string was identified in the notices or checked sources. The same procedure is possible but unconfirmed for February 10. Tested all modular shifts in both directions on the numbers and fitted independent and shared number-to-letter tables. No stable reading. See the numeric review in the accompanying README.",
+  "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for Ka (Loupchic) on 1906-02-01. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Supplément (Paris), 1906-02-01, Petite correspondance, Ka (Loupchic) (bpt6k7526033d)",
+    "result": "An instruction to number the letters of a first name, surname and street precedes three numeric runs. The combined name and address are absent. Check the apparent 30 and the signature Loupchic before PEINE. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26",
+    "result": "No matching DECODE or portal record for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26",
+    "result": "No corresponding Cryptiana listing for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26. No Lasry key match found for bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_144.parquet, row 1657, complete_text[106279:106659]",
+    "result": "Inspected gallica_presse_144.parquet, row 1657, complete_text[106279:106659]. The surrounding notices supply no explicit decipherment of 15, 9, 17, 2, 22. This check covers the text export only. The medical correspondence address identifies Le Supplément at complete_text[83864:83874]. The export labels the issue La Lanterne."
+   },
+   {
+    "query": "Registers and issues | bpt6k7526033d 15, 9, 17, 2, 22 19, 24, 10, 26",
+    "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for Ka (Loupchic) on 1906-02-01. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Supplément\" \"1 février 1906\" \"Ka (Loupchic)\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for Ka (Loupchic) in the results."
+   },
+   {
+    "query": "\"15, 9, 17, 2, 22\" \"19, 24, 10, 26\" Le Supplément Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for Ka (Loupchic) in the results."
+   },
+   {
+    "query": "\"Le Supplément\" \"1 février 1906\" \"15, 9, 17, 2, 22\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for Ka (Loupchic) in the results."
+   },
+   {
+    "query": "\"Loupchic\" \"Ka\" 1906 \"numérote\" Supplément déchiffré",
+    "result": "No matching published reading or complete key located for this pair."
+   },
+   {
+    "query": "\"Le Supplément\" \"Ka\" \"Merci\" 10 février 1906 \"22, 21, 29\" chiffre correspondance",
+    "result": "No matching published reading or complete key located for this pair."
+   },
+   {
+    "query": "\"Loupchic\" cryptogramme Le Supplément février 1906 nom rue petites correspondances clé",
+    "result": "No matching published reading or complete key located for this pair."
+   }
+  ]
+ },
+ "10583": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "transcription",
+   "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/blob/b1ce8d95cb66432879a34cdedfda9a0dad478204/gallica_presse_184.parquet",
+   "extent": "gallica_presse_184.parquet, row 4890, complete_text[117616:117874]. OCR landmarks: 22, 21, 29,12 … 15, 7, 29, 11.",
+   "cipher": "Several numeric groups interrupt French sentences after Merci. Compare February 1 for a possible indexing rule. Check 29 in two runs and the final m before the medical column. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+  },
+  "prior_art": {
+   "decode": "No matching DECODE or portal record for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11.",
+   "tomokiyo": "No corresponding Cryptiana listing for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11.",
+   "lasry": "No Lasry key match found for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11.",
+   "edition": "Inspected gallica_presse_184.parquet, row 4890, complete_text[117616:117874]. The surrounding notices supply no explicit decipherment of 22, 21, 29,12. This check covers the text export only. The medical correspondence address identifies Le Supplément at complete_text[83261:83271]. The export labels the issue La Lanterne.",
+   "literature": "No reading of the Ka (Merci) notice containing 22, 21, 29,12 identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
+  },
+  "key_check": "The February 1 Ka notice (bpt6k7526033d) describes indexing a given name, surname and street. No full key string was identified in the notices or checked sources. The same procedure is possible but unconfirmed for February 10. Tested all modular shifts in both directions on the numbers and fitted independent and shared number-to-letter tables. No stable reading. See the numeric review in the accompanying README.",
+  "duplicates": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for Ka (Merci) on 1906-02-10. Count this notice once, including any clear portions.",
+  "searches": [
+   {
+    "query": "Le Supplément (Paris), 1906-02-10, Petite correspondance, Ka (Merci) (bpt6k75260372)",
+    "result": "Several numeric groups interrupt French sentences after Merci. Compare February 1 for a possible indexing rule. Check 29 in two runs and the final m before the medical column. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
+   },
+   {
+    "query": "DECODE, HCPortal and Cryptoole | bpt6k75260372 22, 21, 29,12 15, 7, 29, 11",
+    "result": "No matching DECODE or portal record for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11."
+   },
+   {
+    "query": "Cryptiana and Lasry | bpt6k75260372 22, 21, 29,12 15, 7, 29, 11",
+    "result": "No corresponding Cryptiana listing for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11. No Lasry key match found for bpt6k75260372 22, 21, 29,12 15, 7, 29, 11."
+   },
+   {
+    "query": "PleIAs French-PD-Newspapers | gallica_presse_184.parquet, row 4890, complete_text[117616:117874]",
+    "result": "Inspected gallica_presse_184.parquet, row 4890, complete_text[117616:117874]. The surrounding notices supply no explicit decipherment of 22, 21, 29,12. This check covers the text export only. The medical correspondence address identifies Le Supplément at complete_text[83261:83271]. The export labels the issue La Lanterne."
+   },
+   {
+    "query": "Registers and issues | bpt6k75260372 22, 21, 29,12 15, 7, 29, 11",
+    "result": "No duplicate passage located in the project registers or issue tracker using the identifier and distinctive groups for Ka (Merci) on 1906-02-10. Count this notice once, including any clear portions."
+   },
+   {
+    "query": "\"Le Supplément\" \"10 février 1906\" \"Ka (Merci)\" petite correspondance déchiffré cryptogramme",
+    "result": "No matching published reading located for Ka (Merci) in the results."
+   },
+   {
+    "query": "\"22, 21, 29,12\" \"15, 7, 29, 11\" Le Supplément Paris cipher solution déchiffrement",
+    "result": "No matching published reading located for Ka (Merci) in the results."
+   },
+   {
+    "query": "\"Le Supplément\" \"10 février 1906\" \"22, 21, 29,12\" petite correspondance annonces transcription messages chiffrés édition Paris",
+    "result": "No matching published reading located for Ka (Merci) in the results."
+   },
+   {
+    "query": "\"Loupchic\" \"Ka\" 1906 \"numérote\" Supplément déchiffré",
+    "result": "No matching published reading or complete key located for this pair."
+   },
+   {
+    "query": "\"Le Supplément\" \"Ka\" \"Merci\" 10 février 1906 \"22, 21, 29\" chiffre correspondance",
+    "result": "No matching published reading or complete key located for this pair."
+   },
+   {
+    "query": "\"Loupchic\" cryptogramme Le Supplément février 1906 nom rue petites correspondances clé",
+    "result": "No matching published reading or complete key located for this pair."
+   }
+  ]
+ }
+}

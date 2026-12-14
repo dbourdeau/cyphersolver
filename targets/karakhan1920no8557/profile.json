@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "target": "karakhan1920no8557",
+  "title": "Karakhan’s SALAMBO dispatch 8557 to Kopp, carrying a message for Brodovsky, 12 November 1920",
+  "documents": [
+    {
+      "id": "6861",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 810, PDF p. 110",
+      "date": "12 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Lev Karakhan, Moscow to Viktor Kopp, Berlin. The projected inner address is from Dzerzhinsky to Brodovsky.",
+      "places": {"from": "Moscow", "to": "Berlin"},
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": ["none"],
+        "source": "The surviving wrapper and signed close are clear. The checked historical parallels corroborate roles and locations."
+      },
+      "length": {"tokens": 283, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=110",
+        "image_quality": "fair",
+        "notes": "283 body slots in 57 written groups and nine lines. The fitted tape has ten uncertain slots marked ?. A second reading of the same leaf has twelve and disagrees at ten of 270 mutually legible slots. The 26 distinct alphabetic values exclude masks."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "Candidate single ragged 19-column order on all 283 slots of the fitted masked transcription.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the archival investigation, key recovery and reading with AI agents.",
+    "models": ["GPT-6.3 Astra (high)", "GPT-6.2 Sol (high)"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription"],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6861 and held exact-message searches. Historical sources about Brodovsky, Broński and Varga were checked after the fit and reading freeze."
+    },
+    "tools": ["Ragged-column simulated annealing", "Russian transliteration four-gram log likelihood", "Fixed-rank positional replay"]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "GPT-6.2 Sol (high) froze the complete 283-slot Warsaw body and independently checked a second transcription of the same leaf."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": ["simulated annealing", "language-model scoring"],
+      "what": "GPT-6.3 Astra (high) coordinated the recovery and ran widths 12–35 on the unchanged tape. Width 19 won and was used in the selected-width control run."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "At width 19 the full-text fit scores 0.618562066 per slot. The highest of 39 width-19 shuffled refits scores 0.100742431. The expanded grid has 39 shuffled fits at each width from 12 to 35. The highest of 936 shuffled scores was 0.589174794 at width 35, trial 32. The seeds vary by width. This comparison does not give a significance probability."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "GPT-6.2 Sol (high) froze a provisional bilingual reading and checked the separate ink variant at the fixed rank. Historical checks followed the freeze."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A provisional width-19 order was fitted to the full 283-slot body from ciphertext alone. The separate bilingual reading is marked and awaits repository review.",
+    "key_file": "key.json",
+    "key_evidence": "The rank inverts the full projection and the observed fit exceeds all 39 selected-width shuffled refits. The strongest shuffled score across all 24 widths comes within 0.029387272 of the observed score. The unchanged rank gives connected Russian on a separate transcription of the same witness. No second dispatch confirms reuse.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood with 39 shuffled refits per width",
+      "file": "recovery/55all.tsv",
+      "tokens": 283,
+      "score": 0.618562066,
+      "notes": "Best shuffle at width 19 was 0.100742431. The expanded grid has 39 shuffled fits at each width from 12 to 35. The highest of 936 shuffled scores was 0.589174794 at width 35, trial 32. The seeds vary by width. This comparison does not give a significance probability. Width and order were selected using the complete telegram. The cold image check uses the same witness. The prior candidate 6720 reads 05903 and provides no same-prefix check."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue vetting identified the Warsaw intercept and its opening groups. Polish intercept staff made the surviving copy.",
+        "source": "https://cyphersolver.com/solve/6861.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, froze the full Warsaw tape and compared two transcriptions of the same witness.",
+        "source": "evidence/comparison.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered a provisional column order from ciphertext and supplied a marked bilingual reading.",
+        "covers": "provisional key for dispatch 8557",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Damaged receipt and destination",
+        "blocker": "workable",
+        "detail": "The item associated with the fourth and eleventh, the first destination R?CU, and disputed name letters are unresolved. The complete ledgers separate source variation and editorial repairs."
+      },
+      {
+        "item": "Clear November witness",
+        "blocker": "needs-physical-access",
+        "detail": "No exact copy identified in the sources checked. Consult the 1920 Brodovsky correspondence in RGASPI fond 76 for a clear parallel."
+      },
+      {
+        "item": "Key reuse across messages",
+        "blocker": "workable",
+        "detail": "The controls use shuffled versions of this dispatch. The cold reading transcribes the same leaf. Independent reuse of the rank remains open."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6861",
+        "label": "Projected Dzerzhinsky instruction to Brodovsky inside SALAMBO 8557",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 39,
+        "holes": 27,
+        "summary": "The provisional reading concerns work with Kopp, winding up work at Tsentrokrest and helping Varga’s wife travel.",
+        "note": "The conservative fitted-projection ledger has 12 exact, 22 conjectural and five unresolved spans. Twenty service and separator spans are excluded. The 27 conjectural or unresolved spans remain open."
+      }
+    ]
+  }
+}
