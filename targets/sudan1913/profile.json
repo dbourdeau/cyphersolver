@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "sudan1913",
+ "title": "Sudan Government telegram 499, Phipps to Slatin, 12 May 1913",
+ "documents": [
+  {
+   "id": "499",
+   "read": "not read",
+   "shelfmark": "Durham University Library, Archives and Special Collections, Abbas Hilmi II papers, HIL/65/157–158",
+   "date": "12 May 1913",
+   "year": 1913,
+   "country": "Sudan",
+   "route": "Phipps to Slatin",
+   "places": {
+    "from": "Khartoum",
+    "to": "Cairo"
+   },
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary clerks’ clear copy, HIL/65/159–160",
+    "partial": false
+   },
+   "length": {
+    "tokens": 120,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphers/499.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Durham University Library IIIF native-size crops",
+    "image_quality": "good",
+    "notes": "Independent AI image readings. See the transcription doubts in NOTES.md for retained variants."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal substitution without word boundaries, thirteen pairs including one inferred by elimination.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "No dedicated nulls in this reconstruction. Every symbol decodes. Some extra letters may be contextual padding and are retained."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clear copy HIL/65/159–160, identified in the Durham survey.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the research and local comparison. AI readers transcribed, recovered the keys and checked the replay.",
+  "models": [
+   "December 6 AI reader, model unrecorded",
+   "Sol high (AI image readers and independent collation)"
+  ],
+  "tools": [
+   "replay.py",
+   "../sudan1913/verification/key_test.py",
+   "docs/_validate.py"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked",
+   "what": "Fitted twelve swaps on 44 letters from the last run. Added h/y by elimination and comparison with Matthew after the test."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Training-only table matched 58/66 by longest common subsequence in the first two runs, best shuffled 31.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "sibling key",
+   "what": "This first table did not transfer to the February 1914 telegram, catalogue 2909.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Independent AI image comparison retained six disputed readings and confirmed the thirteen pairs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 120 tokens, 25 types, en-modern order 4: reading -3.573 per letter; random keys -8.061 (z 7.0); key annealed onto shuffled ciphertext best -3.696 (mean -3.998, z 2.1); annealer on the real text -4.165. Verdict: weak.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 120,
+   "types": 25,
+   "tokens_per_type": 4.8,
+   "score": -3.573,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -8.061,
+     "sd": 0.638,
+     "max": -6.362,
+     "z": 7.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.998,
+     "sd": 0.198,
+     "max": -3.696,
+     "z": 2.1,
+     "p": 0.1429
+    }
+   },
+   "power": -4.165,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -3.573; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -4.165"
+  },
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Reciprocal substitution fitted to a separate contemporary plaintext in the same file.",
+  "key_evidence": "The period clear copy and the fit and test passages are identified in NOTES.md. Tests within one telegram do not establish reuse.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Contemporary clear copy HIL/65/159–160.",
+    "date": "1913",
+    "source": "https://n2t.durham.ac.uk/ark:/32150/t1mh128nf091.html"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Wave 15 Durham survey recorded lead 2900 and identified both clear-copy pairs.",
+    "date": "2026-11-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-11-15_wave15_arabic2"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling with AI agents reconstructed this reciprocal key from the clerks’ copy. The clerks supplied the plaintext.",
+    "date": "2026-12-06",
+    "source": "NOTES.md"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "499",
+    "label": "Telegram 499, 12 May 1913",
+    "transcription": "ciphers/499.txt",
+    "decryption": "decryptions/499.txt",
+    "contemporary": "clear/499.txt",
+    "reading": "reading_499.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_markup": ">",
+    "summary": "Phipps seeks approval for a series of staff moves including a transfer to the Red Sea and a possible appointment at Talodi.",
+    "note": "17 sure cipher words of 24. Square brackets mark readings supplied or corrected from the separate clear copy. Edge letters are in the literal decode. These are diagnostics of the substitution against the clerk’s text."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "499: Matthew, from, promotion, Wills, sending, Sea and the third run's opening to.",
+    "blocker": "workable",
+    "detail": "The separate clear copy supplies damaged or discrepant text. A further cipher witness could test whether the differences are in the copy or readings."
+   },
+   {
+    "item": "Unmatched letters at the boundaries and within run B",
+    "blocker": "too-short",
+    "detail": "A single message does not establish a padding rule. All letters are retained."
+   }
+  ],
+  "notes": "Key reconstruction only. The separate contemporary copy supplies the prose. The key output has several discrepancies and no independent reading is claimed."
+ }
+}
