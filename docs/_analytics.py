@@ -27,7 +27,7 @@ def fd(d, year=False):
 MIX = [('solve', 'Solutions', ('solution', 'new cipher with solution')),
        ('find', 'New ciphers', ('new cipher',)),
        ('check', 'Checks and key corrections', ('verification', 'key corrected')),
-       ('scribe', 'Transcriptions, identifications', ('transcription', 'identification')),
+       ('scribe', 'Transcriptions, identifications, research', ('transcription', 'identification', 'historical research')),
        ('point', 'Pointers', ('pointer',)),
        ('built', 'Keys and earlier solutions used', ('key or decipherment used', 'prior solution'))]
 
