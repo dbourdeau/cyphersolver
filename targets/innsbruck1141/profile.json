@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "innsbruck1141",
+  "title": "Cipher pen trials in Innsbruck, Cod. 1141, f. 123rb",
+  "documents": [
+    {
+      "id": "123rb",
+      "read": "read in part",
+      "shelfmark": "Universitäts- und Landesbibliothek Tirol, Cod. 1141, f. 123rb",
+      "date": "1408 (dated colophon of the book; date of trial ink uncertain)",
+      "year": 1408,
+      "country": "Holy Roman Empire",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "partial": true,
+        "source": "Römischer Liebesbrief VII (B175), lines 42–43, is a parallel for the barred maxim. No prior reading of this leaf's cipher was located in the consulted sources."
+      },
+      "length": {
+        "tokens": 99,
+        "distinct": 20,
+        "unit": "mixed",
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://manuscripta.at/images/AT/4000/AT4000-1141/AT4000-1141_123r.jpg",
+        "notes": "Seven rows are collated. The 99 candidate sign slots include 12 unresolved placeholders. There are 20 distinct named shapes in the collation. The number of strokes identifies a single barred sign."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "polyphonic",
+      "undetermined"
+    ],
+    "summary": "Ordinary letter replacements supply vowels in A1–A3, and bars on a p-shaped descender encode vowels in B1–B2. C1–C2 remain open.",
+    "symbol_kind": "letters and symbols",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": true,
+      "note": "Short transverse strokes on p-shaped signs identify the vowel ordinal in B1–B2."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "The same plain p supplies o in one ordinary row and remains a consonant in the three liep occurrences. Four bars for o derive from the known family; no secure p4 appears on this leaf."
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "models": [
+      "Sol high"
+    ],
+    "human_role": "Andrew Beling directed the image reading, separate transcription and evidence review with AI agents.",
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Neyer (2017), p. 341 identifies the possible cipher rows and prints their clear surroundings. B175 is a separate text. Oppitz (1990), II, p. 574 no. 732 remains unchecked for exact text."
+    },
+    "inputs": [
+      "images",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "sibling key"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Froze a direct transcription and the initial control positions.",
+      "result": "worked"
+    },
+    {
+      "kind": "sibling key",
+      "what": "Tested the vowel values used for Stams Cod. 750. The k/caret correspondence and optional consonantal p give 7/7 on selected anchors. Without the correspondence 3/7 are exact.",
+      "result": "partial"
+    },
+    {
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search"
+      ],
+      "what": "Tested ordinal vowel values for the barred-p signs. The original 4/4 includes doubtful ob. Excluding it leaves 3/3, with the best alternate at 2/3.",
+      "result": "partial"
+    },
+    {
+      "kind": "literature search",
+      "what": "Found published analogues for the marked-p recipe and the possible-cipher notice for this exact leaf.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Made a blind image transcription, then collated both readings. Three bars and an initial ascender displace the first pass's ob. The A1.5 alternation remains open.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "Compared eight words with Heidelberg’s B175 description. The ordinal order gives 4/8 as printed and 6/8 with Innsbruck spellings ain and pitter. The strongest alternatives give 3/8 and 5/8, respectively. The point order gives 1/8 in both tests.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Tested fixed visual alternatives for C1–C2 against thematic words from the clear tail. Both ordinary-letter variants yield one possible ist and no supported adjacent pair. All 119 alternative vowel orders also yield zero pairs.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Adapted the Stams vowel comparison to k on this leaf and matched the barred rows to the historical vowel ordinal recipe. The later literary parallel supports the sense of the barred passage.",
+    "key_evidence": "Stams Cod. 750 f. 21r supplies an ordinary-vowel comparison. Bischoff (1954), p. 16, no. 137 records Gallus Kemly’s barred-p rule. Heidelberg’s B175 description supports the sense of the barred rows and agrees at four of eight aligned words as printed, rising to six when ain and pitter are allowed.",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.5185185185185185,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "14 of 27 slots in evidence/COLLATION.tsv have supported word readings, with 13 holes. A1.6 has a mechanically supported ir but uncertain sense. Counting it gives 15 of 27 literal forms. The denominator includes two detached marks.",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Historical barred-p recipe recorded by Gallus Kemly and published by Bernhard Bischoff (1954), p. 16, no. 137.",
+        "source": "https://www.mgh-bibliothek.de/dokumente/b/b023446.pdf#page=9"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Directed the image collation and partial reading of the pen trials with AI agents.",
+        "covers": "Cod. 1141, f. 123rb",
+        "source": "https://manuscripta.at/images/AT/4000/AT4000-1141/AT4000-1141_123r.jpg"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents. Partial reading of the enciphered trials on f. 123rb using an adapted vowel correspondence and a historical barred-p rule. Neyer identified the possible cipher, and the historical key sources are credited separately."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "123rb",
+        "label": "Cod. 1141 · f. 123rb pen trials",
+        "state": "read in part",
+        "language": "de",
+        "transcription": "cipher.txt",
+        "decryption": "literal.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "German fragments on love include ah God and dear to me. A separate love-letter witness supplies the sense of the following maxim, that loving and being parted bring bitter suffering.",
+        "read_share": 0.5185185185185185,
+        "cipher_words": 27,
+        "holes": 13,
+        "note": "The count preserves repetitions and two detached unresolved signs. The literal ir at A1.6 is a gap in the supported reading. Clear surroundings and letters supplied from the literary parallel are excluded."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "A1.3 and A1.5",
+        "blocker": "illegible",
+        "detail": "Crossing strokes and a disputed middle sign leave these two words open."
+      },
+      {
+        "item": "A1.6",
+        "blocker": "too-short",
+        "detail": "The literal ir has no supported sense in this fragment."
+      },
+      {
+        "item": "B1.1, B1.4 and B2.3",
+        "blocker": "too-short",
+        "detail": "Two one-letter gaps remain relative to the B175 maxim. The isolated sign between pitter and leiden is unresolved."
+      },
+      {
+        "item": "C1–C2",
+        "blocker": "workable",
+        "detail": "Several glyph joins and strokes are uncertain. The fixed ordinary-letter test found no adjacent match with the thematic words. Improved collation could support a further test."
+      }
+    ],
+    "notes": "Partial wording only. The historical recipe and Neyer's identification precede this work. The contribution does not establish the date or writer of the trials or formal publication priority."
+  }
+}

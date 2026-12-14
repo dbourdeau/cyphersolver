@@ -79,7 +79,7 @@
    "Claude Opus 5.5 (review)"
   ],
   "first_date": "2026-12-10",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -121,6 +121,18 @@
    "kind": "reading",
    "what": "PR #1841 (Viktor Kvant): reading_img037.txt and translation_img037_en.txt for image 37. Review: the 115 cipher words match reading_img037_words.tsv (86 W, 6 W_typo, 23 HOLE = 74.8%); 8 of 9 sentences have holes, so the entry is 'decoded, not read' and the target stays 'not read'.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "PR #2192 (Viktor Kvant): the bare passage 0381R-0382 of R0003592 (12/23 May 1739), 120 active four-digit groups, decoded with the key frozen at 16:02:18 UTC (key_sys1_v1) and then with key_sys1_extended (7 codes added from archival glosses, 1346 corrected from ou to lig after the holdout was measured). The extended key gives 120 of 120 groups from glossed values, 37 cipher words (48 counting compounds and enclitics), 0 mismatches in verify_replay_0381.py. The blind holdout did not pass its own bar: lex 0.3791 against 0.4653 required (best control 0.2153, z 6.87, 0 of 200): NOT VALIDATED. The two transcription readers are AI sessions of one model family.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "what": "PR #2192 and maintainer check on the images: img_0037 (bare) and img_0022 (glossed in the interlinear) carry the same code lines, line for line, so image 37 has a contemporary decipherment in the same volume. The H3 blind test remains a test of the key, not of unknown plaintext.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -180,6 +192,19 @@
     "holes": 29,
     "clear_markup": "⟨⟩",
     "note": "Word table reading_img037_words.tsv: 86 W, 6 W_typo, 23 HOLE (86 of 115 = 74.8%). The sense is clear (the Grand Vizier's terms for peace with the Emperor, couriers from France and England, the Queen of England's death), but 8 of 9 sentences have holes, so it is not counted as a reading (review of PR #1841, 11 Dec 2026)."
+   },
+   {
+    "doc": "R0003592_00381",
+    "label": "Images 381R-382, bare four-digit passage, 12/23 May 1739 (addendum_0381)",
+    "transcription": "addendum_0381/transcription_0381_0382.txt",
+    "decryption": "addendum_0381/decryption_0381_0382.txt",
+    "reading": "addendum_0381/reading_0381_0382.md",
+    "translation": "addendum_0381/translation_0381_0382.md",
+    "language": "sv",
+    "state": "decoded, not read",
+    "cipher_words": 37,
+    "holes": 0,
+    "note": "120 of 120 groups decode under the key extended after the holdout (key_sys1_extended.tsv); 37 words strict, 48 counting compounds and enclitics. The blind holdout is NOT VALIDATED (lex 0.3791 against the bar 0.4653). No reading_review yet: the reviewer read one line of the image (decodes to a sentence on the procedure of the King of Prussia) and not the whole passage."
    }
   ],
   "validation": {
