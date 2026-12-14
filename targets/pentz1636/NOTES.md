@@ -281,6 +281,62 @@ and nothing beyond what the sheet gives is recorded. The first Remaining gaps li
 as index numbers. The key-sheet find is Malcolm McBratney's (credit added). Not checked in the review: image 149, the
 other names on the sheet, Prizmic's paper, prior art for the sheet.
 
+## Glückstadt letter, both faces, dated 14 February 1644 (contribution of 14 Dec 2026; files in `astra_glueckstadt1644/`)
+
+[Contributor's report, not checked here.] Contributed by `<credit line to be set by the submitter>`, working with AI
+models: GPT-6.3 Astra (transcription, reading, date research), Gemini 4 Neon (blind review), Claude Opus 5.5
+(corrections after the review). No person checked the figures against the image. The contributor's own notes are
+`astra_glueckstadt1644/README.md`; nothing in the earlier files of this target was changed. Tags: [sourced]
+[measured] [derived] [unverified].
+
+- **Document.** The Glückstadt letter of documents 1-2 above (image 2, recto) with its verso (image 3, ref
+  52788771), both faces transcribed and read: Christian Pentz to Christian IV, [Glückstadt], 14/[24] February
+  [1644]. The day and month are in clear at the foot of the verso; the year is inferred. [sourced; derived]
+- **Date.** On 14 February 1644 Pentz tells Detlev Reventlow that he will soon write to the king in cipher (images
+  273-274, signed and dated); on 15 February that he has written in cipher "nach dem alten Alphabeth" given him for
+  the journey to Vienna, known to Friedrich Günther, and that no more than 3,000 Rthlr. had been paid out (image
+  264). The memorial of 23 February (images 268-269) repeats the cipher's requests (provisions, money for repair,
+  Conestables). This confirms the February 1644 date first suggested in the note recorded under "Correction of 14
+  Nov 2026" above; evidence and links in `astra_glueckstadt1644/DATE.md`. [sourced; derived]
+- **Key.** T1 only (key v1 table 1 = key v3 table 1 = sheet 150 row 1, unchanged; 22 of its 24 values occur). The ten
+  three-digit groups 228 270 730 · 260 280 · 260 232 280 767 182 are not in T1 and stay open (nulls above 247 on
+  sheet 150, above 178 on sheet 149; neither rule shown for Pentz's Vienna alphabet). [measured]
+- **Texts.** `transcription/glueckstadt_1644-02-14.txt` (531 letter positions: 525 read with T1, 6 with a lost digit,
+  plus the ten large groups and clear writing), `decryption/glueckstadt_1644-02-14.txt` (unedited T1 output),
+  `reading/` and `translation/` (holes marked in this target's convention), `key.tsv`, `transcription/signs.tsv`
+  (each sign with its box on the image). [measured]
+- **Figures (contributor's count, strict as at the PR #522 integration).** Cipher words of the reading: recto 26/69
+  = 37.7%, verso 30/54 = 55.6%, both 56/123 = 45.5% with every letter from the key and no alternative figure; 88/123 =
+  71.5% carry no mark; 108/123 = 87.8% have a proposed reading. On the 119 earlier units: strict 45/119 (R 25/68, V
+  20/51), readable 103/119 (R 57/68, V 46/51). Proposed class: read in part. `docs/_check_reading.py --file`: clean
+  share 0.52 on the running decode, 0.60 on the normalised text. [measured]
+- **Blind review.** Gemini 4 Neon transcribed both faces before opening the contributor's files (one reader, not
+  frozen; in `astra_glueckstadt1644/second_reader/`): 1,020 of 1,062 digits agree (96.0%). Its required corrections
+  are applied (opening register 228 270, not 220 220; the Romance conjecture "he awaits the command" taken out of the
+  reading; V15 marks are show-through of R19.01; context-forced figures and 2x alternatives recorded). [measured;
+  contributor's record]
+- **Order of events.** The first pass was frozen by SHA-256 before the key was applied, with no earlier numeric
+  transcription seen; no external timestamp and no freeze-registry entry, so the order rests on the contributor's
+  record. [unverified]
+- **Images.** Arkivalieronline images, linked singly; none is committed. During the research a larger set of public
+  images was fetched by script before the archive's note on bulk downloads was read; downloads stopped then.
+  [contributor's record]
+
+## Transcription doubts
+
+Glückstadt letter of 14 February 1644, both faces: 101 signs and the two show-through marks, one line each in the
+format below, are in `astra_glueckstadt1644/DOUBTS.md`. "image" there means an AI model's check of the enlarged sign
+(no person). The doubts that change a word or a count:
+
+- R02.01, R02.02, R02.13 (opening register) - read: 228 (alt. 220, 248), 270 (alt. 220), 280 (alt. 270, 220); checked: image, decode, transcription (b193 220?, 220, 220; blind review 228/248, 270, 280/270); 47 of 54, 54 of 54 and most shape fits favour the adopted digit. No T1 value either way.
+- R02.14 (after the large groups) - read: 22 = s (alt. 23 = t); checked: image, decode, transcription (b193 22); a page-edge shadow biases the shape test to 23. Printed [s/t?].
+- R08.05 ([t]ausent) - read: 37 = a; checked: image, decode, transcription (b193 37); the figure is a; the reading corrects it to t (*drei tausent*), marked.
+- R11.09, R15.08, R21.13 (norwegen, so, alhie) - read: 25 = w, 22 = s, 15 = l by context (the ink suggests 28; 25, 23 or 28; 25); checked: image, decode, transcription (b193 2?, 22, 15); counted as repairs.
+- R17.09, R20.14-15, R21.08, R21.10, V17.06 (repar[a]tion, informi[rt], ge[he]t, b[r]inger) - read: one digit lost under show-through blots; checked: image, decode, transcription; letters completed by context and marked.
+- V10.03 (ber[g/a]) - read: 31 = g (alt. 37 = a); checked: image, decode, transcription (b193 31; Prizmic 31); the subject is not identified.
+- V14.07 (ezspeta) - read: 23 = t (alt. 33 = e); checked: image, decode, transcription (b193 33; Prizmic 33; blind review 33); the Romance clause stays open either way.
+- V20.01, R20.08, R22.05 (diuoto, informirt, confus) - read: 18, 17, 17 (alt. 28, 27, 27); checked: image, decode, transcription; hooked 1s that look like 2; only 18 and 17 make words.
+
 ## Remaining gaps
 
 - Codes: Vienna 168 (3x), 226 (2x), 85 and 165 (names: see the code-names line below); Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767 - blocker: open-codes; no code list found. Vienna 64, 63, 12 (2x), 11, 8 and 9 are not codes: the chancery sheet (unit 260610, image 150) gives them as index numbers (62 63 64 table 1, 13 12 11 table 2, 8 9 10 table 3), as key v3 of documents 3-4 reads them (edited at the merge of PR #974, 27 Nov 2026). The Vienna count of record still lists them as codes until the separately counted key-v3 pass is made.
