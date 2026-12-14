@@ -36,7 +36,7 @@ Grzegorz Nowik (2004) quotes the 6999 request and the promised return of NATISK 
 
 ## Verification
 
-The table from 6978 predicts 37 of 38 letters on the 6980 gloss, including all 37 it covers; in 1,000 within-line shuffles the best match is 15. On independent copies of 6991, 6993, 7000 and 7001 the fixed key beat 500 randomized keys on Russian trigram gain (`python3 targets/natisk1920/check_blind.py`). 7078 was read with the same table and its independently copied body agrees in all 39 tokens. The independent copy of the 6978 middle passage agrees with the primary in all 98 tape tokens.
+The Polish printings (Nowik 2004; *Bitwa o Ukrainę* 2020) give a check on the readings of 6980, 6991, 6993, 7000 and 7001 once the full pages are read; they were not used to build the table. The table from 6978 predicts 37 of 38 letters on the 6980 gloss, including all 37 it covers; in 1,000 within-line shuffles the best match is 15. On independent copies of 6991, 6993, 7000 and 7001 the fixed key beat 500 randomized keys on Russian trigram gain (`python3 targets/natisk1920/check_blind.py`). 7078 was read with the same table and its independently copied body agrees in all 39 tokens. The independent copy of the 6978 middle passage agrees with the primary in all 98 tape tokens.
 
 Run `python3 targets/natisk1920/replay.py` from the repository root. The local freeze has no external timestamp.
 
@@ -72,7 +72,7 @@ For 6993 the edition covers p. 132, and for 7001 pp. 23–24, the portions the c
 - [x] siblings — The same pair table reads nine intercepts; the 6978 sheet and the opening of 6980 supply its values; 6999 and 7077 read with it at shift 1, and the 6999 gloss confirms the shift.
 - [x] clear-pages — Compared the printed and pencilled interlinear text with the unglossed strips and with the adjacent dispatches.
 - [x] known-keys — Applied the historical table rebuilt from 6978 and the first strips of 6980.
-- [x] print — Compared Gai (1928) and the July directives as recorded in PRIOR_ART.md. For 6999 and 7077, the Google Books feed was searched in Russian and Polish, with Zenodo, GitHub and Cyphersolver also checked on 12 December 2026. Nowik (2004) quotes 6999 in Polish. Part 3/1 of *Bitwa o Ukrainę* could not be consulted in full. Nowik's 2010 annex and the *Bitwa Warszawska* volumes remain unchecked.
+- [x] print — Compared Gai (1928) and the July directives as recorded in PRIOR_ART.md. For 6999 and 7077, the Google Books feed was searched in Russian and Polish, with Zenodo, GitHub and Cyphersolver also checked on 12 December 2026. Nowik (2004) quotes 6999 in Polish. Part 3/1 of *Bitwa o Ukrainę* could not be consulted in full. Nowik (2004) and *Bitwa o Ukrainę* part 3/2 (2020) also print Polish versions of five of the seven telegrams (6980, 6991, 6993, 7000, 7001), found on 12 Dec 2026 from snippets only (issue #2010); the full pages are not read. The *Bitwa Warszawska* volumes remain unchecked.
 - [x] key-rebuild — On 6980 the earlier table predicts every covered letter before one entry is added from the gloss; values suggested only by context are not added to the table.
 - [x] retry — Replayed the independent and primary copies; alternate phases and inferred values are left out of the exact count.
 
