@@ -56,6 +56,55 @@ Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them 
 - 104? (line 15, group 3) - read: 104; checked: image; overwritten by the stroke; unresolved
 - 120? (line 19, group 2) - read: 120; checked: image; the middle figure is blotted; unresolved
 
+### Full-page comparison, 14 December 2026
+
+**Please check 17.11 (group 214).** Both passes favor `43` where [transcription.txt](transcription.txt)
+has `13`. A faint diagonal meets a short lower bar. Compare the dotted `13` at 17.7 and the
+`43` at 11.10 and 15.11 on [BNE RES/261/58, scan 5][leopold-scan5]. This is the only
+unflagged group where both passes agree on a different number. Keep both possibilities open.
+
+Ephyrean used OpenAI Codex and Python to compare two separate runs of the same AI model.
+Each run saw the page and enlargements without the project transcription or the other run's
+answers. Both can make the same error. [full_page.tsv](full_page.tsv) records their first
+choices in page order. Count lines and groups from 1, beginning at `224` after the Spanish
+opening. The two runs agree on 246 of 250 numbers. No decipherment is available to resolve
+the remaining doubts.
+
+| Line.group | Project | A | B | What to check on the enlarged page |
+|---|---|---|---|---|
+| 1.2 | 108 | 108 | 109 | The last loop has a narrow waist and no long tail. 100 is also possible. |
+| 3.5 | 100 | 108 | 100 | The final oval narrows at the crossing. |
+| 6.4 | 181? | 181 | 181 | Two bars obscure the middle digit. Compare 111 and 101. |
+| 11.14 | 75? | 45 | 45 | A short lower bar favors 4. The upper loop also allows 95. |
+| 14.6 | 45? | 46 | 46 | A faint rising arc favors 6. Compare the end of 146 at 13.1. |
+| 15.3 | 104? | 141 | 141 | Two high dots favor 141. Overwriting also allows 14, 101 or 144. |
+| 16.13 | 102 | 152 | 102 | Ink loss interrupts the middle loop. 112 and 172 remain possible. |
+| **17.11** | **13** | **43** | **43** | Compare the first digit with 17.7 on the same line. |
+| 18.3 | 104 | 124 | 104 | Both an oval and a foot survive. The repeated `59 129 104` depends on this digit. |
+| 19.2 | 120? | 120 | 120 | A long base favors 2, though the ink could cover a 0. |
+
+Other doubts where both runs kept the project number include 10.12 (17 or 77, a raised dot),
+13.1 (146 or 140, a faint arc), 13.14 (128 or 123, two apparent loops), 14.10 (101 or 191,
+no clear tail) and 19.10 (14, 141 or 74, an undotted first digit and a possible final stroke).
+
+Both passes agree on all 250 stroke labels using the [strokes.txt](strokes.txt) convention.
+There are 237 crossed groups (`x`), 12 uncrossed (`.`) and one uncertain (`?`). The apparent
+double bars at 6.4, 15.3 and 19.10 each count as one crossed group. At **20.5** the bars of
+the two fours in `44` meet. A separate crossing cannot be distinguished, so the earlier
+`.` becomes `?` in this comparison only.
+
+Of 74 definite crop readings, 73 agree and one becomes uncertain. The full page supplies
+176 more definite labels (163 positions outside the crops and 13 previously marked `?`),
+bringing the total to 249. All four `224` groups lack a crossing, as previously reported.
+Both numbers are crossed at **all six** occurrences of the previously identified `62 39`
+pair, starting at 2.5, 15.12, 16.7, 17.13, 18.5 and 18.13. The function of the strokes is open.
+
+Run `python3 targets/leopold1680/check_full_page.py` from the repository root to compare
+the [two passes](full_page.tsv) with both existing files. The [script](check_full_page.py)
+checks alignment and counts. It cannot decide which digit was written.
+
+[leopold-scan5]: https://bnedigital.bne.es/bd/es/viewer?id=29736cc9-91f0-4f84-b38e-93bb5f93f932&page=5
+
 ## Remaining gaps
 
 - The whole letter. Blocker: no-key-material (no key matched to this exchange; [three candidate sheets and places to seek copies](key_search.md)).
