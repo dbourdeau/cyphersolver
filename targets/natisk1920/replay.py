@@ -3,7 +3,11 @@
 Run from the repository root:  python3 targets/natisk1920/replay.py
 Checks the table built from the Polish glosses on 6978 (pp. 72-74), its test on the 6980 gloss, the independent
 copies, every telegram's pair output and exact words, the 6978 middle passage (telegrams/6978), and the measured
-cipher words and holes of each telegram, which must match profile.json."""
+cipher words and holes of each telegram, which must match profile.json.
+
+6999 and 7077 (added December 2026) use the same table with every number one lower: the letter of a written pair p
+is the table's letter at p + 1 (mod 100). For them the replay also scans all 100 shifts (pairs with a table value) and,
+for 6999, tests the shifted table on the Polish pencil gloss of its own sheet."""
 from pathlib import Path
 import csv
 import json
@@ -16,6 +20,68 @@ KEYS = json.loads((TARGET / 'frozen/key.json').read_text())
 KEY = KEYS['after_gloss']
 assert {**KEYS['sibling'], '64':'щ'} == KEY
 
+SHIFT = {6999: 1, 7077: 1}
+# pairs with a table value at the telegram's shift, and the best of the other 99 shifts
+SHIFT_SCAN = {6999: (205, 223, 129), 7077: (127, 132, 73)}
+
+
+def value(pair, doc):
+    """The table's letter for a written pair; '#' when the table has none or a digit is unread."""
+    if len(pair) != 2 or not pair.isdigit():
+        return '#'
+    return KEY.get(f'{(int(pair) + SHIFT.get(doc, 0)) % 100:02d}', '#')
+
+
+def segment_runs(doc):
+    """Cipher runs of a tape cut into segments (telegrams/<doc>/segments.txt): C cipher pairs, U digits not received,
+    Z zero pad, N figures in clear, H heading groups, D a group sent wrongly and repeated (left out; the pairs run on).
+    The segments must hold exactly the digits of transcription.txt, in order."""
+    folder = TARGET / 'telegrams' / str(doc)
+    segs = []
+    for line in (folder / 'segments.txt').read_text(encoding='utf-8').splitlines():
+        if line.strip() and not line.startswith('#'):
+            code, rest = line.split(None, 1)
+            segs.append((code, ''.join(rest.split('#')[0].split())))
+    body = [l.split('#')[0] for l in (folder / 'transcription.txt').read_text(encoding='utf-8').splitlines()]
+    assert ''.join(d for _, d in segs) == ''.join(re.findall(r'[0-9?]', ' '.join(body))), doc
+    runs, joined = [], False
+    for code, digits in segs:
+        if code == 'C':
+            if joined:
+                runs[-1] += digits
+            else:
+                runs.append(digits)
+            joined = False
+        elif code == 'D':
+            joined = True
+        else:
+            joined = False
+    assert all(len(r) % 2 == 0 for r in runs[:-1]), doc
+    if doc == 6999:
+        # pairs 44-104 of the first run stand under the Polish pencil gloss (rows 3-5) and are not counted
+        first, second = runs
+        return {'1': first[:86], 'gloss': first[86:208], '2': first[208:], '3': second}
+    return {str(i + 1): r for i, r in enumerate(runs)}
+
+
+def shift_checks():
+    for doc, shift in SHIFT.items():
+        pairs = [p for r in segment_runs(doc).values() for p in split_pairs(r) if len(p) == 2 and p.isdigit()]
+        cover = [sum(f'{(int(p) + s) % 100:02d}' in KEY for p in pairs) for s in range(100)]
+        other = max(c for s, c in enumerate(cover) if s != shift)
+        assert (cover[shift], len(pairs), other) == SHIFT_SCAN[doc], (doc, cover[shift], len(pairs), other)
+        print(f'{doc}: shift {shift} gives a table value to {cover[shift]} of {len(pairs)} pairs; best other shift {other}')
+    with (TARGET / 'evidence/6999-gloss.tsv').open(encoding='utf-8') as handle:
+        gloss = [(p, c) for r in csv.DictReader(handle, delimiter='\t') for p, c in zip(r['pairs'].split(), r['reading'], strict=True)]
+    def agree(s):
+        return sum(KEY.get(f'{(int(p) + s) % 100:02d}') == c.replace('й', 'и') for p, c in gloss)
+    defined = sum(f'{(int(p) + 1) % 100:02d}' in KEY for p, _ in gloss)
+    other = max(agree(s) for s in range(100) if s != 1)
+    assert (len(gloss), agree(1), defined, other) == (62, 56, 57, 4)
+    print(f'6999 gloss: shift 1 gives {agree(1)} of the {defined} gloss letters whose pair has a value ({len(gloss)} letters); '
+          f'best other shift {other}')
+
+
 def split_pairs(text):
     return [text[i:i+2] for i in range(0, len(text), 2)]
 
@@ -24,6 +90,8 @@ def digitstream(text):
 
 def sources(doc):
     """Yield (run label, digits); short fields remain literal except in 6991 (marked padding)."""
+    if doc in SHIFT:
+        return segment_runs(doc)
     if doc in (6980, 7078):
         with (TARGET / 'frozen' / f'{doc}.tsv').open() as handle:
             rows = [r['groups'] for r in csv.DictReader(handle, delimiter='\t')]
@@ -107,6 +175,7 @@ def gloss_test():
 def main():
     measured = {}
     gloss_test()
+    shift_checks()
     for doc in (6980,7078):
         blind = json.loads((TARGET/'evidence'/f'blind_{doc}.json').read_text())
         with (TARGET/'frozen'/f'{doc}.tsv').open() as h:
@@ -122,13 +191,13 @@ def main():
             source[source.index('162320')] = '62320'
             assert source == blind['all_body_tokens_after_natisk_blind'][23:]
             print('6980 independent copy: three disputed readings on the unglossed strips')
-    for doc in (6980,6991,6993,7000,7001,7078):
+    for doc in (6980,6991,6993,7000,7001,7078,6999,7077):
         folder = TARGET/'telegrams'/str(doc)
         rows = ['run\tpaired_source\tliteral']
         streams = {}
         for n, source in sources(doc).items():
             pairs = split_pairs(source)
-            literal = ''.join(KEY.get(p,'#') for p in pairs)
+            literal = ''.join(value(p, doc) for p in pairs)
             streams[n] = literal
             rows.append(f'{n}\t{" ".join(pairs)}\t{literal}')
         if doc==7001:
@@ -151,7 +220,7 @@ def main():
         print(doc, len(words), 'exact unglossed tokens')
         # 7001: the rows restart the pairs, and its words are counted on the joined body; elsewhere the glossed
         # opening of 6980 (and the opening lines of 7000) stay out of the count
-        selected = {'body': streams['body']} if doc == 7001 else {k: v for k, v in streams.items() if k != 'opening'}
+        selected = {'body': streams['body']} if doc == 7001 else {k: v for k, v in streams.items() if k not in ('opening', 'gloss')}
         measured[str(doc)] = measure(selected, words)
     measured['6978'] = check_6978()
     profile = json.loads((TARGET / 'profile.json').read_text())

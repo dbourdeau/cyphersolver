@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "target": "lezhava1920no7796",
+  "title": "Lezhava’s order inquiry in Chicherin’s SALAMBO dispatch 7796, 3 November 1920",
+  "documents": [
+    {
+      "id": "6703",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 833, PDF p. 133 lower",
+      "date": "3 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow to Berlin, Georgy Chicherin to Viktor Kopp per the catalogue; the cipher body is signed Lezhava and numbered 274",
+      "places": {"from": "Moscow", "to": "Berlin"},
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"], "source": "The unenciphered heading, figures, date and dispatch signature are service text."},
+      "length": {"tokens": 155, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=133",
+        "image_quality": "fair",
+        "notes": "Two separately frozen image transcriptions agree on all 155 letters in 31 groups. The body starts after the last spoken indicator digit."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "Ragged single columnar transposition, width 15 on the 155 manuscript letters.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the ciphertext-only work and independent image collation with AI agents.",
+    "models": ["Sol high"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription"],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The catalogue vetting found no exact reading. The reported SALAMBO and Lezhava readings are of distinct messages."
+    },
+    "tools": ["Ragged-column simulated annealing", "Four-gram model of Latin-script Russian", "Fixed-order positional replay"]
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "Two frozen image passes agree on all 155 letters."},
+    {"date": "2026-12-12", "kind": "solver", "result": "worked", "technique": ["simulated annealing", "language-model scoring"], "what": "The unedited wire yielded the width-15 column order in a ciphertext-only screen of widths 11 through 30."},
+    {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "The real fit scored 1.64226 per cell. The highest of 39 conditional selected-width shuffled refits scored 0.201282."},
+    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "An independent projection-only reading identifies Lezhava’s request and inner serial 274. One apparent surname and an office name retain uncertainties."}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A Russian transliteration model fitted the full 15-column order to all 155 cipher letters without a crib. The fit used the manuscript stream as transcribed. The provisional edition preserves open names and a supplied preposition.",
+    "key_file": "key.json",
+    "key_evidence": "The whole wire round-trips under the recovered order. Its score exceeds all 39 selected-width shuffled refits and the independent image pass confirms the input. The recorded comparison is conditional on the same message and selected width.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Selected-width Russian transliteration model with 39 matched shuffled refits",
+      "file": "recovery/shortlist.tsv",
+      "tokens": 155,
+      "score": 1.64226,
+      "notes": "Highest shuffled refit 0.201282. Width 15 was selected on this dispatch. The control is conditional."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "The catalogue project identified and vetted the exact Warsaw intercept.", "source": "https://cyphersolver.com/solve/6703.html"},
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the 15-column key from the unedited cipher body and prepared the provisional translation. The key credit applies to this dispatch.", "source": "RECOVERY.md"},
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed the Warsaw page in two separately frozen passes.", "source": "evidence/manuscript-groups.tsv"}
+    ],
+    "gaps": [
+      {"item": "Named parties and office", "blocker": "workable", "detail": "KWASJK stays open. Главтекстиль is a repair of GLAVTEKSTITW. The role and identity of the person addressed as BAIERU are uncertain."},
+      {"item": "Independent witness and serial function", "blocker": "workable", "detail": "The text spells 274 and names Lezhava. The exact clear original, the function of that inner number and reuse of the column order remain open."}
+    ],
+    "texts": [
+      {
+        "doc": "6703",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "Lezhava requests a telegram by 10 November on the status of an order, calls the situation critical and gives the inner number 274.",
+        "note": "The span ledger records 18 exact lexical spans, one restored and one open, plus 11 punctuation markers. The supplied preposition and malformed STOP remain marked in the edition. The counts are a replay diagnostic."
+      }
+    ]
+  }
+}
