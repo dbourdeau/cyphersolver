@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Telegram · 22 codegroups · Vatican 5-figure. An unsolved message listed by George Lasry’s WWI Cipher Repository.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 7429","item":"https://cyphersolver.com/solve/7429.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=a7dd3bb1">
+<link rel="stylesheet" href="style.css?v=e87c2cd6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -65,12 +65,27 @@
   </dl>
 </section>
 <main>
-  <p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/undeciphered">Undeciphered list</a> showed this message as unsolved when checked on 12 Dec 2026.</p>
+  <p>George Lasry’s <a href="https://www.ww1ciphers.com/messages/undeciphered">Undeciphered list</a> showed this message as unsolved when checked on 13 Dec 2026.</p>
   <div class="btns">
     <a href="https://github.com/dbourdeau/cyphersolver/issues?q=is%3Aissue+in%3Atitle+%22catalogue+7429%22">View reports and discussion</a>
     <a class="primary" href="https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7429&amp;target=catalogue+7429&amp;documents=PAAA+RZ+201%2F20277%2C+image+33%2C+Constantinople+No.+1582%2C+September+26%2C+1918%0Ahttps%3A%2F%2Fwww.ww1ciphers.com%2Fmessage%2Fpaaa-rz201-20277-img033-vatican">Report a result</a>
   </div>
-  <p>See the source case for the transcript, cipher background and archive links where available. Include your preferred credit when submitting a result.</p>
+  <h2>The case</h2>
+  <p>The German Embassy in Constantinople passes on Monsignore Dolci’s cipher telegram for Monsignore Maglione in Bern, to be sent on to Cardinal Gasparri in Rome.</p>
+  <dl class="facts"><dt>Cipher</dt><dd>Code not identified</dd><dt>Size</dt><dd>22 codegroups</dd><dt>From / to</dt><dd>Monsignore Dolci, Apostolic Delegate, Constantinople, through the German Embassy (No. 1582) → Monsignore Maglione, Bern, for Cardinal Gasparri, Rome, through the Foreign Office</dd><dt>Route</dt><dd>Constantinople → Berlin → Bern → Rome</dd><dt>Archive reference</dt><dd>PAAA, RZ 201/20277, leaves 000031–000032</dd></dl>
+  <h3>Ciphertext</h3>
+  <pre class="ct">Telegraphie des Deutschen Reichs.
+Aufgegeben in Pera
+1582 Msgre Dolci an Msgre Maglione in Bern zur Weiterleitung an Cardinal Gasparri in Rom:
+[…]962 851 4433 6511 14440 20826 2879 6511 23865 23643
+[…]7750 17318 37432 3660 5894 21387 2879 20644 11020
+17317 52371 5606</pre>
+  <h3>Notes on the transcription</h3><ul><li>Leaf 000031: the deciphered covering telegram of the German Embassy, Constantinople, No. 1582, 26 September 1918, 6.45 a.m., received 12.25 p.m., journal A 40251: “Msgr. Dolci an Msgr. Maglione in Bern zur Weiterleitung an Cardinal Gasparri in Rom: (Ziffern im Chiffrierbureau.) Botschaft.” Handwritten: “B. am 27/9/18”, “Bern 1309”, the forwarding text “Botschaft Constantinopel sendet folgendes … Ziffern”, “Auswärtiges Amt”, and register number 21762.</li><li>Leaf 000032: the groups as received, typed on three strips pasted on a form of the Telegraphie des Deutschen Reichs; the address and “1582” are handwritten between the strips. The printed place of dispatch is struck through and “Pera” written over it. The other handwritten entries in the form (a date in “…ember”, times, the number 2127 and a word count) are faint and not clearly legible. Journal number A 40251/18 in pencil at the foot.</li><li>The left edge of the first two strips is in the binding; figures may be lost before 962 and 7750.</li><li>The groups have three, four and five figures.</li><li>After 11020 the group 11813 is struck through by hand.</li><li>A group at the start of the third strip (three figures, the middle one unclear) is struck through by hand. The strip ends at the torn edge after 5606.</li></ul>
+  <h3>The cipher</h3>
+  <p><strong>Vatican code.</strong> Groups of three to five figures sent by the Apostolic Delegate in Constantinople, forwarded by the German Embassy. (<a href="https://www.ww1ciphers.com/code/vatican" rel="noopener">his page on Vatican code</a>)</p>
+  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission (13 December 2026). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="https://www.ww1ciphers.com/message/paaa-rz201-20277-img033-vatican" rel="noopener">his page for this message</a>: the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
+
+  <p>Include your preferred credit when submitting a result.</p>
   <h2>Priority score</h2>
   <dl class="facts">
     <dt>Priority with default weights</dt><dd>3.5 of 10</dd>
@@ -87,7 +102,7 @@
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=126b9c49"></script>
-<script src="site.js?v=a7dd3bb1"></script>
+<script src="catalogue-data.js?v=0215f59d"></script>
+<script src="site.js?v=e87c2cd6"></script>
 </body>
 </html>
