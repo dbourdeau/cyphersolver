@@ -1,0 +1,56 @@
+{
+ "10740": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "not online",
+   "where": "https://commissionroyalehistoire.s303.be/wp-content/uploads/2023/06/p291_LXXIX_9juin1566_p638.pdf#page=102",
+   "extent": "Two signs immediately after the reference to a castle or six thousand Spaniards, before the news about Alonzo del Canto. Only the printed note and finding aid were inspected.",
+   "cipher": "The editor marks the gap “Ici deux signes dont on n’a pas la clef.” The edition replaces the signs with dots. No expansion accompanies the note."
+  },
+  "prior_art": {
+   "decode": "No matching Morillon letter in DECODE, HCPortal or Cryptoole. The Sigüenza letters involve different parties.",
+   "tomokiyo": "The Granvelle–Saint Mauris material concerns another exchange. No Morillon match identified.",
+   "lasry": "No corresponding Morillon result in the GL index.",
+   "edition": "Poullet prints the sentence with a gap and no expansion. No replacement reading found in the volume’s corrections or the searches by date and phrase.",
+   "literature": "No reading located in HistoCrypt or Cryptologia metadata or targeted searches for this date and passage."
+  },
+  "key_check": "Volume I, pp. xxvi–xxvii, lists some mappings for this correspondence, but the note on p. 392 specifically reports two signs without a key. Check their forms and any marginal glosses in Ms Granvelle 92 before testing the list.",
+  "duplicates": "Item 4275 concerns a letter to Simon Damblain on the same day at f. 223. The CCFr group beginning at 202 identifies the cardinal as recipient of the Louvain letter, as does the printed heading. Count both signs together.",
+  "searches": [
+   {
+    "query": "Edmond Poullet (ed.), Correspondance du cardinal de Granvelle, I (Brussels, 1877), XCVI, pp. 387 and 392 n. 3",
+    "result": "The editor marks the gap “Ici deux signes dont on n’a pas la clef.” The edition replaces the signs with dots. No expansion accompanies the note."
+   },
+   {
+    "query": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3Aa80177297",
+    "result": "Item 4275 concerns a letter to Simon Damblain on the same day at f. 223. The CCFr group beginning at 202 identifies the cardinal as recipient of the Louvain letter, as does the printed heading. Count both signs together."
+   },
+   {
+    "query": "known.py Granvelle 92, Morillon, Damblain, 28 July 1566, 28 juillet 1566, Lettres de Morillon, a80177297",
+    "result": "Item 4275 concerns a letter to Simon Damblain on the same day at f. 223. The CCFr group beginning at 202 identifies the cardinal as recipient of the Louvain letter, as does the printed heading. Count both signs together."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia Morillon Granvelle",
+    "result": "No matching Morillon letter in DECODE, HCPortal or Cryptoole. The Sigüenza letters involve different parties. No reading located in HistoCrypt or Cryptologia metadata or targeted searches for this date and passage."
+   },
+   {
+    "query": "\"Morillon\" \"28 juillet 1566\" \"Granvelle\" Louvain signes \"chiffre\" clef six mille Espaignolz",
+    "result": "No expansion of the two signs found. The same-day Damblain letter has a different recipient."
+   },
+   {
+    "query": "\"Morillon\" \"six mille Espaignolz\" Granvelle chiffre 1566 traduction \"chasteau\"",
+    "result": "No expansion of the two signs found. The same-day Damblain letter has a different recipient."
+   },
+   {
+    "query": "site:memoirevive.besancon.fr \"28 juillet 1566\" \"Morillon\" Granvelle 92 Bruxelles Louvain",
+    "result": "No expansion of the two signs found. The same-day Damblain letter has a different recipient."
+   },
+   {
+    "query": "\"Morillon\" 1566 28 July Granvelle Damblain cipher key HistoCrypt cryptanalysis",
+    "result": "No expansion of the two signs found. The same-day Damblain letter has a different recipient."
+   }
+  ]
+ }
+}
