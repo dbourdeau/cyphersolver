@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "target": "lematin1895l13",
+  "title": "Le Matin, Petite correspondance, the L. 13 notices of 13 December 1895 and 13 January 1896 (catalogue 9659, 9660)",
+  "documents": [
+    {
+      "id": "9659",
+      "shelfmark": "Le Matin (Paris), 1895-12-13, p. 4, col. 2, under Pensions de famille (Gallica bpt6k556518s, view f4)",
+      "date": "1895-12-13",
+      "year": 1895,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 67,
+        "unit": "letters",
+        "measured": true,
+        "file": "9659_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k556518s (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
+      },
+      "read": "read"
+    },
+    {
+      "id": "9660",
+      "shelfmark": "Le Matin (Paris), 1896-01-13, p. 4, rightmost column, above Gens de maison (Gallica bpt6k556560g, view f4)",
+      "date": "1896-01-13",
+      "year": 1896,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 72,
+        "unit": "letters",
+        "measured": true,
+        "file": "9660_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k556560g (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "reversed alphabet (Atbash): a<->z, b<->y, ... m<->n; word division kept, applied to single French words inside clear notices.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue vetting (Dec 2026) found no reading; our searches of open PRs/issues and of HistoCrypt 2024 (Müller et al., Le Figaro only) found none. "
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "None during the work. Brice Dudout set the goal.",
+    "models": [
+      "Anthropic Claude Opus 5.5"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Page 4 of each issue from Gallica IIIF (openapi.bnf.fr), one request per 8 s.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Two independent transcriptions (session + blind agent), compared.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Key recovered here from the ciphertext (see How the key was found); decrypt.py applied it once to the frozen cipher words.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "key recovered from ciphertext-only",
+    "key": "recovered",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "<id>_decryption.txt: 35 sure + 2 probable of 37 cipher words, 0 unresolved",
+    "codes_open": {
+      "open": 0,
+      "total": 0,
+      "tokens_open": 0
+    },
+    "texts": [
+      {
+        "doc": "9659",
+        "label": "Le Matin, 1895-12-13",
+        "transcription": "9659_transcription.txt",
+        "decryption": "9659_decryption.txt",
+        "reading": "9659_reading.md",
+        "translation": "9659_translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "L. 13. You have the best of my heart, my beloved; and all my joy is in your dear tenderness.",
+        "read_share": 1.0,
+        "cipher_words": 18,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+        }
+      },
+      {
+        "doc": "9660",
+        "label": "Le Matin, 1896-01-13",
+        "transcription": "9660_transcription.txt",
+        "decryption": "9660_decryption.txt",
+        "reading": "9660_reading.md",
+        "translation": "9660_translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "L. 13. I do not know whether our two lives will always be kept apart; but you have my most intimate and anxious tenderness.",
+        "read_share": 1.0,
+        "cipher_words": 19,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+        }
+      }
+    ]
+  }
+}

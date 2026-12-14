@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "target": "lematin1897jules",
+  "title": "Le Matin, Petite correspondance, the JULES notices of 21 and 23 May 1897 (catalogue 9661, 9662)",
+  "documents": [
+    {
+      "id": "9661",
+      "shelfmark": "Le Matin (Paris), 1897-05-21, p. 4, col. 2, under Fonds de commerce et industrie (Gallica bpt6k5570564, view f4)",
+      "date": "1897-05-21",
+      "year": 1897,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 43,
+        "unit": "letters",
+        "measured": true,
+        "file": "9661_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5570564 (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
+      },
+      "read": "read"
+    },
+    {
+      "id": "9662",
+      "shelfmark": "Le Matin (Paris), 1897-05-23, p. 4, col. 1, above Vente d'immeubles (Gallica bpt6k557058w, view f4)",
+      "date": "1897-05-23",
+      "year": 1897,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 51,
+        "unit": "letters",
+        "measured": true,
+        "file": "9662_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k557058w (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions from the facsimile (the session and a second, blind agent), compared letter by letter; differences settled on enlarged crops."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift of 1 (plain a = cipher b); decipher by moving each letter 1 back, applied to single French words inside clear notices.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue vetting (Dec 2026) found no reading; our searches of open PRs/issues and of HistoCrypt 2024 (Müller et al., Le Figaro only) found none. "
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "None during the work. Brice Dudout set the goal.",
+    "models": [
+      "Anthropic Claude Opus 5.5"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Page 4 of each issue from Gallica IIIF (openapi.bnf.fr), one request per 8 s.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Two independent transcriptions (session + blind agent), compared.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Key recovered here from the ciphertext (see How the key was found); decrypt.py applied it once to the frozen cipher words.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "method": "key recovered from ciphertext-only",
+    "key": "recovered",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "<id>_decryption.txt: 17 sure + 0 probable of 17 cipher words, 0 unresolved",
+    "codes_open": {
+      "open": 0,
+      "total": 0,
+      "tokens_open": 0
+    },
+    "texts": [
+      {
+        "doc": "9661",
+        "label": "Le Matin, 1897-05-21",
+        "transcription": "9661_transcription.txt",
+        "decryption": "9661_decryption.txt",
+        "reading": "9661_reading.md",
+        "translation": "9661_translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "JULES. — Received telegrams, thank you my great beloved. I shall do my best for tomorrow, but much fear a hindrance. In any case [I] shall be free Saturday, Sunday and Monday.",
+        "read_share": 1.0,
+        "cipher_words": 8,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+        }
+      },
+      {
+        "doc": "9662",
+        "label": "Le Matin, 1897-05-23",
+        "transcription": "9662_transcription.txt",
+        "decryption": "9662_decryption.txt",
+        "reading": "9662_reading.md",
+        "translation": "9662_translation.md",
+        "language": "fr",
+        "state": "read",
+        "summary": "JULES. My darling, agreed for tomorrow Sunday, half past two and dinner. Monday dinner, and always love you.",
+        "read_share": 1.0,
+        "cipher_words": 9,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+        }
+      }
+    ]
+  }
+}
