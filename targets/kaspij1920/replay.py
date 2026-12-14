@@ -10,7 +10,9 @@ HERE = Path(__file__).resolve().parent
 DOCS = {'61-II': 'validation.tsv', '109': '109-validation.tsv', '162': '162-validation.tsv'}
 # Whole-wire validation files for these are generated on demand.
 RADIO_139 = ('8530-14', '8530-lwow')
-ADDED = {'9559', '8533-14', '8533-5', *RADIO_139}
+WITNESSES = ('8530-37', '8530-38')
+NEW = {'88': {71, 286}, '126': {173}}
+ADDED = {*NEW, '9559', '8533-14', '8533-5', *RADIO_139}
 DOCS.update({d: None for d in sorted(ADDED)})
 DIVIDED = False
 POLYPHONY = {}
@@ -72,10 +74,14 @@ def groups(doc):
     assert refs == (['nr 141/op', 'nr 101/op'] if doc == '109' else [])
     assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12], '162':[108,24,5,6,25],
         '9559':[9,15,162,291,160,38,208,50], '8533-14':[61], '8533-5':[60],
-        '8530-14':[105], '8530-lwow':[105]}[doc]
+        '88':[100], '126':[67], '8530-14':[105], '8530-lwow':[105], '8530-37':[105], '8530-38':[105]}[doc]
     fields = [g for part in parts for g in part]
     short = {i:g for i,g in enumerate(fields,1) if len(g) != 5}
-    if doc == '9559':
+    if doc == '8530-37':
+        assert short == {5:'4052'}
+    elif doc == '126':
+        assert short == {67:'971'} and fields[33:35] == ['71499']*2
+    elif doc == '9559':
         assert sum(map(len, fields)) == 4640
     else:
         assert short == ({1:'8532', 132:'82'} if doc == '162' else {})
@@ -108,6 +114,23 @@ def unpaired(digits, known):
     return singles
 
 
+def domain_singles(digits, known):
+    """Reward assigned pairs, debit four per isolated digit. No letter scores."""
+    best = {(0, 0): (0, ())}
+    n = len(digits)
+    for i in range(n):
+        for count in range(4):
+            if (i, count) not in best:
+                continue
+            score, pos = best[i, count]
+            for end, single, change in [(i+2, False, int(digits[i:i+2] in known)), (i+1, True, -4)]:
+                key = end, count + single
+                if end <= n and key[1] <= 3 and score + change > best.get(key, (-999,))[0]:
+                    best[key] = score + change, pos + ((end,) if single else ())
+    choices = [best[i, j] for i in (n, n-1) for j in range(4) if (i, j) in best]
+    return set(max(choices, key=lambda x: x[0])[1])
+
+
 def units(doc, variant=None):
     """Yield source field, pair, literal value and function. No pairing across clear matter."""
     k = key()
@@ -136,11 +159,17 @@ def units(doc, variant=None):
         if doc == '8533-14' and variant:
             assert part[17] == '58459'
             part[17] = variant
+        if doc == '8530-37':
+            # The other three copies have 40852. Leave the missing position open.
+            part[4] = '40?52'
         digits = ''.join(part)
         singles = SINGLES.get(seg, ()) if doc == '162' and variant != 'straight' else ()
-        if doc in ADDED and variant != 'straight':
+        if doc in NEW and variant is None:
+            singles = domain_singles(digits, set(k))
+            assert singles == NEW[doc]
+        elif (doc in ADDED or doc in WITNESSES) and variant != 'straight':
             singles = unpaired(digits, set(k) | {'14'})
-        if doc in RADIO_139 and variant != 'straight':
+        if doc in RADIO_139 + WITNESSES and variant != 'straight':
             assert singles == {353}
         origin = [field+j for j,g in enumerate(part,1) for _ in g]
         ps, starts = [], []
@@ -154,7 +183,7 @@ def units(doc, variant=None):
             role = 'text'
             if i in stops:
                 role = 'separator'
-            elif doc in RADIO_139 and variant != 'straight' and i in (200,201,221,222,262):
+            elif doc in RADIO_139 + WITNESSES and variant != 'straight' and i in (200,201,221,222,262):
                 # Proposed punctuation (14 08 and station 14's 74 20) and terminal 00.
                 # Retain any letter values in raw output and statistical tests.
                 assert ps[200:202] == ['14','08'] and ps[222] == '20' and ps[262] == '00'
@@ -167,7 +196,7 @@ def units(doc, variant=None):
                 assert ps[-3:] == ['??','20','0']
                 role = 'end?'
             elif len(p) == 1:
-                assert doc in ADDED or doc == '162' or p == '0'
+                assert doc in ADDED or doc in WITNESSES or doc == '162' or p == '0'
                 role = 'single'
             elif doc == '61-II' and i >= len(ps)-2:
                 assert ps[-2:] == ['?4','20']
@@ -193,7 +222,9 @@ def raw(doc):
 
 def validation(doc, variant=None, nofig=False, body=False):
     stream = list(units(doc, variant))
-    if body and doc in RADIO_139:
+    if body and doc == '88':
+        stream[-30:] = [(f, p, None, r) for f, p, _, r in stream[-30:]]
+    elif body and doc in RADIO_139:
         stream = stream[:223]  # before нр and the closing
     elif body:
         stream = stream[:next(i for i,u in enumerate(stream) if u[1] == '101/op')]
@@ -231,7 +262,7 @@ def files(build=False):
     score = sum(k.get(p) == v for p,v in control)
     print('Letter values, control matches, total', len(k), score, len(control))
     assert (len(k),score,len(control)) == (25,42,47)
-    for doc in ['61-I', *DOCS]:
+    for doc in ['61-I', *DOCS, *WITNESSES]:
         check(doc+'-raw.tsv', raw(doc))
         if DOCS.get(doc):
             check(DOCS[doc], validation(doc))
@@ -262,6 +293,7 @@ def files(build=False):
     samples = list(rows('gloss.txt'))
     exact139 = {p for d, _, span, w in segments() if d in RADIO_139 and '[' not in w
                 for p, _ in span}
+    unstable = set()
     for page in {row[0].rsplit('.',1)[0] for row in samples}:
         counts = defaultdict(Counter)
         for loc, *pairs, eq, letters in samples:
@@ -272,12 +304,33 @@ def files(build=False):
         for pair in set(run[:8] + run[18:28] + run[36:]) | exact139:
             c = counts[pair]
             assert c[k[pair]] >= 2 and 2*c[k[pair]] > sum(c.values())
+        for d, _, span, word in segments():
+            if d in NEW and '[' not in word:
+                if any(counts[p][v] < 2 or 2*counts[p][v] <= sum(counts[p].values()) for p,v in span):
+                    unstable.add((d, page, word))
+    assert unstable == {('88', page, word) for page in ('3.114','4.1') for word in ('Нижбазе','снабжение')}
     a, b = (groups(d)[0] for d in RADIO_139)
     assert a[-2:] == b[-2:] == ['85664', '04000']
     diff = [(i,x,y) for i,(x,y) in enumerate(zip(a,b,strict=True),1) if x != y]
     assert len(diff) == 28
     assert sum(x == y for x,y in zip(''.join(a), ''.join(b), strict=True)) == 484
-    check('8530-variants.tsv', ['field\tstation14\tLwow'] + [f'{i}\t{x}\t{y}' for i,x,y in diff])
+    c, d = (groups(name)[0] for name in WITNESSES)
+    for name in WITNESSES:
+        def literal(first, last):
+            span = [v for field, _, v, _ in units(name) if first <= field <= last]
+            return ''.join(v or '·' for v in span)
+        assert 'декабрявкотором' in literal(19,25)
+        assert 'распоряжениями' in literal(75,80)
+        if name == '8530-38':
+            assert 'нижегородскаярадиостанция' in literal(30,40)
+    e = [g for row in rows('9546-5.txt') for g in row]
+    assert c[4] == '4052' and c[-2:] == d[-2:] == a[-2:]
+    assert len(e) == 21 and e[3] == '3177' and e[-6:] == '50716 64866 33662 03171 93119 31900'.split()
+    variants = [(str(i), *row) for i,row in enumerate(zip(a,b,c,d,strict=True),1)
+                if len(set(row)) != 1]
+    print('139: four-way variants',len(variants),'of',len(a))
+    check('8530-variants.tsv', ['field\tstation14\tLwow\tp37\tpp38-39'] +
+          ['\t'.join(row) for row in variants])
     a, b = groups('8533-14')[0], groups('8533-5')[0]
     assert a[4] == '03857'
     assert [(i,x,y) for i,(x,y) in enumerate(zip(a[:4]+a[5:], b, strict=True),1) if x!=y] == [

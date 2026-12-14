@@ -250,6 +250,68 @@
         "image_quality": "fair",
         "notes": "The first 103 groups are on PDF 51. PDF 50 begins with the last two groups before the next heading."
       }
+    },
+    {
+      "id": "88",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 3, radio 88, 78/op · 10 November [1920]",
+      "date": "10 November [1920]",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "BAK and RUEZ in the heading, Baku in clear",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching Bureau reading located in the four parts of 665."
+      },
+      "length": {
+        "tokens": 100,
+        "distinct": 96,
+        "unit": "code groups",
+        "measured": true,
+        "file": "88.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=3",
+        "image_quality": "fair",
+        "notes": "100 five-digit groups, against 106 and 104 in the service text. Split the title and name. The unresolved figure and possible month cost two holes."
+      }
+    },
+    {
+      "id": "126",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/3, PDF 29, radio 126, interrupted reception · 3 December [1920]",
+      "date": "3 December [1920]",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "AZA and A[S/Z]A in the heading, relay from the Third Army",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching Bureau reading located in the four parts of 665."
+      },
+      "length": {
+        "tokens": 67,
+        "distinct": 66,
+        "unit": "code groups",
+        "measured": true,
+        "file": "126.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=29",
+        "image_quality": "fair",
+        "notes": "66 groups and 971. Include the two dates as holes, count two more for the repeated group and one for the broken last word. The missing continuation has unknown length. Only surviving text measured."
+      }
     }
   ],
   "system": {
@@ -262,7 +324,7 @@
       "width": "5",
       "separation": "mixed"
     },
-    "distinct_symbols": 93,
+    "distinct_symbols": 94,
     "diacritics": {
       "used": false
     },
@@ -284,7 +346,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked. No matching plaintext located for the January report or the two copies of no. 141. No matching reading located for either copy of 139."
+      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked. No matching plaintext located for the January report or the two copies of no. 141. No matching reading located for 139, 88 or the interrupted no. 126 of 3 December."
     },
     "inputs": [
       "images",
@@ -365,6 +427,18 @@
       "kind": "reading",
       "what": "Collated the 105 groups of station 14 receipt 966 with the Lwów reception of 139. Applied the unchanged gloss table separately. Eight exact words shared. Neither draft enters the reading total.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Compared two internal transcriptions of 88 and 126 from the scans. Kept a disputed digit open in 126. Collated the four copies of 139 and separated the incomplete station 5 copy of 140.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Applied the same table without new assignments. Both aligned texts pass separately. Direct pairing of 126 is too short. The order in 88 and rating in 126 need repairs.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -418,7 +492,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-13",
-        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded."
+        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded. Two further witnesses to 139 and a fragment of 140. Provisional decodes of 88 and 126."
       },
       {
         "who": "contemporary",
@@ -429,7 +503,7 @@
     "fraction_read": 0.264237,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py checks the marked Russian readings against each -words.tsv and the unedited output. Whole documents 61-II, 109 and 9559 contribute 116/439 unchanged cipher words. Count each repair, doubtful word, number, cross-page join and interruption as a hole. Divisions in damaged text are estimates. In 9559 only the three houses passage and signature are proposed as readings. The remaining exact words are isolated. Exclude 162/op and both receptions each of 8533 and 8530.",
+    "fraction_read_source": "replay.py checks the marked Russian readings against each -words.tsv and the unedited output. Whole documents 61-II, 109 and 9559 contribute 116/439 unchanged cipher words. Count each repair, doubtful word, number, cross-page join and interruption as a hole. Divisions in damaged text are estimates. In 9559 only the three houses passage and signature are proposed as readings. The remaining exact words are isolated. Exclude 162/op and both receptions each of 8533 and 8530. Also exclude 88 and 126. The two additional copies of 139 and fragment of 140 are witnesses only.",
     "texts": [
       {
         "doc": "61-II",
@@ -558,6 +632,38 @@
         "cipher_words": 37,
         "holes": 28,
         "read_share": 0.243243
+      },
+      {
+        "doc": "88",
+        "label": "radio 88, 78/op · 10 November [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "88.txt",
+        "decryption": "88-raw.tsv",
+        "reading": "88-ru.md",
+        "translation": "88-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Possible request about provisioning. The Nizhny base, supplies and a commissar can be identified. The action and the recipient of supplies remain uncertain.",
+        "note": "100 five-digit groups, against 106 and 104 in the service text. Split the title and name. The unresolved figure and possible month cost two holes.",
+        "cipher_words": 33,
+        "holes": 26,
+        "read_share": 0.212121
+      },
+      {
+        "doc": "126",
+        "label": "radio 126, interrupted reception · 3 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "126.txt",
+        "decryption": "126-raw.tsv",
+        "reading": "126-ru.md",
+        "translation": "126-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The sender lists cities in what appears to be a radio reception report. The proposed rating needs a missing letter. The intercept ends in the second list.",
+        "note": "66 groups and 971. Include the two dates as holes, count two more for the repeated group and one for the broken last word. The missing continuation has unknown length. Only surviving text measured.",
+        "cipher_words": 31,
+        "holes": 15,
+        "read_share": 0.516129
       }
     ],
     "gaps": [
@@ -614,7 +720,22 @@
       {
         "item": "139, names, figures and request",
         "blocker": "no-key-material",
-        "detail": "Neither copy supplies the missing letter or number values. No clear parallel settles the repeated digits or the reporting clause."
+        "detail": "The four copies leave missing letter and number values. No clear parallel settles the repeated digits or reporting clause."
+      },
+      {
+        "item": "88, address, order and provision",
+        "blocker": "no-key-material",
+        "detail": "The neighbouring signature supports the names only. No parallel explains the damaged words at either change of pairing."
+      },
+      {
+        "item": "126, dates and rating",
+        "blocker": "no-key-material",
+        "detail": "The figure table is missing and the letter in отли·но is unassigned."
+      },
+      {
+        "item": "126, second list",
+        "blocker": "too-short",
+        "detail": "The operator reports incomplete reception. No continuation was found."
       }
     ]
   }

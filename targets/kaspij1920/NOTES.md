@@ -4,6 +4,18 @@
 
 The documents are Polish intercepts in the Central Military Archive, Warsaw (CAW-WBH), Division II NDWP, I.301.8.665. Page numbers refer to the PDF files. The contemporary glosses on [radio 1564, part 3 p. 119](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=119) mention the Astrakhan base of the Caspian fleet. Radio 109 itself addresses the communications commissar of Каспморя. The label Kaspij covers naval and associated shipping traffic.
 
+## Radio 88, 78/op, 10 November [1920]
+
+**Decoded, not read.** [Part 2 p. 3](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=3) appears to concern provisioning. The table gives Нижбазе and снабжение. The proposed order, office and recipient need repairs. The sequence ·азатано does not establish a refusal. The [clear closing on a different message, part 3 p. 40](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=40), supports dividing the radio chief’s title from Volynets and identifying Commissar Yablonsky. The closing of 112 on part 2 p. 13 already contributed to the table.
+
+[Figures](88.txt) · [literal output](88-raw.tsv) · [Russian](88-ru.md) · [English](88-en.md) · [word alignment](88-words.tsv). **7/33** estimated words, 26 holes. Count the possible date and month separately. Include each unpaired digit in a damaged word. The heading has 106 groups and the footer 104. The strips contain 100 five-digit groups. The discrepancy does not locate any lost groups.
+
+## Radio 126, 3 December [1920]
+
+**Decoded, not read.** [Part 3 p. 29](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=29) lists cities. The sequence Вологда Ростов на Дону Владимир и Москва is exact. The likely rating отли·но needs a letter at 08. Киев Баку Смоленск follows a separator. The operator reports that reception broke off. The ending ар cannot establish another city.
+
+[Figures](126.txt) · [literal output](126-raw.tsv) · [Russian](126-ru.md) · [English](126-en.md) · [word alignment](126-words.tsv). **16/31** estimated words, 15 holes. Count Ростов на Дону as three words, both date numbers as holes, the two fragments on either side of the isolated digit in field 35 as holes and the final fragment as one hole. The heading announces 93 groups. The operator records 68. Only 66 groups and a final 971 survive. No estimate of the lost continuation enters this count.
+
 ## Catalogue 9553, radio 61, 24 November [1920]
 
 The [Bureau’s Polish translation and Russian pencil, part 3 pp. 124–127](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=124), identify the route as Fort Alexandrovsky to Astrakhan. The seizure was already known to the Bureau. Its translation stops at *w kierunku … (brak końca)* and the interlinear at *курс напра*. See [the Part 1 catalogue report](https://github.com/dbourdeau/cyphersolver/issues/2215). The [first form, part 4 pp. 55–56](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=55), is included as [context](61-I.txt) with its [mechanical output](61-I-raw.tsv). Neither contributes to the reading score or validation.
@@ -29,13 +41,21 @@ The closing is на·радио волинец воеиком яблонски. 
 
 ## Catalogue 8530, radio 139, 13 December [1920]
 
-**Decoded, not read.** A radio station appears to ask where to apply for instructions. Its name, the order, the offices, the reporting instructions and both surnames need repairs. No expansion of Помкомарси is established. The printed year is absent from both headings.
+**Decoded, not read.** A radio station appears to ask where to apply for instructions. Its name, the order, the offices, the reporting instructions and both surnames need repairs. No expansion of Помкомарси is established. The year is inferred from the file.
 
-[Station 14 receipt 966](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118) has a second reception. The Lwów typescript has 103 groups on [part 4 p. 51](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=51) and ends with 85664 04000 above the next heading on [p. 50](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=50). Both give 13 December at 20.00, 105 groups and the same last six groups. The two transcriptions agree at 484 of 525 digit positions and 77 of 105 groups. [All 28 variants](8530-variants.tsv) are retained. No composite text or assignment of blame follows from this comparison.
+[Station 14 receipt 966](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=118) has a second reception. The Lwów typescript has 103 groups on [part 4 p. 51](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=51) and ends with 85664 04000 above the next heading on [p. 50](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=50). Both give 13 December at 20.00, 105 groups and the same last six groups. The two transcriptions agree at 484 of 525 digit positions and 77 of 105 groups. These two copies differ at 28 fields. No composite text or assignment of blame follows from this comparison.
 
-Each copy gives **9 of 37** estimated cipher words without repair. Both give согласно, за, в, говорится, радиостанция, куда, за, и. Station 14 also gives военком, Lwów от. Holding the boundaries fixed, all these words survive removing each gloss page in turn. The division of the damaged order and closing into words is provisional. Each […] is one unresolved numeric field. Even приказ costs a hole as the proposed приказа needs an ending. Neither reception contributes to the reading total.
+Each of these two copies gives **9 of 37** estimated cipher words without repair. Both give согласно, за, в, говорится, радиостанция, куда, за, и. Station 14 also gives военком, Lwów от. Holding the boundaries fixed, all these words survive removing each gloss page in turn. The division of the damaged order and closing into words is provisional. Each […] is one unresolved numeric field. Even приказ costs a hole as the proposed приказа needs an ending. Neither reception contributes to the reading total.
 
 Pair alignment as for 9559 isolates digit 353 (one-based) on both sheets. Skipping it gives спправками. Skipping digit 355 ties and gives спрравками. Removing an entire 719 would give справками, an editorial conjecture. The proposed stops at aligned slots 201–202 (14 08) and 222–223 (74 20 on station 14, 14 20 at Lwów) stay outside the word count, as does terminal 00. The raw output and tests retain letters from doubtful stops. Straight pairing and a separate test without the closing from slot 224 both pass on each copy. Neither test licenses the bracketed English.
+
+### Two additional copies of 139 and the start of 140
+
+The [four-column collation](8530-variants.tsv) lists all 34 fields that differ or carry a doubt. The other 71 fields agree across all four copies. [Part 3 p. 37](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=37) carries a Third Army relay and Andrzejewski’s name. The [following form, pp. 38–40](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=38), ends with station 5. Both have a Hughes routing mark. The four sheets or sets of sheets need not represent four separate hearings. No majority reconstruction is used.
+
+- [Page 37](8530-37.txt) and [pp. 38–39](8530-38.txt) both give декабря в котором across fields 19–25 and распоряжениями at 75–80, with 37147 33595 at 77–78. Compare [the first output](8530-37-raw.tsv) and [the second](8530-38-raw.tsv).
+- On p. 38, fields 30–40 give нижегородская радиостанция, “the Nizhny Novgorod radio station”. The final pair starts in 39 and ends in 40. Neither older copy supplies the whole adjective. These words support the identification and a reference to instructions. The repeated sequence at справками and the command relationship remain open. The new copies are collation evidence only. Both earlier readings retain their own holes.
+- [Radio 140, catalogue 9546](9546-5.txt) begins below 85664 04000 on p. 39 and continues on p. 40. Only its heading follows 139 on p. 37. The station 5 form announces 37 groups and preserves 21 fields with explicit loss and interference notes. The last seven fields beginning 85915 match [station 14, part 2 p. 88](https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=88). The [Lwów typescript](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=50) was already known to the catalogue. We supply this additional witness only. No reading of 140 is proposed.
 
 ## Catalogue 8540, circular 1307, 19 December [1920]
 
@@ -72,6 +92,14 @@ Concatenate digits within each cipher run and take pairs across group and line b
 In 162/op, leave digits 3 and 176 of run 1 and digit 1 of runs 3 and 4 as unpaired breaks. Given budgets of 2, 0, 1, 1 and 0, those positions maximize the number of pairs in the initial 26-value table, counting 14 for alignment only. The budgets are assumptions. The straight pairing also passes the language test but loses much of the opening. Preserve single digits and all dots in the raw table. In the last field the literal 20 gives х. The whole field is a possible end mark, outside the word count.
 
 ## Transcription doubts
+
+- 88, fields 2–3 (part 2 p. 3) - read: 87799 71998. Checked: image, decode, transcription. The sloped downstroke in field 2 favours 7 over 3. In field 3 the foot and upright resemble 1, with faint ink at left. The two internal passes had 87399 71998 and 87799 74998. All leave the office title damaged. Both pass with the same table.
+- 88, weak figures - read: 47143, 59827, 97199, 08519, 83591, 85229, 40155 and 52274. Checked: image, decode, transcription. The worn type leaves a short foot at 1. Both passes agree. The blank before 14594 carries no recoverable group.
+- 126, fields 29 and 61 (part 3 p. 29) - read: 66669 and ?4014. Checked: image, decode, transcription. The fourth loop at 29 follows the three preceding sixes. The other pass has 66659, giving an extra gap at the start of Казань. At 61 the long initial loop joins the 4. The two passes have 0 and 6. Leave the pair 6? open in the conjectured name.
+- 126, overwriting and joins - read: 71977, 17493, 30840, 15114, 00850 and 38871. Checked: image, decode, transcription. The downstroke in the overwritten 9 and paired strokes in 15114 are visible. Both passes agree, including two consecutive 71499 fields. The reason for the repetition is unknown.
+- 139, p. 37 - read: 4052, 508?9, 9?318 and 93?40 at fields 5, 7, 33 and 36. Checked: image, decode, transcription. The short group is four signs on the sheet. For pairing only, 40?52 puts the gap where the other copies have 8. The stamp and pen strokes leave the other readings uncertain. The station name retains holes here.
+- 139, pp. 38–39 - read: 37494, 12401, 466?9 and 43140 at 26, 53, 73 and 95. Checked: image, decode, transcription. The ruled line and right margin obscure the fourth digit of 73. The other three differences are visible beside the ruling. Retain them even where the other forms give better Russian.
+- 140, pp. 39–40 - read: 3177, 9911? and 30950. Checked: image, decode, transcription. The first is short before the interference note. Ruling crosses the latter fields. Trying both pair offsets on each surviving run cannot settle the lost signs. No missing digits supplied and no decipherment claimed.
 
 - 8530, station 14 heading - read: 1[3?]9. Checked: image, decode, transcription. The catalogue tentatively has 189 and AJA. Lwów reads 139, AZA. The handwriting alone does not settle the calls or the operator’s name.
 - 8530, station 14 fields 7 and 21 - read: 50824 and 2171?. Checked: image, decode, transcription. The last figure at the edge of 7 could be 7. Lwów has 50829 and 11713. Neither proposed word is exact.
@@ -112,6 +140,10 @@ Only unchanged cipher words count. Double brackets delimit cipher passages. A br
 
 The two November texts give 24 of 62 words. The full January report contributes 92 of 377 estimated cipher words, including seven extra holes at interruptions of unknown extent. This gives 116/439 in the profile. The total measures exact words, including isolated words outside the supported passages. The two 8533 drafts (6/21 and 7/21) are excluded. The separate draft of 162/op has **18 exact words in 71 estimated slots** (25.4%). The 67 proposed slots include the supplied с. Charge one additional hole at each break of unknown extent, for 53 holes in all. Even и changed to й costs a hole. The draft is excluded from the target reading total.
 
+Radios 88 and 126 are excluded from 116/439. Two internal transcriptions were made separately before comparison. Neither supplied letter values. For these two texts only, maximize the number of assigned pairs less four per isolated digit, allowing up to three such digits and an unmatched final digit. Keep the first equal-scoring path. Retain single digits as gaps. This chooses positions 71 and 286 in 88 and 173 in 126, counted from one. Alignment uses pair membership, without a language score. The existing alignment rule chooses 75 and 286, and 171 respectively. The boundary choices are uncertain. These are retrospective tests, with no registered holdout.
+
+All 16 literal words of 126 survive dropping each gloss page separately with the boundaries fixed. In 88, leaving out either 3/114 or 4/1 removes support for ж in Нижбазе and снабжение. The other five exact words survive. This tests the table, leaving the proposed sentences uncertain.
+
 The target replay checks every slot against the raw output. The generic replay checks for unmarked changes across all receptions, including the drafts. Its ASCII adapter expands each unread span to one `#` per encoded position within a word. A single placeholder otherwise drops letters separated by unknown pairs. The generic score omits slots without values, and treats the two bracketed but mechanically matching words полевая and Усуцов as exact. The strict count retains both as holes.
 
 Run from the repository root with Python 3.12 and the repository requirements.
@@ -123,11 +155,15 @@ python targets/kaspij1920/validate_ru.py --json --sensitivity
 python targets/kaspij1920/validate_ru.py --control
 ~~~
 
-Each input is tested separately. The extra validation tables for 9559 and both receptions each of 8533 and 8530 are rebuilt in a temporary directory. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
+Each input is tested separately. The extra validation tables for 88, 126, 9559, both receptions of 8533 and all four copies of 8530 are rebuilt in a temporary directory. The profile’s single validation field covers [61 Part 2](validation.tsv). The same command also tests [all of 109](109-validation.tsv) and [162/op](162-validation.tsv). The [Kwadrat adapter](https://github.com/dbourdeau/cyphersolver/pull/2210) supplies the missing Russian model to the repository validator, using [the corpus from stomoniakov1921](../stomoniakov1921/ru_wiki_corpus.txt.gz). It folds ё, й and ъ to е, и and ь. Scoring, seed, thresholds, 200 random keys and six shuffled refits are unchanged. The small number of refits limits precision. These tests assess the raw output, including literal values in likely numeric passages.
 
 | Input | Assigned | Four-letter windows | Score | Best random | Best refit | Verdict | Fake control |
 |---|---:|---:|---:|---:|---:|---|---|
+| 88 | 222 | 155 | −2.681 | −4.684 | −3.623 | pass | weak |
+| 126 | 150 | 106 | −2.665 | −4.457 | −3.269 | pass | fail |
 | 61 Part 2 | 223 | 161 | −2.880 | −4.766 | −3.557 | pass | fail |
+| 8530, p. 37 | 235 | 172 | −2.390 | −4.602 | −3.876 | pass | fail |
+| 8530, pp. 38–39 | 238 | 176 | −2.467 | −4.652 | −3.840 | pass | underdetermined |
 | 8530, station 14 | 231 | 150 | −2.869 | −5.034 | −3.635 | pass | fail |
 | 8530, Lwów | 225 | 142 | −2.591 | −4.801 | −3.749 | pass | weak |
 | 9559 | 1969 | 1246 | −2.673 | −4.806 | −4.272 | pass | fail |
@@ -137,13 +173,19 @@ Each input is tested separately. The extra validation tables for 9559 and both r
 | 162/op | 349 | 230 | −2.785 | −4.744 | −3.859 | pass | fail |
 | 162/op, figures, possible calls and closing masked | 283 | 194 | −2.618 | −4.461 | −3.635 | pass | fail |
 
+Straight pairing of 88 passes with 90 windows. With the last 30 aligned slots masked the rest passes with 129. Straight pairing of 126 gives 47 windows, below the 80 required. Both single-digit placements in field 35 pass. The list following the repeat survives either choice.
+
 For 162/op the alternate digits give −2.793 against −3.652 and, with the same mask, −2.610 against −3.733. The latter fake control was weak. Straight pairing on the chosen transcription gives −2.934 against −3.513. The test supports the presence of Russian across the wire. It cannot settle individual words or establish priority. The best attainable rank against six refits is 1/7.
 
 Masking probable figures and the damaged final separator in the November texts still gives a pass on 151 and 87 windows respectively. The body of 109 alone gives 70 windows, below the required 80. Its pass depends on including the recurring closing. At field 35 the alternative 59274 is underdetermined. Leaving the digit open as 5?274 passes, but becomes weak if the date is masked too.
 
 ## Remaining gaps
 
-- 8530, station name, command, request and closing - blocker: no-key-material. The copies share unresolved values and an ambiguous repeated run. No figure table or clear version located.
+- 88, address, instruction and provisions - blocker: no-key-material. No parallel fixes the damaged words or the two uncertain shifts.
+- 126, dates and rating - blocker: no-key-material. The figure values are unknown and the table leaves 08 open.
+- 126, end of the second list - blocker: too-short. Only ар survives of the last word before reception stops.
+
+- 8530, command, request and closing - blocker: no-key-material. The copies share unresolved values and an ambiguous repeated run. No figure table or clear version located.
 
 - 9559, figures, narrative and service numbers - blocker: illegible. The interruptions, dots and crossing strokes leave parts of the report unresolved. No duplicate found.
 - 8533, request and seal - blocker: no-key-material. Both copies leave the same missing values. No plaintext or complete contemporary table found.
@@ -159,7 +201,9 @@ Masking probable figures and the damaged final separator in the November texts s
 
 ## Escalation
 
-- [x] Collated both copies of 139, tested direct and aligned pairs and removed the closing. Checked related January no. 34 in 665/2, the Bureau papers in 665/3 and the print sources. The January order concerns a similar subject but has different dates and groups. No original station log available.
+- [x] Compared the unworked 88 and 126 with the worked Kaspij traffic, the clear signature on 140, the Polish translations and printed sources. Checked direct pairing, alternate boundaries and the result of dropping each gloss page. No matching continuation of 126 surfaced.
+
+- [x] Collated four copies of 139, tested direct and aligned pairs and removed the closing. Checked related January no. 34 in 665/2, the Bureau papers in 665/3 and the print sources. The January order concerns a similar subject but has different dates and groups. No original station log available.
 
 - [x] Compared the December report and Bureau translation with 9559, collated both copies of 8533 and repeated the test with 58259 (still 75 windows). Searches of 665 and the print sources below left no matching clear copy. The original naval logs were unavailable.
 
@@ -176,4 +220,4 @@ Craig Vander Galien. The Polish Cipher Bureau supplied the glosses and the earli
 
 AI disclosure. Google Gemini assisted with transcription, the first readings and internal review of the gloss table. OpenAI Codex assisted with the table, scan comparisons, internal review of the readings, translation, testing and packaging. All model reviews were internal.
 
-For 8530 Google Gemini found the Lwów copy and proposed the reading. OpenAI Codex reviewed it internally, collated the copies and prepared the edition.
+Google Gemini located the additional copies, proposed the first readings and applied the pair alignment to radios 88 and 126. OpenAI Codex transcribed those radios separately, checked the disputed signs and collated the copies internally.

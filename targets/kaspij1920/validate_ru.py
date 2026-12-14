@@ -37,7 +37,7 @@ if __name__ == '__main__':
     validator.Scorer = Russian
     validator.default_model = lambda language, year: MODEL
     control = '--control' in sys.argv
-    for doc, filename in replay.DOCS.items():
+    for doc, filename in {**replay.DOCS, **dict.fromkeys(replay.WITNESSES)}.items():
         with TemporaryDirectory() as tmp:
             if filename:
                 path = replay.HERE/filename
@@ -57,7 +57,10 @@ if __name__ == '__main__':
     if '--sensitivity' in sys.argv:
         with TemporaryDirectory() as tmp:
             for doc, opts in [(d, opt) for d in replay.RADIO_139
-                              for opt in (dict(variant='straight'), dict(body=True))] + [('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
+                              for opt in (dict(variant='straight'), dict(body=True))] + [
+                              ('88', dict(variant='straight')), ('88', dict(body=True)),
+                              ('126', dict(variant='straight')), ('126', dict(variant='older')),
+                              ('8533-14', dict(variant='58259')), ('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
                               ('109', dict(body=True)), ('109', dict(variant='59274')),
                               ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True)),
                               ('162', dict(variant='straight')), ('162', dict(variant='alternate')),
