@@ -41,8 +41,9 @@ Every glyph class split and visual correction below was checked on 6× and 9× a
 - `L14#29`: `q3` (`e` in *tagliate*, confirmed by both blind readers).
 - `L15#34`: Faded right-margin `9` (`p` of *parola*, recovered under local percentile contrast enhancement; both blind readers flagged `[?]` at the faded right edge).
 - `L16#11`: Flat double-cup `ac` (null after `Eu`, independently confirmed by both blind readers).
-- `L16#23`: `rt` (`⊢`, `a` of *hauere*; blind readers read `+`/`pl` due to faint left bleed).
-- `L17#22`: `phi` (`u` in *seruidore*; both blind readers read `q3` due to tight right-side ink; noted here transparently).
+- `L16#23`: `rt` (`⊢`, `a` of *hauere*; **both blind readers read `+`/`pl`**). Re-checked at high zoom on `L16.png` (11 Dec 2026): the glyph has a long right bar like `rt` (`⊢`) plus a short faint left nub/bleed (shorter than canonical symmetric `+`/`pl` in `L16#12,14,30`), making it genuinely ambiguous; flagged transparently as an open transcription doubt overriding both blind readers (counting it as a hole would reduce strict `W` by 1 word).
+- `L17#22`: `phi` (`u` in *seruidore*; **both blind readers read `q3`**). Re-checked at high zoom on `L17.png` (11 Dec 2026): the glyph is a narrow oval bisected by a diagonal stroke (`ϕ`) lacking the double right-hand curls of `q3` (`L17#20,27`), matching `phi` (`L16#17,24`, `L17#36`), though dark right-side ink makes it confusable; flagged transparently as an open transcription doubt overriding both blind readers (counting both `L16#23` and `L17#22` conservatively as holes yields `138 / 161 = 85.7%` strict `W` pending a second reader at the ASF image).
+- `L03#05–06` (`rt o` → `[ab]` before `seruidore`, where `L17` has `ox` = `et`): Re-checked on `L03.png` (11 Dec 2026): the ink clearly shows two separate glyphs — a vertical stem with right crossbar (`⊢`, with a tiny left tick) followed by a distinct small plain circle (`o`), **not** the single crossed circle `ox` (`et`, cf. `L03#17`). Preserved verbatim as `rt o` (`HOLE` `[ab]`).
 - `L17#36`: `phi` (`u` in *hauere*, independently confirmed by both blind readers).
 - `L18#30–34`: Heavily faded right margin of `L18` enhanced via local percentile stretch (`ac rt phi 4o` -> *auisatimene*; Blind Reader A independently saw `[?] rt rt q 4o` and flagged the faded region).
 

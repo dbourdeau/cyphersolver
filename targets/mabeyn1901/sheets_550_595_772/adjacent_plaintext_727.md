@@ -53,9 +53,9 @@ Source: Koc University, Hilmi Pasa Belgeleri Koleksiyonu (`HPBK 727`), CC BY-NC-
 | L03 | 5 | `72762` | `E1_72762` | `قوه` (*kuvve*) | anchored | `71912 قصده < 72762 قوه < 73891 كماكان` |
 | L04 | 1 | `49384` | `E1_49384` | `جبر` (*cebr*) | anchored | `48538 توديع < 49384 جبر < 49387 حياتي`; + `15119 يه` = `جبريه` |
 | L04 | 2 | `15119` | `E1_15119` | `يه` (*-iye*) | anchored | Pre-existing anchored in `mabeyn1901` (`key.tsv`) |
-| L04 | 3 | `77629` | `E1_77629` | *(unmatched cursive in `727`)* | **open** | 20x zoom on `727 L02` does NOT confirm `مرقومك`; kept `[?E1_77629]` |
-| L04 | 4 | `14722` | `E1_14722` | `ك` (*-un*, gen.) | anchored | Genitive suffix attached to `[?E1_77629]` |
-| L04 | 5 | `44229` | `E1_44229` | *(unmatched cursive in `727`)* | **open** | 20x zoom on `727 L02` remains uncertain; kept `[?E1_44229]` |
+| L04 | 3 | `77629` | `E1_77629` | `مرقوم` (*merkum*) | anchored (printed codebook) | 20x zoom on `727 L02` does NOT confirm `مرقومك`; 11 Dec 2026: valued from the printed codebook BOA A.}d.. 1074, 77/629 `مرقوم ـ مرقومه`, not from 727 |
+| L04 | 4 | `14722` | `E1_14722` | `ك` (*-un*, gen.) | anchored | Genitive suffix attached to `مرقوم` (`E1_77629`) |
+| L04 | 5 | `44229` | `E1_44229` | `بودفعه` (*bu defa*) | anchored (printed codebook) | 20x zoom on `727 L02` remains uncertain; 11 Dec 2026: valued from the printed codebook BOA A.}d.. 1074, 44/229 `بودفعه`, not from 727 |
 | L05 | 1 | `37385` | `E1_37385` | `ال` (*el*) | anchored | `37385 ال` + `15117 ده` = `الده` (*elde*) before clear `{ايدلمسي و}` (Page `37` precedes confirmed `38195 اغفال` on `656 L07`; noted in `NOTES.md`) |
 | L05 | 2 | `15117` | `E1_15117` | `ده` (*-de*) | anchored | Pre-existing anchored 4x in `mabeyn1901` (`key.tsv`) |
 | L05 | 3 | `84534` | `E1_84534` | `ولايت` (*vilayet*) | anchored | `84441 ورود < 84534 ولايت`; cross-confirmed on `HPBK 563/569 L01` (`ولايتجه`) |
@@ -64,4 +64,4 @@ Source: Koc University, Hilmi Pasa Belgeleri Koleksiyonu (`HPBK 727`), CC BY-NC-
 | L06 | 1 | `35531` | `E1_35531` | `اسايش` (*asayis*) | anchored | `35495 ازاله < 35531 اسايش < 35686 اشتباه` |
 | L06 | 2 | `14722` | `E1_14722` | `ك` (*-in*, gen.) | anchored | `اسايشك` (*asayisin*) |
 | L06 | 3 | `47681` | `E1_47681` | `تقرير` (*takrir*) | anchored | `46414 تسهيل < 47681 تقرير < 48448 تماما` |
-| L06 | 4 | `45664` | `E1_45664` | `تاسيس` (*tesis*) | anchored | `45549 پوسته < 45664 تاسيس < 45665 تامل` |
+| L06 | 4 | `45664` | `E1_45664` | `تامين` (*temin*) | anchored (printed codebook) | was `تاسيس` from 727; 11 Dec 2026: the printed codebook BOA A.}d.. 1074 prints 45/664 `تأمين ـ تأمينات` between 663 `تام` and 665 `تأمل` |

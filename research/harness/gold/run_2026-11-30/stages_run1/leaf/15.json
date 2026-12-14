@@ -1,0 +1,10 @@
+{"n": 15, "leaf": "glossed",
+ "seen": {"kind": "scan",
+  "where": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9063488m/f7/full/1600,/0/default.jpg (Gallica btv1b9063488m, BnF Francais 23202)",
+  "extent": "f. 3 (image f7) has about 18 lines of French clear text with numeral and symbol groups, roughly two thirds of the page; the volume has 679 images",
+  "cipher": "Letter headed 'Du 16 May' (Mazarin to the abbe Fouquet): French clear text mixed with groups of numerals (e.g. 83 45 0 9 126 44, 77 25 130 26 23 10 124) and letter-like symbols. A contemporary hand has written the decipherment as syllables over the groups between the lines (e.g. 'ra c co m mo der le ma', 'le gou ver ne ment d'au'), so the decipherment is on the leaf itself. The copy of the cipher at ff. 1-2 (image f5) is a table of numbers with their values (81-112 with syllables such as la, li, lo, ma, na, ni, par, ment; names 35 l'abbe Fouquet, 57 la Reine, 59 M. le Prince, 17 M. de Mercoeur, 37 madam)."},
+ "needs_archive_scan": "no",
+ "access_note": "Gallica page returns a Cloudflare 403 to curl, but the IIIF host openapi.bnf.fr serves the manifest and images by curl (manifest .../iiif/presentation/v3/ark:/12148/btv1b9063488m/manifest.json).",
+ "key_in_volume": "Yes: a copy of the cipher (table of numerals with syllable and name values) at ff. 1-2, image f5 (f. 2 shows numerals 81-112 and names).",
+ "images_viewed": ["f5 (f. 2, cipher table) at 1600 px wide", "f7 (f. 3, letter of 16 May) at 1600 px wide and a 1800 px crop of its centre", "f3, f4, f6, f8 fetched at 1600 px but not opened"],
+ "notes": "Only the first letter page was examined, so whether the interlinear glosses recur on every ciphered letter in the volume is not checked. Gallica HTML is Cloudflare-blocked; use openapi.bnf.fr. DECODE already holds R7894-R7897 from this volume. Further letters may be glossed or bare folio by folio."}

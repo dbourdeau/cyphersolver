@@ -11,7 +11,7 @@ added at the integration of 12 Nov 2026. The state of each text, the counts and 
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
 punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
 one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
-floor; "Integration of PR #901" at the end of that section). The [10 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-10-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**.
+floor; "Integration of PR #901" at the end of that section). The [10 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-10-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**. After the one-digit corrections of No. 18 of 11 December 2026 (PR #1858) the count was 2,583 of 2,611 (0.989), 28 holes; ["more" in No. 18](#1457-read-as-more-in-no-18-11-december-2026) brings it to **2,584 of 2,611 (0.990), 27 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -244,7 +244,7 @@ changed for sense.
   whose page numbers are used here and in section 6. Google's page numbers are 16 lower (Ebook Central 99 = Google 83).
   - **No. 18, pp. 98-99.** Woolfley calls it a "heavily encoded" dispatch. He quotes three of the coded passages and
     paraphrases the Inquisition one (confessor, papal nuncio):
-    - "Numerous arrests ... daily becoming more universal": his "more" confirms our [?more].
+    - "Numerous arrests ... daily becoming more universal": his "more" confirms our "more" (the word was a [?more] until 11 Dec 2026, see "1457 read as more in No. 18").
     - "The king has indeed thrown himself entirely into the arms of those two classes ... previous to the Revolution in
       1808" (his note 71). Our decode has "these" (292) where he has "those".
     - "there does not, I think, subsist a sufficient understanding between the Spanish and the English cabinets to
@@ -601,12 +601,18 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   meaning is settled: it is the last entry of the punctuation list on both halves of the code sheet (seen 14 Nov
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
-- Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence),
-  131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13 and 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039. The
-  key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
-  occurrence or a clear copy to settle.
-- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md).
+- No. 18: "liberal" and "liberality" (780.400.35 twice, 112.01 and 112.04) - blocker: needs-physical-access;
+  checked 11 Dec 2026 (Escalation, retry and print): 780.400.35 occurs only in No. 18 (searched every transcription in
+  this folder; no other letter has 780.400), the key sheet has no b-bearing value that is one digit away, and no print
+  quotes the sentence, so only a clear copy (the Historical Society of Pennsylvania copybook below) can settle the groups.
+  (1457 for "more", 112.10, is no longer a gap: read from Morris's usage, 11 Dec 2026, see "1457 read as more in No. 18".)
+- Other words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence and
+  [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
+  identifies Onís as Spain’s minister to the United States), 209.13 and 572.1101 (No. 19), and the inferred words of the
+  PR #200 letters and frame 0039. The key sheet is complete for these numbers: they are slips or private usages of the
+  writer, and each needs another occurrence or a clear copy to settle. Still workable in principle; not worked further.
+- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: open-codes; both are slips of the encoder and stay holes.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
@@ -629,14 +635,17 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   PR #200 the surviving code sheet (M97 roll 13, WE028) is the key
 - [x] print: Manning (1925) vol. 3 searched (nothing); Woolfley (2013) searched in full text on Ebook Central (parts
   of 4 and 11 April 1814 and of Nos. 18, 19 and 24 quoted); *Papers of James Monroe* vol. 7 by Google Books snippets
-  (nothing); two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
+  (nothing); a further web search on 11 Dec 2026 for the Inquisition/estancos sentence of No. 18 ("age of toleration and
+  liberality") found no printed text; two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
   Erving's letter of 4 December 1814 enclosed a copy and translation of the Cevallos note; the page could not be
   opened). *American State Papers* not read
 - [n/a] key-rebuild: the key is a complete surviving sheet of the code, not a rebuilt table; the open places are
   slips and private usages in the letters, which a rebuild from these texts cannot settle
 - [x] retry: 12 Nov 2026: the two pieces left unread (frames 0115-0116 and 0111) transcribed and decoded; every
   doubtful word of Nos. 18 and 19 regraded against the key values (three more marked as inferred); 593.813 in No. 24
-  compared with 598.813 = Sir in the letter of 24 March 1815
+  compared with 598.813 = Sir in the letter of 24 March 1815; 11 Dec 2026: 1457 and 780.400.35 of No. 18 retried against every other transcription in this
+  folder: 1457 is Morris's usage for "more" (also No. 27, two copies; Woolfley's print agrees) and was regraded as read
+  the same day (maintainers' decision, Daniel Bourdeau); 780.400 occurs nowhere else and stays a hole
 
 ## Checks not made
 
@@ -928,3 +937,19 @@ Corrections after the claims review of the page (10 Dec 2026):
 
 Class and method unchanged: read in part (frame 0039 at 0.971 and the open places of section "Remaining gaps"), read
 after matching with key from external sources.
+
+## Two one-digit emendations in No. 18 (11 December 2026)
+
+The two repairs inside words are 131 → 831 (*re* before *present-ation* with plural marking) and 1040 → 1048 (*end* before *eav-or-ing*). The visible groups are retained in the transcription and literal decode. No. 18 moves from 301 of 308 words to 303 of 308. The whole-word repair “more” remains conjectural. [Manuscript comparisons and codebook controls](beling/letters/1814-09-20_No18/reading.txt).
+
+## 1457 read as more in No. 18 (11 December 2026)
+
+The word at 112.10 ("daily becoming more universal"), written with the group 1457, is no longer bracketed in
+[the reading](beling/letters/1814-09-20_No18/reading.txt). Grade: the writer's usage. In the key 1457 is *mou*, but Morris writes the same
+group for "more" immediately before *cer-tain* (521.264) in both copies of No. 27 (125.00 and 192.04), a word the project counts
+as read there, and Woolfley's print has "more universal" for this very passage (p. 98, Ebook Central). The one-digit alternative
+1451 would also give "more" but is not needed: the group as written, with the usage, is enough. The transcription and the literal
+decode keep 1457 = *mou*. Approved by Daniel Bourdeau (relayed by the coordinator) on the No. 27 precedent. Counts, recomputed with `word_share.py`: No. 18 304 of
+308 coded words (0.987; before 303 of 308, 0.984; holes 5 -> 4: [?liberal], [?liberality], delay[ed], [going]); the twelve letters
+2,261 words and 17 holes (before 18); with frame 0039 (350 words, 10 holes) 2,611 words and 27 holes, 2,584 read, 0.990 (before 28
+holes, 2,583, 0.989). `word_share.txt` and the hash of the No. 18 reading in `beling/SHA256SUMS.txt` are updated.

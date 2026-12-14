@@ -1,10 +1,8 @@
 # briggs1905 — cipher postcard to Samuel J. Briggs, Great Barrington to Canaan, 12 August 1905 (catalogue 5317, HCPortal 1092)
 
-Status: in progress (round-34 review, 10 Dec 2026). The key and the reading are Youngwoo Yoon's (GitHub yyw0220-rgb,
-with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and the text
-reads as English throughout, 33 of 34 cipher words with nothing supplied. It is not written up yet: the transcription
-has not been compared with the scan here, because api.hcportal.eu is refused by this session's network proxy. That
-is not an outside blocker. The comparison is the only step left before the write-up.
+Status: read in part across three postcards, 78 of 86 cipher words. The original 1905 card reads 34 of 34 cipher words and was written up 11 Dec 2026 (`docs/briggs1905.html`). The key and the reading are Youngwoo Yoon's (GitHub
+yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and
+the text reads as English throughout. Compared with the scan (HCPortal media 3336, picture and message side, 3468 x 2298) on 11 Dec 2026, issue #1878 (Craig Vander Galien) and the review round of that day: all ten lines agree with the transcription, and the 6 of `6h292` on line 8 is visible, so "there" is sure.
 
 Postcard in the Tobias Schrödel collection, published on HCPortal as cryptogram 1092
 (`cpc_1905-08-12_USA_Great-Barrington_USA_Canaan,-Conneticut_`): picture side with the Gardner House, South Egremont,
@@ -12,9 +10,15 @@ Massachusetts, and the message written round the photograph; address side to Sam
 postmarked Great Barrington, 12 August 1905. Lead: catalogue 5317 (vetted 8 Dec 2026, verdict open; HCPortal marks it
 "Not solved").
 
+## Two later postcards
+
+Nicholas Gessler's Duke-hosted collection includes two later postcards to Mrs S. J. Briggs, Box 275, Canaan, Connecticut. Yoon's 1905 key gives connected English on the Ormond Beach card of 24 January 1907 and the Paso Robles card of 31 May 1908. Andrew Beling, with AI agents, applied the published key to these two cards. Each was transcribed twice from the images. [Site article](later_cards/WRITEUP.md) · [Readings, literal alternatives and replay](later_cards/README.md) · [Gessler collection, items N and O](https://people.duke.edu/~ng46/collections/crypto-paper.htm)
+
+The strict count is 16 of 22 words for Ormond Beach and 28 of 30 for Paso Robles. The counted holes are listed in [the word-count record](later_cards/word_counts.tsv). The hyphenated *to-day* counts as one word. The provisional literal distance `(286)`, the date, and the uncertain sign-off are outside the Paso Robles cipher-word count. The Ormond Beach date and initials are outside its count. The original card keeps its separate 34 of 34 measurement.
+
 ## The cipher
 
-The vowels and five common consonants are replaced by digits; every other letter is written in clear (a partial
+The five vowels and four common consonants (t, n, s, r) are replaced by digits; every other letter is written in clear (a partial
 monoalphabetic substitution, a common postcard device of the period). Key (`key.json`):
 
 | digit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
@@ -53,32 +57,53 @@ check, not a blind test.
 - Key fitted to the text it reads: yes (one card, no sibling). With nine digit values and 34 words of English that
   all come out as dictionary words, the key is far past the unicity distance; the question is the transcription, not
   the key.
-- Not checked: the transcription against the scan (picture side `media/3336`, address side `media/3337` on
-  api.hcportal.eu), refused by this session's network proxy.
+- The transcription against the scan (11 Dec 2026, issue #1878, Craig Vander Galien, and the review round): all
+  ten lines of HCPortal media 3336 agree with `transcription.txt`. Line 8 `6h292`: at 1:1 there is a closed bowl
+  with a stroke rising right before the h, partly under the grey HCPortal stamp, the same form as the 6 of `6h2` on
+  line 5. Line 3 `F457d`: the first sign has a clear crossbar, unlike the 7 of `746` on line 7. The flourish after
+  "With love" (line 10, lower right) is a looped stroke running into the stamp, not readable as cipher. The record
+  was found through the HCPortal API in Chrome; the image itself downloads by curl from api.hcportal.eu (the refusal
+  of 10 Dec was that session's proxy only).
 
 ## Count
 
-34 cipher words, 33 read, 1 hole: "there" on line 8 rests on a faint 6 under the watermark ("here" without it).
-33 of 34 = 0.971, measured. The flourish after "With love" is not counted (its extent and whether it is cipher are
-unknown).
+34 cipher words, 34 read, 0 holes: 34 of 34 = 1.000, measured. "there" on line 8 was counted as a hole until the
+scan comparison of 11 Dec 2026 (issue #1878) showed the 6. The flourish after "With love" is not counted (not
+readable as cipher).
 
 ## Transcription doubts
 
-- F of `F457d` (line 3) - read: F ("Found"); checked: image (contributor, enlarged: the extra crossbar distinguishes it from the 7 of `746`), decode (7457d gives no word); not checked against the image here (host refused)
-- 6 of `6h292` (line 8) - read: 6, "there" (counted as a hole); checked: image (contributor: a faint stroke under the watermark, compare `6h2` on line 5), decode ("down there" and "down here" both read); open until a clearer look at the scan
+- F of `F457d` (line 3) - read: F ("Found"); checked: image (contributor, enlarged: the extra crossbar distinguishes it from the 7 of `746`), decode (7457d gives no word); checked: image here (11 Dec 2026, issue #1878)
+- 6 of `6h292` (line 8) - read: 6, "there"; checked: image (contributor: a faint stroke under the watermark, compare `6h2` on line 5), image here (11 Dec 2026, issue #1878: a closed bowl and a rising stroke under the stamp, as `6h2` on line 5), decode ("down there" and "down here" both read); settled
 - the flourish after "With love" (line 10) - read: not read; checked: image (contributor), decode (n/a); perhaps a signature, extent unknown, not counted
+
+- 1907, line 1, `37cl482d` - read: [inclosed]; checked: image, decode, two transcriptions. The joined onset and cramped digit favor the period spelling in context.
+- 1907, line 2, `3mp94v37g` - read: [improving]; checked: image, decode, two transcriptions. Faint joined strokes remain.
+- 1907, line 3, `w216h29` - read: [weather]; checked: image, decode, two transcriptions. The first 2 is retraced.
+- 1907, line 3, `pl218176` - read: [pleasant]; checked: image, decode, two transcriptions. The joined opening looks d-like on both first passes.
+- 1907, line 3, `p29h1p8` - read: [perhaps]; checked: image, decode, two transcriptions. The two descenders and terminal 8 remain weak.
+- 1907, line 4, `b26629` - read: [better]; checked: image, decode, two transcriptions. The final 9 is faint.
+- 1907, closing initials - read: C.[7/T].R.; checked: image, decode scope, two transcriptions. Initials are in clear, with an angular middle sign.
+- 1908, line 6, `(286)` - read: (286), provisional literal distance; checked: image, decode, two transcriptions. The alternative is (est).
+- 1908, interlinear insertion - read: [south] after distance; checked: image, decode, two transcriptions. Both first choices give sotth. The alternate 5 and the caret support the reading.
+- 1908, line 9, `7917c38?4` - read: [Francisco]; checked: image, decode, two transcriptions. A 7-like initial and an overwritten sign give nrancis?o mechanically.
+- 1908, line 9, sign-off - read: ▽ki[p?]; checked: image, decode, two transcriptions. The drawn opening and the last stroke remain unresolved.
 
 ## Remaining gaps
 
-- The transcription against the scan (HCPortal media 3336 and 3337) - blocker: workable; api.hcportal.eu is refused by this session's network proxy, which is not an outside blocker; a maintainer with access, or Claude in Chrome, can compare the ten lines
-- The 6 of `6h292`, line 8 ("there" or "here") - blocker: illegible; a faint stroke under the watermark on the published scan; counted as a hole
 - The flourish after "With love" - blocker: illegible; perhaps a signature; not counted
+
+- Ormond Beach lines 1–4, six uncertain word forms - blocker: illegible. Weak or joined strokes on the supplied scan leave the bracketed forms partly dependent on context.
+- Ormond Beach closing initials - blocker: illegible. The middle sign may be T or 7.
+- Paso Robles interlinear word and line 9 place name - blocker: illegible. The uncertain signs make *south* and *Francisco* context-assisted.
+- Paso Robles parenthesized group - blocker: too-short. The numeral is legible and plausible as a distance. The single group leaves the function uncertain.
+- Paso Robles closing group - blocker: illegible. The opening drawing and final stroke remain unresolved.
 
 ## Escalation
 
-- [n/a] siblings: one card; no other card to or from Briggs is on HCPortal as far as the record shows (not searched further)
-- [n/a] clear-pages: the message is the cipher; the address side is in clear and names the recipient and towns
-- [n/a] known-keys: a digit-for-letter key of nine values, recovered from the card itself
-- [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's check of the HCPortal AI register: no reading
-- [x] key-rebuild: key replayed here on the transcription (replay.py), exact
-- [ ] retry: the comparison of the transcription with the scan (host refused here)
+- [x] siblings: compared the two Gessler cards, both addressed to Mrs S. J. Briggs, with Yoon's earlier card and key.
+- [x] clear-pages: inspected the clear addresses, dates and photo captions for both later cards. They give context and no separate decipherment.
+- [x] known-keys: replayed Yoon's nine-digit key on the two later cards and the original 1905 control.
+- [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's HCPortal AI-register check found no prior 1905 reading. Gessler's collection and the saved repository searches supplied no earlier decipherment for either later card.
+- [x] key-rebuild: retained the published values after testing them on the adjacent witnesses. The remaining gaps concern handwriting, the distance group and the sign-off.
+- [x] retry: the transcription compared with the scan, 11 Dec 2026 (issue #1878): all ten lines agree, the 6 of `6h292` visible

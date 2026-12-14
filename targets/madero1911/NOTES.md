@@ -1,8 +1,10 @@
-# madero1911 - two Madero-era telegrams of 24 May 1911 in the R. Domínguez key sheet (catalogue 7102, 7103)
+# madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108)
 
 Status: in progress (round-32 review, 9 Dec 2026). 13 read of 22 total cipher words (7102: 5 of 5; 7103: 8 of 17). The
 pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; the 7103 gaps can still be
 worked on the image, which this session could not open (proxy), so this is not written up yet.
+13 Dec 2026: a second contributor folder (`contributor_yoon_7104_7107_7108`, issue #2196) adds 7107 (read, five letters
+supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress.
 
 Contributed by Brice Dudout (PR #1654, 9 Dec 2026), with AI agents (Claude Opus for two transcription passes, Claude Sonnet
 for arbitration, protocol, measure and reading). No human palaeographer checked the transcriptions.
@@ -53,11 +55,44 @@ method: read after matching with key from external sources (a sheet in another a
 - The 7102 translation was corrected ("vaya gobierno Oaxaca Félix Díaz" is about the governorship of Oaxaca).
 - The contributor's second sheet, v12 "Clave G.A.", is the card of `targets/mccarty1911` pair for pair (150 of 150), so
   **7105** (Madero to Vázquez Gómez, 29 May 1911) was moved there, `targets/mccarty1911/dudout_7105/` (one key, one target).
-- Not in this target: **7104, 7107, 7108**, tried by the contributor with sheet v19 "Bonilla Gobernadores" (car 0.22-0.57,
-  not read; Carranza's relay of 30 May, Ms.M/T.1804, says he lacked the key), and **7106**, a numeric code ("Uso clave
-  Secretaría Gobernación"), no key. Their catalogue entries stay open; v19 and the numeric code are other keys.
+- Not in this folder of Dudout's: **7104, 7107, 7108**, tried by him with sheet v19 "Bonilla Gobernadores" (car 0.22-0.57,
+  not read; Carranza's relay of 30 May, Ms.M/T.1804, says he lacked the key); they are read in part or in full in the
+  contributor folder of 13 Dec 2026 below. **7106** is a numeric code ("Uso clave Secretaría Gobernación"), no key. v19
+  and the numeric code are other keys.
 - Prior art: no reading of these telegrams in the repository (PRs, issues, targets) or in the catalogue entries; the printed
   editions of the Madero archive were not checked for these telegrams.
+
+## Contributor folder `contributor_yoon_7104_7107_7108` (issue #2196, 13 Dec 2026)
+
+Youngwoo Yoon (GitHub yyw0220-rgb), with OpenAI ChatGPT (Codex): catalogue **7107** (Madero to Carranza, México, 3 July 1911,
+Ms.M/2509 c.23), and partial readings of **7104** (Madero to Carranza, Ciudad Juárez, 29 May, Ms.M/T.1762 c.16) and **7108**
+(Madero to Federico González Garza, Ciudad Juárez, 30 May, Ms.M/T.1838 c.17). The key is the Bonilla Gobernadores sheet
+(CEHM-Carso, CMXV.16.1557.1 image 19; sheet v19), which Brice Dudout had identified and tried on all three (PR #1654 and its
+follow-up); the sheet is the archive's, and its layout was seen here (the ninth column heading is a loop, read as e: a
+reconstruction). The folder holds the transcription, the key as a table, the literal decryption, the readings and
+translations, the contributor's script (`reproduce.py`, run here: it prints every figure of the issue) and `check_files.py`.
+
+- **7107**: proposes Francisco Rivas as interim governor of Coahuila; the policy sentence is that the government has
+  named impartial interim governors. 69 cipher letters, 64 literal, 5 supplied (nombrar twice, gobernadores twice,
+  gobernador once; 92.8% literal, 5 of 8 cipher words literal). The 4 July letter (Ms.M/2513, clear, "se nombre como
+  Gobernador Interino á Francisco Rivas") supports the content; the match 26 of 27 against a next best 10 is a retrospective
+  check. Read with five letters supplied. The telegram reports a proposal and does not show who took office.
+- **7104**: 85 signs, 64 with a key value (75%); the first passage gives conspiración contra nuestro Gobierno (a CON
+  repeated); the names (Andrés, Adolfo Garza Galán) rest on twelve question marks filled from the 30 May relay and
+  conjecture. Read in part; the allegations are the writer's.
+- **7108**: 19 letters, 16 with a value; only VERACRUZ is exact; PUEBLA, PUEKLA and PUESLA are the three readings of the
+  second run; "gober" is an expansion left open. Read in part.
+- **o and e**: both earlier passes (Dudout's) collapsed e and o; Yoon separates them by shape on the images (not checked
+  here: the UNAM images were not opened, only the 500-px cover; the repository serves no larger copy by script).
+  The count of 64 matches against 47 and 58 measures agreement with the editorial reading, not accuracy.
+- **Table-order search**: the displayed table order is the unique best fit of the 3! x 9! = 2,177,280 orders (64 of 69
+  against 62 for 7107; 50 of 50 against 47 for a selection of May runs, which are readable stretches and not a blind
+  sample). It tests the table order; it does not validate the emendations or the names.
+- Prior art: Dudout's `MESURE-0912.txt` got "pue?la veracru??" for 7108 and a partial "conspiracion" for 7104 with v19, and
+  e/o unresolved for 7107, so the 7108 place names were reached before this. No earlier continuous reading of 7107 found in
+  the repository; the printed Madero letters were not searched (the contributor says so too).
+- Transcriptions not compared with the scans here (UNAM viewer; Madero images are CC BY-NC-ND 4.0 and not redistributed).
+  The ninth column and the five emendations are the contributor's.
 
 ## Remaining gaps
 
@@ -66,6 +101,13 @@ method: read after matching with key from external sources (a sheet in another a
 - 7103: the second sheet of the telegram - blocker: workable; not captured; the UNAM viewer is proxy-refused here
 - the key: no held-out test of sheet v22 on this traffic - blocker: workable; a glossed telegram in the R. Domínguez key,
   or a decipherment of the time in BNDM or CEHM, would test it
+- 7104: twelve signs without a value in the middle passage, the names Andrés and Garza Galán (tentative) - blocker: workable;
+  the relay Ms.M/T.1804 and the UNAM image of Ms.M/T.1762
+- 7108: the first run (gober?), the Puebla/Puekla/Puesla reading and the start of the verb phrase - blocker: workable;
+  Madero's reply or González Garza's answer of 30-31 May in the same series
+- 7107: the five supplied letters and the o/e shapes against the image - blocker: workable; open Ms.M/2509 on the UNAM
+  viewer (system 000041911)
+- the ninth column heading of sheet v19 (a loop, read as e) - blocker: workable; the sheet's other uses in the CMXV file
 
 ## Escalation
 
@@ -75,6 +117,8 @@ method: read after matching with key from external sources (a sheet in another a
 - [ ] print: the printed Madero correspondence not checked for these telegrams
 - [n/a] key-rebuild: the sheet is the archive's; no values were added
 - [ ] retry: after the image check
+- [ ] siblings: Madero-to-Carranza telegrams of June-July 1911 in the AMA series with the Bonilla Gobernadores sheet not searched
+- [ ] print: the printed Madero letters (the 4 July letter to Carranza in an edition) not searched
 
 ## Transcription doubts
 
@@ -85,6 +129,9 @@ method: read after matching with key from external sources (a sheet in another a
 - 7103 pale typing throughout (c/o) - read: as arbitrated; checked: transcription (two passes); not checked on the image
 
 ## Credits
+
+7104, 7107, 7108 (13 Dec 2026): reading, o/e split, relay and 4 July checks and the table-order test by Youngwoo Yoon
+(issue #2196, with OpenAI ChatGPT/Codex); the Bonilla Gobernadores sheet identified and first tried by Brice Dudout.
 
 Key sheet: the archive's (CMXV.16.1557.1); sheet transcription by Brice Dudout (12 Nov 2026), earlier used in
 `mccarty1911` (v12) and `dallas1911` (v04); catalogue entries 7102-7108 by Daniel Bourdeau.

@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "prokhor1470",
+ "title": "Five non-Cyrillic inserts in the Kormchaia of Prokhor, Bishop of Sarai and Podon (Perm, PGGPU, Perm. 1; cat. 3731)",
+ "documents": [
+  {
+   "id": "Perm1-inserts",
+   "shelfmark": "Perm State Humanitarian Pedagogical University, Perm. 1 (Perm Kormchaia), ff. 131, 174, 180, 299 (Pikhoya; Korogodina gives 209 for the fourth) and red marginal note f. 299",
+   "date": "third quarter of the 15th century",
+   "year": 1465,
+   "country": "Russia",
+   "route": "scribe of Bishop Prokhor of Sarai and Podon; book given to the Ferapontov monastery",
+   "language": "unknown",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading published; Pikhoya 2001 calls them unread, Butskikh 2024 lists them as undeciphered.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Pikhoya, Istoricheskii arkhiv 2001 no. 1, pp. 191-192 (binarised plates and one tracing)",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Shape-level only; about 20 signs per insert. Crops in plates/."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Short inserts after article endings in a round, looped, Greek-styled script, with superscript marks like the manuscript's vowel half-writing (poluslovica). One group set off by dots (f. 299) has the form of a numeral: a δ and its mirror image.",
+  "symbol_kind": "letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Korogodina, Canadian-American Slavic Studies 56/4 (2022), pp. 443-448: proposed chapter numbers 23 and 24 and a tentative formula for f. 174 (per the catalogue vetting; article paywalled, not read). Butskikh 2024 lists the notes as undeciphered.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Posed the target from the unsolved catalogue (item 3731) via /goal; cleared the Brill bot check in Chrome.",
+  "tools": [
+   "web search",
+   "Claude in Chrome",
+   "PyMuPDF",
+   "PIL"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "access",
+   "what": "Downloaded Istoricheskii arkhiv 2001 no. 1 (imwerden) and cropped the five inserts from the native page scans of pp. 191-192.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Read Pikhoya's description: owner is Prokhor of Sarai (1470-1492), book given to Ferapontov; vowels written as superscript signs in the main hand; numerals marked by titlo and dots.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "access",
+   "what": "Korogodina 2022 on Brill: curl 403, Chrome bot check (cleared by the user), then paywall; Crossref abstract only.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Compared the signs with Old Permic (Abur) in Grishchenko and Ponaryadov 2021: Abur is angular, these are looped.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Mirrored the crops to test an Arabic-script reading (Sarai see).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "other"
+   ],
+   "what": "Compared rendered round Glagolitic and Georgian Mkhedruli alphabets with the signs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Read Korogodina, Knygotyra 80 (2023) on Matfei Desiatyi's invented numerals (Greek letters, added loops, mirrored δ for 20).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Read the dot-framed group on f. 299 as a numeral: δ (4) and a mirrored δ (20 in Matfei's system), i.e. 24 or 25.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Searched Butskikh, Drevnerusskaia kriptografiia (2024) via Chrome: the Perm Kormchaia notes are listed as undeciphered; their forms match an undeciphered charter note (V.28); vowel half-writing confirmed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference"
+   ],
+   "what": "Read the opening two-sign group of ff. 131, 174, 180 as unit letter + a loop-on-stem sign for 20 (titlo over the unit on 174, 180): 21, 23, 24. Matches Korogodina's proposed 23 and 24 without seeing her text; not checked against the marginal article numbers.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Closed the target as attempted, open: Korogodina 2022 paywalled, Pikhoya's plates the only images, and the formulas after the numbers not readable from them.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "No insert deciphered; the opening sign pairs of ff. 131, 174 and 180 read tentatively as numbers 21, 23 and 24 and the dot-framed f. 299 group as 24 or 25, none checked against the marginal article numbers, and the formulas after them unread.",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "class": "not read",
+  "key": "none",
+  "verification": [
+   "none"
+  ],
+  "notes": "Closed as attempted, open on 13 Dec 2026. Needs Korogodina 2022 (paywalled) or better photographs of the five inserts; the red marginal article numbers would test the 21/23/24 numerals.",
+  "fraction_read": 0,
+  "gaps": [
+   {
+    "item": "formulas after the opening number, ff. 131, 174, 180",
+    "blocker": "illegible",
+    "detail": "Pikhoya's binarised plates are the only images; about 20 signs per insert."
+   },
+   {
+    "item": "opening numerals 21, 23, 24 and the f. 299 group",
+    "blocker": "needs-physical-access",
+    "detail": "The red marginal article numbers that would confirm them are not reproduced in print."
+   },
+   {
+    "item": "f. 299 insert and the red marginal note",
+    "blocker": "illegible",
+    "detail": "The note survives in print only as Pikhoya's tracing."
+   },
+   {
+    "item": "Korogodina 2022, the one published proposal",
+    "blocker": "needs-physical-access",
+    "detail": "Paywalled at Brill; no library copy reached."
+   }
+  ],
+  "credits": [
+   {
+    "who": "korogodina",
+    "role": "prior solution",
+    "note": "Proposed chapter numbers 23 and 24 for the notes on ff. 174 and 180 and a tentative formula for f. 174 (partial; article not read here, known from the catalogue vetting and its abstract)",
+    "date": "2022",
+    "source": "M. V. Korogodina, Canadian-American Slavic Studies 56/4 (2022), pp. 443-448, doi:10.30965/22102396-05604005"
+   }
+  ]
+ }
+}
