@@ -1,8 +1,8 @@
 # madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108)
 
-Status: in progress (round-32 review, 9 Dec 2026). 13 read of 22 total cipher words (7102: 5 of 5; 7103: 8 of 17). The
-pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; the 7103 gaps can still be
-worked on the image, which this session could not open (proxy), so this is not written up yet.
+Status: in progress (round-32 review, 9 Dec 2026). 15 read of 22 total cipher words (7102: 5 of 5; 7103: 10 of 17 after the image check of 14 Dec 2026, 8 of 17 before). The
+pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; on 14 Dec 2026 the contributor
+checked the faulty letters of 7103 on the image (section "Image check of 7103" below); its second sheet is not transcribed.
 13 Dec 2026: a second contributor folder (`contributor_yoon_7104_7107_7108`, issue #2196) adds 7107 (read, five letters
 supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress.
 
@@ -44,7 +44,8 @@ method: read after matching with key from external sources (a sheet in another a
 - **7103**: "Número 4 encarga **Barra** ponga su conocimiento **plan {elecciones}** al recibirse **[ejecutivo]** presentará
   **congreso {iniciativa}** de **convocatoria {tres}** meses después **[expídase] [mínimo] [legal]** cinco **noviembre
   primarias dos** semanas después **secundarias** revisión etc quince **[diciembre] [declaración]** acepta a Hernández."
-  An election calendar. 8 read of 17 cipher words.
+  An election calendar. 8 read of 17 cipher words (reading of 9 Dec 2026, before the image check; see "Image check of
+  7103" below for the current reading, 10 of 17).
 
 ## Checked in the round-32 review (9 Dec 2026)
 
@@ -94,11 +95,25 @@ translations, the contributor's script (`reproduce.py`, run here: it prints ever
 - Transcriptions not compared with the scans here (UNAM viewer; Madero images are CC BY-NC-ND 4.0 and not redistributed).
   The ninth column and the five emendations are the contributor's.
 
+## Image check of 7103 (14 Dec 2026, contributor follow-up to PR #1654)
+
+Asked in the round-32 review: "the faulty pairs of 7103 checked on the image". Brice Dudout read 13 letters on his capture
+(UNAM 3240, sheet 1). Nine letters change; with the sheet as it is, seven faulty spots become valid pairs and diciembre and
+declaración decode in full. 7103 now: **10 sure** of 17 (barra, plan, congreso, convocatoria, noviembre, primarias, dos,
+secundarias, diciembre, declaración), **7 probable** (six with one letter emended: elecciones, ejecutivo, iniciativa, tres,
+expedirase, legal; minimun decodes in full, kept probable for its spelling), none restored or unresolved. The text: "Número 4 encarga Barra ponga su conocimiento plan
+elecciones, al recibirse ejecutivo presentará congreso iniciativa de convocatoria tres meses después; expedirase mínimun
+legal cinco noviembre primarias, dos semanas después secundarias, revisión etc., quince diciembre declaración. Acepta a
+Hernández." The key is not changed and this is not a measure (the portion was seen before); the lot measure still failed,
+the second sheet is unread, so 7103 stays read in part.
+
 ## Remaining gaps
 
-- 7103: faulty pairs in seven words, the letter of tres, iniciativa - blocker: workable; elecciones, ejecutivo, expídase,
-  mínimo, legal, diciembre, declaración; check the letters on the UNAM image (proxy-refused here)
-- 7103: the second sheet of the telegram - blocker: workable; not captured; the UNAM viewer is proxy-refused here
+- 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of
+  expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
+  copy (the sender's draft, a CEHM copy) would settle them
+- 7103: the second sheet of the telegram - blocker: workable; captured by the contributor on 11 Dec 2026, not yet
+  transcribed
 - the key: no held-out test of sheet v22 on this traffic - blocker: workable; a glossed telegram in the R. Domínguez key,
   or a decipherment of the time in BNDM or CEHM, would test it
 - 7104: twelve signs without a value in the middle passage, the names Andrés and Garza Galán (tentative) - blocker: workable;
@@ -116,17 +131,18 @@ translations, the contributor's script (`reproduce.py`, run here: it prints ever
 - [x] known-keys: sheets v22, v12 and v19 of CMXV.16.1557.1 tried by the contributor; v22 fits 7102 and 7103
 - [ ] print: the printed Madero correspondence not checked for these telegrams
 - [n/a] key-rebuild: the sheet is the archive's; no values were added
-- [ ] retry: after the image check
+- [x] retry: after the image check (14 Dec 2026: 10 of 17 sure, 7 probable)
 - [ ] siblings: Madero-to-Carranza telegrams of June-July 1911 in the AMA series with the Bonilla Gobernadores sheet not searched
 - [ ] print: the printed Madero letters (the 4 July letter to Carranza in an edition) not searched
 
 ## Transcription doubts
 
-- 7103 t?hlcolrh (span 3, second letter) - read: ?; checked: transcription (pass A o, pass B c), decode (to/tc: only to is
-  a pair of the sheet, giving e of ejecutivo); not checked on the image here
-- 7103 nbhrgdpdyo?d (last span before "meses despues") - read: ?; checked: transcription (pass A c, pass B o), decode (cd =
-  s gives tres; the sheet has no row o); not checked on the image here
-- 7103 pale typing throughout (c/o) - read: as arbitrated; checked: transcription (two passes); not checked on the image
+- 7103, checked on the image by Brice Dudout on 14 Dec 2026 (`contributor_dudout_7102_7105/image_check_7103.md`; blind form,
+  2 of 2 controls right): t?hl read o (pass A), yo?d read o (pass B); gn -> gm, hn -> hm, yc -> yo, el -> ol (span 11),
+  pc -> po, tc -> to, el -> cl (last span); de, lr, the h of tscho and the o of tdco confirmed. With v22 as it is, the faulty
+  pairs go from 11 (+1 missing letter) to 4 (de, lr, od, ol; +1 missing letter between c and h of tscho, not seen).
+- 7103 the four pairs left (de, lr, od, ol) - read: as typed on the image; they are errors of the copy or of the cipher
+  clerk (two are an o where the sheet needs a c); emended one letter each, the words are counted probable.
 
 ## Credits
 
