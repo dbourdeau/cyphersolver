@@ -293,13 +293,33 @@
    ],
    "what": "Held-out test of the contributor's System 2 table on 113R L19-L33, recorded from open PR #1432 (Brice Dudout, opened 7 Dec 2026, not merged) and the maintainer's replay comment on it (7 Dec 2026); nothing from the PR is in this folder. His transcription of 113R L19-L33 (301 numbers, two blind passes and an arbiter, frozen 14 Nov 2026, SHA-256 published in protocol/PREREG-CODE246-ADDENDUM-1.md) decoded once with System 2 unchanged against the clear of those lines in the period gloss (G10 word 4 to G19 word 3, 71 words, 318 letters, bounds fixed 27 Nov from the training alignments): char score 0.748; best of 200 shuffled controls 0.289 (mean 0.156, z 12.19, none at or above). Not validated at the preregistered 0.85 bar; a clear signal over the controls (prognosis before the run 0.55-0.80). The maintainer's replay reproduced the figure and the freeze order; the PR is held because a rebase merge would rewrite the freeze commit (tools/holdout/check.py needs a second proof of order). His word reading of these lines (71 words: 32 sure, 32 probable, 2 restored, 5 unresolved; 0.451) and his proposed gloss corrections in G16-G18 are reported in the PR only and not adopted here. No change of class or read share. Superseded on the merge of #1432: the transcription, the decode and the reading are now in this folder (step of 2026-12-07 above).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Second measurement on the burnt passage 113R L19-L33 (not a held-out test: burnt by the System 2 test of 7 Dec 2026, and the remapping was written by readers who had read the passage): Malcolm McBratney's KEY_v10 of the main Bonde table (bonde1676, md5 f780c0f3, frozen 12 Nov 2026 by the contributor's record), unchanged in its file, read through a remapping fixed on the training key only: 9-32 +10, 33-160 +9, and a 161-169 rule fitted onto KEY_v10's three vowels (KEY_v10's own 161-169 values are those of System 2); w written v. Outside the fitted block the remapped key agrees with the training key on 90 of 103 shared codes and with System 2 on 85 of 89 (descriptive; the offsets were chosen on the same key). Plan hashed before the run; order on the contributor's record only (no commit, stamp or comment before the run). Char score 0.7233 against the same reference (0.6824 post hoc without the fitted block); best of 1000 shuffled controls 0.2799, z 13.7, none at or above; not validated at 0.85 (System 2: 0.748). verification/v10_second_measure/ (replay_v10.py replays it from repository files).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "manual reconstruction"
+   ],
+   "what": "Word reading of 113R L19-L33 updated: KEY_v10, through the +10/+9 shift only, fills cells where System 2 has no value (more lenient than the 7 Dec rule, System 2 alone): 36 sure, 29 probable, 1 restored, 5 unresolved of 71 words (0.507; 0.451 on 7 Dec). Four words change class: tillfyllest 85 y and the 142 t (KEY_v10 context tier F), väl 21 l and spara 48 p (gloss tier A). Not counted: hvadh (125 h is tier Q), and så, nåde, än (their å/ä come only from the fitted 161-169 rule and the draft key). Read in part. readings/113R_L19-L33_cipher_sys2.md, decryptions/113R_L19-L33_v10shift.txt.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read from existing decipherment",
-  "method_basis": "The text is the Swedish chancery's interlinear decipherment of 1675 written between the cipher lines of 113R (and 114L lines 1-4); G01-G20 are read here as sentences. A draft key rebuilt from that gloss agrees with it at 0.66 on its own training text (resubstitution), which is not a validation; the held-out lines 113R L19-L33 were decoded once with the contributor's System 2 table (7 Dec 2026: char score 0.748, not validated at 0.85).",
+  "method_basis": "The text is the Swedish chancery's interlinear decipherment of 1675 written between the cipher lines of 113R (and 114L lines 1-4); G01-G20 are read here as sentences. A draft key rebuilt from that gloss agrees with it at 0.66 on its own training text (resubstitution), which is not a validation; the held-out lines 113R L19-L33 were decoded once with the contributor's System 2 table (7 Dec 2026: char score 0.748, not validated at 0.85), and decoded a second time, after it was burnt, with Malcolm McBratney's KEY_v10 through a code remapping (14 Dec 2026: 0.723, a second measurement, not a test).",
   "parts": [
    {
     "label": "the letter's text",
@@ -396,6 +416,20 @@
     "note": "113R L19-L33 transcribed (two blind passes and an arbiter, 14 Nov 2026), one held-out test of Viktor Kvant's System 2 table on it (0.748, not validated at 0.85, z 12.2), and a word reading of those lines against the period gloss, with Claude agents",
     "date": "2026-12-07",
     "source": "readings/113R_L19-L33_cipher_sys2.md"
+   },
+   {
+    "who": "mcbratney",
+    "role": "key or decipherment used",
+    "note": "KEY_v10 of the main Bonde table, read through a code shift, used as a second key on 113R L19-L33 (14 Dec 2026): second measurement 0.723 on the burnt passage, and the values that make four words of the reading sure",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/453"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "the code remapping between this code and KEY_v10 (90 of 103 training codes outside a fitted vowel block), one second measurement of the remapped KEY_v10 on the burnt passage 113R L19-L33 (0.723, not validated), and the word reading updated to 36 sure of 71 words, with Claude agents",
+    "date": "2026-12-14",
+    "source": "verification/v10_second_measure/README.md"
    }
   ],
   "gaps": [
@@ -412,7 +446,7 @@
    {
     "item": "113R L19-L33 (301 numbers)",
     "blocker": "illegible",
-    "detail": "transcribed and decoded with the System 2 table (7 Dec 2026, held-out test v1, not validated at 0.85); 32 of 71 words sure, 5 unresolved"
+    "detail": "transcribed and decoded with the System 2 table (7 Dec 2026, held-out test v1, not validated at 0.85) and again with mmcbratney's KEY_v10, remapped (14 Dec 2026, 0.723, a second measurement on the burnt passage); 36 of 71 words sure, 5 unresolved; icke and måste wait for a new look at the gloss"
    },
    {
     "item": "114L L01-L07 and the unsure letters of the System 2 table (161-169 vowel block, doubled-letter codes 212-246)",
@@ -482,7 +516,7 @@
    },
    {
     "doc": "letter_1675-11-13",
-    "label": "113R cipher lines L19-L33 (the middle of the letter, clear in gloss G10-G19), read with Viktor Kvant's System 2 table: reading by Brice Dudout (Claude), 7 Dec 2026",
+    "label": "113R cipher lines L19-L33 (the middle of the letter, clear in gloss G10-G19), read with Viktor Kvant's System 2 table and Malcolm McBratney's KEY_v10 (remapped): reading by Brice Dudout (Claude), 7 Dec 2026, updated 14 Dec 2026",
     "transcription": [
      "transcriptions/113R_L19-L33_final.tsv",
      "transcriptions/113R_L19-L33/passA.tsv",
@@ -491,23 +525,26 @@
     "contemporary": [
      "verification/REFERENCE-G05-G20.txt"
     ],
-    "decryption": "decryptions/113R_L19-L33_sys2.txt",
+    "decryption": [
+     "decryptions/113R_L19-L33_sys2.txt",
+     "decryptions/113R_L19-L33_v10shift.txt"
+    ],
     "reading": "readings/113R_L19-L33_cipher_sys2.md",
     "translation": "readings/113R_L19-L33_cipher_sys2.md",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.451,
+    "read_share": 0.507,
     "cipher_words": 71,
-    "holes": 5,
+    "holes": 35,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1432 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "date": "2026-12-12",
-     "note": "Review of the reading as filed in PR #1432 (the PR author's own agent had graded it B on 7 Dec 2026). Checked here: the decode with System 2 unchanged was re-run from the frozen transcription and agrees with decryptions/113R_L19-L33_sys2.txt line by line (first choices); the line table gives readable Swedish in L25-L33 with the reason for each non-sure word; 32 of 71 words sure (0.451), so the class stays read in part. Not checked on the archive image. The decode with the System 2 table, unchanged, follows the period gloss closely (held-out char score 0.748 against controls at most 0.289). Words are counted sure only where cipher and gloss give the same word: 32 of 71 (0.451). The 32 probable words mostly turn on one cell with no value or another value in the table, each listed. Gloss lines G11-G18 were looked at again on the full-size image where the two differed; no person checked it."
+     "note": "Covers the 7 Dec 2026 version of the reading (32 of 71 words sure); the 14 Dec 2026 update (KEY_v10 filling System 2's empty cells, 36 of 71 sure, holes now counting every non-sure word as the schema asks) has only the author's own check and a hostile review by a separate AI agent, and awaits the maintainers' review. Review of the reading as filed in PR #1432 (the PR author's own agent had graded it B on 7 Dec 2026). Checked here: the decode with System 2 unchanged was re-run from the frozen transcription and agrees with decryptions/113R_L19-L33_sys2.txt line by line (first choices); the line table gives readable Swedish in L25-L33 with the reason for each non-sure word; 32 of 71 words sure (0.451), so the class stays read in part. Not checked on the archive image. The decode with the System 2 table, unchanged, follows the period gloss closely (held-out char score 0.748 against controls at most 0.289). Words are counted sure only where cipher and gloss give the same word: 32 of 71 (0.451). The 32 probable words mostly turn on one cell with no value or another value in the table, each listed. Gloss lines G11-G18 were looked at again on the full-size image where the two differed; no person checked it."
     },
     "summary": "Bonde asks to keep the maintenance granted him; though it does not cover what he must lay out, he is content and will spare nothing of his own in the King's service, provided he is not so unhappy as to be shut out of the royal grace that all the King's other subjects can boast of.",
-    "note": "The passage was the held-out portion of this target; it is burnt by the test of 7 Dec 2026. The reading corrects the gloss reading of G16-G18 on main (see the reading file); those files are not edited here."
+    "note": "The passage was the held-out portion of this target; it is burnt by the test of 7 Dec 2026, and the KEY_v10 decode of 14 Dec 2026 is a second measurement on it, not a test. The reading corrects the gloss reading of G16-G18 on main (see the reading file); those files are not edited here."
    }
   ],
   "key_file": "key/key.tsv",
