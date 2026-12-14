@@ -183,12 +183,12 @@ Counts at the write-up (`texts/stats.json`, from `chains_all.json` and `keys_eye
 ciphers (211 chain records, less the two merges and the two ciphers with pages of their own), 15,203 signs in the current count. The
 compiler answers 200 in full (14,832 signs, 97.6%), 3 in part, 4 not at all. Update 1 Dec 2026: 12v.8 and 12v.11 read from an
 external text, so 202 read in full (14,907 of 15,204 signs, 98.0%), 3 in part, 2 not at all. Update 2 Dec 2026: 30v.7 read
-(94 signs) and 3v.12 joined to 49r.1 (70 signs), so 206 ciphers, 203 read in full (15,029 of 15,200 signs, 98.9%), 3 in part. Sign counts come from the key files where
+(94 signs) and 3v.12 joined to 49r.1 (70 signs), so 206 ciphers, 204 read in full (15,073 of 15,200 signs, 99.2%), 2 in part (88v.10 moved to read on 13 Dec 2026, below). Sign counts come from the key files where
 a chain is keyed (most record totals were segmenter counts). A chain that the record
 called answered in part but whose by-eye key aligns at least 95% of its signs with the plaintext and leaves no explicitly unresolved position is counted as answered
 in full (2r.4, 4v.8, 7r.5, 7v.12, 10v.1, 11r.10, 12r.8). The decryption files follow the plaintext as enciphered (from
 the key files) for keyed chains, and the corrected chain record for the rest. The fraction read is not raised to "read":
-three ciphers stay open (1r.2, 88v.10, 98v.10), each blocked from outside (below). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
+two ciphers stay open (1r.2, 98v.10), each blocked from outside (below; 88v.10 was open until 13 Dec 2026). The 30v.7 test with the 30r.4 key (`keys_eye/30v.7.json`, key_test_30r4): nine shapes are shared, but the 30r.4 key does not read it.
 
 ## Chance tests by starting folio
 
@@ -255,9 +255,19 @@ each other since the stain, not that f. 99 followed f. 98 in the text. On 3 Dec 
 text for all 51 signs (four lines of rajaz about an old fur cloak); see "98v.10: a proposed reading" below. It is a
 proposal, not a reading: not adopted.
 
+## 88v.10 read from a parallel verse (13 Dec 2026; issue #2070, cameronswendt; `keys_eye/88v.10.json`)
+
+Contributor: Cameron Wendt, GitHub `cameronswendt` (the issue form left the credit field empty; he gave the name and login in the thread), with ChatGPT (he names it Astra 6.3 Ultra). Result: key recovered from an external plaintext.
+
+- The by-eye key (from the compiler's clear copy on 89r l.1-2, which is torn) had one cup shape S3 = ع at signs 3 and 27, ذ at sign 28, and no value for the dotted cup at sign 42. Contributor's reading: sign 3 plain cup (ع); signs 27 and 42 the dotted cup (غ; the dot is above the cup at 27 and inside it at 42); sign 28 = د.
+- His script (`check.py` in the issue, two pinned inputs, SHA-256 checked) tests the repeat pattern of the 44 signs against every 44-letter window of the OpenITI text of Ibn Aydamur al-Mustaʿsimi, al-Durr al-farid (2,854,895 letters, 2,854,852 windows). Rerun here on 13 Dec 2026: both hashes match; the by-eye grouping and the three other groupings give no match; the regrouped pattern (sign 27 the dotted cup) gives exactly one, offset 2201290, in entry 13,732: مشعوفة بخلافي لو أقول لها يوم الغدير لقالت ليلة الغار ("so in love with contradicting me that were I to say to her 'the day of al-Ghadir', she would say 'the night of the Cave'").
+- The match uses the pattern only. The letters of the match then agree with the by-eye key, which came from the compiler's copy, at 41 of 44 signs; the three differences are the ones above. The compiler's copy as transcribed reads العذير, the record called the dots unclear: the same skeleton as الغدير. So the clear copy and the anthology agree on the skeleton and the cipher settles the dots.
+- Dots checked by eye on the 1,800-px derivative of image 0181 (`docs/library/detail/0084_0181.jpg`) at his boxes (2339 x 2959 master pixels: sign 3 (1210, 1858, 1378, 1967); sign 27 (389, 1998, 557, 2107); sign 42 (700, 2152, 868, 2261)): 27 a cup with a dot above, 42 a cup with a dot inside, 3 a plain cup. The master TIFF itself was not opened.
+- Caveats he states and we keep: the anthology was chosen after the verse was found, and a regrouping of the cups was needed to get the one hit, so the match shows the fit, not how likely it was to find it. Two cups with the dot in different places counted as one letter is his reading of the scan. Whether the verse is the compiler's own or quoted from the anthology is not known; the 89r l.2 word is supplied from the anthology, not read from the page.
+- Open: a person (an Arabist, or a check on the master TIFF) has not confirmed the dots; the sign-list pages (`docs/ljs51-signs/`) and the generated key tables need a rebuild to show S16 = غ twice. Blocker: none for the reading itself.
+
 ## Remaining gaps
 - 1r.2 verse 2 (catalogue 3938; f. 1r l.4-7, signs 4.12-7.9, 36 of the 76 signs) - blocker: illegible; no written plaintext (lost with the damaged first leaf), and the red letters over lines 5-7 are gone or reduced to dots on about a quarter of the signs (9 of 36) (two independent passes on the OPenn master, the only image online); 9 of its signs are shapes verse 1 does not use, so verse 1's key cannot supply them
-- 88v.10 (f. 88v, 44 signs) - blocker: illegible; 43 of 44 signs have a value. A dotted cup occurs only at 88v l.12 position 9. The corresponding letter of ليلة الـ؟ـار falls in the hole at 89r l.2. The undotted cup writes ع, but the suggested غ is conjectural
 - 98v.10 (catalogue 3942; f. 98v, 51 signs) - blocker: no-key-material; the verse is given in a full and a shortened form and the cipher fits neither by group lengths; single-use alphabet; 2 Dec 2026: transcription re-checked, a search of the volume for its repeat pattern and a dictionary search found nothing; 3 Dec 2026: a model search proposed a text for all 51 signs (`reading_98v.10.md`), checked for signs, groups, metre and rhyme by Dudout's model session; not adopted: S15 (خ/ص/س) and S17 (ث/د) unresolved, five single-use shapes, no Arabist, no outside copy known
 
 ## Escalation

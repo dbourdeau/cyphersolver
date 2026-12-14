@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "target": "schnaitheim1902",
+  "title": "Hans to Grethe Färber, Schnaitheim to Herbrechtingen, 2 June 1902 (catalogue 5473)",
+  "documents": [
+    {
+      "id": "1902-06-02",
+      "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1029",
+      "date": "1902-06-02",
+      "year": 1902,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "route": "Schnaitheim to Herbrechtingen",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 23,
+        "distinct": 12,
+        "unit": "code groups",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3147/cpc_1902-06-02_DE_Schnaitheim_DE_Herbrechtingen__pic.jpg",
+        "image_quality": "fair",
+        "notes": "Length counts the first column of validation.tsv. The alternative first copy is retained in initial.txt."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "One-based numbers for vowels first and consonants in order, with one omission.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 12,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "mixed"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Prior transcription only. https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1029/NOTES.md See PRIOR_ART.md. Live DECODE requires login."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "transcription",
+      "crib"
+    ],
+    "attack": "crib",
+    "human_role": "OpenAI GPT-6.3 Astra copied the two number arcs and proposed the vowel-first order with Hans's signature in view. Anthropic Claude Opus 5.5 derived the same order separately from the image before seeing that proposal and checked the loop and the two adjacent 19s. OpenAI Codex collated the full-size scan and prepared the replay. No human collation is claimed.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied both number arcs with the signature visible. Compared the earlier JOPPA5 figures, including the looped 2.",
+      "result": "worked"
+    },
+    {
+      "kind": "hypothesis",
+      "what": "Noticing BESTEN GRUS suggested trying ordered alphabets with vowels first. The initial 21 and split 1 4 broke the words.",
+      "result": "partial",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ]
+    },
+    {
+      "kind": "reading",
+      "what": "The full-size image supports 2 and a single 19. The two arcs give the greeting with an e missing in D[e]in.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "A second derivation gave the same order. The school numbers spell INHANS. All four omissions J through M fit. The signature was visible to both readers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 23 tokens, 12 types, de-modern order 4: reading -2.156 per letter; Verdict: too short.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 23,
+      "types": 12,
+      "tokens_per_type": 1.92,
+      "score": -2.156,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "claimed per-occurrence score -2.156; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+    },
+    "class": "read",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The visible closing and signature helped identify a second greeting under a vowel-first count.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "key": "recovered",
+    "verification": [
+      "none"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Recovered the number key and greeting using AI tools."
+      },
+      {
+        "who": "pavuk",
+        "role": "transcription",
+        "note": "JOPPA5 hcp-1029. Earlier number transcription, looped 2 and unsuccessful affine tests.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1029/NOTES.md"
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "E in D[e]in",
+        "blocker": "illegible",
+        "detail": "The junction between the bud and the school shows no separate 2. The e may have been omitted or obscured under the retraced 3."
+      },
+      {
+        "item": "Unused key positions",
+        "blocker": "too-short",
+        "detail": "No number distinguishes the competing omissions. No number above 20 occurs."
+      },
+      {
+        "item": "Clear margins",
+        "blocker": "needs-physical-access",
+        "detail": "Faint pencil, print and the digital watermark obscure parts of the longer message. The excerpts retain those gaps."
+      }
+    ],
+    "fraction_read": 0.8,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md, double-bracket cipher spans only. Each bracketed word or single gap is one hole. Numbered gaps count by size.",
+    "texts": [
+      {
+        "doc": "1902-06-02",
+        "label": "Hans to Grethe Färber, Schnaitheim to Herbrechtingen, 2 June 1902 (catalogue 5473)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "reading_review": {"grade": "B", "by": "PR review of #2056 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "note": "reading.md read as German: 'Besten Grus sendet D[e]in Hans' builds from the key (checked by hand: A E I U B D G H N R S T = 1 2 3 5 6 8 10 11 15 18 19 20 in AEIOUBCDFGHKLMNPQRSTVWXYZ), 22 of 23 tokens exact, one supplied e. replay.py and docs/_replay.py reproduce. The scan was opened at screen size only; the contested digits (2/21, 1 4/19, 10/20) were not resolved independently and were read with the key in view. Not blind."},
+        "summary": "Hans sends Grethe his best regards in numbers and signs his message again in ordinary handwriting.",
+        "read_share": 0.8,
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 5,
+        "holes": 1,
+        "floor_used": true,
+        "note": "Short-text floor used. The supplied e in D[e]in is one hole in five cipher words."
+      }
+    ]
+  }
+}

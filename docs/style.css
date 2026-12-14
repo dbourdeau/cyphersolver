@@ -1,6 +1,9 @@
 /* Unsolved Historical Ciphers — shared site styles (rebuilt 2026-09-16: tokens for two themes, one nav, contents strip) */
 /* Type spec: one serif family (Source Serif 4) for body, headings and UI (--serif/--display/--ui). Mono (--mono) only for data: code, pre, .ct ciphertext, numeric table cells. Historical plaintext (--period) uses the same serif. */
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300..700;1,300..700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import url("masthead.css");
+@import url("interior.css");
+@import url("exhibit/exhibit.css");
 
 :root{
   --bg:#14110c; --bg2:#1d1811; --panel:rgba(255,255,255,.035); --panel2:rgba(255,255,255,.06); --panel3:#0e0c08;
@@ -1667,6 +1670,7 @@ html.fs-lock{overflow:hidden}
 .hv-credit{margin:.7rem 0 0;text-align:left;font:400 .78rem/1.45 var(--ui);color:var(--muted)}
 .filmdlg{--ink:#f3e9d2;--ink2:#e2d3b3;--muted:#b9ad95;--head:#f6ead0;--rule:rgba(246,234,208,.2);--gold:#d9ac52;--gold2:#f0cf86;--gold-ink:#1a1408;color:var(--ink)}
 .herostrip .herostats a .lg-only{margin-right:-.3rem}
+.filmdlg .yt-hint{margin:.6rem 0 0;text-align:center;font:500 var(--fs-ui) var(--ui);color:var(--ink2)}
 .filmdlg .film-x{display:block;margin:0 0 .6rem auto;background:transparent;color:#f3e9d2;box-shadow:inset 0 0 0 1px rgba(246,234,208,.5)}
 /* the ledger follows the hero, in the text column: the timeline first, the bar and its categories as its legend, the
    four counts smaller under them (_build_stats.py) */
@@ -1852,7 +1856,7 @@ body:has(.ms-bg) ul.findings li[data-mirror] .fth .sc{mix-blend-mode:multiply;fi
 @media (max-width:640px){.filmshelf{margin:1rem 0 .2rem}.filmshelf li{flex-basis:8.6rem}}
 .filmlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,26rem),1fr));gap:2.2rem 2rem;margin:1rem 0 3rem}
 .filmlist .film{min-width:0;scroll-margin-top:5rem}
-.filmlist video{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000}
+.filmlist video,.filmlist iframe,.filmdlg iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#000}
 .filmlist h2{margin:.9rem 0 .4rem;font-size:var(--fs-xl,1.3rem);text-wrap:balance}
 .filmlist h2 .fl{font:500 var(--fs-ui) var(--ui);color:var(--muted);font-variant-numeric:tabular-nums}
 .filmlist p{margin:.3rem 0}

@@ -2,6 +2,8 @@
 
 **Attempted, open · 22 November 2026, updated 7 December 2026.** Eleven right-to-left lines on the recto of this ninth-century papyrus from Ihnas remain unread. Their signs mix Greek-looking letters and Arabic forms. An ordinary Arabic letter follows. The verso contains a declaration and witnesses. Neither passage provides a parallel text for the eleven lines. [ÖNB manuscript record](https://data.onb.ac.at/dtl/4865249)
 
+**Update, 12 December 2026.** [The reunited fragments and working sheets](NOTES.md) locate all three examples on this document. The tests below used A.P. 11016 alone. The earlier statement about the missing location of “your crops” applies only to that portion.
+
 ## What Karabacek read
 
 In 1894 Josef Karabacek printed three short examples while discussing several specimens. His six-sign example corresponds closely to the second group of line 1. He proposed **زد تلاك**, which he interpreted as an instruction to increase one's share. His **لكل** (“for each”) may occur at the end of line 4 if the small upper circle belongs to the writing. His **زروعك** (“your crops”) has no secure location on this sheet. Crediting all three to this papyrus would give a misleading picture of how much has been read. [Karabacek, *Führer durch die Ausstellung*, no. 844, pp. 226–27](https://archive.org/details/papyruserzherzog00kara/page/n297/mode/2up)

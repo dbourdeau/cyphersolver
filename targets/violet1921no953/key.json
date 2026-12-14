@@ -1,0 +1,59 @@
+{
+  "indicator": "82640",
+  "length": 640,
+  "width": 24,
+  "order": [
+    6,
+    19,
+    0,
+    7,
+    3,
+    9,
+    23,
+    15,
+    17,
+    1,
+    4,
+    21,
+    2,
+    14,
+    13,
+    18,
+    5,
+    10,
+    20,
+    11,
+    8,
+    16,
+    22,
+    12
+  ],
+  "convention": "Write rows from left to right. Transmit columns top to bottom in the given zero-based order. Keep the last row short if necessary. Group numbers and offsets start at zero.",
+  "pages": [
+    "page1.txt",
+    "page2.txt",
+    "page3.txt"
+  ],
+  "aligned_transcriptions": [
+    "neon.txt",
+    "sol.txt"
+  ],
+  "collation": "Apply the listed changes in descending order of page group. Use the two aligned readers’ common known letter, falling back to the page transcription in all other cases.",
+  "alignment": {
+    "86": {
+      "before": [
+        "vnlp"
+      ],
+      "after": [
+        "vnlp?"
+      ]
+    },
+    "66": {
+      "before": [
+        "ngiri",
+        "han.."
+      ],
+      "after": []
+    }
+  }
+}

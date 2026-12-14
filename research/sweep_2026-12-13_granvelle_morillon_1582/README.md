@@ -1,0 +1,3 @@
+# Granvelle and Morillon in 1582
+
+Checked the [February letter](https://commissionroyalehistoire.be/pdf/A18CorrespondanceCardinalDeGranvelle_1565_1586/tIX_1892/pTitre_LXXI_p451_31decembre1582.pdf#page=145) and the June extracts on [p. 198](https://commissionroyalehistoire.be/pdf/A18CorrespondanceCardinalDeGranvelle_1565_1586/tIX_1892/pTitre_LXXI_p451_31decembre1582.pdf#page=270) and [p. 200](https://commissionroyalehistoire.be/pdf/A18CorrespondanceCardinalDeGranvelle_1565_1586/tIX_1892/pTitre_LXXI_p451_31decembre1582.pdf#page=272). The manuscript references are copied from the headings. No originals were inspected.
