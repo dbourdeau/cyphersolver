@@ -7459,6 +7459,14 @@
    "by": "Cyphersolver",
    "year": 1913,
    "note": "Slider setting recovered from the ciphertext alone: the only one of 1,000 that puts four of the eight groups on VB entries known from decrypted messages."
+  },
+  {
+   "id": "k-lematin1897-jules",
+   "label": "JULES notices, Le Matin 1897: Caesar shift of one (a = b, b = c, ... z = a)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1897,
+   "note": "Caesar shift of one, recognised from the groups (hsboef = grande, tbnfej = samedi); targets/lematin1897jules/decrypt.py."
   }
  ],
  "links": [
@@ -12333,6 +12341,12 @@
    "target": "dresden1913",
    "how": "rebuilt from",
    "note": "4 of 8 code groups read; the other four need the codebook"
+  },
+  {
+   "key": "k-lematin1897-jules",
+   "target": "lematin1897jules",
+   "how": "rebuilt from",
+   "note": "read: 17 of 17 cipher words (94 letters) in two notices, 21 and 23 May 1897; statistical test pass"
   }
  ],
  "sources": [
@@ -14517,6 +14531,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-vb-schieber-i-720-dresden1913"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1897-jules"
   }
  ],
  "unlinked": {

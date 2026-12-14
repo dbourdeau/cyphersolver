@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**The JULES notices**, two personal notices in Le Matin, Paris, 21 and 23 May 1897, to a woman called *ma grande aimée* and *ma chérie*, p. 4 (Gallica; catalogue #9661-9662, class C)",
+     "date": "May 1897",
+     "landed": "14 Dec 2026",
+     "extent": "17 of 17 cipher words",
+     "result": "**Key recovered from the ciphertext alone**: a Caesar shift of one on single words inside clear French (*hsboef* = *grande*, *tbnfej* = *samedi*). A sweep of every Petite correspondance of Le Matin 1884-1942 with all 25 shifts found no other notice in this key. To *ma grande aimée*, *ma chérie*: *Lundi dîner et toujours t'aimer.* Both notices transcribed from the facsimiles. Statistical test: pass (94 letters, z 5.7). Open: the people.",
+     "where": "[`targets/lematin1897jules/`](targets/lematin1897jules/) · [write-up](https://cyphersolver.com/lematin1897jules.html)"
+    },
+    {
      "target": "**L. 13 and the man called mon aimé**, two personal notices in Le Matin, Paris, 13 Dec 1895 and 13 Jan 1896, p. 4 (Gallica; catalogue #9659-9660, class C)",
      "date": "Dec 1895-Jan 1896",
      "landed": "14 Dec 2026",
