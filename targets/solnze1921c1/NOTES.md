@@ -1,20 +1,22 @@
-# SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620)
+# SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9227)
 
 **Read in part. Key recovered from ciphertext-only.**
 
 On [17 May](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0872.jpg) Lutovinov reported Ivan Andrukh in Kyiv. In No. 384 the six groups `8643 8544 2676 7428 5962 8430` give **андрух**. Later come **киев книгоспилка безаковская улица**. The last number, thirteen, may be an internal serial. The telegram does not establish a house number.
 
-**147 strict word occurrences**, including 57 in the reserve and 27 on the unpreviewed S16. [Kopp’s No. 287](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=29) is catalogue 6453. [No. 380](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25), catalogue 6620, is a second reception of V02. Count the message once. V02 gives two strict words, праги and для, out of eight selected literal words. Its other digit pair behaves differently. S06 is fragmentary.
+**154 strict word occurrences**, 147 in the original set, including 57 in the reserve and 27 on the unpreviewed S16. [Kopp’s No. 287](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=29) is catalogue 6453. [No. 380](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25), catalogue 6620, is a second reception of V02. Count the message once. V02 gives two strict words, праги and для, out of eight selected literal words. Its other digit pair behaves differently. S06 is fragmentary.
+
+[Kopp’s No. 175](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg) adds seven strict words among 17 selected literal words. A woman left Quedlinburg and hopes to return to Germany. The names and the transport number remain doubtful. The upper [Warsaw sheet, catalogue 9227](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=65) is another copy of S03, Kopp’s No. 309 of 28 April. It adds no message or word credit.
 
 ## Sources and extent
 
-NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in RG 64. The US High Commission at Constantinople forwarded the intercepts to Washington. The parallel Polish series is in the Centralne Archiwum Wojskowe, Warsaw, NDWP Division II, I.301.8.660. This edition covers the bodies linked below. Other telegrams on the same sheets are separate.
+NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in RG 64. The US High Commission at Constantinople forwarded the intercepts to Washington. The parallel Polish series is in the Centralne Archiwum Wojskowe, Warsaw, NDWP Division II, I.301.8.660 and I.301.8.663. This edition covers the bodies linked below. Other telegrams on the same sheets are separate.
 
 | ID | Scans | Use | Strict / words | Holes | State | Subject |
 |---|---|---|---:|---:|---|---|
 | S01 | [660_4-029.jpg](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=29) | train | 7/14 | 7 | read in part | Measures to find Ivanov’s address. The verb and the day in March are damaged. |
 | S02 | [M316-042-0256.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0256.jpg) [M316-042-0257.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0257.jpg) | train | 28/56 | 28 | read in part | An address near a station and a wood used by insurgents. The beginning, several place names and the continuation are missing or uncertain. |
-| S03 | [M316-042-0260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0260.jpg) | train | 18/32 | 14 | read in part | A brigade changes designation from 1 March. The unit abbreviation and district name are uncertain. |
+| S03 | [M316-042-0260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0260.jpg) [Warsaw](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=65) | train | 18/32 | 14 | read in part | A brigade changes designation from 1 March. The unit abbreviation and district name are uncertain. |
 | S04 | [M316-042-0266.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0266.jpg) | heldout | 11/32 | 21 | read in part | An official, a possible contact with commanders and a request to acknowledge receipt. No continuous join to S02 is established. |
 | S06 | [M316-042-0618.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0618.jpg) | train | 3/8 | 5 | decoded, not read | Fragmentary. A decision is mentioned. Neither the subject nor the presumed name is secure. |
 | S07 | [M316-042-0623.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0623.jpg) [M316-042-0624.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0624.jpg) | train | 15/31 | 16 | read in part | An address list mentions Sevastopol and a confectioner’s shop. Several names and the second town are doubtful. |
@@ -22,8 +24,9 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | S11 | [M316-042-0875.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0875.jpg) | train | 17/51 | 34 | read in part | Addresses in Petrograd and Poltava precede a request to check the information. The initials and several surnames remain doubtful. |
 | S16 | [M316-042-1270.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1270.jpg) [M316-042-1271.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1271.jpg) | heldout | 27/72 | 45 | read in part | A courier from Prague, a photograph, an address and a request for urgent verification. The repeated spelling Степанеко is retained without identification. |
 | V02 | [M316-042-0868.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0868.jpg) [M316-042-0869.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0869.jpg) [Warsaw](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25) | variant_train | 2/19 | 17 | decoded, not read | Two receptions of one message about Viktor. Only праги and для count strictly. The destination has lost its first letter. |
+| 041-0791 | [M316-041-0791.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg) | external | 7/34 | 27 | read in part | A woman left Quedlinburg and hopes to return to Germany. Her name, occupation, transport number and date are uncertain. |
 
-Across the complete edition **147 of 349 estimated cipher words** (42.1%), 202 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the complete edition **154 of 383 estimated cipher words** (40.2%), 229 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -55,11 +58,15 @@ The two reserve bodies absent from that preview were S16 (C1, 440 clean units, 2
 
 S04 and S10, seen in preview, score −2.9934 and −2.7049. Their 11 and 19 strict words are included in the reserve total. On V02 the two receptions agree in 111 of 119 jointly legible letters. At position 52 Warsaw gives 4375 against 4373 in the US copy, hence сведения against сведзния. At 92 the US copy gives сотрудник against свтрудник. The transcription keeps each witness separate in receptions.tsv.
 
+S03_collation.tsv aligns the 193 Warsaw fields with all 195 US fields. Warsaw has no separate 4828 at US position 59. Its 6727 stands opposite 6716 4727 at 140–141. I align by the final pair and leave the cause open. At US positions 4, 19, 23, 109, 171 and 190 Warsaw has 9725, 9653, 8572, 9798, 5828 and 6543. The US masks remain in the counted text. The shared English heading and layout leave open whether the copies have a common source.
+
+The post-selection check on 041-0791 uses the fixed table. Removing training trigrams from this key leaves 168 interior windows, mean −2.8394. No restricted shuffle of 1,999 equalled it.
+
 [Faizulin, pp. 264–265, note 41](https://history.org.ua/LiberUA/978-966-02-7562-1/978-966-02-7562-1.pdf#page=264) quotes a Prague report of 27 May on Andrukh and the Kyiv bookshop in C1. Prague gives Авраменко and Petliura, Berlin Абраменко and Konovalets. [DVP SSSR IV, pp. 222–223, doc. 153](https://dvp.sssr.su/IV.pdf) of 18 July connects Colonel Freiberg with Ataman Semenov, supporting the damaged name in C2. These are different texts. The reciprocal 409 exchange belongs to C2 and Berzin’s No. 189 to C3. Neither return was used to fit a key.
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked. See [the searches](PRIOR_ART.md).
 
-The Russian adapter to `docs/_validate.py` passed on all 2,251 assigned suffixes (-3.081, best of six shuffled refits -4.120). The artificial control scored -4.164 (underdetermined). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+The Russian adapter to `docs/_validate.py` passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
 
 ## Reading conventions and replay
 
@@ -69,13 +76,13 @@ The ledger words.tsv covers every position. Each editorial segment counts once, 
 
 Run `python targets/solnze1921c1/replay.py` and `python docs/_replay.py solnze1921c1 --check`. The first checks Cyrillic directly, including the strict ledger, translation markers and hashes. The site checker uses reversible Latin pairs and checks unchanged words. Its word totals include short and rare forms. Use the ledger for the strict count. Run `python targets/solnze1921c1/ru_validate.py` with and without `--control` for the whole text.
 
-For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dvp.sssr.su/III.pdf) and [V](https://dvp.sssr.su/V.pdf) using `pdftotext -layout` to II.txt, III.txt and V.txt. Run `python targets/solnze1921c1/scores.py DIRECTORY` with NumPy. windows.json fixes the normalized corpus digest, the generator state per test and the excluded zero-based positions in the clean stream. The exclusion list includes trigrams seen anywhere in the original training corpus. The file transfer.json records the results separately.
+For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dvp.sssr.su/III.pdf) and [V](https://dvp.sssr.su/V.pdf) using `pdftotext -layout` to II.txt, III.txt and V.txt. Run `python targets/solnze1921c1/scores.py DIRECTORY` with NumPy. windows.json fixes the normalized corpus digest, the generator state per test and the excluded zero-based positions in the clean stream. The original tests exclude trigrams seen anywhere in the original training corpus. The additional tests labelled by frame exclude trigrams in this key’s training texts only. The file transfer.json records the results separately.
 
 ## Transcription doubts
 
 - S01 (CAW I.301.8.660/4 p.29 (cat #6453)) - read: see tape.txt and decode.tsv; checked: image, decode. 4?00, 75?7 and 8??1 are overstruck. Retain masks. A crossed-out repeat of 7344 at the start of line 4 adds no field.
 - S02 (NARA M316-042-0256/0257) - read: see tape.txt and decode.tsv; checked: image, decode. The two fades have unknown extent. Split 4884B5946, 64807526 and 49453838. Keep 49?3 and the short ?71. The second sheet says continuation.
-- S03 (NARA M316-042-0260) - read: see tape.txt and decode.tsv; checked: image, decode. Keep the six doubtful groups 972?, 96?3, 857?, ?798, 582? and 654? masked.
+- S03 (NARA M316-042-0260 (+ CAW 663/2 p.65, #9227)) - read: see tape.txt and decode.tsv; checked: image, decode. Keep the six doubtful groups 972?, 96?3, 857?, ?798, 582? and 654? masked.
 - S04 (NARA M316-042-0266) - read: see tape.txt and decode.tsv; checked: image, decode. The initial fade and the gap between 59863 and 75285 have unknown extent. Keep 6?23 and 81??. The reviewer saw 6823, with the same suffix. Split 47045796.
 - S06 (NARA M316-042-0618) - read: see tape.txt and decode.tsv; checked: image, decode. The type resembles COAHLIE. The fade before 6528 has unknown extent. Do not complete the subject of решение.
 - S07 (NARA M316-042-0623/0624) - read: see tape.txt and decode.tsv; checked: image, decode. Omit crossed-out line starts at the right margin and split 9654B9763. The address list continues directly on 0624.
@@ -83,6 +90,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 - S11 (NARA M316-042-0875) - read: see tape.txt and decode.tsv; checked: image, decode. Four fades of unknown extent, including the opening and after 7554. Retain 62??, 75??, 943?, 865? and 141?. The final 34 has no agreed value.
 - S16 (NARA M316-042-1270/1271) - read: see tape.txt and decode.tsv; checked: image, decode. Keep 16418, 37166, 65?0, 571? and 841? unresolved. A raised 6 over the last group is insufficient to replace the mask.
 - V02 (NARA M316-042-0868/0869 (+ CAW #6620)) - read: see tape.txt and decode.tsv; checked: image, decode. The US indicator reads SOLNTZE. The Warsaw label is indistinct. Deduplicate the catchword beginning 1595. Preserve 06?? and the later fade of unknown extent. See receptions.tsv for the full collation.
+- 041-0791 (NARA M316-041-0791) - read: see tape.txt and decode.tsv; checked: image, decode. Keep 99?5, ?964, 1?07, 7?88 and 1?74. A heavy impression makes 3/5 and 6/8 difficult. The sheet is dated 8 April, the number line appears to give 2 April. The 50 fields underlying the seven strict words were rechecked.
 
 ## Remaining gaps
 
@@ -90,6 +98,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 - S03, S07 and S11 - blocker: too-short. The abbreviated unit and address entries cannot securely identify the people, district or missing continuations.
 - S10 and S16 - blocker: no-key-material. The alias differs in the Prague report. No second text establishes Степанеко or restores the broken courier clause.
 - V02 and cell 34 - blocker: no-key-material. Both receptions end in 34. Neither supplies an internal occurrence or a key sheet to establish its value. The two receptions disagree within words and neither supplies a complete destination.
+- 041-0791 - blocker: illegible. Heavy impressions obscure the woman’s name, her occupation, the date and the transport number. No other complete reception was found.
 - Other digit pair and service groups - blocker: no-key-material. No operating instructions explain their selection, the short prefixes or the terminal material.
 - Period readings - blocker: needs-physical-access. TNA HW 12/20–25 and RG 457 6707N are offline.
 

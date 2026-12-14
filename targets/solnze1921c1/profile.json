@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "solnze1921c1",
-  "title": "SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620)",
+  "title": "SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9227)",
   "documents": [
     {
       "id": "S01",
@@ -74,7 +74,7 @@
     {
       "id": "S03",
       "read": "read in part",
-      "shelfmark": "NARA RG 59, 861.00, M316-042-0260",
+      "shelfmark": "NARA RG 59, 861.00, M316-042-0260 (+ CAW 663/2 p.65, #9227)",
       "date": "1921-04-28",
       "year": 1921,
       "country": "Soviet Russia",
@@ -342,6 +342,40 @@
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0868.jpg",
         "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
       }
+    },
+    {
+      "id": "041-0791",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00, M316-041-0791",
+      "date": "1921-04-08 (sheet date)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 233,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/041-0791/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg",
+        "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
+      }
     }
   ],
   "system": {
@@ -424,13 +458,13 @@
     {
       "date": "2026-12-14",
       "kind": "reading",
-      "what": "147 strict occurrences across the whole edition. Short and damaged passages remain open.",
+      "what": "154 strict occurrences across the whole edition. Short and damaged passages remain open.",
       "result": "partial"
     },
     {
       "date": "2026-12-14",
       "kind": "verification",
-      "what": "The Russian adapter to docs/_validate.py passed on all 2,251 assigned suffixes (-3.081, best of six shuffled refits -4.120). The artificial control scored -4.164 (underdetermined).",
+      "what": "The Russian adapter to docs/_validate.py passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak).",
       "result": "worked"
     }
   ],
@@ -441,10 +475,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.421203,
+    "fraction_read": 0.402089,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 147 strict occurrences in 349 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 154 strict occurrences in 383 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
     "key": "partial",
     "key_file": "key.json",
     "key_evidence": "S16 and the Prague report about Ivan Andrukh.",
@@ -502,7 +536,7 @@
       },
       {
         "doc": "S03",
-        "label": "S03 · NARA M316-042-0260 · 1921-04-28",
+        "label": "S03 · NARA M316-042-0260 (+ CAW 663/2 p.65, #9227) · 1921-04-28",
         "language": "ru",
         "state": "read in part",
         "transcription": "texts/S03/tape.txt",
@@ -627,37 +661,53 @@
         "holes": 17,
         "read_share": 0.105263,
         "note": "2 strict words, 8 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "041-0791",
+        "label": "041-0791 · NARA M316-041-0791 · 1921-04-08 (sheet date)",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/041-0791/tape.txt",
+        "decryption": "texts/041-0791/decode.tsv",
+        "reading": "texts/041-0791/ru.txt",
+        "translation": "texts/041-0791/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A woman left Quedlinburg and hopes to return to Germany. Her name, occupation, transport number and date are uncertain.",
+        "cipher_words": 34,
+        "holes": 27,
+        "read_share": 0.205882,
+        "note": "7 strict words, 17 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
       }
     ],
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 2251,
-      "types": 98,
-      "tokens_per_type": 22.97,
-      "score": -3.081,
+      "tokens": 2483,
+      "types": 99,
+      "tokens_per_type": 25.08,
+      "score": -3.072,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -5.619,
-          "sd": 0.152,
-          "max": -5.121,
-          "z": 16.7,
+          "mean": -5.584,
+          "sd": 0.133,
+          "max": -5.202,
+          "z": 18.9,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.143,
-          "sd": 0.016,
-          "max": -4.12,
-          "z": 64.9,
+          "mean": -4.174,
+          "sd": 0.019,
+          "max": -4.144,
+          "z": 57.7,
           "p": 0.1429
         }
       },
-      "power": -3.697,
+      "power": -3.827,
       "verdict": "pass",
-      "notes": "The Russian adapter to docs/_validate.py passed on all 2,251 assigned suffixes (-3.081, best of six shuffled refits -4.120). The artificial control scored -4.164 (underdetermined)."
+      "notes": "The Russian adapter to docs/_validate.py passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak)."
     },
     "gaps": [
       {
@@ -679,6 +729,11 @@
         "item": "V02 and cell 34",
         "blocker": "no-key-material",
         "detail": "Both receptions end in 34. Neither supplies an internal occurrence or a key sheet to establish its value. The two receptions disagree within words and neither supplies a complete destination."
+      },
+      {
+        "item": "041-0791",
+        "blocker": "illegible",
+        "detail": "Heavy impressions obscure the woman’s name, her occupation, the date and the transport number. No other complete reception was found."
       },
       {
         "item": "Other digit pair and service groups",
