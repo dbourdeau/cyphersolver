@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "falces1680",
+ "title": "The Marqués de Falces to the Marqués de Villagarcía, Prague and Linz, 1680 (BNE MSS/7942)",
+ "documents": [
+  {
+   "id": "1680-04-27",
+   "read": "not read",
+   "shelfmark": "BNE MSS/7942, 555v, 558r–v, 559r (cipher), 556r–557v (decipherment)",
+   "date": "1680-04-27",
+   "year": 1680,
+   "country": "Czech Republic",
+   "route": "Prague to the Marqués de Villagarcía",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "BNE MSS/7942, scans 571L, 573R, 574L, 574R (cipher) and 571R, 572L–R, 573L (period decipherment)."
+   },
+   "length": {
+    "tokens": 964,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/1680-04-27/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE MSS/7942, scans 571L, 573R, 574L, 574R (cipher) and 571R, 572L–R, 573L (period decipherment).",
+    "image_quality": "fair",
+    "notes": "Enciphered passages only. Counts exclude apparent cancellations and include uncertain active signs. See doubts.tsv."
+   }
+  },
+  {
+   "id": "1680-08-10",
+   "read": "not read",
+   "shelfmark": "BNE MSS/7942, 599r–v, 602r (cipher), 600r–601r (decipherment)",
+   "date": "1680-08-10",
+   "year": 1680,
+   "country": "Austria",
+   "route": "Linz to the Marqués de Villagarcía",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "BNE MSS/7942, scans 614R, 615L, 617R (cipher) and 615R, 616L–R (period decipherment)."
+   },
+   "length": {
+    "tokens": 536,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/1680-08-10/cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNE MSS/7942, scans 614R, 615L, 617R (cipher) and 615R, 616L–R (period decipherment).",
+    "image_quality": "fair",
+    "notes": "Enciphered passages only. Counts exclude apparent cancellations and include uncertain active signs. See doubts.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Mixed numbers, letter-like signs and chevrons for letters, syllables, names and longer expressions. Labels are provisional.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 137,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "The symbol count covers proposed assignments only, including extrapolations or punctuation where applicable."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary Spanish inserts in BNE MSS/7942",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Ephyrean directed the research. No independent human reading of the signs is claimed.",
+  "tools": [
+   "OpenAI Codex",
+   "Python 3.12",
+   "compare.py"
+  ],
+  "models": [
+   "OpenAI Codex (exact model versions unrecorded)"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the cipher groups and their accompanying period decipherments separately.",
+   "result": "partial"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "manual reconstruction",
+    "plaintext matching"
+   ],
+   "what": "Aligned the 27 April cipher with the adjacent Spanish decipherment on ff. 556r–557v.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the same partial table to 10 August and compared its output with the decipherment on ff. 600r–601r.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Aligned the 27 April cipher with the adjacent Spanish decipherment on ff. 556r–557v. The mechanical output contains gaps and errors.",
+  "key_evidence": "Applied the same partial table to 10 August and compared its output with the decipherment on ff. 600r–601r. This is a retrospective comparison.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "texts": [
+   {
+    "doc": "1680-04-27",
+    "label": "Prague, 1680-04-27",
+    "transcription": "texts/1680-04-27/cipher.txt",
+    "decryption": "texts/1680-04-27/mechanical.txt",
+    "contemporary": "texts/1680-04-27/period.txt",
+    "state": "decoded, not read",
+    "language": "Spanish",
+    "summary": "Subject from the period decipherment. The Duke of Mantua and communications with Count della Torre.",
+    "note": "One output per manuscript group. The Spanish insert supplies a comparison text."
+   },
+   {
+    "doc": "1680-08-10",
+    "label": "Linz, 1680-08-10",
+    "transcription": "texts/1680-08-10/cipher.txt",
+    "decryption": "texts/1680-08-10/mechanical.txt",
+    "contemporary": "texts/1680-08-10/period.txt",
+    "state": "decoded, not read",
+    "language": "Spanish",
+    "summary": "Subject from the period decipherment. Empress Leonor, the Duke of Mantua and a postscript on affairs at court.",
+    "note": "One output per manuscript group. The Spanish insert supplies a comparison text."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Partial reconstruction from existing period decipherments. No new complete reading or registered held-out result claimed."
+ }
+}
