@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "target": "sanguszko444",
+  "title": "Józef Paulin Sanguszko to Barbara Sanguszkowa, two Polish cipher passages (DECODE R7532 and R7533)",
+  "documents": [
+    {
+      "id": "R7532",
+      "read": "read in part",
+      "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 408/17, ff. 247–249, cipher and pencil on f. 249 spread; DECODE R7532",
+      "date": "Undated on inspected leaves",
+      "year": 1765,
+      "country": "Poland-Lithuania",
+      "route": "Józef Paulin Sanguszko to Barbara Sanguszkowa (née Dunin), DECODE attribution",
+      "language": "Polish",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "separate paragraph"
+        ],
+        "source": "Partial earlier pencil reading, opposite the cipher below the French closing; reader and date unknown."
+      },
+      "length": {
+        "tokens": 208,
+        "unit": "symbols",
+        "measured": true,
+        "file": "R7532.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two Sol image readers on 12 December 2026, second reader blind.",
+        "image_quality": "fair",
+        "notes": "Working text and disagreements explained in NOTES.md. Both initial image transcriptions are in evidence."
+      }
+    },
+    {
+      "id": "R7533",
+      "read": "read in part",
+      "shelfmark": "Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 408/17, ff. 307–309, cipher on f. 309; DECODE R7533",
+      "date": "13 July, year unstated",
+      "year": 1765,
+      "country": "Poland-Lithuania",
+      "route": "Józef Paulin Sanguszko to Barbara Sanguszkowa (née Dunin), DECODE attribution",
+      "language": "Polish",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No adjacent decipherment seen on the inspected leaves. The working key came from R7532."
+      },
+      "length": {
+        "tokens": 369,
+        "unit": "symbols",
+        "measured": true,
+        "file": "R7533.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two Sol image readers on 12 December 2026, second reader blind.",
+        "image_quality": "fair",
+        "notes": "Working text and disagreements explained in NOTES.md. Both initial image transcriptions are in evidence."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Substitution by one- or two-digit numbers and letter-shaped signs, with dots between signs and longer slashes between groups.",
+    "symbol_kind": "digits and letters",
+    "digit_groups": {
+      "width": "1–2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "separator symbol",
+    "notes": "The working key has 23 entries. Two further sign types d and 14 are open in R7533. Some slashes enclose joined words."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "R7532 facing pencil decipherment in the manuscript. Brice Dudout identified that annotation and the shared cipher system on 29 October 2026. No earlier R7533 plaintext was located.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling directed the research. Sol agents performed the image readings, key reconstruction and replay.",
+    "models": [
+      "Sol, working transcription and key recovery",
+      "Sol, independent blind image transcription and replay"
+    ],
+    "tools": [
+      "Python key replay and four-gram permutation controls"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribed the two cipher blocks and the pale pencil on the facing page of R7532.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "technique": [
+        "manual reconstruction",
+        "plaintext matching"
+      ],
+      "what": "Reconstructed 23 substitutions from R7532 and its partial pencil decipherment.",
+      "result": "worked"
+    },
+    {
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Tried the archive's R7515 key as written on the opening of R7532. It failed to read.",
+      "result": "failed"
+    },
+    {
+      "kind": "control",
+      "technique": [
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "The local cross-letter replay and blind transcription scored ahead of 999 shuffled keys each. Local hashes document the inputs.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "The independent image reading and first reading yield the same twelve consecutive connected groups in the close.",
+      "result": "worked"
+    },
+    {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 364 tokens, 21 types, pl-1790 order 4: reading -2.44 per letter; random keys -5.172 (z 9.9); key annealed onto shuffled ciphertext best -3.75 (mean -3.88, z 17.0); annealer on the real text -2.44. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-12", "model": "pl-1790", "file": "validation.tsv", "tokens": 364, "types": 21, "tokens_per_type": 17.33, "score": -2.44, "nulls": {"random keys": {"n": 200, "mean": -5.172, "sd": 0.277, "max": -4.415, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.88, "sd": 0.085, "max": -3.75, "z": 17.0, "p": 0.1429}}, "power": -2.44, "verdict": "pass", "notes": "claimed per-occurrence score -2.44; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.44"}, 
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The partial facing pencil decipherment supplied the working key on R7532, and the same values were applied unchanged to R7533.",
+    "key_evidence": "R7532's independent manuscript pencil text and the same 12-group R7533 plaintext under two image transcriptions. The local permutation rank is 1/1000 in both.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read": 0.737374,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_R7532.txt and reading_R7533.txt, one entry per slash group, # means unread.",
+    "verification": ["statistical test", "independent verification"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "Partial pencil reading of R7532 on the right page below the French closing.",
+        "source": "DECODE R7532, f. 249"
+      },
+      {
+        "who": "dudout",
+        "role": "identification",
+        "date": "2026-10-29",
+        "note": "Identified R7532's partial facing decipherment and the shared cipher in R7533.",
+        "source": "research/dudout_2026-10-29/CORRECTIONS-FOR-DANIEL-2026-10-29.txt, catalogue 444"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Reconstructed 23 values from the R7532 pencil reading and applied them to R7533 with AI agents."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Supplied independently checked transcriptions of the two cipher passages."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R7532",
+        "label": "DECODE R7532",
+        "language": "pl",
+        "state": "read in part",
+        "transcription": "R7532.txt",
+        "decryption": "decryption_R7532.txt",
+        "reading": "reading_R7532.txt",
+        "translation": "translation_R7532.md",
+        "read_share": 0.677419,
+        "cipher_words": 31,
+        "holes": 10,
+        "summary": "Part of the passage asks about going to Warsaw two weeks before the Sejm and how to join with honour.",
+        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. # marks an unresolved group.",
+        "contemporary": "pencil_R7532.txt"
+      },
+      {
+        "doc": "R7533",
+        "label": "DECODE R7533",
+        "language": "pl",
+        "state": "read in part",
+        "transcription": "R7533.txt",
+        "decryption": "decryption_R7533.txt",
+        "reading": "reading_R7533.txt",
+        "translation": "translation_R7533.md",
+        "read_share": 0.764706,
+        "cipher_words": 68,
+        "holes": 16,
+        "summary": "The writer reports movements and troop numbers, then asks when to come to Warsaw.",
+        "note": "Slash-delimited cipher groups are the measured word units, including joined spellings. # marks an unresolved group."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Unmapped d and 14 in R7533",
+        "blocker": "open-codes",
+        "detail": "Context suggests 14 = ł, omitted from the frozen key. d is open."
+      },
+      {
+        "item": "Unresolved wording and uncertain glyphs",
+        "blocker": "illegible",
+        "detail": "R7532 has a faint pencil and a disputed overwritten sign in cipher line 7. R7533 has a disputed sign and possible divider at the line 3 edge, and unresolved place names and grammar."
+      }
+    ],
+    "notes": "The integer year 1765 is the catalogue's index value for the approximate c. 1760–1781 range. It does not date either manuscript."
+  }
+}
