@@ -1,0 +1,24 @@
+# Earlier readings and archival limits · 14 December 2026
+
+No matching published key or continuous text was identified for these fifteen messages. Historical priority is unknown.
+
+## Earlier cryptanalysis
+
+[John Tiltman, Experiences 1920–1939, pp. 2–3](https://www.governmentattic.org/28docs/Experiences1920-1939Tiltman.pdf#page=4) distinguishes the London traffic, in which pairs stayed intact, from a link that split them before transposition. He credits Ernst Fetterlein with success on the latter. The footnote supplies neither a Berlin identification nor the SWET table.
+
+British GC&CS decrypts in [TNA HW 12](https://discovery.nationalarchives.gov.uk/API/search/v1/records?sps.references=HW%2012&sps.dateFrom=1921-01-01&sps.dateTo=1921-12-31), especially HW 12/19–26, remain unchecked at document level. The [Gale collection](https://www.gale.com/product-catalog/primary-sources/declassified-documents-online-twentieth-century-british-intelligence/declassified-documents-online-part-ii) lists digitized volumes. The relevant scans require institutional access. The US historical cryptographic collection in RG 457 indexes NR 1894, “BOLSHEVIKI CIPHER TYPE - SWET”. Its contents, the [War Department copies in 6707N](https://catalog.archives.gov/id/23890165) and the Soviet office copies in AVP RF and RGASPI have not been compared. A period reading may survive in any of them.
+
+In the Polish Cipher Bureau files, the solved books CAW I.301.8.631/1–5 include other letter and digraph alphabets. Comparison with the 198 indexed tables yielded no matching SWET key. The translations in 632/1–9 cover earlier traffic, through March 1921 in the relevant volumes. Searches for consecutive groups through all eight parts of 660 and examination of trailing leaves and selected originals (1 pp. 31, 74, 2 pp. 7–10, 3 p. 40 and 5 p. 47) located more copies but no corresponding analysis sheet, gloss or decipherment. OCR may miss handwriting.
+
+## Editions and searches
+
+* Searched [Dokumenty vneshnei politiki SSSR, IV](https://dvp.sssr.su/IV.pdf), the surrounding volumes II–III and V–VI, and [Moscow–Berlin, I](https://militera.org/books/pdf/docs/sb_moskva-berlin1.pdf) by dates, numbers including 627, 638, 305, 387, 4699, 3906 and 4208, and names and phrases including трансбалт, ломан, якубович, меерович, аникст, панафье, ниссел, свинг, малой антант and рижского договор. Vol. IV gives the later dispute about the hospital ship Transbalt. Vol. III identifies Fedorovsky’s commission. These parallels supply context only.
+* Checked the [May and June](https://docs.historyrussia.org/ru/nodes/245675-dokumenty?page=2) and [July lists](https://docs.historyrussia.org/ru/nodes/245675-dokumenty?page=3) in Soviet–German Relations II, Lenin’s collected works 52–53, and printed diplomatic references in the catalogue. DVP IV no. 135, p. 201, dated 2 July, runs from Chicherin to Kopp with another serial and text. The 18 July Kopp letter to Rosen is addressed elsewhere. Neither the 7 nor 22 July Berlin item establishes the text of 627 or 638. The 28 April visa and finance report does not match the items around DVP IV nos. 60–65.
+* Phrase queries included `"Трансбалт" "Кенига" "Ломан" 1921`, `"Барановским" "Столецким" Петлюры переговоры 1921`, `"Вандерлип" "Свинг" "Праге" Копп`, `"Стиннеса" Красин "путь из Вашингтона в Москву"` and `"кредит в миллион двести пятьдесят тысяч" "Аниксту"`. No full match emerged.
+* The Polish searches included `"Swet" "Anczar" radiowywiad Kopp 1921 Nowik Pepłoński`, `site:polona.pl 1921 Cziczerin depesze szyfr Swiet Berlin Kopp` and the [Polish historical bibliography](https://rcin.org.pl/ihpan/Content/242044/WA303_278417_BHP_2021.pdf#page=803). Google Books site queries paired Swet, Kopp, Cziczerin and 1921 with Nowik, Pepłoński, “Bitwa o Ukrainę” and “Bitwa warszawska”, and Копп with Трансбалт, Ломан and Кениг. No matching passage surfaced. Full book coverage remains incomplete.
+
+## Catalogues
+
+The thirteen Polish catalogue records cited in the [message list](NOTES.md) include DECODE/HCPortal, Tomokiyo (Cryptiana) and George Lasry checks. Searches of indexed DECODE, Cryptiana and Zenodo pages for SWET, Kopp, Soviet cipher and 1921 yielded no matching decryption. No comprehensive search of unpublished deposits was possible.
+
+[Catalogue 669](https://cyphersolver.com/solve/669.html) covers many systems. [Kopp](https://cyphersolver.com/kopp1921.html) describes SWET among the five-figure indicators. [Krassin](https://cyphersolver.com/krassin1921.html) concerns a different table and square arrangement. The SOLNZE studies likewise use separate tables. Cyphersolver target notes, Polish intercept research sweeps, GitHub issues, pull requests and working claims were checked by indicator, correspondents, frames and catalogue numbers, including activity since 30 November 2026. The matches identified copies and other systems, with no competing SWET solution found.
