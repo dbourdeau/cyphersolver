@@ -135,3 +135,13 @@ Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudica
 memorial, the key, the held-out test, the decode of both letters. The replay, the five corrections, the word division and
 count of the personal letter and the English translation were made here (Claude, AI agent, for the maintainer, 10 Dec
 2026).
+
+## 14 Dec 2026: nine key values from the clear copy, seven groups checked on the image
+
+William L. L. Williams V (with Google Gemini and Claude). The chancery's clear copy of the personal letter (Riksarkivet 40008936_00636-00637, dated 24 May 1715) gives the plain words at the places where the personal letter has unvalued groups. Nine values added to `key_replay.tsv`, each with its place in the copy: 24 scavoir, 89 assez, 106 ou, 122 la, 198 fu, 242 mo, 258 gi, 355 sans (three places), 369 ce. 198, 242 and 258 also fit the +10 syllable series of the key (fe 168, fi 178, fo 188; ma 212, mi 232; ga 238, ge 248).
+
+Seven groups of Kvant's transcription were checked on the images and are replaced by `replay/replay_stanislas.py` from `transcription_fixes_image_only.tsv` (his deposit under research/ is untouched): 643 H1 297? 242? 522? -> 297 242 522; 643 H12 24? -> 24; 644 V10 505? -> 505; 644 H3 227ᵉ? -> 227ᵉ; 644 H11 346 -> 348 (souhaite). The three groups of 643 H1 carry a stroke through them on the image; they are kept as the opening Mr mon (the clear copy begins "Monsieur mon Frere").
+
+Human check (`williams_blindcheck_20261214/`): one reader, without seeing the proposals, copied the eight numbers (one control) and nine words of the clear copy that carry the new key values. All agreed; for 644 H3 the reader saw 227 with a raised mark but not clearly an e.
+
+Count (`replay/count_reading.py`): 210 -> 223 of 239 cipher words (87.9% -> 93.3%); the memorial letter is unchanged. Still holes, on purpose: the ten groups cut by the binding (no other scan of 00644 in the volume), the scribe's omission in nou[s], and the four places where the writer used 527 (s in the key) for l (malheur, malheurs, laquelle, and in the two-word gap of 644 V9). The clear copy shows l there and the image shows 527 plainly, so these are the writer's slips, not transcription errors; they stay marked. The same goes for 214 (tout) in [214=tout]r = detour. `profile.json` is left to the reviewer.
