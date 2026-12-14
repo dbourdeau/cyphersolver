@@ -1,0 +1,7 @@
+# 6324: English translation
+
+Translation of 6324_reading.md (catalogue 6324, disp. 52413/Int, 1 Nov 1920). Square brackets mark the English for the bracketed Polish words (holes); a bracketed Polish word is one that rests on a grade C or open unit or has a supplied or changed letter.
+
+## Translation
+
+In view of the […] situation […] […] […], Supreme Command appeals to […][…] with a […] […] for the [most] [urgent] cooperation in the matter [connected] with the […]ą […]i from Romania to Poland [under] the agreement concluded between the [two] governments. In particular […]e it is ordered: 1) […]l [new] not, so that […]owe transports for Poland od[…]y and bie […]ną […]ie […] 2) Polish[…] […] […] […]ych […][iło] for the above purposes 25 […] with […]ą […]ną and to […]j lo[…] […]y wy, 30 [freight] [wagons] each. It is necessary to [do][…][ować], […] our railway material was not […] […]ty for […] purposes. The Romanian government itself […] […] an effort, […] […] in the […][ch] […][ed] by the agreement was concentrated. Lotos // [Polish] railway […]u must not be used for […] purpose. Our trains […] […] from […]ów […][yjnych] to Poland. [4]) […]e through the Polish[…] MS […] […]y are in […] [condition]. Care must be taken that these […]y are not exchanged. Supreme Command is […]e that […] in Bucharest[…] […]y […] [efforts] […] an action so important for wy[…]ie […] soldier […]a […] and […] [result].

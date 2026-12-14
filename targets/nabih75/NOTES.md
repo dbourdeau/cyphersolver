@@ -1,6 +1,6 @@
 # An undated letter about money and Ibn Saud · Exeter EUL MS 215/12/11, no. 75
 
-Cyphersolver 4507 (Exeter EUL MS 215/12/11, no. 75, pp. 136–137; undated letter, writer and addressee unidentified). The nine enciphered runs follow a fixed rule: odd two-digit numbers from 23 = ا, rising by two in abjad order, with 12 as the word divider. 106 of 107 pairs are read. One sign (81) is unread. The runs name Ṣiyāḥ Bey, "the troublemaker ʿAql[…]", "His Highness", "Barjas and his relatives" and "a French spy". They also give the aim "to sow discord between us and Ibn Saud". Method: key recovered from ciphertext only, using the surrounding clear prose as context.
+Cyphersolver 4507 (Exeter EUL MS 215/12/11, no. 75, pp. 136–137; undated letter, writer and addressee unidentified). The nine enciphered runs follow a fixed rule: odd two-digit numbers from 23 = ا, rising by two in abjad order, with 12 as the word divider. 106 of 107 pairs are read. One sign (81) is unread. The runs name Ṣiyāḥ Bey, "the troublemaker ʿAql[…]", "His Highness", "Barjas and his relatives" and "a French spy". They also give the aim "to sow discord between us and Ibn Saud". The odd numbers and the repeated divider in runs A–H gave the rule. The surrounding Arabic was visible throughout and served only to confirm the reading.
 
 **Status: read in part.** The writer makes allegations. The letter does not establish that anyone acted as a spy. Ṣiyāḥ Bey, ʿAql[…], Barjas and “His Highness” remain unidentified. The [opening leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=136) bears no. 75. The [next leaf](https://humanities-collections.exeter.ac.uk/dame/files/original/461ee6c71427a7d2073f6bb7d8cb2852a6ac3cce.pdf#page=137) contains the nine runs. Its close may read ١٤ ذي الحجة, 14 Dhū al-Ḥijja, with no certain year. The catalogue uses 1939 only to sort the record.
 
@@ -13,6 +13,10 @@ The best modern-order trial scored 529.68. Forward abjad with no rotation scored
 Read the pairs from the right, preserving the usual numeral order inside each pair. Use ابجد هوز حطي كلمن سعفص قرشت ثخذ ضظغ. The pair at zero-based index *i* is 23 + 2 × *i*. No individual letter was fitted. The [table](KEY.tsv) lists attested values only. I denotes inference by rule and M an unresolved value. The 16 dividers include the doubtful last 12 of G.
 
 A later comparison used the same two orders, directions and rotations, with 12 fixed as a space and 81 always left out. The rule ranks first of 112 on A–H (399.91 against 270.68), on I alone (144.21 against 95.23) and on all nine runs (544.12 against 365.10). Compare scores within each trial only. This comparison was made after reading the text. [Trial outputs](evidence.txt)
+
+## Method label
+
+Decided 13 December 2026 from the profile's solution steps: key recovered from ciphertext-only, not from adjacent plaintext. The progression (odd numbers from 23 in abjad order, 12 as divider) was found by scoring the digit runs A-H with a language model over every order, direction and rotation, after an unconstrained search failed. The clear Arabic around the runs was not matched to any cipher group and supplied no letter values; it only confirmed the result afterwards (the bridge words, the last row). Two cautions stay on the record: the reader had copied the whole page and could see the clear prose, and the 112-rule comparison was made after reading the text, so the label rests on that reader's record, with no public freeze.
 
 ## The last row and the limits of scoring
 
