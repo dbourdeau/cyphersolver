@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "bronski1920no179",
+  "title": "Mieczysław Broński's radiogram 179 to Reval for Georgy Chicherin, 13 December 1920",
+  "documents": [
+    {
+      "id": "6694",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 751, PDF p. 51 lower",
+      "date": "13 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Mieczysław Broński, Berlin via Nauen, to the Soviet representation at Reval for Georgy Chicherin.",
+      "places": {
+        "from": "Berlin",
+        "to": "Tallinn"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The typed wrapper gives routing, service digits and the signed close."
+      },
+      "length": {
+        "tokens": 437,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": false,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=51",
+        "image_quality": "fair",
+        "notes": "Both image readings preserve 89 written chunks and align across 437 positions. They agree on 423 of 426 mutually legible letters. The first has ten masks, the second nine."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional ragged columnar order of width 21 on a 438-cell model of the 437 observed positions.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the archival transcription, numerical recovery and reading with AI agents.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6694 and the held exact-message lookup. Prior SALAMBO and Stomoniakov readings concern different telegrams and provided method and language-model precedent."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram scoring for Russian transliteration",
+      "Fixed-rank layout and transcription comparison"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "GPT-6.2 Sol (high) froze two image readings in separate passes, aligned all 437 positions and recorded disagreements."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "GPT-6.3 Astra (high) screened literal and adjusted tapes, finding a shared width-21 rank on the three tested 438-position constructions."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "GPT-6.3 Astra (high) ran conditional shuffle comparisons and 150 fixed-order edit variants. The package reproduces them offline."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "GPT-6.2 Sol (high) froze the provisional Russian and English reading before looking at the transcriptions and then replayed the unchanged rank on the cold image reading."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The order was fitted from the ciphertext using a general transliterated Russian scorer and a conditional layout. The raw wire, likely restorations and uncertain amounts remain visible.",
+    "key_file": [
+      "key.json"
+    ],
+    "key_evidence": "The same rank recurs across three adjusted layouts, beats the 39 shuffles on the chosen 438-position input and transfers to an independently read transcript of the same witness.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogued the lower Warsaw intercept and identified the route and signed dispatch number.",
+        "source": "https://cyphersolver.com/solve/6694.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents. Two independent image readings and the exact collation.",
+        "source": "evidence/ink-differences.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents. Provisional width-21 order, selected-layout controls and marked bilingual reading.",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The exact pre-intercept layout",
+        "blocker": "illegible",
+        "detail": "The irregular group lengths and the overstruck position do not independently settle the chosen 438-cell reconstruction."
+      },
+      {
+        "item": "Exact prices and remaining lexical repairs",
+        "blocker": "illegible",
+        "detail": "The probable mark amounts and possible crown amounts include restorations. The price unit or qualifier, company wording and parts of the close remain open."
+      },
+      {
+        "item": "A clear parallel or independent test of the order",
+        "blocker": "needs-physical-access",
+        "detail": "The two transcriptions are readings of one Polish witness. No exact published plaintext or distinct-message test was located."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6694",
+        "label": "Broński's message on scythe purchases",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": [
+          "ciphertext.txt",
+          "cold-ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 71,
+        "holes": 30,
+        "note": "The frozen ledger has 75 spans, including four separators, 40 exact spans, one exact transmitted spelling, 26 restored and four unresolved spans. These are measures of the fitted text."
+      }
+    ]
+  }
+}

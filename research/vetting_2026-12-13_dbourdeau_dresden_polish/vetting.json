@@ -1,0 +1,52 @@
+{
+ "10703": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "not online",
+   "where": "https://api.deutsche-digitale-bibliothek.de/2/search/index/search/select?q=id%3ARIGGT6B6S3ITPVM3RVS527XCMZPIFNRQ&wt=json&fl=id%2Ctitle%2Cdescription%2Cpreview%2Capd_reference_number%2Capd_context",
+   "extent": "Cipher material only, one file-level target. Date unknown. The year 1750 is a sorting midpoint, not an attributed date.",
+   "cipher": "The finding aid records “Chiffreschreiben”. No reading is identified in the entry. Original not inspected."
+  },
+  "prior_art": {
+   "decode": "No corresponding file identified in DECODE, HCPortal or Cryptoole by reference or DDB ID RIGGT6B6S3ITPVM3RVS527XCMZPIFNRQ.",
+   "tomokiyo": "No matching reference or archive identifier in the saved Cryptiana index.",
+   "lasry": "No matching reference or archive identifier in the Lasry GL index.",
+   "edition": "No published reading located by the exact file reference or the title of the collection.",
+   "literature": "No matching reading located in HistoCrypt or Cryptologia metadata or indexed searches by subject and date. The archive description does not rule out a separate plaintext."
+  },
+  "key_check": "No applicable key identified for Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 02101/86 in the DDB descriptions, DECODE or HCPortal. Loc. 02097/45 lists a draft cipher by August II and 03426/05 lists a Chiffre. Neither description links them to 02101/86. No key tested.",
+  "duplicates": "Checked 4 DDB search results for related records. No exact match in known.py or the project registers. The archive assembled the file from dissolved bundles. No separate item count or attribution inferred.",
+  "searches": [
+   {
+    "query": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 02101/86",
+    "result": "The finding aid records “Chiffreschreiben”. No reading is identified in the entry. Original not inspected."
+   },
+   {
+    "query": "\"02101/86\"",
+    "result": "Checked 4 DDB search results for related records. No exact match in known.py or the project registers. The archive assembled the file from dissolved bundles. No separate item count or attribution inferred."
+   },
+   {
+    "query": "\"Polnische Briefschaften\" \"Chiffreschreiben\" \"02101\" Dresden entziffert",
+    "result": "No published reading located by the exact file reference or the title of the collection."
+   },
+   {
+    "query": "\"Loc. 02101/86\" Geheimes Kabinett Dresden polnische Briefe Chiffren Edition",
+    "result": "No published reading located by the exact file reference or the title of the collection."
+   },
+   {
+    "query": "Polish Saxon cipher letters Dresden 10026 18th century Polish cryptology decryption keys Histocrypt",
+    "result": "No matching reading located in HistoCrypt or Cryptologia metadata or indexed searches by subject and date. The archive description does not rule out a separate plaintext."
+   },
+   {
+    "query": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 02101/86 RIGGT6B6S3ITPVM3RVS527XCMZPIFNRQ | DECODE HCPortal Cryptoole Cryptiana GL",
+    "result": "No corresponding file identified in DECODE, HCPortal or Cryptoole by reference or DDB ID RIGGT6B6S3ITPVM3RVS527XCMZPIFNRQ. No matching reference or archive identifier in the saved Cryptiana index. No matching reference or archive identifier in the Lasry GL index."
+   },
+   {
+    "query": "known.py 10026 Geheimes Kabinett, Nr. Loc. 02101/86 (Zu benutzen im Hauptstaatsarchiv Dresden) RIGGT6B6S3ITPVM3RVS527XCMZPIFNRQ",
+    "result": "Checked 4 DDB search results for related records. No exact match in known.py or the project registers. The archive assembled the file from dissolved bundles. No separate item count or attribution inferred."
+   }
+  ]
+ }
+}
