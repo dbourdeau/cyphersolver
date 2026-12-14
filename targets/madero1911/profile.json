@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "madero1911",
-  "title": "Madero-era telegrams of May 1911 in the R. Domínguez key sheet (v22, CEHM-Carso CMXV.16.1557.1): Madero to Robles Domínguez and Werther to Wagner, 24 May 1911 (BNDM, catalogue 7102 and 7103)",
+  "title": "Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (Madero to Robles Domínguez and Werther to Wagner, 24 May; Madero to Carranza, 29 May and 3 July; Madero to González Garza, 30 May; BNDM, catalogue 7102, 7103, 7104, 7107, 7108)",
   "documents": [
     {
       "id": "bndm-7102",
@@ -70,6 +70,106 @@
         "from": "Mexico City",
         "to": "El Paso"
       }
+    },
+    {
+      "id": "bndm-7107",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, Ms.M/2509 c.23, system 000041911",
+      "date": "3 July 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "Francisco I. Madero (F. I. M., México) → Venustiano Carranza, Governor of Coahuila, Saltillo",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate collection"
+        ],
+        "source": "Madero's letter of 4 July 1911 to Carranza (Ms.M/2513 c.24, UNAM 762), clear, in the same archive, says 'se nombre como Gobernador Interino á Francisco Rivas'. It supports the content; it is not a decipherment and was found after the office and name were inferred.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 69,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_yoon_7104_7107_7108/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Nacional Digital de México, IIB-UNAM, https://repositorio.unam.mx/contenidos/535 (study copy of the contributor, not redistributed; CC BY-NC-ND 4.0)",
+        "image_quality": "fair",
+        "notes": "Typed copy; 69 cipher letters in four lines (138 typed letters). The contributor separates the typed e from o by shape (17 o, 7 e); Dudout's passes could not. Not compared with the scan here."
+      },
+      "places": {
+        "from": "México",
+        "to": "Saltillo"
+      }
+    },
+    {
+      "id": "bndm-7104",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, Ms.M/T.1762 c.16, system 000074371",
+      "date": "29 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "Francisco I. Madero (Ciudad Juárez) → Venustiano Carranza, Governor of Coahuila, Saltillo",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment found; the 30 May relay Ms.M/T.1804 (system 000074489) quotes cipher groups of this telegram and is another copy of cipher material, not a plaintext."
+      },
+      "length": {
+        "tokens": 85,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_yoon_7104_7107_7108/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Nacional Digital de México, IIB-UNAM, https://repositorio.unam.mx/contenidos/1938 (study copy, not redistributed; CC BY-NC-ND 4.0)",
+        "image_quality": "fair",
+        "notes": "Three cipher runs (first passage, a two-line middle passage with twelve signs missing or uncertain, last passage), cancellations left out. Not compared with the scan here."
+      },
+      "places": {
+        "from": "Ciudad Juárez",
+        "to": "Saltillo"
+      }
+    },
+    {
+      "id": "bndm-7108",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de México, Archivo Francisco I. Madero, Ms.M/T.1838 c.17, system 000074766",
+      "date": "30 May 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "Francisco I. Madero (Ciudad Juárez) → Federico González Garza, México",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment found."
+      },
+      "length": {
+        "tokens": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_yoon_7104_7107_7108/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Nacional Digital de México, IIB-UNAM, https://repositorio.unam.mx/contenidos/2045 (study copy, not redistributed; CC BY-NC-ND 4.0)",
+        "image_quality": "fair",
+        "notes": "Three short cipher runs (10, 11 and 16 typed letters). Not compared with the scan here."
+      },
+      "places": {
+        "from": "Ciudad Juárez",
+        "to": "México"
+      }
     }
   ],
   "system": {
@@ -110,10 +210,12 @@
     "models": [
       "Claude Opus 5.5 (Anthropic), two transcription passes",
       "Claude Sonnet 5.5 (Anthropic), arbitration, protocol, measure, reading, write-up",
-      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32"
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32",
+      "OpenAI ChatGPT/Codex (Youngwoo Yoon, issue #2196)",
+      "PR review of #2196 by an AI agent for the maintainers"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -161,6 +263,46 @@
         "key matching"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Intake of issue #2196 (Youngwoo Yoon, with OpenAI ChatGPT/Codex): transcription of the cipher runs of 7107, 7104 and 7108 from the BNDM scans, with the typed e and o distinguished by shape; filed in contributor_yoon_7104_7107_7108/transcription.txt. Not compared with the scans in this review (the UNAM repository serves only a 500-px cover to scripts).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied the Bonilla Gobernadores sheet (CEHM-Carso CMXV.16.1557.1 image 19, v19; identified earlier by Dudout) to the three telegrams. The layout of the sheet was seen in this review; the ninth column heading is a loop read as e (reconstruction). 7107 decodes to 'nombrar gobernadores interinos ... fuese designado gobernador interino Francisco' with five letters differing from the literal output (pairs 4, 6, 15, 19, 50).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "statistics",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ],
+      "what": "The contributor's table-order search over 3! x 9! = 2,177,280 orders: 64 of 69 letters of 7107 for the displayed table against 62 for the next best; 50 of 50 selected May letters against 47. Re-run in this review (reproduce.py, check_files.py): every printed figure reproduced. The test concerns the table order only and does not validate the emendations or the names.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "Retrospective check against Madero's clear letter of 4 July 1911 (Ms.M/2513 c.24): 26 of 27 letters of GOBERNADORINTERINOFRANCISCO match at pairs 43-69 of the 7107 output (next best of 43 starts: 10). The office and name were inferred before the letter was located.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "7107 read as a proposal that Francisco Rivas be named interim governor of Coahuila, with five letters supplied (64 of 69 literal, 92.8%; 5 of 8 cipher words literal). 7104: 64 of 85 symbols have a key value; first passage conspiración contra nuestro Gobierno, names tentative (twelve question marks filled from the 30 May relay and conjecture). 7108: only VERACRUZ is exact, PUEBLA/PUEKLA/PUESLA open.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -173,7 +315,7 @@
     "key": "partial",
     "method": "read after matching with key from external sources",
     "method_basis": "The archive key sheet 'R. Domínguez' (v22) of CMXV.16.1557.1, in González Garza's papers (CEHM-Carso), applied as it is to telegrams in the Madero archive (BNDM): chosen for 7102 by its addressee and for 7103 by structural fit before decoding; the Spanish that comes out (names, an election calendar) is the evidence; the pre-registered measure on the whole lot failed.",
-    "key_evidence": "Structural fit before decoding (100 % of the letters of 7102 and 92 % of 7103 parse as pairs of the sheet) and the sense of the decoded Spanish; the sheet's label names the addressee of 7102. The pre-registered measure on the lot of six failed, and no held-out test was run.",
+    "key_evidence": "Structural fit before decoding (100 % of the letters of 7102 and 92 % of 7103 parse as pairs of the sheet) and the sense of the decoded Spanish; the sheet's label names the addressee of 7102. The pre-registered measure on the lot of six failed, and no held-out test was run. 7104, 7107, 7108: sheet v19 (Bonilla Gobernadores, same CMXV file), identified by Dudout; the table order is the unique best of 2,177,280 for 7107 (64 against 62) and for selected May runs (50 against 47), and the clear letter of 4 July matches 26 of 27 letters.",
     "contribution": [
       "transcription"
     ],
@@ -195,6 +337,27 @@
         "role": "pointer",
         "note": "catalogue 7102-7108 (the telegrams listed as open) and the CMXV.16.1557.1 key-sheet matter of targets/mccarty1911, hernandez1911 and dallas1911",
         "date": "2026-12-08"
+      },
+      {
+        "who": "yoon",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Reading of 7107, partial readings of 7104 and 7108 with the Bonilla Gobernadores sheet, the o/e split, the relay and 4 July checks and the table-order test (issue #2196; with OpenAI ChatGPT/Codex).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2196"
+      },
+      {
+        "who": "yoon",
+        "role": "transcription",
+        "date": "2026-12-13",
+        "note": "Transcriptions of 7107, 7104 and 7108 and the table of locators (issue #2196).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2196"
+      },
+      {
+        "who": "dudout",
+        "role": "identification",
+        "date": "2026-12-09",
+        "note": "Identified the Bonilla Gobernadores sheet (v19) as the key for 7104, 7107 and 7108 and tried it on all three before issue #2196 (PR #1654 and follow-up); Yoon builds on his transcriptions and measure.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
       }
     ],
     "gaps": [
@@ -212,6 +375,21 @@
         "item": "the key: no held-out test of sheet v22 on this traffic",
         "blocker": "workable",
         "detail": "the contributor's lot measure failed (0.516 against 0.266, margin under +0.30); a glossed telegram in the R. Domínguez key, or a decipherment of the time in BNDM or CEHM, would test it"
+      },
+      {
+        "item": "7104: the twelve signs without a value in the middle passage and the names Andrés and Garza Galán (tentative)",
+        "blocker": "workable",
+        "detail": "relay Ms.M/T.1804 and the UNAM image of Ms.M/T.1762; the contributor filled the question marks from the relay and conjecture"
+      },
+      {
+        "item": "7108: the first run (gober?), the reading of the second run (PUEBLA, PUEKLA or PUESLA) and the verb phrase",
+        "blocker": "workable",
+        "detail": "the UNAM image of Ms.M/T.1838; a reply in the same series"
+      },
+      {
+        "item": "7107: the five supplied letters and the o/e shapes against the image; the ninth column of sheet v19 (a loop read as e)",
+        "blocker": "workable",
+        "detail": "open Ms.M/2509 on the UNAM viewer (system 000041911) and the CEHM sheet; not done in this review"
       }
     ],
     "texts": [
@@ -254,13 +432,62 @@
         },
         "cipher_words": 17,
         "holes": 9
+      },
+      {
+        "doc": "bndm-7107",
+        "label": "Madero to Carranza, México, 3 July 1911 (BNM Ms.M/2509 c.23)",
+        "transcription": "contributor_yoon_7104_7107_7108/transcription.txt",
+        "decryption": "contributor_yoon_7104_7107_7108/decryption.txt",
+        "reading": "contributor_yoon_7104_7107_7108/reading.md",
+        "translation": "contributor_yoon_7104_7107_7108/translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.928,
+        "summary": "Madero tells Carranza that the Government's policy has been to name impartial interim governors and proposes Francisco Rivas as interim governor of Coahuila. 64 of 69 cipher letters literal; five supplied; the clear letter of 4 July repeats the proposal.",
+        "note": "Read with five letters supplied (nombrar, gobernadores, gobernador); read_share is the share of letters literal. A proposal, not a record of who took office.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2196 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Ran the contributor's script and check_files.py: every figure of the issue reproduced; read the Spanish as one coherent passage supported by the clear 4 July letter. The scans were not opened; the five emendations and the ninth column are the contributor's."
+        },
+        "cipher_words": 8,
+        "holes": 3
+      },
+      {
+        "doc": "bndm-7104",
+        "label": "Madero to Carranza, Ciudad Juárez, 29 May 1911 (BNM Ms.M/T.1762 c.16)",
+        "transcription": "contributor_yoon_7104_7107_7108/transcription.txt",
+        "decryption": "contributor_yoon_7104_7107_7108/decryption.txt",
+        "reading": "contributor_yoon_7104_7107_7108/reading.md",
+        "translation": "contributor_yoon_7104_7107_7108/translation.md",
+        "language": "es",
+        "state": "decoded, not read",
+        "read_share": 0.75,
+        "summary": "Madero tells Carranza that a conspiracy against the Government has been discovered and orders the arrest of named persons (the names, Andrés and Adolfo Garza Galán, are tentative), evidence against them.",
+        "note": "64 of 85 symbols have a key value; the middle passage is largely supplied from the relay and conjecture. The allegations are the writer's."
+      },
+      {
+        "doc": "bndm-7108",
+        "label": "Madero to González Garza, Ciudad Juárez, 30 May 1911 (BNM Ms.M/T.1838 c.17)",
+        "transcription": "contributor_yoon_7104_7107_7108/transcription.txt",
+        "decryption": "contributor_yoon_7104_7107_7108/decryption.txt",
+        "reading": "contributor_yoon_7104_7107_7108/reading.md",
+        "translation": "contributor_yoon_7104_7107_7108/translation.md",
+        "language": "es",
+        "state": "decoded, not read",
+        "read_share": 0.84,
+        "summary": "Madero to González Garza: he is telegraphing the Doctor, will settle the (Puebla) matter on arrival, prefers Cabrera for Veracruz and asks that he prepare the work. Only VERACRUZ is exact.",
+        "note": "16 of 19 letters have a key value; the 'gober' run and the Puebla reading are open."
       }
     ],
     "fraction_read": 0.591,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "contributor_dudout_7102_7105/reading.md, by cipher words: 7102 5 read of 5, 7103 8 read of 17 = 13 read of 22 total cipher words (0.591). Counted again in the round-32 review; 7105 (Clave G.A. card) moved to targets/mccarty1911.",
+    "fraction_read_source": "contributor_dudout_7102_7105/reading.md, by cipher words: 7102 5 read of 5, 7103 8 read of 17 = 13 read of 22 total cipher words (0.591). Counted again in the round-32 review; 7105 (Clave G.A. card) moved to targets/mccarty1911. 13 Dec 2026: this figure counts 7102 and 7103 only; 7107 (read with five letters supplied, 64 of 69 letters literal), 7104 (64 of 85 symbols) and 7108 (16 of 19) are in texts[] by letters.",
     "key_file": "contributor_dudout_7102_7105/key_v22_dominguez.tsv",
-    "notes": "Three of six letter telegrams of the BNDM Madero set, read in part; selection after a FAILED pre-registered measure (0.516, margin +0.25 < 0.30). 7104, 7107 and 7108 attempted with sheet v19, not read; 7106 numeric code, no key. Images are CC BY-NC-ND and not in this PR; URLs in the document records."
+    "notes": "Three of six letter telegrams of the BNDM Madero set, read in part; selection after a FAILED pre-registered measure (0.516, margin +0.25 < 0.30). 7104, 7107 and 7108 read with sheet v19 in the contributor folder of 13 Dec 2026 (7107 read with five letters supplied, 7104 and 7108 in part); 7106 numeric code, no key. Images are CC BY-NC-ND and not in this PR; URLs in the document records."
   }
 }
