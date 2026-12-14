@@ -197,6 +197,12 @@
         "role": "new cipher",
         "date": "2026-12-13",
         "note": "Located the separate pencil leaf in the Kyiv survey of file 48."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "The Russian corpus (Wikipedia contributors and tttzqw / Gemini 4 Carbon) used to fit and score the key."
       }
     ],
     "fraction_read": 0.428571,
@@ -218,7 +224,15 @@
         "note": "Only т and неправомочним are secure complete cipher words on the back under the recto key. Single brackets mark all conjectures and unresolved words.",
         "cipher_words": 35,
         "holes": 20,
-        "read_share": 0.428571
+        "read_share": 0.428571,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2270 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-14",
+          "note": "Read reading.md as Russian: the front asks that Goncharov be brought before a party court and severely punished, the back declines something as outside the writer's authority (неправомочним); 15 of 35 cipher words are secure, the rest bracketed or holes, and the target is correctly labelled decoded, not read. replay.py, docs/_replay.py, transfer.py (z +15.0) and validate_ru.py reproduce the numbers. The recto-to-verso comparison is local, not a registered held-out test. Scan not opened. B for the stated gist only."
+        }
       }
     ],
     "gaps": [
