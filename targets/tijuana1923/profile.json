@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "target": "tijuana1923",
+  "title": "Abelardo L. Rodríguez to Álvaro Obregón, Tijuana no. 12, 20–21 November 1923",
+  "documents": [
+    {
+      "id": "unm6701-12",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 786 (6), ff. 282–284, stamps 385–387. UNM 6701, PDF pp. 36–38",
+      "date": "20–21 November 1923",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Abelardo L. Rodríguez to Álvaro Obregón",
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "The unidentified pencil hand on p. 36 reaches actividad. No complete clear copy located.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 1413,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6701/download#page=36",
+        "notes": "All 26 lines. The first three have pencil writing. Pages 37 and 38 contain 868 letters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Reciprocal substitution in 13 inferred pairs on A–Z. Five-letter groups run across word boundaries.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The unidentified pencil hand on p. 36 reaches actividad. No complete clear copy located. No earlier complete reading found. Unindexed sources remain unchecked.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "Google Gemini (transcription, key search and first reading)",
+      "OpenAI Codex (internal review, translation and preparation)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "All 26 lines. The first three have pencil writing. Pages 37 and 38 contain 868 letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "Annealed a substitution on the 385 unannotated letters of p. 36 alone. Completed the reciprocal pairs by inference after inspecting the output.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "hill climbing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "The pencil lines did not enter fitting. The reserve had 868 letters. The completion was made after inspection. The split has no public freeze.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "The initial incomplete map gives 117 of 162 estimated whole words on pp. 37–38. The later completion gives 131 there.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Estimate from the segmentation in words.tsv. Five damaged spans cost two words each. The initial incomplete fit gives 175 firm words.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "literature search",
+      "what": "The unidentified pencil hand on p. 36 reaches actividad. No complete clear copy located. No earlier complete reading found. Unindexed sources remain unchecked.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 1413 tokens, 25 types, es-modern order 4: reading -2.566 per letter; random keys -7.93 (z 7.7); key annealed onto shuffled ciphertext best -4.573 (mean -4.624, z 42.4); annealer on the real text -2.566. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 1413,
+      "types": 25,
+      "tokens_per_type": 56.52,
+      "score": -2.566,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.93,
+          "sd": 0.695,
+          "max": -5.843,
+          "z": 7.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.624,
+          "sd": 0.049,
+          "max": -4.573,
+          "z": 42.4,
+          "p": 0.1429
+        }
+      },
+      "power": -2.566,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.566; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.566"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Annealed a substitution on the 385 unannotated letters of p. 36 alone. Completed the reciprocal pairs by inference after inspecting the output.",
+    "key_evidence": "The initial incomplete map gives 117 of 162 estimated whole words on pp. 37–38. The later completion gives 131 there.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.764,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py checks 191/250 cipher words in reading.md. Estimate from the segmentation in words.tsv. Five damaged spans cost two words each. The initial incomplete fit gives 175 firm words.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "Craig Vander Galien directed the AI-assisted reconstruction and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/blob/b07093da44/research/sweep_2026-12-12_obregon_november/README.md",
+        "note": "Daniel Bourdeau with Codex flagged the telegram, trial writing and follow-up."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm6701-12",
+        "label": "Tijuana no. 12, 20–21 November 1923",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Rodríguez requests permission for foreign currency to circulate during the races. He describes visitors exchanging money twice within a few hours. The denomination is inferred.",
+        "cipher_words": 250,
+        "holes": 59,
+        "read_share": 0.764,
+        "note": "Estimate from the segmentation in words.tsv. Five damaged spans cost two words each. The initial incomplete fit gives 175 firm words."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The 59 estimated holes in words.tsv, including es a and grair",
+        "blocker": "needs-physical-access",
+        "detail": "No matching draft or complete decipherment surfaced. Page 41 supplies no wording. A separate copy is needed to settle these readings."
+      },
+      {
+        "item": "Reciprocal directions, particularly S and U",
+        "blocker": "no-key-material",
+        "detail": "No original table or additional wire tied to the same key holder was located."
+      }
+    ]
+  }
+}
