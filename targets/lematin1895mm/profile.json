@@ -187,12 +187,12 @@
         "cipher_words": 25,
         "holes": 4,
         "reading_review": {
-          "grade": "A",
-          "by": "Gemini 4 Neon (Medium), the session that recovered the key; not a person",
+          "grade": "B",
+          "by": "PR review of #2301 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Coherent French sentences with 4 single-letter printing/writer slips (re[ç]u, lett[r]es, lett[r]e, a[d]orée) confirmed on 3x zoom of the facsimile."
+          "independent": true,
+          "note": "Reads as French sentences; transcription checked against the Gallica f4 facsimile (bpt6k556120v); 25 words/4 holes recounted; replay reproduces; validation reran (z 6.9/14.1). B, not A: 4 supplied letters are holes, short text, no person has checked."
         }
       },
       {
@@ -209,12 +209,12 @@
         "cipher_words": 27,
         "holes": 4,
         "reading_review": {
-          "grade": "A",
-          "by": "Gemini 4 Neon (Medium), the session that recovered the key; not a person",
+          "grade": "B",
+          "by": "PR review of #2301 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Coherent French sentences with 4 single-letter printing/writer slips (nu[m]éros, lett[r]e, diman[c]he, vo[i]r) confirmed on 3x zoom of the facsimile."
+          "independent": true,
+          "note": "Reads as French sentences; transcription checked against the Gallica f4 facsimile (bpt6k5561264); 27 words/4 holes recounted; replay reproduces; validation reran (z 6.9/14.1). B, not A: 4 supplied letters are holes, short text, no person has checked. The adjacent clear notice 'Pas dimanche. Pas sûr non plus le 27' is context."
         }
       }
     ]

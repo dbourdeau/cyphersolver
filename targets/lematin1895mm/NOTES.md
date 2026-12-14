@@ -56,7 +56,7 @@ Catalogue vetting (13 Dec 2026) found no match in DECODE, Cryptiana, Lasry's key
 
 ## Remaining gaps
 
-- 8 printed/writer slips across the two notices (`re[ç]u`, `lett[r]es`, `lett[r]e` ×2, `a[d]orée`, `nu[m]éros`, `diman[c]he`, `vo[i]r`) - blocker: illegible; the slips are in the printed newspaper type itself (confirmed on 3× zooms of the Gallica facsimiles), so no better scan can remove them.
+- 8 printed/writer slips across the two notices (`re[ç]u`, `lett[r]es`, `lett[r]e` ×2, `a[d]orée`, `nu[m]éros`, `diman[c]he`, `vo[i]r`) - blocker: too-short; each notice has fewer than 40 words, so the slips cannot be separated from the text by statistics alone (the print is legible: the slips are in the newspaper type itself, confirmed on 3× zooms of the Gallica facsimiles, so no better scan removes them).
 - Referenced earlier issues of *Le Matin* (2 January and 3 January 1895) - blocker: not-attempted; not in the catalogue and not yet checked on Gallica.
 
 ## Escalation
