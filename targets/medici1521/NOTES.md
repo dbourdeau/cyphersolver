@@ -28,13 +28,17 @@ OpenAI ChatGPT / GPT-6 Astra Pro and its collaborating agents carried out the or
 
 The original contributed transcription, sign labels and key annotations, decryption, alignment, Italian reading, English translation, and accompanying original notes and metadata in this folder are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cyphersolver may import and adapt these materials with the research and coordination credits above. The archive scans are linked at source. The licence covers our contributions. The original manuscript, the archive’s reproductions and other contributors’ comments retain their respective status.
 
+## Historical context
+
+The Nicolò Martelli of this dispatch may be Niccolò di Lorenzo Martelli. He names himself in his [testimony of 1526](https://archive.org/download/giornalestorico00unkngoog/giornalestorico00unkngoog.pdf#page=249) (ed. Cesare Guasti, *Giornale storico degli archivi toscani* III, 1859, p. 239). Recounting the events of 1522, he describes a visit to Rome and a courier from Florence robbed at Baccano (*Bachano*). The packet included letters from Cardinal de’ Medici to Galeotto de’ Medici, ambassador in Rome, and to Don Giovanni Manuel, a strong candidate for the cipher’s Don Giovanni [pp. 249–250](https://archive.org/download/giornalestorico00unkngoog/giornalestorico00unkngoog.pdf#page=259).
+
+The direction of the correspondence matters. The cipher mentions Martelli’s own intercepted letters. His testimony concerns other people’s mail and gives no date for the robbery. The testimony cannot establish that this dispatch was in the packet or place him in Rome on 15 May. He tentatively recalls a Genoese Augustino and names both Hyeronimo Adorno and his travelling companion Hyeronimo Mattey. Messer Augustino, Messer Hieronimo and Signor Ascanio remain unidentified. The [receipt for Martelli’s handover at Lunata](https://archive.org/download/giornalestorico00unkngoog/giornalestorico00unkngoog.pdf#page=225) (p. 215) dates from 5 August 1524, well after this request for his capture.
+
 ## Remaining gaps
 
 - AD (line 2, position 6), the single conjectural *r* in *pe[?r]* - blocker: needs-physical-access; one occurrence, so no second context can test the value, and only a closer look at the original can settle the shape.
 - Final sign AC (line 12) - blocker: illegible; it cannot be told from the scan whether it is a cipher null or a clear abbreviation before the farewell, and no other letter of this hand is at hand to compare.
 - The four struck signs on line 8 (first sign blotted) - blocker: illegible; blotted in the image, and the passage is outside the active decryption by design.
-
-Not a gap in the text but still open: the identity of Nicolò Martelli, Messer Augustino, Messer Hieronimo, Signor Ascanio and Don Giovanni. No edition or correspondence naming them in this context has been found yet (printed editions not exhausted).
 
 ## Escalation
 

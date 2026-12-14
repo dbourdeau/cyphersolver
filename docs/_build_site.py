@@ -16,6 +16,7 @@ of findings.html all carry the day the finding landed, from _dates.json, which t
 import os, re, sys, pathlib, html, json, hashlib, datetime
 from urllib.parse import urlencode
 import _images as IMG
+import _historians as HIST
 HERE = pathlib.Path(__file__).parent
 ICONS = ('<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n'
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n')
@@ -75,6 +76,7 @@ GENERATED = [
     r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?', r'<!-- sponsors:start -->.*?<!-- sponsors:end -->',
     r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
+    r'<!-- historian:start -->.*?<!-- historian:end -->\n?',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
     r'\n?<p class="outcome">.*?</p><!-- /outcome -->',
     r'\n?<p class="credits">.*?</p><!-- /credits -->', r'<!-- contrib:start -->.*?<!-- contrib:end -->\n?',
@@ -168,7 +170,7 @@ def stamp_finding(li):
     iso = DATES['findings'].setdefault(key, TODAY)
     stamp = f'<time class="fdate" datetime="{iso}">{fmt_date(iso, short=True)}</time>'
     li = re.sub(r'<span class="fth">.*?</span><!-- /fth -->', '', li, flags=re.S)
-    slugs = [x for x in re.findall(r'href="([a-z0-9-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
+    slugs = [x for x in re.findall(r'href="([a-z0-9_-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
     th = mini_thumb(slugs[-1], 'fth') if slugs else ''
     if th: stamp = th + '<!-- /fth -->' + stamp
     return li.replace('<li>', '<li>' + stamp, 1)
@@ -468,9 +470,12 @@ def lasry_report_html(page):
     return (f'{LR_START}\n<section class="lreport">\n<h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>\n'
             + '\n'.join(out) + f'\n</section>\n{LR_END}\n')
 
+def writeup_credits(p):
+    return [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+
 def lead_contributors(p, order=None):
     """The people the hero names after 'Contributed by' (provenance contributed) or 'With' (mixed), in display order."""
-    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if order is None:
         order = sorted(dict.fromkeys(c['who'] for c in cs),
                        key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
@@ -479,7 +484,7 @@ def lead_contributors(p, order=None):
 
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
-    cs = [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if not cs: return ''
     people = {}
     for c in cs:
@@ -518,6 +523,7 @@ EXPLORE_GROUPS = [
                            ('coverage', 'Sweep coverage', 'Which archive volumes hold cipher, and which nobody has searched'),
                            ('keys', 'Key web', 'Which key opened which letter')]),
     ('Try and take part', [('secret', 'Write a secret letter', 'Seal a message in a real historical cipher'),
+                           ('historians', 'For historians', 'Study a document and publish with us'),
                            ('contribute', 'Contribute', 'Send a solution, a new cipher or a check of a reading'),
                            ('support', 'Support', 'Keep the ledger free: any amount, or your logo on the site from $100')]),
     ('Reference', [('glossary', 'Glossary', 'How each cipher was solved, and the terms used'),
@@ -903,7 +909,7 @@ def readme_notes():
     for r in R.rows():
         st, cells = status[r['section']], r['cells']
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
+        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9_-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
@@ -1437,7 +1443,7 @@ def browse_html():
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
 # alone (slug -> a hash of the file); the rest, and pg-solve, stay in style.css.
 PAGE_CSS = {f.stem[3:]: hashlib.sha1(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8] for f in sorted(HERE.glob('pg-*.css'))}
-PAGE_STYLED = {'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support'}
+PAGE_STYLED = {'historians', 'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support'}
 SHARED_INLINE = ('.why', '.w-yes', '.w-no', '.w-lang', '.w-otp', '.w-short', '.w-fake', '.w-open', '.item', '.item h3', '.item .meta2', '.ct', '.callout', '.callout h3', '.tw')
 
 def credit_figures(s):
@@ -1630,20 +1636,20 @@ def readjump_html(page, lr, tb):
     else: return ''
     return f'<p class="readjump"><a href="{href}">{label} &darr;</a></p><!-- /readjump -->'
 
-CITE_ROLES = [r for r in CR.DIRECT if r != 'pointer']      # a pointer to a source, or a key used, is credited, not cited
+CITE_ROLES = [r for r in CR.DIRECT if r not in ('pointer', 'historical research')]  # separate publication authorship is agreed with researchers
 def cite_authors(page):
     """The authors a citation names. A contributed or mixed result names only the people on the hero's
     'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
-    1 Dec 2026). Otherwise the page's author and every person who contributed directly to its target(s)."""
+    1 Dec 2026). Otherwise cite direct contributors to the page and its targets before the page author."""
+    cs = [c for c in writeup_credits(page) if c.get('role') in CITE_ROLES and CONTRIB[c['who']]['kind'] == 'person']
     lead = lead_contributors(page)
     if lead:
-        cited = [w for w in lead if any(c.get('who') == w and c.get('role') in CITE_ROLES for c in page.get('credits') or [])] or lead
+        cited = [w for w in lead if any(c['who'] == w for c in cs)] or lead
         return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
     own = plain(page.get('author', 'Daniel Bourdeau'))
-    cs = [c for c in page.get('credits') or [] if c.get('role') in CITE_ROLES and CONTRIB.get(c.get('who'), {}).get('kind') == 'person']
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
     names = [n for n in dict.fromkeys(plain(CONTRIB[w]['name']) for w in order) if n not in own]
-    return names + [own] if page.get('provenance') == 'contributed' else [own] + names
+    return names + [own]
 
 def _commit():
     """Short hash of the commit the site is built from, for 'Cite this page' (a page changes under one URL)."""
@@ -1871,6 +1877,10 @@ def process(path):
     jump = readjump_html(page, lr, tb) if page else ''
     if jump and '<section class="hero">' in s:
         s = re.sub(r'(<section class="hero">.*?</h1>(?:\s*<div class="parties">.*?</div><!-- /parties -->)?)', lambda m: m.group(1) + '\n' + jump, s, count=1, flags=re.S)
+    # Keep research invitations separate from the dated text of the write-up.
+    s = re.sub(r'<!-- historian:start -->.*?<!-- historian:end -->\n?', '', s, flags=re.S)
+    if slug in HIST.PROJECTS:
+        s = s.replace('</main>', HIST.invitation(slug) + '</main>', 1)
     # how to cite the page, at the end of the body
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
@@ -2028,6 +2038,7 @@ def shared_checkout_note():
 
 if __name__ == '__main__':
     if shared_checkout_note(): print(shared_checkout_note())
+    HIST.build(PAGES)
     print('findings moved from index.html to findings.html:', absorb_findings())
     print('solution replays:', write_steps())
     import _catalogue_page as C                 # catalogue.html reads results.json and open PRs too: rebuilt every time

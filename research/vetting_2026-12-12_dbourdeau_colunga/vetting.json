@@ -1,0 +1,44 @@
+{
+ "8575": {
+  "date": "2026-12-12",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6697/download#page=12",
+   "extent": "One telegram in three copies, PDF pp. 10–15. The group sequence begins 16 32 59 03 21 62 71 04.",
+   "cipher": "Three pairs of sheets carry the same dispatch. After El señor the first line has sixteen two-digit groups. The text resumes with me encarga transcribir and introduces a forwarded telegram. The second sheet starts 47 28 41 73 09 59 28 before por medio de and closes with the name Enrique Colunga. No interlinear reading or attached clear version identified."
+  },
+  "prior_art": {
+   "decode": "No match in the DECODE list and views for Gobernación 17, service line 679 with 16 32 59 03 21 62 71 04.",
+   "tomokiyo": "No corresponding 1923-11-08 dispatch with 16 32 59 03 21 62 71 04 in the Cryptiana unsolved index.",
+   "lasry": "No GL entry identified for Enrique Colunga to Álvaro Obregón with groups 16 32 59 03 21 62 71 04.",
+   "edition": "The UNM record counts one encrypted message and two copies. The Breceda text on p. 9 and the Montes telegram on p. 16 are separate correspondence. No plaintext parallel was found in the six sheets.",
+   "literature": "No reading matching Gobernación 17, service line 679, 1923-11-08 and the opening 16 32 59 03 21 62 71 04 located in the Cryptologia and HistoCrypt metadata or the Spanish-language searches."
+  },
+  "key_check": "The comparison table in UNM 7272 p. 3 starts at 10 and does not directly cover 03 or 04. The Clave Enrique replay expects inputs in 01–27 and cannot be used directly on 32, 59 and 62. No matching table identified.",
+  "duplicates": "The original on pp. 10–11 and the impressions on pp. 12–13 and 14–15 agree on sender, date, service line and the opening groups. Neither the first row nor the second-sheet anchor matched a registry or issue entry.",
+  "searches": [
+   {
+    "query": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (4), UNM 6697, PDF pp. 10–15, Gobernación 17, service line 679",
+    "result": "The UNM record counts one encrypted message and two copies. The Breceda text on p. 9 and the Montes telegram on p. 16 are separate correspondence. No plaintext parallel was found in the six sheets."
+   },
+   {
+    "query": "Enrique Colunga to Álvaro Obregón, 1923-11-08, Gobernación 17, service line 679, telegrama descifrado",
+    "result": "No reading matching Gobernación 17, service line 679, 1923-11-08 and the opening 16 32 59 03 21 62 71 04 located in the Cryptologia and HistoCrypt metadata or the Spanish-language searches."
+   },
+   {
+    "query": "DECODE and Cryptoole, Gobernación 17, service line 679, 16 32 59 03 21 62 71 04",
+    "result": "No match in the DECODE list and views for Gobernación 17, service line 679 with 16 32 59 03 21 62 71 04. No corresponding Cryptoole sequence."
+   },
+   {
+    "query": "Cryptiana, GL, Enrique Colunga to Álvaro Obregón, 16 32 59 03 21 62 71 04",
+    "result": "No corresponding 1923-11-08 dispatch with 16 32 59 03 21 62 71 04 in the Cryptiana unsolved index. No GL entry identified for Enrique Colunga to Álvaro Obregón with groups 16 32 59 03 21 62 71 04."
+   },
+   {
+    "query": "Catalogue, leads and open issues, UNM 6697 16 32 59 03 21 62 71 04",
+    "result": "The original on pp. 10–11 and the impressions on pp. 12–13 and 14–15 agree on sender, date, service line and the opening groups. Neither the first row nor the second-sheet anchor matched a registry or issue entry."
+   }
+  ]
+ }
+}
