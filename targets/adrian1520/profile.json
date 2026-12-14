@@ -78,7 +78,7 @@
   ],
   "attack": "known plaintext",
   "first_date": "2026-10-28",
-  "last_date": "2026-11-09",
+  "last_date": "2026-12-14",
   "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -156,6 +156,24 @@
    ],
    "what": "Daniel's lead of 7 Nov: fol. 434 of PTR,LEG,2,1,100 (cipher original of the paragraphs of 24 Oct 1521) transcribed by shape and frozen, decoded with frozen K7, then compared with Danvila's printed decipherment (MHE XXXVIII pp. 547-549): K7 reads it almost word for word. Existing pair, so used for training, not validation: derived key K7b (K7 + 18 entries, declared, not re-validated) gives three more words of 2,1,19 (quiça, quitar, villas).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Zx = m added to key_K7b.json: the same looped-z shape stands for m in the sibling letters AGS PTR,LEG,2,1,23 (mariscal) and 2,1,30 (firmasse), public scans of archivoscomuneros.org. [tales] becomes {males}; 44/46 = 95.7%. Five sign-label changes proposed by Gemini from the image were not applied (candidate_fixes_unapplied.tsv); the one that would have read [vuestra] (dropping the dot of qx m.) failed the blind check.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Human blind check, one reader (williams_blindcheck_20261214/): the Zx sign of this letter and of 2,1,30 both matched the 2,1,23 m-sign, not the plain Z; a dot is present between m and mu. in line 2; four controls correct.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -167,9 +185,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.935,
+  "fraction_read": 0.957,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule, strict count (restored words not read): 46 cipher words, 28 certain, 15 probable, 2 restored (tales, vuestra), 1 unresolved (group fud.); 43 of 46 = 93.5% (97.8% with the restored words). Recount of 9 Nov 2026 after fol. 434 (key K7b): the first word {quiça} and {villas} are read, [juntar] is replaced by {quitar}. Earlier values: 0.87 (5 Nov, 40 of 46), 0.957.",
+  "fraction_read_source": "Daniel's rule, strict count (restored words not read): 46 cipher words, 28 certain, 16 probable, 1 restored (vuestra), 1 unresolved (group fud.); 44 of 46 = 95.7%. 14 Dec 2026: Zx = m from the sibling letters 2,1,23 and 2,1,30 (key_K7b.json) reads [tales] as {males}; human blind check in williams_blindcheck_20261214/. Before: 43 of 46 = 93.5% (9 Nov 2026). Recount of 9 Nov 2026 after fol. 434 (key K7b): the first word {quiça} and {villas} are read, [juntar] is replaced by {quitar}. Earlier values: 0.87 (5 Nov, 40 of 46), 0.957.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -198,6 +216,12 @@
     "role": "key or decipherment used",
     "note": "printed decipherment of the paragraphs of 24 Oct 1521, aligned with the cipher sheet fol. 434 to derive key K7b",
     "source": "Danvila, Memorial Histórico Español XXXVIII, pp. 547-549"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "note": "Zx = m from the sibling letters 2,1,23 and 2,1,30 ([tales] -> {males}); human blind check of the sign and of the dot in qx m.",
+    "date": "2026-12-14"
    }
   ],
   "gaps": [
@@ -207,7 +231,7 @@
     "detail": "no value in K7 or K7b; absent from fol. 434 (ful. = secreta is attested there, fud. is not)"
    },
    {
-    "item": "signs outside the key: first sign of [tales] (Zx), ro, and the two signs before mu. in [vuestra] (qx m.)",
+    "item": "signs outside the key: ro, and the two signs before mu. in [vuestra] (qx m.; the dot after m is confirmed on the image)",
     "blocker": "open-codes",
     "detail": "no value in K7 or K7b; no identical shape in fol. 434 (which always writes cim. mu.)"
    }
@@ -222,7 +246,7 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.935,
+    "read_share": 0.957,
     "summary": "On 9 September 1520 Adrian of Utrecht – Cardinal of Tortosa, regent of Castile for Charles V, and sixteen months later Pope Adrian VI – wrote from Valladolid while the Junta of the Comunidades was settling at Ávila. In the middle of the letter are six lines in cipher. Danvila, who printed the letter in 1897, noted only: “Sigue un párrafo cifrado que no ha podido traducirse”. The cipher is the Cardinal’s dotted code; we rebuilt it from his other letters of 1520–1521 whose plain text is known, validated it on a letter held out, and applied it to this paragraph. It tells what the Junta meant to do to the grandees: take from them the alcabalas and the towns that had belonged to the Crown.",
     "reading_review": {
      "grade": "B",

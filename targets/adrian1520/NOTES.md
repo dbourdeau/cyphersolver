@@ -92,7 +92,7 @@ Re-checked on 2 Nov 2026: no modern edition of the decipherments; Höfler (1880)
 ## Remaining gaps
 
 - The group fud. - blocker: open-codes; no value in K7 or K7b, and absent from fol. 434 (ful. = secreta is attested there; fud. is not). The lead of 7 Nov 2026 (fol. 434) was followed on 9 Nov: it gave the first word {quiça}, {quitar} and {villas} (key K7b)
-- Signs still outside the key: the first sign of [tales] (Zx), ‹ro›, and the two signs before mu. in [vuestra] (‹qx› ‹m.›) - blocker: open-codes; no value in K7 or K7b; fol. 434 has no identical shape and always writes cim. mu.
+- Signs still outside the key: ‹ro› (Zx = m since 14 Dec 2026, see the addendum), and the two signs before mu. in [vuestra] (‹qx› ‹m.›) - blocker: open-codes; no value in K7 or K7b; fol. 434 has no identical shape and always writes cim. mu.
 
 Not gaps of this reading: the struck-out cipher paragraph of 21 October 1520 (a different piece in the same code, not yet located on PARES), and the cipher sheet enclosed with the letter of 7 December 1521 (PTR,LEG,2,1,100, fol. 434), which is the cipher original of paragraphs Danvila prints deciphered (see Notes).
 
@@ -105,3 +105,9 @@ Not gaps of this reading: the struck-out cipher paragraph of 21 October 1520 (a 
 - [x] key-rebuild: K7 rebuilt from cipher/plain pairs of the Cardinal's other letters, with sign shapes re-read blind
 - [x] retry: 9 Nov 2026, the unread words retried with the derived key K7b (K7 + fol. 434 against Danvila MHE XXXVIII pp. 547-549, Daniel Bourdeau's lead of 7 Nov); three words gained, three left (fud., [tales], [vuestra])
 
+## Addendum, 14 Dec 2026: Zx = m (William L. L. Williams V, with Google Gemini and Claude)
+
+- The first sign of “‹?›ales” (Zx: a z-like sign with a closed loop at the foot) has the same shape as the sign that the sibling letters of Oct–Nov 1520 use for m: AGS PTR,LEG,2,1,23 p. 3 (“so. Zx g9 r ai 2 x 4 tri sa. mal.” = del mariscal de nauarra) and PTR,LEG,2,1,30 p. 1 (“7 ai phi Zx cf Yo” = (que si) firmasse). Gemini also cites PTR,LEG,2,1,32 p. 2 (“firme”); that one was not checked here. Public scans: archivoscomuneros.org, AGS_PTR_LEG_0002_0001_00{19,23,30,32}_b.pdf. With Zx = m added to key_K7b.json, Zx Bx ch h p = m a l e s, “a estos males” (“to these evils”). Graded probable, like the other K7b words.
+- Human blind check (`williams_blindcheck_20261214/`): one reader, shown the boxed sign of this letter and of 2,1,30 next to two examples (A = the 2,1,23 sign, B = the plain Z of line 4 here), chose A both times. All four controls on the same sheet were correct.
+- Not applied: Gemini also proposed five sign-label changes from the image (l. 2 ro → r and qx m. → qs m, l. 5 qx → qs and ti → Li, l. 6 dh → th). They are listed in `candidate_fixes_unapplied.tsv`. The blind check tested the second one: the reader saw a dot between m and mu. in line 2, so “qx m.” keeps its dot and [vuestra] stays restored, not read. The other four would only change grades (probable → certain), not the count, and were not blind-checked.
+- Count: 46 cipher words, 28 certain, 16 probable, 1 restored ([vuestra]), 1 unresolved (fud.); 44 of 46 = 95.7%.
