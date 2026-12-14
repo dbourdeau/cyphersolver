@@ -1,6 +1,6 @@
 # briggs1905 — cipher postcard to Samuel J. Briggs, Great Barrington to Canaan, 12 August 1905 (catalogue 5317, HCPortal 1092)
 
-Status: read, 34 of 34 cipher words; written up 11 Dec 2026 (`docs/briggs1905.html`). The key and the reading are Youngwoo Yoon's (GitHub
+Status: read in part across three postcards, 78 of 86 cipher words. The original 1905 card reads 34 of 34 cipher words and was written up 11 Dec 2026 (`docs/briggs1905.html`). The key and the reading are Youngwoo Yoon's (GitHub
 yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1737. The key replays exactly on the contributor's transcription and
 the text reads as English throughout. Compared with the scan (HCPortal media 3336, picture and message side, 3468 x 2298) on 11 Dec 2026, issue #1878 (Craig Vander Galien) and the review round of that day: all ten lines agree with the transcription, and the 6 of `6h292` on line 8 is visible, so "there" is sure.
 
@@ -9,6 +9,12 @@ Postcard in the Tobias Schrödel collection, published on HCPortal as cryptogram
 Massachusetts, and the message written round the photograph; address side to Samuel J. Briggs, Canaan, Connecticut,
 postmarked Great Barrington, 12 August 1905. Lead: catalogue 5317 (vetted 8 Dec 2026, verdict open; HCPortal marks it
 "Not solved").
+
+## Two later postcards
+
+Nicholas Gessler's Duke-hosted collection includes two later postcards to Mrs S. J. Briggs, Box 275, Canaan, Connecticut. Yoon's 1905 key gives connected English on the Ormond Beach card of 24 January 1907 and the Paso Robles card of 31 May 1908. Andrew Beling, with AI agents, applied the published key to these two cards. Each was transcribed twice from the images. [Site article](later_cards/WRITEUP.md) · [Readings, literal alternatives and replay](later_cards/README.md) · [Gessler collection, items N and O](https://people.duke.edu/~ng46/collections/crypto-paper.htm)
+
+The strict count is 16 of 22 words for Ormond Beach and 28 of 30 for Paso Robles. The counted holes are listed in [the word-count record](later_cards/word_counts.tsv). The hyphenated *to-day* counts as one word. The provisional literal distance `(286)`, the date, and the uncertain sign-off are outside the Paso Robles cipher-word count. The Ormond Beach date and initials are outside its count. The original card keeps its separate 34 of 34 measurement.
 
 ## The cipher
 
@@ -71,15 +77,33 @@ readable as cipher).
 - 6 of `6h292` (line 8) - read: 6, "there"; checked: image (contributor: a faint stroke under the watermark, compare `6h2` on line 5), image here (11 Dec 2026, issue #1878: a closed bowl and a rising stroke under the stamp, as `6h2` on line 5), decode ("down there" and "down here" both read); settled
 - the flourish after "With love" (line 10) - read: not read; checked: image (contributor), decode (n/a); perhaps a signature, extent unknown, not counted
 
+- 1907, line 1, `37cl482d` - read: [inclosed]; checked: image, decode, two transcriptions. The joined onset and cramped digit favor the period spelling in context.
+- 1907, line 2, `3mp94v37g` - read: [improving]; checked: image, decode, two transcriptions. Faint joined strokes remain.
+- 1907, line 3, `w216h29` - read: [weather]; checked: image, decode, two transcriptions. The first 2 is retraced.
+- 1907, line 3, `pl218176` - read: [pleasant]; checked: image, decode, two transcriptions. The joined opening looks d-like on both first passes.
+- 1907, line 3, `p29h1p8` - read: [perhaps]; checked: image, decode, two transcriptions. The two descenders and terminal 8 remain weak.
+- 1907, line 4, `b26629` - read: [better]; checked: image, decode, two transcriptions. The final 9 is faint.
+- 1907, closing initials - read: C.[7/T].R.; checked: image, decode scope, two transcriptions. Initials are in clear, with an angular middle sign.
+- 1908, line 6, `(286)` - read: (286), provisional literal distance; checked: image, decode, two transcriptions. The alternative is (est).
+- 1908, interlinear insertion - read: [south] after distance; checked: image, decode, two transcriptions. Both first choices give sotth. The alternate 5 and the caret support the reading.
+- 1908, line 9, `7917c38?4` - read: [Francisco]; checked: image, decode, two transcriptions. A 7-like initial and an overwritten sign give nrancis?o mechanically.
+- 1908, line 9, sign-off - read: ▽ki[p?]; checked: image, decode, two transcriptions. The drawn opening and the last stroke remain unresolved.
+
 ## Remaining gaps
 
 - The flourish after "With love" - blocker: illegible; perhaps a signature; not counted
 
+- Ormond Beach lines 1–4, six uncertain word forms - blocker: illegible. Weak or joined strokes on the supplied scan leave the bracketed forms partly dependent on context.
+- Ormond Beach closing initials - blocker: illegible. The middle sign may be T or 7.
+- Paso Robles interlinear word and line 9 place name - blocker: illegible. The uncertain signs make *south* and *Francisco* context-assisted.
+- Paso Robles parenthesized group - blocker: too-short. The numeral is legible and plausible as a distance. The single group leaves the function uncertain.
+- Paso Robles closing group - blocker: illegible. The opening drawing and final stroke remain unresolved.
+
 ## Escalation
 
-- [n/a] siblings: one card; no other card to or from Briggs is on HCPortal as far as the record shows (not searched further)
-- [n/a] clear-pages: the message is the cipher; the address side is in clear and names the recipient and towns
-- [n/a] known-keys: a digit-for-letter key of nine values, recovered from the card itself
-- [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's check of the HCPortal AI register: no reading
-- [x] key-rebuild: key replayed here on the transcription (replay.py), exact
+- [x] siblings: compared the two Gessler cards, both addressed to Mrs S. J. Briggs, with Yoon's earlier card and key.
+- [x] clear-pages: inspected the clear addresses, dates and photo captions for both later cards. They give context and no separate decipherment.
+- [x] known-keys: replayed Yoon's nine-digit key on the two later cards and the original 1905 control.
+- [x] print: catalogue 5317 vetting (DECODE, Cryptiana, Lasry, HCPortal register) and the contributor's HCPortal AI-register check found no prior 1905 reading. Gessler's collection and the saved repository searches supplied no earlier decipherment for either later card.
+- [x] key-rebuild: retained the published values after testing them on the adjacent witnesses. The remaining gaps concern handwriting, the distance group and the sign-off.
 - [x] retry: the transcription compared with the scan, 11 Dec 2026 (issue #1878): all ten lines agree, the 6 of `6h292` visible
