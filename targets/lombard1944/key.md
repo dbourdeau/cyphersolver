@@ -17,6 +17,8 @@ Reading order of the columns (0-based): 1 6 18 21 5 10 15 17 23 22 9 14 16 0 7 1
 Recovered as a permutation; its keyword is **not identified** (probably more words of the same poem: the ranks form at
 least 12 increasing runs of 2, 2, 5, 2, 2, 2, 2, 3, 4, 5, 1 and 1 positions, i.e. at least 12 distinct letters).
 
+One candidate wording that fits the order pattern (EST CHATOYANTES MOMENT DU SOLEIL EST, issue #1999) is recorded in NOTES.md; it is a fit, not an identification.
+
 Number of each column (1-based): 5 21 25 3 10 1 26 18 31 2 16 27 6 22 14 19 15 7 17 28 4 30 23 20 12 8 11 13 9 24 29
 
 Reading order of the columns (0-based): 5 9 3 20 0 12 17 25 28 4 26 24 27 14 16 10 18 7 15 23 1 13 22 29 2 6 11 19 30 21 8
