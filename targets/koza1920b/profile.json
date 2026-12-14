@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "target": "koza1920b",
+  "title": "Koza B, an order to travel and exchange carts, 29–30 September 1920",
+  "documents": [
+    {
+      "id": "K7",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 27, 33.",
+      "date": "29–30 September 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "2chp a 3fb, no.9, 2909, received on 29 and 30 September",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 67,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/K7/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=27",
+        "notes": "All four-digit groups on p.27, including damage. Exclude clear fields and comparison copies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two pairs per four-digit group. The first digit selects a row and the second a column in a partly alphabetical Russian substitution.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "width": "4",
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "sibling_key": "Koza A supplied the inferred matrix. Seven row labels were assigned for B."
+  },
+  "conditions": {
+    "attack": "sibling key",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No earlier decipherment located. CAW 645 and the 2014 operational collection remain unchecked.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "sibling key"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Separated the station copies by heading and body before fitting the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "The earlier substitution alone did not read K7.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "The matrix came from ciphertext-only recovery on earlier Koza traffic. Permuting row labels on groups 1–47 of both K7 copies gave a different key. No prior table or plaintext was supplied.",
+      "result": "partial",
+      "technique": [
+        "exhaustive search",
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "prediction",
+      "what": "The fixed rows give будет, обмен and двуколок on groups 48–67 of p.27. Page 33 supports the departure point separately. The sequence rests on the contributor’s record. No public freeze.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Compared the fixed result with label and position shuffles, then refitted the rows on shuffled samples.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Page 27 group 24 reads 4334. Fastov remains conjectural despite 4364 on p.33.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Whole-wire statistical verdict weak. Synthetic control underdetermined.",
+      "result": "partial",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.json",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The matrix came from ciphertext-only recovery on earlier Koza traffic. Permuting row labels on groups 1–47 of both K7 copies gave a different key. No prior table or plaintext was supplied.",
+    "key_evidence": "The fixed rows give будет, обмен and двуколок on groups 48–67 of p.27. Page 33 supports the departure point separately.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, partial key recovery and reading."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "K7",
+        "label": "K7 · 2chp a 3fb, no.9, 2909, received on 29 and 30 September · 29–30 September 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/K7/tape.txt",
+        "decryption": "texts/K7/decode.tsv",
+        "reading": "texts/K7/reading.txt",
+        "translation": "texts/K7/translation.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "An order to depart and be at a place probably called Belaya Tserkov. The second copy supports Fastov. An exchange of two-wheeled carts is mentioned.",
+        "cipher_words": 27,
+        "holes": 15,
+        "read_share": 0.444444,
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole."
+      }
+    ],
+    "fraction_read": 0.444444,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "12 literal words in 27 estimated words in words.tsv. Exclude clear fields and copies. Charge every supplied, doubtful or excluded word as a hole.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 117,
+      "types": 30,
+      "tokens_per_type": 3.9,
+      "score": -2.568,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.562,
+          "sd": 0.275,
+          "max": -4.575,
+          "z": 10.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.02,
+          "sd": 0.236,
+          "max": -2.659,
+          "z": 1.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.139,
+      "verdict": "weak",
+      "notes": "All primary pairs with the Russian scorer. Synthetic control underdetermined. The separation from shuffled refits is weak."
+    },
+    "gaps": [
+      {
+        "item": "Opening, reference after дополнение, date and closing fields",
+        "blocker": "no-key-material",
+        "detail": "The number and service codes lack a surviving key. The unused row and two rarely seen rows do not identify the remaining permutation."
+      },
+      {
+        "item": "Departure point, timing and destination",
+        "blocker": "too-short",
+        "detail": "The receipts disagree at 4334/4364, at the first letter of газсчетом and around the second place name. The copies give 22 and 23 where the expected ц would require 33."
+      },
+      {
+        "item": "Transition into the cart exchange and end of произведе[6?]",
+        "blocker": "illegible",
+        "detail": "The typescript has an overstrike and the manuscript breaks off early. No intact parallel resolves [17]дки or the last letter."
+      }
+    ]
+  }
+}
