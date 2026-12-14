@@ -1,6 +1,6 @@
 # Barocci 197, f. 669r · Greek cipher colophon
 
-Status: read in part.
+Status: in progress (read in part; write-up owed).
 
 The left black-ink column of Bodleian MS Barocci 197, f. 669r gives a first-person copying statement attributed to Galaktion Madarakis. The adjacent clear ownership text and red framing verses are separate witnesses. This collation records **8 exact word slots of 11** on f. 669r. The frozen first visual pass matched **46 of 66** positions using its provisional identifications, after treating the detached opening cross as punctuation for the comparison. Its pre-collation line lengths agree on 12 of 14 lines. The collated 66-sign candidate agrees with the earlier project transcript after image comparison. Six candidate signs retain doubts. [Official folio](https://digital.bodleian.ox.ac.uk/inquire/p/140c81bb-8fce-4d0a-92c8-8530ce75f0a1) · [Reading](reading.md) · [Translation](translation.md) · [Write-up](WRITEUP.md).
 
@@ -10,10 +10,10 @@ The source photographs are credited to Bodleian Libraries, University of Oxford.
 
 ## Transcription doubts
 
-- Line 1 - The detached cross is treated as punctuation. The next sign admits ζ or ξ on the target image. The separate nine-letter repetition in f. 380v supports ζ.
-- Line 4, sign 2 - The two λ look alike. The less likely σ gives ω in ἁμαρτωλός. The main replay keeps ο in ἁμαρτολός.
-- Line 9, sign 4 and line 10, sign 4 - The loop before θ and the tall sign joined to π support stigma and β respectively. Both remain uncertain. The clear note and print support the surname.
-- Line 13, sign 2 and line 14 - ζ in line 13 gives the expected verb stem. The last joined group has a dark spot above it and an extra hooked trace. τθ gives ψα. If the hook were an extra ν, the reading would be εγραψαν. Both the terminal shape and word remain open. [Detailed collation](evidence/COLLATED.tsv).
+- Detached cross and next sign (line 1) - read: cross as punctuation, next sign ζ; checked: image, decode, transcription; the detached cross is treated as punctuation. The next sign admits ζ or ξ on the target image. The separate nine-letter repetition in f. 380v supports ζ.
+- Sign 2 (line 4) - read: ο in ἁμαρτολός; checked: image, decode, transcription; the two λ look alike. The less likely σ gives ω in ἁμαρτωλός. The main replay keeps ο in ἁμαρτολός.
+- Sign 4 (lines 9 and 10) - read: stigma (line 9) and β (line 10); checked: image, decode, transcription; the loop before θ and the tall sign joined to π support stigma and β respectively. Both remain uncertain. The clear note and print support the surname.
+- Sign 2 (line 13) and last group (line 14) - read: ζ and ψα (ἔγραψα bracketed); checked: image, decode, transcription; ζ in line 13 gives the expected verb stem. The last joined group has a dark spot above it and an extra hooked trace. τθ gives ψα. If the hook were an extra ν, the reading would be εγραψαν. Both the terminal shape and word remain open. [Detailed collation](evidence/COLLATED.tsv).
 
 ## Remaining gaps
 
