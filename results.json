@@ -361,8 +361,8 @@
      "target": "**Unidentified writer (Great Barrington, Massachusetts) → Samuel J. Briggs (Canaan, Connecticut)**, cipher message on a picture postcard of the Gardner House, South Egremont, Tobias Schrödel collection, HCPortal cryptogram 1092 (catalogue 5317, C, removed; contributed by Youngwoo Yoon, issue #1737; not on DECODE)",
      "date": "12 Aug 1905",
      "landed": "10 Dec 2026",
-     "extent": "complete (34 of 34 cipher words)",
-     "result": "**Key recovered from the ciphertext alone by Youngwoo Yoon** (with ChatGPT): a partial substitution, the digits 1-9 for a e i o u t n s r, every other letter in clear; found from the word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists. The key replays on all 34 words (83 digits, 48 clear letters); the transcription was compared with the scan by Craig Vander Galien (issue #1878) and the review round. \"Pearl and I got here all right. Found all well. Had showers all the afternoon.\" HCPortal had it as not solved. Open: a flourish after \"With love\", not cipher.",
+     "extent": "read in part: the 1905 card complete (34 of 34 cipher words); two later cards read with the same key (44 of 52 words; 78 of 86 in all)",
+     "result": "**Key recovered from the ciphertext alone by Youngwoo Yoon** (with ChatGPT): a partial substitution, the digits 1-9 for a e i o u t n s r, every other letter in clear; found from the word patterns (all, all well, afternoon, showers, right, found) and checked against Norvig's word lists. The key replays on all 34 words (83 digits, 48 clear letters); the transcription was compared with the scan by Craig Vander Galien (issue #1878) and the review round. \"Pearl and I got here all right. Found all well. Had showers all the afternoon.\" HCPortal had it as not solved. Open: a flourish after \"With love\", not cipher. Two later cards to the same recipient (Ormond Beach, 24 Jan 1907; Paso Robles, 31 May 1908) were read with Yoon's key by ajbeling (PR #2106): 16 of 22 and 28 of 30 words, the rest bracketed.",
      "where": "[`targets/briggs1905/`](targets/briggs1905/) · [write-up](https://cyphersolver.com/briggs1905.html)"
     },
     {
@@ -8439,6 +8439,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Five cipher notes in the Kormchaia of Prokhor, Bishop of Sarai and Podon, given to the Ferapontov monastery (Perm State Humanitarian Pedagogical University, Perm. 1, ff. 131, 174, 180, 299 and a red marginal note; catalogue 3731, class B)",
+     "date": "third quarter of the 15th century",
+     "landed": "13 Dec 2026",
+     "extent": "&mdash;",
+     "result": "**Not solved.** Four notes after article endings and one red marginal note in a round, looped, Greek-looking script, with marks above the signs like the manuscript's superscript vowels. Tentatively, the opening signs of ff. 131, 174 and 180 are article numbers 21, 23 and 24 (Korogodina proposed 23 and 24), and a dot-framed group on f. 299 is 24 or 25; the words after them are unread. Old Permic and Arabic script ruled out on shape. Open: Korogodina 2022 (paywalled, not read) and better photographs than Pikhoya's 2001 plates",
+     "where": "[`targets/prokhor1470/`](targets/prokhor1470/) · [write-up](https://cyphersolver.com/prokhor1470.html)"
+    },
     {
      "target": "**Ibn al-Durayhim → Al-ʿAlāʾī, the patron · cipher 98v.10**",
      "date": "text c. 1330–1361; copy 15th c.",

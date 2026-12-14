@@ -1,0 +1,3 @@
+# Gough family papers at Birmingham
+
+The [Discovery entry](https://discovery.nationalarchives.gov.uk/details/r/ec891cf2-31a7-49e8-983e-5e13db642f6e) uses MS 3145/326/5 a-c. Following the [household accounts hierarchy](https://calmview.birmingham.gov.uk/CalmView/TreeBrowse.aspx?field=RefNo&key=MS+3145%2F5%2F5%2F6%2F8&src=CalmView.Catalog) to Bills and receipts, then Miscellaneous Bills, yielded [the current record](https://calmview.birmingham.gov.uk/CalmView/Record.aspx?id=MS+3145%2F5%2F5%2F6%2F8%2F13&src=CalmView.Catalog). The finding number Gough 326/5 a-c connects the two descriptions directly. The date is approximate. The archive gives three items and no sender. Catalogue 8588 covers the whole file.
