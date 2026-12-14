@@ -24,10 +24,10 @@ Run `python3 reconstruct.py` from this directory. It reads the two transcription
 
 ## Transcription doubts
 
-- 72439 (line 1, last) and 43053 (line 4, last) have darker final digits, apparently supplied in pen. Both independent readings give 9 and 3. Each appears in a recurring sequence. Faint marks after 71337 do not resolve into a group.
-- The archive OCR loses much of scan 4. It gives 29563 and 13372 where both readers see 20563 and 14372. The image readings are retained.
-- The newspaper flag glyph is hard to distinguish between 旗 and 旂. The input normalizes to 旗. The fitted table uses 旂 (2461) in all three places. The meaning “flag” is secure in all three places and counted as read. Modern Taiwan 旗 (8501) does not give the observed position under the small offsets.
-- The final 0 is visible. Padding would explain it, but its purpose is unverified.
+- 72439 (line 1, last group) and 43053 (line 4, last group) - read: 72439 and 43053; checked: image, decode, transcription; the final digits are darker, apparently supplied in pen. Both independent readings give 9 and 3, and each appears in a recurring sequence. Faint marks after 71337 do not resolve into a group.
+- 29563 and 13372 (scan 4) - read: 20563 and 14372; checked: image, decode, transcription; the archive OCR loses much of scan 4 and gives 29563 and 13372, while both readers see 20563 and 14372. The image readings are kept.
+- Flag glyph in the printed circular (blocks 23, 50, 56) - read: 旂 (standard 2461); checked: image, decode, transcription; the printed newspaper scan was compared by two readers, and the newspaper glyph is hard to tell from 旗, and the input normalizes to 旗. The fitted table uses 旂 in all three places. The meaning "flag" is secure and the three words count as read. Modern Taiwan 旗 (8501) does not give the observed position under the small offsets.
+- Final 0 (end of line 8) - read: 0; checked: image, decode, transcription; the 0 is visible after the seal block 0603 and is left out of the decode as a residual digit. Its purpose is unverified and it is outside the count.
 
 ## Remaining gaps
 
