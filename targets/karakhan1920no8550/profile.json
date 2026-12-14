@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "target": "karakhan1920no8550",
+  "title": "Karakhan’s dispatch 8550 to Kopp about an urgent payment to Davos, 12 November 1920",
+  "documents": [
+    {
+      "id": "6862",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 811, PDF p. 111",
+      "date": "12 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Lev Karakhan, Moscow to Viktor Kopp, Berlin.",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing, reference to dispatch 456 and signed close are in clear. No body plaintext was used."
+      },
+      "length": {
+        "tokens": 250,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=111",
+        "image_quality": "fair",
+        "notes": "50 groups in eight lines. The first pass retains two masks. A separate pass has four masks and differs at six of 246 mutually legible slots. The distinct count excludes masks."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional 19-column ragged transposition on the uninterrupted 250-slot body.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-13",
+    "human_role": "Andrew Beling directed the archival investigation, key recovery and reading with AI agents.",
+    "models": [
+      "GPT-6.3 Astra (high)",
+      "GPT-6.2 Sol (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6862 reports no exact reading. The adjacent 8557 is a different telegram with a different order."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Russian transliteration four-gram log likelihood",
+      "Fixed-rank positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "The first image transcription preserved 250 slots. GPT-6.2 Sol (high) independently transcribed the same folio before comparing the two versions."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "GPT-6.3 Astra (high) ran widths 12 through 35 with a Russian transliteration model. The order at width 19 gave the highest score."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "Width 19 scored 0.831693. Its best shuffle reached 0.170434 in trial 16. Across all widths, trial 6 at width 35 scored 0.646678, the highest of 936 shuffled fits. The seeds depend on width. Both the width and order were chosen on this message."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "result": "partial",
+      "what": "A provisional bilingual reading preserves the uncertainty over the addressee of the payment, the opening and the person in Holland."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The provisional rank was fitted to 250 ciphertext positions without a body crib. The reading is subject to review.",
+    "key_file": "key.json",
+    "key_evidence": "Both frozen tapes round-trip with one fixed order. The fitted score exceeds all shuffled fits in the saved search. There is no independent message test.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood with 39 shuffled refits per width",
+      "file": "recovery/expanded.tsv",
+      "tokens": 250,
+      "score": 0.831693,
+      "notes": "Width 19 scored 0.831693. Its best shuffle reached 0.170434 in trial 16. Across all widths, trial 6 at width 35 scored 0.646678, the highest of 936 shuffled fits. The seeds depend on width. Both the width and order were chosen on this message."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Daniel Bourdeau’s catalogue records the Polish intercept with its opening groups and earlier checks.",
+        "source": "https://cyphersolver.com/solve/6862.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, froze the full Warsaw tape and compared two transcriptions of the same witness.",
+        "source": "evidence/comparison.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered a provisional column order from ciphertext and supplied a marked bilingual reading.",
+        "covers": "provisional order for dispatch 8550",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Damaged names and amount",
+        "blocker": "workable",
+        "detail": "Compare the Davos recipient, damaged currency word and RFPERS with the reply or a clear copy. The preceding dispatch is numbered 456."
+      },
+      {
+        "item": "Key reuse across messages",
+        "blocker": "workable",
+        "detail": "The controls use shuffled versions of this dispatch. The cold reading transcribes the same leaf. Independent reuse of the rank remains open."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6862",
+        "label": "Davos payment, Karakhan dispatch 8550",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 42,
+        "holes": 20,
+        "summary": "The writer asks whether a payment was sent to a woman in Davos and urges prompt action if it was not.",
+        "note": "22 exact and 20 open editorial spans on the first projection. Separator and STOP spans are excluded. No repairs are counted as exact."
+      }
+    ]
+  }
+}
