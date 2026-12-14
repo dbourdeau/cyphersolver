@@ -7429,6 +7429,14 @@
    "note": "mfnpflrfp reads perleonem; one word, no outside check; targets/ambrosiana118/key.tsv."
   },
   {
+   "id": "k-lematin1895-bb",
+   "label": "B. B. notices, Le Matin 1895: Caesar shift 15 (plain a = cipher p)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from the pattern words idjydjgh (toujours) and yt ipxbt (je t'aime) of the 1895 B. B. series; targets/lematin1895auffay/decrypt.py."
+  },
+  {
    "id": "k-vb-schieber-i-720-dresden1913",
    "label": "Verkehrsbuch Schieber I setting 720, S.M.S. Dresden 1913",
    "kind": "rebuilt here",
@@ -12287,6 +12295,12 @@
    "note": "one word, nine letters of nine; no outside witness"
   },
   {
+   "key": "k-lematin1895-bb",
+   "target": "lematin1895auffay",
+   "how": "rebuilt from",
+   "note": "5 of 5 cipher words (26 letters) of the 19 Aug 1895 notice; too short for a statistical test"
+  },
+  {
    "key": "k-vb-schieber-i-720-dresden1913",
    "target": "dresden1913",
    "how": "rebuilt from",
@@ -14459,6 +14473,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ambrosiana118"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-bb"
   },
   {
    "source": "s-cyphersolver",
