@@ -1,0 +1,44 @@
+start	end	literal	russian	expected_latin	class	note
+1	1	V	в	V	exact	
+2	6	OTVET	ответ	OTVET	exact	
+7	9	TRI	три	TRI	exact	3 in 3249
+10	12	DVA	два	DVA	exact	2 in 3249
+13	19	CHETYRE	четыре	CHETYRE	exact	4 in 3249
+20	26	DEVIATQ	девять	DEVIATQ	exact	9 in 3249
+27	32	OSOBYI	Особый	OSOBYI	exact	Capitalization is editorial
+33	37	OTDEL	отдел	OTDEL	exact	
+38	38	X	[разделитель?]	X	separator	Inference from position
+39	39	V	В	V	exact	Initial, not expanded in literal text
+40	40	X	[разделитель?]	X	separator	Inference from position
+41	42	CH	Ч	CH	exact	Initial, not expanded in literal text
+43	43	X	[разделитель?]	X	separator	Inference from position
+44	44	K	К	K	exact	Initial, not expanded in literal text
+45	45	X	[разделитель?]	X	separator	Inference from position
+46	53	POREDAET	п[е]редаёт	PEREDAET	restored	O → E at position 2; E can represent Ё
+54	64	SLEVUIUSCEE	сле[д]ующее	SLEDUIUSCHEE	restored	V → D at position 4; with SCH for Щ, H is supplied after SC
+65	74	DVOETOCHIE	двоеточие	DVOETOCHIE	exact	A punctuation word, here retained as spoken
+75	78	DLIA	для	DLIA	exact	
+79	94	AVTOMACHICHESKOI	автома[т]ической	AVTOMATICHESKOI	restored	CH at positions 7–8 replaces T before the second ICH
+95	104	TELEFONNOI	телефонной	TELEFONNOI	exact	
+105	111	STANCII	станции	STANCII	exact	
+112	113	NA	на	NA	exact	
+114	116	DVA	два	DVA	exact	2 in 200
+117	120	NOLQ	ноль	NOLQ	exact	0 in 200
+121	124	NOLQ	ноль	NOLQ	exact	0 in 200
+125	131	NOMEROV	номеров	NOMEROV	exact	Numbers or lines in context
+132	140	NEOBHODIM	необходим	NEOBHODIM	exact	
+141	158	SAMORASPREDELITELQ	самораспределитель	SAMORASPREDELITELQ	exact	Literal technical word
+159	159	X	[разделитель?]	X	separator	May delimit opaque name or intervention
+160	173	ZELEBETTAUHLER	[ZELEBETTAUHLER]		unresolved	No secure segmentation, original spelling or identification
+174	174	X	[разделитель?]	X	separator	May delimit opaque name or intervention
+175	178	DLIA	для	DLIA	exact	
+179	189	KONTROLQNOI	контрольной	KONTROLQNOI	exact	
+190	196	STABCII	ста[н]ции	STANCII	restored	B → N at position 4
+197	198	NA	на	NA	exact	
+199	203	PIATQ	пять	PIATQ	exact	5 in 50
+204	207	NOLQ	ноль	NOLQ	exact	0 in 50
+208	214	NOMEROV	номеров	NOMEROV	exact	Numbers or lines in context
+215	223	NLOBHODIM	н[е]обходим	NEOBHODIM	restored	L → E at position 2
+224	229	TOLQKO	только	TOLQKO	exact	
+230	240	RONTROLQNYI	[к]онтрольный	KONTROLQNYI	restored	R → K at position 1
+241	249	KOMUTATOR	ком[м]утатор	KOMMUTATOR	restored	Modern conventional spelling doubles M

@@ -4,20 +4,23 @@ from importlib.util import module_from_spec, spec_from_file_location
 
 import numpy as np
 
-from replay import HERE, decrypt, load_key, stream
+from replay import DOCS, HERE, decrypt, load_key, stream
 
 spec = spec_from_file_location('rossia_replay', HERE.parent / 'rossia1920' / 'replay.py')
 rossia = module_from_spec(spec)
 spec.loader.exec_module(rossia)
 
 def main():
-    key = load_key()
-    ciphertext = stream(key)
-    order = key['order']
     corpus = rossia.load_frozen_wikipedia()
     held_out = rossia.translit_1921(corpus[int(0.6 * len(corpus)):], seed=1900, with_punct=True)
     _, probabilities = rossia.build_kn_probs(held_out, 4)
     log_prob = np.log(probabilities[4].ravel())
+    for doc in DOCS:
+        key = load_key(doc)
+        check(stream(key), key, log_prob)
+
+def check(ciphertext, key, log_prob):
+    order = key['order']
     actual = rossia.lp4(decrypt(ciphertext, order), log_prob)
     mean, sigma, maximum = rossia.random_baseline(ciphertext, order, int(key['indicator']), 2000, log_prob)
     assert actual > maximum

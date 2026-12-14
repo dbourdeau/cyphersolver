@@ -1,6 +1,6 @@
 # chemnitz1631: notes
 
-Status: in progress (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 83 of 89 cipher words (93.3%) with values from the row structure, 75 of 89 (84.3%) on glossed values alone; under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here. Catalogue lead 2570 stays open.)
+Status: in progress (maintainer review of 10 Dec 2026, round 33, PR #1679: Viktor Kvant's key table and reading give 84 of 89 cipher words (94.4%) with values from the row structure, 76 of 89 (85.4%) on glossed values alone (13 Dec 2026 update, PR #2174; 83 and 75 if sein on 00056 L2 stays siin as in the blind plate); under the bar either way, and his 18 relabels of the blind transcription are not yet checked on the images here, except the three signs on 00058L L3 checked on 13 Dec. Catalogue lead 2570 stays open.)
 
 **Contributor's status: partial reading** (the outcome class in profile.json says the same). 89 cipher words in the two bare passages of images 55
 and 56: 68 sure, 11 probable, 10 on values restored from the sense. Sure + probable = 79/89 = 88.8 %, under the
@@ -18,6 +18,7 @@ and 56: 68 sure, 11 probable, 10 on values restored from the sense. Sure + proba
   but on **144 groups, fewer than the 150 asked**. It is reported, not counted as a pass.
 - **Measure B (glosses of 58): pass.** Agreement 95.6 % on 91 letters vs 34.1 % for the best control (threshold
   fixed in advance: at least 0.30 above the best control).
+- **Two values added 13 Dec 2026 (PR #2174).** `t = i` and `z = d`, both witnessed on 00058L L3 *mündlich* (`2 9 m z 19 t y 5`, checked on the image by the reviewer); `y 5` is the c-h of the same word. `t = i` makes *feind* (00056 L3) a sure word. `d = w` stays a hole (never glossed). Image 58 left is no longer held out for any later test, since its glosses now extend the key.
 - The restored values (46=w, 29=b, 51=r, ligatures Sd=w and Sf=t, 10=c) are not in the 57 glosses; they are marked
   in key.tsv and in reading.md. 51=r also fits the near-cycle of 24 in the numbering (3, 27 = r).
 
@@ -119,6 +120,7 @@ tests in `verification/` (RFC 3161).
   (one value from the row structure, tested in v2), 3 I (inferred: *d* = w twice, the *i* stroke in *fe{i}nd*), 3 slips of the
   writer (*unter{w}eilen*, *da{s}*, *d{e}m*). With the structural values: **83 of 89 (93.3%)**; image 55 39 of 40, image 56
   44 of 49. On glossed values alone: 75 of 89 (84.3%). Either way under the bar: read in part.
+  Update of 13 Dec 2026 (PR #2174): two inferred signs now have a witness on 00058L L3 (*mündlich*), so *fe{i}nd* moves from I to W+S: **84 of 89 (94.4%)** with the structural values (image 56 45 of 49), **76 of 89 (85.4%)** on glossed values alone, holes 6 to 5. The count used in the profile is the 84 of 89. Still under the bar: read in part, status in progress.
 - **Relabels.** His `relabel_checks.md` lists 18 places where the reading departs from blind reader B (48 to 78, 24 to 27,
   21 to 31, the double-legged *p* and others), each with his description of a 6x crop. These are not checked on the
   Riksarkivet images here, and several change a word from nonsense to sense; by the round-32 precedent (philip1559) they are
@@ -132,7 +134,7 @@ tests in `verification/` (RFC 3161).
 ## Remaining gaps
 
 - image 55 and 56: 18 relabels of the blind transcription (relabel_checks.md) not checked on the images here - blocker: workable; Riksarkivet IIIF R0000624_00055, 00056 at full size
-- image 56: ge{w}ehr, ungetre{w}e (the sign d for w, never glossed) and fe{i}nd (inferred i stroke) - blocker: no-key-material; the sign is not glossed on 00057R or 00058L
+- image 56: ge{w}ehr, ungetre{w}e (the sign d for w, never glossed) - blocker: no-key-material; the sign is not glossed on 00057R or 00058L (fe{i}nd is sure since 13 Dec: t = i on 00058L L3)
 - unter{w}eilen (55), da{s}, d{e}m (56): the writer's slips, read as written - blocker: illegible
 - further Chemnitz letters in SE/RA/2106/F/XI/1392 - blocker: needs-physical-access; not digitised
 

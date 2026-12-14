@@ -1,0 +1,76 @@
+ALIGNMENT: 956 of 1302 aligned positions agree (73.4%)
+  A01: 23/26
+  A02: 17/24
+  A03: 17/23
+  A04: 8/18
+  A05: 13/21
+  A06: 22/25
+  A07: 17/24
+  A08: 19/24
+  A09: 17/24
+  A10: 21/24
+  A11: 22/27
+  A12: 10/12
+  A13: 0/0
+  A14: 0/1
+  A15: 21/23
+  A16: 22/24
+  A17: 21/24
+  A18: 18/20
+  A19: 17/24
+  A20: 19/24
+  A21: 21/22
+  A22: 24/27
+  A23: 22/28
+  A24: 18/22
+  A25: 17/22
+  A26: 24/26
+  A27: 17/22
+  B01: 18/38
+  B02: 17/22
+  B03: 17/27
+  B04: 6/11
+  B05: 10/23
+  B06: 14/26
+  B07: 15/25
+  B08: 23/29
+  B09: 20/28
+  B10: 18/26
+  B11: 20/25
+  B12: 23/26
+  B13: 17/28
+  B14: 17/26
+  B15: 19/24
+  B16: 8/12
+  B17: 0/0
+  B18: 16/24
+  B19: 4/4
+  B20: 17/25
+  B21: 17/23
+  B22: 15/27
+  B23: 18/22
+  B24: 13/18
+  B25: 18/27
+  B26: 12/18
+  B27: 3/3
+  C01: 22/26
+  C02: 14/22
+  C03: 17/22
+  C04: 14/22
+  C05: 17/28
+  C06: 10/14
+
+DECODE (Kolosova Ko.2 unchanged): sign positions 1037, letters 696, sign-hole share 0.334, runs 248; code tokens agreed 265, of which sure-listed 154
+runs: uetimo | iut | iohe | do | eti | a | t | i | llegada | pa | ma | i | ioi | i | sll | ga | ra | a | s | s | s | u | eq | n | i | aran | tn | ziend | i | m | ndo | na | e | en | ien | zir | p | rez | iian | en | iara | a | nocupado | t | u | req | i | scosas | n | afa | is | m | m | nda | zer | nhec | assa | uo | ispados | n | iodos | s | s | nenuero | na | dopare | e | n | iarpa | ar | s | nz | anei | i | i | a | diz | nuen | ozin | o | i | sa | emos | r | zio | a | uen | parezido | t | ia | ta | ga | s | puedanpassar | i | pueda | ainah | ar | enpresa | he | echoun | an | io | nper | ren | nenispruq | s | niu | anmateodiie | uen | a | i | s | s | iarenpassar | s | nz | cane | ornar | n | s | sfu | ar | en | sdi | i | gastare | en | gaa | enta | ue | n | dar | pon | a | e | udoe | s | s | n | nz | r | iq | e | a | ido | sto | n | spostas | pego | hizieg | n | iare | r | ra | s | i | ue | ndara | spostas | nfor | nentre | to | pa | ar | guraso | en | a | gurid | ue | nda | entrento | n | e | udo | enbiar | s | s | antuaiba | s | abra | zer | i | ra | o | era | o | en | n | ar | spostas | trecha | nte | ae | a | ibre | oste | zi | anas | gido | garaaneo | o | e | a | cordia | pondid | hec | o | a | ue | ren | entreg | ea | guni | en | perea | zer | a | e | uria | n | dar | r | enbiar | n | dado | sen | tadoizedu | s | s | n | n | o | s | n | tro | en | tado | enti | en | acosta | s | s | zensso | a | or | un | ecaudo
+
+T1 trigram: real -3.6273; permuted mean -5.4536 max -4.3375; Spanish 5th pct -3.8499 median -3.5155; real at Spanish percentile 17.9 -> PASS
+T2 word share: real 0.5198; mark M (Spanish 5th pct, same runs, same hole share) 0.4785; permuted p99 0.4745 max 0.5236 -> PASS
+
+T3 [Kolosova Ko.2, sure codes]: code tokens agreed 265, found in table 154 (58%), code types used 34; real -3.0684; permuted p99 -3.0575 -> MISS
+T3 [Tomokiyo Juan Manuel 1522]: code tokens agreed 265, found in table 18 (7%), code types used 6; real -3.4045; permuted p99 -3.0636 -> MISS
+T3 [upstream adrian1520 K7]: code tokens agreed 265, found in table 20 (8%), code types used 6; real -3.5913; permuted p99 -3.0160 -> MISS
+T3 [upstream sanchez1522]: code tokens agreed 265, found in table 37 (14%), code types used 11; real -3.6559; permuted p99 -3.1627 -> MISS
+T3 [upstream lopehurtado 1522]: code tokens agreed 265, found in table 7 (3%), code types used 3; real -3.3619; permuted p99 -2.9434 -> MISS
+T3 [Galende doc. 3 (wife)]: code tokens agreed 265, found in table 9 (3%), code types used 1; real -3.7029; permuted p99 -3.7029 -> MISS
+T3 [Galende doc. 4 (Villena)]: code tokens agreed 265, found in table 0: no windows -> NO RESULT
+

@@ -7427,6 +7427,38 @@
    "by": "Luca Müller with Claude",
    "year": null,
    "note": "mfnpflrfp reads perleonem; one word, no outside check; targets/ambrosiana118/key.tsv."
+  },
+  {
+   "id": "k-lematin1895-m",
+   "label": "M. notices, Le Matin January 1895: mixed-alphabet substitution, u written x or z (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from osaplej (janvier, after day numbers) and the pattern of yfxofxjv (toujours); targets/lematin1895m/key.tsv."
+  },
+  {
+   "id": "k-lematin1895-l13",
+   "label": "L. 13 notices, Le Matin 1895-96: Atbash (a = z, b = y, ... m = n)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Atbash, recognised from the groups (Elfh zeva ov = Vous avez le); targets/lematin1895l13/decrypt.py."
+  },
+  {
+   "id": "k-lematin1895-bb",
+   "label": "B. B. notices, Le Matin 1895: Caesar shift 15 (plain a = cipher p)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from the pattern words idjydjgh (toujours) and yt ipxbt (je t'aime) of the 1895 B. B. series; targets/lematin1895auffay/decrypt.py."
+  },
+  {
+   "id": "k-vb-schieber-i-720-dresden1913",
+   "label": "Verkehrsbuch Schieber I setting 720, S.M.S. Dresden 1913",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": 1913,
+   "note": "Slider setting recovered from the ciphertext alone: the only one of 1,000 that puts four of the eight groups on VB entries known from decrypted messages."
   }
  ],
  "links": [
@@ -12277,6 +12309,30 @@
    "target": "ambrosiana118",
    "how": "rebuilt from",
    "note": "one word, nine letters of nine; no outside witness"
+  },
+  {
+   "key": "k-lematin1895-m",
+   "target": "lematin1895m",
+   "how": "rebuilt from",
+   "note": "read in part: 46 of 51 cipher words (219 letters) in two notices, 13 and 19 Jan 1895; the other 5 after a one-letter correction of the print; statistical test pass"
+  },
+  {
+   "key": "k-lematin1895-l13",
+   "target": "lematin1895l13",
+   "how": "rebuilt from",
+   "note": "read: 35 of 37 cipher words (139 letters) in two notices, 13 Dec 1895 and 13 Jan 1896, 2 one-letter slips marked; statistical test pass"
+  },
+  {
+   "key": "k-lematin1895-bb",
+   "target": "lematin1895auffay",
+   "how": "rebuilt from",
+   "note": "read in part: 73 of 90 cipher words (479 letters) in twenty notices, 1 Feb - 19 Aug 1895, 88 with marked corrections; statistical test pass"
+  },
+  {
+   "key": "k-vb-schieber-i-720-dresden1913",
+   "target": "dresden1913",
+   "how": "rebuilt from",
+   "note": "4 of 8 code groups read; the other four need the codebook"
   }
  ],
  "sources": [
@@ -14445,6 +14501,22 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ambrosiana118"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-bb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-m"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-l13"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vb-schieber-i-720-dresden1913"
   }
  ],
  "unlinked": {
@@ -16289,6 +16361,11 @@
    "key": "k-slater1888-bowell-tupper-1895",
    "target": "macdonald1890",
    "note": "the 1895 offset 2002 does not read the 1890 telegram; Brown's numbers and all 25,000 simple shifts were also tested (NOTES, known-keys)"
+  },
+  {
+   "key": "k-vb-schieber-i-376-kz2208",
+   "target": "dresden1913",
+   "note": "setting 376 and the other period settings (469, 237, 718) give no reading (NOTES, known-keys)"
   }
  ]
 }

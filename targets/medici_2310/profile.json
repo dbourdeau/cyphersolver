@@ -1,0 +1,289 @@
+{
+ "schema_version": 1,
+ "target": "medici_2310",
+ "title": "Two bare Medici cipher slips in Italian and Latin: Otto di Guardia interrogation and Ludovico Corsini / Francesco del Giocondo homicide scandal (ASF MAP LXXII docs. 213-214, catalogue 2310)",
+ "documents": [
+  {
+   "id": "2310_213",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 213 (old c. 256), recto (IIIF id 79620, 1272x986 px; 12 lines in 2 blocks, bare) (catalogue 2310)",
+   "date": "c. 1512-1519 (early 16th-century Medici period, undated; Piero di Francesco del Giocondo born 1496)",
+   "year": 1515,
+   "country": "Italy",
+   "route": "Anonymous informant -> Medici circle (Florence)",
+   "places": {
+    "from": "Florence",
+    "to": "Florence"
+   },
+   "language": "it",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None: bare sign cipher slip with no gloss, no clear copy, and no matching key sheet in MAP LXXII 178-188, MAP CXIX 117-125, or Gabbrielli Vol. 1.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 689,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Transcribed from 4x deskewed line-segment crops of ASF MAP IIIF id 79620; right margin of L06-L11 partially obscured by water stain (11 ? tokens)."
+   }
+  },
+  {
+   "id": "2310_214",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 214 (old c. 257), recto (IIIF id 79622, 1252x585 px; 12 lines in 1 block, bare) (catalogue 2310)",
+   "date": "c. 1512-1519 (undated; mentions Francesco del Giocondo, Lisa uxore, and son Piero born 1496)",
+   "year": 1515,
+   "country": "Italy",
+   "route": "Anonymous informant -> Medici circle (Florence)",
+   "places": {
+    "from": "Florence",
+    "to": "Florence"
+   },
+   "language": "la",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None: bare sign cipher slip held completely untouched as blind out-of-sample holdout during ciphertext-only key fitting on doc. 213r.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 845,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Independently blind-transcribed by two isolated AI readers from 4x deskewed plates (Pass A 845 tokens, Pass B 846 tokens; 825/846 = 97.52% exact raw agreement, SM = 0.9758) prior to any decoding; raw passes frozen verbatim in verification/."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Florentine homophonic sign cipher over the 20-letter Renaissance Italian alphabet (V=U, J=I) with 2-5 homophones per vowel, 1-2 per consonant, geminate ss (mu), heavy numerical nulls (digits 1, 2, 3, 5, 6, 7, 8, 9 plus flat-top phi = ~33% of tokens), and secondary reuse of 9 for Latin/Latinate x (5x).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 45,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue #2310 (Class A, vetted 6 Nov 2026, open/unsolved).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "custom C null-aware 4-gram simulated annealing solver over it16-26-n4.npz",
+   "standalone replay verifier (verify_replay.py)",
+   "tools/holdout freeze/measure/check (RFC 3161 DigiCert)"
+  ],
+  "human_role": "Viktor Kvant selected catalogue #2310 and reviewed the decoded Italian/Latin texts and historical inferences; AI vision agents performed all transcriptions, SA solving, RFC 3161 holdout testing, and validation. No person compared individual cipher signs directly against the ASF scans.",
+  "models": [
+   "AI agents run by the contributor (Tydwerk)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "what": "Visually inspected all 19 MAP LXXII key pages (docs. 178-188), 9 MAP CXIX key sheets (docs. 117-125), and 47 Gabbrielli Vol. 1 sheets; none matched docs. 213-214.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "what": "Structural lag-MI analysis (z_MI1 = +12.20, z_MI2 = +5.48) and digit-run transition analysis showed digits 1-9 clustering at 1.44x random; custom C null-aware 4-gram simulated annealing on doc. 213r alone isolated digits 1,2,3,5,6,7,8,9 + flat-top phi as nulls (~33% of tokens) and recovered the 40-entry key_v1.tsv ciphertext-only in Italian.",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Two isolated blind AI readers transcribed untouched sister slip doc. 214r from 4x plates using neutral shape labels from doc. 213r L01-L03 alone (845 vs 846 tokens; 825/846 = 97.52% raw agreement, SM = 0.9758), with zero exposure to plaintext, key, or language.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Pre-registered tools/holdout H1 (frozen in MANIFEST_v1.sha256, DigiCert RFC 3161 at 2026-12-13T13:10:05Z, committed before measurement): doc. 213r-only key_v1.tsv measured once on raw blind doc. 214r (844 groups, 97.51% coverage): lex = 0.3707 vs best of 200 controls 0.1088 (mean 0.0390, z = 14.91, 0/200, p <= 0.005, bar 0.35): VALIDATED; tools/holdout/check.py valid.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Decoding doc. 214r revealed Renaissance Latin (while doc. 213r is Italian) and added 4 new strictly attested signs (\\=b, mu=ss, dplus=a, ^hb=i). Combined reading_words.tsv: 150/231 (64.9%) strict W, 202/231 (87.4%) W+W_typo, 29 H holes; verify_replay.py confirms 0 mismatches.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 468 tokens, 33 types, it-cinquecento order 4: reading -2.564 per letter; random keys -4.04 (z 5.2); key annealed onto shuffled ciphertext best -2.801 (mean -2.819, z 11.3); annealer on the real text -2.72. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 468,
+   "types": 33,
+   "tokens_per_type": 14.18,
+   "score": -2.564,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.04,
+     "sd": 0.283,
+     "max": -3.52,
+     "z": 5.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.819,
+     "sd": 0.023,
+     "max": -2.801,
+     "z": 11.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.72,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.564; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.72"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "40-entry key fitted strictly ciphertext-only on bare Italian slip doc. 213r, frozen with DigiCert RFC 3161, and validated on a frozen, untouched Latin sister slip doc. 214r (lex 0.3707 vs best control 0.1088, z = 14.91, 0/200); extended to 45 strictly attested entries after decoding doc. 214r (0 context-inferred entries).",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.649,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_words.tsv strict W count: 150/231 (64.9%) strict W (72/105 on doc213r, 78/126 on doc214r); 202/231 (87.4%) including 52 W_typo (scribal slips, abbreviations Ludo./Rafa./Franc^i, and 5x secondary 9=x); 29 open H holes.",
+  "codes_open": {
+   "open": 3,
+   "tokens_open": 16
+  },
+  "key_evidence": "Cross-slip out-of-sample holdout (verification/RESULT_v1.json, DigiCert RFC 3161 2026-12-13T13:10:05Z): 40-entry key from doc. 213r tested on doc. 214r yields lex 0.3707 vs 200 controls best 0.1088 (z = +14.91, 0/200 -> VALIDATED); plus docs/_validate.py PASS on 468 tokens (random keys z = 5.2, shuffled refit z = 11.3) and continuous Renaissance Latin sense on doc. 214r.",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "ciphertext-only break on doc. 213r, independent dual blind holdout validation on sister slip doc. 214r (RFC 3161, z=14.91, 0/200), diplomatic Italian & Latin readings, and historical identification, with Tydwerk",
+    "date": "2026-12-13"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "29 open holes (20 on doc. 213r including water-stained margin; 9 on doc. 214r)",
+    "blocker": "workable",
+    "detail": "Water-stained right margin of doc. 213r (L06-L11) and several short Latin/Italian stretches (e.g. L01 opening, L08-L09 atdistime/deinmine, L09 qpsicie ^x iso, L11 cechi qnltdo) remain open rather than context-inferred."
+   },
+   {
+    "item": "Secondary Latin x role of null digit 9 (5x) and possible d role of 1 (3x)",
+    "blocker": "workable",
+    "detail": "Digit 9 serves as primary null (40+x) and 5x as Latin/Latinate x (examinare, alexandri, maxime, uxore, dixisse); kept as empty null in deterministic 1-to-1 replay and graded W_typo."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "2310_213",
+    "label": "MAP LXXII 213 recto, blocks 1-2 (L01-L12)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 105,
+    "holes": 33,
+    "read_share": 0.686,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2173 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay 0 mismatches; Latin 214r and Italian 213r decryptions read as continuous sense; strict 64.9%, 87.4% with typos; RFC 3161 verified; blindness of the two AI readers is the contributor's account only; images not opened. B."
+    },
+    "summary": "Italian report on an Otto di Guardia interrogation ('li octo ad examinare il so compagno principale ... ala chorda'), mentions Pandolfo, Taddeo, al Magnifico, prudent action ('non fu tocho'), and movements at Pisa and fifteen days with Anton Francesco."
+   },
+   {
+    "doc": "2310_214",
+    "label": "MAP LXXII 214 recto, lines 1-12 (blind holdout)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.txt",
+    "language": "la",
+    "state": "read in part",
+    "cipher_words": 126,
+    "holes": 48,
+    "read_share": 0.619,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2173 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay 0 mismatches; Latin 214r and Italian 213r decryptions read as continuous sense; strict 64.9%, 87.4% with typos; RFC 3161 verified; blindness of the two AI readers is the contributor's account only; images not opened. B."
+    },
+    "summary": "Renaissance Latin report: Ludovico Corsini failed to appear when summoned for homicide; Raffaello son of Alessandro de [?Puis/Puccis] and Ludovico frequented the house of Francesco del Giocondo libidinis causa (Raffaello with Lisa uxore, Ludovico with son Piero), followed by a confrontation ('Insanis! nil ego quod displicere debeat tibi facio'), public largesses (food, clothing, money), and clandestine consultations aiming at surrender rather than death."
+   }
+  ]
+ }
+}

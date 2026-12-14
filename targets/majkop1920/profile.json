@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "majkop1920",
+ "title": "Soviet radiogram no. 1, MAJKOP, 22 November 1920, relayed by the Polish Second Army (CAW I.301.8.655 part 4, p. 75)",
+ "documents": [
+  {
+   "id": "7094",
+   "read": "read in part",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.655, part 4, PDF p. 75, folio 434, Second Army relay 3026",
+   "date": "22 Nov 1920",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "9AO to 1AC, intercepted by Polish field radio station no. 24 and relayed by the Second Army",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No interlinear decipherment on the page."
+   },
+   "length": {
+    "tokens": 37,
+    "distinct": 37,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=75",
+    "image_quality": "good",
+    "notes": "37 six-digit groups (two printed with five digits) from the typed tapes of p. 75; the heading announces 38. Compared with the scan by the maintainers' review (13 Dec 2026) and again when the folder was built."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Six-digit groups of three digit pairs. Each pair is a code 01-29 for a Cyrillic letter (3x10 table from the key word MAJKOP) plus an additive 164320 / 023461 alternating group by group, subtracted pair by pair mod 100.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "notes": "The key word stands in clear in the heading. The table follows the construction on the typed sheet Zatwor of CAW I.301.8.631 part 1 (p. 80); this table is not in that volume."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found for this message (catalogue vetting 8 Dec 2026, issue #2169 and the maintainers' review of 13 Dec 2026); Polish translation folders not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "published key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Maksym Sniezhko (ragEWHeG) rebuilt the table from the key word, found the additive and read the message with Claude; the maintainers compared the groups with the scan and replayed the decode.",
+  "tools": [
+   "Python scripts (table builder, additive test over all phases, Russian 4-gram scorer; contributor)",
+   "replay.py"
+  ],
+  "models": [
+   "Claude (Anthropic; version not stated in the issue)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "37 six-digit groups read from the scan (PDF p. 75): two printed with five digits, one with a lost digit, a broken zero typed as J in two groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Table rebuilt from the key word MAJKOP in the heading by the construction on the typed sheet Zatwor (CAW I.301.8.631 part 1, p. 80): rows of width 6, columns written from fixed start codes (01, 10, 20 / 29, 19, 09).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "statistics",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Additive tested at every phase: with the book's alternating 164320 / 023461 from the first digit all 106 readable pairs fall in 01-29, at other phases at most 45 (contributor's count; 109 and 45 in replay.py after the repairs).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Decode: ШЕСТЬ РАЦИЯ, ТРИ СЕМЬ СЕМЬ, ПРИБЫЛА, ОДИН ТРИ ЧАСОВ, ДЕВЯТЬ, НАЧ РАДИО, ВОЕНКОМ (with a 17/18 slip); the opening, the place, the second half and the names stay open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Review of issue #2169 (AI agent, for the maintainers): PDF hash equal to the audit file, groups equal the issue, table and additive reproduced on all 109 pairs. Folder build: p. 75 seen on the image, p. 80 of I.301.8.631 part 1 seen (start-code rule for N = 6 present, typed with 20 for 29); replay.py rebuilds the table from the key word and the decode. The book's 13-table claim not checked.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table is built from the key word in the heading by the construction on a typed sheet of the Polish book of solved Red Army keys, and the additive is the book's zmiennik; neither was tied to this message before. The decode reads in part.",
+  "key_evidence": "All 109 readable pairs fall in 01-29 with the table and the stated phase of the additive (other phases at most 48); the letters are Russian words; the table follows from the heading's key word, not from this text.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "table.tsv",
+  "provenance": "contributed",
+  "fraction_read": 0.44,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "strict_words.tsv over the unedited decode in decryption.tsv: 11 exact words; the other letters count as one hole per mean word length (4.45) per run, 14 holes; 25 cipher words in all.",
+  "verification": [
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "ragewheg",
+    "role": "new cipher with solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2169",
+    "note": "Table from the key word, additive, first reading (with Claude)"
+   },
+   {
+    "who": "ragewheg",
+    "role": "transcription",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2169",
+    "note": "The 37 groups and the tape repairs"
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "Catalogued and vetted the intercept (catalogue 7094)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Opening, place name, second half and names (14 holes)",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Two five-digit groups and the lost digit of group 3",
+    "blocker": "illegible"
+   },
+   {
+    "item": "The book's 13-table claim and the typo in the N = 6 start line of the Zatwor sheet",
+    "blocker": "workable"
+   },
+   {
+    "item": "Other MAJKOP-keyed traffic in the I.301.8.655 volumes",
+    "blocker": "not-attempted"
+   }
+  ],
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "The table comes from a key word and a published construction, not from fitting this text; the test is the 109 of 109 pairs in range, in replay.py."
+  },
+  "texts": [
+   {
+    "doc": "7094",
+    "language": "ru",
+    "state": "read in part",
+    "transcription": "ciphertext.tsv",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "A relay note of 22 November 1920: six radio sets arrived (at Tarkany?) at 13:00; the chief of radio and the commissar sign. Most of the message is open.",
+    "note": "Only 11 of 25 cipher words are read; the sense is a fragment.",
+    "cipher_words": 25,
+    "holes": 14,
+    "read_share": 0.44,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2169 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Groups checked on the scan of p. 75; table rebuilt from the key word and the additive reproduced (109 of 109 pairs); the words read are short and the sense is a relay note. The book's rule was checked only for the start codes on p. 80. A person's check is owed."
+    }
+   }
+  ]
+ }
+}
