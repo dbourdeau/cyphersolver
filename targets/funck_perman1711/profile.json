@@ -90,7 +90,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Viktor Kvant selected the 1711 Bender-Constantinople correspondence across four Riksarkivet volumes and directed the cross-volume blind holdout; AI agents transcribed, ran Soft Forward-Backward Semi-Markov EM, and executed the RFC 3161 verification.",
+  "human_role": "Viktor Kvant directed the cross-volume 1711 Diplomatica Turcica survey and reviewed the boustrophedon key structure; AI agents performed all training and blind holdout transcriptions, EM alignment, RFC 3161 holdout testing, and replay verification. No person compared individual cipher digits directly against the Riksarkivet scans.",
   "tools": [
    "Soft Forward-Backward Semi-Markov EM (Python)",
    "tools/holdout/freeze.py",
@@ -117,7 +117,7 @@
   {
    "date": "2026-12-13",
    "kind": "control",
-   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, commit 6bc9ac05e88, 2026-12-13T18:58:41Z) applying frozen 242-entry key_v1.tsv to untouched Funck 40006065 0070L-0070R (dual blind 301/305 = 98.69%, 305 tokens): coverage 0.9016 (275/305), char score 0.6845 vs 200 controls best 0.2797, mean 0.1689 (z = +12.52, 0/200, p <= 0.005); below the pre-registered 0.75 bar -> NOT VALIDATED (preserved honestly; 26 unseen vocabulary codes in 0070). Blind decode resolved obscure gloss on L12a ('utan åtalan falla'), caught a chancery substitution on L13b ('de swenske' vs gloss 'de Provinser'), and read blotted 'detta alt' on L14-15a.",
+   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, commit 6bc9ac05e88, 2026-12-13T18:58:41Z) applying frozen 242-entry key_v1.tsv to untouched Funck 40006065 0070L-0070R (dual blind 301/305 = 98.69%, 305 tokens): coverage 0.9016 (275/305), char score 0.6845 vs 200 controls best 0.2797, mean 0.1689 (z = +12.52, 0/200, p <= 0.005); below the pre-registered 0.75 bar -> NOT VALIDATED (preserved honestly; 26 unseen vocabulary codes in 0070). Blind decode resolved obscure gloss on L12a ('utan åtalan falla'), flagged a discrepancy to check on L13b ('de swenske' vs AI-read gloss 'de Provinser'), and read blotted 'detta alt' on L14-15a.",
    "technique": [
     "statistical test",
     "key matching"
@@ -175,9 +175,11 @@
     "decryption": "decryption_0070.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.902,
-    "note": "Pre-registered DigiCert RFC 3161 blind holdout: coverage 0.9016, char 0.6845 vs 200 controls best 0.2797 (z=+12.52, 0/200; NOT VALIDATED vs 0.75 bar). Resolved L12a 'utan åtalan falla', L13b 'de swenske' (vs gloss 'de Provinser'), and L14-15a 'detta alt'.",
-    "summary": "Thomas Funck reports from Constantinople on warnings delivered to the Grand Vizier regarding Muscovite troops marching into Pomerania through Poland, the security of Charles XII's proposed Ottoman/Tatar escort back through Poland, and representations made via Achmet Aga to both the Sultan and the Grand Vizier."
+    "read_share": 0.625,
+    "note": "Pre-registered DigiCert RFC 3161 blind holdout: token coverage 275/305 (90.16%), strict word-level sense reading 65/104 words (62.5%), char 0.6845 vs 200 controls best 0.2797 (z=+12.52, 0/200; NOT VALIDATED vs 0.75 bar). Flagged L13b discrepancy to check ('de swenske' vs AI-read gloss 'de Provinser'); see NOTES.md.",
+    "summary": "Thomas Funck reports from Constantinople on warnings delivered to the Grand Vizier regarding Muscovite troops marching into Pomerania through Poland, the security of Charles XII's proposed Ottoman/Tatar escort back through Poland, and representations made via Achmet Aga to both the Sultan and the Grand Vizier.",
+    "cipher_words": 104,
+    "holes": 39
    }
   ]
  }

@@ -32,7 +32,7 @@ Soft Forward-Backward Semi-Markov EM over the 72 clean glossed training blocks (
 
 ## 3. Pre-Registered DigiCert RFC 3161 Blind Holdout (`40006065 0070L–0070R`)
 
-- **Dual blind transcription** (`blind_reader_A_0070.txt`, `blind_reader_B_0070.txt`): two isolated readers transcribed only the dot-separated numbers of Thomas Funck's untouched 1711 dispatch `0070L–0070R` (18 runs, 305 tokens), achieving **301 / 305 (98.69%)** exact token agreement (the 4 diffs — two at the tight binding gutter — were adjudicated visually at 4× zoom on the full spread).
+- **Dual blind transcription** (`blind_reader_A_0070.txt`, `blind_reader_B_0070.txt`): two isolated AI vision sessions transcribed only the dot-separated numbers of Thomas Funck's untouched 1711 dispatch `0070L–0070R` (18 runs, 305 tokens), achieving **301 / 305 (98.69%)** exact token agreement (the 4 diffs — two at the tight binding gutter — were adjudicated visually at 4× zoom on the full spread).
 - **Pre-registration:** `PROTOCOL_v1.json`, `key_v1.tsv` (242 empirical entries), `holdout_0070.txt`, and `holdout_reference_0070.txt` were frozen in `MANIFEST_v1.sha256`, stamped with DigiCert RFC 3161 (`2026-12-13T18:58:41Z`), committed (`6bc9ac05e88`), and pushed to GitHub **before** running `tools/holdout/measure.py`.
 - **Measured result (`verification/RESULT_v1.json` — preserved unmodified):**
   - **Coverage:** **`0.9016` (275 / 305 tokens)**
@@ -53,3 +53,9 @@ python targets/funck_perman1711/verify_replay.py
 python tools/holdout/check.py funck_perman1711
 python docs/_check_profile.py funck_perman1711
 ```
+
+
+## Word-Level Sense Reading & Human Check Disclosure
+
+- **Word-level sense reading (`0070L–0070R`):** While frozen-key token coverage is `275 / 305` (`90.16%`), strict word-level sense reading (cipher words decoding cleanly without holes or single-letter slips) is **65 / 104 words (`62.5%`)**.
+- **AI transcription & RFC 3161 scope:** All transcriptions were performed by AI vision sessions; no person has yet compared individual cipher digits against the Riksarkivet scans. The DigiCert RFC 3161 stamp proves the frozen files existed unchanged prior to `measure.py`, not human image verification. See `NOTES.md` for full doubts, gaps, and escalation.
