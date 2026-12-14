@@ -1,4 +1,8 @@
-# ariosto1559: Ercole II d'Este to Claudio Ariosto, 23 April 1559 (catalogue 2159)
+# Ercole II to Claudio Ariosto, 23 April 1559, and Ariosto from Milan, 15 July 1559
+
+April is read in part. [July](#claudio-ariosto-milan-15-july-1559-catalogue-1566-c-1-only) is decoded, not read.
+
+## April edition (catalogue 2159)
 
 Status: read in part (Brice Dudout, 5 Nov 2026; 357 of 402 cipher words = 88.8% without restorations; key validated by our protocol, M5 0.605 against 0.155 on a held-out set, one measurement).
 
@@ -75,34 +79,107 @@ duke asks for news of the rivalry between [..] and "don Cesare" and "il marchese
 the unresolved "dastalla" of 41r:01 may be *Guastalla*; "il marchese" may be the marquis of Pescara. These are hypotheses,
 not counted and not checked. Four web searches found nothing decisive.
 
-## Not read, declared
+## Tests reported on 5 November 2026
 
-- **Ariosto c. 1** (15 Jul 1559, `targets/ercole1559`, WAINUT's target, still not solved): our frozen key was applied once,
-  unchanged, to WAINUT's public transcription (M5 0.189, controls 0.294) and once to our own copy from the image
-  (0.271 vs 0.204). It does not read c. 1. c. 1 is in Ariosto's own hand and has a sign not in 2159: probably another
-  table of the same family. Nothing is claimed for c. 1, and `targets/ercole1559` is not touched.
+- **Ariosto c. 1** failed both external tests. See the July section below and the original record in [validation.txt](validation.txt).
 - **Catalogue 2160** (Ercole II to "secretario domino Claudio", 8 Jan 1547, cc. 16-17): 8 cipher lines transcribed blind
   (455 tokens); another table (Latin-shaped bases, varied accents, bars and crosses as raised marks). The neighbouring
   public keys and our 2159 key were applied once each to its training lines (M5 <= 0.025, all under their controls);
   annealing did not converge. No key was frozen, so no measurement was made on its held-out lines. **Not solved**, and no
   file for it is included.
 
+## Claudio Ariosto, Milan, 15 July 1559 (catalogue 1566, c. 1 only)
+
+**Decoded, not read.** The method is “read with known key”. The [Estense images](https://edl-jarvis.cultura.gov.it/meta/iiif/f3fe3e9c-fffd-4baf-87d9-d5e2d4160635/manifest)
+show one cipher passage on Campori A, Ariosto, Claudio, c. 1r. The recipient is unnamed.
+The verso has no visible decipherment. The May letter in the same catalogue entry belongs to
+[ercole1559](../ercole1559/) and uses a different system.
+
+> … et per quanto **ha detto il S[ignor] Alesandro Gon[z]aga all[l?]'ambassator di Manto[u]a m[i?] dice che** la cap[itulatione] della pace non si intende haver luogo col Re futuro, il che non voglia Iddio.
+
+The proposed wording suggests a conversation with the ambassador of Mantua. The clause about the peace
+and the next king is in clear. Who is speaking at *dice* remains uncertain.
+See the [tentative Italian](july_reading.md) and [English gloss](july_translation.md).
+
+Brice Dudout (Europe chiffrée) found the July item and recovered the [April key](key.tsv)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). His [two July tests](validation.txt)
+failed his stated thresholds. WAINUT’s [first look](../ercole1559/transcription_c1_1559-07-15_FIRSTLOOK.txt)
+gave M5 0.189 against a best control of 0.294. Dudout’s own copy gave 0.271 against 0.204.
+Those results stand. The [new transcription](july_transcription.txt) places raised marks
+individually and distinguishes theta from 8. Both published value columns give the same
+[mechanical output](july_decryption.txt) for July. No value in the key has been changed.
+
+Craig Vander Galien directed the AI-assisted July transcription and proposed reading.
+OpenAI Codex checked the images, compared the readings and prepared the replay and notes.
+These reviews were internal. The proposed sentence was known during the final shape check.
+There was no blind July test or human palaeographic review. No July word has been checked independently of that sentence.
+
+## Transcription doubts
+
+The positions count signs and raised marks separately. See the native crops of the
+[first line](https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-418a-80ab-53b137e56a9d/1930,2150,630,166/full/0/default.jpg),
+[middle left](https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-418a-80ab-53b137e56a9d/430,2316,1180,208/full/0/default.jpg),
+[middle right](https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-418a-80ab-53b137e56a9d/1570,2305,1000,208/full/0/default.jpg)
+and [last line](https://edl-jarvis.cultura.gov.it/images/iiif/db/107b5235-ccea-418a-80ab-53b137e56a9d/435,2525,500,185/full/0/default.jpg).
+
+- Theta and raised marks (1r:1, 3–6) - read: q ^4 u ^0. Checked: image, decode, transcription. The narrow crossed oval differs from the two lobes of 8. A ring above the pointed v doubles t, giving *detto*.
+- Final stroke (1r:1, 10) - read: i? and a high slash. Checked: image, decode, transcription. WAINUT gives one final sign. Taking the slash as a separate ^1 gives *su*. The proposed title expands only the s and remains uncertain.
+- Crossed ink and peaks (1r:2, before 11 and at 14–16) - read: cancellation before y, then l ^5 a after 8 ^4. Checked: image, decode, transcription. WAINUT also distinguishes lambda and alpha. The first peak has a raised 5 and the second is bare. The name has one s.
+- Square (1r:2, 23) - read: B. Checked: image, decode, transcription. The key gives *Goneaga*. A proposed z also turns *seneamostrar* into *senza mostrar* at 40r:22. At 39v:06 z alone does not recover *apparenza*. The square remains e in the decryption.
+- Ring and figures (1r:2, 28–31) - read: 8 ^0 1 3. Checked: image, decode, transcription. WAINUT also saw separate baseline figures. The ring doubles l and 1 adds another l. All three survive in the reading, the third marked.
+- Pointed and rounded bases (1r:2, 46–49) - read: u ^9 u ^5. Checked: image, decode, transcription. WAINUT writes v then u. The first is pointed and the second is round, without the long stem of Q. The table maps both to t, giving *Mantota*. Reading u for the second is a proposal.
+- Last pi (1r:2, 50–53) - read: p ^5? q ^3. Checked: image, decode, transcription. WAINUT has 3 above pi. The stroke resembles the 5 immediately to its left, unlike the 3 above theta to its right. This gives *ma dice*. Only the alternative 3 gives *mi dice*.
+
+## Reproduction and extent
+
+Run from the repository root.
+
+```
+python targets/ariosto1559/replay.py
+python docs/_replay.py ariosto1559 --check
+python docs/_validate.py ariosto1559 --pairs targets/ariosto1559/july_validation.tsv
+python docs/_validate.py ariosto1559
+```
+
+The script verifies the source hashes with CRLF normalised to LF. It checks every line of both mechanical decryptions against the table’s
+`value_reading` column and writes the pairs without the clear words. Unvalued signs and
+unexpanded codes remain gaps. The generic TSV reader in `_reading_verdict.py` guesses the shape column
+when it sees this older header. The replay uses the named value column directly
+and compares the July reading only. It finds four
+changed words. The possible extra l matches the output literally but still counts as a
+fifth doubtful word, leaving **7 of 12** unmarked in the draft. The July sample is too short for the
+statistical test. The complete same-key target passes, dominated by April. This cannot
+validate July separately.
+
+The November edition’s 357 of 402 includes probable words. For the current strict
+word count, `word_counts()` uses the April list’s bare words, joins split words and
+counts the six occurrences of codes separately as holes of at least one word each.
+It withholds *satisfare* as flagged above, and *se* (39r:08), *consorte* (39r:14),
+*ch’ella* (40r:11 and 40vB:02) and *i* (40v:04) where the mechanical text differs.
+Only April counts toward the reading total, **256 of 408** cipher words. The April edition
+and its original review are unchanged.
+
 ## Remaining gaps
 
 - 39 unresolved cipher words (39r:07-08, 39r:19-21, 40r:12-16, 40v:02-04, 40v:12-13) - blocker: illegible; read the same in both blind passes, a third human reading at full resolution or a clear minute is needed.
 - Code numbers {22}, {24}, {25}{27} - blocker: open-codes; one place each, no defensible value ({23} restored by sense).
 - Identity of the countess, her husband and the count - blocker: needs-physical-access; Archivio di Stato di Modena not searched.
-- Ariosto c. 1 (targets/ercole1559) - blocker: no-key-material; our key does not fit it (two failed measurements).
+- July c. 1r, stroke after i and mark above pi - blocker: illegible. The image does not settle the abbreviation or the vowel.
+- July c. 1r, square, third l and rounded u - blocker: too-short. Each occurs once in this setting. A contemporary table or a clear copy could decide.
 - Catalogue 2160 - blocker: too-short; about 180 training signs in another table, no key frozen.
 
 ## Escalation
 
-- [x] siblings: Campori E cc. 50-51 (ercole1559), Ariosto c. 1 and Ercole II cc. 16-17 (2160) opened and compared; each is another table.
+- [x] siblings: Campori E cc. 50-51 (ercole1559), Ariosto c. 1 and Ercole II cc. 16-17 (2160) opened and compared. The revised c. 1 transcription supports the April table. The other two use different tables.
 - [x] clear-pages: the clear parts of cc. 39-41 are the letter itself, not a decipherment; no decipherment leaf in the file.
 - [x] known-keys: ercole1559, francescoeste1546, bresegno1548, alfonso1576 applied once each before learning; none fits.
 - [x] print: four web searches, DECODE and Cryptiana (Tomokiyo), and a fifth search on 5 Nov 2026 (edition of Ercole II's letters to Claudio Ariosto, 1559): no edition, calendar or study of this letter found; the likely printed source would be the Modena Cancelleria series (Carteggio ambasciatori, Venezia), not searched in print.
 - [x] key-rebuild: D = f found by reading after the measurement and confirmed by the blind shape sheet; codes studied (`{23}`).
 - [x] retry: every word retried with the reading key on both blind passes and regraded after the shape sheet.
+
+For July, both sides of the leaf were checked. The May gloss belongs to another system.
+The April square and the two readings of the last pi were tested without refitting the key.
+See [the search record](PRIOR_ART.md) for print, other copies and the limits of access.
 
 ## Prior work
 
@@ -115,6 +192,11 @@ Site write-up: `docs/ariosto1559.html` (5 Nov 2026). Portraits: sender from an e
 
 ## Credits
 
+For July, Dudout supplied the original lead and key, WAINUT the first transcription,
+and Craig Vander Galien the revised transcription and proposed reading.
+
+April credits follow.
+
 - `dudout`: transcription, key, validation, reading.
 - `lccompany` (WAINUT): pointer (lead 2159 from the Estense sweep, PR #242); their public transcription of c. 1 was used for
   the external test above, which failed.
@@ -124,3 +206,5 @@ Site write-up: `docs/ariosto1559.html` (5 Nov 2026). Portraits: sender from an e
 
 `transcription.txt` (blind transcription, reading copy), `decryption.txt` (mechanical decryption, no correction),
 `key.tsv` (CC BY 4.0), `validation.txt`, `reading.md`, `translation.md`, `profile.json`.
+
+The files prefixed `july_` cover c. 1. See also `PRIOR_ART.md`, `replay.py`, `replay.json`, `replay.tsv`, `validation.tsv` and `SHA256SUMS.txt`.

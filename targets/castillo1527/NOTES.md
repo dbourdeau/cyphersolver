@@ -1,14 +1,20 @@
 # Rodrigo del Castillo to Charles V, León, 12 May 1527
 
-Status: in progress. The round 33 review counted 115 of 142 cipher words. The revised reading gives 116 of 142 (81.7%). The original partial key was recovered from the ciphertext across both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
+Status: in progress. The round 33 review counted 115 of 142 cipher words. The 13 December revision gives 116 of 142 (81.7%). The original partial key was recovered from the ciphertext across both faces. A subsequent frozen test of a fresh recto-only fit missed both validation criteria (see below). Contributed by @minimumnz with OpenAI Codex (PR #1671, claim #1670).
 
 **Catalogue 4375. Work in progress.** The royal treasurer describes the passage from Hispaniola to Cape Honduras. He and the factor took a vessel for *quinientos e veinte pesos de oro*. He recalls the danger of the voyage, names the port of Trujillo, and says the governor had left two months earlier with seventy men on horseback. The later passage names León and Granada. A subsequent clause mentions the death of Hernández. Several words in that passage still depend on reconstruction.
+
+The [joint comparison](CHECKS.md) tests repeated signs without importing key values. The price alone favors 520 over the tested forms of 530. The final letter of Granada locates the extra capacity sign under either numeral. A [search on the independent verso labels](CHECKS.md#12-december-2026--finding-the-towns-without-their-boundaries) recovers the two names without supplying their lengths or the value of 3. The [town clue at 438](CHECKS.md#12-december-2026--can-the-town-passage-distinguish-fifteen-from-twenty) favors fifteen if the capacity initial belongs to the [same sign family](CHECKS.md#12-december-2026--does-186-actually-resemble-the-plume-at-438).
+
+The [passenger parallel](CHECKS.md#does-the-passenger-parallel-fit-with-its-possessive) supports the meaning of *flete*, but its *su* costs two edits. The [town comparison](CHECKS.md#can-the-two-other-bullseyes-decide-between-pueblos-and-puertos) depends on one spelling of *aribados*. Both readings remain provisional.
 
 A separate memorial by Castillo describes the factor and treasurer taking a ship to Honduras and reports **530 pesos**. The deciphered letter has **520**. On f. 179r.12–14 the signs read *quinientos e veinte*, with the word division spanning two manuscript lines. Both numbers should remain attached to their respective documents. The memorial names the shipowner Hernán Pérez and says Castillo paid the sum for which the judges on Hispaniola had required sureties. The edition supplies 1527 for this undated document. Its narrative extends through Castillo’s handover of the treasury books to his successor. The accounts date his own resumption of office after an interim treasurer to July 1528. The memorial also gives over a hundred horsemen where the cipher gives seventy. The difference alone does not establish which sum changed hands. [Colección Somoza I, document LXVIII, fol. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Handover to Tovilla, p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6) · [Treasury accounts, p. 38](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=38)
 
 Castillo presented his royal commission in person at Trujillo on 20 March 1527 and again before the council of León on 7 May. These entries establish that he was already in Trujillo by 20 March and in León five days before the date attributed to the letter. The proposed arrival on 5 March still depends on the cipher. [Colección Somoza XVII, document DCCCXXXVIII, PDF pp. 13–14](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
 
 On 9 March 1529 the accountant Andrés de Cereceda gave his own account of the journey. He said the officials found Salcedo absent, caught up with him in the valley of Olancho, and entered León with him on **6 May 1527**. He identified León and Granada as towns founded by Francisco Hernández. This supports the identification of the person in v.6–7, where the forename is abbreviated. The 6 May date concerns the overland journey to León. [Cereceda’s statement, doc. DCCCXXXVIII, PDF pp. 122–125](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=122)
+
+The [joint check of the two reported durations](CHECKS.md#how-closely-can-the-two-reported-durations-agree) finds a conflict even without fixing the landing day. On the proposed 5 March arrival, at least one duration differs by 26 days or more if measured in calendar months. The check also distinguishes the 1526 departure from a later account giving 1525.
 
 ## Manuscript and scope
 
@@ -28,12 +34,18 @@ Dudout reports 288/353 matching recto letters (81.6%) on a separate transcriptio
 
 ## Checking the reading
 
+The [prospective lexical test](CHECKS.md#13-december-2026--lexical-test-fixed-before-opening-two-new-sources) supports *[?cinco]* and *[?toneladas]*. Both modern sources also agree on some wrong answers in the controls.
+
+The [13 December boundary test](CHECKS.md#13-december-2026--the-unit-before-the-price) supports proposing *toneladas* at 193–201. The first letter is inferred from the word. The other eight are recoverable without the disputed passage. The number of tons, the following *[?por]* and the freight spelling remain open. The [adjacent phrase search](CHECKS.md#13-december-2026--adjacent-phrases-on-the-recto) also supports reading *con* at 74–76. Its initial c is a contextual inference. The [day comparison](CHECKS.md#13-december-2026--the-day-without-the-month) supports *cinco* at 62–66 with a contextual initial c. The month remains bracketed. Commit `23689398a` preserves the 119-word alignment. Earlier counts and training results below refer to their dated revisions. Commit `b061b0fb5` preserves the experimental 120-word alignment. The current edition brackets all four contextual proposals. The round 33 grade applies only to the earlier 27-hole text.
+
 - [Spanish reading](reading_es.txt) and [English translation](translation_en.txt) cover all 36 lines. Bracketed words are proposals. The Spanish retains several manuscript spellings. The abbreviation *nras* means *nuestras*. Ellipsis at the end marks the unfinished syntax.
 - [Line-by-line decipherment](decipherment.tsv) places the original sign labels beside the initial computer output and the current mechanical output. The latter uses [the working key](key.tsv) and only the position changes listed in [the visual review](shape_review.tsv). The [word alignment](word_alignment.tsv) gives each proposed reading, its first and last manuscript position, and its status. It carries the disagreements that remain between the key and editorial Spanish.
 - [Transcription](transcription.tsv) preserves the broad initial labels, in reading order. Numbers are visual group names. For example, `30` denotes one group. `?` on a label marks a local doubt. Names such as `hash` describe pen shapes. `∅` in the reviewed decode denotes a probable cancellation.
 - From this directory, `python replay.py --check` verifies each token and word span against the key, including both page totals. It checks the spelling of every word marked read after accent and u/v, i/y normalization.
 
-Of **142 cipher words, 116 (81.7%)** match the working key and 26 remain conjectural. The earlier 115/147 included five ordinary handwritten abbreviations among the holes. The Spanish and English editions enclose those words in ⟨ ⟩ and retain [?word] for doubtful readings. The 606 aligned body positions comprise 599 cipher positions, five cursive entries and two editing marks. Of the cipher positions, 451/599 (75.3%) belong to words counted as read. The freight span after *traer por* counts as one doubtful word. An alternative divides it into *el* and an unread word. This partial reading clears the project's numerical 80% threshold on the present segmentation. The automatic Spanish reading check finds three clean segments out of twelve and labels the marked edition “not a reading”. Human reading review remains pending. [Project counting convention](../../README.md#conventions)
+Of **142 cipher words, 116 (81.7%)** are counted as read and 26 remain conjectural. The earlier 115/147 included five ordinary handwritten abbreviations among the holes. The Spanish and English editions enclose those words in ⟨ ⟩ and retain [?word] for doubtful readings. The 606 aligned body positions comprise 599 cipher positions, five cursive entries and two editing marks. Of the cipher positions, 451/599 (75.3%) belong to words counted as read. The freight span after *traer por* counts as one doubtful word. An alternative divides it into *el* and an unread word. This partial reading clears the project's numerical 80% threshold on the present segmentation. The automatic Spanish reading check finds three clean segments out of twelve and labels the marked edition “not a reading”. Human reading review remains pending. [Project counting convention](../../README.md#conventions)
+
+The latest [check of the founding verb](CHECKS.md#13-december-2026--the-verb-before-the-founders-name) proposes *[?pobló]* from the 26 May parallel and the longer return on the stem at 462. This is a contextual b. The earlier trials below used an unassigned value and can be reproduced at commit `3cc67c988`. The first surname and the handwritten abbreviation remain provisional.
 
 ## How the key was recovered
 
@@ -86,6 +98,8 @@ A 1526 royal record gives a nearby example of singular *flete* in an account of 
 
 ### Where does the freight word end?
 
+The [four-volume comparison](CHECKS.md#13-december-2026--testing-fletes-hasta-at-full-length) finds *fletes hasta* in Osorio’s petition. Both faces require e where that pair puts s at 150. The plural with *asta* remains possible.
+
 The 20 and 26 May letters give direct evidence for two possible spellings of “until” in Castillo’s correspondence. Two readers checked the printed page images. The letter to Luis Vaca on 20 May has six examples of *asta* and one *hasta*. In the letter to Francisco de los Cobos on 26 May all four examples are *hasta*. For the same expression, the editions print *asta oy* on 20 May and *hasta oy* on 26 May. The four times the 26 May PDF text layer gives *basta* in these places, the page shows *hasta*. The 20 May text really does have *esto basta*, a separate use of the verb “to suffice.” Neither letter has prepositional *fasta*. The note at f. 131r records comparison with a document signed by notaries. The edition does not establish who penned the body of each letter. [20 May, ff. 131r–132r, PDF pp. 1–3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1) · [26 May, f. 133r, PDF p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1) · [Fourth example, f. 133v, PDF p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=3)
 
 This variation raises a question about the boundary at r.9.5. The proposed *fleyte hasta* assigns its sign to the beginning of *hasta*. Dividing instead as *fleytes asta* would assign it to the end of the freight word, while accounting for the same number of signs. The 1510 cédula above attests the plural *fleytes*. The Audiencia at Santo Domingo used *por fletes de ropas* in a report on cargo charges dated 10 February 1545. Neither passage supplies the plural in a sentence about transporting Castillo and Ibarra. Castillo’s own memorial uses the singular for their passage. [Provision 18, printed p. 235](https://www.gutenberg.org/cache/epub/56452/pg56452-images.html#Page_235) · [Santo Domingo, printed pp. 433–434](https://armada.defensa.gob.es/html/historiaarmada/tomo1/tomo_01_25_apendices.pdf#page=90)
@@ -110,7 +124,9 @@ Both models favor *hasta* from the surrounding letters alone. Castillo’s two M
 - The letter of 26 May (doc. XLVII, fol. 133) uses *hazer saber* in its opening and then gives the Cape Honduras arrival and the governor’s departure in a different order. The cipher already decodes *saber* in full, including *b* from a sign seen only once in the folio. The same letters appear in the unconstrained reviewed-shape run. This corroborates *saber*. The cipher gives *haler* for the preceding verb. At r.2.2 a long oblique meets the extreme left end of a 3’s top bar. At r.10.4 and v.10.15 the shorter oblique crosses inside the bar. On the same line r.2.19–20 has a long separate oblique immediately before a plain 3. At r.2.2 the long stroke could belong to the numeral or serve as a separator. The *z* of *hazer* remains conjectural. [Doc. XLVII, p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=1)
 - On 20 May Castillo used the same complete naming phrase, *que se llaman Leon e Granada*, as on the cipher verso. The f-shaped sign at v.8.2 has a short foot. At v.6.10 the stem returns left below the bar. A reader distinguished them from the images without the key. Using *e* for the short form gives *León*. The May letter supplies this singleton value by comparison. A search using 24 earlier documents also recovered *leon* in its best run after the account of the founding was excluded. The longer sign in the proposed *pobló* remains unresolved. [Doc. XLVI, fol. 131, p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=1) · [Solver comparisons](regional_trial.md)
 - At r.5.12 the freestanding preposition *a* uses the same sign `48` as the *a* of *saber* at r.2.6. The May 20 letter also uses *a cavsa* in an explanation. The two signs first transcribed as 9 at r.5.15 and r.15.10 had produced a conflict between *cagsa* and *peligro*. In the colour plate the former has a rounded head and a long leftward hook, as in both 9s of `99` at r.8.1. The latter has a triangular closed head with a projecting crossbar and straight descender, as in the 4 of `64` at r.16.11. The other standalone 4 at r.18.8 in *Truxillo* has a narrow curved eye, a long downturned crossarm and a shorter descender. It is distinguishable from the broad triangle at r.15.10 on both recto plates. The two singleton letter values depend on their words. Using the two corrected classes at revision `0b765b20` in the same 200-restart experiment gives *causa* (12 runs) and *peligro* (13 runs), both together in eight runs including the best (137, −2.1688). The prior editorial spelling *cabsa* can now be replaced by *causa*. The second *causa* on the verso uses a different sign for its initial *c*. [Doc. XLVI, p. 3](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=3)
-- In the date, *mar?o* fits *março* or *marzo* letter for letter at the four resolved positions. The fourth sign of *[?cinco]* has a closed upper loop. The comparable sign for *a* at r.3.6 in *a cabo* has an open upper arm. The 20 March treasury record supplies an upper bound. The unresolved sign in *mar?o* at r.4.14 matches the one in *hon?usas* at r.3.16, including the descending diagonal. Reading the first as ç/z and the second as d requires two values for this one shape or a copying error. The place name *Honduras* occurs in full later. Salcedo wrote from Trujillo in January and reported on 26 February that he was already seventeen leagues away, on the road to Nicaragua. Neither source fixes Castillo’s day of arrival at the port. [Salcedo, doc. XXXI, pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
+- In the date, *mar?o* fits *março* or *marzo* letter for letter at the four resolved positions. The fourth sign of *cinco* has a closed upper loop. The comparable sign for *a* at r.3.6 in *a cabo* has an open upper arm. The 20 March treasury record supplies an upper bound. The unresolved sign in *mar?o* at r.4.14 matches the one in *hon?usas* at r.3.16, including the descending diagonal. Reading the first as ç/z and the second as d requires two values for this one shape or a copying error. The place name *Honduras* occurs in full later. Salcedo wrote from Trujillo in January and reported on 26 February that he was already seventeen leagues away, on the road to Nicaragua. Neither source fixes Castillo’s day of arrival at the port. [Salcedo, doc. XXXI, pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2031.pdf#page=1)
+
+The [elapsed-time comparison](CHECKS.md#13-december-2026--how-precise-is-dos-meses) finds *dos meses que* in two other Castillo texts. In one petition the writers describe the same interval first as an estimate and then simply as two months.
 
 Diego de Albítez gives a second account of the governor's departure. Writing from Santo Domingo on 20 November 1527, he says he found Salcedo already in Trujillo, spent *quatro meses* there in detention, and left with him. Salcedo dates his own anchoring off Trujillo to the night of 24 October 1526. If Castillo landed on the proposed 5 March and the cipher's *dos meses* was exact, Salcedo would have left on 5 January, at most 73 days after he anchored. Albítez's four months and Castillo's two months cannot both be exact on that reading. Albítez witnessed the departure. Castillo learned of it on arrival. The treasury books record that Cisneros received Castillo, Ibarra and Cereceda into office together on 20 March. This dates the officials' reception and leaves the landing day open. [Albítez, doc. LXIII, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2063.pdf#page=2) · [Salcedo, doc. XXX, PDF p. 2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=2) · [Certificate from the treasury books, fol. 129, PDF pp. 199–200](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=199)
 
@@ -364,6 +380,15 @@ The surviving Casa de la Contratación passenger register covers September and O
 
 Another leg of the same journey supplies a check. Writing from León to Bishop Luis Vaca on 20 May 1527, Castillo said eight days had passed since the party reached *esta tierra*. He used eight days again when reporting that the factor Domingo de Ibarra had died on arrival. Counting back eight days from 20 May gives 12 May, or 13 May with inclusive counting. Cereceda dates the party’s entry into León to **6 May**, and the council recorded Castillo presenting his commission there on **7 May**. Castillo’s next letter, to Francisco de los Cobos on 26 May, explicitly dates Ibarra’s death at León to **15 May**. The bishop’s letter leaves the geographic scope of *esta tierra* open. Its relative intervals cannot supply an exact day for either event. The cipher’s *dos meses* likewise gives no independent calendar date for the earlier landing at Trujillo. **5 March** remains the closest fit to the cipher signs. [Eight days since arrival, printed p. 222](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=2) · [Death report and 20 May closing](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2046.pdf#page=4) · [Cereceda on 6 May](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=124) · [Castillo’s presentation](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13) · [15 May death and 26 May closing](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2047.pdf#page=4)
 
+The officers presented their commissions eight days apart
+in León. [Cereceda’s act, PDF pp. 21–23](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=21)
+records 20 March at Trujillo and 15 May at León. Compare
+[Castillo’s acts, pp. 13–14](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=13)
+on 20 March and 7 May. Taking the reported group arrival
+on 6 May literally gives delays of one day for Castillo
+and nine for Cereceda. Neither interval tells us how
+long they waited at Trujillo before 20 March.
+
 ## Dating the account that gives the freight as 530 pesos
 
 The 530-peso figure comes from Castillo’s undated account in the Muñoz collection, vol. 78, f. 191. The Somoza edition assigns it to 1527. That date fits the voyage described on the first page. It is too early for the document as printed. Near the end Castillo says he handed the gold and books to the incoming treasurer, Diego de la Tovilla. In notarial proceedings at Nicoya on 1 February 1529, Castillo described having rendered that account and said he was travelling to court. The accountant Andrés de Cereceda dates Tovilla’s arrival to November 1528. [Memorial, freight on p. 1](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Handover on p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=6) · [Nicoya proceedings, pp. 1–2](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2095.pdf#page=2) · [Cereceda’s account, f. 55](https://sajurin.enriquebolanos.org/docs/AVB-CS-T17-DOCUMENTO%20838.pdf#page=101)
@@ -529,6 +554,8 @@ Run `python trial.py real --reviewed-shapes --runs 200 --all-runs` for the full-
 
 ## The preposition before the price
 
+A [test across the two faces](CHECKS.md#can-the-town-passage-predict-the-initial-of-the-fare-connector) gives different results by direction. With surrounding letters learned on the training face only, the recto supplies a p/s pair for the town noun. Neither model learns that pair from the verso for use before the price.
+
 Immediately before the 520 pesos, the manuscript has the groups `24 26 threeStemBar` at r.12.4–6 (positions 202–204). Using only signs from accepted words outside the preposition gives **sor**, with 10, 5 and 8 other occurrences supporting its letters respectively. The likely Spanish is *por*. The initial sign has a long horizontal 2 and a crossed 4, like the final *s* of *nras* at r.16.10 and *es* at r.19.2. The earlier accepted *por* at r.8.14–16 uses 69 for *p* and the same final sign for *r*. An independent model reader checked the forms and counted the other occurrences. No distinctive stroke at 202 could be established from the plates. [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60) · [Second recto reproduction](https://journals.openedition.org/caravelle/docannexe/image/672/img-1.png)
 
 To test which letters Spanish context favours, run `python loop_check.py --two-values 24`. The test removes every word containing any of the fifteen occurrences of 24 from the evidence for the surrounding letters. The remaining 106 accepted words supply letters for 65 five-letter windows. The script first tries a single value for 24, then all 276 pairs in the model alphabet. Each site can take either member of a pair, with no prescribed number of sites for each value.
@@ -575,7 +602,7 @@ Salcedo wrote from Chequilta on **26 February 1527** that he had written from Tr
 
 The four months Albítez recalled spending in Trujillo can be tested without assuming a date for Castillo’s landing. Albítez says he found Salcedo already there. Salcedo anchored offshore on Wednesday 24 October, landed on Friday 26 October and took office on Saturday 27 October. Even counting four full calendar months from the day he landed brings us to 26 February, when the expedition was already inland. Albítez’s estimate is too rough to date Castillo’s arrival. Subtracting two calendar months from Castillo’s proposed 5 March gives 5 January. Salcedo’s letters allow that date if he wrote from Trujillo by then. They also allow a later departure. [Salcedo’s October approach](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=2) · [Landing and reception, p. 6](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2030.pdf#page=6) · [Archive entry for the February and November accounts](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/124795)
 
-Run `python calendar_check.py` for an internal comparison. Withhold the landing date (60–73), the elapsed time (343–350) and the entire verso from the letters used to build the key. The 65 remaining words marked read on the recto give `?in?o`, `mar?o`, `dos?eses` and, at verso positions 386–402, `setentadeacaual?o`. All seven letters of *setenta* have recto support. The cipher reports **seventy** horsemen. Castillo’s later memorial reports over a hundred plus men on foot. Herrera’s later chronicle puts **120** mounted men in readiness. These are different reports and the actual headcount remains unknown. [Castillo’s memorial, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Herrera, Década IV, book I, ch. VII](https://libros.uchile.cl/files/presses/1/monographs/84/submission/proof/files/assets/common/downloads/FI38P_0164.pdf#page=16)
+Run `python calendar_check.py` for an internal comparison. Withhold the landing date (60–73), the elapsed time (343–350) and the entire verso from the letters used to build the key. The 67 remaining words marked read on the recto give `?in?o`, `mar?o`, `dos?eses` and, at verso positions 386–402, `setentadeacaual?o`. All seven letters of *setenta* have recto support. The cipher reports **seventy** horsemen. Castillo’s later memorial reports over a hundred plus men on foot. Herrera’s later chronicle puts **120** mounted men in readiness. These are different reports and the actual headcount remains unknown. [Castillo’s memorial, f. 191](https://sajurin.enriquebolanos.org/docs/AVB-CS-T1-DOCUMENTO%2068.pdf#page=1) · [Herrera, Década IV, book I, ch. VII](https://libros.uchile.cl/files/presses/1/monographs/84/submission/proof/files/assets/common/downloads/FI38P_0164.pdf#page=16)
 
 ## The verb before Francisco Hernández
 
@@ -1478,6 +1505,8 @@ occurrences. The first uses `oHash`, with nine accepted
 *e* occurrences. It is the only proposed *c* for
 `oHash`. Assigning one global value of *c* to either
 class would therefore alter accepted words.
+
+The [comparison of all three proposed c sites](CHECKS.md#13-december-2026--do-the-three-proposed-c-signs-form-a-group) finds that 419 and 525 are close on the publisher’s verso, but the ranking changes with the reproduction and crop size. I retain the two e labels.
 
 An independent reader compared the disputed `oHash`
 on r.11.2 with the conjunction *e* at v.12.2 using only
@@ -9895,26 +9924,22 @@ for the point. The control 3 at r.2.20 is visible
 in (476, 190, 490, 206).
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 
-### Points after other occurrences of the capacity sign
+### Points after two different signs for a
 
-The detached point after the 3 at 191 has controls on
-the same face. At r.1.14 a 3 is followed by a point
-within the accepted *para* (positions 13–16). At
-r.3.6 points flank the 3 that gives the standalone
-preposition *a* (position 45). These uses put
-the point both inside a word and at a word boundary.
-In particular, the point after r.1.14 accompanies
-a sign needed for the reading, so a following point
-is insufficient evidence to cancel the 3 at 191.
-Keep the point outside the cipher stream and the
-omission in *quinze* marked as an emendation.
+At r.1.14 the 3 in *para* carries a point to its right.
+At r.3.6 the points flank an **8**, the standalone
+preposition *a* at position 45. Its lower loop closes
+back on itself. Both signs give **a** in the working
+key. Only *para* supplies a matching 3 here. Its point
+falls inside a word and the reading needs the preceding
+letter. A following point alone therefore cannot justify
+dropping the 3 at 191. Keep the omission in *quinze*
+marked as an emendation.
 
-On the 566 × 796 colour recto, inspect x418–480,
-y155–179 for *para*, x198–248, y207–230 for
-*a cabo*, and x338–366, y416–434 for the capacity
-sign and its point. Compare r.1.13–16 and r.3.5–7
-with the accepted alignment before interpreting
-the boundaries.
+Compare the reviewed groups in decipherment.tsv with the
+566 × 796 colour recto. Inspect x418–480, y155–179 for
+*para*, x198–248, y207–230 for *a cabo*, and x338–366,
+y416–434 for the capacity sign and its point.
 [Colour recto, PDF p. 60](https://www.archivonacional.go.cr/web/educativo/catalogo_pacifico.pdf#page=60)
 
 ### The shared suffix of the two proposed como groups
@@ -10084,11 +10109,11 @@ for face in ("179r", "179v"):
         print(face, a, pattern_at(signs, evidence, a, b))
 ~~~
 
-### The proposed day against the f of falta
+### The proposed day against the f of factor
 
 The highest-scoring unconstrained trial described
 above produced *finco*. On the colour recto, the
-`loopFcross` sign for **f** in *falta* at r.10.5
+`loopFcross` sign for **f** in *factor* at r.10.5
 has a broad lower oval, an upper loop, and two
 rightward strokes. The day initial at r.4.4 has
 a compact lower eye and a single long rightward
@@ -10157,3 +10182,5 @@ for face in ("179r", "179v"):
         print(face, pos, [(v, len(t)) for (s, v), t in types.items()
                           if s == signs[pos-1]])
 ~~~
+
+The [minimum word sets for the landing date](CHECKS.md#12-december-2026--how-few-words-locate-the-landing-date) isolate the dependence on sign 63 at position 71.
