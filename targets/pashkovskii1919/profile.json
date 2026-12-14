@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "target": "pashkovskii1919",
+  "title": "A request to bring Goncharov before a party court, Ukraine, circa 1919 · catalogue 9617",
+  "documents": [
+    {
+      "id": "10",
+      "read": "not read",
+      "shelfmark": "TsDAHOU, Kyiv, f. 1, op. 18, spr. 48, f. 10r–v, images 17–18",
+      "date": "Undated, circa 1919 by file only",
+      "year": 1919,
+      "country": "Ukraine",
+      "route": "P. Pash[k]ovskii [?] to comrades Rozan [?] and Drobin [?], place unknown",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No continuous clear counterpart or interlinear reading identified."
+      },
+      "length": {
+        "tokens": 237,
+        "distinct": 43,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://e.tsdahou.archives.gov.ua/static/files/106/1064570.jpg",
+        "corrections": 0,
+        "image_quality": "fair",
+        "notes": "Original input retained. See second.txt and Transcription doubts for variants. Cancelled 19 excluded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-digit substitution. Descending Cyrillic rows of up to nine places. Several letters have more than one number. The extent of shifted runs is uncertain.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 43,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading located in the archive file, catalogues, editions or discussion searched. See PRIOR_ART.md for limits."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "Google Gemini (transcription, key recovery, first reading and statistical comparisons)",
+      "OpenAI Codex (internal review, second transcription, collation, replay, translation and packaging)"
+    ],
+    "tools": [
+      "Python, Pillow, Cyphersolver replay and statistical validator, Russian Wikipedia corpus from stomoniakov1921"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Checked the Kyiv pencil entry, file 48, cipher lists and editions. No earlier decipherment identified.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Transcribed both sides before fitting. Set aside all of image 18 for the local comparison.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "what": "Reconstructed descending rows and homophones on the recto. Kept 32 assignments apart from four predictions for unseen pairs.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "prediction",
+      "what": "Applied only the 32 values to the untouched input for the back. They cover 88 of 100 positions and give неправомочним. No public timestamp for this local test.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tried five other maps from the same file, including the one recovered for 9616. None fits directly.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Proposed nine further values from the back. The seal and the signature remain conjectural.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Collated a second transcription and excluded guesses, repairs and unread fragments. Only 15 of 35 cipher words count.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Statistical validation (docs/_validate.py) with the Russian adapter, all proposals and all positions. The whole-letter score beats all six shuffled refits. The fabricated control was underdetermined.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The recto figures give descending rows and repeated letters without a period key or parallel plaintext. Inline clear words constrain later guesses only. The entire letter does not read securely.",
+    "key_evidence": "The 32 recto values predict the adjective неправомочним on the reverse in both transcriptions. Local comparison only.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-13",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "tokens": 236,
+      "types": 42,
+      "tokens_per_type": 5.62,
+      "score": -2.899,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.9,
+          "sd": 0.29,
+          "max": -5.185,
+          "z": 10.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.571,
+          "sd": 0.098,
+          "max": -3.46,
+          "z": 6.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.183,
+      "verdict": "pass",
+      "notes": "Retrospective. All active pairs, all proposed values. Open 21 and textual breaks split the stream. Russian language adapter in validate_ru.py."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "AI-assisted key recovery, transcription and partial interpretation of catalogue 9617."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "Located the separate pencil leaf in the Kyiv survey of file 48."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "The Russian corpus (Wikipedia contributors and tttzqw / Gemini 4 Carbon) used to fit and score the key."
+      }
+    ],
+    "fraction_read": 0.428571,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py checks the estimated boundaries in words.tsv against all pairs and the marked reading. S counts, H costs a word. Omit clear words, punctuation and the cancellation.",
+    "texts": [
+      {
+        "doc": "10",
+        "label": "Pencil letter about Goncharov, f. 10r–v",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The writer asks for party proceedings against Goncharov and severe punishment. A refusal to order a seal is plausible. The names remain uncertain.",
+        "note": "Only т and неправомочним are secure complete cipher words on the back under the recto key. Single brackets mark all conjectures and unresolved words.",
+        "cipher_words": 35,
+        "holes": 20,
+        "read_share": 0.428571,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2270 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-14",
+          "note": "Read reading.md as Russian: the front asks that Goncharov be brought before a party court and severely punished, the back declines something as outside the writer's authority (неправомочним); 15 of 35 cipher words are secure, the rest bracketed or holes, and the target is correctly labelled decoded, not read. replay.py, docs/_replay.py, transfer.py (z +15.0) and validate_ru.py reproduce the numbers. The recto-to-verso comparison is local, not a registered held-out test. Scan not opened. B for the stated gist only."
+        }
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Address, V01, V13",
+        "blocker": "illegible",
+        "detail": "The salutation and second name are faint. The cramped surname has conflicting pairs at V13.4 and V13.6. No corroborating signature."
+      },
+      {
+        "item": "R02–03, R05.4, R10.2–3",
+        "blocker": "illegible",
+        "detail": "The first digit in R02.10, the start of 23 and the ends of 29 and 38 are doubtful. The first verb also needs a letter."
+      },
+      {
+        "item": "R04–05",
+        "blocker": "too-short",
+        "detail": "Своя and о·еред lack a clear parallel. The single 21 may be 24. The two 09s in пренааь leave a repair even if 15 is 05."
+      },
+      {
+        "item": "R10–12 and V01",
+        "blocker": "too-short",
+        "detail": "Доповнение слагаю рекоменнацию and дание have no secure join or parallel. Both first passes give 15 twice in R12."
+      },
+      {
+        "item": "V02–08",
+        "blocker": "no-key-material",
+        "detail": "Only a structural guess gives 08. Pairs 25, 82, 68, 65 and the disputed 88 have no secure second context. The fold obscures V07.5."
+      },
+      {
+        "item": "V09.1–7",
+        "blocker": "too-short",
+        "detail": "Both transcribers give подимав. There is no parallel to establish the intended verb."
+      },
+      {
+        "item": "V09.8–V11.6",
+        "blocker": "no-key-material",
+        "detail": "The proposed infinitive, noun and verb depend on 74, 84, 55 and 54. No matching table or second message confirms those endings."
+      }
+    ]
+  }
+}

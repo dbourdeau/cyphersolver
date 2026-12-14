@@ -1,0 +1,75 @@
+# Held-out test of OUR proposals on f. 16r, one run, 17 Nov 2026 (AI worker). Windows: tests/holdout_places_windows.tsv
+# (Kolosova-only decode). FIT / BREAK / CANNOT TELL as defined in PLAN_round2.md; codes may be syllables.
+proposal	line	judgment	sequence with the proposed value (other values Kolosova sure only)
+P1 ru=y	A05	FIT	"... u·ge q y enbi-/aran" (y + verb is grammatical; left side unread)
+P1 ru=y	A06	CANNOT TELL	"en [rer] ziend· y · [sab] Papa": right neighbour a hole
+P1 ru=y	A08	FIT	"bien y enbiara otro [tao]"
+P1 ru=y	A12	BREAK	"no y que obispados q V. Al. queria hazer en Flandes" (no y que: ungrammatical)
+P1 ru=y	A19	BREAK	"sabemos que [rer] y r-vi-çio de [red]": "y rviçio" is not Spanish
+P1 ru=y	A20	CANNOT TELL	"bien que y [rer] ga": [rer] unread
+P1 ru=y	A22	BREAK	"i y pueda [pog] aina acabar la enpresa": "y y pueda"
+P1 ru=y	A23	CANNOT TELL	"·anbio y nper de ren": right side not a word
+P1 ru=y	A24	CANNOT TELL	"[sad] que y de nen is pruq": unclear
+P2 pif=lo(s)	A05	FIT	"· lo del [nuly] de ..."
+P2 pif=lo(s)	A06	FIT	"[sab] Papa lo mando asi"
+P2 pif=lo(s)	A07	FIT	"ge lo enbie a dezir" (old Spanish gelo = se lo)
+P2 pif=lo(s)	A11	FIT	"... lo de / no [ru] que obispados" (lo de = the matter of)
+P2 pif=lo(s)	A17	FIT	A16 "no quieren de-xar passar" / A17 "los lanz·ane·es" (with S06 = los)
+P2 pif=lo(s)	A23	CANNOT TELL	"lo [nunb] yo he·echo": right neighbour unread
+P3 ru=se	A05	FIT	"... q se enbi-/aran"
+P3 ru=se	A06	CANNOT TELL	right neighbour a hole
+P3 ru=se	A08	FIT	"bien se enbiara otro [tao]"
+P3 ru=se	A12	FIT	"no se que obispados q V. Al. queria hazer" (no sé qué obispados)
+P3 ru=se	A19	FIT	"que [rer] se-r-vi-çio de [red]" (servicio; ray = vi Kolosova sure, as a syllable)
+P3 ru=se	A20	CANNOT TELL	"bien que se [rer] ga": [rer] unread
+P3 ru=se	A22	FIT	"y se pueda [pog] aina acabar la enpresa"
+P3 ru=se	A23	CANNOT TELL	"·anbio se nper de ren"
+P3 ru=se	A24	FIT	"[sad] que se de n..." (que se dé)
+P3 ru=se	A26	CANNOT TELL	"y se [pifs] [roxs] de-xaren passar": right neighbours not Kolosova sure. NOTE: with our P2 and her doubtful rox this would read "y se los venecianos dexaren passar", which is awkward Spanish (one would expect "y si"); recorded as a warning, not a BREAK under the rule
+P4 red=V. Al.	A02	FIT	A01 "... ahora la le[t]ra de" / A02 "de V. Al. | y de ..."
+P4 red=V. Al.	A11	FIT	"· V. Al. manda·· [rer] zer"
+P4 red=V. Al.	A19	FIT	"servicio de V. Al. a ya ..." 
+P5 par=me	-	-	no closed occurrence on f. 16r
+P6 rer=parece	A06	FIT	"en pare-ziend·" (en pareciendo; weak)
+P6 rer=parece	A09	CANNOT TELL	"ni [rer] n ocupado"
+P6 rer=parece	A11	CANNOT TELL	"manda·· pare-zer esta n hecessaria": hole on the left
+P6 rer=parece	A18	CANNOT TELL	"que parece nuen [bam]"
+P6 rer=parece	A19	CANNOT TELL	"sabemos que parece [ru] r vi çio": [ru] unread
+P6 rer=parece	A20	BREAK	"parece pareçido al Papa" (both read: ungrammatical)
+P6 rer=parece	A20	BREAK	"bien que [ru] pare-ga": "parega" is not a word
+P6 rer=parece	A27	CANNOT TELL	"·ornar· pare-n aqui"
+P7 sab=el	A06	FIT	"el Papa lo mando asi"
+P7 sab=el	A07	CANNOT TELL	"dezir [sae] el ·pe/rez": [sae] unread, hole after
+P7 sab=el	A10	FIT	"··rrafa el de · de" (weak)
+P7 sab=el	A25	CANNOT TELL	"[sac] el [nunb] yo tengo"
+P8 sud=esto	A17	FIT	"y por esto y porque"
+P8 sud=esto	A21	FIT	"todo de estos [te] es" ([te] her doubtful aleman: "de estos alemanes")
+P9 sae=con	A07	FIT	"dezir con [sab]"
+P10 sef/sif=ducado	A24	FIT	"mil ducados aqui"
+P10 sef/sif=ducado	A27	FIT	"mil ducados"
+P11 rox=veneciano	-	-	only A26 (excluded)
+P12 noe=ocho	-	-	no occurrence
+P13 S08=re	-	-	no occurrence
+P14 S31=c	A03	FIT	"tengo es-c-r·i·o" (escrito, with two holes)
+P14 S31=c	A10	CANNOT TELL	"de c i s que"
+P14 S31=c	A16	FIT	"por do parece que no quieren"
+P14 S31=c	A17	FIT	"lanz-c-ane·es" (lanzcanetes)
+P14 S31=c	A18	FIT	"·o çinco mil suizos"
+P14 S31=c	A23	FIT	"he·echo un canbio"
+P14 S31=c	A25	FIT	"tengo cuen-/ta"
+#
+# VERDICTS (rule: pass = FIT >= 3 and BREAK = 0; miss = any BREAK, or >= 3 judgeable with < 3 FIT; no result = < 3 judgeable)
+# P1 ru = y            : FIT 2, BREAK 3  -> MISS
+# P2 pif/pef = lo(s)   : FIT 5, BREAK 0  -> PASS
+# P3 ru = se           : FIT 6, BREAK 0  -> PASS (warning at A26, see above)
+# P4 red = V. Al.      : FIT 3, BREAK 0  -> PASS
+# P5 par = me          : no place        -> NO RESULT
+# P6 rer = parece      : FIT 1, BREAK 2  -> MISS
+# P7 sab = el          : FIT 2, judgeable 2 -> NO RESULT
+# P8 sud = esto        : FIT 2           -> NO RESULT
+# P9 sae = con         : FIT 1           -> NO RESULT
+# P10 sef/sif = ducado : FIT 2           -> NO RESULT
+# P11 rox = veneciano  : no place        -> NO RESULT
+# P12 noe = ocho       : no place        -> NO RESULT
+# P13 S08 = re         : no place        -> NO RESULT
+# P14 S31 = c          : FIT 6, BREAK 0  -> PASS
