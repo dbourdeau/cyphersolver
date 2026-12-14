@@ -1,0 +1,64 @@
+{
+ "10644": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "facsimile",
+   "where": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=43",
+   "extent": "Pencil leaves 42–43. Read the two narrow strips at p. 43 with the first ten cipher strips at p. 44. The report records 15 November at 04:47. The year is inferred from the November traffic of the 460 series on pp. 44–50 and the dated November 1921 records in the file. The suffix looks like cb or ch. Stop after the Herbst report, before the separate MG traffic.",
+   "cipher": "The opening slip has 13 numeric positions after a damaged heading. The next leaf has 78 more (9, eight rows of 8, then 5), giving the reported 91. A question-mark group survives near the top of the second leaf. The doubled 199362 and final 247775 983442 388789 503311 are distinctive. The pencil marks do not supply a readable plaintext."
+  },
+  "prior_art": {
+   "decode": "No exact DECODE, HCPortal or Cryptoole match for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442.",
+   "tomokiyo": "No matching Cryptiana listing for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442.",
+   "lasry": "No matching Lasry entry for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442.",
+   "edition": "Inspected the archived form at Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF p. 43. The opening slip has 13 numeric positions after a damaged heading. The next leaf has 78 more (9, eight rows of 8, then 5), giving the reported 91. A question-mark group survives near the top of the second leaf. The doubled 199362 and final 247775 983442 388789 503311 are distinctive. The pencil marks do not supply a readable plaintext.",
+   "literature": "No matching reading for RAK to HG, 91-group radiogram 1100, 15 November 1921 (year inferred) located in dated web searches or the HistoCrypt and Cryptologia indexes."
+  },
+  "key_check": "No corresponding key or typed reading identified. A pencil mark above the opening is insufficient to assign a value. The damaged preamble makes the call signs uncertain. No key tested.",
+  "duplicates": "No matching open claim or project item by group sequence, call and number. The single token 411238 overlaps a Spanish archival reference. The 1100/ch search in worked notes crosses a word boundary. Distinct from the 448 second part (#9592) and the HPK intercept (#9593) in the same packet.",
+  "searches": [
+   {
+    "query": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=43",
+    "result": "Inspected the archived form at Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF p. 43. The opening slip has 13 numeric positions after a damaged heading. The next leaf has 78 more (9, eight rows of 8, then 5), giving the reported 91. A question-mark group survives near the top of the second leaf. The doubled 199362 and final 247775 983442 388789 503311 are distinctive. The pencil marks do not supply a readable plaintext."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole / 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442",
+    "result": "No exact DECODE, HCPortal or Cryptoole match for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442."
+   },
+   {
+    "query": "Cryptiana and Lasry / 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442",
+    "result": "No matching Cryptiana listing for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442. No matching Lasry entry for 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442."
+   },
+   {
+    "query": "Project, leads, targets and GitHub open claims / 1100 RAK, Herbst RAK, 998759 949368, 199362 199362, 247775 983442",
+    "result": "No matching open claim or project item by group sequence, call and number. The single token 411238 overlaps a Spanish archival reference. The 1100/ch search in worked notes crosses a word boundary. Distinct from the 448 second part (#9592) and the HPK intercept (#9593) in the same packet."
+   },
+   {
+    "query": "\"1100/ch\" \"RAK\" Soviet radio Poland November 1921 cipher intercept",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"1100/cb\" \"15 listopada 1921\" przechwycona radiostacja Herbst RAK szyfr",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"998759\" \"949368\" Soviet 1921 cipher telegram decryption",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"I.301.8.657\" 15 listopada 1921 radiodepesza odczytana 91 grup Herbst",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"199362 199362\" radiogram \"748081\"",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "Local OCR comparison, printed six-digit groups from leaves 42 and 43",
+    "result": "Across 6,382 cached OCR extracts in the pdf6 series, no single extract contained two distinct queried groups after stripping non-digits. OCR failed on the source itself, so this does not exclude another witness."
+   }
+  ]
+ }
+}

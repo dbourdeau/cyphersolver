@@ -1,0 +1,7 @@
+# 6659: English translation
+
+Translation of 6659_reading.md (catalogue 6659, disp. 41259, 15 Sep 1920). Square brackets mark the English for the bracketed Polish words (holes); a bracketed Polish word is one that rests on a grade C or open unit or has a supplied or changed letter.
+
+## Translation
+
+[…] of [7] [September] under no. 18 […] is [communicated]: in connection with our offensive on the Zbrucz a new plan has […]ł (an unread verb) of […]-ing the [Ukrainian] army: by way of […]e offensive to [cross] na […] ukraińsk (onto […] Ukrainian […]: the noun after na is unread, and [przej]ść, "to cross", rests on a value of the 652 lane) in the direction of Ode[ssa], that is along the Dniester and the railway line, in order to develop [there] […] […] for action against the [Bolsheviks]. [However], na [wypadek] nie[powod]ze[ń] [ukraińskich] (in [case] of [Ukrainian] [reverses]: the condition is mostly supplied), it is necessary [to continue] to [trakt]ować (a proposed verb, "to negotiate": only the ending ować is read) [with] the Romanian [government] o przetransport[…] [wojsk] […] (about the transport[ing] of the […] troops: the ending of the verbal noun and the word after wojsk are unread). Through Romania to U. Literal note: the first part proposes the offensive of the Ukrainian army towards Odessa; the second, conditional part (in case of reverses) is a separate instruction to keep negotiating with Romania about a transit.

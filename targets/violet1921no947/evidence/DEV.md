@@ -1,0 +1,1 @@
+The extended run found a much stronger order in 907-b. Compare both extended fits with 19 equally long shuffled refits, same width. These are controls at the selected width and reconstruction, not a selection-adjusted result. Preserve the lower-budget and alternative trials.

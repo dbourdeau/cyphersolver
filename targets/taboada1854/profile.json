@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "target": "taboada1854",
+  "title": "Manuel Taboada to Anselmo Rojo, July 1854",
+  "documents": [
+    {
+      "id": "aht-rojo-ii-f152",
+      "read": "read in part",
+      "shelfmark": "Archivo Histórico de Tucumán, Colección Anselmo Rojo, vol. II, f. 152, stamp 000153. Facundo Nanni, Andes 35(1), 2024, p. 98 fig. 3.",
+      "date": "18 July 1854 (Nanni’s caption)",
+      "year": 1854,
+      "country": "Argentina",
+      "route": "Manuel Taboada to Anselmo Rojo",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No matching plaintext located for this photographed face. An earlier study reconstructs five corpus keys, with its exact-leaf coverage unresolved."
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two separate Sol high transcriptions of Nanni’s figure 3. Both froze the 21 visible baselines before reading the other pass.",
+        "image_quality": "fair",
+        "notes": "Short connected strokes and the handwritten corrections are sometimes indistinct. The caption date differs from the body’s stated weekday."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "A letter substitution using digit-like and cursive forms. The two label inventories differ for short and joined forms.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Manuel García Soriano recovered five keys from the wider correspondence in 1954. Coverage of this face and key number remain unresolved. Nanni prints the figure and a separately presented example for Urquiza.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling directed and curated the research. Two AI sessions transcribed and worked on the same photograph separately.",
+    "models": [
+      "Sol high"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Transcribe 21 visible lines in two separate passes with provisional glyph labels. Keep both local freezes.",
+      "result": "worked"
+    },
+    {
+      "kind": "crib",
+      "technique": [
+        "repeat/pattern analysis",
+        "crib testing",
+        "manual reconstruction"
+      ],
+      "what": "Test para el general against the same three sign clusters in rows 3 and 4. General Alvarado also recurs across rows 11 and 12.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Reapply the first table outside rows 3 and 4. With the exact crib groups removed everywhere, seven distinct words match in 47 windows. The best of 9,999 shuffled tables scores four.",
+      "result": "worked"
+    },
+    {
+      "kind": "prediction",
+      "what": "Apply the expanded table to Nanni’s printed 79I743C. Literal, lower-case, and digit-1 variants fail to produce the full Urquiza. The lower-case i variant aligns urqu only.",
+      "result": "failed"
+    },
+    {
+      "kind": "reading",
+      "what": "Compare independently replayed anchors and adjudicate variants around hoi, todo and me dice. Prepare a provisional full-face reading and translation with unresolved forms marked.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Replay all 196 positions with the frozen cold mapping. Mark 39 previously unbracketed mismatches and retain the 34 pre-existing holes.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Both partial maps were developed from repeated ciphertext on the photographed face and probable Spanish words.",
+    "key_evidence": "The title and surname repeat on a separate lower stretch of the same face. The exact-crib-exclusion control supports the partial map within f. 152. The printed Urquiza comparison does not establish a full transfer.",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key",
+      "key recovered"
+    ],
+    "fraction_read": 0.6275510204081632,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "positional.tsv and verify_positions.py count 123 exact frozen-cold matches and 73 holes across 196 editorial word positions.",
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "manuelgarciasoriano",
+        "role": "prior solution",
+        "date": "1954",
+        "covers": "five keys in the Rojo corpus, with f. 152 coverage unverified",
+        "source": "https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/4606/5044#page=6",
+        "note": "Nanni credits the five reconstructions to García Soriano. The 1954 tables and this face’s status in his article remain unverified."
+      },
+      {
+        "who": "facundonanni",
+        "role": "identification",
+        "date": "2024",
+        "source": "https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/4606/5044#page=11",
+        "note": "Identified and photographed Rojo II f. 152 and published its sender, recipient and date in fig. 3."
+      },
+      {
+        "who": "facundonanni",
+        "role": "pointer",
+        "date": "2024",
+        "covers": "the comparison group for Urquiza and nearby shelfmarks",
+        "source": "https://portalderevistas.unsa.edu.ar/index.php/Andes/article/download/4606/5044#page=18"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Andrew Beling with AI agents, two frozen image transcriptions and a line-by-line collation."
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "covers": "partial reconstruction of the photographed face",
+        "note": "Two partial readings, tested substitutions, and a conservative translation with numbered gaps. Historical priority remains unresolved."
+      }
+    ],
+    "key_file": "frozen/cold/INDEPENDENT_KEY.tsv",
+    "gaps": [
+      {
+        "item": "Several short signs, joins and names on the visible face",
+        "blocker": "workable",
+        "detail": "The 39 new cold mismatches and 34 editorial holes are marked in Spanish and English. Positional replay gives the literal cold readings."
+      },
+      {
+        "item": "Unphotographed context, possible adjacent leaves and sibling ciphertext",
+        "blocker": "needs-physical-access",
+        "detail": "The public article supplies one face. The caption date and internal weekday remain unresolved."
+      },
+      {
+        "item": "García Soriano’s exact-leaf coverage and the key’s identification",
+        "blocker": "workable",
+        "detail": "Compare the 1954 article and a dated sibling ciphertext before assigning historical priority or a key letter."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "aht-rojo-ii-f152",
+        "transcription": [
+          "frozen/first/literal.tsv",
+          "frozen/cold/COLD.txt"
+        ],
+        "decryption": "positional.tsv",
+        "reading": "reading.txt",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.6275510204081632,
+        "cipher_words": 196,
+        "holes": 73,
+        "summary": "Manuel Taboada’s letter contains references to a general, the masorqueros, collecting a debt, and writing to Buenos Aires. Several words in those passages remain open under the frozen cold key.",
+        "note": "The source follows 21 baselines and 196 editorial word positions. Every original or new hole has one numbered English marker."
+      }
+    ]
+  }
+}
