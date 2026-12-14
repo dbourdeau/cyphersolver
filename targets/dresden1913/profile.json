@@ -1,0 +1,269 @@
+{
+ "schema_version": 1,
+ "target": "dresden1913",
+ "title": "S.M.S. Dresden to the Admiralstab (\"Pugio\"), radio telegram of 10 April 1913",
+ "documents": [
+  {
+   "id": "dresden1913",
+   "read": "read in part",
+   "shelfmark": "NARA RG 242, T1022 roll 1126, frame 41",
+   "date": "10 April 1913",
+   "year": 1913,
+   "country": "Germany",
+   "route": "S.M.S. Dresden (at sea, via the Neumünster radio station) -> Admiralstab der Marine, Berlin",
+   "places": {
+    "from": "Kiel",
+    "to": "Berlin"
+   },
+   "language": "German",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none: no decipherment or clear copy found on T1022 roll 1126 or on ww1ciphers.com"
+   },
+   "length": {
+    "tokens": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "cipher_groups.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1126-0041-vb, checked on the NARA TIFF of frame 41",
+    "image_quality": "good",
+    "notes": "Typed copy, eight ten-letter words, each one VB code group. 79 of the 80 letters agree with the ww1ciphers transcription; word 3 is cnipsedeld on the image (ww1ciphers: onipsedeld)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "symbol_kind": "letters",
+  "summary": "Verkehrsbuch (third edition) five-figure groups enciphered with the Default slider (Schieber I) on figures 2-4 and sent as ten-letter words from the old Stamm/End table.",
+  "distinct_symbols": 22,
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 8,
+   "kinds": [
+    "places",
+    "word parts",
+    "common words",
+    "phrases"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The WWI Cipher Repository lists the telegram as not deciphered (key of April 1913 missing); no decipherment found on roll 1126.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "published key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau set the goal (catalogue entry 3145).",
+  "tools": [
+   "Python",
+   "NARA microfilm scans",
+   "WWI Cipher Repository decrypted VB messages"
+  ],
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "access",
+   "what": "Read the ww1ciphers page and its two sibling Tsingtau messages (keys 237 and 376); downloaded frames 40-42 of T1022 roll 1126.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Checked the eight ten-letter words on the TIFF of frame 41 against the ww1ciphers transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Harvested the 432 VB message pages of ww1ciphers.com for attested Stamm/End values and VB groups (4,329 groups); leave-one-out hit rate 0.77.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Converted the words with the old Stamm/End table: seven stems and all eight ends attested; ONIPS bracketed as 614 or 615. AFTAT is 118, so the stem table is not strictly alphabetical.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tried the period keys 469 (1909-May 1914, also Breslau of the Mittelmeerdivision), 376, 237 and 718.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Scored all 1000 Schieber I keys in both directions, Schieber II, Schieber I strips on figures 1-3-5, 120 transpositions, digit-wise and arithmetic additives, and stem/end offsets by hits on attested VB groups: no setting above 4 of 8, the level of chance.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Read frames 2-3 and 34-46 of roll 1126: the Mittelmeerdivision's special key number (12 Dec 1912), the exercise-telegram rules and the 'Fall Dresden' (18 May 1913).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Cribs for a deciphering-time report (N. Minuten, Stunde, numbers, telegram phrases) tested over all keys.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "key-structure hypothesis"
+   ],
+   "what": "Groups 4 and 6 share a stem with ends 07 and 08, so they are consecutive VB entries: only 7 of 1000 keys put both on attested entries, and only key 720 adds a third (18507 Mittelländisches Meer, 18508 Mittelmeer Station, 36685 Division).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Re-read word 3 on the TIFF: cnipsedeld, not onipsedeld (ww1ciphers). CNIPS is attested as 238; with key 720 the group is 25550 Dresden. Rerun over all settings: 720 is the only one with 4 of 8 attested.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Breslau's telegram of 1 August 1914 writes Mittelmeerdivision as 18507 + 36685, the same construction; the other five groups fall in topical stretches of the alphabetical VB (Telegramm phrase, ab-, weiter-, Schiff phrase, unterst-).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "Four of eight groups read as attested entries; four bracketed between attested neighbours and left as holes.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "Eight code groups, four read: a letter-model test cannot run. The key is a three-strip slider over a codebook; it is checked instead by the consecutive-entry test (7 of 1000 settings put groups 4 and 6 on attested entries, only 720 adds a third, and with word 3 re-read it is the only setting with four of eight groups on attested entries) and by Breslau's 1914 spelling of Mittelmeerdivision as the same two groups."
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The slider setting 720 was found by an exhaustive search over the 1000 Schieber I settings, using the consecutive-entry pair of groups 4 and 6 and the VB groups attested in decrypted messages; it is the only setting that puts 4 of the 8 groups on attested entries. No plaintext of this telegram was used.",
+  "key": "recovered",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.tsv: 4 of the 8 code words are attested VB entries; the other 4 are holes in decryption.txt.",
+  "codes_open": {
+   "open": 4,
+   "total": 8,
+   "tokens_open": 4
+  },
+  "verification": [
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "group 1 (63406), a Telegramm phrase, probably habe Telegramm erhalten",
+    "blocker": "needs-physical-access",
+    "detail": "VB third edition, TNA ADM 137/4374, not online; the group occurs in no decrypted message available"
+   },
+   {
+    "item": "group 2 (28355), page 283 entry 55, perhaps abgelöst",
+    "blocker": "needs-physical-access",
+    "detail": "same codebook"
+   },
+   {
+    "item": "group 5 (59323), a phrase under Schiff",
+    "blocker": "needs-physical-access",
+    "detail": "same codebook"
+   },
+   {
+    "item": "group 8 (65882), probably unterstellt",
+    "blocker": "needs-physical-access",
+    "detail": "same codebook"
+   }
+  ],
+  "credits": [
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "The WWI Cipher Repository: the old Stamm/End table values, the Default slider and the Verkehrsbuch groups attested in its decrypted messages, from which the stems, ends and bracketing entries were taken.",
+    "source": "https://www.ww1ciphers.com/code/vb",
+    "published": true
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dresden1913",
+    "label": "Radio telegram, S.M.S. Dresden to Pugio Berlin, 10 April 1913",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "cipher_words": 8,
+    "holes": 4,
+    "read_share": 0.5,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5",
+     "date": "2026-12-13",
+     "note": "Four groups give Dresden, Mittelländisches Meer and Mittelmeer-Division; the four holes are bracketed in reading.md (a Telegramm phrase, an ab- word, a Schiff phrase, unterst-) and give a coherent conjectured sentence that is not counted."
+    },
+    "summary": "On her way from Kiel to the Adriatic, the cruiser Dresden radios the Admiralstab under its cover address Pugio; the readable groups give the ship’s name, the Mediterranean Sea and the Mediterranean Division, which she was to join. The Admiralstab complained that the cover address was now compromised."
+   }
+  ],
+  "key_file": "decode.py"
+ }
+}
