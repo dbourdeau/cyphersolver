@@ -2,16 +2,23 @@
 
 ## Transcription doubts
 
-- **Human check status:** Both independent blind transcriptions (`blind_reader_A.txt`, `blind_reader_B.txt`) and the 6× zoom adjudication were performed by AI vision sessions (`Gemini / Antigravity`). **No person has yet compared individual cipher signs directly against the MDZ scan (`bsb00116463_00329`).**
-- **Raw dual-reader agreement:** `1,001 / 1,011` characters (`99.01%`), `135 / 135` words aligned. The 6 single-glyph discrepancies between Reader A and Reader B (all resolved visually at 6× zoom before running the solver) are:
-  1. **L02 word 3:** `20353e1d` (Reader A) vs `20357e1d` (Reader B) — adjudicated `3` (`ciuitas`).
-  2. **L06 word 5:** `102g7P560` (Reader A) vs `102g70P560` (Reader B) — adjudicated `7` without trailing `0` (`Berghum`).
-  3. **L09 word 6:** `604g3` (Reader A) vs `d04g3` (Reader B) — adjudicated `60` (`mori`).
-  4. **L15 word 4:** `15d560` (Reader A) vs `15d5d0` (Reader B) — adjudicated `60` (`ausum` / `usum`).
-  5. **L19 word 2:** `303da270d1e47` (Reader A) vs `303da270d1e4g` (Reader B) — adjudicated `g` (`dispensator`).
-  6. **L19 word 4:** `u2e4` (Reader A) vs `u224` (Reader B) — adjudicated `e` (`peto`).
-- **Additional paleographic note:** L05 (`35g1g2 15e d54 60170301e4 4102303g2`) carries a light horizontal strike-through line in the scan (noted by Reader A) yet remains syntactically continuous with L04 and L06 (*"dubitare [si] illi iurare aut suo mandato obedire constricti sint"*). Two occurrences of variant glyph `u` (`p`) appear in L17/L19 (`u2e4`, `u2g`).
-- **RFC 3161 scope:** `verification/MANIFEST_v1.sha256.tsr` (`2026-12-13T19:23:22Z`) proves that the frozen L01–L13 key and L14–L27 holdout files existed unchanged prior to running `measure.py`; it does not prove human visual verification of the scan.
+Each line: the sign, what it was read as, and what settled it. The two readers were AI vision sessions (`Gemini / Antigravity`); the "image" check below is their 6x zoom of MDZ `bsb00116463_00329`, not a person's.
+
+- L02 word 3: `20353e1d` (Reader A) vs `20357e1d` (Reader B) - read: `3` (`ciuitas`); checked: image, decode
+- L06 word 5: `102g7P560` (Reader A) vs `102g70P560` (Reader B) - read: `7` without trailing `0` (`Berghum`); checked: image, decode
+- L09 word 6: `604g3` (Reader A) vs `d04g3` (Reader B) - read: `60` (`mori`); checked: image, decode
+- L15 word 4: `15d560` (Reader A) vs `15d5d0` (Reader B) - read: `60` (`ausum` / `usum`); checked: image, decode
+- L19 word 2: `303da270d1e47` (Reader A) vs `303da270d1e4g` (Reader B) - read: `g` (`dispensator`); checked: image, decode
+- L19 word 4: `u2e4` (Reader A) vs `u224` (Reader B) - read: `e` (`peto`); checked: image, decode
+- L05 (`35g1g2 15e d54 60170301e4 4102303g2`), light horizontal strike-through line noted by Reader A - read: kept, as the line is syntactically continuous with L04 and L06 (*"dubitare [si] illi iurare aut suo mandato obedire constricti sint"*); checked: image, decode
+- L17 and L19, variant glyph `u` (`p`) in `u2e4`, `u2g` - read: as transcribed; checked: image, decode
+
+## Provenance
+
+- **Human check status:** Both independent blind transcriptions (`blind_reader_A.txt`, `blind_reader_B.txt`) and the 6x zoom adjudication were performed by AI vision sessions. **No person has yet compared individual cipher signs directly against the MDZ scan (`bsb00116463_00329`).**
+- **Raw dual-reader agreement:** `1,001 / 1,011` characters (`99.01%`), `135 / 135` words aligned; the 6 single-glyph discrepancies are the first six lines under "Transcription doubts".
+- **RFC 3161 scope:** `verification/MANIFEST_v1.sha256.tsr` (`2026-12-13T19:23:22Z`) proves that the frozen L01-L13 key and L14-L27 holdout files existed unchanged prior to running `measure.py`; it does not prove human visual verification of the scan.
+- **Sources not checked:** the page range for Stüve, *Geschichte des Hochstifts Osnabrück* vol. 3, quoted in `reading_en.md`, has not been checked against the volume.
 
 ## Remaining gaps
 

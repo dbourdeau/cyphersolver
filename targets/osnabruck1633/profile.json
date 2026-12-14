@@ -220,7 +220,15 @@
     "read_share": 0.991,
     "note": "778/785 (99.11%) tokens mechanically decoded; RFC 3161 split-half blind holdout VALIDATED (lex 0.8056, z = +22.05, 0/200); docs/_validate.py PASS.",
     "summary": "From besieged Osnabrück on 13 August 1633, 'C. L.' reports to Prince-Bishop Franz Wilhelm von Wartenberg that the city is surrounded by the enemy, citizens bound by oath to former commandant Berghun hesitate to obey the harsh new commandant [250100] (conjectured to be Col. Du Mont St. Eloy) who has threatened canons, councillors, and citizens and forced out 1,500 imperial thalers paid for provisioning the Petersburg fortress (arcis Petrinae); the writer asks permission to seek enemy safe-conduct to Cologne and notes that he drew an ink frame around the ciphertext to prevent tampering.",
-    "translation": "reading_en.md"
+    "translation": "reading_en.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2205 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Decode is clear Latin throughout (circum circa ciuitas hoste cincta est ... saluum conductum eundi coloniam); 778/785 tokens decoded, replay and dry-run holdout reproduce; MDZ bsb00116463_00329 opened, layout, heading and dateline match; every sign not rechecked."
+    }
    }
   ]
  }
