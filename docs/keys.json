@@ -7427,6 +7427,14 @@
    "by": "Luca Müller with Claude",
    "year": null,
    "note": "mfnpflrfp reads perleonem; one word, no outside check; targets/ambrosiana118/key.tsv."
+  },
+  {
+   "id": "k-vb-schieber-i-720-dresden1913",
+   "label": "Verkehrsbuch Schieber I setting 720, S.M.S. Dresden 1913",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": 1913,
+   "note": "Slider setting recovered from the ciphertext alone: the only one of 1,000 that puts four of the eight groups on VB entries known from decrypted messages."
   }
  ],
  "links": [
@@ -12277,6 +12285,12 @@
    "target": "ambrosiana118",
    "how": "rebuilt from",
    "note": "one word, nine letters of nine; no outside witness"
+  },
+  {
+   "key": "k-vb-schieber-i-720-dresden1913",
+   "target": "dresden1913",
+   "how": "rebuilt from",
+   "note": "4 of 8 code groups read; the other four need the codebook"
   }
  ],
  "sources": [
@@ -14445,6 +14459,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ambrosiana118"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vb-schieber-i-720-dresden1913"
   }
  ],
  "unlinked": {
@@ -16289,6 +16307,11 @@
    "key": "k-slater1888-bowell-tupper-1895",
    "target": "macdonald1890",
    "note": "the 1895 offset 2002 does not read the 1890 telegram; Brown's numbers and all 25,000 simple shifts were also tested (NOTES, known-keys)"
+  },
+  {
+   "key": "k-vb-schieber-i-376-kz2208",
+   "target": "dresden1913",
+   "note": "setting 376 and the other period settings (469, 237, 718) give no reading (NOTES, known-keys)"
   }
  ]
 }

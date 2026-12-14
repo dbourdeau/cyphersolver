@@ -2555,6 +2555,10 @@ PAGES = [
          blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone and later confirmed by a period key sheet. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
          quote='&ldquo;Aplaudo resuelvas regresar. Embajador Wilson considera necesario vuelvas pronto ayudar&rdquo;',
          rights='Images: CEHM-Carso, Fondo X-1 (manuscritos de Francisco Le&oacute;n de la Barra), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
+    dict(slug='dresden1913', label='S.M.S. Dresden radio telegram 1913', year='10 April 1913', footer_date='December 2026', y=1913.27, place='S.M.S. Dresden &rarr; Admiralstab, Berlin', st='partial', stt='key from the ciphertext',
+         title='S.M.S. Dresden to the Admiralstab (&ldquo;Pugio&rdquo;), radio telegram of 10 April 1913',
+         blurb='Eight ten-letter code words radioed by the cruiser Dresden four days after she left Kiel for the Adriatic, sent under the Admiralstab&rsquo;s peacetime cover address Pugio. The slider setting 720 was recovered here by searching all 1,000 settings of the Default slider over the Verkehrsbuch: it is the only one that puts four groups on known entries. They read Dresden, Mittelländisches Meer and Mittelmeer-Division; four groups need the codebook itself.',
+         quote='&hellip; Dresden Mittelländisches Meer &hellip; Mittelmeer- Division &hellip;', rights='U.S. National Archives, RG 242, T1022 roll 1126, frames 40-41, via the National Archives Catalog'),
     dict(slug='landmann1913', label='Postcard to Else Landmann 1913', year='13 June 1913', footer_date='December 2026', y=1913.45, place='local delivery (probably Glauchau)', st='solved', stt='ciphertext-only break',
          title='Cipher postcard to Else Landmann, 13 June 1913',
          blurb='A German postcard signed &ldquo;Fliege&rdquo; to Else Landmann, headed K&ouml;nig-Georg-Stift, from the Tobias Schr&ouml;del collection (HCPortal 929, DECODE 3136), written with the digits 0 to 9 for the consonants and the vowels in clear. The key was fitted to the card&rsquo;s repeated groups and German vocabulary; 99 of its 100 cipher groups re-encode from the proposed words, and 20 positions admit another word and are fixed in context. A crowded table, a travelling basket, Sunday evening, and coffee at four on the sixteenth. Contributed by Craig Vander Galien with AI tools.',
@@ -5111,6 +5115,7 @@ IMAGES['pandolfini1482'] = None
 IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
 
+IMAGES['dresden1913'] = ('dresden1913_cipher.jpg', 'The eight code words of Dresden&rsquo;s radio telegram, typed copy', 'U.S. National Archives, RG 242, T1022 roll 1126, frame 41, via the National Archives Catalog')
 IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
 
 IMAGES['tsas187240'] = None
