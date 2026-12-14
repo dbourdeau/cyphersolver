@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no6953",
+  "title": "Georgy Chicherin to Viktor Kopp, SALAMBO dispatch 6953, 26 October 1920",
+  "documents": [
+    {
+      "id": "6911",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Division II, I.301.8.660 part 6, folio 825, PDF p. 125, and part 7, folio 906, PDF p. 66 lower",
+      "date": "26 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow → Viktor Kopp, Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and service text. The two Polish witnesses are copies of the same encrypted dispatch."
+      },
+      "length": {
+        "tokens": 254,
+        "distinct": 23,
+        "unit": "letters",
+        "measured": true,
+        "file": "ink.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=125",
+        "image_quality": "fair",
+        "notes": "The gridded copy has 254 letters. The typed copy has 252 visible positions including eight masks. The two text streams are kept separately in ink.txt and typescript.txt."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional single ragged columnar transposition of width 23 on competing 249-position layouts.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the research with AI agents.",
+    "models": [
+      "OpenAI Codex Sol (high)"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6911 reports no exact reading in the sources checked. Distinct previously read Soviet telegrams contributed training examples."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Masked Russian four-gram scoring",
+      "Two-witness positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Independently transcribed and aligned the 254-position gridded copy and the 252-position typed copy."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Unedited full-length screening gave no comparable reading. Two competing 249-position reductions give the same width-23 order, with projections agreeing at 232 of 249 positions."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "The manuscript-only ROCEI omission scored 1.148930 versus 0.269646 for the highest of 19 fixed-width shuffled refits. A changed schedule gave a weaker fit. The alternative omission and its separate conditional controls are archived."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Two projection-only readings support telephone exchange equipment for 200 and 50 lines. The equipment qualifier and several words remain provisional."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "A provisional order was fitted on two different 249-position reductions. Both underlying copies, the full-length failures, the different orders and the fixed-rank same-message comparison remain available.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the exact Warsaw intercept and its second witness.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6911.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "With AI agents. Independently transcribed the two witnesses, fitted the provisional order and recorded the editorial fragments, alternate layouts and controls.",
+        "date": "2026-12-12",
+        "source": "evidence/ink-collation.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "With AI agents. Recovered the provisional 23-column order for the two shortened copies. The apparatus name and several word restorations remain uncertain.",
+        "date": "2026-12-12",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Intended 249-position layout",
+        "blocker": "illegible",
+        "detail": "The typescript and manuscript disagree at the wrap. OLQNT is present in both. The reason for the manuscript-only ROCEI and the significance of the numeric suffix remain open."
+      },
+      {
+        "item": "Equipment designation and unresolved readings",
+        "blocker": "illegible",
+        "detail": "The opaque qualifier varies among the projections. The opening formula, some words, and the technical senses remain partly reconstructed."
+      },
+      {
+        "item": "Independent key or clear text",
+        "blocker": "needs-physical-access",
+        "detail": "No exact clear copy, key sheet, or separate-message test of this order was identified in the sources checked."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6911",
+        "transcription": [
+          "ink.txt",
+          "typescript.txt"
+        ],
+        "decryption": "decryption.txt",
+        "state": "decoded, not read",
+        "language": "ru",
+        "note": "The file is the literal projection of the handwritten ROCEI omission. The English sense and both frozen segmentations appear as annotated evidence."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
