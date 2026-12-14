@@ -1,0 +1,10 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+message	Nmcuafttmga|o	nachmittagm	Nachmittag[s]	marked
+message	Uh|fr	hur	[Uhr]	marked
+message	mlin	aefn	#	unread
+message	bla|otln	bemten	be[s]ten	marked
+message	Uma|ot	hamt	Ha[s]t	marked
+closing	&|h	{&|h}	#	no-value
+closing	N|M	n	#	unread
+closing	H|X|K	u	#	unread

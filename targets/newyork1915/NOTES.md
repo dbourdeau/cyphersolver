@@ -30,7 +30,12 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 10 rows: 1 letter change (0211b #33 bodu -> bolu) is applied and kept `douteux`; 9 rows change only the status (not changed in the files). If a second reader confirms them all the count would be 102 of 109 (93.6%), still under 95%; 0211b would stand at 36/40, under the floor. The sure count does not move (92 of 109). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
 ## Remaining gaps
+- Issue #2186: ten proposed upgrades held as douteux until a second reader has checked the scans (the target would stay under 95%) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

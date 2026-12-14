@@ -1,0 +1,329 @@
+{
+ "lex_sha": "2f4b4152b3683b88f33fb81f354b5c6c3c5f6681429b0b2199ab71d7d592c424",
+ "base_key": {
+  "a": "v",
+  "a^": "w",
+  "b": "s",
+  "c": "m",
+  "d": "t",
+  "e": "r",
+  "j": "b",
+  "m": "g",
+  "n": "d",
+  "o": "n",
+  "r": "c",
+  "s": "z",
+  "u": "f",
+  "v": "h",
+  "x": "l",
+  "z": "p"
+ },
+ "train": {
+  "1a": [
+   "wegen",
+   "des",
+   "wellen",
+   "und",
+   "claffter",
+   "hiltpes",
+   "das",
+   "es",
+   "der",
+   "thipwartr",
+   "eifzeichen",
+   "miesse",
+   "wia",
+   "vial"
+  ],
+  "1b": [
+   "wichentlich",
+   "ieder",
+   "meiter",
+   "behimmn"
+  ],
+  "1c": [
+   "das",
+   "die",
+   "striehr",
+   "in",
+   "den",
+   "lecheverrshn",
+   "geschiben",
+   "werdeh",
+   "hienten",
+   "vehigstehs",
+   "in"
+  ],
+  "1d": [
+   "dem",
+   "aizigeh",
+   "neien",
+   "damit",
+   "der",
+   "wihd",
+   "iederzeit",
+   "iblipve",
+   "daman",
+   "sthhis",
+   "liissea",
+   "practicablea"
+  ],
+  "2a": [
+   "das",
+   "der",
+   "werher",
+   "schlemm",
+   "als",
+   "neier",
+   "lech",
+   "und",
+   "icib",
+   "stehl",
+   "sehri",
+   "hiltzmeistr",
+   "si",
+   "wihl",
+   "das",
+   "brenn"
+  ],
+  "2b": [
+   "hiltz",
+   "als",
+   "acih",
+   "die",
+   "iibrigen",
+   "hiten",
+   "die",
+   "sie",
+   "zim",
+   "salzsieden",
+   "anwengeh",
+   "ffzeichen",
+   "miissen"
+  ],
+  "2c": [
+   "weil",
+   "bep",
+   "grissem",
+   "wsser",
+   "die",
+   "verre",
+   "?",
+   "dirch",
+   "den",
+   "?grabeh",
+   "in",
+   "dien",
+   "brhhien",
+   "steigit",
+   "si",
+   "hientehin",
+   "einem"
+  ],
+  "2d": [
+   "bepvemn",
+   "?the",
+   "pimaten",
+   "in",
+   "den",
+   "?graben",
+   "gesetzt",
+   "und",
+   "das",
+   "wilde",
+   "wassr",
+   "heris",
+   "gepimpt"
+  ],
+  "2e": [
+   "idr",
+   "dirch",
+   "eine",
+   "schachtlmiihle",
+   "aisgeschiepft",
+   "werdena"
+  ],
+  "2f": [
+   "wasser"
+  ]
+ },
+ "reserve": {
+  "base": [
+   "diering",
+   "mesher"
+  ],
+  "covered": 8,
+  "bases": 8,
+  "lexicon": [],
+  "seen": [],
+  "new_lex": [],
+  "scores": [
+   0,
+   141.96704
+  ],
+  "key": [
+   {
+    "trials": 10000,
+    "mean": 0.0062,
+    "maximum": 1,
+    "ge": 10000
+   },
+   {
+    "trials": 10000,
+    "mean": 92.7768,
+    "maximum": 142.57447,
+    "ge": 3
+   }
+  ],
+  "occurrences": [
+   {
+    "trials": 10000,
+    "mean": 0.0312,
+    "maximum": 1,
+    "ge": 10000
+   },
+   {
+    "trials": 10000,
+    "mean": 122.18649,
+    "maximum": 148.21572,
+    "ge": 124
+   }
+  ]
+ },
+ "extension": {
+  "base": [
+   "zi",
+   "bitten",
+   "das",
+   "in",
+   "diesm",
+   "?ahre",
+   "die",
+   "cimmisiin",
+   "wegen",
+   "deri",
+   "sidberge",
+   "fiimgehimmen",
+   "wemde"
+  ],
+  "covered": 36,
+  "bases": 37,
+  "lexicon": [
+   "bitten",
+   "das",
+   "in",
+   "die",
+   "wegen"
+  ],
+  "seen": [
+   "das",
+   "in",
+   "die",
+   "wegen"
+  ],
+  "new_lex": [
+   "bitten"
+  ],
+  "scores": [
+   5,
+   663.06557
+  ],
+  "key": [
+   {
+    "trials": 10000,
+    "mean": 1.8626,
+    "maximum": 6,
+    "ge": 76
+   },
+   {
+    "trials": 10000,
+    "mean": 491.58214,
+    "maximum": 655.77965,
+    "ge": 0
+   }
+  ],
+  "occurrences": [
+   {
+    "trials": 10000,
+    "mean": 2.58,
+    "maximum": 6,
+    "ge": 248
+   },
+   {
+    "trials": 10000,
+    "mean": 583.68377,
+    "maximum": 652.0366,
+    "ge": 0
+   }
+  ]
+ },
+ "combined": {
+  "base": [
+   "zi",
+   "bitten",
+   "das",
+   "in",
+   "diesm",
+   "?ahre",
+   "die",
+   "cimmisiin",
+   "wegen",
+   "deri",
+   "sidberge",
+   "fiimgehimmen",
+   "wemde",
+   "diering",
+   "mesher"
+  ],
+  "covered": 44,
+  "bases": 45,
+  "lexicon": [
+   "bitten",
+   "das",
+   "in",
+   "die",
+   "wegen"
+  ],
+  "seen": [
+   "das",
+   "in",
+   "die",
+   "wegen"
+  ],
+  "new_lex": [
+   "bitten"
+  ],
+  "scores": [
+   5,
+   805.03261
+  ],
+  "key": [
+   {
+    "trials": 10000,
+    "mean": 1.8688,
+    "maximum": 6,
+    "ge": 80
+   },
+   {
+    "trials": 10000,
+    "mean": 584.35894,
+    "maximum": 786.85239,
+    "ge": 0
+   }
+  ],
+  "occurrences": [
+   {
+    "trials": 10000,
+    "mean": 2.6728,
+    "maximum": 6,
+    "ge": 345
+   },
+   {
+    "trials": 10000,
+    "mean": 706.1326,
+    "maximum": 789.92307,
+    "ge": 0
+   }
+  ]
+ }
+}

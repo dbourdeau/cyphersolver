@@ -1,0 +1,41 @@
+start	end	source	class	literal_compare	change_count	changes
+1	1	X	unassigned			
+2	7	LEJAVE	exact	LEJAVE	0	
+8	8	X	unassigned			
+9	21	TRNDSTAVNTELQ	inferred	PREDSTAVITELQ	3	9:T>P 11:N>E 17:N>I
+22	34	AVTOMOBBLQUOI	inferred	AVTOMOBILQNOI	2	29:B>I 32:U>N
+35	39	FIRMY	exact	FIRMY	0	
+40	40	X	unassigned			
+41	46	OIRLQE	conjectural	BERLQE	2	41:O>B 42:I>E
+47	47	X	unassigned			
+48	56	PRCDL?JIL	inferred	PREDLOJIL	2	50:C>E 53:?>O
+57	64	TYSIACSU	inferred	TYSIACHU	1	63:S>H
+65	72	GROZOVYH	inferred	GRUZOVYH	1	67:O>U
+73	84	TOATITONNYAH	inferred	PIATITONNYH	3	73:T>P 74:O>I 83:-A
+85	94	VNOMOBILEI	inferred	AVTOMOBILEI	2	84|85:+A 86:N>T
+95	96	SO	exact_bound	SO	0	
+97	102	STNABA	inferred	SKLADA	3	98:T>K 99:N>L 101:B>D
+103	104	TO	inferred	PO	1	103:T>P
+105	108	CENC	inferred	CENE	1	108:C>E
+109	109	V	exact	V	0	
+110	117	KRTDCATQ	inferred	TRIDCATQ	2	110:K>T 112:T>I
+118	123	SHESTQ	exact	SHESTQ	0	
+124	130	TYSUACH	inferred	TYSIACH	1	127:U>I
+131	137	FRAUKOV	inferred	FRANKOV	1	134:U>N
+138	151	CDSXREOLLQXSTG	gap			
+152	155	CENA	exact	CENA	0	
+156	164	MLTOMERNO	conjectural	CHREZMERNO	5	156:M>C 157:L>H 158:T>R 159:O>E 159|160:+Z
+165	170	VYSOKA	exact	VYSOKA	0	
+171	171	I	exact	I	0	
+172	181	MCSOMNEMNO	inferred	NESOMNENNO	3	172:M>N 173:C>E 179:M>N
+182	186	BNDET	inferred	BUDET	1	183:N>U
+187	198	Z?ACHITENQMO	inferred	ZNACHITELQNO	3	188:?>N 195:N>L 197:M>N
+199	206	WONIJENA	inferred	PONIJENA	1	199:W>P
+207	209	STP	protocol_inferred	STOP	1	208|209:+O
+210	223	TELEGRASIRUITE	inferred	TELEGRAFIRUITE	1	217:S>F
+224	228	RASHE	inferred	VASHE	1	224:R>V
+229	236	RESHENIE	exact	RESHENIE	0	
+237	240	STOP	protocol_exact	STOP	0	
+241	243	XXX	unassigned			
+# Rescore row 81. 243 positions covered without overlaps.
+# Span counts: unassigned=5, exact=8, inferred=19, conjectural=2, exact_bound=1, gap=1, protocol_inferred=1, protocol_exact=1
