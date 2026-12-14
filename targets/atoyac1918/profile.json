@@ -98,7 +98,7 @@
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "No matching reading in the sources searched. Exact HathiTrust queries gave no hits. Broader searches were pending. The full Fabela series, Narváez (2019) and Mariscal memoir remain unchecked. See PRIOR_ART.md."
+      "where": "No matching reading in the sources searched. Exact HathiTrust phrase queries (“defección capitán Eliseo Pacheco”, “Recomiéndole extreme vigilancia”) gave no hits. The full Fabela series, Narváez (2019) and Mariscal memoir remain unchecked. See PRIOR_ART.md."
     },
     "inputs": [
       "images",
@@ -246,7 +246,13 @@
         "cipher_words": 27,
         "holes": 1,
         "read_share": 0.963,
-        "note": "Eli[s]eo counts as one hole."
+        "note": "Eli[s]eo counts as one hole.",
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2226 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-14",
+         "note": "recover.py and replay.py reproduce 26 of 27 words; the decrypt reads as one coherent Spanish order; the one hole (Eli[s]eo) is a damaged group; scan compared line by line."
+        }
       },
       {
         "doc": "rodriguez",
@@ -262,7 +268,13 @@
         "cipher_words": 19,
         "holes": 0,
         "read_share": 1.0,
-        "note": "No added values or supplies."
+        "note": "No added values or supplies.",
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2226 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-14",
+         "note": "Key fitted on the Gatica text alone reads all 109 groups with no new sign (19 of 19 words); the decrypt reads as one coherent sentence; scan compared line by line."
+        }
       }
     ],
     "gaps": [
