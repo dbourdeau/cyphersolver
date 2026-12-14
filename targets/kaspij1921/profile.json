@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1921",
+  "title": "Kaspij, Baku radiogram 3155 for Horvat, 8 July 1921 (CAW, catalogue 8541)",
+  "documents": [
+    {
+      "id": "8541",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.665/2 p.127",
+      "date": "8 July 1921",
+      "year": 1921,
+      "country": "Soviet Azerbaijan",
+      "route": "BAK to AKA, for Horvat, received at Lwów",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 65,
+        "unit": "code groups",
+        "file": "wire.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=127",
+        "image_quality": "fair",
+        "notes": "Count all visible cipher fields, including irregular groups and repetitions."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Read pairs from the start of each run between clear passages. 35 and 44 divide words.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "и": 2
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The Polish Cipher Bureau had the key in CAW 631/3 p.51. No matching decipherment located. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien is responsible for the reading.",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "Initial survey produced a fragment. The working grid misread 14 and omitted 16.",
+      "result": "partial",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Rechecked the intercept and the table in CAW 631/3 p.51. Preserved both repeats and all four dotted fields.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "The circled Kaspij indicator and the two word dividers identify the Enzeli–Baku alphabet.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Gorny asks Horvat to speak on his behalf about the Az Brigade and send a thorough report by courier. The interlocutor and part of the question are lost.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Whole-wire Russian four-gram test with the unedited values. Verdict pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.tsv",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Read with a key from the Polish Cipher Bureau’s key book, CAW 631/3 p.51. The circled Kaspij indicator and the two word dividers identify the Enzeli–Baku alphabet.",
+    "key_evidence": "https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=51",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12",
+        "note": "WBH survey and catalogue entry 8541."
+      },
+      {
+        "who": "polish-cipher-bureau",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=51",
+        "note": "Contemporary solved table, CAW I.301.8.631/3 p.51."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "date": "2026-12",
+        "note": "Russian Wikipedia sample for validation via tttzqw and the Stomoniakov target."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "8541",
+        "label": "Kaspij, Baku radiogram 3155 for Horvat",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "wire.txt",
+        "decryption": "decode.tsv",
+        "reading": "ru.txt",
+        "translation": "en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Gorny asks Horvat to speak on his behalf about the Az Brigade and send a thorough report by courier. The interlocutor and part of the question are lost.",
+        "cipher_words": 21,
+        "holes": 7,
+        "read_share": 0.666667,
+        "note": "The word count uses the whole body. See words.tsv for estimated boundaries and holes of unknown extent."
+      }
+    ],
+    "fraction_read": 0.666667,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "12 literal words and 2 marked one-digit repairs in 21 estimated cipher words in words.tsv. Clear matter and punctuation excluded.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 147,
+      "types": 27,
+      "tokens_per_type": 5.44,
+      "score": -2.597,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.783,
+          "sd": 0.363,
+          "max": -4.905,
+          "z": 8.8,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.204,
+          "sd": 0.05,
+          "max": -3.111,
+          "z": 12.2,
+          "p": 0.1429
+        }
+      },
+      "power": -3.25,
+      "verdict": "pass",
+      "notes": "Uncorrected table output for the whole wire. The two repeated groups remain in the test."
+    },
+    "gaps": [
+      {
+        "item": "R1, R3 and R4, link between the opening items, interlocutor and preposition",
+        "blocker": "too-short",
+        "detail": "Unlisted 72 and 37 are singletons and 7. is incomplete. Too little evidence to assign values or establish the link across the dash."
+      },
+      {
+        "item": "R2, R5 and R8, four dotted places including R3",
+        "blocker": "illegible",
+        "detail": "The form has dots instead of figures. Only context supports the proposed letters."
+      },
+      {
+        "item": "R6–7, interrupted question",
+        "blocker": "illegible",
+        "detail": "The operator records interference. The surviving adjective ending admits several stems."
+      },
+      {
+        "item": "R9–10, final spelling and closing clause",
+        "blocker": "too-short",
+        "detail": "The single 18 does not establish a distinct й. There is no second copy to decide between readings of 13 and 64."
+      }
+    ]
+  }
+}
