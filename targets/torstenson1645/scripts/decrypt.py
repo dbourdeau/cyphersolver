@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Mechanical decryption for targets/torstenson1645 (Riksarkivet R0001382, July 1645). Standard library only.
+"""Mechanical decryption for targets/torstenson1645 (Riksarkivet R0001382, June-July 1645). Standard library only.
 
 Usage:
     python scripts/decrypt.py <transcription.txt> [key.tsv]
 
-Replaces every numeric cipher token in 1..115 (and optional nomenclator codes) using key.tsv,
-passing {cleartext} spans through verbatim. Tokens not in the key print as [nn].
+Replaces every numeric cipher token using key.tsv, mapping NULL entries to a word-dividing space
+and passing {cleartext} spans through verbatim. Tokens not in the key print as [nn].
+Interspersed lowercase letter null strings (e.g., on 086R and 088R) are omitted as phrase dividers.
 Note: in this cipher German 'w' is enciphered as doubled 'u' ('uu'); this script outputs raw
 letter values without merging 'uu' -> 'w' so the mapping stays 1:1 mechanical.
 """
@@ -20,8 +21,11 @@ def load_key(path=ROOT / "key.tsv"):
         if not line.strip() or line.startswith("#"):
             continue
         parts = line.rstrip("\n").split("\t")
-        code, val = parts[0].strip(), parts[1].strip()
-        if val and val != "?":
+        code = parts[0].strip()
+        val = parts[1].strip() if len(parts) > 1 else ""
+        if val == "NULL" or val == "":
+            k[code] = " "
+        elif val != "?":
             k[code] = val
     return k
 
@@ -30,12 +34,21 @@ def decrypt_line(body, key):
     parts = re.split(r"(\{[^}]*\})", body)
     out = []
     for p in parts:
+        if not p:
+            continue
         if p.startswith("{"):
             out.append(" " + p + " ")
         else:
-            for tok in re.findall(r"\d+[:?]?", p):
-                c = re.match(r"\d+", tok).group(0)
-                out.append(key.get(c, f"[{c}]"))
+            for tok in p.split():
+                # Interspersed lowercase letter nulls on 086R/088R (e.g. z b m o, m b c d a r)
+                if re.fullmatch(r"[a-z]+", tok):
+                    if not out or out[-1] != " ":
+                        out.append(" ")
+                    continue
+                m = re.match(r"^(\d+)([A-Za-z]+)?[:?]?$", tok)
+                if m:
+                    c, suf = m.group(1), m.group(2) or ""
+                    out.append(key.get(c, f"[{c}]") + suf)
     return re.sub(r" +", " ", "".join(out)).strip()
 
 
