@@ -158,6 +158,15 @@
    "kind": "verification",
    "what": "Decrypt audit, marking round: reading.md is the contributor's established text and was not marked inside; its header now states that it is not the letter-for-letter output of the key (decryption.txt is), the spelling normalisation, the nine words with a letter the groups do not give and the four clear words printed outside brackets. Page: key count 334 to 339 (twice), 'spelling of the copies kept' corrected. No letter of the reading changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Rådet copy fol. 83r L01-L04 (47 groups) transcribed before opening the transcription by one AI agent, L05-L08 (47 of 49 groups) blind by a second; all agree. The clear word after 705 in L04 is oss, not och; decryption.txt corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -259,6 +268,13 @@
     "role": "transcription",
     "note": "groups of both copies; doubtful numbers checked blind on the image",
     "date": "2026-10-27"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1955",
+    "note": "AI agents compared the passage with the images; no person checked the images. Rådet copy fol. 83r, L01-L08 (94 of 96 groups: the last two of L08 not read): all agree; the clear word after 705 in L04 reads oss."
    }
   ],
   "gaps": [

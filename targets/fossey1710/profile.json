@@ -125,6 +125,12 @@
    "kind": "control",
    "what": "Project check: the key applied to the transcription gives the reading on 547 of 553 lines (the other six are comment lines); 55.4% of the 1,107 tokens with a digit decode to words written in clear elsewhere in the notebook, against at most 22.0% for 1,000 shuffled keys (VERIFICATION.md). No image compared.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Image 19 (first two recipes, first line of the third, last recipe) compared with the full-size Yale image by AI agents: the drug name in the first two recipes reads B4161729y (Boalamery), not B4619729y; transcription.txt and reading.txt lines 17 and 21 corrected; second glyph of C9217 looks like l (sense Cream stands, m = 7 unaffected); g921s first glyph settled as g by the sense.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -153,6 +159,13 @@
     "role": "solution",
     "note": "key, transcription and reading of the Fossey notebook; issue #204; repository Harumi-Matsuba/fossey1710-public, CC BY 4.0",
     "date": "2026-11-08"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1936",
+    "note": "AI agents compared the passage with the images; no person checked the images. Image 19, first two recipes and first line of the third, plus the last recipe."
    }
   ],
   "gaps": [
@@ -193,7 +206,7 @@
      "grade": "B",
      "by": "Claude (for the project)",
      "date": "2026-11-08",
-     "note": "Read the decoded lines as English: recipes in the writer's own spelling form coherent clauses (for a blouu in a horses eye, fresh Cream and Bolarmery beat fine); drug and personal names stay open and the lines are short, so the review is of sense, not of grammar."
+     "note": "Read the decoded lines as English: recipes in the writer's own spelling form coherent clauses (for a blouu in a horses eye, fresh Cream and Boalamery beat fine); drug and personal names stay open and the lines are short, so the review is of sense, not of grammar."
     }
    }
   ]

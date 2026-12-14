@@ -284,3 +284,20 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - digital.tcl.sc.edu (USC) has answered no route; say so instead of promising an image check.
 - Windows worktrees deep under Temp need `git -c core.longpaths=true`.
 - Parallel write-up agents can share one worktree only with disjoint files and no commits; the coordinator commits.
+- The `reading` check hard-fails a text with no `reading_review`, even on a "read in part" target: add the block
+  before the integration PR, not after.
+- Frozen hash manifests (castillo1527, tupper SHA256SUMS) fail `gate`/`holdout` when a maintainer later edits a
+  covered file: add an entry to `tools/hash_exceptions.json` (kind, matches_commit, reason).
+- `contributors.json` and `.gitattributes` conflict when landing several PRs: use `bin/mergecontrib.py`-style
+  handlers; generated pages and `_dates.json` take ours (`res.py`), then `python docs/_results.py`.
+- A fix branch goes stale when the contributor pushes after you built it: re-check the PR head before landing.
+- `gate` in a sparse or partial worktree is meaningless: run it in the full integration worktree.
+- Before a build, `git clean -fdq -- docs` only in the scratch worktree; leftover untracked build output blocks the
+  next merge of main. Commit, and check the commit succeeded, before `git checkout -- docs`.
+- A fast-forward push of an integration PR closes its `Closes #N` issues with no comment: post the landing comments.
+- Claims reviews found real errors in 4 of 17 new pages (a cross-reference, a "same key" claim, unsourced scores):
+  always run them, and write corrected wording into the ledger lines too.
+- 13 Dec round (lander): run exactly one lander (`land6.sh`) per worktree, never two (index-lock failures skip PRs); a STOP file only takes effect when the queue is empty. A fix branch built for a PR goes stale when the author pushes: the lander stops with rc 2, so re-review the new commits and rebuild `fix/Nd` (alias `fix/Nb` is what the lander prefers). Use `refs/remotes/pr/N` or a `prhead/N` ref: `pr/N` is ambiguous with local heads. Sparse worktrees for fix branches (full checkouts stall); conflicts in decode_updates/queue.json need a handler (keep main's entries).
+- `tools/hash_exceptions.json` is keyed on the hash RECORDED in the manifest, not the current file hash; a maintainer edit to a hashed profile.json needs an entry before `gate` passes.
+- Closing issues: a "Closes #N" merge closes them without our landing comment, so post the comment after the merge as a plain comment. Hide a comment with personal data with the GraphQL `minimizeComment` (classifier OFF_TOPIC), then say so in the reply.
+- Decisions delegated by Daniel ("make these for me"): a grade C review cannot be recorded (schema), so such a PR is not mergeable as read; "read in part" is classified by the measured share, per README Conventions; a verification of a reading already published elsewhere is "read from existing decipherment", `Status: no write-up`.

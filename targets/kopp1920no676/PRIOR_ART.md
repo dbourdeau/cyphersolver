@@ -1,0 +1,7 @@
+# Witness identification and related work
+
+Daniel Bourdeau’s 8 December 2026 catalogue vetting identified the exact document, shelfmark, date and route. The saved vetting records no same-serial reading in the catalogues, diplomatic editions or specialist sources checked. The Polish intercept typescript names its receiving operator in the service line. The record preserves the ciphertext and the clear heading and service close. [Catalogue 6758](https://cyphersolver.com/solve/6758.html) · [Polish Military Historical Bureau, PDF p. 67](https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=67)
+
+Craig Vander Galien and collaborators previously read other Kopp radiograms with the SALAMBO label. The Stomoniakov work by tttzqw with Gemini 4 Carbon provided a transposition-search precedent and helped furnish the shared period-Russian transliteration corpus. Those are method and corpus antecedents. The candidate 26-column order here was obtained by a fit on the conditional stream for 676. [Other SALAMBO dispatches](https://cyphersolver.com/kopp1920.html) · [Stomoniakov study](https://cyphersolver.com/stomoniakov1921.html)
+
+Andrew Beling with AI agents contributes the fitted order, two separate Sol high image transcriptions and their collation, and a Sol high projection-first reading and English gloss. The reserved first transcript and first interpretation are retained in the evidence. The upper dispatch 671 on the same form and dispatch 551 on a different folio remain separate correspondences.

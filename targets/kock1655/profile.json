@@ -214,7 +214,16 @@
       ],
       "what": "Write-up: the doubtful groups re-read on the full-size Riksarkivet images (R0003208_00297, 00298, 00289). The blots and bleed-through on 297R L03, L06, L09 and 298L L14 confirmed; no s group at the end of 297R L04; the last group of kruta on 289L L05 is 71 (the writer's hooked 7), as transcribed. Nothing changes in the reading or the count.",
       "result": "worked"
-    }
+    },
+   {
+    "date": "2026-12-12",
+    "kind": "verification",
+    "technique": [
+     "other"
+    ],
+    "what": "297L L01-L07 (66 groups) transcribed blind from the full-size image and deciphered with key.tsv; 64 of 66 groups agree. L02 group 7 reads 23 (transcribed 73) and L05 group 1 reads 162 (transcribed 102) on the image; a third AI view at 2-3x agrees. Recorded as doubts (Kvant's transcription file left as contributed), both words counted as holes: 51 of 59. A sign after 179 in L04 reads as letters, not 611 (null either way).",
+    "result": "partial"
+   }
   ],
   "outcome": {
     "validation": {
@@ -260,10 +269,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.898,
+    "fraction_read": 0.864,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_6181/6182/6183.txt: 59 cipher words, 53 read, 6 holes, by research/reading_audit/v10_relabel.py measure_text, clear text in ⟨⟩ left out",
+    "fraction_read_source": "reading_6181/6182/6183.txt: 59 cipher words, 51 read, 8 holes, by research/reading_audit/v10_relabel.py measure_text, clear text in ⟨⟩ left out",
     "codes_open": {
       "open": 0,
       "total": 79,
@@ -276,7 +285,14 @@
         "note": "transcription, letter table rebuilt from the glossed leaves, reading and translation, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1588"
-      }
+      },
+     {
+      "who": "ajbeling",
+      "role": "verification",
+      "date": "2026-12-12",
+      "source": "https://github.com/dbourdeau/cyphersolver/issues/1948",
+      "note": "AI agents compared the passage with the images; no person checked the images. Catalogue 6181, 297L cipher lines L01-L07 (66 groups) read from the full-size image; two figures differ from the transcription (L02 group 7, L05 group 1)."
+     }
     ],
     "gaps": [
       {
@@ -288,7 +304,12 @@
         "item": "6181 defen[s]ion and 6183 [?kruth] (kruta)",
         "blocker": "illegible",
         "detail": "a missing s at the edge of 297R and a writer's slip (71 a for h); read as written, counted as holes"
-      }
+      },
+     {
+      "item": "6181 Churfürste[?n] (297L L02, image 23 vs transcribed 73) and [?t]ill (297L L05, image 162 vs 102)",
+      "blocker": "illegible",
+      "detail": "three AI readers see 23 and 162 on the full-size scan; the transcription has 73 and 102; read from the sense"
+     }
     ],
     "texts": [
       {
@@ -342,7 +363,7 @@
         "translation": "translation_6181.txt",
         "language": "sv",
         "state": "read in part",
-        "read_share": 0.9,
+        "read_share": 0.86,
         "clear_markup": "⟨⟩",
         "summary": "Kock reports that the Elector of Brandenburg is drawing the estates of Royal Prussia to himself through the Calvinist burghers, Weiher and the Dohnas, has summoned them to Marienburg and wants 10,000 men for his army; an Elbing councillor tells him that Toruń, Elbing and Danzig are moving to parley.",
         "reading_review": {

@@ -1,7 +1,8 @@
 # Gustaf Celsing (Constantinople) to Stockholm, 1763: an unspaced four-digit code with one-digit nulls, glossed in Stockholm (Riksarkivet R0003897)
 
-Status: in progress (the text of the pages worked is the contemporary interlinear decipherment; the contributor's
-key of 261 codes, recovered from those glosses, replayed here: his figures reproduce, the key is partial)
+Status: not read (the text of every page worked is the contemporary interlinear decipherment; the key, rebuilt on 22
+glossed pages to 420 codes on 13 Dec 2026, passed a frozen holdout on the glossed N:o 3; nothing new is read;
+see "Key rebuild of 13 Dec 2026" below)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica*, Kommissionssekreteraren (from 1747 resident, from 1750 envoy) Gustaf
 Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, 217 images (manifest
@@ -70,6 +71,27 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
 - **Transcription spot-check** (images at 1,400-1,600 px): 00177 rows 1 and 2 and 00189 rows 2 and 3 agree with corpus D
   digit for digit; 00176 viewed for the gloss carry-over.
 
+## Key rebuild of 13 Dec 2026 (PR #2197, Viktor Kvant)
+
+- **New key.** `key_celsing_1763.tsv`: 420 entries (404 value codes and 16 four-digit nulls, e.g. 1514, 1457), rebuilt by
+  EM alignment over 22 glossed training pages (5,102 codes; the contributor states that images 0016-0018 were excluded).
+  It replaces the 261-code key above (`research/kvant_zenodo_2026-12-05/.../nyckel.tsv`), whose noisy values (1029, 1107,
+  1264, 2049, 2843) it corrects. The EM rebuild is not reproducible from the repository (the 22 training transcriptions
+  are not shipped); the per-code witnesses column lets one spot-check codes. `verification/key_v1.tsv` is the frozen copy
+  and has the same 420 codes.
+- **Frozen holdout** (RFC 3161 stamp 17:55:56 GMT, measured 17:56:09): Dispatch N:o 3 (images 0016-0018, 566 codes, two
+  AI readers agree on 2,317 of 2,318 digits), reference the Stockholm interlinear gloss of that page, metric char, bar
+  0.80: score 0.8571, best of 200 shuffled controls 0.2708, z 17.42, coverage 0.9187 (520 of 566), 446 of 495 value codes
+  wholly in matching blocks. `verify_replay_v2.py` reproduces these figures here.
+- **What it shows and does not show.** The key table works on a page it was not trained on. N:o 3 carries a
+  contemporary decipherment, so the test reads nothing new and the class stays "not read" (the N:o 3 text is "decoded,
+  not read"). The exclusion of 0016-0018 from training and the isolation of the two readers rest on the contributor's
+  account; the stamp fixes the key file only. No human compared the digits with the scan.
+- **Duplicats.** The contributor audited all 217 images by 24-up contact sheets and reports 21 unglossed Duplicats, each
+  a copy of a glossed original. Checked here for N:o 3 only: 0016 is the cover of "N:o 3" and 0019 is "Dupl. N:o 3" with the
+  same address lines. A contact sheet confirms layout and heading, not code-for-code identity, so the gap stays listed.
+- The earlier results (SM 0.7197 on 00177 with the 261-code key, the code-level count above) are kept as history.
+
 ## Prior art and overlap
 
 - This repository: no target, catalogue entry or lead for R0003897 or SE/RA/2119/2119.1/I/11/43. The `hopken1739`
@@ -87,12 +109,11 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
 
 ## Remaining gaps
 
-- partial key - blocker: workable; the 1,383 codes of the seven pages have a contemporary decipherment (the glosses),
-  but 39 of 170 held-out codes on 00177 and 36 of 139 on 00189 have no value and some values carry neighbouring letters;
-  rebuild the table on all glossed pages of R0003897 (217 images, most not transcribed) with the gloss rows aligned to
-  the right digit rows, then test on a page frozen beforehand
-- the unglossed Duplicats and any bare cipher in R0003897 - blocker: workable; his claim that all are copies of glossed
-  originals is not checked; page the volume
+- partial key - blocker: workable; the 420-code key (13 Dec 2026) covers 520 of 566 codes on N:o 3; the 46 rare and
+  proper-name codes are open, and the rest of the glossed pages of R0003897 (217 images) are not used; extend the table,
+  then test on a page frozen beforehand
+- the unglossed Duplicats and any bare cipher in R0003897 - blocker: workable; his contact-sheet audit says all 21 are
+  copies of glossed originals; checked here for N:o 3 (0016 and 0019) only, not code for code; sample the twins
 - the 1763 key "Med chiffernyckel" in Celsing's papers (SE/RA/721512/II/II) - blocker: needs-physical-access; not
   digitised per issue #208
 - prior art in DECODE, Tomokiyo, Lasry, editions - blocker: workable; DECODE needs a login, the others not searched
@@ -103,8 +124,8 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
 - [x] clear-pages: the interlinear glosses are the clear text of every page worked (his alignment; replayed here).
 - [ ] known-keys: the Celsing keys in SE/RA/721512 not digitised; not compared.
 - [ ] print: not searched.
-- [ ] key-rebuild: not done; the replay shows which values are alignment artefacts.
-- [ ] retry: after a rebuild on more glossed pages.
+- [x] key-rebuild: done 13 Dec 2026 (contributor, 420 codes, frozen holdout on glossed N:o 3 passed its bar); not reproducible from the repository.
+- [ ] retry: on an unglossed page, once the Duplicat pairing is sampled.
 
 ## Transcription doubts
 

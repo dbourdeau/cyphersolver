@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "target": "haia1907",
+  "title": "Rio Branco's cipher telegrams to Rui Barbosa, 11–12 June 1907",
+  "documents": [
+    {
+      "id": "no2",
+      "read": "read in part",
+      "shelfmark": "Fundação Casa de Rui Barbosa, Arquivo Rui Barbosa, RB CH 2/2-28",
+      "date": "11 June 1907",
+      "year": 1907,
+      "country": "Brazil",
+      "route": "Rio de Janeiro (Baron of Rio Branco) → Paris (Rui Barbosa, en route to The Hague)",
+      "places": {
+        "from": "Rio de Janeiro",
+        "to": "Paris"
+      },
+      "language": "Portuguese",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "CHDD and FUNAG, II Conferência da Paz – Haia, 1907 (2014), p. 35.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 153,
+        "unit": "letters",
+        "measured": true,
+        "distinct": 25,
+        "file": "no2-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://app.docvirt.com/arquivoruibarbosa/pageid/47510",
+        "image_quality": "fair",
+        "notes": "The cipher occupies two runs on the first face. The reverse is the address."
+      }
+    },
+    {
+      "id": "no3",
+      "read": "read in part",
+      "shelfmark": "Fundação Casa de Rui Barbosa, Arquivo Rui Barbosa, RB CH 2/2-30, four cipher sheets",
+      "date": "11 June 1907",
+      "year": 1907,
+      "country": "Brazil",
+      "route": "Rio de Janeiro (Baron of Rio Branco) → Paris (Rui Barbosa, en route to The Hague)",
+      "places": {
+        "from": "Rio de Janeiro",
+        "to": "Paris"
+      },
+      "language": "Portuguese",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "CHDD and FUNAG, II Conferência da Paz – Haia, 1907 (2014), p. 36.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 1034,
+        "unit": "letters",
+        "measured": true,
+        "distinct": 26,
+        "file": "no3-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://app.docvirt.com/arquivoruibarbosa/pageid/47513",
+        "image_quality": "fair",
+        "notes": "All four cipher sheets of the five-image export. The address reverse is separate. A punched hole obscures two letters. The first figure resembles 5 where the draft gives 1."
+      }
+    },
+    {
+      "id": "no5",
+      "read": "read in part",
+      "shelfmark": "Fundação Casa de Rui Barbosa, Arquivo Rui Barbosa, RB CH 2/2-31",
+      "date": "12 June 1907",
+      "year": 1907,
+      "country": "Brazil",
+      "route": "Rio de Janeiro (Baron of Rio Branco) → Paris (Rui Barbosa, en route to The Hague)",
+      "places": {
+        "from": "Rio de Janeiro",
+        "to": "Paris"
+      },
+      "language": "Portuguese",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "CHDD and FUNAG, II Conferência da Paz – Haia, 1907 (2014), p. 37.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 308,
+        "unit": "letters",
+        "measured": true,
+        "distinct": 26,
+        "file": "no5-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://app.docvirt.com/arquivoruibarbosa/pageid/47518",
+        "image_quality": "fair",
+        "notes": "The cold transcript preserves the six cipher runs. The address is on the reverse. A postmark crosses a disputed group."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "summary": "Vigenère over A–Z. The key IPOSB restarts at each printed group.",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "word_division": "partial",
+    "notes": "Wire groups do not always follow lexical word boundaries.",
+    "key_order": "not applicable"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in print",
+      "where": "CHDD/FUNAG 2014, pp. 35–37, prints the authorial plaintext from the Itamaraty drafts and related sources.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "crib",
+      "published reading"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Andrew Beling directed the archival research and commissioned the independent check.",
+    "models": [
+      "OpenAI Sol (high)"
+    ],
+    "tools": [
+      "replay.py"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Read the original received strips for nos. 2, 3 and 5. An independent session froze no. 5 before seeing the key.",
+      "result": "worked"
+    },
+    {
+      "kind": "crib",
+      "what": "Recover the repeating IPOSB sequence from no. 2 and the published plaintext.",
+      "result": "worked",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "kind": "control",
+      "what": "Apply the unchanged key to the first sheet of no. 3 and all six runs of no. 5, and compare with 119 alternate key orders.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compare the cold transcript of no. 5 with the edition and repeat the comparison with the shared crib group masked.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Collate the remaining sheets of no. 3 against the author's draft, retaining the two punched positions and the marked handwritten variant.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "The key was reconstructed from the received original of no. 2 and its clear text in the CHDD/FUNAG edition.",
+    "key_evidence": "Three crib groups show the same five shifts and two repeated positions. Replaying the fixed key on no. 3 sheet 1 and no. 5 beat all 119 other orders of the five shifts. The published drafts were available. The complete no. 3 wire adds ARBITRAL across two printed groups.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "COUNTS.tsv and group-doubts.tsv. 28/35, 175/215 and 61/67. Exact received groups without recorded doubts or differences from the draft. The wire-only ARBITRAL is legible but excluded from this agreement count.",
+    "fraction_read": 0.832807570977918,
+    "verification": [
+      "matched control",
+      "independent clear copy",
+      "independent verification",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.txt",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The original formulations from Rio Branco’s office, preserved by Itamaraty and published in 2014 by CHDD/FUNAG. These drafts supplied the training pairs and comparisons."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Original received-wire transcriptions, recovered five-letter key, and replay, with AI agents. The published plaintext predates this work.",
+        "source": "https://app.docvirt.com/arquivoruibarbosa/pageid/47510"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-12",
+        "note": "With AI agents. Reconstructed the group-reset key from the published draft and no. 2, applied it unchanged to received wires 3 and 5, and identified differences including ARBITRAL. The clear drafts were published in 2014."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "No. 2 and no. 3 anomalous transmitted groups",
+        "blocker": "workable",
+        "detail": "Another received copy or retransmission could clarify the letter-level discrepancies."
+      },
+      {
+        "item": "No. 5 run 1 group 3",
+        "blocker": "illegible",
+        "detail": "Postmark crosses the disputed positions. Keep both the cold group and the crib-supported alternative."
+      },
+      {
+        "item": "No. 3 scan 3, section 8",
+        "blocker": "illegible",
+        "detail": "The punched hole covers two letters of O??K. Keep the restoration from the draft as conjecture."
+      },
+      {
+        "item": "No. 5 remaining anomalous groups",
+        "blocker": "workable",
+        "detail": "Marked textual repairs can be compared against a second received copy if located."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "no2",
+        "label": "Telegram no. 2",
+        "state": "read in part",
+        "language": "pt",
+        "transcription": "no2-cipher.txt",
+        "decryption": "no2-decryption.txt",
+        "reading": "no2-reading.md",
+        "translation": "no2-translation.md",
+        "summary": "The next telegram will summarize instructions issued by the United States. The numbered topics can be referred to separately.",
+        "cipher_words": 35,
+        "holes": 7,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
+        "read_share": 0.8,
+        "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
+      },
+      {
+        "doc": "no3",
+        "label": "Telegram no. 3, all four cipher sheets",
+        "state": "read in part",
+        "language": "pt",
+        "transcription": "no3-cipher.txt",
+        "decryption": "no3-decryption.txt",
+        "reading": "no3-reading.md",
+        "translation": "no3-translation.md",
+        "summary": "The eleven points include a permanent arbitral tribunal. The received wire adds arbitral to the text of the published draft.",
+        "cipher_words": 215,
+        "holes": 40,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
+        "read_share": 0.813953488372093,
+        "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
+      },
+      {
+        "doc": "no5",
+        "label": "Telegram no. 5",
+        "state": "read in part",
+        "language": "pt",
+        "transcription": "no5-cipher.txt",
+        "decryption": "no5-decryption.txt",
+        "reading": "no5-reading.md",
+        "translation": "no5-translation.md",
+        "summary": "Rio Branco relays the Chilean government's views, including limits on arbitration and support for reducing the costs of armed peace.",
+        "cipher_words": 67,
+        "holes": 6,
+        "reading_review": {
+         "grade": "A",
+         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+        },
+        "read_share": 0.9104477611940298,
+        "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "The standard single-value substitution test does not model this repeating key. Each letter has five phase-dependent values. SCORES.tsv records the comparison against every other permutation of the five shifts, the masked check and their scope."
+    }
+  }
+}
