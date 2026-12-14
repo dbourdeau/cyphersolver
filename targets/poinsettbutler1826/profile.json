@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "target": "poinsettbutler1826",
+  "title": "Poinsett and Butler in the State Department code, Mexico, 1826–1830",
+  "documents": [
+    {
+      "id": "poinsett60",
+      "shelfmark": "NARA RG 59, M97 roll 3 (NAID 189099258), No. 60, heading 0086R, cipher 0088L–0091R",
+      "year": 1826,
+      "country": "United States",
+      "language": "English",
+      "route": "Mexico City -> Washington",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "printed edition"
+        ],
+        "source": "Clerk copy 0088R–0089L, Bosch García I.78 pp. 194–198, and a partial excerpt in Manning (1913), p. 799.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 838,
+        "distinct": 344,
+        "unit": "code groups",
+        "measured": true,
+        "file": "poinsett60-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA RG 59, M97 roll 3 (NAID 189099258), No. 60, heading 0086R, cipher 0088L–0091R",
+        "image_quality": "fair",
+        "notes": "Independent second pass on 502 groups in 0090–0091 corrected 1426 and distinguished a trace under 851. Sample of 0089R has two separate passes. Both paired withdrawal occurrences in No. 60 have image evidence."
+      },
+      "date": "21 Oct 1826"
+    },
+    {
+      "id": "poinsett154",
+      "shelfmark": "NARA RG 59, M97 roll 5 (NAID 189099766), No. 154, heading 0146, cipher 0148L",
+      "year": 1828,
+      "country": "United States",
+      "language": "English",
+      "route": "Mexico City -> Washington",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "printed edition"
+        ],
+        "source": "Contemporary interline 0148L and Bosch García I.205 pp. 379–381. Clerical Seventy differs from the figures and the printed Twenty.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 146,
+        "distinct": 113,
+        "unit": "code groups",
+        "measured": true,
+        "file": "poinsett154-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA RG 59, M97 roll 5 (NAID 189099766), No. 154, heading 0146, cipher 0148L",
+        "image_quality": "fair",
+        "notes": "Two digit passes of the entire 14-line block."
+      },
+      "date": "28 Oct 1828"
+    },
+    {
+      "id": "poinsett184",
+      "shelfmark": "NARA RG 59, M97 roll 5 (NAID 189099766), No. 184, cipher frames 0355–0357",
+      "year": 1829,
+      "country": "United States",
+      "language": "English",
+      "route": "Mexico City -> Washington",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "separate folio",
+          "printed edition"
+        ],
+        "source": "Contemporary copy 0358–0359 and Bosch García I.229 pp. 442–443. Printed text omits the cancelled numeral.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 480,
+        "distinct": 224,
+        "unit": "code groups",
+        "measured": true,
+        "file": "poinsett184-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA RG 59, M97 roll 5 (NAID 189099766), No. 184, cipher frames 0355–0357",
+        "image_quality": "fair",
+        "notes": "Cold pass covers the entire body. Two passes on the opening sample, plus duplicate exposure 0355."
+      },
+      "date": "14 Oct 1829"
+    },
+    {
+      "id": "butler177",
+      "shelfmark": "NARA RG 59, M97 roll 6 (NAID 189100166), cipher on 0177R, filed with Butler to Van Buren on 29 Jun 1830",
+      "year": 1830,
+      "country": "United States",
+      "language": "English",
+      "route": "Mexico City -> Washington",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate paragraph"
+        ],
+        "source": "Contemporary decipherment below the cipher on 0177R, clipped on the left. Bosch García II.26 p. 220 prints only a clear extract from the adjacent dated letter.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 148,
+        "distinct": 98,
+        "unit": "code groups",
+        "measured": true,
+        "file": "butler177-transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "NARA RG 59, M97 roll 6 (NAID 189100166), cipher on 0177R, filed with Butler to Van Buren on 29 Jun 1830",
+        "image_quality": "fair",
+        "notes": "Two digit passes of the 14-line panel. The date and addressee are inferred from the signed letter at 0173–0176."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "State Department variable-width word-and-syllable code conventionally numbered WE028 (1385 = the).",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 478,
+    "diacritics": {
+      "used": true,
+      "note": "Lozenge adds s, cross can mark doubling, other strokes retained where read."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "word parts",
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "sibling_key": "morris1813/beling/key/codebook_M97_13_transcription.csv",
+    "notes": "Distinct symbols count legible numbers seen across the four cipher transcriptions, ignoring suffix marks and uncertain groups. Measured document counts include groups distinguished by marks and question marks."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary decipherments filmed beside all four units, three complete readings printed by Bosch García.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Andrew Beling assigned the family. The project coordinator supplied read-only repository context and arranged a separate digit check.",
+    "tools": [
+      "Earlier frozen sample comparison with WE025 and shuffled tables",
+      "replay.py (supplied)"
+    ],
+    "models": [
+      "OpenAI Codex Sol high (December transcription, reading and collation)"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "access",
+      "what": "Locate four cipher units, their contemporary decipherments and original dispatch headings in NARA M97. Read the exact previously printed passages in Bosch García.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Reconcile separate digit passes for 0088–0089 and independently recheck 502 groups on 0090–0091. Compare two double-withdrawal examples using the existing roll 13 table.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Apply the existing roll 13 collation unchanged. The older WE025 and seeded permutations give substantially worse sample matches.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Check No. 154 twenty against the exact printed document, and check No. 184 local are at 681 and the cancelled twenty against the film and print.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Read all recorded cipher rows with the contemporary witnesses, preserving the Butler date qualification, unresolved groups and material readings in conflict.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "The surviving WE028 table replays the written numbers. Contemporary decipherments and the printed editions are compared separately where they differ.",
+    "contribution": [
+      "transcription"
+    ],
+    "first_break": false,
+    "verification": [
+      "contemporary decipherment",
+      "matched control",
+      "key confirms"
+    ],
+    "provenance": "project",
+    "texts": [
+      {
+        "doc": "poinsett60",
+        "label": "Poinsett to Henry Clay, No. 60",
+        "transcription": "poinsett60-transcription.txt",
+        "decryption": "poinsett60-literal.tsv",
+        "reading": "poinsett60-reading.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "Poinsett discusses the Mexican cabinet, Ramos Arispe, the Yorkinos and Guerrero.",
+        "note": "Full cipher span and witness-based prose supplied. The profile leaves formal whole-text read-share assessment open."
+      },
+      {
+        "doc": "poinsett154",
+        "label": "Poinsett to Henry Clay, No. 154",
+        "transcription": "poinsett154-transcription.txt",
+        "decryption": "poinsett154-literal.tsv",
+        "reading": "poinsett154-reading.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "Poinsett estimates the force Spain would need to advance on Mexico City.",
+        "note": "Full cipher span and witness-based prose supplied. The profile leaves formal whole-text read-share assessment open."
+      },
+      {
+        "doc": "poinsett184",
+        "label": "Poinsett to Martin Van Buren, No. 184",
+        "transcription": "poinsett184-transcription.txt",
+        "decryption": "poinsett184-literal.tsv",
+        "reading": "poinsett184-reading.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "Poinsett reports on Basadre and a suspected secret mission to Haiti concerning Cuba.",
+        "note": "Full cipher span and witness-based prose supplied. The profile leaves formal whole-text read-share assessment open."
+      },
+      {
+        "doc": "butler177",
+        "label": "Anthony Butler, undated cipher leaf filed with the dispatch of 29 June 1830",
+        "transcription": "butler177-transcription.txt",
+        "decryption": "butler177-literal.tsv",
+        "reading": "butler177-reading.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "Butler reports Mexican activity over Cuba and discusses possible British involvement.",
+        "note": "Full cipher span and witness-based prose supplied. The profile leaves formal whole-text read-share assessment open."
+      }
+    ],
+    "key_file": "../morris1813/beling/key/codebook_M97_13_transcription.csv",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "Contemporary State Department decipherers, unidentified, supplied the original decipherments in all four cases."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "note": "Existing collation of the alphabetical and numerical M97 roll 13 sheets, published by Weber as WE028.",
+        "source": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/morris1813/beling/key/codebook_M97_13_transcription.csv"
+      },
+      {
+        "who": "boschgarcia",
+        "role": "prior solution",
+        "covers": "Poinsett Nos. 60, 154 and 184",
+        "date": "1983",
+        "source": "https://historicas.unam.mx/publicaciones/publicadigital/libros/docsmexeu/01mester/politico.html",
+        "note": "Published the exact coded passages in clear in vol. I, nos. 78, 205 and 229."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "covers": "Four Mexico dispatch units",
+        "date": "2026-12-12",
+        "note": "With AI agents. Supplied numeric transcriptions and collations for the four NARA units, and checked the Butler filing association and the adjacent No. 2 cipher paragraph."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Butler date on 0177R",
+        "blocker": "workable",
+        "detail": "The separate cipher leaf is undated. Filing context and dated neighboring letter support June 1830 and the probable 29 June association."
+      },
+      {
+        "item": "Butler 0177R.4.6",
+        "blocker": "illegible",
+        "detail": "Blot leaves ?71 and the clerk supplies spies over a defective original gloss."
+      },
+      {
+        "item": "No. 184, 0356.16.1",
+        "blocker": "illegible",
+        "detail": "The gutter leaves ?42. Clerk text supports 1042 for com."
+      },
+      {
+        "item": "No. 60, marks outside the checked occurrences",
+        "blocker": "workable",
+        "detail": "QA2 rechecked 0090–0091 and collated twelve marked positions. Earlier leaves still record other marks selectively."
+      }
+    ],
+    "notes": "Existing-key archival collation and separate editorial readings. Full-span read share remains open. An adjacent February 1830 comparator is supplementary evidence.",
+    "key_evidence": "M97 roll 13 frames 1056–1057, preserved in the existing Morris table. The four archival glosses or clerk copies supply independent period reference text."
+  }
+}
