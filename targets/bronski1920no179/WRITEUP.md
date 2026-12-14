@@ -1,0 +1,7 @@
+# Broński's scythe purchases and Dr. Geller's prices
+
+A Polish radio intercept preserves Broński's dispatch of 13 December 1920. The clear wrapper asks the Soviet representation in Reval to forward it to Chicherin. In a provisional reading, Broński reports buying scythes outside the syndicate. He asks what Dr. Geller is charging and asks that any agreement wait until his arrival. [Warsaw archive, f. 751](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=51) · [Bilingual rendering](translation.md)
+
+The damaged figures suggest a purchase of 200,000 scythes at 17 and 18 marks. The Austrian-crown passage also mentions packing. It may give amounts of 128 and 132 crowns, with a further unclear term. Two transcriptions of the same sheet preserve the affected letters and the witness's irregular groups. One supplies a clearer letter for “thirty.” It leaves the precise crown figures unresolved. [Printed and fitted forms](NOTES.md) · [Transcription differences](evidence/ink-differences.tsv)
+
+The proposed 21-column order reads a conditional 438-position stream constructed from 437 source positions. The source transcription, its independent counterpart, the raw fits and the full edit sweep accompany the projection. The text is recorded as **decoded, not read**. [Recovery and controls](RECOVERY.md) · [Catalogue 6694](https://cyphersolver.com/solve/6694.html)
