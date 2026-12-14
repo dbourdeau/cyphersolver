@@ -1,7 +1,7 @@
 {
   "target": "chicherin1920no53",
   "schema_version": 1,
-  "title": "Dispatch 53 and Petrograd to Copenhagen, first continuation of 75810 (January 1920)",
+  "title": "Dispatch 53 and the first continuations of 75810 and radio 184, Petrograd to Copenhagen (January–February 1920)",
   "documents": [
     {
       "id": "6242",
@@ -62,15 +62,45 @@
         "source": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=121",
         "notes": "K1 only. One Lwów sheet, with the two relay pages transcribed separately. Five irregular fields erased."
       }
+    },
+    {
+      "id": "10614",
+      "read": "read in part",
+      "date": "1920-02-15",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 5 and 37, leaves 134 and 166. Radio 184, first continuation only.",
+      "country": "Soviet Russia",
+      "route": "Petrograd → Maxim Litvinov in Copenhagen (OXE de PTG)",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and service text. Passage C closely follows the published account of Trotsky’s report of 3 February 1920. No clear copy of the wire here."
+      },
+      "length": {
+        "tokens": 945,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext_184.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=5",
+        "notes": "All 193 fields from both pages. The 945-cell reconstruction has 40 unknowns. The indicator 93945 appears at both ends. Year inferred."
+      }
     }
   ],
   "system": {
     "types": [
       "transposition"
     ],
-    "summary": "Single 27-column transposition of Latin-script Russian. The indicators 69540 and 69494 delimit two blocks of one report. The first continuation marked 75810 uses the same order on 30 rows.",
+    "summary": "Single 27-column transposition of Latin-script Russian. The indicators 69540 and 69494 delimit two blocks of one report. The first continuation marked 75810 uses the same order on 30 rows. Radio 184 uses it on 35 rows between indicators 93945.",
     "symbol_kind": "letters",
-    "distinct_symbols": 24,
+    "distinct_symbols": 25,
     "key_order": "not applicable",
     "word_division": "none",
     "diacritics": {
@@ -91,7 +121,7 @@
       "exists": "unknown",
       "found": "unknown",
       "used": false,
-      "where": "No matching earlier cipher reading in the sources searched in PRIOR_ART.md. British HW 12 decrypts and the Soviet file copy remain unchecked."
+      "where": "No matching earlier cipher reading in the sources searched in PRIOR_ART.md. British HW 12 decrypts and the Soviet file copy remain unchecked. Radio 184 C condenses a printed report. The 4 February Izvestiya and VTsIK stenogram remain unchecked for B."
     },
     "inputs": [
       "images",
@@ -145,31 +175,37 @@
       "kind": "reading",
       "what": "Applied the dispatch 53 order to the first continuation of 75810. Replaced a pale first transcription with a blind transcription of the Lwów typescript. Counted the original word divisions with unmatched fields erased. Compared the Hughes relay separately.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Applied the unchanged dispatch 53 order to radio 184. Checked both scans, alternate opening groups and tied gap placements. Separated the Warsaw note and Rykov summary from the condensation of Trotsky’s published report.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width. Applied that order unchanged to 75810, first continuation only.",
+    "method_basis": "Searched the first block without a crib. A second search on the other block returned the order at the same width. Applied that order unchanged to 75810, first continuation only. Radio 184 also uses this order unchanged.",
     "key_file": "key.json",
     "contribution": [
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.457447,
+    "fraction_read": 0.511261,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "129 of 282 cipher words exact across dispatch 53 (68/159) and the first continuation of 75810 (61/123). Counted uncorrected, non-doubtful words at fixed boundaries. Excludes name markers and clear service text. Gap lengths are estimates.",
+    "fraction_read_source": "227 of 444 cipher words exact over 6242 (68/159), 10616 (61/123) and 10614 (98/162). Count only uncorrected words at fixed boundaries. Exclude name markers and clear service text. Count all six layout-dependent words in 10614 as holes. Gap lengths are estimates.",
     "verification": [
       "key confirms",
       "matched control"
     ],
-    "key_evidence": "The same 27-column order reads both blocks and gives a sentence across their join. The original blind sample covers 54 groups. A directed recheck covers the remaining 153. The first continuation of 75810 gives connected diplomatic phrases under the same order.",
+    "key_evidence": "The same 27-column order reads both blocks and gives a sentence across their join. The original blind sample covers 54 groups. A directed recheck covers the remaining 153. The first continuation of 75810 gives connected diplomatic phrases under the same order. For radio 184 the order predates this transcription. The published Trotsky account corroborates clauses in C.",
     "validation": {
       "date": "2026-12-13",
       "verdict": "not applicable",
-      "notes": "A columnar transposition permutes positions. The substitution-pairs test does not apply. replay.py reverses every cell and check_order.py tests each full block against random orders and all single swaps."
+      "notes": "A position permutation has no substitution pairs. replay.py checks the full grids and check_order.py compares all four blocks separately with random orders and every single swap."
     },
     "provenance": "contributed",
     "gaps": [
@@ -182,6 +218,11 @@
         "item": "75810, irregular groups, damaged phrases and incomplete final word",
         "blocker": "needs-physical-access",
         "detail": "The Hughes copy repeats the defective grouping. No separate reception of this continuation or sending copy was located."
+      },
+      {
+        "item": "Radio 184, opening repeats, missing fields, overstrikes, ambiguous words and cut ends",
+        "blocker": "needs-physical-access",
+        "detail": "The two sheets belong to one reception. No other copy of these groups was found to distinguish layouts or restore the losses."
       }
     ],
     "credits": [
@@ -200,7 +241,7 @@
         "who": "bourdeau",
         "role": "new cipher",
         "date": "2026-12-13",
-        "note": "Identified the three Kraków forms as Lwów report 86 and catalogued them as 10616."
+        "note": "Identified the three Kraków forms as Lwów report 86 and catalogued them as 10616. Also catalogued radio 184 as 10614 and suggested the join to p. 37."
       }
     ],
     "texts": [
@@ -247,6 +288,25 @@
         "holes": 62,
         "read_share": 0.495935,
         "note": "61 of 123 word positions exact on Lwów alone. Unmatched irregular fields are erased. Each gap counts once in this division of the unspaced text, with extent unknown. Excludes all other parts of the dispatch."
+      },
+      {
+        "doc": "10614",
+        "label": "Catalogue 10614 · 15 February [1920] · radio 184, first continuation only · Petrograd → Litvinov",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "ru",
+        "transcription": [
+          "pages005_037.txt",
+          "ciphertext_184.txt"
+        ],
+        "decryption": "decryption_184.txt",
+        "reading": "reading_ru_184.md",
+        "translation": "translation_en_184.md",
+        "summary": "A note about sending a French text to Warsaw and Rykov’s account of exchange with the West and electrification. The rest condenses the published account of Trotsky’s 3 February VTsIK report.",
+        "cipher_words": 162,
+        "holes": 64,
+        "read_share": 0.604938,
+        "note": "98 words stable across the opening and gap choices. Selected grid 104/162, including 9/18 in A, 42/62 in B and 53/82 in C. The bracketed layout choices cost one in B and five in C. Estimates concern the surviving continuation only."
       }
     ],
     "parts": [
@@ -263,6 +323,13 @@
         "method": "read with known key",
         "extent": "partial",
         "basis": "Applied the 27-column order recovered on dispatch 53 without refitting."
+      },
+      {
+        "label": "Radio 184, first continuation only, 15 February",
+        "records": "10614",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "The earlier 27-column order applies unchanged. Only the cover note and Rykov summary are proposed as additional text. Passage C matches print in long runs."
       }
     ]
   }

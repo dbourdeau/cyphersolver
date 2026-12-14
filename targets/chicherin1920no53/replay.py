@@ -8,9 +8,9 @@ import re
 
 HERE = Path(__file__).resolve().parent
 DIVIDED = False
-DOCUMENTS = {'6242': '', '10616': '_k1'}
-SOURCES = {'key': 'key.json', 'transcription': ['ciphertext.txt', 'ciphertext_k1.txt'],
-           'reading': ['alignment.tsv', 'alignment_k1.tsv']}
+DOCUMENTS = {'6242': '', '10616': '_k1', '10614': '_184'}
+SOURCES = {'key': 'key.json', 'transcription': ['ciphertext.txt', 'ciphertext_k1.txt', 'ciphertext_184.txt'],
+           'reading': ['alignment.tsv', 'alignment_k1.tsv', 'alignment_184.tsv']}
 
 def read(name):
     return (HERE / name).read_text(encoding='utf-8')
@@ -78,9 +78,25 @@ def continuation(page, right=False):
     assert len(text) == 810 and text.count('?') == (6 if right else 25)
     return text
 
+def radio184(gap=610, first=5, second=7):
+    """Zero-based source fields and insertion offset in the de-duplicated tape."""
+    raw = groups('pages005_037.txt')
+    assert len(raw) == 193 and all(re.fullmatch('[a-z?]{5}', g) for g in raw)
+    assert raw[1:3] == ['ianla'] * 2 and raw[8:12] == ['potla'] * 2 + ['vvpae'] * 2
+    assert raw[4:8] == ['gtaps', 'ftaps', 'ainre', 'tinre']
+    skip = {2, 4, 5, 6, 7, 9, 11} - {first, second}
+    tape = ''.join(g for i, g in enumerate(raw) if i not in skip)
+    assert len(tape) == 940 and tape.count('?') == 35
+    return tape[:gap] + '?????' + tape[gap:]
+
+def variants184(order):
+    return {decrypt(radio184(gap, a, b), order)
+            for gap in (610, 615, 620, 625) for a in (4, 5) for b in (6, 7)}
+
 def replay(suffix):
     key = json_file('key.json')
-    blocks = ([continuation('page121.txt')] if suffix == '_k1' else
+    blocks = ([radio184()] if suffix == '_184' else
+              [continuation('page121.txt')] if suffix == '_k1' else
               [stream(block) for block in key['blocks']])
     ciphertext = ''.join(blocks)
     assert ciphertext == ''.join(groups(f'ciphertext{suffix}.txt'))
@@ -99,7 +115,25 @@ def agreement(right):
 def measure(suffix):
     ciphertext, primary = replay(suffix)
     alignment = entries(f'alignment{suffix}.tsv')
-    if suffix == '_k1':
+    if suffix == '_184':
+        alternatives = variants184(json_file('key.json')['order'])
+        assert len(alternatives) == 8 and primary in alternatives
+        for lo, hi in ((0, 111), (111, 465), (465, 945)):
+            selected = [r for r in alignment if lo <= int(r['start']) < hi]
+            assert int(selected[-1]['end']) == hi
+            exact = [r for r in selected if r['status'] == 'exact']
+            contingent = [r for r in selected if r['status'] == 'doubtful']
+            assert all(all(t[int(r['start']):int(r['end'])] == r['raw'] for t in alternatives)
+                       == (r['status'] == 'exact') for r in exact + contingent)
+            assert all(r['raw'] == r['latin'] for r in contingent)
+            n = sum(int(r['words']) for r in selected)
+            assert all(int(r['words']) == (0 if r['status'] == 'marker' else
+                       2 if r['edition'] == '[… 2]' else 1) for r in selected)
+            assert (len(exact), len(contingent), n) == {
+                0: (9, 0, 18), 111: (41, 1, 62), 465: (48, 5, 82)}[lo]
+            print(f'184 [{lo},{hi}): {len(exact)+len(contingent)}/{n} on selected grid, '
+                  f'{len(exact)}/{n} stable')
+    elif suffix == '_k1':
         relay = decrypt(continuation('page091_092.txt'), json_file('key.json')['order'])
         assert all(row['relay'] == relay[int(row['start']):int(row['end'])] for row in alignment)
     else:
@@ -107,6 +141,8 @@ def measure(suffix):
     body = read(f'reading_ru{suffix}.md').split('## Cipher body\n\n', 1)[1].split('\n## ', 1)[0]
     if suffix == '_k1':
         body = body.replace('Из-за', 'Из- за')
+    if suffix == '_184':
+        body = body.replace(' — ', ' ')
     tokens = re.findall(r'\[[^\]]*\]|\S+', body)
     assert tokens == [row['edition'] for row in alignment if row['edition']]
     cursor = 0
@@ -141,7 +177,7 @@ def measure(suffix):
 def mechanical():
     for doc, suffix in DOCUMENTS.items():
         _, primary = replay(suffix)
-        prefix = 'K1/' if suffix else ''
+        prefix = {'': '', '_k1': 'K1/', '_184': '184/'}[suffix]
         words = []
         for row in entries(f'alignment{suffix}.tsv'):
             a, b = int(row['start']), int(row['end'])
