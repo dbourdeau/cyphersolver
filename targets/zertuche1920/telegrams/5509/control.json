@@ -1,0 +1,116 @@
+{
+ "name": "5509v",
+ "method": "visual",
+ "item": 3336,
+ "pages": "11-12",
+ "source_pdf_sha256": "6c270afe7abdf525ff02ff573fef6771e873d0827103f126a2ceb97e28f5ece0",
+ "signs": 492,
+ "train": 299,
+ "reserve": 193,
+ "choice_models": [
+  [
+   "UTLH",
+   true
+  ],
+  [
+   "DTOV",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.012696144273847,
+   -3.9491491982872744
+  ],
+  "BZBK": [
+   -4.272745394387772,
+   -4.103253725701428
+  ],
+  "UTLH": [
+   -3.684766599715354,
+   -3.5437545808384576
+  ],
+  "ZFLH": [
+   -4.100916990867028,
+   -4.053652321541013
+  ],
+  "JKGM": [
+   -4.112809086324379,
+   -4.159155229634954
+  ],
+  "CEED": [
+   -4.289118725918607,
+   -4.180382090410803
+  ],
+  "RBHD": [
+   -4.341469283287342,
+   -4.37761151655265
+  ]
+ },
+ "native_heads": "DTOV",
+ "native_zero": false,
+ "runner_margin_nats": 3.058982014656067,
+ "target": {
+  "observed": [
+   -3.5437545808384576,
+   -2.185720584048891
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.2628669733727036,
+  "null_mean": -3.488357751164189,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "PKCM",
+  "zero": false,
+  "margin": 213.28508082032204,
+  "correct": 190,
+  "legible": 192,
+  "null": {
+   "observed": [
+    -2.080044380541205
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.3038693242127777,
+   "null_mean": -3.512045790339598,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "UTLH+": [
+   "vjkadfsqemzsgeixpdesvrzopdistlibzopvecyzxgqs",
+   "vcnfrestventyzhlaytrtodxzecrvmbetevlmiciisdoeecagropixcapitxljveotqzkqianhuilzcidxapdejcfekenkf",
+   "rldenka",
+   "diaytfuoestlsbdvbvapxzmpericzxuelxoyiereo",
+   "frzentaczonwzjctaclej",
+   "ecpazsezpondcevlbaercztoefsollnfzntenkafrvvvnirsublevccifeesszeokuz",
+   "cxsprovftapairuodzzrilxs",
+   "vosrxvntouftfesvtkarzsmo",
+   "iraizxizsjo",
+   "giejzdeekegvtapotelbxtredozontrzizovstoseyundioq",
+   "mzeevldisbetzxvimeeke",
+   "cfnsuprvsbetzxviewcuenzixgerponxlcxaaryr?zvdvtxlcesycatodplxtencixapostlcztauvcprvpzdvntb"
+  ],
+  "DTOV-": [
+   "estamostnvisperasdeseriosdisturbiosenchiapes",
+   "elnoresteenchihuahcatomaincrementeelvillismoenlapropiacapitalsenoteintranquililidadydescontento",
+   "aumenta",
+   "diaytodoestosedebeapaimpericiadelgobierno",
+   "orientacionfijccalles",
+   "elpaisnisonmceelejercitonosolonointentairevenirsublevccionessinotuc",
+   "lasprovocaparadominarlas",
+   "eobraentodoconsectarismo",
+   "radicalismo",
+   "presidentepecapowelextremocontrcrioestosehundire",
+   "vieneudisenciaeimente",
+   "consupresenciaeinfluenciapersonalladarba?iedecallesylacomplacenciaapostolicadelpresidente"
+  ]
+ }
+}

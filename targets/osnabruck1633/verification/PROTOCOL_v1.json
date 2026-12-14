@@ -1,0 +1,16 @@
+{
+  "name": "osnabruck1633 H1 (100% blind ciphertext-only SA key on L01-L13 -> held-out second half L14-L27, BSB Clm 10415 fol. 161r, #2184)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_L14_L27.txt",
+  "lexicon": "lexicon_la_v1.txt",
+  "metric": "lex",
+  "threshold": 0.45,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 20261213,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  }
+}

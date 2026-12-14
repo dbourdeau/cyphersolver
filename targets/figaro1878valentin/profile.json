@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "target": "figaro1878valentin",
+  "title": "Valentin notice in Le Figaro, 10 October 1878",
+  "documents": [
+    {
+      "id": "5712",
+      "shelfmark": "Le Figaro, Paris, 10 October 1878, classified notices, Valentin. Müller crop 18781010-Valentin.jpg",
+      "date": "1878-10-10",
+      "year": 1878,
+      "country": "France",
+      "language": "French and English fragments",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The printed signature Valentin is in clear. No separate clear copy of the cipher body was located."
+      },
+      "length": {
+        "tokens": 53,
+        "distinct": 22,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781010-Valentin.jpg",
+        "notes": "Print line breaks are preserved. The count treats the drop cap as a cipher letter and the five dash–upright–dash sorts as single signs. The upright after the drop cap can be read as 1 or l."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "polyphonic"
+    ],
+    "summary": "The notice fits Daniel Navarro Leiva's published V. T. A. alphabet on five groups. Several signs permit more than one letter. The values are inherited from his alphabet.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept",
+    "notes": "The alphabet also uses a cross. The dash–upright–dash printing is interpreted as that sign in the replay."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Navarro Leiva's October file publishes the ciphertext. He published the alphabet and his readings of the separate December and January notices."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the AI-assisted transcription and comparison with the published alphabet.",
+    "models": [
+      "Sol, high effort (printed transcription, family comparison, and cold image check)"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Read the two printed lines and checked the ambiguous opening, cross forms and final upright on the image.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Applied Navarro Leiva’s published V. T. A. alphabet to the October notice. Two lexical groups use single assignments and three select published alternatives. Continuous prose remains unresolved.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "An independent Sol pass froze the image reading before consulting the builder. It compared the evidence with the later notices and Navarro Leiva's earlier alphabet and checked the exact October file for an earlier reading.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "not applicable",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched Daniel Navarro Leiva’s published V. T. A. assignments to the October facsimile. They support five lexical groups under the stated drop-cap and cross treatments.",
+    "key_evidence": "The October occurrence ledger carries the applied values from Navarro Leiva’s published V. T. A. alphabet. The replay works from those occurrences and can independently rebuild and compare them from the saved published source.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "project",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "Andrew Beling directed the independent transcription and image check with AI agents."
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "With AI agents. Checked disputed October print forms and reproduced five lexical groups by applying Navarro Leiva’s existing assignments."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "source": "https://github.com/Dani-Navarr0/Ciphers/blob/master/Solved/Le%20Figaro/solutions_list.txt",
+        "note": "Published the V. T. A. alphabet and the readings of the later Valentin notices."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "transcription",
+        "source": "https://github.com/Dani-Navarr0/Ciphers/blob/master/Le%20Figaro%20Unsolved/Jeudi%2010.10.1878%20-%2018781010-Valentin.md",
+        "note": "Published an earlier ciphertext transcription of the October notice."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18781010-Valentin.jpg",
+        "note": "Cropped and indexed the newspaper facsimile."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5712",
+        "label": "5712 · 10 October 1878 · Valentin",
+        "state": "decoded, not read",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "cipher_markup": "⟦⟧",
+        "summary": "The public alphabet supports LUNDY MINUIT and ENOUGH … ALL TIME. The surrounding groups leave the message unresolved.",
+        "note": "The five lexical matches are occurrence evidence. See NOTES.md for the fragment transcription, English gloss and uncertainties."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Opening symbol and capital-like I in the middle",
+        "blocker": "illegible",
+        "detail": "The first upright can be read l or 1. The role of the drop cap is uncertain, and the isolated capital I remains outside the applied alphabet."
+      },
+      {
+        "item": "Five unresolved groups",
+        "blocker": "too-short",
+        "detail": "The word groups cannot yet be read together as a continuous passage. RESTE, SAFE and FAR are conjectures requiring changes."
+      }
+    ],
+    "first_break": false
+  }
+}

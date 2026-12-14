@@ -1,0 +1,138 @@
+seq	word	scope	first	last	initial	rechecked	russian	initial_status
+1		protocol	1	1	X	X		separator
+2		routing	2	7	?EJAVE	?EJAVE		hole
+3		protocol	8	8	X	X		separator
+4		routing	9	13	KOPIA	KOPIA	копия	restored
+5		protocol	14	14	X	X		separator
+6		routing	15	23	QRKOMZEMU	QRKOMZEMU	наркомзему	restored
+7		protocol	24	24	X	X		separator
+8		protocol	25	28	STO?	STO?	стоп	stop-restored
+9	1	message	29	35	ZAKAZAL	ZAKAZAL	заказал	strict
+10		protocol	36	36	X	?		separator
+11	2	message	37	42	LANCIY	LANCIY	Ланцу	restored
+12	3	message	43	45	STO	STO	сто	strict
+13	4	message	46	54	MOLOTIHO?	MOLOTIHO?	молотилок	restored
+14	5	message	55	59	MARKI	MARKI	марки	strict
+15		protocol	60	60	X	X		separator
+16	6	message	61	65	CLD?A	CLD?A		hole
+17		protocol	66	66	X	X		separator
+18	7	message	67	70	CENA	CENA	цена	strict
+19	8	message	71	74	OGNA	OGNA	одна	restored
+20	9	message	75	82	TYSIAOHA	TYSIAOHA	тысяча	restored
+21	10	message	83	89	SEMQSOT	SEMQSOT	семьсот	strict
+22	11	message	90	100	PIAOQDESIAT	PIAOQDESIAT	пятьдесят	restored
+23	12	message	101	105	MAROK	MAROK	марок	strict
+24		protocol	106	109	STOP	STOP	стоп	stop-strict
+25	13	message	110	116	RIVODOV	RIVODOV	приводов	restored
+26		protocol	117	117	X	X		separator
+27	14	message	118	125	NNLODIMY	NNLODIMY		hole
+28	15	message	126	129	CENA	CENA	цена	strict
+29	16	message	130	132	DVE	DVE	две	strict
+30	17	message	133	140	TY?IACKY	TY?IACKY	тысячи	restored
+31	18	message	141	148	PIATTSOT	PIATTSOT	пятьсот	restored
+32	19	message	149	160	VOSEM?QSSIAT	VOSEM?DSSIAT	восемьдесят	restored
+33	20	message	161	165	M?ROK	M?ROK	марок	restored
+34		protocol	166	169	SQOP	SQOP	стоп	stop-restored
+35	21	message	170	177	POAT?SOT	POATQSOT	пятьсот	restored
+36	22	message	178	186	MOLOTILOK	MOLOTILOK	молотилок	strict
+37		protocol	187	187	X	X		separator
+38	23	message	188	195	SNSEMTBE	SNSEMTBE		hole
+39		protocol	196	196	X	X		separator
+40	24	message	197	200	EENA	EENA	цена	restored
+41	25	message	201	204	ODNA	ODNA	одна	strict
+42	26	message	205	212	TYSIACHA	TYSIACHA	тысяча	strict
+43	27	message	213	221	SVESTQSOT	S?ESTQSOT	шестьсот	restored
+44	28	message	222	226	SVROK	SVROK	сорок	restored
+45	29	message	227	231	PIATQ	PIATQ	пять	strict
+46	30	message	232	236	MAROK	MAROK	марок	strict
+47		protocol	237	240	STOP	STOP	стоп	stop-strict
+48	31	message	241	251	?VXHRI?DCGH	?VXHRI?DCGH		hole
+49	32	message	252	263	POD?HIPNIKOV	POD?HIPNIKOV	подшипников	restored
+50	33	message	264	264	K	K	к	strict
+51	34	message	265	267	NIM	NIM	ним	strict
+52	35	message	268	271	CEUA	CEUA	цена	restored
+53	36	message	272	274	STO	STO	сто	strict
+54	37	message	275	282	NRIDCATQ	NRIDCATQ	тридцать	restored
+55	38	message	283	287	MAROK	MAROK	марок	strict
+56		protocol	288	291	STAP	STAP	стоп	stop-restored
+57	39	message	292	299	PIATQSOT	PIATQSOT	пятьсот	strict
+58	40	message	300	312	SALVMOTRIAS?V	SALVMOTRIAS?V	соломотрясов	restored
+59	41	message	313	316	EENO	EENO	цена	restored
+60	42	message	317	325	VOCCMQSOT	VO?CMQSOT	восемьсот	restored
+61	43	message	326	332	DISSET?	DISSET?	десять	restored
+62	44	message	333	337	OAROK	OAROK	марок	restored
+63		protocol	338	341	STO?	STO?	стоп	stop-restored
+64	45	message	342	349	PIATOIOT	PIATOIOT	пятьсот	restored
+65	46	message	350	357	PRIQO?OV	PRIQO?OV	приводов	restored
+66		protocol	358	358	X	X		separator
+67	47	message	359	362	NULQ	NULQ	нуль	strict
+68	48	message	363	365	TRI	TRI	три	strict
+69	49	message	366	366	?	?		hole
+70	50	message	367	370	CENA	CENA	цена	strict
+71	51	message	371	373	FRI	FRI	три	restored
+72	52	message	374	381	TYSIATHI	TYSIATHI	тысячи	restored
+73	53	message	382	384	STO	STO	сто	strict
+74	54	message	385	389	MAROK	MAROK	марок	strict
+75		protocol	390	393	STOP	STOP	стоп	stop-strict
+76	55	message	394	401	PEATGSOT	PEATGSOT	пятьсот	restored
+77	56	message	402	412	TRASSMISSI?	TRASSMISSI?	трансмиссий	restored
+78	57	message	413	416	CENA	CENA	цена	strict
+79	58	message	417	423	SEMQSOT	SEMQSOT	семьсот	strict
+80	59	message	424	428	MAROK	MAROK	марок	strict
+81		protocol	429	432	STEP	STEP	стоп	stop-restored
+82	60	message	433	440	POLAC?IL	POLAC?IL	получил	restored
+83	61	message	441	446	SKIDKU	SKIDKU	скидку	strict
+84	62	message	447	455	CHETVERTQ	CHETVERTQ	четверть	strict
+85	63	message	456	463	MTLLIPUA	MTLLIOUA	миллиона	restored
+86		protocol	464	467	?TOP	?TOP	стоп	stop-restored
+87	64	message	468	474	OBSCAIA	OBSCAIA	общая	restored
+88	65	message	475	483	STOIMOUTE	STOIMOUTE	стоимость	restored
+89	66	message	484	489	ZAKAZA	ZAKAZA	заказа	strict
+90	67	message	490	492	?RI	?RI	три	restored
+91	68	message	493	500	MILLIONA	MILLIONA	миллиона	strict
+92	69	message	501	509	SHEST?SOD	SHEST?SOD	шестьсот	restored
+93	70	message	510	517	DVADCA?Q	DVADCA?Q	двадцать	restored
+94	71	message	518	522	PIAT?	PIAT?	пять	restored
+95	72	message	523	528	TYSIAC	TYSIAC	тысяч	restored
+96	73	message	529	529	S	S		hole
+97	74	message	530	537	PIAT?SOT	PIATQSOT	пятьсот	restored
+98	75	message	538	542	MAROK	MAROK	марок	strict
+99		protocol	543	546	STOP	STOP	стоп	stop-strict
+100	76	message	547	554	DOSTAVKA	DOSTAVKA	доставка	strict
+101	77	message	555	564	NEMEDLQNNO	NEMEDLQNNO	немедленно	restored
+102	78	message	565	565	V	V	в	strict
+103	79	message	566	573	TECPEMIE	TECPEMIE	течение	restored
+104	80	message	574	581	DEKABRIA	DEKABRIA	декабря	strict
+105		protocol	582	582	X	X		separator
+106	81	message	583	588	KVPPOP	KVPPOP		hole
+107		protocol	589	589	X	X		separator
+108	82	message	590	592	ZAC	ZAC		hole
+109	83	message	593	600	PRIPISKA	PRIPISKA	приписка	strict
+110	84	message	601	603	DLX	DLX	для	restored
+111	85	message	604	610	POLBWRO	POLBWRO	Полбюро	restored
+112		protocol	611	611	X	X		separator
+113		protocol	612	615	SUOP	SUOP	стоп	stop-restored
+114	86	message	616	625	PEREAPLITE	PEREAPLITE	перешлите	restored
+115	87	message	626	632	SROCHNO	SROCHNO	срочно	strict
+116	88	message	633	637	?ENEG	?ENEG	денег	restored
+117	89	message	638	654	ILLXLEEPOLO?SKOIX	ILLXLEEPOLO?SKOIX		hole
+118	90	message	655	659	HEREZ	HEREZ	через	restored
+119		protocol	660	660	X	X		separator
+120	91	message	661	664	RIGU	RIGU	Ригу	strict
+121	92	message	665	667	KTO	KTO	кто	strict
+122	93	message	668	677	PP?ISHLITL	PPMISHLITL	пришлёт	restored
+123	94	message	678	678	V	V	в	strict
+124	95	message	679	684	BERLIN	BERLIN	Берлин	strict
+125	96	message	685	693	NESKOLPKO	NESKOLPKO	несколько	restored
+126	97	message	694	702	MELLIONOV	MELLIONOV	миллионов	restored
+127	98	message	703	706	CLIA	CLIA	для	restored
+128	99	message	707	712	PAITEI	PAITEI	платежей	restored
+129		protocol	713	716	STOP	STOP	стоп	stop-strict
+130	100	message	717	722	?T?HET	?T?HET	отчёт	restored
+131	101	message	723	730	VYSYLAEM	VYSYLAEM	высылаем	strict
+132	102	message	731	731	S	S	с	strict
+133	103	message	732	741	BLIJATSLIM	BLIJATSLIM	ближайшим	restored
+134	104	message	742	749	K?RQEROM	K?RQEROM	курьером	restored
+135		protocol	750	753	STOP	STOP	стоп	stop-strict
+136		signature candidate	754	754	P	P	П.	restored
+137		signature candidate	755	764	BRODOVSKUI	BRODOVSKUI	Бродовский	restored
