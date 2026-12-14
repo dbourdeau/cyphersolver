@@ -1,0 +1,287 @@
+{
+  "target": "colunga1923",
+  "schema_version": 1,
+  "title": "Enrique Colunga to Álvaro Obregón, Gobernación 17, 8 November 1923",
+  "documents": [
+    {
+      "id": "8575",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (4), fols. 157–162, UNM 6697, PDF pp. 10–15, Gobernación 17 / 679.",
+      "date": "1923-11-08",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Enrique Colunga → Álvaro Obregón",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment identified with these impressions."
+      },
+      "length": {
+        "tokens": 635,
+        "distinct": 72,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8575/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6697/download#page=10",
+        "notes": "The numeric rows record the whole cipher body once. Multiple impressions are not separate transmissions. See NOTES.md for variants."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Forward A–Z rows starting at 01, 27, 53 and 79, with 00 last. Heads AMIO. The last row ends after 22 cells.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No prior reading located in the sources checked. The full print record, the other office’s papers and unindexed files remain unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "Google Gemini (transcription, key recovery and reading)",
+      "OpenAI Codex (internal review, refit, translation and preparation)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated the UNM impressions and separated the numeric runs from intervening clear type.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "what": "Tested earlier Mexican tables. None gave the complete reading.",
+      "result": "ruled out",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Exhaustive Spanish four-gram search on all ten digit runs selected AMIO without a plaintext crib.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Each physical sheet selects AMIO separately on retrospective refitting. The choice survives replacing the final 79 by 89. These impressions repeat the same typing.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Checked the output against the images, divided the Spanish into words and marked every conjecture.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "No prior reading located in the sources checked. The full print record, the other office’s papers and unindexed files remain unchecked.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 635 tokens, 72 types, es-modern order 4: reading -2.166 per letter; random keys -6.699 (z 13.5); key annealed onto shuffled ciphertext best -3.574 (mean -3.626, z 33.3); annealer on the real text -2.795. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 635,
+      "types": 72,
+      "tokens_per_type": 8.82,
+      "score": -2.166,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.699,
+          "sd": 0.335,
+          "max": -5.892,
+          "z": 13.5,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.626,
+          "sd": 0.044,
+          "max": -3.574,
+          "z": 33.3,
+          "p": 0.1429
+        }
+      },
+      "power": -2.795,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.166; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.795"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Exhaustive Spanish four-gram search on all ten digit runs selected AMIO without a plaintext crib.",
+    "key_evidence": "Each physical sheet selects AMIO separately on retrospective refitting. The choice survives replacing the final 79 by 89. These impressions repeat the same typing.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.9113,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "113 of 124 cipher words. Count the words inside ⟦ ⟧ in each reading.md once. Each bracketed proposal counts as one hole. See replay.py and the word ledgers.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Craig Vander Galien directed the AI-assisted transcription, key recovery and reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+        "note": "Daniel Bourdeau with Codex identified and catalogued the source material."
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "note": "Prabal Gupta identified this four-row family in earlier Mexican traffic."
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "pointer",
+        "note": "Earlier four-row examples in #1845 and #1857."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "8575",
+        "label": "8575 · Enrique Colunga → Álvaro Obregón · Gobernación 17 / 679",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "8575/transcription.txt",
+        "decryption": "8575/decryption.tsv",
+        "reading": "8575/reading.md",
+        "translation": "8575/translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Colunga forwards a question about who should handle an allegation against the garrison commander. He concurs with the view favoring referral through the War Department to the military courts. The accusation remains unproved.",
+        "cipher_words": 124,
+        "holes": 11,
+        "read_share": 0.9113,
+        "note": "The last word is excluded even though the provisional 79 yields o."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "8575 run 1, pairs 13–20, justscia → Just[s>i]cia",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 2, pairs 12–18, seroret → se[r>ñ]ore[t>s]",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 2, pairs 19–27, diputatos → diputa[t>d]os",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 2, pairs 100–108, funciqnes → funci[q>o]nes",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 3, pairs 121–128, recybido → rec[y>i]bido",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 5, pairs 3–4, mm → m[m>e]",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 5, pairs 5–9, avqco → av[q>o]co",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 6, pairs 23–29, miliuar → mili[u>t]ar",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 7, pairs 54–59, miltar → mil[>i]tar",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 8, pairs 28–37, procedende → proceden[d>t]e",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8575 run 10, pairs 34–44, funcionari[o/y] → funcionari{o}",
+        "blocker": "illegible",
+        "detail": "Overwritten 79 or 89 gives o or y. A better witness is needed."
+      }
+    ]
+  }
+}
