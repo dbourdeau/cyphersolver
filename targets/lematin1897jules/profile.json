@@ -84,7 +84,7 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "no",
       "found": "not found",
       "used": false,
       "where": "Catalogue vetting (Dec 2026) found no reading; our searches of open PRs/issues and of HistoCrypt 2024 (Müller et al., Le Figaro only) found none. "
@@ -154,11 +154,11 @@
         "holes": 0,
         "reading_review": {
           "grade": "A",
-          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "by": "PR review of #2289 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+          "independent": true,
+          "note": "Re-applied Caesar -1 (9661, 9662): French sentences, 17 cipher words across the two notices, the key and decrypt.py reproduce. The 9661 notice was not opened in the facsimile (only 9662 was)."
         }
       },
       {
@@ -176,13 +176,22 @@
         "holes": 0,
         "reading_review": {
           "grade": "A",
-          "by": "Anthropic Claude Opus 5.5, the session that made the reading; not a person",
+          "by": "PR review of #2289 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
           "reader_kind": "model",
-          "independent": false,
-          "note": "Decryption read as French sentences that fit the clear words of the notice; see the hostile re-read in NOTES.md."
+          "independent": true,
+          "note": "Re-applied Caesar -1 (9661, 9662): French sentences, 17 cipher words across the two notices, the key and decrypt.py reproduce. The 9662 notice compared with the Gallica facsimile bpt6k557058w f4: transcription identical."
         }
+      }
+    ],
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "new cipher with solution",
+        "note": "Brice Dudout set the goal and chose the Le Matin personal notices; the transcription and reading were done with Claude (Anthropic) agents",
+        "date": "2026-12-14"
       }
     ]
   }
 }
+
