@@ -48,6 +48,8 @@ Checks asked for in the review of 11 December 2026:
 
 Academia das Ciências de Lisboa, Biblioteca, Manuscritos, Série Azul. The links above open the public scans. Some tools refuse the Academia’s TLS certificate (it has been reported as revoked; on 11 December 2026 curl reported an incomplete certificate chain), so a scripted download of these PDFs can fail where a browser opens them. Craig Vander Galien directed the work with Codex, Claude and Gemini and takes responsibility for the readings.
 
+Images: the Academia’s rules for images (Regulamento de obtenção e utilização de imagens, 2 November 2023) require prior authorisation for any use and forbid altering the original, so the write-up page carries no crop of the cipher (checked 11 December 2026).
+
 ## Reproduce the checks
 
 Run `python3 targets/brochado1701a/replay.py` from the repository root to check every published line and strict word. Run `python3 docs/_replay.py brochado1701a --check` to compare the earlier diplomatic word segmentation with its source signs and alignment key. This second command checks the transcribed words. It does not assess the English or supply a manuscript word division. `python3 docs/_validate.py brochado1701a` runs the repository’s separate Portuguese language-model test on the signs in validation.tsv.

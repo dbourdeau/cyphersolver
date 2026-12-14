@@ -372,7 +372,8 @@ def one_page(w, c, ent, ctx, shell):
         rank = f'<p class="rk-k">Rank among {ctx["n_ranked"]} contributors</p><p class="rk-n">#{pos}</p><p class="rk-s">by targets credited. {gap}</p>'
     stats = ''.join(f'<div><b>{n:,}</b><span>{l}</span></div>' for n, l in (
         (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks'), (n_new, 'new ciphers')))
-    counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr)]
+    counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr),
+              ('historical research contributions', len({f for f, c in ent['items'] if c['role'] == 'historical research'}))]
     summ = summary(ent, profiles, pages_by_folder, counts)
     links = ''.join(f'<a href="https://github.com/{e(g)}" rel="noopener">github.com/{e(g)}</a>' for g in gh)
     if c.get('url') and not str(c['url']).startswith('https://github.com/'):
@@ -403,7 +404,7 @@ def one_page(w, c, ent, ctx, shell):
 <h2 id="badges">Badges</h2>
 <p>Ten badges in five tiers each, Bronze, Silver, Gold, Diamond and Master, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
 {A.cabinet_html(st, hon)}
-{f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
+{f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification, historical research or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
 <h2 id="mix">What they add</h2>
 <p>Their targets counted once per kind of credit.</p>
 {A.mix_bar(A.mix_counts(ent), 'mixbar big')}

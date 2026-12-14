@@ -1,0 +1,3 @@
+# 5767 · Álvaro Obregón → Francisco Murguía · 1916-05-09
+
+I write to tell you that [I am] receiving frequent complaints that some troops of your division, campaigning in different parts of that state, especially those around Villa de Ocampo, are committing every kind of excess and [abuse]. In one place they have hanged the civil authorities. I believe these facts have not come to your attention. I am therefore informing you so that you may act with your customary integrity and vigor to put an immediate stop to these evils, especially in Villa de Ocampo. Many peaceful residents have had to leave to escape the [abuses] of [the] troops [who came to] that place. With regards.

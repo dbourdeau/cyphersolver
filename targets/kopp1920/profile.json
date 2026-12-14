@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kopp1920",
-  "title": "Three SALAMBO telegrams from Viktor Kopp in Berlin to Moscow, 30 November and 7 December 1920, in Polish intercepts",
+  "title": "Viktor Kopp’s SALAMBO telegrams from Berlin to Moscow, November and December 1920, in Polish intercepts",
   "documents": [
     {
       "id": "6208",
@@ -11,6 +11,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp → Georgy Chicherin, for Lezhava",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 1,
       "cleartext_in_document": "separate passages",
@@ -41,6 +45,10 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp → Moscow, for Lezhava",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -91,13 +99,81 @@
         "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120",
         "notes": "The report records allegations. There is no second telegram known to use this permutation. An overstrike could give policii in the independent copy. The strict count excludes three transmitted stops."
       }
+    },
+    {
+      "id": "6816",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF pp. 87–89, 93–95, dispatch 771.",
+      "date": "1920-12-17",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp → Georgy Chicherin",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 6,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service text is clear. No parallel clear copy was used."
+      },
+      "length": {
+        "tokens": 888,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "supplement-771-772/data/771-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=87",
+        "notes": "The two transcripts have 887 and 884 positions. The working grid uses the 5304-priority collation and drops the last sign in a six-sign group. The choice remains uncertain. Measured on the working input, including masked positions."
+      }
+    },
+    {
+      "id": "6817",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF pp. 89–90, 95–96, dispatch 772.",
+      "date": "1920-12-17",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp → Georgy Chicherin",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service text is clear. No parallel clear copy was used."
+      },
+      "length": {
+        "tokens": 264,
+        "distinct": 23,
+        "unit": "letters",
+        "measured": true,
+        "file": "supplement-771-772/data/772-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=89",
+        "notes": "The primary copy has 264 positions. A separate projection uses only the 204 letters of the other copy that can be placed in the primary frame. The 219-position literal copy fails on its own. Measured on the working input, including masked positions."
+      }
     }
   ],
   "system": {
     "types": [
       "transposition"
     ],
-    "summary": "Single columnar transposition of Latin-script Russian under the SALAMBO indicator of Kopp's Berlin–Moscow traffic. Each telegram has its own order (widths 27, 31 and 23). The Moscow–Copenhagen ROSSIA telegrams are in rossia1920 and the VIOLET telegram 6714 is in violet1920.",
+    "summary": "Single columnar transposition of Latin-script Russian under the SALAMBO indicator of Kopp's Berlin–Moscow traffic. Each telegram has its own order (widths 27, 31 and 23 in the three counted readings, provisionally 27 and 24 on 17 December). The Moscow–Copenhagen ROSSIA telegrams are in rossia1920 and the VIOLET telegram 6714 is in violet1920.",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
     "diacritics": {
@@ -117,18 +193,19 @@
   },
   "conditions": {
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11",
-    "human_role": "Craig Vander Galien directed the work.",
+    "last_date": "2026-12-13",
+    "human_role": "Craig Vander Galien directed the three original readings. Andrew Beling directed the comparison of the two receptions each of 771 and 772.",
     "models": [
       "OpenAI Codex",
       "Claude",
-      "Gemini"
+      "Gemini",
+      "GPT-6.2 Sol"
     ],
     "prior_solution": {
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "No earlier reading of the three telegrams was located in the searches recorded in PRIOR_ART.md. British decrypts (GC&CS, HW 12 at The National Archives), the Soviet foreign-trade files and the Polish cabinet files are unchecked, so the question stays open."
+      "where": "No earlier reading of the three telegrams was located in the searches recorded in PRIOR_ART.md. British decrypts (GC&CS, HW 12 at The National Archives), the Soviet foreign-trade files and the Polish cabinet files are unchecked, so the question stays open. For 771 and 772, no exact prior reading emerged in repository and issue searches. No independent survey of print or archival decrypts was made for these two."
     },
     "attack": "ciphertext-only",
     "inputs": [
@@ -199,11 +276,39 @@
       "kind": "reading",
       "what": "Measured cipher words and holes of the three telegrams with one rule (replay.py).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Write-up check for the site page: recomputed every figure and the credits against NOTES.md and profile.json; the statistical token-key test is recorded as not applicable (transposition). No scan crop was made, because the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository; the page links the public archived PDFs instead. No new search or key attempt was run.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Aligned the two Polish copies of each of 771 and 772. Retained both raw receptions and all changes to the grids.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "The 51 previously collected orders failed on the 771 and 772 layouts. The 771 order also failed on 772.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Fitted provisional orders on 888 and 264 positions. They produce connected fragments on both copies but miss the preset 0.35 score. The 772 order recurs with the vocabulary guesses removed and the projected letters of 771 retained.",
+      "result": "partial",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ]
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Transposition: letters are unchanged, so the token-key test does not apply; shuffled-letter controls and 2,000 wrong column orders per telegram are in controls.json and evidence/."}, 
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Each order was fitted on the transcribed telegram with the published Stomoniakov method, without plaintext cribs. No 1921 message key was used.",
+    "method_basis": "For the three counted telegrams. Each order was fitted on the transcribed telegram with the published Stomoniakov method, without plaintext cribs. No 1921 message key was used. The two supplements use ciphertext and clear service indicators. The 772 fit uses language material derived from 771. Neither order is an independently validated key.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -211,7 +316,9 @@
     "key": "recovered",
     "key_file": [
       "keys.json",
-      "frozen/key.json"
+      "frozen/key.json",
+      "supplement-771-772/data/771.key",
+      "supplement-771-772/data/772.key"
     ],
     "provenance": "contributed",
     "verification": [
@@ -234,6 +341,13 @@
         "who": "gemini4carbon",
         "role": "verification",
         "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver and the Wikipedia-only statistical controls reused here. The orders for these telegrams were fitted separately."
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-13",
+        "covers": "the provisional column orders of dispatches 771 and 772",
+        "note": "Collated both receptions of each message and recovered candidate orders of widths 27 and 24 with AI agents. Neither text enters the reading total."
       }
     ],
     "texts": [
@@ -311,6 +425,26 @@
         "cipher_words": 100,
         "holes": 51,
         "read_share": 0.49
+      },
+      {
+        "doc": "6816",
+        "label": "Catalogue 6816 · 17 Dec 1920 · Kopp to Chicherin, no. 771",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "supplement-771-772/data/771-cipher.txt",
+        "decryption": "supplement-771-772/data/771-decryption.txt",
+        "summary": "A probable list of field-post numbers and corresponding units of the Polish army.",
+        "note": "The two transcripts have 887 and 884 positions. The working grid uses the 5304-priority collation and drops the last sign in a six-sign group. The choice remains uncertain. Provisional order. See supplement-771-772/771.md for a tentative interpretation. Excluded from the measured reading."
+      },
+      {
+        "doc": "6817",
+        "label": "Catalogue 6817 · 17 Dec 1920 · Kopp to Chicherin, no. 772",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "supplement-771-772/data/772-cipher.txt",
+        "decryption": "supplement-771-772/data/772-decryption.txt",
+        "summary": "An apparent continuation with division and brigade designations. The preceding message number is damaged.",
+        "note": "The primary copy has 264 positions. A separate projection uses only the 204 letters of the other copy that can be placed in the primary frame. The 219-position literal copy fails on its own. Provisional order. See supplement-771-772/772.md for a tentative interpretation. Excluded from the measured reading."
       }
     ],
     "gaps": [
@@ -335,6 +469,6 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "117 of 232 cipher words read, counted by replay.py over the three editions. A word is read only when the received letters give it with nothing supplied or corrected. Unread stretches count as one hole per L letters, rounded, where L is the mean length of the telegram's read words.",
-    "key_evidence": "The indicators give the message lengths, which the grids fill exactly after one documented duplicate group in 6645. Independent image transcriptions agree with the transcriptions at 98.8–99.6% of letters, and each edition beats 2,000 random keys and an optimised shuffle."
+    "key_evidence": "For the three counted telegrams only. The indicators give the message lengths, which the grids fill exactly after one documented duplicate group in 6645. Independent image transcriptions agree with the transcriptions at 98.8–99.6% of letters, and each edition beats 2,000 random keys and an optimised shuffle. For 771 and 772 the two-copy comparisons support provisional orders on reconstructed grids. Neither met the original language-score cutoff."
   }
 }
