@@ -1,0 +1,9 @@
+# “Telegraph by 10 November”
+
+The clear close on this Polish intercept copy gives the date **3 November 1920**, the signature *Tchitcherin* and dispatch number **7796**. The Moscow heading on the copy is dated **4 November**. Inside the enciphered text, another voice identifies itself twice as **Lezhava**. That body gives **274** in Russian number words. The manuscript’s radio heading gives **298**, and its spoken and written SALAMBO figures both read **75155**. These numbers belong to different parts of the dispatch. [Warsaw facsimile, p. 133 lower](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=133) · [Catalogue record](https://cyphersolver.com/solve/6703.html)
+
+> From Lezhava. Stop. Telegraph by 10 November on the status of the order. […] The situation is critical. [Stop.] Number two, seven, four. Stop. Lezhava.
+
+The short request leaves the order itself unspecified. The intervening fragments contain **Байеру** (“to Baier”), `KWASJK`, which remains unresolved, and `GLAVTEKSTITW`, probably a reference to Glavtekstil that takes two changed letters. The Warsaw ink supports the awkward projected letters. Other SALAMBO radiograms mention Lezhava, but the identity of Baier and the role of the office in this particular request remain open. [Russian text](reading-ru.md) · [English translation](translation.md) · [Related SALAMBO traffic](https://cyphersolver.com/kopp1920.html)
+
+The recovery applies one 15-column order to all 155 manuscript letters. Two independent image passes give the same wire. The ciphertext-only fit reproduces the entire Latin-script projection, including the doubtful terms, and scores above all 39 shuffled refits at the selected width. The result is filed as a recovered key with a provisional edition. [Projection](decryption.txt) · [Method and replay](RECOVERY.md) · [Evidence and gaps](NOTES.md)

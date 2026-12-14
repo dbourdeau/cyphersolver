@@ -1,0 +1,11 @@
+# English Translation — Riksarkivet R0003592, images 0381R–0382 (12/23 May 1739, N:o 9)
+
+**Senders:** Carl Fredrik von Höpken & Edvard Carlson (Constantinople, 12/23 May 1739).
+**Recipient:** Chancery Councillor (*Wälborne Herr Cantzlie Råd*, Stockholm; received by post 2 October 1739).
+*(Decoded cipher passages in **bold**; clear prose in regular type.)*
+
+> Well-born Sir Chancery Councillor,
+>
+> We flatter ourselves that this dispatch will not prove unwelcome, especially as it contains not only a final conclusion to the protracted debt negotiation, but also friendly replies to His Royal Majesty's letters to the Sultan and the Grand Vizier. We most obediently beg Your Honour to help ensure that we receive prompt reimbursement for the sums specified in our letter to the Royal Chancery College. We also beg Your Honour to find a good and proper way to remark **that the King of Prussia's conduct towards** *[the Porte]* was not *trop dans les règles* [entirely in keeping with protocol]. **It [the Porte]** wrote him a friendly letter last year giving an account **of the outbreak of this war** [the Austro-Russian-Ottoman war of 1735–1739], etc.; and it seems to us that some reply to it, **committing him to nothing**, would have been in keeping with **the regard which sovereigns** are accustomed to show one another. It is vexing for us, who dispatched that letter, and also does **the said King** [Frederick William I of Prussia] harm; because whenever any of his subjects (of whom many serve in the Imperial [Austrian] army) is taken prisoner, there is no means to render any assistance, which we otherwise could do if **he had with courtesy** corresponded **in return for the Porte's attentiveness**, especially since not long ago **various demonstrations of friendship** passed **between both courts** through **the reciprocal sending of presents**, etc.
+>
+> Besides the 1,000 riksdaler which the Reis Effendi received and which we mention in our humble report to His Royal Majesty, we have also had to contribute to satisfy the greed of the parties concerned, which however we hesitate to mention to the Royal College. The Dragoman of the Porte, knowing that we held a *Berat* of honorary dragoman granted us by the deposed Vizier, asked for and obtained the same from Jamjonglou for his [...]
