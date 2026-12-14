@@ -1,0 +1,7 @@
+# Earlier work and scope
+
+Daniel Bourdeau’s catalogue project vetted the Warsaw manuscript on 8 December 2026. It records checks of exact titles, date, serial and opening letters against cipher catalogues, published Soviet diplomatic material and Nowak’s study of Kopp’s reports. The vetting reported no exact reading. The Polish copy supplies the clear outer Chicherin dispatch. Its transposition body gives the separate Lezhava signature and serial. [Catalogue 6703 and vetting](https://cyphersolver.com/solve/6703.html)
+
+Craig Vander Galien and collaborators read other Warsaw SALAMBO dispatches, including 6208 and 6644 addressed internally to Lezhava. The 5 April 1921 Lejava radiogram and the Stomoniakov work by tttzqw with Gemini 4 Carbon concern separate messages. The latter supplied the frozen Russian corpus, transliteration and search precedent. Earlier Soviet telegram readings supply additional training counts, listed by path and hash in this target. [Earlier SALAMBO work](https://cyphersolver.com/kopp1920.html) · [Stomoniakov study](https://cyphersolver.com/stomoniakov1921.html) · [Training sources](recovery/source-hashes.txt)
+
+The saved all-state search yielded a numerical collision for catalogue 6703 and no exact dispatch for 7796. The pinned profile hit is an unrelated Mexican shelfmark. The local catalogue and saved claims showed no matching target or outstanding reservation in the records checked.
