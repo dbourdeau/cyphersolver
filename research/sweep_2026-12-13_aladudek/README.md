@@ -1,0 +1,7 @@
+# Station 11, Dudek fragment
+
+Reviewed with Codex (GPT-6). The year is inferred from the 1921 series, including the dated translation on p. 4 and the February intercept on p. 100. The month is less secure. Searches covered January and May. The sheet on p. 4 is a separate Mykolaiv to Moscow translation numbered 1979, repeated on the following five-digit material. The previous sheets concern April traffic. The incomplete header on p. 3 leaves both stations uncertain.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9605 | I.301.8.658, part 2, PDF 3, Station 11 fragment for Sixth Army, docket 917 | Open. PDF 3, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Numeric groups include 071 982 088 641. About twenty handwritten rows of three-digit groups. The operator notes a missing start and interference. Another line starts 495 494 638 298. The footer has 231, Station 11, an apparent 15/1 and the surname Dudek. The separate docket appears to read 917, 16/1, 12:50. Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 071 982 088 641. The Station 11 records 9558 and 9559 use five-digit groups. Short matches to OCR in 651 part 1 p. 69, 657 part 2 p. 38, 658 part 3 p. 2 and this part pp. 18, 19 and 39 diverge on either side. In particular p. 18 has 746 798 607 632 863 820 amid interlinear Cyrillic. The overlap crosses group boundaries in this fragment, around 487 986 076 328 638. No continuous match. |

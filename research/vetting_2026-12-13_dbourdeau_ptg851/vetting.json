@@ -1,0 +1,56 @@
+{
+ "10638": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "facsimile",
+   "where": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=72",
+   "extent": "Leaf 720. The PTG/OXE heading gives 03:15 on 22 April and the wire itself 19 April. After the address, an English service passage acknowledges other traffic and notes that two messages remain undeciphered. The cipher fragment starts after the boxed ROSSIA and spelled indicator. Seven rows of seven groups survive here, with no closing signature.",
+   "cipher": "The 49 visible group positions form a separate ruled block below the service passage. The comments on earlier traffic do not establish the status of this block. No interlinear reading is visible."
+  },
+  "prior_art": {
+   "decode": "No exact DECODE, HCPortal or Cryptoole match for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still.",
+   "tomokiyo": "No matching Cryptiana listing for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still.",
+   "lasry": "No matching Lasry entry for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still.",
+   "edition": "Inspected the archived form at Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 6, PDF p. 72. The 49 visible group positions form a separate ruled block below the service passage. The comments on earlier traffic do not establish the status of this block. No interlinear reading is visible.",
+   "literature": "No matching reading for PTG to Litvinov in Copenhagen, radiogram 851, received 22 April 1920 located in dated web searches or the HistoCrypt and Cryptologia indexes."
+  },
+  "key_check": "The spelled indicator appears to be 21756. No corresponding ROSSIA key identified in the project notes or source table. No reconstruction attempted from this incomplete copy.",
+  "duplicates": "No matching open claim or entry for 851. Compared part 2, pp. 84–86 directly. Despite the shared date and reference to five hundred, 849 has a different preamble, indicator (25960) and opening groups. Count only the visible fragment of 851.",
+  "searches": [
+   {
+    "query": "https://web.archive.org/web/20200703194832id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_6.pdf#page=72",
+    "result": "Inspected the archived form at Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 6, PDF p. 72. The 49 visible group positions form a separate ruled block below the service passage. The comments on earlier traffic do not establish the status of this block. No interlinear reading is visible."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole / PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still",
+    "result": "No exact DECODE, HCPortal or Cryptoole match for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still."
+   },
+   {
+    "query": "Cryptiana and Lasry / PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still",
+    "result": "No matching Cryptiana listing for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still. No matching Lasry entry for PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still."
+   },
+   {
+    "query": "Project, leads, targets and GitHub open claims / PTG OXE 851, 851 Litvinov, ROSSIA 21756, radio 851, 800 still",
+    "result": "No matching open claim or entry for 851. Compared part 2, pp. 84–86 directly. Despite the shared date and reference to five hundred, 849 has a different preamble, indicator (25960) and opening groups. Count only the visible fragment of 851."
+   },
+   {
+    "query": "\"Литвинову\" \"19 апреля 1920\" 500 Копенгаген Чичерин шифр 851",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"Litvinoff\" \"851\" cipher Copenhagen 19 April 1920 21756",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"PTG\" \"21756\" OXE 22 April 1920 radiogram Litvinov ROSSIA",
+    "result": "No published reading for this dispatch located."
+   },
+   {
+    "query": "\"received yours\" \"810\" \"782\" Litvinoff \"800\" Copenhagen telegram",
+    "result": "No published reading for this dispatch located."
+   }
+  ]
+ }
+}

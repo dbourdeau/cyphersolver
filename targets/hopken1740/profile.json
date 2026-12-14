@@ -716,6 +716,12 @@
    ],
    "what": "Round 37 (N8): running text of 90L-92R with the clear words in place (make_running_90L-92R.py, 507 words, 439 read) and an English translation made here; the dispatch added to the profile texts and to the page; headline share of the bare documents recounted with it: 1,750 of 2,014 words (0.869).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Issue #2048 (shimakaze-maker, with Codex): two dispatches of I/9/25 exist bare and glossed (29 Jan/9 Feb 1740: images 53 bare, 50 glossed; 9 April 1740: images 97-99 bare, 93-95 glossed). Both pairs checked against the scans here: same groups line for line; about 25 groups of the April pair compared, all agree except 611/511 and 734/754 at the Bonneval line (handwriting). Not worked: no key rebuilt, no text read, nothing counted. Corrects the survey, which said image 99 had no gloss and was not matched.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -909,6 +915,13 @@
     "note": "bare dispatches of 1/12 Sep 1741 (I/9/27 images 93L-95L): transcription, a table rebuilt from the glossed leaves 8 and 134-136 of the same volume, reading and translation, with AI agents (filed in kvant_1741sep/, not yet in the headline)",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1589"
+   },
+   {
+    "who": "shimakaze-maker",
+    "role": "pointer",
+    "note": "Found that two dispatches of I/9/25 exist both bare and glossed (images 53/50 and 97-99/93-95); the glossed April copy is the key source for the three-digit code (issue #2048, with Codex). Not worked here yet.",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2048"
    }
   ],
   "key_file": [
