@@ -193,6 +193,16 @@
    "what": "Independent attempt by a fresh agent from the images and printed transcriptions only: transcription agrees with James; the g signs are letters, not numerals; no reading under shifts, atbash, following-consonant, abbreviation, numeral or note-letter systems; judged more likely a pen trial than a message.",
    "result": "failed",
    "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Substitution solver on the consensus transcription (struck-p vowels fixed, consonants free; five variants; Latin, English, French): chance fits only, different in each language.",
+   "result": "failed",
+   "date": "2026-12-13"
   }
  ],
  "outcome": {

@@ -99,6 +99,17 @@ vowels. The struck signs here are that system: 1-5 strokes = a, e, i, o, u. This
     without a simple shift give no text here; about 65-70% that the line is not a message (a pen trial or a
     half-understood demonstration of the struck p, the g written in three forms, nearly all letters with ascenders or
     descenders, a practice row of numerals beneath). This weakens the numeral reading in 9.
+13. Third pass (13 Dec 2026). Hill-climbing substitution solver on the consensus transcription (struck-p vowels
+    fixed; consonants free; a/e plain or free; whole line or the dotted part only; 300 restarts each; la-letters,
+    en-modern, fr-1530-despatches without spaces): only chance fits (`iednecessolutumnonalino`,
+    `ieqaeelffortsthanadrian`, `iegtempssouriretatquita`), a different one per language, as expected at this length.
+14. Other scribbles lower on the leaf (from the 1500-px full image only: Stanford's hosts also refuse Chrome now):
+    two short groups that look like letter trials (`aaa b`, `ff... h`). With the three forms of g, they support the
+    pen-trial view.
+15. Observation, not a reading: `y . g . g . gh` and the z of `gharazy` are all Middle English spellings or shapes
+    of the yogh sound, and the same writer spells `Jowthe` (youth), `hage` (age), `hussys` (uses). If `gharazy`
+    is his spelling of a word, `heresy` (gh = h, a = e twice, z = s) is the nearest, and `ie`, `iar` could be
+    `ye`, `year`; no sentence follows from it.
 
 ## Remaining gaps
 
