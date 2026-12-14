@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress. R5464 read in part (7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
+Status: in progress. R5464 read in part (13 Dec 2026, contributed: 622 of 864 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
 All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
@@ -252,3 +252,35 @@ The write-up page (`docs/sforza1597.html`) covers R5464; it now names the contri
 ## 12 Dec 2026. Parallel manuscript text on R5391
 
 The smaller writing below the cipher on cart. 1597 no. 91 carries a version of the upper passage. The [five-line transcription and phrase comparison](r5391_parallel_text.md) record what can be read directly on the leaf. The smaller text could be a decipherment or a parallel draft. The upper cipher signs remain to be transcribed and aligned.
+
+## 13 Dec 2026: R5464 read in part (contributed)
+
+William L. L. Williams V, with Google Gemini, changed 14 values of `ctts/r5464_best/key_refined.txt` on the same
+tokens (unchanged): s15 null, s22 d, s30 l, s37 con, s39 per, s42 qve, s44 t, s46 o, s49 et, s50 et, s51 e, s56 qve,
+s57 v, s59 e. Checked and written up with Claude:
+
+- **Score check.** Gemini's script reproduces (de-geminated 4+ coverage 44.6 -> 46.2 %), but on shuffled tokens the
+  same 14 changes add the same (10.2 -> 11.9 %): the gain in score is not evidence, and the 3+ measure counts the
+  added *per*, *con*, *qve* as words. The evidence is the text: *per lo piv presto*, *no dovese scri[v]ere alcvna cosa
+  per evitare one pericolo dele letere*, *se ne tornare qve non laverie facto ... qvesta matina*, *Pier Felice
+  tornato et fra molte cose*, *benivolen[t]ia inteligentia et conservatione de afinita*, *liga et inteligentia ...
+  defesa deli stati*, *del vno et del altro*, *e gran [d]i[f]erentia da laverlo secreto ad laverlo [p]vblico*,
+  *a Napole*, *la sva tornata [a] Milano*.
+- **Mixed clusters.** s07 (m/t), s29 (o/p/s/none), s37 (con/b/n/none) and s55 (o/e) each hold two or more sign
+  shapes (s37 gives *con* in *conclvsione*, b in *la bona*, *o-b-ligato*, nothing in *del vno*). They are read by
+  context at each place, every other value bracketed in the reading and declared in `replay.py` (POLYPHONY). A
+  re-split on the images would fix them; the DECODE images need a login and were not seen.
+- **Files.** `r5464_key_v3.tsv` (the 60 values, source of each, the mixed clusters), `replay.py`,
+  `r5464_decryption.txt` (unedited key output, one line per detected line), `r5464_reading.md` (reading with holes,
+  English translation, summary, count). `r5464_reading_draft.md` (7 Nov) is superseded.
+- **Count** (`docs/_replay.py sforza1597`): 622 of 864 words read, 72 %, read in part; 485 words exact key output,
+  52 with bracketed letters, 241 unread. 72 words listed as unmarked are mostly alignment slips of the replay on a
+  text without word division (identical words among them).
+- **Content.** A Milanese envoy at the court of the king (Naples is named, L76) on Pier Felice's mission: sent
+  without writing, a gracious audience, the king's offer of a league for the mutual defence of the two states, secret
+  or public, and Pier Felice's return to Milan. Writer, date and addressee are not in the cipher read so far.
+
+## Transcription doubts (R5464)
+- s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image.
+- s15 at L04 (scri-ere) - read: null; checked: decode; *scrivere* wants a v there. Open.
+- L50 and L83-L84 - read: as tokenised; checked: decode; no Italian: probably segmentation errors (closing lines, signature). Open.
