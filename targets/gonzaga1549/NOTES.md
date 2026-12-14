@@ -583,6 +583,18 @@ Filed by the maintainers from issue #1752 by yyw0220-rgb, who signs Youngwoo Yoo
 - G03 canbi(o) - read: canbi, the o with cancellation dots; checked: decode; mil absent; not checked on the image here
 - the 37 proposed cancellations and 52 tentative tokens - read: as in `yoon_philip1553/transcription.txt`; checked: decode; not checked on the image here
 
+## Blind human check, 14 Dec 2026 (William L. L. Williams V, PR #2312)
+
+Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, reconciliation, proposed sign changes, six sheet keys). It is evidence and proposals; no sign file, key or reading of ours was changed by it.
+
+- What was done: forced-choice sheets, one boxed sign per question, no word, value or expected answer shown; 12 known-answer controls, all passed; 74 answers (54 on sheets 1-4 by reader 1, 20 on sheets 5-6; readers 2 and 3 on the disputed items). Maintainers recounted the controls, the answers and the table steps 882 to 884.
+- hallarnos stays OPEN: one blind reader, who is the contributor and knew the question, sees two separate symbols. The 3 Dec ask (#618) was for a second reader who has not seen the question.
+- 884 of 927 (95.4%) is on Gemini's 927-word basis (about 924 words by the maintainers' count; no script counts it). It does not replace the strict recounts above ("One strict recount per document": 83.1% of 1,007 tokens, 89.8% of 910 words). The class stays read in part.
+- Seven words rest on a 2-to-1 vote (otro, hazer, y, conuernia, sus, pura, eficacia); eficacia counts in 884 and not in 883.
+- Not applied: the three rows of `proposed_sign_changes.tsv` (two rest on reader 1 alone; 61v L11 loopg is supported by readers 2 and 3 on A/B specimens), and the five rejected words (empresa, si en, gran, imperio, asi) stay holes. They would feed a recount only through the project's own count.
+- Provenance: the keys were committed after the answers and carry no hashes; the README's file times (keys 06:01-06:58, answers 06:14-07:00) cannot be checked in the repository.
+- Credit: William L. L. Williams V, to be added to `outcome.credits` once `williamsv` exists in `contributors.json` (#2214).
+
 ## Remaining gaps
 - 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
 - 14 Nov 1549, reading 1: 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others) - blocker: not-attempted; reading 2 gives words at most of them, not yet checked sign by sign against the sign files of reading 1
