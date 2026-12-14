@@ -1,0 +1,64 @@
+{
+ "10611": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "facsimile",
+   "where": "https://www.cryptocellar.org/bgac/spruch/05071941-100-in.pdf",
+   "extent": "One-page receiving form, red number 100. The reception field records receipt at 0445 on 5 July 1941. Use the receipt date for the calendar. The 2340 header may refer to 4 July.",
+   "cipher": "The handwritten grid has four five-letter groups on the first body line and one on the second. The published transcription reads LXACA ZIXAG NQRKO HBPNK XRLFU. The final group is followed by an operator mark. No interlinear plaintext is visible. The first group is the designator, leaving only twenty payload letters."
+  },
+  "prior_art": {
+   "decode": "No DECODE or HCPortal match for the PDF identifier or complete body groups. Cryptoole DE1941-15 lists LXACA as open and points to the same CryptoCellar transcription.",
+   "tomokiyo": "No matching Cryptiana item for LXACA with ZIXAG.",
+   "lasry": "No corresponding Lasry entry for the 100-in form or ZIXAG and NQRKO.",
+   "edition": "Weierud’s July transcription agrees with the group layout on the form. The 11 December 2026 status table still marks no. 100 unbroken and records a failed key check.",
+   "literature": "The July 1941 message study discusses the date discrepancy at no. 100. No plaintext found there, in the July register or in the checked cryptology literature indexes."
+  },
+  "key_check": "The published July key notes say the 5 July setting failed. They suggest 4 July as a possible origin. No verified applicable key was located or independently tested here.",
+  "duplicates": "The December 8 CryptoCellar survey explicitly held the short July item out. No earlier promotion, lead or open GitHub claim found by PDF name or body groups. The possible July 4 transmission and July 5 receipt describe one document.",
+  "searches": [
+   {
+    "query": "https://www.cryptocellar.org/bgac/spruch/05071941-100-in.pdf",
+    "result": "The handwritten grid has four five-letter groups on the first body line and one on the second. The published transcription reads LXACA ZIXAG NQRKO HBPNK XRLFU. The final group is followed by an operator mark. No interlinear plaintext is visible. The first group is the designator, leaving only twenty payload letters."
+   },
+   {
+    "query": "https://www.cryptocellar.org/bgac/1941-msg-list.html",
+    "result": "Weierud’s July transcription agrees with the group layout on the form. The 11 December 2026 status table still marks no. 100 unbroken and records a failed key check."
+   },
+   {
+    "query": "https://www.cryptocellar.org/bgac/e-keys-july-1941.html",
+    "result": "The published July key notes say the 5 July setting failed. They suggest 4 July as a possible origin. No verified applicable key was located or independently tested here."
+   },
+   {
+    "query": "https://www.cryptocellar.org/bgac/g-army-july-1941.html",
+    "result": "The July 1941 message study discusses the date discrepancy at no. 100. No plaintext found there, in the July register or in the checked cryptology literature indexes."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole / LXACA ZIXAG NQRKO 05071941-100-in",
+    "result": "No DECODE or HCPortal match for the PDF identifier or complete body groups. Cryptoole DE1941-15 lists LXACA as open and points to the same CryptoCellar transcription."
+   },
+   {
+    "query": "Cryptiana and Lasry / LXACA ZIXAG NQRKO",
+    "result": "No matching Cryptiana item for LXACA with ZIXAG. No corresponding Lasry entry for the 100-in form or ZIXAG and NQRKO."
+   },
+   {
+    "query": "GitHub open issues and PRs, separate searches for LXACA and 05071941-100-in",
+    "result": "The December 8 CryptoCellar survey explicitly held the short July item out. No earlier promotion, lead or open GitHub claim found by PDF name or body groups. The possible July 4 transmission and July 5 receipt describe one document."
+   },
+   {
+    "query": "\"LXACA\" \"ZIXAG\" \"NQRKO\" Enigma solution decrypt 1941",
+    "result": "No exact reading located. The CryptoCellar edition and key notes are assessed above."
+   },
+   {
+    "query": "\"OGD PKN\" \"LXACA\" July 4 1941 broken key machine cryptogram",
+    "result": "No exact reading located. The CryptoCellar edition and key notes are assessed above."
+   },
+   {
+    "query": "\"05071941-100-in\" Enigma Army \"LXACA\" 1941 entschlüsselt Funkspruch",
+    "result": "No exact reading located. The CryptoCellar edition and key notes are assessed above."
+   }
+  ]
+ }
+}

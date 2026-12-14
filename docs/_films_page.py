@@ -8,7 +8,9 @@ FILMS below is the only list of the site's films. The build (_build_site.py) cal
   - makes each card's thumbnail, thumbs/film_<id>-480.webp, from the film's poster when it is missing.
 On the home page a card opens the player dialog with the same data-film id (home.js); a card with no dialog is a
 plain link to films.html#<id>. To add a film: put the .mp4 (and .vtt, poster) in docs/, add an entry here, and
-add its dialog to index.html only if it should play in place on the home page. `added` is the day the film's
+add its dialog to index.html only if it should play in place on the home page. A YouTube video takes `youtube=<id>`
+in place of src, vtt and poster: the build writes its dialog itself, the thumbnail comes from YouTube, and the player
+loads only when the card is opened (home.js). `added` is the day the film's
 .mp4 first landed in the repository: films.html tells search engines each film's upload date from it
 (structured_data() in _build_site.py), and a film without it is left out of that record.
 """
@@ -18,6 +20,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 FILMS = [
+    dict(id='brut', youtube='0smPXTeLBYc', card='Brut interview', secs=1667,
+         title='Zodiac Killer, “Napoleon”, Enigma… Is AI cracking thousands of secret messages?',
+         about='Brut’s video report on the use of AI to decipher secret messages: what has been read, what is doubtful '
+               'and where the risks lie. Made in French, with English captions and an English dub: if you hear French, choose Settings, Audio track, English.',
+         links=[('https://www.youtube.com/watch?v=0smPXTeLBYc&hl=en', 'Watch on YouTube')],
+         credit='Video: Brut, 13 December 2026, played from YouTube.'),
     dict(id='ljs51casebook', card='Can you read a tree?', title='Can you read a tree? Ibn al-Durayhim’s Cipher Casebook (Penn LJS 51)',
          src='ljs51casebook.mp4?v=5', vtt='ljs51casebook.vtt?v=5', poster='ljs51casebook-poster.jpg', secs=235, added='2026-11-27',
          about='From a Gothic library onto the open book: learn to read the tree script of f. 63v branch by branch, see why a book of real '
@@ -76,7 +84,16 @@ def mmss(s):
     return f'{s // 60}:{s % 60:02d}'
 
 
+def embed(f, attr='src'):
+    """The YouTube player. The dialog on the home page gets data-src, which home.js loads on opening and drops on closing."""
+    return (f'<iframe {attr}="https://www.youtube-nocookie.com/embed/{f["youtube"]}?hl=en&cc_lang_pref=en&cc_load_policy=1{"&autoplay=1" if attr == "data-src" else ""}" '
+            f'title="{html.escape(f["title"])}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" '
+            'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
+
+
 def thumb(f):
+    if f.get('youtube'):
+        return f"https://i.ytimg.com/vi/{f['youtube']}/mqdefault.jpg"
     out = HERE / 'thumbs' / f"film_{f['id']}-480.webp"
     if not out.exists():
         from PIL import Image
@@ -96,22 +113,33 @@ def shelf():
                      f'<span class="fc-t">{html.escape(f["card"])}</span></a></li>')
     cards.append(f'<li><a class="filmcard fc-all" href="films.html"><span class="fc-img"><span class="fc-n">{len(FILMS)}</span>'
                  f'<span class="fc-nl">films</span></span><span class="fc-t">All films &rarr;</span></a></li>')
+    dialogs = ''.join(f'<dialog class="filmdlg" data-film="{f["id"]}" aria-label="{html.escape(f["title"])}">\n'
+                      f'<button type="button" class="film-x" aria-label="Close the film">Close</button>\n{embed(f, "data-src")}\n'
+                      '<p class="yt-hint">Hearing French? In the player, choose Settings, then Audio track, then English.</p>\n</dialog>\n'
+                      for f in FILMS if f.get('youtube'))
     return ('<!-- films:start -->\n<nav class="filmshelf" aria-label="Films">\n'
-            f'  <h2 id="short-films" class="fs-h">Short films</h2>\n  <ul>{"".join(cards)}</ul>\n</nav>\n<!-- films:end -->')
+            f'  <h2 id="short-films" class="fs-h">Short films</h2>\n  <ul>{"".join(cards)}</ul>\n</nav>\n'
+            f'{dialogs}<!-- films:end -->')
+
+
+def player(f):
+    if f.get('youtube'):
+        return embed(f)
+    track = (f'<track kind="captions" src="{f["vtt"]}" srclang="en" label="English" default>' if f['vtt'] else '')
+    return (f'<video controls playsinline preload="none" poster="{f["poster"]}" aria-label="{html.escape(f["title"])}, {mmss(f["secs"])}">'
+            f'<source src="{f["src"]}" type="video/mp4">{track}</video>')
 
 
 def page(version):
     items = []
     for f in FILMS:
-        track = (f'<track kind="captions" src="{f["vtt"]}" srclang="en" label="English" default>' if f['vtt'] else '')
         links = ' &middot; '.join(f'<a href="{h}">{html.escape(t)} &rarr;</a>' for h, t in f['links'])
         # Preserve the existing chapter link when the casebook film title changes.
         heading_id = (' id="can-you-read-a-tree-the-cipher-casebook-"'
                       if f['id'] == 'ljs51casebook' else '')
         items.append(
             f'<article class="film" id="{f["id"]}">\n'
-            f'  <video controls playsinline preload="none" poster="{f["poster"]}" aria-label="{html.escape(f["title"])}, {mmss(f["secs"])}">'
-            f'<source src="{f["src"]}" type="video/mp4">{track}</video>\n'
+            f'  {player(f)}\n'
             f'  <h2{heading_id}>{html.escape(f["title"])} <span class="fl">{mmss(f["secs"])}</span></h2>\n'
             f'  <p>{html.escape(f["about"])}</p>\n  <p class="flinks">{links}</p>\n'
             f'  <p class="hv-credit">{html.escape(f["credit"])}</p>\n</article>')

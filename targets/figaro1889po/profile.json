@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "figaro1889po",
+ "title": "PO in Le Figaro, 23 October 1889",
+ "documents": [
+  {
+   "id": "5884",
+   "shelfmark": "Le Figaro, Paris, 1889-10-23, Correspondances personnelles, 18891023-PO. Catalogue 5884.",
+   "year": 1889,
+   "date": "1889-10-23",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 32,
+    "distinct": 13,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5884/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891023-PO.jpg",
+    "image_quality": "good",
+    "notes": "Didier Müller's crop of the Gallica scan, transcribed by the contributor (OpenAI Codex); compared with the crop in the maintainer review. Double brackets mark the nine cipher groups (32 signs); the heading Po. and the signature B. are in clear."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution of letters and digits, read with the 13-sign table of the POYA notice of 16 Oct 1889 in Müller's index; two signs (0 and o) stand for T. The text is abbreviated: R, let, recevr, sam, post, rest.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 13,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "notes": "The 32 coded signs use 13 distinct signs, all with a value in the table. Seven of the nine groups are abbreviations of French words, so the ends of the words are editorial."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Didier Müller's index of the Figaro notices lists the key table for POYA of 16 Oct 1889 (credited to dm). The contributor reports that the index now credits this notice's reading to jgs; not seen here (the index could not be queried from the review)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Anxo (@jgs) submitted the key match and the reading (issue #2053). The maintainer review (an AI agent) compared the transcription with the crop and re-applied the table by hand and by replay. No human sign check is claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), research, image review, Python checks, translation and drafting (contributor)",
+   "AI agent for the maintainers, review"
+  ],
+  "tools": [
+   "Python 3",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed the notice from Müller's crop: heading Po., nine cipher groups (32 signs), signature B.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Matched the 13-sign POYA table (Müller, 16 Oct 1889) to the notice: the groups 450, mzt, 7fmo and 85mo and the signature B. recur there; all 32 signs have a value (contributor's account).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review: Müller's crops of 23 Oct (PO) and 16 Oct (POYA) opened; the transcription of PO matches; the table of the issue applied to the 32 signs gives R TES LET MERCI RECEVR LET SAM POST REST (docs/_replay.py: 32 of 32 signs exact). Müller's own table was not retrieved; the 16 Oct notice reads LET SAM MAT POST REST with it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "The contributor reports that Müller's index credits POYA of 16 Oct to dm and the 23 Oct reading to jgs; the index was not queried here. Navarro Leiva's repository lists the notice as unsolved.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "32 signs and a key taken from another notice: too short for the pairs test (docs/_validate.py), and no key was recovered here."
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Müller's POYA table (credited to dm), taken from another notice of the same series, applied to the 32 coded signs: every sign has a value and the output is a French sentence in abbreviations. The key was not found here; four of the nine groups recur on 16 Oct, which supports the choice of key.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "32 of 32 coded signs in notices/5884/decryption.tsv are the key's output; seven of the nine groups are abbreviations whose ends are editorial.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "anxo-jgs",
+    "role": "solution",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2053",
+    "note": "Matched the POYA key to this notice, transcribed it and read it, with OpenAI Codex (GPT-6). Display name Anxo (@jgs)."
+   },
+   {
+    "who": "didier-muller",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "The POYA table of 16 Oct 1889 (credited to dm in his index) is the key used; he also cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "transcription",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Mercredi%2023.10.1889%20-%2018891023-PO.md",
+    "note": "Published a transcription of the notice (listed as unsolved there)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Müller's published table for POYA of 16 Oct 1889 (as given in the issue; not retrieved here): all 13 signs of the notice have a value, and 450 mzt 7fmo 85mo B. recur on 16 Oct, where the same table reads LET SAM POST REST.",
+  "texts": [
+   {
+    "doc": "5884",
+    "label": "5884 · 1889-10-23 · PO",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5884/transcription.txt",
+    "decryption": "notices/5884/decryption.tsv",
+    "reading": "notices/5884/reading.txt",
+    "translation": "notices/5884/english.txt",
+    "summary": "A short personal notice, abbreviated: 'Received your letters. Thank you. [I shall] receive a letter on Saturday, poste restante.' Signed B.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2053 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "The table as stated applied to the printed groups of the crop reproduces the stated plaintext (R TES LET MERCI RECEVR LET SAM POST REST). Müller's own table was not compared. One short text; the expansions of the abbreviations are editorial."
+    },
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "note": "All 32 signs are the key's output; seven of the nine words are abbreviations with editorial endings, marked in brackets."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The continuation of recevr (recevrai or recevras); no sign is unread.",
+    "blocker": "too-short",
+    "detail": "The cipher stops at RECEVR; the expansion is editorial."
+   }
+  ]
+ }
+}
