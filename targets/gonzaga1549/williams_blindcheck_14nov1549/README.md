@@ -50,6 +50,6 @@ Reader 1, blind, sheet 1 item 8: two separate symbols where reading 1 has one, s
 - Some values used by the agreed words are attested only in this letter (Gemini's "nov14" values, e.g. ho = xo in abaxo); they count here because reading 2 reads the same word with its own key.
 - Three readers, none a specialist; reader 1 is also the submitter.
 - On sheet 2 two questions offered the wrong pair of shapes (otro: L or J, where Gemini's sign is the upside-down T with o; hazer: crossed or pointed V). Those words were not counted from sheet 2; they were settled on sheets 5-6.
-- 11 of Gemini's AI-checked words were rejected by the readers. AI image checks are not a substitute for the human plate.
+- 4 of Gemini's AI-checked words (empresa, si, en, gran) were rejected by the readers, and 7 more were rejected by reader 1 and upheld only 2 to 1. AI image checks are not a substitute for the human plate.
 
 The read status is the maintainer's call; `reading_review` is not set here.
