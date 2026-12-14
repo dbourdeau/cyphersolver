@@ -139,6 +139,14 @@
     "doc": "5511",
     "label": "5511 · Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón · 1920-07-28",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1883 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replayed replay.py and docs/_replay.py --check for the six folders of the PR: every count reproduces (1762 of 1976 words). Read as Spanish sentences. Controls (verify_controls.py, external corpora) not rerun."
+    },
     "language": "es",
     "transcription": "telegrams/5511/transcription.txt",
     "decryption": "telegrams/5511/decryption.tsv",

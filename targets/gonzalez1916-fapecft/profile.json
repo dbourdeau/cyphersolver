@@ -253,6 +253,14 @@
     "doc": "5766",
     "label": "5766 · Álvaro Obregón → Arnulfo González · 1916-05-09",
     "state": "read",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1883 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replayed replay.py and docs/_replay.py --check for the six folders of the PR: every count reproduces (1762 of 1976 words). Read as Spanish sentences. Controls (verify_controls.py, external corpora) not rerun."
+    },
     "language": "es",
     "transcription": "telegrams/5766/transcription.txt",
     "decryption": "telegrams/5766/decryption.tsv",
