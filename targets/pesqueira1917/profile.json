@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "pesqueira1917",
+ "title": "Roberto V. Pesqueira Morales to Venustiano Carranza, 27 April 1917 (sheet 2)",
+ "documents": [
+  {
+   "id": "4202",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México, CONDUMEX, Fondo MXV, Miscelánea de noticias (as cited by Museo Soumaya), form numbered 2",
+   "date": "1917-04-27",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Ciudad Juárez → Chihuahua (according to the museum)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The magazine quotes parts of the telegram, leaving the numbers in cipher."
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=3",
+    "image_quality": "poor",
+    "notes": "Entire facsimile on printed p. 2. The CEHM original was not located online. Five partial pairs in line 2. The printed transcription differs in line 9."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four cyclic rows of A–Z starting at E, M, C and tentatively K for 01, 27, 53 and 79. The table runs through 99. No 00 seen.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "sibling_key": "The four-row layout follows the Carranza family. The dated 1915 and 1916 tables give different shifts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier decipherment located. Archive coverage and print search incomplete. See PRIOR_ART.md.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work. No human sign check claimed.",
+  "tools": [
+   "Python, fit.py, replay.py, Cyphersolver checkers",
+   "PDF image extraction and enlargement"
+  ],
+  "models": [
+   "Google Gemini (first transcription, key search and proposed reading)",
+   "OpenAI Codex (internal review, image recheck, replay, translation and preparation)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Transcribed all six cipher runs and the interleaved clear on the signed form. Compared the lower figures with both magazine excerpts.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Scored the four row starts on lines 1–8 only by bigram counts from other Mexican telegrams. EMCA came first. EMCK came third.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Divided the lower output into words. The first three rows give nine words. Trying K for row four gives Villa in place of Vilba. The name stays probable. No blind test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Internal review. With all tentative pairs taken literally the whole-sheet statistic was weak and failed with separators for clear passages. Treating every doubtful pair as unknown left too little text to test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Rechecked the enlarged form without overlays. Left a digit unresolved in each of five pairs in line 2. Retained the other doubtful pairs with marks. Both transcriptions give EMCA on the upper runs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 110 tokens, 44 types, es-modern order 4: reading -2.134 per letter; random keys -6.253 (z 7.8); key annealed onto shuffled ciphertext best -2.474 (mean -2.593, z 4.7); annealer on the real text -2.368. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 110,
+   "types": 44,
+   "tokens_per_type": 2.5,
+   "score": -2.134,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.253,
+     "sd": 0.531,
+     "max": -4.793,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.593,
+     "sd": 0.098,
+     "max": -2.474,
+     "z": 4.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.368,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.134; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.368"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No crib or paired clear in the shift search. The upper groups give EMC. K is a contextual proposal using the lower name as well. All nine counted words are invariant over the fourth row.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.3333,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.py counts the marked cipher portions in reading.md, 9 of 27 words. The 17 words under the upper holes are a minimum estimate for unspaced runs. The probable name is the eighteenth hole.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-13",
+    "note": "AI-assisted transcription, recovery of the shifts, partial reading and translation. Reviews internal."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4202",
+    "label": "4202 · Museo Soumaya facsimile of sheet 2",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 27,
+    "holes": 18,
+    "read_share": 0.3333,
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #2208 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-13",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read as sentences: 'esto ... este Estado de cosas. Me manifiesta [Villa?] que llegando a esa pedira su retiro' is Spanish and sensible; 9 of 27 cipher words, rest bracketed; replay and validation reproduce (z 7.8); scan not opened. B (read in part)."
+    },
+    "summary": "Pesqueira reports that someone will ask to retire or be relieved on arrival. The name may read Villa. Neither the person's identity nor the destination is established.",
+    "note": "Nine secure cipher words on the reproduced sheet. Counts under the upper gaps are estimates. No reading of sheet 1."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Lines 1–2, first run",
+    "blocker": "illegible",
+    "detail": "Unresolved final pair and faint fourth-row digits."
+   },
+   {
+    "item": "Lines 2–3, second run",
+    "blocker": "illegible",
+    "detail": "Four partial pairs in line 2, no parallel transcription."
+   },
+   {
+    "item": "Lines 3–4, third run",
+    "blocker": "illegible",
+    "detail": "The middle signs are faint and the proposed values do not yield a connected reading."
+   },
+   {
+    "item": "Lines 4–8, fourth run",
+    "blocker": "needs-physical-access",
+    "detail": "Doubtful digits and no first sheet or parallel text to settle the connection to the preceding passage."
+   },
+   {
+    "item": "Lines 10–11, probable name",
+    "blocker": "too-short",
+    "detail": "Only four occurrences from the last row on the sheet, three in faint text."
+   }
+  ]
+ }
+}

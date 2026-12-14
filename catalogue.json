@@ -72583,6 +72583,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
+   "as_of": "2026-12-13",
+   "open": "Seven cipher lines on c. 736r, no reading on record. The letter of 10 January 1522 it answers (ASF, Otto di Pratica, Responsive 19, cc. 447-448, with a decipherment at c. 450) is a candidate crib source; not yet photographed or compared.",
+   "known": "Finding aid research/galeotto_1522 (PR #2099, inventory check only, no images, no sign values) lists 15 dispatch and decipherment pairs of early 1522 from the Otto di Pratica inventory (Strumenti CCVII). Whether the 728 cipher shares a key with them is untested.",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -72673,9 +72676,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-13",
    "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
-   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key.",
+   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key. Finding aid research/galeotto_1522 (PR #2099, inventory check only) lists early-1522 dispatch and decipherment pairs from the Otto di Pratica inventory, including 29 March and 1-3 April 1522 pairs to compare with 733; a shared key is untested.",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -113067,7 +113070,7 @@
   },
   {
    "id": 3731,
-   "title": "Five cipher annotations in Bishop Prokhor’s Perm canon-law manuscript",
+   "title": "Five cipher notes in the Kormchaia of Bishop Prokhor of Sarai (Perm)",
    "shelfmark": "Perm State Humanitarian Pedagogical University, Perm Kormchaia no. 1, ff. 131, 174, 180, 209 and 299 (Korogodina)",
    "date": "Third quarter of the 15th century",
    "year": 1462,
@@ -113075,11 +113078,11 @@
    "place": "Russia; held in Perm",
    "region": "Europe",
    "language": "Likely Church Slavonic",
-   "correspondents": "Unidentified scribe working for Bishop Prokhor",
+   "correspondents": "Unidentified scribe; book given by Prokhor, Bishop of Sarai and Podon, to the Ferapontov monastery",
    "source": "R. G. Pikhoya, Istoricheskii arkhiv 2001, no. 1, pp. 191–192; M. V. Korogodina, Canadian-American Slavic Studies 56 (2022), pp. 445–447.",
    "folio_note": "Four short additions follow article endings; the fifth is a red marginal note. The two editors differ on one folio: Pikhoya labels the fourth ending f. 299, while Korogodina lists f. 209 and the marginal note at f. 299.",
    "why": "Several short strings share a context. The published proposal for one ending can be tested against other endings and a separate marginal note.",
-   "status": "Korogodina proposed chapter numbers on ff. 174 and 180 and a possible formula for f. 174. No validated reading of the remaining insertions located.",
+   "status": "Korogodina proposed chapter numbers on ff. 174 and 180 and a possible formula for f. 174. No validated reading of the remaining insertions located. Update 2026-12-13: attempted, not deciphered. The opening signs of ff. 131, 174 and 180 read tentatively as numbers 21, 23 and 24 (matching Korogodina’s 23 and 24), and a dot-framed group on f. 299 as 24 or 25; the rest is unread. Butskikh (2024) lists the notes as undeciphered. Needs Korogodina 2022 (paywalled) or better photographs. See https://cyphersolver.com/prokhor1470.html.",
    "verify": "Transcribe the photographed endings and the traced marginal note separately. Test the proposed numbers 23 and 24 and the reading for f. 174 on the other endings; reconcile the folio labels before citing a result.",
    "seen": "image",
    "needs_archive_scan": "no",
@@ -113134,7 +113137,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 3735,
@@ -116732,7 +116736,7 @@
    "difficulty": 4,
    "folio_note": "One short cipher recorded on a rear leaf alongside Latin and Middle English verses and ownership inscriptions. The digital manifest labels rear images by letters and binding position.",
    "why": "The Parker image places the cipher between the Latin and Middle English verses described by James. His transcription and Bischoff’s marked-p comparison can be checked against the original.",
-   "status": "James transcribes the cipher. Bischoff compares it with a medieval vowel-substitution method and records it as unexplained. No later reading located.",
+   "status": "Attempted 13 Dec 2026 (targets/fitzhugh1425): the struck p signs are the Porta/Schwenter vowel system (p/q struck 1-5 times = a e i o u; Bischoff 1954 p. 27), giving i, e, e, o, i; the other 17 signs are neither plain letters nor a shift, and shifts, following-letter rules, numeral readings, cribs from the leaf and an isomorph search over Latin and English give no reading. James and Bischoff print the signs; no reading located.",
    "verify": "Distinguish the four g-like forms and their punctuation, particularly the figure-eight form before h. The conventional marked-p vowel values leave the line unread. The numerical forms immediately below may be a separate pen trial.",
    "score_note": "Provisional. Only a short published transcription has been verified. The date refers to the codex.",
    "links": [
@@ -116797,7 +116801,8 @@
    },
    "repository": "unidentified",
    "scored": "vetted",
-   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1417): stroke counts and the vowel replay re-checked against the Bischoff transcription quoted in the entry (i e l a e e d f f . o g . g g h g h a r a z y i a r, no sense); the Parker image and James p. 184 were not re-opened here"
+   "correction_note": "Corrected 7 Dec 2026 (round 20, PR #1417): stroke counts and the vowel replay re-checked against the Bischoff transcription quoted in the entry (i e l a e e d f f . o g . g g h g h a r a z y i a r, no sense); the Parker image and James p. 184 were not re-opened here",
+   "outcome": "attempted, open"
   },
   {
    "id": 3806,
@@ -294735,7 +294740,7 @@
    "solvability": 2,
    "difficulty": 4,
    "score_note": "A substantial cipher body and the original radio identifiers support comparison with parallel intercepts.",
-   "verify": "PDF pp. 25–26. Berlin relay 285, station 5368. The SALAMBO indicator is spelled out and the continuation carries Kopp's signature. Locate SALAMBO and the groups 55903.",
+   "verify": "PDF pp. 25–26. Berlin relay 285, station 5368. The SALAMBO indicator is spelled out and the continuation carries Kopp's signature. The opening spells 05903 (nul piat deviet nul tri). The closing figures on p. 26 also support 05903, with an overinked third digit.",
    "source": "Central Military Archive, Military Historical Bureau, Warsaw. NDWP Division II radio intercept files.",
    "links": [
     {
@@ -294762,7 +294767,7 @@
      "kind": "scan",
      "where": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=25",
      "extent": "PDF pp. 25–26. Berlin relay 285, station 5368. The SALAMBO indicator is spelled out and the continuation carries Kopp's signature.",
-     "cipher": "SALAMBO. Identifying groups 55903."
+     "cipher": "SALAMBO. Service group 05903, spelled at the opening and repeated in figures at the close."
     },
     "prior_art": {
      "decode": "Checked catalogue and DECODE references for the route, serial and cipher groups. No exact matching transcription or solution identified.",
@@ -306791,12 +306796,12 @@
    "folio_note": "PDF pp. 56 lower–58 upper. Berlin relay 215, station 5232. The first lines are below a different signed dispatch on p. 56. The following heading on p. 58 starts a different wire.",
    "cls": "B",
    "status": "Cipher body and routing details visually verified. No exact reading located in the sources checked.",
-   "why": "Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.",
+   "why": "Dated intercept attributed to Kopp, with an identifiable cipher body and Berlin relay number. The signature above the heading belongs to the preceding dispatch.",
    "importance": 3,
    "solvability": 2,
    "difficulty": 4,
    "score_note": "A substantial cipher body and the original radio identifiers support comparison with parallel intercepts.",
-   "verify": "PDF pp. 56 lower–58 upper. Berlin relay 215, station 5232. The first lines are below a different signed dispatch on p. 56. The following heading on p. 58 starts a different wire. Locate SALAMBO and the groups 35429.",
+   "verify": "PDF pp. 56 lower–58 upper. Berlin relay 215, station 5232. The first lines are below a different signed dispatch on p. 56. The following heading on p. 58 starts a different wire. After SALAMBO on p. 56 the visible spoken digits appear to give 5649. The close on p. 58 reads 35649 under a larger docket mark. No separate Kopp signature is visible at this close.",
    "source": "Central Military Archive, Military Historical Bureau, Warsaw. NDWP Division II radio intercept files.",
    "links": [
     {
@@ -306823,7 +306828,7 @@
      "kind": "scan",
      "where": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=56",
      "extent": "PDF pp. 56 lower–58 upper. Berlin relay 215, station 5232. The first lines are below a different signed dispatch on p. 56. The following heading on p. 58 starts a different wire.",
-     "cipher": "SALAMBO. Identifying groups 35429."
+     "cipher": "SALAMBO. Apparent spoken opening 5649 and written close 35649. The initial 3 is visible only at the close."
     },
     "prior_art": {
      "decode": "Checked catalogue and DECODE references for the route, serial and cipher groups. No exact matching transcription or solution identified.",
@@ -488309,98 +488314,6 @@
      {
       "query": "\"Le Matin\" \"4 mai 1895\" \"ipxbt\" petite correspondance transcription correspondance chiffrée édition",
       "result": "No matching published reading located for B. B. in the results."
-     }
-    ]
-   },
-   "repository": "bnf",
-   "scored": "vetted"
-  },
-  {
-   "id": 9658,
-   "counted": true,
-   "year": 1895,
-   "date": "1895-08-19",
-   "title": "Le Matin, 88. personal notice, 1895-08-19",
-   "correspondents": "Unidentified correspondents (88., OCR label)",
-   "place": "Paris, France (publication)",
-   "language": "French context",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k)",
-   "folio_note": "le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. OCR landmarks: epgixg … yjhijpj.",
-   "cls": "C",
-   "status": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors. No reading of the 88. notice containing epgixg and yjhijpj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper.",
-   "why": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 2,
-   "score_note": "The printed column supplies context. Short groups and OCR errors limit confidence.",
-   "verify": "Check the heading, line breaks and each group against the printed column before analysis. Compare adjoining issues for replies or reprints.",
-   "source": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k), BnF via Europeana Newspapers (le_matin.zip)",
-   "links": [
-    {
-     "label": "Gallica issue",
-     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k556371k"
-    },
-    {
-     "label": "BnF OCR collection",
-     "href": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://api.bnf.fr/fr/texte-des-documents-de-presse-du-projet-europeana-newspapers-xixe-xxe-siecles",
-     "extent": "le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. OCR landmarks: epgixg … yjhijpj.",
-     "cipher": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE or portal record for bpt6k556371k epgixg yjhijpj.",
-     "tomokiyo": "No corresponding Cryptiana listing for bpt6k556371k epgixg yjhijpj.",
-     "lasry": "No Lasry key match found for bpt6k556371k epgixg yjhijpj.",
-     "edition": "Inspected le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. The surrounding notices supply no explicit decipherment of epgixg. Only the BnF text export was examined.",
-     "literature": "No reading of the 88. notice containing epgixg and yjhijpj identified by date, group searches or the HistoCrypt and Cryptologia indexes. The Müller corpus covers Le Figaro, a different newspaper."
-    },
-    "key_check": "No key printed alongside epgixg in the OCR or located in the checked project and key indexes. No key tested.",
-    "duplicates": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions.",
-    "searches": [
-     {
-      "query": "Le Matin (Paris), 1895-08-19, Petite correspondance, 88. (bpt6k556371k)",
-      "result": "Several clusters include Pjuupn and a closing pair also seen on 4 May. Exclude the preceding ADMISSION text. No reading accompanies this notice in the machine transcription. Check the facsimile for OCR errors."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | bpt6k556371k epgixg yjhijpj",
-      "result": "No matching DECODE or portal record for bpt6k556371k epgixg yjhijpj."
-     },
-     {
-      "query": "Cryptiana and Lasry | bpt6k556371k epgixg yjhijpj",
-      "result": "No corresponding Cryptiana listing for bpt6k556371k epgixg yjhijpj. No Lasry key match found for bpt6k556371k epgixg yjhijpj."
-     },
-     {
-      "query": "Europeana Newspapers (le_matin.zip) | le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]",
-      "result": "Inspected le_matin.zip, 1895/18950819/18950819.metadata.fulltext.json contentAsText[3][32002:32085]. The surrounding notices supply no explicit decipherment of epgixg. Only the BnF text export was examined."
-     },
-     {
-      "query": "Registers and issues | bpt6k556371k epgixg yjhijpj",
-      "result": "No issue or project match by identifier and distinctive groups for 88. on 1895-08-19. Count this notice once, including any clear portions."
-     },
-     {
-      "query": "\"Le Matin\" \"19 août 1895\" \"88.\" petite correspondance cryptogramme déchiffré",
-      "result": "No matching published reading located for 88. in the results."
-     },
-     {
-      "query": "\"epgixg\" \"yjhijpj\" Le Matin Paris cipher solution déchiffrement",
-      "result": "No matching published reading located for 88. in the results."
-     },
-     {
-      "query": "\"Le Matin\" \"19 août 1895\" \"epgixg\" petite correspondance transcription correspondance chiffrée édition",
-      "result": "No matching published reading located for 88. in the results."
      }
     ]
    },
