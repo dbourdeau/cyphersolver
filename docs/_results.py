@@ -71,7 +71,7 @@ def rows(data=None):
             where = r.get('where', '')
             out.append(dict(r, key=sec['key'], method=METHOD_OF.get(sec['key']), section=sec['heading'], columns=cols,
                             cells=[r.get(f, '') for f in fields(cols)], line=line_of(sec, r),
-                            slugs=set(re.findall(SITE_RE + r'([a-z0-9-]+)\.html', where)),
+                            slugs=set(re.findall(SITE_RE + r'([a-z0-9_-]+)\.html', where)),
                             folders=re.findall(r'targets/([\w.-]+)/', where),
                             dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return out
@@ -132,7 +132,7 @@ def add(data, key, record):
     sec = section(data, key)
     want = fields(sec['columns'])
     if sorted(record) != sorted(want): raise SystemExit(f'the record has fields {sorted(record)}; section {key} takes {want}')
-    links = lambda r: (set(re.findall(SITE_RE + r'([a-z0-9-]+)[.]html', r.get('where', ''))), re.findall(r'targets/([\w.-]+)/', r.get('where', '')))
+    links = lambda r: (set(re.findall(SITE_RE + r'([a-z0-9_-]+)[.]html', r.get('where', ''))), re.findall(r'targets/([\w.-]+)/', r.get('where', '')))
     slugs, folders = links(record)
     def same(r):
         s, f = links(r)
