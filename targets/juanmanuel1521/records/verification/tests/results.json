@@ -1,0 +1,60 @@
+{
+ "counts": {
+  "items": 662,
+  "by_kind": {
+   "C": 114,
+   "S": 400,
+   "H": 148
+  },
+  "code_groups": {
+   "sure": 64,
+   "not_in_list": 49,
+   "doubtful": 1
+  },
+  "hole_share": 0.22356495468277945,
+  "unknown_code_share": 0.43859649122807015
+ },
+ "test1": {
+  "score": -2.2569991813343067,
+  "trigrams": 348,
+  "runs": 82,
+  "null_p99": -2.6181194061463913,
+  "null_max": -2.4423737100809992,
+  "null_median": -3.1118276697648186,
+  "null_ge_real": 0,
+  "pulgar_heldout_p01": -2.1948978283437213,
+  "pulgar_heldout_median": -2.036185466257709,
+  "real_rank_in_pulgar": 0.001,
+  "jm_p01": -2.442486474921716,
+  "jm_median": -2.2565037463255604,
+  "real_rank_in_jm": 0.498,
+  "zurita_p01": -2.7035981482359057,
+  "zurita_median": -2.4842482928990455,
+  "synth_median": -2.008981941606493,
+  "procedure_check": {
+   "true": -1.9450772336766151,
+   "null_p99": -3.300157333950401,
+   "passes": true
+  },
+  "mark_passed": true,
+  "within_period": false
+ },
+ "test2": {
+  "share": 0.803921568627451,
+  "complete_sign_words": 102,
+  "synthetic_p05": 0.9117647058823529,
+  "synthetic_median": 0.9607843137254902,
+  "null_p99": 0.6372549019607843,
+  "null_median": 0.4803921568627451,
+  "null_ge_real": 0,
+  "outcome": "partial"
+ },
+ "test3": {
+  "score": -184.2938483387718,
+  "pairs": 30,
+  "null_p99": -217.53523025581234,
+  "null_median": -253.77167872081583,
+  "null_ge_real": 0,
+  "mark_passed": true
+ }
+}
