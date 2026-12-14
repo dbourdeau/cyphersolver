@@ -1,0 +1,33 @@
+# Francesco Cappelli’s cipher letter from Celle
+
+**1 August 1494 · Francesco Cappelli to Piero de’ Medici · Read in part, 16 of 20 cipher words (80%)**
+
+From the camp near Celle, the chancellor Francesco Cappelli told Piero de’ Medici that he was hearing strange things day after day about two men. He asked Piero to get the whole matter clear from the source identified as 30. A contemporary decipherment of an earlier letter gives the names behind the other two numbers, Dionigi and Maestrino. [August manuscript](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61110) · [May decipherment](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61134)
+
+## The letter and its reading
+
+The August letter is preserved in the Archivio di Stato di Firenze, *Mediceo avanti il Principato*, filza XLIX, no. 223. On the cipher leaf, Cappelli signs as chancellor and writes the year as *MCCCCLXXXXIIII*. His letter of 3 July has the same signature and gives the year in Arabic numerals. Morandini’s inventory lists both letters under Cappelli. The outside address names Piero de’ Medici at Florence. These sources establish the writer and the year 1494, correcting the doubtful attribution and 1493 date originally given in catalogue 2563. [Cipher leaf and signature](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61110) · [July signature](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61099) · [Outer address](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61111) · [Morandini, vol. II, p. 488](https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/s14_inventario.pdf#page=488)
+
+> [di? / 41?] {29 = Dionigi} come di {31 = Maestrino} intendere a [l]a giornata cose strane. C[h]iaritevi ora di tucto da {30}, *che non bisogna* avere tanti rispecti.
+
+> […] as of 29 (Dionigi), so of 31 (Maestrino), I hear strange things from day to day. Get the whole matter clear now from 30, for there is no need to have so many scruples.
+
+The ordinary-script words after 30 are italicized. Two readers favor *che non bisogna*. A third reads *ché mi bisogna*, which would make Cappelli say, “for I must take so many considerations into account.” Square brackets mark uncertain readings. A single sign writes *ct* in both *tucto* and *rispecti*. The three ordinary-script words are excluded from the count. [Manuscript, c. 362r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61110) · [Transcription and translation](https://github.com/dbourdeau/cyphersolver/blob/main/targets/cappelli1494/reading.md)
+
+On 31 July, the day before Cappelli’s letter, Alfonso II wrote from the same camp to the widow of Dionisio Pucci. The king names her husband in the condolence. That makes Pucci a plausible candidate for Cappelli’s Dionigi, whose name appears without a surname in the decipherment. Maestrino’s full identity remains open. [Alfonso II’s condolence, MAP XCVI, no. 265](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=100965)
+
+## How the May letter supplied the key
+
+On Cappelli’s letter of 5 May, an unidentified contemporary decipherer wrote the Italian above the cipher. The May gloss *Dionigi et Maestrino* stands over codes 29 and 31. The letters written above the other signs supply the alphabet. A separate crossed mark follows both 31 and 30 in the August text. Reading that mark as a marker gives two-digit codes where a first look might suggest three digits. [5 May recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61134) · [5 May verso](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61135) · [Sign table and its May examples](https://github.com/dbourdeau/cyphersolver/blob/main/targets/cappelli1494/key.tsv)
+
+Andrew Beling and his AI agents first worked from word patterns in the August letter alone. The nine-sign pattern suggested *intendere*, but their first table read zero adjacent word pairs in a planned test on the May cipher. All 999 shuffled tables also scored zero. A retrospective check of that initial table used the gloss to align the positions. It matched 35 of 39 signs, against a maximum of 21 for the shuffles. The August reading presented here uses the key rebuilt from the contemporary May decipherment. An agent who built a table from the May letter before seeing August also recovered the instruction to consult 30. [Test result](https://github.com/dbourdeau/cyphersolver/blob/main/targets/cappelli1494/prespecified-result.txt) · [Contributor’s account](https://github.com/dbourdeau/cyphersolver/pull/1580)
+
+## Open avenues
+
+- **Code 30.** The glossed letter of 7 May (no. 232) and the slip (c. 391bis recto) filed with the letter of 15 October (no. 234) were screened for a parallel. The 7 May letter repeats *Dionigi* over 29. Neither image produced a securely aligned gloss for 30. A further letter using the same key might identify the source marked 30. [7 May letter](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61149) · [October slip](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61164)
+- **Three uncertain cipher words.** Two cancellations precede the opening pair, which might read *di* or 41. The first letter of *la* is indistinct, and the sign for *h* in *chiaritevi* is crowded or retouched. A sharper image or the original leaf may settle the shapes and help a reader distinguish *non* from *mi* in the adjacent ordinary script. [August manuscript](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=61110)
+- **Earlier editions.** Patrizia Meli cites a projected edition by Bruno Figliuolo of correspondence involving Dionigi Pucci. Its coverage of Cappelli’s letter remains to be established. [Meli, n. 89](https://www.storiadifirenze.org/pdf_ex_eprints/05_Meli.pdf#page=31)
+
+## Sources and credits
+
+The unknown contemporary reader supplied the May decipherment. The Code Breaking project located the August cipher in the Medici papers in November 2026. Andrew Beling contributed the August transcription, sign table and partial reading with AI agents. Daniel Bourdeau’s project checked the dateline, signature, word divisions and sign counts for all three cipher lines during integration. The contributor found no earlier reading of the August passage in the sources consulted. [Integration review](https://github.com/dbourdeau/cyphersolver/pull/1612) · [Catalogue 2563](https://cyphersolver.com/solve/2563.html) · [Contribution](https://github.com/dbourdeau/cyphersolver/pull/1580) · [Target files and source references](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cappelli1494)

@@ -1,0 +1,13 @@
+# Earlier readings of HCPortal 1085
+
+[Klaus Schmeh’s 2020 discussion](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/) and the comments concern the Salmen correspondence. [offgramercy, CrackCiphers 134](https://crackciphers.com/problem/134/solution/1) published the shared alphabet and fragments of this card on 8 September 2026. The public write-up was used. The accompanying code was unavailable.
+
+[Eugen Antal’s 3 November report](https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_16_report.pdf) gives the opening, the question about coming over and parts of R11–17. His “wünsche mir” is reconsidered here. The report leaves the closing and the skating note open. The 8 December Cyphersolver [Salmen sweep](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-08_scans1000_salmen_open_margins) also identified the margins as unfinished. Antal’s later entries on other cards make the exact HCPortal number important.
+
+## Searches on 12 December 2026
+
+[Cyphersolver 7176](https://cyphersolver.com/solve/7176.html) describes the open material. The catalogue and 8 December research sweeps, including the postcard screen, were checked against the target folders. The GitHub check covers open pull requests and the titles and bodies of issues and pull requests updated since 28 November. It excludes comments. The search used 7176, HCP 1085, Fritz Salmen, fritzsalmen, Betenstraße and Eisbahn. The main branch of [JOPPA5/hcsolve](https://github.com/JOPPA5/hcsolve/tree/48e850e25723f701fed87fd7fec1f8c95861aee6) was checked for further work.
+
+The [public DECODE index](https://github.com/dbourdeau/cyphersolver/blob/main/research/venice_milan_decode/series.txt) matches postcard_192 by filename. Restricted transcriptions were unavailable. Searches of the Lasry map and Cryptoole index, the catalogue's prior-art checks and a site search of Tomokiyo's Cryptiana by Bensberg, Dederding and Salmen yielded no additional edition. The search included [Schrödel's HistoCrypt paper](https://doi.org/10.3384/ecp183166), [Sunniva Aanje's thesis](https://www.cryptool.org/media/publications/theses/BA_Sunniva-Aanje.pdf), Google Books, Zenodo and DataCite's Zenodo records. The searches included “Fritz Salmen”, “Dortmund Braun” and “Eisbahn”.
+
+A separate check of the [HCPortal register](https://ai.hcportal.eu/register/) during review received HTTP 466 and stopped. The public JSON list inspected on 12 December recorded Antal’s partial entry for 1085 dated 3 November. No earlier edition of the additional text surfaced in these searches. The indexes have incomplete coverage and priority remains uncertain.

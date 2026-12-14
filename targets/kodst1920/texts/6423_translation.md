@@ -1,0 +1,7 @@
+# 6423: English translation
+
+Translation of 6423_reading.md (catalogue 6423, disp. 57524, 8 Dec 1920). Square brackets mark the English for the bracketed Polish words (holes); a bracketed Polish word is one that rests on a grade C or open unit or has a supplied or changed letter.
+
+## Translation
+
+By 2 December the following had been transported from [Petlura’s] army to the […] of the country. […] […] officers, […] […] soldiers, also: […] […] rifles, 40 […] machine guns, […] guns, 4 […] […] [7] 20 [bayonets]? ([bag?neetów]), [497] sabres, 19 [lorries] and 2 armoured [vehicles]. Further figures will be given. From the 2nd and […]th divisions of Bałachowicz there were transport[ed]: […] […] officers and […] […] […] soldiers, […] […]o from [them], […] […]ł 30 […]ów and […]0 […]. Femina // On [4] December Bałachowi[cz]’s 1st Division […]a the border, consisting of […]0 officers, [16][…] soldiers, 4 […] […] and […] guns. Disarm[ament] [completion]. The Sovie[t] delegation in Minsk […]yła […] [10] 2 protest […] […]mu […]ing and the [appointment] of Soviet[…] liaison delegates as well as not […] […] […] […]ów […] and […] “instructions for [liaison] [officers]”, […]ing on […] […] […], […] […]nie […] and […]u and on the […] […]ing of delegates by military personnel and […] […]ą. Supreme Command wy[…]o to the army […] […]iego […] […][egania] […]ów […] and [7] and the conduct of investigations in […] [cases]. The [result] […] […] […] will be [reported].
