@@ -1,5 +1,7 @@
 # medici_2310 (Catalogue #2310) — Notes
 
+Status: in progress (strict read 64.9%, below the open-avenues floor of 80%; siblings, clear pages, known keys and print not yet searched)
+
 ## Transcription doubts
 
 - **Human check status:** Both independent blind transcriptions of `doc. 214r` (`d214_blind_passA.txt`, `d214_blind_passB.txt`; `825 / 846 = 97.52%` raw exact match, `SM = 0.9758`), the transcription of `doc. 213r`, and all zoom relabel checks (`relabel_checks.md`) were performed by AI vision sessions (`Gemini / Antigravity`). **No person has yet compared individual cipher signs directly against the ASF MAP LXXII scans.**
@@ -10,12 +12,17 @@
 
 ## Remaining gaps
 
-- **29 open holes (`H` in `reading_words.tsv`: 20 on `doc. 213r`, 9 on `doc. 214r`) — blocker: `workable` (partly `damaged` on `213r` right margin).** Strict `W` stands at `150 / 231` (`64.9%`); `W + W_typo` stands at `202 / 231` (`87.4%`). Short open stretches include `213r` L01 opening, L06–L11 right margin, and `214r` L08–L09 (`atdistime`/`deinmine`, `qpsicie ^x iso`) and L11 (`cechi qnltdo`).
-- **3 open / rare glyph types (16 tokens) — blocker: `workable`.** Listed in `profile.json` (`outcome.codes_open`).
-- **Secondary `9 = x` / `1 = d` polyphonic behavior — blocker: `workable`.** Needs a third sibling letter or key table in ASF MAP / Dieci di Balìa to confirm whether `9` was dual-assigned in the original table or improvised for Latin `x`.
-- **Independent human sign check — blocker: `workable`.** No human has yet verified individual signs against the ASF MAP LXXII 213r/214r scans (`outcome.human_check` not yet populated).
+- Water-stained right margin of doc. 213r (L06-L11) and the 213r L01 opening, 20 open H holes - blocker: illegible; heavy water damage and ink fade, no better image seen (ASF scans only). Strict W stands at 150 / 231 (64.9%); W + W_typo at 202 / 231 (87.4%).
+- Short open stretches on doc. 214r, 9 open H holes (L08-L09 atdistime/deinmine, qpsicie ^x iso, L11 cechi qnltdo) - blocker: too-short; the stretches are a few signs each, with too little context to fix the values.
+- 3 open or rare glyph types, 16 tokens (profile.json outcome.codes_open) - blocker: too-short; too few occurrences to settle a value.
+- Secondary 9 = x and 1 = d behaviour - blocker: needs-physical-access; a third sibling slip or a key table in ASF MAP / Dieci di Balia is needed to say whether 9 was dual-assigned in the original table or improvised for Latin x.
+- Independent human sign check against the ASF MAP LXXII 213r/214r scans (outcome.human_check not yet populated) - blocker: needs-physical-access; no person has compared individual signs with the scans.
 
 ## Escalation
 
-1. **Human visual check on ASF scans:** When ASF MAP LXXII 213r and 214r are accessible to a human reviewer, spot-check `relabel_checks.md`, the `213r` water-stained margin, and the surname `[?Puis/Puccis]` on `214r` to record `outcome.human_check`.
-2. **Sibling key / archival cross-check:** Search ASF *Mediceo avanti il Principato* (filze LXXII and adjacent 1512–1519 Medici dossiers) and *Otto di Guardia* criminal registers (1512–1519) for Ludovico Corsini's homicide summons and any sibling slip using this exact 45-sign Florentine table to close the 29 open holes and verify the date and Giocondo inference.
+- [ ] siblings: not done; search ASF Mediceo avanti il Principato (filze LXXII and adjacent 1512-1519 Medici dossiers) and the Otto di Guardia registers (1512-1519) for Ludovico Corsini's homicide summons and any sibling slip with this 45-sign table.
+- [ ] clear-pages: not done; no clear or postscript page next to the slips has been checked.
+- [ ] known-keys: not done; other Florentine keys of the decade not tried.
+- [ ] print: not done; the identification (Francesco del Giocondo, c. 1512-1519) is an inference, no edition searched.
+- [ ] key-rebuild: the key was extended from 40 to 45 attested entries after decoding doc. 214r; further extension waits for the open holes.
+- [ ] retry: not done.

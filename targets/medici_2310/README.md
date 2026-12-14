@@ -1,7 +1,7 @@
 # `medici_2310` — Two Bare Florentine Cipher Slips in Italian and Latin: *Otto di Guardia* Interrogation & the House of Francesco del Giocondo (ASF MAP LXXII, docs. 213r & 214r, Catalogue #2310)
 
 - **Archive & shelfmark:** Archivio di Stato di Firenze (ASF), *Mediceo avanti il Principato* (MAP), filza LXXII, docs. **213r** (old c. 256, `12` lines, `678` non-punctuation signs, Italian) and **214r** (old c. 257, `12` lines, `845` signs, Renaissance Latin); versos blank. No archival images are committed.
-- **Status:** **PARTIAL (`read in part` — key recovered ciphertext-only on `doc. 213r` and blindly `VALIDATED` out-of-sample on untouched sister slip `doc. 214r`)**.
+- **Status:** **PARTIAL (`read in part` — key recovered ciphertext-only on `doc. 213r` and `VALIDATED` on a frozen sister slip `doc. 214r`)**.
   - **Combined reading (`reading_words.tsv`):** `150 / 231` (`64.9%`) strict `W`, **`202 / 231` (`87.4%`) `W + W_typo`**, `29` open holes `H` (`12.6%`).
     - `doc. 213r` (Italian, 2 blocks): `72 / 105` (`68.6%`) strict `W`, `85 / 105` (`81.0%`) `W + W_typo`, `20` `H` (including water-stained right margin).
     - `doc. 214r` (Latin, 1 block): `78 / 126` (`61.9%`) strict `W`, `117 / 126` (`92.9%`) `W + W_typo`, `9` `H`.

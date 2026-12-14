@@ -199,7 +199,7 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "40-entry key fitted strictly ciphertext-only on bare Italian slip doc. 213r, frozen with DigiCert RFC 3161, and blindly validated out-of-sample on untouched Latin sister slip doc. 214r (lex 0.3707 vs best control 0.1088, z = 14.91, 0/200); extended to 45 strictly attested entries after decoding doc. 214r (0 context-inferred entries).",
+  "method_basis": "40-entry key fitted strictly ciphertext-only on bare Italian slip doc. 213r, frozen with DigiCert RFC 3161, and validated on a frozen, untouched Latin sister slip doc. 214r (lex 0.3707 vs best control 0.1088, z = 14.91, 0/200); extended to 45 strictly attested entries after decoding doc. 214r (0 context-inferred entries).",
   "first_break": true,
   "contribution": [
    "transcription",
@@ -252,6 +252,14 @@
     "cipher_words": 105,
     "holes": 33,
     "read_share": 0.686,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2173 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay 0 mismatches; Latin 214r and Italian 213r decryptions read as continuous sense; strict 64.9%, 87.4% with typos; RFC 3161 verified; blindness of the two AI readers is the contributor's account only; images not opened. B."
+    },
     "summary": "Italian report on an Otto di Guardia interrogation ('li octo ad examinare il so compagno principale ... ala chorda'), mentions Pandolfo, Taddeo, al Magnifico, prudent action ('non fu tocho'), and movements at Pisa and fifteen days with Anton Francesco."
    },
    {
@@ -266,6 +274,14 @@
     "cipher_words": 126,
     "holes": 48,
     "read_share": 0.619,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2173 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Replay 0 mismatches; Latin 214r and Italian 213r decryptions read as continuous sense; strict 64.9%, 87.4% with typos; RFC 3161 verified; blindness of the two AI readers is the contributor's account only; images not opened. B."
+    },
     "summary": "Renaissance Latin report: Ludovico Corsini failed to appear when summoned for homicide; Raffaello son of Alessandro de [?Puis/Puccis] and Ludovico frequented the house of Francesco del Giocondo libidinis causa (Raffaello with Lisa uxore, Ludovico with son Piero), followed by a confrontation ('Insanis! nil ego quod displicere debeat tibi facio'), public largesses (food, clothing, money), and clandestine consultations aiming at surrender rather than death."
    }
   ]
