@@ -89,7 +89,7 @@
   "nulls": {
    "present": true
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "none"
  },
  "conditions": {
@@ -109,7 +109,7 @@
    "standalone replay verifier (verify_replay.py)",
    "tools/holdout freeze/measure/check (RFC 3161 DigiCert)"
   ],
-  "human_role": "Viktor Kvant (ORCID 0009-0005-3886-6007, Tydwerk) directed the key-sheet search, ciphertext-only break on doc. 213r, blind dual-reader holdout protocol on doc. 214r, visual adjudication, and submission.",
+  "human_role": "Viktor Kvant selected catalogue #2310 and reviewed the decoded Italian/Latin texts and historical inferences; AI vision agents performed all transcriptions, SA solving, RFC 3161 holdout testing, and validation. No person compared individual cipher signs directly against the ASF scans.",
   "models": [
    "AI agents run by the contributor (Tydwerk)"
   ],
@@ -154,9 +154,48 @@
    "what": "Decoding doc. 214r revealed Renaissance Latin (while doc. 213r is Italian) and added 4 new strictly attested signs (\\=b, mu=ss, dplus=a, ^hb=i). Combined reading_words.tsv: 150/231 (64.9%) strict W, 202/231 (87.4%) W+W_typo, 29 H holes; verify_replay.py confirms 0 mismatches.",
    "result": "partial"
   },
-  {"date": "2026-12-13", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 468 tokens, 33 types, it-cinquecento order 4: reading -2.564 per letter; random keys -4.04 (z 5.2); key annealed onto shuffled ciphertext best -2.801 (mean -2.819, z 11.3); annealer on the real text -2.72. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 468 tokens, 33 types, it-cinquecento order 4: reading -2.564 per letter; random keys -4.04 (z 5.2); key annealed onto shuffled ciphertext best -2.801 (mean -2.819, z 11.3); annealer on the real text -2.72. Verdict: pass.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-13", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 468, "types": 33, "tokens_per_type": 14.18, "score": -2.564, "nulls": {"random keys": {"n": 200, "mean": -4.04, "sd": 0.283, "max": -3.52, "z": 5.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.819, "sd": 0.023, "max": -2.801, "z": 11.3, "p": 0.1429}}, "power": -2.72, "verdict": "pass", "notes": "claimed per-occurrence score -2.564; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.72"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 468,
+   "types": 33,
+   "tokens_per_type": 14.18,
+   "score": -2.564,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.04,
+     "sd": 0.283,
+     "max": -3.52,
+     "z": 5.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.819,
+     "sd": 0.023,
+     "max": -2.801,
+     "z": 11.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.72,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.564; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.72"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -166,7 +205,10 @@
    "transcription",
    "key recovered"
   ],
-  "verification": ["statistical test", "historical consistency"],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "fraction_read": 0.649,
   "fraction_read_method": "measured",
@@ -176,7 +218,7 @@
    "open": 3,
    "tokens_open": 16
   },
-  "key_evidence": "unknown",
+  "key_evidence": "Cross-slip out-of-sample holdout (verification/RESULT_v1.json, DigiCert RFC 3161 2026-12-13T13:10:05Z): 40-entry key from doc. 213r tested on doc. 214r yields lex 0.3707 vs 200 controls best 0.1088 (z = +14.91, 0/200 -> VALIDATED); plus docs/_validate.py PASS on 468 tokens (random keys z = 5.2, shuffled refit z = 11.3) and continuous Renaissance Latin sense on doc. 214r.",
   "credits": [
    {
     "who": "kvant",
