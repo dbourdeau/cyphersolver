@@ -1,0 +1,12 @@
+# 6694, reading frozen from the fitted projection
+
+Sol high. This first pass used only the named continuous projection. The Cyrillic renders the projected spelling where possible and uses standard forms for marked editorial restorations. Relative dating is from the body alone. Marked numerals are provisional.
+
+**Russian.** Для Леж[а]вы, [копия?] Ломову. Стоп. Вашу [телеграмму] десятого декабря получил. Повторяю телеграмму мою от [в]осемнадцат[о]го [н]оябр[я]. Стоп. Закупил [дв]ести тысяч кос по цене [семнадцать и восемнадцать] марок, в [австрийских] кронах [сто двадцать восемь, сто тридцать две …] с упаковкой. Покупаю косы в[н]е синдиката. Стоп. Сообщите, какие цены вам предлагает доктор Г[е]ллер. Стоп. [Неясное слово] экспортное общество голландских банков. Стоп. Настоятельно прошу не заключать договора с Гелером до [моего] приезда. Привожу с собой [проекты?] транспорта.
+
+**English.** For Lezhava, [copy to?] Lomov. Stop. I received your [telegram] of 10 December. I repeat my telegram of [18 November]. Stop. I bought [200,000] scythes at [17 and 18] marks, or in [Austrian] crowns [128 and 132, with an unclear qualifier], including packing. I am buying scythes outside the syndicate. Stop. Tell me what prices Dr. Geller is offering you. Stop. [Unclear word] export company of Dutch banks. Stop. I strongly ask you to refrain from concluding an agreement with Geller before I arrive. I am bringing [plans?] for transport with me.
+
+- The goods read as scythes from repeated `KOS` and `KOSY`. The quantity is a restoration of `DWWSTI TYSIAEK`. The genre suggests prices per scythe, but the projection supplies no explicit per-piece wording at this point.
+- `SEMNADCATOI WOSEMNADCETQ MAROK` strongly suggests seventeen and eighteen marks, or a range. `STO DWADCAT OSEM STO TR?DCAT O DWW SIWSTETIU` suggests 128 and 132 crowns. The connective and possible fraction or qualifier remain unresolved. The date, rate and equivalence are not license to normalize the figure.
+- `GCLLER` and `GELEROM` likely refer to the same doctor. `TRTUGA` could be a corrupted qualifier before the probable Dutch banks' export company. No secure name or syntax. `PR?UKTY` may be проекты, but remains open.
+- `X` behaves like a separator in several places. The role of every X and every O is unestablished. Exact spans are literal equality under the selected transliteration and segmentation, including repeated words. The type source, year, role of names, actual terms and literal price figures have yet to be checked in this pass.
