@@ -1,6 +1,6 @@
 # cotta1453b: four cipher letters of Pietro Cotta in ASMi cart. 1597 (catalogue 2403, sign family E1; DECODE R5437, R5443, R5444, R5467), decoded with his key of 8 March 1453 in Cremona, ms. Albertoni 97 f. 48r
 
-Status: in progress. **Decoded, not read** (method: read with known key; the key is the one transcribed, settled and frozen-tested on R5495 in `cotta1453`, PR 2285, applied unchanged: this is not a fresh test). The year 1453 in the folder name is inferred from the key; the letters carry no date.
+Status: in progress. **Decoded, not read** (method: read after matching with key from external sources; the letters were paired to Cotta's key by signature; the key is the one transcribed, settled and frozen-tested on R5495 in `cotta1453`, PR 2285, applied unchanged: this is not a fresh test). The year 1453 in the folder name is inferred from the key; the letters carry no date.
 
 **Result first.**
 - **Check against a second copy.** R5443 is a copy of R5499 (cart. 1598, catalogue 2631). Decoded with the same key from two independent blind transcriptions (reader I for R5443, reader D for R5499), the two agree on 601 of R5443's 817 decoded letters (73.6%), with 23 common runs of 8 letters or more; `verification/check/parallel.py` (`verification/check/PARALLEL_R5443_R5499.txt`).
