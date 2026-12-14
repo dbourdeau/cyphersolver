@@ -1,0 +1,7 @@
+# Earlier work and provenance
+
+Daniel Bourdeau’s catalogue identifies radiogram 671 by date, route, archive page, check and opening. Its vetting reported no exact reading in the sources checked. The Polish copy records the recipient and service material, and the body is enciphered. [Catalogue 6757](https://cyphersolver.com/solve/6757.html) · [Warsaw source](https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=67)
+
+Craig Vander Galien and collaborators read SALAMBO messages 6208, 6644 and 6645. Their readings are of distinct intercepts. The three published orders were applied to both tested body layouts of 671. The Stomoniakov work by tttzqw with Gemini 4 Carbon supplied the frozen Russian corpus, transliteration recipe and search precedent. Earlier Soviet telegram readings contributed training examples. [Published SALAMBO study](https://cyphersolver.com/kopp1920.html) · [Stomoniakov study](https://cyphersolver.com/stomoniakov1921.html) · [Fixed-order comparisons](recovery/prior-transfer.tsv)
+
+The supplied catalogue snapshot, exact-title and shelfmark checks, and existing all-state request and claim audit showed no exact target or claim for this serial. The saved number-only hits #1006 and #671 concern different work. The broad preflight contains no item-specific query. The second reception and other collections remain open comparisons. [Sources and finding aids](sources.tsv)
