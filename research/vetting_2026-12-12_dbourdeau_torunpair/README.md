@@ -1,0 +1,8 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). One signed fragment and one SALAMBO transmission. The second wire on page 64 repeats Moscow 269 and is excluded.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9212 | I.301.8.660, part 7, PDF 48–50, reception 2709 | Open. Polish intercept, PDF 48–50, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Toruń receipt dated 13 November, marked początek brak (start missing). Three pages of handwritten five-letter groups, including atlnj and laotm on the first line. Ends with a number resembling 38949 and a Kopp signature. Date is reception only. No header survives. Checked the signature, reception number, groups and possible readings 38949, 38948 or 38943. Matches in unrelated link IDs and digit strings do not establish a second copy. |
+| 9213 | I.301.8.660, part 7, PDF 62–64, 273 | Open. Polish intercept, PDF 62–64, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Toruń form 2666 received 15 November, addressed to Kopp in Berlin. Repeated 273 and SALAMBO in header. Comma-separated letter groups fill three sheets down to the 12 November date, Chicherin signature and a closing figure resembling 11999. Stop above the cross on p. 64. The next block is a retransmission of 269 (compare #6701). Other 273 wires in April and June 1921 fall outside this exchange. Numeric hits for possible closing figures in other texts lack the matching route and date. |
