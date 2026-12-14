@@ -38,7 +38,7 @@ Checked against the museum views and adjacent writing. No decipherment or indepe
 
 These comparisons were made with the adjacent wording in view. A reading based on it cannot serve as independent evidence of a match. No further words after *den* are assigned to dark cells here.
 
-## A geometric test
+## A conditional test
 
 Use the four dark positions above as a set. Reflect the set and sort each result into page order.
 
