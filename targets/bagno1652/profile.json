@@ -219,6 +219,12 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): George Lasry's contributed CTTS transcription (transcription/all.txt), reading edition, edited rows and automatic key application, English translation, and key.txt; all already in the folder",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Issue #1961 (ajbeling, AI readers): f. 6r (P3 = I30783) cipher lines 2-4 compared with the image; line 2 read blind (56 figures), lines 3-4 with the transcription in hand (110 figures); 166 figures, 83 cipher tokens (transcription/all.txt lines 16-18, recounted here), 0 differences. No token division tested, no value changed; covers about 4 percent of the letter; AI readers only, not a reading review.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -305,6 +311,13 @@
     "role": "transcription",
     "note": "CTTS machine-learning transcription with manual corrections.",
     "date": "2026-10-20"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI readers compared f. 6r cipher lines 2-4 (166 figures) with the image: no differences. No person checked the image; not a reading review (issue #1961).",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1961"
    }
   ],
   "gaps": [

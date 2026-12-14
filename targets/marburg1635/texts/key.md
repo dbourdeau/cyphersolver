@@ -1,15 +1,37 @@
-Copied verbatim from `NOTES.md`, "## Key (signs → letters)". Correction of 30 Sept 2026 (NOTES, Corrections): in
-line 11 the triangle D carries a doubling bar and reads ll.
-
 ## Key (signs → letters)
 
-| sign | letter | sign | letter | sign | letter |
-|---|---|---|---|---|---|
-| 5, 8(o), A | a / o | 6 | e | 0 | n |
-| 1 | d | 1 2 (joined, "iz") | r | 2 | s |
-| 3 | g | 4 | h | 7 | i |
-| 9 | u (also b once in "halber") | F (d-shaped) | s | W (w-sign) | t |
-| T (theta) | c (`T4` = ch) | D (triangle) | l | q (4 with cross) | m |
-| X (crossed t) | b | M (superscript w/m) | w | j | d |
+The period alphabet at the foot of Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, image 0248 (DECODE R4536),
+with the decipherer's use of 1 and marked 9 from his French margin note. See `r4536/key_comparison.tsv` for the
+shape comparisons with R4500. Unmapped sign variants remain in the historical table and transcription notes.
 
-So the table is a letter-for-letter substitution with a few homophones (a: 5, 8, A; s: 2, F), written mostly in digits.
+| Sign | Value |
+|---|---|
+| 5 | a |
+| xi-like sign | b |
+| T (theta) | c |
+| 1 | d, often null |
+| 6 | e |
+| small 2 | f |
+| 3 | g |
+| 4 | h |
+| 7 | i |
+| marked 9 | b or k |
+| A (crossed triangle) | l |
+| q (4 with cross) | m |
+| 0 | n |
+| 8 | o |
+| X (crossed t in the R4500 notation) | p |
+| rhombus | q |
+| 2 | r |
+| F (d-shaped) | s |
+| W (w-shaped) | t |
+| plain 9 | u |
+| M (marked m) | w |
+| thin 2 on a separate row | x |
+| marked 0 | z |
+
+The R4500 notation uses `X` for the crossed-t form. The blind transcriptions of the second copy use `X` for the
+xi-like form and `t` for the t-shaped form. Their correspondence to R4500 rests on the shapes. The period
+decipherer strikes out many d’s and uses plain 2 for r, so `1 2` can give r after the null is removed.
+
+The earlier reconstruction and its marks remain under “Historical R4500 key” in `../NOTES.md`.
