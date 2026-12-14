@@ -8,7 +8,7 @@ The selected twelve-column trial gives eight exact lexical matches. The longer r
 | --- | --- |
 | Source transcription | Five typed rows, 49 groups, 245 positions, one damaged cell |
 | Working stream | 243 positions with two question marks. One represents source damage and one is an inserted placeholder. |
-| Service figures | The heading spells the figures *dva tschetyre tri*, 243, which matches the length of the working stream. Daniel Bourdeau read this on the scan (PDF p. 6) in his review of #2117. |
+| Service figures | The heading spells the figures *dva tschetyre tri*, 243, which matches the length of the working stream. The maintainer review of #2117 (an AI agent) read this on the scan (PDF p. 6). |
 | Exact words | `LEJAVE` (Лежаве), `FIRMY`, `V`, `SHESTQ`, `CENA`, `VYSOKA`, `I`, `RESHENIE` |
 | Source alignment | Under the trial word boundaries, the eight matches occupy 37 of 245 source cells. The one-letter `V` and `I` depend particularly on these boundaries. The other six matches occupy 35 cells. The wire’s word count and reading share remain unknown. |
 | Outside the lexical numerator | `SO` depends on the next word boundary. `STOP` is an exact framing marker. `STP` is repaired. The five X-only spans have unassigned functions. |
