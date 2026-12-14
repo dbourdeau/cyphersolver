@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "target": "kurgan1920",
+ "title": "Kurgan no. 36, Soviet radiogram of 8 November 1920 (CAW, catalogue 9514)",
+ "documents": [
+  {
+   "id": "9514",
+   "read": "not read",
+   "shelfmark": "Warsaw, CAW-WBH I.301.8.664/4 pp. 66–68, 70–71 and 665/1 pp. 14, 18 (A585)",
+   "date": "8 November 1920 (probable year)",
+   "year": 1920,
+   "country": "Soviet Russia",
+   "route": "6ák (?) to 7sz",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "wire.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Public WBH scans via Internet Archive, seven copies collated in copies.tsv",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "superencipherment"
+  ],
+  "summary": "Keyword alphabet followed by alternating whole-group additions of 164320 and 023461.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Bureau subtraction worksheet on 664/4 p. 70 and general rule in 631/1. No matching decipherment found. See PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien reviewed the result.",
+  "models": [
+   "Google Gemini",
+   "OpenAI Codex"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Collated seven copies of one wire.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Other alphabets with the same additive do not fit.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "what": "Used the subtraction in pencil and the repeated six-pair pattern on G01–24 to fit number names.",
+   "result": "partial",
+   "technique": [
+    "SAT/constraint solving",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "27 of 30 positions map at G25–34, but a runner-up ties there. The full general refit is underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Internal comparison with the period keyword rule reproduces all 17 fitted letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Ciphertext fit with the period additive visible on the sheet, checked afterwards against the keyword construction.",
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-14",
+    "note": "Collation, recovery and literal decode only."
+   }
+  ],
+  "fraction_read": 0.842105,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "16 literal words of an estimated 19 in division.txt, excluding clear matter and three stops. No sentence claim.",
+  "texts": [
+   {
+    "doc": [
+     "9514"
+    ],
+    "label": "Kurgan no. 36",
+    "language": "ru",
+    "state": "decoded, not read",
+    "transcription": "wire.txt",
+    "decryption": "decryption.tsv",
+    "cipher_words": 19,
+    "holes": 3,
+    "read_share": 0.842105,
+    "summary": "Spelled numbers, a damaged name and seven November. The numerical content remains unexplained.",
+    "note": "See division.txt. The count measures literal words only and includes two single letters."
+   }
+  ],
+  "key_file": "key.tsv",
+  "validation": {
+   "date": "2026-12-14",
+   "model": "ru-caw",
+   "file": "validation.tsv",
+   "tokens": 100,
+   "types": 20,
+   "tokens_per_type": 5.0,
+   "score": -3.531,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.776,
+     "sd": 0.429,
+     "max": -4.712,
+     "z": 5.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.624,
+     "sd": 0.197,
+     "max": -3.401,
+     "z": 0.5,
+     "p": 0.5714
+    }
+   },
+   "power": -2.858,
+   "verdict": "underdetermined"
+  },
+  "gaps": [
+   {
+    "item": "G01, G03 and G30",
+    "blocker": "illegible",
+    "detail": "Conflicting copies."
+   },
+   {
+    "item": "Interpretation of the figures and isolated letters",
+    "blocker": "too-short",
+    "detail": "Only one wire."
+   }
+  ]
+ }
+}
