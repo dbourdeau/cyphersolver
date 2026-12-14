@@ -614,9 +614,11 @@
         "clear_markup": "⟨⟩",
         "reading_review": {
           "grade": "B",
-          "by": "Claude (Opus 5.5), maintainers' review round 33",
-          "date": "2026-12-10",
-          "note": "The Spanish builds the sentences of a report to the Emperor (the passage from Hispaniola, the boat bought for 520 pesos, Trujillo, the governor's departure for Nicaragua, León and Granada, the death of Hernández), but 27 of 142 cipher words are proposals and they fall in most sentences (opening formula, date, freight, capacity); coherent but raw. Not a check of the key."
+          "by": "PR review of #1986 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences in reading_es.txt: the passage from Hispaniola, the boat bought for 520 pesos, arrival at Trujillo (Cabo de Honduras), the governor's departure for Nicaragua with seventy horse, León and Granada, the death of Hernández. 116 of 142 cipher words (81.7%) read, 26 bracketed proposals. Counts recomputed from word_alignment.tsv, replay.py --check and docs/_replay.py; scripts needing external corpora not rerun; scans not rechecked. Not a check of the key."
         }
       }
     ],
