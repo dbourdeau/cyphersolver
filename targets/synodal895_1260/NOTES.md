@@ -1,6 +1,6 @@
 # Synodal Menaion 1260, f. 176v: mixed Glagolitic-Cyrillic marginal note (cat. 3737)
 
-Status: attempted, open (13 Dec 2026: line 2 probably "[щ] б(огоро)ца нашея"; line 1 signs 3-9 probably "(по)знати", the rest unread; only a 19th-century drawn copy is available)
+Status: attempted, open (13 Dec 2026: read "… ни знати на …" in line 1 and "… б(огоро)ца нашея" in line 2; signs 1-2, 12-14, 16 and the superscripts unsettled; only a 19th-century drawn copy is available)ца нашея"; line 1 signs 3-9 probably "(по)знати", the rest unread; only a 19th-century drawn copy is available)
 
 GIM (State Historical Museum, Moscow), Synodal collection 895, festal Menaion for February-August, 1260 (ff. 1-212v) and 1352
 (ff. 213-232v). The scribe of the 1260 part names himself Леоукыи (Leukii) in the colophon on f. 212v, dated 27 April 6768. The
@@ -56,23 +56,38 @@ Earlier tests on the whole line (with sign 9 as Ж), all negative:
 - Reversed reading; the heading ("оуспение пречистыя владычица"), "канонъ", "помози", the month "августа", and the scribe's names
   (Леоукыи; Левонтии from the f. 92v note) as cribs: none fits the repeated А and Н positions (2, 7, 11 and 3, 6, 10, 12).
 
-### Candidate frame for the whole note (13 Dec 2026, not verified)
+### Second pass, 13 Dec 2026 (supersedes the "(по)знати" and "п(омо)щь" proposals above)
 
-"[ч]а(?) познати на н[…] п(омо)щь б(огоро)ца нашея", "…to know … the help of our Mother of God".
-- Signs 3-9 "познати": sign 3 as Ⱂ (the P-shapes are close in this hand), sign 9 as Ⰹ.
-- Signs 13 + 14 as "п(омо)щь" under the titlo strokes that stand over 14-15, then 15-17 "бца" (б, Ⱌ, А): this explains the щ that
-  "бца нашея" alone leaves over, and "помощь б(огоро)ца нашея" (genitive) is grammatical.
-- Signs 10-12 "на н…": "намъ" would fit the sense but sign 12 has the shape of Ⱀ, not Ⰿ.
-- Sign 1 is three strokes: a short vertical joined at its foot to a bar with a leg hanging from its right end (Cyrillic ч-like),
-  and a separate vertical below left. A Cyrillic Д ("да(и) познати", "grant to know") was tested and does not fit; "ча…" gives no
-  word. The two superscripts over signs 2-3 (т-like, з-like) are unexplained.
-This frame uses 20 of 23 signs but needs two abbreviations the copy marks only loosely, so it is a candidate, not a reading.
+Each doubtful sign was compared at 5-8x with large renderings of the Glagolitic letters (`img/glag_big.png`, `img/cmp.png`, git-ignored).
+
+- Sign 1 = Ⰽ К (kako): the stepped zigzag with the detached lower tick. Not Cyrillic ч.
+- Sign 4 = Ⰻ И: a triangle over an oval. Not Ⱁ О. So signs 3-9 are Н И З Н А Т И, "ни знати" or "…н изнати"; "познати" is withdrawn.
+- Sign 9 = Ⰹ И (crossbar with two end loops and one stem); sign 22 = Ⰺ И (the same bar over two legs). Ⰲ В (two loops joined
+  below) is the alternative for 9.
+- The P-shaped signs fall into three classes: 6 (upright, left foot) and 3, 10, 18 (slanted, long slash through the foot) are Ⱀ Н,
+  fixed by 18 in "нашеѧ"; 12 (solid triangle, long left arm) is Ⱂ П or a Cyrillic Д; 13 (stem, flag top left, bowl) is Ⱂ П or Cyrillic ъ.
+- Sign 14 (cup with a middle descender) is Ⱍ Ч or Ⱋ Щ. The two titlo strokes stand one over 14 and one over 15 (Cyrillic б).
+- Superscripts: the first is a small bar with two end blobs over crossed legs (like sign 22, or a small Ⱅ, or Ⰽ); the second a small
+  з-shape with a dot (like sign 21 Е). Not resolved.
+
+Line 1 is then "К А (и?)(е?) Н И З Н А Т И Н А [П/Д] [П/ъ]", line 2 "[Ч/Щ]҃ Б҃ [Ц/Д] А Н А Ш Е И Ѧ".
+
+`lattice.py` tries every combination of these values and segments it against 41,555 word forms from 15 TOROT texts (Novgorod
+marginalia, Pskov, birchbark, Uspenskii sbornik, Suprasliensis and others; `src/torot`, git-ignored). It finds "знати" and
+"нашеѧ" in every top candidate and "бца"/"црца нашеѧ" for line 2, and no word for signs 12-14.
+
+Candidate frames, none verified:
+1. "кан(онъ) … изна(и)ти на пр(е)ч(истыя) б(огороди)ца нашея": a rubric, "the canon … is to be found at [the service of] our most
+   pure Mother of God". Needs 12-13 = П Р, 14 = Ч, the superscripts as the suspension of "канонъ", and "изнати" for "изнаити".
+2. "ка(ко) ни знати на …": a scribe's aside of the Pskov kind ("како ли не…"). Needs the superscripts to be "ко".
+3. "… влады|ч(ица) б(огороди)ца нашея", the heading's own words: needs 9 = В, 10 = Л, 12 = Д, 13 = ы, against the shape of 10
+   (same class as 18 = Н).
 
 ## Remaining gaps
 
-- Line 1: signs 3-9 probably "(по)знати"; signs 1-2 and 10-13 not read. Blocker: needs-physical-access. Only the 1917 drawn copy is available, and the copyist may have
+- Line 1: signs 3-11 read "ни знати на"; the opening (К А and two superscripts) and signs 12-13 are not settled. Blocker: needs-physical-access. Only the 1917 drawn copy is available, and the copyist may have
   regularised the shapes; the leaf itself is not online.
-- Line 2, signs 14 and 16 (щ, Ц): uncertain values, same blocker.
+- Line 2, signs 14 and 16 (Ч/Щ, Ц/Д): uncertain values, same blocker.
 
 ## Escalation
 

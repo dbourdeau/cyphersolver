@@ -27,7 +27,7 @@
         "by": "llm from images",
         "source": "Drawn copy printed in Gorskii and Nevostruev 1917, otd. III ch. 2, p. 138 (archive.org scan, 2484 x 3472 px); signs matched to the Glagolitic block of Segoe UI Historic (transcription.txt)",
         "image_quality": "fair",
-        "notes": "13 signs in line 1 plus two superscripts, 10 signs in line 2 plus a closing :·:. Counted by hand from the printed copy. The original leaf was not seen; the 19th-century copyist may have regularised shapes."
+        "notes": "13 signs in line 1 plus two superscripts, 10 signs in line 2 plus a closing :·:. Counted by hand from the printed copy. The original leaf was not seen; the 19th-century copyist may have regularised shapes. Second pass 13 Dec 2026: signs 1, 4, 9, 14 revalued."
       },
       "read": "not read"
     }
@@ -72,10 +72,13 @@
     "human_role": "Project-level: set the goal with /goal ('SOLVE https://cyphersolver.com/solve/3737.html'); no target-specific intervention recorded.",
     "tools": [
       "PIL crops",
-      "Segoe UI Historic Glagolitic chart"
+      "Segoe UI Historic Glagolitic chart",
+      "lattice.py",
+      "TOROT treebank word forms"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "claude-fable-5-2"
     ],
     "sessions": 1,
     "first_date": "2026-12-13",
@@ -155,11 +158,37 @@
       ],
       "what": "Whole-note frame '[ч]а(?) познати на н[…] п(омо)щь б(огоро)ца нашея': signs 13-14 as п(омо)щь under the titlo, 15-17 бца; uses 20 of 23 signs. Sign 1 binarised (three strokes, ч-like plus a loose vertical): Cyrillic Д ('да(и) познати') ruled out; superscripts over 2-3 unexplained; sign 12 is Ⱀ, not Ⰿ, so 'намъ' does not fit the shape.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "lattice.py: all combinations of plausible values for the doubtful signs (up to 1.2 million strings) segmented against 41,555 word forms from 15 TOROT texts. 'знати' and 'нашеѧ' in every top candidate; 'бца' or 'црца нашеѧ' for line 2; no word for signs 12-14.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Second pass against large letter renderings: sign 1 = К (kako), sign 4 = И (Ⰻ, triangle over oval), sign 9 = И (Ⰹ), sign 14 = Ч or Щ, P-shaped signs sorted into three classes. The earlier 'познати' and 'п(омо)щь' proposals are withdrawn; line 1 reads '… ни знати на …'.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "manual reconstruction"
+      ],
+      "what": "Three frames for the whole note: a rubric 'кан(онъ) … изна(и)ти на пр(е)ч(истыя) б(огороди)ца нашея'; a scribe's aside 'ка(ко) ни знати на …'; the heading's 'влады|ч(ица) б(огороди)ца нашея'. Each needs sign values the drawn copy does not settle.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "method": "not solved",
-    "method_basis": "Line 2 gives a probable 'б(огоро)ца нашея' matching the page heading; line 1 does not read under direct Glagolitic values or the transformations tried. Only a drawn 1917 copy is available.",
+    "method_basis": "Line 1 reads '… ни знати на …' and line 2 '… б(огоро)ца нашея'; the opening, signs 12-14 and 16 and the superscripts are unsettled, and three sentence frames compete. Only a drawn 1917 copy is available.",
     "contribution": [
       "none"
     ],
