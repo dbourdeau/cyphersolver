@@ -154,7 +154,7 @@
       "AI model used by the contributor (named only as a tool credit in the issue); maintainer review and replay by an AI agent for Daniel Bourdeau, round 20"
     ],
     "first_date": "2026-12-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-14"
   },
   "solution": [
     {
@@ -201,6 +201,16 @@
       "kind": "literature search",
       "what": "His prior-work check: not in Cyphersolver, not on Cryptiana, no web hits. Palmer 2005 not checked.",
       "result": "unknown"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Visual verification of native 1508x2313 Internet Archive IIIF scans of Alice Clay 1881 pp. 99-100 (agonycolumnoftim00clay leaves 117-118) confirmed clay1881_ads.txt matches the 1881 print verbatim (0 File A fixes; 9 print-anomaly candidates quarantined in File B pending The Times 1854 images). Zero-edit consonant-exact resolutions closed 8 of 11 baseline holes: No. 557 'fmyhr tfrnt!' -> 'of my heart, fear not!' (skeleton ratio 0.917 -> 0.965); No. 560 'yrwnd ngint dysppr.' -> 'your own doing in today's paper?', 'Fgnne' -> 'If genuine', 'wrte hdlnlnss.' -> '[?wretched] loneliness.', 'gtrsr' -> 'darling treasure', 'Fthus urpl yptne' -> 'If thus you reply, put one' (skeleton ratio 0.916 -> 0.973). Pooled v10 share 0.940 -> 0.985 (196 read words, 3 holes); status kept as read in part. Human check (14 Dec 2026, williams_blindcheck_20261214/): one reader chose all six new readings on a shuffled three-option sheet with two controls (5 blind, 1 unblinded).",
+      "technique": [
+        "manual reconstruction",
+        "statistical test"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -213,10 +223,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.94,
+    "fraction_read": 0.985,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "measured with research/reading_audit/v10_relabel.py on reading_553.md, reading_557.md and reading_560.md pooled: 184 words, 11 holes (0.985, 0.962, 0.893)",
+    "fraction_read_source": "measured with research/reading_audit/v10_relabel.py on reading_553.md, reading_557.md and reading_560.md pooled: 196 read words, 3 holes (196/199 = 0.985; per-ad 0.985, 0.981, 0.987; baseline 184 words, 11 holes = 0.940)",
     "verification": [
       "none"
     ],
@@ -234,13 +244,19 @@
         "role": "pointer",
         "note": "Alice Clay (ed.), The Agony Column of the Times 1800-1870 (1881): the printed text of the advertisements, no reading given",
         "date": "1881"
+      },
+      {
+        "who": "williamsv",
+        "role": "verification",
+        "note": "Visual verification of Clay 1881 pp. 99-100 (IA agonycolumnoftim00clay leaves 117-118; 0 File A fixes, 9 File B candidates) and zero-edit consonant-exact resolutions of 8/11 holes (fear not, your own doing in today's paper, If genuine, loneliness, treasure, If thus you reply put one); fraction_read 0.940 -> 0.985",
+        "date": "2026-12-14"
       }
     ],
     "gaps": [
       {
-        "item": "No. 560 'yrwnd ngint dysppr' and 'Fgnne' and the end of 557 ('Tdl fmyhr tfrnt'): unread or doubtful",
+        "item": "Three remaining print-anomaly / short-skeleton doubts: No. 553 '[?though]' ('illth?'), No. 557 '[?Idol]' ('Tdl'), and No. 560 '[?wretched]' ('wrte hd')",
         "blocker": "too-short",
-        "detail": "Printed once; vowel-dropped text has several readings."
+        "detail": "Clay 1881 prints these literally (verified on IA agonycolumnoftim00clay pp. 99-100); kept marked as holes pending The Times 1854 images."
       },
       {
         "item": "The Times pages not compared with the 1881 text",
@@ -286,7 +302,7 @@
         "reading": "reading_557.md",
         "language": "en",
         "state": "read in part",
-        "read_share": 0.962,
+        "read_share": 0.981,
         "summary": "Aibara answers that nothing has changed and the writer has tried everywhere to find where the other is; love and devotion must have their reward.",
         "note": "Vowel-dropped English with moved word breaks; consonant skeleton of the printed letters against his reading in skeleton.out.",
         "reading_review": {
@@ -306,7 +322,7 @@
         "reading": "reading_560.md",
         "language": "en",
         "state": "read in part",
-        "read_share": 0.893,
+        "read_share": 0.987,
         "summary": "Two words puzzle the writer, who suspects a trick of 'that base fellow'; rest assured; 'honour' is not involved in sending one line in your hand.",
         "note": "Vowel-dropped English with moved word breaks; consonant skeleton of the printed letters against his reading in skeleton.out.",
         "reading_review": {
