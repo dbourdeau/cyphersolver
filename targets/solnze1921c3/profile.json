@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "target": "solnze1921c3",
+  "title": "SOLNZE C3 · Lutovinov on Silesia and Berzin’s return traffic, May 1921 (669)",
+  "documents": [
+    {
+      "id": "S13",
+      "read": "not read",
+      "shelfmark": "NARA RG 59, 861.00, M316-042-1260",
+      "date": "1921-05-31 (sheet date)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 107,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/S13/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1260.jpg",
+        "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
+      }
+    },
+    {
+      "id": "S15",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00, M316-042-1265/1266",
+      "date": "1921-05-30",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 618,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/S15/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1265.jpg",
+        "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
+      }
+    },
+    {
+      "id": "W3",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00, M316-042-0614/0615",
+      "date": "1921-05-12 (sheet date)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 217,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/W3/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0614.jpg",
+        "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "The last pair gives a Russian letter. The function of the other digits is unknown.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "ciphertext-only",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "TNA HW 12/20–25 Soviet decrypts and NARA RG 457 6707N remain offline. No matching earlier reading located.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini",
+      "Claude Code"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Separated the four-figure bodies from adjacent systems and recorded damaged fields.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "A shift of two digits exposes repeated pairs. No rule for the other pair was established.",
+      "result": "partial",
+      "technique": [
+        "repeat/pattern analysis",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "The training fit to the last pair of each group yielded Russian homophones. Repeated rows and alphabet order constrained the table before the reserve was scored.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "The original key search used the training messages only. A file preview exposed S04, S05 and S10 before fitting. Cluster labels, statistics and some patterns for all five reserves were already known. The order of the local seal and test rests on the contributor’s record. No public freeze or registered holdout is claimed. Moscow No. 189, selected after the key was sealed. No original reserve pass.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "55 strict occurrences across the whole edition. Short and damaged passages remain open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "The Russian adapter to docs/_validate.py passed on all 932 assigned suffixes (-2.939, best of six shuffled refits -3.912). The artificial control scored -3.976 (underdetermined).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The training fit to the last pair of each group yielded Russian homophones. Repeated rows and alphabet order constrained the table before the reserve was scored.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.416667,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv gives 55 strict occurrences in 132 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
+    "key": "recovered",
+    "key_file": "key.json",
+    "key_evidence": "Moscow No. 189, selected after the key was sealed. No original reserve pass.",
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted recovery, transcription and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "source": "https://cyphersolver.com/kopp1921.html",
+        "note": "Catalogue and previous study of the Berlin–Moscow figure traffic."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "S13",
+        "label": "S13 · NARA M316-042-1260 · 1921-05-31 (sheet date)",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "texts/S13/tape.txt",
+        "decryption": "texts/S13/decode.tsv",
+        "reading": "texts/S13/ru.txt",
+        "translation": "texts/S13/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Fragment of a report on Silesia. The names look like Panafieu and Niessel. The damaged verb cannot establish their policy.",
+        "cipher_words": 17,
+        "holes": 11,
+        "read_share": 0.352941,
+        "note": "6 strict words, 6 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "S15",
+        "label": "S15 · NARA M316-042-1265/1266 · 1921-05-30",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/S15/tape.txt",
+        "decryption": "texts/S15/decode.tsv",
+        "reading": "texts/S15/ru.txt",
+        "translation": "texts/S15/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A proposal for a Silesian republic on both banks of the Oder. The report goes on to a dispute over the plebiscite and the Polish army’s position.",
+        "cipher_words": 83,
+        "holes": 48,
+        "read_share": 0.421687,
+        "note": "35 strict words, 41 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "W3",
+        "label": "W3 · NARA M316-042-0614/0615 · 1921-05-12 (sheet date)",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/W3/tape.txt",
+        "decryption": "texts/W3/decode.tsv",
+        "reading": "texts/W3/ru.txt",
+        "translation": "texts/W3/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Instructions about Shuman’s work and financing. The dispatch ends with Berzin, 8 May and an internal 379. The intercept sheet is dated 12 May.",
+        "cipher_words": 32,
+        "holes": 18,
+        "read_share": 0.4375,
+        "note": "14 strict words, 20 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 932,
+      "types": 90,
+      "tokens_per_type": 10.36,
+      "score": -2.939,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.907,
+          "sd": 0.196,
+          "max": -5.35,
+          "z": 15.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.95,
+          "sd": 0.033,
+          "max": -3.912,
+          "z": 30.8,
+          "p": 0.1429
+        }
+      },
+      "power": -3.669,
+      "verdict": "pass",
+      "notes": "The Russian adapter to docs/_validate.py passed on all 932 assigned suffixes (-2.939, best of six shuffled refits -3.912). The artificial control scored -3.976 (underdetermined)."
+    },
+    "gaps": [
+      {
+        "item": "S13",
+        "blocker": "illegible",
+        "detail": "The beginning is clipped and the verb is damaged. The general’s name has no secure letter-by-letter confirmation."
+      },
+      {
+        "item": "S15",
+        "blocker": "no-key-material",
+        "detail": "A blacked-out indicator and damaged party name, modifiers and ending have no intact parallel or checked period key."
+      },
+      {
+        "item": "W3",
+        "blocker": "too-short",
+        "detail": "An isolated insertion and short marginal starts leave ordering uncertain. No second reception or clear copy settles the opening or the damaged first serial."
+      },
+      {
+        "item": "Other digit pair and service groups",
+        "blocker": "no-key-material",
+        "detail": "No operating instructions explain their selection, the short prefixes or the terminal material."
+      },
+      {
+        "item": "Period readings",
+        "blocker": "needs-physical-access",
+        "detail": "TNA HW 12/20–25 and RG 457 6707N are offline."
+      }
+    ],
+    "class": "read in part"
+  }
+}
