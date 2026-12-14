@@ -20,12 +20,15 @@ No person has checked it. Cold-checked on 10 Dec 2026 by an AI agent of ours tha
   signature. Letter 3 is undated; its content (the union of the incorporated lands put off to the next diet, the
   Landgrave of Leuchtenberg, named as Rudolf's Obersthofmeister in May-June 1611 in *Briefe und Acten* vol. 9, running
   the court) fits spring 1611, and Hurter's note 5
-  on a cipher letter "von gleicher Hand" probably means it: both inferred. The archive's "1608 (ca.)" does not fit the
+  on a cipher letter "von gleicher Hand" probably means it: both inferred. Two reports of 25 June and 7 July 1611
+  printed in the same vol. 9 tell the two pieces of news of letter 3's middle (Mollart's fief in Savoy, Leuchtenberg and
+  the marquisate of Finale; see "Code 15 and Finale in print" below), which puts letter 3 in about May-June 1611 (inferred). The archive's "1608 (ca.)" does not fit the
   letters' content (Matthias king and in Prague, the Bohemian succession diet).
 - **The cipher** is a reciprocal letter-swap alphabet (a/o, b/w, c/x, d/p, e/k, f/i, g/y, h/z, l/r, m/n, s/t, u/q,
   ä/ö; a 2-shaped second form of r, a 5-shaped second form of h) with word division kept, code numbers for people and
   places (3 the Emperor, 6 King Matthias, 7 the addressee, 8 Archduke Leopold, 9 the House of Austria, 11 the
-  Landgrave of Leuchtenberg, 15 a person the decipherer writes "Malart" or "Malors", ꝛꝛ Prague) and some clear Latin
+  Landgrave of Leuchtenberg, 15 a person the decipherer writes "Malart" or "Malors", probably Ernst von Mollart,
+  ꝛꝛ Prague) and some clear Latin
   and German. `key/key.tsv`.
 - **Method: read from existing decipherment.** Every word has the decipherment of the time beside it; what is new is
   the transcription of the cipher, the table rebuilt from letter 1 and its tests, and the transcription of letter 3's
@@ -58,12 +61,40 @@ No person has checked it. Cold-checked on 10 Dec 2026 by an AI agent of ours tha
    crown out of the House of Austria; the cause is that he was refused residence in Prague; the danger can be
    forestalled if the King or the House treats him gently.
 3. **Letter 3:** the Emperor's ministers do not advise reconciliation with the King, "malitia vel imprudentia in causa
-   est"; the intrigues will not end because some do well out of them; a person (code 15) has obtained a fief in Savoy
-   worth 70,000 gold scudi, to which the Landgrave of Leuchtenberg is to lay claim; Leuchtenberg conducts everything
+   est"; the intrigues will not end because some do well out of them; a person (code 15, probably Ernst von Mollart)
+   has obtained a fief in Savoy worth 70,000 gold scudi; the Landgrave of Leuchtenberg is to lay claim to Finale (the
+   marquisate; earlier rendered "is finally to lay claim"); Leuchtenberg conducts everything
    alone, "wie man sagt", much without the Emperor's knowledge, and wants the Emperor to go into the Empire; the
    writer can hardly go on serving at court without falling into disgrace with the Emperor or with the whole House;
    the union of the other lands has been put off to the next diet.
 Readings: `reading/letter1_de.md`, `letter2_de.md`, `letter3_de.md`; English: `reading/letters_en.md`.
+
+## Code 15 and Finale in print (11 Dec 2026)
+Anton Chroust, *Briefe und Akten zur Geschichte des Dreißigjährigen Krieges*, vol. 9, *Vom Einfall des Passauer
+Kriegsvolks bis zum Nürnberger Kurfürstentag* (Munich: Rieger, 1903), prints two reports from Prague that carry the
+same two pieces of news as letter 3's middle sentences ("[Malart?] hott [ein] feudum [in?] [Savoia] 70^m Δ d'oro werdt
+erlangt. {Landgraf von Leuchtenberg} sol final pretendirn."):
+- no. 251, Peter de Vischere to Archduke Albert, Prague, 25 June 1611 (pp. 587-588; Chroust's source: Brussels,
+  Secrétairerie d'État allemande, no. 96, f. 87, autograph): Chroust's summary on p. 588 reads "Der Kaiser hat Mollart
+  ein Lehensgut in Savoyen geschenkt, das über 100 000 Gulden wert sein soll"; the same report quotes "Ernst von
+  Molart" among the privy councillors, and the rumour that Leuchtenberg is to be dismissed.
+- no. 268, Reichard Brömser to the Elector of Mainz, 7 July 1611 (p. 619): he had been told in Prague "dass sowol der
+  Braunschweiger als Mollart wegen der Markgrafschaft Finale für Leuchtenberg sollizitierten, wogegen dieser dem Herzog
+  die Acht, Mollart aber ein Lehen in Italien im Wert von 100 000 Kronen erlangen half".
+
+Checked on the image: both passages, on the Internet Archive scan of vol. 9 (`briefeundactenz00mayrgoog`, printed
+pp. 588 and 619). Inferred: (1) code 15 is **probably Ernst von Mollart** (Molart), the imperial privy councillor and
+Hofmarschall: a fief in Savoy given to Mollart is in both reports, and the decipherer's name word, read Malart, Malort
+or Malors, fits "Molart"; the sums differ (70,000 gold scudi in letter 3, 100,000 Gulden or crowns in the reports).
+(2) "final" in "sol final pretendirn" is **Finale**, the imperial marquisate on the Ligurian coast that Leuchtenberg
+sought, not the adverb "finally": the English of letter 3 is corrected; Chroust's no. 284 (Vischere, 16 July 1611, p. 657) also writes the
+"markgrafschaft Final". (3) Letter 3 was probably written in May or June 1611: Brömser, writing on 7 July after leaving
+Prague, says he had already been told the news there, and Vischere reports it from Prague on 25 June. None of this is a new reading of
+the cipher: code 15's word stays a hole in the count (an identification from print is probable, and the decipherer's
+word is still read three ways), and the count stays 87 of 104. Letter 3 itself was not found in vol. 9 or in vol. 10
+(Chroust, *Der Ausgang der Regierung Rudolfs II. und die Anfänge des Kaisers Matthias*, 1906, 10 Oct 1611 to Dec 1612;
+`briefeundactenz00altmgoog`), searched again on 11 Dec 2026 in the Internet Archive text for Mollart/Molart, Finale,
+Savoy with Lehen, and Leuchtenberg with "allein".
 
 ## Files
 - `transcriptions/cipher_settled.txt`: the cipher of the three letters (two blind AI transcriptions of 28 Nov,
@@ -134,10 +165,14 @@ a sign too many) the decipherment's word is used and marked `[word]`. Code value
   clear Kurrent in the cipher block, code 15 and "d'oro" over the triangle; reran both tests; scored letter 3 against
   the blind readings; recounted letter 3 (15 words to holes); searched five more volumes of *Briefe und Acten* and
   Stieve's *Ursprung des dreißigjährigen Krieges* for letter 3 (not found).
+- **11 Dec 2026**, an AI agent of ours (Claude Opus 5.5): found in Chroust's *Briefe und Akten* vol. 9 (1903) the two
+  reports of June-July 1611 that make code 15 probably Ernst von Mollart and "final" the marquisate of Finale, checked
+  both passages on the scan, and corrected the English of letter 3; searched vols. 9 and 10 again for letter 3 (not
+  found). **Anton Chroust** edited the reports; **Peter de Vischere** and **Reichard Brömser** wrote them.
 
 ## Transcription doubts
 - word after the struck "der" (letter 3, decipherment line 4; cipher line 4 "txl") - read: Herrn?, left open; checked: image, decode, transcription; a Kurrent H-like capital and "rn", read Herrn by the checking agent and both 28 Nov reviewers, not by the 9 Dec blind helper ("Grün?"); the key gives "scr", no German word.
-- name for code 15 (letter 3, decipherment line 5; cipher line 4 "15") - read: Malart?, left open; checked: image, decode, transcription; read Malart (checking agent), Malort (28 Nov review), Malors (9 Dec blind helper); the cipher has the number 15, which the 28 Nov transcription took as "1?(r)s?(5)".
+- name for code 15 (letter 3, decipherment line 5; cipher line 4 "15") - read: Malart?, left open; checked: image, decode, transcription; read Malart (checking agent), Malort (28 Nov review), Malors (9 Dec blind helper); the cipher has the number 15, which the 28 Nov transcription took as "1?(r)s?(5)"; two printed reports of June-July 1611 (Chroust vol. 9, nos. 251 and 268) make Ernst von Mollart (Molart) the probable person, which fits Malart/Malort; the image was not re-read for this.
 - verb after code 15 (letter 3, decipherment line 5; cipher "zass") - read: hott (the key), decipherer hatt or soll; checked: image, decode, transcription; the long first stroke fits long s or h; the key gives "hott", a dialect form of "hat", which the reading keeps.
 - "ins" or "in das" (letter 3, decipherment line 10; cipher "fnct") - read: ins; checked: image, decode, transcription; the key gives "imxs" with two doubtful signs; the 28 Nov review read "ins".
 - "an" or "bey" (letter 3, decipherment line 11; cipher "om") - read: an (the key); checked: image, decode, transcription; the 28 Nov review read "bey" in the decipherment.
@@ -151,22 +186,24 @@ a sign too many) the decipherment's word is used and marked `[word]`. Code value
 ## Remaining gaps
 - Letter 3, 15 words of the decipherment (Von, gemütlicher, versöhnung, kein, darbey, in, gern, ins, solcher, zu dienen, es, einer, diesen, künftigen, differirt) - blocker: workable; the key gives a near spelling and readers who had seen the decode read these words in the German, but three blind readings read otherwise (for "kein" all three read "bey"); a reader of Kurrent working from the image alone could settle them.
 - Letter 3, the word after "etliche" (cipher "txl") - blocker: illegible; the decipherer's word is doubtful (Herrn?) and the cipher gives no German word.
-- Letter 3, code 15 - blocker: open-codes; the decipherer gives a name read Malart or Malors; the person is not identified.
+- Letter 3, code 15 - blocker: open-codes; the decipherer gives a name read Malart, Malort or Malors; probably Ernst von Mollart (Molart), from two printed reports of 25 June and 7 July 1611 (Chroust, *Briefe und Akten* vol. 9, nos. 251 and 268) that tell of a fief in Savoy given to him; an identification from print, so the word stays a hole.
 
 ## Escalation
 - [x] siblings: the three letters of the file are all here. Untried: the neighbouring file Familienakten 2-2 in the
   same box (Ferdinand at Regensburg, letters to the diet, credentials, letters to Archduchess Maria, 1608), not opened.
 - [x] clear-pages: the decipherments of the time under each letter.
 - [x] known-keys: the table is rebuilt from the decipherments; no key sheet is known.
-- [x] print: Hurter vol. 6 prints letters 1-2; letter 3 not found (`sources.md`, searches of 28 Nov, 9 and 10 Dec 2026).
+- [x] print: Hurter vol. 6 prints letters 1-2; letter 3 not found (`sources.md`, searches of 28 Nov, 9, 10 and 11 Dec
+  2026); Chroust's vol. 9 prints two reports that identify code 15 (probably Mollart) and Finale (11 Dec 2026).
 - [n/a] key-rebuild: done from letter 1 and tested on letters 2-3.
 - [n/a] retry: the open words are doubtful readings of the decipherment, not unread cipher; the key gives a near spelling at each.
 
 ## Open avenues
 - Have a reader of German Kurrent of about 1610, not shown the decode, read letter 3's decipherment (image 11 of the
   archive record, fol. 5r, lines G01-G16) and settle the 15 doubtful words; each settled word is then read.
-- Identify code 15 ("Malart"/"Malors"): a Mollart (Molart) of the imperial court is a guess to test, not a finding.
-- Look for letter 3 in the archival calendars and in Stieve's and Chroust's works not yet searched (`sources.md`).
+- Code 15: a blind reading of the decipherer's name word (image 11, fol. 5r) for "Molart" would firm up the
+  identification from print (Chroust vol. 9, nos. 251 and 268).
+- Look for letter 3 in the archival calendars (`sources.md`); Chroust's vols. 9 and 10 do not print it.
 
 ## Review (maintainer, round 33, 10 Dec 2026)
 - Integrated from PR #1686 (Andrew Beling, with AI agents). `scripts/words.py` reproduces the counts (102/102, 154/154,

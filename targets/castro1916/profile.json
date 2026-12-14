@@ -11,6 +11,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "José Agustín Castro → Álvaro Obregón",
+   "places": {"from": "Oaxaca", "to": "Ciudad Juárez"},
    "language": "Spanish",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -41,6 +42,7 @@
    "year": 1916,
    "country": "Mexico",
    "route": "Álvaro Obregón → José Agustín Castro",
+   "places": {"from": "Ciudad Juárez", "to": "Oaxaca"},
    "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -160,7 +162,8 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 366 tokens, 66 types, es-modern order 4: reading -2.488 per letter; random keys -6.916 (z 11.0); key annealed onto shuffled ciphertext best -3.028 (mean -3.227, z 6.5); annealer on the real text -2.936. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 366 tokens, 66 types, es-modern order 4: reading -2.488 per letter; random keys -6.916 (z 11.0); key annealed onto shuffled ciphertext best -3.028 (mean -3.227, z 6.5); annealer on the real text -2.936. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["other"], "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the whole cipher run of 5768 (62 signs) with key.tsv. The catalogue places 5651 at Oaxaca; the forename José Agustín in the notes may be wrong (the Oaxaca governor of 1916 is Jesús Agustín Castro Rivera in Spanish Wikipedia): not resolved, the page uses the initials.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 366, "types": 66, "tokens_per_type": 5.55, "score": -2.488, "nulls": {"random keys": {"n": 200, "mean": -6.916, "sd": 0.403, "max": -5.712, "z": 11.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.227, "sd": 0.113, "max": -3.028, "z": 6.5, "p": 0.1429}}, "power": -2.936, "verdict": "pass", "notes": "claimed per-occurrence score -2.488; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.936"}, 
   "class": "read in part",

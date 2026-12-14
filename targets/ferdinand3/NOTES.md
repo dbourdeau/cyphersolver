@@ -209,6 +209,10 @@ praeter expressum mandatum nostrum aut comitis Hatzfeldii assignationem expendan
 - research/top50 (Schmeh Top 50 #27, Thomas Ernst 2017) concerns other letters (Ferdinand III to Archduke Leopold
   Wilhelm, 1640/41, Zifra Piccolominea); corrected in research/top50/NOTES.md in the write-up commit.
 
+## Verification 12 Dec 2026 (ajbeling, issue #1943)
+
+AI agents compared lines P1.05-P1.08 of R1887 (73 tokens: 19 + 18 + 19 + 17, recounted; photograph of a photocopy) with the image; no person checked the images. No token disagrees and no key value changes. The "?" on *sed* in `transcription/R1887.txt` is kept (the image is a photograph of a photocopy; `dec1887.py` already maps `sed?` to `sed`). The marks `4^v` (P1.07) and `f^x` look like the same small crossed mark on the image; the decoder gives each its own value (4^v = tu, f^x = e), so only the label is in question. The `g` in P1.05 is a separate sign from 9.
+
 ## Remaining gaps
 - R1887 P2.02 `n+ m/ a+ 45 hu tt` (literal crisdus, after "vero inde") - blocker: no-key-material; 6 tokens, every sign has a value (45 = s, as in communis) but the word does not resolve; gap1887.py finds no Latin word that fits
 - R1887 P2.14-15 `4 ib ad p xir m/ a+ 4 4) xir 4 ten h^ga != S e~` (literal ?minantiri?ti?re?at?, before "negotium") - blocker: no-key-material; 16 tokens, 4) h^ga e~ are singletons and 4 is m/n/s; LM span search (work/span1887.py) and the dictionary + LM pass (work/gap1887.py) give only fragments (minatur ... relatum)

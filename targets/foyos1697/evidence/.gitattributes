@@ -1,0 +1,7 @@
+# Retain original bytes, including empty final TSV fields on the blind sheets.
+# Every file whose SHA-256 is recorded in blind-comparison.json is checked out byte for byte (no CRLF on Windows).
+blind_16971007_p64.tsv -text
+blind_16980521S_p123R.tsv -text
+blind_16980621_120r.tsv -text whitespace=-blank-at-eol
+blind_17060715_313r.tsv -text whitespace=-blank-at-eol
+first-16980621.tsv -text whitespace=-blank-at-eol

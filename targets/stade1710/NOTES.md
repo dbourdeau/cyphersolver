@@ -118,6 +118,10 @@ words printed outside brackets; these 13 words stay unmarked in the text. No let
 the page, "334 values" (twice) became "339 values" and "spelling of the copies kept" became "spelling normalised
 (doubled consonants, å, ä, ö)".
 
+## Verification 12 Dec 2026 (ajbeling, issue #1955)
+
+AI agents compared the Rådet copy, fol. 83r, L01-L08 with the image: L01-L04 (47 groups) were transcribed before the transcription was opened, L05-L08 (47 of 49 groups; the last two of L08 fell outside the crop) blind by a second agent; all groups agree with `transcription.txt` (65 in L03, the [B.B.] after 43 in L02, 345 337 in L08, the overwritten 8 in 32 58). One difference in a file: the clear word after 705 in L04 reads *oss* (o + a looped ß-like sign), as in `reading.md` and in the envoys' copy (*med oss*); `decryption.txt` had [och] and now reads [oss ?]. No cipher group changes. The clear text, the probable values and the envoys' copy were not covered. No person checked the images.
+
 ## Remaining gaps
 
 - group 212 in `bo-s-tag-are-i-212-t` (Rådet copy) and the garbled `slores` - blocker: no-key-material; no table of this cipher survives in the file, 212 is the first ending of the table and the clear text before it is poorly read

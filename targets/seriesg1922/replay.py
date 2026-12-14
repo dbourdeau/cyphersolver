@@ -132,5 +132,50 @@ def main():
     assert out['fraction_read_unit'] == 'words' and out['fraction_read'] == round(read / total, 6)
     print(f'{read} of {total} cipher words read ({read / total:.1%}).')
 
+
+# --- Adapter for docs/_replay.py -------------------------------------------------------------------------------
+# The square applied to every number of the frozen transcriptions, against each telegram's reading.md. The cipher
+# runs on, so words are counted over the reading. Cyrillic is transliterated one letter to one Latin letter (the
+# replay folds Latin letters only). The divider sign has no value in the reading and is passed over. A group that is
+# not six digits is one unit with no value. Unread stretches of the reading are written [...] and take the garbage
+# between exact words.
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {'key': 'frozen/key.json', 'transcription': 'frozen/<doc>.txt', 'reading': 'telegrams/<doc>/reading.md'}
+_LAT = {'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'е': 'e', 'ё': 'e', 'ж': 'zh', 'з': 'z', 'и': 'i',
+        'й': 'i', 'к': 'k', 'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't',
+        'у': 'u', 'ф': 'f', 'х': 'kh', 'ц': 'ts', 'ч': 'ch', 'ш': 'sh', 'щ': 'sc', 'ъ': 'jj', 'ы': 'y',
+        'ь': 'j', 'э': 'eh', 'ю': 'yu', 'я': 'ya'}
+
+
+def _lat(text):
+    return ''.join(_LAT.get(c, c) for c in text.lower())
+
+
+def mechanical():
+    out = []
+    for doc in (6959, 6960, 6962, 6963):
+        word = []
+        for _, _, groups in rows(doc):
+            for g in groups:
+                if len(g) != 6:
+                    word.append((g, None))
+                    continue
+                for code in (g[:3], g[3:]):
+                    pair = triplet(code)
+                    value = None if '#' in pair else (_lat(pair.replace('э', '')) or None)
+                    word.append((code, value))
+        out.append((str(doc), [word]))
+    return out
+
+
+def reading():
+    out = {}
+    for doc in (6959, 6960, 6962, 6963):
+        text = (TARGET / 'telegrams' / str(doc) / 'reading.md').read_text(encoding='utf-8')
+        out[str(doc)] = _lat(text)
+    return out
+
+
 if __name__ == '__main__':
     main()

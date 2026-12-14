@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (86.2%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Auckland cables 1918","item":"https://cyphersolver.com/further/auckland1918.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=468f2966">
+<link rel="stylesheet" href="style.css?v=e87c2cd6">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -60,7 +60,7 @@
     <dt>Read now</dt><dd>86.2% of the cipher tokens give sense</dd>
     <dt>Write-up</dt><dd><a href="auckland1918.html">auckland1918.html</a></dd>
     <dt>Files</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/auckland1918" rel="noopener">targets/auckland1918</a></dd>
-    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan</span></dd>
+    <dt>Open gaps</dt><dd><span class="gap">hard to read on the scan ×2</span></dd>
   </dl>
 </section>
 
@@ -84,6 +84,7 @@ THE READING
 
 OPEN GAPS (from NOTES.md, "## Remaining gaps")
   1. [illegible: needs a new source] Nine words in the reply rely on restored letters (blocker: illegible). The final OK and 17527 are uninterpreted and outside the word count.
+  2. [illegible: needs a new source] Group 10 letter 7 (cable 2) (blocker: illegible; readers disagree on the overstrike) - doubt from the 11 Dec 2026 check (issue #1916): the transcription reads an overstruck h -&gt; u; the AI readers read a u struck with an i (not an h). Vigenere FEBRUARY (key letter F) gives h -&gt; C, u -&gt; P, i -&gt; D, n -&gt; I, so only u gives "period"; the decryption keeps the printed letter and the word stays a hole. Not changed: frame 0114 has not been looked at by a person or at all here (the NARA catalogue needs an API key). Group 28 letter 10 stays an unidentified second letter, and group 6 letter 1 may be overstruck too (b with a notch; the key needs A); no reading or count changes.
 
 ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] key-rebuild: the monthly key was recovered and checked against both cables.
@@ -127,7 +128,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
-<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> Nine words in the reply rely on restored letters (blocker: illegible). The final OK and 17527 are uninterpreted and outside the word count.</li></ul>
+<ul class="gaplist"><li><span class="gap">hard to read on the scan</span> Nine words in the reply rely on restored letters (blocker: illegible). The final OK and 17527 are uninterpreted and outside the word count.</li><li><span class="gap">hard to read on the scan</span> Group 10 letter 7 (cable 2) (blocker: illegible; readers disagree on the overstrike) - doubt from the 11 Dec 2026 check (issue #1916): the transcription reads an overstruck h -&gt; u; the AI readers read a u struck with an i (not an h). Vigenere FEBRUARY (key letter F) gives h -&gt; C, u -&gt; P, i -&gt; D, n -&gt; I, so only u gives "period"; the decryption keeps the printed letter and the word stays a hole. Not changed: frame 0114 has not been looked at by a person or at all here (the NARA catalogue needs an API key). Group 28 letter 10 stays an unidentified second letter, and group 6 letter 1 may be overstruck too (b with a notch; the key needs A); no reading or count changes.</li></ul>
 <h2>Already tried</h2><ul class="esc"><li>&#9745; <b>key-rebuild</b> the monthly key was recovered and checked against both cables.</li><li>&#9744; <b>retry</b> compare any surviving duplicate of the reply for the transmission and copying errors.</li></ul>
 
 
@@ -141,6 +142,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/auckland1918.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=468f2966"></script>
+<script src="site.js?v=e87c2cd6"></script>
 </body>
 </html>

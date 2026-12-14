@@ -137,6 +137,10 @@ not holes. By the contributor's record:
 The letter goes from read to read in part. The target was already read in part, and the token measure (264/278,
 94.96%) is unchanged. Remaining gaps are unchanged.
 
+## Verification 12 Dec 2026 (ajbeling, issue #1941)
+
+AI agents compared lines 131R.03-131R.11 (36 tokens, plus the insertion over 131R.09) with the image; no person checked the images. No token disagrees and no transcription changes. Reporter notes: the last figure of z103 looks like this clerk's 3, which fits the recorded correction z108 -> z103 (the first table above; `evidence/ext/digit_checks.tsv` row 2); b387 touches the page edge and a second blind reader took the last stroke for a comma, b387 stays the likelier reading; a short dash follows the 40 in HELLE-VOET (131R.04) and is not kept in the braced run; v307 (not r) is confirmed by comparison with r157 and v511.
+
 ## Remaining gaps
 - Twelve residual I tokens (c324, d210, e274, o211, p113, p122, s254, t218, v111, v274, w141, w204), plus g121 when gemelte is retained, and unread s439 - blocker: no-key-material; context and alphabetical position do not establish these readings, and s439 lies in the sup- range
 - Unglossed siblings: inv. 249 (1676) scans 118, 218–219; inv. 250 (1677) scan 86; inv. 248 (1675) scans 190, 238–239 - blocker: no-key-material; inventoried and still workable with the reconstructed key, without a complete reading claimed here
