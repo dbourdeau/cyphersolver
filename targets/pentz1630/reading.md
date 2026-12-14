@@ -9,7 +9,7 @@ Margin `p1_M01`: {67,}
 
 ## Page `p2` (Verso, `ao_52788771`, lines `p2_L01`-`p2_L21`)
 
-- `p2`: ⟦kei⟧ ⟦uon⟧ ⟦alfeld[t]⟧ ⟦wil⟧ ⟦general⟧ ⟦seine⟧ ⟦order⟧; ⟦mus⟧ ⟦emt⟧ ⟦komen⟧ ⟦lasen⟧. ⟦ich⟧ ⟦uorlange⟧ ⟦uon⟧ [..] ⟦emt⟧ ⟦handtbrif⟧, ⟦nac[h]⟧ ⟦dero⟧ ⟦intention⟧ ⟦mich⟧ [..] ⟦gubrnirn⟧. ⟦berg⟧ ⟦sterket⟧ ⟦sich⟧ ⟦sehr⟧. ⟦befhele⟧ ⟦mich⟧ ⟦der⟧ ⟦generalmaior⟧ {guter,} {erachtete} {biß} {dahero} {zu} {thun}; [..] ⟦commendo⟧ ⟦di⟧ ⟦uos⟧ ⟦maita⟧. ⟦es⟧ ⟦soldado⟧ ⟦e⟧ ⟦intende⟧. ⟦bringer⟧ ⟦dises⟧ {recommandyre} {ich,} {zum} {Aller} {Besten}. ⟦emt⟧ ⟦rest⟧ ⟦diuoto⟧ ⟦[c]riado⟧ ⟦fin⟧ ⟦a⟧ ⟦la⟧ ⟦morte⟧. {14/24} {Febru:} {Liander}.
+- `p2`: ⟦kei⟧ ⟦uon⟧ ⟦alfeld[t]⟧ ⟦wil⟧ ⟦general⟧ ⟦seine⟧ ⟦order⟧; ⟦mus⟧ ⟦emt⟧ ⟦komen⟧ ⟦lasen⟧. ⟦ich⟧ ⟦uorlange⟧ ⟦uon⟧ ⟦hertzen⟧ ⟦emt⟧ ⟦handtbrif⟧; ⟦nac[h]⟧ ⟦dero⟧ ⟦intention⟧ ⟦mich⟧ ⟦zu⟧ ⟦gubrnirn⟧. ⟦berg⟧ ⟦sterket⟧ ⟦sich⟧ ⟦sehr⟧. ⟦befhele⟧ ⟦mich⟧ ⟦der⟧ ⟦generalmaior⟧ {guter,} {erachtete} {biß} {dahero} {zu} {thun}; [..] ⟦commendo⟧ ⟦di⟧ ⟦uos⟧ ⟦maita⟧. ⟦es⟧ ⟦soldado⟧ ⟦e⟧ ⟦intende⟧. ⟦bringer⟧ ⟦dises⟧ {recommandyre} {ich,} {zum} {Aller} {Besten}. ⟦emt⟧ ⟦rest⟧ ⟦diuoto⟧ ⟦[c]riado⟧ ⟦fin⟧ ⟦a⟧ ⟦la⟧ ⟦morte⟧. {14/24} {Febru:} {Liander}.
 
 Docket `p2_D01`: {Grev} {Pentz}
 

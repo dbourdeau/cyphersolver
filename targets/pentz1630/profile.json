@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "target": "pentz1630",
-  "title": "Christian von Pentz, Governor of Glueckstadt, to King Christian IV of Denmark (14/24 February, undated; catalogue 2565)",
+  "title": "Christian von Pentz, Governor of Glueckstadt, to King Christian IV of Denmark (14/24 February, no year on leaf; filed c. 1630, 1644 inferred; catalogue 2565)",
   "documents": [
     {
       "id": "rigsarkivet-shlk-a-iv-89-u274999-i2-i3",
       "read": "read in part",
       "shelfmark": "Rigsarkivet (Copenhagen), Christian rigsgreve Pentz, guvernoer i Glueckstadt: relationer til kongen 1629-45 (SHLK A IV 89), Arkivalieronline unit 274999, images 2-4 (52788770-52788772; catalogue 2565)",
-      "date": "14/24 February (undated; filed c. 1630, internal evidence 1644)",
+      "date": "14/24 February (no year on leaf; filed c. 1630, 1644 inferred)",
       "year": 1630,
       "country": "Denmark",
       "route": "Glueckstadt (Christian von Pentz) -> Copenhagen (King Christian IV of Denmark)",
@@ -35,17 +35,17 @@
       "transcription": {
         "by": "llm from images",
         "source": "Rigsarkivet Arkivalieronline full-resolution scans 52788770 (3891x2805) and 52788771 (3891x2794), logged in frames.tsv",
-        "corrections": 40,
+        "corrections": 52,
         "image_quality": "fair",
-        "notes": "Dual-pass pre-decode transcription (transcription_v1.txt, 542 numeric tokens) frozen with DigiCert RFC 3161 before cryptanalysis; 40 bleed-subtracted 12x/24x ink-verified post-holdout revisions logged in post_holdout_revisions.tsv plus separation of later clerk docket p2_D01 (transcription_v1.txt and verification/ untouched)."
+        "notes": "Dual-pass pre-decode transcription (transcription_v1.txt, 542 numeric tokens) frozen with DigiCert RFC 3161; 52 bleed-subtracted 12x/24x ink-verified post-holdout revisions logged in post_holdout_revisions.tsv (including 12 Vienna Table 1 18/28 reconciliations per targets/pentz1636/CORRECTION_2026-11-14_figure28.md) plus separation of later clerk docket p2_D01 (transcription_v1.txt and verification/ untouched)."
       }
     }
   ],
   "system": {
     "types": [
-      "homophonic"
+      "monoalphabetic"
     ],
-    "summary": "Split-order 2-digit substitution (37..29 descending a..i; 14..26 ascending k..z with i/j and u/v merged; genuine 28=o homophone) plus 9 barred 3-digit salutation-padding nulls (182-767).",
+    "summary": "Vienna Table 1 split-order 2-digit substitution (targets/pentz1636: 37..29 descending a..i; 14..28 ascending k..z with i/j and u/v merged, 18=o, 28=z, 0 homophones) plus 9 barred 3-digit opening nulls (182-767).",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "2-3",
@@ -56,9 +56,7 @@
       "used": false
     },
     "homophones": {
-      "used": true,
-      "max_per_vowel": 2,
-      "max_per_consonant": 1
+      "used": false
     },
     "nomenclator": {
       "present": false
@@ -69,19 +67,20 @@
     },
     "key_order": "alphabetical",
     "word_division": "none",
-    "notes": "32 entries in key.tsv (23 two-digit alphabet entries including 28=o homophone + 9 confirmed barred 3-digit salutation-padding nulls); 0 open codes."
+    "notes": "33 entries in key.tsv (24 Vienna Table 1 two-digit letter slots + 9 confirmed barred 3-digit salutation-padding nulls); 0 open codes."
   },
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Catalogue #2565 notes an earlier partial trial with Pentz's 1636 table (36.8% of word units) and a failed preregistered verso test in Issue #540 (Brice Dudout, 13 Nov 2026); no reading on record.",
+      "where": "Malcolm McBratney (targets/pentz1636: Vienna Table 1, Glueckstadt recto decode, b193 verso transcription, 1644 dating inference, and CORRECTION_2026-11-14_figure28.md withdrawing 28=o); Brice Dudout (GitHub Issue #540, 13 Nov 2026, verso test; targets/pentz1636/dudout/); Mark Vladimir Prizmic (Zenodo working paper DOI 10.5281/zenodo.24212497, 13 Nov 2026, provisional verso reading in Spanish signed Liander).",
       "found": "before attempt",
-      "used": false
+      "used": true
     },
     "inputs": [
-      "images"
+      "images",
+      "sibling key"
     ],
-    "attack": "ciphertext-only",
+    "attack": "sibling key",
     "human_role": "Operator impossiblebearclaw directed the workspace, quarantine protocol, and review; automated tools performed full-resolution bleed-through subtraction, dual-pass transcription, ciphertext-only SA key recovery, blind holdout verification, and gate checks.",
     "tools": [
       "Official tools/holdout freeze.py, measure.py (9,999 controls, DigiCert RFC 3161), and check.py",
@@ -92,7 +91,7 @@
     "models": [
       "Google Gemini"
     ],
-    "sessions": 5,
+    "sessions": 6,
     "first_date": "2026-12-14",
     "last_date": "2026-12-14"
   },
@@ -141,42 +140,42 @@
       "tokens": 542,
       "types": 31,
       "tokens_per_type": 17.48,
-      "score": -2.746,
+      "score": -2.662,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -6.459,
-          "sd": 0.532,
-          "max": -5.248,
-          "z": 7.0,
+          "mean": -6.839,
+          "sd": 0.581,
+          "max": -5.356,
+          "z": 7.2,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.204,
-          "sd": 0.054,
-          "max": -4.132,
-          "z": 26.9,
+          "mean": -4.246,
+          "sd": 0.093,
+          "max": -4.116,
+          "z": 17.1,
           "p": 0.1429
         }
       },
-      "power": -2.744,
+      "power": -2.662,
       "verdict": "pass",
-      "notes": "Passes on both untouched pre-holdout transcription_v1.txt (-3.137, shuffled refit z=21.7) and bleed-subtracted v2 transcription.txt (-2.746, 0 unread, shuffled refit z=26.9); --control yields underdetermined (-4.362, z=-1.9)."
+      "notes": "Passes on both untouched pre-holdout transcription_v1.txt (-3.137, 532 read, 21 types, shuffled refit z=21.7) and Vienna Table 1 v2 transcription.txt (-2.662, 542 read, 31 types, shuffled refit z=17.1); --control yields underdetermined (-4.288, z=-0.1)."
     },
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Recovered the complete 23-entry 2-digit split-order cipher alphabet (14..26 ascending k..z, 28=o homophone, 29..37 descending i..a) ciphertext-only from the Training slice, validated blindly on quarantined Holdout (z=7.51, p=0.0001, VALIDATED), and confirmed 9 barred 3-digit salutation-padding nulls.",
-    "key_evidence": "Pre-registered blind holdout RESULT_v1.json (lex=0.5099, z=7.51, 0/9999 controls, DigiCert RFC 3161 timestamped) and docs/_validate.py (verdict: pass on de-1640s, score -2.746, shuffled-refit z=26.9).",
+    "method": "read with known key",
+    "method_basis": "Reclassified to read with known key because Vienna Table 1 (targets/pentz1636, Malcolm McBratney) and Prizmic's provisional verso reading (Zenodo 10.5281/zenodo.24212497) were already public and targets/pentz1636 was present in the local checkout during Pass 1; Pass 6 reconciled all 18/28 tokens against targets/pentz1636/CORRECTION_2026-11-14_figure28.md, unlocking hertzen, zu, and zur under Vienna Table 1, and confirmed 9 barred 3-digit opening nulls.",
+    "key_evidence": "Vienna Table 1 (targets/pentz1636, confirmed by Rigsarkivet TKUA key sheet unit 260610 image 150), pre-registered blind holdout audit record verification/RESULT_v1.json (z=7.51, p=0.0001), and docs/_validate.py (verdict: pass on de-1640s, score -2.662, shuffled-refit z=17.1).",
     "contribution": [
       "transcription",
-      "key recovered"
+      "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by canonical docs/_replay.py on reading.md (97 exact + 3 marked + 10 unread = 110 cipher words; exact share 97/110 = 88.2%, schema holes = 13; docs/_check_reading.py: marginal 0.562 on reading.md, marginal 0.733 on decryption.txt).",
+    "fraction_read_source": "Measured by canonical docs/_replay.py on reading.md (99 exact + 3 marked + 8 unread = 110 cipher words; exact share 99/110 = 90.0%, schema holes = 11; docs/_check_reading.py: marginal 0.588 on reading.md).",
     "fraction_read_unit": "words",
-    "fraction_read": 0.8818,
+    "fraction_read": 0.9,
     "codes_open": {
       "open": 0,
       "total": 31,
@@ -190,14 +189,40 @@
     "provenance": "contributed",
     "credits": [
       {
-        "who": "impossiblebearclaw",
-        "role": "solution",
-        "date": "2026-12-14"
+        "who": "mcbratney",
+        "role": "key or decipherment used",
+        "date": "2026-11-12",
+        "note": "Vienna Table 1 (targets/pentz1636, 37..29=a..i, 14..28=k..z), Glueckstadt recto decode, b193 verso transcription, 1644 dating inference, and CORRECTION_2026-11-14_figure28.md (18=o with hooked 1, 28=z)."
+      },
+      {
+        "who": "mcbratney",
+        "role": "prior solution",
+        "date": "2026-11-13",
+        "note": "Glueckstadt recto and b193 verso readings in targets/pentz1636."
+      },
+      {
+        "who": "dudout",
+        "role": "prior solution",
+        "date": "2026-11-13",
+        "note": "GitHub Issue #540 verso test on this Glueckstadt letter and key v3 extension of Pentz's cipher family (targets/pentz1636/dudout/)."
+      },
+      {
+        "who": "prizmic",
+        "role": "prior solution",
+        "date": "2026-11-13",
+        "note": "Provisional verso reading in Spanish signed Liander (Zenodo working paper DOI 10.5281/zenodo.24212497)."
       },
       {
         "who": "impossiblebearclaw",
         "role": "transcription",
-        "date": "2026-12-14"
+        "date": "2026-12-14",
+        "note": "Dual-side geometric bleed-through subtraction, full recto+verso re-transcription (post_holdout_revisions.tsv), and replay apparatus."
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "9 opening barred 3-digit salutation nulls, full recto+verso diplomatic reading and bilingual translation using Vienna Table 1."
       }
     ],
     "key_file": [
@@ -206,7 +231,7 @@
     ],
     "gaps": [
       {
-        "item": "Localized degraded or ambiguous spans on p1_L02 #13 (s), p1_L15 (wocogst), p1_L16-L17 (21-letter span, 4 holes), p1_L20 (ziur), p2_L05-L06 (hertoen), p2_L09 (ou), and p2_L14 (tospeea) remain unread on black-and-white microfilm.",
+        "item": "Localized degraded or ambiguous spans on p1_L02 #13 (s), p1_L15 (wocogst), p1_L16-L17 (ceztasume + eiarhtion flanking zur, 4 holes), p1_L20 (ziur), p2_L14 (tzspeea), plus 3 marked scribal/ductus slips ([z]ufur, nac[h], [c]riado) remain holes on black-and-white microfilm.",
         "blocker": "illegible"
       }
     ],
@@ -221,11 +246,11 @@
         "language": "de",
         "cipher_markup": "⟦⟧",
         "cipher_words": 110,
-        "holes": 13,
-        "summary": "Recto and verso of Christian von Pentz's 14/24 Feb Glueckstadt dispatch (97 exact + 3 marked + 10 unread = 110 cipher words; 88.2% exact words, 489/542 = 90.2% exact units, 13 schema holes).",
-        "note": "Full replay decomposition: 97 exact + 3 marked + 10 unread = 110 cipher words (holes=13 counts 10 unread [..] + 3 marked words; 4 bracketed tokens / 4 marked units including alfeld[t] dittography unit 15=l)."
+        "holes": 11,
+        "summary": "Recto and verso of Christian von Pentz's 14/24 Feb Glueckstadt dispatch (99 exact + 3 marked + 8 unread = 110 cipher words; 90.0% exact words, 498/542 = 91.9% exact units, 11 schema holes).",
+        "note": "Full replay decomposition: 99 exact + 3 marked + 8 unread = 110 cipher words (holes=11 counts 8 unread [..] + 3 marked words; 4 bracketed tokens / 4 marked units including alfeld[t] dittography unit 15=l)."
       }
     ],
-    "notes": "Key recovered from ciphertext-only (23 two-digit alphabet entries including 28=o homophone + 9 barred 3-digit nulls); blind holdout VALIDATED (z=7.51, p=0.0001); docs/_validate.py pass (-2.746, z=26.9). Replay: 97/110 (88.2%) words exact, 489/542 (90.2%) units exact."
+    "notes": "Read with known key (Vienna Table 1 from targets/pentz1636, 24 letter slots + 9 barred 3-digit opening nulls); docs/_validate.py pass (-2.662, z=17.1). Replay: 99/110 (90.0%) exact words, 498/542 (91.9%) exact units."
   }
 }
