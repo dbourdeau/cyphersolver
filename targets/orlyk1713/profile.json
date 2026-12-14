@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "orlyk1713",
+ "title": "Hetman Pylyp Orlyk (Bender / Chotzin / Thessaloniki) to the Swedish Chancery, 1713-1723: a Latin alphabetical syllable nomenclator with dual null bands (Riksarkivet R0000481)",
+ "documents": [
+  {
+   "id": "orlyk_1723_07_12_thessaloniki",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Muscovitica: Diplomatica Cosacica, SE/RA/2113/2113.2/2 (1711-1741), IIIF R0000481, images 0141-0143",
+   "date": "1/12 July 1723",
+   "year": 1723,
+   "country": "Ottoman Empire",
+   "route": "Pylyp Orlyk (Hetman of the Zaporozhian Cossacks in exile, Thessaloniki) -> Swedish Chancery / King Frederick I, Stockholm",
+   "places": {
+    "from": "Thessaloniki",
+    "to": "Stockholm"
+   },
+   "language": "Latin",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary Swedish Chancery interlinear Latin decipherment written above the struck-through cipher runs on R0000481 images 0141-0143 (strictly held out during key recovery; used only as reference in verification/RESULT_v1.json)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 455,
+    "distinct": 113,
+    "unit": "code groups",
+    "measured": true,
+    "file": "verification/holdout_1723.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind readers on full-res R0000481 images 0141-0143 (452/455 = 99.34% exact token agreement; 3 diffs in 0141L RUN_03 adjudicated visually at 4x zoom)",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic",
+   "code"
+  ],
+  "summary": "Dot/space-separated 2-3 digit Latin syllable nomenclator of the Swedish Chancery family: 24 strictly alphabetical single letters (36-59 = a-z), null band 1 (60-102, 43 nulls), strictly alphabetical Latin 2-letter/3-letter syllable table (103-299, Kendall tau = 0.9984, 1.0000 with i=j), null band 2 (300-399, 100 nulls), and an alphabetical geopolitical nomenclator (404-472: Augustus, Bendera, Chotzin, Cosaci, Czarus, Polonia, Porta, Seraskier, Stanislaus, Suecia, Tartarorum Chanus, Ucrania, Zaporovienses).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 113,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 143
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Training corpus (1713-1714 letters on R0000481 0034-0035, 0037-0040, 0046-0050, 0054-0055) has 3,561 tokens and 286 distinct codes; held-out 1723 letter (0141-0143) has 455 tokens and 113 distinct codes. Letter/syllable/null core (36-399) remained unchanged across ten years (1713-1723)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary interlinear Latin decipherments in Stockholm, Riksarkivet R0000481 (1713-1723)",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant directed the R0000481 survey and reviewed the 1713-1723 key structure and historical context; AI vision agents performed all training and 1723 transcriptions, EM alignment, RFC 3161 holdout testing, and replay verification. No person compared individual cipher digits directly against the Riksarkivet scans.",
+  "tools": [
+   "Soft Forward-Backward Semi-Markov EM (Python)",
+   "tools/holdout/freeze.py",
+   "tools/holdout/measure.py",
+   "verify_replay.py"
+  ],
+  "models": [
+   "Gemini (Antigravity)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "access",
+   "what": "Full 394-image visual audit of Riksarkivet R0000481 (Diplomatica Cosacica, 1711-1741) located all five cipher letters of Pylyp Orlyk (0034-0035, 0037-0042, 0046-0050, 0054-0055, and 0141-0143) and confirmed no unglossed standalone cipher letter exists elsewhere in the volume.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "key from source",
+   "what": "Transcribed 16 glossed 1713-1714 training pages (3,561 tokens) strictly excluding 0141-0143; Soft Forward-Backward Semi-Markov EM recovered all 24 alphabetical letters (36-59), dual null bands (60-102 and 300-399, 100% null purity on 109 observed codes), 118 strictly alphabetical Latin syllables (103-299, Kendall tau = 0.9984, 1.0000 with i=j), and 23 alphabetical geopolitical nomenclator codes (404-472).",
+   "technique": [
+    "plaintext matching",
+    "EM alignment"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, commit b07c064ee75, 2026-12-13T18:30:29Z) applying the frozen 1713-1714 key (key_v1.tsv, 308 entries) to the untouched 10-years-later Thessaloniki letter of 1/12 July 1723 (0141-0143, dual blind readers 452/455 = 99.34%, 455 codes): coverage 0.9604 (437/455), char score 0.8676 vs 200 controls best 0.2547, mean 0.1385 (z = +19.87, 0/200, p <= 0.005, bar 0.80) -> VALIDATED.",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The 1713-1714 training letters and the 1723 holdout letter all carry contemporary interlinear Latin decipherments in Stockholm (R0000481); the key was rebuilt from the 1713-1714 glosses alone and validated blindly via DigiCert RFC 3161 on the untouched 1723 Thessaloniki letter (coverage 96.04%, char 0.8676, z = +19.87).",
+  "key_evidence": "Pre-registered DigiCert RFC 3161 blind holdout (verification/RESULT_v1.json) of frozen 1713-1714 key_v1.tsv (308 entries: 165 value codes + 143 nulls) on untouched 1723 Thessaloniki letter (455 codes): coverage 0.9604, char score 0.8676 vs 200 controls best 0.2547 (z = +19.87, 0/200) -> VALIDATED.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "394-page R0000481 audit, 1713-1714 key reconstruction, dual blind 1723 transcription, and RFC 3161 cross-decade holdout validation",
+    "date": "2026-12-13"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "contemporary Swedish Chancery interlinear Latin decipherments in Riksarkivet R0000481 (1713-1723)",
+    "date": "1713",
+    "source": "https://lbiiif.riksarkivet.se/arkis!R0000481/manifest"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "remaining 18/455 tokens on 1723 (12 rare/updated codes: 107=af, 160=fa, 181=ha, 198=io, 412=Constantinopolem, 452=Rex Sueciae, etc.) and untouched 1713 pages 0041-0042",
+    "blocker": "workable",
+    "detail": "1713-1714 key already covers 96.04% of the 1723 letter (z=+19.87); transcribing 0041-0042 would add any rare syllables not seen in 0034-0040/0046-0055"
+   }
+  ],
+  "key_file": [
+   "key_orlyk_1713.tsv",
+   "verification/key_v1.tsv"
+  ],
+  "notes": "New Swedish-Ukrainian cipher target (Riksarkivet R0000481, Diplomatica Cosacica). Demonstrates ten-year continuity (1713-1723) of Orlyk's Latin Swedish-Chancery syllable cipher.",
+  "texts": [
+   {
+    "doc": "orlyk_1723_07_12_thessaloniki",
+    "label": "Pylyp Orlyk (Thessaloniki, 1/12 July 1723, R0000481 0141-0143): blind holdout decode with frozen 1713-1714 key",
+    "transcription": "verification/holdout_1723.txt",
+    "decryption": "decryption_1723.txt",
+    "language": "la",
+    "state": "read",
+    "read_share": 0.96,
+    "note": "Key recovered from 1713-1714 adjacent plaintext and tested via DigiCert RFC 3161 on the 1723 letter (0141-0143, which also carries contemporary Latin glosses): coverage 0.9604, char 0.8676 vs 200 controls max 0.2547 (z=+19.87) -> VALIDATED. Spaced Latin reading & English translation in reading_1723_en.md.",
+    "summary": "From exile in Thessaloniki on 1/12 July 1723, exiled Cossack Hetman Pylyp Orlyk appeals to Stockholm after being moved from Serres to the Mediterranean coast, reporting via a letter from his eldest daughter transmitted through St. Saphorin and Constantinople that his wife and family are in extreme destitution, and pleading for royal Swedish and British diplomatic intervention through Ambassador Stanyan at the Porte.",
+    "reading": "reading_1723_en.md",
+    "translation": "reading_1723_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2201 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Decoded runs are Latin and match the writer's own interlinear gloss (image 0141 opened); 96% key coverage, key structure verified; the reading is the gloss; no person has compared signs with the scans."
+    }
+   }
+  ]
+ }
+}
