@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress. R5464 read in part (13 Dec 2026, contributed: 621 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
+Status: in progress. R5464 read in part, key corrected by context (13 Dec 2026, contributed; builds on prabal-rje's key of PR #494: 621 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
 All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
@@ -277,12 +277,38 @@ s57 v, s59 e. Checked and written up with Claude:
 - **Files.** `r5464_key_v3.tsv` (the 60 values, source of each, the mixed clusters), `replay.py`,
   `r5464_decryption.txt` (unedited key output, one line per detected line), `r5464_reading.md` (reading with holes,
   English translation, summary, count). `r5464_reading_draft.md` (7 Nov) is superseded.
-- **Count** (`docs/_replay.py sforza1597`): 621 of 862 words read, 72 %, read in part; 488 words exact key output,
+- **Count** (`docs/_replay.py sforza1597`): 621 of 862 words read, 72 %, read in part, key corrected by context; 488 words exact key output,
   49 with bracketed letters, 240 unread. 71 words listed as unmarked are mostly alignment slips of the replay on a
   text without word division (identical words among them).
 - **Content.** A Milanese envoy at the court of the king (Naples is named, L76) on Pier Felice's mission: sent
   without writing, a gracious audience, the king's offer of a league for the mutual defence of the two states, secret
   or public, and Pier Felice's return to Milan. Writer, date and addressee are not in the cipher read so far.
+
+### 14 Dec 2026: comparison with prabal-rje's R5464 key and decode (review of PR #2231)
+
+prabal-rje's independent key and decode of R5464 (`outside_prabal-rje_2026-11-12/r5464/`, PR #494, same tokens) came
+first; his decode already shows *per lo piv presto* and *Pierofelice*. Compared sign for sign on
+`ctts/r5464_best/tokens_s37split.txt` (84 lines, all of equal length): of the 3,191 signs this key values, his decode
+shows the same letter on 2,591 (81 %), a different letter on 212 (7 %) and no letter on 388 (12 %); by label, 46 of the
+60 values agree (2,867 of 3,266 signs, 88 %). The labels that differ are the 14 changed here (s15 and s37x null; s39 per,
+s42 and s56 qve, s37 con, s49 and s50 et as syllable or word signs where he has single letters; s30 l for his h, s44 t
+for his i, s29, s53, s55, s57, s59).
+
+What is new here, against his files: the syllable and word signs (per, qve, con, et) and the two nulls, the 600 signs
+where the two decodes differ or his shows no letter, and a word-divided reading with holes marked and an English
+translation. What is his: the key family and most letter values (2,591 signs agree), which this reading builds on.
+Outcome wording: read in part, key corrected by context (the 14 changes raise the score no more than on shuffled
+tokens; the sentences are the evidence).
+
+## Remaining gaps (R5464)
+- 240 unread words of 862, mostly lines 24-32, 50 and 83-84 - blocker: images; the DECODE copy is 1,671 px wide and signs are 15-25 px tall; a new DECODE account gets "Insufficient permissions to see the full image"
+- the mixed clusters s07 (m/t), s29 (o/p/s/none), s37 (con/b/n/none), s55 (o/e), read by context and bracketed - blocker: workable; a re-split on the images (positions listed in PR #2231's second comment)
+- s15 at L04 (scri-ere) read as null where *scrivere* wants a v - blocker: workable; same image check
+- writer, date and addressee not read - blocker: workable once lines 50 and 83-84 are segmented again on the image
+
+## Escalation (R5464)
+- image access: DECODE full-image permission requested (William L. L. Williams V, 13 Dec 2026); ASMi high-resolution request drafted (`asmi_request_draft.md`), not sent
+- a reader with full DECODE access to check the sign spots listed in PR #2231 (s37, s07, s29, s55, s15)
 
 ## Transcription doubts (R5464)
 - s37 small marks - read: s37x (13 marks no taller than 25 px), null; checked: mark sizes from the CTTS positions, decode; not seen on the image.

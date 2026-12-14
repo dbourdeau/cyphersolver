@@ -489,7 +489,7 @@
     "records": "R5464 pp. 1-2",
     "method": "key recovered from ciphertext-only",
     "extent": "partial",
-    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py. Not checked against the image."
+    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
    }
   ],
   "provenance": "mixed",
@@ -522,6 +522,14 @@
     "role": "key corrected",
     "date": "2026-12-13",
     "note": "R5464: 14 key values with Google Gemini; reading, translation and replay with Claude"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "date": "2026-11-12",
+    "note": "R5464: his independent key and decode (PR #494) came first; 46 of 60 values agree with the 13 Dec reading, which builds on them",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
+    "published": true
    }
   ],
   "texts": [
