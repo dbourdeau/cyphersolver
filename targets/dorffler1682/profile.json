@@ -254,6 +254,42 @@
         "image_quality": "good",
         "notes": "7 cipher lines, 119 groups, four of them (211.119.127.28) in the left margin beside line 3. Two AI passes of the cipher lines agree on the first reading of all 119 groups (2 carry a second reading one reader allowed); the text was frozen and hashed before decoding (work/transcription.txt). The marginal groups are placed after the 5th group of line 3, where both readers, each on their own, describe a hash sign above the line; the rule was fixed before the reading. Two independent AI reviews against the image, read-only. Gemini 4 Neon through Antigravity (all files): before opening any file it described the marginal groups, the bar and the hash sign between 157 and 215, and read 24 groups from the image, all agreeing with the frozen text; it recounts 50 of 50 and would mark no hole. A model through Codex (the sign only) described the same marks before opening any file. Both note that the hash is as dark as the numbers but finer in stroke and may be the writer's or the decipherer's, and both count 47 of 51 for the order of the page. Mike German's one-pass transcription agrees on 117 of 119 groups. Not compared with the image by a person. See VERIFY.md."
       }
+    },
+    {
+      "id": "1688-07-09-p328",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 328 right (cipher, 10 lines): the cipher passage of the despatch of Warsaw, 9 July 1688 (clear continuation and dated signature on image 329); catalogue 1773",
+      "date": "1688-07-09",
+      "year": 1688,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above lines R01-R06 (with the gloss for R07-R10 compressed above R05-R06). Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 156,
+        "distinct": 78,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p328/transcription_1688-07-09.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00328 (full size, 3976x2692), right-hand page",
+        "image_quality": "good",
+        "notes": "10 physical cipher lines (R01-R10), 156 code groups, unclipped. Transcribed blindly from a 1.5x zoomed crop before decoding; all 156 groups decoded literally on the first pass with zero slips and zero holes. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 12 one-pass errors. No person checked the scans."
+      }
     }
   ],
   "system": {
@@ -865,6 +901,21 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the decryption, the key and the translation: it construes throughout (Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk ... unter der Decke; Gros Wunder wird es seyn ...). Image R0003597_00017 viewed at full size (4036 px): the four groups 211.119.127.28 stand in the left margin before R03 with a bar after them, and a hash sign stands above R03 over the gap after 157; the interlinear hand has dem Woiwoden von Poßen und dem von Plotzk, the order of the placed text. The placement is accepted: without von Posen the sentence has a Woywoden of no place beside dem von Plotzk, and as written the groups split dem. The translation follows the German. Not a person's check."
         }
+      },
+      {
+        "doc": "1688-07-09-p328",
+        "label": "9 July 1688, cipher on image 328 right (10 lines)",
+        "transcription": "p328/transcription_1688-07-09.txt",
+        "decryption": "p328/decryption_1688-07-09.txt",
+        "reading": "p328/reading_1688-07-09.md",
+        "translation": "p328/translation_1688-07-09.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Amid the 1688 Pilten bishopric dispute, Dörffler reports that the Pilten district deputies—presumably with the knowledge of the Courland ducal envoys—secretly offered to separate from Poland and recognize King Charles XI of Sweden as feudal overlord of the Duchy of Courland if Sweden would take them under its protection.",
+        "read_share": 1.0,
+        "cipher_words": 51,
+        "holes": 0,
+        "note": "51 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word per occurrence): 51 of 51 (1.000) literal as the key gives them with zero slips and zero holes. 223 (wie) occurs in R09 (wie weit), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
       }
     ],
     "key_file": [

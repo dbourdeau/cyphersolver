@@ -417,3 +417,12 @@ Outside the documents counted here (no bar on the class): the left pages of imag
 ## Credits
 
 Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Contemporary decipherment: the Stockholm chancery. Transcription, decipherment, reading and translation: minimumnz, with AI sessions, image 304 right of 19/100 (PR #1439) and the despatch of 17 May 1689 with its seven encipherer slips (an eighth, R02, withdrawn in round 32 when 223 and 225 were found exchanged) (PR #1438); Andrew Aymeloglu with Claude, image 303 right (PR #1561), image 386 right with the 223/225 exchange (PR #1639), the despatch of 22 July 1689 (p540/, PR #1640), the despatch of 9 December 1684 (v101p209/, reviewed by Codex and Gemini, PR #1734) and the despatch of 14 February 1690 (v103p17/, reviewed by Gemini and Codex, PR #1750). The merge of `dorffler1689` into this folder (10 Dec 2026) was the maintainer's decision.
+
+
+## 9 July 1688, image 328 right (`p328/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), image `00328` right (10 cipher lines, 156 code groups, 78 distinct; clear continuation and dated signature `Warschau d 9 Julij 1688` on `00329` left and right).
+- **Files:** `p328/transcription_1688-07-09.txt`, `p328/decryption_1688-07-09.txt`, `p328/reading_1688-07-09.md`, `p328/translation_1688-07-09.md`, `p328/decode.py`, `p328/README.md`, `p328/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **51 of 51 cipher words (1.000)** literal as the key gives them, with zero enciphering slips and zero holes (`223=wie` appears in `R09` *wie weit*, independently confirming `key_corrections.tsv`).
+- **What it says:** Amid the 1688 Pilten bishopric dispute, Dörffler reports that the Pilten district deputies—without doubt with the prior knowledge of the Courland ducal envoys—secretly intimated that if assured of Swedish protection for the Duchy of Courland, they would separate from Poland and recognize King Charles XI as their feudal overlord (*Lehnsherrn recognosciren*).
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00328`–`00329`, Public Domain Mark 1.0); no scans committed.
