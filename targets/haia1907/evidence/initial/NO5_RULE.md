@@ -1,0 +1,2 @@
+# No. 5 comparison
+Use the fixed key and prior .80 rule from no. 3. Each row is bounded by words or numbers actually sent in clear. Compare to the author's clear text (FUNAG p. 37), excluding those intervening clear anchors from the comparison. The archive export was inspected before transcription. No positions or glyph readings are altered after scoring. The fixed-key comparison uses already published historical plaintext.
