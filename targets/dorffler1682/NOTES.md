@@ -417,3 +417,12 @@ Outside the documents counted here (no bar on the class): the left pages of imag
 ## Credits
 
 Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Contemporary decipherment: the Stockholm chancery. Transcription, decipherment, reading and translation: minimumnz, with AI sessions, image 304 right of 19/100 (PR #1439) and the despatch of 17 May 1689 with its seven encipherer slips (an eighth, R02, withdrawn in round 32 when 223 and 225 were found exchanged) (PR #1438); Andrew Aymeloglu with Claude, image 303 right (PR #1561), image 386 right with the 223/225 exchange (PR #1639), the despatch of 22 July 1689 (p540/, PR #1640), the despatch of 9 December 1684 (v101p209/, reviewed by Codex and Gemini, PR #1734) and the despatch of 14 February 1690 (v103p17/, reviewed by Gemini and Codex, PR #1750). The merge of `dorffler1689` into this folder (10 Dec 2026) was the maintainer's decision.
+
+
+## 24 July 1683, image 403 right (`p403/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), image `00403` right (7 cipher lines, 112 code groups, 62 distinct; clear closing and dated signature `Wars. d. 24. Julii 1683.` on `00404` left).
+- **Files:** `p403/transcription_1683-07-24.txt`, `p403/decryption_1683-07-24.txt`, `p403/reading_1683-07-24.md`, `p403/translation_1683-07-24.md`, `p403/decode.py`, `p403/README.md`, `p403/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **35 of 35 cipher words (1.000)** literal as the key gives them, with zero enciphering slips and zero holes.
+- **What it says:** Written from Warsaw ten days into the Ottoman Siege of Vienna: Dörffler reports that because King John III Sobieski cannot easily trust a native Pole with domestic family connections (*Parentellen*) amid the prevailing court factions and intrigues, he is likely to dispatch Colonel Bernig again to Charles XI.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003594_00403`–`00404`, Public Domain Mark 1.0); no scans committed.
