@@ -50,8 +50,6 @@ def streams(first=False):
     n = data['initialN']
     assert n[21] == 'eltlyd'
     del n[21]
-    opening = dict(M=pack(data['initialM'] + ['?'] * 65), N=pack(n + ['?'] * 65),
-                   K=pack(['?'] * 108 + data['openingK']))
     m, k, n = [data['main' + c] for c in 'MKN']
     assert n[100] == 'oeld'
     del n[100]
@@ -68,7 +66,16 @@ def streams(first=False):
                     for i, (a, b) in enumerate(zip(body['M'], body['K'], strict=True)))
     if first:
         return {'body': (joint, body)}
-    opening['F'] = pack(['?'] * 108 + data['openingF'])
+
+    def restart(seq):
+        # Two surplus groups near 35–38. Neither retained field is certain.
+        assert len(seq) == 70 and seq[35:38] == ['duiii', 'tchue', 'ddaga']
+        return pack(seq[:34] + ['?', '?'] + seq[38:] + ['?'] * 67)
+
+    opening = dict(M=restart(data['initialM']), N=restart(data['initialN']),
+                   F=pack(['?'] * 108 + data['openingF']), K=pack(['?'] * 108 + data['openingK']))
+    initial = ''.join(next((c for c in pos if c != '?'), '?')
+                      for pos in zip(*opening.values(), strict=True))
     body['F'] = pack(data['mainF'])
     fields = {20: 'umnts', 117: 'lkdsu', 131: 'csxtp', 133: 'ronkn'}
     for field, expected in fields.items():
@@ -88,7 +95,7 @@ def streams(first=False):
                             105: 'egkte', 135: 'dknda'}.items():
         assert final['F'][5*field-5:5*field] == expected
     last = ''.join(k if f == '?' else f for f, k in zip(final['F'], final['K'], strict=True))
-    return {'opening': (opening['M'][:350] + opening['K'][350:], opening),
+    return {'opening': (initial, opening),
             'body': (joint, body), 'final': (last, final)}
 
 
@@ -123,6 +130,10 @@ def verify():
         assert len(ct) == 675
         grid = decrypt(ct, order)
         dec = {k: decrypt(z, order) for k, z in copies.items()}
+        if part == 'opening':
+            assert grid[637:640] == 'msk' and grid[662:667] == 'tolko'
+            assert copies['F'][623] == 'm' and copies['F'][673] == 's' and copies['M'][248] == 'k'
+            assert ct[170:180] == '?' * 10 and ct[340:540] == '?' * 200
         cipher.append(ct)
         plain.append(grid)
         for i in range(0, len(ct), 5):
@@ -171,6 +182,7 @@ def verify():
         assert end == len(ct)
         mechanical.append((part, words))
         readings[part] = ' '.join(marked)
+    assert counts['opening'] == Counter(exact=5, corrected=10, unread=17)
     assert counts['body'] == Counter(exact=75, corrected=13, unread=8)
     assert counts['final'] == Counter(exact=34, corrected=47, unread=28)
     lost = sum(int(r['end'])-int(r['start'])+1 for r in audit

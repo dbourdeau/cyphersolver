@@ -1,8 +1,31 @@
 # Landgravine Sophie Eleonore of Hesse-Darmstadt to Landgrave Ludwig VI (`HStAD, D 4, 245/1`, `1649`)
 
-Status: in progress. Full diplomatic transcription, canonical graphic-symbol atlas (`SYM_01..SYM_16`, `105` graphic tokens plus `36` inline letter-cipher words across `5` dated `1649` letters in microfilm spreads `015-027`), and archival key hunt (`HStAD, D 4, 245/1`, `141/2`, `239/1`) contributed by `impossiblebearclaw`. No key sheet was found; all cipher tokens remain unresolved (`outcome.class: "not read"` in `profile.json`, per repository schema).
+Status: in progress. Layer 2 (the inline letter cipher, 37 words in four letters) is read with a one-to-one key rebuilt by Luca Müller with Claude (issue #2097, 13 Dec 2026); Layer 1 (105 graphic person signs, 16 types) is unread, and no key sheet has been found. First transcription, symbol atlas and archival key hunt by `impossiblebearclaw` (11 Dec 2026). `outcome.class: "read in part"` in `profile.json`.
 
 Catalogue `#2028` (`sophie1644`).
+
+## Layer 2: the inline letter cipher (key rebuilt 13 Dec 2026, issue #2097)
+Luca Müller (`luca43`), working with Claude (he names the model Fable 5.2), re-read the Layer-2 words from the frames and rebuilt the key from the ciphertext. The first transcription's Layer-2 tokens differ from the frames in nearly every word (for example frame 015 line 5 reads `ukz wgk zu wgſ ek ...` where the first transcription has `uer Wgk u Wß dk ...`), which is why PR #2027's control study on those tokens found no one-to-one substitution. The Layer-2 tokens in `cipher_tokens.txt` and `transcription.txt` are now the contributor's readings of the frames (`letter_cipher.tsv`); the graphic signs and the clear Kurrent text are unchanged.
+
+The key is a one-to-one substitution in Latin letters, 18 letters (`decode_layer2.py` replays it):
+
+```
+plain    a b c d e g h i l m n o r s t u/v w y
+cipher   g l d z i b c e f h k m y s t u   w ÿ
+```
+Not attested: plain f, k, p, q, x, z. Shape: e and i change places; s, t, u, w, y stand for themselves; a>g>b>l>f, o>m>h>c>d>z, n>k and r>y run in chains. No key sheet was used.
+
+Reading (letter, frame; clear Kurrent context in square brackets is the contributor's provisional reading):
+- L03, 20 Feb 1649, frame 015, lines 5-7: `ukz wgk zu wgſ ek uiytyguik sdcyielst. sm. fib iek. wibik wgs zu hey hik edc zyguss kedct, ſtiz liÿ zey` = und wan du was in vertrauen schreibst so leg ein wegen was du mir men ich drauss nicht sted bey dir (21 words).
+- L04, 22 Feb 1649, frame 021 p.2: `zik ciuygt sdcwiy` = den heurat schwer; `luffik` = bullen; `weyzikliyb` = Wirdenberg (5 words).
+- L02, 7 Feb 1649, frame 020: `ciyyk` = herrn, `lKuziK` = bnuden (perhaps bruder), `keykliyb` = Nirnberg (3 words; an unread sign `ɔ` stands between the first two).
+- L05, 30 Jul 1649, frame 023 p.2: `wgſ zes ciyy ug-tiy ilik ek buzik cuhmy` = was dis herr va-ter eben in guden humor (8 words).
+- L01 (frame 016) has no letter cipher.
+- Counts: 37 words, 160 letters, all with a value (`decode_layer2.py`). The spelling is Saxon (d for t: guden, sted, Wirdenberg; i for u-umlaut: Nirnberg).
+
+Evidence: one 18-letter table reads all 37 words as German with no exception, two place names that read in no other way, long words that fit their sentences (vertrauen, schreibst, va-ter across a line break). The weak letters are m and o (humor, so, mir, men), l (leg, bullen) and y (bey). Doubtful words: `hik` = men (letters clear, sense not), `luffik` = bullen (buhlen?), `lKuziK` = bnuden (the clear text asks for bruder; r should be y: slip or second form). The method for the key is recorded as the contributor states it ("from the ciphertext alone"); he also read the clear German around the cipher, and whether that fixed any of m, o, l, y before the words fitted was asked in the issue (open).
+
+Verification: the review of issue #2097 (13 Dec 2026, an AI agent for the maintainers, not a person) hashed frames 015, 020, 021, 023 against `frames.tsv`, applied the key to every word and found German in all 37, and saw frame 015 lines 5-6 on the image. A second reading of the frames by a person is still owed; signs on 020, 021 and 023 were not read at sign level by the reviewer.
 
 ## Source
 - **Repository & Shelfmark:** Hessisches Staatsarchiv Darmstadt (`HStAD`), Bestand `D 4` (*Großherzoglich-Hessisches Haus- und Familienarchiv*), `Nr. 245/1`, *Briefe der Landgräfin Sophie Eleonore, Gemahlin Georgs II., an ihren Sohn Ludwig VI. (220 Briefe)*, `1644-1670`.
@@ -37,12 +60,13 @@ Across `L01-L05`, `105` graphic-symbol occurrences group conservatively into `16
 ## Transcription doubts
 - `SYM_10` (`L01-L05`, looped `6` vs curved `c`) - read: `SYM_10`; checked: image (`015_L`, `020_L`, `021_L`), decode (n/a - no key), transcription; merged conservatively as one curved-hook class pending archival key confirmation.
 - `SYM_16` (`L01` `016_L` `VV` vs `L04` `021_L` heart `♡`) - read: `SYM_16`; checked: image (`016_L`, `021_L`), decode (n/a - no key), transcription; may represent two distinct low-frequency signs.
-- `L03` (`015_L` right, 3-line letter cipher `uer Wgk ... zgzji8`) - read: `uer Wgk u Wß dk ugkqgwk scielst.sm. fsb ick. Wibik Wgs u hdg kik doe zggasß Hoot 3ti2 Gjg zgzji8`; checked: image (`015_L` upright crop), decode (n/a - no key), transcription; several lowercase `k`/`t` and `g`/`q` strokes in Kurrent-influenced Latin script remain approximate.
-- `L02` (`020_R` bottom `eizpk I ckazik`) and `L05` (`023_L` `Wgh zds cggug 41q ilik dk bazik cahmg`) - read: as transcribed; checked: image (`020_R`, `023_L`), decode (n/a - no key), transcription; faded ink on microfilm fold makes `41q` and `cahmg` provisional.
+- `L03` (`015_L` right, letter cipher, 21 words) - read: `ukz wgk zu wgſ ek uiytyguik sdcyielst. sm. fib iek. wibik wgs zu hey hik edc zyguss kedct, ſtiz liÿ zey` (the first transcription `uer Wgk u Wß dk ...` was replaced on 13 Dec 2026 by the contributor's reading of the frame; the two differ in almost every word); checked: image (`015_L` lines 5-6 seen by the 13 Dec review, later signs small at that scale), decode (`decode_layer2.py`: German in all 21 words), transcription (the contributor's, not independent); doubts left: the 4th sign of `zyguss` (closed u), the comma-like stroke and dotted minim after `zey` (not read).
+- `L02` (`020`: `ciyyk ɔ lKuziK`, `keykliyb`), `L04` (`021`: `zik ciuygt sdcwiy`, `luffik`, `weyzikliyb`) and `L05` (`023`: `wgſ zes ciyy ug-tiy ilik ek buzik cuhmy`) - read: as given here, replacing the first transcription (`eizpk I ckazik`, `Kggkltgbf`, `zisk ciaggt sgcwig`, `Wdgriklig`, `Wgh zds cggug 41q ...`); checked: image (frames hashed, signs not read at sign level by the review), decode (`decode_layer2.py`: German in every word, `lKuziK` = bnuden against the clear text's bruder), transcription (the contributor's, not independent); doubts left: `lKuziK` (K-shaped second and last sign), the sign `ɔ` before it (unread), a bold F-shaped sign attached to the end of `keykliyb` (unread), and in L04 the sign before `luffik`, which the contributor reads as the clear abbreviation `dz` (the first transcription has SYM_13; not changed, not checked).
 
 ## Remaining gaps
 - Archival key (*Personenschlüssel* and letter-cipher table) for Sophie Eleonore's `1649` correspondence (`HStAD, D 4, 245/1`) - blocker: no-key-material; not present in `D 4, 245/1` (`001-080`), `D 4, 141/2` (`6/6`), or `D 4, 239/1` (`257/257`, exhaustively checked).
-- Layer-2 inline letter cipher (`36` words, about `145` letters, word-divided, Latin letters and figures) - blocker: workable; not yet attacked from the ciphertext. A word-divided simple substitution of this length in German, with the clear text around it, is usually enough for a key rebuild (review of PR #1846, 11 Dec 2026). The reviewer tried the 1644 Hesse-Darmstadt chancery key of `targets/cobe1644` (catalogue 1635) on these words: it does not fit.
+- Layer-2 inline letter cipher: read (37 words, 160 letters, key above). Open inside it: the unread sign `ɔ`, the F-shaped sign after `keykliyb`, the sign after `zey`, the sense of `men`, `bullen` and `bnuden`, and a second person's check of the frames (blocker: workable). The 1644 chancery key of `targets/cobe1644` (catalogue 1635) does not fit (review of PR #1846); the new key is a different one-to-one table.
+- Layer-1 person signs (`105` tokens, `16` types, `SYM_01..SYM_16`) - blocker: workable; not attacked with the new key. They are a nomenclator for people, not letters; the clear German around each sign and the prosopography (`SIGN-MAP.tsv`) are the material, and the letters now give some anchors (names and places read in Layer 2: Nirnberg, Wirdenberg, a duel, Homburg, Gottorp). No key sheet exists in the files checked.
 - Remaining `153` frames (`081-233`) of `HStAD, D 4, 245/1` - blocker: workable; online on Arcinsys Hessen (`001-080` already screened).
 - `HStA Dresden, Loc. 08285/18` (Saxon copy of Hesse-Darmstadt cipher alphabet, `1639-40`) and Ludwig VI's outgoing replies / court diaries - blocker: needs-physical-access; not digitised online.
 
@@ -51,5 +75,6 @@ Across `L01-L05`, `105` graphic-symbol occurrences group conservatively into `16
 - [x] clear-pages: transcribed all clear Early New High German Kurrent framing prose across `L01-L05` (`015-027`) and verified clear letters (`017`, `018`, `022`, `023_R`, `025/026`) carry no decipherment.
 - [x] known-keys: checked Cardinal Friedrich's `1652` graphic alphabet and `1658` DUX nomenclator in `D 4, 141/2` (no structural match); checked `#531`, `#568`, `#2030`, `#2031` in `catalogue.json`.
 - [x] print: searched DECODE, Cryptiana (Tomokiyo), Lasry `GL.htm`, HistoCrypt, Cryptologia, Arcinsys Hessen, and Archivportal-D for editions or studies of Sophie Eleonore's letters (none found).
-- [ ] key-rebuild (open, see Remaining gaps): `105` standalone person/word ideograms across `16` types and `36` scattered letter-cipher words lack an archival key or sufficient ciphertext length for ciphertext-only key recovery.
+- [x] key-rebuild, Layer 2: done 13 Dec 2026 (issue #2097), one-to-one key from the ciphertext.
+- [ ] key-rebuild, Layer 1: the `105` person signs (`16` types) are open; try the context and prosopography route with the Layer-2 readings as anchors before calling it blocked.
 - [x] retry: re-checked all `16` canonical glyph classes and all inline letter-cipher spans on upright contrast-enhanced native crops (`reports/glyph_atlas_plate.png`, `reports/kurrent_audit_plate.png`).

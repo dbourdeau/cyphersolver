@@ -1,0 +1,237 @@
+{
+ "10743": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/1/112/1/XXI.1.112.1.0001.jpg",
+   "extent": "Four handwritten pages inspected. Two runs separated by el on page one and additional figures on page two. The initials and location beyond the ranch are uncertain.",
+   "cipher": "Page one appears to read “51-96-53-99” and “91-58-66-67-87”. Some strokes are faint. No aligned decipher on the inspected images."
+  },
+  "prior_art": {
+   "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
+   "lasry": "No shelfmark match in the GL index checked.",
+   "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for XXI.1.112.1.",
+   "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+  },
+  "key_check": "The González to Saucedo table (targets/gonzalez1913/key.tsv) covers only 58 in the tentative nine groups. Its December correspondence has different principals.",
+  "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. Distinct sender and date from the December 1913 González correspondence.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, XXI.1.112.1, record 5689",
+    "result": "Page one appears to read “51-96-53-99” and “91-58-66-67-87”. Some strokes are faint. No aligned decipher on the inspected images."
+   },
+   {
+    "query": "known.py XXI.1.112.1 P. A. [?] de la Garza → Venustiano Carranza 21 April 1913",
+    "result": "No matching shelfmark in known.py, the catalogue or the leads. Distinct sender and date from the December 1913 González correspondence."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia XXI.1.112.1",
+    "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+   },
+   {
+    "query": "Related project tables for P. A. [?] de la Garza → Venustiano Carranza",
+    "result": "The González to Saucedo table (targets/gonzalez1913/key.tsv) covers only 58 in the tentative nine groups. Its December correspondence has different principals."
+   },
+   {
+    "query": "\"XXI.1.112.1\" Carranza descifrado",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "\"la Purísima\" \"21 de abril de 1913\" Carranza Garza clave telegrama",
+    "result": "No decipher of this passage located."
+   }
+  ]
+ },
+ "10744": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/XXI/34/3629/1/XXI.34.3629.1.0001.jpg",
+   "extent": "One typed page. Two spans of thirteen and ten letters in a quoted message about Belden and Espinosa.",
+   "cipher": "The line reads “WJPUH YUIWV ZBU fué atacado VZDNB OZJWY”. No aligned decipher on the inspected images."
+  },
+  "prior_art": {
+   "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
+   "lasry": "No shelfmark match in the GL index checked.",
+   "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for XXI.34.3629.1.",
+   "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below.",
+   "ww1ciphers": "No corresponding message located by site search for Carranza, Beltrán and San Antonio."
+  },
+  "key_check": "The two complete reciprocal alphabets in targets/carranza1915/key.tsv give MOHSP and CRENM for WJPUH and no coherent continuation. The partial alphabet leaves gaps. No clear Spanish in the four highest letter-frequency scores among 312 affine maps.",
+  "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. The May and June outgoing Carranza telegrams in CDLXXX are distinct.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, XXI.34.3629.1, record 40952",
+    "result": "The line reads “WJPUH YUIWV ZBU fué atacado VZDNB OZJWY”. No aligned decipher on the inspected images."
+   },
+   {
+    "query": "known.py XXI.34.3629.1 Teódulo R. Beltrán → Venustiano Carranza 3 April 1915",
+    "result": "No matching shelfmark in known.py, the catalogue or the leads. The May and June outgoing Carranza telegrams in CDLXXX are distinct."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia XXI.34.3629.1",
+    "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+   },
+   {
+    "query": "Related project tables for Teódulo R. Beltrán → Venustiano Carranza",
+    "result": "The two complete reciprocal alphabets in targets/carranza1915/key.tsv give MOHSP and CRENM for WJPUH and no coherent continuation. The partial alphabet leaves gaps. No clear Spanish in the four highest letter-frequency scores among 312 affine maps."
+   },
+   {
+    "query": "\"WJPUH\" \"YUIWV\" Carranza",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "\"Teódulo\" \"Belden\" Carranza 3 abril 1915 descifrado XXI.34.3629.1",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "site:ww1ciphers.com Carranza Beltrán San Antonio 1915",
+    "result": "No decipher of this passage located."
+   }
+  ]
+ },
+ "10745": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/5/2430/DLI-1.5.2430.0001.jpg",
+   "extent": "One manuscript letterbook page. Two runs of paired digits interrupted by clear words.",
+   "cipher": "The first run begins “62.13.10.” and the second ends “93.50.” No aligned decipher on the inspected images."
+  },
+  "prior_art": {
+   "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
+   "lasry": "No shelfmark match in the GL index checked.",
+   "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.5.2430.",
+   "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+  },
+  "key_check": "The Revueltas table in targets/reyes1886/key.tsv lacks 62, 93 and 50. It gives eg for 13 10. No evidence here for reuse of that table.",
+  "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. The 1885–86 Reyes items have different recipients or dates.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, DLI-1.5.2430, record 51373",
+    "result": "The first run begins “62.13.10.” and the second ends “93.50.” No aligned decipher on the inspected images."
+   },
+   {
+    "query": "known.py DLI-1.5.2430 Bernardo Reyes → Emiliano Lojero 23 September 1890",
+    "result": "No matching shelfmark in known.py, the catalogue or the leads. The 1885–86 Reyes items have different recipients or dates."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia DLI-1.5.2430",
+    "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+   },
+   {
+    "query": "Related project tables for Bernardo Reyes → Emiliano Lojero",
+    "result": "The Revueltas table in targets/reyes1886/key.tsv lacks 62, 93 and 50. It gives eg for 13 10. No evidence here for reuse of that table."
+   },
+   {
+    "query": "\"DLI-1.5.2430\" \"Reyes\"",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "\"Emiliano Lojero\" \"23 de septiembre de 1890\" Reyes cifra descifrado",
+    "result": "No decipher of this passage located."
+   }
+  ]
+ },
+ "10746": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16967/DLI-1.35.16967.0001.jpg",
+   "extent": "One faint typed letterbook page. Hyphenated numbers embedded in prose. Several figures are too faint for a secure transcription.",
+   "cipher": "One sequence ends “67-10-61”. The preceding pair is uncertain. No aligned decipher on the inspected images."
+  },
+  "prior_art": {
+   "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
+   "lasry": "No shelfmark match in the GL index checked.",
+   "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI-1.35.16967.",
+   "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+  },
+  "key_check": "The Revueltas table in targets/reyes1886/key.tsv gives jgo for the three pairs. The October Meza Salinas table in targets/meza1901/key.tsv lacks all three.",
+  "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. The Meza Salinas letter is incoming and dated October.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, DLI-1.35.16967, record 71035",
+    "result": "One sequence ends “67-10-61”. The preceding pair is uncertain. No aligned decipher on the inspected images."
+   },
+   {
+    "query": "known.py DLI-1.35.16967 Bernardo Reyes → Ramón Terán 27 March 1901",
+    "result": "No matching shelfmark in known.py, the catalogue or the leads. The Meza Salinas letter is incoming and dated October."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia DLI-1.35.16967",
+    "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+   },
+   {
+    "query": "Related project tables for Bernardo Reyes → Ramón Terán",
+    "result": "The Revueltas table in targets/reyes1886/key.tsv gives jgo for the three pairs. The October Meza Salinas table in targets/meza1901/key.tsv lacks all three."
+   },
+   {
+    "query": "\"DLI-1.35.16967\" clave Reyes",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "\"Ramón Terán\" \"27 de marzo de 1901\" Bernardo Reyes descifrado",
+    "result": "No decipher of this passage located."
+   }
+  ]
+ },
+ "10747": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/409/1/DLI.3.409.1.0001.jpg",
+   "extent": "Both images inspected. Groups of four or five figures within the handwritten closing passage on page one. CEHM supplies the recipient in brackets.",
+   "cipher": "The runs include “5608” and “6015”, with “6302” after telegrama al. No aligned decipher on the inspected images."
+  },
+  "prior_art": {
+   "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
+   "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
+   "lasry": "No shelfmark match in the GL index checked.",
+   "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for DLI.3.409.1.",
+   "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+  },
+  "key_check": "Of 5608, 6015, 11402, 6302 and 3134, only 6302 occurs in targets/diaz1886/numerals_v4.tsv. The Díaz telegram of 26 November has En el 6302. One shared group does not establish a common table.",
+  "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. DLI.2.397.1 in 1460 runs in the opposite direction a day earlier. The November 1885 letter in 1446 is dated the 12th.",
+  "searches": [
+   {
+    "query": "Centro de Estudios de Historia de México Carso, DLI.3.409.1, record 112741",
+    "result": "The runs include “5608” and “6015”, with “6302” after telegrama al. No aligned decipher on the inspected images."
+   },
+   {
+    "query": "known.py DLI.3.409.1 Bernardo Reyes → [Porfirio Díaz] 27 November 1885",
+    "result": "No matching shelfmark in known.py, the catalogue or the leads. DLI.2.397.1 in 1460 runs in the opposite direction a day earlier. The November 1885 letter in 1446 is dated the 12th."
+   },
+   {
+    "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia DLI.3.409.1",
+    "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
+   },
+   {
+    "query": "Related project tables for Bernardo Reyes → [Porfirio Díaz]",
+    "result": "Of 5608, 6015, 11402, 6302 and 3134, only 6302 occurs in targets/diaz1886/numerals_v4.tsv. The Díaz telegram of 26 November has En el 6302. One shared group does not establish a common table."
+   },
+   {
+    "query": "\"DLI.3.409.1\" Reyes Díaz clave",
+    "result": "No decipher of this passage located."
+   },
+   {
+    "query": "\"27 de noviembre de 1885\" Bernardo Reyes Diaz cifra Coahuila telegrama Narváez descifrado",
+    "result": "No decipher of this passage located."
+   }
+  ]
+ }
+}

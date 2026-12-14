@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "D4_245_1_015_027",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Hessisches Staatsarchiv Darmstadt (HStAD), D 4, 245/1, digital images 015-027 (five cipher-bearing letters: 22 Jan, 7 Feb, 20 Feb, 22 Feb, and 30 Jul 1649)",
    "date": "22 Jan - 30 Jul 1649",
    "year": 1649,
@@ -26,8 +26,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 141,
-    "distinct": 50,
+    "tokens": 143,
+    "distinct": 51,
     "unit": "mixed",
     "measured": true,
     "file": "cipher_tokens.txt"
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Arcinsys Hessen HStAD D 4, 245/1 native scans 015-027 (frames.tsv)",
     "image_quality": "fair",
-    "notes": "Diplomatic transcription of all five cipher-bearing 1649 letters in spreads 015-027 (transcription.txt, cipher_tokens.txt, SIGN-MAP.tsv) on upright contrast-enhanced native crops; no independent second reader yet."
+    "notes": "Graphic signs, atlas and clear text: impossiblebearclaw, 11 Dec 2026 (no independent second reader). The 37 Layer-2 letter-cipher words were re-read from frames 015, 020, 021 and 023 by Luca Müller with Claude on 13 Dec 2026 (letter_cipher.tsv) and replace the first transcription's Layer-2 tokens, which differed from the frames in nearly every word. No person has checked the Layer-2 signs against the frames."
    }
   }
  ],
@@ -45,7 +45,7 @@
    "code",
    "monoalphabetic"
   ],
-  "summary": "Standalone graphic, monogram, and numeral person/word code symbols (16 canonical types SYM_01..SYM_16, 105 tokens) combined with short inline letter-cipher words (36 tokens) embedded inside clear Early New High German Kurrent prose.",
+  "summary": "Two layers in clear Early New High German Kurrent prose: (1) standalone graphic, monogram and numeral person/word code signs (16 canonical types SYM_01..SYM_16, 105 tokens), unread; (2) 37 inline letter-cipher words in Latin letters, a one-to-one substitution with 18 letter values, read.",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 50,
   "diacritics": {
@@ -71,7 +71,7 @@
   "key_order": "not applicable",
   "word_division": "kept",
   "sibling_key": "HStAD D 4, 141/2 (6/6 frames: 1652 Cardinal Friedrich graphic alphabet and 1658 DUX nomenclator) and HStAD D 4, 239/1 (257/257 frames exhaustively screened: 010-011 is a 1640-1641 French diplomatic nomenclator) both checked and ruled out.",
-  "notes": "Two-layer private family cipher: 16 standalone graphic/monogram code signs for people and courts plus scattered inline letter-cipher words."
+  "notes": "Layer 2 is a simple substitution (key in letter_cipher_key.tsv, rebuilt 13 Dec 2026, issue #2097): e and i swap, s t u w y stand for themselves, the rest run in chains. Layer 1 is a person nomenclator with no key found."
  },
  "conditions": {
   "prior_solution": {
@@ -84,19 +84,22 @@
    "images",
    "cleartext context"
   ],
-  "attack": "none",
-  "human_role": "impossiblebearclaw directed the archival sweep, upright page slicing, diplomatic Kurrent transcription, canonical glyph atlas, and prosopographical constraint matrix.",
+  "attack": "ciphertext-only",
+  "human_role": "impossiblebearclaw directed the archival sweep, upright page slicing, diplomatic Kurrent transcription, canonical glyph atlas and prosopographical constraint matrix (11 Dec). Luca Müller re-read the Layer-2 words from the frames, rebuilt the key and read the passages with Claude (issue #2097, 13 Dec); the maintainers' review checked the key against all 37 words.",
   "tools": [
    "Arcinsys Hessen digital archive",
    "PIL upright page slicer and glyph/Kurrent audit plates",
-   "prosopography_analyzer.py"
+   "prosopography_analyzer.py",
+   "Pillow (turn, crop and enlarge the frames; contributor)",
+   "decode_layer2.py (key replay)"
   ],
   "models": [
-   "Google Gemini"
+   "Google Gemini",
+   "Claude Fable 5.2 (named by the contributor, issue #2097)"
   ],
   "sessions": 1,
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -132,20 +135,60 @@
    "kind": "access",
    "what": "Stage 05 exhaustive archival screening: downloaded and visually inspected all 257/257 frames of HStAD D 4, 239/1 across 11 5x5 contact-sheet grids (010-011 hold a 1640-1641 French diplomatic nomenclator for Torstenson and Cardinal-Infante Ferdinand, no match to Sophie Eleonore's 1649 family cipher) plus 59 additional frames of HStAD D 4, 245/1 (006-014 and 031-080, ordinary folded Kurrent letters, no key sheet or dense Layer-2 blocks).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "what": "PR #2027 (as reported in issue #2097 and its review): a re-audit and control study on the first transcription's Layer-2 tokens concluded that a one-to-one German substitution is ruled out. The tokens differ from the frames in nearly every word (frame 015: `ukz wgk zu wgſ ek` against `uer Wgk u Wß dk`), so the test ran on wrong input.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Luca Müller with Claude re-read the Layer-2 letter-cipher words from frames 015, 020, 021 and 023 (turned 90 degrees and enlarged): 37 words in four letters (L03 21, L04 5, L02 3 plus an unread sign, L05 8); frame 016 (L01) holds person signs only. Replaces the Layer-2 rows of cipher_tokens.txt and transcription.txt (letter_cipher.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Key hypothesis: a one-to-one substitution in Latin letters for German. As the issue gives it: a b c d e g h i n r s t u w are fixed by several words each, including two place names (Nirnberg, Wirdenberg); m and o rest on humor, so, mir, men; l on leg and bullen; y on bey; plain f k p q x z not attested. The order in which words were fixed is not recorded in the issue.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "The key (letter_cipher_key.tsv, 18 letters) read as German: und wan du was in vertrauen schreibst so leg ein wegen was du mir men ich drauss nicht sted bey dir (L03); den heurat schwer, bullen, Wirdenberg (L04); herrn, bnuden, Nirnberg (L02); was dis herr va-ter eben in guden humor (L05). Doubtful: men, bullen, bnuden (perhaps bruder). The 105 person signs were not attacked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Review of issue #2097 (AI agent, for the maintainers): frames 015, 020, 021, 023 downloaded and hashed against frames.tsv (equal); the key applied to every Layer-2 word of the issue gave German in all 37 words with no exception (decode_layer2.py replays this); frame 015 lines 5-6 seen on the image (the first words `ukz wgk zu wgs` are visible; later signs are small at this scale); signs on 020, 021 and 023 not read at sign level. Prior art searched in the issue for 13 Dec 2026: none.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "Not solved (outcome.class: not read); 105 standalone person/word graphic code symbols and 36 short inline letter-cipher words have no recovered key."}, 
-  "class": "not read",
-  "key": "none",
-  "method": "not solved",
-  "method_basis": "No archival key or decipherment found; full diplomatic transcription of the 5 cipher-bearing 1649 letters in spreads 015-027 and canonical 16-symbol inventory filed.",
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "Not run: a 37-word simple substitution read from the frames by the contributor; the replay (decode_layer2.py) gives a value to every letter and German to every word. The n-gram test was not run on it."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Layer-2 key rebuilt from the ciphertext by the contributor (issue #2097); the clear German around the cipher was read for sense and may have fixed the weak letters m, o, l, y, which is asked in the issue. The person signs are unread.",
   "contribution": [
    "transcription",
+   "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0,
+  "fraction_read": 0.26,
   "verification": [
-   "none"
+   "key confirms"
   ],
   "provenance": "contributed",
   "credits": [
@@ -160,11 +203,36 @@
     "role": "transcription",
     "date": "2026-12-11",
     "note": "Diplomatic transcription, 16-symbol atlas, and HStAD D 4 key hunt"
+   },
+   {
+    "who": "luca43",
+    "role": "solution",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2097",
+    "covers": "the Layer-2 letter cipher",
+    "note": "Key rebuilt and the 37 letter-cipher words read, with Claude (issue #2097)"
+   },
+   {
+    "who": "luca43",
+    "role": "transcription",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2097",
+    "covers": "the Layer-2 letter cipher",
+    "note": "Layer-2 words re-read from frames 015, 020, 021, 023"
    }
   ],
   "gaps": [
    {
-    "item": "Archival key (Personenschluessel and letter-cipher table) for Sophie Eleonore's 1649 correspondence (HStAD, D 4, 245/1)",
+    "item": "Layer 1: 105 graphic person signs (16 types, SYM_01..SYM_16), unread",
+    "blocker": "workable",
+    "detail": "A person nomenclator; no key sheet in the files checked. Context and prosopography with the Layer-2 readings as anchors not yet tried."
+   },
+   {
+    "item": "Layer 2 loose ends: unread sign `ɔ` (L02), F-shaped sign after `keykliyb`, sign after `zey` (L03), sense of men, bullen, bnuden; second person to check the frames",
+    "blocker": "workable"
+   },
+   {
+    "item": "Archival key sheet for Sophie Eleonore's 1649 correspondence (HStAD, D 4, 245/1)",
     "blocker": "no-key-material"
    },
    {
@@ -174,6 +242,59 @@
    {
     "item": "HStA Dresden Loc. 08285/18 and Ludwig VI outgoing replies / court diaries",
     "blocker": "needs-physical-access"
+   }
+  ],
+  "parts": [
+   {
+    "label": "Layer 2: 37 inline letter-cipher words, one-to-one key",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Key rebuilt by the contributor with Claude from the words in the frames; every one of the 37 words reads as German."
+   },
+   {
+    "label": "Layer 1: 105 graphic person signs (16 types)",
+    "method": "not solved",
+    "extent": "none",
+    "basis": "No key sheet found; not attacked with the new key."
+   }
+  ],
+  "key_evidence": "One 18-letter one-to-one table reads all 37 words as German with no exception, including two place names (Nirnberg, Wirdenberg) and long words across a line break (vertrauen, schreibst, va-ter).",
+  "key_file": "letter_cipher_key.tsv",
+  "fraction_read_unit": "tokens",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "cipher_tokens.txt: 143 tokens, of which 37 Layer-2 words have a value (letter_cipher.tsv, decode_layer2.py); 105 graphic person signs and the unread sign `ɔ` have none.",
+  "codes_open": {
+   "open": 16,
+   "total": 16,
+   "tokens_open": 105
+  },
+  "texts": [
+   {
+    "doc": "D4_245_1_015_027",
+    "language": "de",
+    "state": "read in part",
+    "summary": "Five 1649 letters of Landgravine Sophie Eleonore to her son Ludwig at Gottorf about his marriage negotiations and family news; the inline letter cipher (37 words) says, for example, that the writer's lord and husband is in good humour and that someone has gone to Nuremberg; the person signs are unread.",
+    "transcription": [
+     "transcription.txt",
+     "cipher_tokens.txt",
+     "letter_cipher.tsv"
+    ],
+    "decryption": "decryption_layer2.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 143,
+    "holes": 109,
+    "read_share": 0.24,
+    "note": "Read share counted by hand: 143 cipher tokens, holes = 105 person signs + the unread sign ɔ + the 3 words whose sense is doubtful (men, bullen, bnuden). The letter cipher decodes completely; the person signs are the gap.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2097 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Key applied to all 37 words from the issue and replayed with decode_layer2.py: German with no exception, including the two names and va-ter across a line break; frame 015 lines 5-6 seen on the image; frames 020, 021, 023 hashed but not read at sign level. Spelling-level doubts (men, bullen, bnuden) left as the contributor lists them. A person's check of the frames is still owed."
+    }
    }
   ]
  }
