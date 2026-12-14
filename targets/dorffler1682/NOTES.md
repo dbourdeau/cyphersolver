@@ -417,3 +417,12 @@ Outside the documents counted here (no bar on the class): the left pages of imag
 ## Credits
 
 Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0. Contemporary decipherment: the Stockholm chancery. Transcription, decipherment, reading and translation: minimumnz, with AI sessions, image 304 right of 19/100 (PR #1439) and the despatch of 17 May 1689 with its seven encipherer slips (an eighth, R02, withdrawn in round 32 when 223 and 225 were found exchanged) (PR #1438); Andrew Aymeloglu with Claude, image 303 right (PR #1561), image 386 right with the 223/225 exchange (PR #1639), the despatch of 22 July 1689 (p540/, PR #1640), the despatch of 9 December 1684 (v101p209/, reviewed by Codex and Gemini, PR #1734) and the despatch of 14 February 1690 (v103p17/, reviewed by Gemini and Codex, PR #1750). The merge of `dorffler1689` into this folder (10 Dec 2026) was the maintainer's decision.
+
+
+## 25 June 1683, image 390 right (`p390/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772), image `00390` right (9 cipher lines across two passages, 121 code groups, 70 distinct; clear closing and dated signature `Wars. d. 25. Junij 1683.` on `00391` left).
+- **Files:** `p390/transcription_1683-06-25.txt`, `p390/decryption_1683-06-25.txt`, `p390/reading_1683-06-25.md`, `p390/translation_1683-06-25.md`, `p390/decode.py`, `p390/README.md`, `p390/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **35 of 35 cipher words (1.000)** literal as the key gives them, with zero digit slips and zero unknown codes (34 of 35 = 0.971 if loanword *Negotiante* without German accusative `-n` is counted strictly). `223=wie` occurs in `R08` (`wiedrigen`), independently confirming `key_corrections.tsv`.
+- **What it says:** Dörffler warns that the Courland envoy Chwalkowski *"acts more as a spy for the Brandenburg court than as a negotiator for his own principal"*, and relays Baron Zierowski's advice that if Charles XI wishes to accomplish anything fruitful at Warsaw, Sweden must avoid creating any stir (*Esclat*) that would give umbrage to the opposing party.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003594_00390`–`00391`, Public Domain Mark 1.0); no scans committed.
