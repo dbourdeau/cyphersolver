@@ -1,12 +1,12 @@
 # SALAMBO 546 · Berlin to Chicherin
 
-**Read in part.** The mission predicts that Piłsudski would lack a majority if the Sejm and Senate elected the president. The strongest passage runs from `pri` to `kampanii` (positions 751–986, zero based). The dispatch goes on to allege that a deputy, possibly Kazimierz Lutosławski, made an appeal against Piłsudski. The wording is unusual and the allegation is uncorroborated. Outside this passage the fragments remain **decoded, not read**. All restorations count as holes.
+**Read in part, positions 751–986 only.** The mission predicts that Piłsudski would lack a majority if the Sejm and Senate elected the president. The passage runs from `pri` to `kampanii` (zero-based positions). The dispatch goes on to allege that a deputy, possibly Kazimierz Lutosławski, made an appeal against Piłsudski. The wording is unusual and the allegation is uncorroborated. Outside this passage the fragments remain **decoded, not read**. All restorations count as holes.
 
 [Russian](reading.md) · [English](translation.md) · [Word ledger](words.tsv) · [Original tape](original.txt) · [Collation](transcription.txt) · [Both decryptions](decryption.tsv) · [Order](key.json)
 
 ## Which sheets belong together
 
-CAW-WBH, NDWP Division II, I.301.8.660/7, [PDF 68–70](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=68), reception 2891. The dispatch says 22 November 1920. The receipt appears to say 24 November at 13.05. The earlier transcription read 27. The header says W 218 and spells 21997. The signature Kopp above the header closes the previous message.
+CAW-WBH, NDWP Division II, I.301.8.660/7, [PDF 68–70](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=68), reception 2891. The dispatch says 22 November 1920. I read the receipt as 24[?] XI at 13.05. The second digit has the open top of the 4 in `546` and `45937` on this sheet. The 7 at the end of `45937` has a separate crossbar. The alternative is 27 XI. The header says W 218 and spells 21997. The signature Kopp above the header closes the previous message.
 
 The opening `prodno?erapiatsotso?vkpiat` agrees in 23 of 26 places with `prodnomerapiatsotsorokpiat`, “continuation of number 545”. [660/5 p. 127](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=127), sheet II of 2881, gives 545, the same dispatch date and the spelled indicator 45937. Compare the middle digit with 7 in 47889 above it. The closing 45937 immediately above 546 on p. 68 confirms the connection. The readings of the smaller Berlin service numbers are less certain.
 
@@ -55,7 +55,14 @@ PDF page, cipher line and group within line start at one. Coordinates are approx
 
 - Lost tail and order of columns 6 and 19 - blocker: no-key-material. No surviving letters distinguish those two orders.
 - Damaged groups and the five missing cells - blocker: illegible. The manuscript cannot fix the lost letters or exact gap location.
-- Broken clauses, deputy's name and closing trace - blocker: needs-physical-access. No matching clear file copy or second reception was found to resolve the discrepancies.
+- Positions 0–209, continuation of 545 and opening - blocker: needs-physical-access. The number and indicator link the wires. The missing letters and the nine-word gap after kak need a second reception or the Berlin file copy.
+- Positions 210–359, Poland and France - blocker: illegible. Four masked positions from sxwivg and the first from tuil fall here. Their letter divisions and the lost column letters leave the intervening words uncertain.
+- Positions 360–532, report about officers - blocker: illegible. The last masked position of sxwivg and three from tuil fall in the ten-word gap. Missing letters also affect the names and the words before oficer?v.
+- Positions 533–668, break before vopros - blocker: needs-physical-access. The correction at g121 gives vopros. A parallel copy is needed for the preceding ten slots and the damaged political clause.
+- Positions 669–750, Sejm and lead-in to pri - blocker: needs-physical-access. The fragments after protiv, including ?vebeniio and ?cna?o, do not identify the subject. No matching text was found in the available editions.
+- Positions 751–822, election sentence - blocker: illegible. Three of the five lost cells in column 2 interrupt the words for election, Senate and majority. Supplied letters remain bracketed.
+- Positions 823–986, meeting and appeal - blocker: needs-physical-access. The cited October report concerns a different meeting. A parallel text is needed to settle the deputy’s name and the wording of the alleged appeal.
+- Positions 987–996, final trace - blocker: too-short. Only xpradsl?d? remains before the break. There is no following context to settle the word or its extent.
 
 ## Escalation
 
