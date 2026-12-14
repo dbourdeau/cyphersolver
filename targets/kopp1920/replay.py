@@ -12,6 +12,7 @@ import csv
 import json
 import random
 import sys
+import subprocess
 import numpy as np
 
 TARGET = Path(__file__).resolve().parent
@@ -118,9 +119,12 @@ def check_6645():
 
 
 def main():
-    read, total = shared.run(TARGET, ['6208', '6644'], sub='telegrams', others=['6645'])
+    read, total = shared.run(TARGET, ['6208', '6644'], sub='telegrams', others=['6645', '6816', '6817'])
     r, n = check_6645()
     shared.check_share(TARGET, read + r, total + n)
+    # The 17 December projections do not enter the measured readings above.
+    supplement = TARGET / 'supplement-771-772'
+    subprocess.run([sys.executable, '-IB', 'replay.py'], cwd=supplement, check=True)
 
 
 if __name__ == '__main__':

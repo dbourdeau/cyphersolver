@@ -102,6 +102,12 @@ the files gives 306 and 13.)
 ## Remaining gaps
 - Keyword of K2 (31 columns) - blocker: needs-physical-access; probably more words of the same poem; Albertelli
   p. 177 and the poem not seen.
+  Candidate wording offered by markprizmic1-source (issue #1999, 12 Dec 2026): EST CHATOYANTES MOMENT DU SOLEIL EST.
+  It reproduces the K2 order exactly (rechecked 13 Dec 2026: 31 letters numbered alphabetically, ties left to right,
+  give the reading order in `decrypt.py`), but it was derived from the order pattern alone, any 31-letter string with
+  the same order pattern gives the same K2, and no source for it was found. It is a fit, not an identification, and is
+  not adopted as the key. A sighting in Albertelli p. 177 or a BCRA poem list, or a second message of the same net whose
+  K2 fits the same words, would settle it. The reading does not depend on it.
 - The 11 words with a received Morse error - blocker: no-key-material; reception errors of 1944, not key errors;
   restored from the sense, as the 1944 decipherer did.
 - Exact SHD shelfmark, and a human check of the letters on the image - blocker: needs-physical-access; only the

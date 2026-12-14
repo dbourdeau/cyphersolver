@@ -22,7 +22,7 @@ e = lambda s: html.escape(str(s), quote=True)
 # columns of the main table: (label, roles counted)
 COLUMNS = [('Solutions', ('solution', 'new cipher with solution')), ('New ciphers', ('new cipher', 'new cipher with solution')),
            ('Verifications', ('verification',)), ('Keys corrected', ('key corrected',)),
-           ('Transcriptions, identifications', ('transcription', 'identification')), ('Pointers', ('pointer',)),
+           ('Transcriptions, identifications, research', ('transcription', 'identification', 'historical research')), ('Pointers', ('pointer',)),
            ('Keys used', ('key or decipherment used',)), ('Earlier solutions', ('prior solution',))]
 # the main table leaves checks and key corrections to the Checkers table below it
 MAIN_COLUMNS = [c for c in COLUMNS if c[0] not in ('Verifications', 'Keys corrected')]
@@ -507,7 +507,7 @@ def page(pages, profiles, reg, dates, version, today):
   <p class="kicker">Contributors &middot; {n_people} people &middot; {n_credits} credits</p>
   <h1>Contributors</h1>
   <p class="sub">The ledger is a shared project. Anyone can add to it: a solution to a cipher already listed, a reading left partial taken further, a new unsolved cipher, a new cipher with its solution, or an independent check of a reading already here. Every write-up names who contributed and whose keys or decipherments it used; this page adds them up.</p>
-  <div class="jump"><a href="contribute.html">How to contribute</a></div>
+  <div class="jump"><a href="contribute.html">How to contribute</a><a href="historians.html">Historical research and publication</a></div>
   <p class="meta">Daniel Bourdeau, Brice Dudout, George Lasry and contributors</p>
 </section>
 
@@ -517,7 +517,7 @@ def page(pages, profiles, reg, dates, version, today):
 {dash}
 
 <h2 id="who"><span class="num">02</span> Who has contributed</h2>
-<p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. A count is the number of targets; click it for the write-ups, or a name for that person&rsquo;s page. <i>Models</i> are the AI models their credits name most often; <i>Last credit</i> is the date of their latest direct contribution. Checks and key corrections have their own table below.</p>
+<p>{"".join(e(c["name"]) + " runs the project (" + str(len(own)) + " of its own targets). " for c in lead)}{len(ranked)} people are credited on {len(credited)} targets; {n_overlap} of those are also among the project&rsquo;s own, credited because a reading there used their key, decipherment or pointer, so the two figures overlap and do not add up to the total. {n_direct} of the credits are direct contributions (a solution, a new cipher, a verification, a key correction, a transcription, an identification, historical research or a pointer to a source); the rest record whose key, decipherment or earlier solution a reading used. A count is the number of targets; click it for the write-ups, or a name for that person&rsquo;s page. <i>Models</i> are the AI models their credits name most often; <i>Last credit</i> is the date of their latest direct contribution. Checks and key corrections have their own table below.</p>
 {table_html(ranked, reg, ''.join(lead_row(c, lead_ents[c["id"]], lead_models, PP.day(lead_last[c["id"]], year=False), lead_sts[c["id"]], today) for c in lead), ctx['models'], last, sts, today)}
 <p class="cmuted">The project lead is scored in the same columns, from three sources: the credits that name them; the project&rsquo;s {len(own)} own targets, done with Claude (a solution when the key was recovered here or a known or matched key was applied, a key correction, transcription or identification when the profile records one as the project&rsquo;s contribution); and the {n_verified} outside solutions checked and filed here, as verifications. Those outside solutions are also counted under their contributors. Catalogue corrections, and readings taken from an existing decipherment, are not scored in any column.</p>
 {('<h3 class="listhead">Direct contributions by month</h3>' + hist) if hist else ''}
@@ -589,6 +589,7 @@ def helpband(pages, profiles, dates=None, today=None):
 {way('further.html', 'Finish<br>It!', ' alt', 'Finish a reading', fn, 'readings left partial', 'A value for a code group, a better reading of a line, a key found in another volume.')}
 {way('archives.html', 'Go<br>Look!', ' arc', 'Visit an archive', na, 'pieces that need an archive', 'A visit, a reproduction order or a library loan, listed by archive.')}
 </div>
+<p class="hb-more"><a class="btn" href="historians.html">For historians &rarr;</a> Help interpret a document and publish the findings.</p>
 <p class="hb-more">Or <a href="contributors.html#verify">check one of {q} readings</a> waiting for an independent check, or <a href="contribute.html#new">send a cipher that is not listed</a>. Every contribution is credited. <a class="btn" href="contribute.html">How to contribute &rarr;</a></p>
 </section>
 <!-- help:end -->'''

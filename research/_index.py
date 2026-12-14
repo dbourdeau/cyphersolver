@@ -55,6 +55,7 @@ OVERRIDE = {
     'catalogue_harvest': 'survey', 'cryptoole': 'survey', 'oldest': 'survey', 'top50': 'survey', 'mtc3': 'survey',
     'siena2308': 'survey',
     'figaro_1887_1888_polyphone': 'contributed',
+    'siena2308': 'survey', 'ww1ciphers_full_cases': 'survey',
     'families': 'analysis', 'keyedit': 'analysis', 'patterns': 'analysis', 'qa': 'analysis',
     'reading_audit': 'analysis', 'routes': 'analysis',
     'central_archives': CROSS, 'chrome_pass_2026-11': CROSS, 'founders_emlo': CROSS,

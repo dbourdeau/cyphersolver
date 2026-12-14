@@ -1,4 +1,4 @@
-# Three SALAMBO telegrams from Viktor Kopp in Berlin to Moscow, 1920
+# SALAMBO telegrams from Viktor Kopp in Berlin to Moscow, 1920
 
 Status: read in part.
 
@@ -11,6 +11,19 @@ Three typed Polish intercepts of Kopp's Berlin–Moscow traffic under the SALAMB
 | [6645](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=120) | 12-07 | 673 · SALAMBO 90749 | Viktor Kopp → Georgy Chicherin, relaying [Łapiński] | 49 of 100 |
 
 In all, 117 of 232 cipher words are read (50.4%). A word counts as read only when the received letters give it with nothing supplied or corrected; transmitted stops count as words (without the three stops of 6645, 46 of its 97 lexical words). Unread stretches count as one hole per L letters, rounded, where L is the mean length of the telegram's read words. `replay.py` measures these figures and checks them against profile.json. Brackets mark supplied or corrected letters and words in both languages.
+
+## A field-post list in two parts, 17 December
+
+[Dispatch 771](supplement-771-772/771.md) appears to match Polish field-post numbers with military units. The second reception closes with `PRODSLED`, short for “continuation follows”. [Dispatch 772](supplement-771-772/772.md) begins `PRODNOMERA`, “continuation of number”. The words that follow are damaged. The shared subject and sequence favor 771 as the antecedent.
+
+| Catalogue | Warsaw I.301.8.660 part 6, PDF pages | Received positions | Working length | Proposed width |
+|---|---|---|---:|---:|
+| 6816, no. 771 | [87–89](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=87) and [93–95](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=93) | 887 and 884 | 888 | 27 |
+| 6817, no. 772 | [89–90](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=89) and [95–96](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=95) | 264 and 219 | 264 | 24 |
+
+Andrew Beling with AI agents collated the copies and proposes both column orders. GPT-6.2 Sol checked the alignments, disputed signs and projections. Daniel Bourdeau's catalogue identified the witnesses. The earlier three readings and their 117/232 word count remain Craig Vander Galien's. Both additions are **decoded, not read**. Their [evidence and replay](supplement-771-772/README.md) keep the transcription alternatives, literal outputs and editorial interpretations separate.
+
+The best priority layout for 771 scored 0.327442. The primary 772 scored 0.153664 and the second copy on that frame 0.189847. All fall below our original 0.35 language-score threshold even though they exceed the corresponding fixed-order shuffle controls. The 771 grid depends on a retrospective deletion. The 772 search adapted its scoring to the preceding dispatch. Refitting with unedited 771 projections also gives the same 772 order. Neither shared layout provides a blind holdout. The exact unit assignments and the missing or extra signs are open.
 
 ## Documents
 
@@ -33,6 +46,9 @@ Run `python3 targets/kopp1920/replay.py` from the repository root with NumPy ins
 The typed lines of 6208 and 6644 were compared with the scans on 11 December 2026. One letter of 6208 differs from the first transcription (RECLI, p. 24, line 2; it gives социалистического); the change is in `telegrams/6208/collation.tsv` and the first transcription is in `telegrams/6208/first/`. 6644's carbon copy on p. 122 repeats the same typing and is not an independent witness.
 
 ## Transcription doubts
+
+- Six signs at 771, compact positions 591–596 - read: all six preserved on the literal tapes, final sign omitted on the fitted grid only. Checked: image, decode, transcription. The service total suggests one surplus position but cannot identify it.
+- Groups of unequal length on pp. 90 and 96 of 772 - read: SLDV, ?ECZRA and TALV on the primary. Checked: image, decode, transcription. The second-only projection leaves unsupported positions masked.
 
 - RECLI (6208, p. 24, line 2, group 11) - read: recli; checked: image, decode, transcription; the third letter is a typed c, which gives социалистического.
 - OGOCI and ESEAS (6208, p. 24, lines 7 and 8) - read: ogoci, eseas; checked: image, decode; the fourth letter of OGOCI is a c open on the right and the first of ESEAS is overtyped; стоп stays bracketed in both places.
@@ -68,7 +84,7 @@ The intercepts are held by the Central Military Archive of the Military Historic
 
 Daniel Bourdeau and the Cyphersolver project catalogued the intercepts. Marek Grajek described the archival collection, and Michael Peterson identifies SALAMBO as a historical system. The columnar solver, Russian corpus and controls come from the 1921 Stomoniakov study by tttzqw with Gemini 4 Carbon; the orders here were fitted separately. [Stomoniakov study](../stomoniakov1921/NOTES.md) · [Grajek](https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57) · [Peterson, *Before BOURBON*](https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf).
 
-AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction: Codex transcribed, fitted and edited the telegrams, Gemini made the independent transcriptions and reviews, and Claude compared the typed lines with the scans. Responsibility for this submission rests with Craig Vander Galien. Please credit him for these readings.
+For the three counted readings, AI tools (Codex, Claude, Gemini) were used under Craig Vander Galien's direction: Codex transcribed, fitted and edited the telegrams, Gemini made the independent transcriptions and reviews, and Claude compared the typed lines with the scans. Responsibility for this submission rests with Craig Vander Galien. Please credit him for these readings.
 
 ## Write-up check (11 December 2026)
 
