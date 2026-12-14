@@ -1,0 +1,223 @@
+{
+ "schema_version": 1,
+ "target": "sudan1913no286",
+ "title": "Sudan Government telegram 286, Erkowit to Stack, 16 May 1913",
+ "documents": [
+  {
+   "id": "286",
+   "read": "not read",
+   "shelfmark": "Durham University Library, Archives and Special Collections, Abbas Hilmi II papers, HIL/65/148",
+   "date": "16 May 1913",
+   "year": 1913,
+   "country": "Sudan",
+   "route": "Governor-General’s office to Stack",
+   "places": {
+    "from": "Erkowit",
+    "to": "Cairo"
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary clerks’ clear copy, HIL/65/153",
+    "partial": false
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphers/286.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Durham University Library IIIF native-size crops",
+    "image_quality": "good",
+    "notes": "Independent AI image readings. See the transcription doubts in NOTES.md for retained variants."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal substitution without word boundaries, twelve attested pairs with two letters unassigned.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "No dedicated nulls in this reconstruction. Every symbol decodes. Some extra letters may be contextual padding and are retained."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary clear copy HIL/65/153, identified in the Durham survey.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling directed the research and local comparison. AI readers transcribed, recovered the keys and checked the replay.",
+  "models": [
+   "December 6 AI reader, model unrecorded",
+   "Sol high (AI image readers and independent collation)"
+  ],
+  "tools": [
+   "replay.py",
+   "../sudan1913/verification/key_test.py",
+   "docs/_validate.py",
+   "recheck.py"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked",
+   "what": "Fitted ten reciprocal swaps on the suffix, 22/24 before the q revision. Added c/z from inspected after the test."
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Original table matched 14/16 on the earlier passage, best shuffled 9.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "sibling key",
+   "what": "This first table did not transfer to the February 1914 telegram, catalogue 2909.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Daniel Bourdeau and an earlier AI collation favored q in xtqxn. The revised table adds d/q. A separate AI pass identified the b in ltbfu before consulting the clear copy. The subsequent znuqo and sxonl choices are retrospective.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 50 tokens, 20 types, en-modern order 4: reading -2.343 per letter; Verdict: too short.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 50,
+   "types": 20,
+   "tokens_per_type": 2.5,
+   "score": -2.343,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.343; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Reciprocal substitution fitted to a separate contemporary plaintext in the same file.",
+  "key_evidence": "The period clear copy and the fit and test passages are identified in NOTES.md. Tests within one telegram do not establish reuse.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Contemporary clear copy HIL/65/153.",
+    "date": "1913",
+    "source": "https://n2t.durham.ac.uk/ark:/32150/t1mh128nf091.html"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Wave 15 Durham survey recorded lead 2900 and identified both clear-copy pairs.",
+    "date": "2026-11-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-11-15_wave15_arabic2"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling with AI agents reconstructed this reciprocal key from the clerks’ copy. The clerks supplied the plaintext.",
+    "date": "2026-12-06",
+    "source": "NOTES.md"
+   },
+   {
+    "who": "bourdeau",
+    "role": "key corrected",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2083",
+    "note": "Identified the straight q in xtqxn and its reciprocal d value in land. An earlier independent AI transcription had also recorded q as an alternative."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "286",
+    "label": "Telegram 286, 16 May 1913",
+    "transcription": "ciphers/286.txt",
+    "decryption": "decryptions/286.txt",
+    "contemporary": "clear/286.txt",
+    "reading": "reading_286.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_markup": ">",
+    "summary": "A telegram forwarded to Stack reports an inspection of government land at Bagtir.",
+    "note": "Seven literal words out of nine in the revised collation, with Hewnson and just supplied from the clerk’s copy. All 50 letters and earlier variants remain available. The 7/9 is descriptive only."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Hewnson and just",
+    "blocker": "workable",
+    "detail": "The key gives hewison and iust. The collation is partly informed by the clear text. Another copy could distinguish spellings and letter shapes."
+   },
+   {
+    "item": "Values of j and k",
+    "blocker": "too-short",
+    "detail": "Neither letter occurs in this ciphertext. No exchange is assumed for them."
+   }
+  ],
+  "notes": "Key reconstruction only. The separate contemporary copy supplies the prose. The key output has several discrepancies and no independent reading is claimed."
+ }
+}

@@ -1,13 +1,13 @@
 {
  "chain_id": "88v.10",
- "label": "by-eye key from the compiler's plaintext, not independently confirmed",
+ "label": "by-eye key from the compiler's plaintext; signs 27, 28 and 42 corrected 13 Dec 2026 from the parallel verse in al-Durr al-farid (issue #2070, cameronswendt)",
  "signs": 44,
- "letters": 43,
- "plaintext_cipher_form": "مشعوفه بخلافي لو اقول لها يوم العذير لقالت ليله ال?ار",
+ "letters": 44,
+ "plaintext_cipher_form": "مشعوفه بخلافي لو اقول لها يوم الغدير لقالت ليله الغار",
  "plaintext_record": "مشعوفة بخلاي لو اقول لها يوم العذير [?] اقالت / لسنة [?] انا [?] ...ر [?]",
  "cipher_lines": {
   "88v_l10": "S1 S2 S3 S4 S5 S6 | S7 S8 S9 S10 S5 S11 | S9 S4 | S10 S12",
-  "88v_l11": "S4 S9 | S9 S6 S10 | S11 S4 S1 | S10 S9 S3 S13 S11 S14 | S9 S12 S10",
+  "88v_l11": "S4 S9 | S9 S6 S10 | S11 S4 S1 | S10 S9 S16 S13 S11 S14 | S9 S12 S10",
   "88v_l12": "S9 S15 | S9 S11 S9 S6 | S10 S9 S16 S10 S14 |"
  },
  "shapes": [
@@ -25,7 +25,7 @@
   },
   {
    "label": "S3",
-   "description": "plain upright cup",
+   "description": "plain upright cup, no dot (sign 3 only)",
    "crop": "output/ljs51/crops/eye_88v.10/88v_l10.png",
    "position": 3
   },
@@ -85,7 +85,7 @@
   },
   {
    "label": "S13",
-   "description": "inverted T",
+   "description": "inverted T (dal, not dhal, since 13 Dec 2026)",
    "crop": "output/ljs51/crops/eye_88v.10/88v_l11.png",
    "position": 12
   },
@@ -103,7 +103,7 @@
   },
   {
    "label": "S16",
-   "description": "upright cup with a distinct dot inside",
+   "description": "upright cup with a dot: above it at sign 27, inside it at sign 42",
    "crop": "output/ljs51/crops/eye_88v.10/88v_l12.png",
    "position": 9
   }
@@ -294,15 +294,15 @@
   [
    "88v_l11",
    11,
-   "S3",
-   "ع",
+   "S16",
+   "غ",
    7
   ],
   [
    "88v_l11",
    12,
    "S13",
-   "ذ",
+   "د",
    7
   ],
   [
@@ -400,7 +400,7 @@
    "88v_l12",
    9,
    "S16",
-   null,
+   "غ",
    10
   ],
   [
@@ -426,7 +426,7 @@
    "ش": 1
   },
   "S3": {
-   "ع": 2
+   "ع": 1
   },
   "S4": {
    "و": 4
@@ -456,7 +456,7 @@
    "ق": 2
   },
   "S13": {
-   "ذ": 1
+   "د": 1
   },
   "S14": {
    "ر": 2
@@ -464,12 +464,14 @@
   "S15": {
    "ت": 1
   },
-  "S16": {}
+  "S16": {
+   "غ": 2
+  }
  },
  "measures": {
   "signs_total": 44,
   "letters_total": 43,
-  "aligned_pairs": 43,
+  "aligned_pairs": 44,
   "shapes": 16,
   "singleton_shapes": 6,
   "repeated_occurrences": 38,
@@ -478,23 +480,8 @@
   "letters_with_two_or_more_shapes": {}
  },
  "red_check": null,
- "verdict": "partly consistent: all repeated signs keep one value; the dotted cup in the final word has no second example. The damaged line gives ليلة الـ؟ـار.",
- "notes": "The right-to-left sign counts are 16, 17, 11. The apparent letters join in the خ-sign of بخلافي. The small crossed loop after ل ق out in the left margin of l.11 supplies the ا of لقالت; the last two signs continue on l.12. The next four signs are ل ي ل ه and the last five are ا ل [dotted cup] ا ر. A medial-radical dotted form of the plain cup = ع would give الغار, but the mark occurs only once and the damage removes the letter body. The dots of the previous العذير/الغدير are ambiguous. Retain the lacuna. The letters ة/ه and ى/ي are normalized.",
- "fit_against_record_wording": {
-  "notes": "بخلاي misses the caret = ف in the six-sign word. The first sign of لقالت matches ل in لو/لها, not ا. The damaged second line has two intact cipher groups of 4 and 5 signs. Its final singleton prevents confirmation of the complete word."
- },
- "unresolved_positions": [
-  {
-   "line": "88v_l12",
-   "position": 9,
-   "sign": "S16",
-   "word_index": 10,
-   "context": "ليلة الـ؟ـار",
-   "candidates": [
-    "غ (possible الغار)",
-    "unknown"
-   ],
-   "evidence": "The singleton cup carries a clear internal dot. The undotted cup takes ع twice. The clear copy on 89r l.2 loses the corresponding letter body at the tear; a residual dot does not establish the letter."
-  }
- ]
+ "verdict": "consistent: all repeated signs keep one value and all 44 signs have a value. Signs 27 and 42 (the dotted cup, غ) and sign 28 (د) are corrected from the by-eye key (ع, no value, ذ), which came from the compiler's clear copy: the pattern of repeated signs matches one 44-letter stretch of al-Durr al-farid, entry 13,732, in 2,854,852 windows (issue #2070). The damaged clear copy on 89r l.2 is filled from that verse, not read from the page.",
+ "notes": "The right-to-left sign counts are 16, 17, 11. The apparent letters join in the خ-sign of بخلافي. The small crossed loop after ل ق out in the left margin of l.11 supplies the ا of لقالت; the last two signs continue on l.12. 13 Dec 2026 (issue #2070, cameronswendt): the cup at sign 27 carries a dot above it and the cup at sign 42 a dot inside it, both apart from the dot of the neighbouring upright stroke; sign 3 is a plain cup. Reclassified, the repeat pattern of the 44 signs matches exactly one place in the 2,854,895 letters of the OpenITI text of al-Durr al-farid (Ibn Aydamur al-Mustaʿsimi, d. 710 AH), the verse مشعوفة بخلافي لو أقول لها يوم الغدير لقالت ليلة الغار (entry 13,732). The other four groupings of the three cups give no match. 41 of the 44 letters agree with the by-eye key built from the compiler's clear copy, which was no input to the match. The clear copy as transcribed has العذير (ع, ذ), differing from الغدير only in dots, which the record called unclear. The anthology was chosen after the verse was found, so the single match shows the fit, not the chance of finding it. Whether the verse is the compiler's own is not known. Dots on signs 27 and 42 checked by eye on the 1,800-px derivative of image 0181 (library/detail), not on the master TIFF.",
+ "fit_against_record_wording": {"notes": "بخلاي misses the caret = ف in the six-sign word. The first sign of لقالت matches ل in لو/لها, not ا. The damaged second line has two intact cipher groups of 4 and 5 signs; its last word ليلة الغار is now supplied by the parallel verse. The record reads العذير where the key gives الغدير (dots only)."},
+ "unresolved_positions": []
 }

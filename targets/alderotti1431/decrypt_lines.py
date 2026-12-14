@@ -35,7 +35,7 @@ for name in sys.argv[1:]:
         out.append(f'{m.group(1)} ' + ''.join(res))
     (here / f'decryption_{doc}.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
 with open(here / 'validation.tsv', 'w', encoding='utf-8') as f:
-    f.write('# model: it-cinquecento\n# source: transcription_R3769.txt, transcription_R3770.txt through key.tsv (decrypt_lines.py)\n')
+    f.write('# model: it-cinquecento\n# source: ' + ', '.join(sys.argv[1:]) + ' through key.tsv (decrypt_lines.py)\n')
     f.write('# note: settled sign names; unlisted and illegible signs unread; dotted crosses read R (frozen rule)\n')
     for t, r in val: f.write(f'{t}\t{r}\n')
 print('ok', len(val), 'tokens')

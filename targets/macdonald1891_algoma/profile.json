@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "target": "macdonald1891_algoma",
+  "title": "Macdonald to Van Horne, 13 May 1891 · the missing syllable in Algoma",
+  "documents": [
+    {
+      "id": "557813",
+      "read": "read",
+      "date": "13 May 1891",
+      "year": 1891,
+      "country": "Canada",
+      "language": "English",
+      "shelfmark": "Library and Archives Canada, Sir John A. Macdonald fonds, MG 26 A, p. 42, e008468095 (557813)",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 29,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://data2.archives.ca/e/e339/e008468095.jpg",
+        "notes": "Letterbook press copy. The abbreviated month is expanded. Cancelled material is located but excluded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Robert Slater’s Telegraphic Code, 1888. Add Matthew Brown’s 1013 to the cipher row, wrapping after 25000.",
+    "symbol_kind": "letters",
+    "diacritics": {
+      "used": false
+    },
+    "key_order": "alphabetical",
+    "distinct_symbols": 27,
+    "word_division": "kept",
+    "homophones": {
+      "used": false
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "nomenclator": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "used": true,
+      "where": "Matthew Brown’s sheet, 557813, published via Klaus Schmeh in 2021. Brown gives the key and 28 of 29 words. The ninth position is blank in both rows. https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0"
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "published reading"
+    ],
+    "attack": "published key",
+    "tools": [
+      "Slater 1888 print and row index",
+      "replay.py"
+    ],
+    "human_role": "Craig Vander Galien directed the work. The image readings and checks were made by AI.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Claude Opus 5.5"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "literature search",
+      "what": "Started from Matthew Brown’s dated entry and compared the dispatch at Undeciphered.ca.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Read the whole press copy with Brown’s text known. Compared launching, lancing and lunching. The address and signature settle the direction.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Checked the three spellings against Slater. Only Launching has an entry. Brown’s +1013 gives Maw and reproduces the other 28 groups.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "All Go Maw spells Algoma by sound. So for the Soo supports the place. The wording These Division is retained.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 29 tokens, 27 types, en-modern order 4: reading -2.128 per letter; Verdict: too short.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "en-modern",
+      "file": "validation.tsv",
+      "tokens": 29,
+      "types": 27,
+      "tokens_per_type": 1.07,
+      "score": -2.128,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "claimed per-occurrence score -2.128; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+    },
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Brown already gives the Slater offset for this exact document. Only the ninth word and the direction are amended here.",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "brown",
+        "role": "prior solution",
+        "date": "2021",
+        "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0",
+        "note": "Published the reading of all but the ninth group."
+      },
+      {
+        "who": "brown",
+        "role": "key or decipherment used",
+        "date": "2021",
+        "source": "https://docs.google.com/spreadsheets/d/11pTqYziadc-C-Qvfzzqve-0Ho_ifUOAdGVIhZy5-lFo/edit#gid=0",
+        "note": "Identified Slater and the +1013 decoding offset for this wire."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Amendment only. Supplied launching → Maw, proposed All Go Maw = Algoma and corrected the direction from the press copy."
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "source": "https://undeciphered.ca/ciphers/macdonald-1891-05-13-lac557813/",
+        "note": "Indexed the prior reading and the archive record."
+      }
+    ],
+    "class": "read",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts the Slater words inside ⟦⟧ in reading.txt. The proposed place names are glosses and do not enter this count.",
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "557813",
+        "label": "Library and Archives Canada, Sir John A. Macdonald fonds, MG 26 A, p. 42, e008468095 (557813)",
+        "state": "read",
+        "reading_review": {"grade": "A", "by": "PR review of #2060 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "reader_kind": "model", "independent": true, "note": "Read reading.txt against the LAC p. 42 image and Slater: 29 Slater rows reproduce the 29 words; sentence is coherent telegraphese ('transport be ordered for All Go Maw ... these division'); ninth word launching confirmed legible on the image and in Slater (13014 to 14027)."},
+        "language": "en",
+        "cipher_markup": "⟦⟧",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "summary": "Macdonald urges an order for transport for Algoma. The superintendent will do nothing without an order from headquarters.",
+        "cipher_words": 29,
+        "holes": 0,
+        "read_share": 1.0
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "The purpose of the transport and Birmingham’s full name",
+        "blocker": "too-short",
+        "detail": "The wire supplies neither. No active code word is missing."
+      }
+    ],
+    "notes": "Matthew Brown supplied the prior solution and key. Prabal Gupta’s catalogue indexes the wire. Craig Vander Galien directed the amendment. OpenAI GPT-6.3 Astra compared the press copy with Brown’s text and tested the ninth word. Claude Opus 5.5 transcribed the image, checked the neighbouring dates and tested the alternatives in Slater. GPT-6.3 Astra collated the 29 pairs with the index and prepared the replay. All image checks were by models."
+  }
+}
