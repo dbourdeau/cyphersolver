@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "target": "radioservice1920",
+  "title": "Two Soviet radio-service messages: Zvezda II no. 49 (21 November 1920) and Zurnal no. 2 (2 December 1920)",
+  "documents": [
+    {
+      "id": "zvezda-49",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.655 part 4, PDF pp. 74 (typed copy, Dow. 4 Armii Oddz. II no. 2583/2) and 85 (handwritten, Pluton Radiotelegraficzny no. 7, L. dz. 2933); further copies pp. 69, 73, 86, 89-91 not used",
+      "date": "21 November 1920, 20:30",
+      "year": 1920,
+      "country": "Soviet Russia (Western Front radio)",
+      "route": "Radio-service message of the Zvezda II net, station 9VR to 1AP, signed Ignatovich",
+      "pages": 2,
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "CAW I.301.8.655 part 4 p. 87: the message deciphered group by group by the Polish analysts (pair values with the Cyrillic letter under each, red corrections), to the closing word 'ноября'. The 13 Dec audit lists p. 87 for its first three triples.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 108,
+        "unit": "letters",
+        "measured": true,
+        "file": "zvezda49_groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Contributor's merged list of 36 groups in issue #2188 (Maksym Sniezhko), from pp. 74 and 85; p. 74 re-read from the scan at intake, p. 85 read at 100 dpi (5/3 and 7/1 uncertain).",
+        "image_quality": "fair",
+        "notes": "Typed copy p. 74 has 563366 twice and several mistyped groups; handwritten copy p. 85 writes 3 and 5, 1 and 7 alike. Where copies differ the contributor kept the value whose pairs fall in the table (20 groups differ between the merged text and a copy)."
+      }
+    },
+    {
+      "id": "zurnal-2",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.655 part 4, PDF pp. 51 (handwritten, Pluton Radiotelegraficzny no. 8, 'Nr 43 2/12 13.35') and 54 (typed tape via the Third Army, ldz 1452); also p. 52 (typed tape with pencil Cyrillic) and p. 55 (not used)",
+      "date": "2 December 1920, 09:53",
+      "year": 1920,
+      "country": "Soviet Russia (3rd Army radio)",
+      "route": "Radio-service message of the 3rd Army radio, station 9CF to 0CF, enciphered by Nikitin",
+      "pages": 2,
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "CAW I.301.8.655 part 4 p. 52: the typed tape of the same message with the Russian plaintext in pencil under the groups, struck through in red.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 162,
+        "unit": "letters",
+        "measured": true,
+        "file": "zurnal2_groups.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Contributor's list of 54 groups from p. 51 in issue #2189 (Maksym Sniezhko), checked against the scan for all 54 groups; p. 54 checked for its five differences and one missing group.",
+        "image_quality": "good",
+        "notes": "p. 51 is a clear hand; p. 54 is a typed tape with five one-digit reception slips and lacks group 286625."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Each Russian letter is a two-digit pair 01-29 from a table built from a key word (ZVEZDA, ZHURNAL); a six-digit additive (245013 and 310542, alternating by group) is added to each three-pair group, and the pairs are subtracted mod 100 to decrypt. In Zurnal the two additive halves are interchanged from group 16.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "6",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 29,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "notes": "Two tables (different key words), one additive. The maintainers asked for the two messages to be one folder; a strict one-key-one-entry reading would split them."
+  },
+  "conditions": {
+    "inputs": [
+      "images",
+      "transcription",
+      "key from archive"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Maksym Sniezhko (@ragEWHeG) transcribed the groups, matched the tables and the additive from the Polish book of solved keys, and read the texts (issues #2188 and #2189). The repository checked the decode and the transcription.",
+    "models": [
+      "not stated by the contributor"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13",
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "after reading",
+      "used": false,
+      "where": "CAW I.301.8.655 part 4 p. 87 (Zvezda worksheet with letters) and p. 52 (Zurnal pencil plaintext). Found at intake, after the contributor's reading; whether he used them is not stated (asked)."
+    }
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "The contributor transcribed the handwritten and typed copies of Zvezda no. 49 (pp. 74 and 85) and Zurnal no. 2 (pp. 51 and 54) and merged the Zvezda copies by fit to the table.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "what": "The contributor built the ZVEZDA and ZHURNAL tables from the key words by the route of the Polish book of solved keys (CAW I.301.8.631 part 1 p. 80), checked them against the book's sheets (Zvezda: 17 of 21 filled cells; Zurnal: 29 of 29) and took the additive 245013/310542 from the book. The repository did not open the volume.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "The contributor read both texts as lists of radiogram numbers with the operators' names, restoring slips and leaving {Ж}, {СКА}, {РС} open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Intake check by an AI agent for the maintainers: reproduced every group decode (decode.py): Zvezda merged 107 of 108 pairs in the table, p. 74 104, p. 85 103; Zurnal p. 51 162 of 162 with the additive halves interchanged from group 16, 74 of 162 without it; p. 54 155 of 159. Read pp. 51, 52, 54, 74, 85, 87 on the scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Found the 1920 Polish decipherments in the same file: the pencil plaintext on p. 52 (Zurnal) and the letter worksheet on p. 87 (Zvezda). No print search.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "A complete Polish decipherment of each message is in the same PDF (p. 87 for Zvezda, p. 52 for Zurnal); the repository reproduced the decode with the book's tables and additive as the contributor reports them. Whether the contributor used the 1920 pages is not stated.",
+    "key_evidence": "Tables built by rule from key words named in the headings; 107 of 108 and 162 of 162 pairs fall in 01-29 (29% for a random pair); the 1920 worksheet (p. 87) and pencil (p. 52) agree where compared.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "contemporary decipherment"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ragewheg",
+        "role": "new cipher with solution",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2188",
+        "note": "Zvezda II no. 49: transcription of both copies, the ZVEZDA table and additive, and the reading; credited as Maksym Sniezhko (@ragEWHeG) at his request."
+      },
+      {
+        "who": "ragewheg",
+        "role": "new cipher with solution",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2189",
+        "note": "Zurnal no. 2: transcription of both copies, the ZHURNAL table, the additive with its half-period interchange, and the reading."
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "The Polish analysts' 1920 decipherments in the same file: the worksheet on p. 87 (Zvezda) and the pencil plaintext on p. 52 (Zurnal)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The Polish book of solved keys, CAW I.301.8.631 part 1 (rule p. 80, sheets pp. 25, 27, 38), as the contributor reports it; not opened here."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "20 Zvezda groups where p. 74, p. 85 and the merged text are not all equal",
+        "blocker": "workable",
+        "detail": "Compare pp. 69, 73, 86, 89-91; re-read p. 85 at full resolution."
+      },
+      {
+        "item": "Zvezda 'Ж' and the cut-off last word (pair [91])",
+        "blocker": "too-short",
+        "detail": "One letter and a truncated word with no context."
+      },
+      {
+        "item": "Zurnal opening СКА and closing РС",
+        "blocker": "too-short",
+        "detail": "Abbreviations with no context; the p. 52 pencil gives the same letters."
+      },
+      {
+        "item": "Zurnal p. 55 and letter-by-letter comparison with the p. 52 pencil",
+        "blocker": "workable",
+        "detail": "Not done."
+      },
+      {
+        "item": "tables and additive against the book of solved keys",
+        "blocker": "workable",
+        "detail": "CAW I.301.8.631 part 1 pp. 25, 27, 38, 80 not opened here."
+      },
+      {
+        "item": "strict word counts of both readings",
+        "blocker": "workable",
+        "detail": "Neither is recounted; by the contributor's marks the Zurnal reading has 7 marked words of 32 plus unmarked restorations."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "zvezda-49",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "zvezda49_groups.tsv",
+        "decryption": "decryption_zvezda49.txt",
+        "reading": "reading_zvezda49.md",
+        "translation": "translation_zvezda49.md",
+        "summary": "A radio-service message of 21 November 1920 consisting of radiogram numbers (408, then 484, 370, 470 and 461) and the name Ignatovich, in the contributor's reading.",
+        "note": "About 21 words, of which the decode gives all but one letter (Ж, meaning not understood), one restored letter (сем[ь]) and a cut-off last word; the numbers as radiogram numbers are the contributor's interpretation. Not counted under the read bar until the copies are compared.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2188 and #2189 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Reran decode.py on the merged groups (107 of 108 pairs in the table) and read the Russian numerals against the decode: one short coherent message with a letter, a restored letter and a cut-off word open."
+        }
+      },
+      {
+        "doc": "zurnal-2",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "zurnal2_groups.tsv",
+        "decryption": "decryption_zurnal2.txt",
+        "reading": "reading_zurnal2.md",
+        "translation": "translation_zurnal2.md",
+        "summary": "A radio-service message of 2 December 1920 from the 3rd Army radio listing the communications of 1 December (nos. 370, 449, 408), a number 197, the chief of radio Mikhaylovsky and the enciphering clerk Nikitin.",
+        "note": "About 32 words; the opening СКА and closing РС are open and three words (связ, дроб, восем, сем) lack their final letter in the decode; the pencil plaintext of 1920 is on p. 52 of the same file.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2188 and #2189 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Reran decode.py on the 54 groups of p. 51 (162 of 162 pairs in the table with the half interchange): the decode reads as one coherent short message in Russian; the interpretation of the numbers as radiogram numbers is the contributor's."
+        }
+      }
+    ],
+    "key_file": [
+      "key_zvezda.tsv",
+      "key_zurnal.tsv"
+    ]
+  }
+}

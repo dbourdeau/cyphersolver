@@ -1,0 +1,118 @@
+{
+ "name": "5892",
+ "method": "OCR screen",
+ "item": 493,
+ "pages": "59",
+ "source_pdf_sha256": "77695ffbbf5e3c4404d287f33c992b070beb9d0e9db531d7e5be359b668ee35a",
+ "signs": 168,
+ "train": 101,
+ "reserve": 67,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -3.920230750990386,
+   -4.311751506221828
+  ],
+  "BZBK": [
+   -2.1940316625750893,
+   -2.278785939092067
+  ],
+  "UTLH": [
+   -4.295351086276592,
+   -4.345450908390443
+  ],
+  "ZFLH": [
+   -4.360037306747814,
+   -4.3008684249066595
+  ],
+  "JKGM": [
+   -4.1916500353577115,
+   -4.13941269935067
+  ],
+  "CEED": [
+   -4.465033419061415,
+   -4.2886546369808825
+  ],
+  "RBHD": [
+   -4.310905513639497,
+   -4.112064617783276
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 31.20673751831049,
+ "target": {
+  "observed": [
+   -2.278785939092067,
+   -2.278785939092067
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -2.940320711527298,
+  "null_mean": -3.3809132719211132,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "EEZA",
+  "zero": false,
+  "margin": 60.07726933062068,
+  "correct": 67,
+  "legible": 67,
+  "null": {
+   "observed": [
+    -1.8931571652195347
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.0608033976003304,
+   "null_mean": -3.5450154140950376,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "hastaestosmomentoso",
+   "amnadasemehacomunicado",
+   "aral",
+   "qreanudacionde",
+   "renciasesperrehas",
+   "amana",
+   "aalasonc",
+   "esah",
+   "tinuangu",
+   "andos",
+   "lencio",
+   "reagralscottsolicitandomediga",
+   "podremosreanudarlasplaticas"
+  ],
+  "BZBK-": [
+   "hastaestosmomentoso",
+   "amnadasemehacomunicado",
+   "aral",
+   "qreanudacionde",
+   "renciasesperrehas",
+   "amana",
+   "aalasonc",
+   "esah",
+   "tinuangu",
+   "andos",
+   "lencio",
+   "reagralscottsolicitandomediga",
+   "podremosreanudarlasplaticas"
+  ]
+ }
+}
