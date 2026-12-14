@@ -60,8 +60,10 @@ Line 1 gives "ЧАНОЗНАТЖНАНП" and does not segment into Old Russian.
 
 ## Escalation
 
-- Siblings: other Glagolitic notes in Novgorod-Pskov books (2009 survey nos. 47-51; Lavrentii in RGADA Tip. 110, f. 104r) could
-  show this scribe's or this milieu's letter forms. Not checked.
+- Siblings: the drawn copy of the Sin. 478 note (Gorskii-Nevostruev otd. II ch. 2, 1859, p. 48,
+  [archive.org n65](https://archive.org/download/opisanieslavjanskihrukopisejmoskovskojsi10/page/n65.jpg); 'спаси г(оспод)и пом...')
+  was compared: + is А there too, but another copyist and hand, so it settles none of the line-1 signs. The other notes of the
+  2009 survey (nos. 47-51; Lavrentii in RGADA Tip. 110, f. 104r) are not checked.
 - Clear pages: the f. 212v colophon (Леоукыи) is in Cyrillic; no Glagolitic of his elsewhere is recorded.
 - Known keys: the Glagolitic alphabet itself; the four transformations above.
 - Print: Gorskii-Nevostruev 1917, Speranskii 1929, Svodnyi katalog 1984 and the 2009 survey all leave it unread.
