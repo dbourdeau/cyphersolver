@@ -181,6 +181,14 @@
         "state": "read in part",
         "summary": "The selections include Catalan headings, two Spanish references to musk, and the partly enciphered Spanish version of Kircher's account of marbled paper. The manuscript closes that account by naming Kircher and referring to experience.",
         "read_share": 0.818627,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2110 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read reading.md as Spanish/Catalan: the no. 992 sentences (Kircher's remark, jasper paper) and the Catalan recipe headings are coherent; replay.py gives 167/204 exact slots (142 published key, 25 local 7/8 exchange). BiPaDi image of p. 503: 'de otra 8172r1' reads manera only with 8=m, 7=n, as claimed. Most hits are one printed-antecedent passage. Other images not opened. B."
+        },
         "cipher_words": 204,
         "holes": 37
       }
