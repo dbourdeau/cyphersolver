@@ -1,0 +1,23 @@
+# Prior publication and key checks · 13 December 2026
+
+No earlier reading of Gobernación 17 was identified. [Enrique Arriola’s *La rebelión delahuertista*](https://books.google.com/books?id=UcBHY5xetNQC&pg=PA27) discusses the military orders of 1 November. Searches within the volume for *Colunga*, *complot* and *fuero militar* returned no matches. The search within [*Democracy in Mexico*](https://books.google.com/books?id=nfK7PLPIcrUC) did not reproduce the feed hits for the jurisdiction and missing-key phrases. The complaint and denial listed in NOTES concern the controversy but do not supply a clear text of the question.
+
+## Published correspondence and full text
+
+Searched the [Google Books volume feed](https://books.google.com/books/feeds/volumes) and [Internet Archive full text](https://archive.org/search?sin=TXT) with each phrase below. The Books v1 API was quota-blocked (HTTP 429). The Atom feed worked. Its first 20 entries per query can include loose matches. Candidate passages were checked with SearchWithinVolume. Full page images and the complete print record remain unchecked. The Internet Archive returned no results for these queries. Both services returned results for the control `"Álvaro Obregón"`.
+
+- 8575 · `"que atribuyen un complot al jefe de la guarnición"`
+- 8575 · `"por no tener clave" "fuero militar" "Colunga"`
+- 8575 · `"autoridades judiciales del fuero militar" "complot" "Guarnición"`
+- 8575 · `"que mi opinión concuerda con la de dicho funcionario"`
+
+Checked the [FAPECFT Boletín index](https://fapecft.org.mx/public_boletin.html) and searched selected issues. A fresh OCR pass on nos. 13, 24, 66 and 105 looked for serials, opening groups, names and Spanish fragments, supplementing the earlier screen of nos. 1, 8, 12, 13, 23, 24, 38 and 105. [No. 66, pp. 11–12](https://fapecft.org.mx/media/boletin66.pdf#page=11) discusses Amaro’s command and the succession. [No. 13](https://fapecft.org.mx/media/boletin13.pdf#page=18) includes other cipher correspondence. No matching edition was identified in this selection. Faint type and handwriting can escape OCR.
+
+## Archive, indexes and repository
+
+- The [catalogue sweep](../../research/sweep_2026-12-12_colunga/README.md) and [Daniel Bourdeau’s vetting with Codex](../../research/vetting_2026-12-12_dbourdeau_colunga/vetting.json) document searches for 8575 (`16 32 59 03 21 62 71 04`), date, parties and file. Their DECODE, Cryptoole, Satoru Tomokiyo (Cryptiana), George Lasry (GL list), Cryptologia and HistoCrypt checks identified no matching reading. These are attributed checks. The literature has been revisited as above.
+- The internal review screened the 154 pages in UNM 6695, 6696 and 6697 and compared the target impressions. No matching key sheet or interlinear decipherment appeared. The [inventory 1238 table](https://econtent.unm.edu/digital/api/collection/fapecft/id/7272/download#page=3) starts at 10, excluding observed smaller pairs. Clave Enrique expects 01–27. Earlier four-row tables such as RBHD, BZBK and QJSV do not fit the complete message.
+- Zenodo records and depositor queries `"FAPECFT"`, `"Obregón" AND "cipher"`, `"Obregón" AND "descifrado"`, `creators.name:"Lasry, George" AND "Mexico"` and `creators.name:"Bourdeau, Daniel" AND "Obregón"` returned no hits.
+- GitHub, dbourdeau/cyphersolver. Checked current target profiles, notes and known tables. Screened all 119 open PRs and 1,249 issues and PRs updated since 29 November at 22:53 UTC, plus title, body and comment searches through 13 December. Terms included the catalogue numbers, 6695–6697, OBKX, RBG, AMIO, FAPECFT, Obregón, Amaro, Gutiérrez and Colunga. [#2206](https://github.com/dbourdeau/cyphersolver/pull/2206) added the leads. [#1854](https://github.com/dbourdeau/cyphersolver/pull/1854) covers the 14 November alphabetic Serrano wire in UNM 6699. [#1861](https://github.com/dbourdeau/cyphersolver/pull/1861), [#1883](https://github.com/dbourdeau/cyphersolver/pull/1883) and [#1893](https://github.com/dbourdeau/cyphersolver/pull/1893) concern other tables and earlier years. No existing AMIO target or competing solution was identified.
+
+No matching edition was located. A separate draft in the Interior Ministry or Procurador’s files could settle the proposed repairs. Those papers have not been physically examined. No priority claim is made.
