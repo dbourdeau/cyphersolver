@@ -2,7 +2,7 @@
 
 Status: in progress (key recovered from the ciphertext alone by the contributor, with zero glosses; replayed here; the
 decode cut into words and counted: 778 of 1,075 cipher words read, 72.4%. Round of 14 Dec 2026: image-only transcription
-fixes and a key revision bring it to 858 of 1,075, 79.8%; read in part, with workable gaps)
+fixes and a key revision (revised key, glosses in view) bring it to 858 of 1,075, 79.8%; read in part, with workable gaps)
 
 Stockholm, Riksarkivet, *Diplomatica Muscovitica, Diplomatica Cosacica*, SE/RA/2113/2113.2/1a (1654-1721), image series
 40006078 (manifest `https://lbiiif.riksarkivet.se/arkis!40006078/manifest`, which answers without a login). Twenty pages of
@@ -99,10 +99,16 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 |---|---|---|
 | baseline (blind key, his transcription) | 778 (72.4%) | 297 |
 | image-only fixes, blind key | 811 (75.4%) | 263 |
-| image-only fixes, revised key | **858 (79.8%)** | 145 |
+| image-only fixes, revised key (glosses in view) | **858 (79.8%)** | 145 on 1,003 words (217 on 1,075) |
 
   67 words of the baseline cut are null clusters under the revised key and are not counted as words any more
   (`replay/dropped_null_words.tsv`); on the 1,003 words left, 858 read (85.5%).
+- **The two denominators** (`python3 replay/score_on_1075.py`, case b). The share of record stays on the original
+  1,075 words: 858 read, so 217 counted as holes in `profile.json`. Under the revised key the text has 1,003 words:
+  1,075 - 67 pure null clusters - 1 phantom group (#99?) - 4 net word merges and splits = 1,003, with 145 holes. The
+  same 72 words account for the difference in holes: 217 = 145 + 67 + 1 + 4.
+- **Which figure is which.** Ciphertext-only (Kvant's blind key): 72.4%, and 75.4% with the image-only fixes. The
+  79.8% is with the revised key, glosses in view.
 - **Duplicates check** (`python3 replay/score_key_on_duplicates.py`, no gloss used): the 12 aligned passages of
   069-075 and 087-092 decoded with each key; each key change is enabled only if its code occurs outside the pages held
   out. Holding out both copies, the two decodes agree more closely in 11 of 12 passages, 1 unchanged, 0 worse. This is a
