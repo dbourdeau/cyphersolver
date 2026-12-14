@@ -1,0 +1,11 @@
+# Earlier reading of HCPortal 919
+
+[JOPPA5’s partial solution](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-919/SOLUTION.md) and [notes](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-919/NOTES.md) of 3 November 2026 identify the invented alphabet and give the opening salutation, thanks and several isolated words. JOPPA5 supplied the curled g shapes and proposed k and a. Those results were known before this reading. The extension adds u, w, o, v, tentative ö and the forked g, and connects the text of lines 4–22.
+
+## Searches on 12 December 2026
+
+[Cyphersolver 5310](https://cyphersolver.com/solve/5310.html) describes the open material. The catalogue and 8 December research sweeps, including the postcard screen, were checked against the target folders. The GitHub check covers open pull requests and the titles and bodies of issues and pull requests updated since 28 November. It excludes comments. The search used 5310, HCP 919, Bensberg, Leutersdorf, Emmy Kr and Schmatz. The main branch of [JOPPA5/hcsolve](https://github.com/JOPPA5/hcsolve/tree/48e850e25723f701fed87fd7fec1f8c95861aee6) was checked for further work.
+
+The [public DECODE index](https://github.com/dbourdeau/cyphersolver/blob/main/research/venice_milan_decode/series.txt) matches postcard_026 by filename. Restricted transcriptions were unavailable. Searches of the Lasry map and Cryptoole index, the catalogue's prior-art checks and a site search of Tomokiyo's Cryptiana by Bensberg, Dederding and Salmen yielded no additional edition. The search included [Schrödel's HistoCrypt paper](https://doi.org/10.3384/ecp183166), [Sunniva Aanje's thesis](https://www.cryptool.org/media/publications/theses/BA_Sunniva-Aanje.pdf), Google Books, Zenodo and DataCite's Zenodo records. Queries included “Emmy Kr”, “Bensberg 1908” and “deinem treuen Schmatz” with “Mieze”.
+
+A separate check of the [HCPortal register](https://ai.hcportal.eu/register/) during review received HTTP 466 and stopped. The public JSON list checked on 12 December had no entry for 919. No earlier edition of the additional text surfaced in these searches. The indexes have incomplete coverage and priority remains uncertain.
