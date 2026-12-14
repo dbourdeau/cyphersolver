@@ -160,7 +160,10 @@
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "The 21-sign graphic alphabet and 74 nomenclator entries were extracted strictly from marginally-glossed cipher dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 1666-1667) and applied without modification to bare #2542 (77/83 = 92.77% mechanically decoded; RFC 3161 holdout lex 0.8226, z = +5.59, 0/200 -> VALIDATED).",
-  "key_evidence": "Pre-registered DigiCert RFC 3161 holdout (verification/RESULT_v1.json): Klingenberg-1666 graphic alphabet + articles on raw blind #2542 achieves lex 0.8226 vs 200 controls best 0.5000 (z = +5.59, 0/200) -> VALIDATED.",
+  "key_evidence": "External sibling key extracted strictly from marginally-glossed dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 11 spreads) and validated out-of-sample via pre-registered DigiCert RFC 3161 holdout (verification/RESULT_v1.json): Klingenberg-1666 graphic alphabet + articles on raw blind #2542 achieves lex 0.8226 vs 200 controls best 0.5000 (z = +5.59, 0/200) -> VALIDATED.",
+  "fraction_read": 0.928,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "77 of 83 non-deleted cipher tokens (92.77%) and 32 of 38 cipher words (84.2%) mechanically decoded via verify_replay.py using the external Klingenberg Journal A key.",
   "first_break": true,
   "contribution": [
    "transcription",
@@ -203,8 +206,10 @@
     "reading": "reading_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.928,
-    "note": "77/83 (92.77%) non-deleted tokens mechanically decoded strictly from Klingenberg Journal A; RFC 3161 holdout VALIDATED (lex 0.8226, z = +5.59, 0/200).",
+    "cipher_words": 38,
+    "holes": 6,
+    "read_share": 0.842,
+    "note": "77/83 (92.77%) non-deleted tokens and 32/38 (84.2%) cipher words mechanically decoded strictly from Klingenberg Journal A; RFC 3161 holdout VALIDATED (lex 0.8226, z = +5.59, 0/200).",
     "summary": "From The Hague on 7 June, Danish resident Peder Charisius writes regarding English naval preparations rumored to target Denmark and the Sound; he has urged members of the Dutch government to have the extraordinary Assembly of Holland maintain and expand its naval equipage in defence of the Danish king and his realms, and has spoken with the French Ambassador Comte d'Estrades, who promised upon arrival at the French court to urge vigorous French assistance.",
     "translation": "reading_en.md"
    }
