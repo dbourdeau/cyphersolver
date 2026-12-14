@@ -1,6 +1,6 @@
 # Carlos V to Empress Isabel, Ratisbona, 11 June 1532
 
-Status: archival candidate. A court decipherment survives. This folder transcribes and translates that witness and documents an existing-key check across the five images of the original.
+Status: in progress. A court decipherment survives. This folder transcribes and translates that witness and documents an existing-key check across the five images of the original.
 
 ## Witnesses
 
@@ -10,7 +10,7 @@ The transcription of doc. 146 follows all eight manuscript images and records 17
 
 ## Previous readers and the key
 
-The period decipherer is unidentified. Emilio Sola published the continuous reading and several paired June snippets. He also places the March example in the wider context of the 1532 Ratisbona correspondence. Manuel Fernández Álvarez's *Corpus documental de Carlos V* indexes the June letter as volume I, item CXLIII, p. 360. Mikel García Larragan published a partial alphabet and syllabary from the distinct 7 March 1532 dispatch, Estado 636 docs. 128–129. He says his chart records forms encountered in March. It has homophones for some letters, raised numerals selecting vowels in syllables, and pointed nulls. [Sola's June examples](https://www.archivodelafrontera.com/wp-content/uploads/2015/04/003-1-CARTA-A-LA-EMPERATRIZ-DE-JUNIO-DE-1536.pdf#page=22) · [Sola's family discussion](https://www.archivodelafrontera.com/wp-content/uploads/2016/04/1530-aprox-cifra-general-de-Carlos-V.pdf#page=3) · [Fernández Álvarez index](https://eusal.es/omp/index.php/eusal/es/catalog/download/891/5589/6414?inline=1#page=150) · [García Larragan's March study](https://mikelgarcialarragan.blogspot.com/2026/01/criptografia-cccxxix-la-cifra-de-carlos.html).
+The period decipherer is unidentified. Emilio Sola published the continuous reading and several paired June snippets; he is credited in the profile as a prior solution. He also places the March example in the wider context of the 1532 Ratisbona correspondence. Manuel Fernández Álvarez's *Corpus documental de Carlos V* indexes the June letter as volume I, item CXLIII, p. 360. Mikel García Larragan published a partial alphabet and syllabary from the distinct 7 March 1532 dispatch, Estado 636 docs. 128–129. He says his chart records forms encountered in March. It has homophones for some letters, raised numerals selecting vowels in syllables, and pointed nulls. [Sola's June examples](https://www.archivodelafrontera.com/wp-content/uploads/2015/04/003-1-CARTA-A-LA-EMPERATRIZ-DE-JUNIO-DE-1536.pdf#page=22) · [Sola's family discussion](https://www.archivodelafrontera.com/wp-content/uploads/2016/04/1530-aprox-cifra-general-de-Carlos-V.pdf#page=3) · [Fernández Álvarez index](https://eusal.es/omp/index.php/eusal/es/catalog/download/891/5589/6414?inline=1#page=150) · [García Larragan's March study](https://mikelgarcialarragan.blogspot.com/2026/01/criptografia-cccxxix-la-cifra-de-carlos.html).
 
 The repository's 7 December source screen logged the PDF. Its existing 30 April Isabel item and same-day Lope Hurtado letter are distinct. The contribution is a manuscript transcription, a date check, and evidence for how the existing key works on selected June lines.
 
@@ -21,6 +21,14 @@ The frozen first round transcribed a distinct span on each cipher image. The lin
 A separate Codex session, requested under the Sol high-effort setup, froze its reading of the first fully ciphered line of image 1 before using the clear copy. After comparing its initial output to the court text, it identified four tight hooked superscripts as 5. The other reader's diagnostic span improved from 34 of 38 letters to 38 of 38 after those visual corrections. The unscored three groups at the start of that line remain open. For three fresh lines we applied the visual distinction between the narrow hooked 5 and the crossed 4, keeping the same published lookup. All three passed at 90.0–92.9%, with best shuffled similarities of 33.3–44.2%. The three lines had 79 mapped positions out of 85.
 
 These are sample scores. A mapped position has a published lookup value, which can still give a misread. The exact output and witness reference are in the result files. The lookup can be rebuilt locally from the cited chart using the labels in [KEY_INPUT.md](KEY_INPUT.md) and [replay_samples.py](replay_samples.py). The two protocols were locally hashed in order. No complete mechanical replay or cipher word share is measured.
+
+The sample scores cannot be rerun from this folder. `replay_samples.py` and `audit_samples.py` need a local transcription of García Larragan's March chart (`KEY_INPUT.md`). That table of values is his published work, and it is not included here because we have no agreement from him to copy it. For the same reason the cipher samples are recorded as *decoded, not read*: the reading of the letter is the court decipherment, doc. 146.
+
+## System fields
+
+- Nomenclator: recorded as absent in the sampled spans. In the eight samples, names and words are spelled out sign by sign (Portugal, turco, Melfi, Andrea, dieta), and no sign stands for a whole word. The rest of the cipher was not transcribed, so a nomenclator elsewhere in the letter is not ruled out.
+- Nulls: recorded as present, because García Larragan's March chart marks pointed nulls. In the June samples one dotted mark in the mota span (`DOT?`) is left unassigned; their number is not counted.
+- Distinct signs and cipher length stay unknown. The chart is not in this folder, and only eight spans of the June ciphertext are transcribed.
 
 ## Transcription doubts
 

@@ -49,10 +49,10 @@
    "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "partly alphabetical",
   "word_division": "none"
@@ -114,6 +114,13 @@
     "note": "Anonymous imperial decipherer, Estado 636 doc. 146"
    },
    {
+    "who": "sola",
+    "role": "prior solution",
+    "note": "Archivo de la Frontera edition of the letter: images of docs. 145-146 with the continuous reading from the court decipherment and paired June cipher and clear snippets",
+    "date": "2015",
+    "source": "https://www.archivodelafrontera.com/wp-content/uploads/2015/04/003-1-CARTA-A-LA-EMPERATRIZ-DE-JUNIO-DE-1536.pdf#page=22"
+   },
+   {
     "who": "larragan",
     "role": "key or decipherment used",
     "note": "Partial alphabet and syllabary from the separate 7 March 1532 dispatch",
@@ -141,8 +148,8 @@
      "samples_hook.tsv"
     ],
     "decryption": "sample_machine.txt",
-    "state": "read",
-    "note": "Read from the period clear manuscript, supplied separately. The sign and mechanical files are explicitly limited to selected spans."
+    "state": "decoded, not read",
+    "note": "The cipher samples are decoded, not read: the reading of the letter is the court decipherment (doc. 146), supplied separately. The sign and mechanical files cover selected spans only."
    }
   ],
   "provenance": "mixed"
