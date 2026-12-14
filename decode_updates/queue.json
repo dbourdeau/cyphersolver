@@ -1,6 +1,25 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "fitzhugh1425": {
+   "writeup": null,
+   "cite": "M. R. James, A Descriptive Catalogue of the Manuscripts in the Library of Corpus Christi College, Cambridge, vol. I (1912), p. 184 (signs printed, no reading); B. Bischoff, 'Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters' (1954), p. 27 (the q/p struck 1-5 times for the vowels); attempted here 13 Dec 2026 (targets/fitzhugh1425/NOTES.md).",
+   "records": {},
+   "key": {
+    "none": "No key known; the vowel signs follow the struck-letter system (p/q struck 1-5 times = a e i o u), the other signs are unexplained."
+   },
+   "new_records": [
+    {
+     "shelfmark": "Cambridge, Corpus Christi College, Parker Library MS 96, modern f. 239r (James f. 240), IIIF canvas 483 (https://stacks.stanford.edu/image/iiif/vd272wq5988/096_239_R_TC_46/full/full/0/default.jpg)",
+     "what": "One undated line of cipher (22 signs) on the rear leaf of the Fitzhugh ('Brompton') Chronicle, copied c. 1425 for William, 4th Lord Fitzhugh, later at Jervaulx Abbey; on the same leaf the verses 'Sunt tria gaudia ...', the name Jeruax twice, a row of numerals 1-10, an English couplet and the names R. Gloucestr and Henry ffytzhugh. Five signs are a p struck through 2-4 times (vowels in the Porta/Schwenter system); the rest (including 'gharazy ... ar') are unread. Language unknown. Not read: attempted 13 Dec 2026, no reading under the struck-vowel key, shifts, following-letter rules or isomorph search.",
+     "status": "Not decrypted",
+     "transcription": [
+      "targets/fitzhugh1425/signs.txt"
+     ]
+    }
+   ],
+   "reading_not_needed": true
+  },
   "cobe1644": {
    "writeup": "https://cyphersolver.com/cobe1644.html",
    "cite": "Craig Vander Galien, edition of the ciphered Pronota, Hesse-Darmstadt 1644: v1.0.0 (transcription, letter key from the ciphertext alone, partial reading; Zenodo 10.5281/zenodo.25074616) and v1.1.0 (the contemporary clear copy in HStAD E 8 A Nr. 212/2 transcribed and collated with every cipher slot), GitHub CraigVG/cobe-1644-pronota-cipher, all versions Zenodo 10.5281/zenodo.25074615, CC BY 4.0; checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
@@ -17341,7 +17360,7 @@
    "skip": "Not a DECODE record: the letter (Navy archive item 23653) has no DECODE record located in the catalogue check of 8 Dec 2026, so there is no record to correct."
   },
   "ito1894": {
-   "skip": "No DECODE record is known for the two telegrams (NDL Itō Hirobumi Papers 344-5 and 344-7, catalogue 4651 and 4637): neither the catalogue entries nor NOTES cite one, and DECODE was not searched again in the write-up pass, so there is nothing to correct on record."
+   "skip": "No DECODE record is known for the two telegrams (NDL Itō Hirobumi Papers 344-5 and 344-7, catalogue 4651 and 4637; likewise none for 4641, 4650 or 4652, added 13 Dec 2026): neither the catalogue entries nor NOTES cite one, and DECODE was not searched again in the write-up pass or the 13 Dec intake, so there is nothing to correct on record."
   },
   "ticha1903": {
    "skip": "Not a DECODE record: the card is on HCPortal only (record 1564, pc_hcp_245); no DECODE record to correct. The HCPortal entry (marked Not solved) should be told of the reading instead; the contributed transcription and reading stay held until Craig Vander Galien agrees to send them."
@@ -17550,6 +17569,42 @@
   },
   "chichester1608": {
    "skip": "Not a DECODE record: the letter is TNA SP 63/223 no. 69 (catalogue 1040, from an Internet Archive calendar sweep); no DECODE record is known, so there is nothing to correct."
+  },
+  "prokhor1470": {
+   "writeup": "https://cyphersolver.com/prokhor1470.html",
+   "cite": "R. G. Pikhoya, Istoricheskii arkhiv 2001 no. 1, pp. 188-194 (plates pp. 191-192); M. V. Korogodina, Canadian-American Slavic Studies 56/4 (2022), pp. 443-448; N. V. Butskikh, Drevnerusskaia kriptografiia (2024), ch. V note to V.28 and ch. VI; checked here 13 Dec 2026 (targets/prokhor1470/NOTES.md).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Perm, Perm State Humanitarian Pedagogical University, Perm. 1 (Perm Kormchaia), ff. 131, 174, 180, 299 (Korogodina: 209) and red marginal note f. 299",
+     "what": "Kormchaia (Chudov redaction, with Merilo Pravednoe), third quarter of the 15th century, given by Prokhor, Bishop of Sarai and Podon (1470-1492), to the Ferapontov monastery. Four short inserts after article endings and one red marginal note in a non-Cyrillic, Greek-styled looped script with superscript vowel marks; the manuscript also uses vowel half-writing (poluslovica) throughout. Not deciphered: Pikhoya 2001 calls them unread; Korogodina 2022 proposes chapter numbers 23 and 24 and a tentative formula for f. 174; Butskikh 2024 lists them as undeciphered. Catalogue 3731 of dbourdeau/cyphersolver. No DECODE record found (queries Prokhor, Kormchaia). Suggested as a new record, status Non-decrypted, cipher type unknown (invented/foreign alphabet), language Church Slavonic (probable). Images: Pikhoya's plates only.",
+     "transcription": [],
+     "sent": false
+    }
+   ]
+  },
+  "synodal895_1260": {
+   "writeup": null,
+   "cite": "cyphersolver.com, targets/synodal895_1260/NOTES.md (attempted, open, 13 Dec 2026).",
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "Moscow, State Historical Museum (GIM), Synodal collection 895, f. 176v, lower margin (Gorskii-Nevostruev 1917 no. 477, drawn copy p. 138: https://archive.org/download/opisanieslavjanskihrukopisejmoskovskojsi87/page/n157.jpg; Svodnyi katalog XI-XIII vv. 1984 no. 176)",
+     "what": "Two-line marginal note in Glagolitic mixed with Cyrillic letters, in the hand of the first scribe (Leukii, colophon f. 212v, 27 April 6768 = 1260), below the heading of the Dormition service in a festal Menaion from Pskov. 23 signs. Speranskii (Slavia 7, 1928-29, p. 534 n. 4) counted it as secret writing and unreadable; the 2009 survey of Glagolitic insertions (no. 48) calls it unclear.",
+     "transcription": "Line 1: Ⰽ Ⰰ Ⱀ Ⰻ Ⰸ Ⱀ Ⰰ Ⱅ Ⰹ Ⱀ Ⰰ Ⱂ(?) Ⱂ(?) (two superscripts over signs 2-4). Line 2: Ⱍ/Ⱋ(?) б Ⱌ(?) Ⰰ Ⱀ Ⰰ Ⱎ Ⰵ Ⰺ Ⱔ :·: (from the 1917 drawn copy, not the leaf).",
+     "status": "Read in part, not verified: line 1 '… ни знати на …', line 2 '… б(огоро)ца нашея', echoing the page heading; the rest unsettled.",
+     "date": "1260",
+     "language": "Old Russian / Church Slavonic",
+     "cipher_type": "Glagolitic letters as secret writing (mixed with Cyrillic)"
+    }
+   ],
+   "sent": false
+  },
+  "lematin1895auffay": {
+   "skip": "Not a DECODE record: twenty newspaper notices (catalogue 9648-9658 and nine without an entry) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
+  "dresden1913": {
+   "skip": "not a DECODE record: a WWI Cipher Repository message (NARA RG 242 T1022 roll 1126 frame 41); no DECODE record carries it"
   }
  },
  "rauchhaupt1580": {
@@ -17705,5 +17760,11 @@
   "ambrosiana118": {
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
   }
+ },
+ "lematin1895m": {
+  "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+ },
+ "lematin1895l13": {
+  "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
  }
 }

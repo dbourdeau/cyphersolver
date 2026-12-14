@@ -1,0 +1,51 @@
+{
+  "source": "Polish Cipher Bureau, CAW-WBH I.301.8.665/1 pp. 66–67, Kinval I. See glosses.tsv.",
+  "alphabet": {
+    "01": "к",
+    "02": "б",
+    "03": "м",
+    "04": "у",
+    "06": "ш",
+    "07": "т",
+    "08": "з",
+    "09": "л",
+    "10": "и",
+    "11": "в",
+    "12": "о",
+    "14": "ь",
+    "15": "я",
+    "16": "ч",
+    "17": "с",
+    "18": "е",
+    "19": "а",
+    "20": "н",
+    "21": "г",
+    "22": "п",
+    "23": "х",
+    "24": "ы",
+    "25": "ю",
+    "27": "р",
+    "28": "д",
+    "29": "ж"
+  },
+  "blank": [
+    "05",
+    "13",
+    "26",
+    "30"
+  ],
+  "gamma": [
+    24,
+    50,
+    13,
+    31,
+    5,
+    42
+  ],
+  "operation": "Subtract successive gamma values from decimal pairs without wrap, starting at g0. Unassigned results remain unknown.",
+  "recovered_separately": {
+    "26": "ц",
+    "used_in_decryption": false,
+    "basis": "Inferred in Kinval II. See alignment.tsv. No complete Kinval I group establishes 26."
+  }
+}

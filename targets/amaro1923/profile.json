@@ -1,0 +1,328 @@
+{
+  "target": "amaro1923",
+  "schema_version": 1,
+  "title": "Álvaro Obregón and Joaquín Amaro, the order and reply of 1–2 November 1923",
+  "documents": [
+    {
+      "id": "8436",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (1), fols. 38–40, UNM 6695, PDF pp. 44–46, SP.K-131.",
+      "date": "1923-11-01",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Álvaro Obregón → Joaquín Amaro",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment identified with these impressions."
+      },
+      "length": {
+        "tokens": 127,
+        "distinct": 40,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8436/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6695/download#page=44",
+        "notes": "The numeric rows record the whole cipher body once. Multiple impressions are not separate transmissions. See NOTES.md for variants."
+      }
+    },
+    {
+      "id": "8438",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 786 (2), fols. 53–55, UNM 6696, PDF pp. 4–6, No. 2420.",
+      "date": "1923-11-02",
+      "year": 1923,
+      "country": "Mexico",
+      "route": "Joaquín Amaro → Álvaro Obregón",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment identified with these impressions."
+      },
+      "length": {
+        "tokens": 93,
+        "distinct": 45,
+        "unit": "code groups",
+        "measured": true,
+        "file": "8438/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6696/download#page=4",
+        "notes": "The numeric rows record the whole cipher body once. Multiple impressions are not separate transmissions. See NOTES.md for variants."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Forward A–Z rows starting at 01, 27, 53 and 79, with 00 last. Heads OBKX. The last row ends after 22 cells.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Enrique Arriola, La rebelión delahuertista (1983), p. 27 and p. 66 n. 28, summarizes a closely matching Amaro order. No full reading, table or matching printed reply located. The identity of the underlying copy remains open.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "Google Gemini (transcription, key recovery and reading)",
+      "OpenAI Codex (internal review, refit, translation and preparation)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated the UNM impressions and separated the numeric runs from intervening clear type.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "hypothesis",
+      "what": "Tested earlier Mexican tables. None gave the complete reading.",
+      "result": "ruled out",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "OBK- fits the figures of 8436 alone. The first three heads transfer to 8438. X was fitted on 8438 itself.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "The separate reply cites SPK 131 in clear. Masking its six fourth-band signs leaves eight exact words, including dos immediately before the clear regimientos en esta plaza. The local ordering of the calculation has no public preregistration.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Checked the output against the images, divided the Spanish into words and marked every conjecture.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Enrique Arriola, La rebelión delahuertista (1983), p. 27 and p. 66 n. 28, summarizes a closely matching Amaro order. No full reading, table or matching printed reply located. The identity of the underlying copy remains open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 220 tokens, 55 types, es-modern order 4: reading -2.283 per letter; random keys -6.529 (z 8.7); key annealed onto shuffled ciphertext best -2.928 (mean -3.04, z 8.7); annealer on the real text -2.905. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 220,
+      "types": 55,
+      "tokens_per_type": 4.0,
+      "score": -2.283,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.529,
+          "sd": 0.486,
+          "max": -5.301,
+          "z": 8.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.04,
+          "sd": 0.087,
+          "max": -2.928,
+          "z": 8.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.905,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.283; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.905"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "OBK- fits the figures of 8436 alone. The first three heads transfer to 8438. X was fitted on 8438 itself.",
+    "key_evidence": "The separate reply cites SPK 131 in clear. Masking its six fourth-band signs leaves eight exact words, including dos immediately before the clear regimientos en esta plaza. The local ordering of the calculation has no public preregistration.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "parts": [
+      {
+        "label": "8436, Obregon to Amaro, 1 November 1923",
+        "records": "8436",
+        "method": "key recovered from ciphertext-only",
+        "extent": "complete",
+        "basis": "OBK- selected uniquely by an unsupervised fit on the order alone (17,576 settings); 23 of 23 cipher words read."
+      },
+      {
+        "label": "8438, Amaro to Obregon, 2 November 1923",
+        "records": "8438",
+        "method": "key recovered from ciphertext-only",
+        "extent": "partial",
+        "basis": "OBK- transfers blind (8 of 15 words); the fourth row X is fitted on the reply itself, which gives 10 of 15 firm."
+      }
+    ],
+    "fraction_read": 0.8684,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "33 of 38 cipher words. Count the words inside ⟦ ⟧ in each reading.md once. Each bracketed proposal counts as one hole. See replay.py and the word ledgers.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Craig Vander Galien directed the AI-assisted transcription, key recovery and reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2206",
+        "note": "Daniel Bourdeau with Codex identified and catalogued the source material."
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "note": "Prabal Gupta identified this four-row family in earlier Mexican traffic."
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "pointer",
+        "note": "Earlier four-row examples in #1845 and #1857."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "8436",
+        "label": "8436 · Álvaro Obregón → Joaquín Amaro · SP.K-131",
+        "state": "read",
+        "language": "es",
+        "transcription": "8436/transcription.txt",
+        "decryption": "8436/decryption.tsv",
+        "reading": "8436/reading.md",
+        "translation": "8436/translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Obregón wants most troops concentrated discreetly in Monterrey so they can leave at the first warning of disorder in Coahuila. The state name is in clear.",
+        "cipher_words": 23,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "All cipher words read directly.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2217 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Spanish order (reconcentrate the troops in the capital, Estado Coahuila and Aviso in clear) reads as continuous sense with no holes; fit.py picks OBK- uniquely over 17,576 settings; replay (23 of 23 words) and validation (score -2.283 vs random max -5.301) reproduce; page 44 of UNM 6695 agrees with the transcription; scan of 8438 not compared. B."
+        }
+      },
+      {
+        "doc": "8438",
+        "label": "8438 · Joaquín Amaro → Álvaro Obregón · No. 2420",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "8438/transcription.txt",
+        "decryption": "8438/decryption.tsv",
+        "reading": "8438/reading.md",
+        "translation": "8438/translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Amaro acknowledges SPK 131 and reports two regiments in the city for mobilization. The count is secure. His wording about inspecting them and departure is uncertain.",
+        "cipher_words": 15,
+        "holes": 5,
+        "read_share": 0.6667,
+        "note": "Fitted OBKX. With OBK- from the order alone, 8 of 15 are exact."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "8438 run 1, pairs 6–11, lisnos → lis[n>t]os",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8438 run 1, pairs 22–26, tviso → [t>a]viso",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8438 run 4, pairs 1–11, revisvarkos → revis[v>t]ar[k>l]os",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8438 run 5, pairs 1–9, exactivud → exacti[v>t]ud",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      },
+      {
+        "item": "8438 run 5, pairs 14–19, sxlida → s[x>a]lida",
+        "blocker": "needs-physical-access",
+        "detail": "Slip with no parallel. The file copies repeat the same typing. An independent office copy or draft would be needed to settle the wording."
+      }
+    ],
+    "first_break": false
+  }
+}

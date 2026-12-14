@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "natisk1920",
-  "title": "Nine Soviet NATISK field radiograms, July–August 1920, in Polish intercepts",
+  "title": "Ten Soviet NATISK field radiograms, July–August 1920, in Polish intercepts",
   "documents": [
     {
       "id": "6978",
@@ -264,6 +264,35 @@
         "source": "https://web.archive.org/web/20200703133559id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_648_1.pdf#page=3",
         "notes": "Hughes tape, seven strips read from the scan (fable-caw), including the signature strip; \"Natisk\" pencilled on the form."
       }
+    },
+    {
+      "id": "6979",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.669, part 1, PDF pp. 39–40, radiogram no. 200, 95 groups, Polish Seventh Army relay 303",
+      "date": "5 Jul 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Soviet field stations 7 OG 9 IZ 7 GZ AE 2 WL, copied by Polish radio station 22 (Corporal Oksza) in Wilno and relayed by the Seventh Army",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No interlinear decipherment on the sheets."
+      },
+      "length": {
+        "tokens": 95,
+        "distinct": 94,
+        "unit": "code groups",
+        "file": "telegrams/6979/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703150840id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_669_1.pdf#page=39",
+        "notes": "17 four-digit groups and 688 0320 326241 (not the main system) and 75 main groups. Groups by ragEWHeG (issue #2170), compared tape by tape with the scan on 13 Dec 2026; the eight 5/6 blends and the lost digit of 9600 are the contributor's marks."
+      }
     }
   ],
   "system": {
@@ -290,7 +319,7 @@
   },
   "conditions": {
     "first_date": "2026-12-10",
-    "last_date": "2026-12-12",
+    "last_date": "2026-12-13",
     "human_role": "Craig Vander Galien directed the work.",
     "models": [
       "OpenAI Codex",
@@ -349,9 +378,42 @@
       "kind": "verification",
       "what": "Write-up check for the site page: recomputed every figure and the credits against NOTES.md and profile.json; built the reveal passage from the 6978 middle (214 pairs, 18 without a table value). The statistical token-key test was not run (recorded as not applicable). No scan crop was made, because the reuse terms of the CAW-WBH PDFs are not stated and no copy is held in the repository. No new search or key attempt was run.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "ragEWHeG (issue #2170) read the main text of radiogram no. 200 (75 groups from 72480, pp. 39-40 of CAW I.301.8.669 part 1) and marked eight 5/6 blends and a digit lost in the group 9600.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "technique": [
+        "key matching",
+        "exhaustive search"
+      ],
+      "what": "The folder's NATISK table tried with every constant 00-99 and the book's zmienniki at every phase (contributor): a constant 97 subtracted pair by pair gives a table value to most pairs; at 97 (shift 3) 162 of 178 pairs, best other shift 91 (replay.py).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Reading of the main text: ОПЕРАТИВНАЯ. К ДЕСЯТИ ЧАСАМ ПЯТАГО ИЮЛЯ ЧАСТИ ... БРИГАД ПЕРЕПРАВИЛИСЬ ЧЕРЕЗ РЕКУ БЕРЕЗИН... ПРОДОЛЖАЮТ НАСТУПЛЕНИЕ НА ДЕРЕВНЮ ... ВОЕНКОМ, with eight local cell values (evidence/6979-cells.tsv) that are not added to the shared table. The first 17 four-digit groups and 688 0320 326241 stay unread.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Review of issue #2170 (AI agent, for the maintainers): the groups of the issue decoded with the frozen table at shift 3, 162 of 178 pairs, letters equal the issue's. Folder build: pp. 39-40 of the PDF (hash equal to sources.tsv) compared tape by tape with the issue's groups (equal; the contributor's ? stand at 5/6 blends); replay.py extended with 6979 (shift 3); with the frozen table alone 10 exact words, 42 cipher words, 32 holes. The 17 opening groups were not tried against any table.",
+      "result": "worked"
     }
   ],
-  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "The pair table was built from the Polish glosses on the same sheets, so the token-key test (a key annealed on the reading against shuffled ciphertext) was not run and no validation.tsv pairs file was made; the table is checked on the 6980 gloss and by shuffled controls in replay.py."}, 
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "verdict": "not applicable",
+      "notes": "The pair table was built from the Polish glosses on the same sheets, so the token-key test (a key annealed on the reading against shuffled ciphertext) was not run and no validation.tsv pairs file was made; the table is checked on the 6980 gloss and by shuffled controls in replay.py."
+    },
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "The pair table is rebuilt from the Polish glosses on the 6978 sheet (pp. 72–74) and the opening of 6980; the 6978 middle passage and the other telegrams are read with it. Gai's shorter 1928 text of 6978 was found afterwards and helped check the table. 6999 and 7077 are read with the same frozen table at shift 1 (every number one lower); the shift is the only setting changed, and it is fixed by a scan of all 100 values and, on 6999, by the Polish pencil gloss of its own sheet.",
     "contribution": [
@@ -362,7 +424,6 @@
     "key_file": "frozen/key.json",
     "provenance": "contributed",
     "verification": [
-      "independent verification",
       "matched control"
     ],
     "credits": [
@@ -381,6 +442,13 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Polish radio-intelligence personnel supplied the contemporary annotations used to reconstruct and check this table."
+      },
+      {
+        "who": "nowik-2004",
+        "role": "key or decipherment used",
+        "source": "https://books.google.com/books?id=3yhBAQAAIAAJ",
+        "covers": "6999",
+        "note": "Nowik (2004), part 1, note 113, cites the Polish Cipher Bureau translation of 11 August 1920. The printed excerpt also covers a request beyond the pencil gloss."
       },
       {
         "who": "polish-cipher-bureau",
@@ -406,6 +474,22 @@
         "role": "key or decipherment used",
         "source": "https://djvu.online/file/rDKfaM4WzDMnW",
         "note": "G. D. Gai printed the shorter text of radiogram 1033 (6978) in На Варшаву! (1928), appendix 7; it was found after the table was rebuilt and helped check it."
+      },
+      {
+        "who": "ragewheg",
+        "role": "solution",
+        "covers": "6979",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2170",
+        "note": "Found the additive 97, read the main text of radiogram no. 200, proposed eight cell values (with Claude)"
+      },
+      {
+        "who": "ragewheg",
+        "role": "transcription",
+        "covers": "6979",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2170",
+        "note": "The 75 main groups with the 5/6 blends and the lost digit marked"
       }
     ],
     "texts": [
@@ -591,6 +675,29 @@
         "cipher_words": 23,
         "holes": 7,
         "read_share": 0.696
+      },
+      {
+        "doc": "6979",
+        "label": "6979 · 5 Jul 1920 · Soviet field stations → Seventh Army relay, radiogram no. 200",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "telegrams/6979/transcription.txt",
+        "decryption": "telegrams/6979/decryption.tsv",
+        "reading": "telegrams/6979/reading.md",
+        "translation": "telegrams/6979/translation.md",
+        "summary": "An operational report of 5 July 1920: by ten o'clock units of six... brigades crossed the river Berezina and continue the advance on a village; the commissar signs.",
+        "note": "Counted with the frozen table alone: 10 exact words. ragEWHeG's eight cell values would read more words (ОПЕРАТИВНАЯ, ЧАСАМ, ПЯТАГО, ПЕРЕПРАВИЛИСЬ, НАСТУПЛЕНИЕ) but are not in the shared table, so those letters are holes here.",
+        "cipher_words": 42,
+        "holes": 32,
+        "read_share": 0.238,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2170 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Decode replayed with replay.py (shift 3: 162 of 178 pairs, best other shift 91); the groups compared tape by tape with pp. 39-40 of the PDF; the reading is a fragmentary operational report whose sentences hold with the proposed cells; the date fits the Berezina crossing of the July offensive (not checked against a source). A person's check is owed."
+        }
       }
     ],
     "gaps": [
@@ -623,12 +730,17 @@
         "item": "6999, the lost beginning, three digits of row 9 not received and the damaged end of row 10",
         "blocker": "illegible",
         "detail": "the operator typed \"Początku brak\" (beginning missing) and dots for the digits not received; no other copy of the radiogram is known."
+      },
+      {
+        "item": "6979: the 17 four-digit groups and 688 0320 326241 before the main text; the stretches the frozen table gives no value to",
+        "blocker": "not-attempted",
+        "detail": "The opening groups may be another system or code groups; no table or additive tried on them here. Pairs without a value in the shared table (30, 57, 44, 37, 95, 03 after the shift) are bracketed."
       }
     ],
     "class": "read in part",
-    "fraction_read": 0.409722,
+    "fraction_read": 0.387879,
     "fraction_read_unit": "words",
-    "fraction_read_source": "118 of 288 cipher words read in the six counted telegrams (6978, 6980, 6991, 7078, 6999, 7077), counted by replay.py over the unglossed pair streams. Each exact word (strict_words.tsv, word_spans.tsv) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. Glossed openings (6980) and glossed rows (6999) are left out. 6993, 7000 and 7001 are decoded, not read, and not counted.",
+    "fraction_read_source": "128 of 330 cipher words read in the seven counted telegrams (6978, 6980, 6991, 7078, 6999, 7077, 6979), counted by replay.py over the unglossed pair streams. Each exact word (strict_words.tsv, word_spans.tsv) is one read word; the other pair letters count as one hole per L letters in each run, rounded, where L is the mean length of the telegram's exact words. Glossed openings (6980) and glossed rows (6999) are left out. 6993, 7000 and 7001 are decoded, not read, and not counted.",
     "fraction_read_method": "measured",
     "parts": [
       {
@@ -648,6 +760,12 @@
         "method": "read from existing decipherment",
         "extent": "partial",
         "basis": "Pencil gloss of the Polish cipher office above rows 3–5 (1920). The frozen table at shift 1 gives 56 of the 57 gloss letters whose pair has a value (best other shift 4); the gloss was not used to read the rest."
+      },
+      {
+        "label": "6979: Russian text of the main part, read with the folder's table and a constant 97 subtracted (shift 3)",
+        "method": "read after matching with key from external sources",
+        "extent": "partial",
+        "basis": "The frozen table (from the Polish glosses on 6978) with 97 subtracted from every pair, found by screening all constants (contributor): 162 of 178 pairs have a table value, best other shift 91. Eight proposed cell values are kept out of the shared table."
       }
     ]
   }
