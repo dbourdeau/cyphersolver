@@ -14,6 +14,10 @@ Read the pairs from the right, preserving the usual numeral order inside each pa
 
 A later comparison used the same two orders, directions and rotations, with 12 fixed as a space and 81 always left out. The rule ranks first of 112 on A–H (399.91 against 270.68), on I alone (144.21 against 95.23) and on all nine runs (544.12 against 365.10). Compare scores within each trial only. This comparison was made after reading the text. [Trial outputs](evidence.txt)
 
+## Method label
+
+Decided 13 December 2026 from the profile's solution steps: key recovered from ciphertext-only, not from adjacent plaintext. The progression (odd numbers from 23 in abjad order, 12 as divider) was found by scoring the digit runs A-H with a language model over every order, direction and rotation, after an unconstrained search failed. The clear Arabic around the runs was not matched to any cipher group and supplied no letter values; it only confirmed the result afterwards (the bridge words, the last row). Two cautions stay on the record: the reader had copied the whole page and could see the clear prose, and the 112-rule comparison was made after reading the text, so the label rests on that reader's record, with no public freeze.
+
 ## The last row and the limits of scoring
 
 The reader had copied the whole page and could see the plain Arabic. The order of work rests on that reader's record, with no public freeze. All ten different letters of I occur above it. Applying the unchanged rule to all 26 pairs gives 22 letters and four spaces. Plain ايقاع leads directly into الفساد بينناو بين ابن سعود. With modern word division this is إيقاع الفساد بيننا وبين ابن سعود. The reading preserves the conjunction attached to بيننا.

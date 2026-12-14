@@ -301,7 +301,7 @@
       "exists": "partial",
       "found": "before attempt",
       "used": true,
-      "where": "Contemporary Polish interlinear glosses on 6978 and the opening of 6980 were used to rebuild the table. Gai (1928) printed a shorter version of 6978, found after the reading of its middle passage. On 6999 the Polish Cipher Bureau pencilled the decipherment of rows 3–5; that passage is read from the contemporary decipherment and not counted. Nowik (2004), note 113, also quotes the 6999 request in Polish, including unglossed content; it was found after the Russian reading. No matching printing of 7077 was found in the Polish searches documented in PRIOR_ART.md."
+      "where": "Contemporary Polish interlinear glosses on 6978 and the opening of 6980 were used to rebuild the table. Gai (1928) printed a shorter version of 6978, found after the reading of its middle passage. On 6999 the Polish Cipher Bureau pencilled the decipherment of rows 3–5; that passage is read from the contemporary decipherment and not counted. Nowik (2004), note 113, also quotes the 6999 request in Polish, including unglossed content; it was found after the Russian reading. No matching printing of 7077 was found in the Polish searches documented in PRIOR_ART.md. On 12 Dec 2026 (issue #2010, after the readings) CraigVG found Polish printings of passages of 6980, 6991, 6993, 7000 and 7001 in Nowik (2004) and Bitwa o Ukrainę part 3/2 (2020), by Google Books snippets only; not used to build the table, and whether they print exactly the strips read here is not checked."
     },
     "attack": "known plaintext",
     "inputs": [
@@ -387,6 +387,25 @@
         "source": "https://books.google.com/books?id=3yhBAQAAIAAJ",
         "covers": "6999",
         "note": "Nowik (2004), part 1, note 113, cites the Polish Cipher Bureau translation of 11 August 1920. The printed excerpt also covers a request beyond the pencil gloss."
+      },
+      {
+        "who": "polish-cipher-bureau",
+        "role": "key or decipherment used",
+        "note": "Its 1920 Polish translations of intercepted telegrams are printed in Nowik 2004 and Bitwa o Ukrainę 2020 for 6980, 6991, 6993, 7000 and 7001 (and the 6999 request, Nowik note 113); found after the readings, from snippets, and not used to build the table (issue #2010).",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2010"
+      },
+      {
+        "who": "nowik",
+        "role": "prior solution",
+        "note": "Printed those Polish translations in Zanim złamano Enigmę, part 1 (Rytm, 2004; Google Books id 3yhBAQAAIAAJ), and, with Juliusz S. Tym, in Bitwa o Ukrainę 1 I - 24 VII 1920, part 3/2 (2020; id YgX8vn_r6h4C). Snippets only; page numbers not checked.",
+        "source": "https://books.google.com/books?id=3yhBAQAAIAAJ"
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Found the Polish printings of five of the seven telegrams and corrected the notes that said none was identified (issue #2010, 12 Dec 2026).",
+        "date": "2026-12-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2010"
       },
       {
         "who": "gai-1928",
