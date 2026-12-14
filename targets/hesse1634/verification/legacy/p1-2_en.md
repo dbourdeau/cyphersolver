@@ -1,0 +1,5 @@
+# English: pages 1-2 of the ciphered document of [16 Feb 1634], HStAM 4 d Nr. 1218, images 0003-0004
+
+"There is a conjunction in hand, by which, it is hoped, the enemy [will be drawn] away from you, and the war carried over the Rhine. And since among others we intend to make use of the companies of horse lying at [?] as well, you are to give them orders that they march hither as soon as possible, but in good safety, so that they suffer no attack from the enemy. The companies of the Green Regiment of foot lying in Paderborn we will likewise draw to us for this purpose, and in return, since we have [appointed] Colonel Geissen [probably Geyso] commandant there ..."
+
+Inferred, not read: the writer is Landgrave Wilhelm V of Hesse-Kassel or his chancery ("wir"), writing to an officer; Geissen is Johann von Geyso; the date is a pencil addition on the archivist's wrapper ("1634 (16. Febr.)" beside an ink 1633). The document continues on about 19 further pages (images 0005-0023), all with the same interlinear decipherment, not transcribed here.
