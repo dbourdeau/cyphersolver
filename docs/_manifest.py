@@ -2530,11 +2530,26 @@ PAGES = [
          blurb='Two cipher telegrams from It&ocirc; Miyoji to the Prime Minister, in the National Diet Library&rsquo;s It&ocirc; Hirobumi Papers (344-5 and 344-7), in a reciprocal substitution of katakana. The table was rebuilt from the clear and cipher copies of Sameshima&rsquo;s telegram of 23 August 1896 filed in the same folder; two entries (&#12501; and &#12511;) were fixed from the telegrams themselves. Both read as continuous Japanese: a draft ordinance on the costs of civil administration, and an opinion on an ordinance for occupied territory. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Lieutenant General Kawakami has asked me to obtain your views.&rdquo;',
          rights='National Diet Library, It&ocirc; Hirobumi Papers (public domain mark); transcription, key and reading by Craig Vander Galien with AI tools'),
-    dict(slug='lematin1895auffay', label='B. B. in Le Matin 1895', year='19 August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='solved', stt='key from the ciphertext',
-         title='B. B. in Le Matin, 19 August 1895',
-         blurb='A lovers&rsquo; notice in the personal column of Le Matin with five cipher words among clear French. Each letter is moved 15 places along the alphabet. The shift was recovered from pattern words in the other B. B. notices of 1895 (<em>toujours</em>, <em>je t&rsquo;aime</em>), and it gives all five words: <em>partir</em>, <em>Auffay</em>, <em>jusqu&rsquo;au</em>, <em>je t&rsquo;aime</em>.',
-         quote='&ldquo;T&acirc;chez partir bient&ocirc;t. Serons &agrave; Auffay jusqu&rsquo;au 26. Je t&rsquo;aime.&rdquo;',
-         rights='Le Matin, Paris, 19 August 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1895m', label='The M. notices in Le Matin 1895', year='January 1895', footer_date='December 2026', y=1895.04, place='Paris', st='partial', stt='key from the ciphertext',
+         title='The M. notices in Le Matin, January 1895',
+         blurb='Two notices in the personal column of Le Matin, from a man to the woman he calls <em>ador&eacute;e</em>, almost wholly in a mixed-alphabet substitution. The key was rebuilt from the notices alone, starting from <em>janvier</em> after a day number and the pattern of <em>toujours</em>. It reads 46 of the 51 words as printed, and the other five after correcting one letter of the print.',
+         quote='&ldquo;Es-tu malade ? &hellip; J&rsquo;irai diman[c]he te vo[i]r. Je t&rsquo;aime.&rdquo;',
+         rights='Le Matin, Paris, 13 and 19 January 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1895l13', label='The L. 13 notices in Le Matin 1895-96', year='December 1895&ndash;January 1896', footer_date='December 2026', y=1895.95, place='Paris', st='solved', stt='key from the ciphertext',
+         title='The L. 13 notices in Le Matin, 1895&ndash;1896',
+         blurb='Two notices headed L. 13 in the personal column of Le Matin, addressed to a man called <em>mon aim&eacute;</em>, written wholly in Atbash, the alphabet read backwards. Every word is deciphered: 35 of 37 as printed, two after a one-letter correction.',
+         quote='&ldquo;Je ne sais si nos deux vies seront touj. s&eacute;par.&nbsp;; [m]ais tu as ma plus intime et soucieuse tendr.&rdquo;',
+         rights='Le Matin, Paris, 13 December 1895 and 13 January 1896, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1897jules', label='The JULES notices in Le Matin 1897', year='May 1897', footer_date='December 2026', y=1897.39, place='Paris', st='solved', stt='key from the ciphertext',
+         title='The JULES notices in Le Matin, May 1897',
+         blurb='Two notices headed JULES in the personal column of Le Matin, to a woman called <em>ma ch&eacute;rie</em>: clear French with the endearments and the days of meeting in a Caesar shift of one. All 17 cipher words are deciphered as printed.',
+         quote='&ldquo;Lundi d&icirc;ner et toujours t&rsquo;aimer.&rdquo;',
+         rights='Le Matin, Paris, 21 and 23 May 1897, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1895auffay', label='The B. B. notices in Le Matin 1895', year='February&ndash;August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='partial', stt='key from the ciphertext',
+         title='The B. B. notices in Le Matin, February&ndash;August 1895',
+         blurb='Twenty notices in the personal column of Le Matin, from a soldier and the young woman he is courting, with 90 words in cipher among clear French. Each letter is moved 15 places along the alphabet; the shift was recovered from two pattern words of the series, <em>toujours</em> and <em>je t&rsquo;aime</em>. It reads 73 of the 90 words as printed, and 15 more after correcting a printing slip: <em>consign&eacute;</em>, <em>permission</em>, <em>man&oelig;uvre</em>, <em>oncle</em>, <em>m&egrave;re</em>, <em>embrasser</em>, <em>Auffay</em>.',
+         quote='&ldquo;Venez dimanc[h]e minuit, [j]&rsquo;ai 2 jours. Voudrai embrasser BB avant d&eacute;part.&rdquo;',
+         rights='Le Matin, Paris, February&ndash;August 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
     dict(slug='nyconsulate1895', label='Key No. 381, New York consulate 1895&ndash;1902', year='1895&ndash;1902', y=1898, place='St Petersburg &rarr; New York', st='stuck', stt='key in part, not read',
          title='Russian Foreign Ministry circulars to the New York consulate in key No. 381, 1895&ndash;1902',
          blurb='Four circulars of 1897&ndash;1902 and a printed worked example in one Russian bigram key, No. 381, on the same NARA roll as key No. 375, each filed with a clear copy or worksheet. impossiblebearclaw, working with Google Gemini agents, built a table of 294 codes from them (147 in each rank, no conflict); a 190-code table made without the worksheet of the 1897 circular matched 32 of 32 anchors there. No letter is claimed as read: the table is a key recovered from adjacent plaintext, 853 of 1,000 codes per rank are unattested, and the transcriptions were made by models and not re-checked digit by digit.',
@@ -2560,6 +2575,10 @@ PAGES = [
          blurb='Two short telegrams of 75 cipher letters each, in one letter-substitution key recovered from the ciphertext alone and later confirmed by a period key sheet. A key frozen on the first read 58 of the 60 covered letters of the second with none wrong. Aplaudo resuelvas regresar: Ambassador Wilson thinks he should come back soon; a month later, a good impression and a longing for peace. Read in part (19 of 22 cipher words).',
          quote='&ldquo;Aplaudo resuelvas regresar. Embajador Wilson considera necesario vuelvas pronto ayudar&rdquo;',
          rights='Images: CEHM-Carso, Fondo X-1 (manuscritos de Francisco Le&oacute;n de la Barra), via visor.cehm.org.mx; transcription, key and reading by WAINUT'),
+    dict(slug='dresden1913', label='S.M.S. Dresden radio telegram 1913', year='10 April 1913', footer_date='December 2026', y=1913.27, place='S.M.S. Dresden &rarr; Admiralstab, Berlin', st='partial', stt='key from the ciphertext',
+         title='S.M.S. Dresden to the Admiralstab (&ldquo;Pugio&rdquo;), radio telegram of 10 April 1913',
+         blurb='Eight ten-letter code words radioed by the cruiser Dresden four days after she left Kiel for the Adriatic, sent under the Admiralstab&rsquo;s peacetime cover address Pugio. The slider setting 720 was recovered here by searching all 1,000 settings of the Default slider over the Verkehrsbuch: it is the only one that puts four groups on known entries. They read Dresden, Mittelländisches Meer and Mittelmeer-Division; four groups need the codebook itself.',
+         quote='&hellip; Dresden Mittelländisches Meer &hellip; Mittelmeer- Division &hellip;', rights='U.S. National Archives, RG 242, T1022 roll 1126, frames 40-41, via the National Archives Catalog'),
     dict(slug='landmann1913', label='Postcard to Else Landmann 1913', year='13 June 1913', footer_date='December 2026', y=1913.45, place='local delivery (probably Glauchau)', st='solved', stt='ciphertext-only break',
          title='Cipher postcard to Else Landmann, 13 June 1913',
          blurb='A German postcard signed &ldquo;Fliege&rdquo; to Else Landmann, headed K&ouml;nig-Georg-Stift, from the Tobias Schr&ouml;del collection (HCPortal 929, DECODE 3136), written with the digits 0 to 9 for the consonants and the vowels in clear. The key was fitted to the card&rsquo;s repeated groups and German vocabulary; 99 of its 100 cipher groups re-encode from the proposed words, and 20 positions admit another word and are fixed in context. A crowded table, a travelling basket, Sunday evening, and coffee at four on the sixteenth. Contributed by Craig Vander Galien with AI tools.',
@@ -5116,6 +5135,7 @@ IMAGES['pandolfini1482'] = None
 IMAGES['sfondrati1583'] = None
 IMAGES['ornelas1914'] = None
 
+IMAGES['dresden1913'] = ('dresden1913_cipher.jpg', 'The eight code words of Dresden&rsquo;s radio telegram, typed copy', 'U.S. National Archives, RG 242, T1022 roll 1126, frame 41, via the National Archives Catalog')
 IMAGES['kz2208'] = ('kz2208_cipher.jpg', 'The first numbered paragraph of K.Z. 2208', 'U.S. National Archives, RG 242, T1022 roll 1061, frame 35 (folio 86), via the National Archives Catalog')
 
 IMAGES['tsas187240'] = None
@@ -5235,6 +5255,9 @@ IMAGES['infantemanuel1723'] = None
 IMAGES['redcode1898'] = ('redcode1898_codebook.jpg', 'The Red Code, page 384, entries 50 to 62: entry 59 is Maine', 'National Archives (NARA), The Cipher of the Department of State (1876), microfilm T1171 roll 1, image 0382 (printed page 384), public domain; catalog.archives.gov')
 IMAGES['figaro1881jeannette'] = ('figaro1881jeannette_notice.jpg', 'The Jeannette notice as printed, Le Figaro, 7 October 1881', 'Le Figaro, 7 October 1881, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['figaro1882linette'] = ('figaro1882linette_notice.jpg', 'The Linette notice as printed, Le Figaro, 10 October 1882', 'Le Figaro, 10 October 1882, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
+IMAGES['lematin1895m'] = ('lematin1895m_notice.jpg', 'The M. M. and M. notices as printed, Le Matin, 13 and 19 January 1895', 'Le Matin, 13 and 19 January 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
+IMAGES['lematin1895l13'] = ('lematin1895l13_notice.jpg', 'The L. 13 notices as printed, Le Matin, 13 December 1895 and 13 January 1896', 'Le Matin, 13 December 1895 and 13 January 1896, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
+IMAGES['lematin1897jules'] = ('lematin1897jules_notice.jpg', 'The JULES notices as printed, Le Matin, 21 and 23 May 1897', 'Le Matin, 21 and 23 May 1897, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['lematin1895auffay'] = ('lematin1895auffay_notice.jpg', 'The B. B. notice as printed, Le Matin, 19 August 1895', 'Le Matin, 19 August 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['figaro1887polyphone'] = ('figaro1887polyphone_5955.jpg', 'The notice of 12 September 1887 as printed, Le Figaro', 'Le Figaro, 12 September 1887, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['serristori1538'] = None

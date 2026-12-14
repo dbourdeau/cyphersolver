@@ -1,0 +1,32 @@
+# aerial1921 key: cipher letter -> plain letter. Found by the frozen dictionary search (work/run_target.txt, test T2): the keyword MICHAEL in the period layout
+#   M I C H A E L B D F G K N
+#   Z Y X W V U T S R Q P O
+# (keyword + unused letters to 13, J omitted; the remaining 12 reversed under the first 12; N, the 13th, stands for itself). Reciprocal; J is outside the alphabet. build_key.py rebuilds it.
+# occurrences = times the cipher letter occurs in transcription.txt (68 letters, dummies included).
+cipher	plain	occurrences
+A	v	0
+B	s	4
+C	x	0
+D	r	7
+E	u	3
+F	q	0
+G	p	0
+H	w	0
+I	y	3
+J	j	0
+K	o	7
+L	t	8
+M	z	0
+N	n	5
+O	k	0
+P	g	3
+Q	f	2
+R	d	1
+S	b	2
+T	l	2
+U	e	4
+V	a	7
+W	h	1
+X	c	1
+Y	i	6
+Z	m	2

@@ -1,0 +1,19 @@
+{
+  "name": "medici_2310 (cat. 2310) H1: ciphertext-only key fitted on MAP LXXII doc. 213r -> untouched blind doc. 214r (845 tokens)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_it_v1.txt",
+  "metric": "lex",
+  "min_word": 5,
+  "min_groups": 2,
+  "threshold": 0.35,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 20261213,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "Key fitted strictly ciphertext-only on MAP LXXII doc. 213r (678 tokens). doc. 214r was independently blind-transcribed by two isolated readers (Pass A: 845 tokens, Pass B: 846 tokens; 825 exact matches = 97.58% SM agreement) with zero exposure to plaintext or key. holdout_v1.txt is raw verbatim Pass A. Pre-registered calibration on training doc. 213r alone gave lex=0.4228 vs best control 0.1234 (mean 0.0515, z=14.94, 0/200)."
+}
