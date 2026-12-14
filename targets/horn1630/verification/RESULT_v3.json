@@ -1,0 +1,58 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "horn1630 held-out test: Field Marshal Gustaf Horn bare letter to Gustav II Adolf (9 Oct 1630, Riksarkivet R0000795_00079, 195 groups)",
+ "measured_at": "2026-12-14T17:18:32Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "766abf58de63b36ff2f302a4ddeec2b45336aaf76d40891e056fb02b1544a3ae",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "3d4c77e2c9593ae55c22e553771290ebb97f01bef3207b201d3868af79774868",
+  "key_v1.tsv": "2961996173aff4dd9ec158cdf9775840b314173e0448a39c19bc3c34f3958080",
+  "holdout_079.txt": "2d05cc5c1ae759e411feb77a2327b65d74a3e218a30aac1ec3c4cde4b0a12fef",
+  "lexicon_sv.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1",
+  "../transcription_079.txt": "ea8d5704943edea964d04abf5d85a11b6aeff23eea1938aed014010363722342",
+  "../transcription_079_pass1.txt": "f8ad6eea13e9988eff297d40b9a0de4c1adae3db52ae6761e57f0a97625ed983",
+  "../transcription_079_pass2.txt": "ea8d5704943edea964d04abf5d85a11b6aeff23eea1938aed014010363722342",
+  "../transcription_training_078_122.txt": "db92632bbc16e403f92fb6235ba9acb29b16c7ec00f5e5063f613d7c0e91c86b"
+ },
+ "git": {
+  "manifest_commit": "64ca5774186bf1af72647cba6172594a481d14f4",
+  "manifest_commit_on_remote": [
+   "fork/horn1630-r0000795"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-14T17:18:27Z"
+  },
+  "head_at_measure": "64ca5774186bf1af72647cba6172594a481d14f4"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 195,
+ "coverage": 0.9897,
+ "score": 0.383,
+ "controls": {
+  "n": 200,
+  "seed": 16301009,
+  "best": 0.1958,
+  "p95": 0.1319,
+  "mean": 0.0665,
+  "sd": 0.0376,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 8.41,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.45
+ },
+ "verdict": "NOT VALIDATED"
+}
