@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "barocci197",
+  "title": "Greek cipher colophon in Oxford, MS Barocci 197",
+  "documents": [
+    {
+      "id": "669r",
+      "read": "read in part",
+      "shelfmark": "Bodleian Libraries, University of Oxford, MS Barocci 197, f. 669r, left column",
+      "date": "1343/44 (manuscript dating)",
+      "year": 1343,
+      "country": "Byzantine Empire",
+      "language": "Greek",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition",
+          "separate paragraph"
+        ],
+        "partial": true,
+        "source": "Gardthausen (1913) p. 313 and the adjacent clear ownership note establish the scribe and name. The published source cites other folios."
+      },
+      "length": {
+        "tokens": 66,
+        "distinct": 18,
+        "unit": "letters",
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://digital.bodleian.ox.ac.uk/inquire/p/140c81bb-8fce-4d0a-92c8-8530ce75f0a1",
+        "notes": "Fourteen lines. Six of the 66 collated signs remain provisional. The cross and terminal hook are recorded outside the 66-letter candidate."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Reverse the Greek numeral rows separately, making the letter values add to 10, 100 or 1000.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 27,
+    "diacritics": {
+      "used": false,
+      "note": "The substitution maps base letters."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "models": [
+      "Sol high"
+    ],
+    "human_role": "Andrew Beling directed the manuscript transcription and evidence review.",
+    "prior_solution": {
+      "exists": "partial",
+      "found": "after reading",
+      "used": true,
+      "where": "Gardthausen (1913), p. 313, names the scribe and records this cipher in Barocci 197, citing ff. 380v and 451. The f. 669r text was also compared with a prior project transcription after the blind replay."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "cleartext context"
+    ],
+    "attack": "published key"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Made and locally hashed a visual reading of 14 lines before comparing the earlier project work.",
+      "result": "worked"
+    },
+    {
+      "kind": "key from source",
+      "what": "Applied the unchanged public ΑΘΒΗ alphabet. The initial visual aliases matched 46 of 66 candidate positions and left recurring signs unresolved.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared against the earlier transcript and the native-resolution facsimile. The collated primary matches its 66-sign candidate, with six uncertain sign positions retained.",
+      "result": "partial"
+    },
+    {
+      "kind": "control",
+      "what": "On f. 380v the same nine cipher signs repeat the first name. This evidence is outside the f. 669r count.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.txt",
+    "method": "read with known key",
+    "method_basis": "The published numeral-complement alphabet is applied unchanged. Gardthausen identified it in other folios of this manuscript.",
+    "key_evidence": "Paz and Weiss (2015), pp. 54–56 explain the general alphabet; Gardthausen (1913), p. 313 identifies the cipher and name in Barocci 197.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "matched control",
+      "key confirms"
+    ],
+    "provenance": "mixed",
+    "fraction_read": 0.7272727272727273,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "8/11 word slots in evidence/WORDS.tsv by direct f. 669r image collation. Three words include doubtful signs or rely on a separate witness.",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Traditional Greek numeral-complement cipher published by Yakir Paz and Tzahi Weiss (2015), pp. 54–56. Viktor Gardthausen linked it to this manuscript and printed the name (1913), p. 313.",
+        "source": "https://doi.org/10.1086/679740"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Directed the text collation and image comparison with AI agents.",
+        "source": "https://digital.bodleian.ox.ac.uk/inquire/p/140c81bb-8fce-4d0a-92c8-8530ce75f0a1"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "669r",
+        "label": "Barocci 197 · f. 669r left column",
+        "state": "read in part",
+        "language": "el",
+        "transcription": "cipher.txt",
+        "decryption": "literal.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "The cipher gives a first-person copying statement ascribed to Galaktion Madarakis. He describes himself as a sinner and priest-monk.",
+        "read_share": 0.7272727272727273,
+        "cipher_words": 11,
+        "holes": 3,
+        "note": "Both names and the verb retain doubtful signs in the narrow f. 669r count. F. 380v corroborates the first name. The unedited output retains the manuscript’s omicrons."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Opening cross and name on lines 1–2",
+        "blocker": "too-short",
+        "detail": "Context favors punctuation and ζ. The first name is corroborated on f. 380v but remains outside the strict count."
+      },
+      {
+        "item": "Surname on lines 9–10",
+        "blocker": "too-short",
+        "detail": "Two joined shapes remain unresolved on this folio; the adjacent clear note and Gardthausen support the expected surname."
+      },
+      {
+        "item": "Final verb and terminal hook on lines 13–14",
+        "blocker": "illegible",
+        "detail": "The joined cluster admits τθ with a flourish or a further sign. The proposed ἔγραψα remains bracketed."
+      }
+    ],
+    "notes": "One collation, of f. 669r only. The reading and the historical source currently establish no first-publication claim. Turyn and the Repertorium remain unchecked for the full left-column wording."
+  }
+}
