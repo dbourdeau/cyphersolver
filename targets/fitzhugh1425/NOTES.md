@@ -89,6 +89,16 @@ vowels. The struck signs here are that system: 1-5 strokes = a, e, i, o, u. This
     an anagram of `garde la foy`. None fits letter for letter.
 11. The Stanford image hosts (stacks, purl, parker) began resetting connections from curl and from the built-in
     browser after about 30 region requests; the crops already fetched were enough for the comparison above.
+12. Independent second attempt (a fresh agent given only the images and the printed transcriptions, not the
+    conclusions above). Its transcription agrees with James (`p3 p2 l a p2 e d ff p4 y g g gharazy p3 ar`): two
+    detached g before `gharazy`, the sign before them y, and the g signs letters, not numerals (they share the flag of
+    the g in `gharazy`; the row's 8 has no flag, its 4 is a loop on crossed legs). It read D as a tall two-compartment
+    a and N as a round d, and noted that the lower bars of the fourth struck p are rows of dots. Shifts over 23-, 24-
+    and 26-letter alphabets, atbash, the following-consonant system, per/par/pro and minim readings, numerals,
+    note-letters and the texts on the leaf: no reading. Its judgement: about 90% that the struck-p vowels with or
+    without a simple shift give no text here; about 65-70% that the line is not a message (a pen trial or a
+    half-understood demonstration of the struck p, the g written in three forms, nearly all letters with ascenders or
+    descenders, a practice row of numerals beneath). This weakens the numeral reading in 9.
 
 ## Remaining gaps
 
