@@ -1,14 +1,15 @@
 # Manrique to Ferrante Gonzaga, Rome, 6 January 1554
 
-**Catalogue 1563, Manrique only · read in part after matching with an external key.**
+**Catalogue 1563, Manrique only · decoded, not read.** The external key supports individual words.
+The Spanish and English are drafts.
 [Estense, Autografoteca Campori, Lettera M, Manrique, Juan, cc. 16–17](https://edl-jarvis.cultura.gov.it/meta/iiif/fd98f7be-fe33-4a4c-a087-bdb8928f6e0e/manifest).
 The letter appears to propose bringing someone from Massa into royal service. The 17v summary names the
 Marquis of Massa. It supports the subject but supplies neither the wording nor a value for the group
 before *de Masa*. In the clear conclusion Manrique refers to Capilupo and a conversation in Morón's presence.
 
 [Transcription](transcription/m1563_transcription.md) · [Sign index](transcription/m1563_signs.tsv) ·
-[Unedited output](decryption/m1563_decode.txt) · [Spanish](decryption/m1563_reading.md) ·
-[English](decryption/m1563_en.md) · [Key for this hand](key_m1563.tsv) · [Prior work](PRIOR_ART.md)
+[Unedited output](decryption/m1563_decode.txt) · [Draft Spanish](decryption/m1563_reading.md) ·
+[Draft English](decryption/m1563_en.md) · [Key for this hand](key_m1563.tsv) · [Prior work](PRIOR_ART.md)
 
 Brice Dudout found the cipher in the 29 October 2026 sweep ([issue 969](https://github.com/dbourdeau/cyphersolver/issues/969)).
 Michael Brackx reconstructed the [Pacheco table](../siguenza1554/key_1554.md) and its Madrid extensions (855). The full identity of the two nomenclators is open. WAINUT's
@@ -18,7 +19,7 @@ The earlier segmentation and scoring could also differ. Credit the Real Bibliote
 and H15Corpus (Lola Pons and Eva Bravo-García) for the sources of the glosses in Brackx's transcriptions.
 
 Craig Vander Galien's contribution used Gemini for the suggested match, OpenAI Codex for transcription,
-reading and checks, and Claude Opus for internal review of signs, Spanish and controls. All these model
+decoding and checks, and Claude Opus for internal review of signs, Spanish and controls. All these model
 checks are internal.
 
 ## The system
@@ -50,7 +51,7 @@ interpretation in both languages. All their signs remain in the transcription, d
 
 ### Word count and checks
 
-Manrique gives **51 of 105 cipher words** (48.6%). A gives 33 of 60. B through the first slash gives
+The draft has **51 of 105 cipher words** unbracketed (48.6%). This measures the decode only. A gives 33 of 60. B through the first slash gives
 18 of 26. The remaining 11 and 8 words are estimates of the minimum spans in continuous writing, all
 counted unread. The sign boundaries for these estimates are in `replay.py`. Each bare gap has extent
 unknown and counts once. A longer lost stretch would lower the share. The two words of *su Magd.* come
@@ -59,7 +60,7 @@ from one code. Clear writing, address and docket are excluded.
 * [Brackx's decoder](../siguenza1554/dec1554.py) is unchanged. The `literal` column of `key_m1563.tsv` reproduces it. The `local` column
   applies sibling evidence for this hand, with *se* selected for the H44f sequence. The key's `value`
   column lists all alternatives. The replay checks these local readings and the marked gaps. Its exact
-  rate counts alignments, including a probable word when its letters happen to match. The read bar
+  rate counts alignments, including a probable word when its letters happen to match. The draft count
   excludes every probable word.
 * `m1563_controls.py` scores the first values on B, masking tentative signs, supplied examples and the
   service formula. It uses cross-sign letter trigrams from the [Spanish reference](../chauran1662/tests/spanish_reference_corpus.txt)

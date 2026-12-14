@@ -31,7 +31,7 @@
     "image_quality": "fair",
     "notes": "The distinct count uses local shape labels before table matching and drops uncertainty suffixes. See transcription/m1563_signs.tsv for tentative assignments, marks and coordinates."
    },
-   "read": "read in part"
+   "read": "not read"
   }
  ],
  "system": {
@@ -81,7 +81,7 @@
    "published key"
   ],
   "attack": "published key",
-  "human_role": "Craig Vander Galien directed the AI-assisted edition. Gemini proposed the match, Codex transcribed and read the letter and Claude reviewed it internally.",
+  "human_role": "Craig Vander Galien directed the AI-assisted edition. Gemini proposed the match, Codex transcribed and decoded the letter and Claude reviewed it internally.",
   "tools": [
    "Estense IIIF",
    "Real Biblioteca IIIF",
@@ -177,17 +177,17 @@
    "verdict": "underdetermined",
    "notes": "Manrique 16r only, both paragraphs, original first values. claimed per-occurrence score -2.262; polyphony 0.0; 24 unread tokens left out; annealer on the real text from random keys reached -2.026"
   },
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "Read after matching with an external key. Michael Brackx reconstructed the Pacheco key (855) from glossed letters and extended it with Real Biblioteca II/2251. The local matches are in key_m1563.tsv.",
+  "method_basis": "Decoded, not read. The external key supports individual words. Michael Brackx reconstructed the Pacheco key (855) from glossed letters and extended it with Real Biblioteca II/2251. The local matches are in key_m1563.tsv.",
   "contribution": [
    "transcription",
    "decipherment with ambiguous key"
   ],
   "fraction_read": 0.486,
   "fraction_read_method": "measured",
-  "fraction_read_source": "replay.py counts only the cipher spans in decryption/m1563_reading.md with v10_relabel.measure_text. 51 of 105 words are sure. Probables count as holes. The two final gaps have estimated minimum lengths.",
+  "fraction_read_source": "replay.py counts only the cipher spans in decryption/m1563_reading.md with v10_relabel.measure_text. 51 of 105 words are unbracketed in the draft. This measures the decode only. Probables count as holes. The two final gaps have estimated minimum lengths.",
   "verification": [
    "key confirms"
   ],
@@ -222,7 +222,7 @@
     "role": "solution",
     "covers": "Manrique to Ferrante Gonzaga, Rome, 6 January 1554 (1563)",
     "date": "2026-12-13",
-    "note": "Partial key match, transcription and reading with Gemini, Codex and internal Claude review."
+    "note": "Partial key match, transcription and draft with Gemini, Codex and internal Claude review."
    }
   ],
   "gaps": [
@@ -271,10 +271,10 @@
     "reading": "decryption/m1563_reading.md",
     "translation": "decryption/m1563_en.md",
     "language": "es",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_markup": "⟦⟧",
-    "summary": "Manrique writes about a need for leadership and appears to propose bringing someone from Massa into royal service. The Italian docket mentions the Marquis of Massa. The cipher does not yield the title.",
-    "note": "Read after matching with key from external sources. Paragraph A supplied sign correspondences. B1–B3 contains the clearest run. Probable words and both final stretches count as unread. Sized holes are estimates.",
+    "summary": "The draft suggests a need for leadership and a proposal for bringing someone from Massa into royal service. The Italian docket mentions the Marquis of Massa. The cipher does not yield the title.",
+    "note": "Decoded, not read. Paragraph A supplied sign correspondences. B1–B3 contains the clearest run. Probable words and both final stretches count as unread. Sized holes are estimates.",
     "cipher_words": 105,
     "holes": 54,
     "read_share": 0.486

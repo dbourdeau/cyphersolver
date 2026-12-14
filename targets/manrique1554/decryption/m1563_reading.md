@@ -1,4 +1,4 @@
-# Manrique a Gonzaga · 16r
+# Draft · decoded, not read · Manrique a Gonzaga · 16r
 
 ✝ Ill.mo Señor. Como por otra he scripto a V. Ex.ª, en
 
