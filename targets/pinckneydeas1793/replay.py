@@ -1,6 +1,7 @@
 """pinckneydeas1793: replay the per-line Caesar key on the printed cipher lines and recount the reading.
 
-    python3 -IB replay.py            # from this folder: decryption check, letter and word counts, shift ranking
+    python3 -IB replay.py            # from this folder: decryption check, letter and word counts, letter-position
+                                     # agreement of each shift with the reading, shift ranking
     python docs/_replay.py pinckneydeas1793 --check   # from the repository root
 
 Standard library only. The frozen test of 25 Nov 2026 (test/caesar_test.py) also needs /usr/share/dict/words;
@@ -49,6 +50,24 @@ def decryption_text():
     return '\n'.join(' '.join(''.join(v for _, v in w) for w in words) for _, words in mechanical()) + '\n'
 
 
+def aligned_matches(a, b):
+    """Letters of a (key output) that equal the letter of b (reading) they align with, by edit-distance alignment."""
+    n, m = len(a), len(b)
+    d = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n + 1): d[i][0] = i
+    for j in range(m + 1): d[0][j] = j
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+    i, j, same = n, m, 0
+    while i and j:
+        if d[i][j] == d[i - 1][j - 1] + (a[i - 1] != b[j - 1]):
+            same += a[i - 1] == b[j - 1]; i, j = i - 1, j - 1
+        elif d[i][j] == d[i - 1][j] + 1: i -= 1
+        else: j -= 1
+    return same
+
+
 def main():
     dec = decryption_text()
     saved = (HERE / 'decryption.txt').read_text(encoding='utf-8')
@@ -67,6 +86,11 @@ def main():
         total_words += len(words); exact_words += len(exact)
     print(f'strict word count: {exact_words} of {total_words} words read as the key gives them '
           f'({exact_words / total_words:.3f}); every word with a marked letter counts as a hole')
+    for n, ((_, words), text) in enumerate(zip(mechanical(), reading_lines()), 1):
+        out = ''.join(v for w in words for _, v in w)
+        plain = re.sub(r'[^a-z]', '', text.lower())
+        print(f'line {n}: shift {3 if n == 1 else 4} gives the reading\'s letter at {aligned_matches(out, plain)} of '
+              f'{len(out)} cipher letters (reading has {len(plain)} letters)')
     for n, words in enumerate(cipher_lines(), 1):
         s = ''.join(words)
         ranks = []

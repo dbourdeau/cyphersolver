@@ -25,7 +25,7 @@
         "by": "published",
         "source": "The Pinckney-Horry Papers Digital Edition, PIHO-01-01-02-0625 (licensed edition; the two cipher lines only)",
         "image_quality": "no images",
-        "notes": "The cipher letters are taken as the edition prints them; the manuscript was not seen. Twelve letters disagree with the key in recurring pairs (u/v, e/i, r/x, e/h, g/q, one letter missing); they are marked in the reading, not corrected in the transcription."
+        "notes": "The cipher letters are taken as the edition prints them; the manuscript was not seen. Twelve letters disagree with the key in recurring pairs (u/v, e/i, r/x, e/h, g/q, one letter missing); they are marked in the reading, not corrected in the transcription. Pages unknown: the manuscript was not seen, and the online digital edition gives the letter as text with no page or leaf count."
       },
       "plaintext": {
         "location": [
@@ -95,7 +95,7 @@
         "frequency analysis",
         "statistical test"
       ],
-      "what": "Scored all 26 shifts of each line by letter frequency and by words near English, with 1,000 random keys as control, under a test written and hashed before the run.",
+      "what": "Scored all 26 shifts of each line by letter frequency and by words near English, with 1,000 random keys as control, under a test written and hashed before the run (after all shifts of both lines had been seen, so not blind).",
       "result": "partial"
     },
     {
@@ -168,7 +168,7 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "summary": "Ralph Izard, just arrived in Charleston, reports that Virginia is for war with England and that the other side stands for neutrality.",
-        "note": "Decoded, not read by the strict count: 2 of 11 words come out exactly. Line 1 passed a test set before the run; line 2 was chosen after the test missed. Every word with a letter the key does not give is a hole.",
+        "note": "Decoded, not read by the strict count: 2 of 11 words come out exactly. Line 1 passed a test written before the run but after all shifts had been seen, so it is not blind; line 2 was chosen after the test missed. Letter by letter, shift 3 gives the reading's letter at 23 of 26 cipher letters in line 1 and shift 4 at 19 of 27 in line 2. Every word with a letter the key does not give is a hole.",
         "cipher_words": 11,
         "holes": 9,
         "read_share": 0.182
