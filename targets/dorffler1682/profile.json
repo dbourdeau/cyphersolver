@@ -254,6 +254,42 @@
         "image_quality": "good",
         "notes": "7 cipher lines, 119 groups, four of them (211.119.127.28) in the left margin beside line 3. Two AI passes of the cipher lines agree on the first reading of all 119 groups (2 carry a second reading one reader allowed); the text was frozen and hashed before decoding (work/transcription.txt). The marginal groups are placed after the 5th group of line 3, where both readers, each on their own, describe a hash sign above the line; the rule was fixed before the reading. Two independent AI reviews against the image, read-only. Gemini 4 Neon through Antigravity (all files): before opening any file it described the marginal groups, the bar and the hash sign between 157 and 215, and read 24 groups from the image, all agreeing with the frozen text; it recounts 50 of 50 and would mark no hole. A model through Codex (the sign only) described the same marks before opening any file. Both note that the hash is as dark as the numbers but finer in stroke and may be the writer's or the decipherer's, and both count 47 of 51 for the order of the page. Mike German's one-pass transcription agrees on 117 of 119 groups. Not compared with the image by a person. See VERIFY.md."
       }
+    },
+    {
+      "id": "1689-12-16-p603",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 603 right (cipher, 28 lines incl. 1 clear bridge line): main cipher page of the despatch of Warsaw, 16 December 1689 (closing and signature on image 604 left; 4 opening cipher lines on 603 left not transcribed here); catalogue 1773",
+      "date": "1689-12-16",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above the cipher lines on image 603 right. Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 396,
+        "distinct": 117,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p603/transcription_1689-12-16.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00603 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "28 physical lines (R01-R28, incl. clear-bridge line R18), 396 code groups. Transcribed blindly from 1.5x crops before decoding, with 3x zooms verifying all doubtful digits and 8 genuine Dörffler scribal slips. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 23 one-pass transcription errors. No person checked the scans."
+      }
     }
   ],
   "system": {
@@ -865,6 +901,21 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the decryption, the key and the translation: it construes throughout (Hier liegt nun der Cron Feldtherr mit den Sapiehern, dem Cron Marschalck, dem Woywoden von Posen und dem von Plotzk ... unter der Decke; Gros Wunder wird es seyn ...). Image R0003597_00017 viewed at full size (4036 px): the four groups 211.119.127.28 stand in the left margin before R03 with a bar after them, and a hash sign stands above R03 over the gap after 157; the interlinear hand has dem Woiwoden von Poßen und dem von Plotzk, the order of the placed text. The placement is accepted: without von Posen the sentence has a Woywoden of no place beside dem von Plotzk, and as written the groups split dem. The translation follows the German. Not a person's check."
         }
+      },
+      {
+        "doc": "1689-12-16-p603",
+        "label": "16 December 1689, cipher on image 603 right (28 lines)",
+        "transcription": "p603/transcription_1689-12-16.txt",
+        "decryption": "p603/decryption_1689-12-16.txt",
+        "reading": "p603/reading_1689-12-16.md",
+        "translation": "p603/translation_1689-12-16.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Ahead of the 1690 Warsaw Sejm, Dörffler asks King Charles XI for fresh instructions on Sweden posture toward the Elector of Brandenburg now that the Danish conjunctures have passed, and urgently renews his petition (sent via Abraham Wolters) for extraordinary Diet funds before want and indigence overtake him.",
+        "read_share": 0.958,
+        "cipher_words": 120,
+        "holes": 5,
+        "note": "120 full cipher words (excluding clear bridges and the initial -n continuation fragment on R01): 111 literal, 4 one-digit slips inside multi-group words counted as read (Churfürsten, sprechen, Noth, überfällt), and 5 holes (187 for 287 Dennemarck, 61 in kunte[n], omitted ch in hö[ch]stnöthigen, 152 for 225 in wird, stray 33 in selben[s]mittel): 115 of 120 (0.958). 223 (wie) occurs in R11, confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
       }
     ],
     "key_file": [
