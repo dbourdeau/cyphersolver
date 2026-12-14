@@ -1,0 +1,23 @@
+{
+ "written": "2026-12-14 13:17:06",
+ "order": [
+  "c_lat3",
+  "t_lat",
+  "c_dot_yes",
+  "t_zx_adrian",
+  "c_dot_no",
+  "t_zx_30",
+  "c_lat2",
+  "t_dot"
+ ],
+ "keys": {
+  "c_lat3": "control: latakia p.12 clear 3 in 94314 (box 1306,750,24,28); expect B",
+  "t_lat": "target: latakia 4918? last digit under blot; Gemini says 2 (A); repo has ? (blot)",
+  "c_dot_yes": "control: adrian1520 L1 'fud.' dot after d; expect Dot",
+  "t_zx_adrian": "target: adrian L1 Zx; A = 2,1,23 sign read m (mariscal), B = adrian L4 plain Z; Gemini needs A",
+  "c_dot_no": "control: adrian L1 between 'm' and 'mo' (no dot); expect No dot",
+  "t_zx_30": "target: 2,1,30 sign (firmasse) ; same A/B; expect A if Zx family consistent",
+  "c_lat2": "control: latakia clear 2 in 43524 (box ~912,763); expect A",
+  "t_dot": "target: adrian L2 between 'm' and 'mu.' after q; repo has dot (m.); Gemini removed it (needs No dot)"
+ }
+}
