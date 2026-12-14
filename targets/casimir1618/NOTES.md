@@ -132,10 +132,10 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
 - S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
 - Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S21; checked: decode; *weders* wants S01 (the known S01/S21 pair). Open: check on the image.
 - Run 3 `uooor` (S10 S16 S16 S16 S22) - read: three S16; checked: decode; *voor* wants two, likely a crop duplicate. Open: check on the image.
-- Run 6 position 24 (S12 in `abur`) - read: S12 (recheck, was S02); checked: decode; *aver* read from the sense. Open: check on the image.
+- Run 6 position 24 (S12 in `abur`) - read: S12 (recheck, was S02); checked: decode; *aver* is a conjecture from the sense and needs two letters changed (S12 b to v, S10 u to e). Open: check on the image.
 
 ## Remaining gaps
-- run 2 `weaers`, run 3 `uooor`, run 6 `abur` (3 of 47 cipher words) - blocker: needs-image-check; each reads only with a transcription change (see Transcription doubts).
+- run 2 `weaers`, run 3 `uooor`, run 6 `abur` (3 of 47 cipher words) - blocker: workable; each reads only with a transcription change (see Transcription doubts).
 - the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation

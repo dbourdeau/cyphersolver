@@ -239,7 +239,7 @@
       {
         "item": "three words (run 2 weaers, run 3 uooor, run 6 abur)",
         "blocker": "workable",
-        "detail": "Each reads only with a transcription change (S21->S01; one S16 fewer; the S12 at run 6 position 24, itself a recheck correction); to be checked on the full-size scan."
+        "detail": "Each reads only with a transcription change (S21->S01; one S16 fewer; for run 6, aver is a two-letter conjecture, S12 b to v and S10 u to e); to be checked on the full-size scan."
       },
       {
         "item": "recipient and context",
@@ -275,6 +275,14 @@
         ],
         "reading": "reading.md",
         "translation": "reading.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2214 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Dutch letter of 5 April 1594 reads as sentences with the bracketed holes; replay.py and docs/_replay.py --check reproduce 44 of 47 words exact (93.6%), three marked; the clear text around the runs matches the scan (KHA A23-311 scan 027 opened); the three doubtful words (weders, voor, aver) are not checked on the image. B (read in part)."
+        },
         "language": "nl",
         "summary": "The recipient must hold out until the end of June: the wet weather keeps the field unusable and the States' troops will not be ready before May; the reinforcement of soldiers he asks for is put off until he answers better. Run-up to the siege of Groningen, 1594.",
         "read_share": 0.936,

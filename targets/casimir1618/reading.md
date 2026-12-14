@@ -43,8 +43,8 @@ put off until he answers better. The letter falls in the run-up to the siege of 
   pair already listed under Transcription doubts in NOTES.md.
 - Run 3, `uooor`: three S16 in a row; one is probably a duplicate from the crop edge (a doubled pair was removed at
   a crop edge in run 2 before), giving *voor*.
-- Run 6, `abur`: the S12 is run 6 position 24, which `recheck_027.md` changed from S02; *aver* (over) is read from
-  the sense.
+- Run 6, `abur`: *aver* (over) is a conjecture from the sense. It needs two letters changed (b to v, that is S12, and
+  u to e, that is S10), not one; run 6 position 24 (S12) was itself changed from S02 by `recheck_027.md`. Counted as a hole.
 
 ## Count
 
