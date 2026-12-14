@@ -110,7 +110,28 @@ concerned, 8012 in N25, read in neither case; the swap 8102 gives 一, so N25 no
 1198 certain, 55 probable ({x}), 48 unresolved (〔x〕), 6 illegible, of
 1306 cipher groups: 95.9% read as sense. Status of the groups in decryption.txt: 1198 ok, 103 doubtful, 5 illegible.
 
+## Ten proposed digit re-reads (issue #2176, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read ten groups on the JACAR scans at 3.5x (B03050089200, PDF pp. 8, 10, 47, 53-54) and sent the changed rows, a replay script and one crop per group in the issue (the crops stay in the issue; none was opened for this note). A first list of eleven was cut to ten by his own check: at N02 #30 the scan reads 二三一七 (2317), as Dudout had it. The rows are applied in `transcription.txt` and `decryption.txt` and kept `douteux`, so the measured count above does not move (1198 of 1306, checked after the edit):
+
+| telegram | # | old group | new group | code | character | status here |
+|---|---|---|---|---|---|---|
+| N02 | 21 | 3249 | 2249 | 3127 | 法 | douteux (proposed) |
+| N02 | 27 | 4663 | 4603 | 5502 | 萬 | douteux (proposed) |
+| N02 | 62 | 4663 | 4603 | 5502 | 萬 | douteux (proposed) |
+| N02 | 69 | 1155 | 1550 | 2480 | 日 | douteux (proposed) |
+| N02 | 70 | 0864 | 8764 | 0668 | 可 | douteux (proposed) |
+| N12 | 3 | 8118 | 8813 | 0712 | 呂 | douteux (proposed) |
+| N12 | 10 | 4651 | 8654 | 0578 | 千 | douteux (proposed) |
+| N12 | 11 | 9?26 | 1926 | 2894 | 機 | douteux (proposed) |
+| N12 | 31 | 2011 | 2081 | 2949 | 款 | douteux (proposed) |
+| N08 | 4 | 1180 | 1880 | 2750 | 械 | douteux (proposed) |
+
+What was checked: the old groups are exactly what the files held; the key gives the new codes and characters (recomputed for all ten); nine of the ten codes already stand elsewhere in these telegrams for the same character, and 0578 千 has no other row yet. What was not: the scans. Why they stay doubtful: each change moves a group toward the word the sentence asks for (步槍八千, 機關槍, 卽日可以起運), four are not one-digit changes, and his re-read was made with the decoding in view, while the counted ones come from Dudout's blind re-read. The same trap as a sign changed after decoding (alcudia1837). If a second reader confirms them, N02 reads 90/93 (96.8%), N12 82/82, N08 46/46 and the sure count becomes 1208 of 1306 (92.5%), with 5 of 14 telegrams under 95% instead of 6; `reading.md` would then take 〔戸徂〕 as 日可 and the three probable braces would become sure. `reading.md` and `translation.md` are unchanged for now. His other claim, the date stamp 大正5年6月6日 on the N02 header (PDF p. 7L), is not applied: the header still says "June 1916 (day not read)" until the stamp is seen. The 41 restorations of 〔x〕 and □ in his first message were not repeated in this reply (withdrawn or to come with data). Credit: digits and readings stay Dudout's; Yao is credited for the proposed re-reads.
+
 ## Remaining gaps
+
+- Ten proposed digit re-reads (issue #2176) held as `douteux` - blocker: workable; a second reader to check the ten crops on the JACAR scans
 
 - 48 characters kept as 〔x〕 (decoded value not understood), mostly N36 and V4B - blocker: illegible; one-digit uncertainties on the police copies (一/二/三) or names, to be re-read on the scans
 - 6 illegible groups (N12, N21, V4B) - blocker: illegible; digit unreadable on the copy

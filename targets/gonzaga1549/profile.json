@@ -1078,6 +1078,12 @@
    "date": "2026-12-10",
    "what": "Maintainers' review of issue #1752: decode.py reproduces the contributor's decoder lines at all 30 lines; shared labels agree in value with wainut/key.tsv and K4; WAINUT's blind pass of the same letter is unreadable except 'Embaxador figueroa', so the reading is new; strict count 287 of 328 words (87.5%, word total an estimate). Signs and ink date not checked on the images (host refused by the session's network).",
    "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-14",
+   "what": "Issue #2299 (minimumnz with Gemini 4 Neon, an AI check, no person): the Estense scans of the letter catalogued 16 Jun 1563 (cc. 24-25) opened. Ink date on c. 24v reads 'a xvj de junio 1553'; the '1563(?)' is a separate grey pencil note. E02 reads xviij (three minims), not xvij. F01 matches the transcription (haziendole stays a hole). G03: cancellation dots under the o of canbi, no mil, bleed-through on escudos. PLi (B03, C02) split by the reader into the sign N (pl) and a pointed two-dot sign of unsettled value; key.tsv keeps PLi = pli. Word counts (287 of 328) unchanged; the 37 other cancellations and 52 tentative tokens unchecked.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1295,6 +1301,13 @@
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1752",
     "covers": "the letter catalogued 16 Jun 1563 (cc. 24-25)"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "checked the ink date (16 Jun 1553) and five doubtful places of the Yoon letter on the Estense scans (AI check with Gemini 4 Neon, no person)",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2299"
    }
   ],
   "texts": [

@@ -20496,7 +20496,7 @@
   },
   {
    "id": 720,
-   "counted": true,
+   "counted": false,
    "year": 1918,
    "date": "5-12 Apr 1918",
    "title": "Code message found on Edmond DeSalm Horstmar, South Carolina, 1918",
@@ -20508,13 +20508,13 @@
    "shelfmark": "NARA, RG 60 (Department of Justice), file 9-16-12-3169-9; record slip in \"Record Slips 1910-1920: Incoming, Attorneys & Marshals: E. S.C. ... S. Dak.\" (item naId 288515611, frame 302038-378-0483)",
    "folio_note": "Record slip: \"9-16-12-3169-9 W SC 4-12-18 ... Atty. Encloses copy of code message found upon person of Edmond DeSalm Horstmar\" (referred to O'Brian and Bielaski). The copy would be in DOJ file 9-16-12-3169.",
    "cls": "C",
-   "status": "Index slip only; no reading recorded on the slip. known.py: no hit for Horstmar. Update 2026-11-30 (issue #1099, Andrew Aymeloglu with Claude agents): Online and partly read in 1918: BOI case 148661, M1085 roll 541, frames 1157-1172. Frame 1162 is a typed copy of the message (HQ 30th Division signal officer; the original slip is not filmed): 'FAICNCE LIMESTONE SOLDERED RAMP / ... / SEMPHED SEPALS JAMB LINTEL CORNICE / PENNONP OF FLAME' (several readings uncertain); frame 1163 sets the words out in columns; frame 1161 is an MI-8 letter of 9 Apr 1918 naming the A B C commercial code as the nearest code and translating five words.",
+   "status": "Index slip only; no reading recorded on the slip. known.py: no hit for Horstmar. Update 2026-11-30 (issue #1099, Andrew Aymeloglu with Claude agents): Online and partly read in 1918: BOI case 148661, M1085 roll 541, frames 1157-1172. Frame 1162 is a typed copy of the message (HQ 30th Division signal officer; the original slip is not filmed): 'FAICNCE LIMESTONE SOLDERED RAMP / ... / SEMPHED SEPALS JAMB LINTEL CORNICE / PENNONP OF FLAME' (several readings uncertain); frame 1163 sets the words out in columns; frame 1161 is an MI-8 letter of 9 Apr 1918 naming the A B C commercial code as the nearest code and translating five words. Update 2026-12-14 (issue #2203, Craig Vander Galien; the copies and the MI-8 memo are Andrew Aymeloglu's, issue #1099): not a cipher. A handwritten note on frame 1173 of the same case file (initials F. C., unclear) says there is nothing in the code theory and that Horstmar was simply trying to learn unusual English words, as he says; Yardley's MI-8 memo (frame 1161) had left the A B C code question open. The typed list on frame 1162 follows Clarence S. Fisher, \"The Eckley B. Coxe Jr. Egyptian Expedition\", The Museum Journal VIII.4 (December 1917), p. 218 (sepals, faience, ramp, rekhyt birds, neb symbols, stuccoed, dado, in that order) and p. 222 (the palace balcony called the semshed, for SEMPHED, which the typed copy spells with a P). The exact source of the list stays uncertain; it is a vocabulary list on Egyptian architecture. Checked here on frames 1173 and 1162 and on Fisher p. 218. Leaves the open list (counted false), as 435, 690 and 774 did.",
    "why": "A WWI enemy-alien suspect's code message, the kind of case MI-8 handled; unread unless MI-8 solved it.",
    "importance": 2,
    "solvability": 1,
    "difficulty": 3,
    "score_note": "Scored from the NARA catalogue description / index-card OCR during the Oct 2026 NARA bulk_all triage (research/nara_triage_i/); not viewed",
-   "verify": "Request DOJ file 9-16-12-3169 (RG 60) and check BI case files (RG 65, Old German Files on Fold3) for Horstmar.",
+   "verify": "Closed as not a cipher (issue #2203). Left to check: nothing beyond the frames named in the status.",
    "links": [
     {
      "label": "Record slips naId 288515611",
@@ -20523,6 +20523,22 @@
     {
      "label": "NARA M1085 roll 541 frame 1162",
      "href": "https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-541/M1085-541-1162.jpg"
+    },
+    {
+     "label": "NARA M1085 roll 541 frame 1173 (F. C. note)",
+     "href": "https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-541/M1085-541-1173.jpg"
+    },
+    {
+     "label": "NARA M1085 roll 541 frame 1161 (MI-8 memo)",
+     "href": "https://catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-541/M1085-541-1161.jpg"
+    },
+    {
+     "label": "Fisher, Museum Journal VIII.4 (Dec 1917), p. 218",
+     "href": "https://archive.org/download/museumjournal08univ/page/216.jpg"
+    },
+    {
+     "label": "Fisher, Museum Journal VIII.4, p. 222 (semshed)",
+     "href": "https://archive.org/download/museumjournal08univ/page/220.jpg"
     }
    ],
    "seen": "catalogue",
@@ -43610,8 +43626,8 @@
    "repository": "cehm",
    "outcome": "attempted, open",
    "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6 and 34.3344.1 (targets/villa1914, status in progress, no page; 17 of 18 and 7 of 10 coded words under the contributor's preferred readings). In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66).",
-   "open": "14.1354.1 (one 45-number telegram) and 18.1770.1-4 (numeric code groups): viewed only, not attempted. 17.1648.2-3 (pencil note 'No se entiende'): not read; the page of 1795.1 that would cover 27 April is missing from the scans. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): not worked here. 1914: 35.3433.1-2 (two-digit system, online) and 35.3464.1 (plain-word code telegram), not attempted. The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
-   "as_of": "2026-11-27"
+   "open": "14.1354.1 (one 45-number telegram) and 18.1770.1-4 (numeric code groups): viewed only, not attempted. 17.1648.2-3 (pencil note 'No se entiende'): not read; the page of 1795.1 that would cover 27 April is missing from the scans. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3433.1-2 (two-digit system, online) and 35.3464.1 (plain-word code telegram), not attempted. The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 1463,
@@ -47421,7 +47437,7 @@
    "counted": true,
    "year": 1551,
    "date": "25 Jun 1546 - 14 Mar 1553",
-   "title": "Prince Philip → Ferrante Gonzaga, three Spanish letters partly in cipher, decoded with the Imperial Cipher table but not read (25 Jun 1546, 14 Mar 1553, and one catalogued 16 Jun 1563)",
+   "title": "Prince Philip → Ferrante Gonzaga, three Spanish letters partly in cipher, decoded with the Imperial Cipher table but not read (25 Jun 1546, 14 Mar 1553, and one catalogued 16 Jun 1563, dated 16 Jun 1553 by its ink date)",
    "correspondents": "Philip, prince of Spain, later Philip II → Ferrante I Gonzaga",
    "place": "Spain / Low Countries",
    "language": "Spanish",
@@ -47481,9 +47497,9 @@
    },
    "repository": "estense",
    "outcome": "attempted, open",
-   "known": "Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part in targets/gonzaga1549 (gonzaga1549.html, read in part; WAINUT's table for the Imperial Cipher of 1544-1554, recovered from the contemporary decipherments and frozen: c. 10r 75 of 80 words, c. 26r 75 of 91, c. 28r D-E 56 of 66), and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments (c. 11, c. 14r). The three letters left here (25 Jun 1546, 14 Mar 1553, the one catalogued 16 Jun 1563) were decoded there from one rough blind pass and are not read. The 1563 letter opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). targets/philip1546 (Status: in progress, 8 Nov 2026, no profile) holds the image access route and early notes only.",
-   "open": "25 Jun 1546 (sfasc. II cc. 5-6), 14 Mar 1553 (sfasc. I cc. 35-40) and the letter catalogued 16 Jun 1563 (sfasc. II cc. 24-25): decoded, not read; each needs a sign-by-sign pass in a named sign set; no outside blocker (Estense images open). For 14 Mar 1553 the Spanish sheet on cc. 37r-38r and the Italian summary on c. 36 serve as cribs. Also in the same cipher and not transcribed: sfasc. I cc. 15-17 (cipher with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552) (Brice Dudout, issue #615).",
-   "as_of": "2026-11-27"
+   "known": "Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part in targets/gonzaga1549 (gonzaga1549.html, read in part; WAINUT's table for the Imperial Cipher of 1544-1554, recovered from the contemporary decipherments and frozen: c. 10r 75 of 80 words, c. 26r 75 of 91, c. 28r D-E 56 of 66), and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments (c. 11, c. 14r). The three letters left here (25 Jun 1546, 14 Mar 1553, the one catalogued 16 Jun 1563) were decoded there from one rough blind pass and are not read. The 1563 letter opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). targets/philip1546 (Status: in progress, 8 Nov 2026, no profile) holds the image access route and early notes only. The letter catalogued 16 Jun 1563 (cc. 24-25) is dated 16 Jun 1553: the ink date on c. 24v reads \"a xvj de junio 1553\" and the \"1563(?)\" is a separate grey pencil note (checked on the Estense scans by minimumnz with Gemini 4 Neon, AI only, no person, 14 Dec 2026, issue #2299). Youngwoo Yoon read it in part (287 of 328 words, issue #1752, 10 Dec 2026; targets/gonzaga1549).",
+   "open": "25 Jun 1546 (sfasc. II cc. 5-6), 14 Mar 1553 (sfasc. I cc. 35-40) and the letter dated 16 Jun 1553 (catalogued 1563; sfasc. II cc. 24-25, read in part by Youngwoo Yoon: 41 holes, 37 cancellations and 52 tentative tokens not checked on the images): decoded, not read (the first two), read in part (the third); each needs a sign-by-sign pass in a named sign set; no outside blocker (Estense images open). For 14 Mar 1553 the Spanish sheet on cc. 37r-38r and the Italian summary on c. 36 serve as cribs. Also in the same cipher and not transcribed: sfasc. I cc. 15-17 (cipher with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552) (Brice Dudout, issue #615).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 1563,
@@ -59524,7 +59540,7 @@
    "shelfmark": "HStAD, D 4, 245/1",
    "folio_note": "233 images; 220 letters; the cipher passages are on spreads 015-027, five letters of 1649",
    "cls": "C",
-   "status": "Finding aid: 'Enthält zum Teil chiffrierte Briefe'. Cipher located 11 Dec 2026 (PR #1846, targets/sophie1644): spreads 015-027, five letters of 1649, with 105 graphic person signs (16 types, unread) and an inline letter cipher. The inline letter cipher (37 words, four letters) was read 13 Dec 2026 with a one-to-one key rebuilt by Luca Müller with Claude (issue #2097); a person's check of the frames is owed. The person signs are open.",
+   "status": "Finding aid: 'Enthält zum Teil chiffrierte Briefe'. Cipher located 11 Dec 2026 (PR #1846, targets/sophie1644): spreads 015-027, five letters of 1649, with 107 graphic person signs (17 types after six corrections, unread) and an inline letter cipher. The inline letter cipher (37 words, four letters) was read 13 Dec 2026 with a one-to-one key rebuilt by Luca Müller with Claude (issue #2097); a person's check of the frames is owed. The person signs are open. A second sign-level check by one reader (issue #2284, 14 Dec 2026, Jason Yao) confirmed the 37 Layer-2 words at sign level and corrected six places of the transcription (a new sign SYM_17 = capital F, the abbreviation dz, hir bey., the end of letter L03); D 4, Nr. 245/3 (5 frames) and boundary frames of 245/2 reported clear Kurrent with no key. A person's check of the frames is still owed.",
    "why": "A mother and son writing privately over 26 years.",
    "importance": 2,
    "solvability": 3,
@@ -218104,7 +218120,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-08-28, classified notices, L. C. 15; Müller crop 18800828-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '96709m5io3p9iu5'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard published only a fragment, still open (see known).",
    "why": "One line of mixed letters and digits starting '96709m5io3p9iu5'.",
    "importance": 1,
    "solvability": 4,
@@ -218143,9 +218159,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 461 (Hypothèses à contrôler): a fragment, not a reading of 18800828-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L461); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218159,7 +218175,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A fragment only, not a reading, by Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 461, section 'Hypothèses à contrôler'): tristemgsadtgjmbdesngmmtenbai (a plausible run of groups; the sequential reading and the attachment are left to check). Reported by minimumnz (issue #2304). Still open here; the same L. C. 15 table family as targets/figaro1879lc15.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5569,
@@ -218174,7 +218192,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-09-05, classified notices, L. C. 15; Müller crop 18800905-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '6mh2m9609m' with different ending groups from neighboring notices.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard published only a fragment, still open (see known).",
    "why": "One line of mixed letters and digits starting '6mh2m9609m' with different ending groups from neighboring notices.",
    "importance": 1,
    "solvability": 4,
@@ -218213,9 +218231,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 322 (Lectures partielles): a fragment, not a reading of 18800905-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L322); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218229,7 +218247,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A fragment only, not a reading, by Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 322, section 'Lectures partielles'): recletrste bentadmmbrembien nt par (abbreviations, characters or segmentation still open). Reported by minimumnz (issue #2304). Still open here; the same L. C. 15 table family as targets/figaro1879lc15.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5570,
@@ -218244,7 +218264,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-09-12, classified notices, L. C. 15; Müller crop 18800912-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting 'Mh67583686355mgp' and ending 'sys6mh2m9'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard published only a fragment, still open (see known).",
    "why": "One line of mixed letters and digits starting 'Mh67583686355mgp' and ending 'sys6mh2m9'.",
    "importance": 1,
    "solvability": 4,
@@ -218283,9 +218303,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 323 (Lectures partielles): a fragment, not a reading of 18800912-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L323); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218299,7 +218319,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A fragment only, not a reading, by Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 323, section 'Lectures partielles'): ecrimparprammendtadmmbreclet (abbreviations, characters or segmentation still open). Reported by minimumnz (issue #2304). Still open here; the same L. C. 15 table family as targets/figaro1879lc15.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5571,
@@ -218314,7 +218336,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-09-19, classified notices, L. C. 15; Müller crop 18800919-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '83692dgph637bg83' and ending '693p5sys'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard's reading (partial where marked) is online and is cited in known.",
    "why": "One line of mixed letters and digits starting '83692dgph637bg83' and ending '693p5sys'.",
    "importance": 1,
    "solvability": 4,
@@ -218353,9 +218375,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 57 (Lectures confirmées): a reading of 18800919-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L57); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218369,7 +218391,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A reading exists, not by this project: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 57, section 'Lectures confirmées'), under his first L. C. 15 table (the table of targets/figaro1879lc15), reads Part lund[i]. Craign[s] pas. Écr[is]. T'ad[ore]. M. B. M. B.. Reported by minimumnz (issue #2304). The fit of that table to this notice was not checked here and is not claimed by this project.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5572,
@@ -218384,7 +218408,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-09-26, classified notices, L. C. 15; Müller crop 18800926-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '6mh2m9gd2hr3oo8' and ending '93p4t25sys'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard's reading (partial where marked) is online and is cited in known.",
    "why": "One line of mixed letters and digits starting '6mh2m9gd2hr3oo8' and ending '93p4t25sys'.",
    "importance": 1,
    "solvability": 4,
@@ -218423,9 +218447,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 324 (Lectures partielles): a reading of 18800926-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L324); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218439,7 +218463,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A reading exists, not by this project: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 324, section 'Lectures partielles'), under his first L. C. 15 table (the table of targets/figaro1879lc15), reads Reç[u] let[tre]. ... Pens[e] q[u'à] toi. T'ad[ore] fol[lement]. M. B. M. B. (the passage nulcfass left open). Reported by minimumnz (issue #2304). The fit of that table to this notice was not checked here and is not claimed by this project. Partial: one passage is left open by Reinhard.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5573,
@@ -218454,7 +218480,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-10-03, classified notices, L. C. 15; Müller crop 18801003-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting 'Ym6h2m93y73pt66' and ending 'p8365sys'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard's reading (partial where marked) is online and is cited in known.",
    "why": "One line of mixed letters and digits starting 'Ym6h2m93y73pt66' and ending 'p8365sys'.",
    "importance": 1,
    "solvability": 4,
@@ -218493,9 +218519,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 58 (Lectures confirmées): a reading of 18801003-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L58); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218509,7 +218535,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A reading exists, not by this project: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 58, section 'Lectures confirmées'), under his first L. C. 15 table (the table of targets/figaro1879lc15), reads Merc[i] let[tre], ami ador[é]. Rentr[e] lund[i] Par[is]. M B M B.. Reported by minimumnz (issue #2304). The fit of that table to this notice was not checked here and is not claimed by this project.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5574,
@@ -218524,7 +218552,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-10-10, classified notices, L. C. 15; Müller crop 18801010-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '6m58365ssy32ro5' and ending '93p9iu'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard published only a fragment, still open (see known).",
    "why": "One line of mixed letters and digits starting '6m58365ssy32ro5' and ending '93p9iu'.",
    "importance": 1,
    "solvability": 4,
@@ -218563,9 +218591,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 462 (Hypothèses à contrôler): a fragment, not a reading of 18801010-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L462); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218579,7 +218607,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A fragment only, not a reading, by Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 462, section 'Hypothèses à contrôler'): remparmbbmalfsmgsmbbtendtadtgj (a plausible run of groups; the sequential reading and the attachment are left to check). Reported by minimumnz (issue #2304). Still open here; the same L. C. 15 table family as targets/figaro1879lc15.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5575,
@@ -218734,7 +218764,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-10-19, classified notices, L. C. 15; Müller crop 18801019-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting 'Mghp192tgbomy' and ending '6mh2m995sys'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard published only a fragment, still open (see known).",
    "why": "One line of mixed letters and digits starting 'Mghp192tgbomy' and ending '6mh2m995sys'.",
    "importance": 1,
    "solvability": 4,
@@ -218773,9 +218803,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 463 (Hypothèses à contrôler): a fragment, not a reading of 18801019-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L463); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218789,7 +218819,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A fragment only, not a reading, by Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 463, section 'Hypothèses à contrôler'): encdhtlongsemtadfgreclettmbmb (a plausible run of groups; the sequential reading and the attachment are left to check). Reported by minimumnz (issue #2304). Still open here; the same L. C. 15 table family as targets/figaro1879lc15.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5578,
@@ -218804,7 +218836,7 @@
    "shelfmark": "Le Figaro, Paris, 1880-10-26, classified notices, L. C. 15; Müller crop 18801026-LC15.jpg",
    "folio_note": "One line of mixed letters and digits starting '3y3pt693997y839' and ending '76mh2m95sys'.",
    "cls": "C",
-   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile.",
+   "status": "Visually checked on the Gallica facsimile crop credited by Didier Müller. This exact original was listed only under the live unresolved filter on 8 December 2026. No continuous plaintext appeared on the facsimile. Correction 14 Dec 2026: the 8 Dec vetting said no exact reading was located; Reinhard's reading (partial where marked) is online and is cited in known.",
    "why": "One line of mixed letters and digits starting '3y3pt693997y839' and ending '76mh2m95sys'.",
    "importance": 1,
    "solvability": 4,
@@ -218843,9 +218875,9 @@
     "prior_art": {
      "decode": "Historical newspaper cipher. No exact result in Cyphersolver catalogue or search by exact cipher excerpts from the 1880 tranche.",
      "tomokiyo": "No exact reading from public searches for representative incipits from the 1880 tranche.",
-     "lasry": "No exact reading located in the 1880 Figaro source or literature on this corpus.",
+     "lasry": "Not in Lasry's material; the reading or fragment is Reinhard's (see literature).",
      "edition": "The online facsimile crop is visually checked, and the corresponding publication issue is linked by the BnF’s documented ARK date syntax. The Gallica API prevented direct confirmation of page number.",
-     "literature": "Live Müller POST filters for 1880 returned this file with unbreak=1; none of the 98 links under the separate break=1 filter matches."
+     "literature": "Reinhard (aureleindicia), figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 60 (Lectures confirmées): a reading of 18801026-LC15 (https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L60); reported in issue #2304 and checked 14 Dec 2026 by reading the file at that commit. The earlier vetting wording on the 1880 tranche was out of date."
     },
     "key_check": "Compare other L. C. 15 issues for repeated phrases and a publicly recorded matched key. Preserve printed case and spacing.",
     "duplicates": "Searched current Cyphersolver catalogue by Le Figaro, year, rubric and exact sampled ciphertext openings. This image ID and date are distinct. The nine L. C. 15 placements share a rubric and some code groups but have different ciphertext contents on different dates. ",
@@ -218859,7 +218891,9 @@
    "language": "Plaintext language unconfirmed; printed in a French newspaper",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "A reading exists, not by this project: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 60, section 'Lectures confirmées'), under his first L. C. 15 table (the table of targets/figaro1879lc15), reads À m[on] ador[é]. T'att[ends] impat[iemment]. Qu[elle] joi[e], reç[u] let[tre]. M. B. M. B.. Reported by minimumnz (issue #2304). The fit of that table to this notice was not checked here and is not claimed by this project.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 5579,
@@ -255860,9 +255894,9 @@
    "region": "France",
    "period": "1801-1900",
    "source": "Bibliothèque nationale de France, Gallica newspaper scan as cropped and indexed by Didier Müller",
-   "folio_note": "Two printed lines of comma-separated integers begin 7,15,7,9 and include repeats around punctuation.",
+   "folio_note": "Two printed lines of comma-separated integers begin 2,7,15,7,9 (the large bold 2, is the first sign) and include repeats around punctuation.",
    "cls": "C",
-   "status": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2.",
+   "status": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2. Date: the catalogue has 1900-06-25 (from Müller's file name); Navarro Leiva titles the notice Mardi 26.6.1900; not checked on Gallica.",
    "why": "Distinct dated notice in the 2 sequence.",
    "importance": 2,
    "solvability": 3,
@@ -255901,10 +255935,10 @@
      "decode": "No existing catalogue match on date, heading or image filename.",
      "tomokiyo": "No exact reading in the date and series searches.",
      "lasry": "No exact reading in the date and series searches.",
-     "edition": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2.",
+     "edition": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2. Correction 14 Dec 2026: a reading exists, see known.",
      "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
     },
-    "key_check": "No published series key located.",
+    "key_check": "A 14-sign number-for-letter key exists (Navarro Leiva, 10 Dec 2026, see known); the 8 Dec check found no published series key.",
     "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
     "searches": [
      {
@@ -255918,7 +255952,9 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read from existing decipherment: Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1900 Carta family, 10 Dec 2026) published the 14-sign key and both readings; David Oranchak recovered the same key independently (issues #2313, #2314); targets/figaro1900carta.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 6152,
@@ -255974,10 +256010,10 @@
      "decode": "No existing catalogue match on date, heading or image filename.",
      "tomokiyo": "No exact reading in the date and series searches.",
      "lasry": "No exact reading in the date and series searches.",
-     "edition": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for unheaded cipher.",
+     "edition": "The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for unheaded cipher. Correction 14 Dec 2026: a reading exists, see known.",
      "literature": "Checked the published HistoCrypt treatment and live unresolved index for exact date and heading."
     },
-    "key_check": "No published series key located.",
+    "key_check": "A 14-sign number-for-letter key exists (Navarro Leiva, 10 Dec 2026, see known); the 8 Dec check found no published series key.",
     "duplicates": "Distinct dated source with unique crop filename; no exact existing catalogue match.",
     "searches": [
      {
@@ -255991,7 +256027,9 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read from existing decipherment: Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1900 Carta family, 10 Dec 2026) published the 14-sign key and both readings; David Oranchak recovered the same key independently (issues #2313, #2314); targets/figaro1900carta.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 6153,
@@ -321143,7 +321181,7 @@
    "shelfmark": "Columbia University Rare Book & Manuscript Library, V. K. Wellington Koo papers (4078997), reproduction marked KOO-0023-015, telegram R29, Peiping journal no. 0035. Columbia Global Centers online Koo exhibition, volume 1, PDF page 20, left.",
    "folio_note": "One complete receiving form. Moscow origin (MOSCOU), day 24 at 15:55 and Peiping receipt marked 24/JUL, class S, 17 charged words. The clear address PHONETTE PEIPING is followed by 15 ciphertext groups of ten letters. Handwritten attribution reads 莫斯科何士來電 (cable received from Hussey in Moscow).",
    "cls": "B",
-   "status": "Ciphertext directly inspected. No exact running reading or applicable key identified in sources checked.",
+   "status": "Ciphertext directly inspected. No exact running reading or applicable key identified in sources checked. Structure noted 14 Dec 2026 from issue #2186 (Jason Yao), recomputed here: indicator FRANK then 29 groups of five letters (27 distinct; KHKJE and YEZOR repeat); the leading letter pair of 27 distinct groups collides in 10 of 351 pairs (expected 0.52, z = +13.2; the trailing pair collides in 0), 6 of the 10 from the shared prefix LB; minimum Hamming distance between any two groups is 2. Properties of a five-letter code vocabulary, not a reading; the leading pair was chosen after looking (collisions by letter pair: 10, 2, 1, 0). Not read.",
    "why": "A complete message from Koo’s private intermediary during July 1932 talks over restoring Chinese–Soviet diplomatic relations. The original form retains routing and counting information and a substantial coded payload.",
    "importance": 4,
    "solvability": 3,
@@ -321277,7 +321315,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
+   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7143,
@@ -321350,7 +321391,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7144,
@@ -321423,7 +321467,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7145,
@@ -321496,7 +321543,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7146,
@@ -321573,7 +321623,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
+   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7147,
@@ -321650,7 +321703,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
+   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7148,
@@ -321727,7 +321783,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7149,
@@ -321865,7 +321924,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
+   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7152,
@@ -321962,7 +322024,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
+   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7154,
@@ -322035,7 +322100,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Five-figure groups unpacked every four figures (Jason Yao, issue #2184, 14 Dec 2026); 157 of 178 strict (88.2%) by his count, not adopted; 7157 near-verbatim in the Ministry of Agriculture dispatch p. 5221 (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan checks of the p. 5221 match and of 4509 (7154), 2430 and 4220 (7157); values resting on dockets only.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7155,
@@ -322104,7 +322172,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Five-figure groups unpacked every four figures (Jason Yao, issue #2184, 14 Dec 2026); 157 of 178 strict (88.2%) by his count, not adopted; 7157 near-verbatim in the Ministry of Agriculture dispatch p. 5221 (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan checks of the p. 5221 match and of 4509 (7154), 2430 and 4220 (7157); values resting on dockets only.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7156,
@@ -322177,7 +322248,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Five-figure groups unpacked every four figures (Jason Yao, issue #2184, 14 Dec 2026); 157 of 178 strict (88.2%) by his count, not adopted; 7157 near-verbatim in the Ministry of Agriculture dispatch p. 5221 (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan checks of the p. 5221 match and of 4509 (7154), 2430 and 4220 (7157); values resting on dockets only.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7157,
@@ -322246,7 +322320,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Five-figure groups unpacked every four figures (Jason Yao, issue #2184, 14 Dec 2026); 157 of 178 strict (88.2%) by his count, not adopted; 7157 near-verbatim in the Ministry of Agriculture dispatch p. 5221 (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan checks of the p. 5221 match and of 4509 (7154), 2430 and 4220 (7157); values resting on dockets only.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7158,
@@ -322319,7 +322396,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
+   "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7159,
@@ -327205,7 +327285,7 @@
    "importance": 1,
    "solvability": 2,
    "difficulty": 3,
-   "status": "Printed facsimile inspected and indexed as unresolved. No exact published reading located.",
+   "status": "Printed facsimile inspected and indexed as unresolved.",
    "why": "A visible coded passage in the historical personal column.",
    "score_note": "Starts 58bc he orj6 and finishes h66d.",
    "verify": "Preserve the printed groups and punctuation. Compare other notices with the same heading before assigning a key.",
@@ -327234,17 +327314,19 @@
     },
     "prior_art": {
      "edition": "Müller's unresolved index identifies this exact facsimile.",
-     "literature": "No exact running reading surfaced in the notices, indexed ciphertext searches, or sources checked for the series.",
+     "literature": "Correction 14 Dec 2026 (issue #2307): Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at 06406c39, line 352) gives a partial reading with IMPN open, and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1881-1887 one writer) a full reading of 18840119-U; the 9 Dec vetting found none.",
      "decode": "The exact facsimile basename was checked against project catalogue and leads.",
      "tomokiyo": "No exact Cryptiana reading surfaced for the notice.",
      "lasry": "No exact published Lasry reading surfaced for the notice."
     },
-    "key_check": "No matching key was identified in the checked material.",
+    "key_check": "Table 42bis of targets/figaro1884letters reads it (Reinhard, Navarro Leiva; re-derived independently by Oranchak, issue #2307); the 9 Dec check found no key.",
     "duplicates": "Exact facsimile and date checked. The ciphertext differs from neighboring retained notices."
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read in part from existing decipherment (targets/figaro1884letters): Reinhard (aureleindicia, dechiffrements/CATALOGUE.md at 06406c39, line 352, partial, IMPN open) and Daniel Navarro Leiva (Solved/Le Figaro/1881-1887 one writer, 6 Dec 2026, full reading) read it with table 42bis; David Oranchak transcribed it and re-derived the table independently (issue #2307). Reading: [Imprudent] to write. Love all the same. I write daily. Pack next week. 8 of 11 cipher words; holes: impn, wr, wr.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 7238,
@@ -418760,7 +418842,7 @@
    "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52",
    "folio_note": "WBH scan, part 1, PDF pages 48–52. First surviving groups read as 364846 265387 364621.",
    "cls": "C",
-   "status": "Four manuscript sheets record six-digit groups with clear punctuation. The first form gives 03:14 and docket 1734. A typed fragment on p. 52 gives the year and repeats the ending. No interlinear reading or paired clear copy identified for Station 14, radiogram 158 with the closing word Klub on the inspected sheets. The nearby worksheets show that Polish analysts worked on numerical traffic. A contemporary solution could survive separately.",
+   "status": "Four manuscript sheets record six-digit groups with clear punctuation. The first form gives 03:14 and docket 1734. A typed fragment on p. 52 gives the year and repeats the ending. No interlinear reading or paired clear copy identified for Station 14, radiogram 158 with the closing word Klub on the inspected sheets. The nearby worksheets show that Polish analysts worked on numerical traffic. A contemporary solution could survive separately. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that I.301.8.665 part 1 PDF 48-52 and 664 part 2 PDF 117-120 give 158, 622 groups, station 14, 03:14, with Cyrillic runs under the figures on 664/2 pp. 117-119 resuming near the foot of p. 120 (much of p. 120 unread), and that some groups disagree between the copies (364621 against 365621 at the opening). Not opened here.",
    "why": "The fragment repeats 044486 184824 313686 and the Klub close on p. 51 with variant final groups. One transmission. The later November Berlin diplomatic traffic has different headers. No matching group sequence found in catalogue, leads or issue snapshot.",
    "importance": 3,
    "solvability": 2,
@@ -418824,7 +418906,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: Cyrillic decipherment runs under the figures on 664 part 2, PDF 117-119 and near the foot of p. 120, in part only; the copies disagree at some groups (issue #2215).",
+   "as_of": "2026-12-14",
+   "open": "Check 664/2 pp. 117-120 against 665/1 pp. 48-52; the disagreeing groups and the unread part of p. 120 stay open."
   },
   {
    "id": 8528,
@@ -468793,7 +468878,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 7, PDF 42–45, 501",
    "folio_note": "Polish intercept, PDF 42–45, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Berlin transmission 133, count 203, copied on 18 November. SALAMBO followed by spelled 27908. Five-letter manuscript groups over four sheets end with 27908 on p. 45.",
    "cls": "C",
-   "status": "Berlin transmission 133, count 203, copied on 18 November. SALAMBO followed by spelled 27908. Five-letter manuscript groups over four sheets end with 27908 on p. 45. No reading for Berlin wire 501 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.",
+   "status": "Berlin transmission 133, count 203, copied on 18 November. SALAMBO followed by spelled 27908. Five-letter manuscript groups over four sheets end with 27908 on p. 45. No reading for Berlin wire 501 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer to a published parallel, not a decipherment; no solve credit asked): reports that column orders he recovered (30 columns) link this intercept (SALAMBO 501, Toruń 2745, 16 Nov 1920) to the Russian text of Kopp to Chicherin, 16 November, in G. F. Matveev (ed.), Sovetsko-polskie otnosheniya v 1918-1945 gg., vol. 1 (Moscow, Aspekt Press, 2017), document 76, p. 259 (docs.historyrussia.org node 459193, RGASPI f. 63 d. 315). The node exists with that title and date (checked here 14 Dec 2026); the page number, the column order and the decoded passages were not supplied or checked, so the match is not reproduced here.",
    "why": "Reception 2745 ends above 502. Different count, indicator and serial from that dispatch. Excludes German request above header.",
    "importance": 2,
    "solvability": 2,
@@ -468825,6 +468910,10 @@
     {
      "label": "Soviet–German Relations II, docs. 154–156",
      "href": "https://djvu.online/file/pnoXnV8OgRe8D"
+    },
+    {
+     "label": "Matveev ed., document 76 (ELBID node 459193)",
+     "href": "https://docs.historyrussia.org/ru/nodes/459193"
     }
    ],
    "seen": "image",
@@ -468885,7 +468974,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not reproduced: a 30-column order that matches the published Russian text of Kopp to Chicherin, 16 Nov 1920 (Matveev ed. 2017, doc. 76, p. 259); issue #2243. The edition gives no CAW number or key.",
+   "as_of": "2026-12-14",
+   "open": "The column order and the lines it gives are needed to reproduce the match; until then this stays unread here."
   },
   {
    "id": 9209,
@@ -468901,7 +468993,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660, part 7, PDF 45–47, 502",
    "folio_note": "Polish intercept, PDF 45–47, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Berlin transmission 134, count 219, copied on 18 November. SALAMBO followed by spelled 32988. Three sheets of letter groups closing with underlined 32988.",
    "cls": "C",
-   "status": "Berlin transmission 134, count 219, copied on 18 November. SALAMBO followed by spelled 32988. Three sheets of letter groups closing with underlined 32988. No reading for Berlin wire 502 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920.",
+   "status": "Berlin transmission 134, count 219, copied on 18 November. SALAMBO followed by spelled 32988. Three sheets of letter groups closing with underlined 32988. No reading for Berlin wire 502 found in searches by date and number, HistoCrypt, Cryptologia or project issues. Issue 2013 concerns 534 of November 1920. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer to a published parallel, not a decipherment; no solve credit asked): reports that a 31-column order he recovered matches the continuation of document 74, pp. 256-257, of the same edition (Polish Bureau members to Chicherin, 15 November 1920; docs.historyrussia.org node 459191, RGASPI f. 63 d. 198), which also carries the substance of 501 and continues beyond 502; the edition does not print 502 as a separate telegram, and the placement of missing letters is uncertain. The node exists with that title and date (checked here 14 Dec 2026); the column order and the decoded passages were not supplied, so the match is not reproduced here.",
    "why": "Reception 2746 begins below 501. Different opening and matching independent close. Registry substring 32988 in a commit hash is unrelated.",
    "importance": 2,
    "solvability": 2,
@@ -468929,6 +469021,10 @@
     {
      "label": "Soviet–German Relations II, docs. 154–156",
      "href": "https://djvu.online/file/pnoXnV8OgRe8D"
+    },
+    {
+     "label": "Matveev ed., document 74 (ELBID node 459191)",
+     "href": "https://docs.historyrussia.org/ru/nodes/459191"
     }
    ],
    "seen": "image",
@@ -468989,7 +469085,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not reproduced: a 31-column order that matches the continuation of document 74 (pp. 256-257) of Matveev ed. 2017, a parallel letter, not a separate print of this telegram; issue #2243.",
+   "as_of": "2026-12-14",
+   "open": "The column order and the lines it gives are needed to reproduce the match."
   },
   {
    "id": 9210,
@@ -473068,7 +473167,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 2, PDF 123,124,126, dispatch 320, radio 186, series 220 (probable)",
    "folio_note": "PDF 123,124,126, inspected at 1500 pixels across. No interlinear or accompanying plaintext found. Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature.",
    "cls": "C",
-   "status": "Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature. No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch.",
+   "status": "Handwritten five-letter groups in ruled columns, indicator 13810. The 18 February header and 17 February signature sheet repeat the five digits in words. The sheet marked as missing the end on p. 124 is followed by radio 337 on p. 125. The continuation dated 18 February on p. 126 ends with the repeated indicator and Chicherin’s signature. No reading found for 320 on radio 186 in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch. Pointer (issue #2243, Craig Vander Galien, not applied): he proposes that 653/2 p. 124 belongs to dispatch 338 (9488), after p. 125 (radio 337), because it ends \"ispcc\", which also precedes \"ettrls iloos elihn nisti smiid\" on 653/3 p. 3, while the handwritten p. 124 opens \"ctcls iloos elihu nisti smiid\"; he reports 49 groups matching exactly and 336 of 368 comparable letters. Not opened here: look at 653/2 pp. 124-125 and 653/3 p. 3 before moving the page.",
    "why": "Checked catalogue, leads, issues, target notes and the 17 entries in rossia1920/sources.tsv. No match for radio 186 and dispatch 320. Dispatch 326 on PDF 47–48 already has a partial reading as 6217.",
    "importance": 2,
    "solvability": 2,
@@ -473177,7 +473276,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 3, PDF 3,4, dispatch 338, radio 337 (parallel copy), series 200 followed by a gap",
    "folio_note": "PDF 3,4, inspected at 1500 pixels across. No interlinear or accompanying plaintext found. Five-letter groups, indicator 4957. Typed grid, PESEU FRTLI near the start. The matching manuscript in part 2 p. 125 supplies radio 337 at 23:25, also 220 groups as headed. Page 5 is mirrored show-through.",
    "cls": "C",
-   "status": "Five-letter groups, indicator 4957. Typed grid, PESEU FRTLI near the start. The matching manuscript in part 2 p. 125 supplies radio 337 at 23:25, also 220 groups as headed. Page 5 is mirrored show-through. No reading found for 338 on radio 337 (parallel copy) in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch.",
+   "status": "Five-letter groups, indicator 4957. Typed grid, PESEU FRTLI near the start. The matching manuscript in part 2 p. 125 supplies radio 337 at 23:25, also 220 groups as headed. Page 5 is mirrored show-through. No reading found for 338 on radio 337 (parallel copy) in searches of HistoCrypt, Cryptologia, project records and the web. The related ROSSIA work is not a reading of this dispatch. Pointer (issue #2243, Craig Vander Galien, not applied): possibly takes 653/2 p. 124 from 9487, after p. 125; see 9487. Not checked here. His reading of 338 is covered in issue #2153.",
    "why": "Checked catalogue, leads, issues, target notes and the 17 entries in rossia1920/sources.tsv. No match for radio 337 (parallel copy) and dispatch 338. Dispatch 326 on PDF 47–48 already has a partial reading as 6217.",
    "importance": 2,
    "solvability": 2,
@@ -479025,7 +479124,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 105, no. 1850",
    "folio_note": "PDF 105 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 59502 35978 40852 29971. The Hughes relay has 29/XII and 15:30 above folio 244. A handwritten five-digit body ends 78598 54050 before no. 1850. The Station 5 closing gives 29/12 at 01:10. Adjacent docket 674 on p. 106 corresponds to the 28 December 1920 Nizhny Novgorod message.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 59502 35978 40852 29971. The Hughes relay has 29/XII and 15:30 above folio 244. A handwritten five-digit body ends 78598 54050 before no. 1850. The Station 5 closing gives 29/12 at 01:10. Adjacent docket 674 on p. 106 corresponds to the 28 December 1920 Nizhny Novgorod message. No decipherment of Kaspij radio, Station 5 docket 672 no. 1850 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 59502 35978 40852 29971. The Hughes relay has 29/XII and 15:30 above folio 244. A handwritten five-digit body ends 78598 54050 before no. 1850. The Station 5 closing gives 29/12 at 01:10. Adjacent docket 674 on p. 106 corresponds to the 28 December 1920 Nizhny Novgorod message. No decipherment of Kaspij radio, Station 5 docket 672 no. 1850 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that I.301.8.665 part 3, PDF 137 has pencil throughout (compare 59502 35978 40852 29971 and the close 78598 54050). Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio, Station 5 docket 672. ID 8533 on the next sheet has a Baku address and closes with 141. ID 8540 ends with 162/op.",
    "importance": 2,
    "solvability": 2,
@@ -479041,6 +479140,10 @@
     {
      "label": "Soviet Foreign Policy III, December 1920",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Reported Russian pencil, 665/3 p. 137",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=137"
     }
    ],
    "seen": "image",
@@ -479105,7 +479208,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: a contemporary Russian pencil decipherment on I.301.8.665 part 3, PDF 137, issue #2243. Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "Check 665/3 p. 137 against the groups of this entry."
   },
   {
    "id": 9543,
@@ -479221,7 +479327,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 113–122 and parallel 109–110, no. 1564",
    "folio_note": "PDF 113,114,115,116,117,118,119,120,121,122,109,110 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 31749 99931 71598 59982. Heading on folio 252 reports 661 groups at 19:45. Five-digit grid continues to folio 261, ending 05085 66404 01420 before no. 16 and a receipt dated 20/12/20. The headline count is unverified. The shorter manuscript reception on folios 248–249 repeats the opening and later 15995 01993 and 94050 with intervening variation.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 31749 99931 71598 59982. Heading on folio 252 reports 661 groups at 19:45. Five-digit grid continues to folio 261, ending 05085 66404 01420 before no. 16 and a receipt dated 20/12/20. The headline count is unverified. The shorter manuscript reception on folios 248–249 repeats the opening and later 15995 01993 and 94050 with intervening variation. No decipherment of Kaspij radio, field station 24 no. 1564 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 31749 99931 71598 59982. Heading on folio 252 reports 661 groups at 19:45. Five-digit grid continues to folio 261, ending 05085 66404 01420 before no. 16 and a receipt dated 20/12/20. The headline count is unverified. The shorter manuscript reception on folios 248–249 repeats the opening and later 15995 01993 and 94050 with intervening variation. No decipherment of Kaspij radio, field station 24 no. 1564 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, no solve credit asked): the Bureau's own copy of this message (station 24, no. 1564, 661 groups announced, first groups 31749 99931 71598 59982) is in I.301.8.665 part 3, PDF 119-123, with Russian handwriting between the lines (PDF 119 seen here 14 Dec 2026); Polish translation pp. 117-118 (reported, not opened). The sheets listed in this entry carry none, so the earlier line \"No decipherment located\" holds for them only. The Russian is not transcribed or compared with the groups here: a prior reading exists, ours does not.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio, field station 24. ID 8540 cites this opening in its comparison only. Its body starts 31186 and it closes with 162/op. Docket 493 on pp. 109–110 is treated as a parallel witness here.",
    "importance": 2,
    "solvability": 2,
@@ -479281,6 +479387,14 @@
     {
      "label": "Soviet Foreign Policy III, December 1920",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Bureau copy with Russian interlinear, 665/3 p. 119",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=119"
+    },
+    {
+     "label": "Polish translation, 665/3 p. 117",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=117"
     }
    ],
    "seen": "image",
@@ -479345,7 +479459,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "A contemporary Russian decipherment is written between the lines of the Bureau's second copy, I.301.8.665 part 3, PDF 119-123 (Polish translation pp. 117-118); checked on p. 119, 14 Dec 2026 (issue #2215). Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "The Russian lines are not transcribed; reading them against the groups, or recovering the key from them, is open. No blocker recorded: the PDFs are online."
   },
   {
    "id": 9545,
@@ -479361,7 +479478,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 125, no. 145",
    "folio_note": "PDF 125 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 77193 18574 47336 56699. Folio 264 carries docket 2534, read as 17/XII at 14:10. The heading reports 107 groups. Five-digit rows close 71178 13508 56650 before stop. The station receipt reads 1971. The date is supported by station 24 receipt 1999 on p. 122 dated 20/12/20.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 77193 18574 47336 56699. Folio 264 carries docket 2534, read as 17/XII at 14:10. The heading reports 107 groups. Five-digit rows close 71178 13508 56650 before stop. The station receipt reads 1971. The date is supported by station 24 receipt 1999 on p. 122 dated 20/12/20. No decipherment of Baku Kaspij radio, field station 24 no. 145 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 77193 18574 47336 56699. Folio 264 carries docket 2534, read as 17/XII at 14:10. The heading reports 107 groups. Five-digit rows close 71178 13508 56650 before stop. The station receipt reads 1971. The date is supported by station 24 receipt 1999 on p. 122 dated 20/12/20. No decipherment of Baku Kaspij radio, field station 24 no. 145 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that a second reception (I.301.8.665 part 3, PDF 135-136, 109 groups, ending 132/op, dated 16 December 1920) carries Russian pencil over its opening strip of seven groups only (PDF 135; compare 93829 31993 19592 25099 31399). That is a pointer to a partial prior reading of the first seven of 107 groups, not a reading of this message. The remainder is unread.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Baku Kaspij radio, field station 24. ID 8530 reports 105 groups beginning 85938 27899. ID 8533 has no. 141 and a different opening. No. 3155 for Horwat is July traffic.",
    "importance": 2,
    "solvability": 2,
@@ -479377,6 +479494,10 @@
     {
      "label": "Soviet Foreign Policy III, December 1920",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Reported partial pencil, 665/3 p. 135",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=135"
     }
    ],
    "seen": "image",
@@ -479441,7 +479562,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: contemporary Russian pencil over the opening strip of seven groups of a second reception, I.301.8.665 part 3, PDF 135 (issue #2243). The other 100 groups have none.",
+   "as_of": "2026-12-14",
+   "open": "All but the opening strip; check 665/3 pp. 135-136 against this entry's groups."
   },
   {
    "id": 9546,
@@ -479657,7 +479781,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 97, no. 15/op",
    "folio_note": "PDF 97 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 23994 84014 71937 49950. Folio 236 shows five-digit groups including 50994 73359 and a zero group before 15/op. The clear closing mentions a commissar and Station 6, 19/1 at 19:50. The filing above appears to be 20/1. January 1921 is inferred from the adjacent dated Kaspij intercepts on folios 229 and 232.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 23994 84014 71937 49950. Folio 236 shows five-digit groups including 50994 73359 and a zero group before 15/op. The clear closing mentions a commissar and Station 6, 19/1 at 19:50. The filing above appears to be 20/1. January 1921 is inferred from the adjacent dated Kaspij intercepts on folios 229 and 232. No decipherment of Kaspij radiotelegram, Hughes register 1779 no. 15/op located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 23994 84014 71937 49950. Folio 236 shows five-digit groups including 50994 73359 and a zero group before 15/op. The clear closing mentions a commissar and Station 6, 19/1 at 19:50. The filing above appears to be 20/1. January 1921 is inferred from the adjacent dated Kaspij intercepts on folios 229 and 232. No decipherment of Kaspij radiotelegram, Hughes register 1779 no. 15/op located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that I.301.8.665 part 3, PDF 100 has Russian pencil and a Polish translation signed Bakanow asking for a repeat in another cipher (compare 84014 71937 49950 50994). Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radiotelegram, Hughes register 1779. The Station 14 January forms have other calls, serials, lengths and openings. The Hughes register number is separate from the closing serial.",
    "importance": 2,
    "solvability": 2,
@@ -479673,6 +479797,10 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Reported Russian pencil, 665/3 p. 100",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=100"
     }
    ],
    "seen": "image",
@@ -479737,7 +479865,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: a contemporary Russian pencil decipherment on I.301.8.665 part 3, PDF 100, issue #2243. Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "Check 665/3 p. 100 against the groups of this entry."
   },
   {
    "id": 9550,
@@ -479753,7 +479884,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 98, no. 1287",
    "folio_note": "PDF 98 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 74395 95022 78592. Docket 3471 dated 25/XI. Folio 237 gives 24/11/20 and 74 groups after the addressing line. Part 4 p. 47, Równe log 279, repeats 1287 with opening 74395 95022 78597 and closes with 92/op. The last digit of the third group varies or is unclear. The circled Kaspij marker on the field station copy precedes five-digit groups ending 93331 59333 50930. Station 24 gives 24/XI at 22:55.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 74395 95022 78592. Docket 3471 dated 25/XI. Folio 237 gives 24/11/20 and 74 groups after the addressing line. Part 4 p. 47, Równe log 279, repeats 1287 with opening 74395 95022 78597 and closes with 92/op. The last digit of the third group varies or is unclear. The circled Kaspij marker on the field station copy precedes five-digit groups ending 93331 59333 50930. Station 24 gives 24/XI at 22:55. No decipherment of Kaspij radio, field station 24 receipt 1698 no. 1287 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 74395 95022 78592. Docket 3471 dated 25/XI. Folio 237 gives 24/11/20 and 74 groups after the addressing line. Part 4 p. 47, Równe log 279, repeats 1287 with opening 74395 95022 78597 and closes with 92/op. The last digit of the third group varies or is unclear. The circled Kaspij marker on the field station copy precedes five-digit groups ending 93331 59333 50930. Station 24 gives 24/XI at 22:55. No decipherment of Kaspij radio, field station 24 receipt 1698 no. 1287 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports a Russian reading of no. 1287 through the end on I.301.8.665 part 2, PDF 15, with the Polish translation on PDF 14 (compare 74395 95022 and 93331 59333 50930; part 4 p. 1 is headed 0287, p. 3 has 1287). Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio, field station 24 receipt 1698. Radio 108 in ID 8534 is later November traffic. Radio 145 in ID 9545 has a December docket, 107 groups and a different opening.",
    "importance": 2,
    "solvability": 2,
@@ -479773,6 +479904,14 @@
     {
      "label": "Parallel reception, part 4 p. 47",
      "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=47"
+    },
+    {
+     "label": "Reported Russian reading, 665/2 p. 15",
+     "href": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=15"
+    },
+    {
+     "label": "Reported Polish translation, 665/2 p. 14",
+     "href": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=14"
     }
    ],
    "seen": "image",
@@ -479837,7 +479976,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: a contemporary Russian reading of this message on I.301.8.665 part 2, PDF 15 (translation PDF 14), issue #2215.",
+   "as_of": "2026-12-14",
+   "open": "Check PDF 14-15 of 665/2 against the groups of this entry; if it matches, the Russian text is a prior reading, not ours to transcribe until read."
   },
   {
    "id": 9551,
@@ -479853,7 +479995,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF 45,46, no. 290",
    "folio_note": "PDF 45,46 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 11996 67750 99087 57447. The heading gives 2811 and 0320. The internal number looks like 1388, with a vertical ruling across the second digit. There are gaps before Kaspij. The five-digit body includes 23206 69319 and continues onto folio 466, ending with 72142 00000 before 33 and 42 and a 04:30 close. Log 293 for 28 November in the same run supplies the year.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 11996 67750 99087 57447. The heading gives 2811 and 0320. The internal number looks like 1388, with a vertical ruling across the second digit. There are gaps before Kaspij. The five-digit body includes 23206 69319 and continues onto folio 466, ending with 72142 00000 before 33 and 42 and a 04:30 close. Log 293 for 28 November in the same run supplies the year. No decipherment of Równe Kaspij reception, log entry no. 290 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 11996 67750 99087 57447. The heading gives 2811 and 0320. The internal number looks like 1388, with a vertical ruling across the second digit. There are gaps before Kaspij. The five-digit body includes 23206 69319 and continues onto folio 466, ending with 72142 00000 before 33 and 42 and a 04:30 close. Log 293 for 28 November in the same run supplies the year. No decipherment of Równe Kaspij reception, log entry no. 290 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that I.301.8.665 part 1, PDF 124-125 (station 11) has extensive Russian pencil with gaps (compare 33595 04059 66486 and later 66771 42050 99088 57447), the typed copy marking interference on p. 125. Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Równe Kaspij reception, log entry. The opening differs from radios 109–112 in log 293 on pp. 41–43. Radio 132 on p. 49 has a similar first group, then 67777 09719 and a different text. That separate message has interlinear writing on part 2 p. 84.",
    "importance": 2,
    "solvability": 2,
@@ -479873,6 +480015,10 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=2"
+    },
+    {
+     "label": "Reported Russian pencil, 665/1 p. 124",
+     "href": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=124"
     }
    ],
    "seen": "image",
@@ -479941,7 +480087,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: extensive contemporary Russian pencil, with gaps, on I.301.8.665 part 1, PDF 124-125, issue #2243. Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "Check 665/1 pp. 124-125 against the groups of this entry."
   },
   {
    "id": 9552,
@@ -479957,7 +480106,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF 66,52,53, no. 90",
    "folio_note": "PDF 66,52,53 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 66931 59950 31407. Równe gives 1211 at 20:45 and 50 groups. The Station 11 reception varies in the opening groups. Both contain 99664, 66938 and 22991 42031 74772 and run through 89350 85664 00000. Station 11 gives 12/XI. The series reaches 101 on 22 November 1920 and 108 on 26 November.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 66931 59950 31407. Równe gives 1211 at 20:45 and 50 groups. The Station 11 reception varies in the opening groups. Both contain 99664, 66938 and 22991 42031 74772 and run through 89350 85664 00000. Station 11 gives 12/XI. The series reaches 101 on 22 November 1920 and 108 on 26 November. No decipherment of Baku Kaspij radio, Równe log 924 no. 90 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 66931 59950 31407. Równe gives 1211 at 20:45 and 50 groups. The Station 11 reception varies in the opening groups. Both contain 99664, 66938 and 22991 42031 74772 and run through 89350 85664 00000. Station 11 gives 12/XI. The series reaches 101 on 22 November 1920 and 108 on 26 November. No decipherment of Baku Kaspij radio, Równe log 924 no. 90 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports the reading of no. 90 on I.301.8.665 part 1, PDF 123, below the corrections to no. 88 (compare 22991 42031 74772 01971 and the close 89350 85664 00000), with the opening worked on PDF 120. Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Baku Kaspij radio, Równe log 924. Two receptions counted once. Radio 91 on part 2 p. 86 has 48 groups and separate annotations. Radio 140 in ID 9546 shares the initial 66931 but the following groups differ.",
    "importance": 2,
    "solvability": 2,
@@ -479981,6 +480130,14 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=2"
+    },
+    {
+     "label": "Reported reading, 665/1 p. 123",
+     "href": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=123"
+    },
+    {
+     "label": "Reported opening worked, 665/1 p. 120",
+     "href": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=120"
     }
    ],
    "seen": "image",
@@ -480045,7 +480202,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: a contemporary reading of this message on I.301.8.665 part 1, PDF 123 (opening worked on PDF 120), issue #2215.",
+   "as_of": "2026-12-14",
+   "open": "Check PDF 120 and 123 of 665/1 against the groups of this entry."
   },
   {
    "id": 9553,
@@ -480061,7 +480221,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF 55,56,57,58, no. 61",
    "folio_note": "PDF 55,56,57,58 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 27199 20996 07177. The heading gives 284 groups and 24/11. The first Kaspij group is damaged. Five-digit rows end on the first form with 50991 97199 and a request for receipt. The next form resumes with 74785 95040 47998 and reaches 147 before a note about interference. Lwów records relay 1508 twice on the 29th at 21:35 and 22:01. The year is inferred from the November Kaspij series including p. 47.",
    "cls": "C",
-   "status": "Numeric groups, first visible run 27199 20996 07177. The heading gives 284 groups and 24/11. The first Kaspij group is damaged. Five-digit rows end on the first form with 50991 97199 and a request for receipt. The next form resumes with 74785 95040 47998 and reaches 147 before a note about interference. Lwów records relay 1508 twice on the 29th at 21:35 and 22:01. The year is inferred from the November Kaspij series including p. 47. No decipherment of Kaspij radio, Lwów relay 1508 no. 61 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, first visible run 27199 20996 07177. The heading gives 284 groups and 24/11. The first Kaspij group is damaged. Five-digit rows end on the first form with 50991 97199 and a request for receipt. The next form resumes with 74785 95040 47998 and reaches 147 before a note about interference. Lwów records relay 1508 twice on the 29th at 21:35 and 22:01. The year is inferred from the November Kaspij series including p. 47. No decipherment of Kaspij radio, Lwów relay 1508 no. 61 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, no solve credit asked): part 1 only: the Bureau's own copy (no. 61, 284 groups, 24/11, first groups 27199 20996 07177) is in I.301.8.665 part 3, PDF 126-127, with Russian handwriting between the lines and the Lwów relay note (29th, 21.35) at its foot (PDF 126 and 127 seen here 14 Dec 2026); the Polish translation (pp. 124-125) is reported to end \"brak końca\" (end missing), not opened. The Russian is not transcribed or compared with the groups here. Part 2 (the continuation on 665/4 p. 57, starting 74785 95040 47998) has no period reading found and stays open.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio, Lwów relay 1508. The two installments share relay 1508 and count once. Exclude the stray digits before the header. ID 9550 has a different opening, 74 groups and 92/op on its Równe copy.",
    "importance": 2,
    "solvability": 2,
@@ -480089,6 +480249,14 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=2"
+    },
+    {
+     "label": "Bureau copy with Russian interlinear, 665/3 p. 126",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=126"
+    },
+    {
+     "label": "665/3 p. 127 (ending)",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=127"
     }
    ],
    "seen": "image",
@@ -480157,7 +480325,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Part 1 (the first form, ending 50991 97199): a contemporary Russian decipherment between the lines of the Bureau's second copy, I.301.8.665 part 3, PDF 126-127 (checked 14 Dec 2026, issue #2215); the translation ends \"end missing\". Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "Part 2 (665/4 p. 57 onward, from 74785 95040 47998): unread, no period reading found. Part 1: the Russian lines are not transcribed; no blocker recorded."
   },
   {
    "id": 9554,
@@ -480173,7 +480344,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF 21, no. 341",
    "folio_note": "PDF 21 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, sample run 15938 56674 99827. Folio 441, station sheet 64. Heading 8 with 41 groups reported, five-digit body including 22927 44950 50302 and a separate close with 1216. Receipt 7/1 at about 18:25. Docket 344 in the same 8/I forwarding run gives January 1921.",
    "cls": "C",
-   "status": "Numeric groups, sample run 15938 56674 99827. Folio 441, station sheet 64. Heading 8 with 41 groups reported, five-digit body including 22927 44950 50302 and a separate close with 1216. Receipt 7/1 at about 18:25. Docket 344 in the same 8/I forwarding run gives January 1921. No decipherment of Station 11 Kaspij radio 8, docket no. 341 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, sample run 15938 56674 99827. Folio 441, station sheet 64. Heading 8 with 41 groups reported, five-digit body including 22927 44950 50302 and a separate close with 1216. Receipt 7/1 at about 18:25. Docket 344 in the same 8/I forwarding run gives January 1921. No decipherment of Station 11 Kaspij radio 8, docket no. 341 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2243, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, not yet checked here; no solve credit asked): reports that I.301.8.665 part 3, PDF 116 has Russian pencil and a Polish translation signed Sokołow (compare 22927 44950 50302; clear closing number 1216). Not opened here.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Station 11 Kaspij radio 8, docket. Docket 342 repeats 15938 56674 but diverges in the very next groups and extends across seven sheets. The two have separate station closings.",
    "importance": 2,
    "solvability": 2,
@@ -480189,6 +480360,10 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Reported Russian pencil, 665/3 p. 116",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=116"
     }
    ],
    "seen": "image",
@@ -480253,7 +480428,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Reported, not checked here: a contemporary Russian pencil decipherment on I.301.8.665 part 3, PDF 116, issue #2243. Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "Check 665/3 p. 116 against the groups of this entry."
   },
   {
    "id": 9555,
@@ -480269,7 +480447,7 @@
    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 4, PDF 22,23,24,25,26,27,28, no. 342",
    "folio_note": "PDF 22,23,24,25,26,27,28 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, sample run 15938 56674 9982. 99114. Station sheets 65/I–VII. One uncertain digit in the third group. The next line includes 99852 27199 20995. A reception break is noted at the top of p. 28 at 18:40 on 7/1, before docket 343. The January 1921 attribution follows docket 344.",
    "cls": "C",
-   "status": "Numeric groups, sample run 15938 56674 9982. 99114. Station sheets 65/I–VII. One uncertain digit in the third group. The next line includes 99852 27199 20995. A reception break is noted at the top of p. 28 at 18:40 on 7/1, before docket 343. The January 1921 attribution follows docket 344. No decipherment of Station 11 Kaspij radio, docket no. 342 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "status": "Numeric groups, sample run 15938 56674 9982. 99114. Station sheets 65/I–VII. One uncertain digit in the third group. The next line includes 99852 27199 20995. A reception break is noted at the top of p. 28 at 18:40 on 7/1, before docket 343. The January 1921 attribution follows docket 344. No decipherment of Station 11 Kaspij radio, docket no. 342 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches. Update 2026-12-14 (issue #2215, Craig Vander Galien with Gemini and OpenAI Codex as tools, all model work internal; pointer, no solve credit asked): the Bureau's own copy (docket 342, groups 15938 56674 9982 99114 ...) is in I.301.8.665 part 3, PDF 113-115, with Russian handwriting between the lines (PDF 113 seen here 14 Dec 2026); Polish translation pp. 109-112 ending with Sokołow (reported, not opened). The Russian is not transcribed or compared with the groups here: a prior reading exists, ours does not.",
    "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Station 11 Kaspij radio, docket. The short adjacent no. 8 has a different third group and ending. The similar 27199 sequence in ID 9553 continues 20996 07177 in a November Lwów relay. The surrounding text differs.",
    "importance": 2,
    "solvability": 2,
@@ -480309,6 +480487,14 @@
     {
      "label": "Soviet Foreign Policy III, chronological index",
      "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Bureau copy with Russian interlinear, 665/3 p. 113",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=113"
+    },
+    {
+     "label": "Polish translation, 665/3 p. 109",
+     "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=109"
     }
    ],
    "seen": "image",
@@ -480373,7 +480559,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "A contemporary Russian decipherment is written between the lines of the Bureau's second copy, I.301.8.665 part 3, PDF 113-115 (Polish translation pp. 109-112); checked on p. 113, 14 Dec 2026 (issue #2215). Not transcribed or read here.",
+   "as_of": "2026-12-14",
+   "open": "The Russian lines are not transcribed; reading them against the groups, or recovering the key from them, is open. No blocker recorded: the PDFs are online."
   },
   {
    "id": 9556,
