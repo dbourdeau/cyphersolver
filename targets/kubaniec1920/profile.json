@@ -216,6 +216,14 @@
         "cipher_markup": "⟦⟧",
         "summary": "General Bulak-Balakhovich has crossed the border with the remnants of his group. The report describes disarmament by the Poles and cites deserters.",
         "note": "Two witnesses of one reception, counted once. Every bracketed word or unmeasurable break counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2212 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Russian dispatch (Bulak-Balakhovich crosses the border, disarmament by the Poles) reads as sentences where decoded; 30 of 49 replay words exact (58.8% of 51 cipher words); replay and validation (score -3.215 vs random max -5.589) reproduce; the page 84 groups agree with 13.txt; 41% of the words carry repairs and the phase choice (276 vs 275 positions) is retrospective. B (read in part)."
+        },
         "cipher_words": 51,
         "holes": 21,
         "read_share": 0.588235
