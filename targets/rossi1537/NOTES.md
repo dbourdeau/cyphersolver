@@ -192,3 +192,11 @@ Busta corrected from 1911 to 1906 by Andrew Beling with AI agents (issue #896); 
 ## Tools
 
 Claude (Anthropic) models for the transcriptions, the solving, the scripts and the checks. Own Python: an annealer with Italian quadgrams, a shuffled-key baseline, a per-unit counter. Images: Estense Digital Library IIIF. The repository's scripts were not run by the contributor.
+
+## Blind human check of sign corrections, 14 Dec 2026 (William L. L. Williams V)
+
+Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections from AI image checks of the public archive images. Each was cropped from the image (no image committed; crop coordinates in the fixes TSV), boxed in red and shown to blind human readers with no words, values or expected answers; answer keys were written before the answers came back (keys/, files of 07:42, 08:13 and 08:18 EST; answers 08:10 to 08:20). Reader 1: William L. L. Williams V; readers 2 and 3: members of his family, unnamed, who saw nothing else. Disputes were settled 2 of 3 on A/B specimen sheets. Controls: all answered as expected. Sheets built and keys kept by Claude (Anthropic).
+
+- Google Gemini's eight corrections were checked; four of its crop positions were off by 50-130 px and were located again from `transcription_A.txt` before cropping. Letter A, seven upheld by reader 1: L03 + z to T (*vernaza*, the phantom *fra* goes), L07 u1 P to D (*le cose*), L10 F L to F (*voce*), L11 w to F (*capi*), L11 ? to H (*campo*), L17 : deleted and g to 4 (*Vicencio*). **Letter B, B10 u35 P to D rejected 3-0**: letter B is unchanged, and *vedeti* (B12, an AI image check only) is not taken.
+- Applied: `transcription_A.txt`, `reading_A.md`, `translation_A.md`, `holes.md` (letter A rows). `units.tsv`, `validation.tsv` and `counts.txt` are not regenerated.
+- Count by the word rule on letter A: 349 read, 17 holes, 366 words (0.954; 349 of 367 on the old basis, 0.951). Letter B stays 156 of 166 (0.940). The figure of record is not changed here.
