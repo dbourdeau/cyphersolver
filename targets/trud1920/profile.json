@@ -408,6 +408,14 @@
         "translation": "telegrams/p045/translation.md",
         "summary": "Army headquarters rebukes a division for radio silence and calls for urgent action. Signed Sedachev and Krauklis, enciphered by Vanin.",
         "note": "Received on 4 and 5 July. Pairs 40 and 59 of segment 2 use the second reception. Both copies have 87 in зашифровал.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2199 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read p045 (no. 98, 1 July 1920) as sentences: the division shows no wish to contact army headquarters, the radio is idle, the army commander orders urgent measures without letting matters reach an inquiry; signed Sedachev and Krauklis, enciphered by Vanin. 24 of 33 cipher words exact; the second reception (p074) agrees on date, number and clear markers. replay.py reproduced 24/33 and the shift and shuffle controls. Scans not re-opened by the reviewer. The check of the key is internal, not a blind test."
+        },
         "cipher_words": 33,
         "holes": 9,
         "read_share": 0.727
