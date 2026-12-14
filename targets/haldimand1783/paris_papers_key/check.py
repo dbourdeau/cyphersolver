@@ -4,6 +4,9 @@
 
 The page images were read by eye on the University of Michigan copy (HathiTrust mdp.69015000047924, printed page N =
 scan N+20) on 12 Nov 2026; this script only recounts the table. Standard library only.
+
+The sha256 in prereg_book.md.sha256 was made when the file was called PREREG_book.md (renamed prereg_book.md
+after the hash was taken); the hash is of the file's bytes, so it still verifies: sha256sum prereg_book.md.
 """
 import csv
 from pathlib import Path

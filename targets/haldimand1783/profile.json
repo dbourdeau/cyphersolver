@@ -275,6 +275,33 @@
       "kind": "verification",
       "what": "Follow-up to the PR #575 notes by an AI agent: British Library catalogue gives Add MS 21836-21838 as not digitised (images ordered 12 Nov not arrived). Fryer 1980 and 1981 and Jackson 1958 (Internet Archive lending copies) and Wagner 2026 (full PDF text) searched for cipher, cypher, code, dictionary, Entick, Cossitt, Sumner, Hoyt: none reads or identifies this code. Text searches, not page readings; novelty still not proven; Hoyt citation unresolved.",
       "result": "partial"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Pre-registered (prereg_book.md, sha256 recorded) that the page-line-word key sheet of 1782 (B.178 p. 442) uses Rivington's Paris Papers. Tier A, the keyed TCP text: 6 of 10 examples, bar 9: failed (exact-string rule cannot match illegible letters or 'letters' for 'letter').",
+      "result": "failed"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "key from source",
+      "what": "Tier C on the University of Michigan page images (HathiTrust mdp.69015000047924), read by eye: 7 of 10 exact if words joined by a dash count separately (doubt it-I), 6 of 10 under the registered space-token rule, so the bar of 7 is met only with a rule adopted after seeing results. Three examples fit with slips (items 8-10: 106-2-3 found at 105-2-3; 108-20-2 and 108-3-2 found on p. 118). The identification is a candidate edition matching 7 of 10, not a decipherment of any message.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "verification",
+      "what": "Swept B.175-B.180 at thumbnail size for a message in this 1782 page-line-word code: none found.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Maintainer check of PR #2269: paris_papers_key/check.py reproduces 7 exact (6 under the registered rule); sha256 of prereg_book.md matches; the phrases 'August last', 'doubt it-I' and 'intention finally' exist in the TCP text of Paris Papers (N13851). Page and line positions were not reproduced (HathiTrust images refuse scripts).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -382,6 +409,11 @@
         "item": "Original-hand attribution of glosses and comparison of original figures with the LAC copy",
         "blocker": "needs-physical-access",
         "detail": "Original British Library images ordered; copyist hand cannot identify the eighteenth-century glosser. Coordinator AI prose reviews cover Nos. 1 and 4, not a fresh check of every dictionary row."
+      },
+      {
+        "item": "The 1782 page-line-word key sheet (Rivington's Paris Papers): its three slipped examples and any message in this code",
+        "blocker": "needs-physical-access",
+        "detail": "British Library Add MS 21838 f. 379r (ordered 12 Nov 2026, not arrived) would show whether the slips are the 1782 writer's or the copyist's. No message in this code has been found in B.175-B.180 at thumbnail size."
       }
     ],
     "texts": [
