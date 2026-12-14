@@ -220,6 +220,20 @@
         "date": "2026-12-12",
         "note": "With AI agents. Brought this previously catalogued manuscript cipher to the repository and tested the partial lookup across the selected passages.",
         "source": "https://bibliophilly.library.upenn.edu/viewer.php?id=LJS+382"
+      },
+      {
+        "who": "kremsmuenster-catalogue",
+        "role": "prior solution",
+        "note": "Bibliotheca Cremifanensis catalogue (CCn 1824, leaf 101c, item 28): gives the clear title of ff. 57r-60r and identifies the writing after its first line as a cipher; no reading",
+        "date": "c. 1903-1913",
+        "source": "https://manuscripta.at/_scripts/php/cat2pdf.php?cat=CCn1824&ms_code=AT5100-381#page=4"
+      },
+      {
+        "who": "cermann",
+        "role": "prior solution",
+        "note": "manuscripta.at description of Kremsmünster Codex 381: traces the codex to Penn LJS 382 and identifies ff. 57r-60v as secret writing; no reading",
+        "date": "2022",
+        "source": "https://manuscripta.at/?ID=39294"
       }
     ],
     "gaps": [
@@ -268,7 +282,7 @@
         "transcription": "evidence/new/NEW_LITERAL.tsv",
         "decryption": "evidence/new/RESULTS.tsv",
         "summary": "Repeated Latin words extend the f. 57r lookup across four intervening page sides.",
-        "note": "Fourteen complete sampled word tokens count exact. The 18 groups do not measure whole-folio coverage."
+        "note": "Fourteen complete sampled word tokens count exact. AVRVM is 7 of the 14 and AVRI an eighth form of the same word, so the 14 tokens hold 7 distinct spellings (6 distinct words). The 18 groups do not measure whole-folio coverage."
       },
       {
         "doc": "60v",
