@@ -1,18 +1,20 @@
-# hill1893: James J. Hill's coded cables of 15-17 January 1893 (catalogue leads 4699-4702)
+# hill1893: James J. Hill's coded cables of 8 January to 9 February 1893
 
 ## The documents
 
-Four office copies in the James J. Hill Papers, Minnesota Historical Society (MNHS), finding aid 00698, selected
+Six office copies in the James J. Hill Papers, Minnesota Historical Society (MNHS), finding aid 00698, selected
 digitized items (public PDFs; images not committed, see `SOURCES.md`):
 
 | Lead | MNHS file | Date | From → to | Copy |
 |---|---|---|---|---|
+| — | [6108](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/6108.pdf) (1 p.) | 8 Jan 1893 | Hill → Marcus Daly (Butte) | typed office copy, “also sent to Helena” in pencil |
 | 4699 | 00698/pdf/6186.pdf (4 pp.) | 15 Jan 1893 | Hill → George Stephen ("Estevan", London) | typed office copy |
 | 4700 | 00698/pdf/6193.pdf (2 pp.) | 16 Jan 1893 | Hill → Stephen | typed office copy, "Charge Great Northern Railway Co." |
 | 4702 | 00698/pdf/6206.pdf (3 pp.) | 17 Jan 1893 | Hill → Stephen | handwritten office copy |
 | 4701 | 00698/pdf/6202.pdf (1 p.) | 17 Jan 1893 | Hill (Benton, Mont.) → Marcus Daly (Helena) | typed office copy |
+| — | [6564](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00698/pdf/6564.pdf) (1 p.) | 9 Feb 1893 | Hill → Daly (Helena) | typed office copy |
 
-The MNHS inventory describes all four as "coded (not decoded)". They belong to the quarrel of January 1893 between
+The MNHS inventory describes the four numbered leads as "coded (not decoded)". The three Stephen cables belong to the quarrel of January 1893 between
 Hill's Great Northern and the Canadian Pacific of W. C. Van Horne over the Duluth & Winnipeg railroad ("D. and W.")
 and the Soo line / South Shore western extension. Stephen (Lord Mount Stephen), Hill's partner and a founder of the
 Canadian Pacific, had cabled that he had been told the D. & W. was a local mineral road. Hill answers that the
@@ -20,7 +22,7 @@ Duluth & Winnipeg was a road with no iron traffic, started to force the Great No
 people planned to extend it west to the Soo line; that Van Horne "has deceived you"; that Hill was told Van Horne was
 paying half a million for half its stock; that Van Horne had already sold the Great Northern's Pacific business
 behind its back; and that if the plan went on Hill would make the Canadian Pacific "pay most dearly". On the 17th he asks Stephen to wire him briefly if the matter cannot be arranged between
-the companies. The telegram to Marcus Daly belongs to the Montana Senate fight of the same week: Hill has seen
+the companies. The 17 January telegram to Marcus Daly belongs to the Montana Senate fight of the same week: Hill has seen
 Conrad's brother at Great Falls.
 
 ## The system
@@ -33,7 +35,7 @@ American Code Company, 1890 (Library of Congress HE7675 .S6 1890, LCCN 24016418;
 Slater's introduction illustrates (Example I: add 5555, mod 25000).
 
 - Word for word: code word = vocabulary word at rank n(plain) + K, mod 25000. **K = 200** in the three cables to
-  Stephen, **K = 400** in the telegram to Daly. Identification of Slater and of the offsets: Daniel Bourdeau's Gate-1
+  Stephen, **K = 400** in the three telegrams to Daly. Identification of Slater and of the offsets: Daniel Bourdeau's Gate-1
   vetting of 7 Dec 2026 (with Codex), which read connected clauses: the book identified from the MNHS card of
   23 May 1892 (Nichols sends Hill a copy of Slater's code), the offset 200 fixed from Hill's clear and coded cables
   of August 1895 (5137, 5140-5142).
@@ -49,25 +51,74 @@ Slater's introduction illustrates (Example I: add 5555, mod 25000).
 
 `slater1890_index.json` is an index rank → word built by `scripts/build_vocab.py` from the two archive.org OCR texts
 (23 876 of the 25 000 ranks). It has gaps and some off-by-one stretches (e.g. 8634 is *Extending* on the page, the
-OCR index had *extensibility*). `slater1890_patch.json` adds or corrects 63 ranks: 50 read on the page images
-of the 1890 edition (archive.org, leaves n23-n262), 12 read from the raw OCR text where the parser had dropped them, and rank 1 (A, first word of the vocabulary)
-(listed in `KEY.md`). The page images are not committed.
+OCR index had *extensibility*). `slater1890_patch.json` adds or corrects 68 ranks. Of these, 55 were read on the page images
+of the 1890 edition, 12 came from the raw OCR text, and rank 1 is A, the first word of the vocabulary.
+[Key and page references](KEY.md). The page images are not committed.
 
 ## The readings
 
 | Document | Reading | Cipher words | Holes | Read share | State |
 |---|---|---|---|---|---|
+| 6108 (8 Jan, Daly) | [reading](reading_6108.md) | 7 | 0 | 1.000 | read |
 | 6186 (15 Jan) | `reading_6186.md` | 280 | 8 | 0.971 | read |
 | 6193 (16 Jan) | `reading_6193.md` | 128 | 4 | 0.969 | read |
 | 6206 (17 Jan, held-out) | `reading_6206.md` | 113 | 5 | 0.956 | read |
 | 6202 (17 Jan, Daly) | `reading_6202.md` | 13 | 1 | 0.923 | read (short-text floor) |
+| 6564 (9 Feb, Daly) | [reading](reading_6564.md) | 3 | 0 | 1.000 | read |
 
-Together 516 of 534 cipher words (0.966). `alignment_*.tsv` records, for every word of the transcription, whether it
+Together 526 of 544 cipher words (0.967). `alignment_*.tsv` records, for every word of the transcription, whether it
 was taken as clear or code, its rank and its value; `scripts/gen_decryption.py` rebuilds `decryption_*.txt` from it.
 
 Each reading follows the key output (`decryption_*.txt`, line by line against `transcription_*.txt`). Cipher words
 are inside ⟦ ⟧; a hole is `[...]` (a code word whose value gives no sense, one word) or `[?word]` (value supplied from
 context or from a slip of the copyist, one word). The holes are listed under Remaining gaps.
+
+## Two further telegrams to Daly (12 December 2026)
+
+**Read with known key.** Brice Dudout established this target in [#1539](https://github.com/dbourdeau/cyphersolver/pull/1539).
+Daniel Bourdeau identified Slater and the two settings. The existing Daly setting gives the following readings.
+The two dated-file pages in [SOURCES](SOURCES.md) are sharper scans of the same sheets. They add no separate witness.
+
+- **8 January, 6108.** “Message received. Lame shoulder prevents my going out. Hope to start West last of this week.
+  Will ⟦aid and co-operate⟧ in ⟦any thing you do⟧.” The wire does not specify what Hill offers to help with.
+  [Susan E. Williams (1982, p. 119 and note 2)](https://storage.googleapis.com/mnhs-org-support/mn_history_articles/48/v48i03p119-123.pdf#page=1)
+  cites it and paraphrases the clear opening about the shoulder and the trip west.
+- **9 February, 6564.** “Message received. ⟦Election comes off⟧ to-morrow. Matter will have our attention.”
+  The stop could also fall after *off*. The sheet names no election. The MNHS heading “B. L. Titus to S. S. Breed”
+  conflicts with the address to Marcus Daly in Helena and the signature “Jas. J. Hill”. The abstract quotes the clear tail.
+
+Both 6108 and 6202 contain *eldest*. Its rank 07745 less 400 gives **07345 Do** in both printings.
+*Done* is 07394 on the same page. Hence “who promises do what he can” in 6202. The implied *to* is absent.
+Andrew Beling’s AI readers checked 6202 against the OCR in [#1938](https://github.com/dbourdeau/cyphersolver/issues/1938)
+and reported the same *Done* as the index. The [February pair, 6327](../../research/sweep_2026-12-07_500_mnhs_hill/codeword_checks.md)
+already supports *eldest* = *do*. See [the five corrections](KEY.md#five-printed-entries-checked-on-12-december-2026)
+and [prior work](PRIOR_ART.md).
+
+**AI disclosure for the additions.** Under Craig Vander Galien’s direction, OpenAI Codex 6.3 Astra transcribed
+6108 and 6564, applied the known setting and prepared the alignments and replay. Claude Opus 5.5 checked the
+two sheets, the dated scans, the 1888 entries and 07345 in 1890. Codex checked the five entries on the 1890
+pages and 07345 in both printings. No person checked these images for this contribution.
+
+## Reproduction
+
+From the repository root run
+
+```sh
+python targets/hill1893/replay.py
+python docs/_replay.py hill1893 --check
+python docs/_validate.py hill1893 --pairs targets/hill1893/validation_daly.tsv
+python docs/_validate.py hill1893
+(cd targets/hill1893 && shasum -a 256 -c SHA256SUMS.txt)
+```
+
+The first command regenerates all six raw decryptions in memory with Dudout’s script and counts words in the marked
+spans. The second compares the three Daly readings with the corrected index. It also checks the clear words in
+place. All 22 valued groups agree. Only *nosbig* in 6202 lacks a value.
+
+The statistical tests keep the settings separate. The three Daly bodies together are too short (22 valued groups,
+one open). The Stephen test is underdetermined. Its 525 code positions represent 521 cipher words because
+Crookston and Duluth each occur twice in two groups. The Stephen pairs now follow the existing *paying* correction and the two
+marked *occultation* gaps in 6206. Neither test establishes the key.
 
 ## Held-out test
 
@@ -86,6 +137,9 @@ though the vetting had already tried short excerpts of it at 200 (`slater_1893_t
 
 ## Transcription doubts
 
+- `out` (6108, line 1) - read: out; checked: image, decode; the enlarged dated scan resolves the first pass “east” in the clear text.
+- `Cromlech`, `eldest` (6108, lines 2 and 3) - read: Cromlech, eldest; checked: image, decode; both are faint, clearer on dated page 8. They give *co-operate* and *do*.
+- `Equinoctial` (6564, line 1) - read: Equinoctial; checked: image, decode; dated page 4 shows the letters crossed by the watermark on the selected scan. It gives *election*.
 - `sparsley` (6206 p. 2 l. 14) - read: sparsley; checked: image, decode; the copyist's spelling of *Sparsely* (21344
   → 21144 *so*), "for so long a time".
 - `Implores` (6206 p. 1 l. 15) - read: Implores; checked: image, decode; Implore 11337 gives *Idyl*, Implorer 11338
@@ -117,19 +171,20 @@ AI agents compared the whole telegram 6202 (20 words, 13 code words) with the MN
   not a Slater word as written); `occultation` (→ *not*) twice where the sense wants *no*, [?no] in "conscious of
   [?no] wrong" and "and [?no] action". The last three were marked in the maintainer review of 9 Dec 2026.
 - 6202: `nosbig` (not a Slater word; a name?) in "[...] will be over in morning".
-- The time word of 6202 that the lead mentions is *nicely* → *morning*.
-- Not collated: Hill's outgoing letterpress books and Stephen's papers (a clear copy may exist); MNHS subject file
-  20.F.2.3 (undated telegraph codes, not online); Heather Gilbert, *Awakening Continent* (1965).
+- These gaps have the blocker `open-codes`. No code word remains open in 6108 or 6564.
+- Comparison with Hill’s outgoing letterpress books, Stephen’s papers and MNHS subject file 20.F.2.3
+  (undated telegraph codes) requires access to the originals (`needs-physical-access`).
 
 ## Escalation
 
 - [x] siblings: the other Hill cables of 1893-1897 in 00698 were used for the key (the August 1895 clear/code pairs
   5137, 5140-5142 fix K = 200; `research/sweep_2026-12-07_500_mnhs_hill/1895_pair_trials.md`).
-- [x] clear-pages: none of the four copies carries a decode; the MNHS inventory says "coded (not decoded)".
-- [x] known-keys: Slater 1890 with K = 200 (Stephen) and K = 400 (Daly); the other offset gives scattered words on
-  each document.
+- [x] clear-pages: the four original copies carry no decode. The dated files confirm the new transcriptions. No clear copy of either coded passage was found.
+- [x] other volumes: Martin, Gilbert and Malone searched as detailed in [PRIOR_ART](PRIOR_ART.md). Gilbert’s *Awakening Continent* (1965) remains unchecked.
+- [x] known-keys: Slater 1890 with K = 200 (Stephen) and K = 400 (Daly). The other offset gave scattered words
+  on the four original items. The two additions use the previously established setting.
 - [x] print: archive.org full-text searches on read phrases; Pyle and Malone checked by date in the vetting.
-- [x] key-rebuild: the OCR index corrected on the page images (63 ranks, `slater1890_patch.json`).
+- [x] key-rebuild: the OCR index corrected on the page images (68 ranks, `slater1890_patch.json`).
 - [x] retry: every open code word re-looked up in the patched index; the holes left are words that are not Slater
   words as written, or whose value gives no sense.
 
@@ -149,5 +204,5 @@ Hill's own 1895 clear/code pairs).
 
 - Daniel Bourdeau (with Codex), Gate-1 vetting of leads 4699-4702, 7 Dec 2026: Slater 1890, −200 / −400, connected
   clauses on each document (`research/sweep_2026-12-07_500_mnhs_hill/slater_1893_trials.md`).
-- MNHS inventory: "coded (not decoded)" for all four. No published decipherment found (archive.org full-text searches
+- MNHS inventory: "coded (not decoded)" for the original four. No published decipherment found (archive.org full-text searches
   on read phrases; Pyle and Malone checked by date in the vetting).

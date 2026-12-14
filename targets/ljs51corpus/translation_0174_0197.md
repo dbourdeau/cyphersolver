@@ -287,6 +287,8 @@ Poet: not stated.
 course of ...], and he enciphered it for al-maqarr al-'Ala'i [?], may God extend his shade"; 88v l.13: "he solved it and
 sent it, and it is".
 
+**Update, 13 Dec 2026 (issue #2070, Cameron Wendt):** the cipher itself gives the whole verse, matched to entry 13,732 of al-Durr al-farid (keys_eye/88v.10.json): مشعوفة بخلافي لو أقول لها يوم الغدير لقالت ليلة الغار. English: "Infatuated with contradicting me: if I said to her 'the day of al-Ghadir', she would say 'the night of the Cave'." The record's العذير is the same skeleton as الغدير; the second line of the clear copy is supplied from the anthology, not read from the page. Translation confidence: medium (no Arabist has checked it).
+
 ## 89r.4 (cipher 89r l.4-9; plaintext 89r l.13, 89v l.1)
 
 **Arabic (record):**

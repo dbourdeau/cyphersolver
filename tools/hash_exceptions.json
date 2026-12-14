@@ -456,6 +456,30 @@
    "kind": "edited-after",
    "matches_commit": "96e76b3763e7373012ed03a5e55439d002783eb0",
    "reason": "deliberate later edit to document sources or AI roles after the original submission"
+  },
+  {
+   "manifest": "targets/macdonald1890/SHA256SUMS",
+   "file": "targets/macdonald1890/profile.json",
+   "sha256": "06650f4ec779a40ec6869412a88355fae1d65d2babc8aa1915438abe4b6f5bd8",
+   "kind": "edited-after",
+   "matches_commit": "159aa3f2e2c83d32e3b8358e82e3924c87724fe6",
+   "reason": "deliberate later edit: reading_review block added by the maintainers (review of #1982, 13 Dec 2026)"
+  },
+  {
+   "manifest": "targets/kawalerja1920/SHA256SUMS.txt",
+   "file": "targets/kawalerja1920/NOTES.md",
+   "sha256": "2571a072cb24a53addf480724e6fde9969b47535e2f6dfc3313741dc5e4d9d50",
+   "kind": "edited-after",
+   "matches_commit": "9ba91efafc128799ed0bf9c7a116a3b534b6c140",
+   "reason": "Maintainer fixes for PR #2166 (13 Dec 2026): outcome.method set to key recovered based on adjacent plaintext (NOTES.md, profile.json) and reading_review added (profile.json). The frozen digest matches the file before those edits."
+  },
+  {
+   "manifest": "targets/kawalerja1920/SHA256SUMS.txt",
+   "file": "targets/kawalerja1920/profile.json",
+   "sha256": "881bda41eef129f85960856a133dd5cc81eb35a6aa7f79a55d74075f0836cf97",
+   "kind": "edited-after",
+   "matches_commit": "9ba91efafc128799ed0bf9c7a116a3b534b6c140",
+   "reason": "Maintainer fixes for PR #2166 (13 Dec 2026): outcome.method set to key recovered based on adjacent plaintext (NOTES.md, profile.json) and reading_review added (profile.json). The frozen digest matches the file before those edits."
   }
  ]
 }
