@@ -42,7 +42,7 @@ holds the 233 page.row → word pairs pulled from Chu et al.'s wordbanks:
 
 - 1078 system: pages run to about 764 (`764.[14]- you`, `762.[11]= write`), rows ≤ 29, alphabetical
   over about 780 pages (`486 paper`, `556 receive`, `652 subject`).
-- 1096 system: pages run to about 432 (`430.[8]- world`, `432.[17]- weak`), rows up to 40, alphabetical
+- 1096 system: pages run to about 430 (`430.[8]- world`; `432.[17]- weak` is out of order after *world* and is not used), rows up to 40, alphabetical
   over about 430 pages (`163 glory`, `303 receive`, `376 this`).
 
 Chu et al. pooled the two into one wordbank, so the 1096 pages were scored against references from
