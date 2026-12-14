@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "target": "salambo1920no546",
+  "title": "SALAMBO 546, Berlin mission to Georgy Chicherin, 22 November 1920",
+  "documents": [
+    {
+      "id": "9210",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.660/7, PDF pp. 68–70, reception 2891",
+      "date": "22 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin mission to Chicherin, Moscow",
+      "language": "Russian in Latin transliteration",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service text survives. No attached decipherment identified."
+      },
+      "length": {
+        "tokens": 870,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=68",
+        "image_quality": "fair",
+        "notes": "Count of observed letters retained after the layout rules in replay.py. All received groups and service lines are transcribed separately."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of transliterated Russian, 26 columns and 997 reconstructed positions. X often delimits names.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading of this dispatch located. Collections and limits in PRIOR_ART.md."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Noise-aware Russian four-gram simulated annealing, Stomoniakov likelihood ratios, positional replay and shuffled refits"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Transcribed the complete surviving block, retaining all anomalous fields and separating the service text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Order for 6758 gave no reading on the proposed layout.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Allow an apparent cancellation, an internal loss and a missing tail. Fit on the first 26 rows and save the masked order.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Reproduce the original local reserve test, audit physical overlap and compare with shuffled refits. Exploratory widths could reuse reserve cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Recheck the scans and replay six revised groups against the same order.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "The election passage can be followed. The early text and the attribution remain damaged.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition. The whole-text position test in validate_columns.py uses this validator’s annealer on equal-length columns. See NOTES.md for refits."
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Transposition fitted on cipher letters with the length suggested by the indicator. Two absent columns can trade places.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.16428571,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "23 literal words in 140 slots of the collated text. Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes.",
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Located and catalogued the Polish intercept.",
+        "source": "https://cyphersolver.com/solve/9210.html",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Recovered the 26-column order with AI assistance. Partial reading of the election passage.",
+        "source": "NOTES.md",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "note": "Transcribed and collated the full surviving cipher block with AI assistance.",
+        "source": "transcription.txt",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "note": "tttzqw and Gemini 4 Carbon supplied the Stomoniakov solver precedent, Russian corpus and scoring code. The order here was fitted separately.",
+        "source": "PRIOR_ART.md",
+        "date": "2026-12-13"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Lost tail and order of columns 6 and 19",
+        "blocker": "no-key-material",
+        "detail": "No surviving letters distinguish those two orders."
+      },
+      {
+        "item": "Damaged groups and the five missing cells",
+        "blocker": "illegible",
+        "detail": "The manuscript cannot fix the lost letters or exact gap location."
+      },
+      {
+        "item": "Broken clauses, deputy's name and closing trace",
+        "blocker": "needs-physical-access",
+        "detail": "No matching clear file copy or second reception was found to resolve the discrepancies."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9210",
+        "transcription": [
+          "transcription.txt",
+          "original.txt"
+        ],
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "summary": "The Berlin mission expects Piłsudski to fall short of a majority in an election by the Sejm and Senate. The following allegation is uncorroborated.",
+        "state": "read in part",
+        "cipher_words": 140,
+        "holes": 117,
+        "read_share": 0.16428571,
+        "note": "Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
