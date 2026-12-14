@@ -67,6 +67,29 @@ vowels. The struck signs here are that system: 1-5 strokes = a, e, i, o, u. This
 6. Literature: web searches for `gharazy`, `harazy`, `gharazi` with cipher/charm: nothing. James, Bischoff and Sutton
    and Visser-Fuchs give no reading; DECODE, Cryptiana and the Lasry index have nothing (catalogue vetting).
 
+### Second pass (13 Dec 2026, later the same day)
+
+7. Bischoff's own entry, no. 137 (p. 16 of the MGH scan): "Ersetzung durch p mit ein- bis fünfmal durchstrichener
+   Unterlänge", instruction in Gallus Kemly, examples Harley 2277, Lübeck theol. 76, Clm 14412, Rouen 1151; then
+   "im Rahmen eines anderen Systems verwendet (wahrscheinlich mit Buchstabenvertauschung kombiniert): Cambridge,
+   Corpus Christi Coll. 96 ... p3 p2 l a p2 e d ff . p4 . g . g g gharazy p3 ar (nach M. R. James); ungedeutet".
+   So James read our S as l, D as a, N as d, and Y, G, X all as g; his stroke counts are 3, 2, 2, 4, 3.
+8. James's letters with every affine map x -> ax+b (shifts and reversals included) over seven Latin and consonant-only
+   alphabets, vowels fixed, D = d/a, N = d/g/r/9: best scores are gibberish (`iehdexippoliiicysyeliys`).
+9. Numeral reading of the dotted signs. The row below is not a count: it runs 1 . 2 . 3 4 . 5 . 8 . 7 . 9 . 22
+   (no 6; 8 before 7; the last two figures are the row's 2 twice). Bischoff no. 156 and Sloane 351 (no. 150) give
+   15th-c. number keys with 1-5 for the vowels and further figures for l, m, n, r (s). If G is the row's 8 and X its
+   4, `G . X . G` is `non` under a e i o u l m n r = 1-9, and the line becomes `i e l . d . e e r . ff . o . Y . non
+   harazy i ar` (Y = y, or 9 = r, or 5 = u: `ffoy`, `ffor`, `ffou`). Against this: James and the shapes also allow
+   three forms of g for Y/G/X (a pen trial of g), the plain `e`, `a` and `r` remain, and no corpus stretch matches
+   `ie?de??ffo?non` (0 hits in English, French and Latin; French has `...de la foy` for `ie.de..fo.` only if E = l and
+   N = a, which the shapes do not support). Not adopted as a reading.
+10. Guesses tested and dropped: `harazy` as heresy or charity (a triad foy / ... / charite after the Latin triads
+    above); `ielde(e)r` as yield/elder; the mottoes of Richard of Gloucester (`tant le desieree`, `loyaulte me lie`);
+    an anagram of `garde la foy`. None fits letter for letter.
+11. The Stanford image hosts (stacks, purl, parker) began resetting connections from curl and from the built-in
+    browser after about 30 region requests; the crops already fetched were enough for the comparison above.
+
 ## Remaining gaps
 
 - The whole line (22 signs). Blocker: `too-short`. With one vowel system known and the consonant signs neither plain
@@ -80,6 +103,7 @@ vowels. The struck signs here are that system: 1-5 strokes = a, e, i, o, u. This
 - Known keys: the Porta/Schwenter struck-letter vowels (applied); Bonifatian following-letter (applied); shifts
   (applied).
 - Print: James 1912, Bischoff 1954, Sutton and Visser-Fuchs (all read here; no reading).
+- Stanford's IIIF host resets connections after about 30 region requests in a session: fetch few, large crops.
 - Not tried: other Parker or Jervaulx books with a similar flyleaf cipher (none known); a charm-word index
   (e.g. the *Index of Middle English charms*) for `gharazy`.
 

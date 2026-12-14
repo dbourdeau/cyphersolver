@@ -149,6 +149,43 @@
    "what": "Cribs from the leaf (Jeruax/Joreuall, Henry and William Fitzhugh, Johannes Bromton, the Latin verses, the English couplet) against the line's repeat pattern.",
    "result": "failed",
    "date": "2026-12-13"
+  },
+  {
+   "kind": "literature search",
+   "what": "Bischoff no. 137 read in full (p. 16): James's letters p3 p2 l a p2 e d ff . p4 . g . g g gharazy p3 ar, 'probably combined with letter exchange', 'ungedeutet'; nos. 150 and 156 for 15th-c. number keys.",
+   "result": "partial",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "James's letters under every affine map over seven Latin and consonant-only alphabets, vowels fixed, sign variants.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "key matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Dotted signs as the numerals of the row below under 1-9 = a e i o u l m n r: G . X . G = non, line = i e l d e e r ff o Y non harazy i ar; corpus pattern search for ie?de??ffo?non in English, French and Latin: 0 hits; plain e, a, r unexplained.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "heresy/charity for harazy, yield/elder, Richard of Gloucester's mottoes, garde la foy as an anagram.",
+   "result": "failed",
+   "date": "2026-12-13"
   }
  ],
  "outcome": {
