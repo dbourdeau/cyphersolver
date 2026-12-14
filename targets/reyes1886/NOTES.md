@@ -116,6 +116,12 @@ Strict share: the read bar counts a group valued by the sense alone as not read,
 Not checked: the full set of signs of 524.1 against its image (only the first rows); the order of events (the first
 context reading before the key) rests on the contributor's record.
 
+## Image check (issue 2238, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the ten runs R1-R10 (68 groups) of DLI.4.634.1 with `transcription_634.txt`: all 68 agree, and `key_frozen.tsv` reproduces `decryption_634.txt` (his key-output column equals it, checked here from the committed files; `key_frozen.tsv` equals `key.tsv` apart from the FROZEN header line). He reads the struck word after "a un" (R4/R5) as unreadable, leaving r[a]n[ch]ero as it is, and his reading of the 13 in R8 agrees with the published recheck. The eight bracketed positions stay bracketed. No key or reading change.
+
+One error in a comment is corrected: the doubtful 1[3|0] settled as 13 is group 57 of 68 (R8.6, after R1-R7 with 51 groups), not group 52 (that is the 14 that opens R8). The comment is line 3 of `transcription_634.txt`; the scripts read only the lines that start with R, and `FROZEN.sha256` covers only `key_frozen.tsv`.
+
 ## Remaining gaps
 
 - Groups 12, 20, 40, 53, 82 - blocker: open-codes; values from context only (ch, p, j, v, ch). 23 = n and 65 = ñ were

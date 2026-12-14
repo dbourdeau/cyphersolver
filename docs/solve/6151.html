@@ -60,7 +60,7 @@
     <dt>Correspondents</dt><dd>Unidentified correspondent using 2</dd>
     <dt>Place</dt><dd>Paris, France</dd>
     <dt>Language</dt><dd>French framing and coded groups</dd>
-    <dt>Held at</dt><dd>Le Figaro (Paris), Correspondances personnelles, 1900-06-25, unique 2 notice, facsimile 19000625-2 · Two printed lines of comma-separated integers begin 7,15,7,9 and include repeats around punctuation.</dd>
+    <dt>Held at</dt><dd>Le Figaro (Paris), Correspondances personnelles, 1900-06-25, unique 2 notice, facsimile 19000625-2 · Two printed lines of comma-separated integers begin 2,7,15,7,9 (the large bold 2, is the first sign) and include repeats around punctuation.</dd>
     <dt>Images</dt><dd><a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000625-2.jpg" rel="noopener">Exact original newspaper facsimile crop</a> · <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/index.php" rel="noopener">Müller’s searchable notice index</a> · <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date" rel="noopener">BnF Gallica newspaper run</a> · <a href="https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6" rel="noopener">HistoCrypt discussion</a></dd>
   </dl>
 </section>
@@ -84,7 +84,7 @@ THE CIPHER
   Correspondents: Unidentified correspondent using 2
   Place:          Paris, France
   Language:       French framing and coded groups (expected)
-  Held at:        Le Figaro (Paris), Correspondances personnelles, 1900-06-25, unique 2 notice, facsimile 19000625-2; Two printed lines of comma-separated integers begin 7,15,7,9 and include repeats around punctuation.
+  Held at:        Le Figaro (Paris), Correspondances personnelles, 1900-06-25, unique 2 notice, facsimile 19000625-2; Two printed lines of comma-separated integers begin 2,7,15,7,9 (the large bold 2, is the first sign) and include repeats around punctuation.
   Images/records:
     - Exact original newspaper facsimile crop: https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000625-2.jpg
     - Müller’s searchable notice index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
@@ -92,19 +92,21 @@ THE CIPHER
     - HistoCrypt discussion: https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6
 
 WHAT IS KNOWN
-  Status: The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2.
+  Known so far (checked 14 Dec 2026): Read from existing decipherment: Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1900 Carta family, 10 Dec 2026) published the 14-sign key and both readings; David Oranchak recovered the same key independently (issues #2313, #2314); targets/figaro1900carta.
+  History and prior art: The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2. Date: the catalogue has 1900-06-25 (from Müller's file name); Navarro Leiva titles the notice Mardi 26.6.1900; not checked on Gallica.
   Outcome so far: not yet attempted by the project
   Check first: Compare the full issue on Gallica and other dated notices in this series.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1900carta/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1900carta/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1900carta/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1900carta/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6151&amp;target=catalogue+6151
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Two printed lines of comma-separated integers begin 7,15,7,9 and include repeats around punctuation. (https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000625-2.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000625-2.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 14 Dec 2026</span> Read from existing decipherment: Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1900 Carta family, 10 Dec 2026) published the 14-sign key and both readings; David Oranchak recovered the same key independently (issues #2313, #2314); targets/figaro1900carta.</p>
 
-
-<p><b>Status and prior art.</b> The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2.</p>
+<p><b>History and prior art.</b> The live Müller index returned this exact notice under Non décryptées for 1900. No matching continuous reading or usable key was found for 2. Date: the catalogue has 1900-06-25 (from Müller's file name); Navarro Leiva titles the notice Mardi 26.6.1900; not checked on Gallica.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Compare the full issue on Gallica and other dated notices in this series.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1900carta/NOTES.md" rel="noopener">targets/figaro1900carta/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1900carta" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=154741a5"></script>
+<script src="catalogue-data.js?v=03737397"></script>
 <script src="site.js?v=e87c2cd6"></script>
 </body>
 </html>
