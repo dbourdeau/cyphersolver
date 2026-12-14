@@ -2,7 +2,7 @@
 
 Status: read in part
 
-Captain Davis E. Castle, an acting signal officer with the Army of the Potomac, wrote a few private entries in his journals in the Signal Corps' own codes. These are Albert J. Myer's published flag alphabets, not ciphers with a secret key. The 1864 entry uses the two-element General Service Code, drawn as slanting strokes (`/` = 1, `\` = 2). The 1865 entries use the older four-element code, written in figures. All 39 letter groups in the photographs that two readers transcribed alike give letters in Myer's tables. They spell **"... malt liquors"** (1 November 1864), **"Mattie promised to b[e] my wife"** (1865) and **"... bacco"** (25 August 1865, probably the end of *tobacco*). The photographs cut off the top of each page, so the start of each passage is missing. **8 of 11 counted words** are read. The gaps need a new photograph of the page tops from the Clements Library. [Transcription](transcription.tsv) · [Key](key.tsv) · [Decryption](decryption.txt) · [Reading](reading.md) · [Translation](translation.md)
+Captain Davis E. Castle, an acting signal officer with the Army of the Potomac, wrote a few private entries in his journals in the Signal Corps' own codes. These are Albert J. Myer's published flag alphabets, not ciphers with a secret key. The 1864 entry uses the two-element General Service Code, drawn as slanting strokes (`/` = 1, `\` = 2). The 1865 entries use the older four-element code, written in figures. All 39 letter groups in the photographs that two readers transcribed alike give letters in Myer's tables. They spell **"... malt liquors"** (1 November 1864), **"Mattie promised to b[e] my wife"** (1865) and **"... bacco"** (25 August 1865, probably the end of *tobacco*). The photographs cut off the top of each page, so the start of each passage is missing. **8 of 11 counted words** are read by the key. No person other than the author has yet reviewed the reading, so the three texts are recorded as *decoded, not read*; the outcome label is left to the maintainers. The gaps need a new photograph of the page tops from the Clements Library. [Transcription](transcription.tsv) · [Key](key.tsv) · [Decryption](decryption.txt) · [Reading](reading.md) · [Translation](translation.md)
 
 ## The document
 
@@ -21,12 +21,23 @@ Captain Davis E. Castle, an acting signal officer with the Army of the Potomac, 
 
 ## Transcription doubts
 
-- `\` read as `|` (1864, p223 groups 2, 3, 5: near-vertical strokes) - read: `\` (2); checked: image, decode, second transcription. Reader 2 measured a continuous range of back-leaning angles. Taken as `|`, the groups read nothing.
-- `/5)` after group 4 (1864, p223) - read: `(5)`, end of word, with the slanted stroke as the opening bracket; checked: image, decode, second transcription. Castle writes (5) this way on p366. If the stroke were taken as `/`, the word would be MALO.
-- `1` written over another figure (1865, p366 line 2, before 14) - read: 1 (TO); checked: image, decode, second transcription. Both readers read it as 1.
-- `2314` at the margin (1865, p366 line 3) - read: 2314 (M of MY); checked: image, decode, second transcription. The first figure is faint, and 1314 is no letter.
-- `5-5-5` (1865, p369) - read: 555, end of message; checked: image, decode, second transcription. The middle 5 looks like a 3.
-- The two lines seen only at an angle on p224 (1864) - read: not read; checked: image, decode, second transcription. The readers disagree: reader 1 has `\\/ \\\/ 5 \\ 5` (perhaps ...LF A) and reader 2 has `/ \\/ \\/ 5 \\ 5` (perhaps ...ILL A). On the next line reader 1 has a run with two star-like blots, and reader 2 reads N, tion, H, O, G. Both are left unread.
+Every check against the photographs below was made by the two AI readers (Claude Opus 5.5, 2 December 2026). No person has checked a passage against the image, and the profile records no `human_check`.
+
+- `\` read as `|` (1864, p223 groups 2, 3, 5: near-vertical strokes) - read: `\` (2); checked: image (by the two AI readers; no person has checked it), decode, second transcription. Reader 2 measured a continuous range of back-leaning angles. Taken as `|`, the groups read nothing.
+- `/5)` after group 4 (1864, p223) - read: `(5)`, end of word, with the slanted stroke as the opening bracket; checked: image (by the two AI readers; no person has checked it), decode, second transcription. Castle writes (5) this way on p366. If the stroke were taken as `/`, the word would be MALO.
+- `1` written over another figure (1865, p366 line 2, before 14) - read: 1 (TO); checked: image (by the two AI readers; no person has checked it), decode, second transcription. Both readers read it as 1.
+- `2314` at the margin (1865, p366 line 3) - read: 2314 (M of MY); checked: image (by the two AI readers; no person has checked it), decode, second transcription. The first figure is faint, and 1314 is no letter.
+- `5-5-5` (1865, p369) - read: 555, end of message; checked: image (by the two AI readers; no person has checked it), decode, second transcription. The middle 5 looks like a 3.
+- The two lines seen only at an angle on p224 (1864) - read: not read; checked: image (by the two AI readers; no person has checked it), decode, second transcription. The readers disagree: reader 1 has `\\/ \\\/ 5 \\ 5` (perhaps ...LF A) and reader 2 has `/ \\/ \\/ 5 \\ 5` (perhaps ...ILL A). On the next line reader 1 has a run with two star-like blots, and reader 2 reads N, tion, H, O, G. Both are left unread.
+
+## Independent reading review, 14 December 2026
+
+- **Who:** a fresh AI agent of ours (Claude Opus 5.5), not one of the two readers and not given our reading, translation or notes.
+- **What it saw:** only `transcription.tsv`, `key.tsv` and `decryption.txt` (the unedited key output), with their SHA-256 checked, and Myer's 1868 manual on the Internet Archive.
+- **What it did:** it applied the key to the transcription by its own script and got `decryption.txt` exactly, with every group giving a letter. It checked 25 key values against the page images of Myer's pp. 68 and 107 (10 of 10 two-element, 15 of 15 four-element), and all matched. It then read each decryption as sentences.
+- **Result:** 1 November 1864, "... malt liquors": A for the fragment only, with nothing supplied. It is the end of a sentence whose start is unread. 1865, p366, "Mattie promised to b[e] my wife": B, coherent but raw. The e of *be* has to be supplied, and Myer's own abbreviation *b* (before) does not fit. 25 August 1865, p369, "bacco": not readable as a sentence, because one word ending is too short to judge.
+- **Point it raised:** in the 1868 manual the two-element code ends words with 3, 33 and 333. Castle's 1864 strokes use the four-element marks (5) and 5-5-5 instead, as noted above under Method. This changes no letter. The 1864 edition of the manual was not checked.
+- This is our own model check, not a person's review. The `reading_review` field is left to the maintainers.
 
 ## Remaining gaps
 
